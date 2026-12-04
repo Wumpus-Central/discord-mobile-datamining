@@ -1,14 +1,14 @@
-// === Module 19721: VoiceChannelAppIcon ===
+// === Module 19790: VoiceChannelAppIcon ===
 
-// Module 19721 (VoiceChannelAppIcon)
+// Module 19790 (VoiceChannelAppIcon)
 import nativeDefault from "native" /* 575 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9103 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11553 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9166 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11620 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { tile: null };
 let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj2.tile = size;

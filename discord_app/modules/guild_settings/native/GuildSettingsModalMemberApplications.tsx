@@ -1,21 +1,21 @@
-// === Module 19001: GuildSettingsModalMemberApplications ===
+// === Module 19069: GuildSettingsModalMemberApplications ===
 
-// Module 19001 (GuildSettingsModalMemberApplications)
+// Module 19069 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5190 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19002 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19070 */;
 import noop from "module_19" /* 19 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 5973 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6037 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { containerInner: { paddingHorizontal: nativeDefault.space.PX_12, flex: 1, marginTop: 16 }, spinnerContainer: { padding: 32 }, footerSpinner: { paddingVertical: 16 }, spinner: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, flex: 1, marginTop: 16 };
 obj.spinner = { color: nativeDefault.colors.TEXT_BRAND };
@@ -52,14 +52,14 @@ let closure_12 = noop.memo(function GuildSettingsModalMemberApplication(joinRequ
         userAvatarSource = AvatarUtilsDefault.getUserAvatarSource(user);
       }
       const obj2 = { arrow: true, icon: null, label: null, onPress: null, start: null, end: null };
-      const obj3 = { source: userAvatarSource, size: joinRequest(1187).AvatarSizes.SMALL };
-      obj2.icon = closure_7(joinRequest(1187).Avatar, obj3);
+      const obj3 = { source: userAvatarSource, size: joinRequest(1188).AvatarSizes.SMALL };
+      obj2.icon = closure_7(joinRequest(1188).Avatar, obj3);
       const obj4 = { user };
       obj2.label = closure_7(closure_11, obj4);
       obj2.onPress = tmp;
       obj2.start = start;
       obj2.end = end;
-      return closure_7(joinRequest(6759).TableRow, obj2);
+      return closure_7(joinRequest(6824).TableRow, obj2);
     }
   }
 });
@@ -73,12 +73,12 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  let obj = guildId(19007);
+  let obj = guildId(19075);
   const tmp2 = applicationStatus;
-  const guildJoinRequests = obj.useSortedMemberApplications({ guildId, applicationStatus, sortOrder: guildId(5190).GuildJoinRequestSortOrders.TIMESTAMP_DESC }).guildJoinRequests;
-  let obj2 = { guildId, applicationStatus, sortOrder: guildId(5190).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
-  const fetchNextPage = guildId(19008).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
-  const obj3 = guildId(19008);
+  const guildJoinRequests = obj.useSortedMemberApplications({ guildId, applicationStatus, sortOrder: guildId(5254).GuildJoinRequestSortOrders.TIMESTAMP_DESC }).guildJoinRequests;
+  let obj2 = { guildId, applicationStatus, sortOrder: guildId(5254).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
+  const fetchNextPage = guildId(19076).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
+  const obj3 = guildId(19076);
   items = [onEndReached];
   const items1 = [guildId, applicationStatus];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildJoinRequestStore.isFetching(guildId, applicationStatus), items1);
@@ -106,20 +106,20 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
       return closure_7(stateFromStores, obj5);
     }
   }
-  if (guildId(5190).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
-    const intl2 = tmp4(1112).intl;
-    let stringResult = intl2.string(tmp4(1112).t["/wqiSv"]);
-  } else if (tmp4(5190).GuildJoinRequestApplicationStatuses.APPROVED === applicationStatus) {
-    const intl = tmp4(1112).intl;
-    stringResult = intl.string(tmp4(1112).t.bv82GS);
-  } else if (tmp4(5190).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
-    const intl3 = tmp4(1112).intl;
-    stringResult = intl3.string(tmp4(1112).t["7YSJ6f"]);
+  if (guildId(5254).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
+    const intl2 = tmp4(1113).intl;
+    let stringResult = intl2.string(tmp4(1113).t["/wqiSv"]);
+  } else if (tmp4(5254).GuildJoinRequestApplicationStatuses.APPROVED === applicationStatus) {
+    const intl = tmp4(1113).intl;
+    stringResult = intl.string(tmp4(1113).t.bv82GS);
+  } else if (tmp4(5254).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
+    const intl3 = tmp4(1113).intl;
+    stringResult = intl3.string(tmp4(1113).t["7YSJ6f"]);
   }
   const obj7 = { style: tmp.containerInner, children: null };
   if (0 !== guildJoinRequests.length) {
     const obj8 = { keyExtractor: callback2, data: guildJoinRequests, renderItem: callback1, contentContainerStyle: null, onEndReached: null, ListFooterComponent: null };
-    const obj9 = { paddingBottom: applicationStatus(1632)().bottom + tmp2(575).space.PX_16 };
+    const obj9 = { paddingBottom: applicationStatus(1633)().bottom + tmp2(575).space.PX_16 };
     obj8.contentContainerStyle = obj9;
     obj8.onEndReached = onEndReached;
     obj8.ListFooterComponent = function renderFooter() {
@@ -132,14 +132,14 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
       }
       return tmp;
     };
-    let tmp13Result = closure_7(tmp4(7529).FlashList, obj8);
+    let tmp13Result = closure_7(tmp4(7594).FlashList, obj8);
   } else {
-    const obj10 = { Illustration: tmp4(11313).NoResults, body: stringResult };
-    tmp13Result = closure_7(tmp4(1187).EmptyState, obj10);
+    const obj10 = { Illustration: tmp4(11380).NoResults, body: stringResult };
+    tmp13Result = closure_7(tmp4(1188).EmptyState, obj10);
   }
   const obj11 = { children: null };
   obj7.children = tmp13Result;
-  const items5 = [closure_7(stateFromStores, obj7), closure_7(guildId(7312).NavScrim, {})];
+  const items5 = [closure_7(stateFromStores, obj7), closure_7(guildId(7377).NavScrim, {})];
   obj11.children = items5;
   return closure_8(closure_9, obj11);
 });

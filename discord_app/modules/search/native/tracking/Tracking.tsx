@@ -1,21 +1,21 @@
-// === Module 13064: Tracking ===
+// === Module 13131: Tracking ===
 
-// Module 13064 (Tracking)
-import v1 from "v1" /* 1270 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import FavoritesUtils from "FavoritesUtils" /* 5028 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import SearchUtils from "SearchUtils" /* 13050 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13065 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13068 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13069 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13070 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import SearchQueryStore from "SearchQueryStore" /* 13057 */;
+// Module 13131 (Tracking)
+import v1 from "v1" /* 1271 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import FavoritesUtils from "FavoritesUtils" /* 5092 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import SearchUtils from "SearchUtils" /* 13117 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13132 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13135 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13136 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13137 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import SearchQueryStore from "SearchQueryStore" /* 13124 */;
 
 require = fn;
-let closure_6 = fn(8997).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
+let closure_6 = fn(9060).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 const Constants = fn(1071);
 ({ SearchTokenTypes: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
 const size = fn(2);

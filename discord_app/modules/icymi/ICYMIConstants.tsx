@@ -1,6 +1,6 @@
-// === Module 18867: ICYMIConstants ===
+// === Module 18935: ICYMIConstants ===
 
-// Module 18867 (ICYMIConstants)
+// Module 18935 (ICYMIConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 15 * DurationsDefault.Millis.MINUTE;

@@ -1,6 +1,6 @@
-// === Module 16745: LocalSvg ===
+// === Module 16812: LocalSvg ===
 
-// Module 16745 (LocalSvg)
+// Module 16812 (LocalSvg)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -87,5 +87,5 @@ export default function LocalSvg(asset) {
     };
   }, items);
   const merged1 = Object.assign(merged);
-  return jsx(asset(8005).SvgXml, { xml: tmp2[0] });
+  return jsx(asset(8070).SvgXml, { xml: tmp2[0] });
 };

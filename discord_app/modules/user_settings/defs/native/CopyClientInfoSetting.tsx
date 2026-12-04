@@ -1,19 +1,19 @@
-// === Module 17420: CopyClientInfoSetting ===
+// === Module 17483: CopyClientInfoSetting ===
 
-// Module 17420 (CopyClientInfoSetting)
-import util from "util" /* 1112 */;
-import DeviceUtils from "DeviceUtils" /* 5111 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import CopyIcon from "CopyIcon" /* 5879 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
-import ClipboardUtils from "ClipboardUtils" /* 7602 */;
-import ActionSheet from "ActionSheet" /* 7610 */;
-import ActionSheetRow from "ActionSheetRow" /* 7612 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9726 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12065 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11577 */;
-import ClientInfoUtils from "ClientInfoUtils" /* 1379 */;
+// Module 17483 (CopyClientInfoSetting)
+import util from "util" /* 1113 */;
+import DeviceUtils from "DeviceUtils" /* 5175 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import CopyIcon from "CopyIcon" /* 5943 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
+import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import ActionSheet from "ActionSheet" /* 7675 */;
+import ActionSheetRow from "ActionSheetRow" /* 7677 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9789 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12132 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11644 */;
+import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
 
 require = fn;
 function getClientInfo() {
@@ -72,7 +72,7 @@ function IOSAnchoredChatScrollerRow() {
   const stringResult = intl.string(result ? t.LfEwvz : t["pe/6Ma"]);
   require = stringResult;
   const obj2 = { label: null, subLabel: null, onPress: null };
-  const intl2 = tmp(1112).intl;
+  const intl2 = tmp(1113).intl;
   obj2.label = intl2.string(util.t.iNGJNe);
   obj2.subLabel = stringResult;
   obj2.onPress = function onPress() {
@@ -159,18 +159,18 @@ function ClientClientInfoActionSheet() {
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const Manifest = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.Na2lF9);
   },
   parent: null,
-  IconComponent: fn(6558).ClipboardListIcon,
+  IconComponent: fn(6622).ClipboardListIcon,
   onPress: function handleClientInfoPress() {
     ActionSheetActionCreatorsDefault.openLazy(Promise.resolve({ default: ClientClientInfoActionSheet }), "ClientClientInfoActionSheet");
   },
-  usePredicate: fn(4979).DeveloperMode.useSetting,
+  usePredicate: fn(5043).DeveloperMode.useSetting,
   withArrow: true
 });
 const size = fn(2);

@@ -1,15 +1,15 @@
-// === Module 11872: contentHandlers ===
+// === Module 11939: contentHandlers ===
 
-// Module 11872 (contentHandlers)
+// Module 11939 (contentHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import ClipboardUtils from "ClipboardUtils" /* 7602 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 10909 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11812 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 10975 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11879 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -310,7 +310,7 @@ obj.onLongPressAttachmentLink = function onLongPressAttachmentLink() {
   return applyArgumentsResult;
 };
 obj.onTapMention = function onTapMention(nativeEvent) {
-  const nativeSyntheticEventData = parsedUserId(11674).getNativeSyntheticEventData(nativeEvent);
+  const nativeSyntheticEventData = parsedUserId(11741).getNativeSyntheticEventData(nativeEvent);
   ({ userId, channelId, roleName, parsedUserId } = nativeSyntheticEventData);
   ({ roleId, guildId } = nativeSyntheticEventData);
   if (null != userId) {
@@ -322,26 +322,26 @@ obj.onTapMention = function onTapMention(nativeEvent) {
     if (null != roleId) {
       if (null != guildId) {
         const obj3 = { guildId, roleId, channelId };
-        ActionSheetActionCreatorsDefault.openLazy(parsedUserId(2123)(11888, dependencyMap.paths), "RoleMembersActionSheet", obj3);
+        ActionSheetActionCreatorsDefault.openLazy(parsedUserId(2124)(11955, dependencyMap.paths), "RoleMembersActionSheet", obj3);
       }
     }
     if ("@everyone" === roleName) {
       if (null != guildId) {
         const obj5 = { guildId, roleId: null, channelId: null };
         const obj6 = ActionSheetActionCreatorsDefault;
-        const tmp10 = parsedUserId(2123)(11888, dependencyMap.paths);
+        const tmp10 = parsedUserId(2124)(11955, dependencyMap.paths);
         obj5.roleId = SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
         obj5.channelId = channelId;
         obj6.openLazy(tmp10, "RoleMembersActionSheet", obj5);
       }
     }
     if (null == roleName) {
-      const DeveloperMode = parsedUserId(4979).DeveloperMode;
+      const DeveloperMode = parsedUserId(5043).DeveloperMode;
       if (DeveloperMode.getSetting()) {
         if (null != parsedUserId) {
           const obj7 = { secondaryConfirmText: null, onConfirmSecondary: null };
-          const intl = parsedUserId(1112).intl;
-          obj7.secondaryConfirmText = intl.string(parsedUserId(1112).t["/AXYnE"]);
+          const intl = parsedUserId(1113).intl;
+          obj7.secondaryConfirmText = intl.string(parsedUserId(1113).t["/AXYnE"]);
           obj7.onConfirmSecondary = function onConfirmSecondary() {
             ClipboardUtils.copy(parsedUserId);
             const result = ToastUtils.presentCopiedToClipboard();
@@ -349,19 +349,19 @@ obj.onTapMention = function onTapMention(nativeEvent) {
           let obj11 = obj7;
         }
         const obj10 = { title: null, body: null, confirmText: null, isDismissable: true };
-        const intl2 = parsedUserId(1112).intl;
-        obj10.title = intl2.string(parsedUserId(1112).t.r0DLNm);
-        const intl3 = parsedUserId(1112).intl;
-        obj10.body = intl3.string(parsedUserId(1112).t.Fqqbhg);
-        const intl4 = parsedUserId(1112).intl;
-        obj10.confirmText = intl4.string(parsedUserId(1112).t.BddRzS);
+        const intl2 = parsedUserId(1113).intl;
+        obj10.title = intl2.string(parsedUserId(1113).t.r0DLNm);
+        const intl3 = parsedUserId(1113).intl;
+        obj10.body = intl3.string(parsedUserId(1113).t.Fqqbhg);
+        const intl4 = parsedUserId(1113).intl;
+        obj10.confirmText = intl4.string(parsedUserId(1113).t.BddRzS);
         const merged = Object.assign(obj11);
         AlertActionCreatorsDefault.show(obj10);
       }
       obj11 = {};
     }
   }
-  let obj = parsedUserId(11674);
+  let obj = parsedUserId(11741);
 };
 obj.onTapTimestamp = function onTapTimestamp(nativeEvent) {
   ToastUtils.presentTimestamp(nativeEvent.nativeEvent.node.full);

@@ -1,8 +1,8 @@
-// === Module 9195: useChannelVideoLimit ===
+// === Module 9258: useChannelVideoLimit ===
 
-// Module 9195 (useChannelVideoLimit)
-import GuildStore from "GuildStore" /* 5025 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+// Module 9258 (useChannelVideoLimit)
+import GuildStore from "GuildStore" /* 5089 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ export default function useChannelVideoLimit(arg0) {
   const items1 = [arg0];
   return require("initialize").useStateFromStoresObject(items, () => {
     const result = SortedVoiceStateStore.countVoiceStatesForChannel(guildId.id);
-    guild = GuildStore.getGuild(guildId.getGuildId());
+    const guild = GuildStore.getGuild(guildId.getGuildId());
     if (null == guild) {
       let obj = { reachedLimit: false, limit: -1 };
     } else if (guildId.type === ChannelTypes.GUILD_STAGE_VOICE) {
@@ -32,7 +32,7 @@ export default function useChannelVideoLimit(arg0) {
 };
 export function getChannelVideoLimit(channel) {
   const result = SortedVoiceStateStore.countVoiceStatesForChannel(channel.id);
-  guild = GuildStore.getGuild(channel.getGuildId());
+  const guild = GuildStore.getGuild(channel.getGuildId());
   if (null == guild) {
     let obj = { reachedLimit: false, limit: -1 };
   } else if (channel.type === ChannelTypes.GUILD_STAGE_VOICE) {

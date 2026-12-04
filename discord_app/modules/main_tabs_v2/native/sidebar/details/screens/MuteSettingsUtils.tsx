@@ -1,18 +1,18 @@
-// === Module 10744: MuteSettingsUtils ===
+// === Module 10810: MuteSettingsUtils ===
 
-// Module 10744 (MuteSettingsUtils)
-import util from "util" /* 1112 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7518 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7523 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8173 */;
-import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10745 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 10810 (MuteSettingsUtils)
+import util from "util" /* 1113 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
+import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10811 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -79,7 +79,7 @@ export function handleMuteSettingPress(arg0) {
   ({ channelId, muteDurationSeconds } = arg0);
   const muteSettings = ChannelMuteUtilsAll.getMuteSettings(muteDurationSeconds);
   const channel = ChannelStore.getChannel(channelId);
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   if (null != onOptionPress) {
     onOptionPress(muteSettings);
   } else if (null != channel) {

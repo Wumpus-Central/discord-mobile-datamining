@@ -1,20 +1,20 @@
-// === Module 14704: WidgetUtils ===
+// === Module 14771: WidgetUtils ===
 
-// Module 14704 (WidgetUtils)
+// Module 14771 (WidgetUtils)
 import applyDefault from "apply" /* 12 */;
-import util from "util" /* 1112 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 6738 */;
-import utils from "utils" /* 6740 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7752 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7755 */;
-import useGame2 from "useGame" /* 9266 */;
-import WidgetGameTag from "WidgetGameTag" /* 14694 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 14706 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14707 */;
+import util from "util" /* 1113 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 6802 */;
+import utils from "utils" /* 6804 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7817 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7820 */;
+import useGame2 from "useGame" /* 9329 */;
+import WidgetGameTag from "WidgetGameTag" /* 14761 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 14773 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14774 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import WidgetStore from "WidgetStore" /* 14699 */;
+import UserStore from "UserStore" /* 1389 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import WidgetStore from "WidgetStore" /* 14766 */;
 
 require = fn;
 function getCurrentWidgets() {
@@ -164,8 +164,8 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7753).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(14705).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7818).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(14772).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 

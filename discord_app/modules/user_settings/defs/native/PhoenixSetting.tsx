@@ -1,15 +1,15 @@
-// === Module 17617: PhoenixSetting ===
+// === Module 17680: PhoenixSetting ===
 
-// Module 17617 (PhoenixSetting)
+// Module 17680 (PhoenixSetting)
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1112 */;
-import _modDef4836 from "module_4836" /* 4836 */;
-import Badge from "Badge" /* 6775 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8651 */;
-import FireIcon from "FireIcon" /* 14369 */;
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 17619 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import util from "util" /* 1113 */;
+import _modDef4850 from "module_4850" /* 4850 */;
+import Badge from "Badge" /* 6840 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
+import BeakerIcon from "BeakerIcon" /* 17511 */;
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 17682 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const jsx = jsxProd.jsx;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4836["3uRAgZ"]);
+    return intl.string(_modDef4850["3uRAgZ"]);
   },
   useSearchTerms() {
     const intl = util.intl;
@@ -26,7 +26,7 @@ const route = SettingBuilders.createRoute({
     return items;
   },
   parent: null,
-  IconComponent: FireIcon.FireIcon,
+  IconComponent: BeakerIcon.BeakerIcon,
   useTrailing: function usePhoenixSettingTrailing() {
     let tmp2 = null;
     if (obj.useConfig({ location: "PhoenixSetting" }, { autoTrackExposure: false }).requiresNitro) {

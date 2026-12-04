@@ -1,20 +1,20 @@
-// === Module 14482: DestinationFailedAlertModal ===
+// === Module 14550: DestinationFailedAlertModal ===
 
-// Module 14482 (DestinationFailedAlertModal)
+// Module 14550 (DestinationFailedAlertModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import AlertModal from "AlertModal" /* 5598 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useChannelNameDefault from "useChannelName" /* 5768 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9914 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import AlertModal from "AlertModal" /* 5662 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useChannelNameDefault from "useChannelName" /* 5832 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function FailedGroupDMRow(channel) {
@@ -49,15 +49,15 @@ function FailedUserRow(user) {
     obj4.status = tmp13;
     obj4.isMobileOnline = tmp6;
     obj4.isVROnline = tmp7;
-    obj4.size = tmp2(1187).AvatarSizes.XSMALL;
+    obj4.size = tmp2(1188).AvatarSizes.XSMALL;
     obj4.avatarDecoration = user.avatarDecoration;
-    const items2 = [closure_10(tmp2(1187).Avatar, obj4), ];
+    const items2 = [closure_10(tmp2(1188).Avatar, obj4), ];
     const obj5 = { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: null };
     if (stateFromStores == null) {
       stateFromStores = UserUtilsDefault.getName(user);
     }
     obj5.children = stateFromStores;
-    items2[1] = closure_10(tmp2(5672).Text, obj5);
+    items2[1] = closure_10(tmp2(5736).Text, obj5);
     obj3.children = items2;
     tmp9Result = closure_11(View, obj3);
   }
@@ -77,7 +77,7 @@ function FailedChannelRow(channel) {
   const obj2 = { style: tmp.row, children: null };
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
-  const items1 = [closure_10(channel(13655).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(13655).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5672).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
+  const items1 = [closure_10(channel(13721).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(13721).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5736).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
   obj2.children = items1;
   return closure_11(View, obj2);
 }
@@ -121,7 +121,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1082).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_STRONG, borderRadius: nativeDefault.radii.lg, paddingVertical: nativeDefault.space.PX_8 }, row: null, label: null };
 let obj3 = { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_STRONG, borderRadius: nativeDefault.radii.lg, paddingVertical: nativeDefault.space.PX_8 };
 obj2.row = { display: "flex", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, height: 40, marginHorizontal: nativeDefault.space.PX_16 };

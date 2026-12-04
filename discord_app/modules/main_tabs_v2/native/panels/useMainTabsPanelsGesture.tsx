@@ -1,24 +1,24 @@
-// === Module 17963: useMainTabsPanelsGesture ===
+// === Module 18026: useMainTabsPanelsGesture ===
 
-// Module 17963 (useMainTabsPanelsGesture)
-import PlatformUtils2 from "PlatformUtils" /* 1380 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import timingPresets from "timingPresets" /* 6599 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11616 */;
+// Module 18026 (useMainTabsPanelsGesture)
+import PlatformUtils2 from "PlatformUtils" /* 1381 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import timingPresets from "timingPresets" /* 6663 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11683 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const LaunchPadGestureRefContextDefault = tmp(17965);
+const LaunchPadGestureRefContextDefault = tmp(18028);
 require = fn;
-const LaunchPadTypes = fn(11615).LaunchPadTypes;
-let PlatformUtils = fn(1380);
+const LaunchPadTypes = fn(11682).LaunchPadTypes;
+let PlatformUtils = fn(1381);
 PlatformUtils = PlatformUtils.isAndroid();
-const PanelsConfig = fn(17964);
+const PanelsConfig = fn(18027);
 let closure_6 = PlatformUtils ? PanelsConfig.ANDROID_PANELS_ANIMATION_CONFIG : PanelsConfig.DEFAULT_PANELS_ANIMATION_CONFIG;
 let closure_7 = { code: "(function useMainTabsPanelsGestureTsx1(width){let[isDragging,translateX,IS_ANDROID,withTiming,timingInstant,isFoldChange,timingStandard]=this.__closure;if(isDragging.get())return;if(translateX.get()===0)return;if(IS_ANDROID){translateX.set(withTiming(width,timingInstant,'animate-always'));}else{translateX.set(isFoldChange?withTiming(width,timingStandard,'respect-motion-settings'):width);}})" };
 let closure_8 = { code: "(function handleAnimationFinish_useMainTabsPanelsGestureTsx2(finished){let[onVisibilityChange,scheduleOnRN,show]=this.__closure;if(!finished)return;if(onVisibilityChange!=null){scheduleOnRN(onVisibilityChange,show);}})" };
@@ -71,20 +71,20 @@ export default function useMainTabsPanelsGesture(canDrag) {
   if (!canDrag.startShown) {
     num = openWidth;
   }
-  const sharedValue = require("module_1657").useSharedValue(num);
+  const sharedValue = require("module_1658").useSharedValue(num);
   c8 = sharedValue;
-  const obj = require("module_1657");
-  const sharedValue1 = require("module_1657").useSharedValue(false);
+  const obj = require("module_1658");
+  const sharedValue1 = require("module_1658").useSharedValue(false);
   c9 = sharedValue1;
   ref = noop.useRef(false);
   items = [ref];
   callback = noop.useCallback((current) => {
     ref.current = current;
   }, items);
-  const tmp5Result = require("module_1657");
-  sharedValue2 = require("module_1657").useSharedValue(false);
-  const tmp5Result6 = require("module_1657");
-  sharedValue3 = require("module_1657").useSharedValue(false);
+  const tmp5Result = require("module_1658");
+  sharedValue2 = require("module_1658").useSharedValue(false);
+  const tmp5Result6 = require("module_1658");
+  sharedValue3 = require("module_1658").useSharedValue(false);
   ref = noop.useRef(foldSeam);
   let items1 = [foldSeam, sharedValue1, sharedValue, openWidth];
   const effect = noop.useEffect(() => {
@@ -117,9 +117,9 @@ export default function useMainTabsPanelsGesture(canDrag) {
     useMainTabsPanelsGestureTsx1.__closure = items1;
     useMainTabsPanelsGestureTsx1.__workletHash = 6120850630646;
     useMainTabsPanelsGestureTsx1.__initData = tmp;
-    _mod1710.scheduleOnUI(useMainTabsPanelsGestureTsx1, c7);
+    _mod1711.scheduleOnUI(useMainTabsPanelsGestureTsx1, c7);
   }, items1);
-  let items2 = [c9, sharedValue, openWidth, onVisibilityChange, require("module_1710").scheduleOnRN, onPreMovement, c6, c8, require("PanelsConfig").isTimingConfig, require("timing/timing").withTiming, require("spring/spring").withSpring];
+  let items2 = [c9, sharedValue, openWidth, onVisibilityChange, require("module_1711").scheduleOnRN, onPreMovement, c6, c8, require("PanelsConfig").isTimingConfig, require("timing/timing").withTiming, require("spring/spring").withSpring];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -188,9 +188,9 @@ export default function useMainTabsPanelsGesture(canDrag) {
   useMainTabsPanelsGestureTsx3.__initData = tmp13;
   let items4 = [onVisibilityChange, onPreMovement, sharedValue, openWidth];
   callback1 = noop.useCallback(useMainTabsPanelsGestureTsx3, items4);
-  const tmp5Result7 = require("module_1657");
-  sharedValue4 = require("module_1657").useSharedValue(false);
-  const tmp5Result8 = require("module_1657");
+  const tmp5Result7 = require("module_1658");
+  sharedValue4 = require("module_1658").useSharedValue(false);
+  const tmp5Result8 = require("module_1658");
   let items5 = [ref, sharedValue2];
   [tmp26, tmp27] = items5;
   function useMainTabsPanelsGestureTsx4() {
@@ -214,9 +214,9 @@ export default function useMainTabsPanelsGesture(canDrag) {
   useMainTabsPanelsGestureTsx5.__closure = items8;
   useMainTabsPanelsGestureTsx5.__workletHash = 10653285139228;
   useMainTabsPanelsGestureTsx5.__initData = tmp28;
-  const animatedReaction = require("module_1657").useAnimatedReaction(useMainTabsPanelsGestureTsx4, useMainTabsPanelsGestureTsx5);
-  const tmp5Result9 = require("module_1657");
-  sharedValue5 = require("module_1657").useSharedValue({ x: 0, y: 0 });
+  const animatedReaction = require("module_1658").useAnimatedReaction(useMainTabsPanelsGestureTsx4, useMainTabsPanelsGestureTsx5);
+  const tmp5Result9 = require("module_1658");
+  sharedValue5 = require("module_1658").useSharedValue({ x: 0, y: 0 });
   context = obj3.useContext(LaunchPadGestureRefContextDefault);
   let items9 = [tmp4, sharedValue, openWidth, width, sharedValue1, callback1, onDragStart, canDrag, sharedValue5, tmp3, cancelOnSwipeRightFromStart, sharedValue2, sharedValue3, callback, context, sharedValue4];
   memo = obj3.useMemo(() => {
@@ -296,7 +296,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     useMainTabsPanelsGestureTsx7.__workletHash = 6803230960781;
     useMainTabsPanelsGestureTsx7.__initData = tmp12;
     const onTouchesDownResult = result.manualActivation(PlatformUtils2.isAndroid()).hitSlop(rect).onTouchesDown(useMainTabsPanelsGestureTsx6);
-    const items4 = [closure_14, c9, _mod1710.scheduleOnRN, callback, c1];
+    const items4 = [closure_14, c9, _mod1711.scheduleOnRN, callback, c1];
     [tmp26, tmp27, tmp28, tmp29, tmp30] = items4;
     function useMainTabsPanelsGestureTsx8() {
       const result = _undefined.set(true);
@@ -333,7 +333,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     useMainTabsPanelsGestureTsx9.__workletHash = 13482277131208;
     useMainTabsPanelsGestureTsx9.__initData = tmp32;
     const onStartResult = result.manualActivation(PlatformUtils2.isAndroid()).hitSlop(rect).onTouchesDown(useMainTabsPanelsGestureTsx6).onTouchesMove(useMainTabsPanelsGestureTsx7).onStart(useMainTabsPanelsGestureTsx8);
-    const items8 = [closure_16, tmp24, sharedValue2, c8, c7, timing_timing.withTiming, timingPresets.timingStandard, sharedValue4, _mod1710.scheduleOnRN, callback, _undefined6, callback1];
+    const items8 = [closure_16, tmp24, sharedValue2, c8, c7, timing_timing.withTiming, timingPresets.timingStandard, sharedValue4, _mod1711.scheduleOnRN, callback, _undefined6, callback1];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -395,6 +395,6 @@ export default function useMainTabsPanelsGesture(canDrag) {
     return result.manualActivation(PlatformUtils2.isAndroid()).hitSlop(rect).onTouchesDown(useMainTabsPanelsGestureTsx6).onTouchesMove(useMainTabsPanelsGestureTsx7).onStart(useMainTabsPanelsGestureTsx8).onChange(useMainTabsPanelsGestureTsx9).onFinalize(useMainTabsPanelsGestureTsx10);
   }, items9);
   const items10 = [memo, sharedValue2, sharedValue3, sharedValue];
-  const tmp5Result10 = require("module_1657");
+  const tmp5Result10 = require("module_1658");
   return { gesture: memo, panelGestureContext: noop.useMemo(() => ({ gesture: memo, disallowGesture: sharedValue2, edgeSwipeOnly: sharedValue3, translateX }), items10), isDragging: sharedValue1, translateX: sharedValue, movePanel: callback1, maxWidth: openWidth, isDraggingRef: ref };
 };

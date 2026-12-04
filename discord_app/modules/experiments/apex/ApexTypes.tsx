@@ -1,6 +1,6 @@
-// === Module 1456: apex/ApexTypes ===
+// === Module 1457: apex/ApexTypes ===
 
-// Module 1456 (apex/ApexTypes)
+// Module 1457 (apex/ApexTypes)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

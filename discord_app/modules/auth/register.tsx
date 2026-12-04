@@ -1,16 +1,16 @@
-// === Module 17905: auth/register ===
+// === Module 17968: auth/register ===
 
-// Module 17905 (auth/register)
+// Module 17968 (auth/register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
-import APIErrorDefault from "APIError" /* 5826 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5904 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 17907 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 17908 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 17909 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
+import APIErrorDefault from "APIError" /* 5890 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5968 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 17970 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 17971 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 17972 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -207,7 +207,7 @@ function registerFull(giftCodeSKUId) {
     let obj2 = { source: constants5.REGISTER, action: constants4.AGE_GATE_SUBMITTED };
     AnalyticsUtilsDefault.track(constants.AGE_GATE_ACTION, obj2);
     const tmp4Result = AnalyticsUtilsDefault;
-    const diffResult = _modDef2172().diff(birthday, "years");
+    const diffResult = _modDef2173().diff(birthday, "years");
     if (diffResult >= 13) {
       if (diffResult < 13) {
         let str3 = "23+";
@@ -225,7 +225,7 @@ function registerFull(giftCodeSKUId) {
       AnalyticsUtilsDefault.track(constants.USER_AGE_SUBMITTED, obj3);
       const tmp4Result3 = AnalyticsUtilsDefault;
     }
-    const obj11 = _modDef2172();
+    const obj11 = _modDef2173();
   }
   const request = { url: constants3.REGISTER, body: null, trackedActionData: null, rejectWithError: false };
   const user = { fingerprint: AuthenticationStore.getFingerprint(), email, username, global_name: globalName, password, invite, consent, phone_token: phoneToken, date_of_birth: null, gift_code_sku_id: null, guild_template_code: null, promotional_email_opt_in: null };
@@ -278,7 +278,7 @@ function registerFull(giftCodeSKUId) {
     }
   });
 }
-const ParentalConsentStore = fn(17906);
+const ParentalConsentStore = fn(17969);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, AnalyticsSections: metroImportDefault, Endpoints: closure_8 } = Constants);
 const AgeGateConstants = fn(1096);

@@ -1,21 +1,21 @@
-// === Module 20962: NativeIntentsManager ===
+// === Module 21034: NativeIntentsManager ===
 
-// Module 20962 (NativeIntentsManager)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import getChannelIcon from "getChannelIcon" /* 14639 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20963 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 20964 */;
+// Module 21034 (NativeIntentsManager)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import getChannelIcon from "getChannelIcon" /* 14706 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21035 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 21036 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
 function indexingEnabled() {
@@ -153,7 +153,7 @@ function setChannelActivity(channelId) {
       channel = ChannelStore.getChannel(channelId);
     }
     if (null != channel) {
-      guild = GuildStore.getGuild(channel.guild_id);
+      const guild = GuildStore.getGuild(channel.guild_id);
       const obj5 = useChannelName;
       const channelName = obj5.computeChannelName(channel, UserStore, RelationshipStore, true);
       let str2 = "";
@@ -227,7 +227,7 @@ function indexChannelUpdates(items) {
     while (iter !== undefined) {
       let tmp7 = nextResult;
       if (PermissionStore.can(constants3.VIEW_CHANNEL, nextResult)) {
-        guild = GuildStore.getGuild(tmp7.guild_id);
+        let guild = GuildStore.getGuild(tmp7.guild_id);
         let tmp15 = guild;
         id = undefined;
         if (guild != null) {
@@ -327,7 +327,7 @@ prototype["handleChannelCreate"] = function handleChannelCreate(channel) {
   obj2.disable = !IntentsBindingsDefault.hasSearch();
   if (obj.getCurrentConfig({ location: "NativeIntentsManager" }, obj2).searchEnabled) {
     if (PermissionStore.can(constants3.VIEW_CHANNEL, channel)) {
-      guild = GuildStore.getGuild(channel.guild_id);
+      const guild = GuildStore.getGuild(channel.guild_id);
       if (null != guild) {
         if (null == guild) {
           id = undefined;

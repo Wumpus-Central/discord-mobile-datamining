@@ -1,18 +1,18 @@
-// === Module 16716: PremiumSetting ===
+// === Module 16783: PremiumSetting ===
 
-// Module 16716 (PremiumSetting)
-import util from "util" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10036 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10065 */;
-import PremiumTabBadgeDefault from "PremiumTabBadge" /* 16717 */;
+// Module 16783 (PremiumSetting)
+import util from "util" /* 1113 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10101 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10130 */;
+import PremiumTabBadgeDefault from "PremiumTabBadge" /* 16784 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import UserStore from "UserStore" /* 1389 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const route = SettingBuilders.createRoute({
   useTitle: function getPremiumSettingTitle() {
     const currentUser = UserStore.getCurrentUser();
@@ -28,7 +28,7 @@ const route = SettingBuilders.createRoute({
     return stringResult;
   },
   parent: null,
-  IconComponent: fn(8651).NitroWheelIcon,
+  IconComponent: fn(8715).NitroWheelIcon,
   usePreNavigationAction: function useCanNavigateToPaymentSetting() {
     return noop.useCallback(() => {
       const isPaymentsBlocked = BlockedPaymentsCountryExperiment.getIsPaymentsBlocked();

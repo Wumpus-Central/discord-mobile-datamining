@@ -1,13 +1,13 @@
-// === Module 13147: RegionalTeenUtils ===
+// === Module 13214: RegionalTeenUtils ===
 
-// Module 13147 (RegionalTeenUtils)
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 10655 */;
+// Module 13214 (RegionalTeenUtils)
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 10722 */;
 import noop from "module_19" /* 19 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5799 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5863 */;
 
 require = fn;
 let items = ["GB", "AU"];
-HermesBuiltin.arraySpread(fn(5802).CountryCodesSets.EU_COUNTRIES, 2);
+HermesBuiltin.arraySpread(fn(5866).CountryCodesSets.EU_COUNTRIES, 2);
 const set = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/regional_feature_config/RegionalTeenUtils.tsx");
@@ -33,7 +33,7 @@ export function useIsTeenInCountrySet(set) {
     }
   }, items1);
   const obj = stateFromStores(504);
-  let userIsTeen = stateFromStores(8237).useUserIsTeen();
+  let userIsTeen = stateFromStores(8302).useUserIsTeen();
   if (userIsTeen) {
     userIsTeen = null != stateFromStores;
   }
@@ -52,7 +52,7 @@ export function useIsTeenInStrictCountry() {
     }
   }, items1);
   const obj2 = stateFromStores(504);
-  let userIsTeen = stateFromStores(8237).useUserIsTeen();
+  let userIsTeen = stateFromStores(8302).useUserIsTeen();
   if (userIsTeen) {
     userIsTeen = null != stateFromStores;
   }

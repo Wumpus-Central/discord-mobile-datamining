@@ -1,8 +1,8 @@
-// === Module 20261: DeclarativeSystemNotifPermissionManager ===
+// === Module 20330: DeclarativeSystemNotifPermissionManager ===
 
-// Module 20261 (DeclarativeSystemNotifPermissionManager)
-import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 17870 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+// Module 20330 (DeclarativeSystemNotifPermissionManager)
+import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 17933 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
 function handleAppStateChanged(state) {

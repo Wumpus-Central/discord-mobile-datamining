@@ -1,16 +1,16 @@
-// === Module 16757: BountiesScrollPromptFooter ===
+// === Module 16824: BountiesScrollPromptFooter ===
 
-// Module 16757 (BountiesScrollPromptFooter)
+// Module 16824 (BountiesScrollPromptFooter)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import timingPresets from "timingPresets" /* 6599 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8647 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16758 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16759 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import timingPresets from "timingPresets" /* 6663 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8712 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16825 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 16826 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 require = fn;
 function BountiesScrollPromptFooterContent(zIndex) {
@@ -43,27 +43,27 @@ function BountiesScrollPromptFooterContent(zIndex) {
   if (stateFromStores) {
     str = "halt";
   }
-  obj3.children = closure_7(zIndex(5281).BountiesScrollGradientRive, { stateMachine: "State Machine 1", fit: "fill", alignment: "bottom-center", withReducedMotion: str });
-  const items5 = [closure_7(_modDef1657.View, obj3), ];
+  obj3.children = closure_7(zIndex(5345).BountiesScrollGradientRive, { stateMachine: "State Machine 1", fit: "fill", alignment: "bottom-center", withReducedMotion: str });
+  const items5 = [closure_7(_modDef1658.View, obj3), ];
   const obj4 = { style: null, onLayout: onContentLayout, children };
   const items6 = [tmp.content, memo1, opacityStyle];
   obj4.style = items6;
-  items5[1] = closure_7(_modDef1657.View, obj4);
+  items5[1] = closure_7(_modDef1658.View, obj4);
   obj2.children = items5;
-  return closure_8(_modDef1657.View, obj2);
+  return closure_8(_modDef1658.View, obj2);
 }
 const StyleSheet = fn(17).StyleSheet;
-const QuestsExperimentLocations = fn(6014).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6078).QuestsExperimentLocations;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles(() => {
   const obj = { root: { position: "absolute", bottom: 0, left: 0, right: 0 }, content: { flex: 1, minHeight: 97, alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 }, gradient: null };
   const merged = Object.assign(StyleSheet.absoluteFillObject);
   obj.gradient = {};
   return obj;
 });
-let items = [{ code: "(function BountiesScrollPromptFooterTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5698).withTiming, fn(6599).timingStandard];
+let items = [{ code: "(function BountiesScrollPromptFooterTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5762).withTiming, fn(6663).timingStandard];
 let closure_129_0;
 let closure_129_1;
 [tmp3, tmp4, tmp5] = items;
@@ -77,7 +77,7 @@ let items1 = [tmp4, tmp5];
 BountiesScrollPromptFooterTsx1.__closure = items1;
 BountiesScrollPromptFooterTsx1.__workletHash = 6190498486460;
 BountiesScrollPromptFooterTsx1.__initData = tmp3;
-let items2 = [{ code: "(function BountiesScrollPromptFooterTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5698).withTiming, fn(6599).timingStandard];
+let items2 = [{ code: "(function BountiesScrollPromptFooterTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5762).withTiming, fn(6663).timingStandard];
 let closure_130_0;
 let closure_130_1;
 [tmp6, tmp7, tmp8] = items2;

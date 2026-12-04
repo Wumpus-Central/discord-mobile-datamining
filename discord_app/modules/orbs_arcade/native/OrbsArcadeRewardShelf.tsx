@@ -1,23 +1,23 @@
-// === Module 16902: OrbsArcadeRewardShelf ===
+// === Module 16968: OrbsArcadeRewardShelf ===
 
-// Module 16902 (OrbsArcadeRewardShelf)
+// Module 16968 (OrbsArcadeRewardShelf)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useCountdownDefault from "useCountdown" /* 5959 */;
-import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9430 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16867 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16868 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 16876 */;
-import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 16877 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 16882 */;
-import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 16885 */;
-import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 16894 */;
-import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 16903 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useCountdownDefault from "useCountdown" /* 6023 */;
+import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9493 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16933 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16934 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 16942 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 16943 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 16948 */;
+import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 16951 */;
+import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 16960 */;
+import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 16969 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16866 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16932 */;
 
 require = fn;
 function OrbsArcadeClaimableRewardsShelfContent(rewards) {
@@ -32,12 +32,12 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   }, items1);
   const obj2 = { children: null };
   const obj = rewards(504);
-  const items2 = [closure_9(rewards(13375).Pile, { "aria-label": memo, shape: rewards(8729).CutoutShape.Circle, size: v50, gap: 2, depthX: 0.28, children: rewards.map((reward) => closure_1_9(OrbsArcadePileReward, { reward, size }, reward.id)) }), ];
+  const items2 = [closure_9(rewards(13441).Pile, { "aria-label": memo, shape: rewards(8793).CutoutShape.Circle, size: v50, gap: 2, depthX: 0.28, children: rewards.map((reward) => closure_1_9(OrbsArcadePileReward, { reward, size }, reward.id)) }), ];
   const obj4 = { style: tmp.rewardShelfCopy, children: null };
   const obj5 = { variant: "heading-xs/semibold", color: "text-default", children: null };
-  const intl = rewards(1112).intl;
-  obj5.children = intl.string(rewards(1112).t.DCCcdz);
-  const items3 = [closure_9(rewards(5672).Text, obj5), closure_9(rewards(5672).Text, { variant: "heading-xs/semibold", color: "text-subtle", lineClamp: 2, children: memo })];
+  const intl = rewards(1113).intl;
+  obj5.children = intl.string(rewards(1113).t.DCCcdz);
+  const items3 = [closure_9(rewards(5736).Text, obj5), closure_9(rewards(5736).Text, { variant: "heading-xs/semibold", color: "text-subtle", lineClamp: 2, children: memo })];
   obj4.children = items3;
   items2[1] = closure_10(closure_6, obj4);
   obj2.children = items2;
@@ -113,9 +113,9 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 let c12 = 50;
 let items = [nativeDefault.unsafe_rawColors.TRANSPARENT, "rgba(16, 142, 77, 0.5)"];
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 let obj2 = { rewardShelf: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, overflow: "hidden", paddingHorizontal: nativeDefault.space.PX_10, paddingVertical: nativeDefault.space.PX_6, minHeight: 74, borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, chevronIconWrapper: null, rewardShelfCopy: null, allRewardsClaimedShelf: null, rewardShelfGlowContainer: null, chestLogo: null, chestLogoMirrored: null };
-let size = { marginLeft: "auto", width: fn(5691).SMALL_BUTTON_HEIGHT, height: fn(5691).SMALL_BUTTON_HEIGHT, alignItems: "center", justifyContent: "center" };
+let size = { marginLeft: "auto", width: fn(5755).SMALL_BUTTON_HEIGHT, height: fn(5755).SMALL_BUTTON_HEIGHT, alignItems: "center", justifyContent: "center" };
 obj2.chevronIconWrapper = size;
 obj2.rewardShelfCopy = { flex: 1 };
 obj2.allRewardsClaimedShelf = { backgroundColor: "rgba(151, 151, 159, 0.08)" };
@@ -129,7 +129,7 @@ let items2 = [{ scaleX: -1 }];
 obj5.transform = items2;
 obj2.chestLogoMirrored = obj5;
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_17 = createStyles.createStyles((width) => ({ nitroCoin: { width, height: width, alignItems: "center", justifyContent: "center" } }));
 size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeRewardShelf.tsx");

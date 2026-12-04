@@ -1,13 +1,13 @@
-// === Module 17325: InlineEmojiSuggestionsSetting ===
+// === Module 17388: InlineEmojiSuggestionsSetting ===
 
-// Module 17325 (InlineEmojiSuggestionsSetting)
-import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 12710 */;
+// Module 17388 (InlineEmojiSuggestionsSetting)
+import util from "util" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 12777 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 ({ AnalyticEvents: c3, AnalyticsSections: closure_4 } = Constants);

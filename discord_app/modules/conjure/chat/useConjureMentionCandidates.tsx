@@ -1,15 +1,15 @@
-// === Module 19404: useConjureMentionCandidates ===
+// === Module 19473: useConjureMentionCandidates ===
 
-// Module 19404 (useConjureMentionCandidates)
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import GuildUtilsDefault from "GuildUtils" /* 6540 */;
-import conjureMentions from "conjureMentions" /* 19246 */;
+// Module 19473 (useConjureMentionCandidates)
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import GuildUtilsDefault from "GuildUtils" /* 6604 */;
+import conjureMentions from "conjureMentions" /* 19314 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -71,7 +71,7 @@ export default function useConjureMentionCandidates(arg0, str) {
     if (null == formatted) {
       return [];
     } else {
-      guild = null;
+      let guild = null;
       if (null != guild_id) {
         guild = formatted.getGuild(tmp26);
       }

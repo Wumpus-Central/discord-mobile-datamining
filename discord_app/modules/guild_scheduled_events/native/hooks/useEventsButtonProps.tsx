@@ -1,19 +1,19 @@
-// === Module 13092: useEventsButtonProps ===
+// === Module 13159: useEventsButtonProps ===
 
-// Module 13092 (useEventsButtonProps)
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6588 */;
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9030 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9040 */;
+// Module 13159 (useEventsButtonProps)
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9093 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9103 */;
 import noop from "module_19" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ReadStateTypes = fn(6009).ReadStateTypes;
+const ReadStateTypes = fn(6073).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/hooks/useEventsButtonProps.tsx");
 
@@ -41,23 +41,23 @@ export default function useEventsButtonProps(id) {
   }, items3);
   const handleLongPress = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13093, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, { guildId: user.id });
+    obj.openLazy(asyncRequireImpl(13160, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, { guildId: user.id });
   }, items4);
   if (arr4.length > 0) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const obj3 = { number: arr4.length };
-    let name = intl2.formatToPlainString(tmp(1112).t.IBdqSu, obj3);
+    let name = intl2.formatToPlainString(tmp(1113).t.IBdqSu, obj3);
   } else {
-    const intl = tmp(1112).intl;
-    name = intl.string(tmp(1112).t.tlopTM);
+    const intl = tmp(1113).intl;
+    name = intl.string(tmp(1113).t.tlopTM);
   }
-  let mode = tmp(13097).ChannelModes.DEFAULT;
+  let mode = tmp(13164).ChannelModes.DEFAULT;
   let tmp8 = hasUnread;
   if (hasUnread) {
     tmp8 = !eventsMuted;
   }
   if (tmp8) {
-    mode = tmp(13097).ChannelModes.UNREAD_IMPORTANT;
+    mode = tmp(13164).ChannelModes.UNREAD_IMPORTANT;
   }
   return { hasUnread, mentionCount, mode, name, eventsMuted, handlePress, handleLongPress };
 };

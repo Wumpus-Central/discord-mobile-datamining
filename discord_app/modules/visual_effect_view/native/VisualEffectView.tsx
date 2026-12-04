@@ -1,20 +1,20 @@
-// === Module 5658: VisualEffectView ===
+// === Module 5722: VisualEffectView ===
 
-// Module 5658 (VisualEffectView)
+// Module 5722 (VisualEffectView)
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewIOS from "VisualEffectViewIOS" /* 5660 */;
-import useToken from "useToken" /* 5663 */;
-import VisualEffectViewAndroid from "VisualEffectViewAndroid" /* 5664 */;
+import VisualEffectViewIOS from "VisualEffectViewIOS" /* 5724 */;
+import useToken from "useToken" /* 5727 */;
+import VisualEffectViewAndroid from "VisualEffectViewAndroid" /* 5728 */;
 import noop from "module_19" /* 19 */;
 
 const VisualEffectViewAndroidDefault = VisualEffectViewAndroid;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(5659).useVisualEffectViewOverrides;
+let closure_4 = fn(5723).useVisualEffectViewOverrides;
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let closure_7 = PlatformUtils.isAndroid();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/visual_effect_view/native/VisualEffectView.tsx");

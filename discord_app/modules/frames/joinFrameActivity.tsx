@@ -1,12 +1,12 @@
-// === Module 12021: joinFrameActivity ===
+// === Module 12088: joinFrameActivity ===
 
-// Module 12021 (joinFrameActivity)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11978 */;
+// Module 12088 (joinFrameActivity)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12045 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 require = fn;
 let closure_12 = async function _joinFrameActivity(arg0) {
@@ -507,10 +507,10 @@ let closure_14 = async function _getActivityChannelId() {
   }
   return channel_id1;
 };
-const makeFrameId = fn(5350).makeFrameId;
+const makeFrameId = fn(5414).makeFrameId;
 const Constants = fn(1071);
 ({ AbortCodes: closure_8, ChannelTypes: closure_9, RPCEvents: closure_10 } = Constants);
-const ActivityIntent = fn(12001).ActivityIntent;
+const ActivityIntent = fn(12068).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/joinFrameActivity.tsx");
 

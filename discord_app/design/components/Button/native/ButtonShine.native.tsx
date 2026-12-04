@@ -1,16 +1,16 @@
-// === Module 5697: ButtonShine ===
+// === Module 5761: ButtonShine ===
 
-// Module 5697 (ButtonShine)
+// Module 5761 (ButtonShine)
 import _modDef671 from "module_671" /* 671 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import createStyles from "createStyles" /* 5154 */;
-import shared from "shared" /* 5161 */;
-import ButtonHooks from "ButtonHooks" /* 5692 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import createStyles from "createStyles" /* 5218 */;
+import shared from "shared" /* 5225 */;
+import ButtonHooks from "ButtonHooks" /* 5756 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 function useShineEffectStyles(arg0, variant) {
@@ -18,7 +18,7 @@ function useShineEffectStyles(arg0, variant) {
   let obj2 = _modDef671(buttonTextColorStyles.color);
   const hexResult = _modDef671(buttonTextColorStyles.color).alpha(0.1).hex();
   const alphaResult = _modDef671(buttonTextColorStyles.color).alpha(0.1);
-  items = [_undefined3, arg0, 120, noop.useContext(shared.AccessibilityPreferencesContext).reducedMotion.enabled, 56, _mod1657.withRepeat, _mod1657.withSequence, timing_timing.withTiming, _mod1657.withDelay, 750, 2000];
+  items = [_undefined3, arg0, 120, noop.useContext(shared.AccessibilityPreferencesContext).reducedMotion.enabled, 56, _mod1658.withRepeat, _mod1658.withSequence, timing_timing.withTiming, _mod1658.withDelay, 750, 2000];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -82,7 +82,7 @@ function useShineEffectStyles(arg0, variant) {
   ButtonShineNativeTsx1.__workletHash = 2724629163487;
   ButtonShineNativeTsx1.__initData = tmp5;
   let obj3 = { shineStyles: null, shineAnimatedStyle: null };
-  const animatedStyle = _mod1657.useAnimatedStyle(ButtonShineNativeTsx1);
+  const animatedStyle = _mod1658.useAnimatedStyle(ButtonShineNativeTsx1);
   let obj5 = { shineContainer: { width: "100%", height: "200%", position: "absolute", overflow: "hidden" }, shine: null, shineInner: { width: 16, height: "100%", backgroundColor: hexResult } };
   const size = { width: 56, height: "500%", transform: null, backgroundColor: hexResult, top: "-100%", alignItems: "center" };
   let items2 = [{ rotate: "30deg" }];
@@ -112,9 +112,9 @@ export function ButtonShine(variant) {
   };
   items = [shineStyles.shineContainer, tmp2.shineAnimatedStyle];
   obj.style = items;
-  const obj2 = { style: shineStyles.shine, children: jsx(_modDef1657.View, { style: shineStyles.shineInner }) };
-  obj.children = jsx(_modDef1657.View, { style: shineStyles.shine, children: jsx(_modDef1657.View, { style: shineStyles.shineInner }) });
-  return jsx(_modDef1657.View, {
+  const obj2 = { style: shineStyles.shine, children: jsx(_modDef1658.View, { style: shineStyles.shineInner }) };
+  obj.children = jsx(_modDef1658.View, { style: shineStyles.shine, children: jsx(_modDef1658.View, { style: shineStyles.shineInner }) });
+  return jsx(_modDef1658.View, {
     onLayout(nativeEvent) {
       return closure_0(nativeEvent.nativeEvent.layout.width);
     },

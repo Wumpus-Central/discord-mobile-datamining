@@ -1,6 +1,6 @@
-// === Module 18302: GlobalDiscoveryGamesConstants ===
+// === Module 18366: GlobalDiscoveryGamesConstants ===
 
-// Module 18302 (GlobalDiscoveryGamesConstants)
+// Module 18366 (GlobalDiscoveryGamesConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 15 * DurationsDefault.Millis.MINUTE;

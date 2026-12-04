@@ -1,12 +1,12 @@
-// === Module 11899: GameOrganizationInviteActionCreators ===
+// === Module 11966: GameOrganizationInviteActionCreators ===
 
-// Module 11899 (GameOrganizationInviteActionCreators)
+// Module 11966 (GameOrganizationInviteActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 11900 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11332 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 11967 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11399 */;
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(11333);
+const GameOrganizationInviteConstants = fn(11400);
 ({ GameOrganizationCharacterMode: closure_6, GameOrganizationInviteAcceptFailureReason: metroImportDefault, GameOrganizationInviteAcceptStatus: closure_8, GameOrganizationInviteStates: closure_9, GameOrganizationLinkedGuildJoinStatus: closure_10 } = GameOrganizationInviteConstants);
 const Endpoints = fn(1071).Endpoints;
 let obj = {
@@ -47,16 +47,16 @@ let obj = {
                 return obj5;
               } else {
                 const obj6 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE", code };
-                tmp3(tmp44[6]).dispatch(obj6);
+                tmp3(tmp45[6]).dispatch(obj6);
                 c3 = 1;
-                const HTTP = code(tmp44[7]).HTTP;
+                const HTTP = code(tmp45[7]).HTTP;
                 const obj7 = { url: Endpoints.GAME_ORGANIZATION_INVITE(code), rejectWithError: true };
                 c4 = 3;
                 c5 = 1;
                 const obj8 = { value: HTTP.get(obj7), done: false };
                 return obj8;
               }
-              obj16 = tmp3(tmp44[6]);
+              obj16 = tmp3(tmp45[6]);
             }
           } else if (1 === tmp7) {
             if (arg0 === 1) {
@@ -73,13 +73,13 @@ let obj = {
             }
           } else if (2 === tmp7) {
             c3 = 0;
-            closure_128_2 = tmp44;
-            const tmp24 = new tmp3(tmp44[8])(closure_128_2);
+            closure_128_2 = tmp45;
+            const tmp24 = new tmp3(tmp45[8])(closure_128_2);
             closure_128_1 = tmp24;
             const obj12 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE", code: closure_129_0, error: null };
-            const obj13 = { code: closure_128_1.code, message: closure_128_1.message };
+            const obj13 = { code: closure_128_1.code, message: closure_128_1.message, status: closure_128_1.status };
             obj12.error = obj13;
-            tmp3(tmp44[6]).dispatch(obj12);
+            tmp3(tmp45[6]).dispatch(obj12);
             throw closure_128_2;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -92,15 +92,15 @@ let obj = {
           } else {
             body = value.body;
             const obj15 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_SUCCESS", code: closure_129_0, invite: body };
-            tmp3(tmp44[6]).dispatch(obj15);
+            tmp3(tmp45[6]).dispatch(obj15);
             c3 = 0;
             c5 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp44) {
+        } catch (tmp45) {
           if (tmp4 === c3) {
             c5 = tmp2;
-            throw tmp44;
+            throw tmp45;
           } else {
             c4 = tmp;
           }
@@ -137,7 +137,7 @@ let obj = {
             } else {
               const guild_ids = tmp5;
               let body;
-              const HTTP = guild_ids(1286).HTTP;
+              const HTTP = guild_ids(1287).HTTP;
               const request = { url: constants.GAME_ORGANIZATIONS_INVITABLE, query: null, rejectWithError: true };
               const obj4 = { guild_ids };
               request.query = obj4;
@@ -195,7 +195,7 @@ let obj = {
               return obj3;
             } else {
               let body;
-              const HTTP = tmp5(1286).HTTP;
+              const HTTP = tmp5(1287).HTTP;
               const obj4 = { url: Endpoints.GAME_ORGANIZATION_INVITE_CHARACTERS(tmp5), rejectWithError: true };
               dependencyMap = 1;
               c3 = 1;

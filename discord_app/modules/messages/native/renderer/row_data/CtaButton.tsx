@@ -1,12 +1,12 @@
-// === Module 14686: CtaButton ===
+// === Module 14753: CtaButton ===
 
-// Module 14686 (CtaButton)
-import util from "util" /* 1112 */;
-import _modDef3676 from "module_3676" /* 3676 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
-import CtaButtonUtils from "CtaButtonUtils" /* 12323 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12325 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8554 */;
+// Module 14753 (CtaButton)
+import util from "util" /* 1113 */;
+import _modDef3690 from "module_3690" /* 3690 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
+import CtaButtonUtils from "CtaButtonUtils" /* 12390 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12392 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8619 */;
 
 require = fn;
 const size = fn(2);
@@ -46,7 +46,7 @@ export function createCtaButtons(id, channel_id, arg2) {
     if (tmpResult2.isAgeVerificationMessageWithManualReviewCta(channel_id, id)) {
       const obj11 = { text: null, textColor: null, backgroundColor: null, callback: null };
       const intl3 = util.intl;
-      obj11.text = intl3.string(_modDef3676.Z61nkt);
+      obj11.text = intl3.string(_modDef3690.Z61nkt);
       ({ reportFpTextColor: obj9.textColor, reportFpBackgroundColor: obj9.backgroundColor } = arg2);
       let prop2;
       if (needsAgeVerificationResult) {

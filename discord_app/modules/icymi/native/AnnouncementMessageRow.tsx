@@ -1,32 +1,32 @@
-// === Module 18905: AnnouncementMessageRow ===
+// === Module 18973: AnnouncementMessageRow ===
 
-// Module 18905 (AnnouncementMessageRow)
+// Module 18973 (AnnouncementMessageRow)
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8886 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10453 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11814 */;
-import ICYMIShared from "ICYMIShared" /* 18907 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8949 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11881 */;
+import ICYMIShared from "ICYMIShared" /* 18975 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const ITEM_PADDING = fn(18906).ITEM_PADDING;
+const ITEM_PADDING = fn(18974).ITEM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createICYMIStyles = fn(18868);
+const createICYMIStyles = fn(18936);
 let closure_13 = createICYMIStyles.createICYMIStyles((paddingLeft) => {
   const obj = { pressable: { flex: 1, paddingLeft: paddingLeft.inset }, footer: { marginVertical: paddingLeft.margin, gap: nativeDefault.space.PX_8, paddingHorizontal: ITEM_PADDING, marginLeft: paddingLeft.inset } };
   return obj;
 });
 let closure_14 = noop.memo(function ChannelRow(message) {
   message = message.message;
-  guild = message.guild;
+  const guild = message.guild;
   const channel = message.channel;
   ({ unread, visible } = message);
   items = [UserGuildSettingsStore];

@@ -1,14 +1,14 @@
-// === Module 11644: useLoadMessageContentEntries ===
+// === Module 11711: useLoadMessageContentEntries ===
 
-// Module 11644 (useLoadMessageContentEntries)
+// Module 11711 (useLoadMessageContentEntries)
 import _modDef38 from "module_38" /* 38 */;
-import Server from "Server" /* 2121 */;
-import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8587 */;
-import useAvatarColor from "useAvatarColor" /* 8589 */;
+import Server from "Server" /* 2122 */;
+import transformContentInventoryEntryMessageComponent from "transformContentInventoryEntryMessageComponent" /* 8652 */;
+import useAvatarColor from "useAvatarColor" /* 8654 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 
 const require = globalThis.__r;
 
@@ -687,10 +687,10 @@ function isMessageRenderable(message) {
   }
   return true;
 }
-const ImageSizes = fn(2148).ImageSizes;
-const promiseDeduper = new fn(5274).PromiseDeduper();
-const promiseDeduper3 = new fn(5274).PromiseDeduper();
-const promiseDeduper4 = new fn(5274).PromiseDeduper();
+const ImageSizes = fn(2149).ImageSizes;
+const promiseDeduper = new fn(5338).PromiseDeduper();
+const promiseDeduper3 = new fn(5338).PromiseDeduper();
+const promiseDeduper4 = new fn(5338).PromiseDeduper();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/content_inventory_entry/native/useLoadMessageContentEntries.tsx");
 

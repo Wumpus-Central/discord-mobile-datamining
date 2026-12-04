@@ -1,22 +1,22 @@
-// === Module 16084: definitions ===
+// === Module 16152: definitions ===
 
-// Module 16084 (definitions)
+// Module 16152 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2149 */;
-import EntitlementTypes from "EntitlementTypes" /* 2176 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
-import ActivityTypes from "ActivityTypes" /* 5538 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5784 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5788 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7836 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10416 */;
-import ActivityPlatform from "ActivityPlatform" /* 14070 */;
-import ThermalStates from "ThermalStates" /* 16081 */;
-import SKUTypes from "SKUTypes" /* 16085 */;
-import discord_common_helpers from "discord_common/helpers" /* 16086 */;
-import contextMenuIcons from "contextMenuIcons" /* 16087 */;
-import Constants from "Constants" /* 12001 */;
+import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2150 */;
+import EntitlementTypes from "EntitlementTypes" /* 2177 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import ActivityTypes from "ActivityTypes" /* 5602 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5848 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7901 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10482 */;
+import ActivityPlatform from "ActivityPlatform" /* 14135 */;
+import ThermalStates from "ThermalStates" /* 16149 */;
+import SKUTypes from "SKUTypes" /* 16153 */;
+import discord_common_helpers from "discord_common/helpers" /* 16154 */;
+import contextMenuIcons from "contextMenuIcons" /* 16155 */;
+import Constants from "Constants" /* 12068 */;
 import size from "module_2" /* 2 */;
 
 function joiEnum(number, EmbeddedActivityOrientationLockState, arg2) {
@@ -2502,7 +2502,7 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "color", response: "" },
+  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "unicodeVersion", response: "" },
   [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: {
     embeddedAppSDK: true,
     request(string) {

@@ -1,8 +1,8 @@
-// === Module 8237: useUserIsTeen ===
+// === Module 8302: useUserIsTeen ===
 
-// Module 8237 (useUserIsTeen)
+// Module 8302 (useUserIsTeen)
 import initialize from "initialize" /* 504 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const size = fn(2);

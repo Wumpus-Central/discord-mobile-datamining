@@ -1,32 +1,32 @@
-// === Module 19737: ChannelSettingsPermissionsOverrides ===
+// === Module 19806: ChannelSettingsPermissionsOverrides ===
 
-// Module 19737 (ChannelSettingsPermissionsOverrides)
+// Module 19806 (ChannelSettingsPermissionsOverrides)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5011 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 11924 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19354 */;
+import util from "util" /* 1113 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5075 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 11991 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19422 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19738 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19807 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const isGuildOwner = fn(5021).isGuildOwner;
+const isGuildOwner = fn(5085).isGuildOwner;
 const Constants = fn(1071);
 ({ PermissionOverrideType: closure_17, HelpdeskArticles: closure_18, Permissions: closure_19 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_20, Fragment: closure_21, jsxs: closure_22 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, containerContent: null, section: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj.containerContent = { paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };
@@ -74,15 +74,15 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   let first;
   let tmp = closure_23();
   dependencyMap = tmp;
-  const navigation = channelId(1504).useNavigation();
-  let obj = channelId(1504);
+  const navigation = channelId(1505).useNavigation();
+  let obj = channelId(1505);
   let tmp5 = id;
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let obj2 = channelId(504);
-  const appChannelApplication = channelId(7641).useAppChannelApplication(stateFromStores);
-  let obj3 = channelId(7641);
-  const appChannelBotUserId = channelId(11924).useAppChannelBotUserId(stateFromStores);
+  const appChannelApplication = channelId(7706).useAppChannelApplication(stateFromStores);
+  let obj3 = channelId(7706);
+  const appChannelBotUserId = channelId(11991).useAppChannelBotUserId(stateFromStores);
   let tmp9 = null;
   if (appChannelBotUserId === id) {
     tmp9 = appChannelApplication;
@@ -134,7 +134,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                           if (tmp5) {
                             c1 = 1;
                             c0 = 1;
-                            const obj5 = { value: v3(9094).checkChattableChannelThresholdMetAfterChannelPermissionDeny(channel, v3), done: false };
+                            const obj5 = { value: v3(9157).checkChattableChannelThresholdMetAfterChannelPermissionDeny(channel, v3), done: false };
                             return obj5;
                           }
                         }
@@ -204,8 +204,8 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
             const intl4 = channelId(section[30]).intl;
             obj6.confirmText = intl4.string(channelId(section[30]).t.psXQHP);
             obj6.onConfirm = function onConfirm() {
-              const obj = id(5858);
-              obj.openURL(id(2191).getArticleURL(constants.PERMISSIONS_TUTORIAL));
+              const obj = id(5922);
+              obj.openURL(id(2192).getArticleURL(constants.PERMISSIONS_TUTORIAL));
             };
             id(section[29]).show(obj6);
             let obj4 = id(section[29]);
@@ -273,21 +273,21 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
               },
               label: null
             };
-            const intl = channelId(1112).intl;
-            obj.label = intl.string(channelId(1112).t.i4jeWR);
-            return closure_2_20(channelId(8976).HeaderTextButton, obj);
+            const intl = channelId(1113).intl;
+            obj.label = intl.string(channelId(1113).t.i4jeWR);
+            return closure_2_20(channelId(9039).HeaderTextButton, obj);
           }
       };
       navigation.setOptions(obj);
     }
   }, items3);
   let obj5 = { variant: "body-md/medium", color: "text-muted", children: null };
-  let obj4 = channelId(11924);
-  obj5.children = channelId(5768).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
-  const tmp12 = closure_20(channelId(5672).Text, obj5);
+  let obj4 = channelId(11991);
+  obj5.children = channelId(5832).computeChannelName(stateFromStores, UserStore, RelationshipStore, true);
+  const tmp12 = closure_20(channelId(5736).Text, obj5);
   if (channelId.type === constants.MEMBER) {
     let obj6 = { userId: id, guildId: stateFromStores.guild_id, start: true, end: true, trailing: tmp12 };
-    let tmp11Result = closure_20(tmp5(10494), obj6);
+    let tmp11Result = closure_20(tmp5(10560), obj6);
   } else {
     let role = GuildRoleStore.getRole(stateFromStores.guild_id, id);
     let str;
@@ -298,20 +298,20 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
       str = "";
     }
     let obj7 = { end: true, label: str, start: true, trailing: tmp12 };
-    tmp11Result = closure_20(tmp2(6759).TableRow, obj7);
+    tmp11Result = closure_20(tmp2(6824).TableRow, obj7);
   }
   const obj8 = { style: tmp.container, contentContainerStyle: null, children: null };
-  const items4 = [tmp.containerContent, { paddingBottom: tmp.containerContent.paddingBottom + id(1632)().bottom }];
+  const items4 = [tmp.containerContent, { paddingBottom: tmp.containerContent.paddingBottom + id(1633)().bottom }];
   obj8.contentContainerStyle = items4;
   const items5 = [closure_20(closure_7, { style: tmp.section, children: tmp11Result }), , ];
   let tmp11Result2 = null;
   if (null != tmp9) {
     const obj10 = { style: tmp.section, children: null };
     const obj11 = { type: "info", message: null, role: "none" };
-    let intl = tmp2(1112).intl;
+    let intl = tmp2(1113).intl;
     const obj12 = { appName: tmp9.name };
-    obj11.message = intl.format(tmp2(1112).t["Xq++FA"], obj12);
-    obj10.children = closure_20(tmp2(8000).InlineNotice, obj11);
+    obj11.message = intl.format(tmp2(1113).t["Xq++FA"], obj12);
+    obj10.children = closure_20(tmp2(8065).InlineNotice, obj11);
     tmp11Result2 = closure_20(closure_7, obj10);
   }
   items5[1] = tmp11Result2;
@@ -322,37 +322,37 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
     if (first.length > 1) {
       title = permissions.title;
     }
-    obj.children = dependencyMap(TableRowGroup.TableRowGroup, {
+    obj.children = nativeID(TableRowGroup.TableRowGroup, {
       title,
       hasIcons: false,
       children: permissions.map((description, index) => {
         ({ title, flag } = description);
         const tmp = closure_1_8(flag);
-        const obj = { variant: "body-xs/medium", color: "text-subtle", children: channelId(19358).renderDescription(description.description) };
-        items = [closure_2_20(channelId(5672).Text, obj), ];
+        const obj = { variant: "body-xs/medium", color: "text-subtle", children: channelId(19426).renderDescription(description.description) };
+        items = [closure_2_20(channelId(5736).Text, obj), ];
         let tmp5Result = null;
         if (false !== tmp) {
           tmp5Result = null;
           if ("" !== tmp) {
             const obj3 = { variant: "body-xs/medium", color: "text-feedback-critical", children: tmp };
-            tmp5Result = closure_2_20(channelId(5672).Text, obj3);
+            tmp5Result = closure_2_20(channelId(5736).Text, obj3);
           }
         }
         items[1] = tmp5Result;
-        const obj2 = channelId(19358);
+        const obj2 = channelId(19426);
         const tmp3Result = closure_2_22(closure_2_21, { children: items });
-        const tmp6Result = channelId(1380);
-        const obj4 = { accessible: channelId(1380).isAndroid() || undefined, disabled: false !== tmp, label: title, subLabel: tmp3Result, trailing: null };
+        const tmp6Result = channelId(1381);
+        const obj4 = { accessible: channelId(1381).isAndroid() || undefined, disabled: false !== tmp, label: title, subLabel: tmp3Result, trailing: null };
         const obj5 = { channelId, overwriteId, flag, permissionTitle: title, savedValue: null, disabled: null, onValueChange: null };
-        const tmp10 = channelId(1380).isAndroid() || undefined;
-        obj5.savedValue = channelId(19739).getChannelPermissionOverwriteValue(permissionOverwrites.permissionOverwrites[overwriteId], flag);
+        const tmp10 = channelId(1381).isAndroid() || undefined;
+        obj5.savedValue = channelId(19808).getChannelPermissionOverwriteValue(permissionOverwrites.permissionOverwrites[overwriteId], flag);
         obj5.disabled = false !== tmp;
         obj5.onValueChange = onValueChange;
         obj4.trailing = closure_2_20(closure_2_24, obj5);
-        return closure_2_20(channelId(6759).TableRow, obj4, "row-" + index);
+        return closure_2_20(channelId(6824).TableRow, obj4, "row-" + index);
       })
     });
-    return dependencyMap(metroImportDefault, obj, "section-" + index);
+    return nativeID(metroImportDefault, obj, "section-" + index);
   });
   obj8.children = items5;
   return closure_22(closure_8, obj8);

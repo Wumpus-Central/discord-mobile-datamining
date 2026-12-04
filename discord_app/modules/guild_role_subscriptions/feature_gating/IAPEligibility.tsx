@@ -1,10 +1,10 @@
-// === Module 6064: IAPEligibility ===
+// === Module 6128: IAPEligibility ===
 
-// Module 6064 (IAPEligibility)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import getSystemVersion from "getSystemVersion" /* 6065 */;
+// Module 6128 (IAPEligibility)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import getSystemVersion from "getSystemVersion" /* 6129 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 let c4 = "13.2";
@@ -55,7 +55,7 @@ export function canUseRoleSubscriptionIAP(guildId) {
         }
       }
       if (-1 !== num3) {
-        guild = GuildStore.getGuild(guildId);
+        const guild = GuildStore.getGuild(guildId);
         let everyResult = null != guild;
         if (everyResult) {
           everyResult = items.every((item) => {
@@ -75,7 +75,7 @@ export function canUseRoleSubscriptionIAP(guildId) {
 export function useCanUseRoleSubscriptionIAP(guildId) {
   _require = guildId;
   const memo = noop.useMemo(() => {
-    const str = guildId(6065).getSystemVersion();
+    const str = guildId(6129).getSystemVersion();
     let tmp = null != str;
     if (tmp) {
       const parts = str.split(".");
@@ -120,11 +120,11 @@ export function useCanUseRoleSubscriptionIAP(guildId) {
     }
     return tmp;
   }, []);
-  let memo1 = noop.useMemo(() => guildId(1380).isIOS(), []);
+  let memo1 = noop.useMemo(() => guildId(1381).isIOS(), []);
   items = [GuildStore];
   if (memo1) {
     memo1 = obj.useStateFromStores(items, () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let everyResult = null != guild;
       if (everyResult) {
         everyResult = items.every((item) => {

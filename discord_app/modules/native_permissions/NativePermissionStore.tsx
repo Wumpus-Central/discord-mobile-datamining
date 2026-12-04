@@ -1,11 +1,11 @@
-// === Module 6499: NativePermissionStore ===
+// === Module 6563: NativePermissionStore ===
 
-// Module 6499 (NativePermissionStore)
+// Module 6563 (NativePermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6488 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6552 */;
 import size from "module_2" /* 2 */;
 
 const NativePermissionStates = NativePermissionConstants.NativePermissionStates;

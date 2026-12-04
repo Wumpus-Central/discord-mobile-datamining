@@ -1,18 +1,18 @@
-// === Module 16257: UserProfileEditBannerButton ===
+// === Module 16325: UserProfileEditBannerButton ===
 
-// Module 16257 (UserProfileEditBannerButton)
+// Module 16325 (UserProfileEditBannerButton)
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import Pressables from "Pressables" /* 6768 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8765 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8779 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8793 */;
-import PencilIcon from "PencilIcon" /* 9926 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15431 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import Pressables from "Pressables" /* 6833 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8828 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8842 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8856 */;
+import PencilIcon from "PencilIcon" /* 9989 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15501 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
 
-const EditButtonDefault = tmp(16258);
+const EditButtonDefault = tmp(16326);
 require = fn;
 function ProfilePreviewButton(userId) {
   userId = userId.userId;
@@ -47,10 +47,10 @@ function EditButton(disabled) {
   return metroImportDefault(Pressables.PressableOpacity, obj);
 }
 const View = fn(17).View;
-let closure_6 = fn(8677).TrackUserProfileEditActions;
+let closure_6 = fn(8741).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { position: "relative" }, editButton: null, previewButton: null, refreshEditButtonContainer: null };
 let size = { position: "absolute", top: 12, right: 12, width: 28, height: 28, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.round };
 obj2.editButton = size;

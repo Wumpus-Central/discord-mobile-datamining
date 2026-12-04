@@ -1,20 +1,20 @@
-// === Module 15830: ? ===
+// === Module 15898: ? ===
 
-// Module 15830
-import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import _mod15831 from "module_15831" /* 15831 */;
-import module_1152_mod from "module_1152" /* 1152 */;
+// Module 15898
+import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
+import _mod15899 from "module_15899" /* 15899 */;
+import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader({
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod15831);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod15899);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("intl/messages/untranslated.messages.js");
 
 export default messagesProxy;

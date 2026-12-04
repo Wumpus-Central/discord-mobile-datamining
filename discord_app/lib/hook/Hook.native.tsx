@@ -1,6 +1,6 @@
-// === Module 15269: Hook ===
+// === Module 15339: Hook ===
 
-// Module 15269 (Hook)
+// Module 15339 (Hook)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/hook/Hook.native.tsx");

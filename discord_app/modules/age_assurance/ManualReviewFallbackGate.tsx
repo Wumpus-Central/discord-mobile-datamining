@@ -1,9 +1,9 @@
-// === Module 7969: ManualReviewFallbackGate ===
+// === Module 8034: ManualReviewFallbackGate ===
 
-// Module 7969 (ManualReviewFallbackGate)
-import SafetyHubUtils from "SafetyHubUtils" /* 7944 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7970 */;
-import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7976 */;
+// Module 8034 (ManualReviewFallbackGate)
+import SafetyHubUtils from "SafetyHubUtils" /* 8009 */;
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8035 */;
+import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 8041 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

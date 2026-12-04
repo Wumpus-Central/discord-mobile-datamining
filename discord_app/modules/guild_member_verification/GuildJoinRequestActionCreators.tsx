@@ -1,12 +1,12 @@
-// === Module 6561: GuildJoinRequestActionCreators ===
+// === Module 6625: GuildJoinRequestActionCreators ===
 
-// Module 6561 (GuildJoinRequestActionCreators)
+// Module 6625 (GuildJoinRequestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5190 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6562 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6626 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 5973 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6037 */;
 
 require = fn;
 let closure_9 = async function _fetchGuildJoinRequests(arg0) {
@@ -329,12 +329,12 @@ let closure_13 = async function _updateGuildJoinRequest() {
     }
     if (body) {
       const obj2 = { title: null, body: null };
-      const intl = closure_1_0(1112).intl;
-      obj2.title = intl.string(closure_1_0(1112).t.DxJj4e);
-      const intl2 = closure_1_0(1112).intl;
-      obj2.body = intl2.string(closure_1_0(1112).t.rSAOk9);
-      closure_1_1(5579).show(obj2);
-      const obj = closure_1_1(5579);
+      const intl = closure_1_0(1113).intl;
+      obj2.title = intl.string(closure_1_0(1113).t.DxJj4e);
+      const intl2 = closure_1_0(1113).intl;
+      obj2.body = intl2.string(closure_1_0(1113).t.rSAOk9);
+      closure_1_1(5643).show(obj2);
+      const obj = closure_1_1(5643);
     }
     return Promise.reject(error);
   });
@@ -569,8 +569,8 @@ let closure_17 = async function _createOrEnterJoinRequestInterview(arg0) {
     }
   }
 };
-let closure_4 = fn(5007).createChannelRecordFromServer;
-const joinRequestFromServer = fn(5188).joinRequestFromServer;
+let closure_4 = fn(5071).createChannelRecordFromServer;
+const joinRequestFromServer = fn(5252).joinRequestFromServer;
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);

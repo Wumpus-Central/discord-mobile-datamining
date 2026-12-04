@@ -1,10 +1,10 @@
-// === Module 15367: GlobalDiscoveryServersSearchResultsStore ===
+// === Module 15437: GlobalDiscoveryServersSearchResultsStore ===
 
-// Module 15367 (GlobalDiscoveryServersSearchResultsStore)
+// Module 15437 (GlobalDiscoveryServersSearchResultsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5825 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9140 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5889 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9203 */;
 import size from "module_2" /* 2 */;
 
 ({ SEARCH_RESULTS_QUERY_PREFIX: c2, SEARCH_RESULTS_CATEGORY_PREFIX: c3, SEARCH_RESULTS_LANGUAGE_CODE_PREFIX: closure_4 } = GlobalDiscoveryServersConstants);

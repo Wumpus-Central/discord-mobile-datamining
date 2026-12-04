@@ -1,6 +1,6 @@
-// === Module 15487: UserProfileActivityCardBadges ===
+// === Module 15557: UserProfileActivityCardBadges ===
 
-// Module 15487 (UserProfileActivityCardBadges)
+// Module 15557 (UserProfileActivityCardBadges)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -11,14 +11,14 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 
 export default function UserProfileActivityCardBadges(activity) {
   activity = activity.activity;
-  if (activity.type === activity(5538).ActivityTypes.PLAYING) {
-    items = [tmp(15488).PartyBadge, tmp(15488).TimestampBadge];
+  if (activity.type === activity(5602).ActivityTypes.PLAYING) {
+    items = [tmp(15558).PartyBadge, tmp(15558).TimestampBadge];
     let items3 = items;
-  } else if (activity.type === tmp(5538).ActivityTypes.LISTENING) {
-    const items1 = [tmp(15488).TimestampBadge];
+  } else if (activity.type === tmp(5602).ActivityTypes.LISTENING) {
+    const items1 = [tmp(15558).TimestampBadge];
     items3 = items1;
-  } else if (activity.type === tmp(5538).ActivityTypes.WATCHING) {
-    const items2 = [tmp(15488).TimestampBadge, tmp(15488).EpisodeBadge];
+  } else if (activity.type === tmp(5602).ActivityTypes.WATCHING) {
+    const items2 = [tmp(15558).TimestampBadge, tmp(15558).EpisodeBadge];
     items3 = items2;
   } else {
     items3 = [];

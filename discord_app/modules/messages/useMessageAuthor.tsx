@@ -1,14 +1,14 @@
-// === Module 6453: useMessageAuthor ===
+// === Module 6517: useMessageAuthor ===
 
-// Module 6453 (useMessageAuthor)
+// Module 6517 (useMessageAuthor)
 import _modDef38 from "module_38" /* 38 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 function useNullableMessageAuthor(message) {
@@ -176,7 +176,7 @@ function getUserAuthor(user, channel) {
     guild_id = channel.guild_id;
   }
   let member = null;
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   if (null != guild_id) {
     member = null;
     if (null != id) {

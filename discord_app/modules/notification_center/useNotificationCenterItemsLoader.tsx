@@ -1,19 +1,19 @@
-// === Module 18827: useNotificationCenterItemsLoader ===
+// === Module 18895: useNotificationCenterItemsLoader ===
 
-// Module 18827 (useNotificationCenterItemsLoader)
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7514 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18828 */;
+// Module 18895 (useNotificationCenterItemsLoader)
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18896 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 8980 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 8982 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18826 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9043 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9045 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18894 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ReadStateTypes = fn(6009).ReadStateTypes;
+const ReadStateTypes = fn(6073).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notification_center/useNotificationCenterItemsLoader.tsx");
 

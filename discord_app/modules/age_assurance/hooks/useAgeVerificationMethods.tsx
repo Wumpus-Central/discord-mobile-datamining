@@ -1,18 +1,18 @@
-// === Module 12300: useAgeVerificationMethods ===
+// === Module 12367: useAgeVerificationMethods ===
 
-// Module 12300 (useAgeVerificationMethods)
-import util from "util" /* 1112 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5906 */;
-import MetricEvents from "MetricEvents" /* 5911 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7943 */;
-import GoogleWalletExperiment from "GoogleWalletExperiment" /* 12301 */;
+// Module 12367 (useAgeVerificationMethods)
+import util from "util" /* 1113 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
+import MetricEvents from "MetricEvents" /* 5975 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8008 */;
+import GoogleWalletExperiment from "GoogleWalletExperiment" /* 12368 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 5806 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5870 */;
 
 require = fn;
-const AgeVerificationConstants = fn(5807);
+const AgeVerificationConstants = fn(5871);
 ({ VERIFICATION_METHOD_TITLE_MAP: metroImportDefault, VerificationMethod: closure_8 } = AgeVerificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/hooks/useAgeVerificationMethods.tsx");
@@ -70,9 +70,9 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
           } else {
             let obj = { id, title: null, description: null, onClick: null };
             ({ title, description } = tmp);
-            const intl = onGoogleWalletSelect(1112).intl;
+            const intl = onGoogleWalletSelect(1113).intl;
             obj.title = intl.string(title);
-            const intl2 = onGoogleWalletSelect(1112).intl;
+            const intl2 = onGoogleWalletSelect(1113).intl;
             obj.description = intl2.string(description);
             closure_1 = first(function*(arg0) {
               if (c1 === 2) {
@@ -99,8 +99,8 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      const obj5 = id(5808);
-                      const result = obj5.trackAgeVerificationModalClicked(id, id(5808).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY, id(5808).AgeVerificationModalCta.METHOD_SELECT, id);
+                      const obj5 = id(5872);
+                      const result = obj5.trackAgeVerificationModalClicked(id, id(5872).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY, id(5872).AgeVerificationModalCta.METHOD_SELECT, id);
                       v1 = 1;
                       c1 = 1;
                       const obj4 = { value: v1(id), done: false };

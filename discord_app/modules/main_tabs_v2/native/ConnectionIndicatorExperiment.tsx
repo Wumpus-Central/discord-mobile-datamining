@@ -1,7 +1,7 @@
-// === Module 15345: ConnectionIndicatorExperiment ===
+// === Module 15415: ConnectionIndicatorExperiment ===
 
-// Module 15345 (ConnectionIndicatorExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15415 (ConnectionIndicatorExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2025-12-connection-indicator", kind: "user", defaultConfig: { timeoutMs: "JSON", hidden: null }, variations: null };

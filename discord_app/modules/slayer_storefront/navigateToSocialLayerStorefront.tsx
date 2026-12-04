@@ -1,12 +1,12 @@
-// === Module 10198: navigateToSocialLayerStorefront ===
+// === Module 10264: navigateToSocialLayerStorefront ===
 
-// Module 10198 (navigateToSocialLayerStorefront)
-import router_utils from "router_utils" /* 1098 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7654 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10199 */;
+// Module 10264 (navigateToSocialLayerStorefront)
+import router_utils from "router_utils" /* 1099 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7719 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10265 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7656 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7721 */;
 
 require = fn;
 function navigateToSocialLayerStorefrontWithGuildPreview() {
@@ -70,7 +70,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
           } else {
             closure_129_5 = null;
             if (null != closure_129_1) {
-              guild = closure_129_1.guild;
+              const guild = closure_129_1.guild;
               let id;
               if (guild != null) {
                 id = guild.id;
@@ -172,7 +172,7 @@ export default function navigateToSocialLayerStorefront(arg0) {
 export function eagerNavigateToSocialLayerStorefront(forceFetch) {
   ({ guildId, invite } = forceFetch);
   if (null != invite) {
-    guild = invite.guild;
+    const guild = invite.guild;
     let id;
     if (guild != null) {
       id = guild.id;

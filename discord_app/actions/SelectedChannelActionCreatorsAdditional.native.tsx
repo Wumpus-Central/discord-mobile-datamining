@@ -1,21 +1,21 @@
-// === Module 5983: SelectedChannelActionCreatorsAdditional ===
+// === Module 6047: SelectedChannelActionCreatorsAdditional ===
 
-// Module 5983 (SelectedChannelActionCreatorsAdditional)
+// Module 6047 (SelectedChannelActionCreatorsAdditional)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import v1 from "v1" /* 1270 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 5984 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import v1 from "v1" /* 1271 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const STAGE_BOOSTING_SHEET_KEY = fn(5985).STAGE_BOOSTING_SHEET_KEY;
+const STAGE_BOOSTING_SHEET_KEY = fn(6049).STAGE_BOOSTING_SHEET_KEY;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/SelectedChannelActionCreatorsAdditional.native.tsx");
 

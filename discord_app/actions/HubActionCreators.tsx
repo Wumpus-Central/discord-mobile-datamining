@@ -1,10 +1,10 @@
-// === Module 13532: HubActionCreators ===
+// === Module 13598: HubActionCreators ===
 
-// Module 13532 (HubActionCreators)
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import TypeUtils from "TypeUtils" /* 5015 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
+// Module 13598 (HubActionCreators)
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import TypeUtils from "TypeUtils" /* 5079 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -154,7 +154,7 @@ export default {
               throw value;
             } else if (arg0 !== 2) {
               closure_128_0 = value;
-              guild = closure_128_0.body.guild;
+              const guild = closure_128_0.body.guild;
               let id;
               if (guild != null) {
                 id = guild.id;
@@ -249,7 +249,7 @@ export default {
             return obj10;
           } else {
             closure_128_0 = value;
-            guild = closure_128_0.body.guild;
+            const guild = closure_128_0.body.guild;
             let id;
             if (guild != null) {
               id = guild.id;

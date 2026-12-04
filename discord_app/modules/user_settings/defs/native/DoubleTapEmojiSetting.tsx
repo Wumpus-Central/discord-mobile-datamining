@@ -1,12 +1,12 @@
-// === Module 17831: DoubleTapEmojiSetting ===
+// === Module 17894: DoubleTapEmojiSetting ===
 
-// Module 17831 (DoubleTapEmojiSetting)
+// Module 17894 (DoubleTapEmojiSetting)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import EmojiDefault from "Emoji" /* 7535 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8373 */;
+import util from "util" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import EmojiDefault from "Emoji" /* 7600 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8438 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -30,19 +30,19 @@ function SettingsEmoji(emoji) {
   return jsx(EmojiDefault, { fastImageStyle: { height: 24, width: 24 }, src: url, name: null, adjustsFontSizeToFit: true, textEmojiStyle: null });
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiIntention = fn(1391).EmojiIntention;
+const EmojiIntention = fn(1392).EmojiIntention;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { textEmoji: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT } };
 let closure_7 = createStyles.createStyles(obj2);
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["96WKNB"]);
   },
-  parent: fn(8379).MobileUserSettings.CHAT,
+  parent: fn(8444).MobileUserSettings.CHAT,
   useTrailing: function useDoubleTapEmojiSettingTrailing() {
     const DoubleTapReactionEmoji = UserSettings.DoubleTapReactionEmoji;
     const setting = DoubleTapReactionEmoji.useSetting();

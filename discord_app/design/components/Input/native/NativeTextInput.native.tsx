@@ -1,8 +1,8 @@
-// === Module 6895: NativeTextInput ===
+// === Module 6960: NativeTextInput ===
 
-// Module 6895 (NativeTextInput)
+// Module 6960 (NativeTextInput)
 import noop from "module_19" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1500 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
 
 const require = globalThis.__r;
 
@@ -87,8 +87,8 @@ export const NativeTextInput = function TextInput(ref) {
   ref(defaultValue[9]);
   if (null != iter.keyboardAppearance) {
     const obj3 = {};
-    const merged = Object.assign(tmp6(tmp3[10]).mergeProps(iter, tmp4, { value: "useEffect", defaultValue: "color" }));
-    const obj4 = { value: "useEffect", defaultValue: "color" };
+    const merged = Object.assign(tmp6(tmp3[10]).mergeProps(iter, tmp4, { value: "fileBytes", defaultValue: "AnalyticEvents" }));
+    const obj4 = { value: "fileBytes", defaultValue: "AnalyticEvents" };
     const tmp6Result = tmp6(tmp3[10]);
     obj3.ref = tmp6(tmp3[10]).mergeRefs(ref, ref.ref);
     const tmp17 = closure_10(closure_5, obj3);

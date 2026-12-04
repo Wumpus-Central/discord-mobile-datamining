@@ -1,6 +1,6 @@
-// === Module 6762: CardTokens ===
+// === Module 6827: CardTokens ===
 
-// Module 6762 (CardTokens)
+// Module 6827 (CardTokens)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

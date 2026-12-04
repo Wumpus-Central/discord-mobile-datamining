@@ -1,12 +1,12 @@
-// === Module 8411: actions/BoostingActionCreators ===
+// === Module 8476: actions/BoostingActionCreators ===
 
-// Module 8411 (actions/BoostingActionCreators)
+// Module 8476 (actions/BoostingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8412 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8413 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8477 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8478 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 
 require = fn;
 let closure_8 = async function _fetchAppliedGuildBoostsForGuild(arg0) {
@@ -89,9 +89,9 @@ let closure_8 = async function _fetchAppliedGuildBoostsForGuild(arg0) {
         const obj10 = { value: closure_130_2, done: true };
         return obj10;
       }
-    } catch (tmp14) {
+    } catch (tmp21) {
       c5 = tmp;
-      throw tmp14;
+      throw tmp21;
     }
   }
 };

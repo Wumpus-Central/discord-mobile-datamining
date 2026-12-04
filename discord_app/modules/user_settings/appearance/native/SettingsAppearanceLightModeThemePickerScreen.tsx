@@ -1,12 +1,12 @@
-// === Module 17158: SettingsAppearanceLightModeThemePickerScreen ===
+// === Module 17221: SettingsAppearanceLightModeThemePickerScreen ===
 
-// Module 17158 (SettingsAppearanceLightModeThemePickerScreen)
-import util from "util" /* 1112 */;
-import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17119 */;
+// Module 17221 (SettingsAppearanceLightModeThemePickerScreen)
+import util from "util" /* 1113 */;
+import SettingsAppearanceThemePickerScreenDefault from "SettingsAppearanceThemePickerScreen" /* 17182 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SystemTheme = fn(1195).SystemTheme;
+const SystemTheme = fn(1196).SystemTheme;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceLightModeThemePickerScreen.tsx");

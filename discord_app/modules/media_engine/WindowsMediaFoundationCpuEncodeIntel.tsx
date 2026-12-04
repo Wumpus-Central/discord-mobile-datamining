@@ -1,7 +1,7 @@
-// === Module 15761: WindowsMediaFoundationCpuEncodeIntel ===
+// === Module 15829: WindowsMediaFoundationCpuEncodeIntel ===
 
-// Module 15761 (WindowsMediaFoundationCpuEncodeIntel)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15829 (WindowsMediaFoundationCpuEncodeIntel)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-wmf-cpu-encode-intel", kind: "user", defaultConfig: { enabled: false }, variations: null };

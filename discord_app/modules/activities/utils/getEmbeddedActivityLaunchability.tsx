@@ -1,13 +1,13 @@
-// === Module 12688: getEmbeddedActivityLaunchability ===
+// === Module 12755: getEmbeddedActivityLaunchability ===
 
-// Module 12688 (getEmbeddedActivityLaunchability)
-import util from "util" /* 1112 */;
-import AgeGateUtils from "AgeGateUtils" /* 5814 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 9850 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+// Module 12755 (getEmbeddedActivityLaunchability)
+import util from "util" /* 1113 */;
+import AgeGateUtils from "AgeGateUtils" /* 5878 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 9913 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = globalThis.__r;
 
@@ -25,7 +25,7 @@ function getEmbeddedActivityLaunchability(arg0) {
           if (null == guildId) {
             return obj.NO_GUILD;
           } else {
-            guild = GuildStore.getGuild(guildId);
+            const guild = GuildStore.getGuild(guildId);
             let afkChannelId;
             if (guild != null) {
               afkChannelId = guild.afkChannelId;
@@ -61,7 +61,7 @@ function getEmbeddedActivityLaunchability(arg0) {
     return obj.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_CHANNEL;
   }
 }
-let closure_6 = fn(2148).SUPPORTED_ACTIVITIES_CHANNEL_TYPES;
+let closure_6 = fn(2149).SUPPORTED_ACTIVITIES_CHANNEL_TYPES;
 const Permissions = fn(1071).Permissions;
 const EmbeddedActivityLaunchability = { CAN_LAUNCH: 0, [0]: "CAN_LAUNCH", NO_USE_EMBEDDED_ACTIVITIES_PERMISSION: 1, [1]: "NO_USE_EMBEDDED_ACTIVITIES_PERMISSION", NO_CHANNEL_CONNECT_PERMISSION: 2, [2]: "NO_CHANNEL_CONNECT_PERMISSION", NO_CHANNEL: 3, [3]: "NO_CHANNEL", NO_GUILD: 4, [4]: "NO_GUILD", IS_AFK_CHANNEL: 5, [5]: "IS_AFK_CHANNEL", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS: 6, [6]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_CHANNEL: 7, [7]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_CHANNEL", CHANNEL_CONTENT_GATED: 8, [8]: "CHANNEL_CONTENT_GATED" };
 const size = fn(2);

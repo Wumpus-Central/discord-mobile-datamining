@@ -1,9 +1,9 @@
-// === Module 15450: useSheetDismissPointerEvents ===
+// === Module 15520: useSheetDismissPointerEvents ===
 
-// Module 15450 (useSheetDismissPointerEvents)
-import _mod1657 from "module_1657" /* 1657 */;
-import BottomSheetModal from "BottomSheetModal" /* 6898 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+// Module 15520 (useSheetDismissPointerEvents)
+import _mod1658 from "module_1658" /* 1658 */;
+import BottomSheetModal from "BottomSheetModal" /* 6963 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useSheetDismissPointerEventsTsx1(){let[contentGestureState,State,handleGestureState]=this.__closure;var _contentGestureState,_handleGestureState;const isDragging=((_contentGestureState=contentGestureState)===null||_contentGestureState===void 0?void 0:_contentGestureState.get())===State.ACTIVE||((_handleGestureState=handleGestureState)===null||_handleGestureState===void 0?void 0:_handleGestureState.get())===State.ACTIVE;return{pointerEvents:isDragging?'none':'box-none'};})" };
@@ -44,5 +44,5 @@ export default function useSheetDismissPointerEvents() {
   useSheetDismissPointerEventsTsx1.__closure = items1;
   useSheetDismissPointerEventsTsx1.__workletHash = 6909948922505;
   useSheetDismissPointerEventsTsx1.__initData = tmp6;
-  return _mod1657.useAnimatedStyle(useSheetDismissPointerEventsTsx1);
+  return _mod1658.useAnimatedStyle(useSheetDismissPointerEventsTsx1);
 };

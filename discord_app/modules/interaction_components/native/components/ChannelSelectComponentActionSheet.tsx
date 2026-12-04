@@ -1,12 +1,12 @@
-// === Module 12158: ChannelSelectComponentActionSheet ===
+// === Module 12225: ChannelSelectComponentActionSheet ===
 
-// Module 12158 (ChannelSelectComponentActionSheet)
-import native from "native" /* 1187 */;
-import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8578 */;
-import NativeSearchableSelectActionComponentUtils from "NativeSearchableSelectActionComponentUtils" /* 8580 */;
+// Module 12225 (ChannelSelectComponentActionSheet)
+import native from "native" /* 1188 */;
+import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8643 */;
+import NativeSearchableSelectActionComponentUtils from "NativeSearchableSelectActionComponentUtils" /* 8645 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -31,7 +31,7 @@ export default function ChannelSelectComponentActionSheet(guildId) {
       if (null == channel) {
         return null;
       } else {
-        guild = GuildStore.getGuild(guildId);
+        const guild = GuildStore.getGuild(guildId);
         const channelIconData = NativeSearchableSelectActionComponentUtils.getChannelIconData(channel, guild);
         let tmp8 = null != channelIconData;
         if (tmp8) {

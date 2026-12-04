@@ -1,15 +1,15 @@
-// === Module 18659: HomeDrawerFolderRow ===
+// === Module 18725: HomeDrawerFolderRow ===
 
-// Module 18659 (HomeDrawerFolderRow)
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10662 */;
+// Module 18725 (HomeDrawerFolderRow)
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10729 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 8979 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 require = fn;
 function Wrapper(folder) {
@@ -39,7 +39,7 @@ function Wrapper(folder) {
     const first = stateFromStoresArray[0];
     let tmp2;
     if (null != first) {
-      guild = GuildStore.getGuild(first);
+      const guild = GuildStore.getGuild(first);
       let name;
       if (guild != null) {
         name = guild.name;
@@ -67,7 +67,7 @@ function Wrapper(folder) {
     const first = stateFromStoresArray1[0];
     let tmp2;
     if (null != first) {
-      guild = GuildStore.getGuild(first);
+      const guild = GuildStore.getGuild(first);
       let name;
       if (guild != null) {
         name = guild.name;
@@ -122,7 +122,7 @@ function Wrapper(folder) {
     const first = stateFromStoresArray2[0];
     let tmp2;
     if (null != first) {
-      guild = GuildStore.getGuild(first);
+      const guild = GuildStore.getGuild(first);
       let name;
       if (guild != null) {
         name = guild.name;
@@ -206,7 +206,7 @@ const View = fn(17).View;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_13 = createStyles.createStyles({ title: { flexDirection: "row", alignItems: "center", gap: 4 }, titleText: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerFolderRow.tsx");
@@ -221,7 +221,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(15679).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(15747).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

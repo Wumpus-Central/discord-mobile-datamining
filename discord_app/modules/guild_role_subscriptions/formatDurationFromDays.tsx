@@ -1,7 +1,7 @@
-// === Module 20773: formatDurationFromDays ===
+// === Module 20845: formatDurationFromDays ===
 
-// Module 20773 (formatDurationFromDays)
-import util from "util" /* 1112 */;
+// Module 20845 (formatDurationFromDays)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/formatDurationFromDays.tsx");

@@ -1,11 +1,11 @@
-// === Module 9446: VirtualCurrencyActionCreators ===
+// === Module 9509: VirtualCurrencyActionCreators ===
 
-// Module 9446 (VirtualCurrencyActionCreators)
+// Module 9509 (VirtualCurrencyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SKUStore from "SKUStore" /* 6535 */;
+import SKUStore from "SKUStore" /* 6599 */;
 
 require = fn;
 function fetchVirtualCurrencyBalance() {

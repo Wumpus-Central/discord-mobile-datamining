@@ -1,21 +1,21 @@
-// === Module 18228: useChannelNoticeRows ===
+// === Module 18291: useChannelNoticeRows ===
 
-// Module 18228 (useChannelNoticeRows)
-import dismissible_content from "dismissible_content" /* 4987 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5186 */;
+// Module 18291 (useChannelNoticeRows)
+import dismissible_content from "dismissible_content" /* 5051 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildProgressStore from "GuildProgressStore" /* 13217 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildProgressStore from "GuildProgressStore" /* 13284 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_9 = fn(9691).ChannelListChannelNoticeRow;
+let closure_9 = fn(9754).ChannelListChannelNoticeRow;
 const MFALevels = fn(1071).MFALevels;
-const DismissibleContentConstants = fn(5000);
+const DismissibleContentConstants = fn(5064);
 ({ ContentDismissActionType: closure_11, DismissibleContentGroupName: closure_12 } = DismissibleContentConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/native/useChannelNoticeRows.tsx");
@@ -61,7 +61,7 @@ export default function useChannelNoticeRows(id) {
   const items5 = [closure_7];
   const tmpResult = require("useStateFromStores");
   const tmp12 = id(stateFromStores[11])(require("ApplicationActionCreators").useApplication(tmpResult.useStateFromStoresArray(items5, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let gameApplicationIds;
     if (guild != null) {
       gameApplicationIds = guild.gameApplicationIds;

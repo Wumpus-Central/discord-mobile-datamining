@@ -1,25 +1,25 @@
-// === Module 19009: ConjureStandaloneScreen ===
+// === Module 19077: ConjureStandaloneScreen ===
 
-// Module 19009 (ConjureStandaloneScreen)
+// Module 19077 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureActivity from "ConjureActivity" /* 5341 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 8978 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19010 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19017 */;
-import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19406 */;
-import ConjureProjectListDefault from "ConjureProjectList" /* 19428 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19443 */;
+import util from "util" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureActivity from "ConjureActivity" /* 5405 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9041 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19078 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19085 */;
+import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19475 */;
+import ConjureProjectListDefault from "ConjureProjectList" /* 19497 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19512 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -29,12 +29,12 @@ function ServerProjectsHeader(guild) {
   if (null == guild) {
     const obj = { title: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef4356.uk6jhJ);
+    obj.title = intl.string(_modDef4370.uk6jhJ);
     let obj2 = obj;
   } else {
     obj2 = { title: guild.name, subtitle: null, icon: null };
     const intl2 = util.intl;
-    obj2.subtitle = intl2.string(_modDef4356.IF7qLs);
+    obj2.subtitle = intl2.string(_modDef4370.IF7qLs);
     const obj3 = { style: tmp.headerGuildIcon, children: null };
     const obj4 = { guild, size: GuildIcon.GuildIconSizes.XSMALL_20, selected: false };
     obj3.children = closure_1_11(GuildIconDefault, obj4);
@@ -59,7 +59,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19010), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19078), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -99,7 +99,7 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { headerGuildIcon: { flexShrink: 0, marginRight: nativeDefault.space.PX_8 } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -167,7 +167,7 @@ export default function ConjureStandaloneScreen(guildId) {
     guildId,
     stateFromStoresArray,
     guildId(focusRequest[15]).useStateFromStores(items5, () => {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       let canResult = null != guild;
       if (canResult) {
         canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
@@ -230,7 +230,7 @@ export default function ConjureStandaloneScreen(guildId) {
     if (closure_5) {
       const obj2 = { title: null };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef4356.uk6jhJ);
+      obj2.title = intl.string(_modDef4370.uk6jhJ);
       let tmpResult = closure_2_11(NavigatorHeader.NavigatorHeader, obj2);
     } else {
       const obj = { guild: stateFromStores };

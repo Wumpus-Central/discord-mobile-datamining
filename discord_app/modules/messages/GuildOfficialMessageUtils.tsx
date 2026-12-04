@@ -1,15 +1,15 @@
-// === Module 7676: GuildOfficialMessageUtils ===
+// === Module 7741: GuildOfficialMessageUtils ===
 
-// Module 7676 (GuildOfficialMessageUtils)
+// Module 7741 (GuildOfficialMessageUtils)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5151 */;
-import shared from "shared" /* 5161 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6533 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7677 */;
-import ThreadHooks from "ThreadHooks" /* 7678 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ColorUtils from "ColorUtils" /* 5215 */;
+import shared from "shared" /* 5225 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6597 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7742 */;
+import ThreadHooks from "ThreadHooks" /* 7743 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ function useCanManageGuildOfficialMessages(guild_id, channel, location) {
   items = [GuildStore];
   const items1 = [guild_id];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = null;
+    let guild = null;
     if (null != closure_0) {
       guild = GuildStore.getGuild(tmp);
     }
@@ -45,7 +45,7 @@ function useCanManageGuildOfficialMessages(guild_id, channel, location) {
   }
   return enabled;
 }
-let closure_5 = fn(5159).GUILD_OFFICIAL_HIGHLIGHT_ALPHA;
+let closure_5 = fn(5223).GUILD_OFFICIAL_HIGHLIGHT_ALPHA;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_6, GuildFeatures: metroImportDefault, MessageFlags: closure_8, Permissions: closure_9 } = Constants);
 const size = fn(2);
@@ -103,7 +103,7 @@ export function useIsGuildOfficialMessagesEnabled(id, useGuildActionRows) {
   items = [GuildStore];
   const items1 = [id];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = null;
+    let guild = null;
     if (null != closure_0) {
       guild = GuildStore.getGuild(tmp);
     }

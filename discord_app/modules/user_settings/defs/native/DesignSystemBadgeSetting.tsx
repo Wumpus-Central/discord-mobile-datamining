@@ -1,9 +1,9 @@
-// === Module 17697: DesignSystemBadgeSetting ===
+// === Module 17760: DesignSystemBadgeSetting ===
 
-// Module 17697 (DesignSystemBadgeSetting)
+// Module 17760 (DesignSystemBadgeSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

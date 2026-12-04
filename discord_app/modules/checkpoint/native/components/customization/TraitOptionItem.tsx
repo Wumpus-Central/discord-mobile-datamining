@@ -1,18 +1,18 @@
-// === Module 12666: TraitOptionItem ===
+// === Module 12733: TraitOptionItem ===
 
-// Module 12666 (TraitOptionItem)
+// Module 12733 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5216 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6082 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6127 */;
-import inlineStyles from "inlineStyles" /* 8005 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8651 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5280 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6146 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6191 */;
+import inlineStyles from "inlineStyles" /* 8070 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6081 */;
+import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import jsxProd from "jsxProd" /* 21 */;
-import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6448 */;
-import createStyles from "createStyles" /* 5154 */;
+import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6512 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

@@ -1,6 +1,6 @@
-// === Module 9917: AutoModerationSystemMessageViewNativeComponent ===
+// === Module 9980: AutoModerationSystemMessageViewNativeComponent ===
 
-// Module 9917 (AutoModerationSystemMessageViewNativeComponent)
+// Module 9980 (AutoModerationSystemMessageViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

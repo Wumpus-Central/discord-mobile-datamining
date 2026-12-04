@@ -1,11 +1,11 @@
-// === Module 14585: CollectiblesPromotionDiscountCtaUtils ===
+// === Module 14652: CollectiblesPromotionDiscountCtaUtils ===
 
-// Module 14585 (CollectiblesPromotionDiscountCtaUtils)
-import util from "util" /* 1112 */;
-import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 8657 */;
-import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 8661 */;
-import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8663 */;
-import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 8667 */;
+// Module 14652 (CollectiblesPromotionDiscountCtaUtils)
+import util from "util" /* 1113 */;
+import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 8721 */;
+import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 8725 */;
+import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8727 */;
+import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 8731 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesPromotionDiscountCtaUtils.tsx");

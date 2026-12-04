@@ -1,11 +1,11 @@
-// === Module 14733: getSortableReorderIndices ===
+// === Module 14803: getSortableReorderIndices ===
 
-// Module 14733 (getSortableReorderIndices)
+// Module 14803 (getSortableReorderIndices)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/getSortableReorderIndices.tsx");
 
-export function getSortableReorderIndices(memo, canceled) {
+export function getSortableReorderIndices(gameIds, canceled) {
   ({ id, targetId, targetPosition } = canceled);
   if (!canceled.canceled) {
     if (null != id) {
@@ -15,8 +15,8 @@ export function getSortableReorderIndices(memo, canceled) {
             return null;
           }
         }
-        const index = memo.indexOf(id);
-        const index1 = memo.indexOf(targetId);
+        const index = gameIds.indexOf(id);
+        const index1 = gameIds.indexOf(targetId);
         if (-1 !== index) {
           if (-1 !== index1) {
             let sum = index1;

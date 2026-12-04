@@ -1,6 +1,6 @@
-// === Module 13295: useGuildPowerupColorConfig ===
+// === Module 13361: useGuildPowerupColorConfig ===
 
-// Module 13295 (useGuildPowerupColorConfig)
+// Module 13361 (useGuildPowerupColorConfig)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

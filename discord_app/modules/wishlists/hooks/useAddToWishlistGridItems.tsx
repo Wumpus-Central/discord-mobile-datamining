@@ -1,11 +1,11 @@
-// === Module 15644: useAddToWishlistGridItems ===
+// === Module 15713: useAddToWishlistGridItems ===
 
-// Module 15644 (useAddToWishlistGridItems)
-import WishlistUtils from "WishlistUtils" /* 15543 */;
+// Module 15713 (useAddToWishlistGridItems)
+import WishlistUtils from "WishlistUtils" /* 15613 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const PremiumSubscriptionSKUs = fn(1390).PremiumSubscriptionSKUs;
+const PremiumSubscriptionSKUs = fn(1391).PremiumSubscriptionSKUs;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/wishlists/hooks/useAddToWishlistGridItems.tsx");
 

@@ -1,9 +1,9 @@
-// === Module 11737: ConversationFocusScreen ===
+// === Module 11804: ConversationFocusScreen ===
 
-// Module 11737 (ConversationFocusScreen)
-import ConversationFocusViewDefault from "ConversationFocusView" /* 11738 */;
+// Module 11804 (ConversationFocusScreen)
+import ConversationFocusViewDefault from "ConversationFocusView" /* 11805 */;
 import noop from "module_19" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11638 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11705 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -11,10 +11,10 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationFocusScreen.tsx");
 
 export default function ConversationFocusScreen() {
-  const params = channelId(1507).useRoute().params;
+  const params = channelId(1508).useRoute().params;
   channelId = params.channelId;
   ({ conversationId, messageId } = params);
-  let obj = channelId(1507);
+  let obj = channelId(1508);
   items = [SelectedConversationStore];
   const items1 = [channelId];
   const messages = channelId(504).useStateFromStores(items, () => SelectedConversationStore.getHydratedMessages(channelId), items1);

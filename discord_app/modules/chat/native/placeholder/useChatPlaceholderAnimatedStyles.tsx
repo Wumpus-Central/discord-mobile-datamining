@@ -1,14 +1,14 @@
-// === Module 13399: useChatPlaceholderAnimatedStyles ===
+// === Module 13465: useChatPlaceholderAnimatedStyles ===
 
-// Module 13399 (useChatPlaceholderAnimatedStyles)
+// Module 13465 (useChatPlaceholderAnimatedStyles)
 import initialize from "initialize" /* 504 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import timingPresets from "timingPresets" /* 6599 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import timingPresets from "timingPresets" /* 6663 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 require = fn;
-let obj = { duration: 1300, easing: fn(1187).STANDARD_EASING };
+let obj = { duration: 1300, easing: fn(1188).STANDARD_EASING };
 let closure_4 = { code: "(function useChatPlaceholderAnimatedStylesTsx1(){let[visible,animated,useReducedMotion,withRepeat,withSequence,withTiming,timingNone,TIMING_CONFIG]=this.__closure;if(!visible){return{opacity:0};}else if(!animated||useReducedMotion){return{opacity:0.7};}return{opacity:withRepeat(withSequence(withTiming(0.3,timingNone),withTiming(0.7,TIMING_CONFIG),withTiming(0.3,TIMING_CONFIG)),-1)};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat/native/placeholder/useChatPlaceholderAnimatedStyles.tsx");
@@ -18,7 +18,7 @@ export default function useChatPlaceholderAnimatedStyles(arg0) {
   obj = initialize;
   items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => _undefined.useReducedMotion);
-  const items1 = [_undefined3, visible, animated, stateFromStores, _mod1657.withRepeat, _mod1657.withSequence, timing_timing.withTiming, timingPresets.timingNone, obj];
+  const items1 = [_undefined3, visible, animated, stateFromStores, _mod1658.withRepeat, _mod1658.withSequence, timing_timing.withTiming, timingPresets.timingNone, obj];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -47,5 +47,5 @@ export default function useChatPlaceholderAnimatedStyles(arg0) {
   useChatPlaceholderAnimatedStylesTsx1.__closure = items2;
   useChatPlaceholderAnimatedStylesTsx1.__workletHash = 17414638142691;
   useChatPlaceholderAnimatedStylesTsx1.__initData = tmp2;
-  return _mod1657.useAnimatedStyle(useChatPlaceholderAnimatedStylesTsx1);
+  return _mod1658.useAnimatedStyle(useChatPlaceholderAnimatedStylesTsx1);
 };

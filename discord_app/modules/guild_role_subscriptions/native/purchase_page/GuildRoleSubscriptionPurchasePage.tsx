@@ -1,18 +1,18 @@
-// === Module 18959: GuildRoleSubscriptionPurchasePage ===
+// === Module 19027: GuildRoleSubscriptionPurchasePage ===
 
-// Module 18959 (GuildRoleSubscriptionPurchasePage)
+// Module 19027 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
-import _modDef13213 from "module_13213" /* 13213 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 18969 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
+import _modDef13280 from "module_13280" /* 13280 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19037 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -40,7 +40,7 @@ function SocialBadge(onPress) {
   obj.onPress = onPress;
   items = [gesture(native.Icon, { source: iconSource, style: tmp.socialBadgeIcon, resizeMode: "contain", disableColor: true }), gesture(Text_Text.Text, { variant: "body-sm/medium", color: "text-default", children: text }), ];
   if (tmp5Result) {
-    const obj3 = { source: _modDef13213, style: tmp.socialBadgeArrow };
+    const obj3 = { source: _modDef13280, style: tmp.socialBadgeArrow };
     tmp5Result = gesture(native.Icon, obj3);
   }
   items[2] = tmp5Result;
@@ -53,7 +53,7 @@ const Constants = fn(1071);
 ({ AnalyticsLocations: closure_11, GuildFeatures: closure_12, MarketingURLs: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, heroImage: { aspectRatio: 4, width: "100%" }, guildIconContainer: null, guildIcon: null, contentCard: null, loadingContainer: null, socialBadge: null, socialBadgeIcon: null, socialBadgeArrow: null, separator: null, moneyBirbPlaceholder: null, gatedChannel: null, gatedChannelIcon: null };
 const rect = { borderWidth: 3, borderRadius: nativeDefault.radii.md, alignSelf: "flex-start", top: -35, left: 16, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW, position: "absolute" };
 obj2.guildIconContainer = rect;

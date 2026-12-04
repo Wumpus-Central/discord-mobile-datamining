@@ -1,17 +1,17 @@
-// === Module 14416: CallStateHooks ===
+// === Module 14484: CallStateHooks ===
 
-// Module 14416 (CallStateHooks)
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
+// Module 14484 (CallStateHooks)
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7934 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+import CallStore from "CallStore" /* 7999 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault, RTCConnectionStates: closure_8 } = Constants);
-const ParticipantTypes = fn(5362).ParticipantTypes;
+const ParticipantTypes = fn(5426).ParticipantTypes;
 let obj = {};
 const merged = Object.assign({ initialized: false, callId: "isArray" });
 let obj2 = { DISCONNECTED: "disconneted", DISCONNECTING: "disconnecting", CONNECTING: "connecting", RINGING: "ringing", CONNECTED: "connected" };
@@ -60,7 +60,7 @@ export default function _default() {
     }
     return tmp;
   });
-  const tmp3 = id(14116)();
+  const tmp3 = id(14181)();
   dependencyMap = tmp3;
   obj2 = require("initialize");
   const items2 = [RTCConnectionStore];

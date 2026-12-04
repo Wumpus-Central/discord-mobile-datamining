@@ -1,23 +1,23 @@
-// === Module 7718: ConjureActionCreators ===
+// === Module 7783: ConjureActionCreators ===
 
-// Module 7718 (ConjureActionCreators)
+// Module 7783 (ConjureActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7725 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7727 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7731 */;
-import createProxyTicket from "createProxyTicket" /* 7745 */;
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7789 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7790 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7792 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7796 */;
+import createProxyTicket from "createProxyTicket" /* 7810 */;
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7719 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7784 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 require = fn;
 function listMyProjects() {
@@ -1585,7 +1585,7 @@ function refreshConjureInstallState(id) {
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6009).ReadStateTypes;
+const ReadStateTypes = fn(6073).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_24 = new BackoffDefault(30000, 300000);
 const set = new Set();
@@ -1946,7 +1946,7 @@ export function approveConjureBotPermissions(id, allow) {
   if (project != null) {
     guild_id = project.guild_id;
   }
-  guild = null;
+  let guild = null;
   if (null != guild_id) {
     guild = GuildStore.getGuild(project.guild_id);
   }

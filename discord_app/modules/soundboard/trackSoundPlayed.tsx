@@ -1,17 +1,17 @@
-// === Module 14197: trackSoundPlayed ===
+// === Module 14262: trackSoundPlayed ===
 
-// Module 14197 (trackSoundPlayed)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import SoundboardTypes from "SoundboardTypes" /* 6650 */;
-import RunningGameStore from "RunningGameStore" /* 2143 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+// Module 14262 (trackSoundPlayed)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import SoundboardTypes from "SoundboardTypes" /* 6714 */;
+import RunningGameStore from "RunningGameStore" /* 2144 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6648).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6712).DEFAULT_SOUND_GUILD_ID;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ AnalyticsPremiumFeatureNames: closure_9, AnalyticsPremiumFeatureTiers: closure_10 } = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/trackSoundPlayed.tsx");

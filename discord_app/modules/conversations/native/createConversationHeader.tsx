@@ -1,21 +1,21 @@
-// === Module 12700: createConversationHeader ===
+// === Module 12767: createConversationHeader ===
 
-// Module 12700 (createConversationHeader)
-import util from "util" /* 1112 */;
-import _modDef4228 from "module_4228" /* 4228 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8341 */;
-import computeScrollData from "computeScrollData" /* 11326 */;
-import _modDef12701 from "module_12701" /* 12701 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8309 */;
+// Module 12767 (createConversationHeader)
+import util from "util" /* 1113 */;
+import _modDef4242 from "module_4242" /* 4242 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
+import computeScrollData from "computeScrollData" /* 11393 */;
+import _modDef12768 from "module_12768" /* 12768 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8374 */;
 import size from "module_2" /* 2 */;
 
 ({ RowType: c3, SeparatorType: closure_4 } = RowGeneratorConstants);
 const result = size.fileFinishedImporting("modules/conversations/native/createConversationHeader.tsx");
 
 export default function createConversationHeader(conversationId) {
-  const obj = { conversationId: conversationId.id, channelId: conversationId.channelId, startMessageId: conversationId.startMessageId, title: conversationId.title, expandIconUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef12701), expandAccessibilityLabel: null };
+  const obj = { conversationId: conversationId.id, channelId: conversationId.channelId, startMessageId: conversationId.startMessageId, title: conversationId.title, expandIconUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef12768), expandAccessibilityLabel: null };
   const intl = util.intl;
-  obj.expandAccessibilityLabel = intl.string(_modDef4228.pU5Dut);
+  obj.expandAccessibilityLabel = intl.string(_modDef4242.pU5Dut);
   return obj;
 };
 export function findConversationHeaderRowIndex(previousRows, startMessageId) {

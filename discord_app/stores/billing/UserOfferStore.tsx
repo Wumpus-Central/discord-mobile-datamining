@@ -1,18 +1,18 @@
-// === Module 5965: UserOfferStore ===
+// === Module 6029: UserOfferStore ===
 
-// Module 5965 (UserOfferStore)
+// Module 6029 (UserOfferStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15008 */;
-import DiscountRecord from "DiscountRecord" /* 5966 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 5967 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8517 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 5969 */;
-import UserStore from "UserStore" /* 1388 */;
-import EntitlementStore from "EntitlementStore" /* 8292 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15078 */;
+import DiscountRecord from "DiscountRecord" /* 6030 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6031 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8582 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6033 */;
+import UserStore from "UserStore" /* 1389 */;
+import EntitlementStore from "EntitlementStore" /* 8357 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 
 require = fn;
 function emitChanges() {
@@ -70,11 +70,11 @@ function handleSubscriptionStoreUpdate() {
 function handleReferralTrialStoreUpdate() {
   return false;
 }
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ ANNUAL_DISCOUNT_IDS: closure_10, CHURN_DISCOUNT_IDS: closure_11, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = fn(1082).OfferTriggerTypes;
 let closure_17 = performance.now();
-let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F3}\u{1F1EA}", isFetching: 6, lastFetchSuccessful: 1527, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
+let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F2}\u{1F1EA}", isFetching: 6, lastFetchSuccessful: 1515, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
 let closure_19 = cooldownExpirationTimestamps;
 const PersistedStore = initializeDefault.PersistedStore;
 class UserOfferStore extends PersistedStore {

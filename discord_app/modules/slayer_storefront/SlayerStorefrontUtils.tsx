@@ -1,17 +1,17 @@
-// === Module 7654: SlayerStorefrontUtils ===
+// === Module 7719: SlayerStorefrontUtils ===
 
-// Module 7654 (SlayerStorefrontUtils)
+// Module 7719 (SlayerStorefrontUtils)
 import applyDefault from "apply" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import keysSorter from "keysSorter" /* 5789 */;
-import StoreUtils from "StoreUtils" /* 5900 */;
-import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7658 */;
-import StorefrontUtils from "StorefrontUtils" /* 7659 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7656 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import keysSorter from "keysSorter" /* 5853 */;
+import StoreUtils from "StoreUtils" /* 5964 */;
+import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7723 */;
+import StorefrontUtils from "StorefrontUtils" /* 7724 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7721 */;
 
 const require = globalThis.__r;
 
@@ -159,14 +159,14 @@ function getSKUShareURL(guildId, applicationId) {
   }
   combined = "" + location.protocol + window.GLOBAL_ENV.WEBAPP_ENDPOINT + gesture.COLLECTIBLES_SHOP_GAME_SHOP(applicationId.applicationId, undefined, applicationId.id, applicationId.slug);
 }
-let closure_4 = fn(7655).WishlistRecommendationReason;
-const SocialLayerStorefrontConstants = fn(7657);
+let closure_4 = fn(7720).WishlistRecommendationReason;
+const SocialLayerStorefrontConstants = fn(7722);
 ({ BLOONS_TD6_SPLIT_TENDER_PROMOTION_ID: closure_9, getChannelsGameShopPrefix: closure_10, STOREFRONT_MARKETING_GUILD_ID: closure_11, STOREFRONT_MARKETING_GUILD_ID_TEST: closure_12 } = SocialLayerStorefrontConstants);
 const Constants = fn(1071);
 ({ GuildFeatures: map1, Routes: closure_14, SKUProductLines: closure_15 } = Constants);
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let str = "jpg";
-if (fn(5900).SUPPORTS_WEBP) {
+if (fn(5964).SUPPORTS_WEBP) {
   str = "webp";
 }
 function getRequiredSubscriptionPlanIds(arr) {
@@ -285,7 +285,7 @@ export function isGameItemSKU(stateFromStores2) {
   return tmp;
 }
 export function getMarketingGuildId() {
-  guild = GuildStore.getGuild(application_id);
+  const guild = GuildStore.getGuild(application_id);
   if (null != guild) {
     const features = guild.features;
     if (features.has(constants.SOCIAL_LAYER_STOREFRONT)) {
@@ -433,7 +433,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       if (0 !== tenantMetadata.tenantMetadata.socialLayer.carouselItems.length) {
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          let obj4 = { primaryIconAsset: "useEffect", primaryIconLabel: "color" };
+          let obj4 = { primaryIconAsset: "fileBytes", primaryIconLabel: "AnalyticEvents" };
         } else {
           const obj3 = StoreUtils;
           obj4 = { primaryIconAsset: URLUtilsDefault.toURLSafe(obj3.getAssetURL(id, first.labelIconAssetId, num, "webp")), primaryIconLabel: first.label };
@@ -443,7 +443,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "useEffect", primaryIconLabel: "color" };
+  return { primaryIconAsset: "fileBytes", primaryIconLabel: "AnalyticEvents" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;
@@ -556,7 +556,7 @@ export function getForwardedStorefrontEmbedShareURL(applicationId, join) {
   GAME_SHOPResult = gesture.COLLECTIBLES_SHOP_GAME_SHOP(applicationId);
 }
 export function canSeeGameShop(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let tmp2 = null != guild;
   if (tmp2) {
     tmp2 = hasSocialLayerStorefront(guild);
@@ -675,7 +675,7 @@ export function useGetSocialLayerStorefrontGuildIdAndApplication(applicationId) 
 }
 export function getSocialLayerStorefrontApplicationId(guildId) {
   let applicationIdFromGuildId = SocialLayerStorefrontStore.getApplicationIdFromGuildId(guildId);
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   if (applicationIdFromGuildId == null) {
     length = undefined;
     if (guild != null) {

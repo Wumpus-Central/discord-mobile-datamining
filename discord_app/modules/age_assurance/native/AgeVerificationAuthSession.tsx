@@ -1,9 +1,9 @@
-// === Module 7965: AgeVerificationAuthSession ===
+// === Module 8030: AgeVerificationAuthSession ===
 
-// Module 7965 (AgeVerificationAuthSession)
+// Module 8030 (AgeVerificationAuthSession)
 import LoggerDefault from "Logger" /* 3 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5892 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5956 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

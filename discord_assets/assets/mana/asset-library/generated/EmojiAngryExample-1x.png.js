@@ -1,6 +1,6 @@
-// === Module 12719: ? ===
+// === Module 12786: ? ===
 
-// Module 12719
+// Module 12786
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiAngryExample-1x.png.js");

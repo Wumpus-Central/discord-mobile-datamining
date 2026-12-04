@@ -1,9 +1,9 @@
-// === Module 14369: FireIcon ===
+// === Module 14437: FireIcon ===
 
-// Module 14369 (FireIcon)
+// Module 14437 (FireIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod14370 from "module_14370" /* 14370 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod14438 from "module_14438" /* 14438 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FireIcon(ORANGE_260) {
   }
   const merged = Object.assign(ORANGE_260, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14370, color: INTERACTIVE_ICON_DEFAULT, style: ORANGE_260.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14438, color: INTERACTIVE_ICON_DEFAULT, style: ORANGE_260.style });
 }

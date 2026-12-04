@@ -1,9 +1,9 @@
-// === Module 9399: GameProfileSkeleton ===
+// === Module 9462: GameProfileSkeleton ===
 
-// Module 9399 (GameProfileSkeleton)
+// Module 9462 (GameProfileSkeleton)
 import nativeDefault from "native" /* 575 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9400 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9463 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ class GameProfileSkeletonPlaceholder {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { placeholder: { backgroundColor: nativeDefault.colors.ICON_MUTED }, button: null, buttonSm: null, buttonMd: null };
 const obj3 = { backgroundColor: nativeDefault.colors.ICON_MUTED };
 obj2.button = { borderRadius: nativeDefault.radii.sm };
@@ -44,7 +44,7 @@ export function GameProfileSkeletonContainer(animationDelayMs) {
   const obj2 = { style: null, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children };
   items = [style, skeletonPulseStyle];
   obj2.style = items;
-  return jsx(_modDef1657.View, { style: null, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children });
+  return jsx(_modDef1658.View, { style: null, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children });
 }
 export function GameProfileSkeletonButton(size) {
   let str = size.size;

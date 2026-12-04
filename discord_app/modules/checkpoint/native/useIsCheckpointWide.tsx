@@ -1,7 +1,7 @@
-// === Module 12605: useIsCheckpointWide ===
+// === Module 12672: useIsCheckpointWide ===
 
-// Module 12605 (useIsCheckpointWide)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+// Module 12672 (useIsCheckpointWide)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkpoint/native/useIsCheckpointWide.tsx");

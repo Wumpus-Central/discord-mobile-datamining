@@ -1,7 +1,7 @@
-// === Module 20351: UserProfileEmbedRenderingExperiment ===
+// === Module 20420: UserProfileEmbedRenderingExperiment ===
 
-// Module 20351 (UserProfileEmbedRenderingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20420 (UserProfileEmbedRenderingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-profile-embed-rendering", kind: "user", defaultConfig: { enabled: false }, variations: null };

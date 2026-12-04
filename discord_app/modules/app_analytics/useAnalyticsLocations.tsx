@@ -1,8 +1,8 @@
-// === Module 7569: useAnalyticsLocations ===
+// === Module 7634: useAnalyticsLocations ===
 
-// Module 7569 (useAnalyticsLocations)
+// Module 7634 (useAnalyticsLocations)
 import applyDefault from "apply" /* 12 */;
-import _modDef1345 from "module_1345" /* 1345 */;
+import _modDef1346 from "module_1346" /* 1346 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -43,7 +43,7 @@ export default function useAnalyticsLocations() {
   }, items2);
   const items3 = [items, first];
   const effect = context.useEffect(() => {
-    if (!_modDef1345(items, first)) {
+    if (!_modDef1346(items, first)) {
       closure_2(items);
     }
   }, items3);

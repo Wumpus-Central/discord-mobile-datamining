@@ -1,8 +1,8 @@
-// === Module 5763: MediaPostThumbnailUtils ===
+// === Module 5827: MediaPostThumbnailUtils ===
 
-// Module 5763 (MediaPostThumbnailUtils)
-import MediaFormatTesters from "MediaFormatTesters" /* 5764 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5766 */;
+// Module 5827 (MediaPostThumbnailUtils)
+import MediaFormatTesters from "MediaFormatTesters" /* 5828 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5830 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_channel/MediaPostThumbnailUtils.tsx");

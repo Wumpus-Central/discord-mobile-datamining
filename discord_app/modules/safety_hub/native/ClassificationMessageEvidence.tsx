@@ -1,24 +1,24 @@
-// === Module 12309: ClassificationMessageEvidence ===
+// === Module 12376: ClassificationMessageEvidence ===
 
-// Module 12309 (ClassificationMessageEvidence)
-import RowGeneratorDefault from "RowGenerator" /* 8308 */;
-import openMediaModal from "openMediaModal" /* 8802 */;
+// Module 12376 (ClassificationMessageEvidence)
+import RowGeneratorDefault from "RowGenerator" /* 8373 */;
+import openMediaModal from "openMediaModal" /* 8865 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import UserStore from "UserStore" /* 1388 */;
-import SafetyHubStore from "SafetyHubStore" /* 7971 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import UserStore from "UserStore" /* 1389 */;
+import SafetyHubStore from "SafetyHubStore" /* 8036 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, findNodeHandle: closure_6, Image: metroImportDefault, ActivityIndicator: closure_8 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(7945);
+const SafetyHubConstants = fn(8010);
 ({ DEFAULT_MEDIA_MAX_WIDTH: closure_12, DEFAULT_MEDIA_MAX_HEIGHT: map1, VIDEO_PLACEHOLDER_WIDTH: closure_14, VIDEO_PLACEHOLDER_HEIGHT: closure_15, VIDEO_PLACEHOLDER_FILENAME: closure_16 } = SafetyHubConstants);
 const MessageTypes = fn(1071).MessageTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const rowGenerator = new RowGeneratorDefault();
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_21 = createStyles.createStyles({ dummyVideoAttachments: { width: 0, height: 0 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/ClassificationMessageEvidence.tsx");
@@ -38,11 +38,11 @@ export default function ClassificationEvidence(arg0) {
   let tmp5 = first1;
   const items1 = [id];
   const resolveAssetSource = first3.resolveAssetSource;
-  if (obj3.useStateFromStores(items1, () => ref(5161).isThemeLight(id.theme))) {
-    let assetSource = resolveAssetSource(tmp11(12310));
+  if (obj3.useStateFromStores(items1, () => ref(5225).isThemeLight(id.theme))) {
+    let assetSource = resolveAssetSource(tmp11(12377));
     let tmp13 = tmp11;
   } else {
-    assetSource = resolveAssetSource(tmp11(12311));
+    assetSource = resolveAssetSource(tmp11(12378));
     tmp13 = tmp11;
   }
   let first2 = arg0.flaggedContent[0];
@@ -64,10 +64,10 @@ export default function ClassificationEvidence(arg0) {
         str = "";
       }
       obj.filename = str;
-      obj.flags = ref(7944).getSpoilerFlagsForAttachment(filename);
+      obj.flags = ref(8009).getSpoilerFlagsForAttachment(filename);
       obj.size = 0;
       obj.proxy_url = filename.url;
-      const obj2 = ref(7944);
+      const obj2 = ref(8009);
       if (obj3.isImageFile(filename.filename)) {
         const obj4 = {};
         const merged1 = Object.assign(obj);
@@ -99,7 +99,7 @@ export default function ClassificationEvidence(arg0) {
           obj5.filename = filename;
           tmp4 = obj5;
         }
-        tmp2Result = ref(5764);
+        tmp2Result = ref(5828);
       }
       return tmp4;
     });
@@ -193,10 +193,10 @@ export default function ClassificationEvidence(arg0) {
     const items8 = [closure_18(closure_8, {}), ];
     let obj5 = { style: attachments.dummyVideoAttachments, children: null };
     attachments = first2.attachments;
-    first2 = attachments.filter((filename) => ref(5764).isVideoFile(filename.filename));
+    first2 = attachments.filter((filename) => ref(5828).isVideoFile(filename.filename));
     obj5.children = first2.map((uri, index) => {
       closure_0 = uri;
-      return closure_1_18(first(8842), {
+      return closure_1_18(first(8905), {
         source: { uri: uri.url },
         onLoad(arg0) {
           closure_0 = arg0;
@@ -219,12 +219,12 @@ export default function ClassificationEvidence(arg0) {
     let obj10 = obj4;
   } else {
     const obj6 = { ref, onTapImage: callback, inverted: false };
-    const items9 = [closure_18(tmp13(11947), obj6), ];
+    const items9 = [closure_18(tmp13(12014), obj6), ];
     const obj7 = { rowGenerator, message: null, modifyRow: null, pointerEvents: "none" };
-    const tmp13Result = tmp13(9916);
+    const tmp13Result = tmp13(9979);
     const obj8 = { id: first2.id, timestamp: null, channel_id: "1", type: null, author: null, content: null, attachments: null };
     const _Date = Date;
-    const tmpResult2 = tmp(6078);
+    const tmpResult2 = tmp(6142);
     const date = new Date(tmp13(11).extractTimestamp(first2.id));
     obj8.timestamp = date.toUTCString();
     obj8.type = MessageTypes.DEFAULT;

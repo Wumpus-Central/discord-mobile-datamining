@@ -1,18 +1,18 @@
-// === Module 16540: IgnoredUserRow ===
+// === Module 16607: IgnoredUserRow ===
 
-// Module 16540 (IgnoredUserRow)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7920 */;
+// Module 16607 (IgnoredUserRow)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 function IgnoredUserRow(userRecord) {
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7569)().analyticsLocations;
-  const intl = userRecord(1112).intl;
+  analyticsLocations = analyticsLocations(7634)().analyticsLocations;
+  const intl = userRecord(1113).intl;
   let username = userRecord.globalName;
   if (username == null) {
     username = userRecord.username;
@@ -20,8 +20,8 @@ function IgnoredUserRow(userRecord) {
   function handleOpenProfile() {
     showUserProfileActionSheetDefault({ userId: userRecord.id, sourceAnalyticsLocations: analyticsLocations });
   }
-  const formatToPlainStringResult = intl.formatToPlainString(userRecord(1112).t.e3qAIz, { name: username });
-  let obj = { accessible: false, icon: jsx(userRecord(1187).Avatar, { source: userRecord.getAvatarSource(undefined), size: userRecord(1187).AvatarSizes.REFRESH_MEDIUM_32 }), label: null, onPress: handleOpenProfile, trailing: null };
+  const formatToPlainStringResult = intl.formatToPlainString(userRecord(1113).t.e3qAIz, { name: username });
+  let obj = { accessible: false, icon: jsx(userRecord(1188).Avatar, { source: userRecord.getAvatarSource(undefined), size: userRecord(1188).AvatarSizes.REFRESH_MEDIUM_32 }), label: null, onPress: handleOpenProfile, trailing: null };
   const obj3 = {
     userRecord,
     accessibilityActions: null,
@@ -37,7 +37,7 @@ function IgnoredUserRow(userRecord) {
   };
   items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];
   obj3.accessibilityActions = items;
-  obj.label = jsx(userRecord(16537).RestrictedUserRowLabel, {
+  obj.label = jsx(userRecord(16604).RestrictedUserRowLabel, {
     userRecord,
     accessibilityActions: null,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {
@@ -51,14 +51,14 @@ function IgnoredUserRow(userRecord) {
     }
   });
   const obj4 = { size: "sm", variant: "secondary", text: null, accessibilityLabel: null, onPress: null };
-  const intl2 = tmp2(1112).intl;
-  obj4.text = intl2.string(userRecord(1112).t["3GZE6a"]);
+  const intl2 = tmp2(1113).intl;
+  obj4.text = intl2.string(userRecord(1113).t["3GZE6a"]);
   obj4.accessibilityLabel = formatToPlainStringResult;
   obj4.onPress = function onPress() {
     RelationshipActionCreatorsDefault.unignoreUser(userRecord.id, "ignored-users-list-mobile");
   };
-  obj.trailing = jsx(userRecord(5686).Button, { size: "sm", variant: "secondary", text: null, accessibilityLabel: null, onPress: null });
-  return jsx(userRecord(6759).TableRow, { accessible: false, icon: jsx(userRecord(1187).Avatar, { source: userRecord.getAvatarSource(undefined), size: userRecord(1187).AvatarSizes.REFRESH_MEDIUM_32 }), label: null, onPress: handleOpenProfile, trailing: null });
+  obj.trailing = jsx(userRecord(5750).Button, { size: "sm", variant: "secondary", text: null, accessibilityLabel: null, onPress: null });
+  return jsx(userRecord(6824).TableRow, { accessible: false, icon: jsx(userRecord(1188).Avatar, { source: userRecord.getAvatarSource(undefined), size: userRecord(1188).AvatarSizes.REFRESH_MEDIUM_32 }), label: null, onPress: handleOpenProfile, trailing: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

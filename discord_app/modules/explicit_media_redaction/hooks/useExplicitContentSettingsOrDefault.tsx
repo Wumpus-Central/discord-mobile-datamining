@@ -1,10 +1,10 @@
-// === Module 16560: useExplicitContentSettingsOrDefault ===
+// === Module 16627: useExplicitContentSettingsOrDefault ===
 
-// Module 16560 (useExplicitContentSettingsOrDefault)
+// Module 16627 (useExplicitContentSettingsOrDefault)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8232 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8236 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8297 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8301 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 require = fn;
 const size = fn(2);

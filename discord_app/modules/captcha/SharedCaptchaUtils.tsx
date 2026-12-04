@@ -1,8 +1,8 @@
-// === Module 5904: SharedCaptchaUtils ===
+// === Module 5968: SharedCaptchaUtils ===
 
-// Module 5904 (SharedCaptchaUtils)
-import CaptchaConstants from "CaptchaConstants" /* 5912 */;
-import CaptchaStore from "CaptchaStore" /* 5905 */;
+// Module 5968 (SharedCaptchaUtils)
+import CaptchaConstants from "CaptchaConstants" /* 5976 */;
+import CaptchaStore from "CaptchaStore" /* 5969 */;
 import size from "module_2" /* 2 */;
 
 ({ incrementCaptchaServeVolume: closure_0, flushCaptchaServeVolume: closure_1, isCaptchaStoreVolumeEmpty: c2 } = CaptchaStore);

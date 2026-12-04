@@ -1,6 +1,6 @@
-// === Module 11497: RestrictionConfirmationConstants ===
+// === Module 11564: RestrictionConfirmationConstants ===
 
-// Module 11497 (RestrictionConfirmationConstants)
+// Module 11564 (RestrictionConfirmationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/relationships/native/RestrictionConfirmationConstants.tsx");

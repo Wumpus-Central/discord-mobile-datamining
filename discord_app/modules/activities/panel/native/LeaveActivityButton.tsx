@@ -1,10 +1,10 @@
-// === Module 19830: LeaveActivityButton ===
+// === Module 19899: LeaveActivityButton ===
 
-// Module 19830 (LeaveActivityButton)
-import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9806 */;
-import _modDef13589 from "module_13589" /* 13589 */;
+// Module 19899 (LeaveActivityButton)
+import util from "util" /* 1113 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9869 */;
+import _modDef13655 from "module_13655" /* 13655 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ class BaseLeaveActivityButton {
     return jsx(closure_0(closure_2[3]).Button, obj);
   }
 }
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/panel/native/LeaveActivityButton.tsx");

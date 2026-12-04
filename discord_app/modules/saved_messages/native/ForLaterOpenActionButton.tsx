@@ -1,17 +1,17 @@
-// === Module 18819: ForLaterOpenActionButton ===
+// === Module 18887: ForLaterOpenActionButton ===
 
-// Module 18819 (ForLaterOpenActionButton)
+// Module 18887 (ForLaterOpenActionButton)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5663 */;
-import ButtonHooks from "ButtonHooks" /* 5692 */;
-import ClockIcon from "ClockIcon" /* 5888 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import ClipViewDefault from "ClipView" /* 8729 */;
-import showForLaterModal from "showForLaterModal" /* 11352 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11353 */;
-import BookmarkIcon2 from "BookmarkIcon" /* 11365 */;
+import useToken from "useToken" /* 5727 */;
+import ButtonHooks from "ButtonHooks" /* 5756 */;
+import ClockIcon from "ClockIcon" /* 5952 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import ClipViewDefault from "ClipView" /* 8793 */;
+import showForLaterModal from "showForLaterModal" /* 11419 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11420 */;
+import BookmarkIcon2 from "BookmarkIcon" /* 11432 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11357 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11424 */;
 
 require = fn;
 function BadgedIcon(arg0) {
@@ -51,10 +51,10 @@ function BadgedIcon(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const point = { shape: fn(8729).CutoutShape.Circle, x: fn(14342).ICON_SIZE.sm - 7, y: fn(14342).ICON_SIZE.sm - 8, size: 10 };
-const createStyles = fn(5154);
+const point = { shape: fn(8793).CutoutShape.Circle, x: fn(14410).ICON_SIZE.sm - 7, y: fn(14410).ICON_SIZE.sm - 8, size: 10 };
+const createStyles = fn(5218);
 let obj = { container: { aspectRatio: 1, alignItems: "center", justifyContent: "center", position: "relative" }, iconAnchor: null, dot: null };
-let size = { width: fn(14342).ICON_SIZE.sm, height: fn(14342).ICON_SIZE.sm, position: "relative" };
+let size = { width: fn(14410).ICON_SIZE.sm, height: fn(14410).ICON_SIZE.sm, position: "relative" };
 obj.iconAnchor = size;
 const size1 = { position: "absolute", height: 6.5, width: 6.5, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION, borderRadius: nativeDefault.radii.lg, right: -2, bottom: -0.5 };
 obj.dot = size1;
@@ -65,7 +65,7 @@ const result = size.fileFinishedImporting("modules/saved_messages/native/ForLate
 export default function ForLaterActionButton(ref) {
   const type = ref.type;
   const onOpen = ref.onOpen;
-  const tmp3 = type === type(11353).SavedMessageSortTypes.REMINDER;
+  const tmp3 = type === type(11420).SavedMessageSortTypes.REMINDER;
   dependencyMap = tmp3;
   items = [SavedMessagesStore];
   const items1 = [tmp3];
@@ -81,18 +81,18 @@ export default function ForLaterActionButton(ref) {
     onOpen();
     showForLaterModal.showForLaterModal(type);
   }, items2);
-  const intl = type(1112).intl;
-  const t = type(1112).t;
+  const intl = type(1113).intl;
+  const t = type(1113).t;
   const stringResult = intl.string(tmp3 ? t.aUXxzT : t["2pAkDA"]);
   let combined = stringResult;
   if (stateFromStores > 0) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const obj2 = { count: stateFromStores };
     const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.formatToPlainString(tmp(1112).t.yBmFPA, obj2);
+    combined = "" + stringResult + ", " + intl2.formatToPlainString(tmp(1113).t.yBmFPA, obj2);
   }
   const obj3 = { ref: ref.ref, children: null };
   const obj = type(504);
-  obj3.children = closure_6(type(8003).IconButton, { variant: "tertiary", size: "sm", icon: closure_6(BadgedIcon, { type, showRedDot: stateFromStores > 0 }), onPress: callback, accessibilityLabel: combined, maxFontSizeMultiplier: 2 });
+  obj3.children = closure_6(type(8068).IconButton, { variant: "tertiary", size: "sm", icon: closure_6(BadgedIcon, { type, showRedDot: stateFromStores > 0 }), onPress: callback, accessibilityLabel: combined, maxFontSizeMultiplier: 2 });
   return closure_6(View, obj3);
 };

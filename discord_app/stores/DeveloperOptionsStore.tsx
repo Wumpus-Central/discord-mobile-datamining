@@ -1,6 +1,6 @@
-// === Module 1362: DeveloperOptionsStore ===
+// === Module 1363: DeveloperOptionsStore ===
 
-// Module 1362 (DeveloperOptionsStore)
+// Module 1363 (DeveloperOptionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -10,11 +10,11 @@ import size from "module_2" /* 2 */;
 
 const UserFlags = Constants.UserFlags;
 function refreshSourceMapCookie() {
-  const HTTP = url(1286).HTTP;
+  const HTTP = url(1287).HTTP;
   obj = { url, headers: null, oldFormErrors: true, rejectWithError: true };
-  const obj2 = { Authorization: importDefaultResult1(1097).getToken() };
+  const obj2 = { Authorization: importDefaultResult1(1098).getToken() };
   obj.headers = obj2;
-  const obj3 = importDefaultResult1(1097);
+  const obj3 = importDefaultResult1(1098);
   HTTP.put(obj).then((status) => {
     if (401 !== status.status) {
       if (403 !== status.status) {
@@ -49,12 +49,12 @@ let closure_5 = {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
         timeout = null;
-        const HTTP = url(1286).HTTP;
+        const HTTP = url(1287).HTTP;
         obj = { url, headers: null, oldFormErrors: true, rejectWithError: true };
-        const obj2 = { Authorization: importDefaultResult1(1097).getToken() };
+        const obj2 = { Authorization: importDefaultResult1(1098).getToken() };
         obj.headers = obj2;
         HTTP.del(obj);
-        const obj3 = importDefaultResult1(1097);
+        const obj3 = importDefaultResult1(1098);
       }
     }
   }

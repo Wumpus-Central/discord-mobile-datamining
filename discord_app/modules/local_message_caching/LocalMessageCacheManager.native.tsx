@@ -1,22 +1,22 @@
-// === Module 16208: LocalMessageCacheManager ===
+// === Module 16276: LocalMessageCacheManager ===
 
-// Module 16208 (LocalMessageCacheManager)
+// Module 16276 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import DateUtils from "DateUtils" /* 4976 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import createMessageDefault from "createMessage" /* 11022 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 11975 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import DateUtils from "DateUtils" /* 5040 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import createMessageDefault from "createMessage" /* 11089 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12042 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5097 */;
+import MessageRecord from "MessageRecord" /* 5161 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import LifecycleManager from "LifecycleManager" /* 2125 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 
 require = fn;
 function _getKeyForFileId(id) {
@@ -44,8 +44,8 @@ function getAllCachedMessages() {
 }
 function messageTimestampIsInInterval(arg0, arg1) {
   if (null != arg0) {
-    const tmp4 = _modDef2172();
-    const tmp5 = _modDef2172(arg0);
+    const tmp4 = _modDef2173();
+    const tmp5 = _modDef2173(arg0);
     return DateUtils.isWithinInterval(tmp4, tmp5, arg1);
   } else {
     return false;
@@ -261,10 +261,10 @@ let closure_26 = async function _rehydrateFailedMessages(arg0) {
     }
   }
 };
-const SendMessageOptionsStore = fn(11824);
+const SendMessageOptionsStore = fn(11891);
 const Constants = fn(1071);
 ({ MessageStates: closure_9, MessageTypes: closure_10 } = Constants);
-const MutexUtils = fn(16209);
+const MutexUtils = fn(16277);
 let closure_11 = MutexUtils.createLock();
 let closure_12 = new LoggerDefault("LocalMessageCacheManager");
 const LocalMessageCacheManagerMessageCacheKey = "LocalMessageCacheManagerMessageCacheKey";
@@ -985,7 +985,7 @@ prototype["_initialize"] = function _initialize() {
                 c6 = 1;
                 closure_131_1 = tmp10;
                 channel_id = closure_131_1.channel_id;
-                let obj9 = values(6464);
+                let obj9 = values(6528);
                 value = obj9.get(channel_id);
                 dependencyMap = value;
                 if (value == null) {

@@ -1,8 +1,8 @@
-// === Module 20329: InstantInviteManager ===
+// === Module 20398: InstantInviteManager ===
 
-// Module 20329 (InstantInviteManager)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+// Module 20398 (InstantInviteManager)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 let require = fn;
 const prototype = function InstantInviteManager() {
@@ -15,8 +15,8 @@ const prototype = function InstantInviteManager() {
   };
   applyArgumentsResult.shareInviteFailed = function shareInviteFailed() {
     const obj2 = { text: null };
-    const intl = applyArgumentsResult(1112).intl;
-    obj2.text = intl.string(applyArgumentsResult(1112).t["N/9OFy"]);
+    const intl = applyArgumentsResult(1113).intl;
+    obj2.text = intl.string(applyArgumentsResult(1113).t["N/9OFy"]);
     ToastActionCreatorsDefault.open("GROUP_DM_ADD_ERROR", obj2);
   };
   return applyArgumentsResult;

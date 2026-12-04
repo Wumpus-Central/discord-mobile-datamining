@@ -1,7 +1,7 @@
-// === Module 20315: HolidayEventsConfig ===
+// === Module 20384: HolidayEventsConfig ===
 
-// Module 20315 (HolidayEventsConfig)
-import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20316 */;
+// Module 20384 (HolidayEventsConfig)
+import HolidayRingtoneExperimentDefault from "HolidayRingtoneExperiment" /* 20385 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/holidays/HolidayEventsConfig.tsx");
@@ -17,8 +17,8 @@ export default {
   startTimeMs: 1797267600000,
   endTimeMs: 1799082000000,
   isDesktopOnly: true,
-  soundpack: fn(10702).Soundpacks.WINTER_HOLIDAY,
-  soundpackLabel: fn(1112).t.Z5OQNp,
-  coachmarkDismissibleContent: fn(4987).DismissibleContent.HOLIDAY_COACHMARK_WINTER_2026
+  soundpack: fn(10769).Soundpacks.WINTER_HOLIDAY,
+  soundpackLabel: fn(1113).t.Z5OQNp,
+  coachmarkDismissibleContent: fn(5051).DismissibleContent.HOLIDAY_COACHMARK_WINTER_2026
 };
 export const HolidayEmojiAnimationType = { THROW_EMOJI: 0, [0]: "THROW_EMOJI", SNOW: 1, [1]: "SNOW" };

@@ -1,22 +1,22 @@
-// === Module 13517: InviteRolesList ===
+// === Module 13583: InviteRolesList ===
 
-// Module 13517 (InviteRolesList)
-import GuildRoleUtils from "GuildRoleUtils" /* 5064 */;
-import RolePillDefault from "RolePill" /* 10566 */;
+// Module 13583 (InviteRolesList)
+import GuildRoleUtils from "GuildRoleUtils" /* 5128 */;
+import RolePillDefault from "RolePill" /* 10632 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ rolesRow: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/accept_invite/native/InviteRolesList.tsx");
 
 export default function InviteRolesList(invite) {
   invite = invite.invite;
-  guild = invite.guild;
+  const guild = invite.guild;
   const roles = invite.roles;
   items = [guild, roles];
   const memo = noop.useMemo(() => {
@@ -38,13 +38,13 @@ export default function InviteRolesList(invite) {
     if (0 !== memo.length) {
       const obj = { spacing: 4, style: invite.style, children: null };
       const obj2 = { variant: "body-sm/semibold", color: "text-default", children: null };
-      const intl = guild(1112).intl;
-      obj2.children = intl.string(guild(1112).t.stcSfI);
-      const items1 = [closure_5(guild(5672).Text, obj2), ];
+      const intl = guild(1113).intl;
+      obj2.children = intl.string(guild(1113).t.stcSfI);
+      const items1 = [closure_5(guild(5736).Text, obj2), ];
       const obj3 = { style: tmp.rolesRow, children: memo.map((role) => hasOwnProperty(RolePillDefault, { role, guildId: guild.id }, role.id)) };
       items1[1] = closure_5(View, obj3);
       obj.children = items1;
-      tmp2 = closure_6(guild(5671).Stack, obj);
+      tmp2 = closure_6(guild(5735).Stack, obj);
     }
   }
   return tmp2;

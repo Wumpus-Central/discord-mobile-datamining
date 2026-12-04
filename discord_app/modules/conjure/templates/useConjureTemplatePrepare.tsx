@@ -1,9 +1,9 @@
-// === Module 19439: useConjureTemplatePrepare ===
+// === Module 19508: useConjureTemplatePrepare ===
 
-// Module 19439 (useConjureTemplatePrepare)
+// Module 19508 (useConjureTemplatePrepare)
 import noop from "module_19" /* 19 */;
 
-const prepareTemplate = fn(7763).prepareTemplate;
+const prepareTemplate = fn(7828).prepareTemplate;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/templates/useConjureTemplatePrepare.tsx");
 

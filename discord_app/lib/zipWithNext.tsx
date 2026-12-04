@@ -1,6 +1,6 @@
-// === Module 5467: zipWithNext ===
+// === Module 5531: zipWithNext ===
 
-// Module 5467 (zipWithNext)
+// Module 5531 (zipWithNext)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/zipWithNext.tsx");

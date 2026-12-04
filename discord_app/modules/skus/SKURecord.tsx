@@ -1,14 +1,14 @@
-// === Module 2170: SKURecord ===
+// === Module 2171: SKURecord ===
 
-// Module 2170 (SKURecord)
-import _modDef2172 from "module_2172" /* 2172 */;
-import getPricesFromServerDefault from "getPricesFromServer" /* 2173 */;
-import transformSKUTenantMetadataDefault from "transformSKUTenantMetadata" /* 2175 */;
-import Record from "Record" /* 1408 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+// Module 2171 (SKURecord)
+import _modDef2173 from "module_2173" /* 2173 */;
+import getPricesFromServerDefault from "getPricesFromServer" /* 2174 */;
+import transformSKUTenantMetadataDefault from "transformSKUTenantMetadata" /* 2176 */;
+import Record from "Record" /* 1409 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 
 const require = fn;
-fn(2171).THE_GAME_AWARD_WINNER_SKUS;
+fn(2172).THE_GAME_AWARD_WINNER_SKUS;
 const Constants = fn(1071);
 ({ GIFTABLE_CURRENCIES: hasOwnProperty, OperatingSystems: closure_6, SKUFlags: metroImportDefault, SKUTypes: closure_8 } = Constants);
 let SKURecord;
@@ -47,12 +47,12 @@ SKURecord["createFromServer"] = function createFromServer(id) {
   obj.name = name;
   let tmp6 = null;
   if (null != id.release_date) {
-    tmp6 = _modDef2172(id.release_date);
+    tmp6 = _modDef2173(id.release_date);
   }
   obj.releaseDate = tmp6;
   let tmp9 = null;
   if (null != id.preorder_release_at) {
-    tmp9 = _modDef2172(id.preorder_release_at);
+    tmp9 = _modDef2173(id.preorder_release_at);
   }
   obj.preorderReleaseAt = tmp9;
   ({ preorder_approximate_release_date: obj.preorderApproximateReleaseDate, summary: obj.summary } = id);

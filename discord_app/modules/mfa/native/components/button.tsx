@@ -1,7 +1,7 @@
-// === Module 17541: button ===
+// === Module 17604: button ===
 
-// Module 17541 (button)
-import components_Button_Button from "components/Button/Button" /* 5686 */;
+// Module 17604 (button)
+import components_Button_Button from "components/Button/Button" /* 5750 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

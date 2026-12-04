@@ -1,7 +1,7 @@
-// === Module 19355: useGuildEligibleForStageChannels ===
+// === Module 19423: useGuildEligibleForStageChannels ===
 
-// Module 19355 (useGuildEligibleForStageChannels)
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 19423 (useGuildEligibleForStageChannels)
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ export function isGuildEligibleForStageChannels(id) {
     tmp = items;
   }
   [obj] = tmp;
-  guild = obj.getGuild(id);
+  const guild = obj.getGuild(id);
   let hasItem;
   if (guild != null) {
     const features = guild.features;
@@ -32,7 +32,7 @@ export function useGuildEligibleForStageChannels(arg0) {
   return require("initialize").useStateFromStores(items, () => {
     items = [GuildStore];
     [obj] = items;
-    guild = obj.getGuild(closure_0);
+    const guild = obj.getGuild(closure_0);
     let hasItem;
     if (guild != null) {
       const features = guild.features;

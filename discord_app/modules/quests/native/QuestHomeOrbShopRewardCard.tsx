@@ -1,108 +1,59 @@
-// === Module 16836: QuestHomeOrbShopRewardCard ===
+// === Module 16902: QuestHomeOrbShopRewardCard ===
 
-// Module 16836 (QuestHomeOrbShopRewardCard)
+// Module 16902 (QuestHomeOrbShopRewardCard)
+import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8618 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9485 */;
+import getProductName from "getProductName" /* 9518 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const ShopCtaEnum = fn(1073).ShopCtaEnum;
 const jsxProd = fn(21);
-({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
+const createStyles = fn(5218);
 let obj2 = { card: { overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.sm, position: "relative" }, assetTile: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.assetTile = {};
-let closure_10 = createStyles.createStyles(obj2);
+let closure_9 = createStyles.createStyles(obj2);
 let size = fn(2);
-let result = size.fileFinishedImporting("modules/quests/native/QuestHomeOrbShopRewardCard.tsx");
+const result = size.fileFinishedImporting("modules/quests/native/QuestHomeOrbShopRewardCard.tsx");
 
 export default function QuestHomeOrbShopRewardCard(product) {
   product = product.product;
   require = product;
   let COLLECTIBLES_SHOP_CARD_WIDTH = product.cardWidth;
   if (COLLECTIBLES_SHOP_CARD_WIDTH === undefined) {
-    COLLECTIBLES_SHOP_CARD_WIDTH = require("CollectiblesShopCardV2").COLLECTIBLES_SHOP_CARD_WIDTH;
+    COLLECTIBLES_SHOP_CARD_WIDTH = CollectiblesShopCardV2.COLLECTIBLES_SHOP_CARD_WIDTH;
   }
   let COLLECTIBLES_SHOP_CARD_HEIGHT = product.cardHeight;
   if (COLLECTIBLES_SHOP_CARD_HEIGHT === undefined) {
-    COLLECTIBLES_SHOP_CARD_HEIGHT = require("CollectiblesShopCardV2").COLLECTIBLES_SHOP_CARD_HEIGHT;
+    COLLECTIBLES_SHOP_CARD_HEIGHT = CollectiblesShopCardV2.COLLECTIBLES_SHOP_CARD_HEIGHT;
   }
-  let flag = product.hideCardDetails;
-  if (flag === undefined) {
-    flag = false;
-  }
-  let flag2 = product.clickable;
-  if (flag2 === undefined) {
-    flag2 = false;
-  }
-  defaultVariantIndex = undefined;
-  let currentUser;
-  const tmp5 = closure_10();
-  items = [currentUser];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => stateFromStores(defaultVariantIndex[9]).canUseShopDiscounts(currentUser.getCurrentUser()));
-  let obj = require("initialize");
-  const tmp6 = require;
-  defaultVariantIndex = require("useDefaultVariantIndex").useDefaultVariantIndex(product);
-  const analyticsLocations = stateFromStores(defaultVariantIndex[11])().analyticsLocations;
-  let obj2 = require("useDefaultVariantIndex");
-  const collectiblesAnalyticsContext = require("CollectiblesAnalyticsContext").useCollectiblesAnalyticsContext();
-  let obj3 = require("CollectiblesAnalyticsContext");
-  currentUser = require("useTrackShopCardClick").useTrackShopCardClick({ product, analyticsLocations });
+  const tmp5 = closure_9();
+  items = [UserStore];
+  const stateFromStores = initialize.useStateFromStores(items, () => stateFromStores(dependencyMap[8]).canUseShopDiscounts(currentUser.getCurrentUser()));
   const items1 = [product, stateFromStores];
-  const memo = analyticsLocations.useMemo(() => CollectiblesProductUtils.getProductOrbPrice({ product, hasShopDiscount: stateFromStores }), items1);
-  const obj4 = require("useTrackShopCardClick");
-  const productName = require("getProductName").getProductName(product);
-  const items2 = [collectiblesAnalyticsContext, analyticsLocations, product, defaultVariantIndex];
-  closure_6 = analyticsLocations.useCallback(() => {
-    ActionSheetActionCreatorsDefault.hideActionSheet();
-    const obj3 = { product, initialVariantIndex: defaultVariantIndex, analyticsLocations, shopAnalyticsContext: collectiblesAnalyticsContext };
-    const result = openProductDetailsActionSheet.openProductDetailsActionSheet(obj3);
-  }, items2);
+  const memo = noop.useMemo(() => CollectiblesProductUtils.getProductOrbPrice({ product, hasShopDiscount: stateFromStores }), items1);
+  getProductName;
   if (null == memo) {
     return null;
   } else {
-    const items3 = [tmp5.card, ];
+    const items2 = [tmp5.card, ];
     const size = { width: COLLECTIBLES_SHOP_CARD_WIDTH, height: COLLECTIBLES_SHOP_CARD_HEIGHT };
-    items3[1] = size;
-    const obj6 = { style: tmp5.assetTile, children: null };
-    const obj7 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT, hideCardDetails: flag };
-    obj6.children = closure_7(tmp10(tmp7[18]), obj7);
-    const items4 = [closure_7(collectiblesAnalyticsContext, obj6), ];
-    let tmp19Result = !flag;
-    if (!flag) {
-      const obj8 = { product, collectibleProductState: null, hidePrice: true };
-      tmp19Result = closure_7(tmp10(tmp7[19]), obj8);
-    }
-    const obj9 = { children: null };
-    items4[1] = tmp19Result;
-    obj9.children = items4;
-    const tmp17Result = closure_9(closure_8, obj9);
-    if (flag2) {
-      const obj10 = {
-        style: items3,
-        onPress() {
-              currentUser(ShopCtaEnum.OPEN_DETAILS);
-              closure_6();
-            },
-        activeOpacity: 0.8,
-        accessibilityRole: "button",
-        accessibilityLabel: productName,
-        children: tmp17Result
-      };
-      let tmp19Result2 = closure_7(tmp6(tmp7[20]).PressableOpacity, obj10);
-    } else {
-      const obj11 = { style: items3, accessible: true, accessibilityRole: "text", accessibilityLabel: productName, children: tmp17Result };
-      tmp19Result2 = closure_7(collectiblesAnalyticsContext, obj11);
-    }
-    return tmp19Result2;
+    items2[1] = size;
+    const obj2 = { children: null };
+    const obj3 = { style: tmp5.assetTile, children: null };
+    const obj4 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT };
+    obj3.children = closure_6(stateFromStores(16903), obj4);
+    const items3 = [closure_6(closure_4, obj3), ];
+    const obj5 = { product, collectibleProductState: null, hidePrice: true };
+    items3[1] = closure_6(stateFromStores(9501), obj5);
+    obj2.children = items3;
+    const obj6 = { style: items2, accessible: true, accessibilityRole: "text", accessibilityLabel: tmp10, children: closure_8(closure_7, obj2) };
+    return closure_6(closure_4, obj6);
   }
-  const obj5 = require("getProductName");
 };
-export const QUEST_HOME_REPLACE_MEDIA_CARD_WIDTH = 114;
-export const QUEST_HOME_REPLACE_MEDIA_CARD_HEIGHT = 123;

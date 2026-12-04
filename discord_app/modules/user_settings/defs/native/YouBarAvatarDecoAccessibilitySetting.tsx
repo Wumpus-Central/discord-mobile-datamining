@@ -1,19 +1,19 @@
-// === Module 17263: YouBarAvatarDecoAccessibilitySetting ===
+// === Module 17326: YouBarAvatarDecoAccessibilitySetting ===
 
-// Module 17263 (YouBarAvatarDecoAccessibilitySetting)
+// Module 17326 (YouBarAvatarDecoAccessibilitySetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16050 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import util from "util" /* 1113 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16118 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 require = fn;
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["34XN2f"]);
   },
-  parent: fn(8379).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8444).MobileUserSettings.ACCESSIBILITY,
   useValue() {
     items = [AccessibilityStore];
     return initialize.useStateFromStores(items, () => AccessibilityStore.animateYouBarAvatarDeco);

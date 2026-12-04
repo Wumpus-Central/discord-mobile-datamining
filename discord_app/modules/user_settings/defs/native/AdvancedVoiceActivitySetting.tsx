@@ -1,19 +1,19 @@
-// === Module 17111: AdvancedVoiceActivitySetting ===
+// === Module 17174: AdvancedVoiceActivitySetting ===
 
-// Module 17111 (AdvancedVoiceActivitySetting)
+// Module 17174 (AdvancedVoiceActivitySetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import util from "util" /* 1113 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 require = fn;
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.BbESsg);
   },
-  parent: fn(8379).MobileUserSettings.VOICE,
+  parent: fn(8444).MobileUserSettings.VOICE,
   useValue: function useAdvancedVoiceActivitySettingValue() {
     items = [MediaEngineStore];
     return initialize.useStateFromStores(items, () => modeOptions.getModeOptions().vadUseKrisp);

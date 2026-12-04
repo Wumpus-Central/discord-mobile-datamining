@@ -1,9 +1,9 @@
-// === Module 8761: CollectiblesWishlistUtils ===
+// === Module 8824: CollectiblesWishlistUtils ===
 
-// Module 8761 (CollectiblesWishlistUtils)
-import util from "util" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
+// Module 8824 (CollectiblesWishlistUtils)
+import util from "util" /* 1113 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/wishlists/CollectiblesWishlistUtils.tsx");

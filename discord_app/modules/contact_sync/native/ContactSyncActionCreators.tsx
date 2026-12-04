@@ -1,8 +1,8 @@
-// === Module 13440: ContactSyncActionCreators ===
+// === Module 13506: ContactSyncActionCreators ===
 
-// Module 13440 (ContactSyncActionCreators)
+// Module 13506 (ContactSyncActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
 
 const require = globalThis.__r;
 
@@ -41,7 +41,7 @@ let closure_8 = async function _updateDiscoverability(arg0) {
           closure_131_0 = phone;
           const email = closure_0.email;
           closure_131_1 = email;
-          const FriendDiscoverySettings2 = React(4979).FriendDiscoverySettings;
+          const FriendDiscoverySettings2 = React(5043).FriendDiscoverySettings;
           const setting = FriendDiscoverySettings2.getSetting();
           closure_131_2 = setting;
           localAccount = localAccount.getLocalAccount(constants2.CONTACTS);
@@ -52,15 +52,15 @@ let closure_8 = async function _updateDiscoverability(arg0) {
           closure_131_3 = name;
           let setFlagResult = setting;
           if (null != phone) {
-            setFlagResult = React(1406).setFlag(setting, constants.FIND_BY_PHONE, phone);
-            const obj5 = React(1406);
+            setFlagResult = React(1407).setFlag(setting, constants.FIND_BY_PHONE, phone);
+            const obj5 = React(1407);
           }
           let setFlagResult1 = setFlagResult;
           if (null != email) {
-            setFlagResult1 = React(1406).setFlag(setFlagResult, constants.FIND_BY_EMAIL, email);
-            const obj6 = React(1406);
+            setFlagResult1 = React(1407).setFlag(setFlagResult, constants.FIND_BY_EMAIL, email);
+            const obj6 = React(1407);
           }
-          const FriendDiscoverySettings = React(4979).FriendDiscoverySettings;
+          const FriendDiscoverySettings = React(5043).FriendDiscoverySettings;
           c5 = 1;
           c6 = 1;
           const obj8 = { value: FriendDiscoverySettings.updateSetting(setFlagResult1), done: false };

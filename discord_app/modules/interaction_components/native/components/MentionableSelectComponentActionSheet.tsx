@@ -1,11 +1,11 @@
-// === Module 12152: MentionableSelectComponentActionSheet ===
+// === Module 12219: MentionableSelectComponentActionSheet ===
 
-// Module 12152 (MentionableSelectComponentActionSheet)
-import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8578 */;
-import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12155 */;
+// Module 12219 (MentionableSelectComponentActionSheet)
+import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8643 */;
+import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12222 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -20,7 +20,7 @@ export default function MentionableSelectComponentActionSheet(selectionActionCom
   GuildStore = undefined;
   let options;
   ({ labelComponent, containerId, onSubmit, allowEmpty } = selectionActionComponent);
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let id;
   if (guild != null) {
     id = guild.id;

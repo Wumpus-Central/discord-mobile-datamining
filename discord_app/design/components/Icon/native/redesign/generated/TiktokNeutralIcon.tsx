@@ -1,9 +1,9 @@
-// === Module 13060: TiktokNeutralIcon ===
+// === Module 13127: TiktokNeutralIcon ===
 
-// Module 13060 (TiktokNeutralIcon)
+// Module 13127 (TiktokNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod13061 from "module_13061" /* 13061 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod13128 from "module_13128" /* 13128 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TiktokNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13061, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13128, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

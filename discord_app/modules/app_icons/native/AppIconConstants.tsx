@@ -1,37 +1,37 @@
-// === Module 9963: AppIconConstants ===
+// === Module 10026: AppIconConstants ===
 
-// Module 9963 (AppIconConstants)
-import util from "util" /* 1112 */;
-import _modDef4740 from "module_4740" /* 4740 */;
-import AppIconTypes from "AppIconTypes" /* 5180 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5182 */;
-import _modDef9964 from "module_9964" /* 9964 */;
-import _modDef9965 from "module_9965" /* 9965 */;
-import _modDef9966 from "module_9966" /* 9966 */;
-import _modDef9967 from "module_9967" /* 9967 */;
-import _modDef9968 from "module_9968" /* 9968 */;
-import _modDef9969 from "module_9969" /* 9969 */;
-import _modDef9970 from "module_9970" /* 9970 */;
-import _modDef9971 from "module_9971" /* 9971 */;
-import _modDef9972 from "module_9972" /* 9972 */;
-import _modDef9973 from "module_9973" /* 9973 */;
-import _modDef9974 from "module_9974" /* 9974 */;
-import _modDef9975 from "module_9975" /* 9975 */;
-import _modDef9976 from "module_9976" /* 9976 */;
-import _modDef9977 from "module_9977" /* 9977 */;
-import _modDef9978 from "module_9978" /* 9978 */;
-import _modDef9979 from "module_9979" /* 9979 */;
-import _modDef9980 from "module_9980" /* 9980 */;
-import _modDef9981 from "module_9981" /* 9981 */;
-import _modDef9982 from "module_9982" /* 9982 */;
-import _modDef9983 from "module_9983" /* 9983 */;
-import _modDef9984 from "module_9984" /* 9984 */;
-import _modDef9985 from "module_9985" /* 9985 */;
-import _modDef9986 from "module_9986" /* 9986 */;
-import _modDef9987 from "module_9987" /* 9987 */;
-import _modDef9988 from "module_9988" /* 9988 */;
-import _modDef9989 from "module_9989" /* 9989 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5179 */;
+// Module 10026 (AppIconConstants)
+import util from "util" /* 1113 */;
+import _modDef4754 from "module_4754" /* 4754 */;
+import AppIconTypes from "AppIconTypes" /* 5244 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5246 */;
+import _modDef10027 from "module_10027" /* 10027 */;
+import _modDef10028 from "module_10028" /* 10028 */;
+import _modDef10029 from "module_10029" /* 10029 */;
+import _modDef10030 from "module_10030" /* 10030 */;
+import _modDef10031 from "module_10031" /* 10031 */;
+import _modDef10032 from "module_10032" /* 10032 */;
+import _modDef10033 from "module_10033" /* 10033 */;
+import _modDef10034 from "module_10034" /* 10034 */;
+import _modDef10035 from "module_10035" /* 10035 */;
+import _modDef10036 from "module_10036" /* 10036 */;
+import _modDef10037 from "module_10037" /* 10037 */;
+import _modDef10038 from "module_10038" /* 10038 */;
+import _modDef10039 from "module_10039" /* 10039 */;
+import _modDef10040 from "module_10040" /* 10040 */;
+import _modDef10041 from "module_10041" /* 10041 */;
+import _modDef10042 from "module_10042" /* 10042 */;
+import _modDef10043 from "module_10043" /* 10043 */;
+import _modDef10044 from "module_10044" /* 10044 */;
+import _modDef10045 from "module_10045" /* 10045 */;
+import _modDef10046 from "module_10046" /* 10046 */;
+import _modDef10047 from "module_10047" /* 10047 */;
+import _modDef10048 from "module_10048" /* 10048 */;
+import _modDef10049 from "module_10049" /* 10049 */;
+import _modDef10050 from "module_10050" /* 10050 */;
+import _modDef10051 from "module_10051" /* 10051 */;
+import _modDef10052 from "module_10052" /* 10052 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 function getLimitedAlternateIcons() {
@@ -39,9 +39,9 @@ function getLimitedAlternateIcons() {
   if (obj.getHexagonCampaignPerkAvailabilityForCurrentUser(constants.APP_ICON, "AppIconConstants") === constants2.HIDDEN) {
     let items1 = [];
   } else {
-    const obj2 = { id: AppIconTypes.LimitedTimeAppIconIds.HEXAGON, iconSource: _modDef9989, isPremium: HexagonCampaignUtils.isHexagonCampaignPerkPremiumOnly(constants.APP_ICON), expiresAt, name: null };
+    const obj2 = { id: AppIconTypes.LimitedTimeAppIconIds.HEXAGON, iconSource: _modDef10052, isPremium: HexagonCampaignUtils.isHexagonCampaignPerkPremiumOnly(constants.APP_ICON), expiresAt, name: null };
     const intl = util.intl;
-    obj2.name = intl.string(_modDef4740.JC4Pii);
+    obj2.name = intl.string(_modDef4754.JC4Pii);
     items1 = [obj2];
     const tmp2Result = HexagonCampaignUtils;
   }
@@ -56,99 +56,99 @@ function getLimitedAlternateIcons() {
   });
 }
 ({ HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: c3, HexagonCampaignPerk: closure_4, HexagonCampaignPerkAvailability: hasOwnProperty } = HexagonCampaignConstants);
-let obj = { id: AppIconTypes.PremiumAppIconIds.IN_RAINBOWS, iconSource: _modDef9965, isPremium: true, name: null };
+let obj = { id: AppIconTypes.PremiumAppIconIds.IN_RAINBOWS, iconSource: _modDef10028, isPremium: true, name: null };
 let intl = util.intl;
 obj.name = intl.string(util.t.yxJB9E);
 let items = [obj, , , , , , , , , , , , , , , , , , , , , , , ];
-let obj2 = { id: AppIconTypes.PremiumAppIconIds.MIDNIGHT_PRISM, iconSource: _modDef9966, isPremium: true, name: null };
+let obj2 = { id: AppIconTypes.PremiumAppIconIds.MIDNIGHT_PRISM, iconSource: _modDef10029, isPremium: true, name: null };
 let intl2 = util.intl;
 obj2.name = intl2.string(util.t.nshUZZ);
 items[1] = obj2;
-const obj3 = { id: AppIconTypes.PremiumAppIconIds.COLOR_WAVE, iconSource: _modDef9967, isPremium: true, name: null };
+const obj3 = { id: AppIconTypes.PremiumAppIconIds.COLOR_WAVE, iconSource: _modDef10030, isPremium: true, name: null };
 const intl3 = util.intl;
 obj3.name = intl3.string(util.t.MWRYqh);
 items[2] = obj3;
-const obj4 = { id: AppIconTypes.PremiumAppIconIds.BLURPLE_TWILIGHT, iconSource: _modDef9968, isPremium: true, name: null };
+const obj4 = { id: AppIconTypes.PremiumAppIconIds.BLURPLE_TWILIGHT, iconSource: _modDef10031, isPremium: true, name: null };
 const intl4 = util.intl;
 obj4.name = intl4.string(util.t.Mfoe3p);
 items[3] = obj4;
-const obj5 = { id: AppIconTypes.PremiumAppIconIds.BRAND_INVERTED, iconSource: _modDef9969, isPremium: true, name: null };
+const obj5 = { id: AppIconTypes.PremiumAppIconIds.BRAND_INVERTED, iconSource: _modDef10032, isPremium: true, name: null };
 const intl5 = util.intl;
 obj5.name = intl5.string(util.t.h6UXSt);
 items[4] = obj5;
-const obj6 = { id: AppIconTypes.PremiumAppIconIds.BRAND_DARK, iconSource: _modDef9970, name: null, isPremium: true };
+const obj6 = { id: AppIconTypes.PremiumAppIconIds.BRAND_DARK, iconSource: _modDef10033, name: null, isPremium: true };
 const intl6 = util.intl;
 obj6.name = intl6.string(util.t.gZEUBl);
 items[5] = obj6;
-const obj7 = { id: AppIconTypes.PremiumAppIconIds.MATTE_DARK, iconSource: _modDef9971, isPremium: true, name: null };
+const obj7 = { id: AppIconTypes.PremiumAppIconIds.MATTE_DARK, iconSource: _modDef10034, isPremium: true, name: null };
 const intl7 = util.intl;
 obj7.name = intl7.string(util.t.NkshQt);
 items[6] = obj7;
-const obj8 = { id: AppIconTypes.PremiumAppIconIds.MATTE_LIGHT, iconSource: _modDef9972, name: null, isPremium: true };
+const obj8 = { id: AppIconTypes.PremiumAppIconIds.MATTE_LIGHT, iconSource: _modDef10035, name: null, isPremium: true };
 const intl8 = util.intl;
 obj8.name = intl8.string(util.t.G2W302);
 items[7] = obj8;
-const obj9 = { id: AppIconTypes.PremiumAppIconIds.PASTEL, iconSource: _modDef9973, isPremium: true, name: null };
+const obj9 = { id: AppIconTypes.PremiumAppIconIds.PASTEL, iconSource: _modDef10036, isPremium: true, name: null };
 const intl9 = util.intl;
 obj9.name = intl9.string(util.t.mTSkLT);
 items[8] = obj9;
-const obj10 = { id: AppIconTypes.PremiumAppIconIds.PIRATE, iconSource: _modDef9974, isPremium: true, name: null };
+const obj10 = { id: AppIconTypes.PremiumAppIconIds.PIRATE, iconSource: _modDef10037, isPremium: true, name: null };
 const intl10 = util.intl;
 obj10.name = intl10.string(util.t["EgWTY+"]);
 items[9] = obj10;
-const obj11 = { id: AppIconTypes.PremiumAppIconIds.CAMO, iconSource: _modDef9975, isPremium: true, name: null };
+const obj11 = { id: AppIconTypes.PremiumAppIconIds.CAMO, iconSource: _modDef10038, isPremium: true, name: null };
 const intl11 = util.intl;
 obj11.name = intl11.string(util.t.RSKXOK);
 items[10] = obj11;
-const obj12 = { id: AppIconTypes.PremiumAppIconIds.SUNSET, iconSource: _modDef9976, isPremium: true, name: null };
+const obj12 = { id: AppIconTypes.PremiumAppIconIds.SUNSET, iconSource: _modDef10039, isPremium: true, name: null };
 const intl12 = util.intl;
 obj12.name = intl12.string(util.t.ixdjPB);
 items[11] = obj12;
-const obj13 = { id: AppIconTypes.PremiumAppIconIds.GALAXY, iconSource: _modDef9977, isPremium: true, name: null };
+const obj13 = { id: AppIconTypes.PremiumAppIconIds.GALAXY, iconSource: _modDef10040, isPremium: true, name: null };
 const intl13 = util.intl;
 obj13.name = intl13.string(util.t.cb78Ls);
 items[12] = obj13;
-const obj14 = { id: AppIconTypes.PremiumAppIconIds.Y2K, iconSource: _modDef9978, isPremium: true, name: null };
+const obj14 = { id: AppIconTypes.PremiumAppIconIds.Y2K, iconSource: _modDef10041, isPremium: true, name: null };
 const intl14 = util.intl;
 obj14.name = intl14.string(util.t["s+KoXO"]);
 items[13] = obj14;
-const obj15 = { id: AppIconTypes.PremiumAppIconIds.CHERRY_BLOSSOM, iconSource: _modDef9979, isPremium: true, name: null };
+const obj15 = { id: AppIconTypes.PremiumAppIconIds.CHERRY_BLOSSOM, iconSource: _modDef10042, isPremium: true, name: null };
 const intl15 = util.intl;
 obj15.name = intl15.string(util.t["ta/5RB"]);
 items[14] = obj15;
-const obj16 = { id: AppIconTypes.PremiumAppIconIds.BEANIE, iconSource: _modDef9980, isPremium: true, name: null };
+const obj16 = { id: AppIconTypes.PremiumAppIconIds.BEANIE, iconSource: _modDef10043, isPremium: true, name: null };
 const intl16 = util.intl;
 obj16.name = intl16.string(util.t.IoLViw);
 items[15] = obj16;
-const obj17 = { id: AppIconTypes.PremiumAppIconIds.GAMING, iconSource: _modDef9981, isPremium: true, name: null };
+const obj17 = { id: AppIconTypes.PremiumAppIconIds.GAMING, iconSource: _modDef10044, isPremium: true, name: null };
 const intl17 = util.intl;
 obj17.name = intl17.string(util.t["2Tf+c4"]);
 items[16] = obj17;
-const obj18 = { id: AppIconTypes.PremiumAppIconIds.CIRCUIT, iconSource: _modDef9982, isPremium: true, name: null };
+const obj18 = { id: AppIconTypes.PremiumAppIconIds.CIRCUIT, iconSource: _modDef10045, isPremium: true, name: null };
 const intl18 = util.intl;
 obj18.name = intl18.string(util.t.dUpxKb);
 items[17] = obj18;
-const obj19 = { id: AppIconTypes.PremiumAppIconIds.HOLO_WAVES, iconSource: _modDef9983, isPremium: true, name: null };
+const obj19 = { id: AppIconTypes.PremiumAppIconIds.HOLO_WAVES, iconSource: _modDef10046, isPremium: true, name: null };
 const intl19 = util.intl;
 obj19.name = intl19.string(util.t["9mg7g1"]);
 items[18] = obj19;
-const obj20 = { id: AppIconTypes.PremiumAppIconIds.BLUSH, iconSource: _modDef9984, isPremium: true, name: null };
+const obj20 = { id: AppIconTypes.PremiumAppIconIds.BLUSH, iconSource: _modDef10047, isPremium: true, name: null };
 const intl20 = util.intl;
 obj20.name = intl20.string(util.t.nmd90m);
 items[19] = obj20;
-const obj21 = { id: AppIconTypes.PremiumAppIconIds.ANGRY, iconSource: _modDef9985, isPremium: true, name: null };
+const obj21 = { id: AppIconTypes.PremiumAppIconIds.ANGRY, iconSource: _modDef10048, isPremium: true, name: null };
 const intl21 = util.intl;
 obj21.name = intl21.string(util.t["9PUXpM"]);
 items[20] = obj21;
-const obj22 = { id: AppIconTypes.PremiumAppIconIds.MANGA, iconSource: _modDef9986, isPremium: true, name: null };
+const obj22 = { id: AppIconTypes.PremiumAppIconIds.MANGA, iconSource: _modDef10049, isPremium: true, name: null };
 const intl22 = util.intl;
 obj22.name = intl22.string(util.t.hGBbF8);
 items[21] = obj22;
-const obj23 = { id: AppIconTypes.PremiumAppIconIds.CONTROLLER, iconSource: _modDef9987, isPremium: true, name: null };
+const obj23 = { id: AppIconTypes.PremiumAppIconIds.CONTROLLER, iconSource: _modDef10050, isPremium: true, name: null };
 const intl23 = util.intl;
 obj23.name = intl23.string(util.t["4QM2U1"]);
 items[22] = obj23;
-const obj24 = { id: AppIconTypes.PremiumAppIconIds.MUSHROOM, iconSource: _modDef9988, isPremium: true, name: null };
+const obj24 = { id: AppIconTypes.PremiumAppIconIds.MUSHROOM, iconSource: _modDef10051, isPremium: true, name: null };
 const intl24 = util.intl;
 obj24.name = intl24.string(util.t.gnLLSK);
 items[23] = obj24;
@@ -156,7 +156,7 @@ const args = [];
 const result = size.fileFinishedImporting("modules/app_icons/native/AppIconConstants.tsx");
 
 export function getDefaultIcon() {
-  const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef9964, name: null, isPremium: false };
+  const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef10027, name: null, isPremium: false };
   const intl = util.intl;
   obj.name = intl.string(util.t.ANxkLy);
   return obj;
@@ -181,7 +181,7 @@ export function getOfficialAlternateIcons() {
 }
 export { getLimitedAlternateIcons };
 export function getIcons() {
-  const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef9964, name: null, isPremium: false };
+  const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef10027, name: null, isPremium: false };
   const intl = util.intl;
   obj.name = intl.string(util.t.ANxkLy);
   items = [
@@ -200,7 +200,7 @@ export function getIcons() {
 }
 export function getIconById(currentAppIcon) {
   closure_0 = currentAppIcon;
-  const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef9964, name: null, isPremium: false };
+  const obj = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef10027, name: null, isPremium: false };
   const intl = util.intl;
   obj.name = intl.string(util.t.ANxkLy);
   items = [
@@ -217,7 +217,7 @@ export function getIconById(currentAppIcon) {
   ];
   let found = items.find((id) => id.id === closure_0);
   if (null == found) {
-    const obj2 = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef9964, name: null, isPremium: false };
+    const obj2 = { id: AppIconTypes.FreemiumAppIconIds.DEFAULT, iconSource: _modDef10027, name: null, isPremium: false };
     const intl2 = util.intl;
     obj2.name = intl2.string(util.t.ANxkLy);
     found = obj2;

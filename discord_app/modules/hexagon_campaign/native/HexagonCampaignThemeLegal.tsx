@@ -1,19 +1,19 @@
-// === Module 16851: HexagonCampaignThemeLegal ===
+// === Module 16917: HexagonCampaignThemeLegal ===
 
-// Module 16851 (HexagonCampaignThemeLegal)
+// Module 16917 (HexagonCampaignThemeLegal)
 import nativeDefault from "native" /* 575 */;
-import _modDef4740 from "module_4740" /* 4740 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16364 */;
+import _modDef4754 from "module_4754" /* 4754 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const HexagonCampaignConstants = fn(5179);
+const HexagonCampaignConstants = fn(5243);
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_4, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: hasOwnProperty } = HexagonCampaignConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { legal: { textAlign: "center" }, legalWithLogo: { flexDirection: "row", gap: nativeDefault.space.PX_8 }, logo: { width: 32, height: 32 }, legalText: { flex: 1 }, link: { textDecorationLine: "underline" } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -35,8 +35,8 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   }
   items = [headerSecondary, flag ? tmp.legalText : tmp.legal];
   obj.style = items;
-  const intl = tmp4(1112).intl;
-  obj.children = intl.format(_modDef4740.y2YmJv, {
+  const intl = tmp4(1113).intl;
+  obj.children = intl.format(_modDef4754.y2YmJv, {
     nonPremiumEndDate,
     premiumEndDate,
     learnMoreHook(children, arg1) {
@@ -56,12 +56,12 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
       return timestampProducer(Text_Text.Text, obj, arg1);
     }
   });
-  const tmp3Result = closure_6(animatedStyles(5672).Text, obj);
+  const tmp3Result = closure_6(animatedStyles(5736).Text, obj);
   let tmp8 = tmp3Result;
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: null };
     const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    const items1 = [closure_6(tmp4(16852).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
+    const items1 = [closure_6(tmp4(16918).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
     obj3.children = items1;
     tmp8 = closure_7(View, obj3);
   }

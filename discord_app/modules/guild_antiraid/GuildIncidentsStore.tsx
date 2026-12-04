@@ -1,13 +1,13 @@
-// === Module 10674: GuildIncidentsStore ===
+// === Module 10741: GuildIncidentsStore ===
 
-// Module 10674 (GuildIncidentsStore)
+// Module 10741 (GuildIncidentsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8432 */;
-import ExperimentStore from "ExperimentStore" /* 5570 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8497 */;
+import ExperimentStore from "ExperimentStore" /* 5634 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 require = fn;
 function computeAlertSettings() {
@@ -26,7 +26,7 @@ function computeAlertSettings() {
   }
 }
 function updateGuildIncident(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let incidentsData;
   if (guild != null) {
     incidentsData = guild.incidentsData;

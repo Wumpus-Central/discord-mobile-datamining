@@ -1,20 +1,20 @@
-// === Module 7523: NotificationSettingsModalActionCreators ===
+// === Module 7588: NotificationSettingsModalActionCreators ===
 
-// Module 7523 (NotificationSettingsModalActionCreators)
+// Module 7588 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1112 */;
-import shared from "shared" /* 5161 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7518 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7520 */;
+import util from "util" /* 1113 */;
+import shared from "shared" /* 5225 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7585 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;
-fn(5099).NotificationSettingsUpdateType;
+fn(5163).NotificationSettingsUpdateType;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/NotificationSettingsModalActionCreators.tsx");
@@ -151,14 +151,14 @@ export default {
             } else {
               closure_0 = tmp5;
               closure_128_0 = undefined;
-              const setFlagResult = closure_0(1406).setFlag(UserGuildSettingsStore.accountNotificationSettings.flags, closure_0, tmp2);
+              const setFlagResult = closure_0(1407).setFlag(UserGuildSettingsStore.accountNotificationSettings.flags, closure_0, tmp2);
               closure_128_0 = setFlagResult;
-              const HTTP = closure_0(1286).HTTP;
+              const HTTP = closure_0(1287).HTTP;
               const request = { url: constants.ACCOUNT_NOTIFICATION_SETTINGS, body: null, rejectWithError: null };
               const obj5 = { flags: setFlagResult };
               request.body = obj5;
-              const obj10 = closure_0(1406);
-              request.rejectWithError = closure_0(1286).rejectWithMigratedError();
+              const obj10 = closure_0(1407);
+              request.rejectWithError = closure_0(1287).rejectWithMigratedError();
               dependencyMap = 1;
               c3 = 1;
               const obj6 = { value: HTTP.patch(request), done: false };

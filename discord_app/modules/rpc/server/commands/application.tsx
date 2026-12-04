@@ -1,16 +1,16 @@
-// === Module 16091: application ===
+// === Module 16159: application ===
 
-// Module 16091 (application)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import RPCErrorDefault from "RPCError" /* 7694 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7806 */;
-import TestModeUtils from "TestModeUtils" /* 9447 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14071 */;
-import RPCHelpers from "RPCHelpers" /* 14074 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16092 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16093 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+// Module 16159 (application)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import RPCErrorDefault from "RPCError" /* 7759 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7871 */;
+import TestModeUtils from "TestModeUtils" /* 9510 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14136 */;
+import RPCHelpers from "RPCHelpers" /* 14139 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16160 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16161 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -69,7 +69,7 @@ export default {
     }
   },
   [RPCCommands.GET_APPLICATION_TICKET]: {
-    scope: fn(5830).RPC_LOCAL_SCOPE,
+    scope: fn(5894).RPC_LOCAL_SCOPE,
     handler(socket) {
       const id = socket.socket.application.id;
       if (null == id) {

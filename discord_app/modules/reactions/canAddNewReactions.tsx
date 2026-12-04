@@ -1,8 +1,8 @@
-// === Module 8376: canAddNewReactions ===
+// === Module 8441: canAddNewReactions ===
 
-// Module 8376 (canAddNewReactions)
-import GuildVerificationStore from "GuildVerificationStore" /* 5984 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 8441 (canAddNewReactions)
+import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

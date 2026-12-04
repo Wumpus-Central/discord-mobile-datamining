@@ -1,11 +1,11 @@
-// === Module 9161: GuildScheduledEventManager ===
+// === Module 9224: GuildScheduledEventManager ===
 
-// Module 9161 (GuildScheduledEventManager)
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9045 */;
+// Module 9224 (GuildScheduledEventManager)
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9108 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 let require = fn;
 function getGuildEventsForCurrentUser() {
@@ -530,7 +530,7 @@ prototype["handleGuildDelete"] = function handleGuildDelete(guild) {
 };
 prototype["handleInviteResolveSuccess"] = function handleInviteResolveSuccess(invite) {
   invite = invite.invite;
-  guild = invite.guild;
+  const guild = invite.guild;
   let id;
   if (guild != null) {
     id = guild.id;

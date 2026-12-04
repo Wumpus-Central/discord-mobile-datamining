@@ -1,35 +1,35 @@
-// === Module 16981: QuestContextMenu ===
+// === Module 17045: QuestContextMenu ===
 
-// Module 16981 (QuestContextMenu)
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5163 */;
-import CopyIcon from "CopyIcon" /* 5879 */;
-import parseURLDefault from "parseURL" /* 5894 */;
-import QuestTypes from "QuestTypes" /* 6017 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6782 */;
-import _modDef7814 from "module_7814" /* 7814 */;
-import IconButton from "IconButton" /* 8003 */;
-import QuestUtils from "QuestUtils" /* 9620 */;
-import QuestActionCreators from "QuestActionCreators" /* 9626 */;
-import captureAdUserAction from "captureAdUserAction" /* 9629 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9730 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9750 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9767 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12225 */;
-import _modDef16907 from "module_16907" /* 16907 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16937 */;
+// Module 17045 (QuestContextMenu)
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
+import CopyIcon from "CopyIcon" /* 5943 */;
+import parseURLDefault from "parseURL" /* 5958 */;
+import QuestTypes from "QuestTypes" /* 6081 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6847 */;
+import _modDef7879 from "module_7879" /* 7879 */;
+import IconButton from "IconButton" /* 8068 */;
+import QuestUtils from "QuestUtils" /* 9683 */;
+import QuestActionCreators from "QuestActionCreators" /* 9689 */;
+import captureAdUserAction from "captureAdUserAction" /* 9692 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9813 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9830 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12292 */;
+import _modDef16973 from "module_16973" /* 16973 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17003 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9590 */;
+import QuestStore from "QuestStore" /* 9653 */;
 
 require = fn;
 function renderDefaultButton(ref) {
   const obj = { ref: ref.ref };
   const merged = Object.assign(_objectWithoutProperties(ref, closure_3));
-  obj.icon = _modDef7814;
+  obj.icon = _modDef7879;
   obj.variant = "secondary";
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.CAgr1w);
@@ -133,7 +133,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef16907;
+    obj2.iconSource = _modDef16973;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };

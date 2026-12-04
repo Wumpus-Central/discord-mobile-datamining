@@ -1,7 +1,7 @@
-// === Module 15774: NvencReconstructedFrameExperiment ===
+// === Module 15842: NvencReconstructedFrameExperiment ===
 
-// Module 15774 (NvencReconstructedFrameExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
+// Module 15842 (NvencReconstructedFrameExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 
 const obj = { kind: "user", name: "2026-07-nvenc-reconstructed-frames", defaultConfig: { enabled: false }, variations: null };
 let obj2 = { 1: null };

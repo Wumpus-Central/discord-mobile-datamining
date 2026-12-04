@@ -1,19 +1,19 @@
-// === Module 13789: BadgeSocialComparison ===
+// === Module 13854: BadgeSocialComparison ===
 
-// Module 13789 (BadgeSocialComparison)
+// Module 13854 (BadgeSocialComparison)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import BadgeId from "BadgeId" /* 8678 */;
-import BadgeUtils from "BadgeUtils" /* 13762 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 13782 */;
-import BadgeUnit from "BadgeUnit" /* 13790 */;
+import util from "util" /* 1113 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import BadgeId from "BadgeId" /* 8742 */;
+import BadgeUtils from "BadgeUtils" /* 13827 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 13847 */;
+import BadgeUnit from "BadgeUnit" /* 13855 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
+import UserStore from "UserStore" /* 1389 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
 
 require = fn;
 function getActivityStatCount(badge) {
@@ -66,8 +66,8 @@ function EligibleBadgeSocialComparison(arg0) {
   BadgeSocialComparisonTsx1.__closure = items1;
   BadgeSocialComparisonTsx1.__workletHash = 17178513634755;
   BadgeSocialComparisonTsx1.__initData = tmp5;
-  const animatedStyle = require("module_1657").useAnimatedStyle(BadgeSocialComparisonTsx1);
-  const obj2 = require("module_1657");
+  const animatedStyle = require("module_1658").useAnimatedStyle(BadgeSocialComparisonTsx1);
+  const obj2 = require("module_1658");
   const items2 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items2, () => currentUser.getCurrentUser());
   const tmp2Result = require("initialize");
@@ -99,7 +99,7 @@ function EligibleBadgeSocialComparison(arg0) {
           avatarURL = stateFromStores.getAvatarURL(undefined, 32, false);
         }
         obj5.avatarUrl = avatarURL;
-        const string = tmp2(1112).intl.string;
+        const string = tmp2(1113).intl.string;
         class BadgeSocialComparisonTsx1 {
           constructor() {
             obj = { opacity: closure_0.get() };
@@ -121,21 +121,21 @@ function EligibleBadgeSocialComparison(arg0) {
           targetUsername = username;
         }
         if (targetUsername == null) {
-          const intl = tmp2(1112).intl;
-          targetUsername = intl.string(tmp2(1112).t.KD6OJJ);
+          const intl = tmp2(1113).intl;
+          targetUsername = intl.string(tmp2(1113).t.KD6OJJ);
         }
         obj6.username = targetUsername;
         items7[1] = closure_6(closure_10, obj6);
         obj4.children = items7;
         obj3.children = closure_7(View, obj4);
-        tmp13Result = closure_6(_modDef1657.View, obj3);
+        tmp13Result = closure_6(_modDef1658.View, obj3);
       } else {
         tmp13Result = null;
         if (null != getActivityStatCount(viewerBadge)) {
           tmp13Result = null;
         }
       }
-      tmp11 = badge_id === tmp2(8678).BadgeId.GAME_VARIETY || badge_id === tmp2(8678).BadgeId.STREAMING || badge_id === tmp2(8678).BadgeId.GAME_TIME;
+      tmp11 = badge_id === tmp2(8742).BadgeId.GAME_VARIETY || badge_id === tmp2(8742).BadgeId.STREAMING || badge_id === tmp2(8742).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;
@@ -143,7 +143,7 @@ function EligibleBadgeSocialComparison(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { wrapper: { marginBottom: -nativeDefault.space.PX_12 }, comparison: null, card: null, label: null, metric: null, user: null, username: null, avatar: null };
 let obj3 = { marginBottom: -nativeDefault.space.PX_12 };
 obj.comparison = { flexDirection: "row", gap: nativeDefault.space.PX_12 };

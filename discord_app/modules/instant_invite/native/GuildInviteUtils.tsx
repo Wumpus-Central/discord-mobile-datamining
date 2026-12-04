@@ -1,21 +1,21 @@
-// === Module 15442: GuildInviteUtils ===
+// === Module 15512: GuildInviteUtils ===
 
-// Module 15442 (GuildInviteUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6538 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10501 */;
+// Module 15512 (GuildInviteUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6602 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7953 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10567 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5536 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -51,17 +51,17 @@ let closure_16 = async function _sendGuildInvite(arg0) {
     obj7.inviteAnalyticsMetadata = { source: closure_131_2 };
     closure_132_1(closure_132_2[22]).enqueue(obj7, () => {
       closure_2_12(closure_1_0, closure_1_1, constants.SENT);
-      const AccessibilityAnnouncer = closure_0(5163).AccessibilityAnnouncer;
-      const intl = closure_0(1112).intl;
-      AccessibilityAnnouncer.announce(intl.string(closure_0(1112).t.PuLLzP));
+      const AccessibilityAnnouncer = closure_0(5227).AccessibilityAnnouncer;
+      const intl = closure_0(1113).intl;
+      AccessibilityAnnouncer.announce(intl.string(closure_0(1113).t.PuLLzP));
     });
     c5 = 0;
     closure_132_1(closure_132_2[22]);
   }
   return value;
 };
-const setSendState = fn(15443).setSendState;
-const InviteSendStates = fn(5783).InviteSendStates;
+const setSendState = fn(15513).setSendState;
+const InviteSendStates = fn(5847).InviteSendStates;
 const Constants = fn(1071);
 ({ Permissions: closure_14, AnalyticEvents: closure_15 } = Constants);
 const size = fn(2);
@@ -71,7 +71,7 @@ export function showGuildInviteActionSheet(id, newestAnalyticsLocation) {
   AnalyticsUtilsDefault.track(constants2.OPEN_POPOUT, { type: "Invite to Guilds", source: newestAnalyticsLocation });
   const obj2 = { type: "Invite to Guilds", source: newestAnalyticsLocation };
   const obj3 = ActionSheetActionCreatorsDefault;
-  obj3.openLazy(asyncRequireImpl(15444, dependencyMap.paths), "invite-to-guilds-" + id, { recipientId: id, source: newestAnalyticsLocation });
+  obj3.openLazy(asyncRequireImpl(15514, dependencyMap.paths), "invite-to-guilds-" + id, { recipientId: id, source: newestAnalyticsLocation });
 }
 export function useServerInviteRows(id, query) {
   _require = id;

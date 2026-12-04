@@ -1,18 +1,18 @@
-// === Module 9134: AddModerators ===
+// === Module 9197: AddModerators ===
 
-// Module 9134 (AddModerators)
+// Module 9197 (AddModerators)
 import nativeDefault from "native" /* 575 */;
-import HeaderActionButton from "HeaderActionButton" /* 7819 */;
+import HeaderActionButton from "HeaderActionButton" /* 7884 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const View = fn(17).View;
-const RowType = fn(7912).RowType;
+const RowType = fn(7977).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { addMembersContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, moderatorDescriptionContainer: { margin: 16 }, errorMessage: { margin: 16, marginBottom: 0 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -27,7 +27,7 @@ export default function AddModerators(guildId) {
   let onPress;
   const tmp3 = closure_10();
   navigation = guildId(navigation[8]).useNavigation();
-  guild = onPress.getGuild(guildId);
+  const guild = onPress.getGuild(guildId);
   merged(navigation[9])(null != guild, "Guild must not be null");
   const tmp10 = first(merged(navigation[10])(guildId.onChannelCreated), 3);
   first = tmp10[0];
@@ -41,11 +41,11 @@ export default function AddModerators(guildId) {
     const mapped = found.map((row) => {
       row = row.row;
       if (row.rowType === constants.ROLE) {
-        let moderatorOverwrite = guildId(5986).createModeratorOverwrite(row.id, guildId(2121).PermissionOverwriteType.ROLE);
-        const obj2 = guildId(5986);
+        let moderatorOverwrite = guildId(6050).createModeratorOverwrite(row.id, guildId(2122).PermissionOverwriteType.ROLE);
+        const obj2 = guildId(6050);
       } else {
-        moderatorOverwrite = guildId(5986).createModeratorOverwrite(row.id, guildId(2121).PermissionOverwriteType.MEMBER);
-        const obj = guildId(5986);
+        moderatorOverwrite = guildId(6050).createModeratorOverwrite(row.id, guildId(2122).PermissionOverwriteType.MEMBER);
+        const obj = guildId(6050);
       }
       return moderatorOverwrite;
     });

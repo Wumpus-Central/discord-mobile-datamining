@@ -1,19 +1,19 @@
-// === Module 12182: ApplicationCommandOptionValueParser ===
+// === Module 12249: ApplicationCommandOptionValueParser ===
 
-// Module 12182 (ApplicationCommandOptionValueParser)
+// Module 12249 (ApplicationCommandOptionValueParser)
 import applyDefault from "apply" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import Server from "Server" /* 2121 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import MessageParser from "MessageParser" /* 8536 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import Server from "Server" /* 2122 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import MessageParser from "MessageParser" /* 8601 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6072 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const MessageParserDefault = MessageParser;
 
@@ -43,7 +43,7 @@ function getChannels(getGuildId, arr) {
     }
     tmp2 = null == arr || arr.includes(getGuildId.type);
     return guildId(12)(items).map((id) => {
-      const obj = { id: id.id, text: closure_0(5768).computeChannelName(id, UserStore, RelationshipStore) };
+      const obj = { id: id.id, text: closure_0(5832).computeChannelName(id, UserStore, RelationshipStore) };
       return obj;
     });
   } else {
@@ -77,8 +77,8 @@ function getChannels(getGuildId, arr) {
     });
   }
 }
-let closure_6 = fn(5007).isGuildSelectableChannelType;
-const ChannelAutocompleteConstants = fn(6634);
+let closure_6 = fn(5071).isGuildSelectableChannelType;
+const ChannelAutocompleteConstants = fn(6698);
 ({ MENTION_SENTINEL: closure_12, CHANNEL_SENTINEL: map1 } = ChannelAutocompleteConstants);
 function matchPrefix(arg0, arg1, arg2) {
 
@@ -152,7 +152,7 @@ const prototype = function ApplicationCommandOptionValueParser(channel) {
       }
       obj = closure_1;
     }
-    if (type.type === channel(2121).ApplicationCommandOptionType.USER) {
+    if (type.type === channel(2122).ApplicationCommandOptionType.USER) {
       const matchUserResult = matchUser();
       if (null != matchUserResult) {
         return matchUserResult;
@@ -206,13 +206,13 @@ const prototype = function ApplicationCommandOptionValueParser(channel) {
         throw new TypeError("Trying to call a non-function");
       }
     }
-    if (type.type === channel(2121).ApplicationCommandOptionType.ROLE) {
+    if (type.type === channel(2122).ApplicationCommandOptionType.ROLE) {
       const matchRoleResult = matchRole();
       if (null != matchRoleResult) {
         return matchRoleResult;
       }
     }
-    if (type.type === channel(2121).ApplicationCommandOptionType.CHANNEL) {
+    if (type.type === channel(2122).ApplicationCommandOptionType.CHANNEL) {
       arr7 = closure_2_13;
       if (typeof matchPrefix === "function") {
         let firstResult = null;
@@ -237,7 +237,7 @@ const prototype = function ApplicationCommandOptionValueParser(channel) {
       }
       obj8 = getChannels(obj.channel, type.channelTypes);
     }
-    if (type.type === channel(2121).ApplicationCommandOptionType.MENTIONABLE) {
+    if (type.type === channel(2122).ApplicationCommandOptionType.MENTIONABLE) {
       const matchRoleResult1 = matchRole();
       if (null != matchRoleResult1) {
         return matchRoleResult1;
@@ -395,7 +395,7 @@ export function useApplicationCommandOptionValueParser(channel) {
           }
           obj = closure_1;
         }
-        if (type.type === channel(2121).ApplicationCommandOptionType.USER) {
+        if (type.type === channel(2122).ApplicationCommandOptionType.USER) {
           const matchUserResult = matchUser();
           if (null != matchUserResult) {
             return matchUserResult;
@@ -449,13 +449,13 @@ export function useApplicationCommandOptionValueParser(channel) {
             throw new TypeError("Trying to call a non-function");
           }
         }
-        if (type.type === channel(2121).ApplicationCommandOptionType.ROLE) {
+        if (type.type === channel(2122).ApplicationCommandOptionType.ROLE) {
           const matchRoleResult = matchRole();
           if (null != matchRoleResult) {
             return matchRoleResult;
           }
         }
-        if (type.type === channel(2121).ApplicationCommandOptionType.CHANNEL) {
+        if (type.type === channel(2122).ApplicationCommandOptionType.CHANNEL) {
           arr7 = closure_2_13;
           if (typeof matchPrefix === "function") {
             let firstResult = null;
@@ -480,7 +480,7 @@ export function useApplicationCommandOptionValueParser(channel) {
           }
           obj8 = getChannels(obj.channel, type.channelTypes);
         }
-        if (type.type === channel(2121).ApplicationCommandOptionType.MENTIONABLE) {
+        if (type.type === channel(2122).ApplicationCommandOptionType.MENTIONABLE) {
           const matchRoleResult1 = matchRole();
           if (null != matchRoleResult1) {
             return matchRoleResult1;

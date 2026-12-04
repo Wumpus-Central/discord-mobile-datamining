@@ -1,12 +1,12 @@
-// === Module 19699: OrbWalletProfileIntroductionCoachmark ===
+// === Module 19768: OrbWalletProfileIntroductionCoachmark ===
 
-// Module 19699 (OrbWalletProfileIntroductionCoachmark)
-import util from "util" /* 1112 */;
-import _modDef19700 from "module_19700" /* 19700 */;
+// Module 19768 (OrbWalletProfileIntroductionCoachmark)
+import util from "util" /* 1113 */;
+import _modDef19769 from "module_19769" /* 19769 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletProfileIntroductionCoachmark.tsx");
 
@@ -22,7 +22,7 @@ export default function OrbWalletProfileIntroductionCoachmark(visible) {
     const intl2 = util.intl;
     obj.description = intl2.string(util.t.YKJw4W);
     obj.visible = visible;
-    const obj2 = { type: "image", src: { uri: _modDef19700 }, aspectRatio: "16/9" };
+    const obj2 = { type: "image", src: { uri: _modDef19769 }, aspectRatio: "16/9" };
     obj.graphic = obj2;
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.USER_DISMISS);

@@ -1,14 +1,14 @@
-// === Module 13404: ChannelSafeAreaBottomAnimated ===
+// === Module 13470: ChannelSafeAreaBottomAnimated ===
 
-// Module 13404 (ChannelSafeAreaBottomAnimated)
-import _mod1657 from "module_1657" /* 1657 */;
-import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11450 */;
-import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 11459 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11461 */;
-import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12711 */;
+// Module 13470 (ChannelSafeAreaBottomAnimated)
+import _mod1658 from "module_1658" /* 1658 */;
+import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11517 */;
+import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 11526 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11528 */;
+import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12778 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 const useChannelSafeAreaHeightSharedValueDefault = useChannelSafeAreaHeightSharedValue;
 
 require = fn;
@@ -27,7 +27,7 @@ function useChannelSafeAreaAnimatedStyles() {
   ChannelSafeAreaBottomAnimatedAndroidTsx1.__closure = items1;
   ChannelSafeAreaBottomAnimatedAndroidTsx1.__workletHash = 14690382113580;
   ChannelSafeAreaBottomAnimatedAndroidTsx1.__initData = tmp2;
-  return _mod1657.useAnimatedStyle(ChannelSafeAreaBottomAnimatedAndroidTsx1);
+  return _mod1658.useAnimatedStyle(ChannelSafeAreaBottomAnimatedAndroidTsx1);
 }
 function KeyboardAwareChannelSafeAreaBottom(channelId) {
   const tmp = useChannelSafeAreaBottomStylesDefault(channelId.channelId);
@@ -36,7 +36,7 @@ function KeyboardAwareChannelSafeAreaBottom(channelId) {
   items = [React3.absoluteFill, tmp];
   obj2.style = items;
   obj.children = <React4 style={null} />;
-  return jsx(_modDef1657.View, { style: useChannelSafeAreaAnimatedStyles(), children: null });
+  return jsx(_modDef1658.View, { style: useChannelSafeAreaAnimatedStyles(), children: null });
 }
 function DockAwareChannelSafeAreaBottom(channelId) {
   const tmp3 = useChannelSafeAreaBottomStylesDefault(channelId.channelId);
@@ -48,7 +48,7 @@ function DockAwareChannelSafeAreaBottom(channelId) {
     items = [React3.absoluteFill, tmp3];
     obj3.style = items;
     obj2.children = <React4 style={null} />;
-    let tmp6Result = jsx(_modDef1657.View, { style: tmp4, children: null });
+    let tmp6Result = jsx(_modDef1658.View, { style: tmp4, children: null });
   } else {
     const obj4 = { style: null, children: null };
     const obj5 = { height: channelSafeAreaRestingHeight };

@@ -1,7 +1,7 @@
-// === Module 5831: FileSizeUtils ===
+// === Module 5895: FileSizeUtils ===
 
-// Module 5831 (FileSizeUtils)
-import util from "util" /* 1112 */;
+// Module 5895 (FileSizeUtils)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 function formatSize(available, arg1) {

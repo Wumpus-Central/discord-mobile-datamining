@@ -1,14 +1,14 @@
-// === Module 13296: usePowerupGroupConfig ===
+// === Module 13362: usePowerupGroupConfig ===
 
-// Module 13296 (usePowerupGroupConfig)
-import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import _modDef2935 from "module_2935" /* 2935 */;
-import GuildTagUtils from "GuildTagUtils" /* 8607 */;
-import _modDef13297 from "module_13297" /* 13297 */;
-import _modDef13298 from "module_13298" /* 13298 */;
+// Module 13362 (usePowerupGroupConfig)
+import util from "util" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import _modDef2936 from "module_2936" /* 2936 */;
+import GuildTagUtils from "GuildTagUtils" /* 8672 */;
+import _modDef13363 from "module_13363" /* 13363 */;
+import _modDef13364 from "module_13364" /* 13364 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ export default function usePowerupGroupConfig(arg0, arg1) {
   const group = arg1;
   items = [GuildStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let guildSupportsTagsResult = null != guild;
     if (guildSupportsTagsResult) {
       guildSupportsTagsResult = GuildTagUtils.guildSupportsTags(guild);
@@ -33,15 +33,15 @@ export default function usePowerupGroupConfig(arg0, arg1) {
     if ("guildTagsBadgePacks" === group.group) {
       const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "JSON", forceStaticImages: "JSON" };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef2935.KC9HRW);
+      obj2.title = intl.string(_modDef2936.KC9HRW);
       const intl2 = util.intl;
-      obj2.description = intl2.string(_modDef2935.GJiSmP);
-      const obj3 = { staticUrl: _modDef13297, animatedUrl: _modDef13298 };
+      obj2.description = intl2.string(_modDef2936.GJiSmP);
+      const obj3 = { staticUrl: _modDef13363, animatedUrl: _modDef13364 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {
         const intl3 = util.intl;
-        stringResult = intl3.string(_modDef2935.lvk1Gc);
+        stringResult = intl3.string(_modDef2936.lvk1Gc);
       }
       obj2.disabledReason = stringResult;
       return obj2;

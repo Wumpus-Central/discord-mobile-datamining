@@ -1,8 +1,8 @@
-// === Module 19272: useConjurePublishedServerName ===
+// === Module 19340: useConjurePublishedServerName ===
 
-// Module 19272 (useConjurePublishedServerName)
-import GuildStore from "GuildStore" /* 5025 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+// Module 19340 (useConjurePublishedServerName)
+import GuildStore from "GuildStore" /* 5089 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ export default function useConjurePublishedServerName(arg0) {
       if ("guild" === project.install_scope) {
         tmp2 = null;
         if (null != project.guild_id) {
-          guild = GuildStore.getGuild(project.guild_id);
+          let guild = GuildStore.getGuild(project.guild_id);
           if (guild == null) {
             guild = null;
           }

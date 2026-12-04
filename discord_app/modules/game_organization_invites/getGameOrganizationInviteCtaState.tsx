@@ -1,8 +1,8 @@
-// === Module 11339: getGameOrganizationInviteCtaState ===
+// === Module 11406: getGameOrganizationInviteCtaState ===
 
-// Module 11339 (getGameOrganizationInviteCtaState)
-import util from "util" /* 1112 */;
-import _modDef2707 from "module_2707" /* 2707 */;
+// Module 11406 (getGameOrganizationInviteCtaState)
+import util from "util" /* 1113 */;
+import _modDef2708 from "module_2708" /* 2708 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteCtaState.tsx");
@@ -13,7 +13,7 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
     if (displayNoun.canGoToGuild) {
       const obj2 = { kind: "go_to_server", label: null, actionable: true };
       const intl5 = util.intl;
-      obj2.label = intl5.string(_modDef2707.H1wMHV);
+      obj2.label = intl5.string(_modDef2708.H1wMHV);
       let obj3 = obj2;
     } else {
       obj3 = { kind: "joined", label: null, actionable: false };
@@ -28,12 +28,12 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
       }
       const obj4 = { kind: "full", label: null, actionable: false };
       const obj5 = { displayNoun: str };
-      obj4.label = intl3.formatToPlainString(_modDef2707.rMimTG, obj5);
+      obj4.label = intl3.formatToPlainString(_modDef2708.rMimTG, obj5);
       let obj = obj4;
     } else if (tmp) {
       const obj6 = { kind: "awaiting", label: null, actionable: false };
       const intl2 = util.intl;
-      obj6.label = intl2.string(_modDef2707.OkMPbI);
+      obj6.label = intl2.string(_modDef2708.OkMPbI);
       obj = obj6;
     } else {
       const intl = util.intl;
@@ -43,7 +43,7 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
       }
       obj = { kind: "join", label: null, actionable: true };
       const obj7 = { displayNoun: str2 };
-      obj.label = intl.formatToPlainString(_modDef2707["Cz/ZUM"], obj7);
+      obj.label = intl.formatToPlainString(_modDef2708["Cz/ZUM"], obj7);
     }
     return obj;
   }

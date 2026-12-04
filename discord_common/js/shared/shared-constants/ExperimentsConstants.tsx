@@ -1,6 +1,6 @@
-// === Module 1251: ExperimentsConstants ===
+// === Module 1252: ExperimentsConstants ===
 
-// Module 1251 (ExperimentsConstants)
+// Module 1252 (ExperimentsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ExperimentsConstants.tsx");

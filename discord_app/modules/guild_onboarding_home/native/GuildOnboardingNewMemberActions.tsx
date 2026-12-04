@@ -1,17 +1,17 @@
-// === Module 18985: GuildOnboardingNewMemberActions ===
+// === Module 19053: GuildOnboardingNewMemberActions ===
 
-// Module 18985 (GuildOnboardingNewMemberActions)
+// Module 19053 (GuildOnboardingNewMemberActions)
 import nativeDefault from "native" /* 575 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 12988 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13055 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7668 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8193 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7733 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8258 */;
 
 require = fn;
 function MemberActionRow(icon) {
@@ -114,11 +114,11 @@ function MemberActionRow(icon) {
 }
 const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
-const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
+const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { actionsContainer: { paddingHorizontal: 12 }, actionsHeader: { display: "flex", marginBottom: 16 }, actionContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginBottom: 8, padding: 12, borderRadius: nativeDefault.radii.sm, display: "flex", flexDirection: "row", alignItems: "center" }, channelNameContainer: { flex: 1, marginHorizontal: 8 }, icon: null, emoji: null, textEmoji: null, emojiPlaceholder: null };
 let size = { width: 40, height: 40, borderRadius: nativeDefault.radii.xs };
 obj2.icon = size;

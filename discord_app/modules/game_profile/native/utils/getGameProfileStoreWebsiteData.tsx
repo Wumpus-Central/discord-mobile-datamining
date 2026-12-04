@@ -1,16 +1,16 @@
-// === Module 9307: getGameProfileStoreWebsiteData ===
+// === Module 9370: getGameProfileStoreWebsiteData ===
 
-// Module 9307 (getGameProfileStoreWebsiteData)
-import util from "util" /* 1112 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9303 */;
-import SteamNeutralIcon from "SteamNeutralIcon" /* 9308 */;
-import EpicGamesNeutralIcon from "EpicGamesNeutralIcon" /* 9310 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9312 */;
-import BattlenetNeutralIcon from "BattlenetNeutralIcon" /* 9314 */;
-import RiotGamesNeutralIcon from "RiotGamesNeutralIcon" /* 9316 */;
-import MinecraftNeutralIcon from "MinecraftNeutralIcon" /* 9318 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9322 */;
+// Module 9370 (getGameProfileStoreWebsiteData)
+import util from "util" /* 1113 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9366 */;
+import SteamNeutralIcon from "SteamNeutralIcon" /* 9371 */;
+import EpicGamesNeutralIcon from "EpicGamesNeutralIcon" /* 9373 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9375 */;
+import BattlenetNeutralIcon from "BattlenetNeutralIcon" /* 9377 */;
+import RiotGamesNeutralIcon from "RiotGamesNeutralIcon" /* 9379 */;
+import MinecraftNeutralIcon from "MinecraftNeutralIcon" /* 9381 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9385 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

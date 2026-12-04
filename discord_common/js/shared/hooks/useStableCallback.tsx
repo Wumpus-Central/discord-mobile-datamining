@@ -1,6 +1,6 @@
-// === Module 7248: hooks/useStableCallback ===
+// === Module 7313: hooks/useStableCallback ===
 
-// Module 7248 (hooks/useStableCallback)
+// Module 7313 (hooks/useStableCallback)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

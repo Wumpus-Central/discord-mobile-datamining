@@ -1,14 +1,14 @@
-// === Module 10661: markUnread ===
+// === Module 10728: markUnread ===
 
-// Module 10661 (markUnread)
+// Module 10728 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8173 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import UserStore from "UserStore" /* 1388 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 let closure_11 = async function _markUnread(arg0) {
@@ -123,7 +123,7 @@ let closure_11 = async function _markUnread(arg0) {
     }
   }
 };
-const shouldBadgeMessage = fn(5347).shouldBadgeMessage;
+const shouldBadgeMessage = fn(5411).shouldBadgeMessage;
 const Endpoints = fn(1071).Endpoints;
 let closure_10 = new LoggerDefault("markUnread");
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 17907: trackAgeGateSubmitted ===
+// === Module 17970: trackAgeGateSubmitted ===
 
-// Module 17907 (trackAgeGateSubmitted)
+// Module 17970 (trackAgeGateSubmitted)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 17908 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 17971 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -16,7 +16,7 @@ export default function trackAgeGateSubmitted(date, section) {
   if (obj2.diff(date, "years") < 18) {
     tmp3 = formatDateForAPIDefault(date);
   }
-  obj2 = _modDef2172();
+  obj2 = _modDef2173();
   obj.track(AnalyticEvents.AGE_GATE_SUBMITTED, { dob: tmp3, dob_day: date.date(), dob_month: date.month() + 1, dob_year: date.year(), source: { section } });
   const obj3 = { dob: tmp3, dob_day: date.date(), dob_month: date.month() + 1, dob_year: date.year(), source: { section } };
 };

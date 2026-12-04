@@ -1,8 +1,8 @@
-// === Module 15539: UserProfileEditNoteModal ===
+// === Module 15609: UserProfileEditNoteModal ===
 
-// Module 15539 (UserProfileEditNoteModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import UserProfileEditNote from "UserProfileEditNote" /* 15540 */;
+// Module 15609 (UserProfileEditNoteModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import UserProfileEditNote from "UserProfileEditNote" /* 15610 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -22,7 +22,7 @@ export default function UserProfileEditNoteModal(arg0) {
   }
   navigation = undefined;
   onSave = undefined;
-  navigation = navigation(1504).useNavigation();
+  navigation = navigation(1505).useNavigation();
   [_slicedToArray, onSave] = handleClose.useState(false);
   items = [navigation];
   const effect = handleClose.useEffect(() => navigation.addListener("transitionEnd", (data) => {
@@ -30,9 +30,9 @@ export default function UserProfileEditNoteModal(arg0) {
       onSave(true);
     }
   }), items);
-  navigation(1360);
+  navigation(1361);
   const obj3 = { initialRouteName: "root", headerStatusBarHeight: 12, headerStyle: null, screens: null };
-  let obj = navigation(1504);
+  let obj = navigation(1505);
   let obj4;
   if (!tmpResult.isAndroid()) {
     obj4 = { height: 56 };
@@ -40,20 +40,20 @@ export default function UserProfileEditNoteModal(arg0) {
   obj3.headerStyle = obj4;
   const obj5 = { root: null };
   const obj6 = { title: null, headerTitle: null, headerLeft: null, render: null };
-  let intl = tmp(1112).intl;
-  obj6.title = intl.string(navigation(1112).t.sHHsOM);
+  let intl = tmp(1113).intl;
+  obj6.title = intl.string(navigation(1113).t.sHHsOM);
   obj6.headerTitle = function headerTitle() {
     const obj = { variant: "heading-md/semibold", accessibilityRole: "header", children: null };
-    const intl = navigation(1112).intl;
-    obj.children = intl.string(navigation(1112).t.sHHsOM);
-    return jsx(navigation(5672).Text, { variant: "heading-md/semibold", accessibilityRole: "header", children: null });
+    const intl = navigation(1113).intl;
+    obj.children = intl.string(navigation(1113).t.sHHsOM);
+    return jsx(navigation(5736).Text, { variant: "heading-md/semibold", accessibilityRole: "header", children: null });
   };
-  tmpResult = navigation(1360);
-  obj6.headerLeft = navigation(6787).getHeaderCloseButton(handleClose);
+  tmpResult = navigation(1361);
+  obj6.headerLeft = navigation(6852).getHeaderCloseButton(handleClose);
   obj6.render = function render() {
     return jsx(UserProfileEditNote.default, { userId: navigation, onSave, onClose: handleClose, shouldFocusInput });
   };
   obj5.root = obj6;
   obj3.screens = obj5;
-  return jsx(navigation(7271).Navigator, { initialRouteName: "root", headerStatusBarHeight: 12, headerStyle: null, screens: null });
+  return jsx(navigation(7336).Navigator, { initialRouteName: "root", headerStatusBarHeight: 12, headerStyle: null, screens: null });
 };

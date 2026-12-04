@@ -1,13 +1,13 @@
-// === Module 15246: ModalDisclaimer ===
+// === Module 15316: ModalDisclaimer ===
 
-// Module 15246 (ModalDisclaimer)
-import Text_Text from "Text/Text" /* 5672 */;
+// Module 15316 (ModalDisclaimer)
+import Text_Text from "Text/Text" /* 5736 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_4 = createStyles.createStyles({ container: { flexDirection: "column", alignItems: "center" }, disclaimer: { marginBottom: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Modal/native/ModalDisclaimer.native.tsx");

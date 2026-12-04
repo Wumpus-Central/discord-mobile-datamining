@@ -1,17 +1,17 @@
-// === Module 12912: AppLauncherChannelListActionSheet ===
+// === Module 12979: AppLauncherChannelListActionSheet ===
 
-// Module 12912 (AppLauncherChannelListActionSheet)
+// Module 12979 (AppLauncherChannelListActionSheet)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useChannelNameDefault from "useChannelName" /* 5768 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6012 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
-import TextIcon3 from "TextIcon" /* 6708 */;
-import TableRow from "TableRow" /* 6759 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 12900 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useChannelNameDefault from "useChannelName" /* 5832 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6076 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
+import TextIcon3 from "TextIcon" /* 6772 */;
+import TableRow from "TableRow" /* 6824 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 12967 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -57,7 +57,7 @@ function ChannelListItem(arg0) {
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const AppLauncherChannelListActionSheet = "AppLauncherChannelListActionSheet";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { channelIconWrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE } };
 const React6 = createStyles.createStyles(obj2);
 const size = fn(2);

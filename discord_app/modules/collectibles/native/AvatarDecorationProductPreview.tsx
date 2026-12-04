@@ -1,16 +1,16 @@
-// === Module 14557: AvatarDecorationProductPreview ===
+// === Module 14624: AvatarDecorationProductPreview ===
 
-// Module 14557 (AvatarDecorationProductPreview)
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import useShopProductItems from "useShopProductItems" /* 8613 */;
-import useCurrentUser from "useCurrentUser" /* 8620 */;
+// Module 14624 (AvatarDecorationProductPreview)
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import useShopProductItems from "useShopProductItems" /* 8678 */;
+import useCurrentUser from "useCurrentUser" /* 8685 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_4 = createStyles.createStyles({ fullSizePreview: { flex: 1, alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/AvatarDecorationProductPreview.tsx");

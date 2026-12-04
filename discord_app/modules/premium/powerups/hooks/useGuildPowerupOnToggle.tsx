@@ -1,7 +1,7 @@
-// === Module 13282: useGuildPowerupOnToggle ===
+// === Module 13348: useGuildPowerupOnToggle ===
 
-// Module 13282 (useGuildPowerupOnToggle)
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13233 */;
+// Module 13348 (useGuildPowerupOnToggle)
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13300 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

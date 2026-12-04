@@ -1,18 +1,18 @@
-// === Module 16041: ShareStore ===
+// === Module 16109: ShareStore ===
 
-// Module 16041 (ShareStore)
+// Module 16109 (ShareStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8902 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8965 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function handleTokenUpdated(token) {
@@ -50,7 +50,7 @@ const shareStore = new ShareStore(DispatcherDefault, {
     state = state.state;
     if (state === AppStates.INACTIVE) {
       if (null != c4) {
-        guild = GuildStore.getGuild(c3);
+        const guild = GuildStore.getGuild(c3);
         let json = null;
         if (null != guild) {
           const _JSON = JSON;

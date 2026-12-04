@@ -1,6 +1,6 @@
-// === Module 9179: usePrevValue ===
+// === Module 9242: usePrevValue ===
 
-// Module 9179 (usePrevValue)
+// Module 9242 (usePrevValue)
 import _mod19 from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

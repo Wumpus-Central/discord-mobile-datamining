@@ -1,10 +1,10 @@
-// === Module 11988: ActivityFlagUtils ===
+// === Module 12055: ActivityFlagUtils ===
 
-// Module 11988 (ActivityFlagUtils)
+// Module 12055 (ActivityFlagUtils)
 import Storage2 from "Storage" /* 510 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9261 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9324 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

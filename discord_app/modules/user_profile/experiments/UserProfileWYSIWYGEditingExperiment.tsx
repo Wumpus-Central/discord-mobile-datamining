@@ -1,7 +1,7 @@
-// === Module 10217: UserProfileWYSIWYGEditingExperiment ===
+// === Module 10284: UserProfileWYSIWYGEditingExperiment ===
 
-// Module 10217 (UserProfileWYSIWYGEditingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 10284 (UserProfileWYSIWYGEditingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-03-wysiwyg-user-profile-editing", kind: "user", defaultConfig: { enabled: false }, variations: null };

@@ -1,11 +1,11 @@
-// === Module 7925: QualtricsActionCreators ===
+// === Module 7990: QualtricsActionCreators ===
 
-// Module 7925 (QualtricsActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+// Module 7990 (QualtricsActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SurveyStore from "SurveyStore" /* 7926 */;
-import QualtricsStore from "QualtricsStore" /* 7929 */;
+import SurveyStore from "SurveyStore" /* 7991 */;
+import QualtricsStore from "QualtricsStore" /* 7994 */;
 
 require = fn;
 function fetchSurveyDetails() {
@@ -306,7 +306,7 @@ let closure_13 = async function _fireSurveyAction() {
       obj4.metadata = metadata;
     }
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: constants.EMBEDDED_SURVEY_ACTION, query: { force_survey_id, supports_native: false }, body: obj4, rejectWithError: true };
+    const request = { url: constants.EMBEDDED_SURVEY_ACTION, query: { force_survey_id, supports_native: false, supports_nps: true }, body: obj4, rejectWithError: true };
     await HTTP.post(request);
     if (1 === tmp8) {
       c5 = 0;
@@ -329,8 +329,8 @@ let closure_13 = async function _fireSurveyAction() {
     return value;
   })();
 };
-const useQualtricsResponseStore = fn(7928).useQualtricsResponseStore;
-const QualtricsConstants = fn(7930);
+const useQualtricsResponseStore = fn(7993).useQualtricsResponseStore;
+const QualtricsConstants = fn(7995);
 ({ QuestionSelectorEnum: closure_8, QuestionTypeEnum: closure_9 } = QualtricsConstants);
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);

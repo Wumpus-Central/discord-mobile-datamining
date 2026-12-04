@@ -1,10 +1,10 @@
-// === Module 18798: useSortedGuildIdsForSoundboard ===
+// === Module 18866: useSortedGuildIdsForSoundboard ===
 
-// Module 18798 (useSortedGuildIdsForSoundboard)
+// Module 18866 (useSortedGuildIdsForSoundboard)
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import UserStore from "UserStore" /* 1388 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 

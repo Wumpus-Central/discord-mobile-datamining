@@ -1,7 +1,7 @@
-// === Module 12355: getSoundboardEmojiUrl ===
+// === Module 12422: getSoundboardEmojiUrl ===
 
-// Module 12355 (getSoundboardEmojiUrl)
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
+// Module 12422 (getSoundboardEmojiUrl)
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/native/utils/getSoundboardEmojiUrl.tsx");

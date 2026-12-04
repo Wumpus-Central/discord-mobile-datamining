@@ -1,20 +1,20 @@
-// === Module 3578: ? ===
+// === Module 3592: ? ===
 
-// Module 3578
-import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import _mod3579 from "module_3579" /* 3579 */;
-import module_1152_mod from "module_1152" /* 1152 */;
+// Module 3592
+import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
+import _mod3593 from "module_3593" /* 3593 */;
+import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader({
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod3579);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod3593);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/checkpoint/testing/CheckpointTesting.messages.js");
 
 export default messagesProxy;

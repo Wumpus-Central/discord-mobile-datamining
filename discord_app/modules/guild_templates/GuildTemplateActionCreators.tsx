@@ -1,8 +1,8 @@
-// === Module 7936: GuildTemplateActionCreators ===
+// === Module 8001: GuildTemplateActionCreators ===
 
-// Module 7936 (GuildTemplateActionCreators)
+// Module 8001 (GuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ export default {
                     closure_0 = closure_1_0;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F94197 */ function() { ... });
+                      let nextPromise = resolved.then(/* F94462 */ function() { ... });
                     } else {
                       nextPromise = closure_2_5.get(closure_1_0);
                       if (null == nextPromise) {
@@ -43,10 +43,10 @@ export default {
                         let obj4 = { url: closure_2_3.UNRESOLVED_GUILD_TEMPLATE(closure_1_0), oldFormErrors: true, rejectWithError: true };
                         let value = HTTP.get(obj4);
                         let tmp2Result = closure_2_1(closure_2_2[1]);
-                        let cleanupPromise = value.then(/* F94198 */ function() { ... }, /* F94199 */ function() { ... }).finally(/* F94200 */ function() { ... });
+                        let cleanupPromise = value.then(/* F94463 */ function() { ... }, /* F94464 */ function() { ... }).finally(/* F94465 */ function() { ... });
                         let result = closure_2_5.set(closure_1_0, cleanupPromise);
                         nextPromise = cleanupPromise;
-                        let nextPromise1 = value.then(/* F94198 */ function() { ... }, /* F94199 */ function() { ... });
+                        let nextPromise1 = value.then(/* F94463 */ function() { ... }, /* F94464 */ function() { ... });
                       }
                     }
                     return nextPromise;

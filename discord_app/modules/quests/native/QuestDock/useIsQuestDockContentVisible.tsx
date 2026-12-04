@@ -1,13 +1,13 @@
-// === Module 17020: useIsQuestDockContentVisible ===
+// === Module 17084: useIsQuestDockContentVisible ===
 
-// Module 17020 (useIsQuestDockContentVisible)
+// Module 17084 (useIsQuestDockContentVisible)
 import initialize from "initialize" /* 504 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17008 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17072 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 16916 */;
+import QuestDockStore from "QuestDockStore" /* 16982 */;
 
 require = fn;
-const QuestDockMode = fn(6014).QuestDockMode;
+const QuestDockMode = fn(6078).QuestDockMode;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/useIsQuestDockContentVisible.tsx");
 

@@ -1,17 +1,17 @@
-// === Module 13510: components/JoinServer ===
+// === Module 13576: components/JoinServer ===
 
-// Module 13510 (components/JoinServer)
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
+// Module 13576 (components/JoinServer)
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7953 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const CreateGuildConstants = fn(7254);
+const CreateGuildConstants = fn(7319);
 ({ CreateGuildModalStates: hasOwnProperty, NUXGuildTemplatesAnalytics: closure_6 } = CreateGuildConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
-let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(6845).NAV_BAR_HEIGHT } };
+const createStyles = fn(5218);
+let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(6910).NAV_BAR_HEIGHT } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/create_guild/native/components/JoinServer.tsx");

@@ -1,31 +1,31 @@
-// === Module 14651: VoiceChannelLinkEmbed ===
+// === Module 14718: VoiceChannelLinkEmbed ===
 
-// Module 14651 (VoiceChannelLinkEmbed)
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
+// Module 14718 (VoiceChannelLinkEmbed)
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8404 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Image = fn(17).Image;
-const getGuildAcronym = fn(5021).getGuildAcronym;
+const getGuildAcronym = fn(5085).getGuildAcronym;
 const Permissions = fn(1071).Permissions;
-const InviteTypes = fn(5783).InviteTypes;
+const InviteTypes = fn(5847).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/VoiceChannelLinkEmbed.tsx");
 
 export function createVoiceChannelLinkEmbed(code, theme) {
   const tmp = _slicedToArray(code.split("/"), 2);
   const channel = ChannelStore.getChannel(tmp[1]);
-  guild = GuildStore.getGuild(tmp[0]);
+  const guild = GuildStore.getGuild(tmp[0]);
   if (null != channel) {
     if (channel.isGuildVocal()) {
       if (null != guild) {

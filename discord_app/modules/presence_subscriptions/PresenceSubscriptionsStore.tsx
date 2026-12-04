@@ -1,20 +1,20 @@
-// === Module 11622: PresenceSubscriptionsStore ===
+// === Module 11689: PresenceSubscriptionsStore ===
 
-// Module 11622 (PresenceSubscriptionsStore)
+// Module 11689 (PresenceSubscriptionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11623 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11690 */;
 import _slicedToArray from "module_32" /* 32 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
 
 function handleConnectionOpenOrResumed() {
   closure_5 = {};
   closure_6 = {};
 }
-const INVITE_EXPIRATION_MS = fn(2148).INVITE_EXPIRATION_MS;
+const INVITE_EXPIRATION_MS = fn(2149).INVITE_EXPIRATION_MS;
 let closure_5 = {};
 let closure_6 = {};
-const delayedCall = new fn(4998).DelayedCall(3000, function flush() {
+const delayedCall = new fn(5062).DelayedCall(3000, function flush() {
   items = [];
   const entries = Object.entries(closure_6);
   while (tmp4 !== undefined) {

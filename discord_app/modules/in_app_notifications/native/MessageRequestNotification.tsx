@@ -1,7 +1,7 @@
-// === Module 11391: MessageRequestNotification ===
+// === Module 11458: MessageRequestNotification ===
 
-// Module 11391 (MessageRequestNotification)
-import util from "util" /* 1112 */;
+// Module 11458 (MessageRequestNotification)
+import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,19 +21,19 @@ export default function MessageRequestInAppNotification(notification) {
     return obj;
   }, items);
   const callback = noop.useCallback(() => {
-    numMutualGuilds(10694).clearNotification();
-    const obj = numMutualGuilds(10694);
-    const rootNavigationRef = author(5331).getRootNavigationRef();
+    numMutualGuilds(10761).clearNotification();
+    const obj = numMutualGuilds(10761);
+    const rootNavigationRef = author(5395).getRootNavigationRef();
     if (rootNavigationRef != null) {
       rootNavigationRef.navigate("message-requests");
     }
   }, []);
-  let obj = { icon: jsx(author(1187).Avatar, { user: author, size: author(1187).AvatarSizes.NORMAL, guildId: "fileBytes" }), header: memo, children: null, onPress: null, notification: null };
+  let obj = { icon: jsx(author(1188).Avatar, { user: author, size: author(1188).AvatarSizes.NORMAL, guildId: "t" }), header: memo, children: null, onPress: null, notification: null };
   const obj3 = { text: null };
-  let intl = author(1112).intl;
-  obj3.text = intl.string(author(1112).t["Bx4/Lf"]);
-  obj.children = jsx(author(10710).SystemMessageText, { text: null });
+  let intl = author(1113).intl;
+  obj3.text = intl.string(author(1113).t["Bx4/Lf"]);
+  obj.children = jsx(author(10777).SystemMessageText, { text: null });
   obj.onPress = callback;
   obj.notification = notification;
-  return jsx(author(10749).NotificationPressable, { icon: jsx(author(1187).Avatar, { user: author, size: author(1187).AvatarSizes.NORMAL, guildId: "fileBytes" }), header: memo, children: null, onPress: null, notification: null });
+  return jsx(author(10815).NotificationPressable, { icon: jsx(author(1188).Avatar, { user: author, size: author(1188).AvatarSizes.NORMAL, guildId: "t" }), header: memo, children: null, onPress: null, notification: null });
 };

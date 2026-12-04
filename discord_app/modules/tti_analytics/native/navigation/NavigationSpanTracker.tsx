@@ -1,11 +1,11 @@
-// === Module 11950: NavigationSpanTracker ===
+// === Module 12017: NavigationSpanTracker ===
 
-// Module 11950 (NavigationSpanTracker)
+// Module 12017 (NavigationSpanTracker)
 import LoggerDefault from "Logger" /* 3 */;
-import v1 from "v1" /* 1270 */;
-import NavigationTTIAnalytics from "NavigationTTIAnalytics" /* 11951 */;
-import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 11952 */;
-import NavigationSpanTypes from "NavigationSpanTypes" /* 11953 */;
+import v1 from "v1" /* 1271 */;
+import NavigationTTIAnalytics from "NavigationTTIAnalytics" /* 12018 */;
+import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12019 */;
+import NavigationSpanTypes from "NavigationSpanTypes" /* 12020 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;

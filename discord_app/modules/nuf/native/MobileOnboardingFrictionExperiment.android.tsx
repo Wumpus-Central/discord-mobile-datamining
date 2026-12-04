@@ -1,16 +1,16 @@
-// === Module 17954: MobileOnboardingFrictionExperiment ===
+// === Module 18017: MobileOnboardingFrictionExperiment ===
 
-// Module 17954 (MobileOnboardingFrictionExperiment)
+// Module 18017 (MobileOnboardingFrictionExperiment)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
-import MobileOnboardingFrictionShared from "MobileOnboardingFrictionShared" /* 17955 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 17906 */;
-import UserStore from "UserStore" /* 1388 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
+import MobileOnboardingFrictionShared from "MobileOnboardingFrictionShared" /* 18018 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 17969 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_5 = 30 * fn(5370).MS_PER_MINUTE;
-const ApexExperiment = fn(1453);
-let obj2 = { name: "2026-10-android-mobile-onboarding-friction-negative-test", kind: "user", defaultConfig: fn(17955).CONTROL, variations: { 0: fn(17955).CONTROL, 1: fn(17955).LOW_FRICTION_V1 } };
+let closure_5 = 30 * fn(5434).MS_PER_MINUTE;
+const ApexExperiment = fn(1454);
+let obj2 = { name: "2026-10-android-mobile-onboarding-friction-negative-test", kind: "user", defaultConfig: fn(18018).CONTROL, variations: { 0: fn(18018).CONTROL, 1: fn(18018).LOW_FRICTION_V1 } };
 let closure_6 = ApexExperiment.createApexExperiment(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/nuf/native/MobileOnboardingFrictionExperiment.android.tsx");

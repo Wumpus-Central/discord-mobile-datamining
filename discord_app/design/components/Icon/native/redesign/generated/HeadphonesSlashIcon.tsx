@@ -1,9 +1,9 @@
-// === Module 9209: HeadphonesSlashIcon ===
+// === Module 9272: HeadphonesSlashIcon ===
 
-// Module 9209 (HeadphonesSlashIcon)
+// Module 9272 (HeadphonesSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod9210 from "module_9210" /* 9210 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod9273 from "module_9273" /* 9273 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HeadphonesSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9210, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9273, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

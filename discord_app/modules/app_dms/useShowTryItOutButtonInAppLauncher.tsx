@@ -1,9 +1,9 @@
-// === Module 12863: useShowTryItOutButtonInAppLauncher ===
+// === Module 12930: useShowTryItOutButtonInAppLauncher ===
 
-// Module 12863 (useShowTryItOutButtonInAppLauncher)
-import getPrimaryAppCommand from "getPrimaryAppCommand" /* 12835 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12860 */;
-import useIsAppDMDefault from "useIsAppDM" /* 12864 */;
+// Module 12930 (useShowTryItOutButtonInAppLauncher)
+import getPrimaryAppCommand from "getPrimaryAppCommand" /* 12902 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12927 */;
+import useIsAppDMDefault from "useIsAppDM" /* 12931 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/app_dms/useShowTryItOutButtonInAppLauncher.tsx");

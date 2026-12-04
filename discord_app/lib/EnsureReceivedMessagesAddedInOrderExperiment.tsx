@@ -1,7 +1,7 @@
-// === Module 6465: EnsureReceivedMessagesAddedInOrderExperiment ===
+// === Module 6529: EnsureReceivedMessagesAddedInOrderExperiment ===
 
-// Module 6465 (EnsureReceivedMessagesAddedInOrderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 6529 (EnsureReceivedMessagesAddedInOrderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-ensure-received-messages-added-in-order", kind: "user", defaultConfig: { enabled: false }, variations: null };

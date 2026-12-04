@@ -1,16 +1,16 @@
-// === Module 14261: ChannelCallHeaderButtons ===
+// === Module 14326: ChannelCallHeaderButtons ===
 
-// Module 14261 (ChannelCallHeaderButtons)
+// Module 14326 (ChannelCallHeaderButtons)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5516 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5715 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9817 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14154 */;
-import _modDef14262 from "module_14262" /* 14262 */;
-import _modDef14263 from "module_14263" /* 14263 */;
+import util from "util" /* 1113 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 9880 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14219 */;
+import _modDef14327 from "module_14327" /* 14327 */;
+import _modDef14328 from "module_14328" /* 14328 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -26,7 +26,7 @@ export function CameraButton() {
     const obj2 = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
     const intl = util.intl;
     obj2.accessibilityLabel = intl.string(util.t["t9eQ/g"]);
-    obj2.source = _modDef14262;
+    obj2.source = _modDef14327;
     obj2.onPress = function handleCamera() {
       const keys = Object.keys(closure_1_1);
       const found = keys.find((item) => item !== closure_1_0);
@@ -45,9 +45,9 @@ export function GridButton(channel) {
     tmp4 = null;
     if (!tmp3) {
       const obj = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
-      const intl = channel(1112).intl;
-      obj.accessibilityLabel = intl.string(channel(1112).t.HK4JIu);
-      obj.source = _modDef14263;
+      const intl = channel(1113).intl;
+      obj.accessibilityLabel = intl.string(channel(1113).t.HK4JIu);
+      obj.source = _modDef14328;
       obj.onPress = function onPress() {
         return ChannelRTCActionCreatorsDefault.selectParticipant(channel.id, null);
       };

@@ -1,9 +1,9 @@
-// === Module 20724: EnableCommunitySharedNavigation ===
+// === Module 20796: EnableCommunitySharedNavigation ===
 
-// Module 20724 (EnableCommunitySharedNavigation)
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20722 */;
+// Module 20796 (EnableCommunitySharedNavigation)
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20794 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 
 const require = globalThis.__r;
 
@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 let GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles({ container: { flex: 1, height: "100%" }, modal: { height: "100%", flex: 1, justifyContent: "space-between" }, button: { flexGrow: 0, paddingLeft: 16, paddingTop: 16, paddingRight: 16 } });
 let obj2 = { STEP_1: "STEP_1", STEP_2: "STEP_2", STEP_3: "STEP_3" };
 const size = fn(2);
@@ -28,7 +28,7 @@ export function EnableCommunityModalScreen(arg0) {
   ({ disableNextStep, children } = arg0);
   const tmp = closure_10();
   items = [isScreenReaderEnabled];
-  guild = require("initialize").useStateFromStoresObject(items, () => isScreenReaderEnabled.getProps()).guild;
+  const guild = require("initialize").useStateFromStoresObject(items, () => isScreenReaderEnabled.getProps()).guild;
   let hasItem;
   if (guild != null) {
     const features = guild.features;

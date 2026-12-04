@@ -1,12 +1,12 @@
-// === Module 7258: UserSettingsAccountActionCreators ===
+// === Module 7323: UserSettingsAccountActionCreators ===
 
-// Module 7258 (UserSettingsAccountActionCreators)
+// Module 7323 (UserSettingsAccountActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import router_utils from "router_utils" /* 1098 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5820 */;
-import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7261 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
+import router_utils from "router_utils" /* 1099 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
+import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7326 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -125,7 +125,7 @@ let closure_11 = async function _saveProfileAndAccountRequest(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_4, Routes: hasOwnProperty, DEVICE_TOKEN: closure_6, DEVICE_VOIP_TOKEN: metroImportDefault } = Constants);
-const PushNotificationConstants = fn(5823);
+const PushNotificationConstants = fn(5887);
 ({ DEVICE_PUSH_VOIP_PROVIDER: closure_8, getDevicePushProvider: closure_9 } = PushNotificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/UserSettingsAccountActionCreators.tsx");
@@ -186,8 +186,8 @@ export function saveProfileAndAccountChanges(avatar) {
   if (undefined !== typingIndicatorStyle) {
     let result = null;
     if (null != typingIndicatorStyle) {
-      result = avatar(1410).serializeTypingIndicatorStyle(typingIndicatorStyle);
-      const obj3 = avatar(1410);
+      result = avatar(1411).serializeTypingIndicatorStyle(typingIndicatorStyle);
+      const obj3 = avatar(1411);
     }
     user.typing_indicator_style = result;
   }
@@ -211,8 +211,8 @@ export function saveProfileAndAccountChanges(avatar) {
   const obj4 = { headers: null };
   const obj = avatarId(572);
   tmp13 = null != tmp12 && null != value;
-  obj4.headers = avatarId(6520).buildHeadersForMd5({ [avatar(7259).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 });
-  let tmpResult = avatarId(6520);
+  obj4.headers = avatarId(6584).buildHeadersForMd5({ [avatar(7324).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 });
+  let tmpResult = avatarId(6584);
   return saveProfileAndAccountRequest(user, obj4).then((result) => {
     DispatcherDefault.dispatch({ type: "USER_PROFILE_SETTINGS_SUBMIT_SUCCESS" });
     let tmp4 = null == avatar;

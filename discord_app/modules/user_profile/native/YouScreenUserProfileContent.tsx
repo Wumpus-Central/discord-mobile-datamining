@@ -1,44 +1,42 @@
-// === Module 19688: YouScreenUserProfileContent ===
+// === Module 19757: YouScreenUserProfileContent ===
 
-// Module 19688 (YouScreenUserProfileContent)
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8773 */;
-import UserProfileAvatarDefault from "UserProfileAvatar" /* 8788 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9608 */;
-import Tracking from "Tracking" /* 9619 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12713 */;
-import BadgeManagementExperiment from "BadgeManagementExperiment" /* 13727 */;
-import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 14532 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14541 */;
-import useCanOpenBadgeDirectoryFromProfile from "useCanOpenBadgeDirectoryFromProfile" /* 14547 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14552 */;
-import UserProfileActivityDefault from "UserProfileActivity" /* 15477 */;
-import UserProfileNoteDefault from "UserProfileNote" /* 15536 */;
-import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 15547 */;
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15548 */;
-import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 15550 */;
-import BadgeDirectoryNuxCoachmarkDefault from "BadgeDirectoryNuxCoachmark" /* 15551 */;
-import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15567 */;
-import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15603 */;
-import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 15619 */;
-import UserProfileConnections from "UserProfileConnections" /* 15622 */;
-import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15627 */;
-import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15633 */;
-import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15642 */;
-import BalanceWidgetMenu from "BalanceWidgetMenu" /* 17571 */;
-import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18726 */;
-import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19696 */;
-import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19697 */;
-import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19698 */;
-import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19699 */;
-import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19702 */;
-import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19704 */;
+// Module 19757 (YouScreenUserProfileContent)
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
+import UserProfileAvatarDefault from "UserProfileAvatar" /* 8851 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9671 */;
+import Tracking from "Tracking" /* 9682 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12780 */;
+import getRandomCustomStatusPromptDefault from "getRandomCustomStatusPrompt" /* 14600 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14609 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14619 */;
+import UserProfileActivityDefault from "UserProfileActivity" /* 15547 */;
+import UserProfileNoteDefault from "UserProfileNote" /* 15606 */;
+import useBadgeDirectoryNuxCoachmarkVariant from "useBadgeDirectoryNuxCoachmarkVariant" /* 15617 */;
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15618 */;
+import useBadgeDirectoryNuxEntryPoint from "useBadgeDirectoryNuxEntryPoint" /* 15620 */;
+import BadgeDirectoryNuxCoachmarkDefault from "BadgeDirectoryNuxCoachmark" /* 15621 */;
+import UserProfileWidgetsBoardTabDefault from "UserProfileWidgetsBoardTab" /* 15637 */;
+import UserProfileActivityTabDefault from "UserProfileActivityTab" /* 15672 */;
+import UserProfileDismissibleUpsellsDefault from "UserProfileDismissibleUpsells" /* 15688 */;
+import UserProfileConnections from "UserProfileConnections" /* 15691 */;
+import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 15696 */;
+import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15702 */;
+import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15711 */;
+import BalanceWidgetMenu from "BalanceWidgetMenu" /* 17634 */;
+import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18792 */;
+import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19765 */;
+import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19766 */;
+import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19767 */;
+import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19768 */;
+import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19771 */;
+import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19773 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
 
 const UserProfileWishlistGridDefault = UserProfileWishlistGrid;
 const BalanceWidgetMenuDefault = BalanceWidgetMenu;
@@ -143,128 +141,122 @@ function YouScreenPrimaryInfoSection(arg0) {
   ({ orbWalletEntryRowRef, isMainTabActive, navigateToProfileCustomization, initialEditingTab } = arg0);
   const id = primaryInfoProps.user.id;
   const tmp3 = UserProfileSharedStylesDefault();
-  const isBadgeManagementEnabled = BadgeManagementExperiment.useIsBadgeManagementEnabled({ location: "YouScreenUserProfileContent" });
-  const tmp6 = useOwnsAnyBadgeDefault();
-  const tmp7 = useIsNitroBadgeAutoUnhiddenDefault();
-  const badgeDirectoryNuxCoachmarkVariant = useBadgeDirectoryNuxCoachmarkVariant.useBadgeDirectoryNuxCoachmarkVariant({ userId: id, enabled: true, location: "YouScreenUserProfileContent" });
-  const canOpenBadgeDirectoryFromProfile = useCanOpenBadgeDirectoryFromProfile.useCanOpenBadgeDirectoryFromProfile({ location: "YouScreenUserProfileContent" });
-  const tmp10 = badgeDirectoryNuxCoachmarkVariant.isPending || useBadgeDirectoryNuxPopoverVariant.useBadgeDirectoryNuxPopoverState({ currentUserId: id, enabled: isBadgeManagementEnabled, fetchCatalog: !canOpenBadgeDirectoryFromProfile }).isPending;
-  const obj5 = { currentUserId: id, enabled: isBadgeManagementEnabled, fetchCatalog: !canOpenBadgeDirectoryFromProfile };
+  const tmp4 = useOwnsAnyBadgeDefault();
+  const tmp5 = useIsNitroBadgeAutoUnhiddenDefault();
+  const badgeDirectoryNuxCoachmarkVariant = useBadgeDirectoryNuxCoachmarkVariant.useBadgeDirectoryNuxCoachmarkVariant({ userId: id, enabled: true });
+  const tmp8 = badgeDirectoryNuxCoachmarkVariant.isPending || useBadgeDirectoryNuxPopoverVariant.useBadgeDirectoryNuxPopoverState({ currentUserId: id, fetchCatalog: false }).isPending;
   const customTypingIndicatorConfig = CustomTypingIndicatorExperiment.useCustomTypingIndicatorConfig("YouScreenUserProfileContent");
   ({ canSet, entryPoint } = customTypingIndicatorConfig);
-  const tmp12 = useIsContentShown(dismissible_content.DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS);
-  const tmp4Result = CustomTypingIndicatorExperiment;
+  const tmp10 = useIsContentShown(dismissible_content.DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS);
+  const tmp6Result = CustomTypingIndicatorExperiment;
   const isOrbWalletEntryRowShown = BalanceWidgetMenu.useIsOrbWalletEntryRowShown();
-  const tmp4Result5 = BalanceWidgetMenu;
-  let tmp14 = isProfileLoaded;
+  const tmp6Result5 = BalanceWidgetMenu;
+  let tmp12 = isProfileLoaded;
   if (isProfileLoaded) {
-    tmp14 = tmp7;
+    tmp12 = tmp5;
   }
   items = [];
-  if (tmp14) {
+  if (tmp12) {
     items.push(dismissible_content.DismissibleContent.NITRO_BADGE_UNHIDDEN_NOTICE);
   }
-  let tmp16 = !isProfileLoaded;
+  let tmp14 = !isProfileLoaded;
   if (isProfileLoaded) {
-    tmp16 = tmp12;
+    tmp14 = tmp10;
   }
-  if (!tmp16) {
-    tmp16 = tmp10;
+  if (!tmp14) {
+    tmp14 = tmp8;
   }
-  if (!tmp16) {
+  if (!tmp14) {
     items.push(dismissible_content.DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_PROFILE_COACHMARK);
   }
-  let tmp18 = isProfileLoaded;
+  let tmp16 = isProfileLoaded;
   if (isProfileLoaded) {
-    tmp18 = null != badgeDirectoryNuxCoachmarkVariant.variantProps;
+    tmp16 = null != badgeDirectoryNuxCoachmarkVariant.variantProps;
   }
-  if (tmp18) {
+  if (tmp16) {
     items.push(dismissible_content.DismissibleContent.BADGE_DIRECTORY_NUX_POPOVER);
+  }
+  let tmp19 = isProfileLoaded;
+  if (isProfileLoaded) {
+    tmp19 = tmp4;
+  }
+  if (tmp19) {
+    tmp19 = !tmp8;
+  }
+  if (tmp19) {
+    items.push(dismissible_content.DismissibleContent.BADGE_CUSTOMIZATION_COACHMARK);
   }
   let tmp21 = isProfileLoaded;
   if (isProfileLoaded) {
-    tmp21 = isBadgeManagementEnabled;
+    tmp21 = canSet;
   }
   if (tmp21) {
-    tmp21 = tmp6;
+    tmp21 = "profile" === entryPoint;
   }
   if (tmp21) {
     tmp21 = !tmp10;
   }
   if (tmp21) {
-    items.push(dismissible_content.DismissibleContent.BADGE_CUSTOMIZATION_COACHMARK);
+    tmp21 = !tmp8;
+  }
+  if (tmp21) {
+    items.push(dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_PROFILE_COACHMARK);
   }
   let tmp23 = isProfileLoaded;
   if (isProfileLoaded) {
-    tmp23 = canSet;
+    tmp23 = isOrbWalletEntryRowShown;
   }
   if (tmp23) {
-    tmp23 = "profile" === entryPoint;
+    tmp23 = !tmp8;
   }
   if (tmp23) {
-    tmp23 = !tmp12;
-  }
-  if (tmp23) {
-    tmp23 = !tmp10;
-  }
-  if (tmp23) {
-    items.push(dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_PROFILE_COACHMARK);
-  }
-  let tmp25 = isProfileLoaded;
-  if (isProfileLoaded) {
-    tmp25 = isOrbWalletEntryRowShown;
-  }
-  if (tmp25) {
-    tmp25 = !tmp10;
-  }
-  if (tmp25) {
     items.push(dismissible_content.DismissibleContent.ORB_WALLET_PROFILE_INTRODUCTION_COACHMARK);
   }
-  const tmp4Result6 = BalanceWidgetMenu;
-  const tmp4Result7 = useSelectedDismissibleContent;
-  [tmp28, tmp29] = useSelectedDismissibleContent.useSelectedDismissibleContent(items);
-  const tmp30 = tmp28 === dismissible_content.DismissibleContent.BADGE_DIRECTORY_NUX_POPOVER;
-  const tmp27 = _slicedToArray(useSelectedDismissibleContent.useSelectedDismissibleContent(items), 2);
-  const badgeDirectoryNuxEntryPoint = useBadgeDirectoryNuxEntryPoint.useBadgeDirectoryNuxEntryPoint(tmp30, tmp29);
+  const tmp6Result6 = BalanceWidgetMenu;
+  const tmp6Result7 = useSelectedDismissibleContent;
+  [tmp26, tmp27] = useSelectedDismissibleContent.useSelectedDismissibleContent(items);
+  const tmp28 = tmp26 === dismissible_content.DismissibleContent.BADGE_DIRECTORY_NUX_POPOVER;
+  const tmp25 = _slicedToArray(useSelectedDismissibleContent.useSelectedDismissibleContent(items), 2);
+  const badgeDirectoryNuxEntryPoint = useBadgeDirectoryNuxEntryPoint.useBadgeDirectoryNuxEntryPoint(tmp28, tmp27);
   const entryPointRef = badgeDirectoryNuxEntryPoint.entryPointRef;
-  const obj6 = { style: null, children: null };
+  const obj3 = { style: null, children: null };
   const items1 = [, ];
   ({ primaryInfo: arr2[0], profileContent: arr2[1] } = tmp3);
-  obj6.style = items1;
-  const obj7 = {};
-  const tmp4Result8 = useBadgeDirectoryNuxEntryPoint;
+  obj3.style = items1;
+  const obj4 = {};
+  const tmp6Result8 = useBadgeDirectoryNuxEntryPoint;
   const merged = Object.assign(primaryInfoProps);
-  obj7.badgeDirectoryEntryPointRef = entryPointRef;
-  obj7.onOpenBadgeDirectory = badgeDirectoryNuxEntryPoint.onOpenBadgeDirectory;
-  const items2 = [state(UserProfilePrimaryInfoDefault, obj7), , , , ];
-  const obj8 = { targetRef: entryPointRef, visible: null, markAsDismissed: null };
+  obj4.badgeDirectoryEntryPointRef = entryPointRef;
+  obj4.onOpenBadgeDirectory = badgeDirectoryNuxEntryPoint.onOpenBadgeDirectory;
+  const items2 = [state(UserProfilePrimaryInfoDefault, obj4), , , , ];
+  const obj5 = { targetRef: entryPointRef, visible: null, markAsDismissed: null };
   const tmpResult = UserProfilePrimaryInfoDefault;
-  obj8.visible = tmp28 === dismissible_content.DismissibleContent.NITRO_BADGE_UNHIDDEN_NOTICE;
-  obj8.markAsDismissed = tmp29;
-  items2[1] = state(NitroBadgeUnhiddenCoachmarkDefault, obj8);
-  let tmp34Result = null != badgeDirectoryNuxCoachmarkVariant.variantProps;
-  if (tmp34Result) {
-    const obj9 = { targetRef: entryPointRef, userId: id, variantProps: badgeDirectoryNuxCoachmarkVariant.variantProps, visible: tmp30, markAsDismissed: tmp29 };
-    tmp34Result = state(BadgeDirectoryNuxCoachmarkDefault, obj9);
+  obj5.visible = tmp26 === dismissible_content.DismissibleContent.NITRO_BADGE_UNHIDDEN_NOTICE;
+  obj5.markAsDismissed = tmp27;
+  items2[1] = state(NitroBadgeUnhiddenCoachmarkDefault, obj5);
+  let tmp32Result = null != badgeDirectoryNuxCoachmarkVariant.variantProps;
+  if (tmp32Result) {
+    const obj6 = { targetRef: entryPointRef, userId: id, variantProps: badgeDirectoryNuxCoachmarkVariant.variantProps, visible: tmp28, markAsDismissed: tmp27 };
+    tmp32Result = state(BadgeDirectoryNuxCoachmarkDefault, obj6);
   }
-  items2[2] = tmp34Result;
-  items2[3] = state(EditSection, { navigateToProfileCustomization, initialEditingTab, isProfileLoaded, visibleContent: tmp28, markAsDismissed: tmp29 });
-  const obj10 = { targetRef: orbWalletEntryRowRef, visible: null, markAsDismissed: null, onSeeChallenges: null };
+  items2[2] = tmp32Result;
+  items2[3] = state(EditSection, { navigateToProfileCustomization, initialEditingTab, isProfileLoaded, visibleContent: tmp26, markAsDismissed: tmp27 });
+  const obj7 = { targetRef: orbWalletEntryRowRef, visible: null, markAsDismissed: null, onSeeChallenges: null };
   const tmpResult3 = NitroBadgeUnhiddenCoachmarkDefault;
   const tmpResult4 = OrbWalletProfileIntroductionCoachmarkDefault;
-  obj10.visible = tmp28 === dismissible_content.DismissibleContent.ORB_WALLET_PROFILE_INTRODUCTION_COACHMARK && isMainTabActive;
-  obj10.markAsDismissed = tmp29;
-  obj10.onSeeChallenges = tmp4Result6.useOpenOrbWalletFromYouScreen().openOrbWallet;
-  items2[4] = state(tmpResult4, obj10);
-  obj6.children = items2;
-  return colors(View, obj6);
+  obj7.visible = tmp26 === dismissible_content.DismissibleContent.ORB_WALLET_PROFILE_INTRODUCTION_COACHMARK && isMainTabActive;
+  obj7.markAsDismissed = tmp27;
+  obj7.onSeeChallenges = tmp6Result6.useOpenOrbWalletFromYouScreen().openOrbWallet;
+  items2[4] = state(tmpResult4, obj7);
+  obj3.children = items2;
+  return colors(View, obj3);
 }
 const View = fn(17).View;
-const useIsContentShown = fn(4995).useIsContentShown;
-const UserProfileSections = fn(8677).UserProfileSections;
-let UserProfileThemeTypes = fn(7620).UserProfileThemeTypes;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
-let closure_12 = fn(16351).UserProfileEditAutoFocusElement;
+const useIsContentShown = fn(5059).useIsContentShown;
+const UserProfileSections = fn(8741).UserProfileSections;
+let UserProfileThemeTypes = fn(7685).UserProfileThemeTypes;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
+let closure_12 = fn(16419).UserProfileEditAutoFocusElement;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 const size = fn(2);
@@ -293,27 +285,27 @@ export default function YouScreenUserProfileContent(user) {
   let segmentedControlState;
   const tmp3 = navigateToFriends(navigateToPremium[15])();
   closure_5 = tmp3;
-  const navigation = user(navigateToPremium[44]).useNavigation();
-  let obj = user(navigateToPremium[44]);
+  const navigation = user(navigateToPremium[42]).useNavigation();
+  let obj = user(navigateToPremium[42]);
   const trackUserProfileAction = user(navigateToPremium[20]).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const tmp6 = navigateToFriends(navigateToPremium[45])(user.id);
+  const tmp6 = navigateToFriends(navigateToPremium[43])(user.id);
   const displayProfile = tmp6;
   let obj2 = user(navigateToPremium[20]);
-  const customStatusActivity = user(navigateToPremium[46]).useCustomStatusActivity();
-  let obj3 = user(navigateToPremium[46]);
-  let tmp8 = navigateToFriends(navigateToPremium[47])(tmp6);
+  const customStatusActivity = user(navigateToPremium[44]).useCustomStatusActivity();
+  let obj3 = user(navigateToPremium[44]);
+  let tmp8 = navigateToFriends(navigateToPremium[45])(tmp6);
   let items1 = [trackUserProfileAction];
-  const stateFromStores = user(navigateToPremium[48]).useStateFromStores(items1, () => trackUserProfileAction.getStatus());
-  const tmp10 = navigateToFriends(navigateToPremium[49])({ user, displayProfile: tmp6 });
+  const stateFromStores = user(navigateToPremium[46]).useStateFromStores(items1, () => trackUserProfileAction.getStatus());
+  const tmp10 = navigateToFriends(navigateToPremium[47])({ user, displayProfile: tmp6 });
   const primaryColor = tmp10.primaryColor;
   UserProfileThemeTypes = tmp11;
   ({ theme, secondaryColor } = tmp10);
-  let obj4 = user(navigateToPremium[48]);
-  const userProfileColors = user(navigateToPremium[50]).useUserProfileColors({ theme, primaryColor, secondaryColor });
+  let obj4 = user(navigateToPremium[46]);
+  const userProfileColors = user(navigateToPremium[48]).useUserProfileColors({ theme, primaryColor, secondaryColor });
   const containerBackground = userProfileColors.containerBackground;
   const containerBorderColor = userProfileColors.containerBorderColor;
   ({ avatarBackground, statusBackground } = userProfileColors);
-  let obj5 = user(navigateToPremium[50]);
+  let obj5 = user(navigateToPremium[48]);
   const ref2 = initialTab.useRef(null);
   let items2 = [trackUserProfileAction];
   const callback = initialTab.useCallback(() => {
@@ -321,21 +313,21 @@ export default function YouScreenUserProfileContent(user) {
     const result = showYouAccountActionSheet.showYouAccountActionSheet();
   }, items2);
   const ref1 = initialTab.useRef(null);
-  const enabled = user(navigateToPremium[51]).useVirtualCurrencyMobileEnabled().enabled;
-  const obj7 = user(navigateToPremium[51]);
+  const enabled = user(navigateToPremium[49]).useVirtualCurrencyMobileEnabled().enabled;
+  const obj7 = user(navigateToPremium[49]);
   [obj8, tmp17] = navigateToShop(initialTab.useState(null), 2);
   c15 = tmp17;
   const tmp16 = navigateToShop(initialTab.useState(null), 2);
-  const shouldShowExpiringTrialOfferCard = user(navigateToPremium[52]).useShouldShowExpiringTrialOfferCard();
-  const obj9 = user(navigateToPremium[52]);
+  const shouldShowExpiringTrialOfferCard = user(navigateToPremium[50]).useShouldShowExpiringTrialOfferCard();
+  const obj9 = user(navigateToPremium[50]);
   const items3 = [displayProfile];
-  const stateFromStores1 = user(navigateToPremium[48]).useStateFromStores(items3, () => UserProfileStore.getFirstWishlistId(user.id));
-  const obj10 = user(navigateToPremium[48]);
-  let tmp20 = user(navigateToPremium[53]).useDisplayableBoardWidgets(user.id).length > 0;
-  const obj11 = user(navigateToPremium[53]);
-  const canConjureCustomWidget = user(navigateToPremium[54]).useCanConjureCustomWidget("YouScreenUserProfileContent");
-  const obj12 = user(navigateToPremium[54]);
-  let isMobileWidgetEditingEnabled = user(navigateToPremium[55]).useIsMobileWidgetEditingEnabled("YouScreenUserProfileContent");
+  const stateFromStores1 = user(navigateToPremium[46]).useStateFromStores(items3, () => UserProfileStore.getFirstWishlistId(user.id));
+  const obj10 = user(navigateToPremium[46]);
+  let tmp20 = user(navigateToPremium[51]).useDisplayableBoardWidgets(user.id).length > 0;
+  const obj11 = user(navigateToPremium[51]);
+  const canConjureCustomWidget = user(navigateToPremium[52]).useCanConjureCustomWidget("YouScreenUserProfileContent");
+  const obj12 = user(navigateToPremium[52]);
+  let isMobileWidgetEditingEnabled = user(navigateToPremium[53]).useIsMobileWidgetEditingEnabled("YouScreenUserProfileContent");
   if (!tmp20) {
     tmp20 = canConjureCustomWidget;
   }
@@ -343,8 +335,8 @@ export default function YouScreenUserProfileContent(user) {
     tmp20 = isMobileWidgetEditingEnabled;
   }
   isMobileWidgetEditingEnabled = tmp20;
-  const obj13 = user(navigateToPremium[55]);
-  const profileTabIndices = user(navigateToPremium[56]).useProfileTabIndices(tmp20, true, true);
+  const obj13 = user(navigateToPremium[53]);
+  const profileTabIndices = user(navigateToPremium[54]).useProfileTabIndices(tmp20, true, true);
   ({ boardTabIndex, activityTabIndex, wishlistTabIndex } = profileTabIndices);
   MAIN = initialTab;
   if (null != initialTab) {
@@ -353,9 +345,9 @@ export default function YouScreenUserProfileContent(user) {
     if (tmp4Result7.getProfileTabSectionIndex(initialTab, obj14) < 0) {
       MAIN = customStatusActivity.MAIN;
     }
-    tmp4Result7 = tmp4(tmp2[56]);
+    tmp4Result7 = tmp4(tmp2[54]);
   }
-  const tmp25 = navigateToFriends(navigateToPremium[57])();
+  const tmp25 = navigateToFriends(navigateToPremium[55])();
   const width = tmp25.width;
   num = 0;
   ({ ref, onLayout } = tmp25);
@@ -371,8 +363,8 @@ export default function YouScreenUserProfileContent(user) {
     }
     const obj = { action: "PRESS_SECTION", section };
   }, items4);
-  let tmp4Result = user(navigateToPremium[56]);
-  const profileSectionTabs = user(navigateToPremium[56]).useProfileSectionTabs({ initialUserProfileSection: MAIN, wishlistTabIndex, boardTabIndex, activityTabIndex, onTabChange: callback1 });
+  let tmp4Result = user(navigateToPremium[54]);
+  const profileSectionTabs = user(navigateToPremium[54]).useProfileSectionTabs({ initialUserProfileSection: MAIN, wishlistTabIndex, boardTabIndex, activityTabIndex, onTabChange: callback1 });
   activeProfileTabSection = profileSectionTabs.activeProfileTabSection;
   setActiveProfileTabSection = profileSectionTabs.setActiveProfileTabSection;
   restoreActiveIndex = profileSectionTabs.restoreActiveIndex;
@@ -487,11 +479,11 @@ export default function YouScreenUserProfileContent(user) {
     items.push(obj6);
     return items;
   }, items9);
-  const tmp4Result8 = user(navigateToPremium[56]);
-  const measuredTabItems = user(navigateToPremium[69]).useMeasuredTabItems(memo);
+  const tmp4Result8 = user(navigateToPremium[54]);
+  const measuredTabItems = user(navigateToPremium[67]).useMeasuredTabItems(memo);
   ({ items, pageHeights } = measuredTabItems);
-  const tmp4Result9 = user(navigateToPremium[69]);
-  const tmp4Result10 = user(navigateToPremium[70]);
+  const tmp4Result9 = user(navigateToPremium[67]);
+  const tmp4Result10 = user(navigateToPremium[68]);
   segmentedControlState = tmp4Result10.useSegmentedControlState({ pageWidth: num, defaultIndex: activeProfileTabSectionIndex, itemSpacing: navigateToFriends(navigateToPremium[19]).space.PX_24, items, onPageChange: handleTabChange });
   const items10 = [segmentedControlState, restoreActiveIndex];
   const layoutEffect = obj6.useLayoutEffect(() => {
@@ -499,7 +491,7 @@ export default function YouScreenUserProfileContent(user) {
   }, items10);
   const obj15 = { pageWidth: num, defaultIndex: activeProfileTabSectionIndex, itemSpacing: navigateToFriends(navigateToPremium[19]).space.PX_24, items, onPageChange: handleTabChange };
   const items11 = [MAIN, activeProfileTabSection, navigation, setActiveProfileTabSection];
-  const focusEffect = user(navigateToPremium[44]).useFocusEffect(obj6.useCallback(() => {
+  const focusEffect = user(navigateToPremium[42]).useFocusEffect(obj6.useCallback(() => {
     let tmp2 = undefined !== MAIN;
     if (tmp2) {
       tmp2 = tmp !== activeProfileTabSection;
@@ -537,7 +529,7 @@ export default function YouScreenUserProfileContent(user) {
   const items14 = [, ];
   ({ customStatusBubble: arr14[0], customStatusBubbleInset: arr14[1] } = tmp3);
   obj19.style = items14;
-  items13[1] = ref2(navigateToFriends(navigateToPremium[73]), obj19);
+  items13[1] = ref2(navigateToFriends(navigateToPremium[71]), obj19);
   let isLoaded;
   if (tmp6 != null) {
     isLoaded = tmp6.isLoaded;
@@ -556,9 +548,9 @@ export default function YouScreenUserProfileContent(user) {
   const obj22 = { status: null };
   const obj18 = { user, backgroundColor: avatarBackground, statusStyle: { backgroundColor: statusBackground }, animate: flag };
   const tmp44 = num;
-  const tmp4Result11 = user(navigateToPremium[44]);
-  obj22.status = user(navigateToPremium[74]).getStatusLabel(stateFromStores);
-  const tmp4Result12 = user(navigateToPremium[74]);
+  const tmp4Result11 = user(navigateToPremium[42]);
+  obj22.status = user(navigateToPremium[72]).getStatusLabel(stateFromStores);
+  const tmp4Result12 = user(navigateToPremium[72]);
   let intl2 = tmp4(tmp2[26]).intl;
   obj21.displayNameAccessibilityHint = "" + intl.formatToPlainString(user(navigateToPremium[26]).t["er+FRD"], obj22) + ", " + intl2.string(user(navigateToPremium[26]).t.C6COaT);
   obj21.themeType = UserProfileThemeTypes.YOU_SCREEN;
@@ -573,12 +565,12 @@ export default function YouScreenUserProfileContent(user) {
   }
   const obj26 = { zIndex: 1, children: null };
   obj25.variant = str;
-  obj24.children = ref2(user(navigateToPremium[75]).Tabs, obj25);
-  const items15 = [ref2(closure_5, obj24), ref2(navigateToFriends(navigateToPremium[69]), { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef })];
+  obj24.children = ref2(user(navigateToPremium[73]).Tabs, obj25);
+  const items15 = [ref2(closure_5, obj24), ref2(navigateToFriends(navigateToPremium[67]), { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef })];
   obj23.children = items15;
   items13[3] = c15(closure_5, obj23);
   obj17.children = items13;
   obj26.children = c15(closure_5, obj17);
-  obj16.children = ref2(user(navigateToPremium[72]).LayerScope, obj26);
-  return ref2(navigateToFriends(navigateToPremium[71]).View, obj16);
+  obj16.children = ref2(user(navigateToPremium[70]).LayerScope, obj26);
+  return ref2(navigateToFriends(navigateToPremium[69]).View, obj16);
 };

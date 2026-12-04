@@ -1,10 +1,10 @@
-// === Module 13084: SearchFetcher ===
+// === Module 13151: SearchFetcher ===
 
-// Module 13084 (SearchFetcher)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef1491 from "module_1491" /* 1491 */;
+// Module 13151 (SearchFetcher)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef1492 from "module_1492" /* 1492 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -192,7 +192,7 @@ prototype2["makeRequest"] = function makeRequest(rejectWithError) {
   value = null;
   if (null != endpoint) {
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: endpoint, query: _modDef1491.stringify(this.query), oldFormErrors: true, rejectWithError: rejectWithError.rejectWithError };
+    const request = { url: endpoint, query: _modDef1492.stringify(this.query), oldFormErrors: true, rejectWithError: rejectWithError.rejectWithError };
     value = HTTP.get(request);
   }
   return value;

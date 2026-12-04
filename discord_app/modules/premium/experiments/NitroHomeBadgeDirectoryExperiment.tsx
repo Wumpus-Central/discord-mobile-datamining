@@ -1,7 +1,7 @@
-// === Module 13726: NitroHomeBadgeDirectoryExperiment ===
+// === Module 13792: NitroHomeBadgeDirectoryExperiment ===
 
-// Module 13726 (NitroHomeBadgeDirectoryExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 13792 (NitroHomeBadgeDirectoryExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-10-nitro-home-badge-directory", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,9 +1,9 @@
-// === Module 11616: useLaunchPadType ===
+// === Module 11683: useLaunchPadType ===
 
-// Module 11616 (useLaunchPadType)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11615 */;
+// Module 11683 (useLaunchPadType)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11682 */;
 import size from "module_2" /* 2 */;
 
 const LaunchPadTypes = LaunchPadConstants.LaunchPadTypes;

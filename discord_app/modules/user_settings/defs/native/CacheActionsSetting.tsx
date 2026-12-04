@@ -1,27 +1,27 @@
-// === Module 17432: CacheActionsSetting ===
+// === Module 17495: CacheActionsSetting ===
 
-// Module 17432 (CacheActionsSetting)
+// Module 17495 (CacheActionsSetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5883 */;
-import BrowserManager from "BrowserManager" /* 5890 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6605 */;
-import TableRow from "TableRow" /* 6759 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
-import ActionSheet from "ActionSheet" /* 7610 */;
-import FileIcon from "FileIcon" /* 10735 */;
-import FileUpIcon from "FileUpIcon" /* 12174 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17433 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 17434 */;
-import CacheActionCreators from "CacheActionCreators" /* 17437 */;
-import FileWarningIcon from "FileWarningIcon" /* 17438 */;
+import util from "util" /* 1113 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
+import BrowserManager from "BrowserManager" /* 5954 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
+import TableRow from "TableRow" /* 6824 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
+import ActionSheet from "ActionSheet" /* 7675 */;
+import FileIcon from "FileIcon" /* 10801 */;
+import FileUpIcon from "FileUpIcon" /* 12241 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17496 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 17497 */;
+import CacheActionCreators from "CacheActionCreators" /* 17500 */;
+import FileWarningIcon from "FileWarningIcon" /* 17501 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 
 const CacheActionsDiskUsageSectionDefault = CacheActionsDiskUsageSection;
 
@@ -193,14 +193,14 @@ const useState = fn(19).useState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 CacheActionsActionSheet = "CacheActionsActionSheet";
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const pressable = SettingBuilders.createPressable({
   useTitle: function useCacheActionsTitle() {
     const intl = util.intl;
     return intl.string(util.t.ZVZVwR);
   },
   parent: null,
-  IconComponent: fn(17438).FileWarningIcon,
+  IconComponent: fn(17501).FileWarningIcon,
   onPress: function handleCacheActionsPress() {
     ActionSheetActionCreatorsDefault.openLazy(Promise.resolve({ default: CacheActionsActionSheet }), CacheActionsActionSheet);
   },

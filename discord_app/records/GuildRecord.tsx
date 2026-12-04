@@ -1,11 +1,11 @@
-// === Module 5021: GuildRecord ===
+// === Module 5085: GuildRecord ===
 
-// Module 5021 (GuildRecord)
+// Module 5085 (GuildRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import ServerNSFWLevelExperiment from "ServerNSFWLevelExperiment" /* 5022 */;
-import PlainRecord from "PlainRecord" /* 5018 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import ServerNSFWLevelExperiment from "ServerNSFWLevelExperiment" /* 5086 */;
+import PlainRecord from "PlainRecord" /* 5082 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

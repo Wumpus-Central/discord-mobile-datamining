@@ -1,18 +1,18 @@
-// === Module 20441: BlockedUserInGdmActionSheet ===
+// === Module 20513: BlockedUserInGdmActionSheet ===
 
-// Module 20441 (BlockedUserInGdmActionSheet)
+// Module 20513 (BlockedUserInGdmActionSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import TableRow from "TableRow" /* 6759 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20442 */;
+import util from "util" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import TableRow from "TableRow" /* 6824 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20514 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function getUserCalloutRowText(arg0) {
@@ -77,22 +77,22 @@ function UserCalloutAvatars(userIds) {
   items = [UserStore];
   const items1 = [userIds];
   const stateFromStoresArray = userIds(504).useStateFromStoresArray(items, () => userIds.map((item) => user.getUser(item)), items1);
-  let found = stateFromStoresArray.filter(userIds(1256).isNotNullish);
+  let found = stateFromStoresArray.filter(userIds(1257).isNotNullish);
   if (1 === userIds.length) {
     if (null != UserStore.getUser(userIds[0])) {
       const obj3 = { user: null, guildId: null, size: null, "aria-hidden": true };
       found = found[0];
       obj3.user = found;
       obj3.guildId = userIds.guildId;
-      REFRESH_MEDIUM_32 = tmp(1187).AvatarSizes.REFRESH_MEDIUM_32;
+      REFRESH_MEDIUM_32 = tmp(1188).AvatarSizes.REFRESH_MEDIUM_32;
       obj3.size = REFRESH_MEDIUM_32;
-      let tmp6 = closure_10(tmp(1187).Avatar, obj3);
+      let tmp6 = closure_10(tmp(1188).Avatar, obj3);
     } else {
-      tmp6 = closure_10(tmp(12156).UserIcon, {});
+      tmp6 = closure_10(tmp(12223).UserIcon, {});
     }
   } else {
-    const obj4 = { users: found, size: tmp(1187).AvatarSizes.REFRESH_MEDIUM_32 };
-    return closure_10(tmp(9914).FacepileGroupDMAvatar, obj4);
+    const obj4 = { users: found, size: tmp(1188).AvatarSizes.REFRESH_MEDIUM_32 };
+    return closure_10(tmp(9977).FacepileGroupDMAvatar, obj4);
   }
   const obj = userIds(504);
 }
@@ -134,12 +134,12 @@ function BlockedUserInGDMDescription(arg0) {
   }
 }
 const View = fn(17).View;
-const SharedSpaceWarningConstants = fn(15395);
+const SharedSpaceWarningConstants = fn(15465);
 ({ BlockWarningEngagements: metroImportDefault, GdmWarningMedium: closure_8 } = SharedSpaceWarningConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, textAlign: "center" }, headerImage: { alignSelf: "center", width: 73, height: 86 }, title: { textAlign: "center", alignSelf: "center" }, description: { textAlign: "center", alignSelf: "center" }, tableGroup: null, buttons: null, icon: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, textAlign: "center" };
 obj2.tableGroup = { paddingVertical: nativeDefault.space.PX_24 };

@@ -1,12 +1,12 @@
-// === Module 10594: useConjureRemixDestination ===
+// === Module 10660: useConjureRemixDestination ===
 
-// Module 10594 (useConjureRemixDestination)
-import ConjureUtils from "ConjureUtils" /* 7638 */;
+// Module 10660 (useConjureRemixDestination)
+import ConjureUtils from "ConjureUtils" /* 7703 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
     items = [];
     const flattenedGuildIds = SortedGuildStore.getFlattenedGuildIds();
     while (tmp2 !== undefined) {
-      guild = GuildStore.getGuild(tmp3);
+      let guild = GuildStore.getGuild(tmp3);
       let tmp6 = guild;
       let result = null != guild;
       if (result) {

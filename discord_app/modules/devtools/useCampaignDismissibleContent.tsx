@@ -1,12 +1,12 @@
-// === Module 17584: useCampaignDismissibleContent ===
+// === Module 17647: useCampaignDismissibleContent ===
 
-// Module 17584 (useCampaignDismissibleContent)
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9573 */;
+// Module 17647 (useCampaignDismissibleContent)
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9636 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -156,7 +156,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (dependencyMap !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "raw" }, done: true };
+                        const obj4 = { value: { v: "isArray" }, done: true };
                         return obj4;
                       } else if (next.some((content) => content.content === closure_0)) {
                         c2 = 1;

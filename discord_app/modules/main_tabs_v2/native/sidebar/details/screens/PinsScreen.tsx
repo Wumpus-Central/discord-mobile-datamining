@@ -1,16 +1,16 @@
-// === Module 19768: PinsScreen ===
+// === Module 19837: PinsScreen ===
 
-// Module 19768 (PinsScreen)
+// Module 19837 (PinsScreen)
 import nativeDefault from "native" /* 575 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 19610 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 19679 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = fn;
 const View = fn(17).View;
-const SearchTabs = fn(8998).SearchTabs;
+const SearchTabs = fn(9061).SearchTabs;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_7 = createStyles.createStyles(obj);
 const obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
@@ -18,8 +18,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/screens/PinsScreen.tsx");
 
 export default noop.memo(function PinsScreen() {
-  channelId = channelId(1507).useRoute().params.channelId;
-  const obj = channelId(1507);
+  channelId = channelId(1508).useRoute().params.channelId;
+  const obj = channelId(1508);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => {
     const channel = ChannelStore.getChannel(channelId);
@@ -30,7 +30,7 @@ export default noop.memo(function PinsScreen() {
     return guild_id;
   });
   const obj2 = channelId(504);
-  const channelDetailsSearchContext = channelId(13002).useChannelDetailsSearchContext(channelId, stateFromStores);
+  const channelDetailsSearchContext = channelId(13069).useChannelDetailsSearchContext(channelId, stateFromStores);
   const obj4 = { style: closure_7().container, children: jsx(messages_PinsScreenDefault, { searchContext: channelDetailsSearchContext, isFocused: true, tab: SearchTabs.PINS }) };
   return <View style={closure_7().container}>{jsx(messages_PinsScreenDefault, { searchContext: channelDetailsSearchContext, isFocused: true, tab: SearchTabs.PINS })}</View>;
 });

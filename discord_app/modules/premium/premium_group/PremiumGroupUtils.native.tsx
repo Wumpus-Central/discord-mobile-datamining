@@ -1,18 +1,18 @@
-// === Module 8502: PremiumGroupUtils ===
+// === Module 8567: PremiumGroupUtils ===
 
-// Module 8502 (PremiumGroupUtils)
-import util from "util" /* 1112 */;
-import _modDef3772 from "module_3772" /* 3772 */;
-import UserUtils from "UserUtils" /* 5210 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 8567 (PremiumGroupUtils)
+import util from "util" /* 1113 */;
+import _modDef3786 from "module_3786" /* 3786 */;
+import UserUtils from "UserUtils" /* 5274 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const PremiumGroupConstants = fn(2190);
+const PremiumGroupConstants = fn(2191);
 ({ getPremiumGroupProductName: closure_4, HELP_CENTER_LINK: hasOwnProperty } = PremiumGroupConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/premium_group/PremiumGroupUtils.native.tsx");
-for (const key10025 in require("module_8503")) {
-  arg5[key10025] = require("module_8503")[key10025];
+for (const key10025 in require("module_8568")) {
+  arg5[key10025] = require("module_8568")[key10025];
   continue;
 }
 
@@ -39,13 +39,13 @@ export function getPremiumGroupInviteEmbedText(isSender) {
       const obj2 = { message: null, header: null, body: null };
       const intl4 = util.intl;
       const obj3 = { receiverName: tmp8, premiumGroupProductName: tmp };
-      obj2.message = intl4.format(_modDef3772.MkcFjx, obj3);
+      obj2.message = intl4.format(_modDef3786.MkcFjx, obj3);
       const intl5 = util.intl;
       const obj4 = { premiumGroupProductName: tmp };
-      obj2.header = intl5.formatToPlainString(_modDef3772["5uwv8J"], obj4);
+      obj2.header = intl5.formatToPlainString(_modDef3786["5uwv8J"], obj4);
       const intl6 = util.intl;
       const obj6 = { receiverName: tmp8 };
-      obj2.body = intl6.formatToPlainString(_modDef3772["AmE0B/"], obj6);
+      obj2.body = intl6.formatToPlainString(_modDef3786["AmE0B/"], obj6);
       tmp15 = obj2;
     }
     return tmp15;
@@ -54,12 +54,12 @@ export function getPremiumGroupInviteEmbedText(isSender) {
     const obj7 = { message: null, header: null, body: null };
     const intl = util.intl;
     const obj8 = { senderName: nameFromUserResult1, premiumGroupProductName: tmp, helpCenterLink };
-    obj7.message = intl.format(_modDef3772["51Kv/4"], obj8);
+    obj7.message = intl.format(_modDef3786["51Kv/4"], obj8);
     const intl2 = util.intl;
-    obj7.header = intl2.string(_modDef3772.ssge1y);
+    obj7.header = intl2.string(_modDef3786.ssge1y);
     const intl3 = util.intl;
     const obj9 = { senderName: nameFromUserResult1, premiumGroupProductName: tmp };
-    obj7.body = intl3.formatToPlainString(_modDef3772.tej76V, obj9);
+    obj7.body = intl3.formatToPlainString(_modDef3786.tej76V, obj9);
     return obj7;
   }
 }

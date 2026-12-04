@@ -1,18 +1,18 @@
-// === Module 16159: conjureBackgroundFrameRules ===
+// === Module 16227: conjureBackgroundFrameRules ===
 
-// Module 16159 (conjureBackgroundFrameRules)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7731 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7747 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16075 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import FramesStore from "FramesStore" /* 5349 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16160 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14887 */;
+// Module 16227 (conjureBackgroundFrameRules)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7796 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7812 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16143 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import FramesStore from "FramesStore" /* 5413 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16228 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14957 */;
 
 require = fn;
-const FrameIntent = fn(5350).FrameIntent;
+const FrameIntent = fn(5414).FrameIntent;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFrameRules.tsx");
 

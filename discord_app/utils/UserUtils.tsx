@@ -1,10 +1,10 @@
-// === Module 5210: UserUtils ===
+// === Module 5274: UserUtils ===
 
-// Module 5210 (UserUtils)
+// Module 5274 (UserUtils)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import StreamerModeStore from "StreamerModeStore" /* 5211 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import StreamerModeStore from "StreamerModeStore" /* 5275 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function nameFromUser(primary1) {

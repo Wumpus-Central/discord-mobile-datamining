@@ -1,7 +1,7 @@
-// === Module 16758: BountiesModalTransitionsRefactorExperiment ===
+// === Module 16825: BountiesModalTransitionsRefactorExperiment ===
 
-// Module 16758 (BountiesModalTransitionsRefactorExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16825 (BountiesModalTransitionsRefactorExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-07-bounties-modal-transitions-refactor", kind: "user", defaultConfig: { enabled: false }, variations: null };

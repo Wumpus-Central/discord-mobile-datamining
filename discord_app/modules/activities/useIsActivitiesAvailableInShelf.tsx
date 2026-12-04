@@ -1,7 +1,7 @@
-// === Module 9849: useIsActivitiesAvailableInShelf ===
+// === Module 9912: useIsActivitiesAvailableInShelf ===
 
-// Module 9849 (useIsActivitiesAvailableInShelf)
-import fetchShelf from "fetchShelf" /* 9852 */;
+// Module 9912 (useIsActivitiesAvailableInShelf)
+import fetchShelf from "fetchShelf" /* 9915 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

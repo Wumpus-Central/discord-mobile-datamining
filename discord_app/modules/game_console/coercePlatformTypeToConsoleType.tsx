@@ -1,8 +1,8 @@
-// === Module 14222: coercePlatformTypeToConsoleType ===
+// === Module 14287: coercePlatformTypeToConsoleType ===
 
-// Module 14222 (coercePlatformTypeToConsoleType)
+// Module 14287 (coercePlatformTypeToConsoleType)
 import Constants from "Constants" /* 1071 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7835 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7900 */;
 import size from "module_2" /* 2 */;
 
 const GameConsoleTypes = GameConsoleConstants.GameConsoleTypes;

@@ -1,8 +1,8 @@
-// === Module 9607: AdDecisionUtils ===
+// === Module 9670: AdDecisionUtils ===
 
-// Module 9607 (AdDecisionUtils)
+// Module 9670 (AdDecisionUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
 
 require = fn;
 let result = 6 * DurationsDefault.Millis.HOUR;
@@ -60,7 +60,7 @@ export function getDeliveredPlayable(creative2) {
   }
   return playable;
 }
-export function isAdDecisionValid(fetchedAt) {
+export function isAdDecisionValid(fetchedAt, arg1) {
   let timestamp = arg1;
   if (arg1 === undefined) {
     const _Date = Date;

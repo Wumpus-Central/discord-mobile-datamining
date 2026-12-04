@@ -1,6 +1,6 @@
-// === Module 9639: QuestSharePolicy ===
+// === Module 9702: QuestSharePolicy ===
 
-// Module 9639 (QuestSharePolicy)
+// Module 9702 (QuestSharePolicy)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestSharePolicy.tsx");

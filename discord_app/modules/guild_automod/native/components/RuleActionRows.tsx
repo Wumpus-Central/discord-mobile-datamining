@@ -1,15 +1,15 @@
-// === Module 20528: RuleActionRows ===
+// === Module 20600: RuleActionRows ===
 
-// Module 20528 (RuleActionRows)
+// Module 20600 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import TableRow from "TableRow" /* 6759 */;
-import FormCheckbox from "FormCheckbox" /* 6778 */;
-import getActionInfo from "getActionInfo" /* 20508 */;
+import util from "util" /* 1113 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import TableRow from "TableRow" /* 6824 */;
+import FormCheckbox from "FormCheckbox" /* 6843 */;
+import getActionInfo from "getActionInfo" /* 20580 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
 function RuleActionRow(onPress) {
@@ -54,11 +54,11 @@ function RuleActionRow(onPress) {
     return timestampProducer(TableRow.TableRow, obj2);
   }
 }
-let closure_4 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(12271).AutomodActionType;
+let closure_4 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
+const AutomodActionType = fn(12338).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { subLabel: { marginTop: nativeDefault.space.PX_4 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -67,12 +67,12 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20502).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20574).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };
-    let intl = tmp(1112).intl;
-    obj2.title = intl.string(tmp(1112).t["18TOiQ"]);
+    let intl = tmp(1113).intl;
+    obj2.title = intl.string(tmp(1113).t["18TOiQ"]);
     obj2.children = availableActionTypes.map((actionType) => {
       rule = actionType;
       return closure_1_6(RuleActionRow, {
@@ -175,7 +175,7 @@ export default function RuleActionRows(rule) {
         }
       }, actionType);
     });
-    tmp3 = closure_6(tmp(6850).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(6915).TableRowGroup, obj2);
   }
   return tmp3;
 };

@@ -1,17 +1,17 @@
-// === Module 8457: GuildReportRaidSystemMessage ===
+// === Module 8522: GuildReportRaidSystemMessage ===
 
-// Module 8457 (GuildReportRaidSystemMessage)
-import util from "util" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1415 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8358 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8450 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8451 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 8522 (GuildReportRaidSystemMessage)
+import util from "util" /* 1113 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8423 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8515 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8516 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const size = fn(2);
@@ -24,7 +24,7 @@ export function createGuildReportRaidSystemMessage(roleStyle) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   const tmp3 = resolveMessageContentColorsDefault(theme);
   const messageAuthorWithProcessedColor = useAuthorWithProcessedColor.getMessageAuthorWithProcessedColor(message);
   let automodUsernameColor = GuildAlertModeSystemMessage.resolveAlertModeColors(theme).automodUsernameColor;

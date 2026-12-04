@@ -1,25 +1,25 @@
-// === Module 15310: LocalVoiceStateManager ===
+// === Module 15380: LocalVoiceStateManager ===
 
-// Module 15310 (LocalVoiceStateManager)
-import FlagUtils from "FlagUtils" /* 1406 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5733 */;
-import isClipsEnabled from "isClipsEnabled" /* 15257 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15311 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15313 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5727 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5552 */;
+// Module 15380 (LocalVoiceStateManager)
+import FlagUtils from "FlagUtils" /* 1407 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
+import isClipsEnabled from "isClipsEnabled" /* 15327 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15381 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15383 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5791 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import RTCRegionStore from "RTCRegionStore" /* 5460 */;
-import StateManager from "StateManager" /* 15308 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RTCRegionStore from "RTCRegionStore" /* 5524 */;
+import StateManager from "StateManager" /* 15378 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, VoiceFlags: closure_10 } = Constants);
-const StreamTypes = fn(5729).StreamTypes;
+const StreamTypes = fn(5793).StreamTypes;
 class LocalVoiceStateManager extends tmp3 {
   constructor(arg0) {
     tmp = new LocalVoiceStateManager(new.target);

@@ -1,12 +1,12 @@
-// === Module 12653: useCanDM ===
+// === Module 12720: useCanDM ===
 
-// Module 12653 (useCanDM)
-import UserSettings from "UserSettings" /* 4979 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9710 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
+// Module 12720 (useCanDM)
+import UserSettings from "UserSettings" /* 5043 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9773 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
 
 const require = globalThis.__r;
 

@@ -1,17 +1,17 @@
-// === Module 12732: RefreshChatInputCoachmark ===
+// === Module 12799: RefreshChatInputCoachmark ===
 
-// Module 12732 (RefreshChatInputCoachmark)
-import util from "util" /* 1112 */;
-import OmnibuttonCoachmarkRive from "OmnibuttonCoachmarkRive" /* 5307 */;
-import useCoachmark from "useCoachmark" /* 11303 */;
-import _modDef12733 from "module_12733" /* 12733 */;
+// Module 12799 (RefreshChatInputCoachmark)
+import util from "util" /* 1113 */;
+import OmnibuttonCoachmarkRive from "OmnibuttonCoachmarkRive" /* 5371 */;
+import useCoachmark from "useCoachmark" /* 11370 */;
+import _modDef12800 from "module_12800" /* 12800 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat_input/native/RefreshChatInputCoachmark.tsx");
 
@@ -48,7 +48,7 @@ export function useRefreshChatInputCoachmark(disabled) {
         closure_1_0(constants.USER_DISMISS);
       };
       if (reducedMotion.enabled) {
-        const obj2 = { type: "image", src: _modDef12733, aspectRatio: "16/9" };
+        const obj2 = { type: "image", src: _modDef12800, aspectRatio: "16/9" };
         let obj3 = obj2;
       } else {
         obj3 = { type: "rive", rive: OmnibuttonCoachmarkRive.OmnibuttonCoachmarkRive, aspectRatio: "16/9" };

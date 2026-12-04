@@ -1,8 +1,8 @@
-// === Module 10017: useDiscountedPremiumProductInfo ===
+// === Module 10081: useDiscountedPremiumProductInfo ===
 
-// Module 10017 (useDiscountedPremiumProductInfo)
-import PriceUtils from "PriceUtils" /* 5938 */;
-import ProductIds from "ProductIds" /* 8507 */;
+// Module 10081 (useDiscountedPremiumProductInfo)
+import PriceUtils from "PriceUtils" /* 6002 */;
+import ProductIds from "ProductIds" /* 8572 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

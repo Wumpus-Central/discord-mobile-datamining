@@ -1,6 +1,6 @@
-// === Module 9724: PerformanceAnalyticsActionCreators ===
+// === Module 9787: PerformanceAnalyticsActionCreators ===
 
-// Module 9724 (PerformanceAnalyticsActionCreators)
+// Module 9787 (PerformanceAnalyticsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

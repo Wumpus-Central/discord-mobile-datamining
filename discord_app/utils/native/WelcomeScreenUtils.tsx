@@ -1,18 +1,18 @@
-// === Module 13415: WelcomeScreenUtils ===
+// === Module 13481: WelcomeScreenUtils ===
 
-// Module 13415 (WelcomeScreenUtils)
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13418 */;
+// Module 13481 (WelcomeScreenUtils)
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13484 */;
 import noop from "module_19" /* 19 */;
-import WelcomeScreenStore from "WelcomeScreenStore" /* 13416 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import WelcomeScreenStore from "WelcomeScreenStore" /* 13482 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const NO_WELCOME_SCREEN = fn(13416).NO_WELCOME_SCREEN;
+const NO_WELCOME_SCREEN = fn(13482).NO_WELCOME_SCREEN;
 let closure_8 = { welcomeScreenModalVisible: false, shouldFetchGuildId: "isArray" };
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/native/WelcomeScreenUtils.tsx");
@@ -20,15 +20,15 @@ const result = size.fileFinishedImporting("utils/native/WelcomeScreenUtils.tsx")
 export function useShowWelcomeModal(guildId, channelId) {
   _require = guildId;
   importDefault = channelId;
-  welcomeModalChannelId = require("module_5198").useLocation().welcomeModalChannelId;
+  welcomeModalChannelId = require("module_5262").useLocation().welcomeModalChannelId;
   noop = require("useWelcomeScreenEnabled")(channelId, guildId);
-  let obj = require("module_5198");
+  let obj = require("module_5262");
   items = [GuildStore, shouldFetchGuildId, GuildChannelStore];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     if (closure_3) {
       if (!WelcomeScreenStore.hasSeen(closure_0)) {
         if (welcomeModalChannelId === closure_1) {
-          guild = GuildStore.getGuild(closure_0);
+          const guild = GuildStore.getGuild(closure_0);
           value = WelcomeScreenStore.get(closure_0);
           let tmp5 = null != value;
           const hasErrorResult = WelcomeScreenStore.hasError();
@@ -70,5 +70,5 @@ export function useShowWelcomeModal(guildId, channelId) {
 export function openWelcomeActionSheet(onHide) {
   const guildId = onHide.guildId;
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequireImpl(13419, dependencyMap.paths), "GuildWelcomeActionSheet" + guildId, { guildId, onHide: onHide.onHide });
+  obj.openLazy(asyncRequireImpl(13485, dependencyMap.paths), "GuildWelcomeActionSheet" + guildId, { guildId, onHide: onHide.onHide });
 }

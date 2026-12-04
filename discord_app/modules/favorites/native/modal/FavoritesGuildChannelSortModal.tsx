@@ -1,15 +1,15 @@
-// === Module 18106: FavoritesGuildChannelSortModal ===
+// === Module 18169: FavoritesGuildChannelSortModal ===
 
-// Module 18106 (FavoritesGuildChannelSortModal)
-import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18108 */;
-import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 18109 */;
+// Module 18169 (FavoritesGuildChannelSortModal)
+import util from "util" /* 1113 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18171 */;
+import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 18172 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18107 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18170 */;
 
 require = fn;
-const ALL_CHANNEL_TYPES = fn(5007).ALL_CHANNEL_TYPES;
+const ALL_CHANNEL_TYPES = fn(5071).ALL_CHANNEL_TYPES;
 const FAVORITES = fn(1071).FAVORITES;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -17,13 +17,13 @@ const result = size.fileFinishedImporting("modules/favorites/native/modal/Favori
 
 export default function FavoritesGuildChannelSortModal() {
   const effect = noop.useEffect(() => {
-    guild = GuildSettingsModalChannelsStore.initGuild(guildId);
+    const guild = GuildSettingsModalChannelsStore.initGuild(guildId);
     items = [...closure_1_5];
     GuildSettingsModalChannelsActionCreatorsDefault.startReordering.apply(items);
     return () => {
-      closure_1_1(18108).stopReordering();
-      const obj = closure_1_1(18108);
-      closure_1_1(18108).terminate();
+      closure_1_1(18171).stopReordering();
+      const obj = closure_1_1(18171);
+      closure_1_1(18171).terminate();
     };
   }, []);
   const bottom = useSafeAreaInsetsDefault().bottom;
@@ -34,11 +34,11 @@ export default function FavoritesGuildChannelSortModal() {
     const intl = util.intl;
     obj2.title = intl.string(util.t.OGiMXJ);
     obj2.render = function render() {
-      const obj = { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18105).closeFavoritesGuildChannelSortModal };
-      return jsx(GuildSettingsModalChannelsDefault, { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18105).closeFavoritesGuildChannelSortModal });
+      const obj = { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18168).closeFavoritesGuildChannelSortModal };
+      return jsx(GuildSettingsModalChannelsDefault, { guildId, contentContainerStyle: { paddingBottom: 16 + closure_1_0 }, onDone: bottom(18168).closeFavoritesGuildChannelSortModal });
     };
     obj.FAVORITES_GUILD_CHANNEL_SORT = obj2;
     return obj;
   }, items);
-  return jsx(bottom(7271).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
+  return jsx(bottom(7336).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
 };

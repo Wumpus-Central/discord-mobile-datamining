@@ -1,8 +1,8 @@
-// === Module 5472: ExternalPip ===
+// === Module 5536: ExternalPip ===
 
-// Module 5472 (ExternalPip)
-import getExternalPipTileNativeId from "getExternalPipTileNativeId" /* 5474 */;
-import NativeExternalPipModule from "NativeExternalPipModule" /* 5473 */;
+// Module 5536 (ExternalPip)
+import getExternalPipTileNativeId from "getExternalPipTileNativeId" /* 5538 */;
+import NativeExternalPipModule from "NativeExternalPipModule" /* 5537 */;
 
 require = fn;
 const isSupported = NativeExternalPipModule.getConstants().isSupported;

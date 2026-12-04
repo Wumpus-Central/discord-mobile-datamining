@@ -1,15 +1,15 @@
-// === Module 18643: GuildsBarFolderSettingsModal ===
+// === Module 18709: GuildsBarFolderSettingsModal ===
 
-// Module 18643 (GuildsBarFolderSettingsModal)
-import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5541 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18642 */;
+// Module 18709 (GuildsBarFolderSettingsModal)
+import util from "util" /* 1113 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5605 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18708 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
 
 require = fn;
 function GuildFolderSettingsScene(color) {
@@ -27,29 +27,29 @@ function GuildFolderSettingsScene(color) {
     if (color == null) {
       tmp3 = defaultColor;
     }
-    obj.openLazy(asyncRequireImpl(18645, dependencyMap.paths), "RoleColorPicker", { color: tmp3, defaultColor, onSelect: onColorChange });
+    obj.openLazy(asyncRequireImpl(18711, dependencyMap.paths), "RoleColorPicker", { color: tmp3, defaultColor, onSelect: onColorChange });
   }, items);
   obj2.padding = onColorChange(575).space.PX_16;
-  obj2.paddingBottom = 38 + onColorChange(7255)().insets.bottom;
+  obj2.paddingBottom = 38 + onColorChange(7320)().insets.bottom;
   obj.contentContainerStyle = obj2;
   const obj3 = { spacing: onColorChange(575).space.PX_16, children: null };
   const obj4 = { label: null, placeholder: null, value: null, onChange: null, maxLength: 32, autoFocus: true, clearable: true };
-  const intl = color(1112).intl;
-  obj4.label = intl.string(color(1112).t.tGRbjA);
-  const intl2 = color(1112).intl;
-  obj4.placeholder = intl2.string(color(1112).t.xV9hVh);
+  const intl = color(1113).intl;
+  obj4.label = intl.string(color(1113).t.tGRbjA);
+  const intl2 = color(1113).intl;
+  obj4.placeholder = intl2.string(color(1113).t.xV9hVh);
   obj4.value = name;
   obj4.onChange = onNameChange;
-  const items1 = [closure_10(color(6872).TextInput, obj4), ];
+  const items1 = [closure_10(color(6937).TextInput, obj4), ];
   const obj5 = { label: null, subLabel: null, onPress: null, arrow: true, trailing: null };
-  const intl3 = color(1112).intl;
-  obj5.label = intl3.string(color(1112).t.xpurRF);
+  const intl3 = color(1113).intl;
+  obj5.label = intl3.string(color(1113).t.xpurRF);
   if (null != color) {
     let int2hexResult = tmp8(1089).int2hex(color);
     const tmp8Result = tmp8(1089);
   } else {
-    const intl4 = tmp8(1112).intl;
-    int2hexResult = intl4.string(tmp8(1112).t.bBvAEH);
+    const intl4 = tmp8(1113).intl;
+    int2hexResult = intl4.string(tmp8(1113).t.bBvAEH);
   }
   obj5.subLabel = int2hexResult;
   obj5.onPress = callback;
@@ -58,20 +58,20 @@ function GuildFolderSettingsScene(color) {
     tmp11 = closure_8;
   }
   const obj6 = { hasIcons: false, children: null };
-  obj5.trailing = closure_10(onColorChange(16250), { color: tmp11, style: tmp.colorBlock });
-  obj6.children = closure_10(color(6759).TableRow, obj5);
-  items1[1] = closure_10(color(6850).TableRowGroup, obj6);
+  obj5.trailing = closure_10(onColorChange(16318), { color: tmp11, style: tmp.colorBlock });
+  obj6.children = closure_10(color(6824).TableRow, obj5);
+  items1[1] = closure_10(color(6915).TableRowGroup, obj6);
   obj3.children = items1;
-  obj.children = closure_11(color(5671).Stack, obj3);
+  obj.children = closure_11(color(5735).Stack, obj3);
   return closure_10(closure_6, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const GuildsBarConstants = fn(18644);
+const GuildsBarConstants = fn(18710);
 ({ DEFAULT_FOLDER_COLOR: closure_8, normalizeFolderColor: closure_9 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_12 = createStyles.createStyles({ scrollView: { flex: 1 }, colorBlock: { marginHorizontal: 0, marginVertical: 0, minWidth: 24, height: 24, borderRadius: 3 } });
 let c14 = "Folder Settings";
 const size = fn(2);
@@ -157,5 +157,5 @@ export default function GuildFolderSettingsModal(folderId) {
     obj2.headerRight = fn;
     return { [c14]: obj2 };
   }, items3);
-  return closure_10(folderId(7271).Navigator, { screens: memo, initialRouteName });
+  return closure_10(folderId(7336).Navigator, { screens: memo, initialRouteName });
 };

@@ -1,8 +1,8 @@
-// === Module 12903: UsernameText ===
+// === Module 12970: UsernameText ===
 
-// Module 12903 (UsernameText)
-import Text_Text from "Text/Text" /* 5672 */;
-import NicknameUtils from "NicknameUtils" /* 5767 */;
+// Module 12970 (UsernameText)
+import Text_Text from "Text/Text" /* 5736 */;
+import NicknameUtils from "NicknameUtils" /* 5831 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

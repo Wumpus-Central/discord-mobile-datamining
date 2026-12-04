@@ -1,9 +1,9 @@
-// === Module 20027: useExternalPIPModeRestore ===
+// === Module 20096: useExternalPIPModeRestore ===
 
-// Module 20027 (useExternalPIPModeRestore)
+// Module 20096 (useExternalPIPModeRestore)
 import noop from "module_19" /* 19 */;
 
-const VoicePanelModes = fn(11428).VoicePanelModes;
+const VoicePanelModes = fn(11495).VoicePanelModes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useExternalPIPModeRestore.tsx");
 

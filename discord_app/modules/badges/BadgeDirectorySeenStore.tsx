@@ -1,13 +1,12 @@
-// === Module 13761: BadgeDirectorySeenStore ===
+// === Module 13826: BadgeDirectorySeenStore ===
 
-// Module 13761 (BadgeDirectorySeenStore)
+// Module 13826 (BadgeDirectorySeenStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BadgeUtils from "BadgeUtils" /* 13762 */;
+import BadgeUtils from "BadgeUtils" /* 13827 */;
 
 require = fn;
 let obj = { seenBadgeIndicatorIds: new Set() };
-let obj2 = obj;
 const PersistedStore = initializeDefault.PersistedStore;
 class BadgeDirectorySeenStore extends PersistedStore {
 }
@@ -20,26 +19,27 @@ prototype["initialize"] = function initialize(seenBadgeIndicatorIds) {
   if (prop == null) {
     prop = [];
   }
-  const obj = { seenBadgeIndicatorIds: new Set(prop) };
+  obj = { seenBadgeIndicatorIds: new Set(prop) };
 };
 prototype["getState"] = function getState() {
-  return { seenBadgeIndicatorIds: Array.from(obj2.seenBadgeIndicatorIds) };
+  obj = { seenBadgeIndicatorIds: Array.from(obj.seenBadgeIndicatorIds) };
+  return obj;
 };
 prototype["getSeenBadgeIndicators"] = function getSeenBadgeIndicators() {
-  return obj2.seenBadgeIndicatorIds;
+  return obj.seenBadgeIndicatorIds;
 };
 BadgeDirectorySeenStore.displayName = "BadgeDirectorySeenStore";
 BadgeDirectorySeenStore.persistKey = "BadgeDirectorySeenStore";
-obj2 = {
+const badgeDirectorySeenStore = new BadgeDirectorySeenStore(DispatcherDefault, {
   BADGE_DIRECTORY_MARK_BADGE_INDICATOR_SEEN: function handleMarkBadgeIndicatorSeen(badgeId) {
     badgeId = badgeId.badgeId;
-    const seenBadgeIndicatorIds = obj2.seenBadgeIndicatorIds;
+    const seenBadgeIndicatorIds = obj.seenBadgeIndicatorIds;
     if (!seenBadgeIndicatorIds.has(badgeId)) {
-      const obj = {};
-      const merged = Object.assign(obj2);
+      obj = {};
+      const merged = Object.assign(obj);
       const _Set = Set;
       items = [];
-      items[HermesBuiltin.arraySpread(obj2.seenBadgeIndicatorIds, 0)] = badgeId;
+      items[HermesBuiltin.arraySpread(obj.seenBadgeIndicatorIds, 0)] = badgeId;
       set = new Set(items);
       obj.seenBadgeIndicatorIds = set;
     }
@@ -47,24 +47,24 @@ obj2 = {
   },
   BADGE_ACK_SUCCESS: function handleBadgeAckSuccess(badgeId) {
     badgeId = badgeId.badgeId;
-    let isBetaBadgeIdResult = BadgeUtils.isBetaBadgeId(badgeId);
-    if (isBetaBadgeIdResult) {
-      const seenBadgeIndicatorIds = obj2.seenBadgeIndicatorIds;
+    const NEW_INDICATOR_BADGE_IDS = BadgeUtils.NEW_INDICATOR_BADGE_IDS;
+    let hasItem = NEW_INDICATOR_BADGE_IDS.has(badgeId);
+    if (hasItem) {
+      const seenBadgeIndicatorIds = obj.seenBadgeIndicatorIds;
       if (!seenBadgeIndicatorIds.has(badgeId)) {
-        obj2 = {};
-        const merged = Object.assign(obj2);
+        obj = {};
+        const merged = Object.assign(obj);
         const _Set = Set;
         items = [];
-        items[HermesBuiltin.arraySpread(obj2.seenBadgeIndicatorIds, 0)] = badgeId;
+        items[HermesBuiltin.arraySpread(obj.seenBadgeIndicatorIds, 0)] = badgeId;
         set = new Set(items);
-        obj2.seenBadgeIndicatorIds = set;
+        obj.seenBadgeIndicatorIds = set;
       }
-      isBetaBadgeIdResult = flag;
+      hasItem = flag;
     }
-    return isBetaBadgeIdResult;
+    return hasItem;
   }
-};
-const badgeDirectorySeenStore = new BadgeDirectorySeenStore(DispatcherDefault, obj2);
+});
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/badges/BadgeDirectorySeenStore.tsx");
 

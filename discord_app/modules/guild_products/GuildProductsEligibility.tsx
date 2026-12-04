@@ -1,7 +1,7 @@
-// === Module 7650: GuildProductsEligibility ===
+// === Module 7715: GuildProductsEligibility ===
 
-// Module 7650 (GuildProductsEligibility)
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 7715 (GuildProductsEligibility)
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -18,7 +18,7 @@ export function useGuildEligibleForGuildProducts(id) {
     if (null == closure_0) {
       return false;
     } else {
-      guild = GuildStore.getGuild(tmp);
+      const guild = GuildStore.getGuild(tmp);
       let tmp4 = null != guild;
       if (tmp4) {
         const features = guild.features;
@@ -37,7 +37,7 @@ export function isGuildEligibleForGuildProducts(id) {
   if (null == id) {
     return false;
   } else {
-    guild = GuildStore.getGuild(id);
+    const guild = GuildStore.getGuild(id);
     let tmp3 = null != guild;
     if (tmp3) {
       const features = guild.features;

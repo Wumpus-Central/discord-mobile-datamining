@@ -1,19 +1,19 @@
-// === Module 16903: ChestLogoSpotIllustration ===
+// === Module 16969: ChestLogoSpotIllustration ===
 
-// Module 16903 (ChestLogoSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6859 */;
-import _modDef16904 from "module_16904" /* 16904 */;
-import _modDef16905 from "module_16905" /* 16905 */;
-import _modDef16906 from "module_16906" /* 16906 */;
+// Module 16969 (ChestLogoSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6924 */;
+import _modDef16970 from "module_16970" /* 16970 */;
+import _modDef16971 from "module_16971" /* 16971 */;
+import _modDef16972 from "module_16972" /* 16972 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef16904 }, 3: null };
-let obj2 = { uri: _modDef16904 };
-obj[2] = { uri: _modDef16905 };
-const obj3 = { uri: _modDef16905 };
-obj[3] = { uri: _modDef16906 };
+let obj = { 1: null, 2: { uri: _modDef16970 }, 3: null };
+let obj2 = { uri: _modDef16970 };
+obj[2] = { uri: _modDef16971 };
+const obj3 = { uri: _modDef16971 };
+obj[3] = { uri: _modDef16972 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChestLogoSpotIllustration.native.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 18299: InterestTrendingGames ===
+// === Module 18363: InterestTrendingGames ===
 
-// Module 18299 (InterestTrendingGames)
+// Module 18363 (InterestTrendingGames)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16 }, title: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.title = { paddingBottom: nativeDefault.space.PX_8 };
@@ -42,7 +42,7 @@ export default function InterestTrendingGames(arg0) {
   if (tmp8Result3) {
     const obj4 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl3 = require("util").intl;
-    obj4.children = intl3.string(require("module_2711")["+np3yH"]);
+    obj4.children = intl3.string(require("module_2712")["+np3yH"]);
     tmp8Result3 = closure_4(require("Text/Text").Text, obj4);
   }
   items[2] = tmp8Result3;
@@ -56,7 +56,7 @@ export default function InterestTrendingGames(arg0) {
   if (tmp8Result4) {
     const obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl4 = require("util").intl;
-    obj5.children = intl4.string(require("module_2711").V7UsE0);
+    obj5.children = intl4.string(require("module_2712").V7UsE0);
     tmp8Result4 = closure_4(require("Text/Text").Text, obj5);
   }
   items[3] = tmp8Result4;

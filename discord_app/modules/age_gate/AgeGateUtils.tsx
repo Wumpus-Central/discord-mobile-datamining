@@ -1,24 +1,24 @@
-// === Module 5814: AgeGateUtils ===
+// === Module 5878: AgeGateUtils ===
 
-// Module 5814 (AgeGateUtils)
+// Module 5878 (AgeGateUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
-import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5797 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5798 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5808 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5810 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5816 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5819 */;
-import NSFWContentGate from "NSFWContentGate" /* 5840 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5815 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
+import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5861 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5874 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5880 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5883 */;
+import NSFWContentGate from "NSFWContentGate" /* 5904 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5879 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -51,7 +51,7 @@ function isChannelContentGated(channel) {
         return true;
       }
     }
-    guild = GuildStore.getGuild(channel.guild_id);
+    const guild = GuildStore.getGuild(channel.guild_id);
     let tmp9 = null != guild;
     if (tmp9) {
       tmp9 = isGuildNSFW(guild) && tmp6;
@@ -462,7 +462,7 @@ export function shouldShowAgeGateForGuildContentLevel(arg0) {
   }
   if (flag) {
     if (null != arg0) {
-      guild = GuildStore.getGuild(arg0);
+      const guild = GuildStore.getGuild(arg0);
       let tmp8 = null != guild;
       if (tmp8) {
         tmp8 = isGuildNSFW(guild);
@@ -550,7 +550,7 @@ export function maybeShowAgeGate(guildId, channelId, JOIN_LARGE_GUILD_UNDERAGE) 
   if (flag) {
     flag3 = false;
     if (null != guildId) {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       let tmp8 = null != guild;
       if (tmp8) {
         tmp8 = isGuildNSFW(guild);

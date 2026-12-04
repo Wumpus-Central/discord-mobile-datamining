@@ -1,6 +1,6 @@
-// === Module 14071: createRpcJoiSchemaObject ===
+// === Module 14136: createRpcJoiSchemaObject ===
 
-// Module 14071 (createRpcJoiSchemaObject)
+// Module 14136 (createRpcJoiSchemaObject)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/createRpcJoiSchemaObject.tsx");

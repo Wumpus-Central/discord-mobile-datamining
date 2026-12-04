@@ -1,10 +1,10 @@
-// === Module 20878: GuildRoleSubscriptionGroupSetupModal ===
+// === Module 20950: GuildRoleSubscriptionGroupSetupModal ===
 
-// Module 20878 (GuildRoleSubscriptionGroupSetupModal)
-import util from "util" /* 1112 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17076 */;
+// Module 20950 (GuildRoleSubscriptionGroupSetupModal)
+import util from "util" /* 1113 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17139 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -165,11 +165,11 @@ class GuildRoleSubscriptionGroupSetupModal {
                     const anyErrorMessage = closure_131_9.getAnyErrorMessage();
                     closure_1 = anyErrorMessage;
                     if (anyErrorMessage == null) {
-                      const intl = merged(1112).intl;
-                      closure_1 = intl.string(merged(1112).t.ZUEGFn);
+                      const intl = merged(1113).intl;
+                      closure_1 = intl.string(merged(1113).t.ZUEGFn);
                     }
-                    merged(5860).presentError(closure_1);
-                    const obj8 = merged(5860);
+                    merged(5924).presentError(closure_1);
+                    const obj8 = merged(5924);
                   }
                   const obj5 = {
                     guildId: closure_131_1,
@@ -295,8 +295,8 @@ class GuildRoleSubscriptionGroupSetupModal {
     return closure_11(tmp3(tmp4[13]).EditStateContextProvider, obj1);
   }
 }
-const useRoleTierEditStore = fn(20837).useRoleTierEditStore;
-const GuildRoleSubscriptionsConstants = fn(17056);
+const useRoleTierEditStore = fn(20909).useRoleTierEditStore;
+const GuildRoleSubscriptionsConstants = fn(17119);
 ({ GuildRoleSubscriptionsTierScenes: closure_8, GUILD_ROLE_SUBSCRIPTION_GROUP_SETUP_KEY: closure_9 } = GuildRoleSubscriptionsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;

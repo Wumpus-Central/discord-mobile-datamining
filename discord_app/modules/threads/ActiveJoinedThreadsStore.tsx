@@ -1,20 +1,20 @@
-// === Module 6072: ActiveJoinedThreadsStore ===
+// === Module 6136: ActiveJoinedThreadsStore ===
 
-// Module 6072 (ActiveJoinedThreadsStore)
+// Module 6136 (ActiveJoinedThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import AgeGateUtils from "AgeGateUtils" /* 5814 */;
-import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6074 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6073 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import AgeGateUtils from "AgeGateUtils" /* 5878 */;
+import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6138 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6137 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
 import size from "module_2" /* 2 */;
 
 function rebuild() {
@@ -136,7 +136,7 @@ function recountParent(guild_id, id) {
       dependencyMap6[guild_id][id] = 0;
       if (null != dependencyMap3[guild_id]) {
         if (null != dependencyMap3[guild_id][id]) {
-          guild = GuildStore.getGuild(guild_id);
+          const guild = GuildStore.getGuild(guild_id);
           if (null != guild) {
             let trackedAckMessageId = ReadStateStore.getTrackedAckMessageId(id);
             if (null == trackedAckMessageId) {

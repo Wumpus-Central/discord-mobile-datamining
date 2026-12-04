@@ -1,11 +1,11 @@
-// === Module 16099: commands/confirmModal ===
+// === Module 16167: commands/confirmModal ===
 
-// Module 16099 (commands/confirmModal)
+// Module 16167 (commands/confirmModal)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5830 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16076 */;
-import createSocketGateDefault from "createSocketGate" /* 16100 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16083 */;
+import Constants2 from "Constants" /* 5894 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16144 */;
+import createSocketGateDefault from "createSocketGate" /* 16168 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16151 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;

@@ -1,12 +1,12 @@
-// === Module 17421: DeviceInfoSetting ===
+// === Module 17484: DeviceInfoSetting ===
 
-// Module 17421 (DeviceInfoSetting)
-import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import DeviceUtils from "DeviceUtils" /* 5111 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17420 */;
-import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17422 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+// Module 17484 (DeviceInfoSetting)
+import util from "util" /* 1113 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import DeviceUtils from "DeviceUtils" /* 5175 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17483 */;
+import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17485 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

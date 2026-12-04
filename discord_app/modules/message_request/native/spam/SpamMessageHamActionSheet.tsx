@@ -1,26 +1,26 @@
-// === Module 13188: SpamMessageHamActionSheet ===
+// === Module 13255: SpamMessageHamActionSheet ===
 
-// Module 13188 (SpamMessageHamActionSheet)
+// Module 13255 (SpamMessageHamActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7611 */;
-import Form from "Form" /* 8147 */;
-import useMessageRequestActions from "useMessageRequestActions" /* 13183 */;
+import util from "util" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7676 */;
+import Form from "Form" /* 8212 */;
+import useMessageRequestActions from "useMessageRequestActions" /* 13250 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, container: null, buttonContainer: null, switch: null };
 const obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.container = { marginTop: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_16 };
@@ -46,8 +46,8 @@ export default function SpamMessageRequestHamActionSheet(arg0) {
     user: stateFromStores,
     onError: function handleRequestError() {
       const obj2 = { text: null, variant: "critical" };
-      const intl = recipientId(1112).intl;
-      obj2.text = intl.string(recipientId(1112).t["EDYbS+"]);
+      const intl = recipientId(1113).intl;
+      obj2.text = intl.string(recipientId(1113).t["EDYbS+"]);
       ToastActionCreatorsDefault.open("MESSAGE_REQUEST_REQUEST_ERROR_ALERT_TITLE", obj2);
     },
     onAcceptSuccess: function handleAcceptSuccess() {

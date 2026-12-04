@@ -1,14 +1,14 @@
-// === Module 9624: AdDeliveryStore ===
+// === Module 9687: AdDeliveryStore ===
 
-// Module 9624 (AdDeliveryStore)
+// Module 9687 (AdDeliveryStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6020 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import QuestServerUtils from "QuestServerUtils" /* 9599 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9607 */;
+import AdPlacement from "AdPlacement" /* 6084 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import QuestServerUtils from "QuestServerUtils" /* 9662 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9670 */;
 import _toArray from "_toArray" /* 717 */;
 
 require = fn;
@@ -178,7 +178,7 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
     const result = map.set(placement.placement, true);
   },
   QUESTS_FETCH_QUEST_TO_DELIVER_SUCCESS: function handleFetchQuestToDeliverSuccess(arg0) {
-    ({ creative, noFillAdContentId, placement, adDecisionData, responseTtlSeconds, metadataSealed, trafficMetadataSealed, fetchedAt } = arg0);
+    ({ adDecisions, creative, noFillAdContentId, placement, adDecisionData, responseTtlSeconds, metadataSealed, trafficMetadataSealed, fetchedAt } = arg0);
     ({ quest, isNoFill, adContext, provenanceMetadataSealed } = arg0);
     closure_4 = Date.now();
     map = new Map(map);
@@ -207,8 +207,11 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
         const _Map = Map;
         const map2 = new Map(map1);
         map1 = map2;
-        items = [obj2];
-        const result2 = map2.set(placement, items);
+        if (adDecisions == null) {
+          items = [obj2];
+          adDecisions = items;
+        }
+        const result2 = map2.set(placement, adDecisions);
       }
     }
     map.delete(placement);

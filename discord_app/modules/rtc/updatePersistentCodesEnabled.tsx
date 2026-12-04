@@ -1,14 +1,14 @@
-// === Module 17791: updatePersistentCodesEnabled ===
+// === Module 17854: updatePersistentCodesEnabled ===
 
-// Module 17791 (updatePersistentCodesEnabled)
+// Module 17854 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1112 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9236 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9240 */;
+import util from "util" /* 1113 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9299 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9303 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 require = fn;
 function savePersistentCodesEnabled() {
@@ -176,17 +176,17 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
               tmp10 = require;
             }
             let obj5 = { title: stringResult, subtitle: null, confirmText: null, onConfirm: null };
-            const intl2 = tmp10(1112).intl;
+            const intl2 = tmp10(1113).intl;
             const string2 = intl2.string;
-            let intl3 = tmp10(1112).t;
+            let intl3 = tmp10(1113).t;
             if (closure_0) {
               let string2Result = string2(intl3.y015ZY);
             } else {
               string2Result = string2(intl3.E66FQn);
             }
             obj5.subtitle = string2Result;
-            intl3 = tmp10(1112).intl;
-            obj5.confirmText = intl3.string(tmp10(1112).t.aTuFYT);
+            intl3 = tmp10(1113).intl;
+            obj5.confirmText = intl3.string(tmp10(1113).t.aTuFYT);
             closure_1 = asyncGeneratorStep(async () => {
               if (c0 === 2) {
                 c0 = 3;
@@ -216,9 +216,9 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                       c0 = 1;
                       const obj4 = {
                         value: closure_1_9(closure_0, () => {
-                                  c1(5982).disconnect();
-                                  const obj = c1(5982);
-                                  const voiceChannel = c1(5982).selectVoiceChannel(dependencyMap);
+                                  c1(6046).disconnect();
+                                  const obj = c1(6046);
+                                  const voiceChannel = c1(6046).selectVoiceChannel(dependencyMap);
                                 }),
                         done: false
                       };
@@ -276,7 +276,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
     }
   }
 };
-let closure_7 = fn(9237).SECURE_FRAMES_PUBLIC_KEY_VERSION;
+let closure_7 = fn(9300).SECURE_FRAMES_PUBLIC_KEY_VERSION;
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/updatePersistentCodesEnabled.tsx");

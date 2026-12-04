@@ -1,23 +1,23 @@
-// === Module 5687: BaseTextButton ===
+// === Module 5751: BaseTextButton ===
 
-// Module 5687 (BaseTextButton)
+// Module 5751 (BaseTextButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import HapticUtils from "HapticUtils" /* 5583 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import IconDefault from "Icon" /* 5688 */;
-import springPresets from "springPresets" /* 5689 */;
-import ButtonHooks from "ButtonHooks" /* 5692 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import HapticUtils from "HapticUtils" /* 5647 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import IconDefault from "Icon" /* 5752 */;
+import springPresets from "springPresets" /* 5753 */;
+import ButtonHooks from "ButtonHooks" /* 5756 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const module_1657 = _mod1657;
+const module_1658 = _mod1658;
 
 require = fn;
 function CollapsingText(children) {
   const collapseText = children.collapseText;
   const tmp2 = closure_10();
-  const sharedValue = _mod1657.useSharedValue(0);
+  const sharedValue = _mod1658.useSharedValue(0);
   items = [closure_14, sharedValue];
   c0 = undefined;
   [tmp6, tmp7] = items;
@@ -71,8 +71,8 @@ function CollapsingText(children) {
   BaseTextButtonNativeTsx2.__closure = items4;
   BaseTextButtonNativeTsx2.__workletHash = 16734752266738;
   BaseTextButtonNativeTsx2.__initData = tmp9;
-  const animatedStyle = _mod1657.useAnimatedStyle(BaseTextButtonNativeTsx2);
-  const tmp3Result = _mod1657;
+  const animatedStyle = _mod1658.useAnimatedStyle(BaseTextButtonNativeTsx2);
+  const tmp3Result = _mod1658;
   const items5 = [closure_17, collapseText, closure_10().textCollapsed, sharedValue];
   c0 = undefined;
   c1 = undefined;
@@ -97,11 +97,11 @@ function CollapsingText(children) {
   BaseTextButtonNativeTsx3.__closure = items6;
   BaseTextButtonNativeTsx3.__workletHash = 8150809859497;
   BaseTextButtonNativeTsx3.__initData = tmp15;
-  const animatedStyle1 = _mod1657.useAnimatedStyle(BaseTextButtonNativeTsx3);
-  const obj2 = { style: null, onLayout: callback, children: metroImportDefault(module_1657.View, { style: animatedStyle1, children: children.children }) };
+  const animatedStyle1 = _mod1658.useAnimatedStyle(BaseTextButtonNativeTsx3);
+  const obj2 = { style: null, onLayout: callback, children: metroImportDefault(module_1658.View, { style: animatedStyle1, children: children.children }) };
   const items7 = [tmp2.container, animatedStyle];
   obj2.style = items7;
-  return metroImportDefault(module_1657.View, obj2);
+  return metroImportDefault(module_1658.View, obj2);
 }
 function BaseTextButtonIcon(arg0) {
   ({ icon, size, iconPosition, iconOpticalOffsetMargin, style } = arg0);
@@ -371,7 +371,7 @@ get_ActivityIndicator = fn(17);
 ({ Text: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 const React6 = createStyles.createStyles((arg0, sm) => {
   const obj = { grow: { flexGrow: 1, alignSelf: "stretch" }, shrink: { flexShrink: 1 }, buttonText: { flexShrink: 1, flexGrow: 0 }, androidLineHeight: null, icon: null, iconLeft: null, iconRight: null, expressiveButtonContainer: null };
   if (typeof getTextPlatformLineHeight === "function") {
@@ -394,17 +394,17 @@ const React6 = createStyles.createStyles((arg0, sm) => {
     throw new TypeError("Trying to call a non-function");
   }
 });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_10 = createStyles.createStyles({ container: { flexDirection: "row", alignItems: "center", position: "relative" }, textCollapsed: { position: "absolute", left: 0 } });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let obj = { entityWrapper: { borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" } };
 let closure_11 = createStyles.createStyles(obj);
-const Icon = module_1657.createAnimatedComponent(IconDefault);
+const Icon = module_1658.createAnimatedComponent(IconDefault);
 const state = noop.createContext("md");
 let closure_14 = { code: "(function BaseTextButtonNativeTsx1({nativeEvent:nativeEvent}){let[containerWidth]=this.__closure;if(containerWidth.get()!==0)return;const{width:width}=nativeEvent.layout;containerWidth.set(width);})" };
 let closure_16 = { code: "(function BaseTextButtonNativeTsx2(){let[containerWidth,withSpring,collapsed,SUBTLE_SPRING]=this.__closure;if(containerWidth.get()===0)return{};return{width:withSpring(collapsed.get()===1?0:containerWidth.get(),SUBTLE_SPRING,'animate-always'),opacity:withSpring(collapsed.get()===1?0:1,SUBTLE_SPRING,'animate-always')};})" };
 let closure_17 = { code: "(function BaseTextButtonNativeTsx3(){let[collapsed,textCollapsed,containerWidth]=this.__closure;if(collapsed.get()===0)return{};return{...textCollapsed,width:containerWidth.get()};})" };
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
   if (0 === marginLeft) {
     const obj2 = { offset: {} };
@@ -425,16 +425,16 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
   }
 });
 let obj6 = { sm: null, md: null, lg: null };
-const LARGE_BUTTON_HEIGHT = fn(5691).LARGE_BUTTON_HEIGHT;
-const bound = Math.max((fn(5691).MINIMUM_HIT_AREA - fn(5691).SMALL_BUTTON_HEIGHT) / 2, 0);
-const rect = { top: bound, left: "t", right: "code", bottom: bound };
+const LARGE_BUTTON_HEIGHT = fn(5755).LARGE_BUTTON_HEIGHT;
+const bound = Math.max((fn(5755).MINIMUM_HIT_AREA - fn(5755).SMALL_BUTTON_HEIGHT) / 2, 0);
+const rect = { top: bound, left: "t", right: "JSON", bottom: bound };
 obj6.sm = rect;
-const LARGE_BUTTON_HEIGHT2 = fn(5691).LARGE_BUTTON_HEIGHT;
-const bound1 = Math.max((fn(5691).MINIMUM_HIT_AREA - fn(5691).MEDIUM_BUTTON_HEIGHT) / 2, 0);
-const rect1 = { top: bound1, left: "t", right: "code", bottom: bound1 };
+const LARGE_BUTTON_HEIGHT2 = fn(5755).LARGE_BUTTON_HEIGHT;
+const bound1 = Math.max((fn(5755).MINIMUM_HIT_AREA - fn(5755).MEDIUM_BUTTON_HEIGHT) / 2, 0);
+const rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
 obj6.md = rect1;
-const bound2 = Math.max((fn(5691).MINIMUM_HIT_AREA - fn(5691).LARGE_BUTTON_HEIGHT) / 2, 0);
-const rect2 = { top: bound2, left: "t", right: "code", bottom: bound2 };
+const bound2 = Math.max((fn(5755).MINIMUM_HIT_AREA - fn(5755).LARGE_BUTTON_HEIGHT) / 2, 0);
+const rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
 obj6.lg = rect2;
 function getTextPlatformLineHeight(arg0, arg1) {
 

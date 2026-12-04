@@ -1,10 +1,10 @@
-// === Module 11481: ChannelSafetyWarningsActionCreators ===
+// === Module 11548: ChannelSafetyWarningsActionCreators ===
 
-// Module 11481 (ChannelSafetyWarningsActionCreators)
+// Module 11548 (ChannelSafetyWarningsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10455 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10521 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

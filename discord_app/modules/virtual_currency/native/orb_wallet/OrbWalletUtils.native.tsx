@@ -1,15 +1,15 @@
-// === Module 16737: OrbWalletUtils ===
+// === Module 16804: OrbWalletUtils ===
 
-// Module 16737 (OrbWalletUtils)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5932 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
+// Module 16804 (OrbWalletUtils)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5996 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const constants = fn(1073).CollectiblesMobileShopScreen;
-const PremiumTypes = fn(1390).PremiumTypes;
+const PremiumTypes = fn(1391).PremiumTypes;
 const context = noop.createContext({ analyticsPage: AnalyticsLocationDefault.ORB_WALLET });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletUtils.native.tsx");

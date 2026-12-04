@@ -1,19 +1,19 @@
-// === Module 12252: conjureServerAppRemoval ===
+// === Module 12319: conjureServerAppRemoval ===
 
-// Module 12252 (conjureServerAppRemoval)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7570 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
+// Module 12319 (conjureServerAppRemoval)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7635 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ function conjureApplicationIdForBot(userId) {
   return appIdForBotUserId;
 }
 function readConjureServerApp(arg0, arg1) {
-  guild = null;
+  let guild = null;
   if (null != arg0) {
     guild = GuildStore.getGuild(arg0);
   }
@@ -300,7 +300,7 @@ let closure_22 = async function _loadMissingApplication(arg0) {
     }
   }
 };
-let closure_7 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 let c14 = " (Preview)";
 const size = fn(2);

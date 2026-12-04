@@ -1,7 +1,7 @@
-// === Module 13290: GuildPowerupAnalytics ===
+// === Module 13356: GuildPowerupAnalytics ===
 
-// Module 13290 (GuildPowerupAnalytics)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+// Module 13356 (GuildPowerupAnalytics)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;

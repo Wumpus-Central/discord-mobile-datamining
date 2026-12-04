@@ -1,16 +1,16 @@
-// === Module 14953: GuildBoostingMarketingTopPerksCards ===
+// === Module 15023: GuildBoostingMarketingTopPerksCards ===
 
-// Module 14953 (GuildBoostingMarketingTopPerksCards)
+// Module 15023 (GuildBoostingMarketingTopPerksCards)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6549 */;
-import _modDef14954 from "module_14954" /* 14954 */;
-import _mod14955 from "module_14955" /* 14955 */;
-import _modDef14956 from "module_14956" /* 14956 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6613 */;
+import _modDef15024 from "module_15024" /* 15024 */;
+import _mod15025 from "module_15025" /* 15025 */;
+import _modDef15026 from "module_15026" /* 15026 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 const require = globalThis.__r;
 
@@ -18,7 +18,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { wrapper: { marginTop: 50 }, heading: { marginBottom: 20, textAlign: "center" }, scrollerContent: { alignItems: "stretch", flexDirection: "row", justifyContent: "center", minWidth: "100%", paddingHorizontal: 16, paddingBottom: 16 }, card: { backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 1, borderRadius: nativeDefault.radii.lg, display: "flex", alignItems: "center", justifyContent: "center", marginRight: 16, padding: 24, width: 324 }, cardGraphic: null, cardLast: null, cardHeading: null, cardBody: null };
 let size = { borderRadius: nativeDefault.radii.xs, height: 128, marginBottom: 16, overflow: "hidden", width: 211 };
 obj2.cardGraphic = size;
@@ -37,7 +37,7 @@ let items = [
       return intl.string(util.t.HTvLGu);
     },
     getGraphic(style) {
-      const obj = { style, source: _modDef14954 };
+      const obj = { style, source: _modDef15024 };
       return hasOwnProperty(FastImageDefault, obj);
     }
   },
@@ -51,7 +51,7 @@ let items = [
       return intl.string(util.t.wOYbTv);
     },
     getGraphic(style) {
-      const obj = { source: _mod14955, autoPlay: !AccessibilityStore.useReducedMotion, style };
+      const obj = { source: _mod15025, autoPlay: !AccessibilityStore.useReducedMotion, style };
       return hasOwnProperty(LottieAnimationViewDefault, obj);
     }
   },
@@ -65,7 +65,7 @@ let items = [
       return intl.string(util.t.yCjoUC);
     },
     getGraphic(style) {
-      const obj = { style, source: _modDef14956 };
+      const obj = { style, source: _modDef15026 };
       return hasOwnProperty(FastImageDefault, obj);
     }
   }

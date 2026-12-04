@@ -1,10 +1,10 @@
-// === Module 5938: PriceUtils ===
+// === Module 6002: PriceUtils ===
 
-// Module 5938 (PriceUtils)
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 5939 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
+// Module 6002 (PriceUtils)
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 6003 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
 
 require = fn;
 function formatSingleCurrencyPrice(result, BGN, localeOverride) {
@@ -43,7 +43,7 @@ function formatSingleCurrencyPrice(result, BGN, localeOverride) {
   }
   return utils_PriceUtils.formatPrice(result, BGN, localeOverride, obj2);
 }
-const SubscriptionIntervalTypes = fn(1390).SubscriptionIntervalTypes;
+const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
 const CurrencyCodes = fn(1082).CurrencyCodes;
 let closure_5 = Object.freeze(["en-CA", "en-AU", "en-NZ"]);
 const size = fn(2);

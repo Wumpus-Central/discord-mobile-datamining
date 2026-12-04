@@ -1,13 +1,13 @@
-// === Module 17895: RegistrationUIStore ===
+// === Module 17958: RegistrationUIStore ===
 
-// Module 17895 (RegistrationUIStore)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+// Module 17958 (RegistrationUIStore)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-const useRegistrationUIStore = module_560.create(() => ({ errors: {}, registrationOptions: {}, submitting: false, registrationVariant: "assign" }));
+const useRegistrationUIStore = module_560.create(() => ({ errors: {}, registrationOptions: {}, submitting: false, registrationVariant: "error" }));
 const result = size.fileFinishedImporting("modules/auth/native/RegistrationUIStore.tsx");
 
 export { useRegistrationUIStore };
@@ -22,7 +22,7 @@ export function clearRegistrationErrorMessage() {
   let errors = {};
   const merged = Object.assign(errors.getState().errors);
   delete tmp2[tmp];
-  errors(1264).batchUpdates(() => {
+  errors(1265).batchUpdates(() => {
     errors = { errors };
     errors.setState(errors);
   });

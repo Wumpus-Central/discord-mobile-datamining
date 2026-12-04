@@ -1,8 +1,8 @@
-// === Module 15502: getActivityPlatformDisplayName ===
+// === Module 15572: getActivityPlatformDisplayName ===
 
-// Module 15502 (getActivityPlatformDisplayName)
+// Module 15572 (getActivityPlatformDisplayName)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1112 */;
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

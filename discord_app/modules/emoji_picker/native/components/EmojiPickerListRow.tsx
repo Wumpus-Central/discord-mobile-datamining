@@ -1,19 +1,19 @@
-// === Module 10886: EmojiPickerListRow ===
+// === Module 10952: EmojiPickerListRow ===
 
-// Module 10886 (EmojiPickerListRow)
+// Module 10952 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import native from "native" /* 1187 */;
-import PlatformUtils2 from "PlatformUtils" /* 1380 */;
-import shared from "shared" /* 5161 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import LockIcon from "LockIcon" /* 6723 */;
-import Pressables from "Pressables" /* 6768 */;
-import _modDef7537 from "module_7537" /* 7537 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 10887 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 10888 */;
+import native from "native" /* 1188 */;
+import PlatformUtils2 from "PlatformUtils" /* 1381 */;
+import shared from "shared" /* 5225 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import LockIcon from "LockIcon" /* 6787 */;
+import Pressables from "Pressables" /* 6833 */;
+import _modDef7602 from "module_7602" /* 7602 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 10953 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 10954 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
 function EmojiItemLockedOverlay() {
@@ -92,14 +92,14 @@ class EmojiItem {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const EmojiPickerListConstants = fn(10868);
+const EmojiPickerListConstants = fn(10934);
 const IMAGE_SIZE = EmojiPickerListConstants.IMAGE_SIZE;
-const PADDING_VERTICAL = fn(1228).PADDING_VERTICAL;
+const PADDING_VERTICAL = fn(1229).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { image: { height: IMAGE_SIZE, width: IMAGE_SIZE }, surrogatesFrame: { height: IMAGE_SIZE, width: IMAGE_SIZE, alignItems: "center", justifyContent: "center" }, disabledOverlay: { borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, surrogates: null, row: null, lockContainer: null, lock: null };
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let num = 28;
 if (PlatformUtils.isAndroid()) {
   num = 26;

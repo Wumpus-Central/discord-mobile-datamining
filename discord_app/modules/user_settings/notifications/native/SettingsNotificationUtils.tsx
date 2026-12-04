@@ -1,8 +1,8 @@
-// === Module 17338: SettingsNotificationUtils ===
+// === Module 17401: SettingsNotificationUtils ===
 
-// Module 17338 (SettingsNotificationUtils)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import DeviceUtils from "DeviceUtils" /* 5111 */;
+// Module 17401 (SettingsNotificationUtils)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import DeviceUtils from "DeviceUtils" /* 5175 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/notifications/native/SettingsNotificationUtils.tsx");

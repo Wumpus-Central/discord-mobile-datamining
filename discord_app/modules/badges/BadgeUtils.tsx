@@ -1,11 +1,11 @@
-// === Module 13762: BadgeUtils ===
+// === Module 13827: BadgeUtils ===
 
-// Module 13762 (BadgeUtils)
-import util from "util" /* 1112 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import Constants from "Constants" /* 8677 */;
-import BadgeId from "BadgeId" /* 8678 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8795 */;
+// Module 13827 (BadgeUtils)
+import util from "util" /* 1113 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import Constants from "Constants" /* 8741 */;
+import BadgeId from "BadgeId" /* 8742 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8858 */;
 import size from "module_2" /* 2 */;
 
 function isPinnedBadge(badge_id) {
@@ -19,10 +19,12 @@ function getProfileBadgeIconUrl(iconSrc) {
   return iconSrc;
 }
 const getBadgeAssetFromCDN = Constants.getBadgeAssetFromCDN;
-let items = [BadgeId.BadgeId.GAME_VARIETY, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.STREAMING];
+const items = [BadgeId.BadgeId.GAME_VARIETY, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.STREAMING];
 const set = new Set(items);
-let items1 = [BadgeId.BadgeId.ACCOUNT_AGE, BadgeId.BadgeId.STREAMING, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.GAME_VARIETY];
+const items1 = [BadgeId.BadgeId.ACCOUNT_AGE, BadgeId.BadgeId.STREAMING, BadgeId.BadgeId.GAME_TIME, BadgeId.BadgeId.GAME_VARIETY];
 const set1 = new Set(items1);
+const items2 = [BadgeId.BadgeId.STAFF, BadgeId.BadgeId.PREMIUM_TENURE];
+const set2 = new Set();
 let result = size.fileFinishedImporting("modules/badges/BadgeUtils.tsx");
 
 export const MAX_DISPLAYED_PROFILE_BADGES = 6;
@@ -31,9 +33,7 @@ export function isPersonalizationGatedBadge(badge_id) {
   return set.has(badge_id);
 }
 export const BETA_BADGE_IDS = set1;
-export function isBetaBadgeId(badgeId) {
-  return set1.has(badgeId);
-}
+export const NEW_INDICATOR_BADGE_IDS = set2;
 export function getDisplayTier(badge) {
   const tiers = badge.tiers;
   if (null != tiers) {
@@ -75,18 +75,7 @@ export function getDirectoryBadges(stateFromStoresArray) {
   }
   return { earnable, owned };
 }
-export function getUnhideableBadgeIds(tenureBadgeHideable) {
-  const _Set = Set;
-  const STAFF = BadgeId.BadgeId.STAFF;
-  if (tenureBadgeHideable.tenureBadgeHideable) {
-    items = [STAFF];
-    let _Set1 = new _Set(items);
-  } else {
-    const items1 = [STAFF, BadgeId.BadgeId.PREMIUM_TENURE];
-    _Set1 = new _Set(items1);
-  }
-  return _Set1;
-}
+export const UNHIDEABLE_BADGE_IDS = new Set(items2);
 export function groupCustomizableBadges(memo) {
   const fixedBadges = [];
   const reorderableBadges = [];

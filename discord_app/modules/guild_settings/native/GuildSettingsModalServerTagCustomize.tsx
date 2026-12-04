@@ -1,24 +1,24 @@
-// === Module 20611: GuildSettingsModalServerTagCustomize ===
+// === Module 20683: GuildSettingsModalServerTagCustomize ===
 
-// Module 20611 (GuildSettingsModalServerTagCustomize)
+// Module 20683 (GuildSettingsModalServerTagCustomize)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9110 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9173 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 
 require = fn;
 const View = fn(17).View;
-let GuildProfileFetchStatus = fn(9108).GuildProfileFetchStatus;
-const BADGES = fn(8337).BADGES;
+let GuildProfileFetchStatus = fn(9171).GuildProfileFetchStatus;
+const BADGES = fn(8402).BADGES;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1 }, containerContent: { paddingTop: 16, paddingHorizontal: PX_16 }, warning: { flexDirection: "row", gap: nativeDefault.space.PX_8, alignItems: "flex-start", marginTop: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, warningText: { flex: 1 } };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,11 +1,11 @@
-// === Module 10170: useIsUserEligibleForThirdPartyPerks ===
+// === Module 10236: useIsUserEligibleForThirdPartyPerks ===
 
-// Module 10170 (useIsUserEligibleForThirdPartyPerks)
+// Module 10236 (useIsUserEligibleForThirdPartyPerks)
 import initialize from "initialize" /* 504 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10171 */;
-import UserStore from "UserStore" /* 1388 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import ThirdPartyPerkUtils from "ThirdPartyPerkUtils" /* 10237 */;
+import UserStore from "UserStore" /* 1389 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 
 require = fn;
 const size = fn(2);

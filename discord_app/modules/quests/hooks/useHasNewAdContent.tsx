@@ -1,11 +1,11 @@
-// === Module 9588: useHasNewAdContent ===
+// === Module 9651: useHasNewAdContent ===
 
-// Module 9588 (useHasNewAdContent)
+// Module 9651 (useHasNewAdContent)
 import DurationsDefault from "Durations" /* 1088 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
 import _slicedToArray from "module_32" /* 32 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 9589 */;
-import QuestStore from "QuestStore" /* 9590 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 9652 */;
+import QuestStore from "QuestStore" /* 9653 */;
 
 require = fn;
 const DAY = DurationsDefault.Millis.DAY;
@@ -38,8 +38,8 @@ export default function useHasNewAdContent() {
   const obj2 = stateFromStoresArray(504);
   let prop = null;
   if (stateFromStores) {
-    prop = tmp(4987).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
+    prop = tmp(5051).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
   }
-  const tmp6 = _slicedToArray(stateFromStoresArray(9608).useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs: DAY }, undefined, true), 2);
+  const tmp6 = _slicedToArray(stateFromStoresArray(9671).useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs: DAY }, undefined, true), 2);
   return { showBadge: null != tmp6[0], dismissBadge: tmp6[1] };
 };

@@ -1,15 +1,15 @@
-// === Module 13327: useMaybeGetSortedBoosts ===
+// === Module 13393: useMaybeGetSortedBoosts ===
 
-// Module 13327 (useMaybeGetSortedBoosts)
+// Module 13393 (useMaybeGetSortedBoosts)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import util from "util" /* 1112 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8411 */;
+import util from "util" /* 1113 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8476 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13309 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 5993 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13375 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6057 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -69,7 +69,7 @@ export default function useMaybeGetSortedBoosts(arg0, arg1) {
   const obj2 = require("initialize");
   const items6 = [stateFromStores1];
   const stateFromStores = require("initialize").useStateFromStores(items6, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let prop;
     if (guild != null) {
       prop = guild.premiumSubscriberCount;

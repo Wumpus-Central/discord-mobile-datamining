@@ -1,21 +1,21 @@
-// === Module 14334: ConjureYouScreenButton ===
+// === Module 14402: ConjureYouScreenButton ===
 
-// Module 14334 (ConjureYouScreenButton)
+// Module 14402 (ConjureYouScreenButton)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Link from "Link" /* 1505 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import MagicWandIcon from "MagicWandIcon" /* 10645 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14335 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14341 */;
-import getIconSize from "getIconSize" /* 14342 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14344 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14346 */;
+import util from "util" /* 1113 */;
+import Link from "Link" /* 1506 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import MagicWandIcon from "MagicWandIcon" /* 10712 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 14403 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14409 */;
+import getIconSize from "getIconSize" /* 14410 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14412 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14414 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { dot: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };
 let closure_4 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
@@ -38,7 +38,7 @@ export default noop.memo(function ConjureYouScreenButton() {
   obj2.icon = tmp7Result;
   obj2.accessibilityLabel = accessibilityLabel;
   const intl = util.intl;
-  obj2.label = intl.string(_modDef4356.uk6jhJ);
+  obj2.label = intl.string(_modDef4370.uk6jhJ);
   obj2.onPress = openConjureProjectsSheetDefault;
   obj2.showRedDot = hasBadge;
   obj2.dotStyle = tmp.dot;

@@ -1,30 +1,30 @@
-// === Module 11784: ExecutedApplicationCommandPopout ===
+// === Module 11851: ExecutedApplicationCommandPopout ===
 
-// Module 11784 (ExecutedApplicationCommandPopout)
+// Module 11851 (ExecutedApplicationCommandPopout)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import KeyboardTypes from "KeyboardTypes" /* 1630 */;
-import Server from "Server" /* 2121 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8574 */;
-import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 11785 */;
+import native from "native" /* 1188 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import Server from "Server" /* 2122 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8639 */;
+import NativeCommandClipboardModuleDefault from "NativeCommandClipboardModule" /* 11852 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MessageStore from "MessageStore" /* 6076 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9860 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MessageStore from "MessageStore" /* 6140 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9923 */;
 
 require = fn;
 function getCommandOptionComponents(option) {
@@ -47,8 +47,8 @@ function getCommandOptionComponents(option) {
     const _HermesInternal = HermesInternal;
     combined = " " + name_localized;
   }
-  if (option.option.type !== option.option(2121).ApplicationCommandOptionType.SUB_COMMAND) {
-    if (iter.type !== tmp6(2121).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
+  if (option.option.type !== option.option(2122).ApplicationCommandOptionType.SUB_COMMAND) {
+    if (iter.type !== tmp6(2122).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
       if (null != iter.value) {
         function getUserComponent(user, styles) {
           let obj = {
@@ -65,39 +65,39 @@ function getCommandOptionComponents(option) {
             },
             children: null
           };
-          items = [closure_1_21, channel(5210).getUserTag(user, { decoration: "never" })];
+          items = [closure_1_21, channel(5274).getUserTag(user, { decoration: "never" })];
           obj.children = items;
-          return closure_1_23(user(1187).LegacyText, obj, "optionValue-" + user.name);
+          return closure_1_23(user(1188).LegacyText, obj, "optionValue-" + user.name);
         }
         function getCommandValueText(intl) {
-          return closure_2_22(Text_Text.Text, { variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl }, "optionValue-" + iter.name);
+          return experimental_accessibilityOrder(Text_Text.Text, { variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl }, "optionValue-" + iter.name);
         }
         const type = iter.type;
-        if (tmp6(2121).ApplicationCommandOptionType.USER === type) {
+        if (tmp6(2122).ApplicationCommandOptionType.USER === type) {
           const user = UserStore.getUser(iter.value.toString());
           let userComponent = null;
           if (null != user) {
             userComponent = getUserComponent(user, styles);
           }
-        } else if (tmp6(2121).ApplicationCommandOptionType.CHANNEL === type) {
+        } else if (tmp6(2122).ApplicationCommandOptionType.CHANNEL === type) {
           const channel1 = ChannelStore.getChannel(iter.value.toString());
           userComponent = null;
           if (null != channel1) {
             let obj = { style: styles.commandOptionMentionText, children: null };
-            const items1 = [closure_19, tmp6(5768).computeChannelName(channel1, UserStore, RelationshipStore)];
+            const items1 = [closure_19, tmp6(5832).computeChannelName(channel1, UserStore, RelationshipStore)];
             obj.children = items1;
             const _HermesInternal3 = HermesInternal;
-            userComponent = closure_23(tmp6(1187).LegacyText, obj, "optionValue-" + iter.name);
-            const tmp6Result = tmp6(5768);
+            userComponent = closure_23(tmp6(1188).LegacyText, obj, "optionValue-" + iter.name);
+            const tmp6Result = tmp6(5832);
           }
         } else {
           function getRoleComponent(role) {
             const obj = { style: styles.commandOptionMentionText, children: null };
-            items = [guild, role.name];
+            items = [nativeID2, role.name];
             obj.children = items;
             return set(native.LegacyText, obj, "optionValue-" + iter.name);
           }
-          if (tmp6(2121).ApplicationCommandOptionType.ROLE === type) {
+          if (tmp6(2122).ApplicationCommandOptionType.ROLE === type) {
             value = iter.value;
             let role;
             if (null != guild) {
@@ -107,7 +107,7 @@ function getCommandOptionComponents(option) {
             if (null != role) {
               userComponent = getRoleComponent(role);
             }
-          } else if (tmp6(2121).ApplicationCommandOptionType.MENTIONABLE === type) {
+          } else if (tmp6(2122).ApplicationCommandOptionType.MENTIONABLE === type) {
             const str1 = iter.value.toString();
             let role1;
             if (null != guild) {
@@ -124,9 +124,9 @@ function getCommandOptionComponents(option) {
             }
           } else {
             userComponent = null;
-            if (tmp6(2121).ApplicationCommandOptionType.ATTACHMENT === type) {
-              const intl = tmp6(1112).intl;
-              userComponent = getCommandValueText(intl.string(tmp6(1112).t.nONJVc));
+            if (tmp6(2122).ApplicationCommandOptionType.ATTACHMENT === type) {
+              const intl = tmp6(1113).intl;
+              userComponent = getCommandValueText(intl.string(tmp6(1113).t.nONJVc));
             }
           }
         }
@@ -160,14 +160,14 @@ function getCommandOptionComponents(option) {
         let obj2 = { children: null };
         const obj3 = { children: combined + str6 };
         const _HermesInternal4 = HermesInternal;
-        const items2 = [closure_22(tmp6(1187).LegacyText, obj3, "optionKey-" + iter.name), userComponent];
+        const items2 = [closure_22(tmp6(1188).LegacyText, obj3, "optionKey-" + iter.name), userComponent];
         obj2.children = items2;
         items.push(closure_23(noop.Fragment, obj2, text));
       }
       return items;
     }
   }
-  items.push(closure_22(noop.Fragment, { children: closure_22(option.option(1187).LegacyText, { children: combined }, "optionKey-" + option.option.name) }, text));
+  items.push(closure_22(noop.Fragment, { children: closure_22(option.option(1188).LegacyText, { children: combined }, "optionKey-" + option.option.name) }, text));
   if (null != option.option.options) {
     let options1;
     if (commandOptionSpec != null) {
@@ -216,7 +216,7 @@ function getCommandCopyText(item10021, channel, guild, name_localized) {
           const user = UserStore.getUser(item10021.value.toString());
           sum = null;
           if (null != user) {
-            sum = guild + UserUtilsDefault.getUserTag(user, { decoration: "never" });
+            sum = nativeID2 + UserUtilsDefault.getUserTag(user, { decoration: "never" });
           }
         } else if (Server.ApplicationCommandOptionType.CHANNEL === type) {
           channel = ChannelStore.getChannel(item10021.value.toString());
@@ -233,7 +233,7 @@ function getCommandCopyText(item10021, channel, guild, name_localized) {
           }
           sum = null;
           if (null != role) {
-            sum = guild + role.name;
+            sum = nativeID2 + role.name;
           }
         } else {
           sum = null;
@@ -244,12 +244,12 @@ function getCommandCopyText(item10021, channel, guild, name_localized) {
               role1 = GuildRoleStore.getRole(guild.id, str1);
             }
             if (null != role1) {
-              sum = guild + role1.name;
+              sum = nativeID2 + role1.name;
             } else {
               const user1 = UserStore.getUser(str1);
               sum = null;
               if (null != user1) {
-                sum = guild + UserUtilsDefault.getUserTag(user1, { decoration: "never" });
+                sum = nativeID2 + UserUtilsDefault.getUserTag(user1, { decoration: "never" });
               }
             }
           }
@@ -304,7 +304,7 @@ function CommandContentContainer(channelId) {
   const guildId = channelId.guildId;
   ({ messageType: closure_5, messageId } = channelId);
   const user = channelId.user;
-  guild = undefined;
+  let guild;
   closure_12 = undefined;
   let processColorStringsArray;
   closure_14 = undefined;
@@ -370,30 +370,30 @@ function CommandContentContainer(channelId) {
       items[1] = tmp6;
       obj.style = items;
       obj.children = author.nick;
-      return closure_2_22(Text_Text.Text, obj, "user");
+      return experimental_accessibilityOrder(Text_Text.Text, obj, "user");
     },
     commandHook() {
       if (closure_1_5 === constants.CHAT_INPUT_COMMAND) {
         const _HermesInternal = HermesInternal;
-        let children = "" + dependencyMap + name_localized;
+        let children = "" + nativeID + name_localized;
       } else {
         children = name_localized;
       }
-      return closure_2_22(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children }, "command");
+      return experimental_accessibilityOrder(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children }, "command");
     },
     applicationHook() {
       const obj = { style: styles.application, children: null };
       const obj2 = { style: styles.applicationIcon, source: null };
       const tmp = FastImageDefault;
       obj2.source = utils_AvatarUtils.ensureAvatarSource(avatarSource.getAvatarSource(guildId));
-      items = [closure_2_22(tmp, obj2, "icon-" + avatarSource.id), closure_2_22(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: avatarSource.username })];
+      items = [experimental_accessibilityOrder(tmp, obj2, "icon-" + avatarSource.id), experimental_accessibilityOrder(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: avatarSource.username })];
       obj.children = items;
       return set(timestampProducer, obj, "application");
     }
   };
   const tmp4Result6 = channelId(data[29]);
   const memo = guildId.useMemo(() => {
-    items = [closure_2_22(native.LegacyText, { children: `/${name_localized}` }, "integrationName-" + data.name)];
+    items = [experimental_accessibilityOrder(native.LegacyText, { children: `/${name_localized}` }, "integrationName-" + data.name)];
     let combined = items;
     if (null != data.options) {
       const application_command = data.application_command;
@@ -442,23 +442,23 @@ function CommandContentContainer(channelId) {
       items[1] = tmp6;
       obj.style = items;
       obj.children = author.nick;
-      return closure_2_22(Text_Text.Text, obj, "user");
+      return experimental_accessibilityOrder(Text_Text.Text, obj, "user");
     },
     commandHook() {
       if (closure_1_5 === constants.CHAT_INPUT_COMMAND) {
         const _HermesInternal = HermesInternal;
-        let children = "" + dependencyMap + name_localized;
+        let children = "" + nativeID + name_localized;
       } else {
         children = name_localized;
       }
-      return closure_2_22(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children }, "command");
+      return experimental_accessibilityOrder(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children }, "command");
     },
     applicationHook() {
       const obj = { style: styles.application, children: null };
       const obj2 = { style: styles.applicationIcon, source: null };
       const tmp = FastImageDefault;
       obj2.source = utils_AvatarUtils.ensureAvatarSource(avatarSource.getAvatarSource(guildId));
-      items = [closure_2_22(tmp, obj2, "icon-" + avatarSource.id), closure_2_22(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: avatarSource.username })];
+      items = [experimental_accessibilityOrder(tmp, obj2, "icon-" + avatarSource.id), experimental_accessibilityOrder(Text_Text.Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: avatarSource.username })];
       obj.children = items;
       return set(timestampProducer, obj, "application");
     }
@@ -479,7 +479,7 @@ function CommandActionsContainer(channelId) {
   const chatInputRef = channelId.chatInputRef;
   const data = channelId.data;
   let channel;
-  guild = undefined;
+  let guild;
   closure_5 = undefined;
   let options = data.options;
   let someResult;
@@ -510,7 +510,7 @@ function CommandActionsContainer(channelId) {
     if (name_localized == null) {
       name_localized = data.name;
     }
-    items = [dependencyMap + name_localized];
+    items = [nativeID + name_localized];
     let combined = items;
     if (null != data.options) {
       const application_command2 = data.application_command;
@@ -620,15 +620,15 @@ function CommandActionsContainer(channelId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6633).SUB_COMMAND_KEY_SEPARATOR;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6697).SUB_COMMAND_KEY_SEPARATOR;
 const Constants = fn(1071);
 ({ MessageTypes: closure_16, WHITESPACE_RE: closure_17 } = Constants);
-const AppLauncherRouteName = fn(1503).AppLauncherRouteName;
-const ChannelAutocompleteConstants = fn(6634);
+const AppLauncherRouteName = fn(1504).AppLauncherRouteName;
+const ChannelAutocompleteConstants = fn(6698);
 ({ CHANNEL_SENTINEL: closure_19, COMMAND_SENTINEL: closure_20, MENTION_SENTINEL: closure_21 } = ChannelAutocompleteConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { paddingVertical: 8, paddingHorizontal: 16, gap: 16 }, activityIndicator: { padding: 16 }, application: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, applicationIcon: null, commandName: null, commandOptionText: null, commandOptionMentionText: null, commandText: null };
 let size = { width: 18, height: 18, borderRadius: nativeDefault.radii.round };
 obj2.applicationIcon = size;
@@ -681,7 +681,7 @@ export default function ExecutedCommandPopout(channelId) {
       const messageInteractionData = InteractionActionCreatorsAll.fetchMessageInteractionData(channelId, messageId);
     }
   }, items1);
-  const obj2 = { value: messageId(7569)(messageId(7596).EXECUTED_COMMAND).analyticsLocations, children: null };
+  const obj2 = { value: messageId(7634)(messageId(7661).EXECUTED_COMMAND).analyticsLocations, children: null };
   const obj3 = { startExpanded: true, bodyStyles: tmp.container, children: null };
   let interactionData1;
   if (stateFromStores != null) {
@@ -711,6 +711,6 @@ export default function ExecutedCommandPopout(channelId) {
     tmp9Result = closure_22(closure_5, obj7);
   }
   obj3.children = tmp9Result;
-  obj2.children = closure_22(channelId(7555).BottomSheet, obj3);
-  return closure_22(channelId(7569).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_22(channelId(7620).BottomSheet, obj3);
+  return closure_22(channelId(7634).AnalyticsLocationProvider, obj2);
 };

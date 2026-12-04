@@ -1,11 +1,11 @@
-// === Module 16300: UserProfileStickyTabs ===
+// === Module 16368: UserProfileStickyTabs ===
 
-// Module 16300 (UserProfileStickyTabs)
+// Module 16368 (UserProfileStickyTabs)
 import nativeDefault from "native" /* 575 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import ChatInputUtils from "ChatInputUtils" /* 5737 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8765 */;
-import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15648 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import ChatInputUtils from "ChatInputUtils" /* 5801 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8828 */;
+import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15717 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { stickyTabs: { zIndex: 1, paddingTop: nativeDefault.space.PX_12 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = { code: "(function UserProfileStickyTabsTsx1(){let[stickyTranslateY]=this.__closure;return{transform:[{translateY:stickyTranslateY.get()}]};})" };
@@ -63,8 +63,8 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   UserProfileStickyTabsTsx1.__closure = items3;
   UserProfileStickyTabsTsx1.__workletHash = 5339155392821;
   UserProfileStickyTabsTsx1.__initData = tmp9;
-  const animatedStyle = require("module_1657").useAnimatedStyle(UserProfileStickyTabsTsx1);
-  const tmp2Result = require("module_1657");
+  const animatedStyle = require("module_1658").useAnimatedStyle(UserProfileStickyTabsTsx1);
+  const tmp2Result = require("module_1658");
   const items4 = [closure_11, stickyTranslateY];
   _require = undefined;
   [tmp12, tmp13] = items4;
@@ -81,7 +81,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   UserProfileStickyTabsTsx2.__closure = items5;
   UserProfileStickyTabsTsx2.__workletHash = 9823756705292;
   UserProfileStickyTabsTsx2.__initData = tmp12;
-  const animatedStyle1 = require("module_1657").useAnimatedStyle(UserProfileStickyTabsTsx2);
+  const animatedStyle1 = require("module_1658").useAnimatedStyle(UserProfileStickyTabsTsx2);
   const tmp16 = useMeasuredLayoutDefault();
   const width = tmp16.width;
   let num = 0;
@@ -94,7 +94,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
     ChatInputUtils.dismissKeyboard();
     _undefined(arg0);
   }, items6);
-  const tmp2Result5 = require("module_1657");
+  const tmp2Result5 = require("module_1658");
   const measuredTabItems = require("UserProfileTabPages").useMeasuredTabItems(items);
   ({ items: items2, pageHeights } = measuredTabItems);
   const tmp2Result6 = require("UserProfileTabPages");
@@ -131,7 +131,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   UserProfileStickyTabsTsx4.__closure = items10;
   UserProfileStickyTabsTsx4.__workletHash = 14310930601229;
   UserProfileStickyTabsTsx4.__initData = tmp22;
-  const animatedReaction = require("module_1657").useAnimatedReaction(UserProfileStickyTabsTsx3, UserProfileStickyTabsTsx4);
+  const animatedReaction = require("module_1658").useAnimatedReaction(UserProfileStickyTabsTsx3, UserProfileStickyTabsTsx4);
   const obj3 = { style, ref, onLayout, children: null };
   const obj4 = { style: null, onLayout: onStickyTabsLayout, children: null };
   const items11 = [tmp.stickyTabs, animatedStyle];
@@ -139,7 +139,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   const obj5 = { pointerEvents: "none", style: null };
   const items12 = [absoluteFill.absoluteFill, { backgroundColor: tmp8 }, animatedStyle1];
   obj5.style = items12;
-  const items13 = [closure_7(_modDef1657.View, obj5), ];
+  const items13 = [closure_7(_modDef1658.View, obj5), ];
   const obj6 = { state: segmentedControlState, variant: null };
   let str;
   if (hasCustomProfileTheme) {
@@ -148,7 +148,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   obj6.variant = str;
   items13[1] = closure_7(require("Tabs/Tabs").Tabs, obj6);
   obj4.children = items13;
-  const items14 = [closure_8(_modDef1657.View, obj4), closure_7(UserProfileTabPagesDefault, { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef })];
+  const items14 = [closure_8(_modDef1658.View, obj4), closure_7(UserProfileTabPagesDefault, { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef })];
   obj3.children = items14;
   return closure_8(closure_6, obj3);
 });

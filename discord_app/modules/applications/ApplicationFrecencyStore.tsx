@@ -1,12 +1,12 @@
-// === Module 9861: ApplicationFrecencyStore ===
+// === Module 9924: ApplicationFrecencyStore ===
 
-// Module 9861 (ApplicationFrecencyStore)
+// Module 9924 (ApplicationFrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5378 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import FrecencyDefault from "Frecency" /* 5442 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 function handleUserSettingsProtoStoreChange() {
   const applicationFrecency = UserSettingsProtoStore.frecencyWithoutFetchingLatest.applicationFrecency;
@@ -27,7 +27,7 @@ function handleUserSettingsProtoStoreChange() {
   }), global.pendingUsages);
 }
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-let items = [fn(2121).ApplicationCommandType.CHAT, fn(2121).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2122).ApplicationCommandType.CHAT, fn(2122).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 let global = { pendingUsages: [] };
 let obj = {
   computeBonus() {
@@ -39,7 +39,7 @@ let obj = {
   afterCompute() {
 
   },
-  numFrequentlyItems: fn(1365).FREQUENCY_ITEM_LIMIT
+  numFrequentlyItems: fn(1366).FREQUENCY_ITEM_LIMIT
 };
 let closure_7 = new FrecencyDefault({
   computeBonus() {
@@ -51,7 +51,7 @@ let closure_7 = new FrecencyDefault({
   afterCompute() {
 
   },
-  numFrequentlyItems: fn(1365).FREQUENCY_ITEM_LIMIT
+  numFrequentlyItems: fn(1366).FREQUENCY_ITEM_LIMIT
 });
 const PersistedStore = initializeDefault.PersistedStore;
 class ApplicationFrecencyStore extends PersistedStore {

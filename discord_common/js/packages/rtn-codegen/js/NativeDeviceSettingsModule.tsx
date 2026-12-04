@@ -1,6 +1,6 @@
-// === Module 6504: NativeDeviceSettingsModule ===
+// === Module 6568: NativeDeviceSettingsModule ===
 
-// Module 6504 (NativeDeviceSettingsModule)
+// Module 6568 (NativeDeviceSettingsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

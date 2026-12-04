@@ -1,9 +1,9 @@
-// === Module 15768: queryAudioEffects ===
+// === Module 15836: queryAudioEffects ===
 
-// Module 15768 (queryAudioEffects)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import DiscordNativeDefault from "DiscordNative" /* 4965 */;
-import _modDef15713 from "module_15713" /* 15713 */;
+// Module 15836 (queryAudioEffects)
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import DiscordNativeDefault from "DiscordNative" /* 5028 */;
+import _modDef15781 from "module_15781" /* 15781 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -57,7 +57,7 @@ let closure_6 = async function _queryAudioEffects(arg0, arg1, arg2) {
                 const obj7 = { value: Promise.reject(error), done: true };
                 return obj7;
               }
-              obj5 = _modDef15713;
+              obj5 = _modDef15781;
             } else {
               const _Error = Error;
               const error1 = new Error("Audio effects querying not supported on non-Windows platforms");

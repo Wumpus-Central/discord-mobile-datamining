@@ -1,24 +1,24 @@
-// === Module 5551: StreamQualityUtils ===
+// === Module 5615: StreamQualityUtils ===
 
-// Module 5551 (StreamQualityUtils)
-import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5553 */;
+// Module 5615 (StreamQualityUtils)
+import util from "util" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5617 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5552 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const StreamSettingsConstants = fn(5461);
+const StreamSettingsConstants = fn(5525);
 ({ ApplicationStreamFPS: closure_10, ApplicationStreamResolutions: closure_11, ApplicationStreamSettingRequirements: closure_12, getApplicationFramerate: map1, getApplicationResolution: closure_14 } = StreamSettingsConstants);
-let closure_15 = fn(1390).StreamQualitiesToPremiumType;
-const ResolutionTypes = fn(5366).ResolutionTypes;
+let closure_15 = fn(1391).StreamQualitiesToPremiumType;
+const ResolutionTypes = fn(5430).ResolutionTypes;
 let size = fn(2);
 const result = size.fileFinishedImporting("utils/StreamQualityUtils.tsx");
 
@@ -169,7 +169,7 @@ export function trackStreamSettingsUpdate(preset, resolution, fps, sound) {
   });
   const currentUser = UserStore.getCurrentUser();
   const guildId = RTCConnectionStore.getGuildId();
-  guild = null;
+  let guild = null;
   if (null != guildId) {
     guild = GuildStore.getGuild(guildId);
   }

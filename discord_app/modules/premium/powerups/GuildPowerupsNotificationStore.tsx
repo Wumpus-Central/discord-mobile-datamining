@@ -1,12 +1,12 @@
-// === Module 13237: GuildPowerupsNotificationStore ===
+// === Module 13304: GuildPowerupsNotificationStore ===
 
-// Module 13237 (GuildPowerupsNotificationStore)
+// Module 13304 (GuildPowerupsNotificationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13238 */;
-import GameServerStore from "GameServerStore" /* 8415 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13305 */;
+import GameServerStore from "GameServerStore" /* 8480 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
 
 require = fn;
 let closure_5 = {};
@@ -43,7 +43,7 @@ GuildPowerupsNotificationStore.migrations = items;
 const guildPowerupsNotificationStore = new GuildPowerupsNotificationStore(DispatcherDefault, {
   GUILD_POWERUPS_ACK_NOTIFICATION: function handleAckNotification(guildId) {
     guildId = guildId.guildId;
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let num;
     if (guild != null) {
       num = guild.premiumSubscriberCount;

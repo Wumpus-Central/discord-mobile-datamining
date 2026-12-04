@@ -1,7 +1,7 @@
-// === Module 7379: ConnectedAccountRecord ===
+// === Module 7444: ConnectedAccountRecord ===
 
-// Module 7379 (ConnectedAccountRecord)
-import Record from "Record" /* 1408 */;
+// Module 7444 (ConnectedAccountRecord)
+import Record from "Record" /* 1409 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("records/ConnectedAccountRecord.tsx");

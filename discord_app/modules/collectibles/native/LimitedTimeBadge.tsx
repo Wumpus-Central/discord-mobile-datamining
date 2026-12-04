@@ -1,20 +1,20 @@
-// === Module 8654: LimitedTimeBadge ===
+// === Module 8718: LimitedTimeBadge ===
 
-// Module 8654 (LimitedTimeBadge)
+// Module 8718 (LimitedTimeBadge)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import shared from "shared" /* 5161 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useCountdownDefault from "useCountdown" /* 5959 */;
+import util from "util" /* 1113 */;
+import shared from "shared" /* 5225 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useCountdownDefault from "useCountdown" /* 6023 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { root: { borderRadius: nativeDefault.radii.md, paddingHorizontal: 8, paddingVertical: 2 }, backgroundDarkMode: null, backgroundLightMode: null };
 let obj3 = { borderRadius: nativeDefault.radii.md, paddingHorizontal: 8, paddingVertical: 2 };
 obj2.backgroundDarkMode = { backgroundColor: nativeDefault.colors.WHITE };
@@ -56,7 +56,7 @@ export default function LimitedTimeBadge(unpublishedAt) {
     if (days <= 1) {
       if (days > 1) {
         const intl3 = util.intl;
-        sum1 = `0${tmp9(tmp2(1112).t["1LyF1h"])}`;
+        sum1 = `0${tmp9(tmp2(1113).t["1LyF1h"])}`;
       }
       sum = sum1;
     }

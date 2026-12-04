@@ -1,7 +1,7 @@
-// === Module 14443: VideoGuardExperiment ===
+// === Module 14511: VideoGuardExperiment ===
 
-// Module 14443 (VideoGuardExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 14511 (VideoGuardExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-video-guard", kind: "user", defaultConfig: { videoEnabled: true }, variations: null };

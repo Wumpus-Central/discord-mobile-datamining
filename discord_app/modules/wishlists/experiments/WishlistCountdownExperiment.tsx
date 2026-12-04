@@ -1,13 +1,13 @@
-// === Module 15635: WishlistCountdownExperiment ===
+// === Module 15704: WishlistCountdownExperiment ===
 
-// Module 15635 (WishlistCountdownExperiment)
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+// Module 15704 (WishlistCountdownExperiment)
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ApexExperiment = fn(1453);
+const ApexExperiment = fn(1454);
 const obj2 = { name: "2026-11-wishlist-countdown", kind: "user", defaultConfig: { labelsEnabled: false, reorderEnabled: false }, variations: null };
 const obj3 = { 1: null, 2: { labelsEnabled: true, reorderEnabled: false } };
 obj3[2] = { labelsEnabled: true, reorderEnabled: true };

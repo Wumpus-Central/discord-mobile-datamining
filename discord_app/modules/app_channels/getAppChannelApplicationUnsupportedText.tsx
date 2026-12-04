@@ -1,8 +1,8 @@
-// === Module 9105: getAppChannelApplicationUnsupportedText ===
+// === Module 9168: getAppChannelApplicationUnsupportedText ===
 
-// Module 9105 (getAppChannelApplicationUnsupportedText)
-import util from "util" /* 1112 */;
-import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9106 */;
+// Module 9168 (getAppChannelApplicationUnsupportedText)
+import util from "util" /* 1113 */;
+import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9169 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/getAppChannelApplicationUnsupportedText.tsx");

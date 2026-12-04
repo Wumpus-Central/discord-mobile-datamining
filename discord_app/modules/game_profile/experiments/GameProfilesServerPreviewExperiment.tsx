@@ -1,7 +1,7 @@
-// === Module 15162: GameProfilesServerPreviewExperiment ===
+// === Module 15232: GameProfilesServerPreviewExperiment ===
 
-// Module 15162 (GameProfilesServerPreviewExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15232 (GameProfilesServerPreviewExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { enabled: false };

@@ -1,13 +1,13 @@
-// === Module 9475: GameProfileSimilarGames ===
+// === Module 9538: GameProfileSimilarGames ===
 
-// Module 9475 (GameProfileSimilarGames)
+// Module 9538 (GameProfileSimilarGames)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9295 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9399 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9408 */;
-import useSimilarGamesDefault from "useSimilarGames" /* 9476 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9462 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9471 */;
+import useSimilarGamesDefault from "useSimilarGames" /* 9539 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -21,12 +21,12 @@ function ListPadding() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(9330).MOBILE_GAME_PROFILE_MAX_WIDTH;
+let closure_6 = fn(9393).MOBILE_GAME_PROFILE_MAX_WIDTH;
 const jsx = fn(21).jsx;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
 const maintainVisibleContentPosition = { disabled: true };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { container: { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 }, header: null, card: null, spacer: null, listPadding: null, coverArtContainer: null, coverArt: null, skeletonCards: null, skeletonArtwork: null };
 let obj3 = { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 };
 obj.header = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -124,7 +124,7 @@ let closure_17 = noop.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
   const obj = { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null };
   const obj2 = { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_16 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) };
   obj.children = jsx(GameProfileSkeletonCardRowDefault, { contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, key) => <closure_16 key={key} animationDelayMs={key * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
-  return jsx(cardWidth(9398).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
+  return jsx(cardWidth(9461).GameProfileSectionSkeleton, { style: tmp.container, headerStyle: tmp.header, showViewAllSkeleton: false, skeletonTitleWidth: 124, children: null });
 });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileSimilarGames.tsx");
@@ -143,11 +143,11 @@ export default function GameProfileSimilarGames(trackAction) {
     if (0 !== similarGames.length) {
       const obj3 = { style: null, headerStyle: null, title: null, children: null };
       ({ container: obj2.style, header: obj2.headerStyle } = tmp);
-      const intl = trackAction(1112).intl;
-      obj3.title = intl.string(trackAction(1112).t["6rLyQB"]);
+      const intl = trackAction(1113).intl;
+      obj3.title = intl.string(trackAction(1113).t["6rLyQB"]);
       const obj5 = {
         horizontal: true,
-        renderScrollComponent: tmp2(9346),
+        renderScrollComponent: tmp2(9409),
         data: similarGames,
         renderItem(game) {
               return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -160,9 +160,9 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition
       };
-      obj3.children = jsx(trackAction(7529).FlashList, {
+      obj3.children = jsx(trackAction(7594).FlashList, {
         horizontal: true,
-        renderScrollComponent: tmp2(9346),
+        renderScrollComponent: tmp2(9409),
         data: similarGames,
         renderItem(game) {
               return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -175,8 +175,8 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition
       });
-      tmp7 = jsx(tmp2(9398), { style: null, headerStyle: null, title: null, children: null });
-      const tmp2Result = tmp2(9398);
+      tmp7 = jsx(tmp2(9461), { style: null, headerStyle: null, title: null, children: null });
+      const tmp2Result = tmp2(9461);
     }
   }
   return tmp7;

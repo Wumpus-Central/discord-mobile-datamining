@@ -1,15 +1,15 @@
-// === Module 15447: GuildInviteRow ===
+// === Module 15517: GuildInviteRow ===
 
-// Module 15447 (GuildInviteRow)
-import GuildInviteUtils from "GuildInviteUtils" /* 15442 */;
+// Module 15517 (GuildInviteRow)
+import GuildInviteUtils from "GuildInviteUtils" /* 15512 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const useGuildInviteSendStates = fn(15443).useGuildInviteSendStates;
-const InviteSendStates = fn(5783).InviteSendStates;
+const useGuildInviteSendStates = fn(15513).useGuildInviteSendStates;
+const InviteSendStates = fn(5847).InviteSendStates;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/instant_invite/native/action_sheet/invite_to_guilds/GuildInviteRow.tsx");
@@ -19,7 +19,7 @@ export default noop.memo(function GuildInviteRow(arg0) {
   function handlePress() {
     GuildInviteUtils.sendGuildInvite(closure_1_0, guild.id, importDefault);
   }
-  guild = row.guild;
+  const guild = row.guild;
   ({ start, end } = arg0);
   const tmp = useGuildInviteSendStates((arg0) => {
     let tmp2;

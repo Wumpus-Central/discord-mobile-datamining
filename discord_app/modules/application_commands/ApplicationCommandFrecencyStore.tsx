@@ -1,11 +1,11 @@
-// === Module 9862: ApplicationCommandFrecencyStore ===
+// === Module 9925: ApplicationCommandFrecencyStore ===
 
-// Module 9862 (ApplicationCommandFrecencyStore)
+// Module 9925 (ApplicationCommandFrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5378 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import FrecencyDefault from "Frecency" /* 5442 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 function handleUserSettingsProtoStoreChange() {
   const applicationCommandFrecency = UserSettingsProtoStore.frecencyWithoutFetchingLatest.applicationCommandFrecency;
@@ -25,7 +25,7 @@ function handleUserSettingsProtoStoreChange() {
     return obj;
   }), global.pendingUsages);
 }
-const ApplicationCommandConstants = fn(6633);
+const ApplicationCommandConstants = fn(6697);
 ({ DISCOVERY_COMMAND_FRECENCY_GATEWAY_LIMIT: c3, SUB_COMMAND_KEY_SEPARATOR: closure_4 } = ApplicationCommandConstants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 let global = { pendingUsages: [] };
@@ -39,7 +39,7 @@ let obj = {
   afterCompute() {
 
   },
-  numFrequentlyItems: fn(1365).FREQUENCY_ITEM_LIMIT
+  numFrequentlyItems: fn(1366).FREQUENCY_ITEM_LIMIT
 };
 let closure_7 = new FrecencyDefault({
   computeBonus() {
@@ -51,7 +51,7 @@ let closure_7 = new FrecencyDefault({
   afterCompute() {
 
   },
-  numFrequentlyItems: fn(1365).FREQUENCY_ITEM_LIMIT
+  numFrequentlyItems: fn(1366).FREQUENCY_ITEM_LIMIT
 });
 const PersistedStore = initializeDefault.PersistedStore;
 class ApplicationCommandFrecencyStore extends PersistedStore {
@@ -106,7 +106,7 @@ const applicationCommandFrecencyStore = new ApplicationCommandFrecencyStore(Disp
     if (Number(command.id) < 0) {
       let id = command.id;
     } else {
-      guild = undefined;
+      let guild;
       if (context != null) {
         guild = context.guild;
       }
@@ -162,7 +162,7 @@ export function getFilteredTopCommands(arr, arg1) {
     const hasItem = arr.includes(":");
     let tmp2 = !hasItem;
     if (hasItem) {
-      guild = undefined;
+      let guild;
       if (closure_0 != null) {
         guild = closure_0.guild;
       }

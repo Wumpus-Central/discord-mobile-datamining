@@ -1,23 +1,23 @@
-// === Module 5086: PermissionStore ===
+// === Module 5150: PermissionStore ===
 
-// Module 5086 (PermissionStore)
+// Module 5150 (PermissionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import ThreadActionUtils from "ThreadActionUtils" /* 5094 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5095 */;
-import ImpersonateStore from "ImpersonateStore" /* 5059 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import ThreadActionUtils from "ThreadActionUtils" /* 5158 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5159 */;
+import ImpersonateStore from "ImpersonateStore" /* 5123 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function getUncachedChannelPermissions(id, arg1) {
@@ -57,7 +57,7 @@ function getUncachedChannelPermissions(id, arg1) {
                 if (null == currentUser1) {
                   NONE2 = PermissionUtilsAll.NONE;
                 } else {
-                  guild = GuildStore.getGuild(guildId);
+                  const guild = GuildStore.getGuild(guildId);
                   if (null == guild) {
                     let NONE = PermissionUtilsAll.NONE;
                   } else {
@@ -219,7 +219,7 @@ function computePermissions(context, overwrites, roles, excludeGuildPermissions)
         if (null == currentUser) {
           NONE2 = PermissionUtilsAll.NONE;
         } else {
-          guild = GuildStore.getGuild(id);
+          const guild = GuildStore.getGuild(id);
           if (null == guild) {
             let NONE3 = PermissionUtilsAll.NONE;
           } else {
@@ -242,12 +242,12 @@ function computePermissions(context, overwrites, roles, excludeGuildPermissions)
   NONE = tmpResult4.computePermissions({ user: UserStore.getCurrentUser(), context, overwrites, roles, checkElevated: true, excludeGuildPermissions });
   const obj3 = { user: UserStore.getCurrentUser(), context, overwrites, roles, checkElevated: true, excludeGuildPermissions };
 }
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ ChannelRecordBase: closure_8, THREAD_CHANNEL_TYPES: closure_9 } = ChannelRecord);
-const GuildRecord = fn(5021);
+const GuildRecord = fn(5085);
 ({ isGuildOwner: closure_10, isGuildOwnerWithRequiredMfaLevel: closure_11 } = GuildRecord);
 const Permissions = fn(1071).Permissions;
-let closure_18 = fn(5090).MemberSafetyPagePermissions;
+let closure_18 = fn(5154).MemberSafetyPagePermissions;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};
@@ -319,7 +319,7 @@ prototype["canAccessMemberSafetyPage"] = function canAccessMemberSafetyPage(id) 
     if (null == currentUser) {
       NONE = PermissionUtilsAll.NONE;
     } else {
-      guild = GuildStore.getGuild(id);
+      const guild = GuildStore.getGuild(id);
       if (null == guild) {
         let NONE2 = PermissionUtilsAll.NONE;
       } else {

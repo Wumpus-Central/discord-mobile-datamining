@@ -1,7 +1,7 @@
-// === Module 5653: useAccessibilityViewIsModalToggle ===
+// === Module 5717: useAccessibilityViewIsModalToggle ===
 
-// Module 5653 (useAccessibilityViewIsModalToggle)
-import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5654 */;
+// Module 5717 (useAccessibilityViewIsModalToggle)
+import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5718 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);
@@ -12,7 +12,7 @@ export default function useAccessibilityViewIsModalToggle(accessibilityViewIsMod
   if (flag === undefined) {
     flag = false;
   }
-  const nativeID = accessibilityViewIsModal.nativeID;
+  nativeID = accessibilityViewIsModal.nativeID;
   noop = undefined;
   noop = noop.useRef(undefined);
   items = [flag, nativeID];

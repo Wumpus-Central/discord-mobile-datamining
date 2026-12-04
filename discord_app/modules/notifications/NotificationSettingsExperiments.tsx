@@ -1,7 +1,7 @@
-// === Module 16064: NotificationSettingsExperiments ===
+// === Module 16132: NotificationSettingsExperiments ===
 
-// Module 16064 (NotificationSettingsExperiments)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16132 (NotificationSettingsExperiments)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { "2026-05-noisier-notif-settings-defaults": null };

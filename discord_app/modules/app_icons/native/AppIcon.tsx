@@ -1,16 +1,16 @@
-// === Module 16849: AppIcon ===
+// === Module 16915: AppIcon ===
 
-// Module 16849 (AppIcon)
+// Module 16915 (AppIcon)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useThemeDefault from "useTheme" /* 5958 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useThemeDefault from "useTheme" /* 6022 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const getIconById = fn(9963).getIconById;
+const getIconById = fn(10026).getIconById;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { overflow: "hidden", borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, image: { resizeMode: "contain", height: "100%", width: "100%" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

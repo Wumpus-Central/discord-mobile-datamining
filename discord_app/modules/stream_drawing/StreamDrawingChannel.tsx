@@ -1,11 +1,11 @@
-// === Module 15311: StreamDrawingChannel ===
+// === Module 15381: StreamDrawingChannel ===
 
-// Module 15311 (StreamDrawingChannel)
-import StreamKeyUtils from "StreamKeyUtils" /* 5733 */;
-import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15312 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
+// Module 15381 (StreamDrawingChannel)
+import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
+import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15382 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 
 require = fn;
 function supportsStreamDrawing(channel, guild) {
@@ -43,7 +43,7 @@ export { supportsStreamDrawing };
 export function isStreamDrawingChannelSupported(streamKey) {
   const decodeStreamKeyResult = StreamKeyUtils.decodeStreamKey(streamKey);
   const guildId = decodeStreamKeyResult.guildId;
-  guild = undefined;
+  let guild;
   if (null != guildId) {
     guild = GuildStore.getGuild(guildId);
   }
@@ -57,7 +57,7 @@ export function useIsStreamDrawingChannelSupported(streamKey) {
   items = [ChannelStore, GuildStore, RTCConnectionStore];
   const items1 = [channelId, guildId];
   return guildId(channelId[6]).useStateFromStores(items, () => {
-    guild = undefined;
+    let guild;
     const channel = ChannelStore.getChannel(channelId);
     if (null != guildId) {
       guild = GuildStore.getGuild(tmp3);

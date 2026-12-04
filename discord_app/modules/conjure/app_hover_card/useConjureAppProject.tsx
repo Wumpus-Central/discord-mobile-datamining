@@ -1,14 +1,14 @@
-// === Module 13623: useConjureAppProject ===
+// === Module 13689: useConjureAppProject ===
 
-// Module 13623 (useConjureAppProject)
-import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
+// Module 13689 (useConjureAppProject)
+import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5338 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let ConjureProjectStore = fn(5338);
+let ConjureProjectStore = fn(5402);
 ({ canRemixProject: c3, isProjectOwner: closure_4 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const size = fn(2);

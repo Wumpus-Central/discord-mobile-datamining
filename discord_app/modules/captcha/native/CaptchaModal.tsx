@@ -1,27 +1,27 @@
-// === Module 20196: CaptchaModal ===
+// === Module 20265: CaptchaModal ===
 
-// Module 20196 (CaptchaModal)
-import util from "util" /* 1112 */;
-import Link from "Link" /* 1505 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5904 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import RegistrationUtils from "RegistrationUtils" /* 17902 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20198 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20202 */;
+// Module 20265 (CaptchaModal)
+import util from "util" /* 1113 */;
+import Link from "Link" /* 1506 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5968 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import RegistrationUtils from "RegistrationUtils" /* 17965 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20267 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20271 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(17895).doesRegistrationHaveIdentityType;
-const RegistrationConstants = fn(17896);
+let closure_6 = fn(17958).doesRegistrationHaveIdentityType;
+const RegistrationConstants = fn(17959);
 ({ RegisterTransitionSteps: metroImportDefault, RegistrationTransitionActionTypes: closure_8 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_11 = createStyles.createStyles((arg0) => {
   let num = 8;
   if (arg0) {
@@ -35,7 +35,7 @@ let result = size.fileFinishedImporting("modules/captcha/native/CaptchaModal.tsx
 export default function CaptchaModal(arg0) {
   ({ onCaptchaVerify: require, onReject } = arg0);
   ({ close: dependencyMap, sitekey: noop, captchaService: closure_4, headerText, bodyText, rqdata: closure_5, rqtoken: closure_6, userflow: closure_7 } = arg0);
-  const tmp2 = closure_11(onReject(7227)());
+  const tmp2 = closure_11(onReject(7292)());
   const navigation = Link.useNavigation();
   items = [navigation];
   const memo = noop.useMemo(() => {
@@ -56,7 +56,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  closure_9 = onReject(20197)({ onReject, analyticsType: memo });
+  closure_9 = onReject(20266)({ onReject, analyticsType: memo });
   const effect = noop.useEffect(() => {
     closure_1_4.dismiss();
   }, []);

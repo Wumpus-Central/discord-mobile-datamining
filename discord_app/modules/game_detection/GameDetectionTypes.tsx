@@ -1,9 +1,9 @@
-// === Module 2165: GameDetectionTypes ===
+// === Module 2166: GameDetectionTypes ===
 
-// Module 2165 (GameDetectionTypes)
-import Record from "Record" /* 1408 */;
+// Module 2166 (GameDetectionTypes)
+import Record from "Record" /* 1409 */;
 
-const createExecutable = fn(2146).createExecutable;
+const createExecutable = fn(2147).createExecutable;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_detection/GameDetectionTypes.tsx");
 class DetectableGameRecord extends tmp2 {

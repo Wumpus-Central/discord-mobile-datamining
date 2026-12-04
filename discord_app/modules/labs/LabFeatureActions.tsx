@@ -1,8 +1,8 @@
-// === Module 17398: LabFeatureActions ===
+// === Module 17461: LabFeatureActions ===
 
-// Module 17398 (LabFeatureActions)
+// Module 17461 (LabFeatureActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LabFeatureStore from "LabFeatureStore" /* 8463 */;
+import LabFeatureStore from "LabFeatureStore" /* 8528 */;
 
 let closure_3 = {};
 const size = fn(2);

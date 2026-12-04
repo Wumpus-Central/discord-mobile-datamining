@@ -1,7 +1,7 @@
-// === Module 6027: RawGuildEmojiStore ===
+// === Module 6091: RawGuildEmojiStore ===
 
-// Module 6027 (RawGuildEmojiStore)
-import EmojiTypes from "EmojiTypes" /* 5103 */;
+// Module 6091 (RawGuildEmojiStore)
+import EmojiTypes from "EmojiTypes" /* 5167 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -47,8 +47,8 @@ function syncEmojis(id, emojis, setPartition) {
     }
   }
 }
-const TypeTag = fn(5019).TypeTag;
-const LibdiscoreStore = fn(5026).LibdiscoreStore;
+const TypeTag = fn(5083).TypeTag;
+const LibdiscoreStore = fn(5090).LibdiscoreStore;
 class RawGuildEmojiStore extends LibdiscoreStore {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -65,7 +65,7 @@ prototype["getGuildEmojis"] = function getGuildEmojis(guildId) {
   return database.getNullablePartition(guildId);
 };
 RawGuildEmojiStore.displayName = "RawGuildEmojiStore";
-const LibdiscoreBatchStoreRefactorExperiment = fn(5029).LibdiscoreBatchStoreRefactorExperiment;
+const LibdiscoreBatchStoreRefactorExperiment = fn(5093).LibdiscoreBatchStoreRefactorExperiment;
 const rawGuildEmojiStore = new RawGuildEmojiStore({
   LOGOUT(arg0, clear) {
     return clear.clear();

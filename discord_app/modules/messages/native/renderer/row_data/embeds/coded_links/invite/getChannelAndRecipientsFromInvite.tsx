@@ -1,7 +1,7 @@
-// === Module 14636: getChannelAndRecipientsFromInvite ===
+// === Module 14703: getChannelAndRecipientsFromInvite ===
 
-// Module 14636 (getChannelAndRecipientsFromInvite)
-import ChannelRecord from "ChannelRecord" /* 5007 */;
+// Module 14703 (getChannelAndRecipientsFromInvite)
+import ChannelRecord from "ChannelRecord" /* 5071 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ChannelRecord.createChannelRecordFromInvite;

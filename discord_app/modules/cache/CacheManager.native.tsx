@@ -1,15 +1,15 @@
-// === Module 20242: CacheManager ===
+// === Module 20311: CacheManager ===
 
-// Module 20242 (CacheManager)
+// Module 20311 (CacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9706 */;
-import CacheActionCreators from "CacheActionCreators" /* 17437 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
-import CacheStore from "CacheStore" /* 9649 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9769 */;
+import CacheActionCreators from "CacheActionCreators" /* 17500 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import CacheStore from "CacheStore" /* 9712 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
 let closure_5 = new LoggerDefault("CacheStore");

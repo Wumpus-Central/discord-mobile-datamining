@@ -1,8 +1,8 @@
-// === Module 14274: useIsGuestOrLurker ===
+// === Module 14339: useIsGuestOrLurker ===
 
-// Module 14274 (useIsGuestOrLurker)
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 14339 (useIsGuestOrLurker)
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ export default function useIsGuestOrLurker(arg0, arg1) {
   items = [GuildStore, GuildMemberStore];
   const items1 = [arg0, arg1];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem;
     if (guild != null) {
       const features = guild.features;
@@ -27,7 +27,7 @@ export default function useIsGuestOrLurker(arg0, arg1) {
   }, items1);
 };
 export function isGuestOrLurkerInGuild(guild_id, id) {
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   let hasItem;
   if (guild != null) {
     const features = guild.features;

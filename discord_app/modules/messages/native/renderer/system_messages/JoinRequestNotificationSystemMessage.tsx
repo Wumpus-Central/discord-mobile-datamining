@@ -1,13 +1,13 @@
-// === Module 8498: JoinRequestNotificationSystemMessage ===
+// === Module 8563: JoinRequestNotificationSystemMessage ===
 
-// Module 8498 (JoinRequestNotificationSystemMessage)
+// Module 8563 (JoinRequestNotificationSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import util from "util" /* 1112 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 5973 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6037 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;
@@ -19,7 +19,7 @@ export function createJoinRequestNotificationSystemMessage(message) {
   const request = GuildJoinRequestStore.getRequest(SnowflakeUtilsDefault.cast(message.channel_id));
   let tmp4;
   if (null != request) {
-    guild = GuildStore.getGuild(request.guildId);
+    let guild = GuildStore.getGuild(request.guildId);
     if (guild == null) {
       guild = UserGuildJoinRequestStore.getJoinRequestGuild(request.guildId);
     }

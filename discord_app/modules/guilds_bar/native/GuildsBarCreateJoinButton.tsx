@@ -1,15 +1,15 @@
-// === Module 18704: GuildsBarCreateJoinButton ===
+// === Module 18770: GuildsBarCreateJoinButton ===
 
-// Module 18704 (GuildsBarCreateJoinButton)
+// Module 18770 (GuildsBarCreateJoinButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12849 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18648 */;
-import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 18705 */;
+import util from "util" /* 1113 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12916 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18714 */;
+import HomeDrawerAddServerRow from "HomeDrawerAddServerRow" /* 18771 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -98,9 +98,9 @@ let closure_14 = async function _handleCreateJoinGuildPress() {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: metroImportDefault, MOBILE_GUILD_UPSELL_LIST: closure_8, TooltipNames: closure_9, UpsellTypes: closure_10 } = Constants);
-const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_13 = createStyles.createStyles({ stretch: { alignSelf: "stretch" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarCreateJoinButton.tsx");

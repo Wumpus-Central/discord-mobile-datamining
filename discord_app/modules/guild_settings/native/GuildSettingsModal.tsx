@@ -1,15 +1,15 @@
-// === Module 20475: GuildSettingsModal ===
+// === Module 20547: GuildSettingsModal ===
 
-// Module 20475 (GuildSettingsModal)
-import util from "util" /* 1112 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18108 */;
+// Module 20547 (GuildSettingsModal)
+import util from "util" /* 1113 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18171 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 
 const require = globalThis.__r;
 

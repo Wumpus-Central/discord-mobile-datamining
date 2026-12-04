@@ -1,10 +1,10 @@
-// === Module 7570: ApplicationActionCreators ===
+// === Module 7635: ApplicationActionCreators ===
 
-// Module 7570 (ApplicationActionCreators)
+// Module 7635 (ApplicationActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7571 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7636 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 
 const require = globalThis.__r;
 
@@ -123,15 +123,15 @@ const Constants = fn(1071);
 const initialize = fn(504);
 const fetchStore = initialize.createFetchStore(ApplicationStore, {
   getQueryId: Constants.QueryIds.APPLICATIONS,
-  get(applicationId) {
+  get(application_id) {
     let flag = arg1;
     if (arg1 === undefined) {
       flag = false;
     }
     let tmp = null;
-    if (null != applicationId) {
+    if (null != application_id) {
       if (flag) {
-        let application = ApplicationStore.getApplication(applicationId);
+        let application = ApplicationStore.getApplication(application_id);
         if (application == null) {
           application = null;
         }
@@ -167,8 +167,8 @@ export default {
   createApplication(arg0) {
     ({ name: require, guildId: importDefault, type: dependencyMap, teamId: asyncGeneratorStep } = arg0);
     return (async () => {
-      const HTTP = tmp5(1286).HTTP;
-      const request = { url: constants.APPLICATIONS, body: { name, type, guild_id, team_id }, rejectWithError: tmp5(1286).rejectWithMigratedError() };
+      const HTTP = tmp5(1287).HTTP;
+      const request = { url: constants.APPLICATIONS, body: { name, type, guild_id, team_id }, rejectWithError: tmp5(1287).rejectWithMigratedError() };
       await HTTP.post(request);
       const body = value.body;
       let tmp8 = null != closure_129_1;
@@ -191,13 +191,13 @@ export default {
     const includeTeam = obj.includeTeam;
     closure_2 = Object.assign(obj, Object.assign({ includeTeam: 0 }));
     return (async () => {
-      const HTTP = tmp5(1286).HTTP;
+      const HTTP = tmp5(1287).HTTP;
       const request = { url: closure_1_7.GUILD_APPLICATIONS(tmp5), query: null, rejectWithError: null };
       const obj4 = {};
       const merged = Object.assign(closure_2);
       obj4.include_team = includeTeam;
       request.query = obj4;
-      request.rejectWithError = tmp5(1286).rejectWithMigratedError();
+      request.rejectWithError = tmp5(1287).rejectWithMigratedError();
       await HTTP.get(request);
       const body = value.body;
       tmp2(572).dispatch({ type: "APPLICATIONS_FETCH_SUCCESS", applications: body });
@@ -221,8 +221,8 @@ export default {
   transferApplication(arg0) {
     ({ applicationId: require, teamId: importDefault } = arg0);
     return (async () => {
-      const HTTP = tmp5(1286).HTTP;
-      const request = { url: closure_1_7.APPLICATION_OWNER_TRANSFER(_require), body: { team_id }, rejectWithError: tmp5(1286).rejectWithMigratedError() };
+      const HTTP = tmp5(1287).HTTP;
+      const request = { url: closure_1_7.APPLICATION_OWNER_TRANSFER(_require), body: { team_id }, rejectWithError: tmp5(1287).rejectWithMigratedError() };
       await HTTP.post(request);
       const body = value.body;
       tmp2(572).dispatch({ type: "APPLICATION_FETCH_SUCCESS", application: body });

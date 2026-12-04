@@ -1,8 +1,8 @@
-// === Module 8897: trackFeedLoaded ===
+// === Module 8960: trackFeedLoaded ===
 
-// Module 8897 (trackFeedLoaded)
-import ICYMITypes from "ICYMITypes" /* 8879 */;
-import ICYMIAnalyticsItemId from "ICYMIAnalyticsItemId" /* 8896 */;
+// Module 8960 (trackFeedLoaded)
+import ICYMITypes from "ICYMITypes" /* 8942 */;
+import ICYMIAnalyticsItemId from "ICYMIAnalyticsItemId" /* 8959 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -23,11 +23,11 @@ export function trackFeedLoaded(unreadFeedItems) {
       const type = GUILD_ANNOUNCEMENT.type;
       if (ICYMITypes.ICYMIItemTypes.MESSAGE === type) {
         GUILD_ANNOUNCEMENT = constants.GUILD_ANNOUNCEMENT;
-        let str2 = "message";
+        let str3 = "message";
         if (GUILD_ANNOUNCEMENT.data.channel_type === GUILD_ANNOUNCEMENT) {
-          str2 = "announcement";
+          str3 = "announcement";
         }
-        let str = str2;
+        let str = str3;
       } else {
         str = "hotwheels_gaming_activity";
         if (ICYMITypes.ICYMIItemTypes.ACTIVITY !== type) {
@@ -38,7 +38,7 @@ export function trackFeedLoaded(unreadFeedItems) {
               str = "recommended_guilds";
               if (ICYMITypes.ICYMIItemTypes.RECOMMENDED_GUILDS !== type) {
                 if (ICYMITypes.ICYMIItemTypes.DISCOVER_ITEM === type) {
-                  str = "discover_item";
+                  str = dehydratedAnalyticsItemId.slice(0, dehydratedAnalyticsItemId.indexOf(":"));
                 }
               }
             }
@@ -57,11 +57,11 @@ export function trackFeedLoaded(unreadFeedItems) {
       const type = GUILD_ANNOUNCEMENT.type;
       if (ICYMITypes.ICYMIItemTypes.MESSAGE === type) {
         GUILD_ANNOUNCEMENT = constants.GUILD_ANNOUNCEMENT;
-        let str2 = "message";
+        let str3 = "message";
         if (GUILD_ANNOUNCEMENT.data.channel_type === GUILD_ANNOUNCEMENT) {
-          str2 = "announcement";
+          str3 = "announcement";
         }
-        let str = str2;
+        let str = str3;
       } else {
         str = "hotwheels_gaming_activity";
         if (ICYMITypes.ICYMIItemTypes.ACTIVITY !== type) {
@@ -72,7 +72,7 @@ export function trackFeedLoaded(unreadFeedItems) {
               str = "recommended_guilds";
               if (ICYMITypes.ICYMIItemTypes.RECOMMENDED_GUILDS !== type) {
                 if (ICYMITypes.ICYMIItemTypes.DISCOVER_ITEM === type) {
-                  str = "discover_item";
+                  str = dehydratedAnalyticsItemId.slice(0, dehydratedAnalyticsItemId.indexOf(":"));
                 }
               }
             }

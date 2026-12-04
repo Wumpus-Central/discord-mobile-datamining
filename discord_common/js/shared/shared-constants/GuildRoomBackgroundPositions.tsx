@@ -1,6 +1,6 @@
-// === Module 11763: GuildRoomBackgroundPositions ===
+// === Module 11830: GuildRoomBackgroundPositions ===
 
-// Module 11763 (GuildRoomBackgroundPositions)
+// Module 11830 (GuildRoomBackgroundPositions)
 import size from "module_2" /* 2 */;
 
 const obj = { 0: null, 1: null };

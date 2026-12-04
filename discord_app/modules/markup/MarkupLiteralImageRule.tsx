@@ -1,13 +1,13 @@
-// === Module 14799: MarkupLiteralImageRule ===
+// === Module 14869: MarkupLiteralImageRule ===
 
-// Module 14799 (MarkupLiteralImageRule)
-import _modDef2072 from "module_2072" /* 2072 */;
-import MarkupTypes from "MarkupTypes" /* 5706 */;
+// Module 14869 (MarkupLiteralImageRule)
+import _modDef2073 from "module_2073" /* 2073 */;
+import MarkupTypes from "MarkupTypes" /* 5770 */;
 
 require = fn;
 const obj = {};
-const merged = Object.assign(_modDef2072.defaultRules.image);
-obj.order = _modDef2072.defaultRules.link.order - 0.5;
+const merged = Object.assign(_modDef2073.defaultRules.image);
+obj.order = _modDef2073.defaultRules.link.order - 0.5;
 obj.requiredFirstCharacters = ["!"];
 obj.parse = function parse(content) {
   return { type: MarkupTypes.AST_KEY.TEXT, content: content[0] };

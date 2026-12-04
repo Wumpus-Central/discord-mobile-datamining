@@ -1,16 +1,16 @@
-// === Module 1232: UserSettingsProtoStore ===
+// === Module 1233: UserSettingsProtoStore ===
 
-// Module 1232 (UserSettingsProtoStore)
+// Module 1233 (UserSettingsProtoStore)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import timestamp from "timestamp" /* 1226 */;
-import frecency_user_settings from "frecency_user_settings" /* 1233 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
-import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1236 */;
-import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1237 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import timestamp from "timestamp" /* 1227 */;
+import frecency_user_settings from "frecency_user_settings" /* 1234 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
+import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1237 */;
+import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1238 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 

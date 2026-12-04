@@ -1,14 +1,14 @@
-// === Module 5757: StreamPermissionUtils ===
+// === Module 5821: StreamPermissionUtils ===
 
-// Module 5757 (StreamPermissionUtils)
-import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 5758 */;
-import ChannelUtils from "ChannelUtils" /* 5759 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5797 */;
-import AgeGateUtils from "AgeGateUtils" /* 5814 */;
-import GameConsoleStore from "GameConsoleStore" /* 5358 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+// Module 5821 (StreamPermissionUtils)
+import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 5822 */;
+import ChannelUtils from "ChannelUtils" /* 5823 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5861 */;
+import AgeGateUtils from "AgeGateUtils" /* 5878 */;
+import GameConsoleStore from "GameConsoleStore" /* 5422 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ function canStreamInChannel(channel, GuildStore, PermissionStore, arg3) {
   if (channel.isPrivate()) {
     return true;
   } else {
-    guild = GuildStore.getGuild(channel.getGuildId());
+    const guild = GuildStore.getGuild(channel.getGuildId());
     let num;
     if (guild != null) {
       num = guild.maxStageVideoChannelUsers;
@@ -105,8 +105,8 @@ function canWatchStream(basicChannel1, VoiceStateStore, GuildStore, PermissionSt
     return items1;
   }
 }
-const ChannelRecordBase = fn(5007).ChannelRecordBase;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5084).GUILD_VOCAL_CHANNELS_KEY;
+const ChannelRecordBase = fn(5071).ChannelRecordBase;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5148).GUILD_VOCAL_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const StreamUnavailableReasons = { REMOTE_MODE: 0, [0]: "REMOTE_MODE", CHANNEL_FULL: 1, [1]: "CHANNEL_FULL", NO_PERMISSION: 2, [2]: "NO_PERMISSION", AGE_RESTRICTED: 3, [3]: "AGE_RESTRICTED" };
 const size = fn(2);

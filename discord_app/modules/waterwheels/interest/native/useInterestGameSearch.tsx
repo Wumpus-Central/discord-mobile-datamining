@@ -1,20 +1,20 @@
-// === Module 18293: useInterestGameSearch ===
+// === Module 18358: useInterestGameSearch ===
 
-// Module 18293 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6737 */;
+// Module 18358 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6801 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6736 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6800 */;
 
 require = fn;
 let closure_6 = [];
-const DEFAULT = fn(8927).GameSearchFilterGroup.DEFAULT;
+const DEFAULT = fn(8990).GameSearchFilterGroup.DEFAULT;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestGameSearch.tsx");
 
-export default function useInterestGameSearch(name) {
-  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
+export default function useInterestGameSearch(arr3) {
+  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3);
   require = result;
   [tmp4, tmp5] = first(noop.useState({ query: null, results: [], error: null }), 2);
   dependencyMap = tmp5;

@@ -1,32 +1,32 @@
-// === Module 14490: MediaModalOverlayHeader ===
+// === Module 14558: MediaModalOverlayHeader ===
 
-// Module 14490 (MediaModalOverlayHeader)
+// Module 14558 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import XSmallIcon from "XSmallIcon" /* 6843 */;
-import MediaShareActions from "MediaShareActions" /* 8873 */;
-import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 8908 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8909 */;
-import ContextMenu from "ContextMenu" /* 9927 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 11818 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14487 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14491 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import XSmallIcon from "XSmallIcon" /* 6908 */;
+import MediaShareActions from "MediaShareActions" /* 8936 */;
+import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 8971 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8972 */;
+import ContextMenu from "ContextMenu" /* 9990 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 11885 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14555 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14559 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const SHARE_PREPARING_MODAL_KEY = fn(8904).SHARE_PREPARING_MODAL_KEY;
+const SHARE_PREPARING_MODAL_KEY = fn(8967).SHARE_PREPARING_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles({ navbarInner: { flex: 1, justifyContent: "space-between" }, navbarLeft: { flexShrink: 1, flexDirection: "row", marginRight: 8 }, navbarRight: { flexShrink: 0, justifyContent: "flex-end", flexDirection: "row", gap: 8 }, navbarName: { flexShrink: 1, alignItems: "center", height: 40, marginLeft: 8 }, navbarNameInner: { borderRadius: 20, justifyContent: "center", alignItems: "center", backgroundColor: "rgba(0, 0, 0, 0.7)", flex: 1, flexDirection: "row", paddingHorizontal: 18 }, navbarNameShrinkWrapper: { flexShrink: 1 }, contextIcon: { width: 18, height: 18, marginRight: 6 } });
 let closure_9 = { code: "(function MediaModalOverlayHeaderTsx1(){let[withTiming,isPreparing]=this.__closure;return{opacity:withTiming(isPreparing?0:1)};})" };
 const size = fn(2);
@@ -59,7 +59,7 @@ export function MediaModalOverlayHeader(arg0) {
   MediaModalOverlayHeaderTsx1.__closure = items1;
   MediaModalOverlayHeaderTsx1.__workletHash = 9063538094430;
   MediaModalOverlayHeaderTsx1.__initData = tmp9;
-  const animatedStyle = _mod1657.useAnimatedStyle(MediaModalOverlayHeaderTsx1);
+  const animatedStyle = _mod1658.useAnimatedStyle(MediaModalOverlayHeaderTsx1);
   const obj5 = { style: null, children: null };
   const obj6 = {};
   let merged = Object.assign(absoluteFillObject.absoluteFillObject);
@@ -113,13 +113,13 @@ export function MediaModalOverlayHeader(arg0) {
         children(ref) {
               const merged = Object.assign(ref, Object.assign({ ref: 0 }));
               const obj = { accessibilityLabel: null, icon: null, ref: null };
-              const intl = _undefined(1112).intl;
-              obj.accessibilityLabel = intl.string(_undefined(1112).t.PdRCRg);
-              const tmp4 = _undefined2(8909);
+              const intl = _undefined(1113).intl;
+              obj.accessibilityLabel = intl.string(_undefined(1113).t.PdRCRg);
+              const tmp4 = _undefined2(8972);
               if (obj2.isAndroid()) {
-                let tmp2Result = closure_1_6(_undefined(14492).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
+                let tmp2Result = closure_1_6(_undefined(14560).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
               } else {
-                tmp2Result = closure_1_6(_undefined(7813).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
+                tmp2Result = closure_1_6(_undefined(7878).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
               }
               obj.icon = tmp2Result;
               obj.ref = ref.ref;
@@ -136,6 +136,6 @@ export function MediaModalOverlayHeader(arg0) {
   items5[1] = tmp15Result;
   obj8.children = items5;
   obj7.children = metroImportDefault(MediaModalOverlayHeaderWrapper.MediaModalOverlayHeaderWrapper, obj8);
-  obj5.children = timestampProducer(_modDef1657.View, obj7);
-  return timestampProducer(_modDef1657.View, obj5);
+  obj5.children = timestampProducer(_modDef1658.View, obj7);
+  return timestampProducer(_modDef1658.View, obj5);
 }

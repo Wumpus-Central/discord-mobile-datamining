@@ -1,18 +1,18 @@
-// === Module 9939: usePremiumFeatureUpsellGetNitro ===
+// === Module 10002: usePremiumFeatureUpsellGetNitro ===
 
-// Module 9939 (usePremiumFeatureUpsellGetNitro)
-import ChatInputUtils from "ChatInputUtils" /* 5737 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5901 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5932 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8516 */;
+// Module 10002 (usePremiumFeatureUpsellGetNitro)
+import ChatInputUtils from "ChatInputUtils" /* 5801 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5965 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5996 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8581 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
-import UserOfferStore from "UserOfferStore" /* 5965 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import UserOfferStore from "UserOfferStore" /* 6029 */;
 
 require = fn;
-const PremiumTypes = fn(1390).PremiumTypes;
+const PremiumTypes = fn(1391).PremiumTypes;
 const AnalyticsObjectTypes = fn(1071).AnalyticsObjectTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/roadblocks/native/hooks/usePremiumFeatureUpsellGetNitro.tsx");
@@ -77,15 +77,15 @@ export default function usePremiumFeatureUpsellGetNitro(arg0, arg1, page, arg3) 
           ref.current = ref.current + 1;
           onPress();
         }).catch(() => {
-          const intl = closure_1_0(1112).intl;
-          page(5860).presentFailedToast(intl.string(closure_1_0(1112).t.R0RpRX));
+          const intl = closure_1_0(1113).intl;
+          page(5924).presentFailedToast(intl.string(closure_1_0(1113).t.R0RpRX));
         }).finally(() => closure_1_4(false));
         const catchPromise = Promise.all(items).then(() => {
           ref.current = ref.current + 1;
           onPress();
         }).catch(() => {
-          const intl = closure_1_0(1112).intl;
-          page(5860).presentFailedToast(intl.string(closure_1_0(1112).t.R0RpRX));
+          const intl = closure_1_0(1113).intl;
+          page(5924).presentFailedToast(intl.string(closure_1_0(1113).t.R0RpRX));
         });
       }
     }

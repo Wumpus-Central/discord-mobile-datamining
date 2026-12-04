@@ -1,21 +1,21 @@
-// === Module 13102: DiceRollBar ===
+// === Module 13169: DiceRollBar ===
 
-// Module 13102 (DiceRollBar)
+// Module 13169 (DiceRollBar)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 const require = globalThis.__r;
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 const View = fn(17).View;
-const useDiceRollState = fn(12706).useDiceRollState;
+const useDiceRollState = fn(12773).useDiceRollState;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { animatedContainer: { overflow: "hidden" }, container: { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: 8, gap: 12, borderTopWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = { code: "(function DiceRollBarTsx1(){let[useReducedMotion,height,opacity,withTiming,ANIMATION_DURATION_MS,DECELERATED_EASING]=this.__closure;if(useReducedMotion){return{height:height.get(),opacity:opacity.get()};}return{height:withTiming(height.get(),{duration:ANIMATION_DURATION_MS,easing:DECELERATED_EASING}),opacity:withTiming(opacity.get(),{duration:ANIMATION_DURATION_MS,easing:DECELERATED_EASING})};})" };
@@ -32,13 +32,13 @@ export default function DiceRollBar(channelId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () => easing.useReducedMotion);
   _require = stateFromStores;
   let obj = require("initialize");
-  const sharedValue = require("module_1657").useSharedValue(0);
+  const sharedValue = require("module_1658").useSharedValue(0);
   importDefault = sharedValue;
-  let obj2 = require("module_1657");
-  const sharedValue1 = require("module_1657").useSharedValue(0);
+  let obj2 = require("module_1658");
+  const sharedValue1 = require("module_1658").useSharedValue(0);
   dependencyMap = sharedValue1;
-  let obj3 = require("module_1657");
-  const sharedValue2 = require("module_1657").useSharedValue(0);
+  let obj3 = require("module_1658");
+  const sharedValue2 = require("module_1658").useSharedValue(0);
   noop = sharedValue2;
   c4 = tmp9;
   let flag;
@@ -65,14 +65,14 @@ export default function DiceRollBar(channelId) {
   const effect1 = noop.useEffect(() => {
     if (c5) {
       if (!c0) {
-        const obj = _mod1657;
-        const obj3 = { duration: 800, easing: _mod1657.Easing.linear };
+        const obj = _mod1658;
+        const obj3 = { duration: 800, easing: _mod1658.Easing.linear };
         const result = _undefined4.set(obj.withRepeat(timing_timing.withTiming(360, obj3), -1, false));
       }
     }
     const result1 = _undefined4.set(0);
   }, items2);
-  const obj4 = require("module_1657");
+  const obj4 = require("module_1658");
   const items3 = [closure_10, stateFromStores, sharedValue, sharedValue1, require("timing/timing").withTiming, 300, require("native").DECELERATED_EASING];
   _require = undefined;
   importDefault = undefined;
@@ -113,8 +113,8 @@ export default function DiceRollBar(channelId) {
   DiceRollBarTsx1.__closure = items4;
   DiceRollBarTsx1.__workletHash = 2869558544264;
   DiceRollBarTsx1.__initData = tmp12;
-  const animatedStyle = require("module_1657").useAnimatedStyle(DiceRollBarTsx1);
-  require("module_1657");
+  const animatedStyle = require("module_1658").useAnimatedStyle(DiceRollBarTsx1);
+  require("module_1658");
   const items5 = [closure_11, sharedValue2];
   _require = undefined;
   [tmp21, tmp22] = items5;
@@ -135,18 +135,18 @@ export default function DiceRollBar(channelId) {
   if (null == tmp2) {
     return null;
   } else {
-    const barText = tmp3(13103).getBarText(flag, tmp2.results);
+    const barText = tmp3(13170).getBarText(flag, tmp2.results);
     const obj5 = { style: null, children: null };
     const items7 = [animatedStyle, tmp.animatedContainer];
     obj5.style = items7;
     const obj6 = { style: tmp.container, children: null };
-    const obj7 = { style: tmp23, children: closure_7(tmp3(8652).DiceIcon, { size: "md" }) };
-    const items8 = [closure_7(_modDef1657.View, obj7), ];
+    const obj7 = { style: tmp23, children: closure_7(tmp3(8716).DiceIcon, { size: "md" }) };
+    const items8 = [closure_7(_modDef1658.View, obj7), ];
     const obj8 = { variant: "body-sm/normal", color: "text-default", children: barText };
-    items8[1] = closure_7(tmp3(5672).Text, obj8);
+    items8[1] = closure_7(tmp3(5736).Text, obj8);
     obj6.children = items8;
     obj5.children = closure_8(c4, obj6);
-    return closure_7(_modDef1657.View, obj5);
+    return closure_7(_modDef1658.View, obj5);
   }
-  const tmp3Result = require("module_1657");
+  const tmp3Result = require("module_1658");
 };

@@ -1,7 +1,7 @@
-// === Module 7698: getGuildIdForEmbeddedSurface ===
+// === Module 7763: getGuildIdForEmbeddedSurface ===
 
-// Module 7698 (getGuildIdForEmbeddedSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
+// Module 7763 (getGuildIdForEmbeddedSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/getGuildIdForEmbeddedSurface.tsx");

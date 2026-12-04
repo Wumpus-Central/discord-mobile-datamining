@@ -1,6 +1,6 @@
-// === Module 18255: WaterwheelsDiscoverFeedState ===
+// === Module 18319: WaterwheelsDiscoverFeedState ===
 
-// Module 18255 (WaterwheelsDiscoverFeedState)
+// Module 18319 (WaterwheelsDiscoverFeedState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/WaterwheelsDiscoverFeedState.tsx");
@@ -17,35 +17,43 @@ export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
       set = new Set();
       const _Set2 = Set;
       const set1 = new Set();
+      let flag = false;
       items = EMPTY_DISCOVER_SNAPSHOT.items;
       const iter = items[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {
         let tmp5 = nextResult;
-        let hasItem = set.has(nextResult.id);
-        if (!hasItem) {
-          hasItem = set1.has(tmp5.card.id);
-        }
-        if (!hasItem) {
-          hasItem = !fn(tmp5.card);
-        }
-        if (!hasItem) {
-          let addResult = set.add(tmp5.id);
-          let addResult1 = set1.add(tmp5.card.id);
-          let obj = { key: null, itemId: null, displayIndex: null, brokerPosition: null, loadId: null, score: null, card: null };
-          let _HermesInternal = HermesInternal;
-          obj.key = "" + loadId + ":" + tmp5.id;
-          obj.itemId = tmp5.card.id;
-          obj.displayIndex = items1.length;
-          obj.brokerPosition = tmp5.brokerPosition;
-          obj.loadId = loadId;
-          let score = tmp5.score;
-          if (score == null) {
-            score = null;
+        if (!set.has(nextResult.id)) {
+          if (!set1.has(tmp5.card.id)) {
+            if (fn(tmp5.card)) {
+              if ("connection" !== tmp5.card.type) {
+                let addResult = set.add(tmp5.id);
+                let addResult1 = set1.add(tmp5.card.id);
+                let obj = { key: null, itemId: null, displayIndex: null, brokerPosition: null, loadId: null, score: null, card: null };
+                let _HermesInternal = HermesInternal;
+                obj.key = "" + loadId + ":" + tmp5.id;
+                obj.itemId = tmp5.card.id;
+                obj.displayIndex = items1.length;
+                obj.brokerPosition = tmp5.brokerPosition;
+                obj.loadId = loadId;
+                let score = tmp5.score;
+                if (score == null) {
+                  score = null;
+                }
+                obj.score = score;
+                obj.card = tmp5.card;
+                let arr = items1.push(obj);
+              } else {
+                if (!flag) {
+                  if (items1.length >= 4) {
+                    flag = true;
+                  }
+                }
+                continue;
+              }
+              continue;
+            }
           }
-          obj.score = score;
-          obj.card = tmp5.card;
-          let arr = items1.push(obj);
         }
         continue;
       }
@@ -54,11 +62,11 @@ export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
   }
   return [];
 }
-export function getWaterwheelsDiscoverFeedStatus(EMPTY_DISCOVER_SNAPSHOT, length) {
+export function getWaterwheelsDiscoverFeedStatus(snapshot, length) {
   if (length > 0) {
     return "cards";
   } else {
-    const status = EMPTY_DISCOVER_SNAPSHOT.status;
+    const status = snapshot.status;
     if ("success" === status) {
       return "empty";
     } else if ("error" === status) {

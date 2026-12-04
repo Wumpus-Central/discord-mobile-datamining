@@ -1,10 +1,10 @@
-// === Module 10434: useActiveLeaderboardWinnerData ===
+// === Module 10500: useActiveLeaderboardWinnerData ===
 
-// Module 10434 (useActiveLeaderboardWinnerData)
+// Module 10500 (useActiveLeaderboardWinnerData)
 import DurationsDefault from "Durations" /* 1088 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10431 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10497 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -157,7 +157,7 @@ export function useHasActiveLeaderboardBadge(arg0, arg1) {
     if (null == closure_0) {
       return false;
     } else {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       if (null != guild) {
         const obj = canUseGuildSpace;
         if (obj.isGuildSpaceVisible(guild, obj2.isGuildSpaceAdmin(guild))) {

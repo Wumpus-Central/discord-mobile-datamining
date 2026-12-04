@@ -1,8 +1,8 @@
-// === Module 10195: PremiumNitroHomeUtils ===
+// === Module 10261: PremiumNitroHomeUtils ===
 
-// Module 10195 (PremiumNitroHomeUtils)
+// Module 10261 (PremiumNitroHomeUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

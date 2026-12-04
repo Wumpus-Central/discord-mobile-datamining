@@ -1,14 +1,14 @@
-// === Module 8794: BadgeDirectoryStore ===
+// === Module 8857: BadgeDirectoryStore ===
 
-// Module 8794 (BadgeDirectoryStore)
+// Module 8857 (BadgeDirectoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import privDefault from "priv" /* 1457 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8795 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8799 */;
-import UserStore from "UserStore" /* 1388 */;
+import privDefault from "priv" /* 1458 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8858 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8862 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const HOUR = DurationsDefault.Millis.HOUR;
@@ -68,9 +68,9 @@ prototype["isCatalogStaleFor"] = function isCatalogStaleFor(id) {
   }
   return tmp3;
 };
-prototype["hasCatalogFetchErrorFor"] = function hasCatalogFetchErrorFor(c1) {
-  let tmp = c1;
-  if (c1 == null) {
+prototype["hasCatalogFetchErrorFor"] = function hasCatalogFetchErrorFor(c0) {
+  let tmp = c0;
+  if (c0 == null) {
     const currentUser = UserStore.getCurrentUser();
     let id;
     if (currentUser != null) {

@@ -1,8 +1,8 @@
-// === Module 14508: EmbedIFrameConfig ===
+// === Module 14576: EmbedIFrameConfig ===
 
-// Module 14508 (EmbedIFrameConfig)
+// Module 14576 (EmbedIFrameConfig)
 import Constants from "Constants" /* 1071 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch" };

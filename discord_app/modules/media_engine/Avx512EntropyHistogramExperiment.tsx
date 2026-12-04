@@ -1,7 +1,7 @@
-// === Module 5507: Avx512EntropyHistogramExperiment ===
+// === Module 5571: Avx512EntropyHistogramExperiment ===
 
-// Module 5507 (Avx512EntropyHistogramExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 5571 (Avx512EntropyHistogramExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2026-10-avx512-entropy-histogram", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

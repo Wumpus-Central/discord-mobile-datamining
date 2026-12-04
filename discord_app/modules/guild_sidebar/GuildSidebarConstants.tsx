@@ -1,6 +1,6 @@
-// === Module 9691: GuildSidebarConstants ===
+// === Module 9754: GuildSidebarConstants ===
 
-// Module 9691 (GuildSidebarConstants)
+// Module 9754 (GuildSidebarConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/GuildSidebarConstants.tsx");

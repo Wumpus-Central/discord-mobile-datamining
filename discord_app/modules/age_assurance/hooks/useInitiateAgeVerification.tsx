@@ -1,12 +1,12 @@
-// === Module 7994: useInitiateAgeVerification ===
+// === Module 8059: useInitiateAgeVerification ===
 
-// Module 7994 (useInitiateAgeVerification)
+// Module 8059 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7943 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8008 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function useAgeVerificationRunner(onComplete) {
@@ -170,7 +170,7 @@ function useAgeVerificationRunner(onComplete) {
   };
 }
 const AbortCodes = fn(1071).AbortCodes;
-const SafetyToastType = fn(7910).SafetyToastType;
+const SafetyToastType = fn(7975).SafetyToastType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/hooks/useInitiateAgeVerification.tsx");
 

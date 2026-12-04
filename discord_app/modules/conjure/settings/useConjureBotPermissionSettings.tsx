@@ -1,15 +1,15 @@
-// === Module 19100: useConjureBotPermissionSettings ===
+// === Module 19168: useConjureBotPermissionSettings ===
 
-// Module 19100 (useConjureBotPermissionSettings)
+// Module 19168 (useConjureBotPermissionSettings)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -65,7 +65,7 @@ export default function useConjureBotPermissionSettings(arg0) {
   const items2 = [ConjureProjectStore, closure_7, closure_6, PermissionStore];
   const items3 = [guildId, arg0];
   const stateFromStoresObject1 = require("initialize").useStateFromStoresObject(items2, () => {
-    guild = null;
+    let guild = null;
     if (null != guildId) {
       guild = GuildStore.getGuild(tmp);
     }

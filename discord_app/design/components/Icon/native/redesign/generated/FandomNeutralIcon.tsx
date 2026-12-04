@@ -1,9 +1,9 @@
-// === Module 9498: FandomNeutralIcon ===
+// === Module 9561: FandomNeutralIcon ===
 
-// Module 9498 (FandomNeutralIcon)
+// Module 9561 (FandomNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod9499 from "module_9499" /* 9499 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod9562 from "module_9562" /* 9562 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FandomNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9499, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9562, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

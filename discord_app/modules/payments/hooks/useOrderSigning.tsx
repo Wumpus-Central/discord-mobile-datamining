@@ -1,15 +1,15 @@
-// === Module 9450: useOrderSigning ===
+// === Module 9513: useOrderSigning ===
 
-// Module 9450 (useOrderSigning)
-import BillingErrorDefault from "BillingError" /* 5827 */;
-import ClientBillingError2 from "ClientBillingError" /* 5903 */;
+// Module 9513 (useOrderSigning)
+import BillingErrorDefault from "BillingError" /* 5891 */;
+import ClientBillingError2 from "ClientBillingError" /* 5967 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
 const noop = fn(19);
 ({ useCallback: hasOwnProperty, useState: closure_6 } = noop);
-const OrderStatus = fn(5896).OrderStatus;
+const OrderStatus = fn(5960).OrderStatus;
 const prototype = function OrderSigningFailedError(arg0) {
   const tmp2 = new tmp(concat(arg0), concat);
   tmp2.name = "OrderSigningFailed";
@@ -94,14 +94,15 @@ export function useOrderSigning(order) {
             closure_129_2 = undefined;
             closure_129_3 = undefined;
             closure_129_4 = undefined;
+            closure_129_5 = undefined;
             let obj4 = order;
             if (order === undefined) {
               obj4 = {};
             }
-            ({ loadId: closure_129_0, purchaseToken: closure_129_1, gatewayCheckoutContext: closure_129_2, errorExtra: closure_129_3, onSigningDeferred: closure_129_4 } = obj4);
-            closure_129_5 = undefined;
+            ({ expectedRevision: closure_129_0, loadId: closure_129_1, purchaseToken: closure_129_2, gatewayCheckoutContext: closure_129_3, errorExtra: closure_129_4, onSigningDeferred: closure_129_5 } = obj4);
+            closure_129_6 = undefined;
             let billing_facet;
-            closure_129_7 = undefined;
+            closure_129_8 = undefined;
             let orderSigningError;
             c5 = 1;
             c6 = 1;
@@ -113,114 +114,130 @@ export function useOrderSigning(order) {
             throw value;
           } else if (arg0 === 2) {
             c6 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj5 = { value, done: true };
+            return obj5;
           } else if (null == closure_130_0) {
             const tmp95 = new errorSource(tmp4[5])("Order not created yet");
             closure_130_5(tmp95);
             c6 = 3;
-            const obj7 = { value: { type: "failed" }, done: true };
-            return obj7;
+            const obj6 = { value: { type: "failed" }, done: true };
+            return obj6;
           } else {
             closure_130_4(null);
             c4 = 1;
-            const obj8 = { orderId: closure_130_0.id, loadId: closure_129_0, purchaseToken: closure_129_1, gatewayCheckoutContext: closure_129_2 };
+            const obj8 = { orderId: closure_130_0.id, expectedRevision: closure_129_0, loadId: closure_129_1, purchaseToken: closure_129_2, gatewayCheckoutContext: closure_129_3 };
             c5 = 3;
             c6 = 1;
             const obj9 = { value: order(tmp4[6]).signOrder(obj8), done: false };
             return obj9;
           }
-        } else if (2 === tmp9) {
-          c4 = 0;
-          closure_129_9 = closure_3;
-          if (closure_129_9 instanceof order(tmp4[6]).OrderSigningFailedWithConstraintsError) {
-            if (closure_130_2 != null) {
-              tmp80(closure_129_9.order);
-            }
-            closure_130_5(closure_129_9);
-          } else {
-            const obj11 = {};
-            const merged = Object.assign(closure_129_3);
-            obj11.orderId = closure_130_0.id;
-            closure_130_6(closure_129_9, obj11);
-          }
-          c6 = 3;
         } else {
-          if (3 === tmp9) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              c6 = 3;
-              const obj13 = { value, done: true };
-              return obj13;
+          if (2 === tmp9) {
+            c4 = 0;
+            closure_129_10 = closure_3;
+            if (closure_129_10 instanceof order(tmp4[6]).OrderSigningFailedWithConstraintsError) {
+              let tmp85Result;
+              if (closure_130_2 != null) {
+                tmp85Result = tmp85(closure_129_10.order);
+              }
+              c5 = 6;
+              c6 = 1;
+              const obj10 = { value: tmp85Result, done: false };
+              return obj10;
             } else {
-              closure_129_5 = value;
-              if (closure_129_5.status === constants.SIGNED) {
-                const obj14 = { type: "signed", order: closure_129_5 };
+              const obj11 = {};
+              const merged = Object.assign(closure_129_4);
+              obj11.orderId = closure_130_0.id;
+              closure_130_6(closure_129_10, obj11);
+              c6 = 3;
+            }
+          } else {
+            if (3 === tmp9) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
                 c4 = 0;
                 c6 = 3;
-                const obj15 = { value: obj14, done: true };
-                return obj15;
-              } else if (closure_129_5.status === constants.SIGNING_IN_PROGRESS) {
-                billing_facet = closure_129_5.billing_facet;
-                let prop = null;
-                if (null != billing_facet) {
-                  prop = billing_facet.order_signing_deferral_context;
-                }
-                closure_129_7 = prop;
-                if (closure_129_4 != null) {
-                  tmp48(closure_129_5);
-                }
-                if (null != closure_129_7) {
-                  c4 = 2;
-                  c5 = 5;
-                  c6 = 1;
-                  const obj16 = { value: order(tmp4[7]).performSigningDeferralAction(closure_129_7), done: false };
-                  return obj16;
-                } else {
-                  { type: "pending", order: null }[1] = closure_129_5;
-                  c4 = 0;
-                  c6 = 3;
-                }
+                const obj13 = { value, done: true };
+                return obj13;
               } else {
-                orderSigningError = order(tmp4[9]).getOrderSigningError(closure_129_5);
-                if (null != orderSigningError) {
-                  closure_130_5(orderSigningError);
+                closure_129_6 = value;
+                if (closure_129_6.status === constants.SIGNED) {
+                  const obj14 = { type: "signed", order: closure_129_6 };
                   c4 = 0;
                   c6 = 3;
-                  const obj17 = { value: { type: "failed" }, done: true };
-                  return obj17;
-                } else if (null != closure_129_5.error) {
-                  throw new prototype(closure_129_5.error.code);
+                  const obj15 = { value: obj14, done: true };
+                  return obj15;
+                } else if (closure_129_6.status === constants.SIGNING_IN_PROGRESS) {
+                  billing_facet = closure_129_6.billing_facet;
+                  let prop = null;
+                  if (null != billing_facet) {
+                    prop = billing_facet.order_signing_deferral_context;
+                  }
+                  closure_129_8 = prop;
+                  if (closure_129_5 != null) {
+                    tmp53(closure_129_6);
+                  }
+                  if (null != closure_129_8) {
+                    c4 = 2;
+                    c5 = 5;
+                    c6 = 1;
+                    const obj16 = { value: order(tmp4[7]).performSigningDeferralAction(closure_129_8), done: false };
+                    return obj16;
+                  } else {
+                    { type: "pending", order: null }[1] = closure_129_6;
+                    c4 = 0;
+                    c6 = 3;
+                  }
                 } else {
-                  throw new prototype2(closure_129_5.status);
+                  orderSigningError = order(tmp4[9]).getOrderSigningError(closure_129_6);
+                  if (null != orderSigningError) {
+                    closure_130_5(orderSigningError);
+                    c4 = 0;
+                    c6 = 3;
+                    const obj17 = { value: { type: "failed" }, done: true };
+                    return obj17;
+                  } else if (null != closure_129_6.error) {
+                    throw new prototype(closure_129_6.error.code);
+                  } else {
+                    throw new prototype2(closure_129_6.status);
+                  }
+                  const obj21 = order(tmp4[9]);
                 }
-                const obj19 = order(tmp4[9]);
               }
+            } else if (4 === tmp9) {
+              c4 = 1;
+              const obj18 = {};
+              const merged1 = Object.assign(closure_129_4);
+              obj18.orderId = closure_130_0.id;
+              const intl = order(tmp4[8]).intl;
+              closure_130_6(closure_3, obj18, intl.string(order(tmp4[8]).t.khEaRI));
+              c4 = 0;
+              c6 = 3;
+              const obj19 = { value: { type: "failed" }, done: true };
+              return obj19;
+            } else if (5 === tmp9) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 !== 2) {
+                c4 = 1;
+              }
+            } else if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 !== 2) {
+              closure_130_5(closure_129_10);
             }
-          } else if (4 === tmp9) {
-            c4 = 1;
-            const obj18 = {};
-            const merged1 = Object.assign(closure_129_3);
-            obj18.orderId = closure_130_0.id;
-            const intl = order(tmp4[8]).intl;
-            closure_130_6(closure_3, obj18, intl.string(order(tmp4[8]).t.khEaRI));
             c4 = 0;
             c6 = 3;
-            const obj21 = { value: { type: "failed" }, done: true };
-            return obj21;
-          } else if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 !== 2) {
-            c4 = 1;
+            const obj20 = { value, done: true };
+            return obj20;
           }
-          c4 = 0;
           c6 = 3;
-          const obj = { value, done: true };
-          return obj;
+          const obj23 = { value, done: true };
+          return obj23;
         }
       } catch (tmp98) {
         closure_3 = tmp98;

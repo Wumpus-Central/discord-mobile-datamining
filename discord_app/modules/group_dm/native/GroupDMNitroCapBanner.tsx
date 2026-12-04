@@ -1,11 +1,11 @@
-// === Module 19588: GroupDMNitroCapBanner ===
+// === Module 19657: GroupDMNitroCapBanner ===
 
-// Module 19588 (GroupDMNitroCapBanner)
+// Module 19657 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5663 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8651 */;
-import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10191 */;
+import useToken from "useToken" /* 5727 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
+import usePremiumPrimaryGradientColorsDefault from "usePremiumPrimaryGradientColors" /* 10257 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const locations = [0.0065, 0.5046, 0.9196];
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { wrapper: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_16 }, pill: null, iconContainer: null, trailing: null, gradientClip: null, border: null, text: null };
 let obj3 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_16 };
 obj2.pill = { flexDirection: "row", alignItems: "center", paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };

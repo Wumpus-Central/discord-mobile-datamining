@@ -1,9 +1,9 @@
-// === Module 17669: UserSettingsDesignSystemTabs ===
+// === Module 17732: UserSettingsDesignSystemTabs ===
 
-// Module 17669 (UserSettingsDesignSystemTabs)
+// Module 17732 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8765 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8828 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsxs: metroImportDefault, jsx: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { margin: 16, flex: 1, alignItems: "center" }, item: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderWidth: 2, borderColor: nativeDefault.colors.BORDER_STRONG, flex: 1, alignItems: "center", justifyContent: "center", height: 400 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -70,26 +70,26 @@ export default function UserSettingsDesignSystemTabs() {
     return items;
   }, items);
   const tmp13 = closure_9();
-  const segmentedControlState = first(9173).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
-  let obj = first(9173);
-  const token = first(5663).useToken(tmp(575).colors.BACKGROUND_BASE_LOW);
+  const segmentedControlState = first(9236).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
+  let obj = first(9236);
+  const token = first(5727).useToken(tmp(575).colors.BACKGROUND_BASE_LOW);
   let items1 = [token, ];
-  let obj2 = first(5663);
-  items1[1] = first(5151).hexWithOpacity(token, 0);
+  let obj2 = first(5727);
+  items1[1] = first(5215).hexWithOpacity(token, 0);
   const obj4 = { style: tmp13.container, ref, onLayout, children: null };
-  const items2 = [closure_8(first(13369).Tabs, { state: segmentedControlState, grow: first1 }), ];
+  const items2 = [closure_8(first(13435).Tabs, { state: segmentedControlState, grow: first1 }), ];
   let tmp19Result = first2;
   if (first2) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp19Result = closure_8(tmp(13563), obj5);
+    tmp19Result = closure_8(tmp(13629), obj5);
   }
   const obj6 = { children: null };
   const obj7 = { spacing: 24, children: null };
   items2[1] = tmp19Result;
-  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13372).SegmentedControlPages, { state: segmentedControlState }), , ];
+  const items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(13438).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: null };
   const items4 = [
-    closure_8(first(5686).Button, {
+    closure_8(first(5750).Button, {
       text: "Add Tab",
       variant: "active",
       size: "sm",
@@ -98,7 +98,7 @@ export default function UserSettingsDesignSystemTabs() {
         return closure_1(first + 1);
       }
     }),
-    closure_8(first(5686).Button, {
+    closure_8(first(5750).Button, {
       text: "Remove Tab",
       variant: "destructive",
       size: "sm",
@@ -109,13 +109,13 @@ export default function UserSettingsDesignSystemTabs() {
     })
   ];
   obj8.children = items4;
-  items3[2] = closure_7(first(5671).Stack, obj8);
+  items3[2] = closure_7(first(5735).Stack, obj8);
   const obj11 = { children: null };
-  const items5 = [closure_8(first(7613).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp6[1] }), closure_8(first(7613).TableSwitchRow, { label: "Enable Counts", value: tmp9, onValueChange: tmp10 }), closure_8(first(7613).TableSwitchRow, { end: true, label: "Enable Overflow Gradient", value: first2, onValueChange: tmp11[1] })];
+  const items5 = [closure_8(first(7678).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp6[1] }), closure_8(first(7678).TableSwitchRow, { label: "Enable Counts", value: tmp9, onValueChange: tmp10 }), closure_8(first(7678).TableSwitchRow, { end: true, label: "Enable Overflow Gradient", value: first2, onValueChange: tmp11[1] })];
   obj11.children = items5;
   items3[3] = closure_7(closure_5, obj11);
   obj7.children = items3;
-  obj4.children = closure_7(first(5671).Stack, obj7);
+  obj4.children = closure_7(first(5735).Stack, obj7);
   obj6.children = closure_8(closure_5, obj4);
   return closure_8(closure_6, obj6);
 };

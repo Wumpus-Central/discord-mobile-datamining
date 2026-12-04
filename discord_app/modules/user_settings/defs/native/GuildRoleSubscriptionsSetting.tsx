@@ -1,13 +1,13 @@
-// === Module 17055: GuildRoleSubscriptionsSetting ===
+// === Module 17118: GuildRoleSubscriptionsSetting ===
 
-// Module 17055 (GuildRoleSubscriptionsSetting)
+// Module 17118 (GuildRoleSubscriptionsSetting)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17056 */;
-import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17057 */;
-import TicketIcon from "TicketIcon" /* 17058 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import util from "util" /* 1113 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17119 */;
+import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17120 */;
+import TicketIcon from "TicketIcon" /* 17121 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

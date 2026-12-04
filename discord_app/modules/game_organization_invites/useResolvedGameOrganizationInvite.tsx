@@ -1,12 +1,12 @@
-// === Module 12079: useResolvedGameOrganizationInvite ===
+// === Module 12146: useResolvedGameOrganizationInvite ===
 
-// Module 12079 (useResolvedGameOrganizationInvite)
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11332 */;
+// Module 12146 (useResolvedGameOrganizationInvite)
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11399 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_3 = fn(11333).GameOrganizationInviteStates;
+let closure_3 = fn(11400).GameOrganizationInviteStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/useResolvedGameOrganizationInvite.tsx");
 

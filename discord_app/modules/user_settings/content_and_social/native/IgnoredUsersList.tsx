@@ -1,18 +1,18 @@
-// === Module 16539: IgnoredUsersList ===
+// === Module 16606: IgnoredUsersList ===
 
-// Module 16539 (IgnoredUsersList)
+// Module 16606 (IgnoredUsersList)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7569 */;
-import Blocked from "Blocked" /* 16532 */;
-import IgnoredUserRowDefault from "IgnoredUserRow" /* 16540 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7634 */;
+import Blocked from "Blocked" /* 16599 */;
+import IgnoredUserRowDefault from "IgnoredUserRow" /* 16607 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
@@ -48,7 +48,7 @@ function IgnoredUsersList(userIds) {
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { list: { marginTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 }, sectionLabelStyle: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.sectionLabelStyle = { marginTop: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_8 };

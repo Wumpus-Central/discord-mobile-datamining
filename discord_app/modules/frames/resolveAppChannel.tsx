@@ -1,9 +1,9 @@
-// === Module 12022: resolveAppChannel ===
+// === Module 12089: resolveAppChannel ===
 
-// Module 12022 (resolveAppChannel)
+// Module 12089 (resolveAppChannel)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = fn;
 let closure_7 = async function _resolveAppChannel(arg0) {

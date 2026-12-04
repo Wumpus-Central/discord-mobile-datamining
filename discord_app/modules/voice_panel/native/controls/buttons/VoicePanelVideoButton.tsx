@@ -1,9 +1,9 @@
-// === Module 20145: VoicePanelVideoButton ===
+// === Module 20214: VoicePanelVideoButton ===
 
-// Module 20145 (VoicePanelVideoButton)
-import CameraRive from "CameraRive" /* 5285 */;
-import VideoIcon from "VideoIcon" /* 10713 */;
-import VideoSlashIcon2 from "VideoSlashIcon" /* 15531 */;
+// Module 20214 (VoicePanelVideoButton)
+import CameraRive from "CameraRive" /* 5349 */;
+import VideoIcon from "VideoIcon" /* 10780 */;
+import VideoSlashIcon2 from "VideoSlashIcon" /* 15601 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,8 +34,8 @@ export default function VideoButton(arg0) {
   let isVideoEnabled;
   let color;
   ({ props, wrapperSpecs } = arg0);
-  const voicePanelButtonStyles = isVideoEnabled(20133).useVoicePanelButtonStyles(wrapperSpecs);
-  const tmp5 = color(18766)(noop.useContext(color(11427)).channelId, "VoicePanelVideoButton");
+  const voicePanelButtonStyles = isVideoEnabled(20202).useVoicePanelButtonStyles(wrapperSpecs);
+  const tmp5 = color(18832)(noop.useContext(color(11494)).channelId, "VoicePanelVideoButton");
   isVideoEnabled = tmp5.isVideoEnabled;
   ({ videoSupported, videoBlocked } = tmp5);
   if (videoSupported) {
@@ -55,9 +55,9 @@ export default function VideoButton(arg0) {
     }
     element.disabled = tmp11;
     element.props = props;
-    const intl = tmp3(1112).intl;
+    const intl = tmp3(1113).intl;
     const string = intl.string;
-    const t = tmp3(1112).t;
+    const t = tmp3(1113).t;
     if (isVideoEnabled) {
       let stringResult = string(t.EnX2Jl);
     } else {
@@ -67,11 +67,11 @@ export default function VideoButton(arg0) {
     element.style = isVideoEnabled ? voicePanelButtonStyles.iconBgSelected : voicePanelButtonStyles.iconBg;
     if (videoBlocked) {
       const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-      memo = jsx(tmp3(14465).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
+      memo = jsx(tmp3(14533).VideoDenyIcon, { color: voicePanelButtonStyles.iconFill.color });
     }
     element.children = memo;
-    return jsx(tmp(20134), { onPress: tmp6, disabled: null, props: null, accessibilityLabel: null, style: null, children: null });
+    return jsx(tmp(20203), { onPress: tmp6, disabled: null, props: null, accessibilityLabel: null, style: null, children: null });
   }
-  const obj2 = isVideoEnabled(20133);
+  const obj2 = isVideoEnabled(20202);
   tmp = color;
 };

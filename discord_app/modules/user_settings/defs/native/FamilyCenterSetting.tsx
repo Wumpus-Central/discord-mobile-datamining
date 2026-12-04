@@ -1,24 +1,24 @@
-// === Module 16599: FamilyCenterSetting ===
+// === Module 16666: FamilyCenterSetting ===
 
-// Module 16599 (FamilyCenterSetting)
+// Module 16666 (FamilyCenterSetting)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef2903 from "module_2903" /* 2903 */;
-import WarningIcon from "WarningIcon" /* 8001 */;
-import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16600 */;
-import useParentalConsentWarning from "useParentalConsentWarning" /* 16601 */;
+import util from "util" /* 1113 */;
+import _modDef2904 from "module_2904" /* 2904 */;
+import WarningIcon from "WarningIcon" /* 8066 */;
+import useIsParentalConsentBannerActive from "useIsParentalConsentBannerActive" /* 16667 */;
+import useParentalConsentWarning from "useParentalConsentWarning" /* 16668 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2903.RZqaJn);
+    return intl.string(_modDef2904.RZqaJn);
   },
   parent: null,
-  IconComponent: fn(6717).GroupIcon,
+  IconComponent: fn(6781).GroupIcon,
   useTrailing: function useFamilyCenterTrailing() {
     const isParentalConsentBannerActive = useIsParentalConsentBannerActive.useIsParentalConsentBannerActive();
     const parentalConsentWarning = useParentalConsentWarning.useParentalConsentWarning();
@@ -37,7 +37,7 @@ const route = SettingBuilders.createRoute({
         if (daysRemaining >= 0) {
           const obj3 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING, accessible: true, accessibilityLabel: null };
           const intl = util.intl;
-          obj3.accessibilityLabel = intl.string(_modDef2903.wucWfE);
+          obj3.accessibilityLabel = intl.string(_modDef2904.wucWfE);
           tmp6 = jsx(WarningIcon.WarningIcon, { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING, accessible: true, accessibilityLabel: null });
         }
       }

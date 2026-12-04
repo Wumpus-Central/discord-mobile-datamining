@@ -1,9 +1,9 @@
-// === Module 8877: GuildAffinitiesActionCreators ===
+// === Module 8940: GuildAffinitiesActionCreators ===
 
-// Module 8877 (GuildAffinitiesActionCreators)
+// Module 8940 (GuildAffinitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

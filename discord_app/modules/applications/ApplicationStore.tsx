@@ -1,10 +1,10 @@
-// === Module 2168: ApplicationStore ===
+// === Module 2169: ApplicationStore ===
 
-// Module 2168 (ApplicationStore)
+// Module 2169 (ApplicationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 
 function addApplication(fromServer) {
   value = map.get(fromServer.id);
@@ -209,8 +209,8 @@ prototype["getApplicationLastUpdated"] = function getApplicationLastUpdated(arg0
 prototype["isFetchingApplication"] = function isFetchingApplication(application_id) {
   return true === map5.get(application_id);
 };
-prototype["isHydrated"] = function isHydrated(applicationId) {
-  return set.has(applicationId);
+prototype["isHydrated"] = function isHydrated(application_id) {
+  return set.has(application_id);
 };
 prototype["didFetchingApplicationFail"] = function didFetchingApplicationFail(applicationId) {
   return false === map5.get(applicationId);

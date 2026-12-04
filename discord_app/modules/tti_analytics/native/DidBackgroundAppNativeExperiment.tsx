@@ -1,7 +1,7 @@
-// === Module 9725: DidBackgroundAppNativeExperiment ===
+// === Module 9788: DidBackgroundAppNativeExperiment ===
 
-// Module 9725 (DidBackgroundAppNativeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9788 (DidBackgroundAppNativeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-11-mobile-did-background-app-native", defaultConfig: { useNative: false }, variations: { 0: { useNative: false }, 1: { useNative: true } } });

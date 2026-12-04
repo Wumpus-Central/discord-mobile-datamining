@@ -1,11 +1,11 @@
-// === Module 15582: conjureServerWidgetConsent ===
+// === Module 15651: conjureServerWidgetConsent ===
 
-// Module 15582 (conjureServerWidgetConsent)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14707 */;
+// Module 15651 (conjureServerWidgetConsent)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14774 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import WidgetStore from "WidgetStore" /* 14699 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15571 */;
+import WidgetStore from "WidgetStore" /* 14766 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15640 */;
 
 const require = globalThis.__r;
 
@@ -78,7 +78,17 @@ let closure_6 = async function _exchangeConsentCode() {
     }
   })();
 };
-let closure_8 = async function _addWidget() {
+function addConjureWidgetToProfile() {
+  const self = this;
+  const apply = closure_9.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_9 = async function _addConjureWidgetToProfile() {
   c3 = 0;
   c2 = 0;
   return (async (arg0) => {
@@ -166,7 +176,7 @@ let closure_8 = async function _addWidget() {
     }
   })();
 };
-let closure_9 = async function _exchangeAndAdd(arg0) {
+let closure_10 = async function _exchangeAndAdd(arg0) {
   if (c9 === 2) {
     c9 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -253,19 +263,7 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
         } else {
           c8 = 4;
           c9 = 1;
-          const obj11 = {
-            value: (function addWidget() {
-                      const self = this;
-                      const apply = closure_1_8.apply;
-                      if (typeof apply === "unknown") {
-                        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                      } else {
-                        applyArgumentsResult = apply(self, arguments);
-                      }
-                      return applyArgumentsResult;
-                    })(closure_132_1),
-            done: false
-          };
+          const obj11 = { value: closure_133_8(closure_132_1), done: false };
           return obj11;
         }
       } else {
@@ -315,12 +313,12 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
         c9 = 1;
         const obj5 = closure_133_0(closure_133_2[11]);
       }
-    } catch (tmp51) {
-      closure_6 = tmp51;
+    } catch (tmp53) {
+      closure_6 = tmp53;
       if (tmp5 === c7) {
         c9 = tmp3;
-        throw tmp51;
-      } else if (tmp2 === tmp53) {
+        throw tmp53;
+      } else if (tmp2 === tmp55) {
         c8 = tmp;
       } else {
         c8 = tmp6;
@@ -328,7 +326,7 @@ let closure_9 = async function _exchangeAndAdd(arg0) {
     }
   }
 };
-let closure_10 = async function _finishTurnOn(arg0) {
+let closure_11 = async function _finishTurnOn(arg0) {
   if (c9 === 2) {
     c9 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -366,7 +364,7 @@ let closure_10 = async function _finishTurnOn(arg0) {
             const obj4 = {
               value: (function exchangeAndAdd() {
                           const self = this;
-                          const apply = closure_1_9.apply;
+                          const apply = closure_1_10.apply;
                           if (typeof apply === "unknown") {
                             let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                           } else {
@@ -410,16 +408,25 @@ const set = new Set();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_widgets/conjureServerWidgetConsent.tsx");
 
+export function isTurningOnConjureServerWidget(arg0) {
+  return set.has(arg0);
+}
+export { addConjureWidgetToProfile };
 export function getConjureServerWidgetConsentRequest(clientId, arg1) {
   _require = clientId;
   closure_1 = arg1;
-  const project = ConjureServerWidgetStore.getProject(clientId);
-  let id;
-  if (project != null) {
-    id = project.id;
+  let tmp = arg2;
+  if (arg2 === undefined) {
+    const project = ConjureServerWidgetStore.getProject(clientId);
+    let id;
+    if (project != null) {
+      id = project.id;
+    }
+    tmp = id;
   }
-  let tmp3 = null;
-  if (null != id) {
+  id = tmp;
+  let tmp6 = null;
+  if (null != tmp) {
     const obj = { clientId, scopes: null, responseType: "code", redirectUri: "https://127.0.0.1", integrationType: null, callback: null };
     items = [require("OAuth2Scopes").OAuth2Scopes.IDENTIFY, require("OAuth2Scopes").OAuth2Scopes.APPLICATION_IDENTITIES_WRITE];
     obj.scopes = items;
@@ -438,7 +445,7 @@ export function getConjureServerWidgetConsentRequest(clientId, arg1) {
       if (null != value) {
         (function finishTurnOn() {
           const self = this;
-          const apply = closure_1_10.apply;
+          const apply = closure_1_11.apply;
           if (typeof apply === "unknown") {
             let applyArgumentsResult = HermesBuiltin.applyArguments(self);
           } else {
@@ -449,7 +456,7 @@ export function getConjureServerWidgetConsentRequest(clientId, arg1) {
       }
       return true;
     };
-    tmp3 = obj;
+    tmp6 = obj;
   }
-  return tmp3;
+  return tmp6;
 }

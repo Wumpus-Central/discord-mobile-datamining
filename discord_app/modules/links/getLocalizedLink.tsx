@@ -1,7 +1,7 @@
-// === Module 4966: getLocalizedLink ===
+// === Module 5029: getLocalizedLink ===
 
-// Module 4966 (getLocalizedLink)
-import util from "util" /* 1112 */;
+// Module 5029 (getLocalizedLink)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/links/getLocalizedLink.tsx");

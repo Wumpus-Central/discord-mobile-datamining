@@ -1,8 +1,8 @@
-// === Module 14107: ModeratorOverlayState ===
+// === Module 14172: ModeratorOverlayState ===
 
-// Module 14107 (ModeratorOverlayState)
-import _mod5069 from "module_5069" /* 5069 */;
-import identity from "module_1259" /* 1259 */;
+// Module 14172 (ModeratorOverlayState)
+import _mod5133 from "module_5133" /* 5133 */;
+import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = identity.createWithEqualityFn((arg0, arg1) => {
@@ -13,7 +13,7 @@ let closure_2 = identity.createWithEqualityFn((arg0, arg1) => {
     dismissOverlay(arg0) {
       const overlayDismissedChannelIds = dependencyMap().overlayDismissedChannelIds;
       overlayDismissedChannelIds.add(arg0);
-      overlayDismissedChannelIds(1264).batchUpdates(() => overlayDismissedChannelIds({ overlayDismissedChannelIds }));
+      overlayDismissedChannelIds(1265).batchUpdates(() => overlayDismissedChannelIds({ overlayDismissedChannelIds }));
     }
   };
   return obj;
@@ -22,7 +22,7 @@ const result = size.fileFinishedImporting("modules/stage_channels/native/compone
 
 export function useModeratorOverlayChannelState(id) {
   closure_0 = id;
-  closure_1 = closure_2((dismissOverlay) => dismissOverlay.dismissOverlay, _mod5069.shallow);
-  items = [!closure_2((overlayDismissedChannelIds) => overlayDismissedChannelIds.overlayDismissedChannelIds, _mod5069.shallow).has(id), () => closure_1(closure_0)];
+  closure_1 = closure_2((dismissOverlay) => dismissOverlay.dismissOverlay, _mod5133.shallow);
+  items = [!closure_2((overlayDismissedChannelIds) => overlayDismissedChannelIds.overlayDismissedChannelIds, _mod5133.shallow).has(id), () => closure_1(closure_0)];
   return items;
 }

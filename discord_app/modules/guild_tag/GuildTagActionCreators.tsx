@@ -1,9 +1,9 @@
-// === Module 15090: GuildTagActionCreators ===
+// === Module 15160: GuildTagActionCreators ===
 
-// Module 15090 (GuildTagActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+// Module 15160 (GuildTagActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 let closure_6 = async function _adoptGuildIdentity() {

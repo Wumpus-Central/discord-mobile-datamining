@@ -1,14 +1,14 @@
-// === Module 20534: ExemptChannelsActionSheet ===
+// === Module 20606: ExemptChannelsActionSheet ===
 
-// Module 20534 (ExemptChannelsActionSheet)
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
-import TableRow from "TableRow" /* 6759 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7516 */;
+// Module 20606 (ExemptChannelsActionSheet)
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
+import TableRow from "TableRow" /* 6824 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7581 */;
 import noop from "module_19" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7515 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function getChannelOptionId(channel) {
@@ -54,10 +54,10 @@ export default function ExemptChannelsActionSheet(guildId) {
   }, items5);
   const obj3 = { title: null, searchPlaceholder: null, listId: "automod-exempt-channels", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, renderIcon: null, onSave: null };
   let obj2 = guildId(504);
-  const intl = guildId(1112).intl;
-  obj3.title = intl.string(guildId(1112).t.OGiMXJ);
-  const intl2 = guildId(1112).intl;
-  obj3.searchPlaceholder = intl2.string(guildId(1112).t.vephiL);
+  const intl = guildId(1113).intl;
+  obj3.title = intl.string(guildId(1113).t.OGiMXJ);
+  const intl2 = guildId(1113).intl;
+  obj3.searchPlaceholder = intl2.string(guildId(1113).t.vephiL);
   obj3.items = memo;
   obj3.initialSelected = exemptChannels;
   obj3.getId = getChannelOptionId;
@@ -65,5 +65,5 @@ export default function ExemptChannelsActionSheet(guildId) {
   obj3.renderLabel = getChannelOptionName;
   obj3.renderIcon = callback;
   obj3.onSave = onSave;
-  return jsx(stateFromStores(20533), { title: null, searchPlaceholder: null, listId: "automod-exempt-channels", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, renderIcon: null, onSave: null });
+  return jsx(stateFromStores(20605), { title: null, searchPlaceholder: null, listId: "automod-exempt-channels", items: null, initialSelected: null, getId: null, getSearchText: null, renderLabel: null, renderIcon: null, onSave: null });
 };

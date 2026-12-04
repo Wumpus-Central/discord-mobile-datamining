@@ -1,6 +1,6 @@
-// === Module 12738: TypingActionCreators ===
+// === Module 12805: TypingActionCreators ===
 
-// Module 12738 (TypingActionCreators)
+// Module 12805 (TypingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

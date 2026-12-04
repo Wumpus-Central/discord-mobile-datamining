@@ -1,18 +1,18 @@
-// === Module 14845: resolveInvite ===
+// === Module 14915: resolveInvite ===
 
-// Module 14845 (resolveInvite)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import TypeUtils from "TypeUtils" /* 5015 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5781 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5784 */;
+// Module 14915 (resolveInvite)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import TypeUtils from "TypeUtils" /* 5079 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5845 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5848 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
-const TrackedHTTPUtilsDefault = tmp4(5824);
+const TrackedHTTPUtilsDefault = tmp4(5888);
 require = fn;
-const InviteTypes = fn(5783).InviteTypes;
+const InviteTypes = fn(5847).InviteTypes;
 const Constants = fn(1071);
 ({ Endpoints: closure_6, AnalyticEvents: metroImportDefault, LoggingInviteTypes: closure_8, AbortCodes: closure_9 } = Constants);
 const map = new Map();
@@ -55,7 +55,7 @@ export default function resolveInvite(inviteKey, _location, inviteInstanceId) {
     obj5.with_guild_experiments = withGuildExperiments || undefined;
     const request = { url: closure_6.INVITE(baseCode), query: obj5, oldFormErrors: true, trackedActionData: null, rejectWithError: false };
     const obj6 = {
-      event: tmp(1265).NetworkActionNames.INVITE_RESOLVE,
+      event: tmp(1266).NetworkActionNames.INVITE_RESOLVE,
       properties(ok) {
           let body1 = null;
           if (ok.ok) {
@@ -69,7 +69,7 @@ export default function resolveInvite(inviteKey, _location, inviteInstanceId) {
           const obj2 = { resolved: ok.ok, guild_id: null, channel_id: null, channel_type: null, inviter_id: null, code: null, input_value: null, location: null, authenticated: null, size_total: null, size_online: null, destination_user_id: null, invite_type: null, user_banned: null, user_is_member: null };
           let id;
           if (body1 != null) {
-            guild = body1.guild;
+            const guild = body1.guild;
             if (guild != null) {
               id = guild.id;
             }
@@ -223,7 +223,7 @@ export default function resolveInvite(inviteKey, _location, inviteInstanceId) {
         obj.invite_type = STREAM;
         let id4;
         if (body != null) {
-          guild = body.guild;
+          const guild = body.guild;
           if (guild != null) {
             id4 = guild.id;
           }

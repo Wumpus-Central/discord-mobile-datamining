@@ -1,6 +1,6 @@
-// === Module 16298: UserProfileEditorV2WidgetsPage ===
+// === Module 16366: UserProfileEditorV2WidgetsPage ===
 
-// Module 16298 (UserProfileEditorV2WidgetsPage)
+// Module 16366 (UserProfileEditorV2WidgetsPage)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2WidgetsPage.tsx");

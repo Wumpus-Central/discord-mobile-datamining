@@ -1,6 +1,6 @@
-// === Module 7741: EmbeddedActivityClientError ===
+// === Module 7806: EmbeddedActivityClientError ===
 
-// Module 7741 (EmbeddedActivityClientError)
+// Module 7806 (EmbeddedActivityClientError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/errors/EmbeddedActivityClientError.tsx");

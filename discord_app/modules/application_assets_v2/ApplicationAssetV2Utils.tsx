@@ -1,8 +1,8 @@
-// === Module 14810: ApplicationAssetV2Utils ===
+// === Module 14880: ApplicationAssetV2Utils ===
 
-// Module 14810 (ApplicationAssetV2Utils)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+// Module 14880 (ApplicationAssetV2Utils)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/application_assets_v2/ApplicationAssetV2Utils.tsx");

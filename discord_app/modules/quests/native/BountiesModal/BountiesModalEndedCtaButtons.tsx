@@ -1,14 +1,14 @@
-// === Module 16801: BountiesModalEndedCtaButtons ===
+// === Module 16868: BountiesModalEndedCtaButtons ===
 
-// Module 16801 (BountiesModalEndedCtaButtons)
+// Module 16868 (BountiesModalEndedCtaButtons)
 import nativeDefault from "native" /* 575 */;
-import _modDef1657 from "module_1657" /* 1657 */;
-import QuestContent from "QuestContent" /* 6019 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9767 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import QuestContent from "QuestContent" /* 6083 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9830 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5154 */;
+import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ export default function BountiesModalEndedCtaButtons(bounty) {
   BountiesModalEndedCtaButtonsTsx1.__closure = items1;
   BountiesModalEndedCtaButtonsTsx1.__workletHash = 17030874897727;
   BountiesModalEndedCtaButtonsTsx1.__initData = tmp4;
-  const animatedStyle = require("module_1657").useAnimatedStyle(BountiesModalEndedCtaButtonsTsx1);
+  const animatedStyle = require("module_1658").useAnimatedStyle(BountiesModalEndedCtaButtonsTsx1);
   require("AdvertiserCtaHelpers");
   if (visible) {
     const obj3 = { style: null, children: null };
@@ -71,19 +71,19 @@ export default function BountiesModalEndedCtaButtons(bounty) {
           const result = obj.openAdGameLinkDirectly(obj2, { content: QuestContent.QuestContent.VIDEO_MODAL_END_CARD, ctaContent: AnalyticsTypes.QuestContentCTA.OPEN_GAME_LINK, impressionId: _undefined2(), sourceQuestContent });
         }
     };
-    const items3 = [closure_3(tmp2(5686).Button, obj4), ];
+    const items3 = [closure_3(tmp2(5750).Button, obj4), ];
     let tmp13Result = null;
     if (showCloseButton) {
       const obj5 = { variant: "secondary-overlay", text: null, size: "lg", disabled: null, onPress: null };
-      const intl = tmp2(1112).intl;
-      obj5.text = intl.string(tmp2(1112).t.cpT0Cq);
+      const intl = tmp2(1113).intl;
+      obj5.text = intl.string(tmp2(1113).t.cpT0Cq);
       obj5.disabled = flag;
       obj5.onPress = bounty.onClose;
-      tmp13Result = closure_3(tmp2(5686).Button, obj5);
+      tmp13Result = closure_3(tmp2(5750).Button, obj5);
     }
     items3[1] = tmp13Result;
     obj3.children = items3;
-    visible = closure_4(_modDef1657.View, obj3);
+    visible = closure_4(_modDef1658.View, obj3);
   }
   return visible;
 };

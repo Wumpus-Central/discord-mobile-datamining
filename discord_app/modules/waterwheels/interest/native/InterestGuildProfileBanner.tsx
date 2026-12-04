@@ -1,14 +1,14 @@
-// === Module 18261: InterestGuildProfileBanner ===
+// === Module 18326: InterestGuildProfileBanner ===
 
-// Module 18261 (InterestGuildProfileBanner)
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import VideoBackground from "VideoBackground" /* 8781 */;
-import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9275 */;
+// Module 18326 (InterestGuildProfileBanner)
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import VideoBackground from "VideoBackground" /* 8844 */;
+import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9338 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 function InterestGuildProfileSolidBanner(profile) {
@@ -26,7 +26,7 @@ function InterestGuildProfileSolidBanner(profile) {
 const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ banner: { height: 140, width: "100%" }, image: { resizeMode: "cover" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGuildProfileBanner.tsx");
@@ -36,7 +36,7 @@ export default function InterestGuildProfileBanner(profile) {
   const tmp = closure_7();
   items = [GuildStore];
   if (obj.useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(profile.id);
+    let guild = GuildStore.getGuild(profile.id);
     if (guild == null) {
       guild = GuildRecordUtils.fromGuildProfile(profile);
     }

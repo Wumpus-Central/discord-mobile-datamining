@@ -1,11 +1,11 @@
-// === Module 17444: ShowDevToolsSetting ===
+// === Module 17507: ShowDevToolsSetting ===
 
-// Module 17444 (ShowDevToolsSetting)
-import DevToolsNavigator from "DevToolsNavigator" /* 16233 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16577 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17442 */;
-import DevToolsScreens from "DevToolsScreens" /* 17445 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+// Module 17507 (ShowDevToolsSetting)
+import DevToolsNavigator from "DevToolsNavigator" /* 16301 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16644 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17505 */;
+import DevToolsScreens from "DevToolsScreens" /* 17508 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const pressable = SettingBuilders.createPressable({

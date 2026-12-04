@@ -1,6 +1,6 @@
-// === Module 15188: waveTransition ===
+// === Module 15258: waveTransition ===
 
-// Module 15188 (waveTransition)
+// Module 15258 (waveTransition)
 import "module_32";
 
 function shiftChar(str, arg1) {

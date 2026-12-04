@@ -1,11 +1,11 @@
-// === Module 19442: ConjureStaffAccess ===
+// === Module 19511: ConjureStaffAccess ===
 
-// Module 19442 (ConjureStaffAccess)
+// Module 19511 (ConjureStaffAccess)
 import initialize from "initialize" /* 504 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;

@@ -1,16 +1,16 @@
-// === Module 13926: PremiumSubscriptionPricingUpsell ===
+// === Module 13991: PremiumSubscriptionPricingUpsell ===
 
-// Module 13926 (PremiumSubscriptionPricingUpsell)
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10169 */;
+// Module 13991 (PremiumSubscriptionPricingUpsell)
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10235 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
-import UserStore from "UserStore" /* 1388 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2181 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
-import IAPStore from "IAPStore" /* 5948 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
+import UserStore from "UserStore" /* 1389 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2182 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import IAPStore from "IAPStore" /* 6012 */;
 
 require = fn;
 function PricingSubheadingCopy() {
@@ -192,11 +192,11 @@ function PricingSubheadingCopy() {
 }
 const View = fn(17).View;
 const CurrencyCodes = fn(1071).CurrencyCodes;
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ SubscriptionPlans: closure_12, SubscriptionPlanInfo: map1, PremiumTypes: closure_14, SubscriptionIntervalTypes: closure_15, NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_16, GUILD_BOOST_COST_FOR_PREMIUM_USER_DISCOUNT_PERCENT: closure_17 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_21 = createStyles.createStyles({ title: { marginTop: 16 }, pricingSection: { alignItems: "center" }, originalPrice: { textDecorationLine: "line-through" }, cardText: { lineHeight: 20, marginTop: 8, textAlign: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_boosting/native/PremiumSubscriptionPricingUpsell.tsx");
@@ -215,5 +215,5 @@ export default function PremiumSubscriptionPricingUpsell() {
   }
   items[1] = tmp5Result;
   obj2.children = items;
-  return dependencyMap(View, obj2);
+  return nativeID(View, obj2);
 };

@@ -1,10 +1,10 @@
-// === Module 10505: CreateInviteModalActionCreators ===
+// === Module 10571: CreateInviteModalActionCreators ===
 
-// Module 10505 (CreateInviteModalActionCreators)
+// Module 10571 (CreateInviteModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7888 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10500 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7953 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10566 */;
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -59,8 +59,8 @@ export default {
       invite1.then(() => {
         DispatcherDefault.dispatch({ type: "CREATE_INVITE_MODAL_GENERATE_INVITE_SUCCESS", channelId });
       }, (message) => {
-        const intl = channelId(1112).intl;
-        message = intl.string(channelId(1112).t.WB1ip6);
+        const intl = channelId(1113).intl;
+        message = intl.string(channelId(1113).t.WB1ip6);
         let message1;
         if (message != null) {
           message1 = message.message;

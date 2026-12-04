@@ -1,28 +1,28 @@
-// === Module 11889: GuildChannelUserList ===
+// === Module 11956: GuildChannelUserList ===
 
-// Module 11889 (GuildChannelUserList)
+// Module 11956 (GuildChannelUserList)
 import throttleDefault from "throttle" /* 550 */;
-import util from "util" /* 1112 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import GuildUtilsDefault from "GuildUtils" /* 6540 */;
-import sortByMatchScore from "sortByMatchScore" /* 8918 */;
+import util from "util" /* 1113 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import GuildUtilsDefault from "GuildUtils" /* 6604 */;
+import sortByMatchScore from "sortByMatchScore" /* 8981 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7704 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7769 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 
 require = fn;
 const View = fn(17).View;
-let ChannelMemberStore = fn(7704);
+let ChannelMemberStore = fn(7769);
 ({ EVERYONE_CHANNEL_ID: metroImportDefault, MemberListRowTypes: closure_8 } = ChannelMemberStore);
 let ChannelMemberStore = ChannelMemberStore_mod;
 const Constants = fn(1071);
@@ -192,7 +192,7 @@ export default noop.memo(function GuildChannelUserList(searchable) {
   const tmp25 = guildId(onUserPress[18])();
   const items11 = [guildId];
   const memo2 = flag3.useMemo(() => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let guildVisualOwnerId;
     if (null != guild) {
       guildVisualOwnerId = PermissionUtilsAll.getGuildVisualOwnerId(guild);

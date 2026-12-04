@@ -1,10 +1,10 @@
-// === Module 18303: useVisibleTrendingGames ===
+// === Module 18367: useVisibleTrendingGames ===
 
-// Module 18303 (useVisibleTrendingGames)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
+// Module 18367 (useVisibleTrendingGames)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2144 */;
-import UserStore from "UserStore" /* 1388 */;
+import GameStore from "GameStore" /* 2145 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 let closure_5 = [];

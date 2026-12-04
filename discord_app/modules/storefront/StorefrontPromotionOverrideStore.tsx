@@ -1,6 +1,6 @@
-// === Module 8625: StorefrontPromotionOverrideStore ===
+// === Module 8690: StorefrontPromotionOverrideStore ===
 
-// Module 8625 (StorefrontPromotionOverrideStore)
+// Module 8690 (StorefrontPromotionOverrideStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

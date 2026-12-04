@@ -1,7 +1,7 @@
-// === Module 6786: ChangeEmailStore ===
+// === Module 6851: ChangeEmailStore ===
 
-// Module 6786 (ChangeEmailStore)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+// Module 6851 (ChangeEmailStore)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

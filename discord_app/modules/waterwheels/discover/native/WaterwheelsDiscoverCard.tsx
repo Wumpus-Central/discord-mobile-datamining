@@ -1,26 +1,30 @@
-// === Module 18264: WaterwheelsDiscoverCard ===
+// === Module 18329: WaterwheelsDiscoverCard ===
 
-// Module 18264 (WaterwheelsDiscoverCard)
+// Module 18329 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2160 */;
-import _modDef2711 from "module_2711" /* 2711 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import _modDef6827 from "module_6827" /* 6827 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8895 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9281 */;
-import ServerIcon from "ServerIcon" /* 10570 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18252 */;
-import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18265 */;
-import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18266 */;
-import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18269 */;
+import _modDef671 from "module_671" /* 671 */;
+import util from "util" /* 1113 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2161 */;
+import _modDef2712 from "module_2712" /* 2712 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import useToken from "useToken" /* 5727 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import _mod7594 from "module_7594" /* 7594 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8952 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9344 */;
+import ServerIcon from "ServerIcon" /* 10636 */;
+import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18330 */;
+import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18331 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2144 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
+import GuildStore from "GuildStore" /* 5089 */;
+
+const require = globalThis.__r;
 
 require = fn;
 class ServerActionButton {
@@ -34,95 +38,72 @@ class ServerActionButton {
     if (flag2 === undefined) {
       flag2 = false;
     }
-    ({ joiningGuildIds, onAction } = global);
-    c2 = undefined;
+    onAction = global.onAction;
+    closure_2 = undefined;
     closure_3 = undefined;
-    flag3 = undefined;
-    if (joiningGuildIds != null) {
-      flag3 = joiningGuildIds.has(server.guildId);
-    }
-    if (flag3 == null) {
-      flag3 = false;
-    }
-    c2 = flag3;
+    tmp = server;
+    tmp2 = closure_2;
+    obj = server(closure_2[13]);
+    discoverGuildJoining = obj.useDiscoverGuildJoining(server.guildId);
+    closure_2 = discoverGuildJoining;
     guildId = server.guildId;
     closure_129_0 = guildId;
-    tmp = server;
-    tmp2 = c2;
-    obj = server(c2[10]);
-    items = [];
+    obj2 = server(closure_2[10]);
+    items = [, ];
     items[0] = closure_8;
+    items[1] = closure_7;
     items1 = [];
     items1[0] = guildId;
-    stateFromStores = obj.useStateFromStores(items, () => selectDiscoverServerAction.selectDiscoverServerAction(GuildStore.getGuild(server)), items1);
+    stateFromStores = obj2.useStateFromStores(items, () => {
+      if (null == UserGuildJoinRequestStore.getRequest(server)) {
+        if (!UserGuildJoinRequestStore.isDiscoverVerificationRequired(server)) {
+          let OPEN_GUILD = selectDiscoverServerAction.selectDiscoverServerAction(GuildStore.getGuild(server));
+        }
+        return OPEN_GUILD;
+      }
+      OPEN_GUILD = WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD;
+    }, items1);
     closure_3 = stateFromStores;
-    tmp4 = stateFromStores === server(c2[12]).WaterwheelsActionType.OPEN_GUILD;
-    intl = server(c2[13]).intl;
-    t = server(c2[13]).t;
-    stringResult = intl.string(tmp4 ? t["HO/oXl"] : t.VJlc0S);
-    intl2 = tmp(tmp2[13]).intl;
-    tmp6 = onAction(tmp2[14]);
+    tmp5 = stateFromStores === server(closure_2[11]).WaterwheelsActionType.OPEN_GUILD;
+    intl = server(closure_2[14]).intl;
+    t = server(closure_2[14]).t;
+    stringResult = intl.string(tmp5 ? t["HO/oXl"] : t.VJlc0S);
+    intl2 = tmp(tmp2[14]).intl;
+    tmp7 = onAction(tmp2[15]);
     obj1 = { guild: server.name };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp4 ? tmp6.qGeMEE : tmp6.NOfX8z, obj1);
-    tmp8 = jsx;
+    formatToPlainStringResult = intl2.formatToPlainString(tmp5 ? tmp7.qGeMEE : tmp7.NOfX8z, obj1);
+    tmp9 = jsx;
     str = "sm";
     if (flag) {
       str = "lg";
     }
-    obj4 = {
-      size: str,
-      variant: global.variant,
-      grow: flag2,
-      text: stringResult,
-      accessibilityLabel: formatToPlainStringResult,
-      loading: flag3,
-      disabled: flag3,
-      onPress: function handlePress() {
-            if (!flag3) {
-              const obj = { type: stateFromStores, value: null };
-              const obj2 = { guild_id: server.guildId };
-              obj.value = obj2;
-              importDefault(obj, "button");
-            }
-          }
-    };
-    return tmp8(tmp(tmp2[15]).Button, obj4);
-  }
-}
-function CardArt(arg0) {
-  ({ uri, server } = arg0);
-  if (server === undefined) {
-    server = false;
-  }
-  const tmp = closure_14();
-  let tmp3Result = null;
-  if (null != uri) {
-    const obj = { style: tmp.art, children: null };
-    const obj2 = { style: tmp.image, maskElement: null, children: null };
-    const obj3 = { colors: ["black", "black", "transparent"], locations: null, style: null };
-    let tmp9;
-    const tmp7 = _modDef6827;
-    if (server) {
-      tmp9 = closure_13;
+    obj5 = { size: str, variant: null, grow: null, text: null, accessibilityLabel: null, loading: null, disabled: null, onPress: null };
+    str2 = "secondary";
+    if (!tmp5) {
+      str2 = global.variant;
     }
-    obj3.locations = tmp9;
-    obj3.style = tmp.image;
-    obj2.maskElement = refs(LinearGradientDefault, obj3);
-    const obj4 = { accessible: false, source: null, style: null, resizeMode: "cover" };
-    const obj5 = { uri };
-    obj4.source = obj5;
-    obj4.style = tmp.image;
-    obj2.children = refs(FastImageDefault, obj4);
-    obj.children = refs(tmp7, obj2);
-    tmp3Result = refs(timestampProducer, obj);
+    obj5.variant = str2;
+    obj5.grow = flag2;
+    obj5.text = stringResult;
+    obj5.accessibilityLabel = formatToPlainStringResult;
+    obj5.loading = discoverGuildJoining;
+    obj5.disabled = discoverGuildJoining;
+    obj5.onPress = function handlePress() {
+      if (!discoverGuildJoining) {
+        const obj = { type: stateFromStores, value: null };
+        const obj2 = { guild_id: server.guildId };
+        obj.value = obj2;
+        onAction(obj, "button");
+      }
+    };
+    return tmp9(tmp(tmp2[16]).Button, obj5);
   }
-  return tmp3Result;
 }
-function ServerRowCard(server) {
-  server = server.server;
-  const onProfileOpen = server.onProfileOpen;
+function ServerRowCard(onAction) {
+  const server = onAction.server;
+  const onProfileOpen = onAction.onProfileOpen;
   c2 = undefined;
-  ({ joiningGuildIds, onAction } = server);
+  closure_3 = undefined;
   let tmp = closure_14();
   set = new Set();
   if (server.verified) {
@@ -139,256 +120,256 @@ function ServerRowCard(server) {
     result = GuildRecordUtils.constructFromPartialGuildRecord(obj);
   }
   [tmp10, c2] = noop.useState(0);
+  const tmp9 = _slicedToArray(noop.useState(0), 2);
+  items = [server.guildId];
+  const tmp13 = _slicedToArray(_mod7594.useRecyclingState(3, items), 2);
+  closure_3 = tmp14;
+  const scaledTextLineHeight = useScaledTextLineHeight.useScaledTextLineHeight("body-sm/normal");
+  const scaledTextLineHeight1 = useScaledTextLineHeight.useScaledTextLineHeight("body-xs/medium");
+  const token = useToken.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  let str = server.description;
+  if (str == null) {
+    str = "";
+  }
+  const tmp19 = str.trim().length > 0;
+  let num = 0;
+  if (tmp19) {
+    num = tmp13[0];
+  }
+  let num2 = 140;
+  const sum = nativeDefault.space.PX_192 + 3 * (scaledTextLineHeight - 18) + scaledTextLineHeight1;
+  if (1 === num) {
+    num2 = c12;
+  }
+  const diff = sum - 16;
+  let tmp23 = items[Math.max(Math, 0, num - 1)];
+  if (0 === num) {
+    const sum1 = c12 + scaledTextLineHeight;
+    let _Math = Math;
+    const sum2 = c12 * tmp22[0][2] + scaledTextLineHeight;
+    const diff1 = diff - nativeDefault.space.PX_12 - scaledTextLineHeight1;
+    const bound = Math.min(sum2, diff1 - nativeDefault.space.PX_8);
+    const items1 = [(c12 * tmp22[0][0] + scaledTextLineHeight) / sum1, , ];
+    const _Math2 = Math;
+    items1[1] = Math.min(c12 * tmp22[0][1] + scaledTextLineHeight, bound) / sum1;
+    items1[2] = bound / sum1;
+    tmp23 = items1;
+    num2 = sum1;
+  }
+  const items2 = [tmp13[1]];
   let sizedImageAssetURL = null;
+  const callback = noop.useCallback((nativeEvent) => {
+    if (nativeEvent.nativeEvent.lines.length > 0) {
+      const _Math = Math;
+      closure_3(Math.min(3, nativeEvent.nativeEvent.lines.length));
+    }
+  }, items2);
   if (null != server.bannerUrl) {
     sizedImageAssetURL = null;
     if (tmp10 > 0) {
-      const obj5 = { size: tmp10 };
-      sizedImageAssetURL = ImageProxyUtils.getSizedImageAssetURL(server.bannerUrl, obj5);
+      const obj9 = { size: tmp10 };
+      sizedImageAssetURL = ImageProxyUtils.getSizedImageAssetURL(server.bannerUrl, obj9);
+      const tmp11Result = ImageProxyUtils;
     }
   }
-  items = [, , , ];
-  ({ name: arr[0], description: arr[1] } = server);
+  const items3 = [, , , ];
+  ({ name: arr3[0], description: arr3[1] } = server);
   let formatToPlainStringResult = null;
-  if (Number.isFinite(server.members)) {
-    formatToPlainStringResult = null;
-    if (server.members >= 0) {
-      const intl = util.intl;
-      const obj6 = { count: server.members };
-      formatToPlainStringResult = intl.formatToPlainString(util.t.zRl6XR, obj6);
-    }
-  }
-  items[2] = formatToPlainStringResult;
-  let formatToPlainStringResult1 = null;
   if (Number.isFinite(server.online)) {
-    formatToPlainStringResult1 = null;
+    formatToPlainStringResult = null;
     if (server.online >= 0) {
-      const intl2 = util.intl;
-      const obj7 = { membersOnline: server.online };
-      formatToPlainStringResult1 = intl2.formatToPlainString(util.t["LC+S+m"], obj7);
+      const intl = util.intl;
+      const obj10 = { membersOnline: server.online };
+      formatToPlainStringResult = intl.formatToPlainString(util.t["LC+S+m"], obj10);
     }
   }
-  items[3] = formatToPlainStringResult1;
-  const found = items.filter((item) => {
+  items3[2] = formatToPlainStringResult;
+  let formatToPlainStringResult1 = null;
+  if (Number.isFinite(server.members)) {
+    formatToPlainStringResult1 = null;
+    if (server.members >= 0) {
+      const intl2 = util.intl;
+      const obj11 = { count: server.members };
+      formatToPlainStringResult1 = intl2.formatToPlainString(util.t.zRl6XR, obj11);
+    }
+  }
+  items3[3] = formatToPlainStringResult1;
+  const found = items3.filter((item) => {
     let tmp = null != item;
     if (tmp) {
       tmp = "" !== item;
     }
     return tmp;
   });
-  const obj8 = { style: tmp.row, children: null };
-  const obj9 = { style: tmp.header, children: null };
-  const obj10 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: server.name, accessibilityHint: null, onPress: null, children: null };
+  const obj12 = { style: tmp.row, children: null };
+  const obj13 = { style: tmp.header, children: null };
+  const obj14 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
+  const items4 = [server.name, ];
   const joined = found.join(", ");
   const intl3 = util.intl;
-  obj10.accessibilityHint = intl3.string(_modDef2711.nkweXX);
-  obj10.onPress = function onPress() {
+  items4[1] = intl3.string(_modDef2712.xDj1c6);
+  obj14.accessibilityLabel = items4.join(", ");
+  const intl4 = util.intl;
+  obj14.accessibilityHint = intl4.string(_modDef2712.nkweXX);
+  obj14.onPress = function onPress() {
     return onProfileOpen(server);
   };
   if (null != server.iconUrl) {
-    const obj11 = { accessible: false, source: null, style: null };
-    const obj12 = { uri: server.iconUrl };
-    obj11.source = obj12;
-    obj11.style = tmp.icon;
-    let tmp28 = refs(FastImageDefault, obj11);
-    let tmp27 = refs;
+    const obj15 = { accessible: false, source: null, style: null };
+    const obj16 = { uri: server.iconUrl };
+    obj15.source = obj16;
+    const items5 = [, ];
+    ({ icon: arr6[0], serverIcon: arr6[1] } = tmp);
+    obj15.style = items5;
+    let tmp33 = refs(FastImageDefault, obj15);
+    let tmp32 = refs;
   } else {
-    tmp27 = refs;
-    const obj13 = { style: tmp.icon };
-    tmp28 = refs(timestampProducer, obj13);
+    tmp32 = refs;
+    const obj17 = { style: null };
+    const items6 = [, ];
+    ({ icon: arr5[0], serverIcon: arr5[1] } = tmp);
+    obj17.style = items6;
+    tmp33 = refs(timestampProducer, obj17);
   }
-  const items1 = [tmp28, ];
-  const obj14 = { style: tmp.identityCopy, children: null };
-  const obj15 = { style: tmp.title, children: null };
-  const items2 = [tmp27(Text_Text.Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name }), ];
-  let tmp27Result = null;
+  const items7 = [tmp33, ];
+  const obj18 = { style: tmp.identityCopy, children: null };
+  const obj19 = { style: tmp.title, children: null };
+  const items8 = [tmp32(Text_Text.Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name }), ];
+  let tmp32Result = null;
   if (null != result) {
-    const obj17 = { guild: result, style: tmp.badge };
-    tmp27Result = tmp27(GuildBadgeV2Default, obj17);
+    const obj21 = { guild: result, style: tmp.badge };
+    tmp32Result = tmp32(GuildBadgeV2Default, obj21);
   }
-  items2[1] = tmp27Result;
-  obj15.children = items2;
-  const items3 = [closure_1_11(timestampProducer, obj15), ];
-  const obj18 = { style: tmp.subtitle, children: null };
-  const obj16 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name };
-  const tmp9 = _slicedToArray(noop.useState(0), 2);
-  const items4 = [tmp27(ServerIcon.ServerIcon, { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false }), ];
-  const obj20 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: null };
-  const intl4 = util.intl;
-  obj20.children = intl4.string(_modDef2711.xDj1c6);
-  items4[1] = tmp27(Text_Text.Text, obj20);
-  obj18.children = items4;
-  items3[1] = closure_1_11(timestampProducer, obj18);
-  obj14.children = items3;
-  items1[1] = closure_1_11(timestampProducer, obj14);
-  obj10.children = items1;
-  const items5 = [closure_1_11(hasOwnProperty, obj10), tmp27(ServerActionButton, { server, variant: "primary", joiningGuildIds, onAction })];
-  obj9.children = items5;
-  const items6 = [closure_1_11(timestampProducer, obj9), ];
-  const obj21 = { style: tmp.card, accessibilityRole: "button", accessibilityLabel: joined, accessibilityHint: null, onPress: null, onLayout: null, children: null };
+  items8[1] = tmp32Result;
+  obj19.children = items8;
+  const items9 = [closure_1_11(timestampProducer, obj19), ];
+  const obj22 = { style: tmp.subtitle, children: null };
+  const obj20 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name };
+  const items10 = [tmp32(ServerIcon.ServerIcon, { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false }), ];
+  const obj24 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: null };
   const intl5 = util.intl;
-  obj21.accessibilityHint = intl5.string(_modDef2711.nkweXX);
-  obj21.onPress = function onPress() {
+  obj24.children = intl5.string(_modDef2712.xDj1c6);
+  items10[1] = tmp32(Text_Text.Text, obj24);
+  obj22.children = items10;
+  items9[1] = closure_1_11(timestampProducer, obj22);
+  obj18.children = items9;
+  items7[1] = closure_1_11(timestampProducer, obj18);
+  obj14.children = items7;
+  const items11 = [closure_1_11(hasOwnProperty, obj14), tmp32(ServerActionButton, { server, variant: "primary", onAction: onAction.onAction })];
+  obj13.children = items11;
+  const items12 = [closure_1_11(timestampProducer, obj13), ];
+  const obj25 = { style: tmp.shadow, children: null };
+  const items13 = [tmp.card, ];
+  let tmp36 = null != server.bannerUrl;
+  if (tmp36) {
+    const obj26 = { height: diff };
+    tmp36 = obj26;
+  }
+  const obj27 = { style: items13, accessibilityRole: "button", accessibilityLabel: joined, accessibilityHint: null, onPress: null, onLayout: null, children: null };
+  items13[1] = tmp36;
+  const intl6 = util.intl;
+  obj27.accessibilityHint = intl6.string(_modDef2712.nkweXX);
+  obj27.onPress = function onPress() {
     return onProfileOpen(server);
   };
-  obj21.onLayout = function onLayout(nativeEvent) {
+  obj27.onLayout = function onLayout(nativeEvent) {
     return _undefined(nativeEvent.nativeEvent.layout.width);
   };
+  let tmp29Result = null;
   if (null != server.bannerUrl) {
-    if (null == sizedImageAssetURL) {
-      const obj22 = { style: tmp.art };
-      let tmp27Result3 = tmp27(timestampProducer, obj22);
+    const obj28 = { style: null, children: null };
+    const items14 = [tmp.serverBanner, ];
+    const obj29 = { height: num2 };
+    items14[1] = obj29;
+    obj28.style = items14;
+    let tmp32Result3 = null;
+    if (null != sizedImageAssetURL) {
+      const obj30 = { accessible: false, source: null, style: null, resizeMode: "cover" };
+      const obj31 = { uri: sizedImageAssetURL };
+      obj30.source = obj31;
+      obj30.style = tmp.image;
+      tmp32Result3 = tmp32(FastImageDefault, obj30);
     }
-    const items7 = [tmp27Result3, ];
-    const items8 = [tmp.body, ];
-    const obj23 = { style: null, children: null };
-    items8[1] = null != server.bannerUrl && tmp.serverOverlap;
-    obj23.style = items8;
-    let tmp27Result4 = null;
-    if (null != server.description) {
-      tmp27Result4 = null;
-      if ("" !== server.description) {
-        const obj24 = { variant: "body-sm/normal", color: "text-default", lineClamp: 3, children: server.description };
-        tmp27Result4 = tmp27(Text_Text.Text, obj24);
-      }
-    }
-    const items9 = [tmp27Result4, ];
-    ({ members: obj26.members, online: obj26.online } = server);
-    items9[1] = tmp27(DiscoverServerCountsDefault, { members: null, online: null });
-    obj23.children = items9;
-    items7[1] = closure_1_11(timestampProducer, obj23);
-    obj21.children = items7;
-    items6[1] = closure_1_11(hasOwnProperty, obj21);
-    obj8.children = items6;
-    return closure_1_11(timestampProducer, obj8);
+    const items15 = [tmp32Result3, ];
+    const obj32 = { pointerEvents: "none", colors: null, locations: null, style: null };
+    const tmp17Result = LinearGradientDefault;
+    const obj35 = _modDef671(token);
+    const items16 = [_modDef671(token).alpha(0).hex(), , ];
+    const alphaResult = _modDef671(token).alpha(0);
+    const obj37 = _modDef671(token);
+    items16[1] = _modDef671(token).alpha(0.9).hex();
+    items16[2] = token;
+    obj32.colors = items16;
+    obj32.locations = tmp23;
+    obj32.style = tmp.image;
+    items15[1] = tmp32(tmp17Result, obj32);
+    obj28.children = items15;
+    tmp29Result = closure_1_11(timestampProducer, obj28);
+    const alphaResult1 = _modDef671(token).alpha(0.9);
   }
-  tmp27Result3 = tmp27(CardArt, { uri: sizedImageAssetURL, server: true });
-  const obj19 = { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false };
-}
-function GameCard(game) {
-  game = game.game;
-  ({ gameReason, onAction: importDefault } = game);
-  const tmp = closure_14();
-  items = [GameStore];
-  const items1 = [game.gameId];
-  const stateFromStores = game(504).useStateFromStores(items, () => GameStore.getGame(game.gameId), items1);
-  let iconURL;
-  if (stateFromStores != null) {
-    iconURL = stateFromStores.getIconURL(PX_40);
+  const items17 = [tmp29Result, ];
+  const items18 = [tmp.body, ];
+  const obj33 = { style: items18, children: null };
+  items18[1] = null != server.bannerUrl ? tmp.serverBody : tmp.serverBodyWithoutBanner;
+  let tmp32Result4 = null;
+  if (tmp19) {
+    const obj34 = { variant: "body-sm/normal", color: "text-default", lineClamp: 3, onTextLayout: callback, children: server.description };
+    tmp32Result4 = tmp32(Text_Text.Text, obj34);
   }
-  let description = null;
-  if (game.description !== gameReason) {
-    description = game.description;
-  }
-  function openGame() {
-    const obj = { type: WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME, value: { game_id: game.gameId } };
-    return importDefault(obj, "identity");
-  }
-  const items2 = [game.name, description];
-  const found = items2.filter((item) => null != item);
-  const heroUrl = game.heroUrl;
-  const obj2 = { style: tmp.row, children: null };
-  const obj3 = { style: tmp.header, children: null };
-  const obj4 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: game.name, onPress: openGame, children: null };
-  const joined = found.join(", ");
-  if (null != iconURL) {
-    const obj5 = { accessible: false, source: null, style: null };
-    const obj6 = { uri: iconURL };
-    obj5.source = obj6;
-    obj5.style = tmp.icon;
-    let tmp12 = closure_10(FastImageDefault, obj5);
-    let tmp11 = closure_10;
-  } else {
-    tmp11 = closure_10;
-    const obj7 = { style: tmp.icon };
-    tmp12 = closure_10(closure_6, obj7);
-  }
-  const items3 = [tmp12, ];
-  const obj8 = { style: tmp.identityCopy, children: null };
-  const items4 = [tmp11(game(5672).Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: game.name }), ];
-  let tmp11Result = null;
-  if (null != gameReason) {
-    tmp11Result = null;
-    if ("" !== gameReason) {
-      const obj10 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: gameReason };
-      tmp11Result = tmp11(tmp2(5672).Text, obj10);
-    }
-  }
-  items4[1] = tmp11Result;
-  obj8.children = items4;
-  items3[1] = closure_11(closure_6, obj8);
-  obj4.children = items3;
-  const items5 = [closure_11(closure_5, obj4), tmp11(WaterwheelsDiscoverGameAddButtonDefault, { gameId: game.gameId, gameName: game.name })];
-  obj3.children = items5;
-  const items6 = [closure_11(closure_6, obj3), ];
-  if (null != heroUrl) {
-    const obj12 = { style: tmp.card, children: null };
-    const obj13 = { accessibilityRole: "button", accessibilityLabel: joined, accessibilityHint: null, onPress: null, children: null };
-    const intl = tmp2(1112).intl;
-    obj13.accessibilityHint = intl.string(_modDef2711.xH6QTw);
-    obj13.onPress = openGame;
-    const obj14 = { uri: heroUrl };
-    const items7 = [tmp11(CardArt, obj14), ];
-    let tmp11Result3 = null;
-    if (null != description) {
-      const items8 = [tmp.body, ];
-      const obj15 = { style: null, children: null };
-      items8[1] = null != heroUrl && tmp.overlap;
-      obj15.style = items8;
-      const obj16 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 3, children: description };
-      obj15.children = tmp11(tmp2(5672).Text, obj16);
-      tmp11Result3 = tmp11(closure_6, obj15);
-      const tmp20 = null != heroUrl && tmp.overlap;
-    }
-    items7[1] = tmp11Result3;
-    obj13.children = items7;
-    obj12.children = closure_11(closure_5, obj13);
-    let tmp11Result4 = tmp11(closure_6, obj12);
-  } else {
-    tmp11Result4 = null;
-  }
-  items6[1] = tmp11Result4;
-  obj2.children = items6;
-  return closure_11(closure_6, obj2);
+  const items19 = [tmp32Result4, tmp32(DiscoverServerCountsDefault, { members: server.members, online: server.online })];
+  obj33.children = items19;
+  items17[1] = closure_1_11(timestampProducer, obj33);
+  obj27.children = items17;
+  obj25.children = closure_1_11(hasOwnProperty, obj27);
+  items12[1] = tmp32(timestampProducer, obj25);
+  obj12.children = items12;
+  return closure_1_11(timestampProducer, obj12);
 }
 function WaterwheelsDiscoverCardContent(entry) {
   entry = entry.entry;
-  const onProfileOpen = entry.onProfileOpen;
+  ({ onGameAdded: dependencyMap, onProfileOpen } = entry);
   const onConnectionOpen = entry.onConnectionOpen;
   let onAction;
-  let iter;
+  value = undefined;
   const tmp = closure_14();
   const card = entry.card;
   items = [entry, onAction];
-  onAction = onAction.useCallback((arg0, arg1) => onAction(entry, arg0, arg1), items);
+  onAction = onConnectionOpen.useCallback((arg0, arg1) => onAction(entry, arg0, arg1), items);
   const items1 = [entry, onProfileOpen];
   const type = card.layout.type;
   if ("game_card" === type) {
-    const obj2 = { game: card.layout.card, gameReason: card.layout.reason, onAction };
-    return closure_10(GameCard, obj2);
+    const obj2 = {
+      game: card.layout.card,
+      gameReason: card.layout.reason,
+      attribution: card.layout.attribution,
+      onAction,
+      onAdded(arg0) {
+          return dependencyMap(entry, arg0);
+        }
+    };
+    return closure_10(onAction(18332), obj2);
   } else if ("server_row" === type) {
-    const obj3 = { server: card.layout, joiningGuildIds: entry.joiningGuildIds, onAction, onProfileOpen: tmp3 };
+    const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_10(ServerRowCard, obj3);
   } else if ("post" === type) {
     if ("connection" === card.type) {
       const actions = card.actions;
-      iter = actions.find((type) => type.type === entry(onProfileOpen[12]).WaterwheelsActionType.OPEN_CONNECTION);
-      const obj4 = { style: tmp.row, children: null };
-      const obj5 = { post: card.layout, provider: null, onPress: null };
-      let provider;
-      if (iter != null) {
-        provider = iter.value.provider;
-      }
-      obj5.provider = provider;
-      obj5.onPress = function onPress() {
-        let provider;
-        if (iter != null) {
-          provider = iter.value.provider;
-        }
-        return onConnectionOpen(entry, provider);
+      value = actions.find((type) => type.type === entry(8952).WaterwheelsActionType.OPEN_CONNECTION);
+      const obj4 = { style: null, children: null };
+      const items2 = [, ];
+      ({ row: arr4[0], connectionRow: arr4[1] } = tmp);
+      obj4.style = items2;
+      const obj5 = {
+        onPress() {
+              let provider;
+              if (value != null) {
+                provider = value.value.provider;
+              }
+              return onConnectionOpen(entry, provider);
+            }
       };
-      obj4.children = closure_10(onAction(onProfileOpen[25]), obj5);
-      return closure_10(closure_6, obj4);
+      obj4.children = closure_10(onAction(18338), obj5);
+      return closure_10(value, obj4);
     } else {
       const obj = { style: tmp.row, children: null };
       const obj6 = {
@@ -399,60 +380,78 @@ function WaterwheelsDiscoverCardContent(entry) {
               return callback(arg0, "button");
             }
       };
-      obj.children = closure_10(onAction(onProfileOpen[26]), obj6);
-      return closure_10(closure_6, obj);
+      obj.children = closure_10(onAction(18317), obj6);
+      return closure_10(value, obj);
     }
   } else if ("carousel" === type) {
     return null;
   }
 }
 get_ActivityIndicator = fn(17);
-({ Pressable: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
+({ Pressable: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const sum = nativeDefault.space.PX_128 + nativeDefault.space.PX_12;
 const PX_40 = nativeDefault.space.PX_40;
-let closure_13 = [0, 0.7, 1];
-const createStyles = fn(5154);
-let obj2 = { row: { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 }, header: null, identity: null, identityCopy: null, subtitle: null, subtitleIcon: null, title: null, name: null, icon: null, badge: null, card: null, art: null, image: null, body: null, overlap: null, serverOverlap: null };
-let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
+let c12 = 148;
+let items = [[0.23889, 0.86687, 0.98649], [0.23889, 0.83322, 0.94643], [0.23889, 0.70422, 0.79286]];
+const createStyles = fn(5218);
+let obj2 = { shadow: null, row: null, header: null, identity: null, identityCopy: null, subtitle: null, subtitleIcon: null, title: null, name: null, icon: null, badge: null, card: null, image: null, body: null, serverIcon: null, serverBanner: null, serverBody: null, serverBodyWithoutBanner: null, connectionRow: null };
+let merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
+obj2.shadow = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
+let obj3 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
+obj2.row = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
+let obj4 = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
-let obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
-obj2.identity = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
-let obj5 = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
+let obj5 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
+obj2.identity = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
+let obj6 = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.identityCopy = { flex: 1, minWidth: 0, gap: nativeDefault.space.PX_4 };
-let obj6 = { flex: 1, minWidth: 0, gap: nativeDefault.space.PX_4 };
+let obj7 = { flex: 1, minWidth: 0, gap: nativeDefault.space.PX_4 };
 obj2.subtitle = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 let size = { width: nativeDefault.space.PX_12, height: nativeDefault.space.PX_12 };
 obj2.subtitleIcon = size;
-let obj7 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+let obj8 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.title = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.name = { flexShrink: 1 };
 const size1 = { width: PX_40, height: PX_40, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj2.icon = size1;
 const size2 = { width: nativeDefault.space.PX_16, height: nativeDefault.space.PX_16, marginRight: 0 };
 obj2.badge = size2;
-let obj8 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+let obj9 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.card = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };
-obj2.art = { height: sum, width: "100%" };
-let merged = Object.assign(StyleSheet.absoluteFillObject);
+const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj2.image = {};
-let obj10 = {};
-let obj9 = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };
+let obj10 = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };
+let obj11 = {};
 obj2.body = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
-let obj11 = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
-obj2.overlap = { marginTop: -nativeDefault.space.PX_32 };
-let obj12 = { marginTop: -nativeDefault.space.PX_32 };
-obj2.serverOverlap = { marginTop: -nativeDefault.space.PX_12 };
+let obj12 = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
+obj2.serverIcon = { borderRadius: nativeDefault.radii.md, borderWidth: StyleSheet.hairlineWidth, borderColor: nativeDefault.colors.BORDER_SUBTLE };
+obj2.serverBanner = { position: "absolute", top: 0, left: 0, right: 0 };
+obj2.serverBody = { flex: 1, justifyContent: "flex-end" };
+let obj13 = { borderRadius: nativeDefault.radii.md, borderWidth: StyleSheet.hairlineWidth, borderColor: nativeDefault.colors.BORDER_SUBTLE };
+obj2.serverBodyWithoutBanner = { padding: nativeDefault.space.PX_16 };
+let obj14 = { padding: nativeDefault.space.PX_16 };
+obj2.connectionRow = { paddingVertical: nativeDefault.space.PX_16 };
 let closure_14 = createStyles.createStyles(obj2);
 size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverCard.tsx");
 
 export default function WaterwheelsDiscoverCard(entry) {
-  const obj = { fallback: null, children: null };
+  _require = entry;
+  const obj = {
+    fallback: null,
+    resetKeys: null,
+    onError(arg0) {
+      const obj2 = { tags: { feature: "waterwheels_discover", card_type: entry.entry.card.layout.type } };
+      return SentryUtilsDefault.captureException(arg0, obj2);
+    },
+    children: null
+  };
+  items = [entry.entry.key];
+  obj.resetKeys = items;
   const merged = Object.assign(entry);
-  obj.children = refs(WaterwheelsDiscoverCardContent, {});
-  return refs(entry_data_ErrorBoundary.ErrorBoundary, obj, entry.entry.key);
+  obj.children = closure_10(WaterwheelsDiscoverCardContent, {});
+  return closure_10(require("module_18340").ErrorBoundary, obj);
 };
 export { ServerActionButton };

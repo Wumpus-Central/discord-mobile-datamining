@@ -1,7 +1,7 @@
-// === Module 15256: AndroidStopAndPauseVideoExperiment ===
+// === Module 15326: AndroidStopAndPauseVideoExperiment ===
 
-// Module 15256 (AndroidStopAndPauseVideoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15326 (AndroidStopAndPauseVideoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-android-stop-and-pause-video", kind: "user", defaultConfig: { enabled: false }, variations: null };

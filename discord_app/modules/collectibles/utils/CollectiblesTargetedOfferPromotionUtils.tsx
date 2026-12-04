@@ -1,10 +1,10 @@
-// === Module 8667: CollectiblesTargetedOfferPromotionUtils ===
+// === Module 8731: CollectiblesTargetedOfferPromotionUtils ===
 
-// Module 8667 (CollectiblesTargetedOfferPromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7661 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
-import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8628 */;
+// Module 8731 (CollectiblesTargetedOfferPromotionUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7726 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
+import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8693 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesTargetedOfferPromotionUtils.tsx");

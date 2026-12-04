@@ -1,17 +1,17 @@
-// === Module 11685: ChannelBrowser ===
+// === Module 11752: ChannelBrowser ===
 
-// Module 11685 (ChannelBrowser)
+// Module 11752 (ChannelBrowser)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10728 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10794 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9689 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7515 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import MarkupUtils from "MarkupUtils" /* 6627 */;
+import NewChannelsStore from "NewChannelsStore" /* 9752 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import MarkupUtils from "MarkupUtils" /* 6691 */;
 
 const require = globalThis.__r;
 
@@ -24,11 +24,11 @@ function keyExtractor(section) {
   return "" + section.section + "-" + section.row;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
 let c15 = "body-xs/medium";
-let PlatformUtils = fn(1380);
+let PlatformUtils = fn(1381);
 PlatformUtils = PlatformUtils.isAndroid();
 if (PlatformUtils) {
   let obj = {};
@@ -44,15 +44,15 @@ if (PlatformUtils) {
     return application_id(ChannelTopicMention, obj, key.key);
   };
   obj.channelMention = obj3;
-  let obj4 = { react: fn(6753).smartOutput };
+  let obj4 = { react: fn(6817).smartOutput };
   obj.guild = obj4;
-  let obj5 = { react: fn(10728).inlineChannelReact };
+  let obj5 = { react: fn(10794).inlineChannelReact };
   obj.channel = obj5;
   let parseTopic = MarkupUtils.reactParserFor(obj);
 } else {
   parseTopic = MarkupUtils.parseTopic;
 }
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj6 = { channelMention: { backgroundColor: nativeDefault.colors.MENTION_BACKGROUND }, container: { flex: 1 }, header: null, categoryContainer: null, categoryTitle: null, channelTitle: null, selectAllContainer: null, selectAllCheckbox: null, newBadge: null, nuxCard: null, nuxCloseContainer: null, nuxHeader: null, nuxHeaderText: null, nuxBody: null };
 let obj7 = { backgroundColor: nativeDefault.colors.MENTION_BACKGROUND };
 obj6.header = { marginTop: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_16 };
@@ -79,11 +79,11 @@ let closure_20 = noop.memo(function CategoryRow(channel) {
   channel = channel.channel;
   const onChannelClick = channel.onChannelClick;
   const tmp = closure_17();
-  const tmp3 = onChannelClick(5768)(channel);
+  const tmp3 = onChannelClick(5832)(channel);
   items = [UserGuildSettingsStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => UserGuildSettingsStore.isChannelOptedIn(channel.guild_id, channel.id));
   const obj = channel(504);
-  const checkboxA11yNative = channel(5216).useCheckboxA11yNative({ checked: stateFromStores });
+  const checkboxA11yNative = channel(5280).useCheckboxA11yNative({ checked: stateFromStores });
   const obj3 = {
     style: tmp.categoryContainer,
     onPress() {
@@ -103,28 +103,28 @@ let closure_20 = noop.memo(function CategoryRow(channel) {
     accessibilityState = checkboxA11yNative.accessibilityState;
   }
   obj3.accessibilityState = accessibilityState;
-  const items1 = [closure_12(channel(6850).TableRowGroupTitle, { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 }), ];
+  const items1 = [closure_12(channel(6915).TableRowGroupTitle, { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 }), ];
   let tmp10Result = null;
   if ("null" !== channel.id) {
     const obj5 = { style: tmp.selectAllContainer, children: null };
     const obj6 = { style: tmp.selectAllCheckbox, children: null };
     const obj7 = { checked: stateFromStores };
-    obj6.children = closure_12(tmp4(6778).FormCheckbox, obj7);
+    obj6.children = closure_12(tmp4(6843).FormCheckbox, obj7);
     const items2 = [closure_12(View, obj6), ];
     const obj8 = { variant: "body-xs/semibold", color: "interactive-text-default", children: null };
-    const intl = tmp4(1112).intl;
-    obj8.children = intl.string(tmp4(1112).t.mSQwnW);
-    items2[1] = closure_12(tmp4(5672).Text, obj8);
+    const intl = tmp4(1113).intl;
+    obj8.children = intl.string(tmp4(1113).t.mSQwnW);
+    items2[1] = closure_12(tmp4(5736).Text, obj8);
     obj5.children = items2;
     tmp10Result = closure_13(View, obj5);
   }
   items1[1] = tmp10Result;
   obj3.children = closure_13(closure_14, { children: items1 });
-  return closure_12(channel(6768).PressableOpacity, obj3);
+  return closure_12(channel(6833).PressableOpacity, obj3);
 });
 let closure_21 = noop.memo(function ChannelRow(channel) {
   channel = channel.channel;
-  guild = channel.guild;
+  const guild = channel.guild;
   const onChannelClick = channel.onChannelClick;
   _slicedToArray = undefined;
   ({ isFirst, isLast, forceChecked } = channel);

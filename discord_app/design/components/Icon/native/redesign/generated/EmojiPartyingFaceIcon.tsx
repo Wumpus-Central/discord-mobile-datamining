@@ -1,9 +1,9 @@
-// === Module 17238: EmojiPartyingFaceIcon ===
+// === Module 17301: EmojiPartyingFaceIcon ===
 
-// Module 17238 (EmojiPartyingFaceIcon)
+// Module 17301 (EmojiPartyingFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod17239 from "module_17239" /* 17239 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod17302 from "module_17302" /* 17302 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiPartyingFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17239, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17302, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

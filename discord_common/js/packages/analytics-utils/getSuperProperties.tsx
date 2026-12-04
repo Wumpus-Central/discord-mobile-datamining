@@ -1,19 +1,19 @@
-// === Module 1350: getSuperProperties ===
+// === Module 1351: getSuperProperties ===
 
-// Module 1350 (getSuperProperties)
+// Module 1351 (getSuperProperties)
 import Storage7 from "Storage" /* 510 */;
-import encodeProperties from "encodeProperties" /* 1348 */;
-import getSystemLocale2 from "getSystemLocale" /* 1351 */;
-import NativeDeviceModule from "NativeDeviceModule" /* 1352 */;
-import getOSVersionProperties from "getOSVersionProperties" /* 1353 */;
-import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1354 */;
-import clientLaunchId from "clientLaunchId" /* 1355 */;
-import formatDefault from "format" /* 1356 */;
-import NativeMetaQuestModule from "NativeMetaQuestModule" /* 1357 */;
-import NativeClientInfoModule from "NativeClientInfoModule" /* 1358 */;
-import DesignIds from "DesignIds" /* 1359 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import SessionStorage3 from "SessionStorage" /* 1361 */;
+import encodeProperties from "encodeProperties" /* 1349 */;
+import getSystemLocale2 from "getSystemLocale" /* 1352 */;
+import NativeDeviceModule from "NativeDeviceModule" /* 1353 */;
+import getOSVersionProperties from "getOSVersionProperties" /* 1354 */;
+import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1355 */;
+import clientLaunchId from "clientLaunchId" /* 1356 */;
+import formatDefault from "format" /* 1357 */;
+import NativeMetaQuestModule from "NativeMetaQuestModule" /* 1358 */;
+import NativeClientInfoModule from "NativeClientInfoModule" /* 1359 */;
+import DesignIds from "DesignIds" /* 1360 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import SessionStorage3 from "SessionStorage" /* 1362 */;
 import size from "module_2" /* 2 */;
 
 function getOS() {
@@ -249,7 +249,7 @@ function extendSuperProperties(arg0) {
   closure_5 = encodeProperties.encodeProperties(obj);
 }
 let result = extendSuperProperties((function getContextualSuperProperties() {
-  obj = { client_build_number: parseInt("35820300000000", 10) };
+  obj = { client_build_number: parseInt("35820400000000", 10) };
   let buildNumber;
   if (DiscordNative != null) {
     const app = DiscordNative.app;

@@ -1,11 +1,11 @@
-// === Module 14929: orderMarketablePerksForDisplay ===
+// === Module 14999: orderMarketablePerksForDisplay ===
 
-// Module 14929 (orderMarketablePerksForDisplay)
-import Powerups from "Powerups" /* 8338 */;
+// Module 14999 (orderMarketablePerksForDisplay)
+import Powerups from "Powerups" /* 8403 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-let closure_3 = fn(8420).GAME_SERVER_POWERUP_SKU_ID;
+let closure_3 = fn(8485).GAME_SERVER_POWERUP_SKU_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/orderMarketablePerksForDisplay.tsx");
 

@@ -1,20 +1,20 @@
-// === Module 20696: SelectConnectionActionSheet ===
+// === Module 20768: SelectConnectionActionSheet ===
 
-// Module 20696 (SelectConnectionActionSheet)
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import TableRow from "TableRow" /* 6759 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import BottomSheetModal from "BottomSheetModal" /* 6898 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
-import ActionSheet from "ActionSheet" /* 7610 */;
-import SegmentedControlState from "SegmentedControlState" /* 9173 */;
-import SegmentedControl from "SegmentedControl" /* 9174 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 9675 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11692 */;
+// Module 20768 (SelectConnectionActionSheet)
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import TableRow from "TableRow" /* 6824 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import BottomSheetModal from "BottomSheetModal" /* 6963 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
+import ActionSheet from "ActionSheet" /* 7675 */;
+import SegmentedControlState from "SegmentedControlState" /* 9236 */;
+import SegmentedControl from "SegmentedControl" /* 9237 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9738 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11759 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -30,7 +30,7 @@ function IdentityApplicationRow(arg0) {
     const bot = getOrFetchApplicationBatched.bot;
     let tmp6Result = null;
     if (null != bot) {
-      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "fileBytes" };
+      const obj2 = { user: bot, size: native.AvatarSizes.XSMALL, guildId: "t" };
       tmp6Result = timestampProducer(native.Avatar, obj2);
     }
     const obj3 = { icon: tmp6Result, label: getOrFetchApplicationBatched.name, subLabel: null, onPress: null };
@@ -101,7 +101,7 @@ export default function SelectConnectionActionSheet(arg0) {
       let tmp = null;
       if (null != application) {
         const obj = { icon: null, label: null, subLabel: null, onPress: null };
-        const obj2 = { user: application.bot, size: require("native").AvatarSizes.XSMALL, guildId: "fileBytes" };
+        const obj2 = { user: application.bot, size: require("native").AvatarSizes.XSMALL, guildId: "t" };
         obj.icon = closure_1_6(require("native").Avatar, obj2);
         obj.label = application.name;
         let description;

@@ -1,11 +1,11 @@
-// === Module 2193: IntlLoaderStore ===
+// === Module 2194: IntlLoaderStore ===
 
-// Module 2193 (IntlLoaderStore)
-import util from "util" /* 1112 */;
-import formatjs from "formatjs" /* 4904 */;
-import moment from "moment" /* 4935 */;
+// Module 2194 (IntlLoaderStore)
+import util from "util" /* 1113 */;
+import formatjs from "formatjs" /* 4967 */;
+import moment from "moment" /* 4998 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import module_2030 from "module_2030" /* 2030 */;
+import module_2031 from "module_2031" /* 2031 */;
 
 require = fn;
 let closure_5 = async function _setAppLocale(arg0) {
@@ -71,7 +71,7 @@ let closure_5 = async function _setAppLocale(arg0) {
                     closure_0 = tmp4;
                     dependencyMap = 1;
                     c2 = 1;
-                    const obj6 = { value: closure_0(2194).preloadAllIntlMessageFiles(), done: false };
+                    const obj6 = { value: closure_0(2195).preloadAllIntlMessageFiles(), done: false };
                     return obj6;
                   }
                 } else if (1 === tmp4) {
@@ -85,7 +85,7 @@ let closure_5 = async function _setAppLocale(arg0) {
                   } else {
                     dependencyMap = 2;
                     c2 = 1;
-                    const obj8 = { value: closure_0(1152).loadAllMessagesInLocale(closure_128_0), done: false };
+                    const obj8 = { value: closure_0(1153).loadAllMessagesInLocale(closure_128_0), done: false };
                     return obj8;
                   }
                 } else if (arg0 === 1) {
@@ -315,21 +315,21 @@ let closure_8 = async function _setMomentLocale(arg0) {
     }
   }
 };
-const identity = fn(1259);
+const identity = fn(1260);
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
-  let obj = {
+  return {
     isLoading: false,
     inProgressLocale: "y",
-    error: "code",
-    localeData: "source",
+    error: "clearTimeout",
+    localeData: "label",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileBytes", error: "AnalyticEvents" });
+        closure_0({ isLoading: false, inProgressLocale: "error", error: "AnalyticEvents" });
       }
     },
     setLoadingFailed(error, arg1) {
@@ -342,7 +342,6 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       closure_0({ localeData });
     }
   };
-  return obj;
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("intl/IntlLoaderStore.tsx");

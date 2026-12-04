@@ -1,19 +1,19 @@
-// === Module 1407: UserRecord ===
+// === Module 1408: UserRecord ===
 
-// Module 1407 (UserRecord)
+// Module 1408 (UserRecord)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarUtils from "AvatarUtils" /* 1415 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2108 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import Record from "Record" /* 1408 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import Record from "Record" /* 1409 */;
 
 const AvatarUtilsDefault = AvatarUtils;
 
 require = fn;
 const Constants = fn(1071);
 ({ LOCAL_BOT_ID: closure_4, NON_USER_BOT_DISCRIMINATOR: hasOwnProperty, PREMIUM_TYPE_NONE: closure_6, UserFlags: metroImportDefault } = Constants);
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ SKU_ID_PURCHASED_FLAGS: closure_8, PremiumTypes: closure_9, PurchasedFlags: closure_10 } = PremiumConstants);
 class UserRecord extends tmp2 {
   constructor(arg0) {

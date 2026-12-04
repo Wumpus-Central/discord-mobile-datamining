@@ -1,6 +1,6 @@
-// === Module 6029: EmojiPickerConstants ===
+// === Module 6093: EmojiPickerConstants ===
 
-// Module 6029 (EmojiPickerConstants)
+// Module 6093 (EmojiPickerConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_picker/EmojiPickerConstants.tsx");

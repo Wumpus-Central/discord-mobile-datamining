@@ -1,18 +1,18 @@
-// === Module 8512: PremiumSubscriptionOfferUtil ===
+// === Module 8577: PremiumSubscriptionOfferUtil ===
 
-// Module 8512 (PremiumSubscriptionOfferUtil)
+// Module 8577 (PremiumSubscriptionOfferUtil)
 import initialize from "initialize" /* 504 */;
-import Server from "Server" /* 2121 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5962 */;
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8513 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8514 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8515 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8516 */;
-import ReverseTrialUtils from "ReverseTrialUtils" /* 8518 */;
+import Server from "Server" /* 2122 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6026 */;
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8578 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8579 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8580 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8581 */;
+import ReverseTrialUtils from "ReverseTrialUtils" /* 8583 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 
 const require = globalThis.__r;
 
@@ -31,7 +31,7 @@ function getDiscountInfo(active_discount_id) {
           if (gesture !== active_discount_id) {
             if (colors !== active_discount_id) {
               if (state !== active_discount_id) {
-                if (dependencyMap !== active_discount_id) {
+                if (nativeID !== active_discount_id) {
                   if (timestampProducer === active_discount_id) {
                     const obj4 = { duration: 1, percentage: 20, discountId: active_discount_id };
                     return obj4;
@@ -65,7 +65,7 @@ function getDiscountInfo(active_discount_id) {
   }
   return { duration: 1, percentage: 30, discountId: active_discount_id };
 }
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ PREMIUM_TIER_2_ANNUAL_20_PERCENT_DISCOUNT_ID: closure_6, PREMIUM_TIER_2_ANNUAL_25_PERCENT_DISCOUNT_ID: metroImportDefault, PREMIUM_TIER_2_ANNUAL_V2_20_PERCENT_DISCOUNT_ID: closure_8, PREMIUM_TIER_2_ANNUAL_V2_30_PERCENT_DISCOUNT_ID: closure_9, PREMIUM_TIER_2_CHURN_1_MONTH_DISCOUNT_ID: closure_10, PREMIUM_TIER_2_CHURN_3_MONTH_DISCOUNT_ID: closure_11, PREMIUM_TIER_2_LIKELIHOOD_1_MONTH_30_PERCENT_DISCOUNT_ID: closure_12, PREMIUM_TIER_2_LIKELIHOOD_1_MONTH_40_PERCENT_DISCOUNT_ID: map1, PREMIUM_TIER_2_LIKELIHOOD_DISCOUNT_ID: closure_14, PREMIUM_TIER_2_REACTIVATION_DISCOUNT_ID: closure_15, PREMIUM_TIER_2_REENGAGEMENT_1_MONTH_40_PERCENT_DISCOUNT_ID: closure_16, PREMIUM_TIER_2_REFERRAL_INCENTIVE_DISCOUNT_ID: closure_17, PREMIUM_TIER_2_CHURN_1_MONTH_10_PERCENT_DISCOUNT_ID: closure_18, PREMIUM_TIER_2_CHURN_1_MONTH_50_PERCENT_DISCOUNT_ID: closure_19, PREMIUM_GROUP_TIER_2_1_MONTH_40_PERCENT_DISCOUNT_ID: closure_20, CHURN_DISCOUNT_IDS: closure_21 } = PremiumConstants);
 function useHasDiscountApplied() {
   items = [SubscriptionStore];
@@ -80,8 +80,8 @@ function useHasDiscountApplied() {
   let tmp4 = null != prop;
   if (tmp4) {
     const _Date = Date;
-    tmp4 = _modDef2172(Date.now()) <= _modDef2172(prop);
-    const tmp6Result = _modDef2172(Date.now());
+    tmp4 = _modDef2173(Date.now()) <= _modDef2173(prop);
+    const tmp6Result = _modDef2173(Date.now());
   }
   return tmp4;
 }
@@ -105,8 +105,8 @@ export function useIsInPremiumOfferExperience() {
     let tmp11 = null != prop;
     if (tmp11) {
       const _Date = Date;
-      tmp11 = _modDef2172(Date.now()) <= _modDef2172(prop);
-      const tmp13Result = _modDef2172(Date.now());
+      tmp11 = _modDef2173(Date.now()) <= _modDef2173(prop);
+      const tmp13Result = _modDef2173(Date.now());
     }
     return null != premiumTrialOffer || hasActiveTrial || null != tmp6 || tmp11;
   } else {
@@ -132,7 +132,7 @@ export function useFetchChurnUserDiscountOffer(arg0) {
   const tmp3 = useDiscountOfferDefault(collapsedCategories);
   const tmp4 = useDiscountOfferDefault(closure_1_19);
   const tmp5 = useDiscountOfferDefault(closure_1_11);
-  const tmp6 = useDiscountOfferDefault(dependencyMap);
+  const tmp6 = useDiscountOfferDefault(nativeID);
   [tmp8, require] = noop.useState(false);
   const tmp7 = _slicedToArray(noop.useState(false), 2);
   [tmp10, tmp11] = noop.useState(false);
@@ -203,8 +203,8 @@ export function useShouldFetchChurnOffer() {
     let tmp8 = null != prop;
     if (tmp8) {
       const _Date = Date;
-      tmp8 = _modDef2172(Date.now()) <= _modDef2172(prop);
-      const tmp10Result = _modDef2172(Date.now());
+      tmp8 = _modDef2173(Date.now()) <= _modDef2173(prop);
+      const tmp10Result = _modDef2173(Date.now());
     }
     let tmp13 = null !== stateFromStores && stateFromStores.hasPremiumNitroMonthly && !tmp8;
     if (tmp13) {
@@ -230,7 +230,7 @@ export function renewalInvoiceChurnDiscountInfo(arg0) {
       discount_id = found.discount_id;
     }
     if (null != discount_id) {
-      if (guild.includes(tmp2.discount_id)) {
+      if (nativeID2.includes(tmp2.discount_id)) {
         let tmp8 = getDiscountInfo(tmp2.discount_id);
         duration = undefined;
         if (tmp8 != null) {

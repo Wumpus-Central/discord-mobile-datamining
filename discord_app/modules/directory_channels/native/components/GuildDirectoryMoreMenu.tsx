@@ -1,14 +1,14 @@
-// === Module 13016: GuildDirectoryMoreMenu ===
+// === Module 13083: GuildDirectoryMoreMenu ===
 
-// Module 13016 (GuildDirectoryMoreMenu)
+// Module 13083 (GuildDirectoryMoreMenu)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import ReportModals from "ReportModals" /* 8217 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13010 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13017 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13019 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import ReportModals from "ReportModals" /* 8282 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13077 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13084 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13086 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,9 +23,9 @@ export default function GuildDirectoryMoreMenu(entry) {
   ({ isEntryAdmin, canRemove } = tmp2);
   if (tmp2.canEdit) {
     let obj = { label: null, IconComponent: null, action: null };
-    let intl = entry(1112).intl;
-    obj.label = intl.string(entry(1112).t.XnuOvN);
-    obj.IconComponent = entry(9926).PencilIcon;
+    let intl = entry(1113).intl;
+    obj.label = intl.string(entry(1113).t.XnuOvN);
+    obj.IconComponent = entry(9989).PencilIcon;
     obj.action = function handleEdit() {
       GuildDirectoryEditDescriptionModalActionCreatorsDefault.open({ entry });
     };
@@ -33,9 +33,9 @@ export default function GuildDirectoryMoreMenu(entry) {
   }
   if (canRemove) {
     let obj2 = { label: null, IconComponent: null, variant: "destructive", action: null };
-    let intl2 = entry(1112).intl;
-    obj2.label = intl2.string(entry(1112).t.KUxYWH);
-    obj2.IconComponent = entry(5886).TrashIcon;
+    let intl2 = entry(1113).intl;
+    obj2.label = intl2.string(entry(1113).t.KUxYWH);
+    obj2.IconComponent = entry(5950).TrashIcon;
     obj2.action = function handleRemove() {
       const obj2 = { title: null, body: null, onConfirm: null, confirmColor: null, confirmText: null, cancelText: null, onCancel: null, isDismissable: false };
       const intl = util.intl;
@@ -59,9 +59,9 @@ export default function GuildDirectoryMoreMenu(entry) {
   }
   if (!isEntryAdmin) {
     const obj3 = { label: null, IconComponent: null, variant: "destructive", action: null };
-    let intl3 = entry(1112).intl;
-    obj3.label = intl3.string(entry(1112).t.Aen9eh);
-    obj3.IconComponent = entry(10940).FlagIcon;
+    let intl3 = entry(1113).intl;
+    obj3.label = intl3.string(entry(1113).t.Aen9eh);
+    obj3.IconComponent = entry(11006).FlagIcon;
     obj3.action = function handleReport() {
       const result = ReportModals.showReportModalForGuildDirectoryEntry(entry);
     };
@@ -77,13 +77,13 @@ export default function GuildDirectoryMoreMenu(entry) {
           const merged1 = Object.assign(merged);
           obj.size = "sm";
           obj.variant = "secondary";
-          const intl = entry(1112).intl;
-          obj.accessibilityLabel = intl.string(entry(1112).t.PdRCRg);
-          obj.icon = jsx(entry(7813).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-          return jsx(entry(8003).IconButton, { ref: ref.ref });
+          const intl = entry(1113).intl;
+          obj.accessibilityLabel = intl.string(entry(1113).t.PdRCRg);
+          obj.icon = jsx(entry(7878).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+          return jsx(entry(8068).IconButton, { ref: ref.ref });
         }
     };
-    tmp9 = jsx(entry(9927).ContextMenu, {
+    tmp9 = jsx(entry(9990).ContextMenu, {
       items,
       children(ref) {
           const merged = Object.assign(ref, Object.assign({ ref: 0 }));
@@ -91,10 +91,10 @@ export default function GuildDirectoryMoreMenu(entry) {
           const merged1 = Object.assign(merged);
           obj.size = "sm";
           obj.variant = "secondary";
-          const intl = entry(1112).intl;
-          obj.accessibilityLabel = intl.string(entry(1112).t.PdRCRg);
-          obj.icon = jsx(entry(7813).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
-          return jsx(entry(8003).IconButton, { ref: ref.ref });
+          const intl = entry(1113).intl;
+          obj.accessibilityLabel = intl.string(entry(1113).t.PdRCRg);
+          obj.icon = jsx(entry(7878).MoreHorizontalIcon, { size: "sm", color: nativeDefault.colors.WHITE });
+          return jsx(entry(8068).IconButton, { ref: ref.ref });
         }
     });
   }

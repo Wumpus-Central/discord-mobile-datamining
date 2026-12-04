@@ -1,20 +1,20 @@
-// === Module 15416: PrivateChannelRecipientsInviteStore ===
+// === Module 15486: PrivateChannelRecipientsInviteStore ===
 
-// Module 15416 (PrivateChannelRecipientsInviteStore)
+// Module 15486 (PrivateChannelRecipientsInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8921 */;
-import ExperimentStore from "ExperimentStore" /* 5570 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8524 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import ConsentStore from "ConsentStore" /* 5822 */;
-import FrecencyStore from "FrecencyStore" /* 6075 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8984 */;
+import ExperimentStore from "ExperimentStore" /* 5634 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import ConsentStore from "ConsentStore" /* 5886 */;
+import FrecencyStore from "FrecencyStore" /* 6139 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function performQuery() {
@@ -219,7 +219,7 @@ function handleActionSheetDismiss(key) {
 function performQueryOnAffinityChange() {
   return false;
 }
-const PrivateChannelRecord = fn(5007).PrivateChannelRecord;
+const PrivateChannelRecord = fn(5071).PrivateChannelRecord;
 const Constants = fn(1071);
 ({ NEW_GROUP_DM_POPOUT_ID: closure_14, Consents } = Constants);
 let c15 = false;

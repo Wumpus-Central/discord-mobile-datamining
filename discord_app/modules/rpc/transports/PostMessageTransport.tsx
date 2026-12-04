@@ -1,22 +1,22 @@
-// === Module 14067: PostMessageTransport ===
+// === Module 14132: PostMessageTransport ===
 
-// Module 14067 (PostMessageTransport)
+// Module 14132 (PostMessageTransport)
 import DurationsDefault from "Durations" /* 1088 */;
-import RPCErrorDefault from "RPCError" /* 7694 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7742 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7744 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14068 */;
+import RPCErrorDefault from "RPCError" /* 7759 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7807 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7809 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14133 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import FramesStore from "FramesStore" /* 5349 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import FramesStore from "FramesStore" /* 5413 */;
 
 require = fn;
-let Constants = fn(5830);
+let Constants = fn(5894);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, ComponentActions: closure_10, RPCCloseCodes: closure_11, RPCErrors: closure_12, RPCCommands: map1 } = Constants);
-const asLaunched = fn(5350).asLaunched;
+const asLaunched = fn(5414).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -60,10 +60,10 @@ class PostMessageTransport extends EventEmitter {
         const item = Array.from(selfEmbeddedActivities.entries()).forEach((item) => {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
-          const obj = closure_1_1(1257);
-          obj2.channel_id = closure_1_0(5075).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(5075);
-          obj2.guild_id = closure_1_0(5075).getEmbeddedActivityLocationGuildId(tmp2.location);
+          const obj = closure_1_1(1258);
+          obj2.channel_id = closure_1_0(5139).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(5139);
+          obj2.guild_id = closure_1_0(5139).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });

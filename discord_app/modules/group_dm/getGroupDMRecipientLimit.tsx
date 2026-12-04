@@ -1,15 +1,15 @@
-// === Module 11904: getGroupDMRecipientLimit ===
+// === Module 11971: getGroupDMRecipientLimit ===
 
-// Module 11904 (getGroupDMRecipientLimit)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import GroupDMNitroCapExperiment from "GroupDMNitroCapExperiment" /* 11906 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 11971 (getGroupDMRecipientLimit)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import GroupDMNitroCapExperiment from "GroupDMNitroCapExperiment" /* 11973 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_3 = fn(11905).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+let closure_3 = fn(11972).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const Constants = fn(1071);
 ({ MAX_GROUP_DM_PARTICIPANTS: closure_4, MAX_GROUP_DM_STAFF_PARTICIPANTS: hasOwnProperty } = Constants);
-const PremiumTypes = fn(1390).PremiumTypes;
+const PremiumTypes = fn(1391).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/getGroupDMRecipientLimit.tsx");
 

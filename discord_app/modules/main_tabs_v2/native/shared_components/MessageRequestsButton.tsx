@@ -1,16 +1,16 @@
-// === Module 17993: MessageRequestsButton ===
+// === Module 18056: MessageRequestsButton ===
 
-// Module 17993 (MessageRequestsButton)
+// Module 18056 (MessageRequestsButton)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import IconButton from "IconButton" /* 8003 */;
-import _modDef10551 from "module_10551" /* 10551 */;
-import IconActionButton from "IconActionButton" /* 14429 */;
-import _mod17994 from "module_17994" /* 17994 */;
+import util from "util" /* 1113 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import IconButton from "IconButton" /* 8068 */;
+import _modDef10617 from "module_10617" /* 10617 */;
+import IconActionButton from "IconActionButton" /* 14497 */;
+import _mod18057 from "module_18057" /* 18057 */;
 import noop from "module_19" /* 19 */;
-import MessageRequestStore from "MessageRequestStore" /* 5345 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5346 */;
+import MessageRequestStore from "MessageRequestStore" /* 5409 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
 
 const IconActionButtonDefault = IconActionButton;
 
@@ -32,12 +32,12 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod17994.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18057.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles({ buttonContainer: { position: "relative" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/MessageRequestsButton.tsx");
@@ -82,7 +82,7 @@ export default function MessageRequestsButton(alternateVariant) {
     obj3.children = items2;
     return React5(View, obj3);
   } else {
-    const obj6 = { source: _modDef10551, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
+    const obj6 = { source: _modDef10617, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
     const intl = util.intl;
     obj6.accessibilityLabel = intl.string(util.t.e7GWjQ);
     let str2;

@@ -1,6 +1,6 @@
-// === Module 8421: GameServerProviderType ===
+// === Module 8486: GameServerProviderType ===
 
-// Module 8421 (GameServerProviderType)
+// Module 8486 (GameServerProviderType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameServerProviderType.tsx");

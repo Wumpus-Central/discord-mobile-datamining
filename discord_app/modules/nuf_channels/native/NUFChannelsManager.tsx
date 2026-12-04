@@ -1,24 +1,25 @@
-// === Module 9019: NUFChannelsManager ===
+// === Module 9082: NUFChannelsManager ===
 
-// Module 9019 (NUFChannelsManager)
+// Module 9082 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import UserUtils from "UserUtils" /* 5210 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import UserStore from "UserStore" /* 1388 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import UserUtils from "UserUtils" /* 5274 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import UserStore from "UserStore" /* 1389 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
-let c9 = "2020_02_nuf_channels";
-let c10 = "2020_02_nuf_voice_channels";
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
+const WATERWHEELS = fn(1072).WATERWHEELS;
+let c10 = "2020_02_nuf_channels";
+let c11 = "2020_02_nuf_voice_channels";
 class NUFChannelsManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -31,87 +32,89 @@ class NUFChannelsManager extends tmp2 {
     applyArgumentsResult.handleNavigationStateChanged = function handleNavigationStateChanged() {
       if ("guilds" === obj.getCurrentNavigationRouteName()) {
         const guildId = SelectedGuildStore.getGuildId();
-        guild = GuildStore.getGuild(guildId);
-        let tmp5 = null != guildId;
-        if (tmp5) {
-          let hasItem;
-          if (guild != null) {
-            const features = guild.features;
-            hasItem = features.has(GuildFeatures.HUB);
+        if (guildId !== WATERWHEELS) {
+          const guild = GuildStore.getGuild(guildId);
+          let tmp5 = null != guildId;
+          if (tmp5) {
+            let hasItem;
+            if (guild != null) {
+              const features = guild.features;
+              hasItem = features.has(GuildFeatures.HUB);
+            }
+            tmp5 = !hasItem;
           }
-          tmp5 = !hasItem;
-        }
-        let selfMember = null;
-        if (null != guild) {
-          selfMember = GuildMemberStore.getSelfMember(guild.id);
-        }
-        let hasItem1 = null != guild;
-        if (hasItem1) {
-          const features2 = guild.features;
-          hasItem1 = features2.has(GuildFeatures.GUILD_ONBOARDING);
-        }
-        if (hasItem1) {
-          let num;
-          if (selfMember != null) {
-            num = selfMember.flags;
+          let selfMember = null;
+          if (null != guild) {
+            selfMember = GuildMemberStore.getSelfMember(guild.id);
           }
-          if (num == null) {
-            num = 0;
+          let hasItem1 = null != guild;
+          if (hasItem1) {
+            const features2 = guild.features;
+            hasItem1 = features2.has(GuildFeatures.GUILD_ONBOARDING);
           }
-          hasItem1 = FlagUtils.hasFlag(num, GuildMemberFlags.STARTED_ONBOARDING);
-          const tmpResult = FlagUtils;
-        }
-        if (hasItem1) {
-          let num2;
-          if (selfMember != null) {
-            num2 = selfMember.flags;
+          if (hasItem1) {
+            let num;
+            if (selfMember != null) {
+              num = selfMember.flags;
+            }
+            if (num == null) {
+              num = 0;
+            }
+            hasItem1 = FlagUtils.hasFlag(num, GuildMemberFlags.STARTED_ONBOARDING);
+            const tmpResult = FlagUtils;
           }
-          if (num2 == null) {
-            num2 = 0;
+          if (hasItem1) {
+            let num2;
+            if (selfMember != null) {
+              num2 = selfMember.flags;
+            }
+            if (num2 == null) {
+              num2 = 0;
+            }
+            hasItem1 = !FlagUtils.hasFlag(num2, GuildMemberFlags.COMPLETED_ONBOARDING);
+            const tmpResult3 = FlagUtils;
           }
-          hasItem1 = !FlagUtils.hasFlag(num2, GuildMemberFlags.COMPLETED_ONBOARDING);
-          const tmpResult3 = FlagUtils;
-        }
-        if (tmp5) {
-          tmp5 = !hasItem1;
-        }
-        if (tmp5) {
-          const Storage = Storage3.Storage;
-          value = Storage.get(c9);
-          let isNewUserResult = !value;
-          if (!value) {
-            isNewUserResult = UserUtils.isNewUser(UserStore.getCurrentUser());
-            const tmpResult4 = UserUtils;
+          if (tmp5) {
+            tmp5 = !hasItem1;
           }
-          if (isNewUserResult) {
-            ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9020, dependencyMap.paths), "NUFChannelsActionSheet");
-            const Storage2 = Storage3.Storage;
-            const result = Storage2.set(c9, true);
+          if (tmp5) {
+            const Storage = Storage3.Storage;
+            value = Storage.get(c10);
+            let isNewUserResult = !value;
+            if (!value) {
+              isNewUserResult = UserUtils.isNewUser(UserStore.getCurrentUser());
+              const tmpResult4 = UserUtils;
+            }
+            if (isNewUserResult) {
+              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9083, dependencyMap.paths), "NUFChannelsActionSheet");
+              const Storage2 = Storage3.Storage;
+              const result = Storage2.set(c10, true);
+            }
+            applyArgumentsResult.terminate();
           }
-          applyArgumentsResult.terminate();
         }
       }
       obj = NavigationRouteUtils;
     };
     applyArgumentsResult.requiresVoiceChannelsOnboard = function requiresVoiceChannelsOnboard() {
       const Storage = applyArgumentsResult(510).Storage;
-      value = Storage.get(closure_1_10);
+      value = Storage.get(closure_1_11);
       let isNewUserResult = !value;
       if (!value) {
-        isNewUserResult = applyArgumentsResult(5210).isNewUser(currentUser.getCurrentUser());
-        const tmpResult = applyArgumentsResult(5210);
+        isNewUserResult = applyArgumentsResult(5274).isNewUser(currentUser.getCurrentUser());
+        const tmpResult = applyArgumentsResult(5274);
       }
       return isNewUserResult;
     };
     applyArgumentsResult.handleVoiceChannelsOnboard = function handleVoiceChannelsOnboard() {
       const Storage = applyArgumentsResult(510).Storage;
-      const result = Storage.set(closure_1_10, true);
+      const result = Storage.set(closure_1_11, true);
     };
     applyArgumentsResult.clear = function clear() {
       const Storage = applyArgumentsResult(510).Storage;
-      Storage.remove(closure_1_9);
+      Storage.remove(closure_1_10);
       const Storage2 = applyArgumentsResult(510).Storage;
-      Storage2.remove(closure_1_10);
+      Storage2.remove(closure_1_11);
     };
     return applyArgumentsResult;
   }
@@ -119,7 +122,7 @@ class NUFChannelsManager extends tmp2 {
 const prototype = NUFChannelsManager.prototype;
 prototype["_initialize"] = function _initialize() {
   const Storage = Storage3.Storage;
-  value = Storage.get(c9);
+  value = Storage.get(c10);
   let isNewUserResult = !value;
   if (!value) {
     isNewUserResult = UserUtils.isNewUser(UserStore.getCurrentUser());

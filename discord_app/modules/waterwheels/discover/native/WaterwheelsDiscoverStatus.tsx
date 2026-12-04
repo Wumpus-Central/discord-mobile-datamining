@@ -1,24 +1,24 @@
-// === Module 18274: WaterwheelsDiscoverStatus ===
+// === Module 18685: WaterwheelsDiscoverStatus ===
 
-// Module 18274 (WaterwheelsDiscoverStatus)
+// Module 18685 (WaterwheelsDiscoverStatus)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef2711 from "module_2711" /* 2711 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import DiscoverFeedSkeletonDefault from "DiscoverFeedSkeleton" /* 18275 */;
+import util from "util" /* 1113 */;
+import _modDef2712 from "module_2712" /* 2712 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import DiscoverFeedSkeletonDefault from "DiscoverFeedSkeleton" /* 18686 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
-let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24 }, copy: null, centered: null, banner: null, bannerText: null };
-let obj3 = { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24 };
-obj2.copy = { alignItems: "center", gap: nativeDefault.space.PX_4 };
+const createStyles = fn(5218);
+let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24, paddingVertical: nativeDefault.space.PX_48 }, copy: null, centered: null, banner: null, bannerText: null };
+let obj3 = { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24, paddingVertical: nativeDefault.space.PX_48 };
+obj2.copy = { alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.centered = { textAlign: "center" };
-let obj4 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
+let obj4 = { alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.banner = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 };
 obj2.bannerText = { flex: 1 };
 let closure_7 = createStyles.createStyles(obj2);
@@ -42,42 +42,34 @@ export default function WaterwheelsDiscoverStatus(onRetry) {
     return tmp2;
   }, items);
   if ("loading" === status) {
-    let tmp10Result = hasOwnProperty(DiscoverFeedSkeletonDefault, {});
+    let tmp17Result = hasOwnProperty(DiscoverFeedSkeletonDefault, {});
   } else {
     const obj2 = { style: tmp.container, accessibilityLiveRegion: "polite", children: null };
     const obj3 = { style: tmp.copy, children: null };
-    const obj4 = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centered, children: null };
-    const intl3 = util.intl;
-    const tmp17 = _modDef2711;
-    if ("empty" === status) {
-      let vtx6nV = tmp17.gv4HTM;
-      let tmp4 = importDefault;
-    } else {
-      vtx6nV = tmp17.vtx6nV;
-      tmp4 = importDefault;
-    }
-    obj4.children = intl3.string(vtx6nV);
-    const items1 = [hasOwnProperty(Text_Text.Heading, obj4), ];
-    let tmp12Result = null;
-    if ("empty" === status) {
-      const obj = { variant: "body-sm/normal", color: "text-subtle", style: tmp.centered, children: null };
+    let tmp8 = null;
+    if ("error" === status) {
+      const obj = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centered, children: null };
       const intl = util.intl;
-      obj.children = intl.string(tmp4(2711)["9KIqrW"]);
-      tmp12Result = hasOwnProperty(Text_Text.Text, obj);
+      obj.children = intl.string(_modDef2712.vtx6nV);
+      tmp8 = hasOwnProperty(Text_Text.Heading, obj);
     }
-    items1[1] = tmp12Result;
+    const items1 = [tmp8, ];
+    const obj4 = { variant: "body-sm/normal", color: "text-default", style: tmp.centered, children: null };
+    const intl2 = util.intl;
+    obj4.children = intl2.string(_modDef2712["9KIqrW"]);
+    items1[1] = hasOwnProperty(Text_Text.Text, obj4);
     obj3.children = items1;
     const items2 = [timestampProducer(View, obj3), ];
-    const obj5 = { size: "sm", variant: "secondary", text: null, onPress: null, disabled: null };
-    const intl2 = util.intl;
-    obj5.text = intl2.string(tmp4(2711).DClDU4);
+    const obj5 = { size: "sm", variant: "primary", text: null, onPress: null, disabled: null };
+    const intl3 = util.intl;
+    obj5.text = intl3.string(util.t["7NqTJn"]);
     obj5.onPress = onRetry.onRetry;
     obj5.disabled = tmp3;
     items2[1] = hasOwnProperty(components_Button_Button.Button, obj5);
     obj2.children = items2;
-    tmp10Result = timestampProducer(View, obj2);
+    tmp17Result = timestampProducer(View, obj2);
   }
-  return tmp10Result;
+  return tmp17Result;
 };
 export function WaterwheelsDiscoverRefreshError(retryAfterAt) {
   retryAfterAt = retryAfterAt.retryAfterAt;
@@ -128,11 +120,11 @@ export function WaterwheelsDiscoverRefreshError(retryAfterAt) {
   }, items1), callback);
   const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef2711["4O8kV0"]);
+  obj2.children = intl.string(_modDef2712["4O8kV0"]);
   const items2 = [hasOwnProperty(Text_Text.Text, obj2), ];
   const obj3 = { size: "sm", variant: "secondary", text: null, onPress: null, disabled: null };
   const intl2 = util.intl;
-  obj3.text = intl2.string(_modDef2711.DClDU4);
+  obj3.text = intl2.string(util.t["7NqTJn"]);
   obj3.onPress = retryAfterAt.onRetry;
   obj3.disabled = syncExternalStore;
   items2[1] = hasOwnProperty(components_Button_Button.Button, obj3);

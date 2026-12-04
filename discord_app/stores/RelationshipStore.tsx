@@ -1,12 +1,12 @@
-// === Module 5096: RelationshipStore ===
+// === Module 5160: RelationshipStore ===
 
-// Module 5096 (RelationshipStore)
+// Module 5160 (RelationshipStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5074 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5138 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5097 */;
-import UserStore from "UserStore" /* 1388 */;
+import MessageRecord from "MessageRecord" /* 5161 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function markAllUserIdListsStale() {
@@ -96,7 +96,7 @@ let closure_15 = 0;
 const dependencyMap = {};
 let closure_17 = 0;
 let size = 0;
-let closure_20 = { friends: "t", blocked: "Symbol", ignored: "constructor", blockedOrIgnored: "mode" };
+let closure_20 = { friends: "t", blocked: "Symbol", ignored: "clearTimeout", blockedOrIgnored: "_desired" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = initializeDefault.Store;

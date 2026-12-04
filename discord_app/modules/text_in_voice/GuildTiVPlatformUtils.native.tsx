@@ -1,7 +1,7 @@
-// === Module 7914: GuildTiVPlatformUtils ===
+// === Module 7979: GuildTiVPlatformUtils ===
 
-// Module 7914 (GuildTiVPlatformUtils)
-import util from "util" /* 1112 */;
+// Module 7979 (GuildTiVPlatformUtils)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/text_in_voice/GuildTiVPlatformUtils.native.tsx");

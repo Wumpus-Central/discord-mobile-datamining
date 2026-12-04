@@ -1,9 +1,9 @@
-// === Module 15571: ConjureServerWidgetStore ===
+// === Module 15640: ConjureServerWidgetStore ===
 
-// Module 15571 (ConjureServerWidgetStore)
+// Module 15640 (ConjureServerWidgetStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
 
 require = fn;
 function offersServerWidget(install_scope) {

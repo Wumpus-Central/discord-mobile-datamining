@@ -1,7 +1,7 @@
-// === Module 6737: GameAutocompleteUtils ===
+// === Module 6801: GameAutocompleteUtils ===
 
-// Module 6737 (GameAutocompleteUtils)
-import GameWidgetLimits from "GameWidgetLimits" /* 6738 */;
+// Module 6801 (GameAutocompleteUtils)
+import GameWidgetLimits from "GameWidgetLimits" /* 6802 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/autocomplete/GameAutocompleteUtils.tsx");
@@ -39,11 +39,11 @@ export function isRetryableGameSearchError(status) {
   }
   return tmp;
 }
-export function normalizeGameAutocompleteQuery(name) {
-  if (null == name) {
+export function normalizeGameAutocompleteQuery(arr3) {
+  if (null == arr3) {
     return null;
   } else {
-    const formatted = name.trim().toLowerCase();
+    const formatted = arr3.trim().toLowerCase();
     const replaced = formatted.replaceAll("_", " ");
     const substr = replaced.slice(0, 100);
     let tmp = null;

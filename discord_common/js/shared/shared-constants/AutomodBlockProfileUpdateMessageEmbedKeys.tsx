@@ -1,6 +1,6 @@
-// === Module 8319: AutomodBlockProfileUpdateMessageEmbedKeys ===
+// === Module 8384: AutomodBlockProfileUpdateMessageEmbedKeys ===
 
-// Module 8319 (AutomodBlockProfileUpdateMessageEmbedKeys)
+// Module 8384 (AutomodBlockProfileUpdateMessageEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodBlockProfileUpdateMessageEmbedKeys.tsx");

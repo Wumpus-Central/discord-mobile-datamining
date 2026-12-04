@@ -1,11 +1,11 @@
-// === Module 19161: ConjureArchivePicker ===
+// === Module 19229: ConjureArchivePicker ===
 
-// Module 19161 (ConjureArchivePicker)
-import util from "util" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import FilePickerUtils from "FilePickerUtils" /* 10774 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19052 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19084 */;
+// Module 19229 (ConjureArchivePicker)
+import util from "util" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import FilePickerUtils from "FilePickerUtils" /* 10840 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19120 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19152 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -97,7 +97,7 @@ let closure_8 = async function _sendConjureArchiveImport(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(7763);
+const ConjureConnectionStore = fn(7828);
 ({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 let closure_6 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
 const size = fn(2);
@@ -120,7 +120,7 @@ export function describeConjureArchiveRejection(bytes) {
     const obj2 = { size: null };
     const tmpResult = ConjureAttachmentTypes;
     obj2.size = tmpResult.formatConjureAttachmentLimit(ConjureAttachmentTypes.conjureAttachmentLimit(bytes.contentType));
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4356.ThxcOX, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4370.ThxcOX, obj2);
     const tmpResult2 = ConjureAttachmentTypes;
   }
   return formatToPlainStringResult;

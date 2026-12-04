@@ -1,6 +1,6 @@
-// === Module 7337: FastestListItemType ===
+// === Module 7402: FastestListItemType ===
 
-// Module 7337 (FastestListItemType)
+// Module 7402 (FastestListItemType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/FastestListItemType.tsx");

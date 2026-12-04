@@ -1,10 +1,10 @@
-// === Module 14193: UserSettingsSoundboardVolume ===
+// === Module 14258: UserSettingsSoundboardVolume ===
 
-// Module 14193 (UserSettingsSoundboardVolume)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11599 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14189 */;
+// Module 14258 (UserSettingsSoundboardVolume)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11666 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14254 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,21 +12,21 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles({ slider: { marginTop: 4 }, text: { marginTop: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/voice/native/UserSettingsSoundboardVolume.tsx");
 
 export default function SoundboardVolume() {
   const tmp = closure_8();
-  const amplitudinalSoundboardVolume = analyticsLocations(14194).getAmplitudinalSoundboardVolume();
+  const amplitudinalSoundboardVolume = analyticsLocations(14259).getAmplitudinalSoundboardVolume();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const obj2 = { title: null, hasIcons: false, children: null };
-  const intl = analyticsLocations(1112).intl;
-  obj2.title = intl.string(analyticsLocations(1112).t.xbMc8r);
+  const intl = analyticsLocations(1113).intl;
+  obj2.title = intl.string(analyticsLocations(1113).t.xbMc8r);
   const obj3 = { label: null, subLabel: null };
-  const intl2 = analyticsLocations(1112).intl;
-  obj3.label = intl2.string(analyticsLocations(1112).t.wQKOBb);
+  const intl2 = analyticsLocations(1113).intl;
+  obj3.label = intl2.string(analyticsLocations(1113).t.wQKOBb);
   const obj4 = { children: null };
   const obj5 = { style: tmp.slider, children: null };
   const obj6 = {
@@ -37,19 +37,19 @@ export default function SoundboardVolume() {
     },
     accessibilityLabel: null
   };
-  const obj = analyticsLocations(14194);
-  const intl3 = analyticsLocations(1112).intl;
-  obj6.accessibilityLabel = intl3.string(analyticsLocations(1112).t.wQKOBb);
+  const obj = analyticsLocations(14259);
+  const intl3 = analyticsLocations(1113).intl;
+  obj6.accessibilityLabel = intl3.string(analyticsLocations(1113).t.wQKOBb);
   obj5.children = closure_5(VolumeSliderDefault, obj6);
   items = [closure_5(View, obj5), ];
   const obj7 = { style: tmp.text, variant: "body-sm/medium", children: null };
-  const intl4 = analyticsLocations(1112).intl;
+  const intl4 = analyticsLocations(1113).intl;
   const obj8 = { helpCenterArticle: null };
   obj8.helpCenterArticle = HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.SOUNDBOARD);
-  obj7.children = intl4.format(analyticsLocations(1112).t.BPbGq7, obj8);
-  items[1] = closure_5(analyticsLocations(5672).Text, obj7);
+  obj7.children = intl4.format(analyticsLocations(1113).t.BPbGq7, obj8);
+  items[1] = closure_5(analyticsLocations(5736).Text, obj7);
   obj4.children = items;
   obj3.subLabel = closure_7(closure_6, obj4);
-  obj2.children = closure_5(analyticsLocations(6759).TableRow, obj3);
-  return closure_5(analyticsLocations(14180).UserSettingsTableRowGroup, obj2);
+  obj2.children = closure_5(analyticsLocations(6824).TableRow, obj3);
+  return closure_5(analyticsLocations(14245).UserSettingsTableRowGroup, obj2);
 };

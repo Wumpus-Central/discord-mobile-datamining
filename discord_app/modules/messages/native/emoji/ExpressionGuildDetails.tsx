@@ -1,20 +1,20 @@
-// === Module 10923: ExpressionGuildDetails ===
+// === Module 10989: ExpressionGuildDetails ===
 
-// Module 10923 (ExpressionGuildDetails)
+// Module 10989 (ExpressionGuildDetails)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import GuildIconDefault from "GuildIcon" /* 6611 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 10922 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import GuildIconDefault from "GuildIcon" /* 6675 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 10988 */;
 import noop from "module_19" /* 19 */;
 
-const GuildBadgeDefault = tmp10(6615);
+const GuildBadgeDefault = tmp10(6679);
 require = fn;
 const View = fn(17).View;
-const React4 = fn(6612).ExpressionSourceGuildRecord;
+const React4 = fn(6676).ExpressionSourceGuildRecord;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { guildDetailsContainer: { flexDirection: "column" }, guildDetailsContent: { flexDirection: "row", marginTop: 8, alignItems: "center" }, guildIcon: null, guildNameAndOnlineMembers: null, guildNameWrapper: null, guildPartnerIcon: null, guildDescriptionSection: null, dotSeparator: null, joinGuildButton: null };
 let size = { width: 40, height: 40, borderRadius: nativeDefault.radii.sm, marginRight: 12 };
 obj2.guildIcon = size;

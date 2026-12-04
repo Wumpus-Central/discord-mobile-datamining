@@ -1,12 +1,12 @@
-// === Module 10095: showSpendingLimitReachedAlert ===
+// === Module 10160: showSpendingLimitReachedAlert ===
 
-// Module 10095 (showSpendingLimitReachedAlert)
-import _modDef2903 from "module_2903" /* 2903 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5825 */;
-import BillingError from "BillingError" /* 5827 */;
-import LayerActionCreators from "LayerActionCreators" /* 8288 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10096 */;
+// Module 10160 (showSpendingLimitReachedAlert)
+import _modDef2904 from "module_2904" /* 2904 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5889 */;
+import BillingError from "BillingError" /* 5891 */;
+import LayerActionCreators from "LayerActionCreators" /* 8353 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10161 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/native/showSpendingLimitReachedAlert.tsx");
@@ -23,25 +23,25 @@ export function isSpendingLimitError(billingError) {
   return tmp3;
 }
 export function showSpendingLimitReachedAlert() {
-  activeLinkUserIds = activeLinkUserIds(8238).getActiveLinkUserIds();
-  const obj = activeLinkUserIds(8238);
+  activeLinkUserIds = activeLinkUserIds(8303).getActiveLinkUserIds();
+  const obj = activeLinkUserIds(8303);
   const obj3 = { title: null, body: null, isDismissable: true };
-  let intl = activeLinkUserIds(1112).intl;
-  obj3.title = intl.string(activeLinkUserIds(1112).t.QJKKrT);
-  const intl2 = activeLinkUserIds(1112).intl;
-  obj3.body = intl2.string(activeLinkUserIds(1112).t["73Islf"]);
+  let intl = activeLinkUserIds(1113).intl;
+  obj3.title = intl.string(activeLinkUserIds(1113).t.QJKKrT);
+  const intl2 = activeLinkUserIds(1113).intl;
+  obj3.body = intl2.string(activeLinkUserIds(1113).t["73Islf"]);
   if (activeLinkUserIds.length > 0) {
     const obj4 = { confirmText: null, onConfirm: null, cancelText: null };
-    const intl3 = tmp(1112).intl;
-    obj4.confirmText = intl3.string(tmp(1112).t.GF9RCX);
+    const intl3 = tmp(1113).intl;
+    obj4.confirmText = intl3.string(tmp(1113).t.GF9RCX);
     obj4.onConfirm = function onConfirm() {
       return openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
-        const intl = activeLinkUserIds(1112).intl;
-        return activeLinkUserIds(5860).presentFailedToast(intl.formatToPlainString(_modDef2903.D1BwNC, { count: length.length }));
+        const intl = activeLinkUserIds(1113).intl;
+        return activeLinkUserIds(5924).presentFailedToast(intl.formatToPlainString(_modDef2904.D1BwNC, { count: length.length }));
       });
     };
-    const intl4 = tmp(1112).intl;
-    obj4.cancelText = intl4.string(tmp(1112).t.L5eIZ2);
+    const intl4 = tmp(1113).intl;
+    obj4.cancelText = intl4.string(tmp(1113).t.L5eIZ2);
     let obj5 = obj4;
   } else {
     obj5 = {};

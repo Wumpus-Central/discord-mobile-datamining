@@ -1,21 +1,21 @@
-// === Module 18703: GuildsBarWaterwheelsButton ===
+// === Module 18769: GuildsBarWaterwheelsButton ===
 
-// Module 18703 (GuildsBarWaterwheelsButton)
+// Module 18769 (GuildsBarWaterwheelsButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef2711 from "module_2711" /* 2711 */;
-import useToken from "useToken" /* 5663 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import CompassIcon from "CompassIcon" /* 17458 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18276 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18279 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18648 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18660 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18696 */;
+import util from "util" /* 1113 */;
+import _modDef2712 from "module_2712" /* 2712 */;
+import useToken from "useToken" /* 5727 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import CompassIcon from "CompassIcon" /* 17521 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18342 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18347 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18714 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18726 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18762 */;
 import noop from "module_19" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8887 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8950 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
 
@@ -24,7 +24,7 @@ function GuildsBarWaterwheelsExpandedChildren() {
   const obj = { title: null, subtitle: null };
   const obj2 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef2711.zFl2A4);
+  obj2.children = intl.string(_modDef2712.zFl2A4);
   obj.title = React5(Text_Text.Text, obj2);
   return React5(HomeDrawerShared.HomeDrawerSharedItem, obj);
 }
@@ -40,7 +40,7 @@ const View = fn(17).View;
 const WATERWHEELS = fn(1071).WATERWHEELS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles((marginBottom) => {
   const obj = { stretch: { alignSelf: "stretch", marginBottom: -marginBottom } };
   return obj;
@@ -58,7 +58,7 @@ export default noop.memo(function GuildsBarWaterwheelsButton() {
   const items1 = [React5(GuildsBarSeparatorDefault, {}), ];
   const obj5 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: null, expandedChildren: false, children: null };
   const intl = util.intl;
-  obj5.label = intl.string(_modDef2711.zFl2A4);
+  obj5.label = intl.string(_modDef2712.zFl2A4);
   obj5.expandedChildren = React5(GuildsBarWaterwheelsExpandedChildren, {});
   colors = nativeDefault.colors;
   obj5.children = React5(CompassIcon.CompassIcon, { size: "md", color: stateFromStores ? colors.WHITE : colors.MOBILE_GUILDBAR_ICON_DEFAULT });

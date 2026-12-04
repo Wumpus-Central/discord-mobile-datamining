@@ -1,8 +1,8 @@
-// === Module 19331: ConjureMidTurnCaption ===
+// === Module 19399: ConjureMidTurnCaption ===
 
-// Module 19331 (ConjureMidTurnCaption)
-import util from "util" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
+// Module 19399 (ConjureMidTurnCaption)
+import util from "util" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureMidTurnCaption.tsx");
@@ -10,15 +10,15 @@ const result = size.fileFinishedImporting("modules/conjure/agent_activity/Conjur
 export function midTurnCaption(acknowledges) {
   if ("steered" === acknowledges) {
     const intl4 = util.intl;
-    return intl4.string(_modDef4356.Mv5OmK);
+    return intl4.string(_modDef4370.Mv5OmK);
   } else if ("queued" === acknowledges) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4356["Po/2mi"]);
+    return intl3.string(_modDef4370["Po/2mi"]);
   } else if ("restarting" === acknowledges) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4356.Vj0woh);
+    return intl2.string(_modDef4370.Vj0woh);
   } else {
     const intl = util.intl;
-    return intl.string(_modDef4356.gY3L8p);
+    return intl.string(_modDef4370.gY3L8p);
   }
 }

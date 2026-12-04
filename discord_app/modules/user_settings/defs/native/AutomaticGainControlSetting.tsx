@@ -1,23 +1,23 @@
-// === Module 17110: AutomaticGainControlSetting ===
+// === Module 17173: AutomaticGainControlSetting ===
 
-// Module 17110 (AutomaticGainControlSetting)
+// Module 17173 (AutomaticGainControlSetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import util from "util" /* 1113 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 require = fn;
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.cUMdH0);
   },
-  parent: fn(8379).MobileUserSettings.VOICE,
+  parent: fn(8444).MobileUserSettings.VOICE,
   useValue: function useAutomaticGainControlSettingValue() {
     items = [MediaEngineStore];
     return initialize.useStateFromStores(items, () => automaticGainControl.getAutomaticGainControl());
   },
-  onValueChange: fn(14204).handleAutomaticGainControlChange,
+  onValueChange: fn(14269).handleAutomaticGainControlChange,
   useDescription: function useAutomaticGainControlSettingDescription() {
     const intl = util.intl;
     return intl.string(util.t["6EjbvA"]);

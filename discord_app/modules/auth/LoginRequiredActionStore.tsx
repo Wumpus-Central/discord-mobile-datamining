@@ -1,6 +1,6 @@
-// === Module 4996: LoginRequiredActionStore ===
+// === Module 5060: LoginRequiredActionStore ===
 
-// Module 4996 (LoginRequiredActionStore)
+// Module 5060 (LoginRequiredActionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

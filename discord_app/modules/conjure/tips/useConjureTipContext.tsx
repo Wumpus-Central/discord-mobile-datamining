@@ -1,19 +1,19 @@
-// === Module 19229: useConjureTipContext ===
+// === Module 19297: useConjureTipContext ===
 
-// Module 19229 (useConjureTipContext)
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10613 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10629 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19226 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19228 */;
-import conjureTipTurn from "conjureTipTurn" /* 19230 */;
+// Module 19297 (useConjureTipContext)
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10680 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10696 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19294 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19296 */;
+import conjureTipTurn from "conjureTipTurn" /* 19298 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7777 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7842 */;
 
 const require = globalThis.__r;
 
-const useConjureRemixSettingsRequestDefault = tmp(19231);
+const useConjureRemixSettingsRequestDefault = tmp(19299);
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
@@ -34,8 +34,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const atResult = arr.at(-1);
   let entryActivityAtResult = null;
   if (null != atResult) {
-    entryActivityAtResult = tmp4(19230).entryActivityAt(atResult);
-    const tmp4Result = tmp4(19230);
+    entryActivityAtResult = tmp4(19298).entryActivityAt(atResult);
+    const tmp4Result = tmp4(19298);
   }
   let obj = require("initialize");
   const conjureChatVisitOpenedAt = require("conjurePublishEvalVisit").useConjureChatVisitOpenedAt(projectId);
@@ -95,7 +95,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
     if (!tmp4Result23.hasOpenAsk(newestSettledTurnResult)) {
       tmp18 = newestSettledTurnResult;
     }
-    tmp4Result23 = tmp4(19230);
+    tmp4Result23 = tmp4(19298);
   }
   let type;
   if (atResult != null) {
@@ -141,14 +141,14 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   if (!hasRunningTurnResult) {
     let hasOpenAskResult = null != newestSettledTurnResult;
     if (hasOpenAskResult) {
-      hasOpenAskResult = tmp4(19230).hasOpenAsk(newestSettledTurnResult);
-      const tmp4Result27 = tmp4(19230);
+      hasOpenAskResult = tmp4(19298).hasOpenAsk(newestSettledTurnResult);
+      const tmp4Result27 = tmp4(19298);
     }
     hasRunningTurnResult = hasOpenAskResult;
   }
   if (!hasRunningTurnResult) {
-    hasRunningTurnResult = null != tmp4(19206).pendingPlanRenderId(arr);
-    const tmp4Result28 = tmp4(19206);
+    hasRunningTurnResult = null != tmp4(19274).pendingPlanRenderId(arr);
+    const tmp4Result28 = tmp4(19274);
   }
   if (!hasRunningTurnResult) {
     let open;

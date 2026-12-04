@@ -1,26 +1,26 @@
-// === Module 20132: VoicePanelMicButton ===
+// === Module 20201: VoicePanelMicButton ===
 
-// Module 20132 (VoicePanelMicButton)
+// Module 20201 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import HapticUtils from "HapticUtils" /* 5583 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
-import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9211 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11418 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13169 */;
-import useMuteStates from "useMuteStates" /* 13170 */;
-import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 14218 */;
-import useDeafStates from "useDeafStates" /* 14247 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import HapticUtils from "HapticUtils" /* 5647 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9274 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11485 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13236 */;
+import useMuteStates from "useMuteStates" /* 13237 */;
+import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 14283 */;
+import useDeafStates from "useDeafStates" /* 14312 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5358 */;
-import ImpersonateStore from "ImpersonateStore" /* 5059 */;
+import GameConsoleStore from "GameConsoleStore" /* 5422 */;
+import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ require = fn;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 let closure_16 = new LoggerDefault("VoicePanelMicButton");
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_17 = createStyles.createStyles({ text: { position: "absolute", left: 0, right: 0, bottom: 4, textAlign: "center", opacity: 0.5 } });
 let closure_18 = { code: "(function VoicePanelMicButtonTsx1(event,manager){let[State,scheduleOnRN,handleDragStart]=this.__closure;if(event.state!==State.BEGAN)return;manager.activate();scheduleOnRN(handleDragStart);})" };
 let closure_19 = { code: "(function VoicePanelMicButtonTsx2(){let[scheduleOnRN,handlePTTEnd]=this.__closure;scheduleOnRN(handlePTTEnd);})" };
@@ -110,7 +110,7 @@ export function PTTButton(arg0) {
     onPress2 = tmp9;
   }
   const obj3 = require("initialize");
-  sharedValue = require("module_1657").useSharedValue(false);
+  sharedValue = require("module_1658").useSharedValue(false);
   const tmp11 = onPress2(sharedValue[19])();
   _slicedToArray = tmp11;
   noop = obj.useRef({ active: false, dragging: false });
@@ -157,7 +157,7 @@ export function PTTButton(arg0) {
   const memo = obj.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
-    items = [closure_18, LegacyBaseButton.State, _mod1710.scheduleOnRN, callback3];
+    items = [closure_18, LegacyBaseButton.State, _mod1711.scheduleOnRN, callback3];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -179,7 +179,7 @@ export function PTTButton(arg0) {
     VoicePanelMicButtonTsx1.__workletHash = 6924573797989;
     VoicePanelMicButtonTsx1.__initData = tmp3;
     const manualActivationResult = Gesture.Pan().manualActivation(true);
-    const items2 = [closure_19, _mod1710.scheduleOnRN, callback1];
+    const items2 = [closure_19, _mod1711.scheduleOnRN, callback1];
     c0 = undefined;
     c1 = undefined;
     [tmp7, tmp8, tmp9] = items2;
@@ -196,7 +196,7 @@ export function PTTButton(arg0) {
     return Gesture.Pan().manualActivation(true).onTouchesMove(VoicePanelMicButtonTsx1).onFinalize(VoicePanelMicButtonTsx2);
   }, items8);
   const effect = obj.useEffect(() => () => callback1(), items9);
-  const tmp6Result = require("module_1657");
+  const tmp6Result = require("module_1658");
   const voicePanelButtonStyles = require("VoicePanelStyles").useVoicePanelButtonStyles(wrapperSpecs);
   const obj4 = { gesture: memo, children: null };
   const element = { onPressIn, onPressOut: callback2, props, pressed: sharedValue, accessibilityLabel: null, style: null, children: null };

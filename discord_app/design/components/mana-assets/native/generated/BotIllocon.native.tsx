@@ -1,20 +1,20 @@
-// === Module 19324: BotIllocon ===
+// === Module 19392: BotIllocon ===
 
-// Module 19324 (BotIllocon)
-import FastImageDefault from "FastImage" /* 5866 */;
-import assetHelpers from "assetHelpers" /* 6859 */;
-import _modDef19325 from "module_19325" /* 19325 */;
-import _modDef19326 from "module_19326" /* 19326 */;
-import _modDef19327 from "module_19327" /* 19327 */;
+// Module 19392 (BotIllocon)
+import FastImageDefault from "FastImage" /* 5930 */;
+import assetHelpers from "assetHelpers" /* 6924 */;
+import _modDef19393 from "module_19393" /* 19393 */;
+import _modDef19394 from "module_19394" /* 19394 */;
+import _modDef19395 from "module_19395" /* 19395 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19325 }, 3: null };
-const obj2 = { uri: _modDef19325 };
-obj[2] = { uri: _modDef19326 };
-const obj3 = { uri: _modDef19326 };
-obj[3] = { uri: _modDef19327 };
+let obj = { 1: null, 2: { uri: _modDef19393 }, 3: null };
+const obj2 = { uri: _modDef19393 };
+obj[2] = { uri: _modDef19394 };
+const obj3 = { uri: _modDef19394 };
+obj[3] = { uri: _modDef19395 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BotIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function BotIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6859).getAssetSource(obj);
+  obj.source = num(6924).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

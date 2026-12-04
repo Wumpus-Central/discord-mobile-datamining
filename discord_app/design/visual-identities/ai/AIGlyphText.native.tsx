@@ -1,16 +1,16 @@
-// === Module 15184: AIGlyphText ===
+// === Module 15254: AIGlyphText ===
 
-// Module 15184 (AIGlyphText)
-import useToken from "useToken" /* 5663 */;
-import AIGlyphFont from "AIGlyphFont" /* 15185 */;
+// Module 15254 (AIGlyphText)
+import useToken from "useToken" /* 5727 */;
+import AIGlyphFont from "AIGlyphFont" /* 15255 */;
 import noop from "module_19" /* 19 */;
-import module_1657 from "module_1657" /* 1657 */;
+import module_1658 from "module_1658" /* 1658 */;
 
 require = fn;
 const Text = fn(17).Text;
 const jsx = fn(21).jsx;
-let closure_4 = module_1657.createAnimatedComponent(Text);
-const createStyles = fn(5154);
+let closure_4 = module_1658.createAnimatedComponent(Text);
+const createStyles = fn(5218);
 let closure_5 = createStyles.createStyles((fontSize, color) => {
   const obj = { glyph: { color, fontFamily: AIGlyphFont.AI_GLYPH_FONT_FAMILY_NATIVE, fontSize, lineHeight: fontSize, textAlign: "center", includeFontPadding: false } };
   return obj;

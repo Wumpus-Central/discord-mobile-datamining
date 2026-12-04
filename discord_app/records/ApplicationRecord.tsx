@@ -1,18 +1,18 @@
-// === Module 2146: ApplicationRecord ===
+// === Module 2147: ApplicationRecord ===
 
-// Module 2146 (ApplicationRecord)
+// Module 2147 (ApplicationRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2153 */;
-import Record from "Record" /* 1408 */;
-import CompanyRecord from "CompanyRecord" /* 2147 */;
-import UserRecord from "UserRecord" /* 1407 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2154 */;
+import Record from "Record" /* 1409 */;
+import CompanyRecord from "CompanyRecord" /* 2148 */;
+import UserRecord from "UserRecord" /* 1408 */;
 
 require = fn;
-const Constants = fn(2148);
+const Constants = fn(2149);
 ({ END_GAME_APPLICATION_ID, POKER_NIGHT_APPLICATION_ID } = Constants);
-const ApplicationTypes = fn(1365).ApplicationTypes;
+const ApplicationTypes = fn(1366).ApplicationTypes;
 let closure_7 = { [POKER_NIGHT_APPLICATION_ID]: 7, [END_GAME_APPLICATION_ID]: 12 };
 let BasicApplicationRecord;
 class BasicApplicationRecord extends tmp2 {
@@ -438,7 +438,7 @@ prototype2["mergeFromApplicationUpdate"] = function mergeFromApplicationUpdate(i
     guildId = self.guildId;
   }
   obj.guildId = guildId;
-  guild = id.guild;
+  let guild = id.guild;
   if (guild == null) {
     guild = self.guild;
   }

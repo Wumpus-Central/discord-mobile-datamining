@@ -1,13 +1,13 @@
-// === Module 20873: GuildRoleSubscriptionTierDesignModal ===
+// === Module 20945: GuildRoleSubscriptionTierDesignModal ===
 
-// Module 20873 (GuildRoleSubscriptionTierDesignModal)
+// Module 20945 (GuildRoleSubscriptionTierDesignModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import useToken from "useToken" /* 5663 */;
-import RoleIconUtils from "RoleIconUtils" /* 7601 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17076 */;
-import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17088 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20840 */;
+import util from "util" /* 1113 */;
+import useToken from "useToken" /* 5727 */;
+import RoleIconUtils from "RoleIconUtils" /* 7666 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17139 */;
+import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17151 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20912 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,7 +36,7 @@ function MemberPreviews(role) {
   return refs(View, obj5);
 }
 function Content() {
-  const tmp3 = role(20838)();
+  const tmp3 = role(20910)();
   const editStateContext = require("EditStateContextProvider").useEditStateContext();
   ({ editStateId, guildId } = editStateContext);
   const obj = require("EditStateContextProvider");
@@ -65,12 +65,12 @@ function Content() {
   const items2 = [closure_9(MemberPreviews, { role }), , ];
   const obj7 = { children: null };
   const obj8 = { title: null };
-  const intl = tmp4(1112).intl;
+  const intl = tmp4(1113).intl;
   obj8.title = intl.string(require("util").t.sEr1zr);
   const items3 = [closure_9(require("TableRowGroup").TableRowGroupTitle, obj8), ];
   const obj9 = { description: null, image: null, imageUploadSize: null, previewShape: null, previewResizeMode: "cover", setImage: null, disabled: null };
   const tmp4Result = require("RoleSubscriptionSettingsDisabledContext");
-  const intl2 = tmp4(1112).intl;
+  const intl2 = tmp4(1113).intl;
   obj9.description = intl2.string(require("util").t.Glqj9m);
   obj9.image = tmp10;
   obj9.imageUploadSize = UPLOAD_SMALL_SIZE;
@@ -79,23 +79,23 @@ function Content() {
     return closure_0({ icon: icon.uri, unicodeEmoji: "isArray" });
   };
   obj9.disabled = roleSubscriptionSettingsDisabled;
-  items3[1] = closure_9(role(20839), obj9);
+  items3[1] = closure_9(role(20911), obj9);
   obj7.children = items3;
   items2[1] = closure_10(View, obj7);
   const obj10 = { title: null, hasIcons: true, children: null };
-  const intl3 = tmp4(1112).intl;
+  const intl3 = tmp4(1113).intl;
   obj10.title = intl3.string(require("util").t["W7hH+z"]);
-  obj10.children = closure_9(role(20874), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled });
+  obj10.children = closure_9(role(20946), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled });
   items2[2] = closure_9(require("TableRowGroup").TableRowGroup, obj10);
   obj6.children = items2;
   return closure_10(View, obj6);
 }
 const View = fn(17).View;
-const constants = fn(17056).GuildRoleSubscriptionsTierScenes;
+const constants = fn(17119).GuildRoleSubscriptionsTierScenes;
 const UPLOAD_SMALL_SIZE = fn(1071).UPLOAD_SMALL_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_26 }, member: null, memberLight: null, memberDark: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_26 };
 obj2.member = { padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.none, borderWidth: 0, borderLeftWidth: 1, borderRightWidth: 1, borderColor: nativeDefault.colors.BORDER_STRONG };

@@ -1,10 +1,10 @@
-// === Module 13181: ChatInputGuardMessageRequest ===
+// === Module 13248: ChatInputGuardMessageRequest ===
 
-// Module 13181 (ChatInputGuardMessageRequest)
-import ChatInputGuardDefault from "ChatInputGuard" /* 13189 */;
+// Module 13248 (ChatInputGuardMessageRequest)
+import ChatInputGuardDefault from "ChatInputGuard" /* 13256 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -113,14 +113,14 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
       }
     }
   };
-  importDefault = channel(1504).useNavigation();
-  let obj = channel(1504);
-  const isMessageRequestRestrictedViewer = channel(13182).useIsMessageRequestRestrictedViewer();
-  let obj2 = channel(13182);
+  importDefault = channel(1505).useNavigation();
+  let obj = channel(1505);
+  const isMessageRequestRestrictedViewer = channel(13249).useIsMessageRequestRestrictedViewer();
+  let obj2 = channel(13249);
   items = [closure_4];
   const stateFromStores = channel(504).useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
   let obj3 = channel(504);
-  const messageRequestActions = channel(13183).useMessageRequestActions({
+  const messageRequestActions = channel(13250).useMessageRequestActions({
     user: stateFromStores,
     onError: function handleRequestError() {
       const obj2 = { text: null, variant: "critical" };
@@ -147,7 +147,7 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
     tmp6 = isOptimisticRejected;
   }
   const obj6 = { type: "button-action", message: null, subtext: null, buttonPrimaryText: null, buttonPrimaryOnPress: null, buttonPrimaryDisabled: null, buttonPrimaryLoading: null, buttonSecondaryText: null, buttonSecondaryOnPress: null, buttonSecondaryDisabled: null, buttonSecondaryLoading: null };
-  let obj4 = channel(13183);
+  let obj4 = channel(13250);
   let obj5 = {
     user: stateFromStores,
     onError: function handleRequestError() {
@@ -161,13 +161,13 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
     }
   };
   const tmp7 = closure_5;
-  let intl = tmp(1112).intl;
-  obj6.message = intl.string(channel(1112).t["e/eQVB"]);
-  const intl2 = tmp(1112).intl;
-  const t = tmp(1112).t;
+  let intl = tmp(1113).intl;
+  obj6.message = intl.string(channel(1113).t["e/eQVB"]);
+  const intl2 = tmp(1113).intl;
+  const t = tmp(1113).t;
   obj6.subtext = intl2.string(isMessageRequestRestrictedViewer ? t.YQ0uUE : t.HcVzGI);
-  const intl3 = tmp(1112).intl;
-  obj6.buttonPrimaryText = intl3.string(channel(1112).t.Kz8Pwr);
+  const intl3 = tmp(1113).intl;
+  obj6.buttonPrimaryText = intl3.string(channel(1113).t.Kz8Pwr);
   obj6.buttonPrimaryOnPress = function onAcceptClick(arg0) {
     const self = this;
     const apply = closure_4.apply;
@@ -186,8 +186,8 @@ export default noop.memo(function ChatInputGuardMessageRequest(channel) {
     isAcceptLoading = isOptimisticAccepted;
   }
   obj6.buttonPrimaryLoading = isAcceptLoading;
-  const intl4 = tmp(1112).intl;
-  const t2 = tmp(1112).t;
+  const intl4 = tmp(1113).intl;
+  const t2 = tmp(1113).t;
   obj6.buttonSecondaryText = intl4.string(isMessageRequestRestrictedViewer ? t2.BVN4pL : t2.B2nygW);
   obj6.buttonSecondaryOnPress = function onRejectClick(arg0) {
     const self = this;

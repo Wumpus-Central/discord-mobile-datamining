@@ -1,17 +1,17 @@
-// === Module 12276: GuildAutomodActionCreators ===
+// === Module 12343: GuildAutomodActionCreators ===
 
-// Module 12276 (GuildAutomodActionCreators)
+// Module 12343 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import AutomodFeedback from "AutomodFeedback" /* 8326 */;
-import DataUtils from "DataUtils" /* 12277 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import AutomodFeedback from "AutomodFeedback" /* 8391 */;
+import DataUtils from "DataUtils" /* 12344 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 
@@ -304,7 +304,7 @@ export function executeAlertAction() {
 export function removeMentionRaidRestrictionWithFeedback(arg0, decision_id, arg2) {
   _require = arg0;
   dependencyMap = arg2;
-  guild = GuildStore.getGuild(arg0);
+  const guild = GuildStore.getGuild(arg0);
   let canResult = null != guild;
   if (canResult) {
     canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);

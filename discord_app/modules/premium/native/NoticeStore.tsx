@@ -1,11 +1,11 @@
-// === Module 15381: NoticeStore ===
+// === Module 15451: NoticeStore ===
 
-// Module 15381 (NoticeStore)
+// Module 15451 (NoticeStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import UserOfferStore from "UserOfferStore" /* 5965 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import UserOfferStore from "UserOfferStore" /* 6029 */;
 
 require = fn;
 function clearDismissUntil(arg0) {
@@ -21,10 +21,10 @@ function isNoticeDismissed(PREMIUM_TIER_0_TRIAL_ENDING) {
       value = Storage.get(`${tmp10[PREMIUM_TIER_0_TRIAL_ENDING]}-untilAtLeast`);
       let tmp4 = null;
       if (null != value) {
-        tmp4 = _modDef2172(value);
+        tmp4 = _modDef2173(value);
       }
       if (null != tmp4) {
-        return tmp4.isAfter(_modDef2172());
+        return tmp4.isAfter(_modDef2173());
       }
     }
     let tmp6 = null != tmp11;
@@ -71,7 +71,7 @@ function updateNotice() {
     continue;
   }
 }
-const PremiumSubscriptionSKUs = fn(1390).PremiumSubscriptionSKUs;
+const PremiumSubscriptionSKUs = fn(1391).PremiumSubscriptionSKUs;
 const NoticeTypes = fn(1071).NoticeTypes;
 let c6 = null;
 let items = [, ];

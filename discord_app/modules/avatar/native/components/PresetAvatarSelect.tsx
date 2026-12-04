@@ -1,19 +1,19 @@
-// === Module 20367: PresetAvatarSelect ===
+// === Module 20436: PresetAvatarSelect ===
 
-// Module 20367 (PresetAvatarSelect)
+// Module 20436 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import Pressables from "Pressables" /* 6768 */;
-import defaultAvatar1Default from "defaultAvatar1" /* 20368 */;
-import defaultAvatar2Default from "defaultAvatar2" /* 20369 */;
-import defaultAvatar3Default from "defaultAvatar3" /* 20370 */;
-import defaultAvatar4Default from "defaultAvatar4" /* 20371 */;
-import defaultAvatar5Default from "defaultAvatar5" /* 20372 */;
-import defaultAvatar6Default from "defaultAvatar6" /* 20373 */;
-import defaultAvatar7Default from "defaultAvatar7" /* 20374 */;
-import defaultAvatar8Default from "defaultAvatar8" /* 20375 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import Pressables from "Pressables" /* 6833 */;
+import defaultAvatar1Default from "defaultAvatar1" /* 20437 */;
+import defaultAvatar2Default from "defaultAvatar2" /* 20438 */;
+import defaultAvatar3Default from "defaultAvatar3" /* 20439 */;
+import defaultAvatar4Default from "defaultAvatar4" /* 20440 */;
+import defaultAvatar5Default from "defaultAvatar5" /* 20441 */;
+import defaultAvatar6Default from "defaultAvatar6" /* 20442 */;
+import defaultAvatar7Default from "defaultAvatar7" /* 20443 */;
+import defaultAvatar8Default from "defaultAvatar8" /* 20444 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -154,7 +154,7 @@ items1[7] = {
     return intl.string(util.t.zpfUeg);
   }
 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj10 = { container: { display: "flex", alignItems: "center", flex: 1 }, buttonsContainer: { display: "flex", flexDirection: "row", marginTop: 20, justifyContent: "space-between" }, defaultAvatarButton: null, defaultAvatarContainer: null, defaultAvatarSelected: null };
 let size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xl };
 obj10.defaultAvatarButton = size;

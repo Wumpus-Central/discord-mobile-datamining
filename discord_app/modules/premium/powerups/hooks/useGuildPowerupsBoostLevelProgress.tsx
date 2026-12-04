@@ -1,8 +1,8 @@
-// === Module 8422: useGuildPowerupsBoostLevelProgress ===
+// === Module 8487: useGuildPowerupsBoostLevelProgress ===
 
-// Module 8422 (useGuildPowerupsBoostLevelProgress)
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8414 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 8487 (useGuildPowerupsBoostLevelProgress)
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8479 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 const useGuildPowerupsBoostCountDefault = useGuildPowerupsBoostCount;
@@ -18,7 +18,7 @@ export default function useGuildPowerupBoostLevelProgress(arg0) {
   const tmp = useGuildPowerupsBoostCountDefault(arg0);
   items = [GuildStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let premiumTier;
     if (guild != null) {
       premiumTier = guild.premiumTier;
@@ -32,7 +32,7 @@ export default function useGuildPowerupBoostLevelProgress(arg0) {
   const items1 = [GuildStore];
   let num = 0;
   if (!obj2.useStateFromStores(items1, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem;
     if (guild != null) {
       const features = guild.features;
@@ -46,7 +46,7 @@ export default function useGuildPowerupBoostLevelProgress(arg0) {
 };
 export function getGuildPowerupBoostLevelProgress(id) {
   const guildPowerupsBoostCount = useGuildPowerupsBoostCount.getGuildPowerupsBoostCount(id);
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let premiumTier;
   if (guild != null) {
     premiumTier = guild.premiumTier;

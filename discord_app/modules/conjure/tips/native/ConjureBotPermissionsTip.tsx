@@ -1,9 +1,9 @@
-// === Module 19234: ConjureBotPermissionsTip ===
+// === Module 19302: ConjureBotPermissionsTip ===
 
-// Module 19234 (ConjureBotPermissionsTip)
-import util from "util" /* 1112 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
-import ShieldIcon from "ShieldIcon" /* 10643 */;
+// Module 19302 (ConjureBotPermissionsTip)
+import util from "util" /* 1113 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7826 */;
+import ShieldIcon from "ShieldIcon" /* 10710 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ function BotPermissionsHint(arg0) {
     let obj = { icon: ShieldIcon.ShieldIcon, children: null };
     let intl = util.intl;
     let obj2 = { permissions: null, onAllow: null };
-    const tmp5 = pendingBotPermissions(19235);
+    const tmp5 = pendingBotPermissions(19303);
     const result = conjureBotPermissions.conjureBotPermissionNames(pendingBotPermissions);
     obj2.permissions = result.join(", ");
     dependencyMap = asyncGeneratorStep(async () => {
@@ -102,14 +102,14 @@ function BotPermissionsHint(arg0) {
       }
       return applyArgumentsResult;
     };
-    obj.children = intl.format(pendingBotPermissions(4356).wROpSg, obj2);
+    obj.children = intl.format(pendingBotPermissions(4370).wROpSg, obj2);
     tmp = <tmp5 icon={ShieldIcon.ShieldIcon}>{null}</tmp5>;
   }
   return tmp;
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19225).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(19293).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   context = context.context;
   const publish = context.publish;

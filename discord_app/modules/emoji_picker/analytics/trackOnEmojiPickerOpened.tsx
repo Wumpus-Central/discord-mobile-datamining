@@ -1,14 +1,14 @@
-// === Module 10859: trackOnEmojiPickerOpened ===
+// === Module 10925: trackOnEmojiPickerOpened ===
 
-// Module 10859 (trackOnEmojiPickerOpened)
-import EmojiUtilsDefault from "EmojiUtils" /* 5104 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 10860 */;
-import useEmojiHotrail from "useEmojiHotrail" /* 10861 */;
+// Module 10925 (trackOnEmojiPickerOpened)
+import EmojiUtilsDefault from "EmojiUtils" /* 5168 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 10926 */;
+import useEmojiHotrail from "useEmojiHotrail" /* 10927 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 
 require = fn;
 function trackOnEmojiPickerOpened(current) {
@@ -141,8 +141,8 @@ function trackOnEmojiPickerOpened(current) {
   };
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const EmojiIntention = fn(1391).EmojiIntention;
-const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
+const EmojiIntention = fn(1392).EmojiIntention;
+const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
 

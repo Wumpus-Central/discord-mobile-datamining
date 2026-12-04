@@ -1,8 +1,8 @@
-// === Module 20920: QuestFetchReconnectJitterExperiment ===
+// === Module 20992: QuestFetchReconnectJitterExperiment ===
 
-// Module 20920 (QuestFetchReconnectJitterExperiment)
+// Module 20992 (QuestFetchReconnectJitterExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { questFetchJitterMs: 5 * DurationsDefault.Millis.SECOND, questHomeHeroJitterMs: 5 * DurationsDefault.Millis.SECOND };

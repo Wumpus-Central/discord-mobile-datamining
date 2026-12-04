@@ -1,7 +1,7 @@
-// === Module 6497: requestPermissionCore ===
+// === Module 6561: requestPermissionCore ===
 
-// Module 6497 (requestPermissionCore)
-import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6498 */;
+// Module 6561 (requestPermissionCore)
+import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6562 */;
 import size from "module_2" /* 2 */;
 
 const NativePermissionBaseUtils = NativePermissionBaseUtils2.NativePermissionBaseUtils;

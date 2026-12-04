@@ -1,8 +1,8 @@
-// === Module 5068: GuildDisableCommunicationConstants ===
+// === Module 5132: GuildDisableCommunicationConstants ===
 
-// Module 5068 (GuildDisableCommunicationConstants)
-import util from "util" /* 1112 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2191 */;
+// Module 5132 (GuildDisableCommunicationConstants)
+import util from "util" /* 1113 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2192 */;
 
 require = fn;
 function getFriendlyDurationString(timeout_seconds) {

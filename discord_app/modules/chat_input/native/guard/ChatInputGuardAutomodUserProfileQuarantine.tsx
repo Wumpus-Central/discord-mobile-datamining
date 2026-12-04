@@ -1,15 +1,15 @@
-// === Module 13205: ChatInputGuardAutomodUserProfileQuarantine ===
+// === Module 13272: ChatInputGuardAutomodUserProfileQuarantine ===
 
-// Module 13205 (ChatInputGuardAutomodUserProfileQuarantine)
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5092 */;
-import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12270 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13189 */;
+// Module 13272 (ChatInputGuardAutomodUserProfileQuarantine)
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5156 */;
+import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12337 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13256 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 
 require = fn;
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardAutomodUserProfileQuarantine.tsx");
@@ -33,24 +33,24 @@ export default noop.memo(function ChatInputGuardAutomodUserProfileQuarantine(gui
     const result = GuildAutomodActionActionCreators.openAutomodProfileQuarantineAlert(guildId);
   }, items2);
   const obj = guildId(504);
-  const automodReason = guildId(5092).getAutomodReason(stateFromStores);
+  const automodReason = guildId(5156).getAutomodReason(stateFromStores);
   if (automodReason === GuildMemberFlags.AUTOMOD_QUARANTINED_SERVER_TAG) {
-    const intl2 = tmp(1112).intl;
-    let stringResult = intl2.string(tmp(1112).t.Viksoo);
+    const intl2 = tmp(1113).intl;
+    let stringResult = intl2.string(tmp(1113).t.Viksoo);
   } else {
-    const intl = tmp(1112).intl;
-    stringResult = intl.string(tmp(1112).t["/PGQf0"]);
+    const intl = tmp(1113).intl;
+    stringResult = intl.string(tmp(1113).t["/PGQf0"]);
   }
   if (automodReason === GuildMemberFlags.AUTOMOD_QUARANTINED_SERVER_TAG) {
-    const intl4 = tmp(1112).intl;
-    let stringResult1 = intl4.string(tmp(1112).t.ml72ZU);
+    const intl4 = tmp(1113).intl;
+    let stringResult1 = intl4.string(tmp(1113).t.ml72ZU);
   } else {
-    const intl3 = tmp(1112).intl;
-    stringResult1 = intl3.string(tmp(1112).t["8HW7r9"]);
+    const intl3 = tmp(1113).intl;
+    stringResult1 = intl3.string(tmp(1113).t["8HW7r9"]);
   }
   const obj3 = { type: "simple-action", actionOnPress: callback, actionLabel: stringResult, icon: null, message: null };
-  const obj2 = guildId(5092);
-  obj3.icon = jsx(guildId(13206).ChatXIcon, {});
+  const obj2 = guildId(5156);
+  obj3.icon = jsx(guildId(13273).ChatXIcon, {});
   obj3.message = stringResult1;
   return jsx(ChatInputGuardDefault, { type: "simple-action", actionOnPress: callback, actionLabel: stringResult, icon: null, message: null });
 });

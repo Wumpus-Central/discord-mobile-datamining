@@ -1,11 +1,12 @@
-// === Module 1234: user_settings/UserSettingsUtils ===
+// === Module 1235: user_settings/UserSettingsUtils ===
 
-// Module 1234 (user_settings/UserSettingsUtils)
+// Module 1235 (user_settings/UserSettingsUtils)
 import applyDefault from "apply" /* 12 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import user_settings_shared from "user_settings_shared" /* 1225 */;
-import frecency_user_settings from "frecency_user_settings" /* 1233 */;
-import ProtoUtils from "ProtoUtils" /* 1235 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import _mod1198 from "module_1198" /* 1198 */;
+import user_settings_shared from "user_settings_shared" /* 1226 */;
+import frecency_user_settings from "frecency_user_settings" /* 1234 */;
+import ProtoUtils from "ProtoUtils" /* 1236 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -24,7 +25,7 @@ function b64ToProto(arg0, arg1) {
   }
 }
 const ZERO_STRING_GUILD_ID = fn(1071).ZERO_STRING_GUILD_ID;
-let obj = { [PRELOADED_USER_SETTINGS]: fn(1196).PreloadedUserSettings, [FRECENCY_AND_FAVORITES_SETTINGS]: fn(1233).FrecencyUserSettings };
+let obj = { [PRELOADED_USER_SETTINGS]: fn(1197).PreloadedUserSettings, [FRECENCY_AND_FAVORITES_SETTINGS]: fn(1234).FrecencyUserSettings };
 ({ PRELOADED_USER_SETTINGS, FRECENCY_AND_FAVORITES_SETTINGS } = fn(1081).UserSettingsTypes);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/UserSettingsUtils.tsx");
@@ -54,11 +55,28 @@ export function protoToB64(DeclarativeSettings, partialSettings) {
 export function mergeTopLevelFields(ProtoClass, proto, proto2) {
   obj = {};
   const merged = Object.assign(proto);
-  for (const key10007 in arg2) {
+  for (const key10011 in arg2) {
     delete tmp[tmp2];
     continue;
   }
   ProtoClass.mergePartial(obj, proto2);
+  const iter = ProtoClass.fields[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let obj2 = nextResult;
+    if ("message" === nextResult.kind) {
+      if (obj2.repeat === _mod1198.RepeatType.NO) {
+        let localName = obj2.localName;
+        let tmp8 = proto2[localName];
+        if (null != tmp8) {
+          let TResult = obj2.T();
+          let toBinaryResult = TResult.toBinary(tmp9);
+          obj[tmp7] = TResult.fromBinary(toBinaryResult, ProtoUtils.BINARY_READ_OPTIONS);
+        }
+      }
+    }
+    continue;
+  }
   return obj;
 }
 export function mutateUserGuildSettings(guilds, arg1, fn) {

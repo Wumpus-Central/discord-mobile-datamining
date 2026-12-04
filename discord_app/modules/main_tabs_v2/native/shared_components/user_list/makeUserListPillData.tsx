@@ -1,8 +1,8 @@
-// === Module 10386: makeUserListPillData ===
+// === Module 10452: makeUserListPillData ===
 
-// Module 10386 (makeUserListPillData)
-import native from "native" /* 1187 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
+// Module 10452 (makeUserListPillData)
+import native from "native" /* 1188 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

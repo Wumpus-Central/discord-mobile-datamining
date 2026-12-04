@@ -1,12 +1,12 @@
-// === Module 17911: useAuthFlowBackHandler ===
+// === Module 17974: useAuthFlowBackHandler ===
 
-// Module 17911 (useAuthFlowBackHandler)
+// Module 17974 (useAuthFlowBackHandler)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_3 = fn(17896).RegistrationTransitionActionTypes;
+let closure_3 = fn(17959).RegistrationTransitionActionTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/useAuthFlowBackHandler.tsx");
 

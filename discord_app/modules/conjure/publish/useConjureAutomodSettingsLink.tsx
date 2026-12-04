@@ -1,14 +1,14 @@
-// === Module 19273: useConjureAutomodSettingsLink ===
+// === Module 19341: useConjureAutomodSettingsLink ===
 
-// Module 19273 (useConjureAutomodSettingsLink)
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+// Module 19341 (useConjureAutomodSettingsLink)
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
 
 const require = globalThis.__r;
 
@@ -42,7 +42,7 @@ export default function useConjureAutomodSettingsLink(arg0) {
             }
             tmp6 = "automod" === surface;
           }
-          guild = GuildStore.getGuild(project.guild_id);
+          const guild = GuildStore.getGuild(project.guild_id);
           let canResult = null != guild;
           if (canResult) {
             canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
@@ -65,8 +65,8 @@ export default function useConjureAutomodSettingsLink(arg0) {
 };
 export function ConjureAutomodSettingsLink(guildId) {
   guildId = guildId.guildId;
-  const intl = guildId(1112).intl;
-  const tmp3 = _modDef4356;
+  const intl = guildId(1113).intl;
+  const tmp3 = _modDef4370;
   const obj = { children: null };
   items = [
     " ",

@@ -1,14 +1,14 @@
-// === Module 19018: useConjurePreviewBot ===
+// === Module 19086: useConjurePreviewBot ===
 
-// Module 19018 (useConjurePreviewBot)
-import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10613 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 14904 */;
+// Module 19086 (useConjurePreviewBot)
+import conjureBotPermissions from "conjureBotPermissions" /* 7826 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10680 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 14974 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7763 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 require = fn;
 let closure_7 = async function _retryConjurePreviewBot(arg0) {
@@ -101,8 +101,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   }
   let usesPreviewAppResult = "guild" === install_scope && null != id.guild_id;
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(5339).usesPreviewApp(id);
-    const obj = id(5339);
+    usesPreviewAppResult = id(5403).usesPreviewApp(id);
+    const obj = id(5403);
   }
   if (usesPreviewAppResult) {
     let tmp7 = "bot" === arg2;
@@ -126,8 +126,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(7761).approvesConjureProjectPermissions(approvable_bot_permissions);
-    const obj2 = id(7761);
+    usesPreviewAppResult = id(7826).approvesConjureProjectPermissions(approvable_bot_permissions);
+    const obj2 = id(7826);
   }
   items = [ConjureConnectionStore];
   const items1 = [id];

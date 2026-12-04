@@ -1,6 +1,6 @@
-// === Module 2071: Constants ===
+// === Module 2072: Constants ===
 
-// Module 2071 (Constants)
+// Module 2072 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/i18n/Constants.tsx");

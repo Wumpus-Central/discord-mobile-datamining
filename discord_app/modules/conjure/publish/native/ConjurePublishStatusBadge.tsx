@@ -1,30 +1,30 @@
-// === Module 19166: ConjurePublishStatusBadge ===
+// === Module 19234: ConjurePublishStatusBadge ===
 
-// Module 19166 (ConjurePublishStatusBadge)
+// Module 19234 (ConjurePublishStatusBadge)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13341 */;
-import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19165 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13407 */;
+import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19233 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 function ConjurePublishSpinner() {
   const tmp = closure_6();
   const token = require("useToken").useToken(nativeDefault.colors.BACKGROUND_BRAND);
   let obj = require("useToken");
-  const sharedValue = require("module_1657").useSharedValue(0);
+  const sharedValue = require("module_1658").useSharedValue(0);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
-    const obj = _mod1657;
+    const obj = _mod1658;
     const obj2 = timing_timing;
-    const result = _undefined.set(obj.withRepeat(obj2.withTiming(360, { duration: 800, easing: _mod1657.Easing.linear }), -1, false));
+    const result = _undefined.set(obj.withRepeat(obj2.withTiming(360, { duration: 800, easing: _mod1658.Easing.linear }), -1, false));
     return () => c0(dependencyMap[7]).cancelAnimation(_undefined);
   }, items);
-  let obj2 = require("module_1657");
+  let obj2 = require("module_1658");
   const items1 = [closure_7, sharedValue];
   _require = undefined;
   [tmp7, tmp8] = items1;
@@ -42,17 +42,17 @@ function ConjurePublishSpinner() {
   ConjurePublishStatusBadgeTsx1.__closure = items2;
   ConjurePublishStatusBadgeTsx1.__workletHash = 4407393143037;
   ConjurePublishStatusBadgeTsx1.__initData = tmp7;
-  const animatedStyle = require("module_1657").useAnimatedStyle(ConjurePublishStatusBadgeTsx1);
+  const animatedStyle = require("module_1658").useAnimatedStyle(ConjurePublishStatusBadgeTsx1);
   const obj4 = { style: null, children: jsx(ProgressCircleDefault, { percent: 70, size: 12, strokeWidth: 2, color: token, style: tmp.spinner }) };
   const items3 = [tmp.spinner, animatedStyle];
   obj4.style = items3;
-  return jsx(_modDef1657.View, { style: null, children: jsx(ProgressCircleDefault, { percent: 70, size: 12, strokeWidth: 2, color: token, style: tmp.spinner }) });
+  return jsx(_modDef1658.View, { style: null, children: jsx(ProgressCircleDefault, { percent: 70, size: 12, strokeWidth: 2, color: token, style: tmp.spinner }) });
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { dot: null, spinner: null };
-let size = { width: fn(19165).CONJURE_HEADER_BADGE_SIZE, height: fn(19165).CONJURE_HEADER_BADGE_SIZE, borderRadius: fn(19165).CONJURE_HEADER_BADGE_SIZE / 2, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
+let size = { width: fn(19233).CONJURE_HEADER_BADGE_SIZE, height: fn(19233).CONJURE_HEADER_BADGE_SIZE, borderRadius: fn(19233).CONJURE_HEADER_BADGE_SIZE / 2, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.dot = size;
 obj2.spinner = { width: 12, height: 12 };
 let closure_6 = createStyles.createStyles(obj2);

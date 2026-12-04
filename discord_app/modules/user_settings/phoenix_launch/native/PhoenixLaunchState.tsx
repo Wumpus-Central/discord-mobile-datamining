@@ -1,9 +1,9 @@
-// === Module 17620: PhoenixLaunchState ===
+// === Module 17683: PhoenixLaunchState ===
 
-// Module 17620 (PhoenixLaunchState)
+// Module 17683 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17621 */;
-import LaunchClient2 from "LaunchClient" /* 17622 */;
+import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17684 */;
+import LaunchClient2 from "LaunchClient" /* 17685 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -364,7 +364,7 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
   }
 };
 let closure_5 = new LoggerDefault("PhoenixLaunchState");
-const identity = fn(1259);
+const identity = fn(1260);
 let closure_6 = identity.createWithEqualityFn(() => ({ hasPhoenix: false, shouldLaunchPhoenix: false, isRolloutForced: false }));
 let c7 = null;
 const dependencyMap = { launch: 0, rollout: 0 };

@@ -1,8 +1,8 @@
-// === Module 12141: PremiumGiftingIntentUtils ===
+// === Module 12208: PremiumGiftingIntentUtils ===
 
-// Module 12141 (PremiumGiftingIntentUtils)
+// Module 12208 (PremiumGiftingIntentUtils)
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const GiftIntentType = PremiumConstants.GiftIntentType;

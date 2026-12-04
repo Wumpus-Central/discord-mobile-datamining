@@ -1,14 +1,14 @@
-// === Module 10379: SelectedUserField ===
+// === Module 10445: SelectedUserField ===
 
-// Module 10379 (SelectedUserField)
+// Module 10445 (SelectedUserField)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import CircleXIcon from "CircleXIcon" /* 6882 */;
-import InputFieldContainer from "InputFieldContainer" /* 6892 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7324 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import CircleXIcon from "CircleXIcon" /* 6947 */;
+import InputFieldContainer from "InputFieldContainer" /* 6957 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7389 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { marginHorizontal: nativeDefault.space.PX_16 }, content: { flexDirection: "row", overflow: "hidden", alignItems: "center", display: "flex" }, opener: null, openerWithClearButton: null, searchIcon: null, userPill: null, userPillText: null, clearButton: null };
 let obj3 = { marginHorizontal: nativeDefault.space.PX_16 };
 obj2.opener = { flexDirection: "row", alignItems: "center", flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: 6 };

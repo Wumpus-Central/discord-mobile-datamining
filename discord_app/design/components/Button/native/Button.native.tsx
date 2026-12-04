@@ -1,7 +1,7 @@
-// === Module 5686: components/Button/Button ===
+// === Module 5750: components/Button/Button ===
 
-// Module 5686 (components/Button/Button)
-import BaseTextButton from "BaseTextButton" /* 5687 */;
+// Module 5750 (components/Button/Button)
+import BaseTextButton from "BaseTextButton" /* 5751 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Button/native/Button.native.tsx");

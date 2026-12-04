@@ -1,18 +1,18 @@
-// === Module 8359: formatMessageForwards ===
+// === Module 8424: formatMessageForwards ===
 
-// Module 8359 (formatMessageForwards)
+// Module 8424 (formatMessageForwards)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import DateUtils from "DateUtils" /* 4976 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6534 */;
-import BasicGuildStore from "BasicGuildStore" /* 8360 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import DateUtils from "DateUtils" /* 5040 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6598 */;
+import BasicGuildStore from "BasicGuildStore" /* 8425 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 class MessageForward {
@@ -82,7 +82,7 @@ MessageForward.prototype["getForwardInfo"] = function getForwardInfo(arg0) {
       }
       const channel1 = obj.getChannel(channel_id);
       if (null == channel1) {
-        guild = obj3.getGuild(channel.guild_id);
+        const guild = obj3.getGuild(channel.guild_id);
         if (null == guild) {
           const obj6 = { snapshotIndex };
           let obj7 = obj6;

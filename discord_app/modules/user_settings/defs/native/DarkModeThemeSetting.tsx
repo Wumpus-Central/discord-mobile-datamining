@@ -1,20 +1,20 @@
-// === Module 17159: DarkModeThemeSetting ===
+// === Module 17222: DarkModeThemeSetting ===
 
-// Module 17159 (DarkModeThemeSetting)
+// Module 17222 (DarkModeThemeSetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17157 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import util from "util" /* 1113 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17220 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
-const SystemTheme = fn(1195).SystemTheme;
-const SettingBuilders = fn(11619);
+const SystemTheme = fn(1196).SystemTheme;
+const SettingBuilders = fn(11686);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["EgvHH/"]);
   },
-  parent: fn(8379).MobileUserSettings.APPEARANCE,
+  parent: fn(8444).MobileUserSettings.APPEARANCE,
   usePredicate: function useSyncedModePickerVisible() {
     items = [ThemeStore];
     return initialize.useStateFromStores(items, () => sameAsDeviceThemeEnabled.isSameAsDeviceThemeEnabled());

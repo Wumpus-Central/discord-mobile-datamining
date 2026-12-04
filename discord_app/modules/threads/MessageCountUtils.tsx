@@ -1,9 +1,9 @@
-// === Module 8340: MessageCountUtils ===
+// === Module 8405: MessageCountUtils ===
 
-// Module 8340 (MessageCountUtils)
+// Module 8405 (MessageCountUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import util from "util" /* 1112 */;
-import ThreadConstants from "ThreadConstants" /* 1111 */;
+import util from "util" /* 1113 */;
+import ThreadConstants from "ThreadConstants" /* 1112 */;
 import size from "module_2" /* 2 */;
 
 function _formatMessageCountLabel(count, iTS3Xe, id) {

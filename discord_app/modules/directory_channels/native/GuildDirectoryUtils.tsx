@@ -1,6 +1,6 @@
-// === Module 13024: directory_channels/GuildDirectoryUtils ===
+// === Module 13091: directory_channels/GuildDirectoryUtils ===
 
-// Module 13024 (directory_channels/GuildDirectoryUtils)
+// Module 13091 (directory_channels/GuildDirectoryUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

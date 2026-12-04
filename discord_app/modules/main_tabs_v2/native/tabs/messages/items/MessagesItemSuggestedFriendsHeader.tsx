@@ -1,11 +1,11 @@
-// === Module 18063: MessagesItemSuggestedFriendsHeader ===
+// === Module 18126: MessagesItemSuggestedFriendsHeader ===
 
-// Module 18063 (MessagesItemSuggestedFriendsHeader)
+// Module 18126 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10392 */;
+import util from "util" /* 1113 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10458 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,8 +13,8 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const sum = fn(5672).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
-const createStyles = fn(5154);
+const sum = fn(5736).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
+const createStyles = fn(5218);
 let obj = { headerContainer: { height: sum, justifyContent: "center", overflow: "hidden" }, stickyOverlay: null, headerText: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -50,7 +50,7 @@ export default noop.memo(function MessagesItemSuggestedFriendsHeader(stickyLeft)
   MessagesItemSuggestedFriendsHeaderTsx1.__closure = items1;
   MessagesItemSuggestedFriendsHeaderTsx1.__workletHash = 9510203774773;
   MessagesItemSuggestedFriendsHeaderTsx1.__initData = tmp4;
-  const derivedValue = _mod1657.useDerivedValue(MessagesItemSuggestedFriendsHeaderTsx1);
+  const derivedValue = _mod1658.useDerivedValue(MessagesItemSuggestedFriendsHeaderTsx1);
   const items2 = [stickyLeft, stickyTop];
   const obj2 = { style: tmp.headerContainer, collapsable: false, children: null };
   let tmp11Result = null;

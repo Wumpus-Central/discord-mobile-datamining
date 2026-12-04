@@ -1,22 +1,22 @@
-// === Module 18873: ICYMICustomScoresGuildScreen ===
+// === Module 18941: ICYMICustomScoresGuildScreen ===
 
-// Module 18873 (ICYMICustomScoresGuildScreen)
+// Module 18941 (ICYMICustomScoresGuildScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ICYMIUtils from "ICYMIUtils" /* 8885 */;
-import ChannelListState from "ChannelListState" /* 9685 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12678 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18875 */;
+import util from "util" /* 1113 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ICYMIUtils from "ICYMIUtils" /* 8948 */;
+import ChannelListState from "ChannelListState" /* 9748 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12745 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18943 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelListStore from "ChannelListStore" /* 9683 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import ICYMIStore from "ICYMIStore" /* 8874 */;
+import ChannelListStore from "ChannelListStore" /* 9746 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import ICYMIStore from "ICYMIStore" /* 8937 */;
 
 require = fn;
 function ICYMICustomScoreChannelRow(channelId) {
@@ -108,7 +108,7 @@ function keyExtractor(kind, arg1) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_12 }, guildHeader: null, categoryHeader: null, channelNameContainer: null, channelMutedIcon: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.guildHeader = { marginBottom: nativeDefault.space.PX_32 };
@@ -151,9 +151,9 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   const items2 = [ICYMIStore];
   const stateFromStores1 = navigation(504).useStateFromStores(items2, () => ICYMIStore.getCustomGuildScore(guildId));
   const tmp2Result = navigation(504);
-  const numberToCustomScoreResult = navigation(8885).numberToCustomScore(stateFromStores1);
+  const numberToCustomScoreResult = navigation(8948).numberToCustomScore(stateFromStores1);
   noop = numberToCustomScoreResult;
-  const tmp2Result3 = navigation(8885);
+  const tmp2Result3 = navigation(8948);
   const items3 = [ChannelListStore];
   guildChannels = navigation(504).useStateFromStoresObject(items3, () => ChannelListStore.getGuild(guildId)).guildChannels;
   const items4 = [numberToCustomScoreResult, guildChannels];
@@ -260,11 +260,11 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
     }
   }, items5);
   let obj4 = { contentInset: null, showsVerticalScrollIndicator: false, renderItem: null, data: null, keyExtractor: null };
-  const rect = { bottom: guildId(1632)().bottom, top: guildId(575).space.PX_12 };
+  const rect = { bottom: guildId(1633)().bottom, top: guildId(575).space.PX_12 };
   obj4.contentInset = rect;
   obj4.renderItem = callback;
   obj4.data = memo;
   obj4.keyExtractor = keyExtractor;
-  obj3.children = closure_11(navigation(7529).AnimatedFlashList, obj4);
+  obj3.children = closure_11(navigation(7594).AnimatedFlashList, obj4);
   return closure_11(guildChannels, obj3);
 };

@@ -1,14 +1,14 @@
-// === Module 10764: bug_reporter/BugReportUtils ===
+// === Module 10830: bug_reporter/BugReportUtils ===
 
-// Module 10764 (bug_reporter/BugReportUtils)
-import util from "util" /* 1112 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5824 */;
-import DebugUploadManager from "DebugUploadManager" /* 10765 */;
+// Module 10830 (bug_reporter/BugReportUtils)
+import util from "util" /* 1113 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
+import DebugUploadManager from "DebugUploadManager" /* 10831 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
 let closure_7 = async function _fetchBugReportConfig() {

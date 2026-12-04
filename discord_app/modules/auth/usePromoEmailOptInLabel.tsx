@@ -1,7 +1,7 @@
-// === Module 17934: usePromoEmailOptInLabel ===
+// === Module 17997: usePromoEmailOptInLabel ===
 
-// Module 17934 (usePromoEmailOptInLabel)
-import util from "util" /* 1112 */;
+// Module 17997 (usePromoEmailOptInLabel)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/usePromoEmailOptInLabel.tsx");

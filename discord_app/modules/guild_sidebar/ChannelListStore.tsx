@@ -1,26 +1,26 @@
-// === Module 9683: ChannelListStore ===
+// === Module 9746: ChannelListStore ===
 
-// Module 9683 (ChannelListStore)
+// Module 9746 (ChannelListStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
-import ChannelListStateDefault from "ChannelListState" /* 9685 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import GatedChannelStore from "GatedChannelStore" /* 5058 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6072 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
+import ChannelListStateDefault from "ChannelListState" /* 9748 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import GatedChannelStore from "GatedChannelStore" /* 5122 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7521 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9684 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7586 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9747 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 
 require = fn;
 function handleReset() {
@@ -112,7 +112,7 @@ prototype["getGuild"] = function getGuild(arg0, guildActionRows) {
   if (channelNoticeRows == null) {
     channelNoticeRows = [];
   }
-  guild = closure_20.getGuild(arg0, guildActionRows, channelNoticeRows);
+  const guild = closure_20.getGuild(arg0, guildActionRows, channelNoticeRows);
   return { guildChannelsVersion: guild.version, guildChannels: guild };
 };
 prototype["getGuildWithoutChangingGuildActionRows"] = function getGuildWithoutChangingGuildActionRows(id) {

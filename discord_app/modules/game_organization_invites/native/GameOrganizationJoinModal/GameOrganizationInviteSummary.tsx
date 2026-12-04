@@ -1,19 +1,19 @@
-// === Module 12084: GameOrganizationInviteSummary ===
+// === Module 12151: GameOrganizationInviteSummary ===
 
-// Module 12084 (GameOrganizationInviteSummary)
+// Module 12151 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef2707 from "module_2707" /* 2707 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import GroupIcon from "GroupIcon" /* 6717 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11932 */;
+import util from "util" /* 1113 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import GroupIcon from "GroupIcon" /* 6781 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11999 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_5 = createStyles.createStyles({ text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationInviteSummary.tsx");
@@ -32,13 +32,13 @@ export default function GameOrganizationInviteSummary(invite) {
   }
   const obj2 = { iconUrl: organization.iconUrl, size: 64, fallback: "guild" };
   const tmp = closure_5();
-  const items1 = [React3(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: intl.formatToPlainString(_modDef2707["jKi+kc"], { displayNoun: str }) }), , ];
+  const items1 = [React3(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: intl.formatToPlainString(_modDef2708["jKi+kc"], { displayNoun: str }) }), , ];
   const obj5 = { variant: "heading-xl/semibold", color: "text-subtle", style: tmp.text, children: null };
   const intl2 = util.intl;
   if (displayNoun == null) {
     displayNoun = "other";
   }
-  obj5.children = intl2.format(_modDef2707.gptW7Y, {
+  obj5.children = intl2.format(_modDef2708.gptW7Y, {
     displayNoun,
     orgName: organization.name,
     gameName: invite.application.name,
@@ -55,7 +55,7 @@ export default function GameOrganizationInviteSummary(invite) {
     const obj9 = { variant: "heading-sm/medium", color: "text-subtle", children: null };
     const intl3 = util.intl;
     const obj10 = { count: memberCount, max: maxMembers };
-    obj9.children = intl3.formatToPlainString(_modDef2707.VuENGl, obj10);
+    obj9.children = intl3.formatToPlainString(_modDef2708.VuENGl, obj10);
     items2[1] = React3(Text_Text.Text, obj9);
     obj7.children = items2;
     tmp2Result = React4(Stack_Stack.Stack, obj7);

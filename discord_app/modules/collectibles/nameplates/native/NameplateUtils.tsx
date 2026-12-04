@@ -1,7 +1,7 @@
-// === Module 8735: NameplateUtils ===
+// === Module 8799: NameplateUtils ===
 
-// Module 8735 (NameplateUtils)
-import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2110 */;
+// Module 8799 (NameplateUtils)
+import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2111 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/native/NameplateUtils.tsx");

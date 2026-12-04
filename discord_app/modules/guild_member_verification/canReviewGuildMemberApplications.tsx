@@ -1,8 +1,8 @@
-// === Module 7666: canReviewGuildMemberApplications ===
+// === Module 7731: canReviewGuildMemberApplications ===
 
-// Module 7666 (canReviewGuildMemberApplications)
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 7731 (canReviewGuildMemberApplications)
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 
@@ -13,7 +13,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_member_verification/canReviewGuildMemberApplications.tsx");
 
 export function canReviewGuildMemberApplications(arg0) {
-  guild = GuildStore.getGuild(arg0);
+  const guild = GuildStore.getGuild(arg0);
   let tmp2 = null != guild;
   if (tmp2) {
     const features = guild.features;

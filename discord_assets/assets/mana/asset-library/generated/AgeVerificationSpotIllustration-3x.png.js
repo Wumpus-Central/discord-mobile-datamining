@@ -1,6 +1,6 @@
-// === Module 7999: ? ===
+// === Module 8064: ? ===
 
-// Module 7999
+// Module 8064
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AgeVerificationSpotIllustration-3x.png.js");

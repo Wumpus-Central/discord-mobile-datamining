@@ -1,14 +1,14 @@
-// === Module 10883: PremiumUpsellGradientBackground ===
+// === Module 10949: PremiumUpsellGradientBackground ===
 
-// Module 10883 (PremiumUpsellGradientBackground)
+// Module 10949 (PremiumUpsellGradientBackground)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const Gradients = fn(5951).Gradients;
+const Gradients = fn(6015).Gradients;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { gradient: null };
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 obj2.gradient = { opacity: 0.1 };

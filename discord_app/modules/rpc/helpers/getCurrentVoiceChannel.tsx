@@ -1,9 +1,9 @@
-// === Module 14198: getCurrentVoiceChannel ===
+// === Module 14263: getCurrentVoiceChannel ===
 
-// Module 14198 (getCurrentVoiceChannel)
+// Module 14263 (getCurrentVoiceChannel)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/helpers/getCurrentVoiceChannel.tsx");

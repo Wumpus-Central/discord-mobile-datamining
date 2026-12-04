@@ -1,15 +1,15 @@
-// === Module 17312: SettingsChatScreen ===
+// === Module 17375: SettingsChatScreen ===
 
-// Module 17312 (SettingsChatScreen)
+// Module 17375 (SettingsChatScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
-import _modDef10985 from "module_10985" /* 10985 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
-import SettingLayoutDefault from "SettingLayout" /* 16417 */;
+import util from "util" /* 1113 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
+import _modDef11052 from "module_11052" /* 11052 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingLayoutDefault from "SettingLayout" /* 16484 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
+import UserStore from "UserStore" /* 1389 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 
 require = fn;
 function VideoUploadQualityNitroUpsell() {
@@ -31,32 +31,32 @@ function VideoUploadQualityNitroUpsell() {
     const obj4 = { style: tmp3.card, children: null };
     const obj5 = { border: "none", shadow: "none", children: null };
     const obj6 = { style: tmp3.cardContent, children: null };
-    const obj7 = { style: tmp3.cardIcon, source: _modDef10985, size: tmp(1187).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
-    const items2 = [closure_9(tmp(1187).Icon, obj7), ];
+    const obj7 = { style: tmp3.cardIcon, source: _modDef11052, size: tmp(1188).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
+    const items2 = [closure_9(tmp(1188).Icon, obj7), ];
     const obj8 = { variant: "body-sm/medium", color: "text-muted", children: null };
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const obj9 = {
       onClick() {
           UserSettingsModalActionCreatorsDefault.setSection(UserSettingsSections.PREMIUM);
           closure_0.push(UserSettingsSections.PREMIUM, { isFromTextSection: true });
         }
     };
-    obj8.children = intl2.format(tmp(1112).t.uW1zul, obj9);
-    items2[1] = closure_9(tmp(5672).Text, obj8);
+    obj8.children = intl2.format(tmp(1113).t.uW1zul, obj9);
+    items2[1] = closure_9(tmp(5736).Text, obj8);
     obj6.children = items2;
     obj5.children = closure_10(View, obj6);
-    obj4.children = closure_9(tmp(6761).Card, obj5);
+    obj4.children = closure_9(tmp(6826).Card, obj5);
     tmp7Result = closure_9(View, obj4);
   }
   children[1] = tmp7Result;
   return closure_10(View, { children });
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(8379).MobileUserSettings;
+const MobileUserSettings = fn(8444).MobileUserSettings;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { card: { marginTop: 8, borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED, borderWidth: 1, borderRadius: nativeDefault.radii.lg }, cardContent: { flexDirection: "row", alignItems: "center" }, cardIcon: { marginEnd: 8 } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);

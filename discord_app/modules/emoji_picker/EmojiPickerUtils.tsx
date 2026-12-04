@@ -1,31 +1,31 @@
-// === Module 10864: EmojiPickerUtils ===
+// === Module 10930: EmojiPickerUtils ===
 
-// Module 10864 (EmojiPickerUtils)
+// Module 10930 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5104 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 10865 */;
+import util from "util" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5168 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 10931 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import UserStore from "UserStore" /* 1388 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const EmojiPickerConstants = fn(6029);
+const EmojiPickerConstants = fn(6093);
 ({ EmojiCategories: closure_8, EmojiCategoryTypes: closure_9, EmojiSubCategory: closure_10 } = EmojiPickerConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, AnalyticsPages: closure_12, AnalyticsSections: map1, AutoCompleteResultTypes: closure_14, SearchTypes: closure_15 } = Constants);
-const EmojiConstants = fn(1391);
+const EmojiConstants = fn(1392);
 ({ isExternalEmojiAllowedForIntention: closure_16, EmojiDisabledReasons: closure_17, EmojiIntention: closure_18 } = EmojiConstants);
-const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
-const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
+const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
+const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const re21 = /-/g;
 const apply = fn(12);
 const size = fn(2);
@@ -109,7 +109,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
   let obj6 = require("initialize");
   const items5 = [closure_5];
   const stateFromStores1 = require("initialize").useStateFromStores(items5, () => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let name;
     if (guild != null) {
       name = guild.name;
@@ -132,7 +132,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
     (function addCustomEmojiCategory(flattenedGuildIds, GUILD) {
       const iter = flattenedGuildIds[Symbol.iterator]();
       while (iter !== undefined) {
-        guild = undefined;
+        let guild;
         if (GUILD === constants2.GUILD) {
           guild = GuildStore.getGuild(tmp2);
         }

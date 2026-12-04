@@ -1,6 +1,6 @@
-// === Module 10159: BillingInformation ===
+// === Module 10225: BillingInformation ===
 
-// Module 10159 (BillingInformation)
+// Module 10225 (BillingInformation)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
   if (null == subscriptionPeriodStart) {
     return null;
   } else {
-    const tmp2Result = tmp2(2177);
+    const tmp2Result = tmp2(2178);
     const billingInformationString = tmp2Result.getBillingInformationString(subscription, subscriptionPeriodStart, tmp, flag, fractionalPremiumInfo);
     let formatResult = billingInformationString;
     if (tmp2Result2.isIOS()) {
@@ -38,7 +38,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
         if (subscription.status === SubscriptionStatusTypes.ACTIVE) {
           formatResult = billingInformationString;
           if (!appleSubscriptionOwnership.isMismatch()) {
-            const intl = tmp2(1112).intl;
+            const intl = tmp2(1113).intl;
             let obj3 = { renewalDate: subscriptionPeriodStart.subscriptionPeriodStart, onSubscriptionManagementClick: null };
             _require = asyncGeneratorStep(async () => {
               if (v3 === 2) {
@@ -97,7 +97,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
               }
               return applyArgumentsResult;
             };
-            formatResult = intl.format(tmp2(1112).t.gknRR3, obj3);
+            formatResult = intl.format(tmp2(1113).t.gknRR3, obj3);
           }
         }
       }

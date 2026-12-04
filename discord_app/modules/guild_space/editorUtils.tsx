@@ -1,10 +1,10 @@
-// === Module 20489: editorUtils ===
+// === Module 20561: editorUtils ===
 
-// Module 20489 (editorUtils)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5825 */;
-import GuildSpaceTypes from "GuildSpaceTypes" /* 10432 */;
-import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20490 */;
+// Module 20561 (editorUtils)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5889 */;
+import GuildSpaceTypes from "GuildSpaceTypes" /* 10498 */;
+import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20562 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -31,9 +31,9 @@ function createDraftWidget(type, name, locked) {
 }
 let c3 = "draft:";
 let closure_4 = 0;
-let items = [fn(10432).GuildSpaceWidgetType.LEADERBOARD, fn(10432).GuildSpaceWidgetType.WHITEBOARD];
+let items = [fn(10498).GuildSpaceWidgetType.LEADERBOARD, fn(10498).GuildSpaceWidgetType.WHITEBOARD];
 const items1 = [items, ];
-const items2 = [fn(10432).GuildSpaceWidgetType.POPULAR_GAMES];
+const items2 = [fn(10498).GuildSpaceWidgetType.POPULAR_GAMES];
 items1[1] = items2;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_space/editorUtils.tsx");

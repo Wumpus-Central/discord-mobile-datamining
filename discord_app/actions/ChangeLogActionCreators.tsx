@@ -1,17 +1,17 @@
-// === Module 8468: ChangeLogActionCreators ===
+// === Module 8533: ChangeLogActionCreators ===
 
-// Module 8468 (ChangeLogActionCreators)
+// Module 8533 (ChangeLogActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import UserSettings from "UserSettings" /* 4979 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import UserSettings from "UserSettings" /* 5043 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7918 */;
+import ChangelogStore from "ChangelogStore" /* 7983 */;
 
 require = fn;
 function cacheBustParam() {
   return "x=" + Math.floor(new Date().getMinutes() / 5);
 }
-const ChangelogPlatforms = fn(5056).ChangelogPlatforms;
+const ChangelogPlatforms = fn(5120).ChangelogPlatforms;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/ChangeLogActionCreators.tsx");
 
@@ -61,7 +61,7 @@ export default {
         const _HermesInternal = HermesInternal;
         str = "?" + cacheBustParam();
       }
-      const HTTP = closure_0(1286).HTTP;
+      const HTTP = closure_0(1287).HTTP;
       const _HermesInternal2 = HermesInternal;
       yield HTTP.get({ url: "https://cdn.discordapp.com/changelogs/" + MOBILE + "/" + closure_0 + "/" + tmp3 + ".json" + str, rejectWithError: true });
       if (1 === tmp7) {

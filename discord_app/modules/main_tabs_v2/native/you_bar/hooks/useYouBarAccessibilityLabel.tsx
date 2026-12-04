@@ -1,19 +1,19 @@
-// === Module 18725: useYouBarAccessibilityLabel ===
+// === Module 18791: useYouBarAccessibilityLabel ===
 
-// Module 18725 (useYouBarAccessibilityLabel)
-import util from "util" /* 1112 */;
-import UserUtils from "UserUtils" /* 5210 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10404 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10405 */;
-import isGameActivityDefault from "isGameActivity" /* 10412 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10415 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+// Module 18791 (useYouBarAccessibilityLabel)
+import util from "util" /* 1113 */;
+import UserUtils from "UserUtils" /* 5274 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10470 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10471 */;
+import isGameActivityDefault from "isGameActivity" /* 10478 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10481 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = globalThis.__r;
 
@@ -23,7 +23,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useYouBarAccessibilityLabel.tsx");
 
 export function useYouBarAccessibilityLabel(stateFromStores) {
-  _require = id(5210).useName(stateFromStores);
+  _require = id(5274).useName(stateFromStores);
   id = undefined;
   if (stateFromStores != null) {
     id = stateFromStores.id;
@@ -34,7 +34,7 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
   if (setting != null) {
     text = setting.text;
   }
-  let obj = id(5210);
+  let obj = id(5274);
   let tmp6 = null;
   if ("" !== text) {
     tmp6 = text;

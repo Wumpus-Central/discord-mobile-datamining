@@ -1,12 +1,12 @@
-// === Module 13233: GuildPowerupsActionCreators ===
+// === Module 13300: GuildPowerupsActionCreators ===
 
-// Module 13233 (GuildPowerupsActionCreators)
+// Module 13300 (GuildPowerupsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import storeListingToGuildPowerupDefault from "storeListingToGuildPowerup" /* 13235 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8419 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import storeListingToGuildPowerupDefault from "storeListingToGuildPowerup" /* 13302 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8484 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

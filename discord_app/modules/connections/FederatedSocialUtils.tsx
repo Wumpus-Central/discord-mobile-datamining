@@ -1,6 +1,6 @@
-// === Module 7879: FederatedSocialUtils ===
+// === Module 7944: FederatedSocialUtils ===
 
-// Module 7879 (FederatedSocialUtils)
+// Module 7944 (FederatedSocialUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

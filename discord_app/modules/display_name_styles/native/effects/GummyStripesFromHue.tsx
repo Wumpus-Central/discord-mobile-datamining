@@ -1,7 +1,7 @@
-// === Module 17200: GummyStripesFromHue ===
+// === Module 17263: GummyStripesFromHue ===
 
-// Module 17200 (GummyStripesFromHue)
-import _modDef1657 from "module_1657" /* 1657 */;
+// Module 17263 (GummyStripesFromHue)
+import _modDef1658 from "module_1658" /* 1658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -29,18 +29,18 @@ function AnimatedStripe(overlap) {
   GummyStripesFromHueTsx1.__closure = items1;
   GummyStripesFromHueTsx1.__workletHash = 15518574329470;
   GummyStripesFromHueTsx1.__initData = tmp3;
-  const animatedStyle = require("module_1657").useAnimatedStyle(GummyStripesFromHueTsx1);
+  const animatedStyle = require("module_1658").useAnimatedStyle(GummyStripesFromHueTsx1);
   const style = [tmp.stripe, , ];
   if (stripeOverlap) {
     stripeOverlap = tmp.stripeOverlap;
   }
   style[1] = stripeOverlap;
   style[2] = animatedStyle;
-  return l(_modDef1657.View, { style });
+  return l(_modDef1658.View, { style });
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({ stripe: { flex: 1 }, stripeOverlap: { marginLeft: -1 } });
 let closure_7 = { code: "(function GummyStripesFromHueTsx1(){let[hue,shift,hslToRgbWorklet,saturation,lightness]=this.__closure;const h=((hue.get()+shift)%360+360)%360;const[r,g,b]=hslToRgbWorklet({h:h,s:saturation,l:lightness});return{backgroundColor:\"rgb(\"+r+\", \"+g+\", \"+b+\")\"};})" };
 const size = fn(2);
@@ -49,7 +49,7 @@ const result = size.fileFinishedImporting("modules/display_name_styles/native/ef
 export default function GummyStripesFromHue(hue) {
   hue = hue.hue;
   const obj = { children: null };
-  const GUMMY_STRIPES = hue(1396).GUMMY_STRIPES;
+  const GUMMY_STRIPES = hue(1397).GUMMY_STRIPES;
   obj.children = GUMMY_STRIPES.map((hueShift, index) => l(AnimatedStripe, { hue, shift: hueShift.hueShift, saturation: hueShift.saturation, lightness: hueShift.lightness, overlap: index > 0 }, index));
   return l(closure_5, obj);
 };

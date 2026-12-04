@@ -1,21 +1,21 @@
-// === Module 9629: captureAdUserAction ===
+// === Module 9692: captureAdUserAction ===
 
-// Module 9629 (captureAdUserAction)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import getQuestLogger from "getQuestLogger" /* 9598 */;
-import AnalyticsActions from "AnalyticsActions" /* 9630 */;
-import QuestDataUtils from "QuestDataUtils" /* 9635 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import AdDataUtils from "AdDataUtils" /* 9642 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9647 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9728 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9729 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9730 */;
+// Module 9692 (captureAdUserAction)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import getQuestLogger from "getQuestLogger" /* 9661 */;
+import AnalyticsActions from "AnalyticsActions" /* 9693 */;
+import QuestDataUtils from "QuestDataUtils" /* 9698 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import AdDataUtils from "AdDataUtils" /* 9705 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9710 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9791 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9792 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import QuestStore from "QuestStore" /* 9590 */;
+import QuestStore from "QuestStore" /* 9653 */;
 
 require = fn;
 function emitClickEventWithCreative() {
@@ -105,7 +105,7 @@ let closure_7 = async function _emitClickEventWithCreative(arg0) {
           const obj8 = closure_134_0(closure_134_2[5]);
         } else {
           adCreativeId = closure_133_0.adCreativeId;
-          const obj15 = { questId: adCreativeId, event: closure_134_5.QUEST_CONTENT_CLICKED, properties: null, trackGuildAndChannelMetadata: null, shouldExtendSession: null, sourceQuestContent: null };
+          const obj15 = { questId: adCreativeId, quest: closure_133_0.quest, event: closure_134_5.QUEST_CONTENT_CLICKED, properties: null, trackGuildAndChannelMetadata: null, shouldExtendSession: null, sourceQuestContent: null };
           const obj18 = {};
           const merged1 = Object.assign(closure_133_5);
           const obj13 = closure_134_0(closure_134_2[4]);

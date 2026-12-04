@@ -1,10 +1,10 @@
-// === Module 20827: GuildSettingsRoleSubscriptionsEnableMonetization ===
+// === Module 20899: GuildSettingsRoleSubscriptionsEnableMonetization ===
 
-// Module 20827 (GuildSettingsRoleSubscriptionsEnableMonetization)
-import UnavailableNoticeDefault from "UnavailableNotice" /* 18958 */;
-import PlaceholderDefault from "Placeholder" /* 20763 */;
+// Module 20899 (GuildSettingsRoleSubscriptionsEnableMonetization)
+import UnavailableNoticeDefault from "UnavailableNotice" /* 19026 */;
+import PlaceholderDefault from "Placeholder" /* 20835 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -18,10 +18,10 @@ export default function GuildSubscriptionEnableMonetization(guildId) {
     let tmp5 = jsx(PlaceholderDefault, {});
   } else {
     const obj2 = { brightTitle: true, title: null, description: null };
-    const intl = tmp(1112).intl;
-    obj2.title = intl.string(tmp(1112).t.KeeWp0);
-    const intl2 = tmp(1112).intl;
-    obj2.description = intl2.string(tmp(1112).t["tJLG+L"]);
+    const intl = tmp(1113).intl;
+    obj2.title = intl.string(tmp(1113).t.KeeWp0);
+    const intl2 = tmp(1113).intl;
+    obj2.description = intl2.string(tmp(1113).t["tJLG+L"]);
     tmp5 = jsx(UnavailableNoticeDefault, { brightTitle: true, title: null, description: null });
   }
   return tmp5;

@@ -1,12 +1,12 @@
-// === Module 20407: AppStoreConsentReinstatement ===
+// === Module 20479: AppStoreConsentReinstatement ===
 
-// Module 20407 (AppStoreConsentReinstatement)
+// Module 20479 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8121 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8126 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8186 */;
+import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8191 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5799 */;
-import UserStore from "UserStore" /* 1388 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5863 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function isStillCurrentUser(userId) {
@@ -406,10 +406,10 @@ export function beginAppStoreConsentReinstatement() {
                                             if (obj9.isAppStoreAgeSignalColdLaunch()) {
                                               c2 = 1;
                                               c3 = 1;
-                                              const obj4 = { value: closure_2_0(8133).getAppStoreConsentReinstatementProof(), done: false };
+                                              const obj4 = { value: closure_2_0(8198).getAppStoreConsentReinstatementProof(), done: false };
                                               return obj4;
                                             }
-                                            obj9 = closure_2_0(8121);
+                                            obj9 = closure_2_0(8186);
                                           }
                                         }
                                       } else if (1 === tmp5) {
@@ -426,7 +426,7 @@ export function beginAppStoreConsentReinstatement() {
                                             if (closure_2_7(c2)) {
                                               c2 = 2;
                                               c3 = 1;
-                                              const obj7 = { value: closure_2_0(8134).reinstateAppStoreConsent(closure_128_0), done: false };
+                                              const obj7 = { value: closure_2_0(8199).reinstateAppStoreConsent(closure_128_0), done: false };
                                               return obj7;
                                             }
                                           } else {

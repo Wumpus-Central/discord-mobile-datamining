@@ -1,9 +1,9 @@
-// === Module 15353: ContentInventoryExperiments ===
+// === Module 15423: ContentInventoryExperiments ===
 
-// Module 15353 (ContentInventoryExperiments)
-import ExperimentConstants from "ExperimentConstants" /* 5571 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
-import createExperiment from "module_5568" /* 5568 */;
+// Module 15423 (ContentInventoryExperiments)
+import ExperimentConstants from "ExperimentConstants" /* 5635 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import createExperiment from "module_5632" /* 5632 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-03-content-inventory-memberlist-and-ranker", defaultConfig: { enabled: true, impressionCappingEnabled: true }, variations: { 0: { enabled: false, impressionCappingEnabled: false } } });
@@ -18,7 +18,7 @@ export const HotwheelsActivityFeedNvidiaExperiment = experiment;
 export function isEligibleForContentInventoryV1(ContentInventoryManager) {
   let enabled = apexExperiment.getConfig({ location: ContentInventoryManager }).enabled;
   if (!enabled) {
-    enabled = obj2.getICYMIEnabled(ContentInventoryManager);
+    enabled = obj2.isLegacyICYMIAccessEnabled();
   }
   return enabled;
 }

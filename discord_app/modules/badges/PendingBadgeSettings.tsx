@@ -1,12 +1,12 @@
-// === Module 15615: PendingBadgeSettings ===
+// === Module 15684: PendingBadgeSettings ===
 
-// Module 15615 (PendingBadgeSettings)
+// Module 15684 (PendingBadgeSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8795 */;
-import BadgeUtils from "BadgeUtils" /* 13762 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8858 */;
+import BadgeUtils from "BadgeUtils" /* 13827 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1388 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
+import UserStore from "UserStore" /* 1389 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
 
 require = fn;
 function getSavedBadgeSettings() {
@@ -81,11 +81,11 @@ function applyPendingBadgeSettingsToProfileBadges(items, arg1) {
     const map = new Map();
     for (const item10027 of found) {
       let tmp12 = set;
-      let obj = set(8795);
+      let obj = set(8858);
       let profileBadgeId = obj.resolveProfileBadgeId(item10027.id);
       let tmp15 = profileBadgeId;
       if (null != profileBadgeId) {
-        let tmp12Result = tmp12(13762);
+        let tmp12Result = tmp12(13827);
         if (!tmp12Result.isPinnedBadge(tmp15)) {
           if (!map.has(tmp15)) {
             let result = map.set(tmp15, item10027);
@@ -217,12 +217,12 @@ export function setPendingBadgeVisibility(badgeId) {
   DispatcherDefault.dispatch({ type: "USER_PROFILE_SETTINGS_SET_PENDING_CHANGES", pendingBadgeHiddenBadges: tmp20 });
 }
 export function resetPendingBadgeSettings() {
-  DispatcherDefault.dispatch({ type: "USER_PROFILE_SETTINGS_SET_PENDING_CHANGES", pendingBadgeDisplayOrder: "code", pendingBadgeHiddenBadges: "get" });
+  DispatcherDefault.dispatch({ type: "USER_PROFILE_SETTINGS_SET_PENDING_CHANGES", pendingBadgeDisplayOrder: "clearTimeout", pendingBadgeHiddenBadges: "create" });
 }
 export function hasPendingBadgeSettings(pendingBadgeDisplayOrder) {
   return undefined !== pendingBadgeDisplayOrder.pendingBadgeDisplayOrder || undefined !== pendingBadgeDisplayOrder.pendingBadgeHiddenBadges;
 }
-export function applyPendingBadgeSettings(c5, arg1) {
+export function applyPendingBadgeSettings(c4, arg1) {
   ({ pendingBadgeDisplayOrder, pendingBadgeHiddenBadges } = arg1);
   set = null;
   if (null != pendingBadgeHiddenBadges) {
@@ -231,10 +231,10 @@ export function applyPendingBadgeSettings(c5, arg1) {
   }
   if (null == set) {
     items = [];
-    HermesBuiltin.arraySpread(BadgeDirectoryStore, 0);
+    HermesBuiltin.arraySpread(UserStore, 0);
     let mapped = items;
   } else {
-    mapped = BadgeDirectoryStore.map((badge_id) => {
+    mapped = UserStore.map((badge_id) => {
       let tmp = badge_id;
       if (!obj.isPinnedBadge(badge_id.badge_id)) {
         const obj2 = {};
@@ -252,7 +252,7 @@ export function applyPendingBadgeSettings(c5, arg1) {
     const _Map = Map;
     const map = new Map();
     for (const item10026 of mapped) {
-      let obj = set(13762);
+      let obj = set(13827);
       if (obj.isPinnedBadge(item10026.badge_id)) {
         let arr = items1.push(item10026);
       } else {

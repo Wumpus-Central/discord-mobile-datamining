@@ -1,21 +1,21 @@
-// === Module 5109: SubscriptionRoleStore ===
+// === Module 5173: SubscriptionRoleStore ===
 
-// Module 5109 (SubscriptionRoleStore)
+// Module 5173 (SubscriptionRoleStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5061 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5076 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5125 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5140 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 function computeRolesForGuild(guildId) {
   const currentUser = UserStore.getCurrentUser();
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   if (null != guild) {
     if (null != currentUser) {
       const _Set = Set;

@@ -1,20 +1,20 @@
-// === Module 5986: StageChannelPermissionUtils ===
+// === Module 6050: StageChannelPermissionUtils ===
 
-// Module 5986 (StageChannelPermissionUtils)
+// Module 6050 (StageChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5011 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5075 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isGuildOwner = fn(5021).isGuildOwner;
+const isGuildOwner = fn(5085).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Permissions: closure_11 } = Constants);
 const size = fn(2);
@@ -103,7 +103,7 @@ export function useCanCreateStageChannelByGuild(guildId) {
   const items1 = [guildId];
   return require("initialize").useStateFromStores(items, () => {
     const id = AuthenticationStore.getId();
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let tmp3 = null != guild;
     if (tmp3) {
       const features = guild.features;

@@ -1,8 +1,8 @@
-// === Module 7721: conjureProjectMute ===
+// === Module 7786: conjureProjectMute ===
 
-// Module 7721 (conjureProjectMute)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+// Module 7786 (conjureProjectMute)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 const require = globalThis.__r;
 

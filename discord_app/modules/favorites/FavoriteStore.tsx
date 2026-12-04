@@ -1,11 +1,11 @@
-// === Module 5006: FavoriteStore ===
+// === Module 5070: FavoriteStore ===
 
-// Module 5006 (FavoriteStore)
+// Module 5070 (FavoriteStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 require = fn;
 function initializeFromUserSettings() {
@@ -120,8 +120,8 @@ function initializeFromUserSettings() {
     return flag3;
   }
 }
-const createChannelRecord = fn(5007).createChannelRecord;
-const FavoritesConstants = fn(5016);
+const createChannelRecord = fn(5071).createChannelRecord;
+const FavoritesConstants = fn(5080);
 const FAVORITES_AUTO_ADD_THREADS_NEVER = FavoritesConstants.FAVORITES_AUTO_ADD_THREADS_NEVER;
 ({ FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: hasOwnProperty, FAVORITES_AUTO_ADD_THREADS_PER_GUILD: closure_6, FAVORITES_PRUNE_SCOPE_ALL: metroImportDefault, FAVORITES_PRUNE_SCOPE_AUTO_ADDED } = FavoritesConstants);
 const FAVORITES_PRUNE_WHEN_ARCHIVED = FavoritesConstants.FAVORITES_PRUNE_WHEN_ARCHIVED;

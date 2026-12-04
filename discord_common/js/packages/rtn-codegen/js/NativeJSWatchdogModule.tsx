@@ -1,6 +1,6 @@
-// === Module 20340: NativeJSWatchdogModule ===
+// === Module 20409: NativeJSWatchdogModule ===
 
-// Module 20340 (NativeJSWatchdogModule)
+// Module 20409 (NativeJSWatchdogModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

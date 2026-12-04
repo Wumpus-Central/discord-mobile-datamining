@@ -1,6 +1,6 @@
-// === Module 8639: useInitRef ===
+// === Module 8704: useInitRef ===
 
-// Module 8639 (useInitRef)
+// Module 8704 (useInitRef)
 import _mod19 from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

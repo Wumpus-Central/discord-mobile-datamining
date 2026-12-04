@@ -1,18 +1,18 @@
-// === Module 10975: stickers/StickersUtils ===
+// === Module 11042: stickers/StickersUtils ===
 
-// Module 10975 (stickers/StickersUtils)
-import KeyboardTypes from "KeyboardTypes" /* 1630 */;
+// Module 11042 (stickers/StickersUtils)
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const NativeModules = fn(17).NativeModules;
-const useStickerPickerStore = fn(10976).useStickerPickerStore;
+const useStickerPickerStore = fn(11043).useStickerPickerStore;
 const GuildNSFWContentLevel = fn(1071).GuildNSFWContentLevel;
-const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
+const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/stickers/native/StickersUtils.tsx");
 

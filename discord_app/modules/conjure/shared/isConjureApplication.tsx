@@ -1,8 +1,8 @@
-// === Module 11996: isConjureApplication ===
+// === Module 12063: isConjureApplication ===
 
-// Module 11996 (isConjureApplication)
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+// Module 12063 (isConjureApplication)
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/shared/isConjureApplication.tsx");

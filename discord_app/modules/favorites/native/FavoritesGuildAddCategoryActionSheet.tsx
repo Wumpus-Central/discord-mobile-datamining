@@ -1,9 +1,9 @@
-// === Module 18115: FavoritesGuildAddCategoryActionSheet ===
+// === Module 18178: FavoritesGuildAddCategoryActionSheet ===
 
-// Module 18115 (FavoritesGuildAddCategoryActionSheet)
+// Module 18178 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10573 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10639 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ require = fn;
 function FavoritesGuildAddCategoryActionSheet() {
   const tmp = closure_9();
   [value, obj4.onChange] = noop.useState("");
-  const result = value(5028).isFavoritesGuildCategoryNameValid(value);
+  const result = value(5092).isFavoritesGuildCategoryNameValid(value);
   importDefault = result;
   items = [result, value];
   const callback = noop.useCallback(() => {
@@ -24,32 +24,32 @@ function FavoritesGuildAddCategoryActionSheet() {
   }, items);
   let obj2 = { contentStyles: tmp.content, bodyStyles: tmp.body, keyboardShouldPersistTaps: "always", header: null, children: null };
   const obj3 = { title: null };
-  const intl = value(1112).intl;
-  obj3.title = intl.string(value(1112).t["ISN+NM"]);
-  obj2.header = closure_6(value(7554).BottomSheetTitleHeader, obj3);
+  const intl = value(1113).intl;
+  obj3.title = intl.string(value(1113).t["ISN+NM"]);
+  obj2.header = closure_6(value(7619).BottomSheetTitleHeader, obj3);
   const obj4 = { label: null, placeholder: null, value: null, onChange: null, maxLength: null, autoFocus: true, clearable: true, returnKeyType: "done", onSubmitEditing: null };
-  const intl2 = value(1112).intl;
-  obj4.label = intl2.string(value(1112).t.OCAkGP);
-  const intl3 = value(1112).intl;
-  obj4.placeholder = intl3.string(value(1112).t.eTVbtx);
+  const intl2 = value(1113).intl;
+  obj4.label = intl2.string(value(1113).t.OCAkGP);
+  const intl3 = value(1113).intl;
+  obj4.placeholder = intl3.string(value(1113).t.eTVbtx);
   obj4.value = value;
   obj4.maxLength = maxLength;
   obj4.onSubmitEditing = callback;
-  const items1 = [closure_6(value(6872).TextInput, obj4), ];
+  const items1 = [closure_6(value(6937).TextInput, obj4), ];
   const obj5 = { text: null, onPress: null, disabled: null };
-  const intl4 = value(1112).intl;
-  obj5.text = intl4.string(value(1112).t.CumH4u);
+  const intl4 = value(1113).intl;
+  obj5.text = intl4.string(value(1113).t.CumH4u);
   obj5.onPress = callback;
   obj5.disabled = !result;
-  items1[1] = closure_6(value(5686).Button, obj5);
+  items1[1] = closure_6(value(5750).Button, obj5);
   obj2.children = items1;
-  return closure_7(value(7555).BottomSheet, obj2);
+  return closure_7(value(7620).BottomSheet, obj2);
 }
-const maxLength = fn(5016).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
+const maxLength = fn(5080).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 FavoritesGuildAddCategoryActionSheet = "FavoritesGuildAddCategoryActionSheet";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16 }, body: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.body = { gap: nativeDefault.space.PX_16 };

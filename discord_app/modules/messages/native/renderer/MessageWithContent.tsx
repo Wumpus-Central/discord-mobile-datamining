@@ -1,13 +1,13 @@
-// === Module 8313: MessageWithContent ===
+// === Module 8378: MessageWithContent ===
 
-// Module 8313 (MessageWithContent)
-import util from "util" /* 1112 */;
-import createMessageContentDefault from "createMessageContent" /* 8327 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8563 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8314 */;
+// Module 8378 (MessageWithContent)
+import util from "util" /* 1113 */;
+import createMessageContentDefault from "createMessageContent" /* 8392 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8628 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8379 */;
 
 require = fn;
-const RowType = fn(8309).RowType;
+const RowType = fn(8374).RowType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/MessageWithContent.tsx");
 

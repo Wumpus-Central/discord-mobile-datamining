@@ -1,20 +1,20 @@
-// === Module 13480: AppleIllocon ===
+// === Module 13546: AppleIllocon ===
 
-// Module 13480 (AppleIllocon)
-import FastImageDefault from "FastImage" /* 5866 */;
-import assetHelpers from "assetHelpers" /* 6859 */;
-import _modDef13481 from "module_13481" /* 13481 */;
-import _modDef13482 from "module_13482" /* 13482 */;
-import _modDef13483 from "module_13483" /* 13483 */;
+// Module 13546 (AppleIllocon)
+import FastImageDefault from "FastImage" /* 5930 */;
+import assetHelpers from "assetHelpers" /* 6924 */;
+import _modDef13547 from "module_13547" /* 13547 */;
+import _modDef13548 from "module_13548" /* 13548 */;
+import _modDef13549 from "module_13549" /* 13549 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13481 }, 3: null };
-const obj2 = { uri: _modDef13481 };
-obj[2] = { uri: _modDef13482 };
-const obj3 = { uri: _modDef13482 };
-obj[3] = { uri: _modDef13483 };
+let obj = { 1: null, 2: { uri: _modDef13547 }, 3: null };
+const obj2 = { uri: _modDef13547 };
+obj[2] = { uri: _modDef13548 };
+const obj3 = { uri: _modDef13548 };
+obj[3] = { uri: _modDef13549 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppleIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function AppleIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6859).getAssetSource(obj);
+  obj.source = num(6924).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

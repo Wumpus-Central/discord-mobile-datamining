@@ -1,10 +1,10 @@
-// === Module 7644: useHasRoleSubscriptionInGuild ===
+// === Module 7709: useHasRoleSubscriptionInGuild ===
 
-// Module 7644 (useHasRoleSubscriptionInGuild)
+// Module 7709 (useHasRoleSubscriptionInGuild)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ function computeHasRoleSubscriptionsInGuild(id1, rolesSnapshot) {
     tmp5 = items;
   }
   [obj] = tmp5;
-  guild = obj.getGuild(id1);
+  const guild = obj.getGuild(id1);
   if (null != guild) {
     if (null != tmp) {
       const features = guild.features;

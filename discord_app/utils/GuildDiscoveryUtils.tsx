@@ -1,13 +1,13 @@
-// === Module 8898: GuildDiscoveryUtils ===
+// === Module 8961: GuildDiscoveryUtils ===
 
-// Module 8898 (GuildDiscoveryUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef1491 from "module_1491" /* 1491 */;
+// Module 8961 (GuildDiscoveryUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef1492 from "module_1492" /* 1492 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5087 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5536 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import LurkingStore from "LurkingStore" /* 5151 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 let closure_11 = async function _startLurking(arg0) {
@@ -36,7 +36,7 @@ let closure_11 = async function _startLurking(arg0) {
       }
       closure_133_11 = tmp31;
       const history = closure_134_0(closure_134_2[5]).getHistory();
-      guild = closure_134_6.getGuild(closure_133_0);
+      const guild = closure_134_6.getGuild(closure_133_0);
       const obj8 = { sourceLocationStack: closure_133_3, state: null };
       obj8.state = { analyticsSource: closure_133_1 };
       closure_133_14 = obj8;
@@ -193,7 +193,7 @@ let closure_13 = async function _getDiscoverableGuild() {
             const HTTP = HTTPUtils.HTTP;
             const request = { url: constants.GUILD_DISCOVERY, query: null, oldFormErrors: true, rejectWithError: true };
             const obj4 = { guild_ids };
-            request.query = _modDef1491.stringify(obj4);
+            request.query = _modDef1492.stringify(obj4);
             c5 = 2;
             c6 = 1;
             const obj5 = { value: HTTP.get(request), done: false };
@@ -290,7 +290,7 @@ let closure_14 = async function _fetchPublicDiscoveryGuild(arg0) {
         return obj6;
       } else {
         body = value.body;
-        guild = undefined;
+        let guild;
         if (body != null) {
           const data = body.data;
           if (data != null) {

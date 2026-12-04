@@ -1,7 +1,7 @@
-// === Module 14081: makeShellBridgeSecret ===
+// === Module 14146: makeShellBridgeSecret ===
 
-// Module 14081 (makeShellBridgeSecret)
-import v1 from "v1" /* 1270 */;
+// Module 14146 (makeShellBridgeSecret)
+import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/shim_host/native/makeShellBridgeSecret.tsx");

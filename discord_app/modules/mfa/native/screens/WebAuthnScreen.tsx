@@ -1,16 +1,16 @@
-// === Module 17537: WebAuthnScreen ===
+// === Module 17600: WebAuthnScreen ===
 
-// Module 17537 (WebAuthnScreen)
+// Module 17600 (WebAuthnScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import NativeSecurityKeyManagerModuleDefault from "NativeSecurityKeyManagerModule" /* 5839 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7232 */;
-import MfaOptionScreenDefault from "MfaOptionScreen" /* 17538 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import NativeSecurityKeyManagerModuleDefault from "NativeSecurityKeyManagerModule" /* 5903 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7297 */;
+import MfaOptionScreenDefault from "MfaOptionScreen" /* 17601 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const buttonDefault = tmp15(17541);
+const buttonDefault = tmp15(17604);
 require = fn;
 function AndroidAuthRadioGroup(setAuthenticator) {
   setAuthenticator = setAuthenticator.setAuthenticator;
@@ -36,7 +36,7 @@ function AndroidAuthRadioGroup(setAuthenticator) {
   });
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { radioItem: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md } };
 let closure_6 = createStyles.createStyles(obj2);
 let obj4 = { AUTHENTICATE: 0, [0]: "AUTHENTICATE", ANDROID_PASSKEY: 1, [1]: "ANDROID_PASSKEY" };
@@ -54,9 +54,9 @@ export default function WebAuthnScreen(arg0) {
   const tmp4 = authenticatorSelection(noop.useState(undefined), 2);
   dependencyMap = tmp4[1];
   const tmp2 = authenticatorSelection(noop.useState(false), 2);
-  let tmpResult = authenticatorSelection(noop.useState(finish(1380).isAndroid() ? obj4.ANDROID_PASSKEY : obj4.AUTHENTICATE), 2);
+  let tmpResult = authenticatorSelection(noop.useState(finish(1381).isAndroid() ? obj4.ANDROID_PASSKEY : obj4.AUTHENTICATE), 2);
   authenticatorSelection = tmpResult[0];
-  const obj2 = finish(1380);
+  const obj2 = finish(1381);
   [tmp11, c4] = authenticatorSelection(noop.useState(false), 2);
   const methods = mfaChallenge.methods;
   const challenge = methods.find((type) => "webauthn" === type.type).challenge;
@@ -70,23 +70,23 @@ export default function WebAuthnScreen(arg0) {
     const nextPromise = memo(challenge).then((data) => finish({ mfaType: "webauthn", data }));
     const nextPromise1 = memo(challenge).then((data) => finish({ mfaType: "webauthn", data })).then(() => closure_1_4(true));
     memo(challenge).then((data) => finish({ mfaType: "webauthn", data })).then(() => closure_1_4(true)).catch((error) => {
-      if (error instanceof finish(1286).HTTPResponseError) {
-        const intl = finish(1112).intl;
-        dependencyMap(intl.string(finish(1112).t.xSCvBf));
+      if (error instanceof finish(1287).HTTPResponseError) {
+        const intl = finish(1113).intl;
+        dependencyMap(intl.string(finish(1113).t.xSCvBf));
       } else {
-        const result = finish(7234).captureWebAuthnException(error, {});
+        const result = finish(7299).captureWebAuthnException(error, {});
         dependencyMap(error.message);
-        const tmpResult = finish(7234);
+        const tmpResult = finish(7299);
       }
     }).finally(() => _undefined(false));
   }, items1);
   const obj3 = { headerText: null, subtitle: null, headerImage: null, content: null, submit: null, screenProps: null, mfaMethod: "webauthn", error: null };
   const tmpResult2 = authenticatorSelection(noop.useState(false), 2);
-  let intl = finish(1112).intl;
-  obj3.headerText = intl.string(finish(1112).t.saHocI);
-  const intl2 = finish(1112).intl;
-  obj3.subtitle = intl2.string(finish(1112).t.YpMrqM);
-  obj3.headerImage = challenge(finish(16519).KeyImage, {});
+  let intl = finish(1113).intl;
+  obj3.headerText = intl.string(finish(1113).t.saHocI);
+  const intl2 = finish(1113).intl;
+  obj3.subtitle = intl2.string(finish(1113).t.YpMrqM);
+  obj3.headerImage = challenge(finish(16586).KeyImage, {});
   let shouldDisplayAndroidFidoSelector = NativeCeremoniesDefault.shouldDisplayAndroidFidoSelector;
   if (shouldDisplayAndroidFidoSelector) {
     obj4 = { authenticatorSelection, setAuthenticator: tmpResult[1], inProgress: null };
@@ -100,8 +100,8 @@ export default function WebAuthnScreen(arg0) {
   obj3.content = shouldDisplayAndroidFidoSelector;
   obj5 = { variant: "primary", text: null, loading: null, disabled: null, onPress: null };
   const tmp16 = MfaOptionScreenDefault;
-  const intl3 = finish(1112).intl;
-  obj5.text = intl3.string(finish(1112).t.Xr3Eks);
+  const intl3 = finish(1113).intl;
+  obj5.text = intl3.string(finish(1113).t.Xr3Eks);
   let tmp20 = tmp11;
   if (!tmp11) {
     tmp20 = tmp11;

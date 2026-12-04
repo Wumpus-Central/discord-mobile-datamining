@@ -1,8 +1,8 @@
-// === Module 7968: AgeVerificationModal ===
+// === Module 8033: AgeVerificationModal ===
 
-// Module 7968 (AgeVerificationModal)
+// Module 8033 (AgeVerificationModal)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5858 */;
+import LinkingDefault from "Linking" /* 5922 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -98,7 +98,7 @@ function AgeVerifyScreen(onComplete) {
 }
 let jsx = fn(21).jsx;
 const constants = { VERIFY_AGE: "VERIFY_AGE" };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

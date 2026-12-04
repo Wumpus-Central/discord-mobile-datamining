@@ -1,7 +1,7 @@
-// === Module 10417: getChannelCopyForEmbeddedActivity ===
+// === Module 10483: getChannelCopyForEmbeddedActivity ===
 
-// Module 10417 (getChannelCopyForEmbeddedActivity)
-import util from "util" /* 1112 */;
+// Module 10483 (getChannelCopyForEmbeddedActivity)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getChannelCopyForEmbeddedActivity.tsx");

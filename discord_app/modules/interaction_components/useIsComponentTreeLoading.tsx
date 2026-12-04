@@ -1,9 +1,9 @@
-// === Module 12160: useIsComponentTreeLoading ===
+// === Module 12227: useIsComponentTreeLoading ===
 
-// Module 12160 (useIsComponentTreeLoading)
-import usePreviousDefault from "usePrevious" /* 5812 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6080 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6088 */;
+// Module 12227 (useIsComponentTreeLoading)
+import usePreviousDefault from "usePrevious" /* 5876 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6144 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6152 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

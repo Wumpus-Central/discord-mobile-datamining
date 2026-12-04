@@ -1,12 +1,12 @@
-// === Module 12235: GuildMemberUtils ===
+// === Module 12302: GuildMemberUtils ===
 
-// Module 12235 (GuildMemberUtils)
+// Module 12302 (GuildMemberUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -16,7 +16,7 @@ function getGuildMemberAgeInRange(arg0, arg1, dependencyMap) {
   if (minDaysOld === undefined) {
     minDaysOld = 0;
   }
-  guild = GuildStore.getGuild(arg0);
+  const guild = GuildStore.getGuild(arg0);
   let joinedAt;
   if (guild != null) {
     joinedAt = guild.joinedAt;
@@ -103,7 +103,7 @@ function canBanMember(user, guild) {
   }
   return tmp4;
 }
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
 const Permissions = fn(1071).Permissions;
 let c9 = 86400000;
 const size = fn(2);
@@ -135,7 +135,7 @@ export function useNewMemberBadge(arg0, arg1) {
   let obj = require("initialize");
   const items1 = [GuildStore];
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let tmp2 = null != guild;
     if (tmp2) {
       const _Date = Date;

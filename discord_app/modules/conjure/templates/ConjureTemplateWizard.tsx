@@ -1,16 +1,16 @@
-// === Module 19437: ConjureTemplateWizard ===
+// === Module 19506: ConjureTemplateWizard ===
 
-// Module 19437 (ConjureTemplateWizard)
-import util from "util" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19438 */;
+// Module 19506 (ConjureTemplateWizard)
+import util from "util" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19507 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
 function conjureTemplateStartMessage(templateName) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4356["/qSx7+"], { templateName, locale: util.intl.currentLocale });
+  return intl.formatToPlainString(_modDef4370["/qSx7+"], { templateName, locale: util.intl.currentLocale });
 }
 let closure_7 = async function _startConjureTemplateWizard(arg0, arg1) {
   closure_0 = arg0;
@@ -75,7 +75,7 @@ let closure_7 = async function _startConjureTemplateWizard(arg0, arg1) {
     }
   })();
 };
-const ConjureConnectionStore = fn(7763);
+const ConjureConnectionStore = fn(7828);
 ({ prepareTemplate: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/templates/ConjureTemplateWizard.tsx");
@@ -196,9 +196,9 @@ export function conjureWizardServerCopy(stateFromStores1) {
   if (server == null) {
     const obj = { title: null, hint: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef4356.vcxYIA);
+    obj.title = intl.string(_modDef4370.vcxYIA);
     const intl2 = util.intl;
-    obj.hint = intl2.string(_modDef4356.auUHPZ);
+    obj.hint = intl2.string(_modDef4370.auUHPZ);
     server = obj;
   }
   return server;

@@ -1,7 +1,7 @@
-// === Module 7736: EmbeddedAppFramePolicyExperiment ===
+// === Module 7801: EmbeddedAppFramePolicyExperiment ===
 
-// Module 7736 (EmbeddedAppFramePolicyExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 7801 (EmbeddedAppFramePolicyExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-embedded-app-frame-policy", kind: "user", defaultConfig: { enabled: false }, variations: null };

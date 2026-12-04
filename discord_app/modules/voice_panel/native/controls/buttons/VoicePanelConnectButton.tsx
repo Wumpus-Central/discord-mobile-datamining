@@ -1,17 +1,17 @@
-// === Module 20135: VoicePanelConnectButton ===
+// === Module 20204: VoicePanelConnectButton ===
 
-// Module 20135 (VoicePanelConnectButton)
+// Module 20204 (VoicePanelConnectButton)
 import nativeDefault from "native" /* 575 */;
-import useAlertStore from "useAlertStore" /* 5594 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7903 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14847 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20136 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20139 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20140 */;
+import useAlertStore from "useAlertStore" /* 5658 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7968 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14917 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20205 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20208 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20209 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = globalThis.__r;
 const VoicePanelSpoilerAlertDefault = VoicePanelSpoilerAlert;
@@ -21,7 +21,7 @@ const VoicePanelNsfwAlertDefault = VoicePanelNsfwAlert;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { connectButton: { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360, paddingLeft: nativeDefault.space.PX_8, paddingRight: nativeDefault.space.PX_8 }, connectText: { textAlign: "center" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

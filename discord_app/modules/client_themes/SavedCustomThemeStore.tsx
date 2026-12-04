@@ -1,10 +1,10 @@
-// === Module 15681: SavedCustomThemeStore ===
+// === Module 15749: SavedCustomThemeStore ===
 
-// Module 15681 (SavedCustomThemeStore)
+// Module 15749 (SavedCustomThemeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
 import size from "module_2" /* 2 */;
 
 function validateSavedTheme(colors) {

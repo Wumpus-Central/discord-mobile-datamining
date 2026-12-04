@@ -1,18 +1,18 @@
-// === Module 18680: useGuildsBarBadges ===
+// === Module 18746: useGuildsBarBadges ===
 
-// Module 18680 (useGuildsBarBadges)
-import native from "native" /* 1187 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5189 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18652 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18682 */;
+// Module 18746 (useGuildsBarBadges)
+import native from "native" /* 1188 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5253 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18718 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18748 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10674 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10741 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ let closure_3 = ["guildActivityIndicatorSource"];
 const Constants = fn(1071);
 ({ GuildFeatures: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_15 = createStyles.createStyles({ topRightBadge: { position: "absolute", right: 9, backgroundColor: "transparent", borderColor: "transparent" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guilds_bar/native/hooks/useGuildsBarBadges.tsx");
@@ -32,7 +32,7 @@ export default function useGuildsBarBadges(arg0, mentionCount, isMentionLowImpor
   importDefault = tmp;
   items = [GuildStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let flag;
     if (guild != null) {
       const features = guild.features;
@@ -69,7 +69,7 @@ export default function useGuildsBarBadges(arg0, mentionCount, isMentionLowImpor
   const items3 = [PermissionStore, GuildStore, memo];
   const items4 = [arg0];
   const stateFromStores2 = require("initialize").useStateFromStores(items3, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     if (null != guild) {
       if (PermissionStore.can(constants2.MANAGE_GUILD, guild)) {
         const guildIncident = GuildIncidentsStore.getGuildIncident(closure_0);

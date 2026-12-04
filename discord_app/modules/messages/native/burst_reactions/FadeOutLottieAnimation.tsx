@@ -1,17 +1,17 @@
-// === Module 11295: FadeOutLottieAnimation ===
+// === Module 11362: FadeOutLottieAnimation ===
 
-// Module 11295 (FadeOutLottieAnimation)
-import _modDef1657 from "module_1657" /* 1657 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6549 */;
+// Module 11362 (FadeOutLottieAnimation)
+import _modDef1658 from "module_1658" /* 1658 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6613 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ content: { width: "100%" } });
 let closure_8 = { code: "(function FadeOutLottieAnimationTsx1(finished){let[scheduleOnRN,setIsFadeOut]=this.__closure;if(finished)scheduleOnRN(setIsFadeOut,false);})" };
 let closure_9 = { code: "(function FadeOutLottieAnimationTsx2(){let[isAnimationComplete,isFadeOut,withTiming,_worklet_16247045492721_init_data,scheduleOnRN,setIsFadeOut]=this.__closure;if(!isAnimationComplete){return{opacity:1};}if(isFadeOut){return{opacity:withTiming(0,{duration:300},'respect-motion-settings',function FadeOutLottieAnimationTsx1Factory([_worklet_16247045492721_init_data,scheduleOnRN,setIsFadeOut]){const FadeOutLottieAnimationTsx1=function(finished){if(finished)scheduleOnRN(setIsFadeOut,false);};FadeOutLottieAnimationTsx1.__closure=[scheduleOnRN,setIsFadeOut];FadeOutLottieAnimationTsx1.__workletHash=16247045492721;FadeOutLottieAnimationTsx1.__initData=_worklet_16247045492721_init_data;return FadeOutLottieAnimationTsx1;}([_worklet_16247045492721_init_data,scheduleOnRN,setIsFadeOut]))};}return{opacity:0};})" };
@@ -31,8 +31,8 @@ export default function FadeOutLottieAnimation(onComplete) {
   const effect = noop.useEffect(() => {
     _undefined2(false);
   }, []);
-  require("module_1657");
-  let items1 = [closure_9, tmp4, first, require("timing/timing").withTiming, closure_8, require("module_1710").scheduleOnRN, tmp5[1]];
+  require("module_1658");
+  let items1 = [closure_9, tmp4, first, require("timing/timing").withTiming, closure_8, require("module_1711").scheduleOnRN, tmp5[1]];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -108,7 +108,7 @@ export default function FadeOutLottieAnimation(onComplete) {
     };
     const merged1 = Object.assign(merged);
     obj2.children = jsx(LottieAnimationViewDefault, { style: tmp2.content, speed: null, onAnimationFinish: null });
-    let tmp20Result = jsx(_modDef1657.View, { style: tmp18, children: null });
+    let tmp20Result = jsx(_modDef1658.View, { style: tmp18, children: null });
   } else {
     tmp20Result = null;
   }

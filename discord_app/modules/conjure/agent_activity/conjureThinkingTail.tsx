@@ -1,6 +1,6 @@
-// === Module 19391: conjureThinkingTail ===
+// === Module 19460: conjureThinkingTail ===
 
-// Module 19391 (conjureThinkingTail)
+// Module 19460 (conjureThinkingTail)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/conjureThinkingTail.tsx");

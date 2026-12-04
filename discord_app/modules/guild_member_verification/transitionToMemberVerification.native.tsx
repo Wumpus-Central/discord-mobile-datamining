@@ -1,19 +1,19 @@
-// === Module 6546: transitionToMemberVerification ===
+// === Module 6610: transitionToMemberVerification ===
 
-// Module 6546 (transitionToMemberVerification)
-import router_utils from "router_utils" /* 1098 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5190 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6547 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6588 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
+// Module 6610 (transitionToMemberVerification)
+import router_utils from "router_utils" /* 1099 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6611 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_member_verification/transitionToMemberVerification.native.tsx");
 
 export function transitionToMemberVerification(guildId) {
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let joinedAt;
   if (guild != null) {
     joinedAt = guild.joinedAt;

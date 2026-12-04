@@ -1,17 +1,17 @@
-// === Module 5058: GatedChannelStore ===
+// === Module 5122: GatedChannelStore ===
 
-// Module 5058 (GatedChannelStore)
+// Module 5122 (GatedChannelStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5076 */;
-import RolePermissionUtils from "RolePermissionUtils" /* 5077 */;
-import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5078 */;
-import ImpersonateStore from "ImpersonateStore" /* 5059 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5140 */;
+import RolePermissionUtils from "RolePermissionUtils" /* 5141 */;
+import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5142 */;
+import ImpersonateStore from "ImpersonateStore" /* 5123 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function isSubscriptionGated(role) {
@@ -99,7 +99,7 @@ function computeForChannel(guild_id, id) {
     if (null == channel) {
       return false;
     } else {
-      guild = GuildStore.getGuild(channel.getGuildId());
+      const guild = GuildStore.getGuild(channel.getGuildId());
       if (null == guild) {
         return false;
       } else {
@@ -140,7 +140,7 @@ function handleChannelUpdate(channel) {
       const channel1 = ChannelStore.getChannel(id);
       flag = false;
       if (null != channel1) {
-        guild = GuildStore.getGuild(channel1.getGuildId());
+        const guild = GuildStore.getGuild(channel1.getGuildId());
         flag = false;
         if (null != guild) {
           const hasItem = obj.has(id);
@@ -161,8 +161,8 @@ function handleChannelUpdate(channel) {
   }
   return tmp;
 }
-const THREAD_CHANNEL_TYPES = fn(5007).THREAD_CHANNEL_TYPES;
-const hasPermission = fn(5061).hasPermission;
+const THREAD_CHANNEL_TYPES = fn(5071).THREAD_CHANNEL_TYPES;
+const hasPermission = fn(5125).hasPermission;
 const Constants = fn(1071);
 ({ Permissions: closure_10, GuildFeatures: closure_11 } = Constants);
 const dependencyMap = {};
@@ -180,7 +180,7 @@ prototype["isChannelGated"] = function isChannelGated(guildId, channelId) {
   } else {
     let obj = dependencyMap[guildId];
     if (null == obj) {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       if (null != guild) {
         const _Set = Set;
         set = new Set();

@@ -1,7 +1,7 @@
-// === Module 1504: useNavigation ===
+// === Module 1505: useNavigation ===
 
-// Module 1504 (useNavigation)
-import Link from "Link" /* 1505 */;
+// Module 1505 (useNavigation)
+import Link from "Link" /* 1506 */;
 import size from "module_2" /* 2 */;
 
 function useNavigation() {

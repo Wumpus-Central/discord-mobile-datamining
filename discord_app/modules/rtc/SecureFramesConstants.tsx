@@ -1,6 +1,6 @@
-// === Module 9237: SecureFramesConstants ===
+// === Module 9300: SecureFramesConstants ===
 
-// Module 9237 (SecureFramesConstants)
+// Module 9300 (SecureFramesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/SecureFramesConstants.tsx");

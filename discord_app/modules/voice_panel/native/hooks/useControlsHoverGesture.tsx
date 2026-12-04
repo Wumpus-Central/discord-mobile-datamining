@@ -1,13 +1,13 @@
-// === Module 20035: useControlsHoverGesture ===
+// === Module 20104: useControlsHoverGesture ===
 
-// Module 20035 (useControlsHoverGesture)
-import _mod1710 from "module_1710" /* 1710 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+// Module 20104 (useControlsHoverGesture)
+import _mod1711 from "module_1711" /* 1711 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const VoicePanelModes = fn(11428).VoicePanelModes;
-const VoicePanelControlsModes = fn(11426).VoicePanelControlsModes;
+const VoicePanelModes = fn(11495).VoicePanelModes;
+const VoicePanelControlsModes = fn(11493).VoicePanelControlsModes;
 let closure_6 = { code: "(function useControlsHoverGestureTsx1(){let[connected,mode,VoicePanelModes,controlsSpecs,VoicePanelControlsModes,scheduleOnRN,showControls,lastIdleRefreshMillis,IDLE_REFRESH_DEBOUNCE_MILLIS,refreshIdleTimeout]=this.__closure;if(!connected.get())return;if(mode.get()!==VoicePanelModes.PANEL)return;const controlsHidden=controlsSpecs.get().mode===VoicePanelControlsModes.HIDDEN;if(controlsHidden){scheduleOnRN(showControls);return;}const currentTimeMillis=Date.now();if(currentTimeMillis-lastIdleRefreshMillis.get()<IDLE_REFRESH_DEBOUNCE_MILLIS)return;lastIdleRefreshMillis.set(currentTimeMillis);refreshIdleTimeout();})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useControlsHoverGesture.tsx");
@@ -23,7 +23,7 @@ export default function useControlsHoverGesture() {
   items = [connected, mode, controlsSpecs, sharedValue, refreshIdleTimeout, showControls];
   return refreshIdleTimeout.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
-    items = [closure_6, connected, mode, VoicePanelModes, controlsSpecs, VoicePanelControlsModes, _mod1710.scheduleOnRN, showControls, sharedValue, 500, refreshIdleTimeout];
+    items = [closure_6, connected, mode, VoicePanelModes, controlsSpecs, VoicePanelControlsModes, _mod1711.scheduleOnRN, showControls, sharedValue, 500, refreshIdleTimeout];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;

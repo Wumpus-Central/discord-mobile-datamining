@@ -1,9 +1,9 @@
-// === Module 12011: confirmActivityLaunchChecks ===
+// === Module 12078: confirmActivityLaunchChecks ===
 
-// Module 12011 (confirmActivityLaunchChecks)
+// Module 12078 (confirmActivityLaunchChecks)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 
 const require = fn;
 function getOrFetchApplicationForLaunch() {
@@ -171,20 +171,20 @@ let closure_9 = async function _confirmActivityChange(arg0) {
               if (value != null) {
                 _location = value.location;
               }
-              channel = channel.getChannel(closure_1_0(5075).getEmbeddedActivityLocationChannelId(_location));
+              channel = channel.getChannel(closure_1_0(5139).getEmbeddedActivityLocationChannelId(_location));
               if (null != value) {
                 if (null != channel) {
                   if (dependencyMap != null) {
                     dependencyMap();
                   }
-                  shouldClosePopout(12013)(tmp, channel, () => {
+                  shouldClosePopout(12080)(tmp, channel, () => {
                     const result = closure_0(c2[10]).leaveEmbeddedActivity({ location: value.location, applicationId: closure_2_0.id, shouldClosePopout });
                     closure_0(true);
                   }, () => closure_0(false));
                 }
               }
               fn(true);
-              const obj2 = closure_1_0(5075);
+              const obj2 = closure_1_0(5139);
             });
             c2 = 2;
             c3 = 1;

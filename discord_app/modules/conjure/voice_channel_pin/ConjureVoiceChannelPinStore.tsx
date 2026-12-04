@@ -1,6 +1,6 @@
-// === Module 7779: ConjureVoiceChannelPinStore ===
+// === Module 7844: ConjureVoiceChannelPinStore ===
 
-// Module 7779 (ConjureVoiceChannelPinStore)
+// Module 7844 (ConjureVoiceChannelPinStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

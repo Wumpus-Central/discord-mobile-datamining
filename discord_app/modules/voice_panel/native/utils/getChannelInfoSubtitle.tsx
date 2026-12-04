@@ -1,8 +1,8 @@
-// === Module 18778: getChannelInfoSubtitle ===
+// === Module 18844: getChannelInfoSubtitle ===
 
-// Module 18778 (getChannelInfoSubtitle)
-import util from "util" /* 1112 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
+// Module 18844 (getChannelInfoSubtitle)
+import util from "util" /* 1113 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/getChannelInfoSubtitle.tsx");

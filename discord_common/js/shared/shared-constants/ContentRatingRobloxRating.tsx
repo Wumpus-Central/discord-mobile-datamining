@@ -1,6 +1,6 @@
-// === Module 6750: ContentRatingRobloxRating ===
+// === Module 6814: ContentRatingRobloxRating ===
 
-// Module 6750 (ContentRatingRobloxRating)
+// Module 6814 (ContentRatingRobloxRating)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5, 6, 7]), IS_ADULT_ONLY: null };

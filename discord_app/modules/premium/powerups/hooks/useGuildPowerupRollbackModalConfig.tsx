@@ -1,13 +1,13 @@
-// === Module 13256: useGuildPowerupRollbackModalConfig ===
+// === Module 13320: useGuildPowerupRollbackModalConfig ===
 
-// Module 13256 (useGuildPowerupRollbackModalConfig)
-import util from "util" /* 1112 */;
-import _modDef2935 from "module_2935" /* 2935 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13244 */;
+// Module 13320 (useGuildPowerupRollbackModalConfig)
+import util from "util" /* 1113 */;
+import _modDef2936 from "module_2936" /* 2936 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13309 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
 
 const require = globalThis.__r;
 
@@ -23,11 +23,11 @@ function getGuildThemeRollbackModalConfig(storeRemovalDate) {
       const intl = util.intl;
       const obj2 = { dateString: tmp3 };
       const _HermesInternal = HermesInternal;
-      obj.header = "" + storeRemovalDate.title + " " + intl.formatToPlainString(_modDef2935["6e2ry1"], obj2);
+      obj.header = "" + storeRemovalDate.title + " " + intl.formatToPlainString(_modDef2936["6e2ry1"], obj2);
       const intl2 = util.intl;
       const obj5 = { startDate: tmp3, endDate: tmp3, perkName: null, boostCount: null };
       ({ title: obj3.perkName, cost: obj3.boostCount } = storeRemovalDate);
-      items = [intl2.formatToPlainString(_modDef2935.jd8fki, obj5)];
+      items = [intl2.formatToPlainString(_modDef2936.jd8fki, obj5)];
       obj.bodies = items;
       return obj;
     }
@@ -37,11 +37,11 @@ function getGuildThemeRollbackModalConfig(storeRemovalDate) {
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupRollbackModalConfig.tsx");
 
-export default function useGuildPowerupRollbackModalConfig(guildId, useMarketablePowerupPerks) {
-  _require = guildId;
+export default function useGuildPowerupRollbackModalConfig(arg0, arg1) {
+  _require = arg0;
   items = [GuildStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => GuildStore.getGuild(closure_0));
-  flag = require("useHasAllocateBoostPermission")(guildId);
+  flag = require("useHasAllocateBoostPermission")(arg0);
   if (flag == null) {
     flag = false;
   }
@@ -58,7 +58,7 @@ export default function useGuildPowerupRollbackModalConfig(guildId, useMarketabl
   importDefault = tmp5;
   const tmpResult = require("initialize");
   if (flag) {
-    flag = tmpResult2.useShouldShowGuildThemeRollback(guildId, useMarketablePowerupPerks);
+    flag = tmpResult2.useShouldShowGuildThemeRollback(arg0, arg1);
   }
   if (flag) {
     flag = null != stateFromStores;

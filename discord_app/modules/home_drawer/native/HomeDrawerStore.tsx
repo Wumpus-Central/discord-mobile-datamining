@@ -1,11 +1,11 @@
-// === Module 17981: HomeDrawerStore ===
+// === Module 18044: HomeDrawerStore ===
 
-// Module 17981 (HomeDrawerStore)
+// Module 18044 (HomeDrawerStore)
 import Constants from "Constants" /* 1071 */;
-import _mod5069 from "module_5069" /* 5069 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 17982 */;
-import identity from "module_1259" /* 1259 */;
+import _mod5133 from "module_5133" /* 5133 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18045 */;
+import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -14,16 +14,16 @@ const DM_WIDTH = Constants.DM_WIDTH;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   dependencyMap = arg1;
-  let obj = { panelX: require("module_1657").makeMutable(0), snapX: null, isOpenTarget: null, gestureState: null, maxX: 0, lastInteractionAt: null, isPanelTouchActive: null, setPanelX: null, updateMaxX: null, noteInteraction: null };
-  const obj2 = require("module_1657");
-  obj.snapX = require("module_1657").makeMutable(0);
-  let obj3 = require("module_1657");
-  obj.isOpenTarget = require("module_1657").makeMutable(false);
-  const obj4 = require("module_1657");
-  obj.gestureState = require("module_1657").makeMutable({ active: false, initialX: 0, initialY: 0, panelX: 0 });
+  let obj = { panelX: require("module_1658").makeMutable(0), snapX: null, isOpenTarget: null, gestureState: null, maxX: 0, lastInteractionAt: null, isPanelTouchActive: null, setPanelX: null, updateMaxX: null, noteInteraction: null };
+  const obj2 = require("module_1658");
+  obj.snapX = require("module_1658").makeMutable(0);
+  let obj3 = require("module_1658");
+  obj.isOpenTarget = require("module_1658").makeMutable(false);
+  const obj4 = require("module_1658");
+  obj.gestureState = require("module_1658").makeMutable({ active: false, initialX: 0, initialY: 0, panelX: 0 });
   obj.lastInteractionAt = { current: 0 };
-  const obj5 = require("module_1657");
-  obj.isPanelTouchActive = require("module_1657").makeMutable(false);
+  const obj5 = require("module_1658");
+  obj.isPanelTouchActive = require("module_1658").makeMutable(false);
   obj.setPanelX = function setPanelX(arg0) {
     const tmp = closure_1();
     ({ panelX, snapX, isOpenTarget, gestureState } = tmp);
@@ -49,7 +49,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     closure_1().lastInteractionAt.current = Date.now();
   };
   return obj;
-}, _mod5069.shallow);
+}, _mod5133.shallow);
 let result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerStore.tsx");
 
 export default withEqualityFn;

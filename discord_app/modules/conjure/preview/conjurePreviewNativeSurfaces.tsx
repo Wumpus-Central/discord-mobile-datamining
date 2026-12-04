@@ -1,9 +1,9 @@
-// === Module 14885: conjurePreviewNativeSurfaces ===
+// === Module 14955: conjurePreviewNativeSurfaces ===
 
-// Module 14885 (conjurePreviewNativeSurfaces)
-import RpcCommandInterception from "RpcCommandInterception" /* 7699 */;
-import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10616 */;
-import FramesStore from "FramesStore" /* 5349 */;
+// Module 14955 (conjurePreviewNativeSurfaces)
+import RpcCommandInterception from "RpcCommandInterception" /* 7764 */;
+import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10683 */;
+import FramesStore from "FramesStore" /* 5413 */;
 
 const require = globalThis.__r;
 
@@ -67,14 +67,14 @@ function answerFor(cmd) {
       if (obj2.hasConjurePreviewGameCapture(applicationId)) {
         if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(14886);
+          obj = obj(14956);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
         } else {
           obj4 = { result: null, answered: "screen capture allowed for the selected game capture" };
           const obj5 = { permissions: null };
-          const prop = obj(10618).CONJURE_DEVICE_PERMISSION_NAMES;
+          const prop = obj(10685).CONJURE_DEVICE_PERMISSION_NAMES;
           obj5.permissions = prop.map((permission) => {
             if ("screen_capture" === permission) {
               const obj2 = { permission, state: "granted" };
@@ -231,8 +231,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "<string:3355473747>" }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "<string:3355473747>" })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: "<string:2717466897>" }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: "<string:2717466897>" })
 };
 let closure_7 = {
   drain() {
@@ -271,7 +271,7 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
     } else {
       tmp9 = null;
     }
-    let result = obj2(7699).setRpcCommandInterceptor(tmp9);
+    let result = obj2(7764).setRpcCommandInterceptor(tmp9);
     const obj3 = {
       iframeId,
       drain() {

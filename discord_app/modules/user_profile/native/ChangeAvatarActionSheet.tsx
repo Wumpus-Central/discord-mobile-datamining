@@ -1,30 +1,30 @@
-// === Module 16262: ChangeAvatarActionSheet ===
+// === Module 16330: ChangeAvatarActionSheet ===
 
-// Module 16262 (ChangeAvatarActionSheet)
+// Module 16330 (ChangeAvatarActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
-import TableRow from "TableRow" /* 6759 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7569 */;
-import ActionSheet from "ActionSheet" /* 7610 */;
-import Form from "Form" /* 8147 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8651 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16243 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16245 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16246 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16247 */;
+import util from "util" /* 1113 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
+import TableRow from "TableRow" /* 6824 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7634 */;
+import ActionSheet from "ActionSheet" /* 7675 */;
+import Form from "Form" /* 8212 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16311 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16313 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16314 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16315 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { nitroWheel: { marginLeft: nativeDefault.space.PX_8 }, sublabel: null, label: null, remove: null, upsellButton: null, upsellTitleContainer: null, titleWrapper: null, titleContainer: null };
 let obj3 = { marginLeft: nativeDefault.space.PX_8 };
 obj2.sublabel = { color: nativeDefault.colors.TEXT_DEFAULT };

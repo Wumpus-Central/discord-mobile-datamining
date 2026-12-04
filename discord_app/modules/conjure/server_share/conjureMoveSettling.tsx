@@ -1,14 +1,14 @@
-// === Module 10605: conjureMoveSettling ===
+// === Module 10672: conjureMoveSettling ===
 
-// Module 10605 (conjureMoveSettling)
+// Module 10672 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
-import conjureChatTurns from "conjureChatTurns" /* 7711 */;
-import conjureChatHistory from "conjureChatHistory" /* 7713 */;
+import conjureChatTurns from "conjureChatTurns" /* 7776 */;
+import conjureChatHistory from "conjureChatHistory" /* 7778 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7710 */;
+import ConjureChatStore from "ConjureChatStore" /* 7775 */;
 
 const require = globalThis.__r;
 
@@ -200,8 +200,8 @@ function finish(arg0, finishing) {
     })(arg0, finishing);
   }
 }
-function arm(getPicks, timers) {
-  closure_0 = getPicks;
+function arm(arg0, timers) {
+  closure_0 = arg0;
   closure_1 = timers;
   timers = timers.timers;
   const item = timers.forEach(clearTimeout);
@@ -498,9 +498,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp28(7713).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp28(7778).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp28(7713).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp28(7778).TURN_ENTRY_PREFIX.length);
                   }
                 }
               }

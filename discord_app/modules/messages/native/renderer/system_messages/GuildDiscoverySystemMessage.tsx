@@ -1,10 +1,10 @@
-// === Module 8425: GuildDiscoverySystemMessage ===
+// === Module 8490: GuildDiscoverySystemMessage ===
 
-// Module 8425 (GuildDiscoverySystemMessage)
-import util from "util" /* 1112 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 8490 (GuildDiscoverySystemMessage)
+import util from "util" /* 1113 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const size = fn(2);
@@ -25,7 +25,7 @@ export function createGuildDiscoveryDisqualifiedSystemMessage(message) {
     }
     guild_id = guild_id1;
   }
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   let name;
   if (guild != null) {
     name = guild.name;
@@ -66,7 +66,7 @@ export function createGuildDiscoveryGracePeriodInitialWarningSystemMessage(messa
     }
     guild_id = guild_id1;
   }
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   let name;
   if (guild != null) {
     name = guild.name;
@@ -100,7 +100,7 @@ export function createGuildDiscoveryGracePeriodFinalWarningSystemMessage(message
     }
     guild_id = guild_id1;
   }
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   let name;
   if (guild != null) {
     name = guild.name;

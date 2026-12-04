@@ -1,21 +1,21 @@
-// === Module 19168: ConjurePreviewAddBotBanner ===
+// === Module 19236: ConjurePreviewAddBotBanner ===
 
-// Module 19168 (ConjurePreviewAddBotBanner)
+// Module 19236 (ConjurePreviewAddBotBanner)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import XSmallIcon from "XSmallIcon" /* 6843 */;
-import IconButton from "IconButton" /* 8003 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19069 */;
+import util from "util" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import XSmallIcon from "XSmallIcon" /* 6908 */;
+import IconButton from "IconButton" /* 8068 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19137 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { banner: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_4 }, label: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_4 };
 obj2.label = { flex: 1, gap: nativeDefault.space.PX_4 };
@@ -34,7 +34,7 @@ export default function ConjurePreviewAddBotBanner(loading) {
   const obj = { style: tmp.banner, children: null };
   const obj2 = { style: tmp.label, children: null };
   const intl = util.intl;
-  const tmp10 = _modDef4356;
+  const tmp10 = _modDef4370;
   const tmp6 = ConjureNativeCardSurfaceDefault;
   items = [React4(Text_Text.Text, { variant: "body-sm/semibold", color: "text-default", children: intl.string(permissions.length > 0 ? tmp10.cSQsHm : tmp10.sRzJdk) }), , ];
   if ("" === reason) {
@@ -48,12 +48,12 @@ export default function ConjurePreviewAddBotBanner(loading) {
     obj2.children = items;
     const items1 = [hasOwnProperty(View, obj2), , ];
     const intl3 = util.intl;
-    const tmp4Result = _modDef4356;
+    const tmp4Result = _modDef4370;
     const obj5 = { variant: "primary", size: "sm", text: intl3.string(tmp2 ? tmp4Result.MPmoqj : tmp4Result.RGeB11), onPress: onAddBot, loading };
     items1[1] = React4(components_Button_Button.Button, obj5);
     const obj6 = { variant: "tertiary", size: "sm", icon: React4(XSmallIcon.XSmallIcon, { size: "sm" }), onPress: onDismiss, disabled: loading, accessibilityLabel: null };
     const intl4 = util.intl;
-    obj6.accessibilityLabel = intl4.string(_modDef4356.fTN8Xq);
+    obj6.accessibilityLabel = intl4.string(_modDef4370.fTN8Xq);
     items1[2] = React4(IconButton.IconButton, obj6);
     obj.children = items1;
     return hasOwnProperty(tmp6, obj);

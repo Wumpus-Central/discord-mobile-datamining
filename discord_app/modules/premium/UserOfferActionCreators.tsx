@@ -1,13 +1,13 @@
-// === Module 8516: UserOfferActionCreators ===
+// === Module 8581: UserOfferActionCreators ===
 
-// Module 8516 (UserOfferActionCreators)
+// Module 8581 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8517 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 5969 */;
-import UserOfferStore from "UserOfferStore" /* 5965 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8582 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6033 */;
+import UserOfferStore from "UserOfferStore" /* 6029 */;
 
 const require = globalThis.__r;
 
@@ -63,7 +63,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "useEffect", paymentGatewayOverride: "color" };
+            obj7 = { offerId: "fileBytes", paymentGatewayOverride: "AnalyticEvents" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;
@@ -364,13 +364,13 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
       if (postResultResult.isIOS()) {
         GOOGLE = constants2.APPLE;
       }
-      postResultResult = postResult(1380);
+      postResultResult = postResult(1381);
     }
     const obj5 = { payment_gateway: GOOGLE, trigger_type: _JSON, trigger_location_stack, trigger_metadata: null, trigger_uptime_app: null };
     _JSON = JSON;
     obj5.trigger_metadata = JSON.stringify(tmp5);
     obj5.trigger_uptime_app = UserOfferStore.getUptimeForTrigger();
-    const HTTP = postResult(1286).HTTP;
+    const HTTP = postResult(1287).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     postResult = HTTP.post(request);
     then = postResult.then;

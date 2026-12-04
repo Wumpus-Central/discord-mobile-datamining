@@ -1,7 +1,7 @@
-// === Module 19280: chat/ConjureAwaitingUser ===
+// === Module 19348: chat/ConjureAwaitingUser ===
 
-// Module 19280 (chat/ConjureAwaitingUser)
-import conjureChatTurns from "conjureChatTurns" /* 7711 */;
+// Module 19348 (chat/ConjureAwaitingUser)
+import conjureChatTurns from "conjureChatTurns" /* 7776 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureAwaitingUser.tsx");

@@ -1,10 +1,10 @@
-// === Module 10451: useRecipientsLabel ===
+// === Module 10517: useRecipientsLabel ===
 
-// Module 10451 (useRecipientsLabel)
-import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
+// Module 10517 (useRecipientsLabel)
+import util from "util" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 

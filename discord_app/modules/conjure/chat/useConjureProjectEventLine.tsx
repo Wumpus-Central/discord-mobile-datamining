@@ -1,10 +1,10 @@
-// === Module 19262: useConjureProjectEventLine ===
+// === Module 19330: useConjureProjectEventLine ===
 
-// Module 19262 (useConjureProjectEventLine)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11656 */;
+// Module 19330 (useConjureProjectEventLine)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11723 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -38,7 +38,7 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
   let stateFromStores1 = require("initialize").useStateFromStores(items3, () => {
     let tmp2 = null;
     if (null != actor_user_id.guild_id) {
-      guild = GuildStore.getGuild(tmp.guild_id);
+      const guild = GuildStore.getGuild(tmp.guild_id);
       name = undefined;
       if (guild != null) {
         name = guild.name;
@@ -69,7 +69,7 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
   const stateFromStores2 = require("initialize").useStateFromStores(items5, () => {
     let tmp2 = null;
     if (null != moved_to_guild_id) {
-      guild = GuildStore.getGuild(tmp);
+      const guild = GuildStore.getGuild(tmp);
       name = undefined;
       if (guild != null) {
         name = guild.name;

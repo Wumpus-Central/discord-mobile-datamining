@@ -1,11 +1,11 @@
-// === Module 7734: loadEmbeddedAppCSPForLaunch ===
+// === Module 7799: loadEmbeddedAppCSPForLaunch ===
 
-// Module 7734 (loadEmbeddedAppCSPForLaunch)
-import getURLForApplication from "getURLForApplication" /* 5353 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7736 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7737 */;
+// Module 7799 (loadEmbeddedAppCSPForLaunch)
+import getURLForApplication from "getURLForApplication" /* 5417 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7801 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7802 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7735 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7800 */;
 
 const getURLForApplicationDefault = getURLForApplication;
 

@@ -1,15 +1,15 @@
-// === Module 10958: GIFPickerSearchSuggestions ===
+// === Module 11025: GIFPickerSearchSuggestions ===
 
-// Module 10958 (GIFPickerSearchSuggestions)
+// Module 11025 (GIFPickerSearchSuggestions)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 10949 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11015 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj = { suggestionsContainer: { justifyContent: "center", flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_8 }, footerSuggestionsContainer: null, footerSuggestionsTitle: null };
 let obj3 = { justifyContent: "center", flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_8 };
 obj.footerSuggestionsContainer = { justifyContent: "flex-start", paddingVertical: nativeDefault.space.PX_16 };
@@ -29,14 +29,14 @@ export default noop.memo(function GIFPickerSearchSuggestions(onClickSuggestion) 
   if (0 !== stateFromStoresArray.length) {
     const obj2 = { style: tmp.footerSuggestionsContainer, children: null };
     const obj3 = { style: tmp.footerSuggestionsTitle, variant: "body-md/medium", color: "text-default", children: null };
-    const intl = tmp2(1112).intl;
-    obj3.children = intl.string(tmp2(1112).t["3JGJo2"]);
-    const items1 = [closure_5(tmp2(5672).Text, obj3), ];
+    const intl = tmp2(1113).intl;
+    obj3.children = intl.string(tmp2(1113).t["3JGJo2"]);
+    const items1 = [closure_5(tmp2(5736).Text, obj3), ];
     const obj4 = {
       style: tmp.suggestionsContainer,
       children: stateFromStoresArray.map((text) => {
           closure_0 = text;
-          return closure_1_5(onClickSuggestion(5686).Button, {
+          return closure_1_5(onClickSuggestion(5750).Button, {
             size: "sm",
             variant: "secondary",
             hitSlop: nativeDefault.space.PX_8,

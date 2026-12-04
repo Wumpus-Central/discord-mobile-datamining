@@ -1,6 +1,6 @@
-// === Module 7316: PhoneConstants ===
+// === Module 7381: PhoneConstants ===
 
-// Module 7316 (PhoneConstants)
+// Module 7381 (PhoneConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/phone/PhoneConstants.tsx");

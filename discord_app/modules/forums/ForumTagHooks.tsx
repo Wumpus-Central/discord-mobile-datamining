@@ -1,11 +1,11 @@
-// === Module 10818: ForumTagHooks ===
+// === Module 10884: ForumTagHooks ===
 
-// Module 10818 (ForumTagHooks)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ReportToModUtils from "ReportToModUtils" /* 10819 */;
+// Module 10884 (ForumTagHooks)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ReportToModUtils from "ReportToModUtils" /* 10885 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 

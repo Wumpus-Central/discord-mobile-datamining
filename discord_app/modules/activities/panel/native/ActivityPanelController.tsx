@@ -1,21 +1,21 @@
-// === Module 19971: ActivityPanelController ===
+// === Module 20040: ActivityPanelController ===
 
-// Module 19971 (ActivityPanelController)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2149 */;
-import transitionToChannel from "transitionToChannel" /* 5712 */;
-import ChatInputUtils from "ChatInputUtils" /* 5737 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import DeviceOrientation from "DeviceOrientation" /* 8871 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9859 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14054 */;
-import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 19972 */;
+// Module 20040 (ActivityPanelController)
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
+import transitionToChannel from "transitionToChannel" /* 5776 */;
+import ChatInputUtils from "ChatInputUtils" /* 5801 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import DeviceOrientation from "DeviceOrientation" /* 8934 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9922 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14119 */;
+import applyActivityOrientationLockDefault from "applyActivityOrientationLock" /* 20041 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import AppFreezeStore from "AppFreezeStore" /* 8832 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14105 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import AppFreezeStore from "AppFreezeStore" /* 8895 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14170 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 
 require = fn;
 class BaseActivityPanelController {
@@ -255,11 +255,11 @@ class BaseActivityPanelController {
     return jsx(context.Provider, obj1);
   }
 }
-let closure_11 = fn(2148).ACTIVITY_LOCKED_ASPECT_RATIO;
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
+let closure_11 = fn(2149).ACTIVITY_LOCKED_ASPECT_RATIO;
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const jsx = fn(21).jsx;
 let closure_14 = { x: 0, y: 0, gestureActive: false };
-const FunctionUtils = fn(2164);
+const FunctionUtils = fn(2165);
 const colors = FunctionUtils.cachedFunction((arg0, arg1, arg2, arg3) => {
   ({ width, height } = arg0);
   if (EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.LANDSCAPE === arg2) {
@@ -356,6 +356,6 @@ export default function ActivityPanelController(children) {
     }
   }, items1);
   let obj = mode(504);
-  return <BaseActivityPanelController context={connectedActivityInTextChannelId(19975)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children.children}</BaseActivityPanelController>;
+  return <BaseActivityPanelController context={connectedActivityInTextChannelId(20044)} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={hasConnectedActivity} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={EmbeddedActivitiesActionCreatorsAll.updateActivityPanelMode}>{children.children}</BaseActivityPanelController>;
 };
 export { BaseActivityPanelController };

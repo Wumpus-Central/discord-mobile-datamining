@@ -1,19 +1,19 @@
-// === Module 20776: PerksTicketSpotIllustration ===
+// === Module 20848: PerksTicketSpotIllustration ===
 
-// Module 20776 (PerksTicketSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6859 */;
-import _modDef20777 from "module_20777" /* 20777 */;
-import _modDef20778 from "module_20778" /* 20778 */;
-import _modDef20779 from "module_20779" /* 20779 */;
+// Module 20848 (PerksTicketSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6924 */;
+import _modDef20849 from "module_20849" /* 20849 */;
+import _modDef20850 from "module_20850" /* 20850 */;
+import _modDef20851 from "module_20851" /* 20851 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20777 }, 3: null };
-let obj2 = { uri: _modDef20777 };
-obj[2] = { uri: _modDef20778 };
-const obj3 = { uri: _modDef20778 };
-obj[3] = { uri: _modDef20779 };
+let obj = { 1: null, 2: { uri: _modDef20849 }, 3: null };
+let obj2 = { uri: _modDef20849 };
+obj[2] = { uri: _modDef20850 };
+const obj3 = { uri: _modDef20850 };
+obj[3] = { uri: _modDef20851 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PerksTicketSpotIllustration.native.tsx");
 

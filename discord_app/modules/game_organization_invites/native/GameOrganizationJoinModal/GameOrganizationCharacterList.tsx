@@ -1,16 +1,16 @@
-// === Module 12086: GameOrganizationCharacterList ===
+// === Module 12153: GameOrganizationCharacterList ===
 
-// Module 12086 (GameOrganizationCharacterList)
+// Module 12153 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef2707 from "module_2707" /* 2707 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5216 */;
-import useToken from "useToken" /* 5663 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import Card from "Card" /* 6761 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6876 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11932 */;
+import util from "util" /* 1113 */;
+import _modDef2708 from "module_2708" /* 2708 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5280 */;
+import useToken from "useToken" /* 5727 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import Card from "Card" /* 6826 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11999 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { card: { padding: 0, borderTopStartRadius: nativeDefault.radii.lg, borderTopEndRadius: nativeDefault.radii.lg, borderBottomStartRadius: nativeDefault.radii.lg, borderBottomEndRadius: nativeDefault.radii.lg, overflow: "hidden" }, cardContent: null, selectedCardContent: null, selectedCardTint: null, cardBorder: null, selectedCard: null, labels: null, cards: null, title: null };
 let obj3 = { padding: 0, borderTopStartRadius: nativeDefault.radii.lg, borderTopEndRadius: nativeDefault.radii.lg, borderBottomStartRadius: nativeDefault.radii.lg, borderBottomEndRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj.cardContent = { paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.lg };
@@ -77,7 +77,7 @@ let closure_9 = noop.memo(function CharacterCard(character) {
         displayNoun = "other";
       }
       const obj3 = { displayNoun };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2707.VNY3C1, obj3);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef2708.VNY3C1, obj3);
     }
   }
   const obj4 = {
@@ -158,24 +158,24 @@ export default function GameOrganizationCharacterList(characters) {
   let someResult = characters.some((eligible) => !eligible.eligible);
   const obj = { spacing: nativeDefault.space.PX_12, children: null };
   const obj2 = { style: tmp.title, title: null };
-  const intl = characters(1112).intl;
+  const intl = characters(1113).intl;
   let str = displayNoun;
   if (displayNoun == null) {
     str = "other";
   }
-  obj2.title = intl.formatToPlainString(_modDef2707["Xm+emB"], { displayNoun: str });
-  const items1 = [closure_5(characters(6850).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
+  obj2.title = intl.formatToPlainString(_modDef2708["Xm+emB"], { displayNoun: str });
+  const items1 = [closure_5(characters(6915).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
   if (someResult) {
-    const intl2 = tmp4(1112).intl;
+    const intl2 = tmp4(1113).intl;
     if (displayNoun == null) {
       displayNoun = "other";
     }
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
     const obj5 = { displayNoun };
-    obj4.children = intl2.formatToPlainString(_modDef2707.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5672).Text, obj4);
+    obj4.children = intl2.formatToPlainString(_modDef2708.ybJIQJ, obj5);
+    someResult = closure_5(tmp4(5736).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5671).Stack, obj);
+  return closure_6(characters(5735).Stack, obj);
 };

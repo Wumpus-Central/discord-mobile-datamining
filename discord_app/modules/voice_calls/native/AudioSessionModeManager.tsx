@@ -1,17 +1,17 @@
-// === Module 20233: AudioSessionModeManager ===
+// === Module 20302: AudioSessionModeManager ===
 
-// Module 20233 (AudioSessionModeManager)
-import VoicePermissionManager from "VoicePermissionManager" /* 20234 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 5990 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
+// Module 20302 (AudioSessionModeManager)
+import VoicePermissionManager from "VoicePermissionManager" /* 20303 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6054 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
-import AppStateStore from "AppStateStore" /* 2122 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import AppStateStore from "AppStateStore" /* 2123 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
 function handleAVAudioSessionMode() {
@@ -52,7 +52,7 @@ function handleAVAudioSessionMode() {
   }
 }
 const AppStates = fn(1071).AppStates;
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 if (PlatformUtils.isAndroid()) {
   let obj2 = {
     setAVAudioSessionMode() {

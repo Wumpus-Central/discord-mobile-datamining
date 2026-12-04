@@ -1,6 +1,6 @@
-// === Module 19143: ConjureMarkdownBlocks ===
+// === Module 19211: ConjureMarkdownBlocks ===
 
-// Module 19143 (ConjureMarkdownBlocks)
+// Module 19211 (ConjureMarkdownBlocks)
 import size from "module_2" /* 2 */;
 
 const re0 = /^( *)([-*]|\d+\.) +(.*)$/;

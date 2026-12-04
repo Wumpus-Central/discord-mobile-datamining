@@ -1,9 +1,9 @@
-// === Module 17230: EmojiFaceWithSpiralEyesIcon ===
+// === Module 17293: EmojiFaceWithSpiralEyesIcon ===
 
-// Module 17230 (EmojiFaceWithSpiralEyesIcon)
+// Module 17293 (EmojiFaceWithSpiralEyesIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod17231 from "module_17231" /* 17231 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod17294 from "module_17294" /* 17294 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiFaceWithSpiralEyesIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17231, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17294, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

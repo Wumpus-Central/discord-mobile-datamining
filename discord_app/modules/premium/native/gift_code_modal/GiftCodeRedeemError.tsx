@@ -1,16 +1,16 @@
-// === Module 11610: GiftCodeRedeemError ===
+// === Module 11677: GiftCodeRedeemError ===
 
-// Module 11610 (GiftCodeRedeemError)
+// Module 11677 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Link from "Link" /* 1505 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import _modDef11611 from "module_11611" /* 11611 */;
-import _modDef11612 from "module_11612" /* 11612 */;
+import util from "util" /* 1113 */;
+import Link from "Link" /* 1506 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import _modDef11678 from "module_11678" /* 11678 */;
+import _modDef11679 from "module_11679" /* 11679 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1, justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, body: { flex: 1, alignItems: "center", justifyContent: "center", paddingTop: 28, paddingBottom: 12, paddingHorizontal: 32 }, header: { marginTop: 32, textAlign: "center" }, message: { marginTop: 8, textAlign: "center" }, footer: { paddingHorizontal: 24 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -30,9 +30,9 @@ export default function GiftCodeRedeemError(children) {
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { contentContainerStyle: tmp.body, alwaysBounceVertical: false, children: null };
   if (theme.dark) {
-    let tmp8Result = _modDef11611;
+    let tmp8Result = _modDef11678;
   } else {
-    tmp8Result = _modDef11612;
+    tmp8Result = _modDef11679;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: null };

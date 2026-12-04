@@ -1,21 +1,21 @@
-// === Module 20099: VoicePanelDismissableContent ===
+// === Module 20168: VoicePanelDismissableContent ===
 
-// Module 20099 (VoicePanelDismissableContent)
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11227 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
+// Module 20168 (VoicePanelDismissableContent)
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11294 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 
 const require = globalThis.__r;
 
 require = fn;
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequireImpl(20100, dependencyMap.paths);
+  return asyncRequireImpl(20169, dependencyMap.paths);
 }
-const VoicePanelModes = fn(11428).VoicePanelModes;
-const isActivityParticipant = fn(5362).isActivityParticipant;
+const VoicePanelModes = fn(11495).VoicePanelModes;
+const isActivityParticipant = fn(5426).isActivityParticipant;
 const jsx = fn(21).jsx;
 let closure_10 = { code: "(function VoicePanelDismissableContentTsx1(){let[mode,VoicePanelModes,focused]=this.__closure;var _focused$get;return mode.get()===VoicePanelModes.PANEL?(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id:undefined;})" };
 let closure_11 = { code: "(function VoicePanelDismissableContentTsx2(manualId,previousManualId){let[scheduleOnRN,handleFocusChange]=this.__closure;if(manualId!==previousManualId){scheduleOnRN(handleFocusChange,manualId);}})" };
@@ -60,7 +60,7 @@ export default noop.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx1.__closure = items2;
   VoicePanelDismissableContentTsx1.__workletHash = 2390811461540;
   VoicePanelDismissableContentTsx1.__initData = tmp7;
-  const items3 = [closure_11, require("module_1710").scheduleOnRN, callback];
+  const items3 = [closure_11, require("module_1711").scheduleOnRN, callback];
   _require = undefined;
   importDefault = undefined;
   [tmp11, tmp12, tmp13] = items3;
@@ -78,9 +78,9 @@ export default noop.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx2.__closure = items4;
   VoicePanelDismissableContentTsx2.__workletHash = 15261631446843;
   VoicePanelDismissableContentTsx2.__initData = tmp11;
-  const animatedReaction = require("module_1657").useAnimatedReaction(VoicePanelDismissableContentTsx1, VoicePanelDismissableContentTsx2);
+  const animatedReaction = require("module_1658").useAnimatedReaction(VoicePanelDismissableContentTsx1, VoicePanelDismissableContentTsx2);
   if (tmp4[0]) {
-    const items5 = [tmp6(4987).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
+    const items5 = [tmp6(5051).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
     let items6 = items5;
   } else {
     items6 = [];

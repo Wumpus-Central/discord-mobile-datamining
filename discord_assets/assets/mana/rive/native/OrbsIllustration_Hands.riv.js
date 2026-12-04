@@ -1,6 +1,6 @@
-// === Module 5310: ? ===
+// === Module 5374: ? ===
 
-// Module 5310
+// Module 5374
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/OrbsIllustration_Hands.riv.js");

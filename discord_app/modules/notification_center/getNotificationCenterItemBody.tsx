@@ -1,18 +1,18 @@
-// === Module 18836: getNotificationCenterItemBody ===
+// === Module 18904: getNotificationCenterItemBody ===
 
-// Module 18836 (getNotificationCenterItemBody)
+// Module 18904 (getNotificationCenterItemBody)
 import _modDef38 from "module_38" /* 38 */;
-import util from "util" /* 1112 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 8983 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5782 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9046 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const isGuildEventEnded = fn(5782).isGuildEventEnded;
+const isGuildEventEnded = fn(5846).isGuildEventEnded;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_8, RelationshipTypes: closure_9 } = Constants);
 const size = fn(2);
@@ -106,7 +106,7 @@ export default function getNotificationCenterItemBody(arg0) {
     if (guildScheduledEvent != null) {
       guild_id = guildScheduledEvent.guild_id;
     }
-    guild = GuildStore.getGuild(guild_id);
+    const guild = GuildStore.getGuild(guild_id);
     let name4;
     if (guild != null) {
       name4 = guild.name;

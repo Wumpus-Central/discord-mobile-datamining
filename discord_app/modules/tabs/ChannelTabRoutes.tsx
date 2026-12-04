@@ -1,13 +1,13 @@
-// === Module 13603: ChannelTabRoutes ===
+// === Module 13669: ChannelTabRoutes ===
 
-// Module 13603 (ChannelTabRoutes)
-import _mod1099 from "module_1099" /* 1099 */;
-import util from "util" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import matchPathCompat from "matchPathCompat" /* 5192 */;
-import RouteUtils from "RouteUtils" /* 5205 */;
+// Module 13669 (ChannelTabRoutes)
+import _mod1100 from "module_1100" /* 1100 */;
+import util from "util" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import matchPathCompat from "matchPathCompat" /* 5256 */;
+import RouteUtils from "RouteUtils" /* 5269 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {
@@ -47,7 +47,7 @@ function getRouteTabForLocation(location) {
       const _HermesInternal = HermesInternal;
       obj7.routePath = "" + pathname + search + str;
       const intl = util.intl;
-      obj7.routeLabel = intl.string(_modDef4356.uk6jhJ);
+      obj7.routeLabel = intl.string(_modDef4370.uk6jhJ);
       tmp5 = obj7;
     }
     obj = matchPathCompat;
@@ -90,7 +90,7 @@ export function getFriendsTabLocation() {
 }
 export { getRouteTabForLocation };
 export function getTabLocationForPath(path) {
-  const parsePathResult = _mod1099.parsePath(path);
+  const parsePathResult = _mod1100.parsePath(path);
   const pathname = parsePathResult.pathname;
   const tmp4 = getRouteTabForLocation({ pathname, search: parsePathResult.search, hash: parsePathResult.hash });
   if (null != tmp4) {

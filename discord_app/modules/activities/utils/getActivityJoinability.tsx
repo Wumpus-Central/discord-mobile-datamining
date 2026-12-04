@@ -1,17 +1,17 @@
-// === Module 15517: getActivityJoinability ===
+// === Module 15587: getActivityJoinability ===
 
-// Module 15517 (getActivityJoinability)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
-import hasFlagDefault from "hasFlag" /* 9262 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 9850 */;
-import getPartySize from "getPartySize" /* 11982 */;
-import isPartyFull from "isPartyFull" /* 11984 */;
-import getIsInParty from "getIsInParty" /* 11985 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 11989 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11990 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14049 */;
-import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 14669 */;
+// Module 15587 (getActivityJoinability)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import hasFlagDefault from "hasFlag" /* 9325 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 9913 */;
+import getPartySize from "getPartySize" /* 12049 */;
+import isPartyFull from "isPartyFull" /* 12051 */;
+import getIsInParty from "getIsInParty" /* 12052 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12056 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12057 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14114 */;
+import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 14736 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -118,7 +118,7 @@ export default function getActivityJoinability(arg0) {
                 const type = channel1.type;
                 if (constants2.DM !== type) {
                   if (constants2.GROUP_DM !== type) {
-                    guild = GuildStore.getGuild(channel1.getGuildId());
+                    const guild = GuildStore.getGuild(channel1.getGuildId());
                     if (null != guild) {
                       const features = guild.features;
                       if (!features.has(constants3.COMMUNITY)) {

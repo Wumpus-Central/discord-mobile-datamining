@@ -1,7 +1,7 @@
-// === Module 7696: validateScope ===
+// === Module 7761: validateScope ===
 
-// Module 7696 (validateScope)
-import Constants from "Constants" /* 5830 */;
+// Module 7761 (validateScope)
+import Constants from "Constants" /* 5894 */;
 import size from "module_2" /* 2 */;
 
 const RPC_SCOPE_CONFIG = Constants.RPC_SCOPE_CONFIG;

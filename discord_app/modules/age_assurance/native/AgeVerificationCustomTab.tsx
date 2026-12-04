@@ -1,9 +1,9 @@
-// === Module 7964: AgeVerificationCustomTab ===
+// === Module 8029: AgeVerificationCustomTab ===
 
-// Module 7964 (AgeVerificationCustomTab)
+// Module 8029 (AgeVerificationCustomTab)
 import LoggerDefault from "Logger" /* 3 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import NativeBrowserManagerModuleDefault from "NativeBrowserManagerModule" /* 5891 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import NativeBrowserManagerModuleDefault from "NativeBrowserManagerModule" /* 5955 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

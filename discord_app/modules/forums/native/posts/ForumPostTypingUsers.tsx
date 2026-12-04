@@ -1,9 +1,9 @@
-// === Module 12206: ForumPostTypingUsers ===
+// === Module 12273: ForumPostTypingUsers ===
 
-// Module 12206 (ForumPostTypingUsers)
+// Module 12273 (ForumPostTypingUsers)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import _modDef1657 from "module_1657" /* 1657 */;
+import native from "native" /* 1188 */;
+import _modDef1658 from "module_1658" /* 1658 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { display: "flex", flexDirection: "row", alignItems: "center", flex: 1 }, lastTypingUser: { marginEnd: 0 }, typingUser: { marginEnd: -8, borderWidth: 2, borderRadius: nativeDefault.radii.round }, dots: null, typingText: null, borderColor: null, borderColorPressed: null };
 let obj3 = { marginEnd: -8, borderWidth: 2, borderRadius: nativeDefault.radii.round };
 obj2.dots = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingVertical: nativeDefault.space.PX_4, paddingLeft: 4, borderRadius: nativeDefault.radii.lg, marginStart: -8, borderWidth: 4, marginEnd: 8, marginTop: -1, marginBottom: -1 };
@@ -58,7 +58,7 @@ export default function ForumPostTypingUsers(hasUnreads) {
   ForumPostTypingUsersTsx1.__closure = items1;
   ForumPostTypingUsersTsx1.__workletHash = 15202435957297;
   ForumPostTypingUsersTsx1.__initData = tmp8;
-  animatedStyle = require("module_1657").useAnimatedStyle(ForumPostTypingUsersTsx1);
+  animatedStyle = require("module_1658").useAnimatedStyle(ForumPostTypingUsersTsx1);
   let str = "text-muted";
   if (hasUnreads.hasUnreads) {
     str = "text-default";
@@ -78,7 +78,7 @@ export default function ForumPostTypingUsers(hasUnreads) {
               }
               const obj = { style: items, children: React4(native.Avatar, { source: getAvatarSource.getAvatarSource(guildId), size: native.AvatarSizes.SIZE_16 }) };
               items[2] = lastTypingUser;
-              return React4(_modDef1657.View, obj, getAvatarSource.id);
+              return React4(_modDef1658.View, obj, getAvatarSource.id);
             }),
   ,
 

@@ -1,20 +1,20 @@
-// === Module 3001: ? ===
+// === Module 3002: ? ===
 
-// Module 3001
-import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import _mod3002 from "module_3002" /* 3002 */;
-import module_1152_mod from "module_1152" /* 1152 */;
+// Module 3002
+import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
+import _mod3003 from "module_3003" /* 3003 */;
+import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader({
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod3002);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod3003);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgeTier.messages.js");
 
 export default messagesProxy;

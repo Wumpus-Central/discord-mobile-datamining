@@ -1,19 +1,19 @@
-// === Module 13511: AcceptInviteContainer ===
+// === Module 13577: AcceptInviteContainer ===
 
-// Module 13511 (AcceptInviteContainer)
+// Module 13577 (AcceptInviteContainer)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import InviteStore from "InviteStore" /* 5770 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import InviteStore from "InviteStore" /* 5834 */;
 
 require = fn;
 const ThemeTypes = fn(1071).ThemeTypes;
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { flex: { flex: 1 }, paddingContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -33,7 +33,7 @@ export default function AcceptInviteContainer(code) {
   items = [InviteStore, stateFromStoresObject, callback];
   stateFromStoresObject = code(inviteInstanceId[11]).useStateFromStoresObject(items, () => {
     const invite = InviteStore.getInvite(code);
-    guild = undefined;
+    let guild;
     const inviteError = InviteStore.getInviteError(code);
     if (invite != null) {
       guild = invite.guild;
@@ -254,7 +254,7 @@ export default function AcceptInviteContainer(code) {
                               return obj6;
                             }
                           } else {
-                            guild = closure_0.guild;
+                            const guild = closure_0.guild;
                             if (guild != null) {
                               const id = guild.id;
                             }

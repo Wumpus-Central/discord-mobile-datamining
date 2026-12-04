@@ -1,9 +1,9 @@
-// === Module 7935: GuildTemplateTooltipActionCreators ===
+// === Module 8000: GuildTemplateTooltipActionCreators ===
 
-// Module 7935 (GuildTemplateTooltipActionCreators)
+// Module 8000 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

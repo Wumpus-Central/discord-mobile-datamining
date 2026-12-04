@@ -1,7 +1,7 @@
-// === Module 9058: Button/HeaderButton ===
+// === Module 9121: Button/HeaderButton ===
 
-// Module 9058 (Button/HeaderButton)
-import BaseTextButton from "BaseTextButton" /* 5687 */;
+// Module 9121 (Button/HeaderButton)
+import BaseTextButton from "BaseTextButton" /* 5751 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,11 +19,11 @@ class HeaderButton {
 }
 const jsx = fn(21).jsx;
 const React3 = "heading-sm/semibold";
-const diff = fn(5691).SMALL_BUTTON_HEIGHT - 2 * fn(5691).BUTTON_BORDER_WIDTH;
-const diff1 = diff - fn(5672).TextStyleSheet["heading-sm/semibold"].lineHeight;
-const createStyles = fn(5154);
+const diff = fn(5755).SMALL_BUTTON_HEIGHT - 2 * fn(5755).BUTTON_BORDER_WIDTH;
+const diff1 = diff - fn(5736).TextStyleSheet["heading-sm/semibold"].lineHeight;
+const createStyles = fn(5218);
 const React4 = createStyles.createStyles({ pill: { paddingVertical: diff1 / 2 } });
-HeaderButton.Icon = fn(5687).BaseTextButton.Icon;
+HeaderButton.Icon = fn(5751).BaseTextButton.Icon;
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/Button/native/HeaderButton.native.tsx");
 

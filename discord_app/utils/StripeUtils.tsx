@@ -1,11 +1,11 @@
-// === Module 5916: StripeUtils ===
+// === Module 5980: StripeUtils ===
 
-// Module 5916 (StripeUtils)
+// Module 5980 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
 
 require = fn;
 function getStripe(payment_gateway_merchant_account_id) {
@@ -13,7 +13,7 @@ function getStripe(payment_gateway_merchant_account_id) {
     let tmp = null;
     if (null != payment_gateway_merchant_account_id) {
       let tmp4;
-      const KEYS_BY_MERCHANT_ACCOUNT_ID = closure_0(5917).StripePaymentSettings.KEYS_BY_MERCHANT_ACCOUNT_ID;
+      const KEYS_BY_MERCHANT_ACCOUNT_ID = closure_0(5981).StripePaymentSettings.KEYS_BY_MERCHANT_ACCOUNT_ID;
       if (KEYS_BY_MERCHANT_ACCOUNT_ID != null) {
         tmp4 = KEYS_BY_MERCHANT_ACCOUNT_ID[payment_gateway_merchant_account_id];
       }
@@ -30,8 +30,8 @@ function getStripe(payment_gateway_merchant_account_id) {
               const _window = window;
               obj3.build_environment = window.GLOBAL_ENV.PROJECT_ENV;
               obj2.tags = obj3;
-              closure_1(1243).captureMessage("Stripe publishable key missing for merchant account", obj2, "warning");
-              const obj = closure_1(1243);
+              closure_1(1244).captureMessage("Stripe publishable key missing for merchant account", obj2, "warning");
+              const obj = closure_1(1244);
             } catch (err) {
             }
           }
@@ -52,7 +52,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   if (null != value) {
     return value;
   } else {
-    closure_1 = require("module_5918").loadStripe(tmp);
+    closure_1 = require("module_5982").loadStripe(tmp);
     const tmp6 = (async () => {
       if (c5 === 2) {
         c5 = 3;

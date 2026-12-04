@@ -1,7 +1,7 @@
-// === Module 17147: HappeningNowConstants ===
+// === Module 17210: HappeningNowConstants ===
 
-// Module 17147 (HappeningNowConstants)
-import native from "native" /* 1187 */;
+// Module 17210 (HappeningNowConstants)
+import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowConstants.tsx");

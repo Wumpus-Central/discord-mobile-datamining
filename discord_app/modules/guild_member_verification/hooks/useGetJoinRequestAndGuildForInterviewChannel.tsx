@@ -1,14 +1,14 @@
-// === Module 13392: useGetJoinRequestAndGuildForInterviewChannel ===
+// === Module 13458: useGetJoinRequestAndGuildForInterviewChannel ===
 
-// Module 13392 (useGetJoinRequestAndGuildForInterviewChannel)
+// Module 13458 (useGetJoinRequestAndGuildForInterviewChannel)
 import initialize from "initialize" /* 504 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6561 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6625 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 5973 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5188 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6037 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ export default function useGetJoinRequestAndGuildForInterviewChannel(id) {
     if (null == request) {
       return { joinRequest: null, isModmin: false, guild: null };
     } else {
-      guild = GuildStore.getGuild(request.guildId);
+      let guild = GuildStore.getGuild(request.guildId);
       if (guild == null) {
         guild = UserGuildJoinRequestStore.getJoinRequestGuild(request.guildId);
       }

@@ -1,13 +1,13 @@
-// === Module 17920: RegisterUsernameInput ===
+// === Module 17983: RegisterUsernameInput ===
 
-// Module 17920 (RegisterUsernameInput)
+// Module 17983 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6876 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15245 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16435 */;
+import util from "util" /* 1113 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15315 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16502 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -67,21 +67,21 @@ function UsernameStatusMessage(arg0) {
   return tmp6;
 }
 let closure_3 = ["username"];
-const RegistrationUIStore = fn(17895);
+const RegistrationUIStore = fn(17958);
 ({ setRegistrationErrors: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_12 = createStyles.createStyles({ status: { width: "90%" }, inputHint: { width: "100%" } });
 let obj2 = { entering: null, exiting: null };
-const FadeIn = fn(1657).FadeIn;
+const FadeIn = fn(1658).FadeIn;
 obj2.entering = FadeIn.duration(300);
-const FadeOut = fn(1657).FadeOut;
+const FadeOut = fn(1658).FadeOut;
 obj2.exiting = FadeOut.duration(300);
 let obj3 = { layout: null };
-const LinearTransition = fn(1657).LinearTransition;
-const Easing = fn(1657).Easing;
-obj3.layout = LinearTransition.easing(Easing.inOut(fn(1657).Easing.quad)).duration(300);
+const LinearTransition = fn(1658).LinearTransition;
+const Easing = fn(1658).Easing;
+obj3.layout = LinearTransition.easing(Easing.inOut(fn(1658).Easing.quad)).duration(300);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterUsernameInput.tsx");
 
@@ -119,14 +119,14 @@ export function RegisterUsernameInput(setUsername) {
     closure_1(false);
   }, items2);
   obj3 = { ref, label: null, accessibilityHint: null, onChange: null, autoCorrect: false, secureTextEntry: null, keyboardType: null, value: null, onSubmitEditing: null, returnKeyType: "next", autoComplete: "username", textContentType: "username", autoCapitalize: "none", onFocus: null, onBlur: null, clearable: true, status: null, submitBehavior: null };
-  const intl = setUsername(1112).intl;
-  obj3.label = intl.string(setUsername(1112).t.IEpCBQ);
-  const intl2 = setUsername(1112).intl;
-  obj3.accessibilityHint = intl2.string(setUsername(1112).t["47dcUZ"]);
+  const intl = setUsername(1113).intl;
+  obj3.label = intl.string(setUsername(1113).t.IEpCBQ);
+  const intl2 = setUsername(1113).intl;
+  obj3.accessibilityHint = intl2.string(setUsername(1113).t["47dcUZ"]);
   obj3.onChange = callback;
   const tmp14 = setUsername;
-  obj3.secureTextEntry = setUsername(1380).isAndroid();
-  const obj4 = setUsername(1380);
+  obj3.secureTextEntry = setUsername(1381).isAndroid();
+  const obj4 = setUsername(1381);
   let str = "default";
   if (obj5.isAndroid()) {
     str = "visible-password";
@@ -141,13 +141,13 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   let str2;
-  if (type === tmp14(16435).NameValidationState.ERROR) {
+  if (type === tmp14(16502).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: null };
   obj3.status = str2;
   obj3.submitBehavior = submitBehavior;
-  const items3 = [closure_9(setUsername(6872).TextInput, obj3), closure_9(UsernameStatusMessage, { usernameStatus, isUsernameFocused: tmp5[0] })];
+  const items3 = [closure_9(setUsername(6937).TextInput, obj3), closure_9(UsernameStatusMessage, { usernameStatus, isUsernameFocused: tmp5[0] })];
   obj6.children = items3;
   return closure_10(closure_11, obj6);
 }

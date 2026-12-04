@@ -1,8 +1,8 @@
-// === Module 8893: selectDiscoverSnapshot ===
+// === Module 8958: selectDiscoverSnapshot ===
 
-// Module 8893 (selectDiscoverSnapshot)
-import ICYMITypes from "ICYMITypes" /* 8879 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 8894 */;
+// Module 8958 (selectDiscoverSnapshot)
+import ICYMITypes from "ICYMITypes" /* 8942 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 8951 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -26,16 +26,19 @@ export function selectDiscoverSnapshot(items, fn) {
       let parseWaterwheelsCardResult = tmp9Result.parseWaterwheelsCard(item);
       let tmp13 = parseWaterwheelsCardResult;
       if (parseWaterwheelsCardResult.ok) {
-        if (!set.has(tmp13.card.id)) {
-          let addResult = set.add(tmp13.card.id);
-          let obj = {};
-          let merged = Object.assign(tmp7);
-          obj.brokerPosition = tmp6;
-          obj.card = tmp13.card;
-          let tmp21 = obj;
-          let arr = items.push(obj);
-          if (fn != null) {
-            let tmp25 = fn(tmp7, tmp21);
+        let tmp9Result2 = parseWaterwheelsCard;
+        if (tmp9Result2.isSupportedDiscoverCard(tmp13.card)) {
+          if (!set.has(tmp13.card.id)) {
+            let addResult = set.add(tmp13.card.id);
+            let obj = {};
+            let merged = Object.assign(tmp7);
+            obj.brokerPosition = tmp6;
+            obj.card = tmp13.card;
+            let tmp22 = obj;
+            let arr = items.push(obj);
+            if (fn != null) {
+              let tmp26 = fn(tmp7, tmp22);
+            }
           }
         }
       }

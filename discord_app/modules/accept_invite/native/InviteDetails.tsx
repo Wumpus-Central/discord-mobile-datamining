@@ -1,22 +1,22 @@
-// === Module 13515: InviteDetails ===
+// === Module 13581: InviteDetails ===
 
-// Module 13515 (InviteDetails)
+// Module 13581 (InviteDetails)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5781 */;
-import GuildBadgeDefault from "GuildBadge" /* 6615 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13421 */;
-import InviteRolesListDefault from "InviteRolesList" /* 13517 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5845 */;
+import GuildBadgeDefault from "GuildBadge" /* 6679 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13487 */;
+import InviteRolesListDefault from "InviteRolesList" /* 13583 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13141 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import UserStore from "UserStore" /* 1388 */;
+import MultiAccountStore from "MultiAccountStore" /* 13208 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function shouldShowInviter(invite, isGuildMember) {
@@ -94,7 +94,7 @@ function InviteHeader(invite) {
     }
     let name = name1;
   } else {
-    guild = invite.guild;
+    const guild = invite.guild;
     if (guild != null) {
       name = guild.name;
     }
@@ -138,33 +138,33 @@ function InviteJoinContext(invite) {
     }
     obj = InviteTypeUtils;
   }, items);
-  const intl = invite(1112).intl;
-  const stringResult = intl.string(invite(1112).t["3rE1P8"]);
+  const intl = invite(1113).intl;
+  const stringResult = intl.string(invite(1113).t["3rE1P8"]);
   if (obj.isFriendInvite(invite)) {
-    const intl7 = tmp3(1112).intl;
-    let obj2 = { username: isGuildMember(5210).getFormattedName(invite.inviter) };
-    let formatResult = intl7.format(tmp3(1112).t.Quj7HX, obj2);
-    const obj11 = isGuildMember(5210);
+    const intl7 = tmp3(1113).intl;
+    let obj2 = { username: isGuildMember(5274).getFormattedName(invite.inviter) };
+    let formatResult = intl7.format(tmp3(1113).t.Quj7HX, obj2);
+    const obj11 = isGuildMember(5274);
   } else {
     if (tmp3Result.isGroupDMInvite(invite)) {
       if (null != invite.channel) {
         if (null != invite.inviter) {
-          const intl6 = tmp3(1112).intl;
-          let obj3 = { username: isGuildMember(5210).getFormattedName(invite.inviter) };
-          let formatResult1 = intl6.format(tmp3(1112).t.Lu4h18, obj3);
-          const obj9 = isGuildMember(5210);
+          const intl6 = tmp3(1113).intl;
+          let obj3 = { username: isGuildMember(5274).getFormattedName(invite.inviter) };
+          let formatResult1 = intl6.format(tmp3(1113).t.Lu4h18, obj3);
+          const obj9 = isGuildMember(5274);
         }
         formatResult = formatResult1;
       }
-      const intl5 = tmp3(1112).intl;
-      formatResult1 = intl5.string(tmp3(1112).t.OsdY8B);
+      const intl5 = tmp3(1113).intl;
+      formatResult1 = intl5.string(tmp3(1113).t.OsdY8B);
     } else {
       if (tmp3Result3.isStreamInvite(invite)) {
         if (null != invite.target_user) {
-          const intl4 = tmp3(1112).intl;
-          const obj4 = { username: isGuildMember(5210).getFormattedName(invite.target_user) };
-          formatResult = intl4.formatToPlainString(tmp3(1112).t.x2L32Q, obj4);
-          const obj7 = isGuildMember(5210);
+          const intl4 = tmp3(1113).intl;
+          const obj4 = { username: isGuildMember(5274).getFormattedName(invite.target_user) };
+          formatResult = intl4.formatToPlainString(tmp3(1113).t.x2L32Q, obj4);
+          const obj7 = isGuildMember(5274);
         }
       }
       let tmp7 = isGuildMember;
@@ -172,9 +172,9 @@ function InviteJoinContext(invite) {
         tmp7 = invite.state !== constants2.ACCEPTED;
       }
       if (tmp7) {
-        const intl3 = tmp3(1112).intl;
+        const intl3 = tmp3(1113).intl;
         const string = intl3.string;
-        const t = tmp3(1112).t;
+        const t = tmp3(1113).t;
         if (invite.isRegistration) {
           let stringResult1 = string(t.jpwYbt);
         } else {
@@ -188,15 +188,15 @@ function InviteJoinContext(invite) {
         }
         formatResult = stringResult;
         if (tmp10) {
-          const intl2 = tmp3(1112).intl;
-          const obj6 = { username: isGuildMember(5210).getFormattedName(invite.inviter) };
-          formatResult = intl2.format(tmp3(1112).t.spU2mI, obj6);
-          const obj5 = isGuildMember(5210);
+          const intl2 = tmp3(1113).intl;
+          const obj6 = { username: isGuildMember(5274).getFormattedName(invite.inviter) };
+          formatResult = intl2.format(tmp3(1113).t.spU2mI, obj6);
+          const obj5 = isGuildMember(5274);
         }
       }
-      tmp3Result3 = tmp3(5781);
+      tmp3Result3 = tmp3(5845);
     }
-    tmp3Result = tmp3(5781);
+    tmp3Result = tmp3(5845);
   }
   const obj8 = { style: tmp.inviteJoinContainer, children: null };
   let tmp22 = null;
@@ -205,12 +205,12 @@ function InviteJoinContext(invite) {
     if (!tmp3Result4.isFriendInvite(invite)) {
       const obj10 = { style: tmp.inviterIconWrapper, children: null };
       const obj12 = { source: memo, style: tmp.inviterIcon };
-      obj10.children = closure_12(isGuildMember(5866), obj12);
+      obj10.children = closure_12(isGuildMember(5930), obj12);
       tmp22 = closure_12(View, obj10);
     }
-    tmp3Result4 = tmp3(5781);
+    tmp3Result4 = tmp3(5845);
   }
-  const items1 = [tmp22, closure_12(invite(5672).Text, { style: tmp.inviteJoinText, variant: "body-sm/normal", color: "text-default", children: formatResult })];
+  const items1 = [tmp22, closure_12(invite(5736).Text, { style: tmp.inviteJoinText, variant: "body-sm/normal", color: "text-default", children: formatResult })];
   obj8.children = items1;
   return closure_13(View, obj8);
 }
@@ -237,7 +237,7 @@ function InviteMemberCounts(invite) {
     if (!shouldShowInviter(invite, invite.isGuildMember)) {
       let id;
       if (invite != null) {
-        guild = invite.guild;
+        const guild = invite.guild;
         if (guild != null) {
           id = guild.id;
         }
@@ -283,10 +283,10 @@ function InviteMemberCounts(invite) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, InviteStates: closure_10 } = Constants);
-let closure_11 = fn(13516).INVITE_ROUTING_HUB_GUILD_ID;
+let closure_11 = fn(13582).INVITE_ROUTING_HUB_GUILD_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { avatar: null, avatarContainer: null, inviteJoinContainer: null, inviteJoinText: null, inviterIconWrapper: null, inviterIcon: null, guildNameContainer: null, guildNameText: null, featureIcon: null, memberInfo: null, rolesList: null, dotOnline: null, dotOffline: null, embedDetailsCard: null };
 let size = { height: 64, width: 64, margin: 0, borderRadius: nativeDefault.radii.lg };
 obj2.avatar = size;
@@ -300,14 +300,14 @@ obj2.inviterIcon = size2;
 obj2.guildNameContainer = { flexDirection: "row", alignItems: "center", marginBottom: 8 };
 obj2.guildNameText = { textAlign: "center" };
 let obj3 = { borderRadius: nativeDefault.radii.none, marginRight: 8 };
-obj2.featureIcon = { flexGrow: 0, marginRight: 8, opacity: fn(6011).DARK_1_LIGHT_04 };
+obj2.featureIcon = { flexGrow: 0, marginRight: 8, opacity: fn(6075).DARK_1_LIGHT_04 };
 obj2.memberInfo = { flexDirection: "row", alignItems: "center", marginBottom: 8 };
 obj2.rolesList = { marginTop: 8, marginBottom: 8, alignItems: "center" };
 const size3 = { width: 8, height: 8, borderRadius: nativeDefault.radii.sm, marginRight: 4, backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360 };
 obj2.dotOnline = size3;
 const size4 = { width: 8, height: 8, borderRadius: nativeDefault.radii.sm, marginRight: 4, marginLeft: 16, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_400 };
 obj2.dotOffline = size4;
-let obj4 = { flexGrow: 0, marginRight: 8, opacity: fn(6011).DARK_1_LIGHT_04 };
+let obj4 = { flexGrow: 0, marginRight: 8, opacity: fn(6075).DARK_1_LIGHT_04 };
 obj2.embedDetailsCard = { width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: 16, borderRadius: nativeDefault.radii.sm, marginTop: 16, marginBottom: 8 };
 let closure_15 = createStyles.createStyles(obj2);
 const constants3 = { ACCEPT: 0, [0]: "ACCEPT", DECLINE: 1, [1]: "DECLINE" };
@@ -342,11 +342,11 @@ export default function InviteDetails(invite) {
   if (tmp8Result) {
     const obj9 = { style: tmp.embedDetailsCard, children: null };
     const obj10 = { event: guild_scheduled_event };
-    const items3 = [closure_12(tmp4(9151).GuildEventCardHeader, obj10), , ];
+    const items3 = [closure_12(tmp4(9214).GuildEventCardHeader, obj10), , ];
     const obj11 = { event: guild_scheduled_event };
-    items3[1] = closure_12(tmp4(9151).GuildEventCardMetaInfo, obj11);
+    items3[1] = closure_12(tmp4(9214).GuildEventCardMetaInfo, obj11);
     const obj12 = { event: guild_scheduled_event };
-    items3[2] = closure_12(tmp4(9151).GuildEventCardGuildInfo, obj12);
+    items3[2] = closure_12(tmp4(9214).GuildEventCardGuildInfo, obj12);
     obj9.children = items3;
     tmp8Result = closure_13(View, obj9);
   }
@@ -362,10 +362,10 @@ export default function InviteDetails(invite) {
   let tmp10Result;
   if (null != userAvatarSource) {
     const obj13 = { source: userAvatarSource, variant: "entity" };
-    tmp10Result = closure_12(tmp4(5686).Button.Icon, obj13);
+    tmp10Result = closure_12(tmp4(5750).Button.Icon, obj13);
   }
   if (null != stateFromStores) {
-    const intl = tmp4(1112).intl;
+    const intl = tmp4(1113).intl;
     const obj14 = {
       usernameHook() {
           let str = "";
@@ -376,12 +376,12 @@ export default function InviteDetails(invite) {
           return "" + stateFromStores.username + str;
         }
     };
-    const formatToPlainStringResult = intl.formatToPlainString(tmp4(1112).t["9sWQNT"], obj14);
+    const formatToPlainStringResult = intl.formatToPlainString(tmp4(1113).t["9sWQNT"], obj14);
   }
-  const intl2 = tmp4(1112).intl;
+  const intl2 = tmp4(1113).intl;
   if (isGuildMember) {
-    const intl3 = tmp4(1112).intl;
-    let stringResult = intl3.string(tmp4(1112).t.IRoQXr);
+    const intl3 = tmp4(1113).intl;
+    let stringResult = intl3.string(tmp4(1113).t.IRoQXr);
     let tmp24 = stringResult;
   } else {
     if (stateFromStores1) {
@@ -398,10 +398,10 @@ export default function InviteDetails(invite) {
     _undefined(constants.ACCEPT);
     importDefault();
   }
-  const items4 = [closure_12(invite(5686).Button, { icon: tmp10Result, variant: "primary", size: "lg", text: tmp24, accessibilityLabel: stringResult, onPress: handleAcceptInvitePress, loading: tmp3 === constants3.ACCEPT, disabled: tmp3 === constants3.ACCEPT }), ];
-  const intl4 = tmp4(1112).intl;
+  const items4 = [closure_12(invite(5750).Button, { icon: tmp10Result, variant: "primary", size: "lg", text: tmp24, accessibilityLabel: stringResult, onPress: handleAcceptInvitePress, loading: tmp3 === constants3.ACCEPT, disabled: tmp3 === constants3.ACCEPT }), ];
+  const intl4 = tmp4(1113).intl;
   const string = intl4.string;
-  const t = tmp4(1112).t;
+  const t = tmp4(1113).t;
   if (isGuildMember) {
     let stringResult1 = string(t.WAI6xu);
   } else {
@@ -409,14 +409,14 @@ export default function InviteDetails(invite) {
   }
   const obj16 = { children: null };
   const obj17 = { children: null };
-  items4[1] = closure_12(invite(5686).Button, {
+  items4[1] = closure_12(invite(5750).Button, {
     variant: "secondary",
     size: "lg",
     text: stringResult1,
     onPress: function handleCancelPress() {
       _undefined(constants.DECLINE);
       const obj2 = { invite_code: invite.code, guild_id: null };
-      guild = invite.guild;
+      const guild = invite.guild;
       let id;
       if (guild != null) {
         id = guild.id;
@@ -429,7 +429,7 @@ export default function InviteDetails(invite) {
     disabled: tmp3 === constants3.DECLINE
   });
   obj17.children = items4;
-  items2[6] = closure_13(invite(6000).ButtonGroup, obj17);
+  items2[6] = closure_13(invite(6064).ButtonGroup, obj17);
   obj16.children = items2;
   return closure_13(closure_14, obj16);
 };

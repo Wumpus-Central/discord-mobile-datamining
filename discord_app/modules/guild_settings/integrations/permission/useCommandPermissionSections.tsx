@@ -1,21 +1,21 @@
-// === Module 20638: useCommandPermissionSections ===
+// === Module 20710: useCommandPermissionSections ===
 
-// Module 20638 (useCommandPermissionSections)
+// Module 20710 (useCommandPermissionSections)
 import applyDefault from "apply" /* 12 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20631 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 20639 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20703 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 20711 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20628 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20700 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
-let closure_11 = fn(6633).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_11 = fn(6697).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx");
 
@@ -42,7 +42,7 @@ export default function useCommandPermissionSections(applicationId) {
   const items2 = [stateFromStores, onLockout, applicationId];
   const items3 = [guildId, stateFromStores, originalApplicationPermissions, originalCommandPermissions];
   const hasAccessToMutatePermissions = applicationId(editedTargetPermissions[8]).useStateFromStores(items2, () => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     const selfMember = GuildMemberStore.getSelfMember(guildId);
     let hasAccessResult = null != guild && null != selfMember;
     if (hasAccessResult) {
@@ -82,7 +82,7 @@ export default function useCommandPermissionSections(applicationId) {
     return items;
   }, items4), 2);
   callback = originalCommandPermissions.useCallback((arg0) => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let selfMember = GuildMemberStore.getSelfMember(guildId);
     let tmp3 = null;
     if (!(null != guild && tmp3 != selfMember)) {

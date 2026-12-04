@@ -1,17 +1,17 @@
-// === Module 11932: GameOrganizationIcon ===
+// === Module 11999: GameOrganizationIcon ===
 
-// Module 11932 (GameOrganizationIcon)
+// Module 11999 (GameOrganizationIcon)
 import nativeDefault from "native" /* 575 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2160 */;
-import FastImageDefault from "FastImage" /* 5866 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2161 */;
+import FastImageDefault from "FastImage" /* 5930 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-let obj = { guild: fn(11933).GuildFallbackAbstractUI, character: fn(11937).CharacterFallbackAbstractUI };
-const createStyles = fn(5154);
+let obj = { guild: fn(12000).GuildFallbackAbstractUI, character: fn(12004).CharacterFallbackAbstractUI };
+const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles((width, borderRadius) => {
   obj = { icon: null };
   const size = { width, height: width, borderRadius, overflow: "hidden" };

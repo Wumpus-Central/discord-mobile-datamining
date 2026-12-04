@@ -1,18 +1,18 @@
-// === Module 8350: ReactionActionCreators ===
+// === Module 8415: ReactionActionCreators ===
 
-// Module 8350 (ReactionActionCreators)
+// Module 8415 (ReactionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import util from "util" /* 1112 */;
-import EmojiUtils from "EmojiUtils" /* 5104 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8173 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8351 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import util from "util" /* 1113 */;
+import EmojiUtils from "EmojiUtils" /* 5168 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MessageStore from "MessageStore" /* 6076 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MessageStore from "MessageStore" /* 6140 */;
 
 require = fn;
 function checkReactionResponse(arg0, fn, isRetry) {
@@ -786,11 +786,11 @@ let closure_23 = async function _removeReaction(arg0) {
                   if (burst != null) {
                     burst = burst.burst;
                   }
-                  const AccessibilityAnnouncer = channelId(5161).AccessibilityAnnouncer;
-                  intl = channelId(1112).intl;
+                  const AccessibilityAnnouncer = channelId(5225).AccessibilityAnnouncer;
+                  intl = channelId(1113).intl;
                   if (!burst) {
                     const obj6 = { name: tmp2.name };
-                    AccessibilityAnnouncer.announce(intl.formatToPlainString(channelId(1112).t["tD9+b+"], obj6));
+                    AccessibilityAnnouncer.announce(intl.formatToPlainString(channelId(1113).t["tD9+b+"], obj6));
                   }
                 }
                 const obj7 = { name: tmp2.name };

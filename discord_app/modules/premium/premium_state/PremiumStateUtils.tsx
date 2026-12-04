@@ -1,6 +1,6 @@
-// === Module 1412: PremiumStateUtils ===
+// === Module 1413: PremiumStateUtils ===
 
-// Module 1412 (PremiumStateUtils)
+// Module 1413 (PremiumStateUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/premium_state/PremiumStateUtils.tsx");

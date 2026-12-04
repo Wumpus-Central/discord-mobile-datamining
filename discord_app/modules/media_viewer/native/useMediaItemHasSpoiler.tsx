@@ -1,9 +1,9 @@
-// === Module 8807: useMediaItemHasSpoiler ===
+// === Module 8870: useMediaItemHasSpoiler ===
 
-// Module 8807 (useMediaItemHasSpoiler)
-import MediaSourceUtil from "MediaSourceUtil" /* 8808 */;
+// Module 8870 (useMediaItemHasSpoiler)
+import MediaSourceUtil from "MediaSourceUtil" /* 8871 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = globalThis.__r;
 

@@ -1,18 +1,18 @@
-// === Module 8578: SearchableSelectActionComponentUtils ===
+// === Module 8643: SearchableSelectActionComponentUtils ===
 
-// Module 8578 (SearchableSelectActionComponentUtils)
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6012 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6088 */;
-import SnowflakeSelectDefaultValueTypes from "SnowflakeSelectDefaultValueTypes" /* 8579 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8571 */;
+// Module 8643 (SearchableSelectActionComponentUtils)
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6076 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6152 */;
+import SnowflakeSelectDefaultValueTypes from "SnowflakeSelectDefaultValueTypes" /* 8644 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8636 */;
 
 const require = globalThis.__r;
 
@@ -38,10 +38,10 @@ export function queryMentionables(type, query, channelId, arg3) {
     const tmp2 = type === require("Server").ComponentType.USER_SELECT || type === require("Server").ComponentType.MENTIONABLE_SELECT;
     const tmp3 = type === require("Server").ComponentType.ROLE_SELECT || type === require("Server").ComponentType.MENTIONABLE_SELECT;
     const obj3 = { query, channel, canMentionEveryone: false, canMentionHere: false, canMentionUsers: tmp2, canMentionRoles: tmp3, includeAllGuildUsers: true, includeNonMentionableRoles: true, checkRecentlyTalkedOnEmptyQuery: false, request: flag, limit: 15 };
-    let obj2 = channel(6012);
-    ({ users, roles } = channel(6012).queryMentionResults(obj3));
+    let obj2 = channel(6076);
+    ({ users, roles } = channel(6076).queryMentionResults(obj3));
     items = [];
-    const queryMentionResultsResult = channel(6012).queryMentionResults(obj3);
+    const queryMentionResultsResult = channel(6076).queryMentionResults(obj3);
     HermesBuiltin.arraySpread(roles.map((id) => ({ type: channelId(dependencyMap[10]).SelectOptionType.ROLE, value: id.id, label: id.name })), HermesBuiltin.arraySpread(users.map((user) => {
       let username = NicknameUtilsDefault.getNickname(channel.getGuildId(), closure_0, user.user);
       const obj2 = { type: InteractionComponentTypes.SelectOptionType.USER, value: user.user.id, label: null };
@@ -75,13 +75,13 @@ export function getInitialSnowflakeSelectOptions(selectActionComponent, containe
   const interactionComponentState = LocalInteractionComponentStateStore.getInteractionComponentState(containerId, selectActionComponent.id);
   const defaultValues = selectActionComponent.defaultValues;
   let channelTypes;
-  if (selectActionComponent.type === channelTypes(2121).ComponentType.CHANNEL_SELECT) {
+  if (selectActionComponent.type === channelTypes(2122).ComponentType.CHANNEL_SELECT) {
     channelTypes = selectActionComponent.channelTypes;
   }
   if (channelTypes === undefined) {
     channelTypes = [];
   }
-  guild = undefined;
+  let guild;
   if (null != defaultValues) {
     guild = GuildStore.getGuild(guildId);
     const mapped = defaultValues.map((type) => {
@@ -140,23 +140,23 @@ export function getInitialSnowflakeSelectOptions(selectActionComponent, containe
         }
       }
     });
-    let found = mapped.filter(tmp2(1256).isNotNullish);
+    let found = mapped.filter(tmp2(1257).isNotNullish);
   }
   let type;
   if (interactionComponentState != null) {
     type = interactionComponentState.type;
   }
-  if (type !== channelTypes(2121).ComponentType.USER_SELECT) {
+  if (type !== channelTypes(2122).ComponentType.USER_SELECT) {
     let type1;
     if (interactionComponentState != null) {
       type1 = interactionComponentState.type;
     }
-    if (type1 !== tmp2(2121).ComponentType.ROLE_SELECT) {
+    if (type1 !== tmp2(2122).ComponentType.ROLE_SELECT) {
       let type2;
       if (interactionComponentState != null) {
         type2 = interactionComponentState.type;
       }
-      if (type2 !== tmp2(2121).ComponentType.MENTIONABLE_SELECT) {
+      if (type2 !== tmp2(2122).ComponentType.MENTIONABLE_SELECT) {
         let type3;
         if (interactionComponentState != null) {
           type3 = interactionComponentState.type;
@@ -175,7 +175,7 @@ export function getSnowflakeSelectDefaultValues(defaultValues, guild_id) {
   if (arg2 === undefined) {
     items = [];
   }
-  guild = undefined;
+  let guild;
   if (null != defaultValues) {
     guild = GuildStore.getGuild(guild_id);
     const mapped = defaultValues.map((type) => {
@@ -234,6 +234,6 @@ export function getSnowflakeSelectDefaultValues(defaultValues, guild_id) {
         }
       }
     });
-    return mapped.filter(items(1256).isNotNullish);
+    return mapped.filter(items(1257).isNotNullish);
   }
 }

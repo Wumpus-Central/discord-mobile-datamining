@@ -1,25 +1,25 @@
-// === Module 20982: ParentalConsentConnectionScreen ===
+// === Module 21054: ParentalConsentConnectionScreen ===
 
-// Module 20982 (ParentalConsentConnectionScreen)
+// Module 21054 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import _modDef3256 from "module_3256" /* 3256 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16616 */;
+import util from "util" /* 1113 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import _modDef3270 from "module_3270" /* 3270 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16683 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8239 */;
-import UserStore from "UserStore" /* 1388 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_9 = fn(8240).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
+let closure_9 = fn(8305).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "https://support.discord.com/hc/articles/14155060633623";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { body: { marginTop: nativeDefault.space.PX_24 }, cardSection: { alignItems: "center" }, cardTitle: null };
 let obj3 = { marginTop: nativeDefault.space.PX_24 };
 obj2.cardTitle = { marginTop: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_24, textAlign: "center" };
@@ -191,10 +191,10 @@ export default function ParentalConsentConnectionScreen() {
     const obj2 = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: null, body: null };
     const obj = ActionSheetActionCreatorsDefault;
     const intl = util.intl;
-    obj2.title = intl.string(_modDef3256.dMMSA0);
+    obj2.title = intl.string(_modDef3270.dMMSA0);
     const intl2 = util.intl;
-    obj2.body = intl2.format(_modDef3256["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(16617, dependencyMap.paths), closure_9, obj2);
+    obj2.body = intl2.format(_modDef3270["6GaRTu"], { link });
+    obj.openLazy(asyncRequireImpl(16684, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = { title: null, subtitle: null, subtitleColor: "text-muted", submitting: null, footer: null, children: null };
   const tmp14Result = tmp14(noop.useState(false), 2);

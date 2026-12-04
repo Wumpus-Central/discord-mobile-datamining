@@ -1,7 +1,7 @@
-// === Module 11648: SocialLayerStorefrontMobileEmbedExperiment ===
+// === Module 11715: SocialLayerStorefrontMobileEmbedExperiment ===
 
-// Module 11648 (SocialLayerStorefrontMobileEmbedExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 11715 (SocialLayerStorefrontMobileEmbedExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-08-social-layer-storefront-mobile-embed", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,17 +1,17 @@
-// === Module 20843: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
+// === Module 20915: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
 
-// Module 20843 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 20915 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import BottomSheetModal from "BottomSheetModal" /* 6898 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20844 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import BottomSheetModal from "BottomSheetModal" /* 6963 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20916 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: 24 }, cancel: { alignSelf: "center" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

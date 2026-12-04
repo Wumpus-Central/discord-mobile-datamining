@@ -1,6 +1,6 @@
-// === Module 15050: OAuthConstants ===
+// === Module 15120: OAuthConstants ===
 
-// Module 15050 (OAuthConstants)
+// Module 15120 (OAuthConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/OAuthConstants.tsx");

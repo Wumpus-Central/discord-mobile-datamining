@@ -1,9 +1,9 @@
-// === Module 4975: errors/V6OrEarlierAPIError ===
+// === Module 5039: errors/V6OrEarlierAPIError ===
 
-// Module 4975 (errors/V6OrEarlierAPIError)
+// Module 5039 (errors/V6OrEarlierAPIError)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import util from "util" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 const Links = Constants.Links;

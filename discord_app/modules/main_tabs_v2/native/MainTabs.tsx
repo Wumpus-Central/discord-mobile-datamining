@@ -1,24 +1,24 @@
-// === Module 17957: MainTabs ===
+// === Module 18020: MainTabs ===
 
-// Module 17957 (MainTabs)
+// Module 18020 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5215 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5326 */;
-import useToken from "useToken" /* 5663 */;
-import useActiveTheme from "useActiveTheme" /* 8994 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10392 */;
-import useAppFrameDefault from "useAppFrame" /* 11723 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 17959 */;
-import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19633 */;
+import native from "native" /* 5279 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
+import useToken from "useToken" /* 5727 */;
+import useActiveTheme from "useActiveTheme" /* 9057 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10458 */;
+import useAppFrameDefault from "useAppFrame" /* 11790 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18022 */;
+import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19702 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const GUILD_LIST_WIDTH = fn(17958).GUILD_LIST_WIDTH;
+const GUILD_LIST_WIDTH = fn(18021).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles((paddingLeft, paddingRight, top, marginTop) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingLeft, paddingRight }, content: { flex: 1 }, edgeToEdgeContent: { marginTop: -marginTop, paddingTop: marginTop }, gradient: { top: marginTop }, gapCover: null, frameBorderClip: null, frameBorderOffset: null };
   const rect = { position: "absolute", top: 0, left: GUILD_LIST_WIDTH, right: -marginTop, height: nativeDefault.radii.md + marginTop, borderTopWidth: marginTop, borderRightWidth: marginTop, borderTopRightRadius: nativeDefault.radii.md + marginTop, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

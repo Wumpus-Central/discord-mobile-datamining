@@ -1,12 +1,12 @@
-// === Module 6612: ExpressionSourceRecord ===
+// === Module 6676: ExpressionSourceRecord ===
 
-// Module 6612 (ExpressionSourceRecord)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import SetUtils from "SetUtils" /* 5020 */;
+// Module 6676 (ExpressionSourceRecord)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import SetUtils from "SetUtils" /* 5084 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import Record from "Record" /* 1408 */;
+import Record from "Record" /* 1409 */;
 
 require = fn;
 function getEmojiSourceData() {
@@ -94,7 +94,7 @@ prototype["getIconSource"] = function getIconSource(size) {
   if (flag === undefined) {
     flag = false;
   }
-  return self(1415).getAnimatableSourceWithFallback(flag, (canAnimate) => AvatarUtilsDefault.getGuildIconSource({ id: self.id, size, icon: self.icon, canAnimate }));
+  return self(1416).getAnimatableSourceWithFallback(flag, (canAnimate) => AvatarUtilsDefault.getGuildIconSource({ id: self.id, size, icon: self.icon, canAnimate }));
 };
 prototype["hasFeature"] = function hasFeature(arg0) {
   const features = this.features;
@@ -110,7 +110,7 @@ ExpressionSourceGuildRecord["getGuildFromEmojiId"] = function getGuildFromEmojiI
     closure_0 = tmp2;
     await closure_1_7(closure_0);
     closure_128_0 = value;
-    guild = null;
+    let guild = null;
     if (null != closure_128_0) {
       let type;
       if (closure_128_0 != null) {

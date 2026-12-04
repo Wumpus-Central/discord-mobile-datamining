@@ -1,12 +1,12 @@
-// === Module 10860: useTopAndNewlyAddedEmojis ===
+// === Module 10926: useTopAndNewlyAddedEmojis ===
 
-// Module 10860 (useTopAndNewlyAddedEmojis)
-import EmojiStore from "EmojiStore" /* 6026 */;
+// Module 10926 (useTopAndNewlyAddedEmojis)
+import EmojiStore from "EmojiStore" /* 6090 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const EmojiIntention = fn(1391).EmojiIntention;
+const EmojiIntention = fn(1392).EmojiIntention;
 let closure_4 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/hooks/useTopAndNewlyAddedEmojis.tsx");

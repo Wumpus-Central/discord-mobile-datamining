@@ -1,6 +1,6 @@
-// === Module 18294: useInterestRowVisibility ===
+// === Module 18359: useInterestRowVisibility ===
 
-// Module 18294 (useInterestRowVisibility)
+// Module 18359 (useInterestRowVisibility)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -72,16 +72,13 @@ export default function useInterestRowVisibility(onRowSeen, arg1) {
     }
     callback();
   }, items1);
-  const obj = { onScroll: null, onScrollTo: null, onViewportLayout: null, onContentLayout: null, onRowLayout: null, setGridRevealed: null };
+  const obj = { onScroll: null, onViewportLayout: null, onContentLayout: null, onRowLayout: null, setGridRevealed: null };
   const items2 = [callback];
   const map = new Map();
   obj.onScroll = noop.useCallback((offset, height) => {
     closure_5.current = { offset, height };
     callback();
   }, items2);
-  obj.onScrollTo = noop.useCallback((offset) => {
-    ref2.current.offset = offset;
-  }, []);
   const items3 = [callback];
   obj.onViewportLayout = noop.useCallback((nativeEvent) => {
     ref2.current.height = nativeEvent.nativeEvent.layout.height;

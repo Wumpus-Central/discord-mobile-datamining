@@ -1,9 +1,9 @@
-// === Module 19050: conjureManagedCopyStatusText ===
+// === Module 19118: conjureManagedCopyStatusText ===
 
-// Module 19050 (conjureManagedCopyStatusText)
-import util from "util" /* 1112 */;
-import _modDef4356 from "module_4356" /* 4356 */;
-import DateUtils from "DateUtils" /* 4976 */;
+// Module 19118 (conjureManagedCopyStatusText)
+import util from "util" /* 1113 */;
+import _modDef4370 from "module_4370" /* 4370 */;
+import DateUtils from "DateUtils" /* 5040 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyStatusText.tsx");
@@ -12,11 +12,11 @@ export function conjureCopySourceLine(sourceName, updatesPaused) {
   sourceName = sourceName.sourceName;
   if (null == sourceName) {
     const intl2 = util.intl;
-    const tmp8 = _modDef4356;
+    const tmp8 = _modDef4370;
     intl2.string(updatesPaused ? tmp8["5wuDGB"] : tmp8.rxvuqx);
   } else {
     const intl = util.intl;
-    const tmp4 = _modDef4356;
+    const tmp4 = _modDef4370;
     const obj = { name: sourceName };
     return intl.formatToPlainString(updatesPaused ? tmp4.HHthpS : tmp4.qpGg7d, obj);
   }
@@ -24,7 +24,7 @@ export function conjureCopySourceLine(sourceName, updatesPaused) {
 export function conjureCopySyncLine(conjureCopyLastSync, updatesPaused) {
   if (updatesPaused) {
     const intl6 = util.intl;
-    return intl6.string(_modDef4356["uV/luq"]);
+    return intl6.string(_modDef4370["uV/luq"]);
   } else {
     if (null != conjureCopyLastSync) {
       if (null != conjureCopyLastSync.atMs) {
@@ -35,22 +35,22 @@ export function conjureCopySyncLine(conjureCopyLastSync, updatesPaused) {
         if ("updated" === status) {
           const intl4 = util.intl;
           const obj2 = { time: dateFormatResult };
-          return intl4.formatToPlainString(_modDef4356["6rQ8So"], obj2);
+          return intl4.formatToPlainString(_modDef4370["6rQ8So"], obj2);
         } else if ("failed" === status) {
           const intl3 = util.intl;
           const obj3 = { time: dateFormatResult };
-          return intl3.formatToPlainString(_modDef4356.HZnsMq, obj3);
+          return intl3.formatToPlainString(_modDef4370.HZnsMq, obj3);
         } else if ("held" === status) {
           const intl2 = util.intl;
-          return intl2.string(_modDef4356.AwPHix);
+          return intl2.string(_modDef4370.AwPHix);
         } else {
           const intl = util.intl;
           const obj = { time: dateFormatResult };
-          return intl.formatToPlainString(_modDef4356.yc0AaP, obj);
+          return intl.formatToPlainString(_modDef4370.yc0AaP, obj);
         }
       }
     }
     const intl5 = util.intl;
-    return intl5.string(_modDef4356.gHndTq);
+    return intl5.string(_modDef4370.gHndTq);
   }
 }

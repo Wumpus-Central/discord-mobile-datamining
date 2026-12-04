@@ -1,10 +1,10 @@
-// === Module 19231: useConjureRemixSettingsRequest ===
+// === Module 19299: useConjureRemixSettingsRequest ===
 
-// Module 19231 (useConjureRemixSettingsRequest)
-import conjureSetupAsk from "conjureSetupAsk" /* 19201 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19203 */;
+// Module 19299 (useConjureRemixSettingsRequest)
+import conjureSetupAsk from "conjureSetupAsk" /* 19269 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19271 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7777 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7842 */;
 
 const require = globalThis.__r;
 

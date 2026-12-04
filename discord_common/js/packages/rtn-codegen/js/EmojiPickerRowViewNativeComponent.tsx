@@ -1,6 +1,6 @@
-// === Module 10889: EmojiPickerRowViewNativeComponent ===
+// === Module 10955: EmojiPickerRowViewNativeComponent ===
 
-// Module 10889 (EmojiPickerRowViewNativeComponent)
+// Module 10955 (EmojiPickerRowViewNativeComponent)
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

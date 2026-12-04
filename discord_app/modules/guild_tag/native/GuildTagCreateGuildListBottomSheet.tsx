@@ -1,15 +1,15 @@
-// === Module 14380: GuildTagCreateGuildListBottomSheet ===
+// === Module 14448: GuildTagCreateGuildListBottomSheet ===
 
-// Module 14380 (GuildTagCreateGuildListBottomSheet)
-import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7554 */;
-import ActionSheet from "ActionSheet" /* 7610 */;
-import Powerups from "Powerups" /* 8338 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13224 */;
+// Module 14448 (GuildTagCreateGuildListBottomSheet)
+import util from "util" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
+import ActionSheet from "ActionSheet" /* 7675 */;
+import Powerups from "Powerups" /* 8403 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13291 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5536 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
 
 require = fn;
 function GuildRow(guild) {
@@ -20,15 +20,15 @@ function GuildRow(guild) {
   let obj2 = { label: guild.name, subLabel: null, icon: null, arrow: true, onPress: null };
   let formatToPlainStringResult = null;
   if (null != stateFromStores) {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const obj3 = { count: stateFromStores };
-    formatToPlainStringResult = intl.formatToPlainString(tmp(1112).t.zRl6XR, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp(1113).t.zRl6XR, obj3);
   }
   obj2.subLabel = formatToPlainStringResult;
   const obj4 = { guild, size: null };
   let obj = guild(504);
-  obj4.size = guild(6611).GuildIconSizes.SMALL_32;
-  obj2.icon = closure_4(analyticsLocation(6611), obj4);
+  obj4.size = guild(6675).GuildIconSizes.SMALL_32;
+  obj2.icon = closure_4(analyticsLocation(6675), obj4);
   obj2.onPress = function onPress() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     const obj2 = { guildId: guild.id, autoOpenPerkId: null, analyticsLocation: null };
@@ -36,7 +36,7 @@ function GuildRow(guild) {
     obj2.analyticsLocation = analyticsLocation;
     openGuildPowerupsModalDefault(obj2);
   };
-  return closure_4(guild(6759).TableRow, obj2);
+  return closure_4(guild(6824).TableRow, obj2);
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);

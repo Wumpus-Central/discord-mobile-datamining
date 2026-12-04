@@ -1,15 +1,15 @@
-// === Module 8698: SocialLayerStorefrontEligibilityHooks ===
+// === Module 8762: SocialLayerStorefrontEligibilityHooks ===
 
-// Module 8698 (SocialLayerStorefrontEligibilityHooks)
+// Module 8762 (SocialLayerStorefrontEligibilityHooks)
 import initialize from "initialize" /* 504 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8701 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8765 */;
 import noop from "module_19" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8699 */;
-import RunningGameStore from "RunningGameStore" /* 2143 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7656 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8763 */;
+import RunningGameStore from "RunningGameStore" /* 2144 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7721 */;
 
 const require = globalThis.__r;
 

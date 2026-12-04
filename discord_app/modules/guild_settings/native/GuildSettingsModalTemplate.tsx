@@ -1,29 +1,29 @@
-// === Module 20707: GuildSettingsModalTemplate ===
+// === Module 20779: GuildSettingsModalTemplate ===
 
-// Module 20707 (GuildSettingsModalTemplate)
+// Module 20779 (GuildSettingsModalTemplate)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import AlertModal from "AlertModal" /* 5598 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import CopyIcon2 from "CopyIcon" /* 5879 */;
-import Card from "Card" /* 6761 */;
-import Input from "Input" /* 6873 */;
-import CircleXIcon2 from "CircleXIcon" /* 6882 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7585 */;
-import ClipboardUtils from "ClipboardUtils" /* 7602 */;
-import HeaderActionButton from "HeaderActionButton" /* 7819 */;
-import native from "native" /* 9055 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12051 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20708 */;
+import util from "util" /* 1113 */;
+import AlertModal from "AlertModal" /* 5662 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import CopyIcon2 from "CopyIcon" /* 5943 */;
+import Card from "Card" /* 6826 */;
+import Input from "Input" /* 6938 */;
+import CircleXIcon2 from "CircleXIcon" /* 6947 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7650 */;
+import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import HeaderActionButton from "HeaderActionButton" /* 7884 */;
+import native from "native" /* 9118 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12118 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20780 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const SceneLoadingIndicator = Text(7311);
-const Form = Text(8147);
+const SceneLoadingIndicator = Text(7376);
+const Form = Text(8212);
 require = fn;
 function TemplateForm(guildId) {
   guildId = guildId.guildId;
@@ -112,21 +112,21 @@ function TemplateForm(guildId) {
       let _Promise1 = new _Promise((arg0) => {
         closure_0 = arg0;
         const obj2 = { key: "guild-template-unsaved-changes", title: null, content: null, confirmText: null, cancelText: null, onConfirm: null, onCloseCallback: null };
-        const intl = guildId(1112).intl;
-        obj2.title = intl.string(guildId(1112).t.pvRCSu);
-        const intl2 = guildId(1112).intl;
-        obj2.content = intl2.string(guildId(1112).t.DRi46S);
-        const intl3 = guildId(1112).intl;
-        obj2.confirmText = intl3.string(guildId(1112).t["6GQDFu"]);
-        const intl4 = guildId(1112).intl;
-        obj2.cancelText = intl4.string(guildId(1112).t.DmDzZB);
+        const intl = guildId(1113).intl;
+        obj2.title = intl.string(guildId(1113).t.pvRCSu);
+        const intl2 = guildId(1113).intl;
+        obj2.content = intl2.string(guildId(1113).t.DRi46S);
+        const intl3 = guildId(1113).intl;
+        obj2.confirmText = intl3.string(guildId(1113).t["6GQDFu"]);
+        const intl4 = guildId(1113).intl;
+        obj2.cancelText = intl4.string(guildId(1113).t.DmDzZB);
         obj2.onConfirm = function onConfirm() {
           return closure_0(true);
         };
         obj2.onCloseCallback = function onCloseCallback() {
           return closure_0(false);
         };
-        guildId(5598).showConfirmModal(obj2);
+        guildId(5662).showConfirmModal(obj2);
       });
     } else {
       _Promise1 = _Promise.resolve(true);
@@ -191,7 +191,7 @@ function TemplateForm(guildId) {
                 closure_1_7(null);
                 closure_1_9(true);
                 c3 = 1;
-                const obj2 = guildTemplate(12051);
+                const obj2 = guildTemplate(12118);
                 c4 = 2;
                 c5 = 1;
                 const obj5 = { value: obj2.updateGuildTemplate(closure_0, tmp7.code, str, str2), done: false };
@@ -202,7 +202,7 @@ function TemplateForm(guildId) {
             if (1 === tmp7) {
               c3 = 0;
               closure_128_0 = closure_2;
-              const aPIError = new handleSave(5825).APIError(closure_128_0);
+              const aPIError = new handleSave(5889).APIError(closure_128_0);
               closure_1_7(aPIError);
             } else if (arg0 === 1) {
               c5 = 3;
@@ -356,14 +356,14 @@ function CopyRow(children) {
     tmp10 = importDefault;
   }
   const tmp = closure_10();
-  items = [metroImportDefault(CircleXIcon, { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE }), metroImportDefault(tmp4(5672).Text, { variant: "body-sm/normal", children: children.label })];
+  items = [metroImportDefault(CircleXIcon, { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE }), metroImportDefault(tmp4(5736).Text, { variant: "body-sm/normal", children: children.label })];
   obj.children = items;
   return React5(View, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { container: { flex: 1 }, containerContent: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 }, copyRow: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.copyRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -467,7 +467,7 @@ let closure_14 = noop.memo(function TemplateControls(arg0) {
   };
   const tmp = _slicedToArray(noop.useState(false), 2);
   _slicedToArray = tmp[1];
-  const tmp3 = guildTemplate(20709)(guildTemplate.code);
+  const tmp3 = guildTemplate(20781)(guildTemplate.code);
   noop = tmp3;
   let obj = { spacing: guildTemplate(575).space.PX_12, children: null };
   let obj2 = { label: null, children: null };

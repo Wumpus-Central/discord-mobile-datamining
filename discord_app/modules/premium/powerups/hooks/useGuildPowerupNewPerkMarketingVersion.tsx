@@ -1,16 +1,16 @@
-// === Module 13249: useGuildPowerupNewPerkMarketingVersion ===
+// === Module 13313: useGuildPowerupNewPerkMarketingVersion ===
 
-// Module 13249 (useGuildPowerupNewPerkMarketingVersion)
-import Powerups from "Powerups" /* 8338 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9141 */;
+// Module 13313 (useGuildPowerupNewPerkMarketingVersion)
+import Powerups from "Powerups" /* 8403 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9204 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8419);
+const GuildPowerupsConstants = fn(8484);
 ({ GuildPowerupNewPerkMarketingVersion: hasOwnProperty, NEW_PERK_MARKETING_VERSION_TO_POWERUP_SKU_ID_SET: closure_6 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, Permissions: closure_8 } = Constants);
@@ -24,7 +24,7 @@ export default function useGuildPowerupNewPerkMarketingVersion(guildId, stateFro
   let obj = require("GameServerExperiment");
   items = [stateFromStores];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem;
     if (guild != null) {
       const features = guild.features;

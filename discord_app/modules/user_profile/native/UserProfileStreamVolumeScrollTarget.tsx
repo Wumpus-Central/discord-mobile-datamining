@@ -1,16 +1,16 @@
-// === Module 15526: UserProfileStreamVolumeScrollTarget ===
+// === Module 15596: UserProfileStreamVolumeScrollTarget ===
 
-// Module 15526 (UserProfileStreamVolumeScrollTarget)
-import util from "util" /* 1112 */;
+// Module 15596 (UserProfileStreamVolumeScrollTarget)
+import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import StreamVolumeMovedStore_mod from "StreamVolumeMovedStore" /* 15527 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import StreamVolumeMovedStore_mod from "StreamVolumeMovedStore" /* 15597 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let StreamVolumeMovedStore = fn(15527);
+let StreamVolumeMovedStore = fn(15597);
 ({ clearScrollToStreamVolume: closure_6, hideStreamVolumeCoachmark: metroImportDefault, showStreamVolumeCoachmark: closure_8 } = StreamVolumeMovedStore);
 let StreamVolumeMovedStore = StreamVolumeMovedStore_mod;
 const jsx = fn(21).jsx;
@@ -92,7 +92,7 @@ export default function UserProfileStreamVolumeScrollTarget(children) {
   UserProfileStreamVolumeScrollTargetTsx1.__closure = items2;
   UserProfileStreamVolumeScrollTargetTsx1.__workletHash = 1807770366217;
   UserProfileStreamVolumeScrollTargetTsx1.__initData = tmp7;
-  const items3 = [closure_12, require("module_1710").scheduleOnRN, scrollToTargetIfReady];
+  const items3 = [closure_12, require("module_1711").scheduleOnRN, scrollToTargetIfReady];
   _require = undefined;
   importDefault = undefined;
   [tmp10, tmp11, tmp12] = items3;
@@ -116,7 +116,7 @@ export default function UserProfileStreamVolumeScrollTarget(children) {
   UserProfileStreamVolumeScrollTargetTsx2.__closure = items4;
   UserProfileStreamVolumeScrollTargetTsx2.__workletHash = 6263218548509;
   UserProfileStreamVolumeScrollTargetTsx2.__initData = tmp10;
-  const animatedReaction = require("module_1657").useAnimatedReaction(UserProfileStreamVolumeScrollTargetTsx1, UserProfileStreamVolumeScrollTargetTsx2);
+  const animatedReaction = require("module_1658").useAnimatedReaction(UserProfileStreamVolumeScrollTargetTsx1, UserProfileStreamVolumeScrollTargetTsx2);
   const effect = obj.useEffect(() => () => prop(), []);
   const items5 = [state];
   const memo = obj.useMemo(() => {
@@ -129,7 +129,7 @@ export default function UserProfileStreamVolumeScrollTarget(children) {
     obj.onDismiss = onDismiss;
     return obj;
   }, items5);
-  const tmp3Result = require("module_1657");
+  const tmp3Result = require("module_1658");
   const coachmark = require("useCoachmark").useCoachmark(ref, memo);
   return <closure_4 ref={ref} collapsable={false} onLayout={function handleLayout() {
     if (closure_3) {

@@ -1,7 +1,7 @@
-// === Module 12358: ContentInventoryPlatformActionCreators ===
+// === Module 12425: ContentInventoryPlatformActionCreators ===
 
-// Module 12358 (ContentInventoryPlatformActionCreators)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5723 */;
+// Module 12425 (ContentInventoryPlatformActionCreators)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryPlatformActionCreators.native.tsx");

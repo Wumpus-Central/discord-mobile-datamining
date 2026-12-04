@@ -1,29 +1,29 @@
-// === Module 14691: UserProfileWidgetsBoard ===
+// === Module 14758: UserProfileWidgetsBoard ===
 
-// Module 14691 (UserProfileWidgetsBoard)
+// Module 14758 (UserProfileWidgetsBoard)
 import nativeDefault from "native" /* 575 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5665 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7754 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14692 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14697 */;
-import WidgetUtils from "WidgetUtils" /* 14704 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14717 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14719 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14750 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5729 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7819 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14759 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14764 */;
+import WidgetUtils from "WidgetUtils" /* 14771 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14784 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14786 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14820 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function AddGameButton(ref) {
   ref = ref.ref;
   const widgetType = ref.widgetType;
-  const obj = { ref, size: "sm", variant: "secondary", icon: closure_8(ref(9459).PlusSmallIcon, { size: "sm", color: widgetType(575).colors.ICON_DEFAULT }), accessibilityLabel: null, disabled: null, onPress: null };
-  const intl = ref(1112).intl;
-  obj.accessibilityLabel = intl.string(ref(1112).t.E3l3Zx);
+  const obj = { ref, size: "sm", variant: "secondary", icon: closure_8(ref(9522).PlusSmallIcon, { size: "sm", color: widgetType(575).colors.ICON_DEFAULT }), accessibilityLabel: null, disabled: null, onPress: null };
+  const intl = ref(1113).intl;
+  obj.accessibilityLabel = intl.string(ref(1113).t.E3l3Zx);
   obj.disabled = ref.disabled;
   obj.onPress = function onPress() {
     return openUserProfileAddGameActionSheetDefault({ widgetType, returnFocusRef: ref });
   };
-  return closure_8(ref(8003).IconButton, obj);
+  return closure_8(ref(8068).IconButton, obj);
 }
 function WidgetRenderer(arg0) {
   ({ userId, widget, cardStyle, isEditing } = arg0);
@@ -37,17 +37,17 @@ function WidgetRenderer(arg0) {
   return tmp2Result;
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8677).UserProfileSections;
-const UserProfileWidgetConstants = fn(7753);
+const UserProfileSections = fn(8741).UserProfileSections;
+const UserProfileWidgetConstants = fn(7818);
 ({ widgetSupportsComment: closure_6, widgetSupportsTags: metroImportDefault } = UserProfileWidgetConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { board: { gap: nativeDefault.space.PX_16 }, emptyState: null, singleGameEmptyState: null, singleGameEmptyStateText: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj.emptyState = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
 let obj4 = { paddingVertical: nativeDefault.space.PX_16, textAlign: "center" };
-obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(14692).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
+obj.singleGameEmptyState = { flexDirection: "row", alignItems: "center", gap: fn(14759).GAME_COVER_DETAILS_GAP, paddingVertical: nativeDefault.space.PX_8 };
 obj.singleGameEmptyStateText = { flex: 1 };
 let closure_10 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function WidgetSection(userId) {

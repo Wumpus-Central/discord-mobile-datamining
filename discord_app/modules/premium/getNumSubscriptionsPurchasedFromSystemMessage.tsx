@@ -1,6 +1,6 @@
-// === Module 8406: getNumSubscriptionsPurchasedFromSystemMessage ===
+// === Module 8471: getNumSubscriptionsPurchasedFromSystemMessage ===
 
-// Module 8406 (getNumSubscriptionsPurchasedFromSystemMessage)
+// Module 8471 (getNumSubscriptionsPurchasedFromSystemMessage)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/getNumSubscriptionsPurchasedFromSystemMessage.tsx");

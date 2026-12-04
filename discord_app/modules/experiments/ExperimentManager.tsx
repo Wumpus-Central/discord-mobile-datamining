@@ -1,11 +1,11 @@
-// === Module 5574: ExperimentManager ===
+// === Module 5638: ExperimentManager ===
 
-// Module 5574 (ExperimentManager)
+// Module 5638 (ExperimentManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ExperimentStore from "ExperimentStore" /* 5570 */;
+import ExperimentStore from "ExperimentStore" /* 5634 */;
 
-const registerExperiment = fn(5570).registerExperiment;
-const ExperimentConstants = fn(5571);
+const registerExperiment = fn(5634).registerExperiment;
+const ExperimentConstants = fn(5635);
 ({ ExperimentTypes: closure_4, ExposureTypes } = ExperimentConstants);
 const ExperimentSystem = { LEGACY: "legacy", APEX: "apex" };
 const size = fn(2);

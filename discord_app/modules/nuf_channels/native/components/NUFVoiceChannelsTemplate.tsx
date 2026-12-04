@@ -1,11 +1,11 @@
-// === Module 9026: NUFVoiceChannelsTemplate ===
+// === Module 9089: NUFVoiceChannelsTemplate ===
 
-// Module 9026 (NUFVoiceChannelsTemplate)
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2022 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9019 */;
-import NUFTemplateDefault from "NUFTemplate" /* 9027 */;
-import _modDef9028 from "module_9028" /* 9028 */;
+// Module 9089 (NUFVoiceChannelsTemplate)
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9082 */;
+import NUFTemplateDefault from "NUFTemplate" /* 9090 */;
+import _modDef9091 from "module_9091" /* 9091 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,13 +16,13 @@ let result = size.fileFinishedImporting("modules/nuf_channels/native/components/
 export default function NUFVoiceChannelsTemplate(channel) {
   channel = channel.channel;
   let obj = { title: null, description: null, imageSrc: null, CTALabel: null, onCTAPress: null };
-  const intl = channel(1112).intl;
-  obj.title = intl.string(channel(1112).t.w5HAll);
-  const intl2 = channel(1112).intl;
-  obj.description = intl2.string(channel(1112).t.Ww4hhq);
-  obj.imageSrc = _modDef9028;
-  const intl3 = channel(1112).intl;
-  obj.CTALabel = intl3.string(channel(1112).t.eIi3Om);
+  const intl = channel(1113).intl;
+  obj.title = intl.string(channel(1113).t.w5HAll);
+  const intl2 = channel(1113).intl;
+  obj.description = intl2.string(channel(1113).t.Ww4hhq);
+  obj.imageSrc = _modDef9091;
+  const intl3 = channel(1113).intl;
+  obj.CTALabel = intl3.string(channel(1113).t.eIi3Om);
   obj.onCTAPress = function onCTAPress() {
     const result = NUFChannelsManagerDefault.handleVoiceChannelsOnboard();
     const result1 = KeyboardManagerUtilsAll.dismissGlobalKeyboard();

@@ -1,27 +1,27 @@
-// === Module 19816: SuspendedUserPage ===
+// === Module 19885: SuspendedUserPage ===
 
-// Module 19816 (SuspendedUserPage)
+// Module 19885 (SuspendedUserPage)
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5820 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import _modDef7820 from "module_7820" /* 7820 */;
-import IconButton from "IconButton" /* 8003 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16470 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import _modDef7885 from "module_7885" /* 7885 */;
+import IconButton from "IconButton" /* 8068 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16537 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7971 */;
+import SafetyHubStore from "SafetyHubStore" /* 8036 */;
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(7945);
+const SafetyHubConstants = fn(8010);
 ({ AgeCheckStatus: closure_6, SafetyHubLinks: metroImportDefault } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", flexDirection: "column", height: "100%" }, header: null, text: null, link: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", flexDirection: "column", height: "100%" };
 obj2.header = { backgroundColor: nativeDefault.colors.CONTROL_CRITICAL_PRIMARY_BACKGROUND_DEFAULT, flexDirection: "row", paddingVertical: nativeDefault.space.PX_8, alignItems: "center" };
@@ -54,7 +54,7 @@ export default function SuspendedUserSafetyHubPage() {
     obj4.onPress = function onClose() {
       AuthenticationActionCreatorsDefault.closeSuspendedUser();
     };
-    obj4.icon = _modDef7820;
+    obj4.icon = _modDef7885;
     const items1 = [React5(IconButton.IconButton, obj4), ];
     const obj5 = {
       style: tmp.text,

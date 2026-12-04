@@ -1,21 +1,21 @@
-// === Module 12210: ForumPostListBody ===
+// === Module 12277: ForumPostListBody ===
 
-// Module 12210 (ForumPostListBody)
-import ForumPostUsername from "ForumPostUsername" /* 12190 */;
-import ForumPostMedia from "ForumPostMedia" /* 12194 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12199 */;
-import ForumPostNewTagDefault from "ForumPostNewTag" /* 12200 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 12201 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12211 */;
-import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 12213 */;
+// Module 12277 (ForumPostListBody)
+import ForumPostUsername from "ForumPostUsername" /* 12257 */;
+import ForumPostMedia from "ForumPostMedia" /* 12261 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12266 */;
+import ForumPostNewTagDefault from "ForumPostNewTag" /* 12267 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 12268 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12278 */;
+import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 12280 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ForumTimestampFormats = fn(8188).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8253).ForumTimestampFormats;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ body: { display: "flex", flexDirection: "row", alignItems: "flex-start" }, contentContainer: { flex: 1 }, thumbnailContainer: { marginLeft: 12 }, details: { flexDirection: "row", alignItems: "center", marginBottom: 6 }, newTagContainer: { marginEnd: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/list/ForumPostListBody.tsx");

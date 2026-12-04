@@ -1,11 +1,11 @@
-// === Module 6736: GameAutocompleteStore ===
+// === Module 6800: GameAutocompleteStore ===
 
-// Module 6736 (GameAutocompleteStore)
+// Module 6800 (GameAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import privDefault from "priv" /* 1457 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6737 */;
+import privDefault from "priv" /* 1458 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6801 */;
 
 require = fn;
 function getCacheKey(arg0, arg1) {
@@ -22,8 +22,8 @@ const Store = initializeDefault.Store;
 class GameAutocompleteStore extends Store {
 }
 const prototype = GameAutocompleteStore.prototype;
-prototype["getResults"] = function getResults(name, arg1) {
-  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
+prototype["getResults"] = function getResults(arr3, arg1) {
+  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3);
   let peekResult;
   if (null != result) {
     const _HermesInternal = HermesInternal;
@@ -61,16 +61,16 @@ prototype["shouldSuppressFetch"] = function shouldSuppressFetch(result, filter_g
       result1 = !set.has(combined);
     }
     if (result1) {
-      result1 = tmp(6737).shouldSuppressAutocompleteFetch(result, (arg0) => closure_3.peek("" + closure_0 + ":" + arg0));
-      const tmpResult = tmp(6737);
+      result1 = tmp(6801).shouldSuppressAutocompleteFetch(result, (arg0) => closure_3.peek("" + closure_0 + ":" + arg0));
+      const tmpResult = tmp(6801);
     }
     return result1;
   }
   const obj = require("GameAutocompleteUtils");
   tmp = _require;
 };
-prototype["isFetching"] = function isFetching(name, arg1) {
-  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
+prototype["isFetching"] = function isFetching(arr3, arg1) {
+  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3);
   let hasItem = null != result;
   if (hasItem) {
     const _HermesInternal = HermesInternal;

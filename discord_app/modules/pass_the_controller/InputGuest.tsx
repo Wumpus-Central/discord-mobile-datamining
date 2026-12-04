@@ -1,9 +1,9 @@
-// === Module 15271: InputGuest ===
+// === Module 15341: InputGuest ===
 
-// Module 15271 (InputGuest)
+// Module 15341 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InputEvent from "InputEvent" /* 15267 */;
+import InputEvent from "InputEvent" /* 15337 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

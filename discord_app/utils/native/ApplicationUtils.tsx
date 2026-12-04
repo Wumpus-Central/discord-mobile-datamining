@@ -1,15 +1,15 @@
-// === Module 12134: ApplicationUtils ===
+// === Module 12201: ApplicationUtils ===
 
-// Module 12134 (ApplicationUtils)
+// Module 12201 (ApplicationUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5788 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import Constants2 from "Constants" /* 12135 */;
-import authorizeCallbackDefault from "authorizeCallback" /* 12136 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import Constants2 from "Constants" /* 12202 */;
+import authorizeCallbackDefault from "authorizeCallback" /* 12203 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ export function installApplication(arg0) {
           LinkingDefault.openURL(customInstallUrl);
         }
     };
-    return customInstallUrl(7880).handleClick(obj2);
+    return customInstallUrl(7945).handleClick(obj2);
   } else {
     if (null != integrationTypesConfig) {
       const _Object = Object;
@@ -76,8 +76,8 @@ export function installApplication(arg0) {
           }
           ModalActionCreatorsDefault.popWithKey(closure_5);
         };
-        obj9.pushLazy(customInstallUrl(2123)(7798, dependencyMap.paths), obj6, closure_5);
-        const tmp22 = customInstallUrl(2123)(7798, dependencyMap.paths);
+        obj9.pushLazy(customInstallUrl(2124)(7863, dependencyMap.paths), obj6, closure_5);
+        const tmp22 = customInstallUrl(2124)(7863, dependencyMap.paths);
       }
     }
     if (null != installParams) {
@@ -122,8 +122,8 @@ export function installApplication(arg0) {
         }
         ModalActionCreatorsDefault.popWithKey(closure_5);
       };
-      tmp32Result2.pushLazy(customInstallUrl(2123)(7798, dependencyMap.paths), obj12, closure_5);
-      const tmp10 = customInstallUrl(2123)(7798, dependencyMap.paths);
+      tmp32Result2.pushLazy(customInstallUrl(2124)(7863, dependencyMap.paths), obj12, closure_5);
+      const tmp10 = customInstallUrl(2124)(7863, dependencyMap.paths);
     }
   }
 }
@@ -140,7 +140,7 @@ export function openOAuth2Modal(conjureServerWidgetConsentRequest) {
     }
     ModalActionCreatorsDefault.popWithKey(closure_5);
   };
-  obj2.pushLazy(require("asyncRequireImpl")(7798, dependencyMap.paths), obj3, closure_5);
+  obj2.pushLazy(require("asyncRequireImpl")(7863, dependencyMap.paths), obj3, closure_5);
 }
 export function installPrivateChannelIntegration(arg0) {
   ({ applicationId, channelId, callback } = arg0);
@@ -153,5 +153,5 @@ export function installPrivateChannelIntegration(arg0) {
     return ModalActionCreatorsDefault.popWithKey(closure_1_5);
   };
   obj2.callback = callback;
-  obj.pushLazy(asyncRequireImpl(7798, dependencyMap.paths), obj2, closure_5);
+  obj.pushLazy(asyncRequireImpl(7863, dependencyMap.paths), obj2, closure_5);
 }

@@ -1,9 +1,9 @@
-// === Module 5510: getFrontierTuningConfigIfEligible ===
+// === Module 5574: getFrontierTuningConfigIfEligible ===
 
-// Module 5510 (getFrontierTuningConfigIfEligible)
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
-import FrontierTuningExperimentDefault from "FrontierTuningExperiment" /* 5511 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 5574 (getFrontierTuningConfigIfEligible)
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
+import FrontierTuningExperimentDefault from "FrontierTuningExperiment" /* 5575 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = fn;
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/go_live/utils/getFrontierTuni
 
 export default function getFrontierTuningConfigIfEligible(location, currentUser, guildId) {
   if (null != guildId) {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let premiumTier;
     if (guild != null) {
       premiumTier = guild.premiumTier;

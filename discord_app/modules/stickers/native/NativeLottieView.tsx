@@ -1,12 +1,12 @@
-// === Module 8401: NativeLottieView ===
+// === Module 8466: NativeLottieView ===
 
-// Module 8401 (NativeLottieView)
+// Module 8466 (NativeLottieView)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import codegenNativeCommandsDefault from "codegenNativeCommands" /* 113 */;
-import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8402 */;
+import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8467 */;
 import noop_mod from "module_19" /* 19 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let noop = noop_mod;

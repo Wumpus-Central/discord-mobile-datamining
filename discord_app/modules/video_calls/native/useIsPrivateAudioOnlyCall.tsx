@@ -1,12 +1,12 @@
-// === Module 9816: useIsPrivateAudioOnlyCall ===
+// === Module 9879: useIsPrivateAudioOnlyCall ===
 
-// Module 9816 (useIsPrivateAudioOnlyCall)
+// Module 9879 (useIsPrivateAudioOnlyCall)
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5348 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = globalThis.__r;
 
@@ -16,7 +16,7 @@ function areParticipantStatesEqual(arg0, arg1) {
   [, tmp2] = arg1;
   return tmp === tmp2;
 }
-const isActivityParticipant = fn(5362).isActivityParticipant;
+const isActivityParticipant = fn(5426).isActivityParticipant;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/useIsPrivateAudioOnlyCall.tsx");
 

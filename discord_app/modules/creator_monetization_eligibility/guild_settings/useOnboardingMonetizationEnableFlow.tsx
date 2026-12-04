@@ -1,13 +1,13 @@
-// === Module 20816: useOnboardingMonetizationEnableFlow ===
+// === Module 20888: useOnboardingMonetizationEnableFlow ===
 
-// Module 20816 (useOnboardingMonetizationEnableFlow)
+// Module 20888 (useOnboardingMonetizationEnableFlow)
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(5021).isGuildOwner;
+const isGuildOwner = fn(5085).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_6, HelpdeskArticles: metroImportDefault, MarketingURLs: closure_8 } = Constants);
 const size = fn(2);
@@ -38,18 +38,18 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   if (features != null) {
     id = features.id;
   }
-  const tmp10 = refresh(20817);
-  ({ submittedRequest, error, loading, createEnableRequest } = refresh(20817)(id));
+  const tmp10 = refresh(20889);
+  ({ submittedRequest, error, loading, createEnableRequest } = refresh(20889)(id));
   let id1;
-  const tmp10Result = refresh(20817)(id);
+  const tmp10Result = refresh(20889)(id);
   if (features != null) {
     id1 = features.id;
   }
-  const tmp9ResultResult = refresh(20818)(id1);
+  const tmp9ResultResult = refresh(20890)(id1);
   refresh = tmp9ResultResult.refresh;
   ({ eligibility, loading: loading2, error: error2 } = tmp9ResultResult);
-  const tmp9Result = refresh(20818);
-  ({ isApplicationRejected, requestCooldownDuration } = refresh(20819)(eligibility));
+  const tmp9Result = refresh(20890);
+  ({ isApplicationRejected, requestCooldownDuration } = refresh(20891)(eligibility));
   let hasItem2;
   if (features != null) {
     const features3 = features.features;
@@ -64,7 +64,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     }
     tmp19 = true === hasItem3;
   }
-  const tmp16 = refresh(20819)(eligibility);
+  const tmp16 = refresh(20891)(eligibility);
   let id2;
   if (features != null) {
     id2 = features.id;
@@ -81,21 +81,21 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   if (eligibility != null) {
     canApply = eligibility.canApply;
   }
-  const intl = tmp(1112).intl;
+  const intl = tmp(1113).intl;
   const obj2 = { faqUrl: null };
   const tmpResult3 = require("CreatorMonetizationRestrictionsHooks");
-  obj2.faqUrl = refresh(2191).getArticleURL(constants2.CREATOR_FAQ);
-  const tmp9Result3 = refresh(2191);
+  obj2.faqUrl = refresh(2192).getArticleURL(constants2.CREATOR_FAQ);
+  const tmp9Result3 = refresh(2192);
   if (isApplicationRejected) {
     if (tmpResult3.useIsMonetizationReapplicationDisabled(id2).isMonetizationReapplicationDisabled) {
       if (true === hasItem) {
-        const intl4 = tmp(1112).intl;
+        const intl4 = tmp(1113).intl;
         const obj3 = { communityGuidelineUrl: constants3.GUIDELINES };
-        let formatResult1 = intl4.format(tmp(1112).t["0o1Q+t"], obj3);
+        let formatResult1 = intl4.format(tmp(1113).t["0o1Q+t"], obj3);
       } else {
-        const intl3 = tmp(1112).intl;
+        const intl3 = tmp(1113).intl;
         const obj4 = { communityGuidelineUrl: constants3.GUIDELINES };
-        formatResult1 = intl3.format(tmp(1112).t.b6h59n, obj4);
+        formatResult1 = intl3.format(tmp(1113).t.b6h59n, obj4);
       }
     }
   }
@@ -105,10 +105,10 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   }
   let formatResult2;
   if (tmp28) {
-    const intl2 = tmp(1112).intl;
-    const obj5 = { requestCooldownDuration, creatorRevenuePolicyUrl: tmp9(2191).getArticleURL(constants2.CREATOR_POLICY) };
-    formatResult2 = intl2.format(tmp(1112).t.TvX207, obj5);
-    const tmp9Result4 = tmp9(2191);
+    const intl2 = tmp(1113).intl;
+    const obj5 = { requestCooldownDuration, creatorRevenuePolicyUrl: tmp9(2192).getArticleURL(constants2.CREATOR_POLICY) };
+    formatResult2 = intl2.format(tmp(1113).t.TvX207, obj5);
+    const tmp9Result4 = tmp9(2192);
   }
   let tmp34 = isExpeditedOnboardingGuild;
   if (isExpeditedOnboardingGuild) {
@@ -127,8 +127,8 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   if (isApplicationRejected) {
     if (tmp35) {
       if (stateFromStores) {
-        const intl5 = tmp(1112).intl;
-        formatResult3 = intl5.format(tmp(1112).t.wbVIUB, {});
+        const intl5 = tmp(1113).intl;
+        formatResult3 = intl5.format(tmp(1113).t.wbVIUB, {});
       }
     }
   }

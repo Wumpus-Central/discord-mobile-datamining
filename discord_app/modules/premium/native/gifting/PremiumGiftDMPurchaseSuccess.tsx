@@ -1,19 +1,19 @@
-// === Module 13721: PremiumGiftDMPurchaseSuccess ===
+// === Module 13787: PremiumGiftDMPurchaseSuccess ===
 
-// Module 13721 (PremiumGiftDMPurchaseSuccess)
+// Module 13787 (PremiumGiftDMPurchaseSuccess)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 10249 */;
-import NativeGiftContext from "NativeGiftContext" /* 10251 */;
-import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10352 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10316 */;
+import NativeGiftContext from "NativeGiftContext" /* 10318 */;
+import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10418 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { title: { marginTop: nativeDefault.space.PX_24, textAlign: "center" }, description: null };
 const obj3 = { marginTop: nativeDefault.space.PX_24, textAlign: "center" };
 obj2.description = { marginTop: nativeDefault.space.PX_8, textAlign: "center" };

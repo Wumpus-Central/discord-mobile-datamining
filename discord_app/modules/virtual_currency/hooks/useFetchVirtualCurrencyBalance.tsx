@@ -1,9 +1,9 @@
-// === Module 9444: useFetchVirtualCurrencyBalance ===
+// === Module 9507: useFetchVirtualCurrencyBalance ===
 
-// Module 9444 (useFetchVirtualCurrencyBalance)
+// Module 9507 (useFetchVirtualCurrencyBalance)
 import _mod19 from "module_19" /* 19 */;
-import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9446 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9445 */;
+import VirtualCurrencyActionCreators from "VirtualCurrencyActionCreators" /* 9509 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9508 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

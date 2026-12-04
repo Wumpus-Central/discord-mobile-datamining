@@ -1,7 +1,7 @@
-// === Module 9592: VideoQuestUIStore ===
+// === Module 9655: VideoQuestUIStore ===
 
-// Module 9592 (VideoQuestUIStore)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+// Module 9655 (VideoQuestUIStore)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
@@ -37,16 +37,16 @@ function _toPropertyKey(obj) {
   return text;
 }
 const VideoProgressState = { UNKNOWN: "UNKNOWN", NOT_STARTED: "NOT_STARTED", IN_PROGRESS: "IN_PROGRESS", COMPLETED: "COMPLETED" };
-let identity = fn(1259);
+let identity = fn(1260);
 identity = identity.createWithEqualityFn();
-fn(5742);
+fn(5806);
 const obj4 = { name: "videoQuestUIState", storage: null, partialize: null, version: 0 };
-const module_5742 = fn(5742);
-obj4.storage = module_5742.createJSONStorage(() => require("LocalStorageWrapper"));
+const module_5806 = fn(5806);
+obj4.storage = module_5806.createJSONStorage(() => require("LocalStorageWrapper"));
 obj4.partialize = function partialize(volume) {
   return { volume: volume.volume, muted: volume.muted, videoProgress: volume.videoProgress };
 };
-const withEqualityFnResult = identity(module_5742.persist((arg0, arg1) => {
+const withEqualityFnResult = identity(module_5806.persist((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
   return {
@@ -55,10 +55,10 @@ const withEqualityFnResult = identity(module_5742.persist((arg0, arg1) => {
     videoProgress: {},
     transcript: null,
     setVolume(volume) {
-      volume(1264).batchUpdates(() => volume({ volume }));
+      volume(1265).batchUpdates(() => volume({ volume }));
     },
     setMuted(muted) {
-      muted(1264).batchUpdates(() => muted({ muted }));
+      muted(1265).batchUpdates(() => muted({ muted }));
     },
     setVideoProgress(arg0, timestampSec, duration) {
       closure_0 = arg0;
@@ -71,7 +71,7 @@ const withEqualityFnResult = identity(module_5742.persist((arg0, arg1) => {
         num = 0;
       }
       const maxTimestampSec = Math.max(num, timestampSec);
-      closure_0(1264).batchUpdates(() => {
+      closure_0(1265).batchUpdates(() => {
         const obj = { videoProgress: null };
         const obj2 = {};
         const merged = Object.assign(timestampSec().videoProgress);
@@ -97,7 +97,7 @@ const withEqualityFnResult = identity(module_5742.persist((arg0, arg1) => {
       return IN_PROGRESS;
     },
     resetQuest(questId) {
-      questId(1264).batchUpdates(() => {
+      questId(1265).batchUpdates(() => {
         items = [questId];
         questId({ videoProgress: _objectWithoutProperties(closure_1().videoProgress, items.map(_toPropertyKey)) });
       });
@@ -108,7 +108,7 @@ const withEqualityFnResult = identity(module_5742.persist((arg0, arg1) => {
       });
     },
     setTranscriptAsset(transcript) {
-      transcript(1264).batchUpdates(() => {
+      transcript(1265).batchUpdates(() => {
         transcript({ transcript });
       });
     }

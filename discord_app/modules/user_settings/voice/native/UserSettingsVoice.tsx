@@ -1,28 +1,28 @@
-// === Module 14180: UserSettingsVoice ===
+// === Module 14245: UserSettingsVoice ===
 
-// Module 14180 (UserSettingsVoice)
-import util from "util" /* 1112 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14183 */;
-import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14184 */;
-import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 14186 */;
-import UserSettingsVoiceOutputOptionsDefault from "UserSettingsVoiceOutputOptions" /* 14188 */;
-import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 14193 */;
-import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 14201 */;
-import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 14203 */;
-import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 14211 */;
+// Module 14245 (UserSettingsVoice)
+import util from "util" /* 1113 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14248 */;
+import useIsVideoBackgroundEnabledDefault from "useIsVideoBackgroundEnabled" /* 14249 */;
+import UserSettingsVoiceInputOptionsDefault from "UserSettingsVoiceInputOptions" /* 14251 */;
+import UserSettingsVoiceOutputOptionsDefault from "UserSettingsVoiceOutputOptions" /* 14253 */;
+import UserSettingsSoundboardVolumeDefault from "UserSettingsSoundboardVolume" /* 14258 */;
+import UserSettingsVoiceOverlayDefault from "UserSettingsVoiceOverlay" /* 14266 */;
+import UserSettingsVoiceProcessingDefault from "UserSettingsVoiceProcessing" /* 14268 */;
+import VideoBackgroundOptionsRadioGroupDefault from "VideoBackgroundOptionsRadioGroup" /* 14276 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const isMobileOverlaySupported = fn(14181).isMobileOverlaySupported;
-const guideURL = fn(14182).USER_SETTINGS_VOICE_GUILD_URL;
+const isMobileOverlaySupported = fn(14246).isMobileOverlaySupported;
+const guideURL = fn(14247).USER_SETTINGS_VOICE_GUILD_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles({ container: { paddingHorizontal: 16 }, tableRow: { marginTop: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/voice/native/UserSettingsVoice.tsx");

@@ -1,13 +1,13 @@
-// === Module 13567: ForumDisplaySettingsActionSheet ===
+// === Module 13633: ForumDisplaySettingsActionSheet ===
 
-// Module 13567 (ForumDisplaySettingsActionSheet)
-import Tracking from "Tracking" /* 8175 */;
+// Module 13633 (ForumDisplaySettingsActionSheet)
+import Tracking from "Tracking" /* 8240 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
-const ForumChannelStore = fn(12186);
+const ForumChannelStore = fn(12253);
 ({ useForumChannelStoreApi: closure_6, useForumChannelStore: metroImportDefault } = ForumChannelStore);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

@@ -1,15 +1,15 @@
-// === Module 10250: PremiumGiftPlanSelect ===
+// === Module 10317: PremiumGiftPlanSelect ===
 
-// Module 10250 (PremiumGiftPlanSelect)
+// Module 10317 (PremiumGiftPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 10277 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import PremiumGiftFeaturesCardDefault from "PremiumGiftFeaturesCard" /* 10344 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8794 */;
-import PromotionsStore from "PromotionsStore" /* 9523 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
+import PromotionsStore from "PromotionsStore" /* 9586 */;
 
 const require = globalThis.__r;
 
@@ -20,9 +20,9 @@ const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
 let items = [, ];
-({ TIER_2: arr[0], TIER_0: arr[1] } = fn(1390).PremiumTypes);
+({ TIER_2: arr[0], TIER_0: arr[1] } = fn(1391).PremiumTypes);
 let c16 = 16;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_17 = createStyles.createStyles((width, arg1, arg2) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, headerBackground: null, headerBackgroundColor: null, headerImageContainer: null, headerImage: null, headerOverlay: null, avatar: null, title: null, description: null, carousel: null, dmGiftingContent: null, loadingContainer: null, closeButtonContainer: null, closeButton: null, closeButtonIcon: null, badgeBanner: null };
   const size = { position: "absolute", width, height: 0.1 * arg1, top: arg1 / 1.75 - 0.1 * arg1 };
@@ -226,12 +226,12 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
   const items7 = [callback2];
   let memo1 = obj8.useMemo(() => callback2("default"), items7);
   const tmpResult = require("useIsWindowSmall");
-  sharedValue = require("module_1657").useSharedValue(false);
+  sharedValue = require("module_1658").useSharedValue(false);
   const items8 = [sharedValue, num];
   const effect2 = obj8.useEffect(() => {
     const result = sharedValue.set(null != num);
   }, items8);
-  const tmpResult5 = require("module_1657");
+  const tmpResult5 = require("module_1658");
   const items9 = [closure_18, require("native").STANDARD_EASING, require("timing/timing").withTiming, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -262,7 +262,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
   PremiumGiftPlanSelectTsx1.__closure = items10;
   PremiumGiftPlanSelectTsx1.__workletHash = 4508908176572;
   PremiumGiftPlanSelectTsx1.__initData = tmp35;
-  const animatedStyle = require("module_1657").useAnimatedStyle(PremiumGiftPlanSelectTsx1);
+  const animatedStyle = require("module_1658").useAnimatedStyle(PremiumGiftPlanSelectTsx1);
   const items11 = [tmp13];
   const sum = result + v16;
   let diff = sharedValue.length - 1;
@@ -323,14 +323,14 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         str4 = "";
       }
       obj15.nextTierName = str4;
-      const tmp4Result = tmp4(10284);
+      const tmp4Result = tmp4(10351);
       const tmp79 = currentIndex;
-      obj15.nextTierIcon = tmp(10275).getGiftingBadgeTierIconUrl(nextTier);
-      obj15.analyticsLocation = tmp4(7596).PREMIUM_GIFT_PLAN_SELECTION;
+      obj15.nextTierIcon = tmp(10342).getGiftingBadgeTierIconUrl(nextTier);
+      obj15.analyticsLocation = tmp4(7661).PREMIUM_GIFT_PLAN_SELECTION;
       obj14.children = tmp74(tmp4Result, obj15);
       obj13.children = tmp74(tmp79, obj14);
       tmp74Result = tmp74(tmp75, obj13);
-      const tmpResult7 = tmp(10275);
+      const tmpResult7 = tmp(10342);
     }
     const items16 = [tmp74Result, , ];
     const obj16 = { style: tmp13.dmGiftingContent, children: null };
@@ -341,7 +341,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         let tmp74Result4 = null != recipientUser;
         if (tmp74Result4) {
           const obj17 = { giftRecipient: recipientUser };
-          tmp74Result4 = tmp74(tmp(10319).PremiumGiftWishlistBanner, obj17);
+          tmp74Result4 = tmp74(tmp(10386).PremiumGiftWishlistBanner, obj17);
         }
         items16[2] = tmp74Result4;
         obj11.children = items16;
@@ -366,13 +366,13 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
       };
       size.customAnimation = callback3;
       size.onSnapToItem = tmp16;
-      tmp74Result6 = tmp74(tmp4(10285), size);
-      const tmp4Result5 = tmp4(10285);
+      tmp74Result6 = tmp74(tmp4(10352), size);
+      const tmp4Result5 = tmp4(10352);
     }
     tmp76 = callback2;
   } else {
     if (tmp18) {
-      tmp18 = c12(tmp4(9829), { animated: true, barStyle: "light-content" });
+      tmp18 = c12(tmp4(9892), { animated: true, barStyle: "light-content" });
     }
     const items17 = [tmp18, , , , , ];
     const obj21 = { style: null, onPress: null, accessibilityRole: "button", accessibilityLabel: null, children: null };
@@ -381,19 +381,19 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     items18[1] = obj22;
     obj21.style = items18;
     obj21.onPress = onClose;
-    const intl = tmp(1112).intl;
-    obj21.accessibilityLabel = intl.string(tmp(1112).t.cpT0Cq);
+    const intl = tmp(1113).intl;
+    obj21.accessibilityLabel = intl.string(tmp(1113).t.cpT0Cq);
     const obj23 = { style: tmp13.closeButton, children: null };
     const obj24 = { size: "md", style: tmp13.closeButtonIcon };
-    obj23.children = c12(tmp(6843).XSmallIcon, obj24);
+    obj23.children = c12(tmp(6908).XSmallIcon, obj24);
     obj21.children = c12(c7, obj23);
     items17[1] = c12(currentIndex, obj21);
     const obj25 = { resizeMode: "cover", style: null, source: null };
     const items19 = [, ];
     ({ headerImageContainer: arr20[0], headerImage: arr20[1] } = tmp13);
     obj25.style = items19;
-    obj25.source = tmp4(13696);
-    items17[2] = c12(tmp4(5866), obj25);
+    obj25.source = tmp4(13762);
+    items17[2] = c12(tmp4(5930), obj25);
     const obj26 = { style: null };
     const items20 = [, ];
     ({ headerImageContainer: arr21[0], headerOverlay: arr21[1] } = tmp13);
@@ -402,12 +402,12 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     const obj27 = { style: tmp13.headerBackground, start: null, end: null, colors: null };
     ({ START: obj18.start, END: obj18.end } = callback);
     obj27.colors = memo2;
-    items17[4] = c12(tmp4(5699), obj27);
+    items17[4] = c12(tmp4(5763), obj27);
     const obj28 = { contentContainerStyle: null, children: null };
     const obj29 = { paddingBottom: bottom };
     obj28.contentContainerStyle = obj29;
     const obj30 = { style: null, children: null };
-    const obj31 = { paddingTop: top + tmp(6845).NAV_BAR_HEIGHT };
+    const obj31 = { paddingTop: top + tmp(6910).NAV_BAR_HEIGHT };
     obj30.style = obj31;
     if (null == recipientUser) {
       const items21 = [tmp62, , , , ];
@@ -418,23 +418,23 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
       }
       obj32.variant = str2;
       if (null != recipientUser) {
-        const intl3 = tmp(1112).intl;
+        const intl3 = tmp(1113).intl;
         let username = recipientUser.globalName;
         if (username == null) {
           username = recipientUser.username;
         }
         const obj33 = { username };
-        let formatToPlainStringResult = intl3.formatToPlainString(tmp(1112).t.m5ggvH, obj33);
+        let formatToPlainStringResult = intl3.formatToPlainString(tmp(1113).t.m5ggvH, obj33);
       } else {
-        const intl2 = tmp(1112).intl;
-        formatToPlainStringResult = intl2.string(tmp(1112).t.dqQgZv);
+        const intl2 = tmp(1113).intl;
+        formatToPlainStringResult = intl2.string(tmp(1113).t.dqQgZv);
       }
       obj32.children = formatToPlainStringResult;
-      items21[1] = tmp56(tmp(5672).Text, obj32);
+      items21[1] = tmp56(tmp(5736).Text, obj32);
       const obj34 = { style: tmp13.description, variant: "heading-xs/medium", color: "text-overlay-light", children: null };
-      const intl4 = tmp(1112).intl;
-      obj34.children = intl4.string(tmp(1112).t["30qzrd"]);
-      items21[2] = tmp56(tmp(5672).Text, obj34);
+      const intl4 = tmp(1113).intl;
+      obj34.children = intl4.string(tmp(1113).t["30qzrd"]);
+      items21[2] = tmp56(tmp(5736).Text, obj34);
       let tmp56Result = tmp12;
       if (tmp12) {
         const obj35 = { style: tmp13.badgeBanner, onPress: callback1, accessibilityRole: "button", children: null };
@@ -444,12 +444,12 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
           str3 = "";
         }
         obj36.nextTierName = str3;
-        const tmp4Result7 = tmp4(10284);
-        obj36.nextTierIcon = tmp(10275).getGiftingBadgeTierIconUrl(nextTier);
-        obj36.analyticsLocation = tmp4(7596).PREMIUM_GIFT_PLAN_SELECTION;
+        const tmp4Result7 = tmp4(10351);
+        obj36.nextTierIcon = tmp(10342).getGiftingBadgeTierIconUrl(nextTier);
+        obj36.analyticsLocation = tmp4(7661).PREMIUM_GIFT_PLAN_SELECTION;
         obj35.children = tmp56(tmp4Result7, obj36);
         tmp56Result = tmp56(tmp57, obj35);
-        const tmpResult8 = tmp(10275);
+        const tmpResult8 = tmp(10342);
       }
       items21[3] = tmp56Result;
       if (0 !== stateFromStoresArray.length) {
@@ -495,21 +495,21 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         size1.customAnimation = tmp70;
         size1.modeConfig = { parallaxScrollingScale: 1, parallaxScrollingOffset: 40 };
         size1.onSnapToItem = tmp16;
-        const items23 = [tmp56(tmp4(10285), size1), ];
+        const items23 = [tmp56(tmp4(10352), size1), ];
         const obj41 = { numberOfItems: arr14.length, currentIndex };
-        items23[1] = tmp56(tmp(1187).CarouselPagination, obj41);
+        items23[1] = tmp56(tmp(1188).CarouselPagination, obj41);
         obj40.children = items23;
         tmp56Result3 = tmp53(tmp54, obj40);
-        const tmp4Result8 = tmp4(10285);
+        const tmp4Result8 = tmp4(10352);
       }
     } else {
       const obj42 = { style: tmp13.avatar, guildId: "isArray", size: "String", user: null };
-      const AvatarSizes = tmp(1187).AvatarSizes;
+      const AvatarSizes = tmp(1188).AvatarSizes;
       obj42.size = tmp12 ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE;
       obj42.user = recipientUser;
-      tmp56(tmp(1187).Avatar, obj42);
+      tmp56(tmp(1188).Avatar, obj42);
     }
-    const tmp4Result6 = tmp4(5866);
+    const tmp4Result6 = tmp4(5930);
     tmp57 = currentIndex;
     tmp58 = c7;
   }

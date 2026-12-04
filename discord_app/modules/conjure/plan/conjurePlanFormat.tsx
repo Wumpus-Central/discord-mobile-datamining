@@ -1,13 +1,13 @@
-// === Module 19344: conjurePlanFormat ===
+// === Module 19412: conjurePlanFormat ===
 
-// Module 19344 (conjurePlanFormat)
+// Module 19412 (conjurePlanFormat)
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2121 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19345 */;
+import Server from "Server" /* 2122 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19413 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;
-let closure_4 = { READ_MESSAGES: "VIEW_CHANNEL", VIEW_GUILD_INSIGHTS: "VIEW_GUILD_ANALYTICS" };
+const dependencyMap = { READ_MESSAGES: "VIEW_CHANNEL", VIEW_GUILD_INSIGHTS: "VIEW_GUILD_ANALYTICS" };
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanFormat.tsx");
 
 export function formatConjurePlanRequirementLabel(str) {
@@ -21,10 +21,21 @@ export function formatConjurePlanRequirementLabel(str) {
   }
   return sum;
 }
+export function conjurePlanPermissionFlag(item) {
+  let tmp2 = item;
+  if (Object.hasOwn(dependencyMap, item)) {
+    tmp2 = dependencyMap[item];
+  }
+  let tmp4 = null;
+  if (Object.hasOwn(Permissions, tmp2)) {
+    tmp4 = Permissions[tmp2];
+  }
+  return tmp4;
+}
 export function conjurePlanPermissionLabel(str, guildPermissionSpecMap) {
   let tmp2 = str;
-  if (Object.hasOwn(closure_4, str)) {
-    tmp2 = closure_4[str];
+  if (Object.hasOwn(dependencyMap, str)) {
+    tmp2 = dependencyMap[str];
   }
   let tmp4 = null;
   if (Object.hasOwn(Permissions, tmp2)) {

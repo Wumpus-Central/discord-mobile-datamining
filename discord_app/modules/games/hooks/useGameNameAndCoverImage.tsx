@@ -1,14 +1,14 @@
-// === Module 14718: useGameNameAndCoverImage ===
+// === Module 14785: useGameNameAndCoverImage ===
 
-// Module 14718 (useGameNameAndCoverImage)
-import util from "util" /* 1112 */;
-import useGame from "useGame" /* 9266 */;
+// Module 14785 (useGameNameAndCoverImage)
+import util from "util" /* 1113 */;
+import useGame from "useGame" /* 9329 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/hooks/useGameNameAndCoverImage.tsx");
 
-export default function useGameNameAndCoverImage(arg0, intl, imageSize) {
-  let num = imageSize;
+export default function useGameNameAndCoverImage(arg0, intl, PX_24) {
+  let num = PX_24;
   const game = useGame.useGame(arg0);
   const data = game.data;
   let coverURL;

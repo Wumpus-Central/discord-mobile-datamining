@@ -1,9 +1,9 @@
-// === Module 15666: ChannelListMagnifyingGlassIcon ===
+// === Module 15735: ChannelListMagnifyingGlassIcon ===
 
-// Module 15666 (ChannelListMagnifyingGlassIcon)
+// Module 15735 (ChannelListMagnifyingGlassIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod15667 from "module_15667" /* 15667 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod15736 from "module_15736" /* 15736 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChannelListMagnifyingGlassIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15667, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15736, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

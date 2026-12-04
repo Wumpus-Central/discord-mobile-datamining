@@ -1,19 +1,19 @@
-// === Module 16651: FamilyCenterRequestsPage ===
+// === Module 16718: FamilyCenterRequestsPage ===
 
-// Module 16651 (FamilyCenterRequestsPage)
+// Module 16718 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef2903 from "module_2903" /* 2903 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import useUserLinks from "useUserLinks" /* 8238 */;
-import useHelpLineVisibility from "useHelpLineVisibility" /* 11511 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12335 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12336 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16609 */;
-import FamilyCenterLinkingBannerDefault from "FamilyCenterLinkingBanner" /* 16652 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16657 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16665 */;
+import util from "util" /* 1113 */;
+import _modDef2904 from "module_2904" /* 2904 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import useUserLinks from "useUserLinks" /* 8303 */;
+import useHelpLineVisibility from "useHelpLineVisibility" /* 11578 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12402 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12403 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16676 */;
+import FamilyCenterLinkingBannerDefault from "FamilyCenterLinkingBanner" /* 16719 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16724 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16732 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ function FamilyCenterMaxConnectionsBlurb() {
   const hasMaxConnections = useUserLinks.useHasMaxConnections();
   useAgeSpecificText;
   const intl = util.intl;
-  intl.formatToPlainString(_modDef2903["1/PzIj"], { maxConnections: useIsParentExperienceDefault() ? hasOwnProperty : timestampProducer });
+  intl.formatToPlainString(_modDef2904["1/PzIj"], { maxConnections: useIsParentExperienceDefault() ? hasOwnProperty : timestampProducer });
   const intl2 = util.intl;
   let tmp10 = null;
   if (hasMaxConnections) {
@@ -39,13 +39,13 @@ function FamilyCenterHelpLineInfo() {
   const shouldShowThroughlineLink = useHelpLineVisibility.useShouldShowThroughlineLink();
   if (shouldShowHelplineLink) {
     const intl2 = util.intl;
-    let formatResult = intl2.format(_modDef2903["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
+    let formatResult = intl2.format(_modDef2904["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
   } else {
     formatResult = null;
     if (shouldShowThroughlineLink) {
       const intl = util.intl;
       const obj3 = { helpLink: THROUGHLINE_URL };
-      formatResult = intl.format(_modDef2903["6tsC8u"], obj3);
+      formatResult = intl.format(_modDef2904["6tsC8u"], obj3);
     }
   }
   let tmp10 = null;
@@ -55,7 +55,7 @@ function FamilyCenterHelpLineInfo() {
       const obj4 = { style: tmp.container, children: null };
       const obj5 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: null };
       const intl3 = util.intl;
-      obj5.children = intl3.string(_modDef2903["7/tVhv"]);
+      obj5.children = intl3.string(_modDef2904["7/tVhv"]);
       items = [React5(Text_Text.Text, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: formatResult };
       items[1] = React5(Text_Text.Text, obj6);
@@ -67,22 +67,22 @@ function FamilyCenterHelpLineInfo() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
-const FamilyCenterConstants = fn(8240);
+const FamilyCenterConstants = fn(8305);
 ({ MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: hasOwnProperty, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: closure_6 } = FamilyCenterConstants);
-const THROUGHLINE_URL = fn(11467).THROUGHLINE_URL;
+const THROUGHLINE_URL = fn(11534).THROUGHLINE_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 let obj2 = { container: { display: "flex", paddingTop: nativeDefault.space.PX_12, marginTop: nativeDefault.space.PX_12, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, borderTopWidth: 1 } };
 let closure_10 = createStyles.createStyles(obj2);
-createStyles = fn(5154);
+createStyles = fn(5218);
 let obj5 = { container: null, supportHeader: null };
 let obj3 = { display: "flex", paddingTop: nativeDefault.space.PX_12, marginTop: nativeDefault.space.PX_12, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, borderTopWidth: 1 };
 obj5.container = { display: "flex", marginTop: nativeDefault.space.PX_16 };
 let obj6 = { display: "flex", marginTop: nativeDefault.space.PX_16 };
 obj5.supportHeader = { marginBottom: nativeDefault.space.PX_4 };
 let closure_12 = createStyles.createStyles(obj5);
-createStyles = fn(5154);
+createStyles = fn(5218);
 const obj9 = { scrollView: { flex: 1 }, container: null };
 const obj7 = { marginBottom: nativeDefault.space.PX_4 };
 obj9.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };

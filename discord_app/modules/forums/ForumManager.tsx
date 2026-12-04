@@ -1,12 +1,12 @@
-// === Module 20302: ForumManager ===
+// === Module 20371: ForumManager ===
 
-// Module 20302 (ForumManager)
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11344 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+// Module 20371 (ForumManager)
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11411 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
-const isStaticChannelRoute = fn(5010).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5074).isStaticChannelRoute;
 class ForumManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

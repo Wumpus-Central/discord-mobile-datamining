@@ -1,8 +1,8 @@
-// === Module 9706: KvCacheVersion ===
+// === Module 9769: KvCacheVersion ===
 
-// Module 9706 (KvCacheVersion)
+// Module 9769 (KvCacheVersion)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const KvCacheVersionConstants = fn(499);

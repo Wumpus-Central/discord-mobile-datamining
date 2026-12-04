@@ -1,17 +1,17 @@
-// === Module 5762: MediaPostEmbedUtils ===
+// === Module 5826: MediaPostEmbedUtils ===
 
-// Module 5762 (MediaPostEmbedUtils)
-import util from "util" /* 1112 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import LinkUtils from "LinkUtils" /* 5716 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5763 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import findCodedLinks from "findCodedLinks" /* 5769 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 5826 (MediaPostEmbedUtils)
+import util from "util" /* 1113 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import LinkUtils from "LinkUtils" /* 5780 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 5827 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import findCodedLinks from "findCodedLinks" /* 5833 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -158,7 +158,7 @@ export function getMediaPostEmbedChannelPath(url) {
   }
 }
 export function canUseMediaPostEmbed(guildId, isMediaChannel) {
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   if (null != guild) {
     if (null != isMediaChannel) {
       const features = guild.features;

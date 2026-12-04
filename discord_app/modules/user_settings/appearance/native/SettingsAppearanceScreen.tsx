@@ -1,30 +1,30 @@
-// === Module 17115: SettingsAppearanceScreen ===
+// === Module 17178: SettingsAppearanceScreen ===
 
-// Module 17115 (SettingsAppearanceScreen)
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import HeaderShared from "HeaderShared" /* 8976 */;
+// Module 17178 (SettingsAppearanceScreen)
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import HeaderShared from "HeaderShared" /* 9039 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5178 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5242 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const FontScaleStore = fn(17116);
+const FontScaleStore = fn(17179);
 ({ DEFAULT_FONT_SCALE_STORE_STATE: metroImportDefault, useFontScaleStore: closure_8 } = FontScaleStore);
-const MobileUserSettings = fn(8379).MobileUserSettings;
+const MobileUserSettings = fn(8444).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceScreen.tsx");
 
 export default noop.memo(function SettingsAppearanceScreen() {
-  nativeStackNavigation(5681)(() => {
+  nativeStackNavigation(5745)(() => {
     if (SelectivelySyncedUserSettingsStore.shouldSync("appearance")) {
-      const userCustomThemes = closure_0(17117).fetchUserCustomThemes();
-      const obj = closure_0(17117);
+      const userCustomThemes = closure_0(17180).fetchUserCustomThemes();
+      const obj = closure_0(17180);
     }
   });
   items = [ThemeStore, ClientThemesBackgroundStore];
@@ -52,12 +52,12 @@ export default noop.memo(function SettingsAppearanceScreen() {
     if (obj.isAndroid()) {
       if (closure_0.persistedFontScale === closure_0.fontScale) {
         if (closure_0.persistedIsClassicChatFontScaleEnabled === closure_0.isClassicChatFontScaleEnabled) {
-          nativeStackNavigation.setOptions({ headerRight: "raw" });
+          nativeStackNavigation.setOptions({ headerRight: "isArray" });
         }
       }
       const obj2 = { headerRight: null };
       const intl = util.intl;
-      obj2.headerRight = HeaderShared.getRenderHeaderTextButton(intl.string(util.t["R3BPH+"]), () => nativeStackNavigation(5711).setCustomFontScale(closure_1_0.fontScale, closure_1_0.isClassicChatFontScaleEnabled));
+      obj2.headerRight = HeaderShared.getRenderHeaderTextButton(intl.string(util.t["R3BPH+"]), () => nativeStackNavigation(5775).setCustomFontScale(closure_1_0.fontScale, closure_1_0.isClassicChatFontScaleEnabled));
       nativeStackNavigation.setOptions(obj2);
       const tmpResult = HeaderShared;
     }
@@ -69,15 +69,15 @@ export default noop.memo(function SettingsAppearanceScreen() {
   const node = noop.useMemo(() => {
     const obj2 = { sections: null };
     const obj3 = { label: null, settings: null };
-    const intl = closure_0(1112).intl;
-    obj3.label = intl.string(closure_0(1112).t.Ksh3ik);
+    const intl = closure_0(1113).intl;
+    obj3.label = intl.string(closure_0(1113).t.Ksh3ik);
     items = [, , , , ];
     ({ SAME_AS_DEVICE_THEME: arr[0], APPEARANCE_THEME_PICKER: arr[1], LIGHT_MODE_THEME_PICKER: arr[2], DARK_MODE_THEME_PICKER: arr[3], SYNC_THEME: arr[4] } = constants);
     obj3.settings = items;
     const items1 = [obj3, , , , , , , ];
     const obj4 = { label: null, settings: null };
-    const intl2 = closure_0(1112).intl;
-    obj4.label = intl2.string(closure_0(1112).t.i19n5L);
+    const intl2 = closure_0(1113).intl;
+    obj4.label = intl2.string(closure_0(1113).t.i19n5L);
     const items2 = [, ];
     ({ ANDROID_FONT_SCALE: arr3[0], ANDROID_CLASSIC_CHAT_FONT_SCALE: arr3[1] } = constants);
     obj4.settings = items2;
@@ -93,21 +93,21 @@ export default noop.memo(function SettingsAppearanceScreen() {
     const obj7 = { settings: null, subLabel: null };
     const items5 = [constants.FAVORITES_GUILD_TOGGLE];
     obj7.settings = items5;
-    const intl3 = closure_0(1112).intl;
+    const intl3 = closure_0(1113).intl;
     const obj8 = { helpCenterLink: null };
-    const obj = closure_0(11619);
-    obj8.helpCenterLink = nativeStackNavigation(2191).getArticleURL(constants2.FAVORITES_GUILD);
-    obj7.subLabel = intl3.format(nativeStackNavigation(3938).GR2KOG, obj8);
+    const obj = closure_0(11686);
+    obj8.helpCenterLink = nativeStackNavigation(2192).getArticleURL(constants2.FAVORITES_GUILD);
+    obj7.subLabel = intl3.format(nativeStackNavigation(3952).GR2KOG, obj8);
     items1[4] = obj7;
     const obj10 = { label: null, settings: null };
-    const intl4 = closure_0(1112).intl;
-    obj10.label = intl4.string(closure_0(1112).t.lEde7i);
+    const intl4 = closure_0(1113).intl;
+    obj10.label = intl4.string(closure_0(1113).t.lEde7i);
     const items6 = [constants.DMS_HAPPENING_NOW_CARDS];
     obj10.settings = items6;
     items1[5] = obj10;
     const obj11 = { label: null, settings: null };
-    const intl5 = closure_0(1112).intl;
-    obj11.label = intl5.string(closure_0(1112).t["5h0QOP"]);
+    const intl5 = closure_0(1113).intl;
+    obj11.label = intl5.string(closure_0(1113).t["5h0QOP"]);
     const items7 = [constants.EXACT_SEARCH_RESULT_COUNTS];
     obj11.settings = items7;
     items1[6] = obj11;
@@ -119,5 +119,5 @@ export default noop.memo(function SettingsAppearanceScreen() {
     return obj.createList(obj2);
   }, []);
   let obj2 = require("useNavigation");
-  return jsx(nativeStackNavigation(16417), { node }, "" + theme + "-" + gradientPresetId);
+  return jsx(nativeStackNavigation(16484), { node }, "" + theme + "-" + gradientPresetId);
 });

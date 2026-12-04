@@ -1,11 +1,11 @@
-// === Module 1266: AnalyticsTrackingStore ===
+// === Module 1267: AnalyticsTrackingStore ===
 
-// Module 1266 (AnalyticsTrackingStore)
+// Module 1267 (AnalyticsTrackingStore)
 import logger_Logger from "logger/Logger" /* 4 */;
-import FingerprintUtils from "FingerprintUtils" /* 1255 */;
-import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1267 */;
-import v1 from "v1" /* 1270 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import FingerprintUtils from "FingerprintUtils" /* 1256 */;
+import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1268 */;
+import v1 from "v1" /* 1271 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ let closure_31 = [];
 let c32 = null;
 let c33 = false;
 function defaultGetSessionId() {
-  return Promise.resolve({ sessionId: "raw" });
+  return Promise.resolve({ sessionId: "isArray" });
 }
 let result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/AnalyticsTrackingStore.tsx");
 
@@ -343,7 +343,7 @@ export (getLaunchSignature) => {
                   let _Math3 = Math;
                   let obj = { type: "timeout", id: null };
                   let _setTimeout = setTimeout;
-                  obj.id = setTimeout(/* F144344 */ function() { ... }, Math.max(closure_3_8 + (Math.floor(Math.random() * result * 2) - result), closure_3_9));
+                  obj.id = setTimeout(/* F144778 */ function() { ... }, Math.max(closure_3_8 + (Math.floor(Math.random() * result * 2) - result), closure_3_9));
                   closure_3_22 = obj;
                 } else {
                   throw new TypeError("Trying to call a non-function");

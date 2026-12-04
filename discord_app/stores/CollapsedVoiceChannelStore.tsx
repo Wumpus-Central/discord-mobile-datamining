@@ -1,10 +1,10 @@
-// === Module 9684: CollapsedVoiceChannelStore ===
+// === Module 9747: CollapsedVoiceChannelStore ===
 
-// Module 9684 (CollapsedVoiceChannelStore)
+// Module 9747 (CollapsedVoiceChannelStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 function handleConnectionOpen() {
   obj = SnowflakeUtilsDefault;

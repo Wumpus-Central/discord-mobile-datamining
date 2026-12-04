@@ -1,13 +1,13 @@
-// === Module 13617: useConjureChannelProject ===
+// === Module 13683: useConjureChannelProject ===
 
-// Module 13617 (useConjureChannelProject)
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+// Module 13683 (useConjureChannelProject)
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 let require = fn;
-const isProjectOwner = fn(5338).isProjectOwner;
+const isProjectOwner = fn(5402).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");
@@ -26,7 +26,7 @@ export default function useConjureChannelProject(guild_id) {
   items = [GuildStore, PermissionStore];
   const items1 = [guild_id];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = null;
+    let guild = null;
     if (null != guild_id) {
       guild = GuildStore.getGuild(tmp);
     }

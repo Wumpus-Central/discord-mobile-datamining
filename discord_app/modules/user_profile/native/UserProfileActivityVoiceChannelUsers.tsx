@@ -1,11 +1,11 @@
-// === Module 15514: UserProfileActivityVoiceChannelUsers ===
+// === Module 15584: UserProfileActivityVoiceChannelUsers ===
 
-// Module 15514 (UserProfileActivityVoiceChannelUsers)
-import util from "util" /* 1112 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
-import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 13357 */;
+// Module 15584 (UserProfileActivityVoiceChannelUsers)
+import util from "util" /* 1113 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
+import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 13423 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
 
 const UserProfileStackedActionSheetDefault = UserProfileStackedActionSheet;
 
@@ -14,18 +14,18 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  const avatarDecoration = user(9828).useAvatarDecoration(user, channel.guild_id);
-  const obj = user(9828);
+  const avatarDecoration = user(9891).useAvatarDecoration(user, channel.guild_id);
+  const obj = user(9891);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ status: PresenceStore.getStatus(user.id), isMobileOnline: PresenceStore.isMobileOnline(user.id), isVROnline: PresenceStore.isVROnline(user.id) }));
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
   const obj3 = { onPress, label: null, icon: null, start: null, end: null };
   const obj2 = user(504);
   obj3.label = NicknameUtilsDefault.getName(channel.guild_id, channel.id, user);
-  obj3.icon = jsx(user(1187).Avatar, { user, avatarDecoration, size: user(1187).AvatarSizes.REFRESH_MEDIUM_32, guildId: channel.guild_id, status, isMobileOnline, isVROnline, autoStatusCutout: true });
+  obj3.icon = jsx(user(1188).Avatar, { user, avatarDecoration, size: user(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId: channel.guild_id, status, isMobileOnline, isVROnline, autoStatusCutout: true });
   obj3.start = start;
   obj3.end = end;
-  return jsx(user(6759).TableRow, { onPress, label: null, icon: null, start: null, end: null });
+  return jsx(user(6824).TableRow, { onPress, label: null, icon: null, start: null, end: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

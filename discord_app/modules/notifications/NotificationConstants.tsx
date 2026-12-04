@@ -1,6 +1,6 @@
-// === Module 5099: NotificationConstants ===
+// === Module 5163: NotificationConstants ===
 
-// Module 5099 (NotificationConstants)
+// Module 5163 (NotificationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/NotificationConstants.tsx");

@@ -1,19 +1,19 @@
-// === Module 9008: ForumActivePostStore ===
+// === Module 9071: ForumActivePostStore ===
 
-// Module 9008 (ForumActivePostStore)
+// Module 9071 (ForumActivePostStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5012 */;
-import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5014 */;
-import SetUtils from "SetUtils" /* 5020 */;
-import ForumUtils from "ForumUtils" /* 8187 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6073 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8182 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5076 */;
+import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5078 */;
+import SetUtils from "SetUtils" /* 5084 */;
+import ForumUtils from "ForumUtils" /* 8252 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6137 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import apply_mod from "apply" /* 12 */;
 
 require = fn;
@@ -82,7 +82,7 @@ function rebuildState(refreshThreadIds) {
       refreshThreadIds1 = sortThreadIds;
     }
     if (refreshThreadIds1) {
-      LATEST_ACTIVITY = LATEST_ACTIVITY(5012).ThreadSortOrder.LATEST_ACTIVITY;
+      LATEST_ACTIVITY = LATEST_ACTIVITY(5076).ThreadSortOrder.LATEST_ACTIVITY;
       closure_21 = apply.chain(closure_19).sort(function sortThreads(id, id) {
         let compare = dependencyMap;
         let num = -1;
@@ -109,7 +109,7 @@ function rebuildState(refreshThreadIds) {
         return num;
       });
       const chainResult = apply.chain(closure_19);
-      const CREATION_DATE = LATEST_ACTIVITY(5012).ThreadSortOrder.CREATION_DATE;
+      const CREATION_DATE = LATEST_ACTIVITY(5076).ThreadSortOrder.CREATION_DATE;
       closure_20 = apply.chain(closure_19).sort(function sortThreads(id, id) {
         let compare = dependencyMap;
         let num = -1;
@@ -137,7 +137,7 @@ function rebuildState(refreshThreadIds) {
       });
       const chainResult1 = apply.chain(closure_19);
     }
-    const valueResult = LATEST_ACTIVITY === LATEST_ACTIVITY(5012).ThreadSortOrder.LATEST_ACTIVITY ? closure_21 : closure_20.value();
+    const valueResult = LATEST_ACTIVITY === LATEST_ACTIVITY(5076).ThreadSortOrder.LATEST_ACTIVITY ? closure_21 : closure_20.value();
     let found = valueResult;
     if (0 !== set.size) {
       closure_130_0 = set;
@@ -183,15 +183,15 @@ function rebuildState(refreshThreadIds) {
       tmp33 = found1;
     }
     found1 = tmp33;
-    const iter = LATEST_ACTIVITY === LATEST_ACTIVITY(5012).ThreadSortOrder.LATEST_ACTIVITY ? closure_21 : closure_20;
+    const iter = LATEST_ACTIVITY === LATEST_ACTIVITY(5076).ThreadSortOrder.LATEST_ACTIVITY ? closure_21 : closure_20;
   }
 }
 let items = [];
 let id = null;
 let c12 = null;
 let set = new Set();
-let LATEST_ACTIVITY = fn(5012).ThreadSortOrder.LATEST_ACTIVITY;
-let MATCH_SOME = fn(5014).ThreadSearchTagSetting.MATCH_SOME;
+let LATEST_ACTIVITY = fn(5076).ThreadSortOrder.LATEST_ACTIVITY;
+let MATCH_SOME = fn(5078).ThreadSearchTagSetting.MATCH_SOME;
 let closure_16 = 0;
 let closure_17 = [];
 let c18 = false;

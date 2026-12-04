@@ -1,10 +1,10 @@
-// === Module 7600: useRoleIconProps ===
+// === Module 7665: useRoleIconProps ===
 
-// Module 7600 (useRoleIconProps)
-import RoleIconUtils from "RoleIconUtils" /* 7601 */;
+// Module 7665 (useRoleIconProps)
+import RoleIconUtils from "RoleIconUtils" /* 7666 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ export function useRoleIconProps(guildId) {
     num = 20;
   }
   let role = guildId.role;
-  guild = guildId.guild;
+  let guild = guildId.guild;
   items = [guild, role];
   const items1 = [guildId, roleId, role, guild];
   const stateFromStores = guildId(roleId[3]).useStateFromStores(items, () => {
@@ -121,7 +121,7 @@ export function useRoleIconPropsForPreview(guildId, role) {
     if (null != stateFromStores) {
       const roleIconData = RoleIconUtils.getRoleIconData(stateFromStores, undefined);
       if (null != roleIconData) {
-        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "t", unicodeEmoji: 0 };
+        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "t", unicodeEmoji: 157924 };
         ({ name: obj2.name, id: obj2.roleId } = stateFromStores);
         obj3.unicodeEmoji = roleIconData.unicodeEmoji;
         tmp2 = obj3;

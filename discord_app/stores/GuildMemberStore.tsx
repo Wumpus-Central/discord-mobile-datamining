@@ -1,27 +1,27 @@
-// === Module 5066: GuildMemberStore ===
+// === Module 5130: GuildMemberStore ===
 
-// Module 5066 (GuildMemberStore)
+// Module 5130 (GuildMemberStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1396 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2108 */;
-import mappers from "mappers" /* 2109 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2120 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5064 */;
-import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 5067 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5072 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5073 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5074 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5075 */;
-import ImpersonateStore from "ImpersonateStore" /* 5059 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
+import mappers from "mappers" /* 2110 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2121 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5128 */;
+import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 5131 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5136 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5137 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5138 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
+import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 function trackCommunicationDisabled(guildId, tmp10Result) {
@@ -89,7 +89,7 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
   let tmp3;
   let tmp4;
   if (0 === roles.length) {
-    return { colorString: null, colorStrings: null, colorRoleId: "assign", hoistRoleId: "kind", iconRoleId: "code", highestRoleId: "Array" };
+    return { colorString: null, colorStrings: null, colorRoleId: "applicationId", hoistRoleId: "filter", iconRoleId: "x", highestRoleId: "isArray" };
   } else {
     const iter = roles[Symbol.iterator]();
     while (iter !== undefined) {
@@ -264,7 +264,7 @@ function handleGuildMemberUpdate(arg0) {
   if (null == obj[guildId]) {
     return false;
   } else {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     if (null == guild) {
       const _HermesInternal = HermesInternal;
       logger.warn("Guild " + guildId + " not found during GUILD_MEMBER_UPDATE.");
@@ -311,7 +311,7 @@ function batchUpdateGuildMembers(guildId, members) {
   if (null == obj[guildId]) {
     return false;
   } else {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     if (null == guild) {
       const _HermesInternal = HermesInternal;
       logger.warn("Guild " + guildId + " not found during batchUpdateGuildMembers.");
@@ -426,7 +426,7 @@ function handleGuildRoleUpdateOrDelete(guildId) {
   if (null == obj[guildId.guildId]) {
     return false;
   } else {
-    guild = GuildStore.getGuild(guildId.guildId);
+    const guild = GuildStore.getGuild(guildId.guildId);
     if (null == guild) {
       const _HermesInternal = HermesInternal;
       logger.warn("Guild " + guildId.guildId + " not found during " + guildId.type + ".");
@@ -474,7 +474,7 @@ function handleImpersonateUpdate(guildId) {
   if (null == obj[guildId]) {
     return false;
   } else {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     if (null == guild) {
       const _HermesInternal = HermesInternal;
       logger.warn("Guild " + guildId + " not found during IMPERSONATE_UPDATE.");
@@ -985,7 +985,7 @@ obj = {
     if (null == tmp3) {
       return false;
     } else {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       if (null == guild) {
         return false;
       } else {
@@ -1203,7 +1203,7 @@ obj = {
   },
   LOAD_ARCHIVED_THREADS_SUCCESS: function handleLoadArchivedThreadsSuccess(arg0) {
     ({ guildId, owners } = arg0);
-    guild = undefined;
+    let guild;
     closure_1 = tmp;
     if (null == obj[guildId]) {
       return false;
@@ -1301,7 +1301,7 @@ obj = {
       }
       return arr;
     }, []);
-    guild = undefined;
+    let guild;
     closure_1 = tmp2;
     if (null == obj[guildId]) {
       return false;
@@ -1369,7 +1369,7 @@ obj = {
     if (null == obj[guildId]) {
       return false;
     } else {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       if (null == guild) {
         const _HermesInternal = HermesInternal;
         logger.warn("Guild " + guildId + " not found during GUILD_MEMBER_UPDATE.");
@@ -1398,7 +1398,7 @@ obj = {
     if (null == obj[guildId]) {
       return false;
     } else {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       if (null == guild) {
         const _HermesInternal = HermesInternal;
         logger.warn("Guild " + guildId + " not found during GUILD_MEMBER_UPDATE.");
@@ -1428,7 +1428,7 @@ obj = {
     if (null == obj[guildId]) {
       return false;
     } else {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       if (null == guild) {
         const _HermesInternal = HermesInternal;
         logger.warn("Guild " + guildId + " not found during GUILD_MEMBER_UPDATE.");
@@ -1472,7 +1472,7 @@ obj = {
     let flag = members.members.length > 0;
     if (flag) {
       ({ guildId, members } = members);
-      guild = undefined;
+      let guild;
       closure_1 = tmp2;
       if (null == obj[guildId]) {
         flag = false;
@@ -1588,7 +1588,7 @@ obj = {
   MEMBER_SAFETY_GUILD_MEMBER_SEARCH_SUCCESS: function hangdleMemberSafetyGuildMemberSearchSuccess(arg0) {
     ({ guildId, members } = arg0);
     const mapped = members.map((member) => member.member);
-    guild = undefined;
+    let guild;
     dependencyMap = tmp;
     if (null == obj[guildId]) {
       return false;

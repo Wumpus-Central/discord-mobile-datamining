@@ -1,19 +1,19 @@
-// === Module 20289: StreamFeedbackActionSheet ===
+// === Module 20358: StreamFeedbackActionSheet ===
 
-// Module 20289 (StreamFeedbackActionSheet)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import FeedbackUtils from "FeedbackUtils" /* 11792 */;
-import trackStreamProblemDefault from "trackStreamProblem" /* 20169 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20291 */;
+// Module 20358 (StreamFeedbackActionSheet)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import FeedbackUtils from "FeedbackUtils" /* 11859 */;
+import trackStreamProblemDefault from "trackStreamProblem" /* 20238 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20360 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Constants = fn(11789);
+const Constants = fn(11856);
 ({ FeedbackCategory: hasOwnProperty, FeedbackType: closure_6, StreamFeedbackOption: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -22,19 +22,19 @@ const result = size.fileFinishedImporting("components_native/calls/stream/Stream
 export default function StreamFeedbackActionSheet(stream) {
   stream = stream.stream;
   const analyticsData = stream.analyticsData;
-  dependencyMap = stream(9260).useGetStreamApplication(stream);
-  let obj = stream(9260);
+  dependencyMap = stream(9323).useGetStreamApplication(stream);
+  let obj = stream(9323);
   items = [AuthenticationStore];
   const stateFromStores = stream(504).useStateFromStores(items, () => AuthenticationStore.getId() === stream.ownerId);
-  const intl = stream(1112).intl;
+  const intl = stream(1113).intl;
   let obj2 = stream(504);
-  const intl2 = stream(1112).intl;
-  const stringResult = intl.string(stream(1112).t["5smP3R"]);
-  const intl3 = stream(1112).intl;
-  let stringResult2 = intl3.string(stream(1112).t.CqjnLN);
+  const intl2 = stream(1113).intl;
+  const stringResult = intl.string(stream(1113).t["5smP3R"]);
+  const intl3 = stream(1113).intl;
+  let stringResult2 = intl3.string(stream(1113).t.CqjnLN);
   let obj3 = { value: stateFromStores ? constants.STREAMING : constants.STREAM_WATCHING, label: null, problemsHeader: null, problemOptions: null, freeformConfig: null };
-  const intl4 = tmp(1112).intl;
-  const tmp9 = analyticsData(3224);
+  const intl4 = tmp(1113).intl;
+  const tmp9 = analyticsData(3238);
   if (stateFromStores) {
     let TVTIT1 = tmp9["0ZBLiZ"];
     let tmp10 = tmp8;
@@ -43,22 +43,22 @@ export default function StreamFeedbackActionSheet(stream) {
     tmp10 = tmp8;
   }
   obj3.label = intl4.string(TVTIT1);
-  const intl5 = tmp(1112).intl;
-  obj3.problemsHeader = intl5.string(stream(1112).t["6Y1t5P"]);
-  const stringResult1 = intl2.string(stream(1112).t["0uxA2V"]);
-  obj3.problemOptions = stream(11792).getStreamFeedbackOptions({ isStreamer: stateFromStores });
+  const intl5 = tmp(1113).intl;
+  obj3.problemsHeader = intl5.string(stream(1113).t["6Y1t5P"]);
+  const stringResult1 = intl2.string(stream(1113).t["0uxA2V"]);
+  obj3.problemOptions = stream(11859).getStreamFeedbackOptions({ isStreamer: stateFromStores });
   let obj4 = { value: constants2.FREEFORM, label: null };
-  const intl6 = tmp(1112).intl;
-  obj4.label = intl6.string(stream(1112).t.emlT91);
+  const intl6 = tmp(1113).intl;
+  obj4.label = intl6.string(stream(1113).t.emlT91);
   obj3.freeformConfig = obj4;
   let obj5 = { headerLabel: stringResult, showHeaderCloseButton: true, ratingBody: null, categoriesHeader: null, optionsTree: null, trackOpen: null, trackReport: null };
-  const tmpResult = stream(11792);
+  const tmpResult = stream(11859);
   if (stateFromStores) {
     stringResult2 = stringResult1;
   }
   obj5.ratingBody = stringResult2;
-  const intl7 = tmp(1112).intl;
-  obj5.categoriesHeader = intl7.string(tmp10(3224).tq8598);
+  const intl7 = tmp(1113).intl;
+  obj5.categoriesHeader = intl7.string(tmp10(3238).tq8598);
   const items1 = [obj3];
   obj5.optionsTree = items1;
   obj5.trackOpen = function trackOpen() {
@@ -116,7 +116,7 @@ export default function StreamFeedbackActionSheet(stream) {
       if (null != reason) {
         if (obj3.shouldShowLogUploadForCategory(rating, category, reason)) {
           ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = analyticsData);
-          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20292, dependencyMap.paths), "UploadLogs", { mediaSessionId: null, rtcConnectionId: null });
+          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20361, dependencyMap.paths), "UploadLogs", { mediaSessionId: null, rtcConnectionId: null });
           const obj7 = { mediaSessionId: null, rtcConnectionId: null };
           const tmp22Result = ActionSheetActionCreatorsDefault;
         }
@@ -125,5 +125,5 @@ export default function StreamFeedbackActionSheet(stream) {
       ToastUtils.presentFeedbackSent();
     }
   };
-  return jsx(tmp10(20290), { headerLabel: stringResult, showHeaderCloseButton: true, ratingBody: null, categoriesHeader: null, optionsTree: null, trackOpen: null, trackReport: null });
+  return jsx(tmp10(20359), { headerLabel: stringResult, showHeaderCloseButton: true, ratingBody: null, categoriesHeader: null, optionsTree: null, trackOpen: null, trackReport: null });
 };

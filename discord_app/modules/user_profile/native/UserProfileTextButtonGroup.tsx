@@ -1,14 +1,14 @@
-// === Module 15475: UserProfileTextButtonGroup ===
+// === Module 15545: UserProfileTextButtonGroup ===
 
-// Module 15475 (UserProfileTextButtonGroup)
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
+// Module 15545 (UserProfileTextButtonGroup)
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
-const PROFILE_SIDE_PADDING = fn(7620).PROFILE_SIDE_PADDING;
+const PROFILE_SIDE_PADDING = fn(7685).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({ container: { flexDirection: "row", flexWrap: "wrap", gap: 12 }, buttonArea: { flexGrow: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileTextButtonGroup.tsx");

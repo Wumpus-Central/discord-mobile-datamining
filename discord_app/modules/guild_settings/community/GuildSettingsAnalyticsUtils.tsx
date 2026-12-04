@@ -1,13 +1,13 @@
-// === Module 20740: GuildSettingsAnalyticsUtils ===
+// === Module 20812: GuildSettingsAnalyticsUtils ===
 
-// Module 20740 (GuildSettingsAnalyticsUtils)
-import util from "util" /* 1112 */;
-import NumberUtils from "NumberUtils" /* 2029 */;
-import GuildSettingsAnalyticsActionCreators from "GuildSettingsAnalyticsActionCreators" /* 20758 */;
+// Module 20812 (GuildSettingsAnalyticsUtils)
+import util from "util" /* 1113 */;
+import NumberUtils from "NumberUtils" /* 2030 */;
+import GuildSettingsAnalyticsActionCreators from "GuildSettingsAnalyticsActionCreators" /* 20830 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5536 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildSettingsAnalyticsStore from "GuildSettingsAnalyticsStore" /* 20741 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildSettingsAnalyticsStore from "GuildSettingsAnalyticsStore" /* 20813 */;
 
 const require = globalThis.__r;
 
@@ -65,20 +65,20 @@ export function useGuildAnalyticsOverview(guildId) {
   let obj3 = { analytics: stateFromStoresObject.analytics, notice: null };
   if (tmp5) {
     const obj4 = { type: "info", message: null, role: "none" };
-    const intl3 = tmp(1112).intl;
-    obj4.message = intl3.string(tmp(1112).t["FsgE/B"]);
+    const intl3 = tmp(1113).intl;
+    obj4.message = intl3.string(tmp(1113).t["FsgE/B"]);
     let tmp12 = obj4;
   } else if (errorCode === constants.NOT_ENOUGH_GUILD_MEMBERS) {
     const obj5 = { type: "info", message: null, role: "status" };
-    const intl2 = tmp(1112).intl;
-    obj5.message = intl2.string(tmp(1112).t["FsgE/B"]);
+    const intl2 = tmp(1113).intl;
+    obj5.message = intl2.string(tmp(1113).t["FsgE/B"]);
     tmp12 = obj5;
   } else {
     tmp12 = null;
     if (null != errorCode) {
       const obj6 = { type: "critical", message: null, role: "alert" };
-      const intl = tmp(1112).intl;
-      obj6.message = intl.string(tmp(1112).t.Iju63e);
+      const intl = tmp(1113).intl;
+      obj6.message = intl.string(tmp(1113).t.Iju63e);
       tmp12 = obj6;
     }
   }

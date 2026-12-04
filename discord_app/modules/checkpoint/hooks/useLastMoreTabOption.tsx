@@ -1,7 +1,7 @@
-// === Module 12675: useLastMoreTabOption ===
+// === Module 12742: useLastMoreTabOption ===
 
-// Module 12675 (useLastMoreTabOption)
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6448 */;
+// Module 12742 (useLastMoreTabOption)
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

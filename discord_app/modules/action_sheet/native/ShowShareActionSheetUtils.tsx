@@ -1,12 +1,12 @@
-// === Module 8903: ShowShareActionSheetUtils ===
+// === Module 8966: ShowShareActionSheetUtils ===
 
-// Module 8903 (ShowShareActionSheetUtils)
+// Module 8966 (ShowShareActionSheetUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import FileExtensionUtils from "FileExtensionUtils" /* 6583 */;
-import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8904 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import FileExtensionUtils from "FileExtensionUtils" /* 6647 */;
+import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8967 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

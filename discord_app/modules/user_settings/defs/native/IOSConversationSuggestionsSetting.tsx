@@ -1,23 +1,23 @@
-// === Module 16584: IOSConversationSuggestionsSetting ===
+// === Module 16651: IOSConversationSuggestionsSetting ===
 
-// Module 16584 (IOSConversationSuggestionsSetting)
+// Module 16651 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _mod5069 from "module_5069" /* 5069 */;
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import _mod5133 from "module_5133" /* 5133 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const identity = fn(1259);
+const identity = fn(1260);
 let closure_4 = identity.createWithEqualityFn(() => ({ isEnabled: true }));
 fn(17).NativeModules.IntentsHandler;
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.J8foZq);
   },
-  parent: fn(8379).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8444).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useIOSConversationSuggestionsSettingValue() {
     const effect = noop.useEffect(() => {
       conversationSuggestionsEnabled = conversationSuggestionsEnabled.getConversationSuggestionsEnabled();
@@ -26,13 +26,13 @@ const toggle = SettingBuilders.createToggle({
         isEnabled(closure_2[4]).batchUpdates(() => state.setState({ isEnabled }));
       });
     }, []);
-    return closure_4((isEnabled) => isEnabled.isEnabled, _mod5069.shallow);
+    return closure_4((isEnabled) => isEnabled.isEnabled, _mod5133.shallow);
   },
   onValueChange: function onIOSConversationSuggestionsSettingValueChange(arg0) {
     const result = IntentsHandler.setConversationSuggestionsEnabled(arg0);
     result.then((result) => {
       closure_0 = result;
-      closure_0(1264).batchUpdates(() => state.setState({ isEnabled }));
+      closure_0(1265).batchUpdates(() => state.setState({ isEnabled }));
     }).catch((error) => {
       new LoggerDefault("ConversationSuggestions").error("Error suggesting conversations", error);
     });

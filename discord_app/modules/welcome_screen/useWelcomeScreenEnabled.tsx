@@ -1,11 +1,11 @@
-// === Module 13417: useWelcomeScreenEnabled ===
+// === Module 13483: useWelcomeScreenEnabled ===
 
-// Module 13417 (useWelcomeScreenEnabled)
+// Module 13483 (useWelcomeScreenEnabled)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ export default function useWelcomeScreenEnabled(arg0, arg1) {
   dependencyMap = arg1;
   items = [ChannelStore, GuildStore, SelectedChannelStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_1);
+    const guild = GuildStore.getGuild(closure_1);
     let hasItem;
     if (guild != null) {
       const features = guild.features;

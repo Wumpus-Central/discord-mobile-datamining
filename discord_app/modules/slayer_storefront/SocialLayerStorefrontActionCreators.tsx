@@ -1,12 +1,12 @@
-// === Module 10199: SocialLayerStorefrontActionCreators ===
+// === Module 10265: SocialLayerStorefrontActionCreators ===
 
-// Module 10199 (SocialLayerStorefrontActionCreators)
+// Module 10265 (SocialLayerStorefrontActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8625 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7656 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8690 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7721 */;
 
 const require = globalThis.__r;
 
@@ -153,6 +153,9 @@ let closure_13 = async function _fetchSocialLayerStorefront2(arg0) {
               if (null != promotionIdOverride) {
                 closure_132_12.promotion_id_override = promotionIdOverride;
               }
+              if (true === closure_133_1(closure_133_2[8])().withGoogleSkuIds) {
+                closure_132_12.with_google_sku_ids = true;
+              }
               let result1 = "guild" === closure_132_0.type;
               if (result1) {
                 result1 = null == closure_132_11;
@@ -162,7 +165,7 @@ let closure_13 = async function _fetchSocialLayerStorefront2(arg0) {
                 const obj21 = closure_133_0(closure_133_2[7]);
               }
               closure_132_14 = result1;
-              const HTTP = closure_133_0(closure_133_2[8]).HTTP;
+              const HTTP = closure_133_0(closure_133_2[9]).HTTP;
               const request = { url: closure_132_1, query: closure_132_12, rejectWithError: true, retries: 3 };
               c8 = 3;
               c9 = 1;
@@ -236,11 +239,11 @@ let closure_13 = async function _fetchSocialLayerStorefront2(arg0) {
         }
         c9 = 3;
       }
-    } catch (tmp133) {
-      closure_6 = tmp133;
+    } catch (tmp138) {
+      closure_6 = tmp138;
       if (tmp4 === c7) {
         c9 = tmp2;
-        throw tmp133;
+        throw tmp138;
       } else {
         c8 = tmp;
       }
@@ -340,7 +343,7 @@ let closure_15 = async function _fetchSocialLayerStorefrontSkuWithUrl2(arg0) {
           if (null != promotionIdOverride) {
             closure_131_7.promotion_id_override = promotionIdOverride;
           }
-          const HTTP = closure_132_0(closure_132_2[8]).HTTP;
+          const HTTP = closure_132_0(closure_132_2[9]).HTTP;
           const request = { url: closure_131_1, query: closure_131_7, rejectWithError: true };
           c7 = 3;
           c8 = 1;
@@ -760,7 +763,7 @@ let closure_26 = async function _fetchSocialLayerStorefrontConfig() {
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            const HTTP = closure_130_0(closure_130_2[8]).HTTP;
+            const HTTP = closure_130_0(closure_130_2[9]).HTTP;
             const obj7 = { url: closure_130_6.SOCIAL_LAYER_STOREFRONT_CONFIG, rejectWithError: true, retries: 3 };
             c4 = 3;
             c5 = 1;

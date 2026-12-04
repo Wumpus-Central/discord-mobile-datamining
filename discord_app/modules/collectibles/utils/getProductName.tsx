@@ -1,9 +1,9 @@
-// === Module 9455: getProductName ===
+// === Module 9518: getProductName ===
 
-// Module 9455 (getProductName)
-import util from "util" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2116 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8255 */;
+// Module 9518 (getProductName)
+import util from "util" /* 1113 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/getProductName.tsx");
@@ -28,8 +28,8 @@ export function getCardProductName(product) {
     let obj = dependencyMap;
     const string = util.intl.string;
     if ("baseVariantName" in product) {
-      const intl = BZN5k2(1112).intl;
-      BZN5k2 = BZN5k2(1112).t.BZN5k2;
+      const intl = BZN5k2(1113).intl;
+      BZN5k2 = BZN5k2(1113).t.BZN5k2;
       obj = { baseVariantName: null, variantLabel: null };
       ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
       let name = intl.formatToPlainString(BZN5k2, obj);
@@ -37,23 +37,23 @@ export function getCardProductName(product) {
     name = product.name;
   }
 }
-export function getProductName(product) {
-  if (null == product) {
+export function getProductName(baseVariantName) {
+  if (null == baseVariantName) {
     return "";
   } else {
     const string = util.intl.string;
-    if ("baseVariantName" in product) {
-      if (null != product.baseVariantName) {
-        if (product.variantLabel !== tmp3) {
+    if ("baseVariantName" in baseVariantName) {
+      if (null != baseVariantName.baseVariantName) {
+        if (baseVariantName.variantLabel !== tmp3) {
           const intl = util.intl;
           const obj = { baseVariantName: null, variantLabel: null };
-          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
+          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = baseVariantName);
           let name = intl.formatToPlainString(util.t.BZN5k2, obj);
         }
         return name;
       }
     }
-    name = product.name;
+    name = baseVariantName.name;
   }
 }
 export function getPurchasedProductName(baseVariantName) {
@@ -100,8 +100,8 @@ export function getProductNameAndTypeLabel(product) {
     let obj = dependencyMap;
     const string = util.intl.string;
     if ("baseVariantName" in product) {
-      const intl = BZN5k2(1112).intl;
-      BZN5k2 = BZN5k2(1112).t.BZN5k2;
+      const intl = BZN5k2(1113).intl;
+      BZN5k2 = BZN5k2(1113).t.BZN5k2;
       obj = { baseVariantName: null, variantLabel: null };
       ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
       let name = intl.formatToPlainString(BZN5k2, obj);

@@ -1,6 +1,6 @@
-// === Module 12965: ChatInputCover ===
+// === Module 13032: ChatInputCover ===
 
-// Module 12965 (ChatInputCover)
+// Module 13032 (ChatInputCover)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -33,13 +33,13 @@ class ChatInputCover {
               tmp = setFocused;
             }
             if (tmp) {
-              tmp = dependencyMap !== flag(1630).KeyboardTypes.SYSTEM;
+              tmp = dependencyMap !== flag(1631).KeyboardTypes.SYSTEM;
             }
             if (tmp) {
               tmp = closure_1_3;
             }
             if (tmp) {
-              const obj = { type: flag(1630).KeyboardTypes.SYSTEM };
+              const obj = { type: flag(1631).KeyboardTypes.SYSTEM };
               closure_1_2(obj);
             }
           }

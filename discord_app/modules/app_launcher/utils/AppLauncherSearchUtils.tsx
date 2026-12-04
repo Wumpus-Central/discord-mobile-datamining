@@ -1,18 +1,18 @@
-// === Module 12781: AppLauncherSearchUtils ===
+// === Module 12848: AppLauncherSearchUtils ===
 
-// Module 12781 (AppLauncherSearchUtils)
-import Server from "Server" /* 2121 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7796 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9865 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11991 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 12783 */;
-import ArraySearch from "ArraySearch" /* 12784 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 12785 */;
+// Module 12848 (AppLauncherSearchUtils)
+import Server from "Server" /* 2122 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7861 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9928 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12058 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 12850 */;
+import ArraySearch from "ArraySearch" /* 12851 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 12852 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9862 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9861 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12782 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9925 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9924 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12849 */;
 
 const require = globalThis.__r;
 
@@ -29,8 +29,8 @@ function useApplicationsInContext(allowFetch) {
   if ("channel" === context.type) {
     channel = context.channel;
   }
-  items = [onlyWithCommands(2121).ApplicationCommandType.CHAT];
-  const hasBaseAccessPermissions = onlyWithCommands(9865).usePermissionContext(channel, items).hasBaseAccessPermissions;
+  items = [onlyWithCommands(2122).ApplicationCommandType.CHAT];
+  const hasBaseAccessPermissions = onlyWithCommands(9928).usePermissionContext(channel, items).hasBaseAccessPermissions;
   const tmp2 = closure_9(context, hasBaseAccessPermissions, flag);
   let tmp3 = closure_10(hasBaseAccessPermissions, flag);
   const items1 = [includeEmbeddedApps, includeBuiltIn, onlyWithCommands];
@@ -104,7 +104,7 @@ function useApplicationsInContext(allowFetch) {
     includeBuiltIn = allowFetch.includeBuiltIn;
   }
   if (includeBuiltIn) {
-    items2.push(onlyWithCommands(11991).FAKE_BUILT_IN_APP);
+    items2.push(onlyWithCommands(12058).FAKE_BUILT_IN_APP);
   }
   let obj2 = { apps: items2, loading: null };
   let fetching;
@@ -133,11 +133,11 @@ function sortApplicationAlpha(FAKE_BUILT_IN_APP, FAKE_BUILT_IN_APP) {
 function sortCommandsAlpha(displayName, displayName2) {
   return metroImportDefault(displayName.displayName, displayName2.displayName);
 }
-const ApplicationCommandIndexStore = fn(9860);
+const ApplicationCommandIndexStore = fn(9923);
 ({ appLauncherOnlyCompareNames: metroImportDefault, getSection: closure_8, useContextIndexState: closure_9, useUserIndexState: closure_10 } = ApplicationCommandIndexStore);
-const FetchState = fn(12782).FetchState;
-const BuiltInSectionId = fn(6633).BuiltInSectionId;
-const COMMAND_SENTINEL = fn(6634).COMMAND_SENTINEL;
+const FetchState = fn(12849).FetchState;
+const BuiltInSectionId = fn(6697).BuiltInSectionId;
+const COMMAND_SENTINEL = fn(6698).COMMAND_SENTINEL;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherSearchUtils.tsx");
 
@@ -227,7 +227,7 @@ export function filterApplicationAllowed(type) {
     }
     let allowedForUser = null;
     if (null != guild_id) {
-      let obj = commandLimit(11020);
+      let obj = commandLimit(11087);
       let permissions;
       if (descriptor != null) {
         permissions = descriptor.permissions;
@@ -244,8 +244,8 @@ export function filterApplicationAllowed(type) {
       if (descriptor != null) {
         permissions1 = descriptor.permissions;
       }
-      allowedForChannel = commandLimit(11020).computeAllowedForChannel(permissions1, context, context.guild_id);
-      let obj2 = commandLimit(11020);
+      allowedForChannel = commandLimit(11087).computeAllowedForChannel(permissions1, context, context.guild_id);
+      let obj2 = commandLimit(11087);
     }
     let tmp17 = null != sectionCommands;
     if (tmp17) {
@@ -1076,7 +1076,7 @@ export function useLocalSearchResults(context) {
         }
         let allowedForUser = null;
         if (null != guild_id) {
-          let obj = commandLimit(11020);
+          let obj = commandLimit(11087);
           let permissions;
           if (descriptor != null) {
             permissions = descriptor.permissions;
@@ -1093,8 +1093,8 @@ export function useLocalSearchResults(context) {
           if (descriptor != null) {
             permissions1 = descriptor.permissions;
           }
-          allowedForChannel = commandLimit(11020).computeAllowedForChannel(permissions1, context, context.guild_id);
-          let obj2 = commandLimit(11020);
+          allowedForChannel = commandLimit(11087).computeAllowedForChannel(permissions1, context, context.guild_id);
+          let obj2 = commandLimit(11087);
         }
         let tmp17 = null != sectionCommands;
         if (tmp17) {
@@ -1207,7 +1207,7 @@ export function useGlobalSearchResults(fetches) {
     substr = query.substring(1);
     tmp = substr;
   }
-  const tmp5 = fetches.entrypoint === substr(11962).AppLauncherEntrypoint.VOICE;
+  const tmp5 = fetches.entrypoint === substr(12029).AppLauncherEntrypoint.VOICE;
   dependencyMap = tmp5;
   guild_id = undefined;
   if ("channel" === context.type) {

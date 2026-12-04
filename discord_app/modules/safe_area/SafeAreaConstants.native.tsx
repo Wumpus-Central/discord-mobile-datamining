@@ -1,10 +1,10 @@
-// === Module 1634: SafeAreaConstants ===
+// === Module 1635: SafeAreaConstants ===
 
-// Module 1634 (SafeAreaConstants)
-import _mod1635 from "module_1635" /* 1635 */;
+// Module 1635 (SafeAreaConstants)
+import _mod1636 from "module_1636" /* 1636 */;
 import size from "module_2" /* 2 */;
 
-const initialWindowMetrics = _mod1635.initialWindowMetrics;
+const initialWindowMetrics = _mod1636.initialWindowMetrics;
 let insets;
 if (initialWindowMetrics != null) {
   insets = initialWindowMetrics.insets;

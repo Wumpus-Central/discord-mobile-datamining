@@ -1,6 +1,6 @@
-// === Module 13537: HubEmailConnectionWaitlist ===
+// === Module 13603: HubEmailConnectionWaitlist ===
 
-// Module 13537 (HubEmailConnectionWaitlist)
+// Module 13603 (HubEmailConnectionWaitlist)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -8,7 +8,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center" }, header: { marginBottom: 16 }, title: { fontFamily: fn(1071).Fonts.PRIMARY_BOLD, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, fontSize: 24, textAlign: "center", marginBottom: 8 }, description: { textAlign: "center", marginBottom: 16 }, redesignButton: { paddingHorizontal: 16, width: "100%" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -17,39 +17,39 @@ const result = size.fileFinishedImporting("modules/hub/native/components/HubEmai
 export default function HubEmailConnectionWaitlist(school) {
   const onClose = school.onClose;
   const tmp = closure_7();
-  const navigation = onClose(1504).useNavigation();
+  const navigation = onClose(1505).useNavigation();
   items = [navigation, onClose];
   const layoutEffect = noop.useLayoutEffect(() => {
     navigation.setOptions({
       headerLeft() {
         const obj = { text: null, onPress: null };
-        const intl = onClose(1112).intl;
-        obj.text = intl.string(onClose(1112).t.cpT0Cq);
+        const intl = onClose(1113).intl;
+        obj.text = intl.string(onClose(1113).t.cpT0Cq);
         obj.onPress = onPress;
-        return closure_2_5(onClose(7819).HeaderActionButton, obj);
+        return closure_2_5(onClose(7884).HeaderActionButton, obj);
       }
     });
   }, items);
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null };
-  let obj = onClose(1504);
-  obj3.source = navigation(13538);
+  let obj = onClose(1505);
+  obj3.source = navigation(13604);
   obj3.style = tmp.header;
-  const items1 = [closure_5(navigation(5866), obj3), , , ];
+  const items1 = [closure_5(navigation(5930), obj3), , , ];
   const obj4 = { style: tmp.title, accessibilityRole: "header", children: null };
-  let intl = onClose(1112).intl;
-  obj4.children = intl.string(onClose(1112).t.OaloU5);
-  items1[1] = closure_5(onClose(1187).LegacyText, obj4);
+  let intl = onClose(1113).intl;
+  obj4.children = intl.string(onClose(1113).t.OaloU5);
+  items1[1] = closure_5(onClose(1188).LegacyText, obj4);
   const obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: null };
-  const intl2 = onClose(1112).intl;
-  obj5.children = intl2.format(onClose(1112).t.Rs7MXJ, { school: school.school });
-  items1[2] = closure_5(onClose(5672).Text, obj5);
+  const intl2 = onClose(1113).intl;
+  obj5.children = intl2.format(onClose(1113).t.Rs7MXJ, { school: school.school });
+  items1[2] = closure_5(onClose(5736).Text, obj5);
   const obj6 = { style: tmp.redesignButton, children: null };
   const obj7 = { size: "lg", text: null, onPress: null };
-  const intl3 = onClose(1112).intl;
-  obj7.text = intl3.string(onClose(1112).t.i4jeWR);
+  const intl3 = onClose(1113).intl;
+  obj7.text = intl3.string(onClose(1113).t.i4jeWR);
   obj7.onPress = onClose;
-  obj6.children = closure_5(onClose(5686).Button, obj7);
+  obj6.children = closure_5(onClose(5750).Button, obj7);
   items1[3] = closure_5(View, obj6);
   obj2.children = items1;
   return closure_6(View, obj2);

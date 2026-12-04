@@ -1,6 +1,6 @@
-// === Module 19991: UnenrolledActivityQuestStore ===
+// === Module 20060: UnenrolledActivityQuestStore ===
 
-// Module 19991 (UnenrolledActivityQuestStore)
+// Module 20060 (UnenrolledActivityQuestStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

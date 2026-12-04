@@ -1,25 +1,25 @@
-// === Module 20382: NewUserUtils ===
+// === Module 20451: NewUserUtils ===
 
-// Module 20382 (NewUserUtils)
+// Module 20451 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import router_utils from "router_utils" /* 1098 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Link from "Link" /* 1505 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6502 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8884 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13439 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13549 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 17954 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18276 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18281 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20381 */;
+import router_utils from "router_utils" /* 1099 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Link from "Link" /* 1506 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6566 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8947 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13505 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13615 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18017 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18345 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18347 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20450 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 17906 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
-import UserStore from "UserStore" /* 1388 */;
-import NewUserStore from "NewUserStore" /* 5725 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 17969 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import UserStore from "UserStore" /* 1389 */;
+import NewUserStore from "NewUserStore" /* 5789 */;
 
 const require = globalThis.__r;
 
@@ -249,13 +249,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13462).NewUserTypes;
-const NotificationPermissionConstants = fn(13138);
+const NewUserTypes = fn(13528).NewUserTypes;
+const NotificationPermissionConstants = fn(13205);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13434).ContactPermissions;
-let closure_14 = fn(6488).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13500).ContactPermissions;
+let closure_14 = fn(6552).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -499,16 +499,21 @@ let items = [
     key: "interest-picker",
     shouldShowStep() {
       const shouldShowGuardianConnect = ParentalConsentStore.getShouldShowGuardianConnect();
-      let result = !shouldShowGuardianConnect;
+      let tmp2 = !shouldShowGuardianConnect;
       if (!shouldShowGuardianConnect) {
-        result = InterestPickerExperiment.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
+        let result = InterestPickerExperiment.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
+        if (!result) {
+          result = WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
+          const tmp3Result = WaterwheelsDiscoverExperiment;
+        }
+        tmp2 = result;
       }
-      return result;
+      return tmp2;
     }
   },
   {
     key: "accept-invite",
-    shouldShowStep: fn(10499).hasDeferredInvite,
+    shouldShowStep: fn(10565).hasDeferredInvite,
     transitionStep() {
       DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
     }

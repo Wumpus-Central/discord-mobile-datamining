@@ -1,11 +1,11 @@
-// === Module 8187: ForumUtils ===
+// === Module 8252: ForumUtils ===
 
-// Module 8187 (ForumUtils)
-import util from "util" /* 1112 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5012 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
+// Module 8252 (ForumUtils)
+import util from "util" /* 1113 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5076 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
 
 require = fn;
 function getCreationDefaultFormatter() {
@@ -14,8 +14,8 @@ function getCreationDefaultFormatter() {
   time.month = intl.string(util.t["nBNJ/L"]);
   return time;
 }
-const ForumTimestampFormats = fn(8188).ForumTimestampFormats;
-const ChannelFlags = fn(5010).ChannelFlags;
+const ForumTimestampFormats = fn(8253).ForumTimestampFormats;
+const ChannelFlags = fn(5074).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/ForumUtils.tsx");
 
@@ -51,7 +51,7 @@ export function getForumPostReadStatesById(item) {
   if (null == channel) {
     return null;
   } else {
-    guild = obj2.getGuild(channel.guild_id);
+    const guild = obj2.getGuild(channel.guild_id);
     let tmp11 = null;
     if (null != guild) {
       const items1 = [tmp5];

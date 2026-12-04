@@ -1,7 +1,7 @@
-// === Module 15008: PremiumOfferReminderExperiment ===
+// === Module 15078: PremiumOfferReminderExperiment ===
 
-// Module 15008 (PremiumOfferReminderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15078 (PremiumOfferReminderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-02-premium-offer-reminder-xp", kind: "user", defaultConfig: { enabled: false }, variations: null };

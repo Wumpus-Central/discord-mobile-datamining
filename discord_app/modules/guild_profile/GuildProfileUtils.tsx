@@ -1,9 +1,9 @@
-// === Module 5785: GuildProfileUtils ===
+// === Module 5849: GuildProfileUtils ===
 
-// Module 5785 (GuildProfileUtils)
+// Module 5849 (GuildProfileUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = ChannelRecord.createChannelRecordFromInvite;

@@ -1,9 +1,9 @@
-// === Module 10162: BillingStandaloneUtils ===
+// === Module 10228: BillingStandaloneUtils ===
 
-// Module 10162 (BillingStandaloneUtils)
-import v1 from "v1" /* 1270 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+// Module 10228 (BillingStandaloneUtils)
+import v1 from "v1" /* 1271 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

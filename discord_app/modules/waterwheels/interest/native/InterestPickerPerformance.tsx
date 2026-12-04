@@ -1,6 +1,6 @@
-// === Module 18292: InterestPickerPerformance ===
+// === Module 18349: InterestPickerPerformance ===
 
-// Module 18292 (InterestPickerPerformance)
+// Module 18349 (InterestPickerPerformance)
 import size from "module_2" /* 2 */;
 
 let set = new Set();
@@ -120,12 +120,12 @@ prototype2["setGames"] = function setGames(mapped, sum1) {
     self.checkReady();
   }
 };
-prototype2["setViewport"] = function setViewport(height) {
-  this.viewportHeight = height;
+prototype2["setViewport"] = function setViewport(current) {
+  this.viewportHeight = current;
   this.checkReady();
 };
-prototype2["setContentTop"] = function setContentTop(contentTop) {
-  this.contentTop = contentTop;
+prototype2["setContentTop"] = function setContentTop(current) {
+  this.contentTop = current;
   this.checkReady();
 };
 prototype2["setRow"] = function setRow(arg0, layout) {
@@ -194,6 +194,7 @@ prototype2["finish"] = function finish(ready_status) {
   }
 };
 
+export const DISCOVER_PICKER_ARM = "discover";
 export const COVER_LOAD_SAMPLE_RATE = 0.1;
 export const PICKER_READY_TIMEOUT_MS = 15000;
 export function wasCoverPreviouslyLoaded(arg0) {

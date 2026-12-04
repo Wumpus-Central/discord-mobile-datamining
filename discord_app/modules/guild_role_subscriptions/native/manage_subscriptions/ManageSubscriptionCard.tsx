@@ -1,18 +1,18 @@
-// === Module 17067: ManageSubscriptionCard ===
+// === Module 17130: ManageSubscriptionCard ===
 
-// Module 17067 (ManageSubscriptionCard)
+// Module 17130 (ManageSubscriptionCard)
 import nativeDefault from "native" /* 575 */;
-import router_utils from "router_utils" /* 1098 */;
-import util from "util" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2177 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import GuildIconDefault from "GuildIcon" /* 6611 */;
-import Pressables from "Pressables" /* 6768 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12678 */;
-import FormSeparatorDefault from "FormSeparator" /* 17068 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17072 */;
+import router_utils from "router_utils" /* 1099 */;
+import util from "util" /* 1113 */;
+import PremiumUtils from "PremiumUtils" /* 2178 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import GuildIconDefault from "GuildIcon" /* 6675 */;
+import Pressables from "Pressables" /* 6833 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12745 */;
+import FormSeparatorDefault from "FormSeparator" /* 17131 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17135 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -125,13 +125,13 @@ function CardBody(isTrial) {
             closure_128_0 = undefined;
             if (isTrial) {
               const obj5 = { body: null, confirmText: null, isDismissable: true };
-              const intl = tmp5(1112).intl;
-              obj5.body = intl.string(tmp5(1112).t.NL7DFi);
-              const intl2 = tmp5(1112).intl;
-              obj5.confirmText = intl2.string(tmp5(1112).t["NX+WJN"]);
-              tmp3(5580).show(obj5);
+              const intl = tmp5(1113).intl;
+              obj5.body = intl.string(tmp5(1113).t.NL7DFi);
+              const intl2 = tmp5(1113).intl;
+              obj5.confirmText = intl2.string(tmp5(1113).t["NX+WJN"]);
+              tmp3(5644).show(obj5);
               c5 = 3;
-              const obj6 = tmp3(5580);
+              const obj6 = tmp3(5644);
             } else {
               dependencyMap = 1;
               _slicedToArray(true);
@@ -144,7 +144,7 @@ function CardBody(isTrial) {
               } else {
                 c4 = 2;
                 c5 = 1;
-                const obj8 = { value: tmp38(5901).resubscribeToSubscription(tmp45, analyticsLocations), done: false };
+                const obj8 = { value: tmp38(5965).resubscribeToSubscription(tmp45, analyticsLocations), done: false };
                 return obj8;
               }
             }
@@ -332,10 +332,10 @@ function CardBody(isTrial) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ Routes: closure_8, UserSettingsSections: closure_9 } = Constants);
-const StaticChannelRoute = fn(5010).StaticChannelRoute;
+const StaticChannelRoute = fn(5074).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { padding: 0 }, cardContent: { padding: 16 }, resubscribeButtonContainer: { backgroundColor: nativeDefault.colors.CARD_MUTED_BG, padding: 16 }, separator: { paddingHorizontal: 16 }, header: null, headerContent: null, headerTitlesContainer: null, expandIconExpanded: null, cardRow: null, paymentOverDueWarning: null, headerStatusContainer: null, headerStatusCancel: null, headerStatusTrial: null, headerStatusPastDue: null };
 let obj3 = { backgroundColor: nativeDefault.colors.CARD_MUTED_BG, padding: 16 };
 obj2.header = { borderRadius: nativeDefault.modules.mobile.CARD_DEFAULT_RADIUS, overflow: "hidden" };
@@ -366,7 +366,7 @@ export default function ManageSubscriptionCard(subscription) {
   ({ listing, guild, expanded, subscriptionInfo, groupListing, handleToggleExpanded } = useManageSubscriptionCardDataDefault(subscription));
   const tmp3 = useManageSubscriptionCardDataDefault(subscription);
   const tmp4 = subscription;
-  importDefault = subscription(1504).useNavigation();
+  importDefault = subscription(1505).useNavigation();
   let tmp6Result = null;
   if (null != groupListing) {
     tmp6Result = null;
@@ -404,7 +404,7 @@ export default function ManageSubscriptionCard(subscription) {
         }
         items[1] = expanded;
         obj2.children = items;
-        tmp6Result = closure_12(tmp4(6761).Card, obj2);
+        tmp6Result = closure_12(tmp4(6826).Card, obj2);
       }
     }
   }

@@ -1,7 +1,7 @@
-// === Module 14637: getHeaderTextForInvite ===
+// === Module 14704: getHeaderTextForInvite ===
 
-// Module 14637 (getHeaderTextForInvite)
-import util from "util" /* 1112 */;
+// Module 14704 (getHeaderTextForInvite)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/getHeaderTextForInvite.tsx");

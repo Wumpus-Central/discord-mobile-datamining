@@ -1,6 +1,6 @@
-// === Module 11426: VoicePanelControlsConstants ===
+// === Module 11493: VoicePanelControlsConstants ===
 
-// Module 11426 (VoicePanelControlsConstants)
+// Module 11493 (VoicePanelControlsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/VoicePanelControlsConstants.tsx");

@@ -1,18 +1,18 @@
-// === Module 20334: JankNavigationReporter ===
+// === Module 20403: JankNavigationReporter ===
 
-// Module 20334 (JankNavigationReporter)
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import useChatLayout from "useChatLayout" /* 5333 */;
-import getJankScreenName from "getJankScreenName" /* 17969 */;
-import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 17973 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 17974 */;
+// Module 20403 (JankNavigationReporter)
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import useChatLayout from "useChatLayout" /* 5397 */;
+import getJankScreenName from "getJankScreenName" /* 18032 */;
+import NativeJankSessionModuleDefault from "NativeJankSessionModule" /* 18036 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18037 */;
 import size from "module_2" /* 2 */;
 
 const getJankScreenNameDefault = getJankScreenName;
 
 class JankNavigationReporter {
   constructor() {
-    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileBytes", _screensBeforeDispatch: "AnalyticEvents" });
+    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "error", _screensBeforeDispatch: "AnalyticEvents" });
   }
 }
 const prototype = JankNavigationReporter.prototype;
@@ -102,4 +102,4 @@ prototype["shouldSettleInJS"] = function shouldSettleInJS(focusedRoute, _screens
 };
 let result = size.fileFinishedImporting("modules/jank_stats/native/JankNavigationReporter.native.tsx");
 
-export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileBytes", _screensBeforeDispatch: "AnalyticEvents" });
+export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "error", _screensBeforeDispatch: "AnalyticEvents" });

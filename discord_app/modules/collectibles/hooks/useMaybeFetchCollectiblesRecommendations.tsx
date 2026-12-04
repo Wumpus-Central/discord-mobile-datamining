@@ -1,10 +1,10 @@
-// === Module 16265: useMaybeFetchCollectiblesRecommendations ===
+// === Module 16333: useMaybeFetchCollectiblesRecommendations ===
 
-// Module 16265 (useMaybeFetchCollectiblesRecommendations)
+// Module 16333 (useMaybeFetchCollectiblesRecommendations)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesRecommendationActionCreators from "CollectiblesRecommendationActionCreators" /* 16266 */;
-import UserStore from "UserStore" /* 1388 */;
-import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14596 */;
+import CollectiblesRecommendationActionCreators from "CollectiblesRecommendationActionCreators" /* 16334 */;
+import UserStore from "UserStore" /* 1389 */;
+import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 14663 */;
 import size from "module_2" /* 2 */;
 
 const useEffect = _mod19.useEffect;

@@ -1,10 +1,10 @@
-// === Module 16884: useOrbsArcadeRewardAccentColor ===
+// === Module 16950: useOrbsArcadeRewardAccentColor ===
 
-// Module 16884 (useOrbsArcadeRewardAccentColor)
+// Module 16950 (useOrbsArcadeRewardAccentColor)
 import _modDef671 from "module_671" /* 671 */;
-import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10203 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11597 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16868 */;
+import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10270 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11664 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16934 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

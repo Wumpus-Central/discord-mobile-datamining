@@ -1,9 +1,9 @@
-// === Module 17116: FontScaleStore ===
+// === Module 17179: FontScaleStore ===
 
-// Module 17116 (FontScaleStore)
-import NativeFontModuleDefault from "NativeFontModule" /* 5711 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import identity from "module_1259" /* 1259 */;
+// Module 17179 (FontScaleStore)
+import NativeFontModuleDefault from "NativeFontModule" /* 5775 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 if (PlatformUtils.isAndroid()) {

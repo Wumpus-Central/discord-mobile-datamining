@@ -1,16 +1,16 @@
-// === Module 8391: UserJoinSystemMessage ===
+// === Module 8456: UserJoinSystemMessage ===
 
-// Module 8391 (UserJoinSystemMessage)
-import util from "util" /* 1112 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8392 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8399 */;
-import transformSticker from "transformSticker" /* 8400 */;
-import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8403 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 8456 (UserJoinSystemMessage)
+import util from "util" /* 1113 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8457 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8464 */;
+import transformSticker from "transformSticker" /* 8465 */;
+import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8468 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const SystemChannelFlags = fn(1071).SystemChannelFlags;
@@ -56,7 +56,7 @@ export function createUserJoinSystemMessage(message) {
     let transformStickerResult;
     if (null != guildId) {
       if (null != channel) {
-        guild = GuildStore.getGuild(guildId);
+        const guild = GuildStore.getGuild(guildId);
         let tmp13 = null != guild;
         if (tmp13) {
           tmp13 = !(guild.systemChannelFlags & SystemChannelFlags.SUPPRESS_JOIN_NOTIFICATION_REPLIES);

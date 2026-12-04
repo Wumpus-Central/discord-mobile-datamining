@@ -1,8 +1,7 @@
-// === Module 15547: useBadgeDirectoryNuxCoachmarkVariant ===
+// === Module 15617: useBadgeDirectoryNuxCoachmarkVariant ===
 
-// Module 15547 (useBadgeDirectoryNuxCoachmarkVariant)
-import useCanOpenBadgeDirectoryFromProfile from "useCanOpenBadgeDirectoryFromProfile" /* 14547 */;
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15548 */;
+// Module 15617 (useBadgeDirectoryNuxCoachmarkVariant)
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 15618 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,30 +13,29 @@ const result = size.fileFinishedImporting("modules/badges/native/useBadgeDirecto
 
 export function useBadgeDirectoryNuxCoachmarkVariant(enabled) {
   enabled = enabled.enabled;
-  ({ userId, fetchCatalog, location: _location } = enabled);
+  ({ userId, fetchCatalog } = enabled);
+  let tmp = null;
   if (enabled) {
-    enabled = obj.useCanOpenBadgeDirectoryFromProfile({ location: _location });
+    tmp = userId;
   }
-  obj = useCanOpenBadgeDirectoryFromProfile;
-  const badgeDirectoryNuxPopoverState = useBadgeDirectoryNuxPopoverVariant.useBadgeDirectoryNuxPopoverState({ currentUserId: userId, enabled, fetchCatalog });
+  const badgeDirectoryNuxPopoverState = useBadgeDirectoryNuxPopoverVariant.useBadgeDirectoryNuxPopoverState({ currentUserId: tmp, fetchCatalog });
   ({ variantProps, isPending } = badgeDirectoryNuxPopoverState);
-  const tmpResult = useBadgeDirectoryNuxPopoverVariant;
-  [tmp5, tmp6] = noop.useState(null);
+  [tmp4, tmp5] = noop.useState(null);
   if (enabled) {
-    if (null != tmp5) {
-      return tmp5;
+    if (null != tmp4) {
+      return tmp4;
     } else if (isPending) {
       return closure_5;
     } else {
       const obj2 = { variantProps, isPending: false };
-      tmp6(obj2);
+      tmp5(obj2);
       return obj2;
     }
   } else {
-    if (null != tmp5) {
-      tmp6(null);
+    if (null != tmp4) {
+      tmp5(null);
     }
     return closure_4;
   }
-  const tmp4 = _slicedToArray(noop.useState(null), 2);
+  const tmp3 = _slicedToArray(noop.useState(null), 2);
 }

@@ -1,16 +1,16 @@
-// === Module 14309: convertRouteToNavigation ===
+// === Module 14374: convertRouteToNavigation ===
 
-// Module 14309 (convertRouteToNavigation)
+// Module 14374 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import matchPathCompat from "matchPathCompat" /* 5192 */;
-import RouteUtils from "RouteUtils" /* 5205 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import useChatLayout from "useChatLayout" /* 5333 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7639 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9001 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10607 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import matchPathCompat from "matchPathCompat" /* 5256 */;
+import RouteUtils from "RouteUtils" /* 5269 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import useChatLayout from "useChatLayout" /* 5397 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7704 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9064 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10674 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

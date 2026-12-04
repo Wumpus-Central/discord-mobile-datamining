@@ -1,29 +1,29 @@
-// === Module 11815: LongPressMessageActionSheet ===
+// === Module 11882: LongPressMessageActionSheet ===
 
-// Module 11815 (LongPressMessageActionSheet)
-import FlagUtils from "FlagUtils" /* 1406 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1629 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7569 */;
-import ActionSheet from "ActionSheet" /* 7610 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11814 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11823 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 11854 */;
-import EmojiRowDefault from "EmojiRow" /* 11855 */;
+// Module 11882 (LongPressMessageActionSheet)
+import FlagUtils from "FlagUtils" /* 1407 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7634 */;
+import ActionSheet from "ActionSheet" /* 7675 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11881 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11890 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 11921 */;
+import EmojiRowDefault from "EmojiRow" /* 11922 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8314 */;
-import ReportToModStore from "ReportToModStore" /* 11816 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11357 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8379 */;
+import ReportToModStore from "ReportToModStore" /* 11883 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11424 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(5097).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5159).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(5161).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5223).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsPages: closure_14, ChannelTypes: closure_15, GuildFeatures: closure_16, LOCAL_BOT_ID: closure_17, MessageAttachmentFlags: closure_18, MessageFlags: closure_19, MessageStates: closure_20, MessageTypes: closure_21, MessageTypesSets: closure_22, Permissions: closure_23 } = Constants);
 const jsx = fn(21).jsx;
@@ -67,7 +67,7 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   const canReplyToMessage = require("canReplyToMessage").useCanReplyToMessage(channel, message);
   let obj2 = require("canReplyToMessage");
   const canForwardMessage = require("canForwardMessage").useCanForwardMessage(message);
-  guild = GuildStore.getGuild(channel.guild_id);
+  const guild = GuildStore.getGuild(channel.guild_id);
   let obj3 = require("canForwardMessage");
   const items2 = [actionSheetSource];
   const obj4 = require("initialize");

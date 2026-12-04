@@ -1,15 +1,15 @@
-// === Module 14745: UserProfileGameCoverGrid ===
+// === Module 14815: UserProfileGameCoverGrid ===
 
-// Module 14745 (UserProfileGameCoverGrid)
-import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14744 */;
+// Module 14815 (UserProfileGameCoverGrid)
+import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14814 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
-const obj2 = { grid: { flexDirection: "row", flexWrap: "wrap", gap: fn(14692).GAME_COVER_GRID_GAP } };
+const createStyles = fn(5218);
+const obj2 = { grid: { flexDirection: "row", flexWrap: "wrap", gap: fn(14759).GAME_COVER_GRID_GAP } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileGameCoverGrid.tsx");

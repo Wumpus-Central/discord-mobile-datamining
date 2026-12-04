@@ -1,7 +1,7 @@
-// === Module 10731: MessagePreviewParagraph ===
+// === Module 10797: MessagePreviewParagraph ===
 
-// Module 10731 (MessagePreviewParagraph)
-import Text_Text from "Text/Text" /* 5672 */;
+// Module 10797 (MessagePreviewParagraph)
+import Text_Text from "Text/Text" /* 5736 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -141,9 +141,9 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsxs: closure_6, jsx: metroImportDefault } = jsxProd);
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 let closure_8 = createStyles.createStyles({ paragraph: { width: "100%", minWidth: 0, flexShrink: 1 } });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = { probes: null };
   const size = { position: "absolute", width, height: 0, overflow: "hidden", opacity: 0 };

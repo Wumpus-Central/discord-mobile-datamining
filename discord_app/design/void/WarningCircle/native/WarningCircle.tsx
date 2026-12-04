@@ -1,7 +1,7 @@
-// === Module 15800: WarningCircle ===
+// === Module 15868: WarningCircle ===
 
-// Module 15800 (WarningCircle)
-import inlineStyles from "inlineStyles" /* 8005 */;
+// Module 15868 (WarningCircle)
+import inlineStyles from "inlineStyles" /* 8070 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

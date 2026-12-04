@@ -1,19 +1,19 @@
-// === Module 16912: QuestHooks ===
+// === Module 16978: QuestHooks ===
 
-// Module 16912 (QuestHooks)
-import QuestTypes from "QuestTypes" /* 6017 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7570 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9638 */;
-import AssetUtils from "AssetUtils" /* 9740 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 16944 */;
+// Module 16978 (QuestHooks)
+import QuestTypes from "QuestTypes" /* 6081 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
+import AssetUtils from "AssetUtils" /* 9803 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17010 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5582 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import BountyStore from "BountyStore" /* 9625 */;
-import QuestStore from "QuestStore" /* 9590 */;
-import PlayableStore from "PlayableStore" /* 16913 */;
+import ActionSheetStore from "ActionSheetStore" /* 5646 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import BountyStore from "BountyStore" /* 9688 */;
+import QuestStore from "QuestStore" /* 9653 */;
+import PlayableStore from "PlayableStore" /* 16979 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ require = fn;
 function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   _require = mobileQuestDock;
   const questDockQuest = require("AdCreativeUtils").getQuestDockQuest(mobileQuestDock);
-  const tmp4 = questDockAdCreativeId(7228)();
+  const tmp4 = questDockAdCreativeId(7293)();
   const obj = require("AdCreativeUtils");
   items = [QuestStore];
   let userStatus1;
@@ -31,8 +31,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    isDismissedResult = tmp(9635).isDismissed(questDockQuest.userStatus, tmp(6017).QuestContent.QUEST_BAR_MOBILE);
-    const tmpResult = tmp(9635);
+    isDismissedResult = tmp(9698).isDismissed(questDockQuest.userStatus, tmp(6081).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9698);
   }
   let claimedAt;
   if (questDockQuest != null) {
@@ -80,7 +80,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }, items6);
   if (require("AdCreativeType").AdCreativeType.NO_FILL === type) {
     return false;
-  } else if (tmp(6021).AdCreativeType.BOUNTY === type) {
+  } else if (tmp(6085).AdCreativeType.BOUNTY === type) {
     if (isEligibleForQuests) {
       isEligibleForQuests = !stateFromStores1;
     }
@@ -91,7 +91,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       isEligibleForQuests = !tmp4;
     }
     return isEligibleForQuests;
-  } else if (tmp(6021).AdCreativeType.PLAYABLE === type) {
+  } else if (tmp(6085).AdCreativeType.PLAYABLE === type) {
     let tmp19 = isEligibleForQuests;
     if (isEligibleForQuests) {
       tmp19 = !stateFromStores1;
@@ -103,7 +103,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       tmp19 = !tmp4;
     }
     return tmp19;
-  } else if (tmp(6021).AdCreativeType.QUEST === type) {
+  } else if (tmp(6085).AdCreativeType.QUEST === type) {
     if (stateFromStores) {
       if (!tmp10) {
         let tmp17 = null != questDockQuest && !tmp4;
@@ -115,9 +115,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   const tmpResult12 = require("initialize");
 }
-const QuestConstants = fn(6014);
+const QuestConstants = fn(6078);
 ({ QUEST_REWARD_CODE_CLAIM_BOTTOM_SHEET_KEY: closure_10, QuestVariants: closure_11 } = QuestConstants);
-const CAPTCHA_MODAL_KEY = fn(5912).CAPTCHA_MODAL_KEY;
+const CAPTCHA_MODAL_KEY = fn(5976).CAPTCHA_MODAL_KEY;
 const ThemeTypes = fn(1082).ThemeTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestHooks.native.tsx");

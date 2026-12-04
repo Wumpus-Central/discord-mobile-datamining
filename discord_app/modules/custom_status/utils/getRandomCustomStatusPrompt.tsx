@@ -1,7 +1,7 @@
-// === Module 14532: getRandomCustomStatusPrompt ===
+// === Module 14600: getRandomCustomStatusPrompt ===
 
-// Module 14532 (getRandomCustomStatusPrompt)
-import Constants from "Constants" /* 14531 */;
+// Module 14600 (getRandomCustomStatusPrompt)
+import Constants from "Constants" /* 14599 */;
 import size from "module_2" /* 2 */;
 
 ({ CustomStatusPrompts: c2, CustomStatusPromptValues: c3 } = Constants);
@@ -16,8 +16,8 @@ export default function getRandomCustomStatusPrompt(size) {
       const obj = {
         value: constants.ADD_STATUS,
         label() {
-              const intl = size(1112).intl;
-              return intl.string(size(1112).t.Vq4UmS);
+              const intl = size(1113).intl;
+              return intl.string(size(1113).t.Vq4UmS);
             }
       };
       let tmp3 = obj;

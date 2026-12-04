@@ -1,11 +1,11 @@
-// === Module 11332: GameOrganizationInviteStore ===
+// === Module 11399: GameOrganizationInviteStore ===
 
-// Module 11332 (GameOrganizationInviteStore)
+// Module 11399 (GameOrganizationInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11334 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11335 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11333 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11401 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11402 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11400 */;
 import size from "module_2" /* 2 */;
 
 ({ GameOrganizationCharacterMode: c2, GameOrganizationInviteStates: c3 } = GameOrganizationInviteConstants);
@@ -35,17 +35,12 @@ GameOrganizationInviteStore.displayName = "GameOrganizationInviteStore";
 const gameOrganizationInviteStore = new GameOrganizationInviteStore(DispatcherDefault, {
   GAME_ORGANIZATION_INVITE_RESOLVE: function handleResolve(code) {
     code = code.code;
-    value = map.get(code);
-    state = undefined;
-    if (value != null) {
-      state = value.state;
-    }
-    if (state === constants2.RESOLVED) {
+    if (map.has(code)) {
       return false;
     } else {
       const _Map = Map;
       map = new Map(map);
-      const obj = { code, state: tmp3.RESOLVING };
+      const obj = { code, state: constants2.RESOLVING };
       const result = map.set(code, obj);
     }
   },
@@ -76,21 +71,21 @@ const gameOrganizationInviteStore = new GameOrganizationInviteStore(DispatcherDe
     const result = map.set(invite.code, obj);
     const tmpResult = fromServerGameOrganization;
   },
-  GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE: function handleResolveFailure(code) {
-    code = code.code;
+  GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE: function handleResolveFailure(arg0) {
+    ({ code, error } = arg0);
     value = map.get(code);
     state = undefined;
     if (value != null) {
       state = value.state;
     }
     if (state === constants2.RESOLVED) {
-      return false;
-    } else {
-      const _Map = Map;
-      map = new Map(map);
-      const obj = { code, state: tmp3.ERROR, error: code.error };
-      const result = map.set(code, obj);
+      if (404 !== error.status) {
+        return false;
+      }
     }
+    map = new Map(map);
+    const result = map.set(code, { code, state: constants2.ERROR, error });
+    const obj = { code, state: constants2.ERROR, error };
   },
   GAME_ORGANIZATION_INVITE_ACCEPT_SUCCESS: function handleAcceptSuccess(code) {
     code = code.code;

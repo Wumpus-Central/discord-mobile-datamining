@@ -1,19 +1,19 @@
-// === Module 20102: VoicePanelDockPIPWatchPrompt ===
+// === Module 20171: VoicePanelDockPIPWatchPrompt ===
 
-// Module 20102 (VoicePanelDockPIPWatchPrompt)
+// Module 20171 (VoicePanelDockPIPWatchPrompt)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _mod1710 from "module_1710" /* 1710 */;
-import native from "native" /* 5215 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11427 */;
-import StreamActionCreators from "StreamActionCreators" /* 11750 */;
-import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20103 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import native from "native" /* 5279 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import StreamActionCreators from "StreamActionCreators" /* 11817 */;
+import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20172 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
-import UserStore from "UserStore" /* 1388 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function WatchPrompt(ownerId) {
@@ -23,7 +23,7 @@ function WatchPrompt(ownerId) {
   let sharedValue;
   ({ hideContent, transitionState } = ownerId);
   const tmp = closure_10();
-  const context = sharedValue.useContext(cleanUp(11427));
+  const context = sharedValue.useContext(cleanUp(11494));
   ({ channelId, guildId } = context);
   items = [UserStore];
   let items1 = [ownerId];
@@ -32,14 +32,14 @@ function WatchPrompt(ownerId) {
   closure_129_0 = ownerId;
   closure_129_1 = streamKey;
   closure_129_2 = isConnecting;
-  const name = cleanUp(5767).useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11427));
+  const name = cleanUp(5831).useName(guildId, channelId, stateFromStores);
+  const context1 = sharedValue.useContext(cleanUp(11494));
   const channelId2 = context1.channelId;
   closure_129_3 = channelId2;
   const guildId2 = context1.guildId;
   closure_129_4 = guildId2;
-  let obj2 = cleanUp(5767);
-  const analyticsLocations = cleanUp(7569)(cleanUp(7596).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
+  let obj2 = cleanUp(5831);
+  const analyticsLocations = cleanUp(7634)(cleanUp(7661).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
   closure_129_5 = analyticsLocations;
   const items2 = [ownerId, guildId2, isConnecting, analyticsLocations];
   const items3 = [guildId2, channelId2, isConnecting, streamKey, analyticsLocations];
@@ -68,15 +68,15 @@ function WatchPrompt(ownerId) {
   }, items3);
   const tmp12 = transitionState !== require("native").TransitionStates.YEETED;
   dependencyMap = tmp12;
-  const tmp9 = cleanUp(7569);
-  sharedValue = require("module_1657").useSharedValue(1);
+  const tmp9 = cleanUp(7634);
+  sharedValue = require("module_1658").useSharedValue(1);
   const items4 = [sharedValue, tmp12, cleanUp];
   const effect = sharedValue.useEffect(() => {
     if (closure_2) {
       const result = set(1);
     } else {
       const obj = timing_timing;
-      items = [closure_11, _mod1710.scheduleOnRN, cleanUp];
+      items = [closure_11, _mod1711.scheduleOnRN, cleanUp];
       c0 = undefined;
       c1 = undefined;
       [tmp8, tmp9, tmp10] = items;
@@ -97,7 +97,7 @@ function WatchPrompt(ownerId) {
       const result1 = set(obj.withTiming(0, closure_9, "respect-motion-settings", VoicePanelDockPIPWatchPromptTsx1));
     }
   }, items4);
-  let obj3 = require("module_1657");
+  let obj3 = require("module_1658");
   const items5 = [closure_12, sharedValue];
   _require = undefined;
   [tmp15, tmp16] = items5;
@@ -112,7 +112,7 @@ function WatchPrompt(ownerId) {
   VoicePanelDockPIPWatchPromptTsx2.__workletHash = 9976352241568;
   VoicePanelDockPIPWatchPromptTsx2.__initData = tmp15;
   let tmp18 = !tmp12;
-  const animatedStyle = require("module_1657").useAnimatedStyle(VoicePanelDockPIPWatchPromptTsx2);
+  const animatedStyle = require("module_1658").useAnimatedStyle(VoicePanelDockPIPWatchPromptTsx2);
   if (tmp12) {
     tmp18 = hideContent;
   }
@@ -124,10 +124,10 @@ function WatchPrompt(ownerId) {
     str = "none";
   }
   obj5.pointerEvents = str;
-  const items8 = [closure_7(cleanUp(6614), { style: tmp.border, pointerEvents: "none" }), , ];
+  const items8 = [closure_7(cleanUp(6678), { style: tmp.border, pointerEvents: "none" }), , ];
   const items9 = [tmp.content, ];
   let hidden = null;
-  let obj4 = require("module_1657");
+  let obj4 = require("module_1658");
   const obj6 = { style: tmp.border, pointerEvents: "none" };
   if (tmp18) {
     hidden = tmp.hidden;
@@ -136,42 +136,42 @@ function WatchPrompt(ownerId) {
   items9[1] = hidden;
   const obj8 = { type: null, variant: "critical" };
   const obj9 = { text: null };
-  const intl = tmp5(1112).intl;
+  const intl = tmp5(1113).intl;
   obj9.text = intl.string(require("util").t.dI3q4h);
   obj8.type = obj9;
   const items10 = [closure_7(require("Badge").Badge, obj8), , ];
   let tmp20Result = null != stateFromStores;
   if (tmp20Result) {
     const obj10 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, style: tmp.label, children: null };
-    const intl2 = tmp5(1112).intl;
+    const intl2 = tmp5(1113).intl;
     const obj11 = { username: name };
-    obj10.children = intl2.formatToPlainString(cleanUp(3512)["g9x8/M"], obj11);
-    tmp20Result = closure_7(tmp5(5672).Text, obj10);
+    obj10.children = intl2.formatToPlainString(cleanUp(3526)["g9x8/M"], obj11);
+    tmp20Result = closure_7(tmp5(5736).Text, obj10);
   }
   items10[1] = tmp20Result;
   const obj12 = { size: "sm", variant: "primary-overlay", text: null, onPress: null, loading: null };
-  const intl3 = tmp5(1112).intl;
+  const intl3 = tmp5(1113).intl;
   obj12.text = intl3.string(require("util").t.I6JG46);
   obj12.onPress = callback;
   obj12.loading = isConnecting;
   items10[2] = closure_7(require("components/Button/Button").Button, obj12);
   obj7.children = items10;
-  items8[1] = closure_8(cleanUp(6614), obj7);
+  items8[1] = closure_8(cleanUp(6678), obj7);
   const items11 = [tmp.dismissButton, ];
   let hidden1 = null;
-  const tmp2Result = cleanUp(6614);
+  const tmp2Result = cleanUp(6678);
   if (tmp18) {
     hidden1 = tmp.hidden;
   }
   const obj13 = { style: items11, children: null };
   items11[1] = hidden1;
   const obj14 = { size: "sm", variant: "tertiary", icon: closure_7(require("XSmallIcon").XSmallIcon, { size: "sm" }), onPress: callback1, accessibilityLabel: null };
-  const intl4 = tmp5(1112).intl;
+  const intl4 = tmp5(1113).intl;
   obj14.accessibilityLabel = intl4.string(require("util").t.WAI6xu);
   obj13.children = closure_7(require("IconButton").IconButton, obj14);
-  items8[2] = closure_7(cleanUp(6614), obj13);
+  items8[2] = closure_7(cleanUp(6678), obj13);
   obj5.children = items8;
-  return closure_8(cleanUp(1657).View, obj5);
+  return closure_8(cleanUp(1658).View, obj5);
 }
 function renderWatchPrompt(id, arg1, transitionState, cleanUp) {
   const obj = {};
@@ -185,7 +185,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { duration: 200 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { container: null, border: null, content: null, hidden: null, dismissButton: null, label: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

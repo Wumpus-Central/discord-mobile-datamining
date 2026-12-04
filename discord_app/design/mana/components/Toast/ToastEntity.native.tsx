@@ -1,10 +1,10 @@
-// === Module 15237: ToastEntity ===
+// === Module 15307: ToastEntity ===
 
-// Module 15237 (ToastEntity)
+// Module 15307 (ToastEntity)
 import nativeDefault from "native" /* 575 */;
-import utils_StringUtils from "utils/StringUtils" /* 2157 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
+import utils_StringUtils from "utils/StringUtils" /* 2158 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -59,7 +59,7 @@ function ToastEntityContent(arg0) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { entity: { flexShrink: 0, width: 24, height: 24, alignItems: "center", justifyContent: "center", overflow: "hidden" }, image: { width: 24, height: 24 }, glyph: { textAlign: "center" }, avatar: { borderRadius: nativeDefault.radii.round }, guild: null, guildAcronym: null };
 let obj3 = { borderRadius: nativeDefault.radii.round };
 obj2.guild = { borderRadius: nativeDefault.radii.sm };
@@ -73,7 +73,7 @@ export function ToastEntity(entity) {
   entity = entity.entity;
   const tmp = closure_5();
   if ("avatar" === entity.type) {
-    guild = tmp.avatar;
+    let guild = tmp.avatar;
   } else if ("guild" === entity.type) {
     guild = tmp.guild;
   }

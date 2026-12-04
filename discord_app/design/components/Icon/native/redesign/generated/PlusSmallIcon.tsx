@@ -1,9 +1,9 @@
-// === Module 9459: PlusSmallIcon ===
+// === Module 9522: PlusSmallIcon ===
 
-// Module 9459 (PlusSmallIcon)
+// Module 9522 (PlusSmallIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod9460 from "module_9460" /* 9460 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod9523 from "module_9523" /* 9523 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PlusSmallIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9460, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9523, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

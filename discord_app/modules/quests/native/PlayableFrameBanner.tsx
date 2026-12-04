@@ -1,16 +1,16 @@
-// === Module 19825: PlayableFrameBanner ===
+// === Module 19894: PlayableFrameBanner ===
 
-// Module 19825 (PlayableFrameBanner)
+// Module 19894 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import QuestTypes from "QuestTypes" /* 6017 */;
-import PlayableTypes from "PlayableTypes" /* 9754 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import QuestTypes from "QuestTypes" /* 6081 */;
+import PlayableTypes from "PlayableTypes" /* 9817 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 16913 */;
+import PlayableStore from "PlayableStore" /* 16979 */;
 
 const require = globalThis.__r;
 
@@ -19,7 +19,7 @@ const ComponentActions = fn(1071).ComponentActions;
 const jsx = fn(21).jsx;
 let closure_9 = new LoggerDefault("PlayableFrameBanner");
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = { banner: { bottom: Math.max(arg0, PX_32), paddingBottom: nativeDefault.space.PX_0, paddingHorizontal: nativeDefault.space.PX_24 } };
   return obj;

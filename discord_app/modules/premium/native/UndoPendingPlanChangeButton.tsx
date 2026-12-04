@@ -1,9 +1,9 @@
-// === Module 10155: UndoPendingPlanChangeButton ===
+// === Module 10221: UndoPendingPlanChangeButton ===
 
-// Module 10155 (UndoPendingPlanChangeButton)
+// Module 10221 (UndoPendingPlanChangeButton)
 import nativeDefault from "native" /* 575 */;
-import v1 from "v1" /* 1270 */;
-import BillingActionCreators from "BillingActionCreators" /* 10038 */;
+import v1 from "v1" /* 1271 */;
+import BillingActionCreators from "BillingActionCreators" /* 10103 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -62,7 +62,7 @@ let closure_10 = async function _undoPendingPlanChange(arg0) {
 const View = fn(17).View;
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { alignSelf: "flex-start", marginTop: nativeDefault.space.PX_8 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -149,7 +149,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
   const tmp = closure_9();
   [tmp3, c1] = noop.useState(false);
   const tmp2 = _slicedToArray(noop.useState(false), 2);
-  const appleSubscriptionOwnership = subscription(10150).useAppleSubscriptionOwnership(subscription);
+  const appleSubscriptionOwnership = subscription(10216).useAppleSubscriptionOwnership(subscription);
   if (subscription.isACOM) {
     if (null != subscription.renewalMutations) {
       if (subscription.isOnPlatformMatchingExternalPaymentGateway) {
@@ -173,11 +173,11 @@ export default function UndoPendingPlanChangeButton(subscription) {
               disabled: null,
               loading: null
             };
-            const intl = tmp4(1112).intl;
-            obj3.text = intl.string(tmp4(1112).t.KyUKhT);
+            const intl = tmp4(1113).intl;
+            obj3.text = intl.string(tmp4(1113).t.KyUKhT);
             obj3.disabled = tmp3;
             obj3.loading = tmp3;
-            obj2.children = jsx(tmp4(5686).Button, {
+            obj2.children = jsx(tmp4(5750).Button, {
               onPress: function handleUndo() {
                           const self = this;
                           const apply = closure_2.apply;

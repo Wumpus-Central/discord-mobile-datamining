@@ -1,11 +1,11 @@
-// === Module 15660: usePrivateChannelCall ===
+// === Module 15729: usePrivateChannelCall ===
 
-// Module 15660 (usePrivateChannelCall)
-import util from "util" /* 1112 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10396 */;
+// Module 15729 (usePrivateChannelCall)
+import util from "util" /* 1113 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10462 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = globalThis.__r;
 
@@ -38,9 +38,9 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
       tmp10 = require;
     }
     const obj3 = { text: stringResult, accessibilityHint: null, inCall: false };
-    const intl2 = tmp10(1112).intl;
+    const intl2 = tmp10(1113).intl;
     const string2 = intl2.string;
-    const t2 = tmp10(1112).t;
+    const t2 = tmp10(1113).t;
     if (closure_1) {
       let string2Result = string2(t2.oCqlGG);
     } else {
@@ -83,7 +83,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
             if (null == channel) {
               dependencyMap = 1;
               c3 = 1;
-              const obj7 = { value: tmp3(7917).ensurePrivateChannel(tmp32), done: false };
+              const obj7 = { value: tmp3(7982).ensurePrivateChannel(tmp32), done: false };
               return obj7;
             }
             tmp32 = closure_0;
@@ -104,8 +104,8 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
           isPrivateResult = channel.isPrivate();
         }
         if (isPrivateResult) {
-          tmp3(10396)(channel, closure_129_1).onPress();
-          const obj3 = tmp3(10396)(channel, closure_129_1);
+          tmp3(10462)(channel, closure_129_1).onPress();
+          const obj3 = tmp3(10462)(channel, closure_129_1);
         }
         if (closure_129_2 != null) {
           closure_129_2();

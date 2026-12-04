@@ -1,7 +1,7 @@
-// === Module 13171: LiveVoiceLevelView ===
+// === Module 13238: LiveVoiceLevelView ===
 
-// Module 13171 (LiveVoiceLevelView)
-import LiveVoiceLevelViewNativeComponentDefault from "LiveVoiceLevelViewNativeComponent" /* 13172 */;
+// Module 13238 (LiveVoiceLevelView)
+import LiveVoiceLevelViewNativeComponentDefault from "LiveVoiceLevelViewNativeComponent" /* 13239 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

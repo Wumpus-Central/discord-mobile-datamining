@@ -1,12 +1,12 @@
-// === Module 12236: useCanToggleCommunicationDisableOnUser ===
+// === Module 12303: useCanToggleCommunicationDisableOnUser ===
 
-// Module 12236 (useCanToggleCommunicationDisableOnUser)
+// Module 12303 (useCanToggleCommunicationDisableOnUser)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ function canToggleCommunicationDisableOnUser(id, id2) {
     tmp = items;
   }
   [obj, obj2, obj3] = tmp;
-  guild = obj2.getGuild(id);
+  const guild = obj2.getGuild(id);
   const user = obj.getUser(id2);
   let tmp6 = null != guild && null != user;
   if (tmp6) {

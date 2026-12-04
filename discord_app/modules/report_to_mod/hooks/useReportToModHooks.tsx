@@ -1,14 +1,14 @@
-// === Module 11822: useReportToModHooks ===
+// === Module 11889: useReportToModHooks ===
 
-// Module 11822 (useReportToModHooks)
+// Module 11889 (useReportToModHooks)
 import _mod19 from "module_19" /* 19 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7674 */;
-import UserActionCreators from "UserActionCreators" /* 7760 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9692 */;
-import ReportToModUtils from "ReportToModUtils" /* 10819 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MessageStore from "MessageStore" /* 6076 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7739 */;
+import UserActionCreators from "UserActionCreators" /* 7825 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9755 */;
+import ReportToModUtils from "ReportToModUtils" /* 10885 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MessageStore from "MessageStore" /* 6140 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ export function useIsReportToModEnabled(arg0) {
     if (null == closure_0) {
       return false;
     } else {
-      guild = GuildStore.getGuild(tmp);
+      const guild = GuildStore.getGuild(tmp);
       let tmp4 = null != guild;
       if (tmp4) {
         tmp4 = getGuildModeratorReportingEnabledDefault(guild) && null != getGuildModeratorReportChannelIdDefault(guild);
@@ -37,7 +37,7 @@ export function useReportToModChannelId(arg0) {
   _require = arg0;
   items = [GuildStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = null;
+    let guild = null;
     if (null != closure_0) {
       guild = GuildStore.getGuild(tmp);
     }

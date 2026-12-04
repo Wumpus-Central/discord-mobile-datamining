@@ -1,10 +1,10 @@
-// === Module 20246: openChangelog ===
+// === Module 20315: openChangelog ===
 
-// Module 20246 (openChangelog)
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ChangelogConstants from "ChangelogConstants" /* 5056 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
+// Module 20315 (openChangelog)
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ChangelogConstants from "ChangelogConstants" /* 5120 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import size from "module_2" /* 2 */;
 
 const CHANGELOG_MODAL_KEY = ChangelogConstants.CHANGELOG_MODAL_KEY;
@@ -20,6 +20,6 @@ export function openChangelog() {
     isModalOpenResult = NavigationRouteUtils.isModalOpen();
   }
   if (!isModalOpenResult) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17405, dependencyMap.paths), {}, CHANGELOG_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(17468, dependencyMap.paths), {}, CHANGELOG_MODAL_KEY);
   }
 }

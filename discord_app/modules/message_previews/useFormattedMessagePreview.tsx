@@ -1,17 +1,17 @@
-// === Module 10691: useFormattedMessagePreview ===
+// === Module 10758: useFormattedMessagePreview ===
 
-// Module 10691 (useFormattedMessagePreview)
+// Module 10758 (useFormattedMessagePreview)
 import apply from "apply" /* 12 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import util from "util" /* 1112 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6453 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6534 */;
-import useIsCallActiveDefault from "useIsCallActive" /* 8387 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8392 */;
-import VoiceSessionUtils from "VoiceSessionUtils" /* 8523 */;
+import util from "util" /* 1113 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6517 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6598 */;
+import useIsCallActiveDefault from "useIsCallActive" /* 8452 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8457 */;
+import VoiceSessionUtils from "VoiceSessionUtils" /* 8588 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -394,8 +394,8 @@ export function useFormattedMessagePreview(message, channel) {
   if (message.type !== require("MessageTypes").MessageTypes.USER_JOIN) {
     stringResult = nick;
     if (message.author.id === stateFromStores) {
-      const intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t.LuZzxn);
+      const intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.LuZzxn);
     }
   }
   const obj2 = require("initialize");

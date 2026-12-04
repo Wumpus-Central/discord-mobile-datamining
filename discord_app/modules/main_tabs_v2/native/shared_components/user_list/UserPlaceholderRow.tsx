@@ -1,12 +1,12 @@
-// === Module 10508: UserPlaceholderRow ===
+// === Module 10574: UserPlaceholderRow ===
 
-// Module 10508 (UserPlaceholderRow)
+// Module 10574 (UserPlaceholderRow)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import timingPresets from "timingPresets" /* 6599 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import timingPresets from "timingPresets" /* 6663 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 const require = globalThis.__r;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles((height) => {
   const obj = { row: { paddingHorizontal: nativeDefault.space.PX_16, flexDirection: "row", alignItems: "center", height }, rowInner: null, rowHeaderWrapper: null, placeholderAvatar: null, placeholderText: null };
   const obj2 = { paddingHorizontal: nativeDefault.space.PX_16, flexDirection: "row", alignItems: "center", height };
@@ -42,9 +42,9 @@ export default noop.memo(function UserPlaceholderRow(animate) {
   _require = undefined;
   flag = undefined;
   const tmp3 = closure_8(height);
-  const sharedValue = require("module_1657").useSharedValue(1);
+  const sharedValue = require("module_1658").useSharedValue(1);
   _require = sharedValue;
-  let obj = require("module_1657");
+  let obj = require("module_1658");
   const tmp4 = _require;
   items = [AccessibilityStore];
   if (flag) {
@@ -53,8 +53,8 @@ export default noop.memo(function UserPlaceholderRow(animate) {
   const items1 = [flag, sharedValue];
   const effect = noop.useEffect(() => {
     if (flag) {
-      const obj = _mod1657;
-      const obj2 = _mod1657;
+      const obj = _mod1658;
+      const obj2 = _mod1658;
       const obj4 = { duration: 2 * timingPresets.timingSlowDuration };
       const withTimingResult = timing_timing.withTiming(0.3, obj4);
       const obj6 = { duration: 2 * timingPresets.timingSlowDuration };
@@ -77,7 +77,7 @@ export default noop.memo(function UserPlaceholderRow(animate) {
   UserPlaceholderRowTsx1.__closure = items3;
   UserPlaceholderRowTsx1.__workletHash = 5854204937948;
   UserPlaceholderRowTsx1.__initData = tmp8;
-  const animatedStyle = tmp4(1657).useAnimatedStyle(UserPlaceholderRowTsx1);
+  const animatedStyle = tmp4(1658).useAnimatedStyle(UserPlaceholderRowTsx1);
   let obj3 = { style: null, collapsable: false, children: null };
   const items4 = [tmp3.row, animatedStyle];
   obj3.style = items4;
@@ -95,5 +95,5 @@ export default noop.memo(function UserPlaceholderRow(animate) {
   obj5.children = closure_6(View, obj6);
   items5[1] = closure_6(View, obj5);
   obj3.children = items5;
-  return closure_7(flag(1657).View, obj3);
+  return closure_7(flag(1658).View, obj3);
 });

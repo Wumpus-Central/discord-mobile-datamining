@@ -1,17 +1,17 @@
-// === Module 16558: SensitiveContentFiltersNotices ===
+// === Module 16625: SensitiveContentFiltersNotices ===
 
-// Module 16558 (SensitiveContentFiltersNotices)
-import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7939 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16415 */;
+// Module 16625 (SensitiveContentFiltersNotices)
+import util from "util" /* 1113 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16482 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SafetySettingsNoticeType = fn(7910).SafetySettingsNoticeType;
+const SafetySettingsNoticeType = fn(7975).SafetySettingsNoticeType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/content_and_social/native/SensitiveContentFiltersNotices.tsx");
@@ -21,10 +21,10 @@ export function SensitiveContentFiltersTeenNotice() {
   let obj = require("AgeNoticeSettingsNoticesLazy");
   _require = require("SensitiveMediaGoreRedactionSettingsUtils").useSensitiveContentFilterHelpArticle();
   if (isAgeNoticeSettingsNoticeEnabled) {
-    let tmp4Result = jsx(tmp(16548).ContentFiltersTeenNotice, {});
+    let tmp4Result = jsx(tmp(16615).ContentFiltersTeenNotice, {});
   } else {
     const obj3 = {
-      label: tmp(1112).t.EUo0yj,
+      label: tmp(1113).t.EUo0yj,
       labelHook: function handleOpenHelpCenterArticle() {
           const obj = LinkingDefault;
           obj.openURL(HelpdeskUtilsDefault.getArticleURL(closure_0));
@@ -32,7 +32,7 @@ export function SensitiveContentFiltersTeenNotice() {
       noticeType: SafetySettingsNoticeType.SENSITIVE_CONTENT_FILTER_TEEN_NOTICE
     };
     tmp4Result = jsx(SafetySettingsNoticeDefault, {
-      label: tmp(1112).t.EUo0yj,
+      label: tmp(1113).t.EUo0yj,
       labelHook: function handleOpenHelpCenterArticle() {
           const obj = LinkingDefault;
           obj.openURL(HelpdeskUtilsDefault.getArticleURL(closure_0));

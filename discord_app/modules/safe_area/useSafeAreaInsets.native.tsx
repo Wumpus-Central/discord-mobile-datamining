@@ -1,8 +1,8 @@
-// === Module 1632: useSafeAreaInsets ===
+// === Module 1633: useSafeAreaInsets ===
 
-// Module 1632 (useSafeAreaInsets)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1501 */;
-import SafeAreaStoreDefault from "SafeAreaStore" /* 1633 */;
+// Module 1633 (useSafeAreaInsets)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
+import SafeAreaStoreDefault from "SafeAreaStore" /* 1634 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safe_area/useSafeAreaInsets.native.tsx");

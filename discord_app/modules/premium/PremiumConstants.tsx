@@ -1,11 +1,11 @@
-// === Module 1390: PremiumConstants ===
+// === Module 1391: PremiumConstants ===
 
-// Module 1390 (PremiumConstants)
+// Module 1391 (PremiumConstants)
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import util from "util" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import BadgeRarity from "BadgeRarity" /* 1392 */;
-import gift_intent_type from "gift_intent_type" /* 1393 */;
+import util from "util" /* 1113 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import BadgeRarity from "BadgeRarity" /* 1393 */;
+import gift_intent_type from "gift_intent_type" /* 1394 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -278,6 +278,7 @@ export const PremiumUpsellTypes = { ANIMATED_GUILD_BANNER_TOOLTIP: "animated_gui
 export const PurchasedFlags = obj40;
 export const SKU_ID_PURCHASED_FLAGS = frozen9;
 export const MAX_PREMIUM_TIER_0_ATTACHMENT_SIZE = 52428800;
+export const MAX_ECLAIR_SIZE = 104857600;
 export const MAX_PREMIUM_TIER_1_ATTACHMENT_SIZE = 52428800;
 export const MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE = 524288000;
 export const MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE_1GB = 1073741824;

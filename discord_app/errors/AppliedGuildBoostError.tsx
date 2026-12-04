@@ -1,10 +1,10 @@
-// === Module 5832: AppliedGuildBoostError ===
+// === Module 5896: AppliedGuildBoostError ===
 
-// Module 5832 (AppliedGuildBoostError)
+// Module 5896 (AppliedGuildBoostError)
 import DurationsDefault from "Durations" /* 1088 */;
-import util from "util" /* 1112 */;
-import DateUtils from "DateUtils" /* 4976 */;
-import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 4975 */;
+import util from "util" /* 1113 */;
+import DateUtils from "DateUtils" /* 5040 */;
+import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 5039 */;
 
 require = fn;
 class AppliedGuildBoostError extends tmp2 {

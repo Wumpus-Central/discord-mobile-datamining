@@ -1,12 +1,12 @@
-// === Module 9516: useGameProfileCommunitiesLocaleOptions ===
+// === Module 9579: useGameProfileCommunitiesLocaleOptions ===
 
-// Module 9516 (useGameProfileCommunitiesLocaleOptions)
-import util from "util" /* 1112 */;
+// Module 9579 (useGameProfileCommunitiesLocaleOptions)
+import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
-import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 9514 */;
+import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 9577 */;
 
 require = fn;
-let closure_4 = fn(9514).useGameProfileCommunitiesLocaleFilterExclusions;
+let closure_4 = fn(9577).useGameProfileCommunitiesLocaleFilterExclusions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileCommunitiesLocaleOptions.tsx");
 
@@ -24,15 +24,15 @@ export default function useGameProfileCommunitiesLocaleOptions(stateFromStores, 
       closure_0 = locale;
       if ("en-US" === locale) {
         const obj2 = { locale, label: null };
-        const intl2 = closure_0(1112).intl;
-        obj2.label = intl2.string(closure_0(1112).t.LQLMGP);
+        const intl2 = closure_0(1113).intl;
+        obj2.label = intl2.string(closure_0(1113).t.LQLMGP);
         return obj2;
       } else {
         const found = closure_0.find((value) => value.value === closure_0);
         const obj = { locale, label: null };
         let stringResult = locale;
         if (null != found) {
-          const intl = closure_0(1112).intl;
+          const intl = closure_0(1113).intl;
           stringResult = intl.string(found.localizedName);
         }
         obj.label = stringResult;

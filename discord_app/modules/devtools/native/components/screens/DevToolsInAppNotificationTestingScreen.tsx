@@ -1,22 +1,22 @@
-// === Module 17606: DevToolsInAppNotificationTestingScreen ===
+// === Module 17669: DevToolsInAppNotificationTestingScreen ===
 
-// Module 17606 (DevToolsInAppNotificationTestingScreen)
+// Module 17669 (DevToolsInAppNotificationTestingScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import StickersTypes from "StickersTypes" /* 6069 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10692 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10694 */;
+import native from "native" /* 1188 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import StickersTypes from "StickersTypes" /* 6133 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10759 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10761 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6067 */;
-import MessageRecord from "MessageRecord" /* 5097 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import UserStore from "UserStore" /* 1388 */;
+import StickersStore from "StickersStore" /* 6131 */;
+import MessageRecord from "MessageRecord" /* 5161 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -33,7 +33,7 @@ function getSelectedGuildChannel() {
   } else {
     const guildId = channel.getGuildId();
     obj = { channel, guild: null };
-    guild = undefined;
+    let guild;
     if (null != guildId) {
       guild = GuildStore.getGuild(guildId);
     }
@@ -63,7 +63,7 @@ function buildTestMessageData(arg0) {
   } else {
     const guildId = channel.getGuildId();
     obj = { channel, guild: null };
-    guild = undefined;
+    let guild;
     if (null != guildId) {
       guild = GuildStore.getGuild(guildId);
     }
@@ -178,12 +178,12 @@ function buildReactionNotification(arg0) {
   }
 }
 const ScrollView = fn(17).ScrollView;
-const createChannelRecord = fn(5007).createChannelRecord;
+const createChannelRecord = fn(5071).createChannelRecord;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, InAppNotificationTypes } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { padding: nativeDefault.space.PX_16 };
@@ -297,7 +297,7 @@ const items3 = [
       } else {
         const guildId = channel.getGuildId();
         obj = { channel, guild: null };
-        guild = undefined;
+        let guild;
         if (null != guildId) {
           guild = GuildStore.getGuild(guildId);
         }
@@ -495,14 +495,14 @@ export default function DevToolsInAppNotificationTestingScreen() {
       const options = title.options;
       obj2.children = options.map((label) => {
         closure_0 = label;
-        return closure_1_14(closure_1_0(6759).TableRow, {
+        return closure_1_14(closure_1_0(6824).TableRow, {
           label: label.label,
           subLabel: label.subLabel,
-          icon: closure_1_14(closure_1_0(17448).BeakerIcon, {}),
+          icon: closure_1_14(closure_1_0(17511).BeakerIcon, {}),
           onPress() {
             return closure_2_0(closure_0);
           },
-          trailing: closure_1_14(closure_1_0(6772).TableRowArrow, {})
+          trailing: closure_1_14(closure_1_0(6837).TableRowArrow, {})
         }, label.label);
       });
       items = [gesture(TableRowGroup.TableRowGroup, obj2), gesture(native.Spacer, { size: nativeDefault.space.PX_16 })];
@@ -515,14 +515,14 @@ export default function DevToolsInAppNotificationTestingScreen() {
   items1[2] = closure_14(require("TableRowGroup").TableRowGroup, {
     title: "Other Notification Types",
     hasIcons: true,
-    children: items3.map((label) => closure_1_14(label(6759).TableRow, {
+    children: items3.map((label) => closure_1_14(label(6824).TableRow, {
       label: label.label,
       subLabel: label.subLabel,
-      icon: closure_1_14(label(17448).BeakerIcon, {}),
+      icon: closure_1_14(label(17511).BeakerIcon, {}),
       onPress() {
         return label(label);
       },
-      trailing: closure_1_14(label(6772).TableRowArrow, {})
+      trailing: closure_1_14(label(6837).TableRowArrow, {})
     }, label.label))
   });
   obj.children = items1;

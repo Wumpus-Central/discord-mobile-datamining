@@ -1,16 +1,16 @@
-// === Module 19072: useConjureSettingPickerOptions ===
+// === Module 19140: useConjureSettingPickerOptions ===
 
-// Module 19072 (useConjureSettingPickerOptions)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
+// Module 19140 (useConjureSettingPickerOptions)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import StreamerModeStore from "StreamerModeStore" /* 5211 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import StreamerModeStore from "StreamerModeStore" /* 5275 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -180,8 +180,8 @@ export function useConjureSettingsServers(projectId, flag) {
           name = guild.name;
         }
         if (name == null) {
-          const intl = projectId(1112).intl;
-          name = intl.string(stateFromStores(4356)["6bhivN"]);
+          const intl = projectId(1113).intl;
+          name = intl.string(stateFromStores(4370)["6bhivN"]);
         }
         obj.name = name;
         return obj;

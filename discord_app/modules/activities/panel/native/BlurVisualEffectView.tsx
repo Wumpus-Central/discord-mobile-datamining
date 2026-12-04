@@ -1,16 +1,16 @@
-// === Module 19984: BlurVisualEffectView ===
+// === Module 20053: BlurVisualEffectView ===
 
-// Module 19984 (BlurVisualEffectView)
+// Module 20053 (BlurVisualEffectView)
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5658 */;
-import useToken from "useToken" /* 5663 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5722 */;
+import useToken from "useToken" /* 5727 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const ThemeTypes = fn(1071).ThemeTypes;
 const jsx = fn(21).jsx;
-const ColorUtils = fn(5151);
+const ColorUtils = fn(5215);
 const tintColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.24);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/panel/native/BlurVisualEffectView.tsx");

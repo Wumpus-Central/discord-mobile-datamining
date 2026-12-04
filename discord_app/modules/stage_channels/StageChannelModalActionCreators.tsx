@@ -1,14 +1,14 @@
-// === Module 7903: StageChannelModalActionCreators ===
+// === Module 7968: StageChannelModalActionCreators ===
 
-// Module 7903 (StageChannelModalActionCreators)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7904 */;
+// Module 7968 (StageChannelModalActionCreators)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7969 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5732 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 
 const require = fn;
 let closure_10 = async function _connectOrLurkStage(arg0) {
@@ -199,15 +199,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(7904).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(7969).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(7904);
+    const obj2 = flag2(7969);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(7904).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(7904);
+      flag2(7969).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(7969);
     }
   }
 }

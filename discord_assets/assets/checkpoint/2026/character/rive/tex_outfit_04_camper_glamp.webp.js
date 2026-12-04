@@ -1,6 +1,6 @@
-// === Module 12499: ? ===
+// === Module 12566: ? ===
 
-// Module 12499
+// Module 12566
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_04_camper_glamp.webp.js");

@@ -1,24 +1,24 @@
-// === Module 11301: BurstReactionToggle ===
+// === Module 11368: BurstReactionToggle ===
 
-// Module 11301 (BurstReactionToggle)
+// Module 11368 (BurstReactionToggle)
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Pressable = fn(17).Pressable;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsx = fn(21).jsx;
 let obj = { duration: 100, easing: null };
-const Easing = fn(1657).Easing;
-obj.easing = Easing.out(fn(1657).Easing.quad);
+const Easing = fn(1658).Easing;
+obj.easing = Easing.out(fn(1658).Easing.quad);
 let closure_9 = { stiffness: 750, mass: 2.5, damping: 70 };
 let closure_10 = { code: "(function BurstReactionToggleTsx1(){let[reducedMotion,targetBackgroundColor,backgroundColor,rotation]=this.__closure;const _backgroundColor=reducedMotion?targetBackgroundColor:backgroundColor.get();const _rotation=reducedMotion?0:rotation.get();return{backgroundColor:_backgroundColor,transform:[{rotate:_rotation+\"deg\"}]};})" };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj3 = { container: null };
 let size = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS, padding: 8, marginLeft: 8, width: 40, height: 40 };
 obj3.container = size;
@@ -40,7 +40,7 @@ export default function BurstReactionToggle(arg0) {
     tmp7 = tmp2;
   }
   const ref = noop.useRef(null);
-  importDefault = tmp7(11302)(ref);
+  importDefault = tmp7(11369)(ref);
   closure_129_0 = undefined;
   closure_129_1 = undefined;
   closure_129_2 = undefined;
@@ -62,12 +62,12 @@ export default function BurstReactionToggle(arg0) {
   }
   closure_129_1 = num;
   const obj3 = require("useToken");
-  const sharedValue = require("module_1657").useSharedValue(str);
+  const sharedValue = require("module_1658").useSharedValue(str);
   closure_129_2 = sharedValue;
-  const tmp9Result = require("module_1657");
-  const sharedValue1 = require("module_1657").useSharedValue(num);
+  const tmp9Result = require("module_1658");
+  const sharedValue1 = require("module_1658").useSharedValue(num);
   closure_129_3 = sharedValue1;
-  const tmp9Result3 = require("module_1657");
+  const tmp9Result3 = require("module_1658");
   const items1 = [closure_10, stateFromStores, str, sharedValue, sharedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -101,7 +101,7 @@ export default function BurstReactionToggle(arg0) {
   BurstReactionToggleTsx1.__workletHash = 1303974688188;
   BurstReactionToggleTsx1.__initData = tmp13;
   const items3 = [sharedValue, str, sharedValue1, num];
-  const animatedStyle = require("module_1657").useAnimatedStyle(BurstReactionToggleTsx1);
+  const animatedStyle = require("module_1658").useAnimatedStyle(BurstReactionToggleTsx1);
   const effect = obj.useEffect(() => {
     obj = timing_timing;
     const result = _undefined3.set(obj.withTiming(c0, obj));
@@ -118,9 +118,9 @@ export default function BurstReactionToggle(arg0) {
     accessibilityState: null,
     children: null
   };
-  const intl = tmp9(1112).intl;
+  const intl = tmp9(1113).intl;
   const string = intl.string;
-  const t = tmp9(1112).t;
+  const t = tmp9(1113).t;
   if (isActive) {
     let stringResult = string(t["5cRA/b"]);
   } else {
@@ -131,7 +131,7 @@ export default function BurstReactionToggle(arg0) {
   const obj5 = { style: null, ref, children: jsx(require("SuperReactionIcon").SuperReactionIcon, { color: INTERACTIVE_TEXT_DEFAULT }) };
   const items4 = [tmp.container, animatedStyle];
   obj5.style = items4;
-  obj4.children = jsx(tmp7(1657).View, { style: null, ref, children: jsx(require("SuperReactionIcon").SuperReactionIcon, { color: INTERACTIVE_TEXT_DEFAULT }) });
+  obj4.children = jsx(tmp7(1658).View, { style: null, ref, children: jsx(require("SuperReactionIcon").SuperReactionIcon, { color: INTERACTIVE_TEXT_DEFAULT }) });
   return <Pressable onPress={function handleOnPress() {
     _undefined2(ContentDismissActionType.AUTO);
     _undefined();

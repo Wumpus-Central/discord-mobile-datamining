@@ -1,23 +1,23 @@
-// === Module 9700: GuildBasicChannels ===
+// === Module 9763: GuildBasicChannels ===
 
-// Module 9700 (GuildBasicChannels)
+// Module 9763 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5032 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5073 */;
-import PermissionUtils from "PermissionUtils" /* 5091 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5095 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5137 */;
+import PermissionUtils from "PermissionUtils" /* 5155 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5159 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5004 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5068 */;
 
 require = fn;
 function hasBasicChannelChanged(basicChannel, nextResult) {
@@ -253,8 +253,8 @@ function isCurrentSyncStatus(version) {
   }
   return false;
 }
-let closure_7 = fn(5007).createChannelRecordFromServer;
-const ChannelLoader = fn(5003).ChannelLoader;
+let closure_7 = fn(5071).createChannelRecordFromServer;
+const ChannelLoader = fn(5067).ChannelLoader;
 let closure_16 = new LoggerDefault("GuildBasicChannels");
 const re17 = /^\d+$/;
 class GuildBasicChannels {
@@ -314,9 +314,9 @@ prototype["getAsync"] = function getAsync(arg0) {
     closure_0 = tmp2;
     const _performance2 = performance;
     closure_128_0 = performance.now();
-    items = [tmp3(5032).basicChannels(closure_0).getKvEntries(), ];
-    tmp3(5032).basicChannels(closure_0);
-    items[1] = tmp3(5032).syncedBasicChannels(closure_0).getKvEntries();
+    items = [tmp3(5096).basicChannels(closure_0).getKvEntries(), ];
+    tmp3(5096).basicChannels(closure_0);
+    items[1] = tmp3(5096).syncedBasicChannels(closure_0).getKvEntries();
     await Promise.all(items);
     closure_128_1 = value;
     closure_128_2 = _slicedToArray(closure_128_1, 2);
@@ -566,7 +566,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                             closure_129_1 = closure_3;
                             closure_2_16.warn("couldn't optimstically write basic_channel:", closure_129_1);
                             c6 = 3;
-                            const obj5 = { value: { v: "raw" }, done: true };
+                            const obj5 = { value: { v: "isArray" }, done: true };
                             return obj5;
                           } else if (2 === tmp7) {
                             if (arg0 === 1) {
@@ -1062,7 +1062,7 @@ prototype["sync"] = function sync(database) {
   closure_16.verbose("" + num + " basic_channel guilds submitted (took: " + performance.now() - nowResult + "ms, skipped: " + num2 + " guilds)");
 };
 prototype["syncOne"] = function syncOne(id, database) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   if (null != guild) {
     const synced2 = this.synced;
     let hasItem;

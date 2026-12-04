@@ -1,12 +1,12 @@
-// === Module 17167: AndroidClassicChatFontScaleSetting ===
+// === Module 17230: AndroidClassicChatFontScaleSetting ===
 
-// Module 17167 (AndroidClassicChatFontScaleSetting)
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _mod5069 from "module_5069" /* 5069 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import FontScaleStore from "FontScaleStore" /* 17116 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+// Module 17230 (AndroidClassicChatFontScaleSetting)
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import _mod5133 from "module_5133" /* 5133 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import FontScaleStore from "FontScaleStore" /* 17179 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ const toggle = SettingBuilders.createToggle({
   },
   parent: SettingsConstants.MobileUserSettings.APPEARANCE,
   useValue: function useClassicChatFontScaleValue() {
-    return useFontScaleStore((isClassicChatFontScaleEnabled) => isClassicChatFontScaleEnabled.isClassicChatFontScaleEnabled, _mod5069.shallow);
+    return useFontScaleStore((isClassicChatFontScaleEnabled) => isClassicChatFontScaleEnabled.isClassicChatFontScaleEnabled, _mod5133.shallow);
   },
   onValueChange: function onClassicChatFontScaleChange(isClassicChatFontScaleEnabled) {
     _require = isClassicChatFontScaleEnabled;

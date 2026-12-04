@@ -1,7 +1,7 @@
-// === Module 8276: CountdownTimerBlockRecord ===
+// === Module 8341: CountdownTimerBlockRecord ===
 
-// Module 8276 (CountdownTimerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8274 */;
+// Module 8341 (CountdownTimerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8339 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function CountdownTimerBlockRecord(end_time) {

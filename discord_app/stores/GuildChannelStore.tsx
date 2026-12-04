@@ -1,20 +1,20 @@
-// === Module 5084: GuildChannelStore ===
+// === Module 5148: GuildChannelStore ===
 
-// Module 5084 (GuildChannelStore)
+// Module 5148 (GuildChannelStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import GatedChannelStore from "GatedChannelStore" /* 5058 */;
-import FavoriteStore from "FavoriteStore" /* 5006 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import GatedChannelStore from "GatedChannelStore" /* 5122 */;
+import FavoriteStore from "FavoriteStore" /* 5070 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function comparator(comparator, comparator2) {
@@ -72,7 +72,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  obj2 = obj(5028);
+  obj2 = obj(5092);
   const item = id(12).forEach(tmp7, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -184,13 +184,13 @@ function handleGuildRoleUpdate(guildId) {
 }
 function hasElevatedPermissions(user, context) {
   obj = BigFlagUtilsAll;
-  return obj.hasAny(PermissionUtilsAll.computePermissions({ user, context, checkElevated: false }), dependencyMap);
+  return obj.hasAny(PermissionUtilsAll.computePermissions({ user, context, checkElevated: false }), nativeID);
 }
 function handleFavoritesUpdate() {
   rebuildGuildChannels(closure_1_17);
 }
-let closure_6 = fn(5085).createFavoritesGuildChannelRecord;
-const ChannelRecord = fn(5007);
+let closure_6 = fn(5149).createFavoritesGuildChannelRecord;
+const ChannelRecord = fn(5071);
 ({ isGuildSelectableChannelType: metroImportDefault, GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_8, isGuildVocalChannelType: closure_9, createChannelRecord } = ChannelRecord);
 const Constants = fn(1071);
 ({ FAVORITES: closure_17, ChannelTypes } = Constants);

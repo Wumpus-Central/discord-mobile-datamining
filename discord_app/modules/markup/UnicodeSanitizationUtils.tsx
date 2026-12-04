@@ -1,7 +1,7 @@
-// === Module 5795: UnicodeSanitizationUtils ===
+// === Module 5859: UnicodeSanitizationUtils ===
 
-// Module 5795 (UnicodeSanitizationUtils)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+// Module 5859 (UnicodeSanitizationUtils)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 function safelyPartiallyDecodeURIComponent(hash) {

@@ -1,22 +1,22 @@
-// === Module 20496: GuildSettingsModalModeration ===
+// === Module 20568: GuildSettingsModalModeration ===
 
-// Module 20496 (GuildSettingsModalModeration)
+// Module 20568 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2191 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import TableRadioRow from "TableRadioRow" /* 6851 */;
-import NavScrim from "NavScrim" /* 7312 */;
-import TableSwitchRow from "TableSwitchRow" /* 7613 */;
-import HeaderActionButton from "HeaderActionButton" /* 7819 */;
-import Form from "Form" /* 8147 */;
-import useUserIsTeen from "useUserIsTeen" /* 8237 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
+import util from "util" /* 1113 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import TableRadioRow from "TableRadioRow" /* 6916 */;
+import NavScrim from "NavScrim" /* 7377 */;
+import TableSwitchRow from "TableSwitchRow" /* 7678 */;
+import HeaderActionButton from "HeaderActionButton" /* 7884 */;
+import Form from "Form" /* 8212 */;
+import useUserIsTeen from "useUserIsTeen" /* 8302 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 
 require = fn;
 function GuildSettingsOwnerConfiguredContentLevel(guild) {
@@ -57,7 +57,7 @@ const Constants = fn(1071);
 ({ GuildFeatures: closure_6, HelpdeskArticles: metroImportDefault, Permissions: closure_8, GuildNSFWContentLevel: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { stack: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING } };
 let closure_13 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
@@ -66,7 +66,7 @@ class GuildSettingsModalModeration extends PureComponent {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.handleSaveChanges = function handleSaveChanges() {
-      guild = applyArgumentsResult.props.guild;
+      const guild = applyArgumentsResult.props.guild;
       GuildSettingsActionCreatorsDefault.saveGuild(guild.id, { verificationLevel: guild.verificationLevel, explicitContentFilter: guild.explicitContentFilter, ownerConfiguredContentLevel: guild.ownerConfiguredContentLevel });
     };
     return applyArgumentsResult;
@@ -104,18 +104,18 @@ prototype["updateNavigation"] = function updateNavigation(submitting) {
 };
 prototype["renderVerificationLevelSection"] = function renderVerificationLevelSection() {
   const self = this;
-  guild = this.props.guild;
+  const guild = this.props.guild;
   let obj = { hasIcons: false, title: null, description: null, value: null, onChange: null, children: null };
-  const intl = self(1112).intl;
-  obj.title = intl.string(self(1112).t.DpRdYK);
-  const intl2 = self(1112).intl;
-  obj.description = intl2.format(self(1112).t.iuRk2j, {});
+  const intl = self(1113).intl;
+  obj.title = intl.string(self(1113).t.DpRdYK);
+  const intl2 = self(1113).intl;
+  obj.description = intl2.format(self(1113).t.iuRk2j, {});
   obj.value = guild.verificationLevel;
   obj.onChange = function onChange(verificationLevel) {
     return self.handleVerificationLevelChange(verificationLevel);
   };
   const features = guild.features;
-  const verificationLevelOptions = self(16572).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
+  const verificationLevelOptions = self(16639).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
   obj.children = verificationLevelOptions.map((item) => {
     ({ name, color, value } = item);
     ({ desc, disabled } = item);
@@ -138,23 +138,23 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     obj.disabled = tmp5;
     return refs(TableRadioRow.TableRadioRow, obj, "level-" + value);
   });
-  return closure_10(self(6848).TableRadioGroup, obj, "level-section");
+  return closure_10(self(6913).TableRadioGroup, obj, "level-section");
 };
 prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter() {
   const self = this;
-  guild = this.props.guild;
+  const guild = this.props.guild;
   let obj = { hasIcons: false, title: null, description: null, value: null, onChange: null, children: null };
-  const intl = self(1112).intl;
-  obj.title = intl.string(self(1112).t.bPgfJz);
-  const intl2 = self(1112).intl;
+  const intl = self(1113).intl;
+  obj.title = intl.string(self(1113).t.bPgfJz);
+  const intl2 = self(1113).intl;
   const obj2 = { helpdeskArticle: HelpdeskUtilsDefault.getArticleURL(constants2.SAFE_DIRECT_MESSAGING) };
-  obj.description = intl2.format(self(1112).t.BI4ukC, obj2);
+  obj.description = intl2.format(self(1113).t.BI4ukC, obj2);
   obj.value = guild.explicitContentFilter;
   obj.onChange = function onChange(explicitContentFilter) {
     return self.handleExplicitContentFilterChange(explicitContentFilter);
   };
   const features = guild.features;
-  const contentFilterOptions = self(16572).generateContentFilterOptions(features.has(constants.COMMUNITY));
+  const contentFilterOptions = self(16639).generateContentFilterOptions(features.has(constants.COMMUNITY));
   obj.children = contentFilterOptions.map((value) => {
     value = value.value;
     ({ name, desc, disabled } = value);
@@ -167,7 +167,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     obj.disabled = tmp2;
     return refs(TableRadioRow.TableRadioRow, obj, "filter-" + value);
   });
-  return closure_10(self(6848).TableRadioGroup, obj, "filter-section");
+  return closure_10(self(6913).TableRadioGroup, obj, "filter-section");
 };
 prototype["render"] = function render() {
   const props = this.props;
@@ -201,14 +201,14 @@ prototype["handleVerificationLevelChange"] = function handleVerificationLevelCha
 prototype["handleExplicitContentFilterChange"] = function handleExplicitContentFilterChange(explicitContentFilter) {
   GuildSettingsActionCreatorsDefault.updateGuild({ explicitContentFilter });
 };
-GuildSettingsModalModeration.contextType = fn(5215).ThemeContext;
+GuildSettingsModalModeration.contextType = fn(5279).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/safety/native/GuildSettingsModalModeration.tsx");
 
 export default function ConnectedGuildSettingsModalModeration(contentContainerStyle) {
-  guild = undefined;
-  const navigation = guild(1504).useNavigation();
-  const obj = guild(1504);
+  let guild;
+  const navigation = guild(1505).useNavigation();
+  const obj = guild(1505);
   items = [GuildSettingsStore];
   const stateFromStoresObject = guild(504).useStateFromStoresObject(items, () => {
     props = props.getProps();

@@ -1,21 +1,21 @@
-// === Module 7678: ThreadHooks ===
+// === Module 7743: ThreadHooks ===
 
-// Module 7678 (ThreadHooks)
+// Module 7743 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6533 */;
-import useIsRemoteDefault from "useIsRemote" /* 9853 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 11890 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 11891 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6597 */;
+import useIsRemoteDefault from "useIsRemote" /* 9916 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 11957 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 11958 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import createExperiment from "createExperiment" /* 5569 */;
+import createExperiment from "createExperiment" /* 5633 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6072 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7679 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7744 */;
 
 const require = globalThis.__r;
 
@@ -138,7 +138,7 @@ function canUnarchiveThread(stateFromStores) {
   }
   return tmp10;
 }
-const THREADED_CHANNEL_TYPES = fn(5007).THREADED_CHANNEL_TYPES;
+const THREADED_CHANNEL_TYPES = fn(5071).THREADED_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ Permissions: closure_12, MessageFlags: map1, ChannelTypes: closure_14 } = Constants);
 let obj = { id: "2022-07_voice_in_threads", label: "Voice in Threads", kind: "guild", defaultConfig: { enabled: false }, treatments: null };
@@ -566,8 +566,8 @@ export function useCanJoinThreadVoice(channel) {
   const tmp3Result = require("GameInvitesChannelUtils");
   let shouldAgeVerifyForAgeGate = require("shouldAgeVerifyForAgeGate").useShouldAgeVerifyForAgeGate();
   if (shouldAgeVerifyForAgeGate) {
-    shouldAgeVerifyForAgeGate = tmp3(5814).shouldShowAgeGateForChannelId(channel.id);
-    const tmp3Result4 = tmp3(5814);
+    shouldAgeVerifyForAgeGate = tmp3(5878).shouldShowAgeGateForChannelId(channel.id);
+    const tmp3Result4 = tmp3(5878);
   }
   let isVocalThreadResult = !tmp2;
   if (!tmp2) {

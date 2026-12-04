@@ -1,18 +1,18 @@
-// === Module 18918: ICYMIShareModal ===
+// === Module 18986: ICYMIShareModal ===
 
-// Module 18918 (ICYMIShareModal)
+// Module 18986 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7255 */;
-import ShareEventUtils from "ShareEventUtils" /* 9154 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14468 */;
-import ShareChatInputDefault from "ShareChatInput" /* 14480 */;
+import util from "util" /* 1113 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import ShareEventUtils from "ShareEventUtils" /* 9217 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14536 */;
+import ShareChatInputDefault from "ShareChatInput" /* 14548 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = globalThis.__r;
 
@@ -242,11 +242,11 @@ class ICYMIShareModal {
 }
 const View = fn(17).View;
 const AbortCodes = fn(1071).AbortCodes;
-const UserRowModes = fn(8915).UserRowModes;
-const MessageSendLocation = fn(5159).MessageSendLocation;
+const UserRowModes = fn(8978).UserRowModes;
+const MessageSendLocation = fn(5223).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { footer: { display: "flex", flexDirection: "row", alignItems: "flex-end", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -305,7 +305,7 @@ export function GameShareModal(content) {
             const obj6 = { channel: entry, content: "", entry, whenReady: false, doNotNotifyOnError: true, location: constants2.ICYMI };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(18919).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(18987).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {
@@ -316,9 +316,9 @@ export function GameShareModal(content) {
             tmp12 = closure_129_1.body.code === constants.CONTENT_INVENTORY_ENTRY_INVALID_PERMISSION;
           }
           closure_129_0 = tmp12;
-          const intl = entry(1112).intl;
+          const intl = entry(1113).intl;
           const string = intl.string;
-          let t = entry(1112).t;
+          let t = entry(1113).t;
           if (closure_129_0) {
             let stringResult = string(t.BC5vfD);
           } else {

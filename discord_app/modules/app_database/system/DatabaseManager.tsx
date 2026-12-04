@@ -1,11 +1,11 @@
-// === Module 5049: DatabaseManager ===
+// === Module 5113: DatabaseManager ===
 
-// Module 5049 (DatabaseManager)
+// Module 5113 (DatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
-import _mod5033 from "module_5033" /* 5033 */;
-import StartupDataAll from "StartupData" /* 5050 */;
+import _mod5097 from "module_5097" /* 5097 */;
+import StartupDataAll from "StartupData" /* 5114 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -46,7 +46,7 @@ let closure_8 = async function _trySpeculativelyOpenDatabaseAsync(arg0) {
           const _HermesInternal = HermesInternal;
           timestampProducer.verbose("speculatively opening " + tmp25);
           c4 = 1;
-          const Database = require("module_5033").Database;
+          const Database = require("module_5097").Database;
           c5 = 2;
           c6 = 1;
           const obj4 = { value: Database.open(tmp25), done: false };
@@ -165,7 +165,7 @@ prototype["carefullyOpenDatabase"] = function carefullyOpenDatabase(id) {
             }
           }
         })(50, () => {
-          const Database = _mod5033.Database;
+          const Database = _mod5097.Database;
           return Database.openSyncUnsafe(combined, { invalidateDisabledHandles: true });
         });
         const _HermesInternal3 = HermesInternal;
@@ -231,7 +231,7 @@ prototype["handleConnectionOpen"] = function handleConnectionOpen() {
   }
   let tmp3 = null == value;
   if (tmp3) {
-    tmp3 = stateResult !== _mod5033.DatabaseState.Open;
+    tmp3 = stateResult !== _mod5097.DatabaseState.Open;
   }
   if (tmp3) {
     self.remove(id);

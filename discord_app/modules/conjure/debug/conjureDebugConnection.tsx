@@ -1,16 +1,16 @@
-// === Module 7783: conjureDebugConnection ===
+// === Module 7848: conjureDebugConnection ===
 
-// Module 7783 (conjureDebugConnection)
+// Module 7848 (conjureDebugConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7724 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7781 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7784 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7764 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7789 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7846 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7849 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7829 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let obj3 = { web: { location: "runtime_frame", code: fn(7781).ConjureErrorCodes.RUNTIME_FRAME_ERROR }, preview: null };
+let obj3 = { web: { location: "runtime_frame", code: fn(7846).ConjureErrorCodes.RUNTIME_FRAME_ERROR }, preview: null };
 let obj = {
   log(log, projectId) {
     projectId = projectId.projectId;
@@ -208,8 +208,8 @@ let obj2 = {
     }
   }
 };
-let obj4 = { location: "runtime_frame", code: fn(7781).ConjureErrorCodes.RUNTIME_FRAME_ERROR };
-obj3.preview = { location: "runtime_worker", code: fn(7781).ConjureErrorCodes.RUNTIME_WORKER_ERROR };
+let obj4 = { location: "runtime_frame", code: fn(7846).ConjureErrorCodes.RUNTIME_FRAME_ERROR };
+obj3.preview = { location: "runtime_worker", code: fn(7846).ConjureErrorCodes.RUNTIME_WORKER_ERROR };
 let c5 = 10;
 const map = new Map();
 let set = new Set();

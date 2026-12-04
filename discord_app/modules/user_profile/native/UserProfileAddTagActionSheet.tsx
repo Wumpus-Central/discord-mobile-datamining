@@ -1,12 +1,12 @@
-// === Module 14729: UserProfileAddTagActionSheet ===
+// === Module 14796: UserProfileAddTagActionSheet ===
 
-// Module 14729 (UserProfileAddTagActionSheet)
+// Module 14796 (UserProfileAddTagActionSheet)
 import nativeDefault from "native" /* 575 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6758 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7752 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14692 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14693 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6823 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7817 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14759 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14760 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -35,10 +35,10 @@ function RadioTagSection(section) {
     children: null
   };
   let obj2 = { label: null, value: null };
-  const intl = section(1112).intl;
-  obj2.label = intl.string(section(1112).t.PoWNfe);
+  const intl = section(1113).intl;
+  obj2.label = intl.string(section(1113).t.PoWNfe);
   obj2.value = none;
-  items = [closure_6(section(6851).TableRadioRow, obj2), ];
+  items = [closure_6(section(6916).TableRadioRow, obj2), ];
   const tags1 = section.tags;
   items[1] = tags1.map((value) => {
     const widgetGameTagMetadata = section(dependencyMap[10]).getWidgetGameTagMetadata(value);
@@ -50,7 +50,7 @@ function RadioTagSection(section) {
     return tmp3;
   });
   obj.children = items;
-  return closure_7(section(6848).TableRadioGroup, obj);
+  return closure_7(section(6913).TableRadioGroup, obj);
 }
 function CheckboxTagSection(arg0) {
   ({ section, currentTags: require, onTagsChange: importDefault } = arg0);
@@ -74,12 +74,12 @@ function CheckboxTagSection(arg0) {
   });
   return closure_6(TableRowGroup.TableRowGroup, obj);
 }
-let closure_5 = fn(8677).TrackUserProfileEditActions;
+let closure_5 = fn(8741).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const none = "none";
 let closure_9 = [];
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

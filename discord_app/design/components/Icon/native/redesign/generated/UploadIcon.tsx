@@ -1,9 +1,9 @@
-// === Module 10008: UploadIcon ===
+// === Module 10072: UploadIcon ===
 
-// Module 10008 (UploadIcon)
+// Module 10072 (UploadIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod10009 from "module_10009" /* 10009 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod10073 from "module_10073" /* 10073 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UploadIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10009, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10073, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

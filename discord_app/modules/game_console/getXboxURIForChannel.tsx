@@ -1,16 +1,16 @@
-// === Module 14237: getXboxURIForChannel ===
+// === Module 14302: getXboxURIForChannel ===
 
-// Module 14237 (getXboxURIForChannel)
-import util from "util" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 14302 (getXboxURIForChannel)
+import util from "util" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const GameConsoleConstants = fn(7835);
+const GameConsoleConstants = fn(7900);
 ({ XBOX_HANDOFF_SEARCH_PARAMS: closure_6, XBOX_URL_BASE: metroImportDefault } = GameConsoleConstants);
 const Constants = fn(1071);
 ({ Endpoints: closure_8, ZERO_STRING_GUILD_ID: closure_9 } = Constants);
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/game_console/getXboxURIForCha
 export default function getXboxURIForChannel(channelId, arg1) {
   ({ nonce, forQRCode } = arg1);
   const guildId = channelId.getGuildId();
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let tmp4 = guildId;
   if (guildId == null) {
     tmp4 = React6;

@@ -1,14 +1,14 @@
-// === Module 9300: GameProfileAnalyticUtils ===
+// === Module 9363: GameProfileAnalyticUtils ===
 
-// Module 9300 (GameProfileAnalyticUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8875 */;
+// Module 9363 (GameProfileAnalyticUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8938 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, GuildFeatures: hasOwnProperty } = Constants);
-const ContentInventoryFeedKey = fn(8882).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(8945).ContentInventoryFeedKey;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileAnalyticUtils.tsx");
 
@@ -19,7 +19,7 @@ export const GameProfileTypes = { FullProfile: "full_profile", MiniProfile: "min
 export function getGuildIdAndVerifiedFromInvite(current) {
   let id;
   if (current != null) {
-    guild = current.guild;
+    const guild = current.guild;
     if (guild != null) {
       id = guild.id;
     }

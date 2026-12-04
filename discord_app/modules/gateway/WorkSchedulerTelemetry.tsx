@@ -1,6 +1,6 @@
-// === Module 15282: WorkSchedulerTelemetry ===
+// === Module 15352: WorkSchedulerTelemetry ===
 
-// Module 15282 (WorkSchedulerTelemetry)
+// Module 15352 (WorkSchedulerTelemetry)
 import apply from "apply" /* 12 */;
 import _slicedToArray from "module_32" /* 32 */;
 

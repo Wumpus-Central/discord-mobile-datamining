@@ -1,15 +1,15 @@
-// === Module 12320: AppealIngestionThanks ===
+// === Module 12387: AppealIngestionThanks ===
 
-// Module 12320 (AppealIngestionThanks)
-import native from "native" /* 1187 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import AppealIngestionModal from "AppealIngestionModal" /* 12304 */;
+// Module 12387 (AppealIngestionThanks)
+import native from "native" /* 1188 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import AppealIngestionModal from "AppealIngestionModal" /* 12371 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_4 = createStyles.createStyles({ container: { flex: 1, alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionThanks.tsx");

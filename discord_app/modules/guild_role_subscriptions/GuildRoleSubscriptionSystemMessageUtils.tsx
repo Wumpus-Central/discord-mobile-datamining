@@ -1,12 +1,12 @@
-// === Module 8394: GuildRoleSubscriptionSystemMessageUtils ===
+// === Module 8459: GuildRoleSubscriptionSystemMessageUtils ===
 
-// Module 8394 (GuildRoleSubscriptionSystemMessageUtils)
+// Module 8459 (GuildRoleSubscriptionSystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import util from "util" /* 1112 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7643 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7708 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function identityHook(arg0) {
@@ -22,7 +22,7 @@ function getRoleSubscriptionPurchaseSystemMessageContent(usernameOnClickHandler)
     roleSubscriptionOnClickHandler = React6;
   }
   const roleSubscriptionData = usernameOnClickHandler.roleSubscriptionData;
-  guild = GuildStore.getGuild(usernameOnClickHandler.guildId);
+  const guild = GuildStore.getGuild(usernameOnClickHandler.guildId);
   let num;
   if (roleSubscriptionData != null) {
     num = roleSubscriptionData.total_months_subscribed;
@@ -57,7 +57,7 @@ function getRoleSubscriptionPurchaseSystemMessageContent(usernameOnClickHandler)
     return obj;
   }
 }
-const GuildRoleSubscriptionSystemMessageConstants = fn(8395);
+const GuildRoleSubscriptionSystemMessageConstants = fn(8460);
 ({ getJoinButtonLabels: hasOwnProperty, getRenewButtonLabels: closure_6, STICKERS: metroImportDefault } = GuildRoleSubscriptionSystemMessageConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, NOOP: closure_9 } = Constants);
@@ -106,7 +106,7 @@ export function getRoleSubscriptionPurchaseSystemMessageContentMobile(usernameOn
     roleSubscriptionOnClickHandler = React6;
   }
   const roleSubscriptionData = usernameOnClickHandler.roleSubscriptionData;
-  guild = GuildStore.getGuild(usernameOnClickHandler.guildId);
+  const guild = GuildStore.getGuild(usernameOnClickHandler.guildId);
   let num;
   if (roleSubscriptionData != null) {
     num = roleSubscriptionData.total_months_subscribed;
@@ -136,7 +136,7 @@ export function getRoleSubscriptionPurchaseSystemMessageContentMobile(usernameOn
       OxP1NC = t["6Z1E+7"];
       tmp7 = require;
     }
-    const intl = tmp7(1112).intl;
+    const intl = tmp7(1113).intl;
     let name;
     if (guild != null) {
       name = guild.name;

@@ -1,20 +1,20 @@
-// === Module 13707: GiftingPostPurchaseStep ===
+// === Module 13773: GiftingPostPurchaseStep ===
 
-// Module 13707 (GiftingPostPurchaseStep)
+// Module 13773 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef3005 from "module_3005" /* 3005 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10248 */;
+import util from "util" /* 1113 */;
+import _modDef3006 from "module_3006" /* 3006 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles((arg0, arg1) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null, sections: null, footer: null };
   const obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -59,7 +59,7 @@ export default function GiftingPostPurchaseStep(state) {
   const layoutEffect = noop.useLayoutEffect(() => {
     const obj = { title: null, headerTransparent: true, headerStyle: null };
     const intl = util.intl;
-    obj.title = intl.formatToPlainString(_modDef3005.qDxWRO, { count: 1 });
+    obj.title = intl.formatToPlainString(_modDef3006.qDxWRO, { count: 1 });
     obj.headerStyle = headerStyle;
     navigation.setOptions(obj);
   }, items1);

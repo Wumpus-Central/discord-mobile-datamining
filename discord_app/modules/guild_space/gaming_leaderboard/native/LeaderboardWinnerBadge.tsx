@@ -1,15 +1,15 @@
-// === Module 10430: LeaderboardWinnerBadge ===
+// === Module 10496: LeaderboardWinnerBadge ===
 
-// Module 10430 (LeaderboardWinnerBadge)
-import canUseGuildSpace from "canUseGuildSpace" /* 10431 */;
-import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 10434 */;
+// Module 10496 (LeaderboardWinnerBadge)
+import canUseGuildSpace from "canUseGuildSpace" /* 10497 */;
+import useActiveLeaderboardWinnerDataDefault from "useActiveLeaderboardWinnerData" /* 10500 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({ container: { marginLeft: 4 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_space/gaming_leaderboard/native/LeaderboardWinnerBadge.tsx");
@@ -21,7 +21,7 @@ export default function LeaderboardWinnerBadge(guildId) {
   items = [GuildStore];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let result = null != guild;
     if (result) {
       result = canUseGuildSpace.isGuildSpaceVisibleToMembers(guild);
@@ -30,14 +30,14 @@ export default function LeaderboardWinnerBadge(guildId) {
   }, items1);
   const tmp5 = useActiveLeaderboardWinnerDataDefault(guildId, userId);
   let obj = guildId(504);
-  const activeLeaderboardLeaderData = guildId(10434).useActiveLeaderboardLeaderData(guildId, userId);
+  const activeLeaderboardLeaderData = guildId(10500).useActiveLeaderboardLeaderData(guildId, userId);
   if (stateFromStores) {
     if (null == tmp5) {
       let tmp9 = null;
       if (null != activeLeaderboardLeaderData) {
-        const obj3 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10435).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData), children: jsx(tmp2(10437).MedalFirstBadge, { width: 16, height: 16 }) };
-        tmp9 = <View style={tmp.container} accessible accessibilityLabel={tmp2(10435).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData)}>{jsx(tmp2(10437).MedalFirstBadge, { width: 16, height: 16 })}</View>;
-        const tmp2Result = tmp2(10435);
+        const obj3 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10501).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData), children: jsx(tmp2(10503).MedalFirstBadge, { width: 16, height: 16 }) };
+        tmp9 = <View style={tmp.container} accessible accessibilityLabel={tmp2(10501).getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData)}>{jsx(tmp2(10503).MedalFirstBadge, { width: 16, height: 16 })}</View>;
+        const tmp2Result = tmp2(10501);
       }
       return tmp9;
     } else {
@@ -46,15 +46,15 @@ export default function LeaderboardWinnerBadge(guildId) {
         num = 0;
       }
       if (num > 1) {
-        let WinnerTrophyBadge = tmp2(10441).StreakTrophyBadge;
+        let WinnerTrophyBadge = tmp2(10507).StreakTrophyBadge;
       } else {
-        WinnerTrophyBadge = tmp2(10445).WinnerTrophyBadge;
+        WinnerTrophyBadge = tmp2(10511).WinnerTrophyBadge;
       }
-      const obj4 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10435).getLeaderboardWinnerBadgeText(tmp5), children: <WinnerTrophyBadge width={16} height={16} /> };
-      return <View style={tmp.container} accessible accessibilityLabel={tmp2(10435).getLeaderboardWinnerBadgeText(tmp5)}><WinnerTrophyBadge width={16} height={16} /></View>;
+      const obj4 = { style: tmp.container, accessible: true, accessibilityLabel: tmp2(10501).getLeaderboardWinnerBadgeText(tmp5), children: <WinnerTrophyBadge width={16} height={16} /> };
+      return <View style={tmp.container} accessible accessibilityLabel={tmp2(10501).getLeaderboardWinnerBadgeText(tmp5)}><WinnerTrophyBadge width={16} height={16} /></View>;
     }
   } else {
     return null;
   }
-  const obj2 = guildId(10434);
+  const obj2 = guildId(10500);
 };

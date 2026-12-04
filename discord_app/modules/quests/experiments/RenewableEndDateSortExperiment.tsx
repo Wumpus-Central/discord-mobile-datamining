@@ -1,7 +1,7 @@
-// === Module 9762: RenewableEndDateSortExperiment ===
+// === Module 9825: RenewableEndDateSortExperiment ===
 
-// Module 9762 (RenewableEndDateSortExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9825 (RenewableEndDateSortExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-07-renewable-end-date-sort", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

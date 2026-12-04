@@ -1,16 +1,16 @@
-// === Module 15572: useConjureServerWidgetOffers ===
+// === Module 15641: useConjureServerWidgetOffers ===
 
-// Module 15572 (useConjureServerWidgetOffers)
+// Module 15641 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7754 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 15573 */;
-import useAddableWidgets from "useAddableWidgets" /* 15575 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7819 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 15642 */;
+import useAddableWidgets from "useAddableWidgets" /* 15644 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10627 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15571 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10694 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15640 */;
 
 const require = globalThis.__r;
 
@@ -79,7 +79,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
                       closure_129_0 = undefined;
                       if (dependencyMap()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "raw" }, done: true };
+                        const obj5 = { value: { v: "isArray" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -132,7 +132,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "raw" }, done: true };
+                        const obj11 = { value: { v: "isArray" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;
@@ -353,7 +353,7 @@ export default function useConjureServerWidgetOffers() {
   const stateFromStores5 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items7, () => GuildStore.getGuilds());
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp10Result];
   return noop.useMemo(() => {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(7754).ApplicationWidget);
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(7819).ApplicationWidget);
     const map = new Map();
     const iter = stateFromStores2[Symbol.iterator]();
     const nextResult = iter.next();
@@ -364,7 +364,7 @@ export default function useConjureServerWidgetOffers() {
       let arr2 = stateFromStores4[application_id];
       let found1;
       if (arr2 != null) {
-        found1 = arr2.find((status) => status.status === stateFromStores2(15574).ApplicationWidgetConfigStatus.PUBLISHED);
+        found1 = arr2.find((status) => status.status === stateFromStores2(15643).ApplicationWidgetConfigStatus.PUBLISHED);
       }
       let tmp6 = found1;
       let result = null != guild_id;

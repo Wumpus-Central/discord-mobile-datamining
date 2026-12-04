@@ -1,8 +1,8 @@
-// === Module 11437: VoicePanelPIPCardThaw ===
+// === Module 11504: VoicePanelPIPCardThaw ===
 
-// Module 11437 (VoicePanelPIPCardThaw)
-import _mod1657 from "module_1657" /* 1657 */;
-import _mod1710 from "module_1710" /* 1710 */;
+// Module 11504 (VoicePanelPIPCardThaw)
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -108,7 +108,7 @@ export function usePIPCardThaw(cardThaw, arg1) {
       tmp = !closure_1;
     }
     if (tmp) {
-      items = [closure_3, pipCardSize, scale, width, height, 10, _mod1710.scheduleOnRN, finish];
+      items = [closure_3, pipCardSize, scale, width, height, 10, _mod1711.scheduleOnRN, finish];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -129,7 +129,7 @@ export function usePIPCardThaw(cardThaw, arg1) {
       VoicePanelPIPCardThawTsx1.__closure = items1;
       VoicePanelPIPCardThawTsx1.__workletHash = 6411568076857;
       VoicePanelPIPCardThawTsx1.__initData = tmp12;
-      _mod1710.scheduleOnUI(VoicePanelPIPCardThawTsx1);
+      _mod1711.scheduleOnUI(VoicePanelPIPCardThawTsx1);
     }
   }, items2);
   const items3 = [finish];

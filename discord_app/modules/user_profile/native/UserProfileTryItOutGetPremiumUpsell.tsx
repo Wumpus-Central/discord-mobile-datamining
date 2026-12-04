@@ -1,10 +1,10 @@
-// === Module 16342: UserProfileTryItOutGetPremiumUpsell ===
+// === Module 16410: UserProfileTryItOutGetPremiumUpsell ===
 
-// Module 16342 (UserProfileTryItOutGetPremiumUpsell)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16327 */;
+// Module 16410 (UserProfileTryItOutGetPremiumUpsell)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16395 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const result = size.fileFinishedImporting("modules/user_profile/native/UserProfi
 
 export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
   let analyticsLocations;
-  let nitroTrialCtaOverride = analyticsLocations(5961).useNitroTrialCtaOverride();
+  let nitroTrialCtaOverride = analyticsLocations(6025).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   items = [analyticsLocations];
   const callback = noop.useCallback(() => {
@@ -24,12 +24,12 @@ export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
     openPremiumModalDefault(obj);
   }, items);
   const obj2 = { text: null, buttonText: null, buttonVariant: "experimental_premium-primary", onButtonPress: null, onLayout: null };
-  let obj = analyticsLocations(5961);
-  const intl = analyticsLocations(1112).intl;
-  obj2.text = intl.format(analyticsLocations(1112).t.TmfgI2, { onClick: callback });
+  let obj = analyticsLocations(6025);
+  const intl = analyticsLocations(1113).intl;
+  obj2.text = intl.format(analyticsLocations(1113).t.TmfgI2, { onClick: callback });
   if (nitroTrialCtaOverride == null) {
-    const intl2 = tmp(1112).intl;
-    nitroTrialCtaOverride = intl2.string(tmp(1112).t.pj0XBN);
+    const intl2 = tmp(1113).intl;
+    nitroTrialCtaOverride = intl2.string(tmp(1113).t.pj0XBN);
   }
   obj2.buttonText = nitroTrialCtaOverride;
   obj2.onButtonPress = callback;

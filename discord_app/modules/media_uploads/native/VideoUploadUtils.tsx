@@ -1,8 +1,8 @@
-// === Module 6511: VideoUploadUtils ===
+// === Module 6575: VideoUploadUtils ===
 
-// Module 6511 (VideoUploadUtils)
+// Module 6575 (VideoUploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import size from "module_2" /* 2 */;
 
 const VideoCompressionQuality = UnsyncedUserSettingsStore.VideoCompressionQuality;

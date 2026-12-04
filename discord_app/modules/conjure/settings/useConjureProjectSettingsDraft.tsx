@@ -1,10 +1,10 @@
-// === Module 19060: useConjureProjectSettingsDraft ===
+// === Module 19128: useConjureProjectSettingsDraft ===
 
-// Module 19060 (useConjureProjectSettingsDraft)
+// Module 19128 (useConjureProjectSettingsDraft)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -574,7 +574,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                     const obj2 = tmp4(tmp92[19]);
                   }
                   if (null != result) {
-                    closure_2_22(result);
+                    experimental_accessibilityOrder(result);
                     c4 = 3;
                     return { value: "project", done: true };
                   } else {
@@ -616,7 +616,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                       obj6.guild_id = guild_id;
                     }
                     closure_21(true);
-                    dependencyMap2(null);
+                    dependencyMap(null);
                     closure_2_25(null);
                     c3 = 2;
                     if (changed) {

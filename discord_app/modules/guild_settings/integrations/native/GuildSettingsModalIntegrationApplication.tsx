@@ -1,16 +1,16 @@
-// === Module 20624: GuildSettingsModalIntegrationApplication ===
+// === Module 20696: GuildSettingsModalIntegrationApplication ===
 
-// Module 20624 (GuildSettingsModalIntegrationApplication)
+// Module 20696 (GuildSettingsModalIntegrationApplication)
 import nativeDefault from "native" /* 575 */;
-import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20654 */;
+import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 20726 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = fn;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, formContent: null, icon: null, headerText: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.formContent = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };
@@ -24,7 +24,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/integrations/n
 export default function GuildSettingsModalIntegrationApplication(applicationId) {
   applicationId = applicationId.applicationId;
   let navigation;
-  guild = undefined;
+  let guild;
   let integration;
   let name;
   const tmp = closure_9();

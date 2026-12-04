@@ -1,15 +1,15 @@
-// === Module 18256: useWaterwheelsDiscoverAnalytics ===
+// === Module 18321: useWaterwheelsDiscoverAnalytics ===
 
-// Module 18256 (useWaterwheelsDiscoverAnalytics)
+// Module 18321 (useWaterwheelsDiscoverAnalytics)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8895 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18247 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18255 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18258 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8952 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 18310 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18319 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18323 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 
 const require = globalThis.__r;
 
@@ -107,7 +107,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   const layoutEffect = noop.useLayoutEffect(() => {
     first.setFeed(closure_0, memo);
   }, items2);
-  let obj2 = { visible: tmp3[0], viewabilityConfigCallbackPairs: null, trackAction: null };
+  let obj2 = { visible: tmp3[0], viewabilityConfigCallbackPairs: null, trackAction: null, trackScroll: null };
   const items3 = [first];
   obj2.viewabilityConfigCallbackPairs = noop.useMemo(() => {
     items = [
@@ -118,7 +118,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
         }
       },
       {
-        viewabilityConfig: { waitForInteraction: false, viewAreaCoveragePercentThreshold: 50, minimumViewTime: 50 },
+        viewabilityConfig: { waitForInteraction: false, itemVisiblePercentThreshold: 50, minimumViewTime: 50 },
         onViewableItemsChanged(viewableItems) {
           return visible.updateDwellItems(toAnalyticsItems(viewableItems.viewableItems));
         }
@@ -130,14 +130,12 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   obj2.trackAction = noop.useCallback((itemId, type, arg2) => {
     const result = WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem(itemId);
     const discoverActionParameters = WaterwheelsDiscoverAnalytics.getDiscoverActionParameters(type, arg2);
-    let tmp6 = type.type === WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD;
-    if (!tmp6) {
-      tmp6 = type.type === WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME;
-    }
-    const trackActionResult = first.trackAction(result, discoverActionParameters, tmp6);
+    const trackActionResult = first.trackAction(result, discoverActionParameters, type.type === WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD);
     if (null != trackActionResult) {
       return WaterwheelsDiscoverJoinAttribution.captureDiscoverJoinAttribution(AuthenticationStore, trackActionResult, DispatcherDefault);
     }
   }, items4);
+  const items5 = [first];
+  obj2.trackScroll = noop.useCallback(() => first.recordActivity(), items5);
   return obj2;
 };

@@ -1,8 +1,8 @@
-// === Module 12973: getChatInputPositionStyle ===
+// === Module 13040: getChatInputPositionStyle ===
 
-// Module 12973 (getChatInputPositionStyle)
+// Module 13040 (getChatInputPositionStyle)
 import _mod17 from "module_17" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let obj = {};

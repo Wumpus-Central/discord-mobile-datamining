@@ -1,17 +1,17 @@
-// === Module 10874: RoleSubscriptionEmojiUpsellAlert ===
+// === Module 10940: RoleSubscriptionEmojiUpsellAlert ===
 
-// Module 10874 (RoleSubscriptionEmojiUpsellAlert)
-import util from "util" /* 1112 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import _modDef9885 from "module_9885" /* 9885 */;
-import CreatorRevenueButton from "CreatorRevenueButton" /* 10875 */;
+// Module 10940 (RoleSubscriptionEmojiUpsellAlert)
+import util from "util" /* 1113 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import _modDef9948 from "module_9948" /* 9948 */;
+import CreatorRevenueButton from "CreatorRevenueButton" /* 10941 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const StaticChannelRoute = fn(5010).StaticChannelRoute;
+const StaticChannelRoute = fn(5074).StaticChannelRoute;
 const jsx = fn(21).jsx;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/emoji_upsell/RoleSubscriptionEmojiUpsellAlert.tsx");
@@ -29,7 +29,7 @@ export default function RoleSubscriptionEmojiUpsellAlert(arg0) {
   const diff = Math.min(0.9 * Math.min(size.width, size.height), 500) - 32;
   items = [GuildStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = null;
+    let guild = null;
     if (null != require) {
       guild = GuildStore.getGuild(tmp);
     }
@@ -45,7 +45,7 @@ export default function RoleSubscriptionEmojiUpsellAlert(arg0) {
     if (stateFromStores != null) {
       name = stateFromStores.name;
     }
-    const obj = { image: _modDef9885, title: null, description: null };
+    const obj = { image: _modDef9948, title: null, description: null };
     const intl = util.intl;
     obj.title = intl.string(util.t.cBjkcx);
     const intl2 = util.intl;

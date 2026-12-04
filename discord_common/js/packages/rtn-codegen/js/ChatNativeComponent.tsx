@@ -1,6 +1,6 @@
-// === Module 11328: ChatNativeComponent ===
+// === Module 11395: ChatNativeComponent ===
 
-// Module 11328 (ChatNativeComponent)
+// Module 11395 (ChatNativeComponent)
 import _mod26 from "module_26" /* 26 */;
 import renderElement from "renderElement" /* 114 */;
 import weakSet from "weakSet" /* 106 */;

@@ -1,15 +1,15 @@
-// === Module 11229: AppliedForumTag ===
+// === Module 11296: AppliedForumTag ===
 
-// Module 11229 (AppliedForumTag)
+// Module 11296 (AppliedForumTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import EmojiDefault from "Emoji" /* 7535 */;
-import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11230 */;
+import util from "util" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import EmojiDefault from "Emoji" /* 7600 */;
+import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11297 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6026 */;
+import EmojiStore from "EmojiStore" /* 6090 */;
 
 require = fn;
 class AppliedForumTag {
@@ -82,10 +82,10 @@ class AppliedForumTag {
   }
 }
 const View = fn(17).View;
-const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
+const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { pill: { height: 24, paddingHorizontal: 8, borderRadius: 20, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, marginRight: 4, flexShrink: 1 }, disableEndMargin: { marginRight: 0 }, emoji: { height: 12, width: 12, marginRight: 4, flexShrink: 0 }, textEmoji: { fontSize: 10, marginRight: 4 }, tagName: { flexShrink: 1 }, container: { display: "flex", flexDirection: "row", alignItems: "center" } };
 const React5 = createStyles.createStyles(obj2);
 const size = fn(2);

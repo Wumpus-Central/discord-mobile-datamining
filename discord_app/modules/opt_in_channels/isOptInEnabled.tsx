@@ -1,10 +1,10 @@
-// === Module 8985: isOptInEnabled ===
+// === Module 9048: isOptInEnabled ===
 
-// Module 8985 (isOptInEnabled)
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 9048 (isOptInEnabled)
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -19,7 +19,7 @@ export function useOptInEnabledForGuild(id) {
   items = [UserGuildSettingsStore, GuildStore, UserStore];
   return require("initialize").useStateFromStores(items, () => {
     let isOptInEnabledResult = UserGuildSettingsStore.isOptInEnabled(closure_0);
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let flag;
     if (guild != null) {
       const features = guild.features;
@@ -46,7 +46,7 @@ export function useOptInEnabledForGuild(id) {
   });
 }
 export function isOptInEnabledForGuild(_guildId) {
-  guild = GuildStore.getGuild(_guildId);
+  const guild = GuildStore.getGuild(_guildId);
   const currentUser = UserStore.getCurrentUser();
   let tmp2 = null != _guildId && null != guild && null != currentUser;
   if (tmp2) {
@@ -63,7 +63,7 @@ export function useShouldShowOnboardingAdminUpsellForGuild(arg0) {
   _require = arg0;
   items = [GuildStore, PermissionStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let flag;
     const canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
     if (guild != null) {

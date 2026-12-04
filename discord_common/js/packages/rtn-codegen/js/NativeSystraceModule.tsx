@@ -1,6 +1,6 @@
-// === Module 16037: NativeSystraceModule ===
+// === Module 16105: NativeSystraceModule ===
 
-// Module 16037 (NativeSystraceModule)
+// Module 16105 (NativeSystraceModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

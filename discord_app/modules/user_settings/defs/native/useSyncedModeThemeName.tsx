@@ -1,15 +1,15 @@
-// === Module 17157: useSyncedModeThemeName ===
+// === Module 17220: useSyncedModeThemeName ===
 
-// Module 17157 (useSyncedModeThemeName)
-import util from "util" /* 1112 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
-import _modDef3192 from "module_3192" /* 3192 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+// Module 17220 (useSyncedModeThemeName)
+import util from "util" /* 1113 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
+import _modDef3206 from "module_3206" /* 3206 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_4 = fn(1241).BACKGROUND_GRADIENT_PRESETS_MAP;
+let closure_4 = fn(1242).BACKGROUND_GRADIENT_PRESETS_MAP;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/useSyncedModeThemeName.tsx");
 
@@ -25,7 +25,7 @@ export function useSyncedModeThemeName(DARK) {
     }
     if (null != prop) {
       const intl = util.intl;
-      let stringResult = intl.string(_modDef3192.yl1iMm);
+      let stringResult = intl.string(_modDef3206.yl1iMm);
     } else {
       let prop1;
       if (syncedClientTheme != null) {

@@ -1,9 +1,9 @@
-// === Module 9141: GuildSettingsServerTagUtils ===
+// === Module 9204: GuildSettingsServerTagUtils ===
 
-// Module 9141 (GuildSettingsServerTagUtils)
-import GuildTagUtils from "GuildTagUtils" /* 8607 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 9204 (GuildSettingsServerTagUtils)
+import GuildTagUtils from "GuildTagUtils" /* 8672 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
@@ -11,7 +11,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_settings/GuildSettingsServerTagUtils.tsx");
 
 export function canUseMobileServerTagSettings(guildId) {
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let canResult = null != guild;
   if (canResult) {
     canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
@@ -19,7 +19,7 @@ export function canUseMobileServerTagSettings(guildId) {
   return canResult;
 }
 export function canViewMobileServerTag(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let guildSupportsTagsResult = null != guild;
   if (guildSupportsTagsResult) {
     guildSupportsTagsResult = GuildTagUtils.guildSupportsTags(guild);

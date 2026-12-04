@@ -1,7 +1,7 @@
-// === Module 9173: SegmentedControlState ===
+// === Module 9236: SegmentedControlState ===
 
-// Module 9173 (SegmentedControlState)
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5655 */;
+// Module 9236 (SegmentedControlState)
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5719 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -29,23 +29,23 @@ export function useSegmentedControlState(pageWidth) {
   const onSetActiveIndex = pageWidth.onSetActiveIndex;
   let callback1;
   const enabled = onPageChange.useContext(require("AccessibilityPreferencesContext").AccessibilityPreferencesContext).reducedMotion.enabled;
-  const sharedValue = require("module_1657").useSharedValue([]);
+  const sharedValue = require("module_1658").useSharedValue([]);
   let obj = onPageChange;
-  let obj2 = require("module_1657");
-  const sharedValue1 = require("module_1657").useSharedValue(-1);
-  let obj3 = require("module_1657");
-  const sharedValue2 = require("module_1657").useSharedValue(0);
-  let obj4 = require("module_1657");
-  const sharedValue3 = require("module_1657").useSharedValue(0);
-  const obj5 = require("module_1657");
-  const sharedValue4 = require("module_1657").useSharedValue(num);
-  const obj6 = require("module_1657");
+  let obj2 = require("module_1658");
+  const sharedValue1 = require("module_1658").useSharedValue(-1);
+  let obj3 = require("module_1658");
+  const sharedValue2 = require("module_1658").useSharedValue(0);
+  let obj4 = require("module_1658");
+  const sharedValue3 = require("module_1658").useSharedValue(0);
+  const obj5 = require("module_1658");
+  const sharedValue4 = require("module_1658").useSharedValue(num);
+  const obj6 = require("module_1658");
   const items1 = [num, num];
-  const sharedValue5 = require("module_1657").useSharedValue(items1);
-  const obj7 = require("module_1657");
-  const animatedRef = require("module_1657").useAnimatedRef();
-  const obj8 = require("module_1657");
-  const sharedValue6 = require("module_1657").useSharedValue(-1);
+  const sharedValue5 = require("module_1658").useSharedValue(items1);
+  const obj7 = require("module_1658");
+  const animatedRef = require("module_1658").useAnimatedRef();
+  const obj8 = require("module_1658");
+  const sharedValue6 = require("module_1658").useSharedValue(-1);
   const onPageChangeRef = onPageChange.useRef(onPageChange);
   const items2 = [onPageChange];
   const layoutEffect = onPageChange.useLayoutEffect(() => {

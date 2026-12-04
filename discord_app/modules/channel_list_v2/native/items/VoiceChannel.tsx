@@ -1,18 +1,18 @@
-// === Module 18198: VoiceChannel ===
+// === Module 18261: VoiceChannel ===
 
-// Module 18198 (VoiceChannel)
+// Module 18261 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9149 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10453 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12772 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9212 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12839 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9684 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9747 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
 
 require = fn;
 let closure_17 = async function _handleVoiceChannelPress(arg0) {
@@ -38,8 +38,8 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
   })();
 };
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5365).NO_VOICE_STATES;
-const RedesignChannelListConstants = fn(5709);
+const NO_VOICE_STATES = fn(5429).NO_VOICE_STATES;
+const RedesignChannelListConstants = fn(5773);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: closure_12, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Permissions: closure_14 } = Constants);

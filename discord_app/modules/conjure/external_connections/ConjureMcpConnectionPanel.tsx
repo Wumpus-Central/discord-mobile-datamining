@@ -1,6 +1,6 @@
-// === Module 19125: ConjureMcpConnectionPanel ===
+// === Module 19193: ConjureMcpConnectionPanel ===
 
-// Module 19125 (ConjureMcpConnectionPanel)
+// Module 19193 (ConjureMcpConnectionPanel)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

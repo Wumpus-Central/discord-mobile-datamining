@@ -1,8 +1,8 @@
-// === Module 20632: confirmDiscardIntegrationChanges ===
+// === Module 20704: confirmDiscardIntegrationChanges ===
 
-// Module 20632 (confirmDiscardIntegrationChanges)
-import util from "util" /* 1112 */;
-import AlertModal from "AlertModal" /* 5598 */;
+// Module 20704 (confirmDiscardIntegrationChanges)
+import util from "util" /* 1113 */;
+import AlertModal from "AlertModal" /* 5662 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/confirmDiscardIntegrationChanges.tsx");

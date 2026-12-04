@@ -1,19 +1,19 @@
-// === Module 18637: GuildsBar ===
+// === Module 18703: GuildsBar ===
 
-// Module 18637 (GuildsBar)
-import NativeViewDefault from "NativeView" /* 6614 */;
-import FastListDefault from "FastList" /* 7345 */;
-import StartupProfilerDefault from "StartupProfiler" /* 11658 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18139 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18638 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18646 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18712 */;
+// Module 18703 (GuildsBar)
+import NativeViewDefault from "NativeView" /* 6678 */;
+import FastListDefault from "FastList" /* 7410 */;
+import StartupProfilerDefault from "StartupProfiler" /* 11725 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18202 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18704 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18712 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18778 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBar.tsx");
@@ -80,7 +80,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   }, items1);
   let obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(11658).Profiles.Guilds;
+  obj.profile = fastListRef(11725).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp10 = StartupProfilerDefault;
@@ -106,6 +106,6 @@ export default noop.memo(function GuildsBar(enableHome) {
   const items2 = [closure_4(FastListDefault, obj4), closure_4(GuildsBarDragPreviewDefault, {})];
   obj3.children = items2;
   obj2.children = closure_5(tmp12, obj3);
-  obj.children = closure_4(fastListRef(6926).GestureDetector, obj2);
+  obj.children = closure_4(fastListRef(6991).GestureDetector, obj2);
   return closure_4(tmp10, obj);
 });

@@ -1,16 +1,16 @@
-// === Module 8696: useDisplayProfile ===
+// === Module 8760: useDisplayProfile ===
 
-// Module 8696 (useDisplayProfile)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8693 */;
-import DisplayProfileDefault from "DisplayProfile" /* 8697 */;
+// Module 8760 (useDisplayProfile)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
+import DisplayProfileDefault from "DisplayProfile" /* 8761 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
+import UserStore from "UserStore" /* 1389 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const FunctionUtils = fn(2164);
+const FunctionUtils = fn(2165);
 let closure_6 = FunctionUtils.cachedFunction((arg0, arg1) => new DisplayProfileDefault(arg0, arg1));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useDisplayProfile.tsx");

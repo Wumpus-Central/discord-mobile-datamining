@@ -1,12 +1,12 @@
-// === Module 12652: SidekickMessageInput ===
+// === Module 12719: SidekickMessageInput ===
 
-// Module 12652 (SidekickMessageInput)
+// Module 12719 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5334 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10248 */;
-import Tracking from "Tracking" /* 12360 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5398 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
+import Tracking from "Tracking" /* 12427 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -14,13 +14,13 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CheckpointConstants = fn(6081);
+const CheckpointConstants = fn(6145);
 ({ CHECKPOINT_CONTROL_ICON_SIZE, CHECKPOINT_PRIMARY } = CheckpointConstants);
 const CHECKPOINT_WHITE = CheckpointConstants.CHECKPOINT_WHITE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { messageInputContainer: null, messageInputContainerLarge: null, messageInput: null, messageInputActions: null, messageInputAction: null, giftAction: null, sendAction: null, messageInputIcon: null, disabled: null };
 let obj3 = { height: 104, padding: PX_12, paddingBottom: null, borderWidth: 2, borderColor: CHECKPOINT_PRIMARY, backgroundColor: nativeDefault.colors.BLACK };
 const sum = 18 + CHECKPOINT_CONTROL_ICON_SIZE;

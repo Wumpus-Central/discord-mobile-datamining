@@ -1,25 +1,25 @@
-// === Module 10561: InstantInviteRow ===
+// === Module 10627: InstantInviteRow ===
 
-// Module 10561 (InstantInviteRow)
+// Module 10627 (InstantInviteRow)
 import nativeDefault from "native" /* 575 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10501 */;
-import InviteQueue from "InviteQueue" /* 10563 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10567 */;
+import InviteQueue from "InviteQueue" /* 10629 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10500 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10512 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10566 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10578 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const InviteQueueDefault = InviteQueue;
 
 require = fn;
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10562);
+const InstantInviteSendStateStore = fn(10628);
 ({ setSendState: closure_9, useInstantInviteSendStates: closure_10 } = InstantInviteSendStateStore);
-const InviteSendStates = fn(5783).InviteSendStates;
+const InviteSendStates = fn(5847).InviteSendStates;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { acronym: null };
 let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, alignItems: "center", justifyContent: "center", overflow: "hidden", marginTop: 0, marginRight: 10, borderColor: nativeDefault.colors.BORDER_MUTED, borderStyle: "solid", borderWidth: 2 };
 obj.acronym = size;
@@ -84,7 +84,7 @@ export default noop.memo(function InstantInviteRow(row) {
           if (stateFromStores2 != null) {
             guild_id = stateFromStores2.guild_id;
           }
-          guild = undefined;
+          let guild;
           if (null != guild_id) {
             guild = GuildStore.getGuild(stateFromStores2.guild_id);
           }

@@ -1,15 +1,15 @@
-// === Module 7525: GuildOnboardingModal ===
+// === Module 7590: GuildOnboardingModal ===
 
-// Module 7525 (GuildOnboardingModal)
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6566 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7376 */;
+// Module 7590 (GuildOnboardingModal)
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6630 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7441 */;
 import noop from "module_19" /* 19 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6592 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7371 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6656 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7436 */;
 
 require = fn;
 function headerTitle() {
@@ -18,7 +18,7 @@ function headerTitle() {
 function headerRight() {
   return null;
 }
-let closure_9 = fn(7368).GuildOnboardingModalStates;
+let closure_9 = fn(7433).GuildOnboardingModalStates;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Routes: closure_11 } = Constants);
 const jsx = fn(21).jsx;
@@ -36,7 +36,7 @@ export default function GuildOnboardingModal(guildId) {
   let callback;
   items = [stateFromStores];
   stateFromStores = guildId(onClose[16]).useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let tmp2 = null != guild;
     if (tmp2) {
       const features = guild.features;

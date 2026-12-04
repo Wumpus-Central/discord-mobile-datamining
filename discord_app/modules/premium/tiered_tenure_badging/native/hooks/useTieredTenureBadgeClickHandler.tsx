@@ -1,22 +1,22 @@
-// === Module 14542: useTieredTenureBadgeClickHandler ===
+// === Module 14610: useTieredTenureBadgeClickHandler ===
 
-// Module 14542 (useTieredTenureBadgeClickHandler)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import openUserSettings from "openUserSettings" /* 8168 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13794 */;
+// Module 14610 (useTieredTenureBadgeClickHandler)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import openUserSettings from "openUserSettings" /* 8233 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13859 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const PremiumTypes = fn(1390).PremiumTypes;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8796).DEFAULT_PREMIUM_BADGE_ID;
+const PremiumTypes = fn(1391).PremiumTypes;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8859).DEFAULT_PREMIUM_BADGE_ID;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
-const UserProfileThemeTypes = fn(7620).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7685).UserProfileThemeTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/native/hooks/useTieredTenureBadgeClickHandler.tsx");
 
@@ -28,8 +28,8 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
   let tmp5 = typeof id === "string";
   let canUseTenureBadge = require("useCanUseTenureBadge").useCanUseTenureBadge();
   if (typeof id === "string") {
-    tmp5 = null != tmp(7756).getTieredTenureBadge(id);
-    const tmpResult = tmp(7756);
+    tmp5 = null != tmp(7821).getTieredTenureBadge(id);
+    const tmpResult = tmp(7821);
   }
   let obj2 = require("useCanUseTenureBadge");
   items = [canUseTenureBadge];
@@ -58,7 +58,7 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
         openUserSettings.openUserSettings(obj2);
       } else {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp4 = asyncRequireImpl(13794, dependencyMap.paths);
+        const tmp4 = asyncRequireImpl(13859, dependencyMap.paths);
         const obj4 = { userId };
         obj.openLazy(tmp4, TieredTenureBadgeActionSheet.TIERED_TENURE_BADGE_ACTION_SHEET_KEY, obj4, "stack");
       }

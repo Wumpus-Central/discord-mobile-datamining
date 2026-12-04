@@ -1,8 +1,8 @@
-// === Module 13693: PremiumWishlistItemCard ===
+// === Module 13759: PremiumWishlistItemCard ===
 
-// Module 13693 (PremiumWishlistItemCard)
-import SKUPreview from "SKUPreview" /* 8679 */;
-import WishlistItemCardBaseDefault from "WishlistItemCardBase" /* 8680 */;
+// Module 13759 (PremiumWishlistItemCard)
+import SKUPreview from "SKUPreview" /* 8743 */;
+import WishlistItemCardBaseDefault from "WishlistItemCardBase" /* 8744 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

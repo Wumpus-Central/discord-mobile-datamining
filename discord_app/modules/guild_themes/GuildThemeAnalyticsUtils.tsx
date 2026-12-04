@@ -1,7 +1,7 @@
-// === Module 19635: GuildThemeAnalyticsUtils ===
+// === Module 19704: GuildThemeAnalyticsUtils ===
 
-// Module 19635 (GuildThemeAnalyticsUtils)
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 19704 (GuildThemeAnalyticsUtils)
+import GuildStore from "GuildStore" /* 5089 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_themes/GuildThemeAnalyticsUtils.tsx");
@@ -10,7 +10,7 @@ export function collectGuildThemeAnalyticsMetadata(selectedGuildId) {
   if (null == selectedGuildId) {
     return null;
   } else {
-    guild = GuildStore.getGuild(selectedGuildId);
+    const guild = GuildStore.getGuild(selectedGuildId);
     if (null == guild) {
       return null;
     } else {

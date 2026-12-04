@@ -1,10 +1,10 @@
-// === Module 8889: ICYMIExperiment ===
+// === Module 8954: ICYMIExperiment ===
 
-// Module 8889 (ICYMIExperiment)
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8884 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+// Module 8954 (ICYMIExperiment)
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8947 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -20,6 +20,9 @@ export function useICYMIEnabled(TabsNavigator) {
 }
 export function getICYMIEnabled(ICYMIManager) {
   return WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled(ICYMIManager);
+}
+export function isLegacyICYMIAccessEnabled() {
+  return false;
 }
 export function icymiEnabled(customScores) {
   return WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled(customScores);

@@ -1,8 +1,8 @@
-// === Module 20213: ManagerRegistry ===
+// === Module 20282: ManagerRegistry ===
 
-// Module 20213 (ManagerRegistry)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21000 */;
+// Module 20282 (ManagerRegistry)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21072 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -117,9 +117,11 @@ const obj = {
   NativeOnDemandResourceManager: null,
   NewUserManager: null,
   RedesignNewUserManager: null,
+  NPSTriggerManager: null,
   NotificationsManager: null,
   NotifSettingsProtoManager: null,
   NUFChannelsManager: null,
+  PollsInteractionManager: null,
   ParentalConsentManager: null,
   ParentalConsentWarningManager: null,
   ParticipantFocusManager: null,
@@ -608,6 +610,13 @@ obj.RedesignNewUserManager = {
     return require("RedesignNewUserManager").default;
   }
 };
+obj.NPSTriggerManager = {
+  actions: ["POST_CONNECTION_OPEN", "LOGOUT"],
+  inlineRequire() {
+    return require("NPSTriggerManager").default;
+  },
+  neverLoadBeforeConnectionOpen: true
+};
 obj.NotificationsManager = {
   actions: ["MESSAGE_CREATE", "MESSAGE_REACTION_ADD", "INVITE_ACCEPT_SUCCESS", "RELATIONSHIP_ADD", "POST_CONNECTION_OPEN", "APP_STATE_UPDATE"],
   inlineRequire() {
@@ -629,6 +638,12 @@ obj.NUFChannelsManager = {
     return require("NUFChannelsManager").default;
   },
   loadAfterConnectionOpen: true
+};
+obj.PollsInteractionManager = {
+  actions: ["LOGOUT"],
+  inlineRequire() {
+    return require("PollsInteractionManager").default;
+  }
 };
 obj.ParentalConsentManager = {
   actions: ["CONNECTION_OPEN_SUPPLEMENTAL", "POST_CONNECTION_OPEN", "APP_STATE_UPDATE", "LOGOUT"],

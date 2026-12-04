@@ -1,28 +1,28 @@
-// === Module 15619: UserProfileDismissibleUpsells ===
+// === Module 15688: UserProfileDismissibleUpsells ===
 
-// Module 15619 (UserProfileDismissibleUpsells)
+// Module 15688 (UserProfileDismissibleUpsells)
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 4987 */;
+import dismissible_content from "dismissible_content" /* 5051 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
-const util = ShopIcon(1112);
-const native = ShopIcon(1187);
-const Text_Text = ShopIcon(5672);
-const components_Button_Button = ShopIcon(5686);
-const Pressables = ShopIcon(6768);
-const XSmallIcon = ShopIcon(6843);
-const NitroWheelIcon = ShopIcon(8651);
-const ShopIcon2 = ShopIcon(12856);
+const util = ShopIcon(1113);
+const native = ShopIcon(1188);
+const Text_Text = ShopIcon(5736);
+const components_Button_Button = ShopIcon(5750);
+const Pressables = ShopIcon(6833);
+const XSmallIcon = ShopIcon(6908);
+const NitroWheelIcon = ShopIcon(8715);
+const ShopIcon2 = ShopIcon(12923);
 require = fn;
 const View = fn(17).View;
-const TrackUserProfileActions = fn(8677).TrackUserProfileActions;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const TrackUserProfileActions = fn(8741).TrackUserProfileActions;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let items = [...fn(5951).Gradients.PREMIUM_GUILD];
+let items = [...fn(6015).Gradients.PREMIUM_GUILD];
 let closure_10 = items.reverse();
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { upsellContainer: { paddingVertical: 16, paddingHorizontal: 12, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, customProfileThemeUpsellContainer: null, header: null, upsellButtonsContainer: null, upsellButton: null };
 let obj3 = { paddingVertical: 16, paddingHorizontal: 12, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.customProfileThemeUpsellContainer = { backgroundColor: nativeDefault.colors.PROFILE_GRADIENT_OVERLAY_SYNCED_WITH_USER_THEME };

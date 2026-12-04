@@ -1,7 +1,7 @@
-// === Module 14522: MediaViewerImprovementsExperiment ===
+// === Module 14590: MediaViewerImprovementsExperiment ===
 
-// Module 14522 (MediaViewerImprovementsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 14590 (MediaViewerImprovementsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-media-viewer-improvements", kind: "user", defaultConfig: { enabled: false }, variations: null };

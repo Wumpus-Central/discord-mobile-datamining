@@ -1,10 +1,10 @@
-// === Module 8168: openUserSettings ===
+// === Module 8233: openUserSettings ===
 
-// Module 8168 (openUserSettings)
+// Module 8233 (openUserSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8169 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8234 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

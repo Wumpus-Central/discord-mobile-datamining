@@ -1,14 +1,14 @@
-// === Module 20078: ActivityShelfItemBackground ===
+// === Module 20147: ActivityShelfItemBackground ===
 
-// Module 20078 (ActivityShelfItemBackground)
-import FastImageDefault from "FastImage" /* 5866 */;
-import NativeViewDefault from "NativeView" /* 6614 */;
-import BrokenImageDefault from "BrokenImage" /* 12800 */;
+// Module 20147 (ActivityShelfItemBackground)
+import FastImageDefault from "FastImage" /* 5930 */;
+import NativeViewDefault from "NativeView" /* 6678 */;
+import BrokenImageDefault from "BrokenImage" /* 12867 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_5 = createStyles.createStyles((aspectRatio) => {
   const obj = { previewImage: { alignItems: "center", justifyContent: "center", backgroundColor: "black" }, activityImage: { width: "100%", aspectRatio } };
   return obj;

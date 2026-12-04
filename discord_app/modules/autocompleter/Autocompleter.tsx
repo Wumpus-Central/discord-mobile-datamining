@@ -1,20 +1,20 @@
-// === Module 8919: Autocompleter ===
+// === Module 8982: Autocompleter ===
 
-// Module 8919 (Autocompleter)
+// Module 8982 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import _modDef2072 from "module_2072" /* 2072 */;
-import StringUtils from "StringUtils" /* 2156 */;
-import findCodedLinks from "findCodedLinks" /* 5769 */;
-import CodedLink from "CodedLink" /* 5773 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6012 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6539 */;
-import GuildUtilsDefault from "GuildUtils" /* 6540 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8921 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7679 */;
-import LinkRecord from "LinkRecord" /* 8920 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import StringUtils from "StringUtils" /* 2157 */;
+import findCodedLinks from "findCodedLinks" /* 5833 */;
+import CodedLink from "CodedLink" /* 5837 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6076 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6603 */;
+import GuildUtilsDefault from "GuildUtils" /* 6604 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8984 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7744 */;
+import LinkRecord from "LinkRecord" /* 8983 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;
 
@@ -27,8 +27,8 @@ function getAutocompleterBoosterMap(USER, options) {
   }
   return boosterMap;
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5084).GUILD_VOCAL_CHANNELS_KEY;
-fn(6536).AutocompleterResultTypes;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5148).GUILD_VOCAL_CHANNELS_KEY;
+fn(6600).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");
@@ -545,7 +545,7 @@ prototype["queryLink"] = function queryLink(query) {
       items = [obj2];
       return items;
     } else {
-      const sanitizeUrlResult = _modDef2072.sanitizeUrl(query);
+      const sanitizeUrlResult = _modDef2073.sanitizeUrl(query);
       try {
         const _URL = URL;
         const uRL = new URL(sanitizeUrlResult);

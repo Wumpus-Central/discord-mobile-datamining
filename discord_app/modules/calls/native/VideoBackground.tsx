@@ -1,10 +1,10 @@
-// === Module 8781: VideoBackground ===
+// === Module 8844: VideoBackground ===
 
-// Module 8781 (VideoBackground)
-import native from "native" /* 1187 */;
-import LinearGradientDefault from "LinearGradient" /* 5699 */;
-import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8783 */;
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 8784 */;
+// Module 8844 (VideoBackground)
+import native from "native" /* 1188 */;
+import LinearGradientDefault from "LinearGradient" /* 5763 */;
+import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8846 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 8847 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import apply from "apply" /* 12 */;
@@ -18,11 +18,11 @@ function useDominantRGBFromImage(arg0, arg1) {
     first = arg1[0];
     tmp = first;
   }
-  const tmp5 = first(8782)();
+  const tmp5 = first(8845)();
   dependencyMap = tmp5;
   let hexToRgbResult;
   if (null != arg0) {
-    hexToRgbResult = tmp3(8783).cachedDominantColors[arg0];
+    hexToRgbResult = tmp3(8846).cachedDominantColors[arg0];
   }
   if (hexToRgbResult == null) {
     hexToRgbResult = require("ColorUtils").hexToRgb(tmp3(575).unsafe_rawColors.PRIMARY_800);
@@ -41,11 +41,11 @@ function useDominantRGBFromImage(arg0, arg1) {
       let nextPromise = dependencyMap;
       if (null == VideoBackgroundManagerDefault.cachedDominantColors[closure_0]) {
         if (typeof first === "number") {
-          const dominantColorsLocalAsset = getDominantColorsLocalAsset(2027);
+          const dominantColorsLocalAsset = getDominantColorsLocalAsset(2028);
           getDominantColorsLocalAsset = dominantColorsLocalAsset.getDominantColorsLocalAsset;
           let dominantColorsLocalAsset1 = getDominantColorsLocalAsset(timestampProducer.resolveAssetSource(first));
         } else {
-          const dominantColorsLocalAsset2 = getDominantColorsLocalAsset(2027);
+          const dominantColorsLocalAsset2 = getDominantColorsLocalAsset(2028);
           dominantColorsLocalAsset1 = dominantColorsLocalAsset2.getDominantColors(timestampProducer.resolveAssetSource(first));
         }
         nextPromise = dominantColorsLocalAsset1.then((result) => {
@@ -53,13 +53,13 @@ function useDominantRGBFromImage(arg0, arg1) {
             const obj = { r: null, g: null, b: null };
             [obj.r, obj.g, obj.b] = closure_3(result[0], 3);
             closure_1_3(obj);
-            first(8783).cachedDominantColors[closure_1_0] = obj;
+            first(8846).cachedDominantColors[closure_1_0] = obj;
             const tmp3 = closure_3(result[0], 3);
           }
         });
         nextPromise.catch(NOOP);
       } else {
-        closure_3(getDominantColorsLocalAsset(8783).cachedDominantColors[tmp4]);
+        closure_3(getDominantColorsLocalAsset(8846).cachedDominantColors[tmp4]);
       }
     }
   }, items);
@@ -166,7 +166,7 @@ get_ActivityIndicator = fn(17);
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const refs = createStyles.createStyles({ videoBackground: { alignItems: "center" }, videoDetailsSpacer: { paddingTop: 12 } });
 const memoizeResult = apply.memoize((uri) => {
   let tmp = null;
@@ -183,12 +183,12 @@ const memoizeResult = apply.memoize((uri) => {
   }
   return tmp;
 });
-VideoBackground.AvatarSizes = fn(1187).AvatarSizes;
+VideoBackground.AvatarSizes = fn(1188).AvatarSizes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/calls/native/VideoBackground.tsx");
 
 export default noop.memo(VideoBackground);
-export const AvatarSizes = fn(1187).AvatarSizes;
+export const AvatarSizes = fn(1188).AvatarSizes;
 export const memoizedImageSource = memoizeResult;
 export { useDominantRGBFromImage };
 export function useDominantColorFromImage(guildIconURL, memoizedImageSourceResult) {

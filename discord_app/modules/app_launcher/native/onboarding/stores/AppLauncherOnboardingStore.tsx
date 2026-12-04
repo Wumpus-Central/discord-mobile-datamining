@@ -1,12 +1,12 @@
-// === Module 12757: AppLauncherOnboardingStore ===
+// === Module 12824: AppLauncherOnboardingStore ===
 
-// Module 12757 (AppLauncherOnboardingStore)
+// Module 12824 (AppLauncherOnboardingStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
-import useCanShowAppLauncherOnboarding from "useCanShowAppLauncherOnboarding" /* 12755 */;
-import UserStore from "UserStore" /* 1388 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import useCanShowAppLauncherOnboarding from "useCanShowAppLauncherOnboarding" /* 12822 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Store = initializeDefault.Store;
@@ -36,7 +36,7 @@ const appLauncherOnboardingStore = new AppLauncherOnboardingStore(DispatcherDefa
       const _Date = Date;
       obj.timeMs = Date.now();
       obj.applicationId = command.applicationId;
-      guild = context.guild;
+      const guild = context.guild;
       let id;
       if (guild != null) {
         id = guild.id;

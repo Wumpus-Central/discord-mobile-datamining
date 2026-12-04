@@ -1,10 +1,10 @@
-// === Module 17052: useNoFillDecision ===
+// === Module 17116: useNoFillDecision ===
 
-// Module 17052 (useNoFillDecision)
+// Module 17116 (useNoFillDecision)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9624 */;
-import QuestStore from "QuestStore" /* 9590 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9687 */;
+import QuestStore from "QuestStore" /* 9653 */;
 
 const require = globalThis.__r;
 
@@ -12,19 +12,18 @@ const require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/hooks/useNoFillDecision.tsx");
 
-export default function useNoFillDecision(arg0, location) {
+export default function useNoFillDecision(arg0) {
   _require = arg0;
-  const obj = stateFromStores(17053);
-  const obj2 = { location };
-  const tmp2 = _require;
   items = [AdDeliveryStore];
   const items1 = [arg0];
   stateFromStores = require("initialize").useStateFromStores(items, () => AdDeliveryStore.getNoFillForPlacement(closure_0), items1);
-  const obj3 = require("initialize");
+  const obj = require("initialize");
+  const tmp = _require;
+  const tmp2 = stateFromStores;
   const items2 = [QuestStore];
   const stateFromStores1 = require("initialize").useStateFromStores(items2, () => null != QuestStore.questEnrollmentBlockedUntil);
   const tmp5 = _slicedToArray(noop.useState(null), 2);
-  dependencyMap = tmp5[1];
+  _slicedToArray = tmp5[1];
   const items3 = [stateFromStores];
   const effect = noop.useEffect(() => {
     if (null != stateFromStores) {
@@ -37,20 +36,17 @@ export default function useNoFillDecision(arg0, location) {
     }
   }, items3);
   let tmp7 = null;
-  if (obj.useConfig(obj2).enableNoFill) {
+  if (null != stateFromStores) {
     tmp7 = null;
-    if (null != stateFromStores) {
+    if (stateFromStores.decisionId !== tmp5[0]) {
       tmp7 = null;
-      if (stateFromStores.decisionId !== tmp5[0]) {
+      if (tmpResult.getIsEligibleForQuests()) {
         tmp7 = null;
-        if (tmp2Result.getIsEligibleForQuests()) {
-          tmp7 = null;
-          if (!stateFromStores1) {
-            tmp7 = stateFromStores;
-          }
+        if (!stateFromStores1) {
+          tmp7 = stateFromStores;
         }
-        tmp2Result = tmp2(9615);
       }
+      tmpResult = tmp(tmp2[5]);
     }
   }
   return tmp7;

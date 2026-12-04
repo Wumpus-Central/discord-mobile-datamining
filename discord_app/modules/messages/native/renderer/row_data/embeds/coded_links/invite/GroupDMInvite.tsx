@@ -1,15 +1,15 @@
-// === Module 14638: GroupDMInvite ===
+// === Module 14705: GroupDMInvite ===
 
-// Module 14638 (GroupDMInvite)
-import util from "util" /* 1112 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8339 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14636 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 14705 (GroupDMInvite)
+import util from "util" /* 1113 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8404 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14703 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const InviteTypes = fn(5783).InviteTypes;
+const InviteTypes = fn(5847).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/invite/GroupDMInvite.tsx");
 
@@ -37,9 +37,9 @@ export function createGroupDMInvite(invite, arg1, theme) {
     str = string(t["3p3/BK"]);
     tmp8 = require;
   }
-  const intl2 = tmp8(1112).intl;
+  const intl2 = tmp8(1113).intl;
   const string2 = intl2.string;
-  const t2 = tmp8(1112).t;
+  const t2 = tmp8(1113).t;
   if (flag) {
     string2(t2.cEnaWx);
   } else {
@@ -47,26 +47,26 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let formatToPlainStringResult;
   if (recipients_.length > 0) {
-    const intl3 = tmp8(1112).intl;
+    const intl3 = tmp8(1113).intl;
     const obj = { count: recipients_.length };
-    formatToPlainStringResult = intl3.formatToPlainString(tmp8(1112).t.zRl6XR, obj);
+    formatToPlainStringResult = intl3.formatToPlainString(tmp8(1113).t.zRl6XR, obj);
   }
   let channelIconSource = null;
   if (null != channel) {
-    channelIconSource = tmp8(14639).getChannelIconSource(channel);
-    const tmp8Result = tmp8(14639);
+    channelIconSource = tmp8(14706).getChannelIconSource(channel);
+    const tmp8Result = tmp8(14706);
   }
   let uri = null;
   if (null != channelIconSource) {
-    uri = tmp8(1418).ensureAvatarSource(channelIconSource).uri;
-    const tmp8Result4 = tmp8(1418);
+    uri = tmp8(1419).ensureAvatarSource(channelIconSource).uri;
+    const tmp8Result4 = tmp8(1419);
   }
   let channelName = null;
   if (flag) {
     channelName = null;
     if (null != channel) {
-      channelName = tmp8(5768).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result5 = tmp8(5768);
+      channelName = tmp8(5832).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result5 = tmp8(5832);
     }
   }
   if (!channelName) {
@@ -82,17 +82,17 @@ export function createGroupDMInvite(invite, arg1, theme) {
     channelName = mapped.join(", ");
   }
   if (!channelName) {
-    const intl4 = tmp8(1112).intl;
-    channelName = intl4.string(tmp8(1112).t.LJpTRF);
+    const intl4 = tmp8(1113).intl;
+    channelName = intl4.string(tmp8(1113).t.LJpTRF);
   }
   if (flag) {
     ({ acceptLabelDisabledColor: acceptLabelGreenColor, acceptLabelDisabledBackgroundColor: acceptLabelGreenBackgroundColor } = colors);
-    const intl6 = tmp8(1112).intl;
-    let stringResult = intl6.string(tmp8(1112).t.cEnaWx);
+    const intl6 = tmp8(1113).intl;
+    let stringResult = intl6.string(tmp8(1113).t.cEnaWx);
   } else {
     ({ acceptLabelGreenColor, acceptLabelGreenBackgroundColor } = colors);
-    const intl5 = tmp8(1112).intl;
-    stringResult = intl5.string(tmp8(1112).t.XpeFYr);
+    const intl5 = tmp8(1113).intl;
+    stringResult = intl5.string(tmp8(1113).t.XpeFYr);
   }
   const obj2 = {};
   const merged = Object.assign(baseColors);
@@ -125,8 +125,8 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      channelName1 = tmp8(5768).computeChannelName(channel, UserStore, RelationshipStore);
-      const tmp8Result6 = tmp8(5768);
+      channelName1 = tmp8(5832).computeChannelName(channel, UserStore, RelationshipStore);
+      const tmp8Result6 = tmp8(5832);
     }
   }
   obj2.channelName = channelName1;

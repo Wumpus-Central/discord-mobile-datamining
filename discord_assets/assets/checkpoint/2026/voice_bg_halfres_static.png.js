@@ -1,6 +1,6 @@
-// === Module 12624: ? ===
+// === Module 12691: ? ===
 
-// Module 12624
+// Module 12691
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/voice_bg_halfres_static.png.js");

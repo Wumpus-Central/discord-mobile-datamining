@@ -1,12 +1,12 @@
-// === Module 5562: VideoHealthManager ===
+// === Module 5626: VideoHealthManager ===
 
-// Module 5562 (VideoHealthManager)
+// Module 5626 (VideoHealthManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import TimeUtils from "TimeUtils" /* 5370 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5563 */;
-import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5564 */;
+import TimeUtils from "TimeUtils" /* 5434 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5627 */;
+import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5628 */;
 import size from "module_2" /* 2 */;
 
 const VideoToggleState = Constants.VideoToggleState;

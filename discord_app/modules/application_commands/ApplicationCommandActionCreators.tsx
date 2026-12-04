@@ -1,15 +1,15 @@
-// === Module 8200: ApplicationCommandActionCreators ===
+// === Module 8265: ApplicationCommandActionCreators ===
 
-// Module 8200 (ApplicationCommandActionCreators)
+// Module 8265 (ApplicationCommandActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import InteractionTypes from "InteractionTypes" /* 6085 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8210 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import InteractionTypes from "InteractionTypes" /* 6149 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8201 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8266 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;
@@ -84,7 +84,7 @@ export function performAutocomplete(applicationId, autocomplete, data) {
       const HTTP = HTTPUtils.HTTP;
       const request = { url: Endpoints.INTERACTIONS, body: null, timeout: 3000, rejectWithError: true };
       const obj4 = { type: InteractionTypes.InteractionTypes.APPLICATION_COMMAND_AUTOCOMPLETE, application_id: applicationId.applicationId, guild_id: null, channel_id: null, session_id: null, data: null, nonce: null };
-      guild = autocomplete.guild;
+      const guild = autocomplete.guild;
       let id;
       if (guild != null) {
         id = guild.id;

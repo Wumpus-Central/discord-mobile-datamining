@@ -1,8 +1,8 @@
-// === Module 7685: GameUtils ===
+// === Module 7750: GameUtils ===
 
-// Module 7685 (GameUtils)
-import waitForFrameSubscriptionDefault from "waitForFrameSubscription" /* 7686 */;
-import NativeRPCServerDefault from "NativeRPCServer" /* 7689 */;
+// Module 7750 (GameUtils)
+import waitForFrameSubscriptionDefault from "waitForFrameSubscription" /* 7751 */;
+import NativeRPCServerDefault from "NativeRPCServer" /* 7754 */;
 import size from "module_2" /* 2 */;
 
 let c2 = "not supported";

@@ -1,6 +1,6 @@
-// === Module 5854: openURL ===
+// === Module 5918: openURL ===
 
-// Module 5854 (openURL)
+// Module 5918 (openURL)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

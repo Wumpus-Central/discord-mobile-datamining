@@ -1,19 +1,19 @@
-// === Module 19097: ConjureGuildPickerSheet ===
+// === Module 19165: ConjureGuildPickerSheet ===
 
-// Module 19097 (ConjureGuildPickerSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6088 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6658 */;
-import TableRowIcon from "TableRowIcon" /* 6771 */;
-import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12155 */;
+// Module 19165 (ConjureGuildPickerSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6152 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
+import TableRowIcon from "TableRowIcon" /* 6836 */;
+import MentionableSelectOptionParts from "MentionableSelectOptionParts" /* 12222 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { channel: fn(6088).SelectOptionType.CHANNEL, role: fn(6088).SelectOptionType.ROLE, user: fn(6088).SelectOptionType.USER };
+let obj = { channel: fn(6152).SelectOptionType.CHANNEL, role: fn(6152).SelectOptionType.ROLE, user: fn(6152).SelectOptionType.USER };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/guild_pickers/native/ConjureGuildPickerSheet.tsx");
 
@@ -25,7 +25,7 @@ export default function ConjureGuildPickerSheet(guildId) {
   const onSubmit = guildId.onSubmit;
   GuildStore = undefined;
   closure_9 = undefined;
-  guild = undefined;
+  let guild;
   closure_11 = undefined;
   closure_12 = undefined;
   set = undefined;

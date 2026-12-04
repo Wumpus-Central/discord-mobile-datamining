@@ -1,7 +1,7 @@
-// === Module 8196: ClickstreamExperiment ===
+// === Module 8261: ClickstreamExperiment ===
 
-// Module 8196 (ClickstreamExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8261 (ClickstreamExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-clickstream-analytics", kind: "user", defaultConfig: { enabled: false }, variations: null };

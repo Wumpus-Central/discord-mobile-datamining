@@ -1,6 +1,6 @@
-// === Module 12474: ? ===
+// === Module 12541: ? ===
 
-// Module 12474
+// Module 12541
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_08_leaf.webp.js");

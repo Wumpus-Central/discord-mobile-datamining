@@ -1,24 +1,24 @@
-// === Module 8563: RowGeneratorUtils ===
+// === Module 8628: RowGeneratorUtils ===
 
-// Module 8563 (RowGeneratorUtils)
+// Module 8628 (RowGeneratorUtils)
 import nativeDefault from "native" /* 575 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1497 */;
-import ColorUtils from "ColorUtils" /* 5151 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7676 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1498 */;
+import ColorUtils from "ColorUtils" /* 5215 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7741 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
-const MessageConstants = fn(5159);
+const MessageConstants = fn(5223);
 ({ DEFAULT_GUILD_OFFICIAL_COLOR: closure_6, GUILD_OFFICIAL_HIGHLIGHT_ALPHA_COLOR: metroImportDefault } = MessageConstants);
-const SwipeActionsType = fn(8309).SwipeActionsType;
+const SwipeActionsType = fn(8374).SwipeActionsType;
 const Constants = fn(1071);
 ({ MessageFlags: closure_9, MessageTypes: closure_10 } = Constants);
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 const result = createStyles.experimental_createToken(() => ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BRAND_500, 0.1));
-createStyles = fn(5154);
+createStyles = fn(5218);
 const nativeStyleProperties = createStyles.createNativeStyleProperties({ ephemeralBackgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE, ephemeralGutterColor: nativeDefault.colors.BACKGROUND_BRAND, giftIntentEphemeralBackgroundColor: result, mentionedBackgroundColor: nativeDefault.colors.MESSAGE_MENTIONED_BACKGROUND_DEFAULT, mentionedGutterColor: nativeDefault.unsafe_rawColors.YELLOW_300, automodBlockedBackgroundColor: nativeDefault.colors.MESSAGE_AUTOMOD_BACKGROUND_DEFAULT, automodBlockedGutterColor: nativeDefault.unsafe_rawColors.RED_345, editingColor: nativeDefault.colors.MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT });
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/messages/native/renderer/RowGeneratorUtils.tsx");
@@ -53,7 +53,7 @@ export default {
           if (channel != null) {
             guild_id = channel.guild_id;
           }
-          guild = GuildStore.getGuild(guild_id);
+          const guild = GuildStore.getGuild(guild_id);
           if (tmp3Result.isGuildOfficialMessagesEnabled(guild, "RowGeneratorUtils")) {
             let officialMessageColor;
             if (guild != null) {

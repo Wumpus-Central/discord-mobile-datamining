@@ -1,9 +1,9 @@
-// === Module 9501: MobileWebHandoffLinking ===
+// === Module 9564: MobileWebHandoffLinking ===
 
-// Module 9501 (MobileWebHandoffLinking)
-import FingerprintUtils from "FingerprintUtils" /* 1255 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9504 */;
+// Module 9564 (MobileWebHandoffLinking)
+import FingerprintUtils from "FingerprintUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9567 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

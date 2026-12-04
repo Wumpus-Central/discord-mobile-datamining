@@ -1,20 +1,20 @@
-// === Module 14739: UserProfileGridReorderActionSheet ===
+// === Module 14801: UserProfileCustomDragReorderActionSheet ===
 
-// Module 14739 (UserProfileGridReorderActionSheet)
+// Module 14801 (UserProfileCustomDragReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
-let obj2 = { content: { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 } };
+const createStyles = fn(5218);
+let obj2 = { content: { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileGridReorderActionSheet.tsx");
+const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileCustomDragReorderActionSheet.tsx");
 
-export default function UserProfileGridReorderActionSheet(returnFocusRef) {
+export default function UserProfileCustomDragReorderActionSheet(returnFocusRef) {
   returnFocusRef = returnFocusRef.returnFocusRef;
   ({ dismissAccessibilityLabel, children, scrollRef } = returnFocusRef);
   items = [returnFocusRef];
@@ -24,10 +24,10 @@ export default function UserProfileGridReorderActionSheet(returnFocusRef) {
   const items1 = [closure_6().content, { paddingBottom: useSafeAreaInsetsDefault().bottom }];
   obj2.contentContainerStyle = items1;
   const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: null };
-  const intl = returnFocusRef(1112).intl;
-  obj3.children = intl.string(returnFocusRef(1112).t["S7X7/T"]);
-  const items2 = [closure_4(returnFocusRef(5672).Text, obj3), children];
+  const intl = returnFocusRef(1113).intl;
+  obj3.children = intl.string(returnFocusRef(1113).t["S7X7/T"]);
+  const items2 = [closure_4(returnFocusRef(5736).Text, obj3), children];
   obj2.children = items2;
-  obj.children = closure_5(returnFocusRef(6898).BottomSheetScrollView, obj2);
-  return closure_4(returnFocusRef(7610).ActionSheet, obj);
+  obj.children = closure_5(returnFocusRef(6963).BottomSheetScrollView, obj2);
+  return closure_4(returnFocusRef(7620).BottomSheet, obj);
 };

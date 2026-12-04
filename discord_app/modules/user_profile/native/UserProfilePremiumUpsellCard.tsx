@@ -1,14 +1,14 @@
-// === Module 16400: UserProfilePremiumUpsellCard ===
+// === Module 16467: UserProfilePremiumUpsellCard ===
 
-// Module 16400 (UserProfilePremiumUpsellCard)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7569 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16374 */;
+// Module 16467 (UserProfilePremiumUpsellCard)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16442 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,23 +19,23 @@ function UpsellCardLayout(arg0) {
 }
 function PreviewNitroCard(style) {
   let navigation;
-  navigation = navigation(1504).useNavigation();
+  navigation = navigation(1505).useNavigation();
   items = [navigation];
   const obj2 = { style: style.style, ctaText: null, description: null, onPress: null };
   const callback = noop.useCallback(() => {
     UserSettingsModalActionCreatorsDefault.setSection(constants4.PROFILE_CUSTOMIZATION_TRY_IT_OUT);
     navigation.push(constants4.PROFILE_CUSTOMIZATION_TRY_IT_OUT);
   }, items);
-  const intl = navigation(1112).intl;
-  obj2.ctaText = intl.string(navigation(1112).t.PxUx8e);
-  const intl2 = navigation(1112).intl;
-  obj2.description = intl2.string(navigation(1112).t.Tii53U);
+  const intl = navigation(1113).intl;
+  obj2.ctaText = intl.string(navigation(1113).t.PxUx8e);
+  const intl2 = navigation(1113).intl;
+  obj2.description = intl2.string(navigation(1113).t.Tii53U);
   obj2.onPress = callback;
   return <UpsellCardLayout style={style.style} ctaText={null} description={null} onPress={null} />;
 }
 function GetNitroCard(style) {
   let analyticsLocations;
-  let nitroTrialCtaOverride = analyticsLocations(5961).useNitroTrialCtaOverride();
+  let nitroTrialCtaOverride = analyticsLocations(6025).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   const obj2 = { style: style.style, ctaText: null, description: null, onPress: null };
@@ -44,12 +44,12 @@ function GetNitroCard(style) {
     openPremiumModalDefault(obj);
   }, items);
   if (nitroTrialCtaOverride == null) {
-    const intl = tmp(1112).intl;
-    nitroTrialCtaOverride = intl.string(tmp(1112).t.pj0XBN);
+    const intl = tmp(1113).intl;
+    nitroTrialCtaOverride = intl.string(tmp(1113).t.pj0XBN);
   }
   obj2.ctaText = nitroTrialCtaOverride;
-  const intl2 = tmp(1112).intl;
-  obj2.description = intl2.string(analyticsLocations(1112).t.ZFR9LF);
+  const intl2 = tmp(1113).intl;
+  obj2.description = intl2.string(analyticsLocations(1113).t.ZFR9LF);
   obj2.onPress = callback;
   return <UpsellCardLayout style={style.style} ctaText={null} description={null} onPress={null} />;
 }
@@ -57,7 +57,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_4, AnalyticsPages: hasOwnProperty, AnalyticsSections: closure_6, UserSettingsSections: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
 let items = [AnalyticsLocationDefault.USER_SETTINGS_TRY_OUT_PREMIUM];
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles((bottom) => {
   const obj = { container: { position: "absolute", bottom, start: 0, end: 0 } };
   return obj;

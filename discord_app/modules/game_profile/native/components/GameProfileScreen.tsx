@@ -1,22 +1,22 @@
-// === Module 9296: GameProfileScreen ===
+// === Module 9359: GameProfileScreen ===
 
-// Module 9296 (GameProfileScreen)
+// Module 9359 (GameProfileScreen)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5581 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import useGameProfileObscuredDefault from "useGameProfileObscured" /* 6739 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9295 */;
-import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9298 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
-import useInAppBrowserReturnDefault from "useInAppBrowserReturn" /* 9301 */;
-import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 9307 */;
-import useGameProfileNavigationDefault from "useGameProfileNavigation" /* 9324 */;
-import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9326 */;
+import util from "util" /* 1113 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import useGameProfileObscuredDefault from "useGameProfileObscured" /* 6803 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9358 */;
+import useOpenExternalUrlFromGameProfileDefault from "useOpenExternalUrlFromGameProfile" /* 9361 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+import useInAppBrowserReturnDefault from "useInAppBrowserReturn" /* 9364 */;
+import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 9370 */;
+import useGameProfileNavigationDefault from "useGameProfileNavigation" /* 9387 */;
+import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9389 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameProfileStore from "GameProfileStore" /* 9297 */;
+import GameProfileStore from "GameProfileStore" /* 9360 */;
 
 const require = globalThis.__r;
 const GameProfileStoreLinksActionSheetDefault = GameProfileStoreLinksActionSheet;
@@ -35,7 +35,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { loadingContainer: { flex: 1, justifyContent: "center", alignItems: "center", minHeight: 300, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, scrollView: null, stickyHeader: null };
 let obj3 = { flex: 1, justifyContent: "center", alignItems: "center", minHeight: 300, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.scrollView = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -99,7 +99,7 @@ export default function GameProfileScreen(hideClaim) {
     name = data.name;
   }
   const tmp12 = useGameProfileObscuredDefault(data);
-  const sharedValue = require("module_1657").useSharedValue(0);
+  const sharedValue = require("module_1658").useSharedValue(0);
   ref = obj2.useRef(false);
   closure_11 = obj2.useRef(false);
   items = [gameId, num];
@@ -127,16 +127,16 @@ export default function GameProfileScreen(hideClaim) {
     }
   }, items1);
   let id;
-  const tmp2Result = require("module_1657");
+  const tmp2Result = require("module_1658");
   if (data != null) {
     id = data.id;
   }
   useInAppBrowserReturnDefault({ gameId: id, scrollY: sharedValue });
   const tmp5Result = useInAppBrowserReturnDefault;
-  sharedValue1 = require("module_1657").useSharedValue(0);
-  const tmp2Result8 = require("module_1657");
-  const sharedValue2 = require("module_1657").useSharedValue(0);
-  const tmp2Result9 = require("module_1657");
+  sharedValue1 = require("module_1658").useSharedValue(0);
+  const tmp2Result8 = require("module_1658");
+  const sharedValue2 = require("module_1658").useSharedValue(0);
+  const tmp2Result9 = require("module_1658");
   [tmp25, tmp26] = num.useState(false);
   const tmp8Result = _slicedToArray(num.useState(false), 2);
   const items2 = [sharedValue1, sharedValue1, sharedValue, 56];
@@ -161,7 +161,7 @@ export default function GameProfileScreen(hideClaim) {
   GameProfileScreenTsx1.__closure = items3;
   GameProfileScreenTsx1.__workletHash = 9423056791928;
   GameProfileScreenTsx1.__initData = tmp27;
-  const items4 = [sharedValue3, sharedValue2, require("timing/timing").withTiming, require("module_1710").scheduleOnRN, tmp26];
+  const items4 = [sharedValue3, sharedValue2, require("timing/timing").withTiming, require("module_1711").scheduleOnRN, tmp26];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -188,9 +188,9 @@ export default function GameProfileScreen(hideClaim) {
   GameProfileScreenTsx2.__closure = items5;
   GameProfileScreenTsx2.__workletHash = 7563632076181;
   GameProfileScreenTsx2.__initData = tmp31;
-  const animatedReaction = require("module_1657").useAnimatedReaction(GameProfileScreenTsx1, GameProfileScreenTsx2);
-  const tmp2Result10 = require("module_1657");
-  const items6 = [first2, require("module_1657").interpolate, sharedValue2, 56];
+  const animatedReaction = require("module_1658").useAnimatedReaction(GameProfileScreenTsx1, GameProfileScreenTsx2);
+  const tmp2Result10 = require("module_1658");
+  const items6 = [first2, require("module_1658").interpolate, sharedValue2, 56];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -213,12 +213,12 @@ export default function GameProfileScreen(hideClaim) {
   GameProfileScreenTsx3.__closure = items7;
   GameProfileScreenTsx3.__workletHash = 8094450176409;
   GameProfileScreenTsx3.__initData = tmp37;
-  const animatedStyle = require("module_1657").useAnimatedStyle(GameProfileScreenTsx3);
-  const tmp2Result11 = require("module_1657");
-  sharedValue3 = require("module_1657").useSharedValue(Infinity);
+  const animatedStyle = require("module_1658").useAnimatedStyle(GameProfileScreenTsx3);
+  const tmp2Result11 = require("module_1658");
+  sharedValue3 = require("module_1658").useSharedValue(Infinity);
   const tmp8Result3 = _slicedToArray(num.useState(false), 2);
   first2 = tmp8Result3[0];
-  const tmp2Result12 = require("module_1657");
+  const tmp2Result12 = require("module_1658");
   const items8 = [gameProfileStoreWebsites, sharedValue, sharedValue3, 56];
   _require = undefined;
   importDefault = undefined;
@@ -234,7 +234,7 @@ export default function GameProfileScreen(hideClaim) {
   GameProfileScreenTsx4.__closure = items9;
   GameProfileScreenTsx4.__workletHash = 6575373828455;
   GameProfileScreenTsx4.__initData = tmp45;
-  const items10 = [memo, require("module_1710").scheduleOnRN, tmp8Result3[1]];
+  const items10 = [memo, require("module_1711").scheduleOnRN, tmp8Result3[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp49, tmp50, tmp51] = items10;
@@ -252,8 +252,8 @@ export default function GameProfileScreen(hideClaim) {
   GameProfileScreenTsx5.__closure = items11;
   GameProfileScreenTsx5.__workletHash = 2265918368241;
   GameProfileScreenTsx5.__initData = tmp49;
-  const animatedReaction1 = require("module_1657").useAnimatedReaction(GameProfileScreenTsx4, GameProfileScreenTsx5);
-  const tmp2Result13 = require("module_1657");
+  const animatedReaction1 = require("module_1658").useAnimatedReaction(GameProfileScreenTsx4, GameProfileScreenTsx5);
+  const tmp2Result13 = require("module_1658");
   gameProfileStoreWebsites = require("useGameProfileStoreWebsites").useGameProfileStoreWebsites(data);
   const items12 = [gameProfileStoreWebsites];
   memo = obj2.useMemo(() => {
@@ -342,9 +342,9 @@ export default function GameProfileScreen(hideClaim) {
   }, items19);
   const items20 = [gameId, source, sourceUserId, viewId];
   const effect4 = obj2.useEffect(() => () => {
-    const guildIdAndVerifiedFromInvite = c0(9300).getGuildIdAndVerifiedFromInvite(ref2.current);
+    const guildIdAndVerifiedFromInvite = c0(9363).getGuildIdAndVerifiedFromInvite(ref2.current);
     ({ guildId, isVerified } = guildIdAndVerifiedFromInvite);
-    const obj = c0(9300);
+    const obj = c0(9363);
     const obj3 = { viewId, gameId, gameName: null, playedFriendIds: null, playedFriendsData: null, similarGames: null, guildId: null, isVerified: null };
     let str = ref.current;
     if (str == null) {
@@ -360,8 +360,8 @@ export default function GameProfileScreen(hideClaim) {
     obj3.similarGames = similarGames;
     obj3.guildId = guildId;
     obj3.isVerified = isVerified;
-    const result = c0(9300).trackGameProfileClose(obj3);
-    const obj2 = c0(9300);
+    const result = c0(9363).trackGameProfileClose(obj3);
+    const obj2 = c0(9363);
   }, items20);
   const items21 = [sharedValue1];
   const items22 = [sharedValue3];
@@ -389,30 +389,30 @@ export default function GameProfileScreen(hideClaim) {
       let tmp76 = first1;
       const obj5 = { ref, style: tmp.scrollView, contentContainerStyle: memo1, lockableScrollableContentOffsetY: sharedValue, children: null };
       const obj6 = { obscured: tmp12, children: null };
-      let tmp76Result = selectedTab === tmp2(9325).GameProfileNavTab.OVERVIEW;
+      let tmp76Result = selectedTab === tmp2(9388).GameProfileNavTab.OVERVIEW;
       if (tmp76Result) {
-        const obj7 = { hideClaim: flag, hideLinks: flag2, game: data, invite: first1, viewId, source, trackAction: callback1, onGuildInviteResolved: tmp13[1], closeModal: tmp5(5581).hideAllActionSheets, scrollY: sharedValue, websiteButtons: null, onStoreLinksMeasured: null, onHeaderHeightMeasured: null };
+        const obj7 = { hideClaim: flag, hideLinks: flag2, game: data, invite: first1, viewId, source, trackAction: callback1, onGuildInviteResolved: tmp13[1], closeModal: tmp5(5645).hideAllActionSheets, scrollY: sharedValue, websiteButtons: null, onStoreLinksMeasured: null, onHeaderHeightMeasured: null };
         if (flag2) {
           memo = [];
         }
         obj7.websiteButtons = memo;
         obj7.onStoreLinksMeasured = callback5;
         obj7.onHeaderHeightMeasured = callback4;
-        tmp76Result = tmp76(tmp5(9329), obj7);
-        const tmp5Result5 = tmp5(9329);
+        tmp76Result = tmp76(tmp5(9392), obj7);
+        const tmp5Result5 = tmp5(9392);
       }
       const items24 = [tmp76Result, ];
-      let tmp76Result4 = selectedTab === tmp2(9325).GameProfileNavTab.COMMUNITIES;
+      let tmp76Result4 = selectedTab === tmp2(9388).GameProfileNavTab.COMMUNITIES;
       if (tmp76Result4) {
-        const obj8 = { game: data, viewId, scrollY: sharedValue, trackAction: callback1, closeModal: tmp5(5581).hideAllActionSheets };
-        tmp76Result4 = tmp76(tmp5(9509), obj8);
-        const tmp5Result6 = tmp5(9509);
+        const obj8 = { game: data, viewId, scrollY: sharedValue, trackAction: callback1, closeModal: tmp5(5645).hideAllActionSheets };
+        tmp76Result4 = tmp76(tmp5(9572), obj8);
+        const tmp5Result6 = tmp5(9572);
       }
       items24[1] = tmp76Result4;
       obj6.children = items24;
-      obj5.children = tmp69(tmp5(9327), obj6);
-      let tmp76Result5 = tmp76(tmp2(6898).BottomSheetScrollView, obj5);
-      const tmp5Result4 = tmp5(9327);
+      obj5.children = tmp69(tmp5(9390), obj6);
+      let tmp76Result5 = tmp76(tmp2(6963).BottomSheetScrollView, obj5);
+      const tmp5Result4 = tmp5(9390);
     }
     const items25 = [tmp76Result5, , , ];
     const obj9 = { style: null, pointerEvents: null, accessibilityElementsHidden: null, importantForAccessibility: null, children: null };
@@ -430,19 +430,19 @@ export default function GameProfileScreen(hideClaim) {
     }
     obj9.importantForAccessibility = str2;
     const obj10 = { game: data, headerRight: memo2 };
-    obj9.children = tmp76(tmp5(9519), obj10);
-    items25[1] = tmp76(tmp5(1657).View, obj9);
+    obj9.children = tmp76(tmp5(9582), obj10);
+    items25[1] = tmp76(tmp5(1658).View, obj9);
     let tmp76Result6 = !isLoading;
     if (!isLoading) {
       tmp76Result6 = null != data;
     }
     if (tmp76Result6) {
       const obj11 = { game: data, navigation, onLayout: callback2 };
-      tmp76Result6 = tmp76(tmp5(9520), obj11);
+      tmp76Result6 = tmp76(tmp5(9583), obj11);
     }
     items25[2] = tmp76Result6;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };
-    items25[3] = tmp76(tmp2(7560).ActionSheetHeaderBar, obj12);
+    items25[3] = tmp76(tmp2(7625).ActionSheetHeaderBar, obj12);
     obj4.children = items25;
     return tmp69(tmp70, obj4);
   }

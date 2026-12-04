@@ -1,19 +1,19 @@
-// === Module 17360: CommunityActivityAlertsSetting ===
+// === Module 17423: CommunityActivityAlertsSetting ===
 
-// Module 17360 (CommunityActivityAlertsSetting)
+// Module 17423 (CommunityActivityAlertsSetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import _modDef3288 from "module_3288" /* 3288 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10674 */;
+import util from "util" /* 1113 */;
+import _modDef3302 from "module_3302" /* 3302 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10741 */;
 
 require = fn;
-let SettingBuilders = fn(11619);
+let SettingBuilders = fn(11686);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.D9yVAH);
   },
-  parent: fn(8379).MobileUserSettings.NOTIFICATIONS,
+  parent: fn(8444).MobileUserSettings.NOTIFICATIONS,
   useDescription: function useCommunityActivityAlertsSettingDescription() {
     const intl = util.intl;
     return intl.string(util.t["0PhAOH"]);
@@ -29,18 +29,18 @@ const route = SettingBuilders.createRoute({
     }
   }
 });
-SettingBuilders = fn(11619);
+SettingBuilders = fn(11686);
 const obj4 = {};
 const merged = Object.assign(route);
 obj4.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3288.GI8o2C);
+  return intl.string(_modDef3302.GI8o2C);
 };
 obj4.useDescription = function useDescription() {
   const intl = util.intl;
-  return intl.string(_modDef3288["5g09KR"]);
+  return intl.string(_modDef3302["5g09KR"]);
 };
-obj4.parent = fn(17342).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
+obj4.parent = fn(17405).MobileNotifSettings.NOTIF_CATEGORY_SERVERS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/CommunityActivityAlertsSetting.tsx");

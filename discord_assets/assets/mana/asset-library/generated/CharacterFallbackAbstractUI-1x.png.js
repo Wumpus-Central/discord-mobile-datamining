@@ -1,6 +1,6 @@
-// === Module 11938: ? ===
+// === Module 12005: ? ===
 
-// Module 11938
+// Module 12005
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CharacterFallbackAbstractUI-1x.png.js");

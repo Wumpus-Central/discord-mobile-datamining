@@ -1,11 +1,11 @@
-// === Module 15380: HabitualDNDStore ===
+// === Module 15450: HabitualDNDStore ===
 
-// Module 15380 (HabitualDNDStore)
+// Module 15450 (HabitualDNDStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7705 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
 
 require = fn;
 const StatusTypes = fn(1071).StatusTypes;

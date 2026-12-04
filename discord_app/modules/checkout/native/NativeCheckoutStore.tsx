@@ -1,18 +1,18 @@
-// === Module 5934: NativeCheckoutStore ===
+// === Module 5998: NativeCheckoutStore ===
 
-// Module 5934 (NativeCheckoutStore)
-import _mod1259 from "module_1259" /* 1259 */;
-import _mod5069 from "module_5069" /* 5069 */;
-import ContextUtilsDefault from "ContextUtils" /* 5943 */;
-import OrderActionCreators from "OrderActionCreators" /* 5944 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5945 */;
+// Module 5998 (NativeCheckoutStore)
+import _mod1260 from "module_1260" /* 1260 */;
+import _mod5133 from "module_5133" /* 5133 */;
+import ContextUtilsDefault from "ContextUtils" /* 6007 */;
+import OrderActionCreators from "OrderActionCreators" /* 6008 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6009 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import OrderRecord from "OrderRecord" /* 5935 */;
+import OrderRecord from "OrderRecord" /* 5999 */;
 
 require = fn;
-const OrderStatus = fn(5896).OrderStatus;
+const OrderStatus = fn(5960).OrderStatus;
 [exports.NativeCheckoutStoreContext, closure_7] = ContextUtilsDefault();
 let context = noop.createContext("unset_context");
 const size = fn(2);
@@ -21,25 +21,25 @@ let result = size.fileFinishedImporting("modules/checkout/native/NativeCheckoutS
 export const NativeCheckoutStoreContextOrNull = context;
 export function useNativeCheckoutStore(arg0) {
   if (shallow === undefined) {
-    shallow = _mod5069.shallow;
+    shallow = _mod5133.shallow;
   }
   const tmp3 = closure_7();
-  return _mod1259.useStoreWithEqualityFn(tmp3, arg0, shallow);
+  return _mod1260.useStoreWithEqualityFn(tmp3, arg0, shallow);
 }
 export function useNativeCheckoutStoreOrNull(arg0) {
   if (shallow === undefined) {
-    shallow = _mod5069.shallow;
+    shallow = _mod5133.shallow;
   }
   context = noop.useContext(context);
   let storeWithEqualityFn = null;
   if ("unset_context" !== context) {
-    storeWithEqualityFn = _mod1259.useStoreWithEqualityFn(context, arg0, shallow);
+    storeWithEqualityFn = _mod1260.useStoreWithEqualityFn(context, arg0, shallow);
   }
   return storeWithEqualityFn;
 }
 export function createNativeStore(arg0) {
   ({ order: require, checkoutInitParameters: importDefault, contextMetadata: dependencyMap, analyticsFields: asyncGeneratorStep, paymentGateway: noop, orderRequired: OrderRecord, onOrderRetryCancellation: OrderStatus, initialSubscriptionFacet: closure_7 } = arg0);
-  return _mod1259.createWithEqualityFn((arg0, arg1) => {
+  return _mod1260.createWithEqualityFn((arg0, arg1) => {
     closure_0 = arg0;
     checkoutInitParameters = arg1;
     function runPatchOrderLineItems() {
@@ -668,5 +668,5 @@ export function createNativeStore(arg0) {
     };
     obj.onOrderRetryCancellation = runRevertOrderToDraft;
     return obj;
-  }, _mod5069.shallow);
+  }, _mod5133.shallow);
 }

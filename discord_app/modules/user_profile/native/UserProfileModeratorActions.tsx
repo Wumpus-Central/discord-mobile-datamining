@@ -1,29 +1,29 @@
-// === Module 15533: UserProfileModeratorActions ===
+// === Module 15603: UserProfileModeratorActions ===
 
-// Module 15533 (UserProfileModeratorActions)
+// Module 15603 (UserProfileModeratorActions)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5011 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import TableRow from "TableRow" /* 6759 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7909 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 12235 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12241 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 12262 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 12266 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13378 */;
+import util from "util" /* 1113 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5075 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import TableRow from "TableRow" /* 6824 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7974 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 12302 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12308 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 12329 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 12333 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13444 */;
 import noop from "module_19" /* 19 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 5990 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6054 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 require = fn;
 function ModeratorActionRow(isDestructive) {
@@ -42,12 +42,12 @@ function ModeratorActionRow(isDestructive) {
   obj.accessibilityLabel = combined;
   return jsx(TableRow.TableRow, { label, subLabel: sublabel, icon: jsx(TableRow.TableRow.Icon, { IconComponent: icon, variant: str }), arrow: null != hint, variant: str, disabled, onPress, accessibilityLabel: null, accessibilityRole: "button" });
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5084).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5148).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_12, Permissions: map1 } = Constants);
-let GuildMemberFlags = fn(5072).GuildMemberFlags;
+let GuildMemberFlags = fn(5136).GuildMemberFlags;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { cardContainer: { paddingBottom: 0 }, refreshCardTitle: { marginBottom: nativeDefault.space.PX_8 } };
 let closure_16 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -310,7 +310,7 @@ export default function UserProfileModeratorActions(user) {
           obj2.onSelect = function onSelect(id) {
             return guildId(showUserProfile[34]).setChannel(id2.id, id.id, id.id);
           };
-          obj.openLazy(asyncRequireImpl(11407, dependencyMap.paths), "ChannelPicker", obj2, "stack");
+          obj.openLazy(asyncRequireImpl(11474, dependencyMap.paths), "ChannelPicker", obj2, "stack");
         };
         items7.push(<ModeratorActionRow key="move-to-channel" label={null} hint={null} sublabel={null} icon={null} onPress={null} />);
       }
@@ -339,7 +339,7 @@ export default function UserProfileModeratorActions(user) {
         obj11.onPress = function onPress() {
           trackUserProfileAction({ action: "PRESS_MANAGE_USER" });
           hideActionSheet();
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12237, dependencyMap.paths), {
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12304, dependencyMap.paths), {
             userId: user.id,
             guildId: stateFromStores.id,
             onClose() {
@@ -347,7 +347,7 @@ export default function UserProfileModeratorActions(user) {
               dependencyMap();
             },
             onRemove() {
-              guildId(5719).pop();
+              guildId(5783).pop();
             }
           });
         };

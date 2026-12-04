@@ -1,10 +1,10 @@
-// === Module 19748: WebhooksStore ===
+// === Module 19817: WebhooksStore ===
 
-// Module 19748 (WebhooksStore)
+// Module 19817 (WebhooksStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19749 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19818 */;
 
 function handleWebhookCreateUpdate(arg0) {
   ({ guildId, webhook } = arg0);

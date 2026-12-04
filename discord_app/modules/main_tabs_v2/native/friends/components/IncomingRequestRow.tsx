@@ -1,13 +1,13 @@
-// === Module 19656: IncomingRequestRow ===
+// === Module 19725: IncomingRequestRow ===
 
-// Module 19656 (IncomingRequestRow)
-import util from "util" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13387 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18008 */;
+// Module 19725 (IncomingRequestRow)
+import util from "util" /* 1113 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13453 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18071 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 
 require = fn;
 function IncomingRequestRow(user) {
@@ -99,24 +99,24 @@ function IncomingGameFriendRequestRow(arg0) {
   const merged = Object.assign(arg0, Object.assign({ user: 0, application: 0 }));
   const userTag = UserUtilsDefault.useUserTag(user);
   const obj2 = { user, applicationId: application.id, accessibilityLabel: null, acceptedRequestLabel: null, acceptedRequestAccessibilityLabel: null, acceptRequestAccessibilityLabel: null, ignoreRequestAccessibilityLabel: null };
-  const intl = application(1112).intl;
-  obj2.accessibilityLabel = intl.formatToPlainString(application(1112).t.u6lp4x, { name: userTag });
-  const intl2 = application(1112).intl;
-  obj2.acceptedRequestLabel = intl2.format(application(1112).t.gRgJGR, {
+  const intl = application(1113).intl;
+  obj2.accessibilityLabel = intl.formatToPlainString(application(1113).t.u6lp4x, { name: userTag });
+  const intl2 = application(1113).intl;
+  obj2.acceptedRequestLabel = intl2.format(application(1113).t.gRgJGR, {
     applicationNameHook() {
       return jsx(ApplicationIconAndNameDefault, { application, textVariant: "body-xs/medium", iconSize: 12 }, application.id);
     }
   });
-  const intl3 = application(1112).intl;
-  obj2.acceptedRequestAccessibilityLabel = intl3.formatToPlainString(application(1112).t.Ke6fRJ, { name: userTag, applicationName: application.name });
-  const intl4 = application(1112).intl;
-  obj2.acceptRequestAccessibilityLabel = intl4.formatToPlainString(application(1112).t.kMUpdH, { name: userTag, applicationName: application.name });
-  const intl5 = application(1112).intl;
-  obj2.ignoreRequestAccessibilityLabel = intl5.formatToPlainString(application(1112).t.d8Cw5e, { name: userTag, applicationName: application.name });
+  const intl3 = application(1113).intl;
+  obj2.acceptedRequestAccessibilityLabel = intl3.formatToPlainString(application(1113).t.Ke6fRJ, { name: userTag, applicationName: application.name });
+  const intl4 = application(1113).intl;
+  obj2.acceptRequestAccessibilityLabel = intl4.formatToPlainString(application(1113).t.kMUpdH, { name: userTag, applicationName: application.name });
+  const intl5 = application(1113).intl;
+  obj2.ignoreRequestAccessibilityLabel = intl5.formatToPlainString(application(1113).t.d8Cw5e, { name: userTag, applicationName: application.name });
   const merged1 = Object.assign(merged);
   return <IncomingRequestRow user={user} applicationId={application.id} accessibilityLabel={null} acceptedRequestLabel={null} acceptedRequestAccessibilityLabel={null} acceptRequestAccessibilityLabel={null} ignoreRequestAccessibilityLabel={null} />;
 }
-const UserRowModes = fn(8915).UserRowModes;
+const UserRowModes = fn(8978).UserRowModes;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsx = fn(21).jsx;
 let closure_9 = { ACCEPT: "accept", DECLINE: "decline", WAVE: "wave" };

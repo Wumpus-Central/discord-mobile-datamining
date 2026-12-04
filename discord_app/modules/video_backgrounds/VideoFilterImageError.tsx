@@ -1,8 +1,8 @@
-// === Module 5532: VideoFilterImageError ===
+// === Module 5596: VideoFilterImageError ===
 
-// Module 5532 (VideoFilterImageError)
-import util from "util" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+// Module 5596 (VideoFilterImageError)
+import util from "util" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 const constants = { ASSET_SIZE: "BINARY_TYPE_MAX_SIZE" };

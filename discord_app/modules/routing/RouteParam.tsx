@@ -1,10 +1,10 @@
-// === Module 5206: RouteParam ===
+// === Module 5270: RouteParam ===
 
-// Module 5206 (RouteParam)
+// Module 5270 (RouteParam)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import utils_PathUtils from "utils/PathUtils" /* 1080 */;
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import escapeRegExpDefault from "escapeRegExp" /* 5207 */;
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import escapeRegExpDefault from "escapeRegExp" /* 5271 */;
 import size from "module_2" /* 2 */;
 
 const PSEUDO_GUILD_IDS = RouteConstants.PSEUDO_GUILD_IDS;

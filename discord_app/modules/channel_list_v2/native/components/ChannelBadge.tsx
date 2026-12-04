@@ -1,11 +1,11 @@
-// === Module 12995: components/ChannelBadge ===
+// === Module 13062: components/ChannelBadge ===
 
-// Module 12995 (components/ChannelBadge)
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import NumberUtils from "NumberUtils" /* 2029 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import renderChannelBadge from "renderChannelBadge" /* 12994 */;
+// Module 13062 (components/ChannelBadge)
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import NumberUtils from "NumberUtils" /* 2030 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import renderChannelBadge from "renderChannelBadge" /* 13061 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

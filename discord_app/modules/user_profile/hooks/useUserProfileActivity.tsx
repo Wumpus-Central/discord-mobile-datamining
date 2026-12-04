@@ -1,12 +1,12 @@
-// === Module 15522: useUserProfileActivity ===
+// === Module 15592: useUserProfileActivity ===
 
-// Module 15522 (useUserProfileActivity)
+// Module 15592 (useUserProfileActivity)
 import _mod19 from "module_19" /* 19 */;
-import Constants from "Constants" /* 5366 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15523 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8699 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
+import Constants from "Constants" /* 5430 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15593 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8763 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,8 +57,8 @@ export default function useUserProfileActivity(arg0) {
               tmp6 = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8700).isMatchingListeningActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8700);
+                  result = userProfileLiveActivities(8764).isMatchingListeningActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8764);
                 }
                 return result;
               });
@@ -69,8 +69,8 @@ export default function useUserProfileActivity(arg0) {
               result = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8700).isMatchingWatchActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8700);
+                  result = userProfileLiveActivities(8764).isMatchingWatchActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8764);
                 }
                 return result;
               });

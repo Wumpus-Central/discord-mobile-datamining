@@ -1,9 +1,9 @@
-// === Module 15352: ConnectionOpenTriggerPoint ===
+// === Module 15422: ConnectionOpenTriggerPoint ===
 
-// Module 15352 (ConnectionOpenTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5571 */;
-import Helpers from "Helpers" /* 10103 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15353 */;
+// Module 15422 (ConnectionOpenTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5635 */;
+import Helpers from "Helpers" /* 10169 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15423 */;
 import size from "module_2" /* 2 */;
 
 const items = [ContentInventoryExperiments.HotwheelsActivityFeedNvidiaExperiment];

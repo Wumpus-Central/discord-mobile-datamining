@@ -1,9 +1,9 @@
-// === Module 5840: NSFWContentGate ===
+// === Module 5904: NSFWContentGate ===
 
-// Module 5840 (NSFWContentGate)
-import GuildRecord from "GuildRecord" /* 5021 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 5904 (NSFWContentGate)
+import GuildRecord from "GuildRecord" /* 5085 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const isGuildNSFW = GuildRecord.isGuildNSFW;

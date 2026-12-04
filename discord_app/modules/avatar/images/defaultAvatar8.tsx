@@ -1,6 +1,6 @@
-// === Module 20375: defaultAvatar8 ===
+// === Module 20444: defaultAvatar8 ===
 
-// Module 20375 (defaultAvatar8)
+// Module 20444 (defaultAvatar8)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/avatar/images/defaultAvatar8.tsx");

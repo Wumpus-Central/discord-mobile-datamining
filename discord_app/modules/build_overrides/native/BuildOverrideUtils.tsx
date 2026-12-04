@@ -1,11 +1,11 @@
-// === Module 12065: build_overrides/BuildOverrideUtils ===
+// === Module 12132: build_overrides/BuildOverrideUtils ===
 
-// Module 12065 (build_overrides/BuildOverrideUtils)
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1377 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12066 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12067 */;
+// Module 12132 (build_overrides/BuildOverrideUtils)
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1378 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12133 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 12134 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11577 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11644 */;
 
 require = fn;
 function setBuildOverrideForBranch(id) {
@@ -320,7 +320,7 @@ let closure_12 = async function _setBuildOverrideFromLink(arg0) {
     }
   }
 };
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let str = "discord_ios";
 if (PlatformUtils.isAndroid()) {
   str = "discord_android";

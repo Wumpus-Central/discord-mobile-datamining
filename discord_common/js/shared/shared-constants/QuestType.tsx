@@ -1,6 +1,6 @@
-// === Module 9640: QuestType ===
+// === Module 9703: QuestType ===
 
-// Module 9640 (QuestType)
+// Module 9703 (QuestType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestType.tsx");

@@ -1,13 +1,13 @@
-// === Module 14049: getEmbeddedActivityJoinability ===
+// === Module 14114: getEmbeddedActivityJoinability ===
 
-// Module 14049 (getEmbeddedActivityJoinability)
-import ChannelUtils from "ChannelUtils" /* 5759 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14050 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+// Module 14114 (getEmbeddedActivityJoinability)
+import ChannelUtils from "ChannelUtils" /* 5823 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14115 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 require = fn;
 function getEmbeddedActivityJoinability(arg0) {
@@ -65,7 +65,7 @@ function getEmbeddedActivityJoinability(arg0) {
               if (null == guildId) {
                 return obj.NO_GUILD;
               } else {
-                guild = GuildStore.getGuild(guildId);
+                const guild = GuildStore.getGuild(guildId);
                 let afkChannelId;
                 if (guild != null) {
                   afkChannelId = guild.afkChannelId;

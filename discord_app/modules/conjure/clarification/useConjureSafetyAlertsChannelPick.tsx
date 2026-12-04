@@ -1,15 +1,15 @@
-// === Module 19374: useConjureSafetyAlertsChannelPick ===
+// === Module 19443: useConjureSafetyAlertsChannelPick ===
 
-// Module 19374 (useConjureSafetyAlertsChannelPick)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
-import ConjureClarification from "ConjureClarification" /* 19196 */;
+// Module 19443 (useConjureSafetyAlertsChannelPick)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
+import ConjureClarification from "ConjureClarification" /* 19264 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 
 require = fn;
@@ -74,7 +74,7 @@ export default function useConjureSafetyAlertsChannelPick(disabled) {
   stateFromStores1 = guildId(onChange[7]).useStateFromStores(items3, () => {
     if (onChange) {
       if (null != value) {
-        guild = GuildStore.getGuild(value);
+        const guild = GuildStore.getGuild(value);
         let prop;
         if (guild != null) {
           prop = guild.safetyAlertsChannelId;

@@ -1,17 +1,17 @@
-// === Module 11744: handleNSFWGuildInvite ===
+// === Module 11811: handleNSFWGuildInvite ===
 
-// Module 11744 (handleNSFWGuildInvite)
+// Module 11811 (handleNSFWGuildInvite)
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5811 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5817 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5818 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7632 */;
-import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 11745 */;
-import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 11746 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5881 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5882 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7697 */;
+import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 11812 */;
+import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 11813 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ export function handleNSFWGuildInvite(invite, arg1) {
   ({ onConfirm: require, onCancel } = arg1);
   c2 = undefined;
   if (invite != null) {
-    guild = invite.guild;
+    const guild = invite.guild;
     if (guild != null) {
       const id = guild.id;
     }

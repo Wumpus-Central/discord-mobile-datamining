@@ -1,14 +1,14 @@
-// === Module 10722: MessagePreviewMarkup ===
+// === Module 10789: MessagePreviewMarkup ===
 
-// Module 10722 (MessagePreviewMarkup)
-import privDefault from "priv" /* 1457 */;
-import _modDef2072 from "module_2072" /* 2072 */;
-import MarkupTypes from "MarkupTypes" /* 5706 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6631 */;
-import MarkupRulesDefault from "MarkupRules" /* 6632 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 8999 */;
-import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 10723 */;
+// Module 10789 (MessagePreviewMarkup)
+import privDefault from "priv" /* 1458 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import MarkupTypes from "MarkupTypes" /* 5770 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6695 */;
+import MarkupRulesDefault from "MarkupRules" /* 6696 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9062 */;
+import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 10790 */;
 import size from "module_2" /* 2 */;
 
 function parseMessagePreviewMarkup(fontScale) {
@@ -66,8 +66,8 @@ export function renderASTToReact(layout) {
   ({ tree, initialParserState, color, fontScale, maxFontSizeMultiplier } = layout);
   items = [MarkupRulesDefault.RULES, MarkupMessagePreviewReactRulesDefault(layout.layout, color, fontScale, maxFontSizeMultiplier)];
   const tmpResult = combineMarkupRulesDefault(items);
-  const obj = _modDef2072;
-  return obj.reactFor(_modDef2072.ruleOutput(tmpResult, "react"))(tree, initialParserState);
+  const obj = _modDef2073;
+  return obj.reactFor(_modDef2073.ruleOutput(tmpResult, "react"))(tree, initialParserState);
 }
 export function getMessagePreviewASTParser(layout) {
   ({ color, fontScale, maxFontSizeMultiplier } = layout);
@@ -87,8 +87,8 @@ export function renderMessagePreviewMarkup(content) {
     ({ tree, initialParserState, color, fontScale, maxFontSizeMultiplier } = obj);
     items = [MarkupRulesDefault.RULES, MarkupMessagePreviewReactRulesDefault(layout, color, fontScale, maxFontSizeMultiplier)];
     const tmp8Result = combineMarkupRulesDefault(items);
-    const obj2 = _modDef2072;
-    return obj2.reactFor(_modDef2072.ruleOutput(tmp8Result, "react"))(tree, initialParserState);
+    const obj2 = _modDef2073;
+    return obj2.reactFor(_modDef2073.ruleOutput(tmp8Result, "react"))(tree, initialParserState);
   }
 }
 export function renderMeasuredMessagePreviewMarkup(content) {
@@ -119,8 +119,8 @@ export function renderMeasuredMessagePreviewMarkup(content) {
         ({ tree, initialParserState, color, fontScale, maxFontSizeMultiplier } = obj2);
         items = [MarkupRulesDefault.RULES, MarkupMessagePreviewReactRulesDefault(layout, color, fontScale, maxFontSizeMultiplier)];
         const tmp9Result = combineMarkupRulesDefault(items);
-        const obj3 = _modDef2072;
-        obj.prefix = obj3.reactFor(_modDef2072.ruleOutput(tmp9Result, "react"))(tree, initialParserState);
+        const obj3 = _modDef2073;
+        obj.prefix = obj3.reactFor(_modDef2073.ruleOutput(tmp9Result, "react"))(tree, initialParserState);
         const items1 = [obj];
         let items2 = items1;
       } else {

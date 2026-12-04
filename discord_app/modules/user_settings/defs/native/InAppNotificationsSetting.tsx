@@ -1,16 +1,16 @@
-// === Module 17341: InAppNotificationsSetting ===
+// === Module 17404: InAppNotificationsSetting ===
 
-// Module 17341 (InAppNotificationsSetting)
+// Module 17404 (InAppNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _modDef3288 from "module_3288" /* 3288 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import FocusModeUtils from "FocusModeUtils" /* 10688 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16063 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17342 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11619 */;
+import util from "util" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import _modDef3302 from "module_3302" /* 3302 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import FocusModeUtils from "FocusModeUtils" /* 10755 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16131 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17405 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -57,13 +57,13 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3288.sH5mu9);
+  return intl.string(_modDef3302.sH5mu9);
 };
 obj3.useDescription = function useRedesignInAppNotificationsDescription() {
   const focusModeEnabled = FocusModeUtils.useFocusModeEnabled();
   const intl = util.intl;
   const string = intl.string;
-  const tmp2 = _modDef3288;
+  const tmp2 = _modDef3302;
   if (focusModeEnabled) {
     let stringResult = string(tmp2.Zt0MV8);
   } else {

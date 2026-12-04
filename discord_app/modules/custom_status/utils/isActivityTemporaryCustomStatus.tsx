@@ -1,7 +1,7 @@
-// === Module 18032: isActivityTemporaryCustomStatus ===
+// === Module 18095: isActivityTemporaryCustomStatus ===
 
-// Module 18032 (isActivityTemporaryCustomStatus)
-import ActivityTypes from "ActivityTypes" /* 5538 */;
+// Module 18095 (isActivityTemporaryCustomStatus)
+import ActivityTypes from "ActivityTypes" /* 5602 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/utils/isActivityTemporaryCustomStatus.tsx");

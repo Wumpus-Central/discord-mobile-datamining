@@ -1,9 +1,10 @@
-// === Module 11581: PollsInteractionStore ===
+// === Module 11648: PollsInteractionStore ===
 
-// Module 11581 (PollsInteractionStore)
+// Module 11648 (PollsInteractionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import identity from "module_1259" /* 1259 */;
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
+import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -112,6 +113,11 @@ export function clearPollState(arg0, arg1) {
       obj4.pollsByMessageId = {};
       return obj4;
     });
+  });
+}
+export function clearAllPollState() {
+  ReactBatchUpdates.batchUpdates(() => {
+    state.setState({ pollsByChannelId: {}, pollsByMessageId: {} });
   });
 }
 export function updatePollState(arg0, arg1, arg2) {

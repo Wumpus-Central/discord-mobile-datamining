@@ -1,23 +1,23 @@
-// === Module 5057: SelectedChannelStore ===
+// === Module 5121: SelectedChannelStore ===
 
-// Module 5057 (SelectedChannelStore)
+// Module 5121 (SelectedChannelStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import router_utils from "router_utils" /* 1098 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5330 */;
-import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 14917 */;
-import GatedChannelStore from "GatedChannelStore" /* 5058 */;
+import router_utils from "router_utils" /* 1099 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
+import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 14987 */;
+import GatedChannelStore from "GatedChannelStore" /* 5122 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 
 require = fn;
 function handleConnectionOpen(sessionId) {
@@ -210,7 +210,7 @@ function navigateAwayFromChannel(id, guild_id, id2) {
     tmp21 = tmp22;
   }
   if (tmp21) {
-    router_utils.replaceWith(dependencyMap2.CHANNEL(tmp4, tmp13));
+    router_utils.replaceWith(dependencyMap.CHANNEL(tmp4, tmp13));
   }
   if (flag3) {
     const Storage = Storage3.Storage;
@@ -315,11 +315,11 @@ function navigateAwayFromSelectedIfInaccessible(guildId) {
 function handleGuildRoleChange(guildId) {
   return navigateAwayFromSelectedIfInaccessible(guildId.guildId);
 }
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ isGuildTextChannelType: closure_12, THREAD_CHANNEL_TYPES: map1 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_21, ME: closure_22, Permissions: closure_23, Routes: closure_24 } = Constants);
-const isGuildHomeChannel = fn(5010).isGuildHomeChannel;
+const isGuildHomeChannel = fn(5074).isGuildHomeChannel;
 const SelectedChannelStore = "SelectedChannelStore";
 let selectedChannelIds = {};
 const dependencyMap = {};
@@ -363,7 +363,7 @@ prototype["getChannelId"] = function getChannelId(arg0) {
   }
   let guildId = arg0;
   let tmp2 = null;
-  if (arg0 !== closure_1_22) {
+  if (arg0 !== experimental_accessibilityOrder) {
     if (guildId == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
@@ -882,7 +882,7 @@ const selectedChannelStore = new SelectedChannelStore(DispatcherDefault, {
             const values = closure_1_1(12)(selectedChannelIds).values();
             const obj2 = closure_1_1(12)(selectedChannelIds);
             const combined = values.concat(closure_1_1(12).values(mostRecentSelectedTextChannelIds));
-            const found = combined.filter(closure_1_0(1256).isNotNullish);
+            const found = combined.filter(closure_1_0(1257).isNotNullish);
             const obj4 = closure_1_1(12);
             const uniqResult = found.uniq();
             obj.knownThreadIds = found.uniq().filter((item) => {

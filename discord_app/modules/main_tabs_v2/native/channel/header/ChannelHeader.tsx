@@ -1,22 +1,22 @@
-// === Module 14447: ChannelHeader ===
+// === Module 14515: ChannelHeader ===
 
-// Module 14447 (ChannelHeader)
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import ChatInputUtils from "ChatInputUtils" /* 5737 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11617 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14448 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14449 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14450 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14455 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14456 */;
+// Module 14515 (ChannelHeader)
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import ChatInputUtils from "ChatInputUtils" /* 5801 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11684 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14516 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14517 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14518 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14523 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14524 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;
-const StaticChannelRoute = fn(5010).StaticChannelRoute;
+const StaticChannelRoute = fn(5074).StaticChannelRoute;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/header/ChannelHeader.tsx");
@@ -38,7 +38,7 @@ export default function ChannelHeader(channelId) {
   items = [ChannelStore];
   const stateFromStores = channelId(563).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj = channelId(563);
-  const isChannelContentGated = channelId(5814).useIsChannelContentGated(stateFromStores);
+  const isChannelContentGated = channelId(5878).useIsChannelContentGated(stateFromStores);
   let tmp4 = !isChannelContentGated;
   if (!isChannelContentGated) {
     tmp4 = pressable;
@@ -73,8 +73,8 @@ export default function ChannelHeader(channelId) {
         obj4.screenIndex = screenIndex;
         let stringResult;
         if (!stateFromStores.isForumChannel()) {
-          const intl = tmp(1112).intl;
-          stringResult = intl.string(tmp(1112).t["L9fR+P"]);
+          const intl = tmp(1113).intl;
+          stringResult = intl.string(tmp(1113).t["L9fR+P"]);
         }
         obj4.searchPlaceholder = stringResult;
         tmp8Result = jsx(ForumChannelHeaderDefault, { channelId, guildId: null, pressable: null, isGuildMemberCountVisible: null, isNavigationScreen: null, screenIndex: null, searchPlaceholder: null });

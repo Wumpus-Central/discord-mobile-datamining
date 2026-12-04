@@ -1,18 +1,18 @@
-// === Module 16885: OrbsArcadeRewardStatusLabel ===
+// === Module 16951: OrbsArcadeRewardStatusLabel ===
 
-// Module 16885 (OrbsArcadeRewardStatusLabel)
+// Module 16951 (OrbsArcadeRewardStatusLabel)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LockIcon from "LockIcon" /* 6723 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16868 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LockIcon from "LockIcon" /* 6787 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16934 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({ statusLabel: { flexDirection: "row", alignItems: "center", gap: 2 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeRewardStatusLabel.tsx");

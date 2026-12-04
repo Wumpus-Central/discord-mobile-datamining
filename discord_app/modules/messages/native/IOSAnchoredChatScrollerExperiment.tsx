@@ -1,9 +1,9 @@
-// === Module 9726: IOSAnchoredChatScrollerExperiment ===
+// === Module 9789: IOSAnchoredChatScrollerExperiment ===
 
-// Module 9726 (IOSAnchoredChatScrollerExperiment)
+// Module 9789 (IOSAnchoredChatScrollerExperiment)
 import _mod17 from "module_17" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;

@@ -1,15 +1,15 @@
-// === Module 5349: FramesStore ===
+// === Module 5413: FramesStore ===
 
-// Module 5349 (FramesStore)
+// Module 5413 (FramesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5352 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5353 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5356 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5357 */;
-import FramesConstants from "FramesConstants" /* 5350 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5420 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5421 */;
+import FramesConstants from "FramesConstants" /* 5414 */;
 import size from "module_2" /* 2 */;
 
 function computeMuted(poolVisibility, userMuted) {
@@ -38,6 +38,17 @@ const Store = initializeDefault.Store;
 class FramesStoreClass extends Store {
 }
 const prototype = FramesStoreClass.prototype;
+prototype["isPageLoaded"] = function isPageLoaded(arg0, arg1) {
+  value = map.get(arg0);
+  let pageLoaded = metroImportDefault(value);
+  if (pageLoaded) {
+    pageLoaded = value.data.iframeId === arg1;
+  }
+  if (pageLoaded) {
+    pageLoaded = value.data.pageLoaded;
+  }
+  return pageLoaded;
+};
 prototype["getFrame"] = function getFrame(frameId) {
   if (null != frameId) {
     return map.get(frameId);
@@ -154,6 +165,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           obj4.muted = muted;
           const merged = Object.assign(closure_12);
           obj4.iframeId = null;
+          obj4.pageLoaded = false;
           if (hostWindowKey == null) {
             hostWindowKey = null;
           }
@@ -515,6 +527,32 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     }
     return tmp2;
   },
+  FRAME_PAGE_LOADED: function handleFramePageLoaded(frameId) {
+    frameId = frameId.frameId;
+    let flag = false;
+    if (null != frameId) {
+      value = map.get(frameId);
+      let tmp4 = metroImportDefault(value);
+      if (tmp4) {
+        const data = value.data;
+        let flag2 = data.iframeId === tmp && !data.pageLoaded;
+        if (flag2) {
+          const obj2 = {};
+          const merged = Object.assign(value);
+          const obj3 = {};
+          const merged1 = Object.assign(value.data);
+          obj3.pageLoaded = true;
+          obj2.data = obj3;
+          const result = map.set(frameId, obj2);
+          flag2 = true;
+        }
+        tmp4 = flag2;
+        const tmp5 = data.iframeId === tmp && !data.pageLoaded;
+      }
+      flag = tmp4;
+    }
+    return flag;
+  },
   FRAME_IFRAME_MOUNT: function handleFrameIframeMount(arg0) {
     ({ frameId, iframeId } = arg0);
     let flag = false;
@@ -529,6 +567,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(value.data);
           obj3.iframeId = iframeId;
+          obj3.pageLoaded = false;
           obj3.pictureInPictureInteractive = false;
           const merged2 = Object.assign(closure_12);
           obj2.data = obj3;

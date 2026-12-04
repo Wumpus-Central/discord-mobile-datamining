@@ -1,6 +1,6 @@
-// === Module 5755: GuildLimitedAccessConstants ===
+// === Module 5819: GuildLimitedAccessConstants ===
 
-// Module 5755 (GuildLimitedAccessConstants)
+// Module 5819 (GuildLimitedAccessConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_limited_access/GuildLimitedAccessConstants.tsx");

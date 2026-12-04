@@ -1,6 +1,6 @@
-// === Module 5722: ModalDispatchQueue ===
+// === Module 5786: ModalDispatchQueue ===
 
-// Module 5722 (ModalDispatchQueue)
+// Module 5786 (ModalDispatchQueue)
 import size from "module_2" /* 2 */;
 
 class ModalDispatchQueue {

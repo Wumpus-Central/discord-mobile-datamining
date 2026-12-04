@@ -1,20 +1,20 @@
-// === Module 18875: ICYMIContentSettingControl ===
+// === Module 18943: ICYMIContentSettingControl ===
 
-// Module 18875 (ICYMIContentSettingControl)
+// Module 18943 (ICYMIContentSettingControl)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import ICYMIUtils from "ICYMIUtils" /* 8885 */;
-import SegmentedControlState from "SegmentedControlState" /* 9173 */;
-import SegmentedControl from "SegmentedControl" /* 9174 */;
-import _modDef18876 from "module_18876" /* 18876 */;
-import _modDef18877 from "module_18877" /* 18877 */;
-import _modDef18878 from "module_18878" /* 18878 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18879 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import ICYMIUtils from "ICYMIUtils" /* 8948 */;
+import SegmentedControlState from "SegmentedControlState" /* 9236 */;
+import SegmentedControl from "SegmentedControl" /* 9237 */;
+import _modDef18944 from "module_18944" /* 18944 */;
+import _modDef18945 from "module_18945" /* 18945 */;
+import _modDef18946 from "module_18946" /* 18946 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18947 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import ICYMIStore from "ICYMIStore" /* 8874 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import ICYMIStore from "ICYMIStore" /* 8937 */;
 
 require = fn;
 function ContentSettingsControl(initialValue) {
@@ -25,7 +25,7 @@ function ContentSettingsControl(initialValue) {
   const obj = { label: null, id: "-1", icon: null, page: null };
   const intl = util.intl;
   obj.label = intl.string(util.t.rdt65I);
-  const obj2 = { source: _modDef18876, style: null };
+  const obj2 = { source: _modDef18944, style: null };
   items = [tmp.icon, ];
   let iconSelected = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.LESS) {
@@ -38,7 +38,7 @@ function ContentSettingsControl(initialValue) {
   const obj3 = { label: null, id: "0", icon: null, page: null };
   const intl2 = util.intl;
   obj3.label = intl2.string(util.t.SnrG00);
-  const obj4 = { source: _modDef18877, style: null };
+  const obj4 = { source: _modDef18945, style: null };
   const items2 = [tmp.icon, ];
   let iconSelected1 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.DEFAULT) {
@@ -51,7 +51,7 @@ function ContentSettingsControl(initialValue) {
   const obj5 = { label: null, id: "1", icon: null, page: null };
   const intl3 = util.intl;
   obj5.label = intl3.string(util.t.Rxe3jF);
-  const obj6 = { source: _modDef18878, style: null };
+  const obj6 = { source: _modDef18946, style: null };
   const items3 = [tmp.icon, ];
   let iconSelected2 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.MORE) {
@@ -102,7 +102,7 @@ function ContentSettingsControl(initialValue) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { customScoreWrapper: { marginVertical: nativeDefault.space.PX_16 }, warningText: null, icon: null, iconSelected: null, muted: null };
 let obj3 = { marginVertical: nativeDefault.space.PX_16 };
 obj2.warningText = { marginTop: nativeDefault.space.PX_8, marginHorizontal: nativeDefault.space.PX_12 };
@@ -122,9 +122,9 @@ export function GuildScoreSettings(guild) {
   items = [ICYMIStore];
   const stateFromStores = id(504).useStateFromStores(items, () => ICYMIStore.getCustomGuildScore(id));
   let obj = id(504);
-  const numberToCustomScoreResult = id(8885).numberToCustomScore(stateFromStores);
+  const numberToCustomScoreResult = id(8948).numberToCustomScore(stateFromStores);
   c1 = numberToCustomScoreResult;
-  const tmp5 = numberToCustomScoreResult === id(8885).ICYMICustomScore.MUTED;
+  const tmp5 = numberToCustomScoreResult === id(8948).ICYMICustomScore.MUTED;
   const items1 = [id];
   const items2 = [numberToCustomScoreResult, id];
   const callback = noop.useCallback((arg0) => {
@@ -150,13 +150,13 @@ export function GuildScoreSettings(guild) {
   }, items2);
   const tmp8 = closure_10();
   let obj3 = { variant: "body-sm/semibold", color: "text-default", children: null };
-  const intl = id(1112).intl;
-  obj3.children = intl.string(id(1112).t.Clq6km);
-  const items3 = [closure_8(id(5672).Text, obj3), , , , ];
+  const intl = id(1113).intl;
+  obj3.children = intl.string(id(1113).t.Clq6km);
+  const items3 = [closure_8(id(5736).Text, obj3), , , , ];
   const obj4 = { variant: "body-xs/normal", color: "text-default", children: null };
-  const intl2 = id(1112).intl;
-  obj4.children = intl2.format(id(1112).t["0DhU2P"], { guildName: guild.name });
-  items3[1] = closure_8(id(5672).Text, obj4);
+  const intl2 = id(1113).intl;
+  obj4.children = intl2.format(id(1113).t["0DhU2P"], { guildName: guild.name });
+  items3[1] = closure_8(id(5736).Text, obj4);
   let tmp11Result = null;
   if (!tmp5) {
     const obj6 = { style: tmp8.customScoreWrapper, children: null };
@@ -172,14 +172,14 @@ export function GuildScoreSettings(guild) {
   const obj8 = { children: null };
   const obj9 = { style: muted, children: null };
   const obj10 = { value: !tmp5, onValueChange: callback, label: null, start: true, end: true };
-  const intl3 = tmp(1112).intl;
-  obj10.label = intl3.string(id(1112).t.oujX73);
-  obj9.children = closure_8(id(7613).TableSwitchRow, obj10);
+  const intl3 = tmp(1113).intl;
+  obj10.label = intl3.string(id(1113).t.oujX73);
+  obj9.children = closure_8(id(7678).TableSwitchRow, obj10);
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: null };
-  const intl4 = tmp(1112).intl;
-  obj11.children = intl4.string(id(1112).t.vRVs07);
-  items3[4] = closure_8(id(5672).Text, obj11);
+  const intl4 = tmp(1113).intl;
+  obj11.children = intl4.string(id(1113).t.vRVs07);
+  items3[4] = closure_8(id(5736).Text, obj11);
   obj8.children = items3;
   return closure_9(View, obj8);
 }

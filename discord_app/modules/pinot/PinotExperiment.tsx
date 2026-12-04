@@ -1,20 +1,20 @@
-// === Module 9118: PinotExperiment ===
+// === Module 9181: PinotExperiment ===
 
-// Module 9118 (PinotExperiment)
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+// Module 9181 (PinotExperiment)
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let ApexExperiment = fn(1453);
+let ApexExperiment = fn(1454);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-10-pinot-admin", kind: "guild", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
-ApexExperiment = fn(1453);
+ApexExperiment = fn(1454);
 const apexExperiment1 = ApexExperiment.createApexExperiment({ name: "2026-10-pinot-summary-management", kind: "guild", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
-ApexExperiment = fn(1453);
+ApexExperiment = fn(1454);
 const apexExperiment2 = ApexExperiment.createApexExperiment({ name: "2026-10-pinot-member", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
-ApexExperiment = fn(1453);
+ApexExperiment = fn(1454);
 const apexExperiment3 = ApexExperiment.createApexExperiment({ name: "2026-10-pinot-member-notice", kind: "guild", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
-ApexExperiment = fn(1453);
+ApexExperiment = fn(1454);
 const apexExperiment4 = ApexExperiment.createApexExperiment({ name: "2026-10-pinot-channel-discoverable", kind: "guild", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/PinotExperiment.tsx");

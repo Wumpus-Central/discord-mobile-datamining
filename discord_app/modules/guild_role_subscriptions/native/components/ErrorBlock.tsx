@@ -1,7 +1,7 @@
-// === Module 12930: ErrorBlock ===
+// === Module 12997: ErrorBlock ===
 
-// Module 12930 (ErrorBlock)
-import MessageBlock from "MessageBlock" /* 12931 */;
+// Module 12997 (ErrorBlock)
+import MessageBlock from "MessageBlock" /* 12998 */;
 import noop from "module_19" /* 19 */;
 
 const MessageBlockDefault = MessageBlock;

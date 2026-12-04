@@ -1,6 +1,6 @@
-// === Module 8322: AutomodDecisionOutcomeEmbedKeys ===
+// === Module 8387: AutomodDecisionOutcomeEmbedKeys ===
 
-// Module 8322 (AutomodDecisionOutcomeEmbedKeys)
+// Module 8387 (AutomodDecisionOutcomeEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodDecisionOutcomeEmbedKeys.tsx");

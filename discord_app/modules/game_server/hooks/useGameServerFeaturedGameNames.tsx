@@ -1,8 +1,8 @@
-// === Module 13324: useGameServerFeaturedGameNames ===
+// === Module 13390: useGameServerFeaturedGameNames ===
 
-// Module 13324 (useGameServerFeaturedGameNames)
-import useGame from "useGame" /* 9266 */;
-import GameServerConstants from "GameServerConstants" /* 8420 */;
+// Module 13390 (useGameServerFeaturedGameNames)
+import useGame from "useGame" /* 9329 */;
+import GameServerConstants from "GameServerConstants" /* 8485 */;
 import size from "module_2" /* 2 */;
 
 ({ MINECRAFT_GAME_ID: c2, HYTALE_GAME_ID: c3 } = GameServerConstants);

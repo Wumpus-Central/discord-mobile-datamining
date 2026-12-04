@@ -1,8 +1,8 @@
-// === Module 19351: useConjureProjectGuild ===
+// === Module 19419: useConjureProjectGuild ===
 
-// Module 19351 (useConjureProjectGuild)
-import GuildStore from "GuildStore" /* 5025 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+// Module 19419 (useConjureProjectGuild)
+import GuildStore from "GuildStore" /* 5089 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ export default function useConjureProjectGuild(arg0) {
     }
     let tmp3 = null;
     if (null != guild_id) {
-      guild = GuildStore.getGuild(guild_id);
+      let guild = GuildStore.getGuild(guild_id);
       if (guild == null) {
         guild = null;
       }

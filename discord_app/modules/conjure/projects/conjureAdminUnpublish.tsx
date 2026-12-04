@@ -1,16 +1,16 @@
-// === Module 19153: conjureAdminUnpublish ===
+// === Module 19221: conjureAdminUnpublish ===
 
-// Module 19153 (conjureAdminUnpublish)
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
+// Module 19221 (conjureAdminUnpublish)
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ function readUnknownBotUserId(guild_id) {
   if (guild_id != null) {
     guild_id = guild_id.guild_id;
   }
-  guild = null;
+  let guild = null;
   if (null != guild_id) {
     guild = GuildStore.getGuild(guild_id.guild_id);
   }
@@ -132,7 +132,7 @@ let closure_15 = async function _loadBotServers(arg0) {
   }
   return value;
 };
-const isProjectOwner = fn(5338).isProjectOwner;
+const isProjectOwner = fn(5402).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAdminUnpublish.tsx");
 

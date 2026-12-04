@@ -1,9 +1,9 @@
-// === Module 14675: MessageActivityInviteCoverImageStore ===
+// === Module 14742: MessageActivityInviteCoverImageStore ===
 
-// Module 14675 (MessageActivityInviteCoverImageStore)
+// Module 14742 (MessageActivityInviteCoverImageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import privDefault from "priv" /* 1457 */;
+import privDefault from "priv" /* 1458 */;
 
 let closure_0 = new privDefault({ max: 500 });
 const Store = initializeDefault.Store;

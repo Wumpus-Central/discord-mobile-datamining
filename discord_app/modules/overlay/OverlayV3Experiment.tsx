@@ -1,11 +1,11 @@
-// === Module 5212: OverlayV3Experiment ===
+// === Module 5276: OverlayV3Experiment ===
 
-// Module 5212 (OverlayV3Experiment)
-import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
+// Module 5276 (OverlayV3Experiment)
+import ApexExperiment_mod from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let ApexExperiment = ApexExperiment_mod;
-const obj = { name: "2026-03-overlay-default-keybind", kind: "user", defaultConfig: { keybindOverride: "raw" }, variations: null };
+const obj = { name: "2026-03-overlay-default-keybind", kind: "user", defaultConfig: { keybindOverride: "isArray" }, variations: null };
 const obj2 = { 1: null, 2: { keybindOverride: "ctrl+tab" }, 3: { keybindOverride: "alt+x" } };
 obj2[3] = { keybindOverride: "ctrl+l" };
 obj.variations = obj2;

@@ -1,8 +1,8 @@
-// === Module 18946: navigationTTIEnabled ===
+// === Module 19014: navigationTTIEnabled ===
 
-// Module 18946 (navigationTTIEnabled)
-import isTTITest from "isTTITest" /* 16035 */;
-import NavigationTTIExperiment2 from "NavigationTTIExperiment" /* 18947 */;
+// Module 19014 (navigationTTIEnabled)
+import isTTITest from "isTTITest" /* 16103 */;
+import NavigationTTIExperiment2 from "NavigationTTIExperiment" /* 19015 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/tti_analytics/native/navigation/navigationTTIEnabled.tsx");

@@ -1,7 +1,7 @@
-// === Module 8213: ThreadNotificationSettingsToast ===
+// === Module 8278: ThreadNotificationSettingsToast ===
 
-// Module 8213 (ThreadNotificationSettingsToast)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
+// Module 8278 (ThreadNotificationSettingsToast)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/threads/ThreadNotificationSettingsToast.native.tsx");

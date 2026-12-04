@@ -1,6 +1,6 @@
-// === Module 7774: ConjureOverlayBackgroundStore ===
+// === Module 7839: ConjureOverlayBackgroundStore ===
 
-// Module 7774 (ConjureOverlayBackgroundStore)
+// Module 7839 (ConjureOverlayBackgroundStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

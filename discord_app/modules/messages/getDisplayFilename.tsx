@@ -1,6 +1,6 @@
-// === Module 8809: getDisplayFilename ===
+// === Module 8872: getDisplayFilename ===
 
-// Module 8809 (getDisplayFilename)
+// Module 8872 (getDisplayFilename)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/getDisplayFilename.tsx");

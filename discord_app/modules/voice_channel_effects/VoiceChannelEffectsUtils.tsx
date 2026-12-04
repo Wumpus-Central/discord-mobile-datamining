@@ -1,41 +1,41 @@
-// === Module 14018: VoiceChannelEffectsUtils ===
+// === Module 14083: VoiceChannelEffectsUtils ===
 
-// Module 14018 (VoiceChannelEffectsUtils)
-import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5100 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5104 */;
-import _modDef14020 from "module_14020" /* 14020 */;
-import _modDef14021 from "module_14021" /* 14021 */;
-import _modDef14022 from "module_14022" /* 14022 */;
-import _modDef14023 from "module_14023" /* 14023 */;
-import _modDef14024 from "module_14024" /* 14024 */;
-import _modDef14025 from "module_14025" /* 14025 */;
-import _modDef14026 from "module_14026" /* 14026 */;
-import _modDef14027 from "module_14027" /* 14027 */;
-import _modDef14028 from "module_14028" /* 14028 */;
-import _modDef14029 from "module_14029" /* 14029 */;
-import _modDef14030 from "module_14030" /* 14030 */;
-import _modDef14031 from "module_14031" /* 14031 */;
-import _modDef14032 from "module_14032" /* 14032 */;
-import _modDef14033 from "module_14033" /* 14033 */;
-import _modDef14034 from "module_14034" /* 14034 */;
-import _modDef14035 from "module_14035" /* 14035 */;
-import _modDef14036 from "module_14036" /* 14036 */;
-import _modDef14037 from "module_14037" /* 14037 */;
-import _modDef14038 from "module_14038" /* 14038 */;
-import _modDef14039 from "module_14039" /* 14039 */;
-import _modDef14040 from "module_14040" /* 14040 */;
-import _modDef14041 from "module_14041" /* 14041 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 14083 (VoiceChannelEffectsUtils)
+import util from "util" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5168 */;
+import _modDef14085 from "module_14085" /* 14085 */;
+import _modDef14086 from "module_14086" /* 14086 */;
+import _modDef14087 from "module_14087" /* 14087 */;
+import _modDef14088 from "module_14088" /* 14088 */;
+import _modDef14089 from "module_14089" /* 14089 */;
+import _modDef14090 from "module_14090" /* 14090 */;
+import _modDef14091 from "module_14091" /* 14091 */;
+import _modDef14092 from "module_14092" /* 14092 */;
+import _modDef14093 from "module_14093" /* 14093 */;
+import _modDef14094 from "module_14094" /* 14094 */;
+import _modDef14095 from "module_14095" /* 14095 */;
+import _modDef14096 from "module_14096" /* 14096 */;
+import _modDef14097 from "module_14097" /* 14097 */;
+import _modDef14098 from "module_14098" /* 14098 */;
+import _modDef14099 from "module_14099" /* 14099 */;
+import _modDef14100 from "module_14100" /* 14100 */;
+import _modDef14101 from "module_14101" /* 14101 */;
+import _modDef14102 from "module_14102" /* 14102 */;
+import _modDef14103 from "module_14103" /* 14103 */;
+import _modDef14104 from "module_14104" /* 14104 */;
+import _modDef14105 from "module_14105" /* 14105 */;
+import _modDef14106 from "module_14106" /* 14106 */;
+import UserStore from "UserStore" /* 1389 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
-const VoiceChannelEffectsConstants = fn(14019);
+const VoiceChannelEffectsConstants = fn(14084);
 ({ EMOJI_SIZE: closure_4, VoiceChannelEffectAnimationType } = VoiceChannelEffectsConstants);
-const items = [_modDef14020];
-const items1 = [_modDef14021, _modDef14022, _modDef14023, _modDef14024, _modDef14025, _modDef14026, _modDef14027, _modDef14028, _modDef14029, _modDef14030, _modDef14031, _modDef14032, _modDef14033, _modDef14034, _modDef14035, _modDef14036, _modDef14037, _modDef14038, _modDef14039, _modDef14040, _modDef14041];
+const items = [_modDef14085];
+const items1 = [_modDef14086, _modDef14087, _modDef14088, _modDef14089, _modDef14090, _modDef14091, _modDef14092, _modDef14093, _modDef14094, _modDef14095, _modDef14096, _modDef14097, _modDef14098, _modDef14099, _modDef14100, _modDef14101, _modDef14102, _modDef14103, _modDef14104, _modDef14105, _modDef14106];
 const AnimationTypeToAnimations = { [VoiceChannelEffectAnimationType.BASIC]: items, [VoiceChannelEffectAnimationType.PREMIUM]: items1 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_channel_effects/VoiceChannelEffectsUtils.tsx");

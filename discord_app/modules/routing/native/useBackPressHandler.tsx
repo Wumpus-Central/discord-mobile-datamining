@@ -1,19 +1,19 @@
-// === Module 5666: useBackPressHandler ===
+// === Module 5730: useBackPressHandler ===
 
-// Module 5666 (useBackPressHandler)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import KeyCommands from "KeyCommands" /* 5667 */;
+// Module 5730 (useBackPressHandler)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import KeyCommands from "KeyCommands" /* 5731 */;
 import noop from "module_19" /* 19 */;
 
-const BackPressTracking = tmp(5669);
+const BackPressTracking = tmp(5733);
 require = fn;
 const NativeModules = fn(17).NativeModules;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/native/useBackPressHandler.tsx");
 
 export default function useBackPressHandler(current) {
-  let flag = arg1;
-  if (arg1 === undefined) {
+  let flag = isAndroidResult;
+  if (isAndroidResult === undefined) {
     flag = true;
   }
   noop = undefined;

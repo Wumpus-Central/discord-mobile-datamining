@@ -1,13 +1,13 @@
-// === Module 16629: FamilyCenterModalDataTooltip ===
+// === Module 16696: FamilyCenterModalDataTooltip ===
 
-// Module 16629 (FamilyCenterModalDataTooltip)
+// Module 16696 (FamilyCenterModalDataTooltip)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef2903 from "module_2903" /* 2903 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import Modal from "Modal" /* 11887 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12336 */;
+import util from "util" /* 1113 */;
+import _modDef2904 from "module_2904" /* 2904 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import Modal from "Modal" /* 11954 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12403 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -31,9 +31,9 @@ function FamilyCenterModalDataTooltipScreen() {
   const intl = require("util").intl;
   obj = require("useAgeSpecificText");
   const intl2 = require("util").intl;
-  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2903.n6LOrh), intl2.string(_modDef2903.JNLpDZ));
+  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2904.n6LOrh), intl2.string(_modDef2904.JNLpDZ));
   _require = useIsParentExperienceDefault();
-  const stringResult = intl.string(_modDef2903.n6LOrh);
+  const stringResult = intl.string(_modDef2904.n6LOrh);
   const sortedActivityTypeConfigs = require("FamilyCenterUtils").getSortedActivityTypeConfigs();
   const obj3 = { children: null };
   const obj4 = { children: null };
@@ -62,9 +62,9 @@ function FamilyCenterModalDataTooltipScreen() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { [USER_INTERACTION]: fn(6699).ChatIcon, [USER_CALLED]: fn(12337).PhoneIcon, [USER_ADD]: fn(5864).FriendsIcon, [GUILD_ADD]: fn(14939).ServerGridIcon, [GUILD_INTERACTION]: fn(6701).ThreadIcon, [PURCHASES]: fn(7990).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(5888).ClockIcon, [GIFTS]: fn(12339).GiftIcon };
-({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8240).TeenActionDisplayType);
-let createStyles = fn(5154);
+let obj = { [USER_INTERACTION]: fn(6763).ChatIcon, [USER_CALLED]: fn(12404).PhoneIcon, [USER_ADD]: fn(5928).FriendsIcon, [GUILD_ADD]: fn(15009).ServerGridIcon, [GUILD_INTERACTION]: fn(6765).ThreadIcon, [PURCHASES]: fn(8055).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(5952).ClockIcon, [GIFTS]: fn(12406).GiftIcon };
+({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8305).TeenActionDisplayType);
+let createStyles = fn(5218);
 let obj3 = { row: { display: "flex", flexDirection: "row", width: "100%", alignItems: "center", marginBottom: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm }, content: { flexShrink: 1 }, iconContainer: null, header: null, icon: null };
 let size = { display: "flex", alignItems: "center", justifyContent: "center", width: 40, height: 40, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round, flexShrink: 0, marginRight: nativeDefault.space.PX_12 };
 obj3.iconContainer = size;
@@ -73,7 +73,7 @@ obj3.header = { marginBottom: nativeDefault.space.PX_4 };
 let obj5 = { marginBottom: nativeDefault.space.PX_4 };
 obj3.icon = { tintColor: nativeDefault.colors.TEXT_BRAND };
 let closure_8 = createStyles.createStyles(obj3);
-createStyles = fn(5154);
+createStyles = fn(5218);
 let obj7 = { container: null, groupHeader: null };
 const obj6 = { tintColor: nativeDefault.colors.TEXT_BRAND };
 obj7.container = { display: "flex", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, width: "100%" };

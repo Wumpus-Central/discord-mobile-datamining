@@ -1,11 +1,11 @@
-// === Module 11827: useChannelFollowerStats ===
+// === Module 11894: useChannelFollowerStats ===
 
-// Module 11827 (useChannelFollowerStats)
+// Module 11894 (useChannelFollowerStats)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11409 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11476 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelFollowerStatsStore from "ChannelFollowerStatsStore" /* 11828 */;
+import ChannelFollowerStatsStore from "ChannelFollowerStatsStore" /* 11895 */;
 
 const require = globalThis.__r;
 

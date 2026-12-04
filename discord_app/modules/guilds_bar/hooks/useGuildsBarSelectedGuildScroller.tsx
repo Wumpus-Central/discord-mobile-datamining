@@ -1,8 +1,8 @@
-// === Module 18711: useGuildsBarSelectedGuildScroller ===
+// === Module 18777: useGuildsBarSelectedGuildScroller ===
 
-// Module 18711 (useGuildsBarSelectedGuildScroller)
+// Module 18777 (useGuildsBarSelectedGuildScroller)
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guilds_bar/hooks/useGuildsBarSelectedGuildScroller.tsx");

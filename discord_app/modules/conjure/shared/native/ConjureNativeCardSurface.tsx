@@ -1,14 +1,14 @@
-// === Module 19069: ConjureNativeCardSurface ===
+// === Module 19137: ConjureNativeCardSurface ===
 
-// Module 19069 (ConjureNativeCardSurface)
+// Module 19137 (ConjureNativeCardSurface)
 import nativeDefault from "native" /* 575 */;
-import Card from "Card" /* 6761 */;
+import Card from "Card" /* 6826 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 let context = noop.createContext(undefined);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { surface: { padding: nativeDefault.space.PX_12 } };
 let closure_5 = createStyles.createStyles(obj);
 const size = fn(2);

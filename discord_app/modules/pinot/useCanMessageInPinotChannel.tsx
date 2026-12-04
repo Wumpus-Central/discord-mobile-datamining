@@ -1,7 +1,7 @@
-// === Module 11537: useCanMessageInPinotChannel ===
+// === Module 11604: useCanMessageInPinotChannel ===
 
-// Module 11537 (useCanMessageInPinotChannel)
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 11604 (useCanMessageInPinotChannel)
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 

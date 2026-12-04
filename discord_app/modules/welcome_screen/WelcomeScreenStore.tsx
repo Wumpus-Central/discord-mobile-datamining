@@ -1,11 +1,11 @@
-// === Module 13416: WelcomeScreenStore ===
+// === Module 13482: WelcomeScreenStore ===
 
-// Module 13416 (WelcomeScreenStore)
+// Module 13482 (WelcomeScreenStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
 function handleInviteData(invite) {
-  guild = invite.invite.guild;
+  const guild = invite.invite.guild;
   let welcome_screen;
   if (guild != null) {
     welcome_screen = guild.welcome_screen;

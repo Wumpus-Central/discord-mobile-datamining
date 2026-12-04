@@ -1,14 +1,14 @@
-// === Module 19120: useConjureProjectServerChange ===
+// === Module 19188: useConjureProjectServerChange ===
 
-// Module 19120 (useConjureProjectServerChange)
-import conjureServerProject from "conjureServerProject" /* 5340 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7718 */;
-import conjureChangeRows from "conjureChangeRows" /* 19122 */;
+// Module 19188 (useConjureProjectServerChange)
+import conjureServerProject from "conjureServerProject" /* 5404 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
+import conjureChangeRows from "conjureChangeRows" /* 19190 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ export default function useConjureProjectServerChange(id) {
   const items4 = [GuildStore];
   const items5 = [stateFromStores1];
   const stateFromStores2 = require("initialize").useStateFromStores(items4, () => {
-    guild = null;
+    let guild = null;
     if (null != first) {
       guild = GuildStore.getGuild(tmp);
     }
@@ -265,7 +265,7 @@ export function useConjureProjectServerCandidates(arg0) {
   const items2 = [GuildStore];
   const items3 = [stateFromStores];
   const stateFromStores1 = require("initialize").useStateFromStores(items2, () => {
-    guild = null;
+    let guild = null;
     if (null != first) {
       guild = GuildStore.getGuild(tmp);
     }

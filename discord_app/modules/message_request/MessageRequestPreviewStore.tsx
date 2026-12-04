@@ -1,12 +1,12 @@
-// === Module 13347: MessageRequestPreviewStore ===
+// === Module 13413: MessageRequestPreviewStore ===
 
-// Module 13347 (MessageRequestPreviewStore)
+// Module 13413 (MessageRequestPreviewStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6078 */;
-import UserStore from "UserStore" /* 1388 */;
-import MessageRequestStore from "MessageRequestStore" /* 5345 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5346 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
+import UserStore from "UserStore" /* 1389 */;
+import MessageRequestStore from "MessageRequestStore" /* 5409 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
 
 require = fn;
 function isMessagePreviewEnabledForChannel(id) {

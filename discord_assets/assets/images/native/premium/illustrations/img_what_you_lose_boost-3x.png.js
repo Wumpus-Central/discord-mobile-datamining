@@ -1,6 +1,6 @@
-// === Module 10145: ? ===
+// === Module 10211: ? ===
 
-// Module 10145
+// Module 10211
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_boost-3x.png.js");

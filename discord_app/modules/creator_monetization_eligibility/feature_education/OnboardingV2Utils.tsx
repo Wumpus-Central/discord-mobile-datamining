@@ -1,11 +1,11 @@
-// === Module 18215: OnboardingV2Utils ===
+// === Module 18278: OnboardingV2Utils ===
 
-// Module 18215 (OnboardingV2Utils)
+// Module 18278 (OnboardingV2Utils)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7652 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7717 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ export function useCanSeeCreatorMonetizationOnboardingV2Upsell(id) {
   const obj3 = require("GuildRoleSubscriptionSettingUtils");
 }
 export function canSeeCreatorMonetizationOnboardingV2Upsell(arg0) {
-  guild = GuildStore.getGuild(arg0);
+  const guild = GuildStore.getGuild(arg0);
   if (null == guild) {
     return false;
   } else {

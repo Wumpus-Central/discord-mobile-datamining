@@ -1,17 +1,17 @@
-// === Module 14404: JoinVoiceChannelButton ===
+// === Module 14472: JoinVoiceChannelButton ===
 
-// Module 14404 (JoinVoiceChannelButton)
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2022 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14167 */;
+// Module 14472 (JoinVoiceChannelButton)
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14232 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = fn;
 const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles({ container: { flexDirection: "row" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_calls/native/action_sheet/JoinVoiceChannelButton.tsx");
@@ -22,17 +22,17 @@ export default function JoinVoiceChannelButton(channel) {
   const tmp3 = useIsVoiceChannelFullDefault(channel);
   items = [PermissionStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => !PermissionStore.can(Permissions.CONNECT, channel));
-  const intl = channel(1112).intl;
-  let stringResult = intl.string(channel(1112).t.eIi3Om);
+  const intl = channel(1113).intl;
+  let stringResult = intl.string(channel(1113).t.eIi3Om);
   if (tmp3) {
-    const intl3 = tmp4(1112).intl;
-    stringResult = intl3.string(tmp4(1112).t.rZfiNq);
+    const intl3 = tmp4(1113).intl;
+    stringResult = intl3.string(tmp4(1113).t.rZfiNq);
     let flag = true;
   } else {
     flag = false;
     if (stateFromStores) {
-      const intl2 = tmp4(1112).intl;
-      stringResult = intl2.string(tmp4(1112).t.TVBCKZ);
+      const intl2 = tmp4(1113).intl;
+      stringResult = intl2.string(tmp4(1113).t.TVBCKZ);
       flag = true;
     }
   }
@@ -44,6 +44,6 @@ export default function JoinVoiceChannelButton(channel) {
     const result = KeyboardManagerUtilsAll.dismissGlobalKeyboard();
     const voiceChannel = SelectedChannelActionCreatorsDefault.selectVoiceChannel(channel.id);
   }, items1);
-  obj2.children = jsx(channel(5686).Button, { disabled: flag, text: stringResult, onPress: callback });
+  obj2.children = jsx(channel(5750).Button, { disabled: flag, text: stringResult, onPress: callback });
   return <View style={null}>{null}</View>;
 };

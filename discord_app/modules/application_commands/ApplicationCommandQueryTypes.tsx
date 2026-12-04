@@ -1,6 +1,6 @@
-// === Module 9866: ApplicationCommandQueryTypes ===
+// === Module 9929: ApplicationCommandQueryTypes ===
 
-// Module 9866 (ApplicationCommandQueryTypes)
+// Module 9929 (ApplicationCommandQueryTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryTypes.tsx");

@@ -1,13 +1,13 @@
-// === Module 15149: GuildAntiRaidReportModal ===
+// === Module 15219: GuildAntiRaidReportModal ===
 
-// Module 15149 (GuildAntiRaidReportModal)
+// Module 15219 (GuildAntiRaidReportModal)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import NavigatorHeader from "NavigatorHeader" /* 6787 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
+import util from "util" /* 1113 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -75,12 +75,12 @@ function ReportModal(onSubmit) {
   return closure_11(View, obj);
 }
 const View = fn(17).View;
-const GuildReportRaidModalConstants = fn(15150);
+const GuildReportRaidModalConstants = fn(15220);
 ({ getReportRaidHelpArticleURL: metroImportDefault, getReportRaidTypeLabel: closure_8, REPORT_RAID_OPTIONS: closure_9 } = GuildReportRaidModalConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const REPORT_RAID = "REPORT_RAID";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1, paddingHorizontal: 16, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexDirection: "column", height: "100%", paddingTop: 8 }, headerSubtitle: { textAlign: "center", marginTop: 8 }, formBody: { marginTop: 24 }, formRow: { paddingVertical: 2 }, submitButtonContainer: null };
 const rect = { position: "absolute", bottom: 0, left: 0, right: 0, paddingHorizontal: 16, paddingVertical: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.submitButtonContainer = rect;
@@ -125,13 +125,13 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
             dependencyMap = 3;
           } else {
             tmp21.current = true;
-            const result = tmp2(12231).trackReportRaidViewed(guildId, first);
-            const obj2 = tmp2(12231);
-            tmp2(12231).handleReportRaid(guildId);
-            const intl = tmp2(1112).intl;
+            const result = tmp2(12298).trackReportRaidViewed(guildId, first);
+            const obj2 = tmp2(12298);
+            tmp2(12298).handleReportRaid(guildId);
+            const intl = tmp2(1113).intl;
             c1 = 1;
             dependencyMap = 1;
-            const obj6 = { value: closure_4(intl.string(tmp2(1112).t["54qByS"])), done: false };
+            const obj6 = { value: closure_4(intl.string(tmp2(1113).t["54qByS"])), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {

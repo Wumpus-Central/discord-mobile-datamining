@@ -1,7 +1,7 @@
-// === Module 18257: WaterwheelsDiscoverAnalyticsSession ===
+// === Module 18322: WaterwheelsDiscoverAnalyticsSession ===
 
-// Module 18257 (WaterwheelsDiscoverAnalyticsSession)
-import v1 from "v1" /* 1270 */;
+// Module 18322 (WaterwheelsDiscoverAnalyticsSession)
+import v1 from "v1" /* 1271 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -32,11 +32,16 @@ class WaterwheelsDiscoverAnalyticsSession {
     if (fn === undefined) {
       tmp = closure_4;
     }
-    merged = Object.assign({ visible: false, loadId: null, feedItems: null, dwellItems: null, activeImpressions: null, sessionId: null, sessionStartMs: 0, impressionCount: 0, dwellCount: 0, visibleItemsChangedCount: 0, interactionCount: 0, actionCount: 0, pendingActionGeneration: 0, latestDwellStartMs: 0 });
+    merged = Object.assign({ visible: false, loadId: null, feedItems: null, dwellItems: null, seenItems: null, activeImpressions: null, sessionId: null, sessionStartMs: 0, lastActivityMs: 0, impressionCount: 0, uniqueImpressions: null, impressionItemTypes: null, feedReloadCount: 0, lastSessionLoadId: null, inactivityTimer: null, dwellCount: 0, visibleItemsChangedCount: 0, interactionCount: 0, actionCount: 0, pendingActionGeneration: 0, latestDwellStartMs: 0 });
     merged[2] = [];
     merged[3] = [];
+    merged[4] = [];
     map = new Map();
-    merged[4] = map;
+    merged[5] = map;
+    set = new Set();
+    merged[10] = set;
+    set1 = new Set();
+    merged[11] = set1;
     merged.tracker = global;
     merged.environment = tmp;
     return merged;
@@ -49,41 +54,50 @@ Object.defineProperty(prototype, "currentSessionId", {
   },
   set: undefined
 });
-prototype["setFeed"] = function setFeed(loadId, memo) {
+prototype["setFeed"] = function setFeed(lastSessionLoadId, memo) {
   const self = this;
-  if (loadId !== this.loadId) {
+  if (tmp) {
+    if (tmp2) {
+      self.feedReloadCount = self.feedReloadCount + 1;
+    }
+    self.lastSessionLoadId = lastSessionLoadId;
+    tmp2 = null != self.lastSessionLoadId && lastSessionLoadId !== self.lastSessionLoadId;
+  }
+  if (lastSessionLoadId !== self.loadId) {
     self.endAllImpressions();
     self.dwellItems = [];
+    self.seenItems = [];
   }
-  self.loadId = loadId;
+  self.loadId = lastSessionLoadId;
   self.feedItems = memo;
   self.dwellItems = self.getCurrentItems(self.dwellItems);
+  self.seenItems = self.getCurrentItems(self.seenItems);
   const map = new Map(memo.map((loadId) => {
     items = ["" + loadId.loadId + ":" + loadId.itemId, loadId];
     return items;
   }));
-  while (tmp2 !== undefined) {
-    let tmp5 = _slicedToArray(tmp3, 2);
-    let tmp6 = tmp5[1];
-    value = map.get(tmp5[0]);
+  tmp = null != this.sessionId && null != lastSessionLoadId;
+  while (tmp4 !== undefined) {
+    let tmp7 = _slicedToArray(tmp5, 2);
+    let tmp8 = tmp7[1];
+    value = map.get(tmp7[0]);
     if (null != value) {
-      tmp6.item = tmp8;
+      tmp8.item = tmp10;
     }
     continue;
   }
-  if (self.visible) {
+  if (tmp13) {
     self.startDwell(self.dwellItems, "list", false);
   }
-  tmp2 = self.activeImpressions[Symbol.iterator]();
+  tmp13 = self.visible && null != self.sessionId;
+  tmp4 = self.activeImpressions[Symbol.iterator]();
 };
 prototype["setVisible"] = function setVisible(visible) {
   const self = this;
   if (visible !== this.visible) {
     self.visible = visible;
     if (visible) {
-      if (self.dwellItems.length > 0) {
-        self.startDwell(self.dwellItems, "focus", true);
-      }
+      self.recordActivity("focus");
     } else {
       self.endAllImpressions();
       self.endSession();
@@ -93,23 +107,42 @@ prototype["setVisible"] = function setVisible(visible) {
 prototype["updateDwellItems"] = function updateDwellItems(dwellItems) {
   const self = this;
   const currentItems = this.getCurrentItems(dwellItems);
+  dwellItems = this.dwellItems;
+  set = new Set(dwellItems.map(getItemKey));
   this.dwellItems = currentItems;
   if (this.visible) {
-    self.startDwell(currentItems, "list", false);
+    let tmp2 = currentItems.length !== set.size || currentItems.some((loadId) => !set.has("" + loadId.loadId + ":" + loadId.itemId));
+    if (tmp2) {
+      tmp2 = null != self.sessionId;
+    }
+    if (tmp2) {
+      self.recordActivity();
+    }
+    if (null != self.sessionId) {
+      self.startDwell(currentItems, "list", false);
+    }
   }
 };
 prototype["trackSeenBatch"] = function trackSeenBatch(dwellItems) {
   const self = this;
   const currentItems = this.getCurrentItems(dwellItems);
-  let visible = this.visible;
-  if (visible) {
-    visible = 0 !== currentItems.length;
-  }
-  if (visible) {
-    self.report(() => {
-      const tracker = self.tracker;
-      return tracker.seenBatch({ items: currentItems });
-    });
+  const seenItems = this.seenItems;
+  set = new Set(seenItems.map(getItemKey));
+  this.seenItems = currentItems;
+  if (this.visible) {
+    let tmp2 = currentItems.length !== set.size || currentItems.some((loadId) => !set.has("" + loadId.loadId + ":" + loadId.itemId));
+    if (tmp2) {
+      tmp2 = null != self.sessionId;
+    }
+    if (tmp2) {
+      self.recordActivity();
+    }
+    if (currentItems.length > 0) {
+      self.report(() => {
+        const tracker = self.tracker;
+        return tracker.seenBatch({ items: currentItems });
+      });
+    }
   }
 };
 prototype["trackAction"] = function trackAction(dependencyMap, discoverActionParameters) {
@@ -125,6 +158,7 @@ prototype["trackAction"] = function trackAction(dependencyMap, discoverActionPar
   let pendingActionGeneration;
   c0 = undefined;
   if (self.visible) {
+    self.recordActivity();
     const ensureSessionResult = self.ensureSession();
     c3 = ensureSessionResult;
     const activeImpressions = self.activeImpressions;
@@ -189,6 +223,32 @@ prototype["trackAction"] = function trackAction(dependencyMap, discoverActionPar
     }
   }
 };
+prototype["recordActivity"] = function recordActivity() {
+  const self = this;
+  let str = focus;
+  if (focus === undefined) {
+    str = "list";
+  }
+  if (self.visible) {
+    self.ensureSession();
+    const environment = self.environment;
+    self.lastActivityMs = environment.now();
+    if (tmp2) {
+      self.startDwell(self.dwellItems, str, "focus" === str);
+    }
+    if (null != self.inactivityTimer) {
+      const environment2 = self.environment;
+      environment2.clearTimer(self.inactivityTimer);
+    }
+    const environment3 = self.environment;
+    self.inactivityTimer = environment3.setTimer(() => {
+      self.inactivityTimer = null;
+      self.endAllImpressions();
+      self.endSession(self.lastActivityMs);
+    }, 300000);
+    tmp2 = null == self.sessionId;
+  }
+};
 prototype["invalidatePendingActions"] = function invalidatePendingActions() {
   this.pendingActionGeneration = this.pendingActionGeneration + 1;
 };
@@ -197,6 +257,7 @@ prototype["dispose"] = function dispose() {
   this.endAllImpressions();
   this.endSession();
   this.dwellItems = [];
+  this.seenItems = [];
 };
 prototype["getCurrentItems"] = function getCurrentItems(dwellItems) {
   const self = this;
@@ -223,7 +284,7 @@ prototype["ensureSession"] = function ensureSession() {
     const environment = self.environment;
     const id = environment.createId();
     self.sessionId = id;
-    const environment2 = self.environment;
+    ({ loadId: self.lastSessionLoadId, environment: environment2 } = self);
     self.sessionStartMs = environment2.now();
     self.report(() => {
       const tracker = self.tracker;
@@ -279,20 +340,24 @@ prototype["createImpression"] = function createImpression(loadId, triggerType, i
   obj.dwell1sTimer = environment3.setTimer(() => self.trackDwell1s(closure_1, obj), 1000);
   return obj;
 };
-prototype["trackDwell1s"] = function trackDwell1s(arg0, arg1) {
+prototype["trackDwell1s"] = function trackDwell1s(arg0, item) {
   const self = this;
-  closure_1 = arg1;
-  arg1.dwell1sTimer = null;
+  closure_1 = item;
+  item.dwell1sTimer = null;
   const sessionId = this.sessionId;
   let tmp = this.visible && null != sessionId;
   if (tmp) {
     const activeImpressions = self.activeImpressions;
-    tmp = activeImpressions.get(arg0) === arg1;
+    tmp = activeImpressions.get(arg0) === item;
   }
   if (tmp) {
     const sum = self.impressionCount + 1;
     self.impressionCount = sum;
-    arg1.sessionImpressionIndex = sum;
+    item.sessionImpressionIndex = sum;
+    const uniqueImpressions = self.uniqueImpressions;
+    uniqueImpressions.add(arg0);
+    const impressionItemTypes = self.impressionItemTypes;
+    impressionItemTypes.add(item.item.cardType);
     self.report(() => {
       const tracker = self.tracker;
       const obj = {};
@@ -342,17 +407,40 @@ prototype["toImpressionEvent"] = function toImpressionEvent(sessionId, impressio
 };
 prototype["endSession"] = function endSession() {
   const self = this;
-  const sessionId = this.sessionId;
+  let nowResult = arg0;
+  if (arg0 === undefined) {
+    const environment = self.environment;
+    nowResult = environment.now();
+  }
+  let obj;
+  if (null != self.inactivityTimer) {
+    const environment2 = self.environment;
+    environment2.clearTimer(self.inactivityTimer);
+    self.inactivityTimer = null;
+  }
+  const sessionId = self.sessionId;
   if (null != sessionId) {
-    const obj = { sessionId, loadId: null, startMs: null, endMs: null, impressionCount: null, dwellCount: null, visibleItemsChangedCount: null, interactionCount: null, latestDwellStartMs: null, previousSessionCount: null };
-    ({ loadId: obj.loadId, sessionStartMs: obj.startMs, environment } = self);
-    obj.endMs = environment.now();
-    ({ impressionCount: obj.impressionCount, dwellCount: obj.dwellCount, visibleItemsChangedCount: obj.visibleItemsChangedCount, interactionCount: obj.interactionCount, latestDwellStartMs: obj.latestDwellStartMs } = self);
+    obj = { sessionId, loadId: null, startMs: null, endMs: null, impressionCount: null, uniqueImpressionCount: null, impressionItemTypes: null, feedReloadCount: null, dwellCount: null, visibleItemsChangedCount: null, interactionCount: null, latestDwellStartMs: null, previousSessionCount: null };
+    ({ loadId: obj.loadId, sessionStartMs: obj.startMs } = self);
+    obj.endMs = nowResult;
+    obj.impressionCount = self.impressionCount;
+    obj.uniqueImpressionCount = self.uniqueImpressions.size;
+    items = [];
+    HermesBuiltin.arraySpread(self.impressionItemTypes, 0);
+    obj.impressionItemTypes = items;
+    ({ feedReloadCount: obj.feedReloadCount, dwellCount: obj.dwellCount, visibleItemsChangedCount: obj.visibleItemsChangedCount, interactionCount: obj.interactionCount, latestDwellStartMs: obj.latestDwellStartMs } = self);
     obj.previousSessionCount = previousSessionCount;
     previousSessionCount = previousSessionCount + 1;
     self.sessionId = null;
     self.sessionStartMs = 0;
+    self.lastActivityMs = 0;
     self.impressionCount = 0;
+    const uniqueImpressions = self.uniqueImpressions;
+    uniqueImpressions.clear();
+    const impressionItemTypes = self.impressionItemTypes;
+    impressionItemTypes.clear();
+    self.feedReloadCount = 0;
+    self.lastSessionLoadId = null;
     self.dwellCount = 0;
     self.visibleItemsChangedCount = 0;
     self.interactionCount = 0;

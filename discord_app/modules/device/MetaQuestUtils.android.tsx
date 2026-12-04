@@ -1,8 +1,8 @@
-// === Module 1629: MetaQuestUtils ===
+// === Module 1630: MetaQuestUtils ===
 
-// Module 1629 (MetaQuestUtils)
-import ClientInfoUtilsAll from "ClientInfoUtils" /* 1379 */;
-import NativeMetaQuestModule_mod from "NativeMetaQuestModule" /* 1357 */;
+// Module 1630 (MetaQuestUtils)
+import ClientInfoUtilsAll from "ClientInfoUtils" /* 1380 */;
+import NativeMetaQuestModule_mod from "NativeMetaQuestModule" /* 1358 */;
 
 let NativeMetaQuestModule = NativeMetaQuestModule_mod;
 NativeMetaQuestModule = NativeMetaQuestModule.isMetaQuest();

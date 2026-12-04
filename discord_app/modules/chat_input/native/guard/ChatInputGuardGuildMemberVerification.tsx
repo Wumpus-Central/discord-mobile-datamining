@@ -1,22 +1,22 @@
-// === Module 13197: ChatInputGuardGuildMemberVerification ===
+// === Module 13264: ChatInputGuardGuildMemberVerification ===
 
-// Module 13197 (ChatInputGuardGuildMemberVerification)
-import util from "util" /* 1112 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6547 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6549 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6588 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13189 */;
-import _modDef13198 from "module_13198" /* 13198 */;
-import _modDef13199 from "module_13199" /* 13199 */;
+// Module 13264 (ChatInputGuardGuildMemberVerification)
+import util from "util" /* 1113 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6611 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6613 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13256 */;
+import _modDef13265 from "module_13265" /* 13265 */;
+import _modDef13266 from "module_13266" /* 13266 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 require = fn;
-const TextAreaCta = fn(12709).TextAreaCta;
+const TextAreaCta = fn(12776).TextAreaCta;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ noticeIcon: { height: 36, width: 36, resizeMode: "contain" }, lottieAnimation: { height: 36, width: 36 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardGuildMemberVerification.tsx");
@@ -24,15 +24,15 @@ let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInp
 export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId) {
   guildId = guildId.guildId;
   const tmp = closure_7();
-  const currentUserGuildJoinRequest = guildId(6564).useCurrentUserGuildJoinRequest(guildId);
+  const currentUserGuildJoinRequest = guildId(6628).useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
-  if (guildId(5190).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
-    let tmp8 = _modDef13198;
-    const intl2 = tmp2(1112).intl;
-    let stringResult = intl2.string(tmp2(1112).t.lk30cY);
+  if (guildId(5254).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
+    let tmp8 = _modDef13265;
+    const intl2 = tmp2(1113).intl;
+    let stringResult = intl2.string(tmp2(1113).t.lk30cY);
     class I {
       constructor() {
         obj = closure_1(closure_2[10]);
@@ -44,8 +44,8 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
         return;
       }
     }
-  } else if (tmp2(5190).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
-    tmp8 = _modDef13199;
+  } else if (tmp2(5254).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
+    tmp8 = _modDef13266;
     class I {
       constructor() {
         obj = closure_1(closure_2[10]);
@@ -59,11 +59,11 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
         return;
       }
     }
-    stringResult = tmp11(tmp2(1112).t["5iLvSx"]);
-    const tmp7 = jsx(tmp2(6843).XSmallIcon, {});
+    stringResult = tmp11(tmp2(1113).t["5iLvSx"]);
+    const tmp7 = jsx(tmp2(6908).XSmallIcon, {});
   } else {
-    let intl = tmp2(1112).intl;
-    stringResult = intl.string(tmp2(1112).t.rEBKvg);
+    let intl = tmp2(1113).intl;
+    stringResult = intl.string(tmp2(1113).t.rEBKvg);
     class I {
       constructor() {
         obj = closure_1(closure_2[10]);
@@ -75,7 +75,7 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
       }
     }
   }
-  let obj = guildId(6564);
+  let obj = guildId(6628);
   items = [AccessibilityStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const tmp2Result = guildId(504);
@@ -107,8 +107,8 @@ export default noop.memo(function ChatInputGuardGuildMemberVerification(guildId)
     obj3.autoPlay = !stateFromStores;
   }
   let obj4 = { type: "simple-action", icon: tmp18, message: stringResult, actionIcon: tmp7, actionLabel: null, actionOnPress: null };
-  const intl3 = tmp2(1112).intl;
-  obj4.actionLabel = intl3.string(guildId(1112).t["r8/DT+"]);
+  const intl3 = tmp2(1113).intl;
+  obj4.actionLabel = intl3.string(guildId(1113).t["r8/DT+"]);
   obj4.actionOnPress = I;
   return jsx(ChatInputGuardDefault, { type: "simple-action", icon: tmp18, message: stringResult, actionIcon: tmp7, actionLabel: null, actionOnPress: null });
 });

@@ -1,6 +1,6 @@
-// === Module 15279: DispatcherWorkConstants ===
+// === Module 15349: DispatcherWorkConstants ===
 
-// Module 15279 (DispatcherWorkConstants)
+// Module 15349 (DispatcherWorkConstants)
 import size from "module_2" /* 2 */;
 
 let c0 = 2.0833333333333335;

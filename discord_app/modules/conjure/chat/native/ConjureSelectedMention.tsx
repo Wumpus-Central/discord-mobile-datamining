@@ -1,13 +1,13 @@
-// === Module 19253: ConjureSelectedMention ===
+// === Module 19321: ConjureSelectedMention ===
 
-// Module 19253 (ConjureSelectedMention)
+// Module 19321 (ConjureSelectedMention)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5672 */;
+import Text_Text from "Text/Text" /* 5736 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { chip: { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, borderRadius: 3, paddingHorizontal: 2 } };
 let closure_3 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,8 +1,8 @@
-// === Module 5111: DeviceUtils ===
+// === Module 5175: DeviceUtils ===
 
-// Module 5111 (DeviceUtils)
+// Module 5175 (DeviceUtils)
 import Storage3 from "Storage" /* 510 */;
-import NativeDeviceModule from "NativeDeviceModule" /* 1352 */;
+import NativeDeviceModule from "NativeDeviceModule" /* 1353 */;
 
 require = fn;
 const constants = NativeDeviceModule.getConstants();

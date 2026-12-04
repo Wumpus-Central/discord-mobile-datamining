@@ -1,6 +1,6 @@
-// === Module 20281: ExplicitMediaManagerUtils ===
+// === Module 20350: ExplicitMediaManagerUtils ===
 
-// Module 20281 (ExplicitMediaManagerUtils)
+// Module 20350 (ExplicitMediaManagerUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");

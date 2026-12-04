@@ -1,17 +1,17 @@
-// === Module 5110: EmojiUtilsPlatformed ===
+// === Module 5174: EmojiUtilsPlatformed ===
 
-// Module 5110 (EmojiUtilsPlatformed)
+// Module 5174 (EmojiUtilsPlatformed)
 import applyDefault from "apply" /* 12 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2027 */;
-import DeviceUtils from "DeviceUtils" /* 5111 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5112 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5153 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
+import DeviceUtils from "DeviceUtils" /* 5175 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5176 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5217 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5101 */;
-import MemoizerUtils from "MemoizerUtils" /* 15683 */;
+import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5165 */;
+import MemoizerUtils from "MemoizerUtils" /* 15751 */;
 
 require = fn;
 function getURL(name) {

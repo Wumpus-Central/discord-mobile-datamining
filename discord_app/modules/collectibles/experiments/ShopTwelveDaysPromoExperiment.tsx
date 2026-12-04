@@ -1,7 +1,7 @@
-// === Module 17778: ShopTwelveDaysPromoExperiment ===
+// === Module 17841: ShopTwelveDaysPromoExperiment ===
 
-// Module 17778 (ShopTwelveDaysPromoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 17841 (ShopTwelveDaysPromoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { enabled: false };

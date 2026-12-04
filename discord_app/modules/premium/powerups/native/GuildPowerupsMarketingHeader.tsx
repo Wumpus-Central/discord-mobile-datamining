@@ -1,16 +1,16 @@
-// === Module 14927: GuildPowerupsMarketingHeader ===
+// === Module 14997: GuildPowerupsMarketingHeader ===
 
-// Module 14927 (GuildPowerupsMarketingHeader)
+// Module 14997 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import _modDef2935 from "module_2935" /* 2935 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13233 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13257 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 14928 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 14929 */;
+import _modDef2936 from "module_2936" /* 2936 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13300 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13321 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 14998 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 14999 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
 
 require = fn;
 function PerkText(children) {
@@ -18,7 +18,7 @@ function PerkText(children) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: null, text: null };
 let obj3 = { padding: nativeDefault.space.PX_12, backgroundColor: null };
 let obj4 = _modDef671("#000000");
@@ -54,7 +54,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
     if (0 !== num) {
       let obj = { style: tmp.container, children: null };
       const obj2 = { style: tmp.text, variant: "body-sm/semibold", children: null };
-      const intl = guild(1112).intl;
+      const intl = guild(1113).intl;
       let str2 = "";
       if (null != arr) {
         str2 = "";
@@ -66,19 +66,19 @@ export default function GuildPowerupsMarketingHeader(guild) {
             obj3.powerup = first;
             let formatResult = <PerkText powerup={null} />;
           } else {
-            const intl2 = guild(1112).intl;
+            const intl2 = guild(1113).intl;
             const obj4 = { perk1: null, perk2: null };
             const obj5 = { powerup: first[0] };
             obj4.perk1 = <PerkText powerup={first[0]} />;
             const obj6 = { powerup: first[1] };
             obj4.perk2 = <PerkText powerup={first[1]} />;
-            formatResult = intl2.format(_modDef2935.MNO3sG, obj4);
+            formatResult = intl2.format(_modDef2936.MNO3sG, obj4);
           }
         }
       }
       const obj7 = { perks: str2 };
-      obj2.children = intl.format(_modDef2935["7lwpzR"], obj7);
-      obj.children = jsx(guild(5672).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
+      obj2.children = intl.format(_modDef2936["7lwpzR"], obj7);
+      obj.children = jsx(guild(5736).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
       return <View style={tmp.container}>{null}</View>;
     }
   }

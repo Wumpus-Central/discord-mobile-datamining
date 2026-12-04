@@ -1,8 +1,8 @@
-// === Module 12615: showNitroLockedToast ===
+// === Module 12682: showNitroLockedToast ===
 
-// Module 12615 (showNitroLockedToast)
-import ToastUtils from "ToastUtils" /* 5860 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6448 */;
+// Module 12682 (showNitroLockedToast)
+import ToastUtils from "ToastUtils" /* 5924 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkpoint/native/showNitroLockedToast.tsx");

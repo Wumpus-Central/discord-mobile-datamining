@@ -1,27 +1,27 @@
-// === Module 16187: EmbeddedActivitiesNativeManager ===
+// === Module 16255: EmbeddedActivitiesNativeManager ===
 
-// Module 16187 (EmbeddedActivitiesNativeManager)
+// Module 16255 (EmbeddedActivitiesNativeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import util from "util" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5565 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5580 */;
-import ChatInputUtils from "ChatInputUtils" /* 5737 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9859 */;
-import activityWebViewController from "activityWebViewController" /* 14057 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16188 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16189 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import util from "util" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5629 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import ChatInputUtils from "ChatInputUtils" /* 5801 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9922 */;
+import activityWebViewController from "activityWebViewController" /* 14122 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16256 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16257 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, ComponentActions: metroImportDefault } = Constants);
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let nativeEventEmitter = null;
 if (PlatformUtils.isAndroid()) {
   nativeEventEmitter = new fn(17).NativeEventEmitter(NativeAppLifecycleModuleDefault);

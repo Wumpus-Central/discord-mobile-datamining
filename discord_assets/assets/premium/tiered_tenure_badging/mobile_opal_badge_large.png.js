@@ -1,6 +1,6 @@
-// === Module 13758: ? ===
+// === Module 13823: ? ===
 
-// Module 13758
+// Module 13823
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_opal_badge_large.png.js");

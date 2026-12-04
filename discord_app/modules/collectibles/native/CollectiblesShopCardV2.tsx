@@ -1,16 +1,16 @@
-// === Module 9422: CollectiblesShopCardV2 ===
+// === Module 9485: CollectiblesShopCardV2 ===
 
-// Module 9422 (CollectiblesShopCardV2)
+// Module 9485 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import v1 from "v1" /* 1270 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5861 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8618 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8636 */;
+import util from "util" /* 1113 */;
+import v1 from "v1" /* 1271 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8683 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8701 */;
 import noop from "module_19" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8244 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8309 */;
 
 require = fn;
 function CollectiblesShopCardInternalV2(product) {
@@ -310,7 +310,7 @@ let num = 170;
 if (PixelRatio.getFontScale() >= 1.78) {
   num = 302;
 }
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { card: null, topRowOverlay: null, badge: null, badgePill: null, badgeOverrideText: null, badgePillDarkMode: null, badgePillLightMode: null, wishlistButton: null };
 let size = { position: "relative", height: num, width: 150, display: "flex", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj.card = size;

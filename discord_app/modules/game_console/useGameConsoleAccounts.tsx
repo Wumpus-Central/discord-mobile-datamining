@@ -1,9 +1,9 @@
-// === Module 14221: useGameConsoleAccounts ===
+// === Module 14286: useGameConsoleAccounts ===
 
-// Module 14221 (useGameConsoleAccounts)
+// Module 14286 (useGameConsoleAccounts)
 import initialize from "initialize" /* 504 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7378 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
 
 require = fn;
 const PlatformTypes = fn(1071).PlatformTypes;

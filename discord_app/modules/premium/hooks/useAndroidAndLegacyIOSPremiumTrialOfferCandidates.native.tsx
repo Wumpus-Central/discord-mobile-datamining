@@ -1,13 +1,13 @@
-// === Module 5963: useAndroidAndLegacyIOSPremiumTrialOfferCandidates ===
+// === Module 6027: useAndroidAndLegacyIOSPremiumTrialOfferCandidates ===
 
-// Module 5963 (useAndroidAndLegacyIOSPremiumTrialOfferCandidates)
+// Module 6027 (useAndroidAndLegacyIOSPremiumTrialOfferCandidates)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import useTrialOffer from "useTrialOffer" /* 5964 */;
-import ProductIds from "ProductIds" /* 8507 */;
-import IAPStore from "IAPStore" /* 5948 */;
+import useTrialOffer from "useTrialOffer" /* 6028 */;
+import ProductIds from "ProductIds" /* 8572 */;
+import IAPStore from "IAPStore" /* 6012 */;
 
 require = fn;
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID: c3, PREMIUM_TIER_2_REACTIVATION_TRIAL_ID: closure_4, PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID: hasOwnProperty, PREMIUM_TIER_2_TRIAL_FOR_EVERYONE_TRIAL_ID: closure_6, PREMIUM_TIER_2_REFERRAL_TRIAL_ID: metroImportDefault, PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID: closure_8 } = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/hooks/useAndroidAndLegacyIOSPremiumTrialOfferCandidates.native.tsx");

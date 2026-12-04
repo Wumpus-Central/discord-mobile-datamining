@@ -1,7 +1,7 @@
-// === Module 15422: getPinotReadyAction ===
+// === Module 15492: getPinotReadyAction ===
 
-// Module 15422 (getPinotReadyAction)
-import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11541 */;
+// Module 15492 (getPinotReadyAction)
+import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11608 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/getPinotReadyAction.tsx");

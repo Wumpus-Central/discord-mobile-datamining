@@ -1,21 +1,21 @@
-// === Module 8190: getChannelOpenedMetadata ===
+// === Module 8255: getChannelOpenedMetadata ===
 
-// Module 8190 (getChannelOpenedMetadata)
+// Module 8255 (getChannelOpenedMetadata)
 import DurationsDefault from "Durations" /* 1088 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8191 */;
-import hasPendingMemberAction from "hasPendingMemberAction" /* 8192 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import UserStore from "UserStore" /* 1388 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8256 */;
+import hasPendingMemberAction from "hasPendingMemberAction" /* 8257 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Permissions: closure_10 } = Constants);
-const isStaticChannelRoute = fn(5010).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5074).isStaticChannelRoute;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_analytics/track/channel_opened/getChannelOpenedMetadata.tsx");
 
@@ -29,7 +29,7 @@ export function getChannelOpenedMetadata(selectedChannelId) {
       const obj2 = { channel_id: selectedChannelId };
       return obj2;
     } else {
-      guild = GuildStore.getGuild(channel.guild_id);
+      const guild = GuildStore.getGuild(channel.guild_id);
       if (null == guild) {
         let flag = false;
         if (channel.isDM()) {

@@ -1,16 +1,16 @@
-// === Module 9807: activityLaunchErrorUtils ===
+// === Module 9870: activityLaunchErrorUtils ===
 
-// Module 9807 (activityLaunchErrorUtils)
-import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6084 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7741 */;
-import InteractionUtils from "InteractionUtils" /* 8573 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9809 */;
+// Module 9870 (activityLaunchErrorUtils)
+import util from "util" /* 1113 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6148 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7806 */;
+import InteractionUtils from "InteractionUtils" /* 8638 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9872 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9808 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5355 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9871 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5419 */;
 
 require = fn;
 let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
@@ -162,7 +162,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
     }
   }
 };
-const DevShelfFetchState = fn(5355).DevShelfFetchState;
+const DevShelfFetchState = fn(5419).DevShelfFetchState;
 const AbortCodes = fn(1071).AbortCodes;
 const jsx = fn(21).jsx;
 const ActivityLaunchFailErrorType = { ClientError: 0, [0]: "ClientError", CallbackError: 1, [1]: "CallbackError", ApiError: 2, [2]: "ApiError" };

@@ -1,13 +1,13 @@
-// === Module 9152: useCanInviteForGuildEvent ===
+// === Module 9215: useCanInviteForGuildEvent ===
 
-// Module 9152 (useCanInviteForGuildEvent)
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import canViewInviteModal from "canViewInviteModal" /* 9153 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 9215 (useCanInviteForGuildEvent)
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import canViewInviteModal from "canViewInviteModal" /* 9216 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 
@@ -52,7 +52,7 @@ function isGuildEventInvitable(guildEvent) {
     } else {
       defaultChannel = obj2.getChannel(channel_id);
     }
-    guild = obj3.getGuild(guildEvent.guild_id);
+    const guild = obj3.getGuild(guildEvent.guild_id);
     const stageInstanceByChannel = obj4.getStageInstanceByChannel(channel_id);
     const obj5 = canViewInviteModal;
     let canViewInviteModalResult = obj5.canViewInviteModal(PermissionStore, guild, defaultChannel, stageInstanceByChannel);
@@ -67,8 +67,8 @@ function isGuildEventInvitable(guildEvent) {
     return canViewInviteModalResult;
   }
 }
-const isGuildEventEnded = fn(5782).isGuildEventEnded;
-const constants = fn(5009).GuildScheduledEventEntityTypes;
+const isGuildEventEnded = fn(5846).isGuildEventEnded;
+const constants = fn(5073).GuildScheduledEventEntityTypes;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useCanInviteForGuildEvent.tsx");

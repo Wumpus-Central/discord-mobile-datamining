@@ -1,6 +1,6 @@
-// === Module 15266: DatagramRecovery ===
+// === Module 15336: DatagramRecovery ===
 
-// Module 15266 (DatagramRecovery)
+// Module 15336 (DatagramRecovery)
 import BackoffDefault from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
 

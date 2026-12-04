@@ -1,8 +1,8 @@
-// === Module 10903: useEmojiPickerViewableItemsCallback ===
+// === Module 10969: useEmojiPickerViewableItemsCallback ===
 
-// Module 10903 (useEmojiPickerViewableItemsCallback)
+// Module 10969 (useEmojiPickerViewableItemsCallback)
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 

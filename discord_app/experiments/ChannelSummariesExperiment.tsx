@@ -1,10 +1,10 @@
-// === Module 11445: ChannelSummariesExperiment ===
+// === Module 11512: ChannelSummariesExperiment ===
 
-// Module 11445 (ChannelSummariesExperiment)
-import ChannelConstants from "ChannelConstants" /* 5010 */;
-import GuildRecord from "GuildRecord" /* 5021 */;
-import FavoritesUtils from "FavoritesUtils" /* 5028 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 11512 (ChannelSummariesExperiment)
+import ChannelConstants from "ChannelConstants" /* 5074 */;
+import GuildRecord from "GuildRecord" /* 5085 */;
+import FavoritesUtils from "FavoritesUtils" /* 5092 */;
+import GuildStore from "GuildStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ function canSeeChannelSummaries(channel) {
       if (str == null) {
         str = "";
       }
-      guild = GuildStore.getGuild(str);
+      const guild = GuildStore.getGuild(str);
       const SUMMARIZEABLE = constants.SUMMARIZEABLE;
       const tmp4 = null != guild && guild.rulesChannelId === channel.id;
       const tmp6 = isGuildNSFW(guild);
@@ -143,7 +143,7 @@ export function useGuildEligibleForSummaries(arg0) {
     if (id1 == null) {
       id1 = metroImportDefault;
     }
-    guild = GuildStore.getGuild(id1);
+    const guild = GuildStore.getGuild(id1);
     let tmp4 = null != guild;
     if (tmp4) {
       id = guild.id;

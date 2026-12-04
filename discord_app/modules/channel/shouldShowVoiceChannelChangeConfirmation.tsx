@@ -1,11 +1,11 @@
-// === Module 14843: shouldShowVoiceChannelChangeConfirmation ===
+// === Module 14913: shouldShowVoiceChannelChangeConfirmation ===
 
-// Module 14843 (shouldShowVoiceChannelChangeConfirmation)
-import GameConsoleStore from "GameConsoleStore" /* 5358 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+// Module 14913 (shouldShowVoiceChannelChangeConfirmation)
+import GameConsoleStore from "GameConsoleStore" /* 5422 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/shouldShowVoiceChannelChangeConfirmation.tsx");
@@ -21,7 +21,7 @@ export function shouldShowVoiceChannelChangeConfirmation(id) {
       if (VoiceStateStore.isInChannel(id.id)) {
         return false;
       } else {
-        guild = GuildStore.getGuild(id.getGuildId());
+        const guild = GuildStore.getGuild(id.getGuildId());
         let afkChannelId;
         if (guild != null) {
           afkChannelId = guild.afkChannelId;

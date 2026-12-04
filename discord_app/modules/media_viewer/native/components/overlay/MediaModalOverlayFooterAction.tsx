@@ -1,12 +1,12 @@
-// === Module 14495: MediaModalOverlayFooterAction ===
+// === Module 14563: MediaModalOverlayFooterAction ===
 
-// Module 14495 (MediaModalOverlayFooterAction)
+// Module 14563 (MediaModalOverlayFooterAction)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5658 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 14488 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5722 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 14556 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, buttonContainer: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.buttonContainer = { paddingHorizontal: nativeDefault.space.PX_16 };

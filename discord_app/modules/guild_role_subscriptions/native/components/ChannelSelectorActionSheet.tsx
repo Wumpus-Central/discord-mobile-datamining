@@ -1,49 +1,49 @@
-// === Module 20861: ChannelSelectorActionSheet ===
+// === Module 20933: ChannelSelectorActionSheet ===
 
-// Module 20861 (ChannelSelectorActionSheet)
+// Module 20933 (ChannelSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5719 */;
-import useChannelName from "useChannelName" /* 5768 */;
-import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9090 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9095 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
+import useChannelName from "useChannelName" /* 5832 */;
+import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9153 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9158 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7515 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function ChannelRow(channel) {
   channel = channel.channel;
   const onChannelSelected = channel.onChannelSelected;
   ({ selected, guild, start, end } = channel);
-  let str = onChannelSelected(5768)(channel);
+  let str = onChannelSelected(5832)(channel);
   items = [onChannelSelected, channel];
-  const channelIconComponentOrDefault = channel(17093).getChannelIconComponentOrDefault(channel, guild);
+  const channelIconComponentOrDefault = channel(17156).getChannelIconComponentOrDefault(channel, guild);
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onChannelSelected(channel);
   }, items);
-  const obj2 = { value: channel.id, start, end, icon: closure_13(channel(6759).TableRow.Icon, { IconComponent: channelIconComponentOrDefault }), label: null, labelLineClamp: 1, legacyCompat_selected: null, legacyCompat_onPress: null };
+  const obj2 = { value: channel.id, start, end, icon: closure_13(channel(6824).TableRow.Icon, { IconComponent: channelIconComponentOrDefault }), label: null, labelLineClamp: 1, legacyCompat_selected: null, legacyCompat_onPress: null };
   if (str == null) {
     str = "";
   }
   obj2.label = str;
   obj2.legacyCompat_selected = selected;
   obj2.legacyCompat_onPress = callback;
-  return closure_13(channel(6851).TableRadioRow, obj2);
+  return closure_13(channel(6916).TableRadioRow, obj2);
 }
 const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { header: { gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16 }, createChannelRow: null, emptyState: null };
 let obj3 = { gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.createChannelRow = { marginBottom: nativeDefault.space.PX_8 };
@@ -99,14 +99,14 @@ export default function ChannelSelectorActionSheet(guildId) {
     return items;
   }, items3);
   if (title == null) {
-    const intl = tmp6(1112).intl;
-    title = intl.string(tmp6(1112).t.PDn2fR);
+    const intl = tmp6(1113).intl;
+    title = intl.string(tmp6(1113).t.PDn2fR);
   }
-  const intl2 = tmp6(1112).intl;
-  const stringResult = intl2.string(guildId(1112).t.UTYBjS);
+  const intl2 = tmp6(1113).intl;
+  const stringResult = intl2.string(guildId(1113).t.UTYBjS);
   let obj3 = { scrollable: true, startExpanded: true, header: null, children: null };
   const obj4 = { style: tmp.header, children: null };
-  const items4 = [closure_13(guildId(7554).BottomSheetTitleHeader, { title }), closure_13(guildId(7323).SearchBar, { size: "md", placeholder: stringResult, accessibilityLabel: stringResult, onChange: tmp4[1] })];
+  const items4 = [closure_13(guildId(7619).BottomSheetTitleHeader, { title }), closure_13(guildId(7388).SearchBar, { size: "md", placeholder: stringResult, accessibilityLabel: stringResult, onChange: tmp4[1] })];
   obj4.children = items4;
   obj3.header = closure_14(stateFromStoresArray, obj4);
   const obj5 = { maintainVisibleContentPosition: { disabled: true }, keyboardShouldPersistTaps: "handled", accessibilityRole: "radiogroup", accessibilityLabel: title, contentContainerStyle: null, data: null, keyExtractor: null, renderItem: null, ListHeaderComponent: null, ListEmptyComponent: null };
@@ -125,10 +125,10 @@ export default function ChannelSelectorActionSheet(guildId) {
   if (!hideCreateChannel) {
     const obj7 = { style: tmp.createChannelRow, children: null };
     const obj8 = { start: true, end: true, icon: null, label: null, onPress: null };
-    const obj9 = { IconComponent: tmp6(13556).PlusMediumIcon };
-    obj8.icon = closure_13(tmp6(6759).TableRow.Icon, obj9);
-    const intl3 = tmp6(1112).intl;
-    obj8.label = intl3.string(tmp6(1112).t.d7AN7W);
+    const obj9 = { IconComponent: tmp6(13622).PlusMediumIcon };
+    obj8.icon = closure_13(tmp6(6824).TableRow.Icon, obj9);
+    const intl3 = tmp6(1113).intl;
+    obj8.label = intl3.string(tmp6(1113).t.d7AN7W);
     obj8.onPress = function handleCreateChannel() {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       const obj3 = { guildId, createMode: null, onChannelCreated: null };
@@ -142,16 +142,16 @@ export default function ChannelSelectorActionSheet(guildId) {
         }
         const obj = onChannelSelected(dependencyMap[30]);
       };
-      obj2.pushLazy(asyncRequireImpl(9087, dependencyMap.paths), obj3, CreateChannelModalActionCreatorsDefault.CREATE_CHANNEL_MODAL_KEY);
+      obj2.pushLazy(asyncRequireImpl(9150, dependencyMap.paths), obj3, CreateChannelModalActionCreatorsDefault.CREATE_CHANNEL_MODAL_KEY);
     };
-    obj7.children = closure_13(tmp6(6759).TableRow, obj8);
+    obj7.children = closure_13(tmp6(6824).TableRow, obj8);
     tmp9Result = closure_13(tmp10, obj7);
   }
   obj5.ListHeaderComponent = tmp9Result;
   const obj10 = { style: tmp.emptyState, variant: "body-md/normal", color: "text-muted", children: null };
-  const intl4 = tmp6(1112).intl;
-  obj10.children = intl4.string(guildId(1112).t.V6nAfF);
-  obj5.ListEmptyComponent = closure_13(guildId(5672).Text, obj10);
-  obj3.children = closure_13(guildId(7529).BottomSheetFlashList, obj5);
-  return closure_13(guildId(7555).BottomSheet, obj3);
+  const intl4 = tmp6(1113).intl;
+  obj10.children = intl4.string(guildId(1113).t.V6nAfF);
+  obj5.ListEmptyComponent = closure_13(guildId(5736).Text, obj10);
+  obj3.children = closure_13(guildId(7594).BottomSheetFlashList, obj5);
+  return closure_13(guildId(7620).BottomSheet, obj3);
 };

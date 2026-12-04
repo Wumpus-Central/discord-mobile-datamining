@@ -1,15 +1,15 @@
-// === Module 10876: ShinyButton ===
+// === Module 10942: ShinyButton ===
 
-// Module 10876 (ShinyButton)
+// Module 10942 (ShinyButton)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import BaseTextButton from "BaseTextButton" /* 5687 */;
-import _modDef10877 from "module_10877" /* 10877 */;
+import native from "native" /* 1188 */;
+import BaseTextButton from "BaseTextButton" /* 5751 */;
+import _modDef10943 from "module_10943" /* 10943 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT }, sparkleIcon: null, disabled: null };
 const obj3 = { borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT };
 obj2.sparkleIcon = { marginRight: 4, tintColor: nativeDefault.colors.WHITE };
@@ -32,14 +32,14 @@ export default function ShinyButton(style) {
   obj.pillStyle = items;
   let tmp3Result;
   if (!loading) {
-    const obj2 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef10877, style: null };
+    const obj2 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef10943, style: null };
     const items1 = [tmp2.sparkleIcon, ];
     if (disabled) {
       disabled = tmp2.disabled;
     }
     items1[1] = disabled;
     obj2.style = items1;
-    tmp3Result = jsx(native.Icon, { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef10877, style: null });
+    tmp3Result = jsx(native.Icon, { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef10943, style: null });
   }
   obj.icon = tmp3Result;
   const merged1 = Object.assign(merged);

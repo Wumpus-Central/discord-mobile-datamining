@@ -1,14 +1,14 @@
-// === Module 8158: Form/FormSwitch ===
+// === Module 8223: Form/FormSwitch ===
 
-// Module 8158 (Form/FormSwitch)
+// Module 8223 (Form/FormSwitch)
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5161 */;
+import shared from "shared" /* 5225 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Switch = fn(17).Switch;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { switch: { marginVertical: -5 }, track: { color: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

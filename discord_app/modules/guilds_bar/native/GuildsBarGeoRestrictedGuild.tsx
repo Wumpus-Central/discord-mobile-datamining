@@ -1,23 +1,23 @@
-// === Module 18698: GuildsBarGeoRestrictedGuild ===
+// === Module 18764: GuildsBarGeoRestrictedGuild ===
 
-// Module 18698 (GuildsBarGeoRestrictedGuild)
+// Module 18764 (GuildsBarGeoRestrictedGuild)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import GuildIcon from "GuildIcon" /* 6611 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18648 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18652 */;
-import HomeDrawerGuildRowDefault from "HomeDrawerGuildRow" /* 18668 */;
-import GuildsBarGeoRestrictedBadgeDefault from "GuildsBarGeoRestrictedBadge" /* 18699 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import GuildIcon from "GuildIcon" /* 6675 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18714 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18718 */;
+import HomeDrawerGuildRowDefault from "HomeDrawerGuildRow" /* 18734 */;
+import GuildsBarGeoRestrictedBadgeDefault from "GuildsBarGeoRestrictedBadge" /* 18765 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;
 
 require = fn;
-const GUILD_ITEM_BADGE_SIZE = fn(17958).GUILD_ITEM_BADGE_SIZE;
+const GUILD_ITEM_BADGE_SIZE = fn(18021).GUILD_ITEM_BADGE_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { guildIcon: null, geoRestrictedBadge: null };
 let size = { width: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE, height: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE };
 obj.guildIcon = size;
@@ -31,7 +31,7 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
   restrictedGuild = restrictedGuild.restrictedGuild;
   const tmp = closure_5();
   let animatableSourceWithFallback = null;
-  let obj = restrictedGuild(18648);
+  let obj = restrictedGuild(18714);
   const tmp2 = restrictedGuild;
   if (null != restrictedGuild.icon) {
     animatableSourceWithFallback = AvatarUtilsDefault.getAnimatableSourceWithFallback(false, (canAnimate) => {
@@ -44,30 +44,30 @@ export default noop.memo(function GuildsBarGeoRestrictedGuild(restrictedGuild) {
   const memo = noop.useMemo(() => ({
     onPress() {
       const obj2 = { title: null, body: null, cancelText: null, onCancel: null, isDismissable: false };
-      const intl = restrictedGuild(1112).intl;
-      obj2.title = intl.string(restrictedGuild(1112).t.aCAiGl);
-      const intl2 = restrictedGuild(1112).intl;
-      obj2.body = intl2.format(restrictedGuild(1112).t["4cJV9S"], { serverName: name.name });
-      const intl3 = restrictedGuild(1112).intl;
-      obj2.cancelText = intl3.string(restrictedGuild(1112).t.J2TBi3);
+      const intl = restrictedGuild(1113).intl;
+      obj2.title = intl.string(restrictedGuild(1113).t.aCAiGl);
+      const intl2 = restrictedGuild(1113).intl;
+      obj2.body = intl2.format(restrictedGuild(1113).t["4cJV9S"], { serverName: name.name });
+      const intl3 = restrictedGuild(1113).intl;
+      obj2.cancelText = intl3.string(restrictedGuild(1113).t.J2TBi3);
       obj2.onCancel = function onCancel() {
         closure_2_1(dependencyMap[11]).leaveGuild(id.id);
       };
       AlertActionCreatorsDefault.show(obj2);
     }
   }), items);
-  const obj3 = { selected: false, unread: false, circle: false, styles: restrictedGuild(18648).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true }), label: restrictedGuild.name, isDragTarget: false, config: memo, cutouts: items, overState: "Array", externalChildren: 59, expandedChildren: 55, children: -3 };
-  const guildsBarAnimatedWrapperStyles = restrictedGuild(18648).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true });
+  const obj3 = { selected: false, unread: false, circle: false, styles: restrictedGuild(18714).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true }), label: restrictedGuild.name, isDragTarget: false, config: memo, cutouts: items, overState: "Array", externalChildren: "formatToPlainString", expandedChildren: "metadata", children: "hut" };
+  const guildsBarAnimatedWrapperStyles = restrictedGuild(18714).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true });
   obj3.externalChildren = jsx(GuildsBarGeoRestrictedBadgeDefault, { style: tmp.geoRestrictedBadge });
   obj3.expandedChildren = jsx(HomeDrawerGuildRowDefault, { guildId: restrictedGuild.id });
   if (null != animatableSourceWithFallback) {
     const obj6 = { source: animatableSourceWithFallback, style: tmp.guildIcon, fadeDuration: 0 };
     let tmp8Result = jsx(FastImageDefault, { source: animatableSourceWithFallback, style: tmp.guildIcon, fadeDuration: 0 });
   } else {
-    const obj7 = { value: restrictedGuild.name, selected: false, animate: false, size: tmp2(6611).GuildIconSizes.LARGE };
-    tmp8Result = jsx(GuildIconDefault, { value: restrictedGuild.name, selected: false, animate: false, size: tmp2(6611).GuildIconSizes.LARGE });
+    const obj7 = { value: restrictedGuild.name, selected: false, animate: false, size: tmp2(6675).GuildIconSizes.LARGE };
+    tmp8Result = jsx(GuildIconDefault, { value: restrictedGuild.name, selected: false, animate: false, size: tmp2(6675).GuildIconSizes.LARGE });
     const tmp9Result = GuildIconDefault;
   }
   obj3.children = tmp8Result;
-  return jsx(GuildsBarAnimatedItemWrapperDefault, { selected: false, unread: false, circle: false, styles: restrictedGuild(18648).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true }), label: restrictedGuild.name, isDragTarget: false, config: memo, cutouts: items, overState: "Array", externalChildren: 59, expandedChildren: 55, children: -3 });
+  return jsx(GuildsBarAnimatedItemWrapperDefault, { selected: false, unread: false, circle: false, styles: restrictedGuild(18714).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true }), label: restrictedGuild.name, isDragTarget: false, config: memo, cutouts: items, overState: "Array", externalChildren: "formatToPlainString", expandedChildren: "metadata", children: "hut" });
 });

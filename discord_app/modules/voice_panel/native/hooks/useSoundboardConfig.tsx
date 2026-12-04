@@ -1,11 +1,11 @@
-// === Module 18791: useSoundboardConfig ===
+// === Module 18859: useSoundboardConfig ===
 
-// Module 18791 (useSoundboardConfig)
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14200 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18792 */;
+// Module 18859 (useSoundboardConfig)
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14265 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18860 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import MediaEngineStore from "MediaEngineStore" /* 2135 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 const require = globalThis.__r;
 
@@ -52,8 +52,8 @@ export default function useSoundboardConfig(channelId, analyticsSource) {
     obj2.disabled = tmp7;
     let stringResult;
     if (stateFromStores) {
-      const intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t.X1lQli);
+      const intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.X1lQli);
     }
     obj2.disabledAccessibilityHint = stringResult;
     return obj2;

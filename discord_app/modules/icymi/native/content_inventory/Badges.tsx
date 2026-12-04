@@ -1,22 +1,22 @@
-// === Module 15491: Badges ===
+// === Module 15561: Badges ===
 
-// Module 15491 (Badges)
+// Module 15561 (Badges)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import GameControllerIcon from "GameControllerIcon" /* 7824 */;
-import utils from "utils" /* 8592 */;
-import TrophyIcon from "TrophyIcon" /* 9338 */;
-import RetryIcon from "RetryIcon" /* 10757 */;
-import TimerIcon from "TimerIcon" /* 11919 */;
-import FireIcon from "FireIcon" /* 14369 */;
-import NewUserIcon from "NewUserIcon" /* 15492 */;
-import FlashIcon from "FlashIcon" /* 15494 */;
-import TrendingType from "TrendingType" /* 15496 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import GameControllerIcon from "GameControllerIcon" /* 7889 */;
+import utils from "utils" /* 8657 */;
+import TrophyIcon from "TrophyIcon" /* 9401 */;
+import RetryIcon from "RetryIcon" /* 10823 */;
+import TimerIcon from "TimerIcon" /* 11986 */;
+import FireIcon from "FireIcon" /* 14437 */;
+import NewUserIcon from "NewUserIcon" /* 15562 */;
+import FlashIcon from "FlashIcon" /* 15564 */;
+import TrendingType from "TrendingType" /* 15566 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
 
 require = fn;
 class ActiveTimestamp {
@@ -62,7 +62,7 @@ const jsxProd = fn(21);
 let obj = { overlay: { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY }, "user-profile": null };
 let obj2 = { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY };
 obj["user-profile"] = { text: "text-subtle", icon: nativeDefault.colors.TEXT_SUBTLE };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles((arg0) => {
   obj = { icon: { width: 16, height: 16 }, badgeContainer: null };
   let tmp = null;

@@ -1,9 +1,9 @@
-// === Module 8137: AppStoreAgeSignalReportedEvent ===
+// === Module 8202: AppStoreAgeSignalReportedEvent ===
 
-// Module 8137 (AppStoreAgeSignalReportedEvent)
+// Module 8202 (AppStoreAgeSignalReportedEvent)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,16 +1,16 @@
-// === Module 8292: EntitlementStore ===
+// === Module 8357: EntitlementStore ===
 
-// Module 8292 (EntitlementStore)
+// Module 8357 (EntitlementStore)
 import applyDefault from "apply" /* 12 */;
 import initializeAll from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import EntitlementTypes from "EntitlementTypes" /* 2176 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8293 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8294 */;
-import EntitlementRecord from "EntitlementRecord" /* 2169 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2166 */;
-import SKUStore from "SKUStore" /* 6535 */;
+import EntitlementTypes from "EntitlementTypes" /* 2177 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8358 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8359 */;
+import EntitlementRecord from "EntitlementRecord" /* 2170 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2167 */;
+import SKUStore from "SKUStore" /* 6599 */;
 
 require = fn;
 function addEntitlement(entitlement) {
@@ -49,7 +49,7 @@ function handlePurchaseSuccess(arg0) {
 function handleEntitlementUpdate(entitlement) {
   addEntitlement(entitlement.entitlement);
 }
-let closure_6 = fn(1390).PREMIUM_SUBSCRIPTION_APPLICATION;
+let closure_6 = fn(1391).PREMIUM_SUBSCRIPTION_APPLICATION;
 const dependencyMap = {};
 let closure_8 = {};
 const dependencyMap2 = {};

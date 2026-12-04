@@ -1,9 +1,9 @@
-// === Module 15481: useEntryActivityAndApplication ===
+// === Module 15551: useEntryActivityAndApplication ===
 
-// Module 15481 (useEntryActivityAndApplication)
+// Module 15551 (useEntryActivityAndApplication)
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 15346 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 15416 */;
 
 const require = globalThis.__r;
 
@@ -27,9 +27,9 @@ export default function useEntryActivityAndApplication(extra) {
     application_id1 = extra.extra.application_id;
   }
   items1[1] = application_id1;
-  [activityApplication, obj2.fallbackApplication] = activityApplication(7575)(items1);
+  [activityApplication, obj2.fallbackApplication] = activityApplication(7640)(items1);
   const obj2 = { activity: stateFromStores, embeddedActivity: null, anyMatchingApplication: null, activityApplication: null, fallbackApplication: null };
-  const tmp4 = activityApplication(7575);
+  const tmp4 = activityApplication(7640);
   const items2 = [EmbeddedActivitiesStore];
   obj2.embeddedActivity = tmp(504).useStateFromStores(items2, () => {
     let id;

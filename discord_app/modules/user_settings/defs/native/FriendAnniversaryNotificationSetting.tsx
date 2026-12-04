@@ -1,13 +1,13 @@
-// === Module 17364: FriendAnniversaryNotificationSetting ===
+// === Module 17427: FriendAnniversaryNotificationSetting ===
 
-// Module 17364 (FriendAnniversaryNotificationSetting)
-import util from "util" /* 1112 */;
-import _modDef3288 from "module_3288" /* 3288 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17342 */;
-import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17365 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11619 */;
+// Module 17427 (FriendAnniversaryNotificationSetting)
+import util from "util" /* 1113 */;
+import _modDef3302 from "module_3302" /* 3302 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17405 */;
+import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 17428 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 let SettingBuilders = SettingBuilders_mod;
@@ -29,7 +29,7 @@ const obj2 = {};
 const merged = Object.assign(toggle);
 obj2.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3288.KEDd8y);
+  return intl.string(_modDef3302.KEDd8y);
 };
 obj2.useDescription = undefined;
 obj2.parent = MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY;

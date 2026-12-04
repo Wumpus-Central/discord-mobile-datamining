@@ -1,14 +1,14 @@
-// === Module 9568: announcement_modal_perk_card ===
+// === Module 9631: announcement_modal_perk_card ===
 
-// Module 9568 (announcement_modal_perk_card)
-import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9530 */;
-import theme_aware_asset from "theme_aware_asset" /* 9534 */;
+// Module 9631 (announcement_modal_perk_card)
+import _mod1198 from "module_1198" /* 1198 */;
+import localized_string from "localized_string" /* 9593 */;
+import theme_aware_asset from "theme_aware_asset" /* 9597 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
 const AnnouncementModalPerkIcon = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", NITRO_WHEEL: 1, [1]: "NITRO_WHEEL", XBOX: 2, [2]: "XBOX", GAME_CONTROLLER: 3, [3]: "GAME_CONTROLLER", ORBS: 4, [4]: "ORBS", SHOP: 5, [5]: "SHOP", GIFT: 6, [6]: "GIFT", BOOST_GEM: 7, [7]: "BOOST_GEM", REACTION: 8, [8]: "REACTION", STICKER: 9, [9]: "STICKER", UPLOAD: 10, [10]: "UPLOAD", PAINT_PALETTE: 11, [11]: "PAINT_PALETTE", SCREEN_STREAM: 12, [12]: "SCREEN_STREAM", SOUNDBOARD: 13, [13]: "SOUNDBOARD", SPARKLES: 14, [14]: "SPARKLES" };
-const MessageType = fn(1197).MessageType;
+const MessageType = fn(1198).MessageType;
 class AnnouncementModalPerkCard$Type extends MessageType {
   constructor() {
     obj = {
@@ -47,10 +47,10 @@ const prototype = AnnouncementModalPerkCard$Type.prototype;
 prototype["create"] = function create(partialSettings) {
   const obj = { title: "", body: "" };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
@@ -95,7 +95,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -108,34 +108,34 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
 prototype["internalBinaryWrite"] = function internalBinaryWrite(asset, tag, writeUnknownFields) {
   if (asset.asset) {
     const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
-    const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
-    const joined = ThemeAwareAsset.internalBinaryWrite(asset.asset, tag.tag(1, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult = ThemeAwareAsset.internalBinaryWrite(asset.asset, tag.tag(1, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+    const joined = ThemeAwareAsset.internalBinaryWrite(asset.asset, tag.tag(1, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult = ThemeAwareAsset.internalBinaryWrite(asset.asset, tag.tag(1, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (asset.titleLocalized) {
     const LocalizedString = localized_string.LocalizedString;
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
-    const joined1 = LocalizedString.internalBinaryWrite(asset.titleLocalized, tag.tag(2, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult1 = LocalizedString.internalBinaryWrite(asset.titleLocalized, tag.tag(2, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
+    const joined1 = LocalizedString.internalBinaryWrite(asset.titleLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult1 = LocalizedString.internalBinaryWrite(asset.titleLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (asset.bodyLocalized) {
     const LocalizedString2 = localized_string.LocalizedString;
-    const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
-    const joined2 = LocalizedString2.internalBinaryWrite(asset.bodyLocalized, tag.tag(3, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult2 = LocalizedString2.internalBinaryWrite(asset.bodyLocalized, tag.tag(3, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+    const joined2 = LocalizedString2.internalBinaryWrite(asset.bodyLocalized, tag.tag(3, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult2 = LocalizedString2.internalBinaryWrite(asset.bodyLocalized, tag.tag(3, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if ("" !== asset.title) {
-    tag.tag(4, _mod1197.WireType.LengthDelimited).string(asset.title);
-    const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
+    tag.tag(4, _mod1198.WireType.LengthDelimited).string(asset.title);
+    const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
   }
   if ("" !== asset.body) {
-    tag.tag(5, _mod1197.WireType.LengthDelimited).string(asset.body);
-    const tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
+    tag.tag(5, _mod1198.WireType.LengthDelimited).string(asset.body);
+    const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, asset, tag);
@@ -170,7 +170,7 @@ let items = [
   { no: 4, name: "title", kind: "scalar", T: 9 },
   { no: 5, name: "body", kind: "scalar", T: 9 }
 ];
-const MessageType2 = fn(1197).MessageType;
+const MessageType2 = fn(1198).MessageType;
 class AnnouncementModalIconPerkCard$Type extends MessageType2 {
   constructor() {
     obj = {
@@ -210,10 +210,10 @@ const prototype2 = AnnouncementModalIconPerkCard$Type.prototype;
 prototype2["create"] = function create(partialSettings) {
   const obj = { icon: 0, title: "", body: "" };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
@@ -257,7 +257,7 @@ prototype2["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -269,33 +269,33 @@ prototype2["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
 };
 prototype2["internalBinaryWrite"] = function internalBinaryWrite(icon, tag, writeUnknownFields) {
   if (0 !== icon.icon) {
-    tag.tag(6, _mod1197.WireType.Varint).int32(icon.icon);
-    const tagResult = tag.tag(6, _mod1197.WireType.Varint);
+    tag.tag(6, _mod1198.WireType.Varint).int32(icon.icon);
+    const tagResult = tag.tag(6, _mod1198.WireType.Varint);
   }
   if (icon.titleLocalized) {
     const LocalizedString = localized_string.LocalizedString;
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
-    const joined = LocalizedString.internalBinaryWrite(icon.titleLocalized, tag.tag(2, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult = LocalizedString.internalBinaryWrite(icon.titleLocalized, tag.tag(2, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
+    const joined = LocalizedString.internalBinaryWrite(icon.titleLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult = LocalizedString.internalBinaryWrite(icon.titleLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if (icon.bodyLocalized) {
     const LocalizedString2 = localized_string.LocalizedString;
-    const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
-    const joined1 = LocalizedString2.internalBinaryWrite(icon.bodyLocalized, tag.tag(3, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields).join();
-    const internalBinaryWriteResult1 = LocalizedString2.internalBinaryWrite(icon.bodyLocalized, tag.tag(3, _mod1197.WireType.LengthDelimited).fork(), writeUnknownFields);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+    const joined1 = LocalizedString2.internalBinaryWrite(icon.bodyLocalized, tag.tag(3, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult1 = LocalizedString2.internalBinaryWrite(icon.bodyLocalized, tag.tag(3, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   if ("" !== icon.title) {
-    tag.tag(4, _mod1197.WireType.LengthDelimited).string(icon.title);
-    const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
+    tag.tag(4, _mod1198.WireType.LengthDelimited).string(icon.title);
+    const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
   }
   if ("" !== icon.body) {
-    tag.tag(5, _mod1197.WireType.LengthDelimited).string(icon.body);
-    const tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
+    tag.tag(5, _mod1198.WireType.LengthDelimited).string(icon.body);
+    const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, icon, tag);

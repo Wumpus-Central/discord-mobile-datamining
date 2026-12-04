@@ -1,6 +1,6 @@
-// === Module 11643: useFoldSeam ===
+// === Module 11710: useFoldSeam ===
 
-// Module 11643 (useFoldSeam)
+// Module 11710 (useFoldSeam)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/screen/native/useFoldSeam.tsx");

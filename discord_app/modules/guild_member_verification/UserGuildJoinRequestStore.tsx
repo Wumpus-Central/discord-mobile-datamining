@@ -1,11 +1,11 @@
-// === Module 5188: UserGuildJoinRequestStore ===
+// === Module 5252: UserGuildJoinRequestStore ===
 
-// Module 5188 (UserGuildJoinRequestStore)
+// Module 5252 (UserGuildJoinRequestStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5189 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5253 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function handleGatewayJoinRequestUpdate(arg0) {
@@ -21,6 +21,7 @@ function handleGatewayJoinRequestUpdate(arg0) {
     }
     if (obj.isApprovedAndAcked(obj3)) {
       delete tmp[tmp2];
+      set.delete(guildId);
       if (c3 === guildId) {
         c3 = null;
       }
@@ -32,7 +33,8 @@ function handleGatewayJoinRequestUpdate(arg0) {
 }
 let c3 = null;
 let closure_4 = {};
-let c5 = false;
+const set = new Set();
+let c6 = false;
 const dependencyMap = {};
 const Store = initializeDefault.Store;
 class UserGuildJoinRequestStore extends Store {
@@ -43,6 +45,9 @@ prototype["initialize"] = function initialize() {
 };
 prototype["getRequest"] = function getRequest(arg0) {
   return closure_4[arg0];
+};
+prototype["isDiscoverVerificationRequired"] = function isDiscoverVerificationRequired(server) {
+  return set.has(server);
 };
 prototype["computeGuildIds"] = function computeGuildIds() {
   const values = Object.values(closure_4);
@@ -64,7 +69,7 @@ prototype["getJoinRequestGuild"] = function getJoinRequestGuild(guildId) {
 };
 Object.defineProperty(prototype, "hasFetchedRequestToJoinGuilds", {
   get: function hasFetchedRequestToJoinGuilds() {
-    return c5;
+    return c6;
   },
   set: undefined
 });
@@ -75,8 +80,8 @@ UserGuildJoinRequestStore.displayName = "UserGuildJoinRequestStore";
 const userGuildJoinRequestStore = new UserGuildJoinRequestStore(DispatcherDefault, {
   CONNECTION_OPEN: function handleConnectionOpen(guildJoinRequests) {
     guildJoinRequests = guildJoinRequests.guildJoinRequests;
-    c5 = false;
-    closure_6 = {};
+    c6 = false;
+    closure_7 = {};
     closure_4 = {};
     const item = guildJoinRequests.forEach((guild_id) => {
       guild_id = guild_id.guild_id;
@@ -87,11 +92,28 @@ const userGuildJoinRequestStore = new UserGuildJoinRequestStore(DispatcherDefaul
       }
     });
   },
+  LOGOUT: function handleLogout() {
+    if (0 === set.size) {
+      return false;
+    } else {
+      set.clear();
+    }
+  },
+  DISCOVER_GUILD_VERIFICATION_REQUIRED: function handleDiscoverVerificationRequired(guildId) {
+    guildId = guildId.guildId;
+    if (set.has(guildId)) {
+      return false;
+    } else {
+      set.add(guildId);
+    }
+  },
   GUILD_JOIN_REQUEST_UPDATE: handleGatewayJoinRequestUpdate,
   GUILD_JOIN_REQUEST_CREATE: handleGatewayJoinRequestUpdate,
   GUILD_JOIN_REQUEST_DELETE: function handleRemoveJoinRequest(guildId) {
+    guildId = guildId.guildId;
     delete tmp[tmp2];
-    if (c3 === guildId.guildId) {
+    set.delete(guildId);
+    if (c3 === guildId) {
       c3 = null;
     }
   },
@@ -102,29 +124,33 @@ const userGuildJoinRequestStore = new UserGuildJoinRequestStore(DispatcherDefaul
       ({ join_request_id: obj.joinRequestId, guild_id: obj.guildId, user_id: obj.userId, user: obj.user, created_at: obj.createdAt, form_responses: obj.formResponses, rejection_reason: obj.rejectionReason, application_status: obj.applicationStatus, actioned_at: obj.actionedAt, actioned_by_user: obj.actionedByUser, last_seen: obj.lastSeen, interview_channel_id: obj.interviewChannelId } = request);
       if (obj2.isApprovedAndAcked(obj)) {
         delete tmp[tmp2];
+        set.delete(guildId);
         if (c3 === guildId) {
           c3 = null;
         }
       } else {
-        tmp8[guildId] = obj;
+        tmp10[guildId] = obj;
       }
       obj2 = GuildJoinRequestUtils;
     } else {
       delete tmp3[tmp2];
+      set.delete(guildId);
       if (c3 === guildId) {
         c3 = null;
       }
     }
   },
   GUILD_DELETE: function handleGuildLeave(guild) {
+    const id = guild.guild.id;
     delete tmp[tmp2];
-    if (c3 === guild.guild.id) {
+    set.delete(id);
+    if (c3 === id) {
       c3 = null;
     }
   },
   USER_JOIN_REQUEST_GUILDS_FETCH: function handleJoinRequestGuildsFetch(guilds) {
     guilds = guilds.guilds;
-    c5 = true;
+    c6 = true;
     const item = guilds.forEach((id) => {
       id = id.id;
       dependencyMap[id] = { id, name: id.name, features: id.features, icon: id.icon, splash: id.splash };
@@ -137,7 +163,7 @@ const userGuildJoinRequestStore = new UserGuildJoinRequestStore(DispatcherDefaul
       guild1 = form.guild;
     }
     if (null != guild1) {
-      guild = form.guild;
+      const guild = form.guild;
       let features = guild.features;
       const obj = { id: null, name: null, icon: null, features: null, splash: null };
       ({ id: obj.id, name: obj.name, icon: obj.icon, splash } = guild);
@@ -146,7 +172,7 @@ const userGuildJoinRequestStore = new UserGuildJoinRequestStore(DispatcherDefaul
       }
       obj.features = features;
       obj.splash = splash;
-      closure_6[form.guildId] = obj;
+      closure_7[form.guildId] = obj;
     }
   },
   INVITE_ACCEPT_SUCCESS: function handleInviteSuccess(invite) {
@@ -164,13 +190,15 @@ const userGuildJoinRequestStore = new UserGuildJoinRequestStore(DispatcherDefaul
         }
         obj3.features = features;
         obj3.splash = splash;
-        closure_6[id] = obj3;
+        closure_7[id] = obj3;
       }
     }
   },
   ACK_APPROVED_GUILD_JOIN_REQUEST: function handleAckApprovedGuildJoinRequest(guildId) {
+    guildId = guildId.guildId;
     delete tmp[tmp2];
-    if (c3 === guildId.guildId) {
+    set.delete(guildId);
+    if (c3 === guildId) {
       c3 = null;
     }
   },

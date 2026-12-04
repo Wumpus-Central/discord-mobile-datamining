@@ -1,17 +1,17 @@
-// === Module 10264: GPlayManager ===
+// === Module 10331: GPlayManager ===
 
-// Module 10264 (GPlayManager)
+// Module 10331 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5901 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10004 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5965 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10068 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10039 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10104 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2182 */;
-import IAPStore from "IAPStore" /* 5948 */;
+import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import IAPStore from "IAPStore" /* 6012 */;
 
 require = fn;
 function handleConnectionStateUpdated(connectionState) {
@@ -739,15 +739,15 @@ let closure_43 = async function _handleAppStateUpdated(arg0) {
 let closure_3 = ["succeededOnlyFields"];
 get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
-const PremiumPlanPurchasedStore = fn(5931);
+const PremiumPlanPurchasedStore = fn(5995);
 ({ setPaymentSuccess: metroImportDefault, showOldPaymentFlowSuccess: closure_8 } = PremiumPlanPurchasedStore);
-const useGPlayAnalyticsStore = fn(10005).useGPlayAnalyticsStore;
-let Constants = fn(5949);
+const useGPlayAnalyticsStore = fn(10069).useGPlayAnalyticsStore;
+let Constants = fn(6013);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AppStates: closure_17, PaymentGateways: closure_18 } = Constants);
-const OrderStatus = fn(5896).OrderStatus;
-const SubscriptionPlanInfo = fn(1390).SubscriptionPlanInfo;
+const OrderStatus = fn(5960).OrderStatus;
+const SubscriptionPlanInfo = fn(1391).SubscriptionPlanInfo;
 const jsx = fn(21).jsx;
 let closure_22 = new LoggerDefault("GPlayManager.android");
 const BillingManager = NativeModules.BillingManager;
@@ -757,7 +757,7 @@ let closure_26 = null;
 let closure_27 = null;
 let closure_28 = null;
 let closure_29 = null;
-const items = [fn(8507).ProductIds.PREMIUM_TIER_2_MONTHLY];
+const items = [fn(8572).ProductIds.PREMIUM_TIER_2_MONTHLY];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gplay/native/GPlayManager.android.tsx");
 

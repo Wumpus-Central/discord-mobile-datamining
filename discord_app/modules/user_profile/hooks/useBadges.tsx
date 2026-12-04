@@ -1,11 +1,11 @@
-// === Module 8778: useBadges ===
+// === Module 8841: useBadges ===
 
-// Module 8778 (useBadges)
+// Module 8841 (useBadges)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import util from "util" /* 1112 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import StreamerModeStore from "StreamerModeStore" /* 5211 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import StreamerModeStore from "StreamerModeStore" /* 5275 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const legacy_username = "legacy_username";

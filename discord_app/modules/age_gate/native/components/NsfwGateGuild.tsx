@@ -1,21 +1,21 @@
-// === Module 7630: NsfwGateGuild ===
+// === Module 7695: NsfwGateGuild ===
 
-// Module 7630 (NsfwGateGuild)
+// Module 7695 (NsfwGateGuild)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7632 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7697 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const NsfwGateSource = fn(7631).NsfwGateSource;
+const NsfwGateSource = fn(7696).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, header: { textAlign: "center", marginBottom: 8 }, description: { textAlign: "center", marginBottom: 16 }, image: { marginBottom: 16 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -25,14 +25,14 @@ export default function NsfwGateGuild(guildId) {
   guildId = guildId.guildId;
   let currentUser;
   const tmp = closure_12();
-  const intl = guildId(1112).intl;
-  const intl2 = guildId(1112).intl;
-  const stringResult = intl.string(guildId(1112).t.vAymlG);
-  const intl3 = guildId(1112).intl;
+  const intl = guildId(1113).intl;
+  const intl2 = guildId(1113).intl;
+  const stringResult = intl.string(guildId(1113).t.vAymlG);
+  const intl3 = guildId(1113).intl;
   let obj = { helpURL: null };
-  const stringResult1 = intl2.string(guildId(1112).t.Crj6eC);
-  obj.helpURL = currentUser(2191).getArticleURL(constants2.NSFW_GUILD_GUIDELINES);
-  let obj2 = currentUser(2191);
+  const stringResult1 = intl2.string(guildId(1113).t.Crj6eC);
+  obj.helpURL = currentUser(2192).getArticleURL(constants2.NSFW_GUILD_GUIDELINES);
+  let obj2 = currentUser(2192);
   currentUser = UserStore.getCurrentUser();
   items = [guildId, currentUser];
   const effect = noop.useEffect(() => {
@@ -59,19 +59,19 @@ export default function NsfwGateGuild(guildId) {
     AnalyticsUtilsDefault.track(constants.GUILD_NSFW_GATE_VIEWED, obj2);
   }, items);
   let obj3 = { style: tmp.container, children: null };
-  const items1 = [closure_10(currentUser(6600), {}), , , , , ];
+  const items1 = [closure_10(currentUser(6664), {}), , , , , ];
   const obj4 = { source: null, style: null };
-  const formatResult = intl3.format(guildId(1112).t.Z12LNW, obj);
-  obj4.source = currentUser(7634);
+  const formatResult = intl3.format(guildId(1113).t.Z12LNW, obj);
+  obj4.source = currentUser(7699);
   obj4.style = tmp.image;
-  items1[1] = closure_10(currentUser(5866), obj4);
-  items1[2] = closure_10(guildId(5672).Heading, { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stringResult });
-  items1[3] = closure_10(guildId(5672).Text, { style: tmp.description, variant: "body-md/normal", color: "text-default", children: stringResult1 });
-  items1[4] = closure_10(guildId(5672).Text, { style: tmp.description, variant: "body-md/normal", color: "text-default", children: formatResult });
+  items1[1] = closure_10(currentUser(5930), obj4);
+  items1[2] = closure_10(guildId(5736).Heading, { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stringResult });
+  items1[3] = closure_10(guildId(5736).Text, { style: tmp.description, variant: "body-md/normal", color: "text-default", children: stringResult1 });
+  items1[4] = closure_10(guildId(5736).Text, { style: tmp.description, variant: "body-md/normal", color: "text-default", children: formatResult });
   const obj8 = { onPress: guildId.onClose, size: "md", text: null };
-  const intl4 = guildId(1112).intl;
-  obj8.text = intl4.string(guildId(1112).t.gRqiWV);
-  items1[5] = closure_10(guildId(5686).Button, obj8);
+  const intl4 = guildId(1113).intl;
+  obj8.text = intl4.string(guildId(1113).t.gRqiWV);
+  items1[5] = closure_10(guildId(5750).Button, obj8);
   obj3.children = items1;
   return closure_11(View, obj3);
 };

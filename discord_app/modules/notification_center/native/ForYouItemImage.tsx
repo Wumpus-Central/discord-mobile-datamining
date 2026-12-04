@@ -1,21 +1,21 @@
-// === Module 18837: ForYouItemImage ===
+// === Module 18905: ForYouItemImage ===
 
-// Module 18837 (ForYouItemImage)
+// Module 18905 (ForYouItemImage)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import Pressables from "Pressables" /* 6768 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8780 */;
+import native from "native" /* 1188 */;
+import Pressables from "Pressables" /* 6833 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8843 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const getGuildAcronym = fn(5021).getGuildAcronym;
-const Constants = fn(18838);
+const getGuildAcronym = fn(5085).getGuildAcronym;
+const Constants = fn(18906);
 ({ FRIEND_BACKGROUND, MESSAGE_BACKGROUND, PROFILE_BACKGROUND } = Constants);
 const jsx = fn(21).jsx;
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 let closure_9 = createStyles.createStyles((arg0) => {
   let num = 48;
   if (arg0) {
@@ -34,7 +34,7 @@ let closure_9 = createStyles.createStyles((arg0) => {
   obj.guildFallbackImage = size1;
   return obj;
 });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let obj = { fallbackImage: { color: nativeDefault.colors.WHITE }, fallbackImageV2: null, brandBackground: null, profileBackground: null, friendBackground: null, messageBackground: null, guildGridBackground: null };
 let obj4 = { color: nativeDefault.colors.WHITE };
 obj.fallbackImageV2 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
@@ -163,7 +163,7 @@ export const ForYouItemImage = noop.memo(function ForYouItemImageWrapped(item) {
           brandBackground1 = tmp3.brandBackground;
           const tmp2Result4 = tmp2(obj[15]);
         } else {
-          guild = GuildStore.getGuild(item.guild_id);
+          const guild = GuildStore.getGuild(item.guild_id);
           let tmp9 = null;
           if (null != guild) {
             tmp9 = getGuildAcronym(guild);

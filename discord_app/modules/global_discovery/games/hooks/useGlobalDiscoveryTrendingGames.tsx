@@ -1,13 +1,13 @@
-// === Module 18300: useGlobalDiscoveryTrendingGames ===
+// === Module 18364: useGlobalDiscoveryTrendingGames ===
 
-// Module 18300 (useGlobalDiscoveryTrendingGames)
+// Module 18364 (useGlobalDiscoveryTrendingGames)
 import initialize2 from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import useVisibleTrendingGamesDefault from "useVisibleTrendingGames" /* 18303 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import useVisibleTrendingGamesDefault from "useVisibleTrendingGames" /* 18367 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserStore from "UserStore" /* 1388 */;
-import GlobalDiscoveryGamesStore from "GlobalDiscoveryGamesStore" /* 18301 */;
+import UserStore from "UserStore" /* 1389 */;
+import GlobalDiscoveryGamesStore from "GlobalDiscoveryGamesStore" /* 18365 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;

@@ -1,8 +1,8 @@
-// === Module 7589: getDefaultProviderDescription ===
+// === Module 7654: getDefaultProviderDescription ===
 
-// Module 7589 (getDefaultProviderDescription)
+// Module 7654 (getDefaultProviderDescription)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1112 */;
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

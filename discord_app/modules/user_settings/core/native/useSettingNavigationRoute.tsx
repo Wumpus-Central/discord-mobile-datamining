@@ -1,7 +1,7 @@
-// === Module 7266: useSettingNavigationRoute ===
+// === Module 7331: useSettingNavigationRoute ===
 
-// Module 7266 (useSettingNavigationRoute)
-import Link from "Link" /* 1505 */;
+// Module 7331 (useSettingNavigationRoute)
+import Link from "Link" /* 1506 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/core/native/useSettingNavigationRoute.tsx");

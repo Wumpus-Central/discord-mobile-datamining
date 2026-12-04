@@ -1,8 +1,8 @@
-// === Module 20814: useHighlightedCreatorGuildDetails ===
+// === Module 20886: useHighlightedCreatorGuildDetails ===
 
-// Module 20814 (useHighlightedCreatorGuildDetails)
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import useFetchHighlightedCreatorGuildDetailsDefault from "useFetchHighlightedCreatorGuildDetails" /* 20815 */;
+// Module 20886 (useHighlightedCreatorGuildDetails)
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import useFetchHighlightedCreatorGuildDetailsDefault from "useFetchHighlightedCreatorGuildDetails" /* 20887 */;
 import noop from "module_19" /* 19 */;
 
 const MarketingURLs = fn(1071).MarketingURLs;
@@ -88,7 +88,7 @@ export default function useHighlightedCreatorGuildDetails(id, arg1, size) {
     const result = MarketingURLs.ROLE_SUBSCRIPTION_STORE_PAGE(slug);
   }
   if (store_page != null) {
-    guild = store_page.guild;
+    const guild = store_page.guild;
     if (guild != null) {
       const name = guild.name;
     }

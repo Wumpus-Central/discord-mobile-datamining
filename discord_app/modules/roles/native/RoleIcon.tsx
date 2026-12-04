@@ -1,15 +1,15 @@
-// === Module 7618: RoleIcon ===
+// === Module 7683: RoleIcon ===
 
-// Module 7618 (RoleIcon)
-import PlatformUtils2 from "PlatformUtils" /* 1380 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
+// Module 7683 (RoleIcon)
+import PlatformUtils2 from "PlatformUtils" /* 1381 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let c6 = 1.25;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/roles/native/RoleIcon.tsx");
@@ -32,7 +32,7 @@ export default function RoleIcon(layout) {
   if (isIOSResult) {
     str3 = "system-ui";
   }
-  const obj2 = { fontFamily: str3, fontSize: null, lineHeight: "fileBytes" };
+  const obj2 = { fontFamily: str3, fontSize: null, lineHeight: "t" };
   if (isIOSResult) {
     let result = size / c6;
   } else {

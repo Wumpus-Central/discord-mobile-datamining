@@ -1,7 +1,7 @@
-// === Module 19516: useCanShowNoSearchResults ===
+// === Module 19585: useCanShowNoSearchResults ===
 
-// Module 19516 (useCanShowNoSearchResults)
-import SearchQueryStore from "SearchQueryStore" /* 13057 */;
+// Module 19585 (useCanShowNoSearchResults)
+import SearchQueryStore from "SearchQueryStore" /* 13124 */;
 
 const require = globalThis.__r;
 

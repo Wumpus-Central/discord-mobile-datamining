@@ -1,10 +1,10 @@
-// === Module 5987: StageMediaHooks ===
+// === Module 6051: StageMediaHooks ===
 
-// Module 5987 (StageMediaHooks)
-import StageChannelParticipants from "StageChannelParticipants" /* 5992 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 5988 */;
+// Module 6051 (StageMediaHooks)
+import StageChannelParticipants from "StageChannelParticipants" /* 6056 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
 
 const require = globalThis.__r;
 
@@ -66,7 +66,7 @@ export function useIsStageVideoEnabled(guild_id) {
   return tmp2;
 }
 export function isStageVideoEnabled(guild_id) {
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   let tmp2 = null != guild;
   if (tmp2) {
     let num;

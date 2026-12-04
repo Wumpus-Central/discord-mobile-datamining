@@ -1,13 +1,13 @@
-// === Module 8766: BundleProductDetailsActionSheetPreview ===
+// === Module 8829: BundleProductDetailsActionSheetPreview ===
 
-// Module 8766 (BundleProductDetailsActionSheetPreview)
+// Module 8829 (BundleProductDetailsActionSheetPreview)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
-import useShopProductItems from "useShopProductItems" /* 8613 */;
-import IndividualProductPreview from "IndividualProductPreview" /* 8768 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
+import useShopProductItems from "useShopProductItems" /* 8678 */;
+import IndividualProductPreview from "IndividualProductPreview" /* 8831 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 const ShopCtaEnum = fn(1073).ShopCtaEnum;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { previewContainer: { paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 }, bundleThumbnail: null, selectedRing: null, bundleThumbnailRow: null, bundleContainer: null, bundleInfoContainer: null };
 let size = { width: 56, height: 56, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, overflow: "hidden" };
 obj2.bundleThumbnail = size;

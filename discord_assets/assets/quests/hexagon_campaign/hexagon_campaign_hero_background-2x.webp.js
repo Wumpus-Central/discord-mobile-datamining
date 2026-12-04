@@ -1,6 +1,6 @@
-// === Module 16856: ? ===
+// === Module 16922: ? ===
 
-// Module 16856
+// Module 16922
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_hero_background-2x.webp.js");

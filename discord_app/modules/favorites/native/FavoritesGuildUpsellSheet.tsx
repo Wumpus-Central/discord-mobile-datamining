@@ -1,16 +1,16 @@
-// === Module 10577: FavoritesGuildUpsellSheet ===
+// === Module 10643: FavoritesGuildUpsellSheet ===
 
-// Module 10577 (FavoritesGuildUpsellSheet)
-import router_utils from "router_utils" /* 1098 */;
-import _modDef3938 from "module_3938" /* 3938 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10000 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10030 */;
-import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10578 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10585 */;
+// Module 10643 (FavoritesGuildUpsellSheet)
+import router_utils from "router_utils" /* 1099 */;
+import _modDef3952 from "module_3952" /* 3952 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
+import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10644 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10651 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MAX_FAVORITE_CHANNELS = fn(5016).MAX_FAVORITE_CHANNELS;
+const MAX_FAVORITE_CHANNELS = fn(5080).MAX_FAVORITE_CHANNELS;
 const FAVORITES = fn(1071).FAVORITES;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -20,38 +20,38 @@ let result = size.fileFinishedImporting("modules/favorites/native/FavoritesGuild
 export default function FavoritesGuildUpsellSheet(limit) {
   let FREE_FAVORITE_LIMIT = limit.limit;
   if (FREE_FAVORITE_LIMIT === undefined) {
-    FREE_FAVORITE_LIMIT = analyticsLocations(10575).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = analyticsLocations(10641).FREE_FAVORITE_LIMIT;
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = noop.useCallback(() => {
-    closure_1(5581).hideActionSheet(analyticsLocations(10576).FAVORITES_UPSELL_SHEET_KEY);
+    closure_1(5645).hideActionSheet(analyticsLocations(10642).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
   let obj = { title: null, description: null, illustration: null, actions: null };
-  const intl = analyticsLocations(1112).intl;
-  obj.title = intl.string(_modDef3938.hINqUs);
-  const intl2 = analyticsLocations(1112).intl;
-  obj.description = intl2.formatToPlainString(_modDef3938.D7S0Zo, { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS });
-  obj.illustration = closure_6(analyticsLocations(10581).FavoritesSpotIllustration, {});
+  const intl = analyticsLocations(1113).intl;
+  obj.title = intl.string(_modDef3952.hINqUs);
+  const intl2 = analyticsLocations(1113).intl;
+  obj.description = intl2.formatToPlainString(_modDef3952.D7S0Zo, { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS });
+  obj.illustration = closure_6(analyticsLocations(10647).FavoritesSpotIllustration, {});
   const obj3 = { children: null };
   const obj4 = { size: "lg", variant: "primary", text: null, onPress: null };
-  const intl3 = analyticsLocations(1112).intl;
-  obj4.text = intl3.string(analyticsLocations(1112).t.pj0XBN);
+  const intl3 = analyticsLocations(1113).intl;
+  obj4.text = intl3.string(analyticsLocations(1113).t.pj0XBN);
   obj4.onPress = function onPress() {
     closure_1();
     const obj = { analyticsLocations, premiumFeatureCardOrder: PremiumFeaturesCards.PremiumFeatureCardOrder.TIER_2_LEADING };
     openPremiumModalDefault(obj);
   };
-  items = [closure_6(analyticsLocations(5686).Button, obj4), ];
+  items = [closure_6(analyticsLocations(5750).Button, obj4), ];
   const obj5 = { size: "lg", variant: "secondary", text: null, onPress: null };
-  const intl4 = analyticsLocations(1112).intl;
-  obj5.text = intl4.string(_modDef3938.PprSsy);
+  const intl4 = analyticsLocations(1113).intl;
+  obj5.text = intl4.string(_modDef3952.PprSsy);
   obj5.onPress = function onPress() {
     closure_1();
     const result = FavoritesGuildAnalytics.setNextFavoritesGuildViewSource("upsell_modal");
     router_utils.transitionToGuild(FAVORITES);
   };
-  items[1] = closure_6(analyticsLocations(5686).Button, obj5);
+  items[1] = closure_6(analyticsLocations(5750).Button, obj5);
   obj3.children = items;
-  obj.actions = closure_7(analyticsLocations(6000).ButtonGroup, obj3);
-  return closure_6(analyticsLocations(10579).PromoSheet, obj);
+  obj.actions = closure_7(analyticsLocations(6064).ButtonGroup, obj3);
+  return closure_6(analyticsLocations(10645).PromoSheet, obj);
 };

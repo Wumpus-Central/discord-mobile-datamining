@@ -1,7 +1,7 @@
-// === Module 15682: getDeviceSpecificString ===
+// === Module 15750: getDeviceSpecificString ===
 
-// Module 15682 (getDeviceSpecificString)
-import util from "util" /* 1112 */;
+// Module 15750 (getDeviceSpecificString)
+import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/intl/overrides/getDeviceSpecificString.tsx");

@@ -1,7 +1,7 @@
-// === Module 9259: useDisplayNameFontsAvailable ===
+// === Module 9322: useDisplayNameFontsAvailable ===
 
-// Module 9259 (useDisplayNameFontsAvailable)
-import NativeOnDemandResourceModuleDefault from "NativeOnDemandResourceModule" /* 1149 */;
+// Module 9322 (useDisplayNameFontsAvailable)
+import NativeOnDemandResourceModuleDefault from "NativeOnDemandResourceModule" /* 1150 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function isAvailable() {

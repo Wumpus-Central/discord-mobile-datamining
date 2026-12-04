@@ -1,7 +1,7 @@
-// === Module 6637: useHasEnhancedRoleColors ===
+// === Module 6701: useHasEnhancedRoleColors ===
 
-// Module 6637 (useHasEnhancedRoleColors)
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 6701 (useHasEnhancedRoleColors)
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -14,7 +14,7 @@ export default function useHasEnhancedRoleColors(arg0) {
   _require = arg0;
   items = [GuildStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem = null != guild;
     if (hasItem) {
       const features = guild.features;
@@ -27,7 +27,7 @@ export function getHasEnhancedRoleColors(guildId1) {
   if (null == guildId1) {
     return false;
   } else {
-    guild = GuildStore.getGuild(guildId1);
+    const guild = GuildStore.getGuild(guildId1);
     let hasItem = null != guild;
     if (hasItem) {
       const features = guild.features;
@@ -40,7 +40,7 @@ export function useHasEnhancedRoleColorsForRole(guildId) {
   _require = guildId;
   items = [GuildStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem = null != guild;
     if (hasItem) {
       const features = guild.features;
@@ -50,7 +50,7 @@ export function useHasEnhancedRoleColorsForRole(guildId) {
   });
 }
 export function getHasEnhancedRoleColorsForRole(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let hasItem = null != guild;
   if (hasItem) {
     const features = guild.features;

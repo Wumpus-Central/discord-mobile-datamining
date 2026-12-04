@@ -1,14 +1,14 @@
-// === Module 12231: GuildAntiRaidActionCreators ===
+// === Module 12298: GuildAntiRaidActionCreators ===
 
-// Module 12231 (GuildAntiRaidActionCreators)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef2172 from "module_2172" /* 2172 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10697 */;
+// Module 12298 (GuildAntiRaidActionCreators)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef2173 from "module_2173" /* 2173 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10764 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 let closure_9 = async function _setGuildRaidAlerts(arg0, arg1) {
@@ -91,9 +91,9 @@ let closure_10 = async function _setGuildIncidentActions() {
   }
   let toISOStringResult = null;
   if (tmp5) {
-    _modDef2172();
-    toISOStringResult = _modDef2172().add(tmp8, "hours").toISOString();
-    _modDef2172().add(tmp8, "hours");
+    _modDef2173();
+    toISOStringResult = _modDef2173().add(tmp8, "hours").toISOString();
+    _modDef2173().add(tmp8, "hours");
   }
   let tmp12 = null;
   if (closure_1) {
@@ -186,7 +186,7 @@ let closure_12 = async function _handleReportRaid(arg0) {
     }
   }
 };
-const DEFAULT_LOCKDOWN_DURATION = fn(8433).DEFAULT_LOCKDOWN_DURATION;
+const DEFAULT_LOCKDOWN_DURATION = fn(8498).DEFAULT_LOCKDOWN_DURATION;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, Endpoints: metroImportDefault, GuildFeatures: closure_8 } = Constants);
 const size = fn(2);

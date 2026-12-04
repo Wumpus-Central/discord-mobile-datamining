@@ -1,12 +1,12 @@
-// === Module 17944: handleRegisterErrorRedirection ===
+// === Module 18007: handleRegisterErrorRedirection ===
 
-// Module 17944 (handleRegisterErrorRedirection)
+// Module 18007 (handleRegisterErrorRedirection)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import getErrorDefault from "getError" /* 7240 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17894 */;
-import RegistrationUtils from "RegistrationUtils" /* 17902 */;
-import RegistrationConstants from "RegistrationConstants" /* 17896 */;
+import getErrorDefault from "getError" /* 7305 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17957 */;
+import RegistrationUtils from "RegistrationUtils" /* 17965 */;
+import RegistrationConstants from "RegistrationConstants" /* 17959 */;
 import size from "module_2" /* 2 */;
 
 function getRedirectStepForErrorKey(item10023) {
@@ -31,7 +31,7 @@ const AbortCodes = Constants.AbortCodes;
 let closure_7 = { [ConstantsIOS.AuthStates.REGISTER_IDENTITY]: ["email", "phoneToken"], [ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME]: ["global_name"], [ConstantsIOS.AuthStates.REGISTER_ACCOUNT_INFORMATION]: ["username", "password"] };
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/handleRegisterErrorRedirection.tsx");
 
-export default function handleRegisterErrorRedirection(navigate, fn, code, step) {
+export default function handleRegisterErrorRedirection(popTo, fn, code, step) {
   if (null == getErrorDefault("date_of_birth", code)) {
     const _Number = Number;
     if (Number(code.code) !== AbortCodes.UNDER_MINIMUM_AGE) {
@@ -56,7 +56,7 @@ export default function handleRegisterErrorRedirection(navigate, fn, code, step)
               items1[1] = obj3.getCommonErrorDetails(arg2.error_code);
               obj2.details = items1;
               let tmp25 = arg1(obj2);
-              let navigateResult = arg0.navigate(tmp18);
+              let popToResult = arg0.popTo(tmp18);
               obj.return();
               obj8.return();
             }
@@ -75,6 +75,6 @@ export default function handleRegisterErrorRedirection(navigate, fn, code, step)
     }
   }
   fn({ step: constants.AGE_GATE_UNDERAGE, actionType: constants2.VIEWED });
-  navigate.push(ConstantsIOS.AuthStates.AGE_GATE_UNDERAGE, { fromRegister: true, disableSwipe: true });
+  popTo.push(ConstantsIOS.AuthStates.AGE_GATE_UNDERAGE, { fromRegister: true, disableSwipe: true });
   const obj6 = { step: constants.AGE_GATE_UNDERAGE, actionType: constants2.VIEWED };
 };

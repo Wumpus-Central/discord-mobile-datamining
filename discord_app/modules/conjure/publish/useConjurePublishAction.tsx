@@ -1,25 +1,25 @@
-// === Module 10613: useConjurePublishAction ===
+// === Module 10680: useConjurePublishAction ===
 
-// Module 10613 (useConjurePublishAction)
+// Module 10680 (useConjurePublishAction)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5339 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7570 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
-import UserActionCreators from "UserActionCreators" /* 7760 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10629 */;
-import conjurePublishAction2 from "conjurePublishAction" /* 10638 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7635 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
+import UserActionCreators from "UserActionCreators" /* 7825 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10696 */;
+import conjurePublishAction2 from "conjurePublishAction" /* 10705 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5338 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5402 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
 
 const require = globalThis.__r;
 
@@ -60,7 +60,7 @@ function readPublishSubject(id, arg1) {
     if (null != tmp2) {
       findConjureChannelIdResult = ConjureUtils.findConjureChannelId(tmp2, project.application_id);
     }
-    guild = null;
+    let guild = null;
     if (null != tmp2) {
       guild = GuildStore.getGuild(tmp2);
     }
@@ -482,33 +482,33 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                 if (true === ok.ok) {
                   return ok;
                 } else {
-                  if (ok.code === closure_0(10630).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                    project = closure_0(7718).getProject(projectId);
+                  if (ok.code === closure_0(10697).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                    project = closure_0(7783).getProject(projectId);
                     project.catch(() => {
 
                     });
-                    const tmp9Result = closure_0(7718);
+                    const tmp9Result = closure_0(7783);
                   }
                   const _Error = Error;
-                  const error = new Error(closure_1(10630)(ok));
+                  const error = new Error(closure_1(10697)(ok));
                   throw error;
                 }
               }).then((result) => {
                 const channel_skipped = result;
-                const intl = project(1112).intl;
-                closure_5.showConfirmation(intl.string(closure_1_1(4356).S6Px3n));
-                const conjurePublishEval = project(10631).requestConjurePublishEval(projectId);
+                const intl = project(1113).intl;
+                closure_5.showConfirmation(intl.string(closure_1_1(4370).S6Px3n));
+                const conjurePublishEval = project(10698).requestConjurePublishEval(projectId);
                 if (null != channel_skipped.guildId) {
-                  const tmpResult = project(7760);
-                  const profile = tmpResult.fetchProfile(project(7749).conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
+                  const tmpResult = project(7825);
+                  const profile = tmpResult.fetchProfile(project(7814).conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
                   profile.catch(() => {
 
                   });
-                  const tmpResult3 = project(7749);
+                  const tmpResult3 = project(7814);
                 }
-                const obj = project(10631);
-                result = project(10625).refreshPublishedProject(projectId, { isPreview: false });
-                const tmpResult4 = project(10625);
+                const obj = project(10698);
+                result = project(10692).refreshPublishedProject(projectId, { isPreview: false });
+                const tmpResult4 = project(10692);
                 const catchPromise1 = result.catch(() => {
 
                 });
@@ -556,8 +556,8 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                 if (message instanceof Error) {
                   message = message.message;
                 } else {
-                  const intl = closure_0(1112).intl;
-                  message = intl.string(closure_1(4356).gMWZeG);
+                  const intl = closure_0(1113).intl;
+                  message = intl.string(closure_1(4370).gMWZeG);
                 }
                 const obj = closure_1(572);
                 const obj2 = { type: "CONJURE_PROJECT_APP_CHANNEL_PENDING", projectId, pending: false };
@@ -569,15 +569,15 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                 if (true === ok.ok) {
                   return ok;
                 } else {
-                  if (ok.code === closure_0(10630).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                    project = closure_0(7718).getProject(projectId);
+                  if (ok.code === closure_0(10697).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                    project = closure_0(7783).getProject(projectId);
                     project.catch(() => {
 
                     });
-                    const tmp9Result = closure_0(7718);
+                    const tmp9Result = closure_0(7783);
                   }
                   const _Error = Error;
-                  const error = new Error(closure_1(10630)(ok));
+                  const error = new Error(closure_1(10697)(ok));
                   throw error;
                 }
               });
@@ -978,15 +978,15 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f141618 = requestConsent;
+                f142032 = requestConsent;
                 if (requestConsent == null) {
-                  f141618 = (arg0) => closure_2_20(arg0, closure_1_4);
+                  f142032 = (arg0) => closure_2_20(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f141618(closure_0), done: false };
+                const obj4 = { value: f142032(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_19(closure_133_0, closure_133_4);
@@ -1068,7 +1068,7 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
     }
   })();
 };
-let ConjureProjectStore = fn(5338);
+let ConjureProjectStore = fn(5402);
 ({ canPublishProject: closure_12, isProjectOwner: map1 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const Permissions = fn(1071).Permissions;

@@ -1,11 +1,11 @@
-// === Module 11304: AnimatedCoachmark ===
+// === Module 11371: AnimatedCoachmark ===
 
-// Module 11304 (AnimatedCoachmark)
-import _modDef1657 from "module_1657" /* 1657 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5168 */;
-import TooltipConstants from "TooltipConstants" /* 8646 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8647 */;
-import Coachmark from "Coachmark" /* 11305 */;
+// Module 11371 (AnimatedCoachmark)
+import _modDef1658 from "module_1658" /* 1658 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5232 */;
+import TooltipConstants from "TooltipConstants" /* 8711 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8712 */;
+import Coachmark from "Coachmark" /* 11372 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -24,7 +24,7 @@ function renderTooltipItem(arg0, enterExitAnimatedStyles) {
     tmpResult = jsx(Coachmark.CoachmarkContainer, {});
   }
   obj.children = tmpResult;
-  return jsx(_modDef1657.View, { style: null, pointerEvents: "box-none", children: null });
+  return jsx(_modDef1658.View, { style: null, pointerEvents: "box-none", children: null });
 }
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/Coachmark/native/AnimatedCoachmark.native.tsx");

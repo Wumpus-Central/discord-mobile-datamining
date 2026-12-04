@@ -1,11 +1,11 @@
-// === Module 8449: PrivateChannelIntegrationSystemMessage ===
+// === Module 8514: PrivateChannelIntegrationSystemMessage ===
 
-// Module 8449 (PrivateChannelIntegrationSystemMessage)
+// Module 8514 (PrivateChannelIntegrationSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8365 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8367 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8369 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8398 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8463 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;

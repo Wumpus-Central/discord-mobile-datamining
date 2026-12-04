@@ -1,7 +1,7 @@
-// === Module 10726: MentionPillOffset ===
+// === Module 6820: MentionPillOffset ===
 
-// Module 10726 (MentionPillOffset)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+// Module 6820 (MentionPillOffset)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let num = 2;

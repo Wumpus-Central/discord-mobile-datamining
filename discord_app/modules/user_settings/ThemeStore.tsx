@@ -1,16 +1,16 @@
-// === Module 1192: ThemeStore ===
+// === Module 1193: ThemeStore ===
 
-// Module 1192 (ThemeStore)
+// Module 1193 (ThemeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import mapValuesDefault from "mapValues" /* 582 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1231 */;
-import resolveThemeDefault from "resolveTheme" /* 1238 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4984 */;
-import updateBackgroundColorDefault from "updateBackgroundColor" /* 15782 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
+import resolveThemeDefault from "resolveTheme" /* 1239 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
+import updateBackgroundColorDefault from "updateBackgroundColor" /* 15850 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 require = fn;
 function handleThemeChange() {
@@ -30,7 +30,7 @@ function handleThemeChange() {
   }
   return flag;
 }
-const ThemeConstants = fn(1195);
+const ThemeConstants = fn(1196);
 ({ SystemTheme: closure_6, THEME_PREFERENCES_MOBILE, THEME_PREFERENCES_WEB_REFRESH } = ThemeConstants);
 const UserSettingsDelay = fn(1081).UserSettingsDelay;
 const ThemeTypes = fn(1071).ThemeTypes;

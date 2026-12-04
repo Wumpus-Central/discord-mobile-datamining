@@ -1,17 +1,17 @@
-// === Module 11976: UserActivitySpotify ===
+// === Module 12043: UserActivitySpotify ===
 
-// Module 11976 (UserActivitySpotify)
-import native from "native" /* 1187 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ClientInfoUtilsAll from "ClientInfoUtils" /* 1379 */;
-import LinkingDefault from "Linking" /* 5858 */;
-import _modDef8595 from "module_8595" /* 8595 */;
+// Module 12043 (UserActivitySpotify)
+import native from "native" /* 1188 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import ClientInfoUtilsAll from "ClientInfoUtils" /* 1380 */;
+import LinkingDefault from "Linking" /* 5922 */;
+import _modDef8660 from "module_8660" /* 8660 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Linking: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const SpotifyConstants = fn(7682);
+const SpotifyConstants = fn(7747);
 ({ SPOTIFY_APP_PROTOCOL: closure_6, SpotifyEndpoints: metroImportDefault, SpotifyResourceTypes: closure_8 } = SpotifyConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -242,9 +242,9 @@ export function openAlbum(activity, id) {
 export function SpotifyPlayButton(activity) {
   activity = activity.activity;
   let obj = { style: activity.style, children: null };
-  let obj2 = { icon: closure_9(activity(5686).Button.Icon, { source: _modDef8595 }), text: null, size: "sm", onPress: null, grow: true };
-  const intl = activity(1112).intl;
-  obj2.text = intl.formatToPlainString(activity(1112).t.LEgD7t, { platform: activity.name });
+  let obj2 = { icon: closure_9(activity(5750).Button.Icon, { source: _modDef8660 }), text: null, size: "sm", onPress: null, grow: true };
+  const intl = activity(1113).intl;
+  obj2.text = intl.formatToPlainString(activity(1113).t.LEgD7t, { platform: activity.name });
   obj2.onPress = function handlePress() {
     const sync_id = activity.sync_id;
     const canOpenURLResult = React4.canOpenURL("" + timestampProducer + ":");
@@ -255,7 +255,7 @@ export function SpotifyPlayButton(activity) {
         });
         const openURLResult = closure_2_4.openURL(closure_2_7.PLAYER_OPEN(constants.TRACK, sync_id));
       } else {
-        const HTTP = activity(1286).HTTP;
+        const HTTP = activity(1287).HTTP;
         const obj2 = { url: closure_2_7.INSTALL_ATTRIBUTION(ClientInfoUtilsAll.getConstants().Identifier), rejectWithError: true };
         value = HTTP.get(obj2);
         catchPromise = LinkingDefault.openURL(closure_2_7.APP_STORE);
@@ -265,7 +265,7 @@ export function SpotifyPlayButton(activity) {
 
     });
   };
-  obj.children = closure_9(activity(5686).Button, obj2);
+  obj.children = closure_9(activity(5750).Button, obj2);
   return closure_9(closure_5, obj);
 }
 export { SpotifyTrack };

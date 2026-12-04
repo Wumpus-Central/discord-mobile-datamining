@@ -1,14 +1,14 @@
-// === Module 18802: SoundboardHooks ===
+// === Module 18870: SoundboardHooks ===
 
-// Module 18802 (SoundboardHooks)
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
+// Module 18870 (SoundboardHooks)
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
-const SoundboardStyleConstants = fn(18795);
+const SoundboardStyleConstants = fn(18863);
 ({ SOUNDS_PER_ROW: closure_6, SOUND_ROW_PADDING: metroImportDefault } = SoundboardStyleConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardHooks.tsx");
@@ -50,12 +50,12 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
               const obj5 = { value, done: true };
               return obj5;
             } else if (c0) {
-              const FrecencyUserSettingsActionCreators = shouldFetch(4984).FrecencyUserSettingsActionCreators;
-              shouldFetch(5274).ignoreErrors(FrecencyUserSettingsActionCreators.loadIfNecessary());
-              const obj2 = shouldFetch(5274);
+              const FrecencyUserSettingsActionCreators = shouldFetch(5048).FrecencyUserSettingsActionCreators;
+              shouldFetch(5338).ignoreErrors(FrecencyUserSettingsActionCreators.loadIfNecessary());
+              const obj2 = shouldFetch(5338);
               c1 = 1;
               c0 = 1;
-              const obj6 = { value: shouldFetch(11599).maybeFetchSoundboardSounds(), done: false };
+              const obj6 = { value: shouldFetch(11666).maybeFetchSoundboardSounds(), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {

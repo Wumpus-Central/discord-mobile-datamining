@@ -1,10 +1,10 @@
-// === Module 5770: InviteStore ===
+// === Module 5834: InviteStore ===
 
-// Module 5770 (InviteStore)
+// Module 5834 (InviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5771 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5835 */;
 import size from "module_2" /* 2 */;
 
 function updateInvite(code, fn) {
@@ -24,7 +24,7 @@ function updateInvite(code, fn) {
   fn(obj3);
   map = new Map(map);
   const result1 = map.set(str, obj3);
-  guild = obj3.guild;
+  const guild = obj3.guild;
   let id;
   if (guild != null) {
     id = guild.id;

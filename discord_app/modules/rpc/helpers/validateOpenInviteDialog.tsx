@@ -1,15 +1,15 @@
-// === Module 16109: validateOpenInviteDialog ===
+// === Module 16177: validateOpenInviteDialog ===
 
-// Module 16109 (validateOpenInviteDialog)
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5356 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5357 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7688 */;
-import RPCErrorDefault from "RPCError" /* 7694 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7698 */;
-import canViewInviteModal from "canViewInviteModal" /* 9153 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 16177 (validateOpenInviteDialog)
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5420 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5421 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7753 */;
+import RPCErrorDefault from "RPCError" /* 7759 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7763 */;
+import canViewInviteModal from "canViewInviteModal" /* 9216 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 require = fn;
 const RPCErrors = fn(1071).RPCErrors;
@@ -40,7 +40,7 @@ export function validateOpenInviteDialog(socket) {
         const tmp48 = new RPCErrorDefault(obj3, "Invalid channel");
         throw tmp48;
       } else {
-        guild = GuildStore.getGuild(channel1.getGuildId());
+        const guild = GuildStore.getGuild(channel1.getGuildId());
         if (null == guild) {
           const obj4 = { errorCode: RPCErrors.INVALID_CHANNEL };
           const _HermesInternal3 = HermesInternal;

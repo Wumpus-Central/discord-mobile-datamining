@@ -1,13 +1,13 @@
-// === Module 13618: useAppChannelRunningApp ===
+// === Module 13684: useAppChannelRunningApp ===
 
-// Module 13618 (useAppChannelRunningApp)
-import FramesStore from "FramesStore" /* 5349 */;
+// Module 13684 (useAppChannelRunningApp)
+import FramesStore from "FramesStore" /* 5413 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const ChannelTypes = fn(1071).ChannelTypes;
-const FramesConstants = fn(5350);
+const FramesConstants = fn(5414);
 ({ asLaunched: hasOwnProperty, getFrameSurfaceForChannel: closure_6 } = FramesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_channels/useAppChannelRunningApp.tsx");
@@ -36,7 +36,7 @@ export default function useAppChannelRunningApp(arg0) {
     return tmp4;
   }, items1);
   let obj = require("initialize");
-  let tmp4 = stateFromStores(13619)(stateFromStores);
+  let tmp4 = stateFromStores(13685)(stateFromStores);
   const items2 = [FramesStore];
   const items3 = [stateFromStores];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items2, () => {
@@ -61,8 +61,8 @@ export default function useAppChannelRunningApp(arg0) {
   let stringResult = null;
   ({ audible, userMuted } = stateFromStoresObject);
   if (tmp4) {
-    const intl = tmp(1112).intl;
-    stringResult = intl.string(tmp(1112).t["1yCkJY"]);
+    const intl = tmp(1113).intl;
+    stringResult = intl.string(tmp(1113).t["1yCkJY"]);
   }
   obj3.runningLabel = stringResult;
   obj3.audible = audible;

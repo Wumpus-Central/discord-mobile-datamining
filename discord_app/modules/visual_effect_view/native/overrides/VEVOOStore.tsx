@@ -1,7 +1,7 @@
-// === Module 5659: VEVOOStore ===
+// === Module 5723: VEVOOStore ===
 
-// Module 5659 (VEVOOStore)
-import ReactBatchUpdates from "ReactBatchUpdates" /* 1264 */;
+// Module 5723 (VEVOOStore)
+import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

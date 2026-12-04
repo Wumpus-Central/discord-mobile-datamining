@@ -1,16 +1,16 @@
-// === Module 8461: MarkupParsers ===
+// === Module 8526: MarkupParsers ===
 
-// Module 8461 (MarkupParsers)
+// Module 8526 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6754 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8462 */;
-import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8466 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8480 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8483 */;
-import priv from "priv" /* 1457 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6818 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8527 */;
+import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8531 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8545 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8548 */;
+import priv from "priv" /* 1458 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;

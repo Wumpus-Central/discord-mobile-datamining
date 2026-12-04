@@ -1,21 +1,21 @@
-// === Module 14264: RTCDebugOverlay ===
+// === Module 14329: RTCDebugOverlay ===
 
-// Module 14264 (RTCDebugOverlay)
+// Module 14329 (RTCDebugOverlay)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5386 */;
-import components_Button_Button from "components/Button/Button" /* 5686 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7527 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14265 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5450 */;
+import components_Button_Button from "components/Button/Button" /* 5750 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14330 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5364 */;
-import RTCDebugStore from "RTCDebugStore" /* 5385 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5728 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCDebugStore from "RTCDebugStore" /* 5449 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function Text(arg0) {
@@ -96,9 +96,9 @@ function RTCDebugGeneral() {
   }
   const obj5 = { title: "general", children: null };
   const obj6 = { obj: null };
-  const tmp4 = channelId(5768)(stateFromStores1);
+  const tmp4 = channelId(5832)(stateFromStores1);
   obj4.name = name;
-  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(5768)(stateFromStores1) } };
+  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(5832)(stateFromStores1) } };
   obj5.children = closure_14(ObjectKV, obj6);
   return closure_14(Section, obj5);
 }
@@ -139,17 +139,17 @@ function RTCDebugContext(context) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet } = get_ActivityIndicator);
-const MediaEngineContextTypes = fn(5366).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5430).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 function asString(arg0) {
 
 }
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { container: null, scroller: null, indent: null, row: null, text: null, buttonClose: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
-const ColorUtils = fn(5151);
+const ColorUtils = fn(5215);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.7);
 obj.container = obj3;
 obj.scroller = { flex: 1, margin: 8 };

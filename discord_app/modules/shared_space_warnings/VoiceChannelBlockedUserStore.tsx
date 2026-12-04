@@ -1,11 +1,11 @@
-// === Module 15391: VoiceChannelBlockedUserStore ===
+// === Module 15461: VoiceChannelBlockedUserStore ===
 
-// Module 15391 (VoiceChannelBlockedUserStore)
+// Module 15461 (VoiceChannelBlockedUserStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 15392 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 15462 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 function init() {
   closure_4 = {};

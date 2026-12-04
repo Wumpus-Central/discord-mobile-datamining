@@ -1,6 +1,6 @@
-// === Module 7864: CrunchyrollLinkConstants ===
+// === Module 7929: CrunchyrollLinkConstants ===
 
-// Module 7864 (CrunchyrollLinkConstants)
+// Module 7929 (CrunchyrollLinkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/crunchyroll/CrunchyrollLinkConstants.tsx");

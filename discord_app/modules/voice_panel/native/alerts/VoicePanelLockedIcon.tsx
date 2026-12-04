@@ -1,15 +1,15 @@
-// === Module 20137: VoicePanelLockedIcon ===
+// === Module 20206: VoicePanelLockedIcon ===
 
-// Module 20137 (VoicePanelLockedIcon)
+// Module 20206 (VoicePanelLockedIcon)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import NativeViewDefault from "NativeView" /* 6614 */;
-import _modDef20138 from "module_20138" /* 20138 */;
+import native from "native" /* 1188 */;
+import NativeViewDefault from "NativeView" /* 6678 */;
+import _modDef20207 from "module_20207" /* 20207 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { container: null, icon: null };
 let size = { alignItems: "center", justifyContent: "center", alignSelf: "center", width: 64, height: 64, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.round };
 obj2.container = size;
@@ -21,6 +21,6 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/alerts/Voi
 export default function VoicePanelLockedIcon() {
   const tmp = closure_4();
   const obj = { style: tmp.container, children: null };
-  obj.children = jsx(native.Icon, { style: tmp.icon, source: _modDef20138, size: native.IconSizes.LARGE });
+  obj.children = jsx(native.Icon, { style: tmp.icon, source: _modDef20207, size: native.IconSizes.LARGE });
   return <tmp2 style={tmp.container}>{null}</tmp2>;
 };

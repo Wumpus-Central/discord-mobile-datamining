@@ -1,16 +1,16 @@
-// === Module 19030: useConjureStartPublish ===
+// === Module 19098: useConjureStartPublish ===
 
-// Module 19030 (useConjureStartPublish)
-import conjureAppInServer from "conjureAppInServer" /* 7749 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10613 */;
-import conjurePublishReview from "conjurePublishReview" /* 19031 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19032 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 19034 */;
+// Module 19098 (useConjureStartPublish)
+import conjureAppInServer from "conjureAppInServer" /* 7814 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10680 */;
+import conjurePublishReview from "conjurePublishReview" /* 19099 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 19100 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 19102 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5338 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7728 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
 
 const require = globalThis.__r;
 
@@ -39,7 +39,7 @@ function startConjurePublish(projectId, entryPoint, context) {
         flag = false;
         if (!ConjurePublishStatusStore.isProjectPublishing(projectId)) {
           const publishStatus = ConjurePublishStatusStore.getPublishStatus(projectId);
-          guild = null;
+          let guild = null;
           if (null != project.guild_id) {
             guild = GuildStore.getGuild(project.guild_id);
           }

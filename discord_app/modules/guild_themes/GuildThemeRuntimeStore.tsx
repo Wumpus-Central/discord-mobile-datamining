@@ -1,14 +1,14 @@
-// === Module 9694: GuildThemeRuntimeStore ===
+// === Module 9757: GuildThemeRuntimeStore ===
 
-// Module 9694 (GuildThemeRuntimeStore)
+// Module 9757 (GuildThemeRuntimeStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import guildThemeSerialization from "guildThemeSerialization" /* 5024 */;
-import Powerups from "Powerups" /* 8338 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
+import guildThemeSerialization from "guildThemeSerialization" /* 5088 */;
+import Powerups from "Powerups" /* 8403 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 
 require = fn;
 function snapshotSelectedGuildId(guildId) {
@@ -20,7 +20,7 @@ function snapshotSelectedGuildId(guildId) {
     }
     let flag = flag3;
   } else {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let guildTheme;
     if (guild != null) {
       guildTheme = guild.guildTheme;
@@ -60,7 +60,7 @@ function handleSavedGuildTheme(guildId) {
   let tmp = guildId === SelectedGuildStore.getGuildId();
   if (tmp) {
     const cloneGuildThemeResult = guildThemeSerialization.cloneGuildTheme(guildId.guildTheme);
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let hasItem;
     if (guild != null) {
       const features = guild.features;

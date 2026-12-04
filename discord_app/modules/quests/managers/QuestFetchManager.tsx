@@ -1,15 +1,15 @@
-// === Module 20919: QuestFetchManager ===
+// === Module 20991: QuestFetchManager ===
 
-// Module 20919 (QuestFetchManager)
+// Module 20991 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import QuestsEligibility from "QuestsEligibility" /* 9615 */;
-import QuestActionCreators from "QuestActionCreators" /* 9626 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9756 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import QuestsEligibility from "QuestsEligibility" /* 9678 */;
+import QuestActionCreators from "QuestActionCreators" /* 9689 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9819 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import QuestStore from "QuestStore" /* 9590 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import QuestStore from "QuestStore" /* 9653 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
 const DAY = DurationsDefault.Millis.DAY;

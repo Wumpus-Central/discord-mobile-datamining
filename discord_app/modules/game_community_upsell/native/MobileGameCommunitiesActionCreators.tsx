@@ -1,13 +1,13 @@
-// === Module 18242: MobileGameCommunitiesActionCreators ===
+// === Module 18305: MobileGameCommunitiesActionCreators ===
 
-// Module 18242 (MobileGameCommunitiesActionCreators)
+// Module 18305 (MobileGameCommunitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef1491 from "module_1491" /* 1491 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef1492 from "module_1492" /* 1492 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15373 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17485 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15443 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 17548 */;
 
 require = fn;
 let closure_7 = async function _fetchDetectedGameCommunities() {
@@ -53,7 +53,7 @@ let closure_7 = async function _fetchDetectedGameCommunities() {
           const obj4 = { game_ids: tmp19, limit: 20, ignored_guild_ids: null };
           const _Array = Array;
           obj4.ignored_guild_ids = Array.from(dismissedGuildIds.getDismissedGuildIds());
-          request.query = _modDef1491.stringify(obj4);
+          request.query = _modDef1492.stringify(obj4);
           c2 = 1;
           c3 = 1;
           const obj5 = { value: HTTP.get(request), done: false };

@@ -1,10 +1,10 @@
-// === Module 19799: useSortedSpamMessageRequests ===
+// === Module 19868: useSortedSpamMessageRequests ===
 
-// Module 19799 (useSortedSpamMessageRequests)
+// Module 19868 (useSortedSpamMessageRequests)
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import UserStore from "UserStore" /* 1388 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5346 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import UserStore from "UserStore" /* 1389 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
 
 const require = fn;
 const size = fn(2);

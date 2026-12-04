@@ -1,11 +1,11 @@
-// === Module 20654: openGuildSettingsRemoveAppAlert ===
+// === Module 20726: openGuildSettingsRemoveAppAlert ===
 
-// Module 20654 (openGuildSettingsRemoveAppAlert)
-import useAlertStore from "useAlertStore" /* 5594 */;
+// Module 20726 (openGuildSettingsRemoveAppAlert)
+import useAlertStore from "useAlertStore" /* 5658 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 
 require = fn;
 function RemoveAppAlert(guildId) {
@@ -127,8 +127,8 @@ function RemoveAppAlert(guildId) {
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
-          const intl = guildId(1112).intl;
-          closure_128_0 = intl.string(guildId(1112).t.A4Mnst);
+          const intl = guildId(1113).intl;
+          closure_128_0 = intl.string(guildId(1113).t.A4Mnst);
           closure_129_5(closure_128_0);
           const _Error = Error;
           const error = new Error(closure_128_0);

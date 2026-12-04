@@ -1,13 +1,13 @@
-// === Module 19734: useGetOrFetchChannelOverwriteUsers ===
+// === Module 19803: useGetOrFetchChannelOverwriteUsers ===
 
-// Module 19734 (useGetOrFetchChannelOverwriteUsers)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import _modDef19735 from "module_19735" /* 19735 */;
+// Module 19803 (useGetOrFetchChannelOverwriteUsers)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import _modDef19804 from "module_19804" /* 19804 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
@@ -31,7 +31,7 @@ export default function useGetOrFetchChannelOverwriteUsers(arg0, arg1) {
       const found = values.filter((type) => type.type === closure_1_0(stateFromStoresArray[4]).PermissionOverwriteType.MEMBER);
       items = found.map((id) => id.id);
     }
-    return _modDef19735(items, (arg0) => stateFromStoresArray.includes(arg0));
+    return _modDef19804(items, (arg0) => stateFromStoresArray.includes(arg0));
   }, items2), 2);
   first = tmp2[0];
   noop = tmp4;

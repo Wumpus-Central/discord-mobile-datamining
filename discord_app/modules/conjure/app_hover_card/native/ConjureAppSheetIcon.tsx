@@ -1,15 +1,15 @@
-// === Module 13631: ConjureAppSheetIcon ===
+// === Module 13697: ConjureAppSheetIcon ===
 
-// Module 13631 (ConjureAppSheetIcon)
+// Module 13697 (ConjureAppSheetIcon)
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11553 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11620 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_4 = createStyles.createStyles((width, borderRadius) => {
   const obj = { icon: null };
   const size = { width, height: width, borderRadius, overflow: "hidden" };

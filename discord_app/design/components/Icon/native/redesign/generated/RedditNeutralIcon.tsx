@@ -1,9 +1,9 @@
-// === Module 9492: RedditNeutralIcon ===
+// === Module 9555: RedditNeutralIcon ===
 
-// Module 9492 (RedditNeutralIcon)
+// Module 9555 (RedditNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod9493 from "module_9493" /* 9493 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod9556 from "module_9556" /* 9556 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RedditNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9493, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9556, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

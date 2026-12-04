@@ -1,6 +1,6 @@
-// === Module 9919: SystemMessageViewNativeComponent ===
+// === Module 9982: SystemMessageViewNativeComponent ===
 
-// Module 9919 (SystemMessageViewNativeComponent)
+// Module 9982 (SystemMessageViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

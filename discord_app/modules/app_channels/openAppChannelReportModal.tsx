@@ -1,9 +1,9 @@
-// === Module 14437: openAppChannelReportModal ===
+// === Module 14505: openAppChannelReportModal ===
 
-// Module 14437 (openAppChannelReportModal)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7570 */;
+// Module 14505 (openAppChannelReportModal)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 
 const require = fn;
 let closure_5 = async function _getApplication(arg0) {

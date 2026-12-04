@@ -1,16 +1,16 @@
-// === Module 8916: formatResults ===
+// === Module 8979: formatResults ===
 
-// Module 8916 (formatResults)
+// Module 8979 (formatResults)
 import apply2 from "apply" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import sortByMatchScore from "sortByMatchScore" /* 8918 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8930 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import sortByMatchScore from "sortByMatchScore" /* 8981 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8993 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8917 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import UserStore from "UserStore" /* 1388 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 8980 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function getChannelIdFromDestinationId(type) {
@@ -166,7 +166,7 @@ function mergeAndDedupeResultsWithHeaders(found, items1) {
   }
   return items;
 }
-const isAllowedType = fn(8932).isAllowedType;
+const isAllowedType = fn(8995).isAllowedType;
 const Constants = fn(1071);
 ({ Permissions: closure_9, ChannelTypes: closure_10 } = Constants);
 const re11 = /^deleted_user_[0-9a-f]{12}$/;
@@ -206,24 +206,24 @@ export default function formatResults(hasQuery) {
             user = user.getUser(type.id);
             let tmp6 = null;
             if (null != user) {
-              const obj = { type: queryMode(8918).AutocompleterResultTypes.USER, record: user, score: 0 };
+              const obj = { type: queryMode(8981).AutocompleterResultTypes.USER, record: user, score: 0 };
               tmp6 = obj;
             }
             let tmp3 = tmp6;
           } else {
-            tmp3 = originDestination(8930)(type.id);
+            tmp3 = originDestination(8993)(type.id);
           }
           return tmp3;
         });
       }
       const channelHistory = QuickSwitcherStore.getChannelHistory();
       if (channelHistory.length > 0) {
-        let mapped1 = channelHistory.map((item) => originDestination(8930)(item));
+        let mapped1 = channelHistory.map((item) => originDestination(8993)(item));
       } else {
         mapped1 = [];
       }
       if (frequentChannels.length > 0) {
-        let mapped2 = frequentChannels.map((id) => originDestination(8930)(id.id));
+        let mapped2 = frequentChannels.map((id) => originDestination(8993)(id.id));
       } else {
         mapped2 = [];
       }
@@ -274,11 +274,11 @@ export default function formatResults(hasQuery) {
         let user = UserStore.getUser(targetDestination.id);
         targetDestination = null;
         if (null != user) {
-          let obj = { type: queryMode(8918).AutocompleterResultTypes.USER, record: user, score: 0 };
+          let obj = { type: queryMode(8981).AutocompleterResultTypes.USER, record: user, score: 0 };
           targetDestination = obj;
         }
       } else {
-        const tmp9 = originDestination(8930)(targetDestination.id);
+        const tmp9 = originDestination(8993)(targetDestination.id);
       }
     }
     mapped = [];
@@ -331,23 +331,23 @@ export function formatResultsWithHeaders(hasNonEmptyQuery) {
   } else {
     items1 = [];
   }
-  const intl = queryMode(1112).intl;
-  const headerResult = queryMode(8918).createHeaderResult(intl.string(queryMode(1112).t.qm9dSj));
+  const intl = queryMode(1113).intl;
+  const headerResult = queryMode(8981).createHeaderResult(intl.string(queryMode(1113).t.qm9dSj));
   if (hasNonEmptyQuery.hasNonEmptyQuery) {
     const items2 = [headerResult];
     HermesBuiltin.arraySpread(mergeAndDedupeResultsWithHeaders(results.filter(isAllowedType), items1), 1);
     return items2;
   } else {
     const mapped = frequentChannels.map((id) => createAutocompleterResultForChannelIdDefault(id.id));
-    const found = mapped.filter(queryMode(1256).isNotNullish);
+    const found = mapped.filter(queryMode(1257).isNotNullish);
     const found1 = found.filter(isAllowedType);
     if (null != queryMode) {
       const items3 = [headerResult];
       HermesBuiltin.arraySpread(found1.filter((type) => type.type === queryMode), 1);
       let items4 = items3;
     } else {
-      const intl2 = queryMode(1112).intl;
-      items4 = [queryMode(8918).createHeaderResult(intl2.string(queryMode(1112).t["80lOZ1"])), , ];
+      const intl2 = queryMode(1113).intl;
+      items4 = [queryMode(8981).createHeaderResult(intl2.string(queryMode(1113).t["80lOZ1"])), , ];
       let tmp13 = null;
       if (null != selectedChannelId) {
         const tmp7 = createAutocompleterResultForChannelIdDefault(selectedChannelId);
@@ -355,7 +355,7 @@ export function formatResultsWithHeaders(hasNonEmptyQuery) {
         if (null != tmp7) {
           let tmp9 = null;
           if (isAllowedType(tmp7)) {
-            let canResult = tmp7.type === queryMode(8918).AutocompleterResultTypes.USER;
+            let canResult = tmp7.type === queryMode(8981).AutocompleterResultTypes.USER;
             if (!canResult) {
               canResult = PermissionStore.can(constants.VIEW_CHANNEL, tmp7.record);
             }
@@ -371,9 +371,9 @@ export function formatResultsWithHeaders(hasNonEmptyQuery) {
       items4[1] = tmp13;
       items4[2] = headerResult;
       HermesBuiltin.arraySpread(found1, 3);
-      const tmpResult = queryMode(8918);
+      const tmpResult = queryMode(8981);
     }
     return mergeAndDedupeResultsWithHeaders(items4, items1);
   }
-  const obj = queryMode(8918);
+  const obj = queryMode(8981);
 }

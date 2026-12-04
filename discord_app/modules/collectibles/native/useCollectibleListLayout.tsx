@@ -1,6 +1,6 @@
-// === Module 14600: useCollectibleListLayout ===
+// === Module 14667: useCollectibleListLayout ===
 
-// Module 14600 (useCollectibleListLayout)
+// Module 14667 (useCollectibleListLayout)
 import _slicedToArray from "module_32" /* 32 */;
 
 const noop = fn(19);

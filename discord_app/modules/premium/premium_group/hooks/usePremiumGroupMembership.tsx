@@ -1,9 +1,9 @@
-// === Module 13877: usePremiumGroupMembership ===
+// === Module 13942: usePremiumGroupMembership ===
 
-// Module 13877 (usePremiumGroupMembership)
+// Module 13942 (usePremiumGroupMembership)
 import _mod19 from "module_19" /* 19 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumGroupStore from "PremiumGroupStore" /* 13878 */;
+import PremiumGroupStore from "PremiumGroupStore" /* 13943 */;
 import size from "module_2" /* 2 */;
 
 const useEffect = _mod19.useEffect;

@@ -1,14 +1,14 @@
-// === Module 9729: BrandSafetyContext ===
+// === Module 9792: BrandSafetyContext ===
 
-// Module 9729 (BrandSafetyContext)
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9628 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9627 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 9792 (BrandSafetyContext)
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9691 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9690 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ export function getBrandSafetyContext(surfaceId) {
       if (undefined !== tmp4) {
         if (undefined !== tmp5) {
           const guildId = SelectedGuildStore.getGuildId();
-          guild = null;
+          let guild = null;
           if (null != guildId) {
             guild = GuildStore.getGuild(guildId);
           }

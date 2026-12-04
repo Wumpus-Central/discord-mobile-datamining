@@ -1,6 +1,6 @@
-// === Module 2137: inject ===
+// === Module 2138: inject ===
 
-// Module 2137 (inject)
+// Module 2138 (inject)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/native/inject.tsx");

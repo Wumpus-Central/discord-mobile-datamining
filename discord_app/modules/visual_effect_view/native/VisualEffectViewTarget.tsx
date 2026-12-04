@@ -1,9 +1,9 @@
-// === Module 19686: VisualEffectViewTarget ===
+// === Module 19755: VisualEffectViewTarget ===
 
-// Module 19686 (VisualEffectViewTarget)
+// Module 19755 (VisualEffectViewTarget)
 import _mod17 from "module_17" /* 17 */;
-import VisualEffectViewTargetAndroidNativeComponentDefault from "VisualEffectViewTargetAndroidNativeComponent" /* 19687 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import VisualEffectViewTargetAndroidNativeComponentDefault from "VisualEffectViewTargetAndroidNativeComponent" /* 19756 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let View = _mod17.View;

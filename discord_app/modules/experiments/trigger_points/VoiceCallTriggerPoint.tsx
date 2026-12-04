@@ -1,13 +1,13 @@
-// === Module 20252: VoiceCallTriggerPoint ===
+// === Module 20321: VoiceCallTriggerPoint ===
 
-// Module 20252 (VoiceCallTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5571 */;
-import Helpers from "Helpers" /* 10103 */;
-import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14614 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19356 */;
-import VoiceChannelHoistingExperiment from "VoiceChannelHoistingExperiment" /* 20253 */;
-import PastVcActivityMessagesExperimentDefault from "PastVcActivityMessagesExperiment" /* 20254 */;
-import VoiceCallTriggerPointExperimentDefault from "VoiceCallTriggerPointExperiment" /* 20255 */;
+// Module 20321 (VoiceCallTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5635 */;
+import Helpers from "Helpers" /* 10169 */;
+import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14681 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19424 */;
+import VoiceChannelHoistingExperiment from "VoiceChannelHoistingExperiment" /* 20322 */;
+import PastVcActivityMessagesExperimentDefault from "PastVcActivityMessagesExperiment" /* 20323 */;
+import VoiceCallTriggerPointExperimentDefault from "VoiceCallTriggerPointExperiment" /* 20324 */;
 import size from "module_2" /* 2 */;
 
 const items = [VoiceChannelHoistingExperiment.VoiceChannelHoistingExperiment, HangoutWindowExperiment.HangoutWindowExperiment, PastVcActivityMessagesExperimentDefault, VoiceCallTriggerPointExperimentDefault, VoiceChannelBadgeExperiment.VoiceChannelBadgeExperiment];

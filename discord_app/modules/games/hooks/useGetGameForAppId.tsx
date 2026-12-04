@@ -1,12 +1,12 @@
-// === Module 9265: useGetGameForAppId ===
+// === Module 9328: useGetGameForAppId ===
 
-// Module 9265 (useGetGameForAppId)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7575 */;
-import useGame from "useGame" /* 9266 */;
+// Module 9328 (useGetGameForAppId)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7640 */;
+import useGame from "useGame" /* 9329 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import GameStore from "GameStore" /* 2144 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import GameStore from "GameStore" /* 2145 */;
 
 const require = globalThis.__r;
 
@@ -100,7 +100,7 @@ export function useGetGameResultsForAppIds(arg0) {
   }), items8);
 }
 export function useGetGamesForAppIds(stateFromStoresArray) {
-  const tmp = memo(7575)(stateFromStoresArray);
+  const tmp = memo(7640)(stateFromStoresArray);
   _require = tmp;
   items = [tmp];
   memo = noop.useMemo(() => {

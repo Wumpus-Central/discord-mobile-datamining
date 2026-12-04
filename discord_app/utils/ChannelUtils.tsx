@@ -1,22 +1,22 @@
-// === Module 5759: ChannelUtils ===
+// === Module 5823: ChannelUtils ===
 
-// Module 5759 (ChannelUtils)
+// Module 5823 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import util from "util" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import Server from "Server" /* 2121 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import UserUtilsDefault from "UserUtils" /* 5210 */;
-import ChannelListUtils from "ChannelListUtils" /* 5760 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5761 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5796 */;
-import ChannelRecord from "ChannelRecord" /* 5007 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
+import util from "util" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import Server from "Server" /* 2122 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import UserUtilsDefault from "UserUtils" /* 5274 */;
+import ChannelListUtils from "ChannelListUtils" /* 5824 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5825 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5860 */;
+import ChannelRecord from "ChannelRecord" /* 5071 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -26,21 +26,21 @@ function allowChannelAccess(id, channelType, ROLE) {
   const NONE = PermissionUtilsAll.NONE;
   let tmp3 = React4(channelType);
   if (!tmp3) {
-    tmp3 = channelType === closure_1_22;
+    tmp3 = channelType === experimental_accessibilityOrder;
   }
   let addResult = NONE;
   if (tmp3) {
     addResult = BigFlagUtilsAll.add(NONE, constants.VIEW_CHANNEL);
     const tmpResult = BigFlagUtilsAll;
   }
-  let tmp7 = channelType === guild;
+  let tmp7 = channelType === nativeID2;
   if (!tmp7) {
-    tmp7 = channelType === closure_1_22;
+    tmp7 = channelType === experimental_accessibilityOrder;
   }
   if (!tmp7) {
     let tmp10 = channelType === set;
     if (!tmp10) {
-      tmp10 = channelType === closure_1_22;
+      tmp10 = channelType === experimental_accessibilityOrder;
     }
     tmp7 = tmp10;
   }
@@ -124,7 +124,7 @@ export function permissionOverwritesForAnnouncement(id) {
 }
 export function isChannelFull(channel, VoiceStateStore, GuildStore) {
   const guildId = channel.getGuildId();
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let num;
   if (guild != null) {
     num = guild.maxVideoChannelUsers;

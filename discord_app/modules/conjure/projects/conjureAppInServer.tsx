@@ -1,16 +1,16 @@
-// === Module 7749: conjureAppInServer ===
+// === Module 7814: conjureAppInServer ===
 
-// Module 7749 (conjureAppInServer)
+// Module 7814 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7638 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7761 */;
+import ConjureUtils from "ConjureUtils" /* 7703 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7826 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import UserProfileStore from "UserProfileStore" /* 7750 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import UserProfileStore from "UserProfileStore" /* 7815 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -87,7 +87,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
                 c3 = 1;
                 c4 = 2;
                 c5 = 1;
-                const obj5 = { value: closure_0(closure_2_2[8]).fetchProfile(tmp25, { withMutualGuilds: true }), done: false };
+                const obj5 = { value: closure_0(closure_2_2[8]).fetchProfile(tmp16, { withMutualGuilds: true }), done: false };
                 return obj5;
               }
             }
@@ -114,10 +114,10 @@ let closure_14 = async function _fetchConjureAppInGuild() {
             const obj = { value: someResult, done: true };
             return obj;
           }
-        } catch (tmp18) {
+        } catch (tmp19) {
           if (tmp4 === c3) {
             c5 = tmp2;
-            throw tmp18;
+            throw tmp19;
           } else {
             c4 = tmp;
           }
@@ -213,7 +213,7 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
@@ -350,7 +350,7 @@ export function readConjureAppServerPresence(install_scope) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5339);
+              obj2 = application_id(5403);
             }
             str2 = tmp7;
           }

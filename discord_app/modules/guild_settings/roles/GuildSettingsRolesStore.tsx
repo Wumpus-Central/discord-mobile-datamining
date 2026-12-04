@@ -1,23 +1,23 @@
-// === Module 20666: GuildSettingsRolesStore ===
+// === Module 20738: GuildSettingsRolesStore ===
 
-// Module 20666 (GuildSettingsRolesStore)
+// Module 20738 (GuildSettingsRolesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import PlainRecord from "PlainRecord" /* 5018 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5061 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5063 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6637 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13144 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20661 */;
-import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20667 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9139 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import PlainRecord from "PlainRecord" /* 5082 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5125 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5127 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6701 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13211 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20733 */;
+import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20739 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20668 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20740 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ function handleInit() {
   if (arg0 === undefined) {
     flag = true;
   }
-  guild = GuildSettingsStore.getProps().guild;
+  const guild = GuildSettingsStore.getProps().guild;
   c23 = false;
   c24 = false;
   c6 = undefined;
@@ -106,7 +106,7 @@ function syncGuildChanges(guildId) {
   guildId = guildId.guildId;
   items = undefined;
   map = undefined;
-  guild = GuildSettingsStore.getProps().guild;
+  const guild = GuildSettingsStore.getProps().guild;
   if (null != guild) {
     if (guildId === guild.id) {
       if (OPEN !== FormStates.SUBMITTING) {

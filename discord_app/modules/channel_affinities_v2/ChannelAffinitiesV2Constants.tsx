@@ -1,6 +1,6 @@
-// === Module 18632: ChannelAffinitiesV2Constants ===
+// === Module 18698: ChannelAffinitiesV2Constants ===
 
-// Module 18632 (ChannelAffinitiesV2Constants)
+// Module 18698 (ChannelAffinitiesV2Constants)
 import DurationsDefault from "Durations" /* 1088 */;
 
 const result = 12 * DurationsDefault.Millis.HOUR;

@@ -1,7 +1,7 @@
-// === Module 15707: WGCDirtyRegionsAllExperiment ===
+// === Module 15775: WGCDirtyRegionsAllExperiment ===
 
-// Module 15707 (WGCDirtyRegionsAllExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15775 (WGCDirtyRegionsAllExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-02-wgc-dirty-regions-all", kind: "user", defaultConfig: { enabled: false }, variations: null };

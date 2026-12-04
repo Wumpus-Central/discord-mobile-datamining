@@ -1,11 +1,11 @@
-// === Module 16514: AuthSessionsUtils ===
+// === Module 16581: AuthSessionsUtils ===
 
-// Module 16514 (AuthSessionsUtils)
-import util from "util" /* 1112 */;
-import _modDef2172 from "module_2172" /* 2172 */;
+// Module 16581 (AuthSessionsUtils)
+import util from "util" /* 1113 */;
+import _modDef2173 from "module_2173" /* 2173 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AuthSessionsStore from "AuthSessionsStore" /* 16515 */;
+import AuthSessionsStore from "AuthSessionsStore" /* 16582 */;
 
 require = fn;
 const size = fn(2);
@@ -40,8 +40,8 @@ export function formatDate(arg0) {
     const intl = util.intl;
     let stringResult = intl.string(util.t.TXCmfL);
   } else {
-    stringResult = _modDef2172(arg0).fromNow();
-    const obj = _modDef2172(arg0);
+    stringResult = _modDef2173(arg0).fromNow();
+    const obj = _modDef2173(arg0);
   }
   return stringResult;
 }

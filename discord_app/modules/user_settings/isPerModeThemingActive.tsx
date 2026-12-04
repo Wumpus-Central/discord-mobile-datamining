@@ -1,10 +1,10 @@
-// === Module 5213: isPerModeThemingActive ===
+// === Module 5277: isPerModeThemingActive ===
 
-// Module 5213 (isPerModeThemingActive)
-import ThemeStore from "ThemeStore" /* 1192 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+// Module 5277 (isPerModeThemingActive)
+import ThemeStore from "ThemeStore" /* 1193 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 
-const SystemThemeState = fn(1195).SystemThemeState;
+const SystemThemeState = fn(1196).SystemThemeState;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/isPerModeThemingActive.tsx");
 

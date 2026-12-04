@@ -1,10 +1,10 @@
-// === Module 18640: getGuildsBarGuildMenuItems ===
+// === Module 18706: getGuildsBarGuildMenuItems ===
 
-// Module 18640 (getGuildsBarGuildMenuItems)
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7523 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15079 */;
+// Module 18706 (getGuildsBarGuildMenuItems)
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15149 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -81,7 +81,7 @@ export default function getGuildsBarGuildMenuItems(arg0) {
   const intl3 = require("util").intl;
   obj3.label = intl3.string(require("util").t.PdRCRg);
   obj3.action = function action() {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     if (null != guild) {
       openGuildActionSheetDefault(guild);
     }

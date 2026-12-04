@@ -1,22 +1,22 @@
-// === Module 8933: ForwardDestinationUtils ===
+// === Module 8996: ForwardDestinationUtils ===
 
-// Module 8933 (ForwardDestinationUtils)
+// Module 8996 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import StickersUtils from "StickersUtils" /* 6462 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 8934 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 8935 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import StickersUtils from "StickersUtils" /* 6526 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 8997 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 8998 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6067 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import StickersStore from "StickersStore" /* 6131 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ ChannelRecordBase: hasOwnProperty, isGuildChannelType: closure_6, createChannelRecord: metroImportDefault } = ChannelRecord);
 const Constants = fn(1071);
 ({ MessageFlags: closure_12, Permissions: map1 } = Constants);
@@ -24,8 +24,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/forwarding/ForwardDestinationUtils.tsx");
 
 export function useSelectedDestinationChannel(selectedDestinations) {
-  const mapped = selectedDestinations.map(found(8916).getChannelIdFromDestinationId);
-  found = mapped.find(found(1256).isNotNullish);
+  const mapped = selectedDestinations.map(found(8979).getChannelIdFromDestinationId);
+  found = mapped.find(found(1257).isNotNullish);
   items = [ChannelStore];
   const items1 = [found];
   const stateFromStores = found(504).useStateFromStores(items, () => ChannelStore.getChannel(found), items1);
@@ -64,11 +64,11 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
     if (null != channel) {
       if (obj.isChannelOrGuildNSFW(channel)) {
         if (tmp2) {
-          tmp12(5814);
+          tmp12(5878);
         }
         const obj2 = { label: null, lineClamp: 2 };
-        const intl = tmp12(1112).intl;
-        obj2.label = intl.string(tmp12(1112).t.KgPx1D);
+        const intl = tmp12(1113).intl;
+        obj2.label = intl.string(tmp12(1113).t.KgPx1D);
         return obj2;
       }
       let flag2 = false;
@@ -80,10 +80,10 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           if (currentUser != null) {
             nsfwAllowed = currentUser.nsfwAllowed;
           }
-          let needsAgeVerificationResult = tmp12(5798).needsAgeVerification();
+          let needsAgeVerificationResult = tmp12(5862).needsAgeVerification();
           if (needsAgeVerificationResult) {
-            needsAgeVerificationResult = tmp12(5811).isFeatureAgeGated(tmp12(5810).AgeGatedFeature.AGE_GATED_SPACES);
-            const tmp12Result10 = tmp12(5811);
+            needsAgeVerificationResult = tmp12(5875).isFeatureAgeGated(tmp12(5874).AgeGatedFeature.AGE_GATED_SPACES);
+            const tmp12Result10 = tmp12(5875);
           }
           let tmp19 = !tmp18;
           if (false !== nsfwAllowed) {
@@ -94,22 +94,22 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
             disableAgeRestrictedDestinations = ForwardAgeRestrictedDestinationsExperimentDefault.getConfig({ location: "getDestinationIsUnavailable" }).disableAgeRestrictedDestinations;
           }
           flag2 = disableAgeRestrictedDestinations;
-          const tmp12Result9 = tmp12(5798);
+          const tmp12Result9 = tmp12(5862);
         }
-        tmp12Result8 = tmp12(5814);
+        tmp12Result8 = tmp12(5878);
       }
       if (flag2) {
         const obj3 = { label: null, lineClamp: 2 };
-        const intl7 = tmp12(1112).intl;
-        obj3.label = intl7.string(tmp12(1112).t.QHrFo6);
+        const intl7 = tmp12(1113).intl;
+        obj3.label = intl7.string(tmp12(1113).t.QHrFo6);
         return obj3;
       } else if (tmp2) {
         if (closure_6(type.type)) {
           if (components.attachments.length > 0) {
             if (!PermissionStore.can(constants2.ATTACH_FILES, type)) {
               const obj4 = { label: null };
-              const intl2 = tmp12(1112).intl;
-              obj4.label = intl2.string(tmp12(1112).t.P7yvbm);
+              const intl2 = tmp12(1113).intl;
+              obj4.label = intl2.string(tmp12(1113).t.P7yvbm);
               return obj4;
             }
           } else {
@@ -119,29 +119,29 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
             if (!tmp12Result11.canEmbedLinks(type, PermissionStore)) {
               if (!tmp12Result12.shouldStripEmbeds(components)) {
                 const obj5 = { label: null };
-                const intl3 = tmp12(1112).intl;
-                obj5.label = intl3.string(tmp12(1112).t.Wr4RIX);
+                const intl3 = tmp12(1113).intl;
+                obj5.label = intl3.string(tmp12(1113).t.Wr4RIX);
                 return obj5;
               }
-              tmp12Result12 = tmp12(6460);
+              tmp12Result12 = tmp12(6524);
             }
-            tmp12Result11 = tmp12(6460);
+            tmp12Result11 = tmp12(6524);
           } else {
             const messageSnapshots2 = components.messageSnapshots;
           }
           if (tmp6) {
             if (!tmp12Result13.canEmbedLinks(type, PermissionStore)) {
               const obj6 = { label: null };
-              const intl4 = tmp12(1112).intl;
-              obj6.label = intl4.string(tmp12(1112).t.Wr4RIX);
+              const intl4 = tmp12(1113).intl;
+              obj6.label = intl4.string(tmp12(1113).t.Wr4RIX);
               return obj6;
             }
-            tmp12Result13 = tmp12(6460);
+            tmp12Result13 = tmp12(6524);
           }
           items = [];
           const messageSnapshots3 = components.messageSnapshots;
-          const tmp12Result14 = tmp12(6462);
-          HermesBuiltin.arraySpread(messageSnapshots3.flatMap((message) => type(dependencyMap[12]).getMessageStickers(message.message)), HermesBuiltin.arraySpread(tmp12(6462).getMessageStickers(components), 0));
+          const tmp12Result14 = tmp12(6526);
+          HermesBuiltin.arraySpread(messageSnapshots3.flatMap((message) => type(dependencyMap[12]).getMessageStickers(message.message)), HermesBuiltin.arraySpread(tmp12(6526).getMessageStickers(components), 0));
           if (items.length > 0) {
             if (!PermissionStore.can(constants2.USE_EXTERNAL_STICKERS, type)) {
               if (items.some((id) => {
@@ -157,8 +157,8 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
                 return isGuildStickerResult;
               })) {
                 const obj8 = { label: null };
-                const intl5 = tmp12(1112).intl;
-                obj8.label = intl5.string(tmp12(1112).t["0Yyrua"]);
+                const intl5 = tmp12(1113).intl;
+                obj8.label = intl5.string(tmp12(1113).t["0Yyrua"]);
                 return obj8;
               }
             }
@@ -166,14 +166,14 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           if (components.hasFlag(constants.IS_VOICE_MESSAGE)) {
             if (!PermissionStore.can(constants2.SEND_VOICE_MESSAGES, type)) {
               const obj9 = { label: null };
-              const intl6 = tmp12(1112).intl;
-              obj9.label = intl6.string(tmp12(1112).t.quj4DY);
+              const intl6 = tmp12(1113).intl;
+              obj9.label = intl6.string(tmp12(1113).t.quj4DY);
               return obj9;
             }
           } else {
             const messageSnapshots4 = components.messageSnapshots;
           }
-          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6462).getMessageStickers(components), 0);
+          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6526).getMessageStickers(components), 0);
         }
       }
       obj = require("AgeGateUtils");
@@ -203,8 +203,8 @@ export function useSelectedDestinationNames(arg0) {
         if (null != user) {
           nickname = nickname.getNickname(user.id);
           if (nickname == null) {
-            nickname = closure_1_1(5210).getName(user);
-            const obj2 = closure_1_1(5210);
+            nickname = closure_1_1(5274).getName(user);
+            const obj2 = closure_1_1(5274);
           }
           tmp13 = nickname;
         }
@@ -213,7 +213,7 @@ export function useSelectedDestinationNames(arg0) {
         channel = channel.getChannel(id);
         let channelName = null;
         if (null != channel) {
-          const obj = closure_1_0(5768);
+          const obj = closure_1_0(5832);
           channelName = obj.computeChannelName(channel, user, nickname, true);
         }
         return channelName;

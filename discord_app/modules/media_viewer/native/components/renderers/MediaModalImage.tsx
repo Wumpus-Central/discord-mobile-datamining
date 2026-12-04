@@ -1,11 +1,11 @@
-// === Module 14513: MediaModalImage ===
+// === Module 14581: MediaModalImage ===
 
-// Module 14513 (MediaModalImage)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import useMediaLoadingDefault from "useMediaLoading" /* 14510 */;
-import MediaModalLoadingOverlayDefault from "MediaModalLoadingOverlay" /* 14511 */;
-import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 14512 */;
+// Module 14581 (MediaModalImage)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import useMediaLoadingDefault from "useMediaLoading" /* 14578 */;
+import MediaModalLoadingOverlayDefault from "MediaModalLoadingOverlay" /* 14579 */;
+import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 14580 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

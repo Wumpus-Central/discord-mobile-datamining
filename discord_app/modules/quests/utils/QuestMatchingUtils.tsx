@@ -1,14 +1,14 @@
-// === Module 9798: QuestMatchingUtils ===
+// === Module 9861: QuestMatchingUtils ===
 
-// Module 9798 (QuestMatchingUtils)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7836 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9597 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9636 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9638 */;
-import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9799 */;
+// Module 9861 (QuestMatchingUtils)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7901 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9660 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9699 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
+import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9862 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7707 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7772 */;
 
 require = fn;
 function questMatchesActivity(arg0, id) {
@@ -81,9 +81,9 @@ function questMatchesApplicationId(arg0, quest) {
   const allApplicationIds = QuestTaskUtils.getAllApplicationIds(quest);
   return null != allApplicationIds && allApplicationIds.some((item) => item === closure_0);
 }
-const QuestConstants = fn(6014);
+const QuestConstants = fn(6078);
 ({ DISCORD_APPLICATION_ID: closure_6, PLAY_ACTIVITY_CLOUD_GAMING_QUEST_ID: metroImportDefault, PLAY_ACTIVITY_SOCIAL_ENTRY_APPLICATION_ID: closure_8 } = QuestConstants);
-let closure_9 = fn(2148).XBOX_ACTIVITY_APPLICATION_ID;
+let closure_9 = fn(2149).XBOX_ACTIVITY_APPLICATION_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/QuestMatchingUtils.tsx");
 

@@ -1,15 +1,15 @@
-// === Module 15346: ContentInventoryActivityStore ===
+// === Module 15416: ContentInventoryActivityStore ===
 
-// Module 15346 (ContentInventoryActivityStore)
+// Module 15416 (ContentInventoryActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityTypes from "ActivityTypes" /* 5538 */;
-import utils from "utils" /* 8592 */;
-import matchUtils from "matchUtils" /* 8700 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8701 */;
-import PresenceStore from "PresenceStore" /* 5537 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8875 */;
+import ActivityTypes from "ActivityTypes" /* 5602 */;
+import utils from "utils" /* 8657 */;
+import matchUtils from "matchUtils" /* 8764 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8765 */;
+import PresenceStore from "PresenceStore" /* 5601 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8938 */;
 
 require = fn;
 function entryToKey(content) {
@@ -21,7 +21,7 @@ function getMatchingActivity(author_type) {
   if (!obj.isEntryExpired(author_type)) {
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(8891).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(8956).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           if (type.type === ActivityTypes.ActivityTypes.PLAYING) {
@@ -45,7 +45,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8592);
+    tmpResult = tmp(8657);
   }
   return tmp3;
 }
@@ -111,7 +111,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8588).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8653).ContentInventoryEntryType.LISTENED_SESSION];
 let set = new Set(items);
 const map = new Map();
 const Store = initializeDefault.Store;

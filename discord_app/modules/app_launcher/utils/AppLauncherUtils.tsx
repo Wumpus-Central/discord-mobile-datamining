@@ -1,22 +1,22 @@
-// === Module 11991: AppLauncherUtils ===
+// === Module 12058: AppLauncherUtils ===
 
-// Module 11991 (AppLauncherUtils)
-import util from "util" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import Server from "Server" /* 2121 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2154 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5351 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7806 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8208 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11962 */;
-import getPlatformDefault from "getPlatform" /* 11993 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11995 */;
+// Module 12058 (AppLauncherUtils)
+import util from "util" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import Server from "Server" /* 2122 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2155 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7871 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12029 */;
+import getPlatformDefault from "getPlatform" /* 12060 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12062 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9860 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
-import AppLauncherStore from "AppLauncherStore" /* 11992 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9923 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import AppLauncherStore from "AppLauncherStore" /* 12059 */;
 
 const require = globalThis.__r;
 
@@ -67,8 +67,8 @@ function getShelfBadgeTypeIfActive(application) {
 }
 let closure_3 = ["fakeAppIconURL"];
 const ApplicationFlags = fn(1071).ApplicationFlags;
-const BuiltInSectionId = fn(6633).BuiltInSectionId;
-const MessageSendLocation = fn(5159).MessageSendLocation;
+const BuiltInSectionId = fn(6697).BuiltInSectionId;
+const MessageSendLocation = fn(5223).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherUtils.tsx");
 

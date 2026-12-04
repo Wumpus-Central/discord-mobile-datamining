@@ -1,11 +1,11 @@
-// === Module 14299: PanGestureAnimations ===
+// === Module 14364: PanGestureAnimations ===
 
-// Module 14299 (PanGestureAnimations)
-import native from "native" /* 1187 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import spring_spring from "spring/spring" /* 5683 */;
-import timing_timing from "timing/timing" /* 5698 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6926 */;
+// Module 14364 (PanGestureAnimations)
+import native from "native" /* 1188 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import spring_spring from "spring/spring" /* 5747 */;
+import timing_timing from "timing/timing" /* 5762 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
 import size from "module_2" /* 2 */;
 
 let obj = { duration: 500, easing: native.STANDARD_EASING };
@@ -141,8 +141,8 @@ export default function usePanGesture(swipeVelocityThreshold) {
     vertical = true;
   }
   const isGestureInProgress = swipeVelocityThreshold.isGestureInProgress;
-  const sharedValue = _mod1657.useSharedValue(0);
-  const sharedValue1 = _mod1657.useSharedValue(0);
+  const sharedValue = _mod1658.useSharedValue(0);
+  const sharedValue1 = _mod1658.useSharedValue(0);
   const Gesture = LegacyBaseButton.Gesture;
   items = [_undefined6, sharedValue, translate, sharedValue1, isGestureInProgress, onStart];
   c0 = undefined;

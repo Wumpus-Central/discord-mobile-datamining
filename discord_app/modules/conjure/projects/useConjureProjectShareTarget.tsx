@@ -1,8 +1,8 @@
-// === Module 14355: useConjureProjectShareTarget ===
+// === Module 14423: useConjureProjectShareTarget ===
 
-// Module 14355 (useConjureProjectShareTarget)
-import _modDef4356 from "module_4356" /* 4356 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 14423 (useConjureProjectShareTarget)
+import _modDef4370 from "module_4370" /* 4370 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = fn;
 const size = fn(2);
@@ -20,7 +20,7 @@ export function useConjureProjectShareTargetDetails(project) {
   const stateFromStores = guild_id(504).useStateFromStores(items, () => {
     let tmp2 = null;
     if (null != guild_id) {
-      guild = GuildStore.getGuild(tmp);
+      let guild = GuildStore.getGuild(tmp);
       if (guild == null) {
         guild = null;
       }
@@ -32,8 +32,8 @@ export function useConjureProjectShareTargetDetails(project) {
     return null;
   } else if ("user" === project.install_scope) {
     const obj2 = { kind: "user", label: null };
-    intl = intl(1112).intl;
-    stringResult = intl.string(_modDef4356.KxFFKT);
+    intl = intl(1113).intl;
+    stringResult = intl.string(_modDef4370.KxFFKT);
     obj2.label = stringResult;
   } else if (null != stateFromStores) {
     const obj3 = { kind: "guild", label: stateFromStores.name, guild: stateFromStores };

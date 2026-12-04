@@ -1,10 +1,10 @@
-// === Module 19995: ActivityPanelSystemUIManager ===
+// === Module 20064: ActivityPanelSystemUIManager ===
 
-// Module 19995 (ActivityPanelSystemUIManager)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import StatusBarDefault from "StatusBar" /* 9829 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 9831 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19975 */;
+// Module 20064 (ActivityPanelSystemUIManager)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import StatusBarDefault from "StatusBar" /* 9892 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 9894 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20044 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -43,7 +43,7 @@ class BaseActivityPanelSystemUIManager {
     return tmp4(tmp5, obj4);
   }
 }
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);

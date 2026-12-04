@@ -1,33 +1,33 @@
-// === Module 18057: HappeningNowActions ===
+// === Module 18120: HappeningNowActions ===
 
-// Module 18057 (HappeningNowActions)
+// Module 18120 (HappeningNowActions)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import FastImageDefault from "FastImage" /* 5866 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9095 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9138 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13011 */;
-import _modDef13576 from "module_13576" /* 13576 */;
-import HappeningNowCardDefault from "HappeningNowCard" /* 17148 */;
-import _modDef18058 from "module_18058" /* 18058 */;
-import _modDef18059 from "module_18059" /* 18059 */;
-import _modDef18060 from "module_18060" /* 18060 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5930 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9158 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13078 */;
+import _modDef13642 from "module_13642" /* 13642 */;
+import HappeningNowCardDefault from "HappeningNowCard" /* 17211 */;
+import _modDef18121 from "module_18121" /* 18121 */;
+import _modDef18122 from "module_18122" /* 18122 */;
+import _modDef18123 from "module_18123" /* 18123 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 
 require = fn;
 const View = fn(17).View;
-const HappeningNowConstants = fn(17147);
+const HappeningNowConstants = fn(17210);
 ({ HappeningNowCardTrackingType: closure_8, HAPPENING_NOW_CARD_HEIGHT } = HappeningNowConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, InstantInviteSources: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { actionCard: { flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 8, borderWidth: 1, borderRadius: nativeDefault.radii.lg, height: HAPPENING_NOW_CARD_HEIGHT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BORDER_SUBTLE }, actionCardImage: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, height: 44, width: "100%", alignItems: "center", justifyContent: "center", marginBottom: 4, borderRadius: nativeDefault.radii.sm };
 obj.actionCardImage = size;
@@ -61,10 +61,10 @@ export function HappeningNowCardCreateChannel(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CREATE_CHANNEL_CARD, order: 0, guild_id: guildId };
     CreateChannelModalActionCreatorsDefault.open(null, guildId, null, null);
   }, items);
-  obj.imageSource = _modDef18058;
+  obj.imageSource = _modDef18121;
   obj.onPress = callback;
-  const intl = guildId(1112).intl;
-  obj.text = intl.string(guildId(1112).t["fUYU+j"]);
+  const intl = guildId(1113).intl;
+  obj.text = intl.string(guildId(1113).t["fUYU+j"]);
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
 }
@@ -81,7 +81,7 @@ export function HappeningNowCardCustomizeGuild(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CUSTOMIZE_CARD, order: 0, guild_id: guildId };
     GuildSettingsActionCreatorsDefault.open(guildId);
   }, items);
-  obj.imageSource = _modDef18059;
+  obj.imageSource = _modDef18122;
   obj.onPress = callback;
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
@@ -95,7 +95,7 @@ export function HappeningNowCardInvite(guildId) {
   items = [guildId];
   let obj = { imageSource: null, onPress: null, text: null, panelVariant: null };
   const callback = noop.useCallback(() => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     const channels = GuildChannelStore.getChannels(guildId);
     const channelId = SelectedChannelStore.getChannelId(guildId);
     if (null != guild) {
@@ -105,10 +105,10 @@ export function HappeningNowCardInvite(guildId) {
       const result = obj3.handleOpenInviteActionsheet(guild, channelId, channels, constants3.SERVER_PROFILE);
     }
   }, items);
-  obj.imageSource = _modDef18060;
+  obj.imageSource = _modDef18123;
   obj.onPress = callback;
-  const intl = guildId(1112).intl;
-  obj.text = intl.string(guildId(1112).t.VINpSK);
+  const intl = guildId(1113).intl;
+  obj.text = intl.string(guildId(1113).t.VINpSK);
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
 }
@@ -121,7 +121,7 @@ export function HappeningNowStudentHubAddServer(guildId) {
   items = [guildId];
   let obj = { imageSource: null, onPress: null, text: null, panelVariant: null };
   const callback = noop.useCallback(() => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     const defaultChannel = GuildChannelStore.getDefaultChannel(guildId);
     if (tmp4) {
       const obj2 = { type: constants.GUILD_ACTION_STUDENT_HUB_ADD_SERVER, order: 0, guild_id: guildId };
@@ -133,10 +133,10 @@ export function HappeningNowStudentHubAddServer(guildId) {
     }
     tmp4 = null != guild && null != defaultChannel;
   }, items);
-  obj.imageSource = _modDef13576;
+  obj.imageSource = _modDef13642;
   obj.onPress = callback;
-  const intl = guildId(1112).intl;
-  obj.text = intl.string(guildId(1112).t.emRpdS);
+  const intl = guildId(1113).intl;
+  obj.text = intl.string(guildId(1113).t.emRpdS);
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
 }

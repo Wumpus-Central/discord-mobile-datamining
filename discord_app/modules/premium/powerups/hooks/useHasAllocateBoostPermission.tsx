@@ -1,8 +1,8 @@
-// === Module 13257: useHasAllocateBoostPermission ===
+// === Module 13321: useHasAllocateBoostPermission ===
 
-// Module 13257 (useHasAllocateBoostPermission)
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+// Module 13321 (useHasAllocateBoostPermission)
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = globalThis.__r;
 
@@ -15,7 +15,7 @@ export default function useHasAllocateBoostPermission(arg0) {
   _require = arg0;
   items = [PermissionStore, GuildStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let canResult = null;
     if (null != guild) {
       canResult = null;

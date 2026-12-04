@@ -1,18 +1,18 @@
-// === Module 18762: useVoicePanelDockContextMenuItems ===
+// === Module 18828: useVoicePanelDockContextMenuItems ===
 
-// Module 18762 (useVoicePanelDockContextMenuItems)
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import util from "util" /* 1112 */;
-import _modDef3512 from "module_3512" /* 3512 */;
-import UserPlusIcon from "UserPlusIcon" /* 5869 */;
-import ChatIcon from "ChatIcon" /* 6699 */;
-import SettingsIcon from "SettingsIcon" /* 10521 */;
-import VideoIcon2 from "VideoIcon" /* 10713 */;
-import VideoSlashIcon from "VideoSlashIcon" /* 15531 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18768 */;
-import MobilePhoneXIcon from "MobilePhoneXIcon" /* 18769 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18771 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18773 */;
+// Module 18828 (useVoicePanelDockContextMenuItems)
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import util from "util" /* 1113 */;
+import _modDef3526 from "module_3526" /* 3526 */;
+import UserPlusIcon from "UserPlusIcon" /* 5933 */;
+import ChatIcon from "ChatIcon" /* 6763 */;
+import SettingsIcon from "SettingsIcon" /* 10587 */;
+import VideoIcon2 from "VideoIcon" /* 10780 */;
+import VideoSlashIcon from "VideoSlashIcon" /* 15601 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18834 */;
+import MobilePhoneXIcon from "MobilePhoneXIcon" /* 18835 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18837 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18839 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -127,7 +127,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
         let onPress2 = closure_7;
         const intl2 = util.intl;
         const string = intl2.string;
-        const tmp23 = _modDef3512;
+        const tmp23 = _modDef3526;
         if (closure_7.isVideoEnabled) {
           let stringResult = string(tmp23.q0eP6a);
         } else {

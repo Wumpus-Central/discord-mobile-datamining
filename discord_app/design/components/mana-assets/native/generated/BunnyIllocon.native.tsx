@@ -1,20 +1,20 @@
-// === Module 19296: BunnyIllocon ===
+// === Module 19364: BunnyIllocon ===
 
-// Module 19296 (BunnyIllocon)
-import FastImageDefault from "FastImage" /* 5866 */;
-import assetHelpers from "assetHelpers" /* 6859 */;
-import _modDef19297 from "module_19297" /* 19297 */;
-import _modDef19298 from "module_19298" /* 19298 */;
-import _modDef19299 from "module_19299" /* 19299 */;
+// Module 19364 (BunnyIllocon)
+import FastImageDefault from "FastImage" /* 5930 */;
+import assetHelpers from "assetHelpers" /* 6924 */;
+import _modDef19365 from "module_19365" /* 19365 */;
+import _modDef19366 from "module_19366" /* 19366 */;
+import _modDef19367 from "module_19367" /* 19367 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19297 }, 3: null };
-const obj2 = { uri: _modDef19297 };
-obj[2] = { uri: _modDef19298 };
-const obj3 = { uri: _modDef19298 };
-obj[3] = { uri: _modDef19299 };
+let obj = { 1: null, 2: { uri: _modDef19365 }, 3: null };
+const obj2 = { uri: _modDef19365 };
+obj[2] = { uri: _modDef19366 };
+const obj3 = { uri: _modDef19366 };
+obj[3] = { uri: _modDef19367 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BunnyIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function BunnyIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6859).getAssetSource(obj);
+  obj.source = num(6924).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

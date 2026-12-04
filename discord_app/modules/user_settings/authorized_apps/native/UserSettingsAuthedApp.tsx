@@ -1,28 +1,28 @@
-// === Module 16689: UserSettingsAuthedApp ===
+// === Module 16756: UserSettingsAuthedApp ===
 
-// Module 16689 (UserSettingsAuthedApp)
+// Module 16756 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Link from "Link" /* 1505 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import useAlertStore from "useAlertStore" /* 5594 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5883 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7263 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7267 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7518 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7523 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7577 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7880 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9806 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13349 */;
+import util from "util" /* 1113 */;
+import Link from "Link" /* 1506 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import useAlertStore from "useAlertStore" /* 5658 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7328 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7642 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7945 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9869 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13415 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7511 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7576 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
 
 require = fn;
 function WarningLabel(children) {
@@ -34,15 +34,15 @@ function WarningLabel(children) {
 }
 function AuthorizedAppTwoWay(application) {
   let navigation;
-  navigation = navigation(1504).useNavigation();
+  navigation = navigation(1505).useNavigation();
   items = [navigation];
   const obj2 = { text: null };
   const callback = noop.useCallback(() => {
     const CommonActions = Link.CommonActions;
     navigation.dispatch(CommonActions.navigate(constants.CONNECTIONS));
   }, items);
-  const intl = navigation(1112).intl;
-  obj2.text = intl.format(navigation(1112).t.jUhnwb, { applicationName: application.application.name, onConnectionPress: callback });
+  const intl = navigation(1113).intl;
+  obj2.text = intl.format(navigation(1113).t.jUhnwb, { applicationName: application.application.name, onConnectionPress: callback });
   return closure_17(WarningLabel, obj2);
 }
 function ParentApp(application) {
@@ -55,11 +55,11 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_12, AnalyticsSections: map1, AnalyticsPages: closure_14 } = Constants);
-let closure_15 = fn(10456).ChannelDetailsNavigatorScreens;
-let closure_16 = fn(11497).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_15 = fn(10522).ChannelDetailsNavigatorScreens;
+let closure_16 = fn(11564).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { paddingHorizontal: 16, paddingVertical: 24 }, section: { marginBottom: 24 }, header: { flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 12 }, appAboutDescription: { width: "100%" }, warningContainer: { marginTop: nativeDefault.space.PX_12, display: "flex", flexDirection: "row" }, warningIcon: null };
 let size = { width: 16, height: 16, marginRight: 8, color: nativeDefault.colors.TEXT_MUTED };
 obj2.warningIcon = size;

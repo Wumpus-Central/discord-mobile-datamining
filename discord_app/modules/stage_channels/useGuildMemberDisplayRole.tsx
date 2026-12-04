@@ -1,9 +1,9 @@
-// === Module 5996: useGuildMemberDisplayRole ===
+// === Module 6060: useGuildMemberDisplayRole ===
 
-// Module 5996 (useGuildMemberDisplayRole)
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
+// Module 6060 (useGuildMemberDisplayRole)
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ function getHighestHoistedRole(arg0, arg1) {
   [obj, obj2] = tmp;
   if (null != arg0) {
     if (null != arg1) {
-      guild = obj.getGuild(arg0);
+      const guild = obj.getGuild(arg0);
       if (null == guild) {
         return null;
       } else {

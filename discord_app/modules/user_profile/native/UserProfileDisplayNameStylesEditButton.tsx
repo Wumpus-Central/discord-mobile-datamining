@@ -1,14 +1,14 @@
-// === Module 16354: UserProfileDisplayNameStylesEditButton ===
+// === Module 16422: UserProfileDisplayNameStylesEditButton ===
 
-// Module 16354 (UserProfileDisplayNameStylesEditButton)
+// Module 16422 (UserProfileDisplayNameStylesEditButton)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10240 */;
-import _modDef14602 from "module_14602" /* 14602 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16336 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16358 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10307 */;
+import _modDef14669 from "module_14669" /* 14669 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16404 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16426 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -17,9 +17,9 @@ const noop = fn(19);
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { ggContainer: null, noneIcon: null };
 let size = { height: 48, width: 48, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, alignItems: "center", justifyContent: "center", paddingBottom: 4 };
 obj2.ggContainer = size;
@@ -87,8 +87,8 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   }, items1);
   const tmp16 = nativeStackNavigation(() => {
     if (null == closure_6) {
-      const obj2 = { source: _modDef14602, style: closure_3.noneIcon };
-      let tmp10 = jsx(native.Icon, { source: _modDef14602, style: closure_3.noneIcon });
+      const obj2 = { source: _modDef14669, style: closure_3.noneIcon };
+      let tmp10 = jsx(native.Icon, { source: _modDef14669, style: closure_3.noneIcon });
     } else {
       const obj = { style: closure_3.ggContainer, children: null };
       const obj3 = { userId: user.id, guildId, userName: "Gg", pendingDisplayNameStyles: tmp, ignoreDisabledStylesSetting: true, variant: "heading-xl/semibold" };

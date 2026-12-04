@@ -1,10 +1,10 @@
-// === Module 17399: SupportSetting ===
+// === Module 17462: SupportSetting ===
 
-// Module 17399 (SupportSetting)
-import util from "util" /* 1112 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10235 */;
-import SupportUtils from "SupportUtils" /* 17400 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+// Module 17462 (SupportSetting)
+import util from "util" /* 1113 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10302 */;
+import SupportUtils from "SupportUtils" /* 17463 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const pressable = SettingBuilders.createPressable({

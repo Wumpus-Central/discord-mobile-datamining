@@ -1,16 +1,16 @@
-// === Module 20240: CallIdleManager ===
+// === Module 20309: CallIdleManager ===
 
-// Module 20240 (CallIdleManager)
-import util from "util" /* 1112 */;
-import Timers from "Timers" /* 4998 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import CampInDmExperiment from "CampInDmExperiment" /* 20241 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5002 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5365 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+// Module 20309 (CallIdleManager)
+import util from "util" /* 1113 */;
+import Timers from "Timers" /* 5062 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import CampInDmExperiment from "CampInDmExperiment" /* 20310 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 require = fn;
 function disconnect() {

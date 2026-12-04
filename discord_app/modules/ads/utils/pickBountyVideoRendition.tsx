@@ -1,8 +1,8 @@
-// === Module 16778: pickBountyVideoRendition ===
+// === Module 16845: pickBountyVideoRendition ===
 
-// Module 16778 (pickBountyVideoRendition)
+// Module 16845 (pickBountyVideoRendition)
 import _modDef38 from "module_38" /* 38 */;
-import BountyAspectRatio from "BountyAspectRatio" /* 9739 */;
+import BountyAspectRatio from "BountyAspectRatio" /* 9802 */;
 import size from "module_2" /* 2 */;
 
 function getRendition(videoRenditions, preferred) {

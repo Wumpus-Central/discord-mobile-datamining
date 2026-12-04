@@ -1,6 +1,6 @@
-// === Module 6467: requireSortedDescending ===
+// === Module 6531: requireSortedDescending ===
 
-// Module 6467 (requireSortedDescending)
+// Module 6531 (requireSortedDescending)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import size from "module_2" /* 2 */;

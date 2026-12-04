@@ -1,7 +1,7 @@
-// === Module 15009: UserProfilePremiumTryItOutMobileRefreshExperiment ===
+// === Module 15079: UserProfilePremiumTryItOutMobileRefreshExperiment ===
 
-// Module 15009 (UserProfilePremiumTryItOutMobileRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15079 (UserProfilePremiumTryItOutMobileRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-09-user-profile-premium-try-it-out-mobile-refresh", kind: "user", defaultConfig: { enabled: false }, variations: null };

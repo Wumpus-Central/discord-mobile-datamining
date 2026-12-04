@@ -1,8 +1,8 @@
-// === Module 15504: useTrackUserProfileActivityView ===
+// === Module 15574: useTrackUserProfileActivityView ===
 
-// Module 15504 (useTrackUserProfileActivityView)
+// Module 15574 (useTrackUserProfileActivityView)
 import _slicedToArray from "module_32" /* 32 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8699 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8763 */;
 
 const require = globalThis.__r;
 

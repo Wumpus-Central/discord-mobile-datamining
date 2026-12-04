@@ -1,6 +1,6 @@
-// === Module 5792: storefrontMessageEmbedCodedLink ===
+// === Module 5856: storefrontMessageEmbedCodedLink ===
 
-// Module 5792 (storefrontMessageEmbedCodedLink)
+// Module 5856 (storefrontMessageEmbedCodedLink)
 import _slicedToArray from "module_32" /* 32 */;
 
 const size = fn(2);

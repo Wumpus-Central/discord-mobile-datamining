@@ -1,15 +1,15 @@
-// === Module 8217: ReportModals ===
+// === Module 8282: ReportModals ===
 
-// Module 8217 (ReportModals)
-import GuildRecordUtils from "GuildRecordUtils" /* 5017 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5535 */;
-import MenuTypes from "MenuTypes" /* 8218 */;
-import showReportModal from "showReportModal" /* 8219 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8221 */;
+// Module 8282 (ReportModals)
+import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
+import MenuTypes from "MenuTypes" /* 8283 */;
+import showReportModal from "showReportModal" /* 8284 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8286 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StageInstanceStore from "StageInstanceStore" /* 5008 */;
-import MessageRecord from "MessageRecord" /* 5097 */;
-import UserRecord from "UserRecord" /* 1407 */;
+import StageInstanceStore from "StageInstanceStore" /* 5072 */;
+import MessageRecord from "MessageRecord" /* 5161 */;
+import UserRecord from "UserRecord" /* 1408 */;
 
 require = fn;
 let closure_8 = async function _submitHamReportForFirstDM() {
@@ -208,7 +208,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "useEffect", channel_id: "color" });
+  const merged = Object.assign({ message_id: "fileBytes", channel_id: "AnalyticEvents" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" });
   const obj2 = { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" };
   const obj3 = showReportModal;

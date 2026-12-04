@@ -1,9 +1,9 @@
-// === Module 17712: DesignSystemDragHandleSetting ===
+// === Module 17775: DesignSystemDragHandleSetting ===
 
-// Module 17712 (DesignSystemDragHandleSetting)
+// Module 17775 (DesignSystemDragHandleSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8379 */;
-import SettingBuilders from "SettingBuilders" /* 11619 */;
+import SettingsConstants from "SettingsConstants" /* 8444 */;
+import SettingBuilders from "SettingBuilders" /* 11686 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

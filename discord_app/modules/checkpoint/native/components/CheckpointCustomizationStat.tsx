@@ -1,32 +1,32 @@
-// === Module 12662: CheckpointCustomizationStat ===
+// === Module 12729: CheckpointCustomizationStat ===
 
-// Module 12662 (CheckpointCustomizationStat)
+// Module 12729 (CheckpointCustomizationStat)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import _modDef3544 from "module_3544" /* 3544 */;
-import _modDef3576 from "module_3576" /* 3576 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6448 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6451 */;
-import ChatIcon from "ChatIcon" /* 6699 */;
-import GameControllerIcon from "GameControllerIcon" /* 7824 */;
-import CalendarIcon from "CalendarIcon" /* 9165 */;
-import ServerIcon from "ServerIcon" /* 10570 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12379 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12387 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12596 */;
-import CheckpointTextDefault from "CheckpointText" /* 12597 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12627 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12636 */;
+import util from "util" /* 1113 */;
+import _modDef3558 from "module_3558" /* 3558 */;
+import _modDef3590 from "module_3590" /* 3590 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6515 */;
+import ChatIcon from "ChatIcon" /* 6763 */;
+import GameControllerIcon from "GameControllerIcon" /* 7889 */;
+import CalendarIcon from "CalendarIcon" /* 9228 */;
+import ServerIcon from "ServerIcon" /* 10636 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12446 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12454 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12663 */;
+import CheckpointTextDefault from "CheckpointText" /* 12664 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12694 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12703 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12362 */;
+import CheckpointStore from "CheckpointStore" /* 12429 */;
 
 require = fn;
 const View = fn(17).View;
-const CHECKPOINT_PRIMARY = fn(6081).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6145).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { stat: { maxWidth: 144, alignItems: "flex-start" }, label: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, labelText: { flexShrink: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -56,7 +56,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
     }
     obj2.percentile = prop;
     const intl6 = util.intl;
-    obj2.title = intl6.string(_modDef3576["3/T12E"]);
+    obj2.title = intl6.string(_modDef3590["3/T12E"]);
     let tmp8 = obj2;
   } else if (CheckpointCustomizationUtils.CheckpointCustomizationOption.OUTFIT === customizationOption) {
     const obj3 = { Icon: ChatIcon.ChatIcon, statType: "messages", value: null, percentile: null, title: null };
@@ -77,7 +77,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
     }
     obj3.percentile = prop1;
     const intl5 = util.intl;
-    obj3.title = intl5.string(_modDef3544.wWKySP);
+    obj3.title = intl5.string(_modDef3558.wWKySP);
     tmp8 = obj3;
   } else if (CheckpointCustomizationUtils.CheckpointCustomizationOption.HAT === customizationOption) {
     const obj4 = { Icon: ServerIcon.ServerIcon, statType: "topServerDays", value: null, percentile: null, title: null };
@@ -104,7 +104,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
     }
     obj4.percentile = prop2;
     const intl4 = util.intl;
-    obj4.title = intl4.string(_modDef3576["M+a+t1"]);
+    obj4.title = intl4.string(_modDef3590["M+a+t1"]);
     tmp8 = obj4;
   } else if (CheckpointCustomizationUtils.CheckpointCustomizationOption.SHOES === customizationOption) {
     const obj5 = { Icon: EmojiSlightlySmilingFaceIcon.EmojiSlightlySmilingFaceIcon, statType: "emoji", value: null, percentile: null, title: null };
@@ -125,7 +125,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
     }
     obj5.percentile = prop3;
     const intl3 = util.intl;
-    obj5.title = intl3.string(_modDef3576.ZTDCIv);
+    obj5.title = intl3.string(_modDef3590.ZTDCIv);
     tmp8 = obj5;
   } else if (CheckpointCustomizationUtils.CheckpointCustomizationOption.WEARABLE === customizationOption) {
     const obj6 = { Icon: GameControllerIcon.GameControllerIcon, statType: "games", value: null, percentile: null, title: null };
@@ -146,7 +146,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
     }
     obj6.percentile = prop4;
     const intl2 = util.intl;
-    obj6.title = intl2.string(_modDef3576.HM2fjf);
+    obj6.title = intl2.string(_modDef3590.HM2fjf);
     tmp8 = obj6;
   } else {
     tmp8 = null;
@@ -169,7 +169,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
       }
       obj7.percentile = prop5;
       const intl = util.intl;
-      obj7.title = intl.string(_modDef3576["4N5p4D"]);
+      obj7.title = intl.string(_modDef3590["4N5p4D"]);
       tmp8 = obj7;
     }
   }
@@ -189,7 +189,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
     if (null != checkpointTopPercent) {
       const intl7 = util.intl;
       const obj8 = { percent: checkpointTopPercent };
-      formatToPlainStringResult = intl7.formatToPlainString(_modDef3576.fOGKA4, obj8);
+      formatToPlainStringResult = intl7.formatToPlainString(_modDef3590.fOGKA4, obj8);
     }
     const tmp2Result3 = CheckpointStatsUtils;
     const result1 = CheckpointNumberUtils.formatCheckpointStatAccessibilityLabel(tmp8.statType, rounded);
@@ -197,7 +197,7 @@ export default function CheckpointCustomizationStat(customizationOption) {
     if (null != formatToPlainStringResult) {
       const intl8 = util.intl;
       const obj9 = { stat: result1, percentile: formatToPlainStringResult };
-      formatToPlainStringResult1 = intl8.formatToPlainString(_modDef3576.OxxTjh, obj9);
+      formatToPlainStringResult1 = intl8.formatToPlainString(_modDef3590.OxxTjh, obj9);
     }
     const obj10 = { style: tmp.stat, accessible: true, accessibilityLabel: formatToPlainStringResult1, children: null };
     let tmp41 = null != formatToPlainStringResult;

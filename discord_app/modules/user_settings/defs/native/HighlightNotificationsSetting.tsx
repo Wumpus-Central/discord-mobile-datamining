@@ -1,23 +1,23 @@
-// === Module 17362: HighlightNotificationsSetting ===
+// === Module 17425: HighlightNotificationsSetting ===
 
-// Module 17362 (HighlightNotificationsSetting)
+// Module 17425 (HighlightNotificationsSetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import _modDef3288 from "module_3288" /* 3288 */;
-import GuildStore from "GuildStore" /* 5025 */;
+import util from "util" /* 1113 */;
+import _modDef3302 from "module_3302" /* 3302 */;
+import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 function useHighlightNotifications() {
   items = [GuildStore];
   return initialize.useStateFromStores(items, () => guildCount.getGuildCount() > 0);
 }
-let SettingBuilders = fn(11619);
+let SettingBuilders = fn(11686);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.o8Bypv);
   },
-  parent: fn(8379).MobileUserSettings.NOTIFICATIONS,
+  parent: fn(8444).MobileUserSettings.NOTIFICATIONS,
   useDescription() {
     const intl = util.intl;
     return intl.string(util.t["Vw/Xn8"]);
@@ -30,18 +30,18 @@ const route = SettingBuilders.createRoute({
     }
   }
 });
-SettingBuilders = fn(11619);
+SettingBuilders = fn(11686);
 const obj4 = {};
 const merged = Object.assign(route);
 obj4.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3288["Sq+zmG"]);
+  return intl.string(_modDef3302["Sq+zmG"]);
 };
 obj4.useDescription = function useDescription() {
   const intl = util.intl;
-  return intl.string(_modDef3288.yHrluZ);
+  return intl.string(_modDef3302.yHrluZ);
 };
-obj4.parent = fn(17342).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
+obj4.parent = fn(17405).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/HighlightNotificationsSetting.tsx");

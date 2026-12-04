@@ -1,14 +1,14 @@
-// === Module 10215: useOpenProfileSettings ===
+// === Module 10282: useOpenProfileSettings ===
 
-// Module 10215 (useOpenProfileSettings)
+// Module 10282 (useOpenProfileSettings)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import openUserSettings from "openUserSettings" /* 8168 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10218 */;
-import UserStore from "UserStore" /* 1388 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10216 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8602 */;
+import openUserSettings from "openUserSettings" /* 8233 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10285 */;
+import UserStore from "UserStore" /* 1389 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
 import size from "module_2" /* 2 */;
 
 _mod19.useCallback;
@@ -21,7 +21,7 @@ export default function useOpenProfileSettings() {
   if (arg0 === undefined) {
     obj = {};
   }
-  guild = obj.guild;
+  const guild = obj.guild;
   const scrollPosition = obj.scrollPosition;
   const initialTab = obj.initialTab;
   items = [guild, scrollPosition, initialTab, obj.analyticsLocations, guild(scrollPosition[6]).useIsEligibleForUserProfileWYSIWYGEditing("useOpenProfileSettings")];

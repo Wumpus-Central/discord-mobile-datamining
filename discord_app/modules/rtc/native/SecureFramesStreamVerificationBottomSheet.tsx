@@ -1,10 +1,10 @@
-// === Module 9250: SecureFramesStreamVerificationBottomSheet ===
+// === Module 9313: SecureFramesStreamVerificationBottomSheet ===
 
-// Module 9250 (SecureFramesStreamVerificationBottomSheet)
-import showShareActionSheet from "showShareActionSheet" /* 8901 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9239 */;
+// Module 9313 (SecureFramesStreamVerificationBottomSheet)
+import showShareActionSheet from "showShareActionSheet" /* 8964 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9302 */;
 import noop from "module_19" /* 19 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5728 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
 
 require = fn;
 const AnalyticsSections = fn(1071).AnalyticsSections;
@@ -32,15 +32,15 @@ export default function SecureFramesStreamVerificationBottomSheet(channelId) {
   }, items1);
   let obj2 = { title: null, subtitle: null, footer: null, epochAuthenticator: null, onShareClick: null };
   let obj = channelId(504);
-  const intl = channelId(1112).intl;
-  obj2.title = intl.string(channelId(1112).t.QogHld);
-  const intl2 = channelId(1112).intl;
-  obj2.subtitle = intl2.string(channelId(1112).t.qODBkW);
-  const intl3 = channelId(1112).intl;
+  const intl = channelId(1113).intl;
+  obj2.title = intl.string(channelId(1113).t.QogHld);
+  const intl2 = channelId(1113).intl;
+  obj2.subtitle = intl2.string(channelId(1113).t.qODBkW);
+  const intl3 = channelId(1113).intl;
   const obj3 = { helpArticle: null };
-  const tmp3 = streamKey(9251);
-  obj3.helpArticle = channelId(9236).getSecureFramesHelpdeskArticle();
-  obj2.footer = intl3.format(channelId(1112).t["H3+ktv"], obj3);
+  const tmp3 = streamKey(9314);
+  obj3.helpArticle = channelId(9299).getSecureFramesHelpdeskArticle();
+  obj2.footer = intl3.format(channelId(1113).t["H3+ktv"], obj3);
   obj2.epochAuthenticator = stateFromStores;
   obj2.onShareClick = callback;
   return <tmp3 title={null} subtitle={null} footer={null} epochAuthenticator={null} onShareClick={null} />;

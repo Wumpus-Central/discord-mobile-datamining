@@ -1,7 +1,7 @@
-// === Module 5925: QRLoginUtils ===
+// === Module 5989: QRLoginUtils ===
 
-// Module 5925 (QRLoginUtils)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+// Module 5989 (QRLoginUtils)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const re2 = /^\/ra\/([\w-]+)$/;

@@ -1,10 +1,10 @@
-// === Module 10682: ThreadNotificationSettings ===
+// === Module 10749: ThreadNotificationSettings ===
 
-// Module 10682 (ThreadNotificationSettings)
-import FlagUtils from "FlagUtils" /* 1406 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6008 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5088 */;
+// Module 10749 (ThreadNotificationSettings)
+import FlagUtils from "FlagUtils" /* 1407 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
 
 const require = globalThis.__r;
 
@@ -57,7 +57,7 @@ function computeThreadNotificationSetting(channel) {
     obj6 = FlagUtils;
   }
 }
-const ThreadMemberFlags = fn(1111).ThreadMemberFlags;
+const ThreadMemberFlags = fn(1112).ThreadMemberFlags;
 const UserNotificationSettings = fn(1071).UserNotificationSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/ThreadNotificationSettings.tsx");

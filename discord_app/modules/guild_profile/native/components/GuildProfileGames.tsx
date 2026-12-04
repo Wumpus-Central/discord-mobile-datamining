@@ -1,13 +1,13 @@
-// === Module 9290: GuildProfileGames ===
+// === Module 9353: GuildProfileGames ===
 
-// Module 9290 (GuildProfileGames)
+// Module 9353 (GuildProfileGames)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9291 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9300 */;
-import components_GameIconDefault from "components/GameIcon" /* 14367 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9354 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+import components_GameIconDefault from "components/GameIcon" /* 14435 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,16 +33,17 @@ function ClickableGameIcon(game) {
 }
 function FavoriteGame(activityLevel) {
   const game = activityLevel.game;
-  const obj = { style: styles().favoriteGame, children: null };
-  items = [hasOwnProperty(ClickableGameIcon, { game, activityLevel: activityLevel.activityLevel }), hasOwnProperty(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", children: game.name })];
+  const tmp = styles();
+  const obj = { style: tmp.favoriteGame, children: null };
+  items = [hasOwnProperty(ClickableGameIcon, { game, activityLevel: activityLevel.activityLevel }), hasOwnProperty(Text_Text.Text, { style: tmp.gameName, variant: "body-sm/medium", color: "text-subtle", children: game.name })];
   obj.children = items;
   return timestampProducer(View, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
-let obj2 = { container: { display: "flex", flexDirection: "row", gap: 8 }, favoriteGame: { display: "flex", flexDirection: "row", alignItems: "center", gap: 8 }, lastItem: { position: "relative", width: 32, height: 32 }, lastItemOverlay: null, lastItemImage: null, lastItemText: null };
+const createStyles = fn(5218);
+let obj2 = { container: { display: "flex", flexDirection: "row", gap: 8 }, favoriteGame: { display: "flex", flexDirection: "row", flex: 1, alignItems: "center", gap: 8 }, gameName: { flex: 1 }, lastItem: { position: "relative", width: 32, height: 32 }, lastItemOverlay: null, lastItemImage: null, lastItemText: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, borderRadius: nativeDefault.radii.xs };
 obj2.lastItemOverlay = rect;
 obj2.lastItemImage = { position: "absolute" };

@@ -1,21 +1,21 @@
-// === Module 8192: hasPendingMemberAction ===
+// === Module 8257: hasPendingMemberAction ===
 
-// Module 8192 (hasPendingMemberAction)
-import FlagUtilsAll from "FlagUtils" /* 1406 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7671 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildMemberStore from "GuildMemberStore" /* 5066 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7668 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8193 */;
+// Module 8257 (hasPendingMemberAction)
+import FlagUtilsAll from "FlagUtils" /* 1407 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7736 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7733 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8258 */;
 
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/hasPendingMemberAction.tsx");
 
 export function hasPendingMemberAction(guild_id, selectedChannelId) {
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   const channel = ChannelStore.getChannel(selectedChannelId);
   let hasItem = null != guild && null != channel;
   if (hasItem) {

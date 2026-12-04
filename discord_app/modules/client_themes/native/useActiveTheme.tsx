@@ -1,11 +1,11 @@
-// === Module 8994: useActiveTheme ===
+// === Module 9057: useActiveTheme ===
 
-// Module 8994 (useActiveTheme)
+// Module 9057 (useActiveTheme)
 import initialize from "initialize" /* 504 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5329 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5178 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5393 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5242 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 
 require = fn;
 function useActiveThemeType() {
@@ -41,7 +41,7 @@ function useActiveThemeType() {
   }
   return DEFAULT;
 }
-const ThemeConstants = fn(1195);
+const ThemeConstants = fn(1196);
 ({ SystemThemeState: closure_6, ActiveThemeType: metroImportDefault } = ThemeConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/client_themes/native/useActiveTheme.tsx");

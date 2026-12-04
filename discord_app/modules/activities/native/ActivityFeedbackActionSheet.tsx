@@ -1,18 +1,18 @@
-// === Module 20293: ActivityFeedbackActionSheet ===
+// === Module 20362: ActivityFeedbackActionSheet ===
 
-// Module 20293 (ActivityFeedbackActionSheet)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ToastUtils from "ToastUtils" /* 5860 */;
-import FeedbackUtils from "FeedbackUtils" /* 11792 */;
-import FeedbackActionSheetDefault from "FeedbackActionSheet" /* 11810 */;
-import getActivityReportOptionsDefault from "getActivityReportOptions" /* 20294 */;
-import trackActivityProblemDefault from "trackActivityProblem" /* 20295 */;
+// Module 20362 (ActivityFeedbackActionSheet)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ToastUtils from "ToastUtils" /* 5924 */;
+import FeedbackUtils from "FeedbackUtils" /* 11859 */;
+import FeedbackActionSheetDefault from "FeedbackActionSheet" /* 11877 */;
+import getActivityReportOptionsDefault from "getActivityReportOptions" /* 20363 */;
+import trackActivityProblemDefault from "trackActivityProblem" /* 20364 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ActivityFeedbackReasons = fn(2148).ActivityFeedbackReasons;
+const ActivityFeedbackReasons = fn(2149).ActivityFeedbackReasons;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FeedbackType = fn(11789).FeedbackType;
+const FeedbackType = fn(11856).FeedbackType;
 const jsx = fn(21).jsx;
 const items = [, , ];
 ({ OTHER: arr[0], ADS: arr[1], NOT_FUN: arr[2] } = ActivityFeedbackReasons);
@@ -29,12 +29,12 @@ export default function ActivityFeedbackActionSheet(activityApplication) {
   }
   let obj = { headerLabel: null, showHeaderCloseButton: true, ratingsBodyLabel: null, reasonsHeaderLabel: null, reasons: null, feedbackReasons: null, otherKey: null, trackOpen: null, trackReport: null };
   const tmp2 = getActivityReportOptionsDefault(true, true === prop);
-  const intl = activityApplication(1112).intl;
-  obj.headerLabel = intl.formatToPlainString(activityApplication(1112).t.QXYwoD, { applicationName: activityApplication.name });
-  const intl2 = activityApplication(1112).intl;
-  obj.ratingsBodyLabel = intl2.string(activityApplication(1112).t["9hk2KF"]);
-  const intl3 = activityApplication(1112).intl;
-  obj.reasonsHeaderLabel = intl3.string(activityApplication(1112).t.g1q5fr);
+  const intl = activityApplication(1113).intl;
+  obj.headerLabel = intl.formatToPlainString(activityApplication(1113).t.QXYwoD, { applicationName: activityApplication.name });
+  const intl2 = activityApplication(1113).intl;
+  obj.ratingsBodyLabel = intl2.string(activityApplication(1113).t["9hk2KF"]);
+  const intl3 = activityApplication(1113).intl;
+  obj.reasonsHeaderLabel = intl3.string(activityApplication(1113).t.g1q5fr);
   obj.reasons = tmp2;
   obj.feedbackReasons = items;
   obj.otherKey = ActivityFeedbackReasons.OTHER;

@@ -1,17 +1,17 @@
-// === Module 15400: OrbChallengesStore ===
+// === Module 15470: OrbChallengesStore ===
 
-// Module 15400 (OrbChallengesStore)
+// Module 15470 (OrbChallengesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 15401 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15402 */;
-import UserStore from "UserStore" /* 1388 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 15471 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15472 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function constructOrbChallengeItemFromUserAchievement(achievementIdentifier) {
   return { achievementIdentifier: achievementIdentifier.achievement_identifier, achievementDefinitionId: String(achievementIdentifier.achievement_definition_id), title: achievementIdentifier.title, orbRewardAmount: achievementIdentifier.reward_amount, achievementStatus: achievementIdentifier.status };
 }
-const items = [null, fn(15401).UserAchievementStatus.NONE, fn(15401).UserAchievementStatus.IN_PROGRESS, fn(15401).UserAchievementStatus.ELIGIBLE, fn(15401).UserAchievementStatus.COMPLETED];
+const items = [null, fn(15471).UserAchievementStatus.NONE, fn(15471).UserAchievementStatus.IN_PROGRESS, fn(15471).UserAchievementStatus.ELIGIBLE, fn(15471).UserAchievementStatus.COMPLETED];
 const set = new Set(items);
 const ClientUnreadNotificationType = { NEW_ACHIEVEMENT: "new_achievement", UNCLAIMED_ACHIEVEMENT: "unclaimed_achievement" };
 let obj2 = { CLAIM_CHALLENGE: "claim_challenge", FETCH_CHALLENGES: "fetch_challenges" };

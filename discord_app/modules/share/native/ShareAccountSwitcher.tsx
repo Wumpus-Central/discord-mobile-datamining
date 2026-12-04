@@ -1,21 +1,21 @@
-// === Module 15075: ShareAccountSwitcher ===
+// === Module 15145: ShareAccountSwitcher ===
 
-// Module 15075 (ShareAccountSwitcher)
+// Module 15145 (ShareAccountSwitcher)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13145 */;
-import ShareUtils from "ShareUtils" /* 15071 */;
+import util from "util" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13212 */;
+import ShareUtils from "ShareUtils" /* 15141 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13141).MultiAccountTokenStatus;
-let closure_7 = fn(15016).SHARE_ACCOUNT_SWITCHER_KEY;
-let closure_8 = fn(13142).MultiAccountSwitchLocation;
+const MultiAccountTokenStatus = fn(13208).MultiAccountTokenStatus;
+let closure_7 = fn(15086).SHARE_ACCOUNT_SWITCHER_KEY;
+let closure_8 = fn(13209).MultiAccountSwitchLocation;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { list: { paddingBottom: nativeDefault.space.PX_8 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -23,8 +23,8 @@ const result = size.fileFinishedImporting("modules/share/native/ShareAccountSwit
 
 export default function ShareAccountSwitcher() {
   const tmp = closure_10();
-  const multiAccountUsers = stateFromStores(15068).useMultiAccountUsers().multiAccountUsers;
-  let obj = stateFromStores(15068);
+  const multiAccountUsers = stateFromStores(15138).useMultiAccountUsers().multiAccountUsers;
+  let obj = stateFromStores(15138);
   items = [AuthenticationStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => id.getId());
   const items1 = [stateFromStores];
@@ -42,9 +42,9 @@ export default function ShareAccountSwitcher() {
   }, items1);
   let obj3 = { startExpanded: true, header: null, children: null };
   let obj4 = { title: null };
-  let intl = stateFromStores(1112).intl;
-  obj4.title = intl.string(stateFromStores(1112).t.WbFpq4);
-  obj3.header = jsx(stateFromStores(7554).BottomSheetTitleHeader, { title: null });
+  let intl = stateFromStores(1113).intl;
+  obj4.title = intl.string(stateFromStores(1113).t.WbFpq4);
+  obj3.header = jsx(stateFromStores(7619).BottomSheetTitleHeader, { title: null });
   let obj2 = stateFromStores(504);
   obj3.children = <View style={tmp.list}>{multiAccountUsers.map((user) => {
     closure_0 = user;
@@ -56,5 +56,5 @@ export default function ShareAccountSwitcher() {
     obj.onPressUser = fn;
     return jsx(closure_1(dependencyMap[17]), { user, onPressUser: null, showActiveAccountLabel: true }, user.id);
   })}</View>;
-  return jsx(stateFromStores(7610).ActionSheet, { startExpanded: true, header: null, children: null });
+  return jsx(stateFromStores(7675).ActionSheet, { startExpanded: true, header: null, children: null });
 };

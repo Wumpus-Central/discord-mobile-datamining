@@ -1,22 +1,22 @@
-// === Module 16838: HexagonCampaignQuestHomeHeader ===
+// === Module 16904: HexagonCampaignQuestHomeHeader ===
 
-// Module 16838 (HexagonCampaignQuestHomeHeader)
+// Module 16904 (HexagonCampaignQuestHomeHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestTypes from "QuestTypes" /* 6017 */;
-import AdCreativeType from "AdCreativeType" /* 6021 */;
-import AnalyticsActions from "AnalyticsActions" /* 9630 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9641 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9647 */;
+import QuestTypes from "QuestTypes" /* 6081 */;
+import AdCreativeType from "AdCreativeType" /* 6085 */;
+import AnalyticsActions from "AnalyticsActions" /* 9693 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9710 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(5179).HEXAGON_CAMPAIGN_AD_CONTENT_ID;
+let closure_6 = fn(5243).HEXAGON_CAMPAIGN_AD_CONTENT_ID;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { width: "100%", maxWidth: 448, alignSelf: "center", marginBottom: nativeDefault.space.PX_40 }, banner: { width: "100%", aspectRatio: 1 }, bannerImage: { width: "100%", height: "100%" }, logo: null, sponsoredTag: null, cardShadow: null, card: null, cardArt: null, cardContent: null, cardBody: null };
 let size = { position: "absolute", top: nativeDefault.space.PX_4, left: nativeDefault.space.PX_8, width: 88, height: 88 };
 obj2.logo = size;
@@ -38,10 +38,10 @@ let result = size.fileFinishedImporting("modules/hexagon_campaign/native/Hexagon
 
 export default function HexagonCampaignQuestHomeHeader() {
   const tmp = closure_10();
-  let obj = isHexagonCampaignQuestHomeHeaderEnabled(5215);
-  isHexagonCampaignQuestHomeHeaderEnabled = isHexagonCampaignQuestHomeHeaderEnabled(5185).useIsHexagonCampaignQuestHomeHeaderEnabled("HexagonCampaignQuestHomeHeader");
-  let obj2 = isHexagonCampaignQuestHomeHeaderEnabled(5185);
-  token = isHexagonCampaignQuestHomeHeaderEnabled(5663).useToken(token(575).colors.BACKGROUND_BASE_LOWEST);
+  let obj = isHexagonCampaignQuestHomeHeaderEnabled(5279);
+  isHexagonCampaignQuestHomeHeaderEnabled = isHexagonCampaignQuestHomeHeaderEnabled(5249).useIsHexagonCampaignQuestHomeHeaderEnabled("HexagonCampaignQuestHomeHeader");
+  let obj2 = isHexagonCampaignQuestHomeHeaderEnabled(5249);
+  token = isHexagonCampaignQuestHomeHeaderEnabled(5727).useToken(token(575).colors.BACKGROUND_BASE_LOWEST);
   items = [token];
   const items1 = [isHexagonCampaignQuestHomeHeaderEnabled];
   const memo = noop.useMemo(() => {
@@ -68,64 +68,64 @@ export default function HexagonCampaignQuestHomeHeader() {
     let obj4 = { style: tmp.container, children: null };
     const obj5 = { style: tmp.banner, children: null };
     const obj6 = { style: tmp.bannerImage, resizeMode: "cover", accessible: false };
-    const items2 = [closure_8(tmp2(16855).HexagonCampaignHeroBackgroundImage, obj6), , , ];
+    const items2 = [closure_8(tmp2(16921).HexagonCampaignHeroBackgroundImage, obj6), , , ];
     const obj7 = { colors: memo, locations: [0.716, 0.823, 1], style: absoluteFill.absoluteFill, pointerEvents: "none" };
-    items2[1] = closure_8(tmp5(5699), obj7);
+    items2[1] = closure_8(tmp5(5763), obj7);
     const obj8 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    items2[2] = closure_8(tmp2(16858).HexagonCampaignLogoImage, obj8);
+    items2[2] = closure_8(tmp2(16924).HexagonCampaignLogoImage, obj8);
     const obj9 = { style: tmp.sponsoredTag, children: null };
     const obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", children: null };
-    const intl = tmp2(1112).intl;
-    obj10.children = intl.string(tmp2(1112).t.OJjFi5);
-    obj9.children = closure_8(tmp2(5672).Text, obj10);
+    const intl = tmp2(1113).intl;
+    obj10.children = intl.string(tmp2(1113).t.OJjFi5);
+    obj9.children = closure_8(tmp2(5736).Text, obj10);
     items2[3] = closure_8(closure_5, obj9);
     obj5.children = items2;
     const items3 = [closure_9(closure_5, obj5), ];
     const obj11 = { style: tmp.cardShadow, children: null };
     const obj12 = { style: tmp.card, children: null };
-    const obj13 = { style: tmp.cardArt, children: closure_8(tmp2(16861).BundleAbstractUI, { accessible: false }) };
+    const obj13 = { style: tmp.cardArt, children: closure_8(tmp2(16927).BundleAbstractUI, { accessible: false }) };
     const items4 = [closure_8(closure_5, obj13), ];
     const obj14 = { direction: "vertical", spacing: tmp5(575).space.PX_12, style: tmp.cardContent, children: null };
     const obj15 = { direction: "vertical", spacing: tmp5(575).space.PX_8, children: null };
     const obj16 = { direction: "vertical", spacing: tmp5(575).space.PX_4, children: null };
     const obj17 = { variant: "body-lg/semibold", color: "text-strong", children: null };
-    const intl2 = tmp2(1112).intl;
-    obj17.children = intl2.string(tmp5(4740)["fShp/D"]);
-    const items5 = [closure_8(tmp2(5672).Heading, obj17), ];
+    const intl2 = tmp2(1113).intl;
+    obj17.children = intl2.string(tmp5(4754)["fShp/D"]);
+    const items5 = [closure_8(tmp2(5736).Heading, obj17), ];
     const obj18 = { variant: "body-sm/medium", color: "text-default", style: tmp.cardBody, children: null };
-    const intl3 = tmp2(1112).intl;
-    obj18.children = intl3.string(tmp5(4740).XLqMej);
-    items5[1] = closure_8(tmp2(5672).Text, obj18);
+    const intl3 = tmp2(1113).intl;
+    obj18.children = intl3.string(tmp5(4754).XLqMej);
+    items5[1] = closure_8(tmp2(5736).Text, obj18);
     obj16.children = items5;
-    const items6 = [closure_9(tmp2(5671).Stack, obj16), ];
+    const items6 = [closure_9(tmp2(5735).Stack, obj16), ];
     const obj19 = { variant: "body-xs/medium", color: "text-subtle", children: null };
-    const intl4 = tmp2(1112).intl;
+    const intl4 = tmp2(1113).intl;
     const obj20 = {
       learnMoreHook(children, arg1) {
-          return closure_1_8(isHexagonCampaignQuestHomeHeaderEnabled(5672).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: isHexagonCampaignQuestHomeHeaderEnabled(16364).openHexagonCampaignLearnMore, children }, arg1);
+          return closure_1_8(isHexagonCampaignQuestHomeHeaderEnabled(5736).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: isHexagonCampaignQuestHomeHeaderEnabled(16432).openHexagonCampaignLearnMore, children }, arg1);
         }
     };
-    obj19.children = intl4.format(tmp5(4740).uL0TOA, obj20);
-    items6[1] = closure_8(tmp2(5672).Text, obj19);
+    obj19.children = intl4.format(tmp5(4754).uL0TOA, obj20);
+    items6[1] = closure_8(tmp2(5736).Text, obj19);
     obj15.children = items6;
-    const items7 = [closure_9(tmp2(5671).Stack, obj15), ];
+    const items7 = [closure_9(tmp2(5735).Stack, obj15), ];
     let str = "primary-overlay";
     if (tmp2Result.isThemeLight(obj.useThemeContext().theme)) {
       str = "primary";
     }
     const obj21 = { variant: str, text: null, onPress: null, grow: true };
-    const intl5 = tmp2(1112).intl;
-    obj21.text = intl5.string(tmp5(4740)["KX1/jp"]);
+    const intl5 = tmp2(1113).intl;
+    obj21.text = intl5.string(tmp5(4754)["KX1/jp"]);
     obj21.onPress = tmp9;
-    items7[1] = closure_8(tmp2(5686).Button, obj21);
+    items7[1] = closure_8(tmp2(5750).Button, obj21);
     obj14.children = items7;
-    items4[1] = closure_9(tmp2(5671).Stack, obj14);
+    items4[1] = closure_9(tmp2(5735).Stack, obj14);
     obj12.children = items4;
     obj11.children = closure_9(closure_5, obj12);
     items3[1] = closure_8(closure_5, obj11);
     obj4.children = items3;
     tmp11Result = closure_9(closure_5, obj4);
-    tmp2Result = tmp2(5161);
+    tmp2Result = tmp2(5225);
   }
   return tmp11Result;
 };

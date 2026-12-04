@@ -1,28 +1,28 @@
-// === Module 7917: ChannelActionCreators ===
+// === Module 7982: ChannelActionCreators ===
 
-// Module 7917 (ChannelActionCreators)
+// Module 7982 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import util from "util" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import shared from "shared" /* 5161 */;
-import RootNavigationRef from "RootNavigationRef" /* 5331 */;
-import transitionToChannel from "transitionToChannel" /* 5712 */;
-import preloadChannelDefault from "preloadChannel" /* 5714 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 5982 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7884 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7925 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7932 */;
+import util from "util" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import shared from "shared" /* 5225 */;
+import RootNavigationRef from "RootNavigationRef" /* 5395 */;
+import transitionToChannel from "transitionToChannel" /* 5776 */;
+import preloadChannelDefault from "preloadChannel" /* 5778 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7949 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7990 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7997 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7918 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import ReadStateStore from "ReadStateStore" /* 5347 */;
+import ChangelogStore from "ChangelogStore" /* 7983 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import ReadStateStore from "ReadStateStore" /* 5411 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5007).createChannelRecordFromServer;
+let closure_6 = fn(5071).createChannelRecordFromServer;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AbortCodes: closure_10, Endpoints: closure_11, Routes: closure_12, ChannelTypes: map1 } = Constants);
 const size = fn(2);
@@ -298,15 +298,15 @@ export default {
     closure_0 = id;
     const self = this;
     return (async () => {
-      const HTTP = tmp2(1286).HTTP;
+      const HTTP = tmp2(1287).HTTP;
       const request = { url: constants.USER_CHANNELS, body: { recipients: self._getRecipients(tmp2) }, oldFormErrors: true, rejectWithError: null };
       self._getRecipients(tmp2);
-      request.rejectWithError = tmp2(1286).rejectWithMigratedError();
+      request.rejectWithError = tmp2(1287).rejectWithMigratedError();
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(7925).fireSurveyAction(tmp2(7932).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(7925);
+        tmp5(7990).fireSurveyAction(tmp2(7997).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(7990);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -373,7 +373,7 @@ export default {
   getDMChannel(arr) {
     closure_0 = arr;
     return (async () => {
-      const HTTP = tmp5(1286).HTTP;
+      const HTTP = tmp5(1287).HTTP;
       await HTTP.get({ url: closure_1_11.DM_CHANNEL(tmp5), rejectWithError: true });
       closure_128_0 = value;
       closure_128_1 = closure_1_6(closure_128_0.body);
@@ -435,17 +435,17 @@ export default {
     if (flag3 == null) {
       flag3 = false;
     }
-    DispatcherDefault.dispatch({ type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "code" }, silent: flag2 });
+    DispatcherDefault.dispatch({ type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 });
     if (flag) {
-      flag3(1098).transitionTo(constants2.FRIENDS);
-      const obj6 = flag3(1098);
+      flag3(1099).transitionTo(constants2.FRIENDS);
+      const obj6 = flag3(1099);
     }
-    const HTTP = flag3(1286).HTTP;
+    const HTTP = flag3(1287).HTTP;
     const request = { url: closure_11.CHANNEL(id), query: { silent: flag2 }, oldFormErrors: true, rejectWithError: null };
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "code" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
-    request.rejectWithError = flag3(1286).rejectWithMigratedError();
-    const obj8 = flag3(1286);
+    request.rejectWithError = flag3(1287).rejectWithMigratedError();
+    const obj8 = flag3(1287);
     const delResult = HTTP.del(request);
     return HTTP.del(request).then(() => {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
@@ -469,8 +469,8 @@ export default {
     closure_1 = arr3;
     return (async () => {
       const body = tmp2;
-      const HTTP = tmp5(1286).HTTP;
-      const request = { url: closure_1_11.CHANNEL_PERMISSIONS_OVERWRITE(tmp5, body.id), body, oldFormErrors: true, rejectWithError: tmp5(1286).rejectWithMigratedError() };
+      const HTTP = tmp5(1287).HTTP;
+      const request = { url: closure_1_11.CHANNEL_PERMISSIONS_OVERWRITE(tmp5, body.id), body, oldFormErrors: true, rejectWithError: tmp5(1287).rejectWithMigratedError() };
       await HTTP.put(request);
       closure_128_0 = value;
       body(572).dispatch({ type: "CHANNEL_PERMISSIONS_PUT_OVERWRITE_SUCCESS", channelId: closure_129_0, overwrite: closure_129_1 });
@@ -481,8 +481,8 @@ export default {
     closure_0 = channelId;
     closure_1 = id;
     return (async () => {
-      const HTTP = tmp5(1286).HTTP;
-      await HTTP.del({ url: closure_1_11.CHANNEL_PERMISSIONS_OVERWRITE(tmp5, tmp2), oldFormErrors: true, rejectWithError: tmp5(1286).rejectWithMigratedError() });
+      const HTTP = tmp5(1287).HTTP;
+      await HTTP.del({ url: closure_1_11.CHANNEL_PERMISSIONS_OVERWRITE(tmp5, tmp2), oldFormErrors: true, rejectWithError: tmp5(1287).rejectWithMigratedError() });
       closure_128_0 = value;
       tmp2(572).dispatch({ type: "CHANNEL_PERMISSIONS_DELETE_OVERWRITE_SUCCESS", channelId: closure_129_0, overwriteId: closure_129_1 });
       return closure_128_0;
@@ -541,7 +541,7 @@ export default {
     return (async () => {
       const name = tmp3;
       const channel2 = channel.getChannel(tmp2);
-      const HTTP = tmp2(1286).HTTP;
+      const HTTP = tmp2(1287).HTTP;
       const request = { url: closure_1_11.CHANNEL(tmp2), body: { name }, oldFormErrors: true, rejectWithError: true };
       await HTTP.patch(request);
       closure_128_1 = value;
@@ -559,8 +559,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(7935).checkGuildTemplateDirty(closure_128_2);
-        name(7935);
+        const result = name(8000).checkGuildTemplateDirty(closure_128_2);
+        name(8000);
       }
       return closure_128_1;
     })();

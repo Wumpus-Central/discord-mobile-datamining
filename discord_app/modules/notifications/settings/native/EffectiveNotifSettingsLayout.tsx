@@ -1,14 +1,14 @@
-// === Module 17871: EffectiveNotifSettingsLayout ===
+// === Module 17934: EffectiveNotifSettingsLayout ===
 
-// Module 17871 (EffectiveNotifSettingsLayout)
+// Module 17934 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3288 from "module_3288" /* 3288 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 17872 */;
+import _modDef3302 from "module_3302" /* 3302 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 17935 */;
 import noop from "module_19" /* 19 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15317 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15387 */;
 
 require = fn;
 function EffectiveSettingsHeader() {
@@ -29,23 +29,23 @@ function EffectiveSettingsHeader() {
   if (context.unavailable) {
     let obj = { style: tmp.notice, children: null };
     const obj2 = { type: "warning", role: "status", message: null, action: null };
-    const intl = loading(1112).intl;
-    obj2.message = intl.string(_modDef3288.Nu2TMI);
+    const intl = loading(1113).intl;
+    obj2.message = intl.string(_modDef3302.Nu2TMI);
     const obj3 = { text: null, onPress: null, loading: null };
-    const intl2 = loading(1112).intl;
-    obj3.text = intl2.string(loading(1112).t["5911Lb"]);
+    const intl2 = loading(1113).intl;
+    obj3.text = intl2.string(loading(1113).t["5911Lb"]);
     obj3.onPress = callback;
     obj3.loading = loading;
     obj2.action = obj3;
-    obj.children = closure_7(loading(8000).InlineNotice, obj2);
-    tmp8 = closure_7(loading(5671).Stack, obj);
+    obj.children = closure_7(loading(8065).InlineNotice, obj2);
+    tmp8 = closure_7(loading(5735).Stack, obj);
   }
   children[1] = tmp8;
   return closure_9(closure_8, { children });
 }
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { notice: { paddingTop: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj);
 const redux = noop.createContext({ unavailable: false, loading: false });

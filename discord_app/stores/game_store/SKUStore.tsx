@@ -1,10 +1,10 @@
-// === Module 6535: SKUStore ===
+// === Module 6599: SKUStore ===
 
-// Module 6535 (SKUStore)
+// Module 6599 (SKUStore)
 import initializeAll from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SKURecord from "SKURecord" /* 2170 */;
-import LocaleStore from "LocaleStore" /* 2192 */;
+import SKURecord from "SKURecord" /* 2171 */;
+import LocaleStore from "LocaleStore" /* 2193 */;
 
 function addSku(sku) {
   value = map1.get(sku.id);
@@ -28,9 +28,13 @@ function addSku(sku) {
     if (tmp7) {
       fromServer.eligibleOffers = value.eligibleOffers;
     }
+    if (tmp8) {
+      fromServer.googleSkuIds = value.googleSkuIds;
+    }
     tmp3 = null == fromServer.price && null != value.price;
     tmp6 = null == fromServer.orbsReward && null != value.orbsReward;
     tmp7 = 0 === fromServer.eligibleOffers.length && value.eligibleOffers.length > 0;
+    tmp8 = null == fromServer.googleSkuIds && null != value.googleSkuIds;
   }
   let result = map1.set(sku.id, fromServer);
   set.delete(sku.id);

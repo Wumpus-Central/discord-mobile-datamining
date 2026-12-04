@@ -1,7 +1,7 @@
-// === Module 14908: conjureLinkEmbeds ===
+// === Module 14978: conjureLinkEmbeds ===
 
-// Module 14908 (conjureLinkEmbeds)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+// Module 14978 (conjureLinkEmbeds)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

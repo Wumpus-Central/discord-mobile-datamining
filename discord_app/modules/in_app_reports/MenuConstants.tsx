@@ -1,6 +1,6 @@
-// === Module 8225: MenuConstants ===
+// === Module 8290: MenuConstants ===
 
-// Module 8225 (MenuConstants)
+// Module 8290 (MenuConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/in_app_reports/MenuConstants.tsx");

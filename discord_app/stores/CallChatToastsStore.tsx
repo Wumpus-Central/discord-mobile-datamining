@@ -1,6 +1,6 @@
-// === Module 19488: CallChatToastsStore ===
+// === Module 19557: CallChatToastsStore ===
 
-// Module 19488 (CallChatToastsStore)
+// Module 19557 (CallChatToastsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

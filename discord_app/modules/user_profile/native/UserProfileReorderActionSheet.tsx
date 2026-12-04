@@ -1,12 +1,12 @@
-// === Module 14734: UserProfileReorderActionSheet ===
+// === Module 14804: UserProfileReorderActionSheet ===
 
-// Module 14734 (UserProfileReorderActionSheet)
+// Module 14804 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import BottomSheetModal from "BottomSheetModal" /* 6898 */;
-import ActionSheet from "ActionSheet" /* 7610 */;
-import SortableGestureDetector from "SortableGestureDetector" /* 14735 */;
+import util from "util" /* 1113 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import BottomSheetModal from "BottomSheetModal" /* 6963 */;
+import ActionSheet from "ActionSheet" /* 7675 */;
+import SortableGestureDetector from "SortableGestureDetector" /* 14805 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { content: { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -24,7 +24,7 @@ export default function UserProfileReorderActionSheet(arg0) {
   ({ children: require, returnFocusRef } = arg0);
   ({ dismissAccessibilityLabel, renderDragPreview, onDragEnd } = arg0);
   dependencyMap = closure_6();
-  const bottom = returnFocusRef(1632)().bottom;
+  const bottom = returnFocusRef(1633)().bottom;
   items = [returnFocusRef];
   const effect = bottom.useEffect(() => () => require("setAccessibilityFocus").setAccessibilityFocus({ ref, delay: 100 }), items);
   let obj = {

@@ -1,21 +1,21 @@
-// === Module 12268: MemberRolesList ===
+// === Module 12335: MemberRolesList ===
 
-// Module 12268 (MemberRolesList)
-import RolePillDefault from "RolePill" /* 10566 */;
+// Module 12335 (MemberRolesList)
+import RolePillDefault from "RolePill" /* 10632 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5060 */;
+import GuildRoleStore from "GuildRoleStore" /* 5124 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({ wrapper: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/MemberRolesList.tsx");
 
 export default function MemberRolesList(userRoles) {
   userRoles = userRoles.userRoles;
-  guild = userRoles.guild;
+  const guild = userRoles.guild;
   const tmp = closure_6();
   items = [GuildRoleStore];
   const stateFromStores = userRoles(504).useStateFromStores(items, () => GuildRoleStore.getSortedRoles(guild.id));

@@ -1,21 +1,21 @@
-// === Module 10806: ForumPostReactionButton ===
+// === Module 10872: ForumPostReactionButton ===
 
-// Module 10806 (ForumPostReactionButton)
+// Module 10872 (ForumPostReactionButton)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import UserSettings from "UserSettings" /* 4979 */;
-import ReactionUtils from "ReactionUtils" /* 5098 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import Pressables from "Pressables" /* 6768 */;
-import EmojiDefault from "Emoji" /* 7535 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8351 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10807 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11285 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 11309 */;
-import useReactionPermissionsDefault from "useReactionPermissions" /* 11347 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11349 */;
+import util from "util" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import UserSettings from "UserSettings" /* 5043 */;
+import ReactionUtils from "ReactionUtils" /* 5162 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import Pressables from "Pressables" /* 6833 */;
+import EmojiDefault from "Emoji" /* 7600 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10873 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11352 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 11376 */;
+import useReactionPermissionsDefault from "useReactionPermissions" /* 11414 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11416 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -147,7 +147,7 @@ class ReactionButton {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsxs: hasOwnProperty, jsx: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: 8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, minWidth: 32, minHeight: 26, maxHeight: 26 }, selected: null, textEmoji: null, imageEmoji: null, countContainer: null };
 let obj3 = { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: 8, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, minWidth: 32, minHeight: 26, maxHeight: 26 };
 obj2.selected = { borderColor: nativeDefault.colors.REACTION_BORDER_REACTED_DEFAULT, backgroundColor: nativeDefault.colors.REACTION_BACKGROUND_REACTED_DEFAULT };

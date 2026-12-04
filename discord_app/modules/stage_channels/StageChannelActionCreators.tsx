@@ -1,24 +1,24 @@
-// === Module 7909: StageChannelActionCreators ===
+// === Module 7974: StageChannelActionCreators ===
 
-// Module 7909 (StageChannelActionCreators)
+// Module 7974 (StageChannelActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import Server from "Server" /* 2121 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5091 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5761 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6541 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7903 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7915 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import StageInstanceActionCreators from "StageInstanceActionCreators" /* 7937 */;
+import Server from "Server" /* 2122 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5825 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7968 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7980 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8002 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import VoiceStateStore from "VoiceStateStore" /* 5360 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
-const HTTPUtils = obj(1286);
-const AppAnalyticsUtils = obj(5535);
-const useStageSpeakingForCurrentUser = obj(5991);
-const StageChannelUtils = obj(7911);
+const HTTPUtils = obj(1287);
+const AppAnalyticsUtils = obj(5599);
+const useStageSpeakingForCurrentUser = obj(6055);
+const StageChannelUtils = obj(7976);
 require = fn;
 function audienceAckRequestToSpeak(channel, suppress) {
   let flag = arg2;
@@ -240,7 +240,7 @@ let closure_14 = async function _endStage(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, AnalyticEvents: closure_8, Endpoints: closure_9 } = Constants);
-const SafetyToastType = fn(7910).SafetyToastType;
+const SafetyToastType = fn(7975).SafetyToastType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/stage_channels/StageChannelActionCreators.tsx");
 

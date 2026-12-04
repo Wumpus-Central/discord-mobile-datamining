@@ -1,9 +1,9 @@
-// === Module 16410: WebAuthnStore ===
+// === Module 16477: WebAuthnStore ===
 
-// Module 16410 (WebAuthnStore)
+// Module 16477 (WebAuthnStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2121 */;
+import Server from "Server" /* 2122 */;
 
 require = fn;
 let c2 = false;

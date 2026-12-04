@@ -1,14 +1,14 @@
-// === Module 18170: HubSidebar ===
+// === Module 18233: HubSidebar ===
 
-// Module 18170 (HubSidebar)
+// Module 18233 (HubSidebar)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5712 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10499 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13011 */;
-import BaseChannelItem from "BaseChannelItem" /* 13097 */;
+import transitionToChannel from "transitionToChannel" /* 5776 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13078 */;
+import BaseChannelItem from "BaseChannelItem" /* 13164 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5084 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
+import GuildChannelStore from "GuildChannelStore" /* 5148 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 
 const BaseChannelItemDefault = BaseChannelItem;
 
@@ -26,12 +26,12 @@ function HubItem(arg0) {
   }
   const obj = { style: closure_9().container, accessibilityLabel: label, accessibilityRole: "menuitem", onPress: handleItemClick, disableHighlightOnPress: true, mode: DEFAULT, name: null, icon: null, channelInfo: null };
   const tmp = closure_9();
-  obj.name = metroImportDefault(tmp5(13097).BaseChannelName, { name: label, mode: DEFAULT });
-  obj.icon = metroImportDefault(tmp5(13097).BaseChannelIcon, { mode: DEFAULT, IconComponent });
+  obj.name = metroImportDefault(tmp5(13164).BaseChannelName, { name: label, mode: DEFAULT });
+  obj.icon = metroImportDefault(tmp5(13164).BaseChannelIcon, { mode: DEFAULT, IconComponent });
   let tmp6Result = null;
   if (null != unreadCount) {
     const obj2 = { value: unreadCount };
-    tmp6Result = metroImportDefault(tmp5(1187).Badge, obj2);
+    tmp6Result = metroImportDefault(tmp5(1188).Badge, obj2);
   }
   obj.channelInfo = tmp6Result;
   return metroImportDefault(BaseChannelItemDefault, obj);
@@ -40,8 +40,8 @@ const View = fn(17).View;
 const InstantInviteSources = fn(1071).InstantInviteSources;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
-let obj2 = { container: { marginVertical: fn(5709).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, row: { flex: 1 } };
+const createStyles = fn(5218);
+let obj2 = { container: { marginVertical: fn(5773).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md }, row: { flex: 1 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hub/native/components/HubSidebar.tsx");
@@ -64,7 +64,7 @@ export default function HubSidebar(guild) {
     }
     return tmp2;
   });
-  guild(18171);
+  guild(18234);
   let tmp9Result = null;
   if (null != stateFromStores) {
     let row = null;
@@ -73,25 +73,25 @@ export default function HubSidebar(guild) {
     }
     const obj4 = { style: row, children: null };
     const obj5 = { guild };
-    const items4 = [closure_7(stateFromStores(18172), obj5), , , ];
-    const obj6 = { active: stateFromStores1, IconComponent: tmp(17458).CompassIcon, label: null, handleItemClick: null, unreadCount: null };
-    const intl = tmp(1112).intl;
-    obj6.label = intl.string(tmp(1112).t.K50GHd);
+    const items4 = [closure_7(stateFromStores(18235), obj5), , , ];
+    const obj6 = { active: stateFromStores1, IconComponent: tmp(17521).CompassIcon, label: null, handleItemClick: null, unreadCount: null };
+    const intl = tmp(1113).intl;
+    obj6.label = intl.string(tmp(1113).t.K50GHd);
     obj6.handleItemClick = function handleItemClick() {
       transitionToChannel.transitionToChannel(stateFromStores.id);
     };
     obj6.unreadCount = tmp7;
     items4[1] = closure_7(HubItem, obj6);
-    const obj7 = { IconComponent: tmp(13556).PlusMediumIcon, label: null, handleItemClick: null };
-    const intl2 = tmp(1112).intl;
-    obj7.label = intl2.string(tmp(1112).t.emRpdS);
+    const obj7 = { IconComponent: tmp(13622).PlusMediumIcon, label: null, handleItemClick: null };
+    const intl2 = tmp(1113).intl;
+    obj7.label = intl2.string(tmp(1113).t.emRpdS);
     obj7.handleItemClick = function handleItemClick() {
       return GuildDirectoryAddModalActionCreatorsDefault.open({ directoryGuildName: guild.name, directoryGuildId: guild.id, directoryChannelId: stateFromStores.id });
     };
     items4[2] = closure_7(HubItem, obj7);
-    const obj8 = { IconComponent: tmp(5869).UserPlusIcon, label: null, handleItemClick: null };
-    const intl3 = tmp(1112).intl;
-    obj8.label = intl3.string(tmp(1112).t.MJQOuJ);
+    const obj8 = { IconComponent: tmp(5933).UserPlusIcon, label: null, handleItemClick: null };
+    const intl3 = tmp(1113).intl;
+    obj8.label = intl3.string(tmp(1113).t.MJQOuJ);
     obj8.handleItemClick = function handleItemClick() {
       const result = instant_invite_InstantInviteUtils.handleOpenInviteActionsheet(guild, stateFromStores.id, closure_2, InstantInviteSources.GUILD_HEADER);
     };

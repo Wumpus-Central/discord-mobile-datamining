@@ -1,7 +1,7 @@
-// === Module 15270: PassTheControllerExperiment ===
+// === Module 15340: PassTheControllerExperiment ===
 
-// Module 15270 (PassTheControllerExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15340 (PassTheControllerExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-pass-the-controller", kind: "guild", defaultConfig: { enabled: false, allowWrestling: false }, variations: null };

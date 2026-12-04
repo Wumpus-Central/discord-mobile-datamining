@@ -1,25 +1,25 @@
-// === Module 10851: ExpressionPickerActionSheet ===
+// === Module 10917: ExpressionPickerActionSheet ===
 
-// Module 10851 (ExpressionPickerActionSheet)
+// Module 10917 (ExpressionPickerActionSheet)
 import initialize from "initialize" /* 504 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import KeyboardTypes from "KeyboardTypes" /* 1630 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import useKeyboardType from "useKeyboardType" /* 5739 */;
-import NavigatorConstants from "NavigatorConstants" /* 6845 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7555 */;
-import KeyboardUtils from "KeyboardUtils" /* 10853 */;
-import PortalKeyboardFooterIOSDefault from "PortalKeyboardFooterIOS" /* 10854 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 10855 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import useKeyboardType from "useKeyboardType" /* 5803 */;
+import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import KeyboardUtils from "KeyboardUtils" /* 10919 */;
+import PortalKeyboardFooterIOSDefault from "PortalKeyboardFooterIOS" /* 10920 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 10921 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
-let closure_5 = fn(7556).ACTION_SHEET_START_HEIGHT_RATIO;
-const STICKER_FORMATS = fn(10852).STICKER_FORMATS;
+let closure_5 = fn(7621).ACTION_SHEET_START_HEIGHT_RATIO;
+const STICKER_FORMATS = fn(10918).STICKER_FORMATS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const size = fn(2);
@@ -29,7 +29,7 @@ export default function ExpressionPickerActionSheet(arg0) {
   ({ channelId: require, onPressEmoji: importDefault, onPressSticker: dependencyMap, onPressGIF: noop } = arg0);
   ({ hideGifFavorites, onDismiss, visibleTabs, initialGifQuery } = arg0);
   const ref = noop.useRef(null);
-  const sharedValue = _mod1657.useSharedValue(-1);
+  const sharedValue = _mod1658.useSharedValue(-1);
   const obj2 = useKeyboardType;
   items = [ChannelStore];
   const stateFromStores = initialize.useStateFromStores(items, () => ChannelStore.getChannel(require));

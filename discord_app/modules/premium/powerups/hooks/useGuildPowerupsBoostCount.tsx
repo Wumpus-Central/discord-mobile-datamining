@@ -1,11 +1,11 @@
-// === Module 8414: useGuildPowerupsBoostCount ===
+// === Module 8479: useGuildPowerupsBoostCount ===
 
-// Module 8414 (useGuildPowerupsBoostCount)
-import GameServerExperiment from "GameServerExperiment" /* 7675 */;
+// Module 8479 (useGuildPowerupsBoostCount)
+import GameServerExperiment from "GameServerExperiment" /* 7740 */;
 import noop from "module_19" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8415 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8418 */;
+import GameServerStore from "GameServerStore" /* 8480 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8483 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ export default function useGuildAppliedBoostCount(guildId) {
   _require = guildId;
   items = [stateFromStores1];
   num = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let prop;
     if (guild != null) {
       prop = guild.premiumSubscriberCount;
@@ -68,7 +68,7 @@ export default function useGuildAppliedBoostCount(guildId) {
   }, items3);
 };
 export function getGuildPowerupsBoostCount(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let total;
   if (guild != null) {
     total = guild.premiumSubscriberCount;

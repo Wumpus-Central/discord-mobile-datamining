@@ -1,7 +1,7 @@
-// === Module 20924: NotificationLoadMessagesExperiment ===
+// === Module 20996: NotificationLoadMessagesExperiment ===
 
-// Module 20924 (NotificationLoadMessagesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20996 (NotificationLoadMessagesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-03-notification-load-messages", kind: "user", defaultConfig: { enabled: false, limit: 1, cooldownMs: 0, debounceMs: 0 }, variations: null };

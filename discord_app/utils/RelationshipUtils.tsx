@@ -1,12 +1,12 @@
-// === Module 20427: RelationshipUtils ===
+// === Module 20499: RelationshipUtils ===
 
-// Module 20427 (RelationshipUtils)
+// Module 20499 (RelationshipUtils)
 import Constants from "Constants" /* 1071 */;
-import util from "util" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1415 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7917 */;
-import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17368 */;
-import FriendsActionCreatorsDefault from "FriendsActionCreators" /* 20428 */;
+import util from "util" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17431 */;
+import FriendsActionCreatorsDefault from "FriendsActionCreators" /* 20500 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

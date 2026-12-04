@@ -1,20 +1,20 @@
-// === Module 2539: ? ===
+// === Module 2540: ? ===
 
-// Module 2539
-import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import _mod2540 from "module_2540" /* 2540 */;
-import module_1152_mod from "module_1152" /* 1152 */;
+// Module 2540
+import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
+import _mod2541 from "module_2541" /* 2541 */;
+import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader({
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader({
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2540);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2541);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/checkout/messages/CheckoutUntranslated.messages.js");
 
 export default messagesProxy;

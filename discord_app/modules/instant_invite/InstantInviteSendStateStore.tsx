@@ -1,6 +1,6 @@
-// === Module 10562: InstantInviteSendStateStore ===
+// === Module 10628: InstantInviteSendStateStore ===
 
-// Module 10562 (InstantInviteSendStateStore)
+// Module 10628 (InstantInviteSendStateStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

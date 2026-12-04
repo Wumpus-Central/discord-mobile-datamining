@@ -1,7 +1,7 @@
-// === Module 12350: jumpToReferencedMessage ===
+// === Module 12417: jumpToReferencedMessage ===
 
-// Module 12350 (jumpToReferencedMessage)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 5971 */;
+// Module 12417 (jumpToReferencedMessage)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/jumpToReferencedMessage.tsx");

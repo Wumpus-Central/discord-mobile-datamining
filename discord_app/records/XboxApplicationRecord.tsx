@@ -1,8 +1,8 @@
-// === Module 15412: XboxApplicationRecord ===
+// === Module 15482: XboxApplicationRecord ===
 
-// Module 15412 (XboxApplicationRecord)
-import PlatformsDefault from "Platforms" /* 7380 */;
-import ApplicationRecord from "ApplicationRecord" /* 2146 */;
+// Module 15482 (XboxApplicationRecord)
+import PlatformsDefault from "Platforms" /* 7445 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 
 let c2 = "xbox:";
 const size = fn(2);

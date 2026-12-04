@@ -1,16 +1,16 @@
-// === Module 12964: PortalKeyboardPlaceholder ===
+// === Module 13031: PortalKeyboardPlaceholder ===
 
-// Module 12964 (PortalKeyboardPlaceholder)
+// Module 13031 (PortalKeyboardPlaceholder)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1498 */;
-import KeyboardTypes from "KeyboardTypes" /* 1630 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1632 */;
-import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2025 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5739 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6607 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7228 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 8992 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2026 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5803 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6671 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9055 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function PortalKeyboardPlaceholderInner(keyboardType) {
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet: closure_4 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   let absoluteFillObject = null;
   if (obj.isIOS()) {

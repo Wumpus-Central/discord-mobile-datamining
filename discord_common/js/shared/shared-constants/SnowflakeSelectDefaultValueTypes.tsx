@@ -1,6 +1,6 @@
-// === Module 8579: SnowflakeSelectDefaultValueTypes ===
+// === Module 8644: SnowflakeSelectDefaultValueTypes ===
 
-// Module 8579 (SnowflakeSelectDefaultValueTypes)
+// Module 8644 (SnowflakeSelectDefaultValueTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SnowflakeSelectDefaultValueTypes.tsx");

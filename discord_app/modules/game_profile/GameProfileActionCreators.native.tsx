@@ -1,10 +1,10 @@
-// === Module 9295: GameProfileActionCreators ===
+// === Module 9358: GameProfileActionCreators ===
 
-// Module 9295 (GameProfileActionCreators)
+// Module 9358 (GameProfileActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileActionCreators.native.tsx");
@@ -28,13 +28,13 @@ export default {
       hideLinks = presentation.hideLinks;
     }
     obj2.hideLinks = hideLinks;
-    obj.openLazy(asyncRequireImpl(9296, dependencyMap.paths), combined, obj2, stackingBehavior);
+    obj.openLazy(asyncRequireImpl(9359, dependencyMap.paths), combined, obj2, stackingBehavior);
   },
   returnToGameProfile(gameId) {
     gameId = gameId.gameId;
     ({ source, initialScrollOffset, initialTab } = gameId);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(9296, dependencyMap.paths), "game-profile-" + gameId, { gameId, source, initialScrollOffset, initialTab });
+    obj.openLazy(asyncRequireImpl(9359, dependencyMap.paths), "game-profile-" + gameId, { gameId, source, initialScrollOffset, initialTab });
   },
   setGameProfilePendingReturn(arg0) {
     ({ gameId, channelId, initialScrollOffset, tab, source } = arg0);

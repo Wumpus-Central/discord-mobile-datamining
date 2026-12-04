@@ -1,18 +1,18 @@
-// === Module 11280: ForumPostTagsActionSheet ===
+// === Module 11347: ForumPostTagsActionSheet ===
 
-// Module 11280 (ForumPostTagsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9010 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11281 */;
+// Module 11347 (ForumPostTagsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9073 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11348 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const MAX_FORUM_POST_TAGS = fn(8188).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8253).MAX_FORUM_POST_TAGS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles({ tagsContainer: { display: "flex", flexDirection: "row", flexWrap: "wrap" }, saveButton: { marginTop: 8, marginHorizontal: 16, marginBottom: 16 }, subtitle: { marginTop: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/ForumPostTagsActionSheet.tsx");
@@ -25,8 +25,8 @@ export default function ForumPostTagsActionSheet(thread) {
   }
   ({ onSave: dependencyMap, title } = thread);
   if (title === undefined) {
-    const intl = thread(1112).intl;
-    title = intl.string(thread(1112).t["436ZFw"]);
+    const intl = thread(1113).intl;
+    title = intl.string(thread(1113).t["436ZFw"]);
   }
   ({ tags, onClose: _slicedToArray } = thread);
   first = undefined;
@@ -45,15 +45,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(10818).useAppliedTags(thread);
+  let appliedTags = thread(10884).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(10818);
+  let obj = thread(10884);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(10818).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(10884).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -66,11 +66,11 @@ export default function ForumPostTagsActionSheet(thread) {
     children: null
   };
   const obj3 = { title, subtitle: null, subtitleStyle: null };
-  const intl2 = tmp4(1112).intl;
-  obj3.subtitle = intl2.string(thread(1112).t["+HS9+m"]);
+  const intl2 = tmp4(1113).intl;
+  obj3.subtitle = intl2.string(thread(1113).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
-  obj2.header = toggleTag(thread(7554).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(10818);
+  obj2.header = toggleTag(thread(7619).BottomSheetTitleHeader, obj3);
+  const tmp4Result = thread(10884);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,
@@ -95,8 +95,8 @@ export default function ForumPostTagsActionSheet(thread) {
   ];
   const obj5 = { style: tmp3.saveButton, children: null };
   const obj6 = { text: null, onPress: null };
-  const intl3 = tmp4(1112).intl;
-  obj6.text = intl3.string(thread(1112).t["R3BPH+"]);
+  const intl3 = tmp4(1113).intl;
+  obj6.text = intl3.string(thread(1113).t["R3BPH+"]);
   obj6.onPress = function handleSave() {
     Array.from(first);
     if (null != dependencyMap) {
@@ -108,8 +108,8 @@ export default function ForumPostTagsActionSheet(thread) {
     }
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  obj5.children = toggleTag(thread(5686).Button, obj6);
+  obj5.children = toggleTag(thread(5750).Button, obj6);
   items[1] = toggleTag(closure_5, obj5);
   obj2.children = items;
-  return closure_8(thread(7610).ActionSheet, obj2);
+  return closure_8(thread(7675).ActionSheet, obj2);
 };

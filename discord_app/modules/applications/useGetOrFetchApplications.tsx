@@ -1,12 +1,12 @@
-// === Module 7575: useGetOrFetchApplications ===
+// === Module 7640: useGetOrFetchApplications ===
 
-// Module 7575 (useGetOrFetchApplications)
+// Module 7640 (useGetOrFetchApplications)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7570 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
 
 const require = globalThis.__r;
 

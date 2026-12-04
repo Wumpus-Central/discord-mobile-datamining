@@ -1,7 +1,7 @@
-// === Module 1369: clock ===
+// === Module 1370: clock ===
 
-// Module 1369 (clock)
-import global_types from "global_types" /* 1368 */;
+// Module 1370 (clock)
+import global_types from "global_types" /* 1369 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/mobile/js/clock.tsx");

@@ -1,8 +1,8 @@
-// === Module 8433: GuildAntiRaidConstants ===
+// === Module 8498: GuildAntiRaidConstants ===
 
-// Module 8433 (GuildAntiRaidConstants)
+// Module 8498 (GuildAntiRaidConstants)
 import Constants from "Constants" /* 1082 */;
-import util from "util" /* 1112 */;
+import util from "util" /* 1113 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

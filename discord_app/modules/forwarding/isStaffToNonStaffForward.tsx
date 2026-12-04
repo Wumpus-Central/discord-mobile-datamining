@@ -1,9 +1,9 @@
-// === Module 8936: isStaffToNonStaffForward ===
+// === Module 8999: isStaffToNonStaffForward ===
 
-// Module 8936 (isStaffToNonStaffForward)
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 8999 (isStaffToNonStaffForward)
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
@@ -26,7 +26,7 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
           return null != user && user.isStaff();
         });
       } else {
-        guild = GuildStore.getGuild(channel.guild_id);
+        let guild = GuildStore.getGuild(channel.guild_id);
         everyResult = null != guild;
         if (everyResult) {
           let features = guild.features;

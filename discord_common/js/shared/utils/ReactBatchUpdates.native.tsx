@@ -1,6 +1,6 @@
-// === Module 1264: ReactBatchUpdates ===
+// === Module 1265: ReactBatchUpdates ===
 
-// Module 1264 (ReactBatchUpdates)
+// Module 1265 (ReactBatchUpdates)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

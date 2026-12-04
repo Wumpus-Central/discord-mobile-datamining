@@ -1,12 +1,12 @@
-// === Module 9522: PromotionsHooks ===
+// === Module 9585: PromotionsHooks ===
 
-// Module 9522 (PromotionsHooks)
+// Module 9585 (PromotionsHooks)
 import initialize from "initialize" /* 504 */;
-import PromotionUtils from "PromotionUtils" /* 9585 */;
-import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9586 */;
+import PromotionUtils from "PromotionUtils" /* 9648 */;
+import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9649 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import PromotionsStore from "PromotionsStore" /* 9523 */;
+import UserStore from "UserStore" /* 1389 */;
+import PromotionsStore from "PromotionsStore" /* 9586 */;
 
 const require = globalThis.__r;
 
@@ -59,7 +59,7 @@ function useEligibleActiveOutboundPromotions(arg0) {
     });
   }, items3);
 }
-const PremiumTypes = fn(1390).PremiumTypes;
+const PremiumTypes = fn(1391).PremiumTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/promotions/PromotionsHooks.tsx");
 

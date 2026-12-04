@@ -1,7 +1,7 @@
-// === Module 17964: PanelsConfig ===
+// === Module 18027: PanelsConfig ===
 
-// Module 17964 (PanelsConfig)
-import native from "native" /* 1187 */;
+// Module 18027 (PanelsConfig)
+import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function isTimingConfig_PanelsConfigTsx1(obj){return obj!=null&&obj.duration!=null;})" }];

@@ -1,13 +1,13 @@
-// === Module 13021: useAvailableAndAddedGuilds ===
+// === Module 13088: useAvailableAndAddedGuilds ===
 
-// Module 13021 (useAvailableAndAddedGuilds)
+// Module 13088 (useAvailableAndAddedGuilds)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SortedGuildStore from "SortedGuildStore" /* 6005 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13015 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13082 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
     flattenedGuildIds = flattenedGuildIds.getFlattenedGuildIds();
     items = [];
     const item = flattenedGuildIds.forEach((item) => {
-      guild = GuildStore.getGuild(item);
+      const guild = GuildStore.getGuild(item);
       let canResult = null != guild;
       if (canResult) {
         canResult = PermissionStore.can(Permissions.ADMINISTRATOR, guild);

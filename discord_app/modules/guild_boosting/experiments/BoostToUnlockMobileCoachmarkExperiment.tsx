@@ -1,7 +1,7 @@
-// === Module 13248: BoostToUnlockMobileCoachmarkExperiment ===
+// === Module 13312: BoostToUnlockMobileCoachmarkExperiment ===
 
-// Module 13248 (BoostToUnlockMobileCoachmarkExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
+// Module 13312 (BoostToUnlockMobileCoachmarkExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_boosting/experiments/BoostToUnlockMobileCoachmarkExperiment.tsx");

@@ -1,10 +1,10 @@
-// === Module 13980: renderPremiumButtonText ===
+// === Module 14045: renderPremiumButtonText ===
 
-// Module 13980 (renderPremiumButtonText)
+// Module 14045 (renderPremiumButtonText)
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -78,14 +78,14 @@ function PremiumText(basePlanId) {
   }
 }
 const View = fn(17).View;
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ PREMIUM_YEARLY_DISCOUNT_PERCENT: closure_4, PRICE_PLACEHOLDER: hasOwnProperty, SubscriptionIntervalTypes: closure_6 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { discount: null, premiumText: null };
 let obj3 = { borderWidth: 1, borderColor: null, borderRadius: 2, marginLeft: 4, paddingHorizontal: 2 };
-const ColorUtils = fn(5151);
+const ColorUtils = fn(5215);
 obj3.borderColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.3);
 obj2.discount = obj3;
 obj2.premiumText = { flexDirection: "row" };

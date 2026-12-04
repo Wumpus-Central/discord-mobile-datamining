@@ -1,10 +1,10 @@
-// === Module 11640: useChatWidth ===
+// === Module 11707: useChatWidth ===
 
-// Module 11640 (useChatWidth)
-import useChatLayoutDefault from "useChatLayout" /* 5333 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5335 */;
-import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 11641 */;
-import useDrawerWidth from "useDrawerWidth" /* 11642 */;
+// Module 11707 (useChatWidth)
+import useChatLayoutDefault from "useChatLayout" /* 5397 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5399 */;
+import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 11708 */;
+import useDrawerWidth from "useDrawerWidth" /* 11709 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,12 +1,12 @@
-// === Module 18275: DiscoverFeedSkeleton ===
+// === Module 18686: DiscoverFeedSkeleton ===
 
-// Module 18275 (DiscoverFeedSkeleton)
+// Module 18686 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
-import _mod1657 from "module_1657" /* 1657 */;
-import timing_timing from "timing/timing" /* 5698 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5155 */;
+import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 const require = globalThis.__r;
 
@@ -14,29 +14,28 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
-let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, action: null, art: null, masked: null, fill: null, band: null, gradient: null };
-let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, overflow: "hidden" };
-obj2.group = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_16 };
-let obj4 = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_16 };
+const createStyles = fn(5218);
+let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, art: null, masked: null, fill: null, staticFill: null, band: null, gradient: null };
+let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" };
+obj2.group = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_24 };
+let obj4 = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_24 };
 obj2.identity = { height: nativeDefault.space.PX_40, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 let obj5 = { height: nativeDefault.space.PX_40, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.labels = { flex: 1, gap: nativeDefault.space.PX_8 };
 let obj6 = { flex: 1, gap: nativeDefault.space.PX_8 };
 obj2.shape = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs };
-let size = { width: nativeDefault.space.PX_40, height: nativeDefault.space.PX_40 };
+let size = { width: nativeDefault.space.PX_40, height: nativeDefault.space.PX_40, borderRadius: nativeDefault.radii.md };
 obj2.icon = size;
 const size1 = { width: "64%", height: nativeDefault.space.PX_16 };
 obj2.title = size1;
 const size2 = { width: "48%", height: nativeDefault.space.PX_12 };
 obj2.subtitle = size2;
-const size3 = { width: nativeDefault.space.PX_48, height: nativeDefault.space.PX_32 };
-obj2.action = size3;
 let obj7 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs };
-obj2.art = { height: nativeDefault.space.PX_192 - nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.md };
+obj2.art = { height: nativeDefault.space.PX_192, borderRadius: nativeDefault.radii.lg };
 obj2.masked = { flex: 1 };
-let obj8 = { height: nativeDefault.space.PX_192 - nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.md };
-obj2.fill = { flex: 1, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+obj2.fill = { flex: 1, overflow: "hidden" };
+let obj8 = { height: nativeDefault.space.PX_192, borderRadius: nativeDefault.radii.lg };
+obj2.staticFill = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.band = { height: "100%" };
 obj2.gradient = { flex: 1 };
 let closure_9 = createStyles.createStyles(obj2);
@@ -47,35 +46,44 @@ let result = size.fileFinishedImporting("modules/waterwheels/discover/native/Dis
 export default function DiscoverFeedSkeleton() {
   const tmp = closure_9();
   _require = tmp;
-  [tmp3, c1] = sharedValue(noop.useState(0), 2);
-  const tmp2 = sharedValue(noop.useState(0), 2);
-  const tmp4 = _require;
+  const token = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_MUTED);
+  let obj = require("useToken");
+  const tmp2 = _require;
+  const token1 = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_SUBTLE);
+  let obj2 = require("useToken");
+  [tmp8, c1] = first(noop.useState(0), 2);
+  const tmp7 = first(noop.useState(0), 2);
   items = [AccessibilityStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let obj = require("initialize");
-  const token = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_MUTED);
-  let obj2 = require("useToken");
-  const token1 = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_SUBTLE);
-  let obj3 = require("useToken");
-  sharedValue = require("module_1657").useSharedValue(0);
-  let items1 = [sharedValue, stateFromStores];
+  const tmp10 = first(noop.useState(false), 2);
+  first = tmp10[0];
+  noop = tmp10[1];
+  let obj3 = require("initialize");
+  const sharedValue = require("module_1658").useSharedValue(0);
   const effect = noop.useEffect(() => {
+    const timeout = setTimeout(() => closure_1_4(true), 80);
+    return () => clearTimeout(closure_0);
+  }, []);
+  let items1 = [sharedValue, stateFromStores, first];
+  const effect1 = noop.useEffect(() => {
     if (!stateFromStores) {
-      const result = sharedValue.set(0);
-      const obj = _mod1657;
-      const obj2 = _mod1657;
-      const obj4 = { duration: 1400, easing: _mod1657.Easing.linear };
-      const withTimingResult = timing_timing.withTiming(1, obj4);
-      const obj5 = _mod1657;
-      const result1 = sharedValue.set(obj.withRepeat(obj2.withSequence(withTimingResult, obj5.withDelay(350, timing_timing.withTiming(0, { duration: 0 }))), -1, false));
-      return () => c0(stateFromStores[9]).cancelAnimation(sharedValue);
+      if (first) {
+        const result = sharedValue.set(0);
+        const obj = _mod1658;
+        const obj2 = _mod1658;
+        const obj4 = { duration: 1400, easing: _mod1658.Easing.linear };
+        const withTimingResult = timing_timing.withTiming(1, obj4);
+        const obj5 = _mod1658;
+        const result1 = sharedValue.set(obj.withRepeat(obj2.withSequence(withTimingResult, obj5.withDelay(350, timing_timing.withTiming(0, { duration: 0 }))), -1, false));
+        return () => c0(stateFromStores[9]).cancelAnimation(sharedValue);
+      }
     }
   }, items1);
-  let obj4 = require("module_1657");
-  let items2 = [closure_10, tmp3, sharedValue];
+  let obj4 = require("module_1658");
+  let items2 = [closure_10, tmp8, sharedValue];
   _require = undefined;
   importDefault = undefined;
-  [tmp12, tmp13, tmp14] = items2;
+  [tmp15, tmp16, tmp17] = items2;
   class DiscoverFeedSkeletonTsx1 {
     constructor() {
       obj = { transform: null };
@@ -88,12 +96,12 @@ export default function DiscoverFeedSkeleton() {
       return obj;
     }
   }
-  let items3 = [tmp13, tmp14];
+  let items3 = [tmp16, tmp17];
   DiscoverFeedSkeletonTsx1.__closure = items3;
   DiscoverFeedSkeletonTsx1.__workletHash = 13926202515563;
-  DiscoverFeedSkeletonTsx1.__initData = tmp12;
+  DiscoverFeedSkeletonTsx1.__initData = tmp15;
   let obj6 = { children: null };
-  const animatedStyle = require("module_1657").useAnimatedStyle(DiscoverFeedSkeletonTsx1);
+  const animatedStyle = require("module_1658").useAnimatedStyle(DiscoverFeedSkeletonTsx1);
   obj6.children = Array.from({ length: 3 }, (arg0, arg1) => {
     const obj = { style: _undefined.group, children: null };
     const obj2 = { style: _undefined.identity, children: null };
@@ -101,7 +109,7 @@ export default function DiscoverFeedSkeleton() {
     items = [, ];
     ({ shape: arr[0], icon: arr[1] } = _undefined);
     obj3.style = items;
-    const items1 = [metroImportDefault(View, obj3), , ];
+    const items1 = [metroImportDefault(View, obj3), ];
     const obj4 = { style: _undefined.labels, children: null };
     const obj5 = { style: null };
     const items2 = [, ];
@@ -115,19 +123,14 @@ export default function DiscoverFeedSkeleton() {
     items3[1] = metroImportDefault(View, obj6);
     obj4.children = items3;
     items1[1] = React5(View, obj4);
-    const obj7 = { style: null };
-    const items5 = [, ];
-    ({ shape: arr6[0], action: arr6[1] } = _undefined);
-    obj7.style = items5;
-    items1[2] = metroImportDefault(View, obj7);
     obj2.children = items1;
-    const items6 = [React5(View, obj2), ];
-    const obj8 = { style: null };
-    const items7 = [, ];
-    ({ shape: arr8[0], art: arr8[1] } = _undefined);
-    obj8.style = items7;
-    items6[1] = metroImportDefault(View, obj8);
-    obj.children = items6;
+    const items5 = [React5(View, obj2), ];
+    const obj7 = { style: null };
+    const items6 = [, ];
+    ({ shape: arr7[0], art: arr7[1] } = _undefined);
+    obj7.style = items6;
+    items5[1] = metroImportDefault(View, obj7);
+    obj.children = items5;
     return React5(View, obj, arg1);
   });
   let obj7 = {
@@ -141,35 +144,50 @@ export default function DiscoverFeedSkeleton() {
     accessibilityLiveRegion: "polite",
     children: null
   };
-  let obj5 = require("module_1657");
-  const intl = tmp4(tmp5[11]).intl;
-  obj7.accessibilityLabel = intl.string(require("module_2711")["71GnER"]);
+  let obj5 = require("module_1658");
+  const intl = tmp2(tmp3[11]).intl;
+  obj7.accessibilityLabel = intl.string(require("module_2712")["71GnER"]);
   obj7.accessibilityState = { busy: true };
-  let obj8 = { style: tmp.masked, maskElement: closure_7(View, obj6), children: null };
-  const obj9 = { style: tmp.fill, children: null };
-  let tmp16Result = !stateFromStores;
-  const tmp18 = closure_7(View, obj6);
+  const obj8 = { style: tmp.masked, maskElement: closure_7(sharedValue, obj6), children: null };
+  let items4 = [tmp.fill, ];
+  let staticFill = stateFromStores;
+  const tmp21 = closure_7(sharedValue, obj6);
   if (!stateFromStores) {
-    tmp16Result = tmp3 > 0;
+    staticFill = !first;
   }
-  if (tmp16Result) {
+  if (!staticFill) {
+    staticFill = tmp8 <= 0;
+  }
+  if (staticFill) {
+    staticFill = tmp.staticFill;
+  }
+  const obj9 = { style: items4, children: null };
+  items4[1] = staticFill;
+  let tmp19Result = !stateFromStores;
+  if (!stateFromStores) {
+    tmp19Result = first;
+  }
+  if (tmp19Result) {
+    tmp19Result = tmp8 > 0;
+  }
+  if (tmp19Result) {
     const obj10 = { style: null, children: null };
-    let items4 = [tmp.band, , ];
-    const obj11 = { width: 3 * tmp3 };
-    items4[1] = obj11;
-    items4[2] = animatedStyle;
-    obj10.style = items4;
+    let items5 = [tmp.band, , ];
+    const obj11 = { width: 3 * tmp8 };
+    items5[1] = obj11;
+    items5[2] = animatedStyle;
+    obj10.style = items5;
     const obj12 = { colors: null, start: null, end: null, style: null };
-    let items5 = [token, token1, token];
-    obj12.colors = items5;
+    let items6 = [token, token1, token];
+    obj12.colors = items6;
     obj12.start = { x: 0, y: 0 };
     obj12.end = { x: 1, y: 0 };
     obj12.style = tmp.gradient;
-    obj10.children = closure_7(tmp7(tmp5[14]), obj12);
-    tmp16Result = closure_7(tmp7(tmp5[9]).View, obj10);
+    obj10.children = closure_7(tmp4(tmp3[14]), obj12);
+    tmp19Result = closure_7(tmp4(tmp3[9]).View, obj10);
   }
-  obj9.children = tmp16Result;
-  obj8.children = closure_7(View, obj9);
-  obj7.children = closure_7(require("module_6827"), obj8);
-  return closure_7(View, obj7);
+  obj9.children = tmp19Result;
+  obj8.children = closure_7(sharedValue, obj9);
+  obj7.children = closure_7(require("module_6892"), obj8);
+  return closure_7(sharedValue, obj7);
 };

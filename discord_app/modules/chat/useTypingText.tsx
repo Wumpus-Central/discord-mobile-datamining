@@ -1,9 +1,9 @@
-// === Module 12207: useTypingText ===
+// === Module 12274: useTypingText ===
 
-// Module 12207 (useTypingText)
-import NicknameUtilsDefault from "NicknameUtils" /* 5767 */;
+// Module 12274 (useTypingText)
+import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import _slicedToArray from "module_32" /* 32 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 const size = fn(2);

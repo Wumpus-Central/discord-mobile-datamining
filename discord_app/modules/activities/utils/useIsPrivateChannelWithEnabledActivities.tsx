@@ -1,7 +1,7 @@
-// === Module 9851: useIsPrivateChannelWithEnabledActivities ===
+// === Module 9914: useIsPrivateChannelWithEnabledActivities ===
 
-// Module 9851 (useIsPrivateChannelWithEnabledActivities)
-import ChannelStore from "ChannelStore" /* 5003 */;
+// Module 9914 (useIsPrivateChannelWithEnabledActivities)
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = globalThis.__r;
 

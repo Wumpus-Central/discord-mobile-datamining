@@ -1,7 +1,7 @@
-// === Module 11753: GuildRoomActionCreators ===
+// === Module 11820: GuildRoomActionCreators ===
 
-// Module 11753 (GuildRoomActionCreators)
-import _guildRoomConnectAll from "_guildRoomConnect" /* 11754 */;
+// Module 11820 (GuildRoomActionCreators)
+import _guildRoomConnectAll from "_guildRoomConnect" /* 11821 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

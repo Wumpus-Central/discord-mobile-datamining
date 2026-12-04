@@ -1,24 +1,24 @@
-// === Module 9414: AnnouncementMarkup ===
+// === Module 9477: AnnouncementMarkup ===
 
-// Module 9414 (AnnouncementMarkup)
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import _modDef2072 from "module_2072" /* 2072 */;
-import CustomMarkup from "CustomMarkup" /* 5705 */;
-import Spoiler from "Spoiler" /* 5708 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6627 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8483 */;
+// Module 9477 (AnnouncementMarkup)
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import CustomMarkup from "CustomMarkup" /* 5769 */;
+import Spoiler from "Spoiler" /* 5772 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8548 */;
 import noop from "module_19" /* 19 */;
 import apply_mod from "apply" /* 12 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let apply = apply_mod;
 let closure_6 = apply.once(() => CustomMarkup.createRules({}));
 let apply = apply_mod;
 let closure_7 = apply.once(() => MarkupUtilsDefault.reactParserFor(closure_6()));
 let apply = apply_mod;
-let closure_8 = apply.once(() => _modDef2072.outputFor(closure_6(), "react"));
+let closure_8 = apply.once(() => _modDef2073.outputFor(closure_6(), "react"));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/native/components/AnnouncementMarkup.tsx");
 

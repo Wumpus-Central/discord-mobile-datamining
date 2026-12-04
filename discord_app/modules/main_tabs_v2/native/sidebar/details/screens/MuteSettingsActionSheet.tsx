@@ -1,15 +1,15 @@
-// === Module 10743: MuteSettingsActionSheet ===
+// === Module 10809: MuteSettingsActionSheet ===
 
-// Module 10743 (MuteSettingsActionSheet)
-import util from "util" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 10744 */;
+// Module 10809 (MuteSettingsActionSheet)
+import util from "util" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 10810 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import RelationshipStore from "RelationshipStore" /* 5096 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const UserNotificationSettings = fn(1071).UserNotificationSettings;
@@ -24,7 +24,7 @@ export default function MuteSettings(guildId) {
   const onOptionPress = guildId.onOptionPress;
   let channel;
   GuildStore = undefined;
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   channel = channel.getChannel(channelId);
   items = [channelId];
   const memo = guild.useMemo(() => MuteSettingsUtils.getMuteSettings(channelId), items);

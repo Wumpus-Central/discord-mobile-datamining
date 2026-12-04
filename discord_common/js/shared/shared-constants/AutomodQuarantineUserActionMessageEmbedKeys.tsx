@@ -1,6 +1,6 @@
-// === Module 8318: AutomodQuarantineUserActionMessageEmbedKeys ===
+// === Module 8383: AutomodQuarantineUserActionMessageEmbedKeys ===
 
-// Module 8318 (AutomodQuarantineUserActionMessageEmbedKeys)
+// Module 8383 (AutomodQuarantineUserActionMessageEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodQuarantineUserActionMessageEmbedKeys.tsx");

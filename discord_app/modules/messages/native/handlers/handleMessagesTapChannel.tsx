@@ -1,11 +1,11 @@
-// === Module 11675: handleMessagesTapChannel ===
+// === Module 11742: handleMessagesTapChannel ===
 
-// Module 11675 (handleMessagesTapChannel)
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8898 */;
+// Module 11742 (handleMessagesTapChannel)
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8961 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
 
 const require = fn;
 function maybeStartLurking() {
@@ -107,7 +107,7 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
         channel = closure_130_7.getChannel(channelId);
       }
       closure_129_7 = channel;
-      guild = closure_130_8.getGuild(guildId);
+      const guild = closure_130_8.getGuild(guildId);
       const result = closure_130_1(closure_130_3[9]).trackDiscordLinkClicked({ guildId, channelId, messageId });
       if (null != guildId) {
         if (null != channelId) {
@@ -271,8 +271,8 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
   ({ onBeforeNavigate: closure_129_2, dismissKeyboard: closure_129_3 } = closure_0);
   return "formatToPlainString";
 };
-const isGuildVocalChannelType = fn(5007).isGuildVocalChannelType;
-const isGuildLurker = fn(5021).isGuildLurker;
+const isGuildVocalChannelType = fn(5071).isGuildVocalChannelType;
+const isGuildLurker = fn(5085).isGuildLurker;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, LinkingTypes: closure_11, Permissions: closure_12, Routes: map1 } = Constants);
 const size = fn(2);

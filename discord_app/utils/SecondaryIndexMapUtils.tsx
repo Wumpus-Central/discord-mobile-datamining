@@ -1,7 +1,7 @@
-// === Module 5999: SecondaryIndexMapUtils ===
+// === Module 6063: SecondaryIndexMapUtils ===
 
-// Module 5999 (SecondaryIndexMapUtils)
-import _modDef1345 from "module_1345" /* 1345 */;
+// Module 6063 (SecondaryIndexMapUtils)
+import _modDef1346 from "module_1346" /* 1346 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/SecondaryIndexMapUtils.tsx");
@@ -11,7 +11,7 @@ export function isVersionEqual(arg0, arg1) {
   [tmp3, tmp4] = arg1;
   let tmp5 = tmp2 === tmp4;
   if (tmp5) {
-    tmp5 = _modDef1345(tmp, tmp3);
+    tmp5 = _modDef1346(tmp, tmp3);
   }
   return tmp5;
 }

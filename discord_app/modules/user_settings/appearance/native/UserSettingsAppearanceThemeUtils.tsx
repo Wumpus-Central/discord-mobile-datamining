@@ -1,22 +1,22 @@
-// === Module 16844: UserSettingsAppearanceThemeUtils ===
+// === Module 16910: UserSettingsAppearanceThemeUtils ===
 
-// Module 16844 (UserSettingsAppearanceThemeUtils)
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1242 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5214 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5541 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12693 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16845 */;
-import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 16846 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1239 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
+// Module 16910 (UserSettingsAppearanceThemeUtils)
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5278 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5605 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12760 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 16911 */;
+import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 16912 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
-const SystemThemeState = fn(1195).SystemThemeState;
+const SystemThemeState = fn(1196).SystemThemeState;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const constants = fn(1390).AnalyticsPremiumFeatureNames;
+const constants = fn(1391).AnalyticsPremiumFeatureNames;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/appearance/native/UserSettingsAppearanceThemeUtils.tsx");
 
@@ -168,7 +168,7 @@ export function getUserThemeIndex(userPreset, c1, memo1, c3, c4) {
   } else {
     if (c4) {
       if (tmp >= 0) {
-        return memo1.findIndex((type) => type.type === userPreset(1242).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT);
+        return memo1.findIndex((type) => type.type === userPreset(1243).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT);
       }
     }
     const str = "system";

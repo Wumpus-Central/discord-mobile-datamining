@@ -1,52 +1,52 @@
-// === Module 19744: ChannelSettingsIntegrationsOverview ===
+// === Module 19813: ChannelSettingsIntegrationsOverview ===
 
-// Module 19744 (ChannelSettingsIntegrationsOverview)
+// Module 19813 (ChannelSettingsIntegrationsOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import useNavigation from "useNavigation" /* 1504 */;
-import Stack_Stack from "Stack/Stack" /* 5671 */;
-import TableRow from "TableRow" /* 6759 */;
-import TableRowGroup from "TableRowGroup" /* 6850 */;
-import Form from "Form" /* 8147 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9103 */;
-import WebhookIcon from "WebhookIcon" /* 19621 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19745 */;
+import util from "util" /* 1113 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import Stack_Stack from "Stack/Stack" /* 5735 */;
+import TableRow from "TableRow" /* 6824 */;
+import TableRowGroup from "TableRowGroup" /* 6915 */;
+import Form from "Form" /* 8212 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9166 */;
+import WebhookIcon from "WebhookIcon" /* 19690 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19814 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
 function LinkedLobbyFormSection(channel) {
   channel = channel.channel;
-  importDefault = channel(1504).useNavigation();
-  const obj = channel(1504);
+  importDefault = channel(1505).useNavigation();
+  const obj = channel(1505);
   const linkedLobby = channel.linkedLobby;
   application_id = undefined;
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7575).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7640).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
-    const intl = tmp(1112).intl;
-    obj3.title = intl.string(tmp(1112).t.oAvIAg);
+    const intl = tmp(1113).intl;
+    obj3.title = intl.string(tmp(1113).t.oAvIAg);
     const obj4 = { label: getOrFetchApplication.name, icon: null, arrow: true, onPress: null };
     const obj5 = { application: getOrFetchApplication };
     obj4.icon = closure_6(TableRowApplicationIconDefault, obj5);
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(6759).TableRow, obj4);
-    tmp5 = closure_6(tmp(6850).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(6824).TableRow, obj4);
+    tmp5 = closure_6(tmp(6915).TableRowGroup, obj3);
   }
   return tmp5;
 }
-fn(5007).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
+fn(5071).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { screenContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: nativeDefault.space.PX_16 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

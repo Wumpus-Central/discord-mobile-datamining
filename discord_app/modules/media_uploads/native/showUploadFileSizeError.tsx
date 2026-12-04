@@ -1,28 +1,28 @@
-// === Module 9880: showUploadFileSizeError ===
+// === Module 9943: showUploadFileSizeError ===
 
-// Module 9880 (showUploadFileSizeError)
+// Module 9943 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import util from "util" /* 1112 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2112 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5535 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5579 */;
-import FileSizeUtils from "FileSizeUtils" /* 5831 */;
-import UploadUtils from "UploadUtils" /* 6478 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6479 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6487 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7596 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9881 */;
-import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9882 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9883 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9884 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import UserStore from "UserStore" /* 1388 */;
+import util from "util" /* 1113 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
+import FileSizeUtils from "FileSizeUtils" /* 5895 */;
+import UploadUtils from "UploadUtils" /* 6542 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6543 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6551 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9944 */;
+import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9945 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9946 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9947 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5159).FileUploadErrorTypes;
-const PremiumConstants = fn(1390);
+const FileUploadErrorTypes = fn(5223).FileUploadErrorTypes;
+const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
 const constants = { NITRO_UPSELL: "Nitro Upsell", OVER_MAX_SIZE: "Over Max Size" };
 const size = fn(2);

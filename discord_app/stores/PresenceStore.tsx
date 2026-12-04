@@ -1,15 +1,15 @@
-// === Module 5537: PresenceStore ===
+// === Module 5601: PresenceStore ===
 
-// Module 5537 (PresenceStore)
+// Module 5601 (PresenceStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import ActivityTypes from "ActivityTypes" /* 5538 */;
-import hasRichActivityDefault from "hasRichActivity" /* 5539 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import ActivityTypes from "ActivityTypes" /* 5602 */;
+import hasRichActivityDefault from "hasRichActivity" /* 5603 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function sortActivity(type, type2) {
@@ -290,7 +290,7 @@ function updatePresence(arg0) {
       let activities2 = sorted;
       if (null != tmp7[guildId]) {
         activities2 = sorted;
-        if (_modDef1345(tmp25.activities, sorted)) {
+        if (_modDef1346(tmp25.activities, sorted)) {
           activities2 = tmp25.activities;
         }
       }

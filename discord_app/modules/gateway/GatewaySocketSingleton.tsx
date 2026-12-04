@@ -1,18 +1,18 @@
-// === Module 15272: GatewaySocketSingleton ===
+// === Module 15342: GatewaySocketSingleton ===
 
-// Module 15272 (GatewaySocketSingleton)
+// Module 15342 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import DiscordNativeDefault from "DiscordNative" /* 4965 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9756 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10828 */;
-import GatewaySocketDefault from "GatewaySocket" /* 15273 */;
-import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15307 */;
-import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15310 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15067 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import DiscordNativeDefault from "DiscordNative" /* 5028 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9819 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10894 */;
+import GatewaySocketDefault from "GatewaySocket" /* 15343 */;
+import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15377 */;
+import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15380 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15137 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NetworkUtils_mod from "NetworkUtils" /* 1481 */;
+import NetworkUtils_mod from "NetworkUtils" /* 1482 */;
 
 let closure_5 = new LoggerDefault("ConnectionStore");
 const socket = new GatewaySocketDefault();
@@ -52,7 +52,7 @@ socket.handleIdentify = () => {
   }
   const obj2 = { hasToken: null != token };
 };
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 if (PlatformUtils.isDesktop()) {
   const powerMonitor = DiscordNativeDefault.powerMonitor;
   powerMonitor.on("resume", () => {

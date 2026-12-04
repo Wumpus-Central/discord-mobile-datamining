@@ -1,9 +1,9 @@
-// === Module 9488: YoutubeNeutralIcon ===
+// === Module 9551: YoutubeNeutralIcon ===
 
-// Module 9488 (YoutubeNeutralIcon)
+// Module 9551 (YoutubeNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod9489 from "module_9489" /* 9489 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod9552 from "module_9552" /* 9552 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function YoutubeNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9489, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9552, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

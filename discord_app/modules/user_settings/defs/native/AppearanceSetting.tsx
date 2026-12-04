@@ -1,13 +1,13 @@
-// === Module 17112: AppearanceSetting ===
+// === Module 17175: AppearanceSetting ===
 
-// Module 17112 (AppearanceSetting)
+// Module 17175 (AppearanceSetting)
 import initialize from "initialize" /* 504 */;
-import util from "util" /* 1112 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
-import _modDef3192 from "module_3192" /* 3192 */;
-import useThemeDefault from "useTheme" /* 5958 */;
-import useActiveTheme from "useActiveTheme" /* 8994 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5178 */;
+import util from "util" /* 1113 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
+import _modDef3206 from "module_3206" /* 3206 */;
+import useThemeDefault from "useTheme" /* 6022 */;
+import useActiveTheme from "useActiveTheme" /* 9057 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5242 */;
 
 require = fn;
 function useAppearanceSettingTrailing() {
@@ -18,7 +18,7 @@ function useAppearanceSettingTrailing() {
   const activeThemeType = useActiveTheme.useActiveThemeType();
   if (ActiveThemeType.CUSTOM === activeThemeType) {
     const intl2 = util.intl;
-    return intl2.string(_modDef3192.KSBBpC);
+    return intl2.string(_modDef3206.KSBBpC);
   } else if (ActiveThemeType.CLIENT === activeThemeType) {
     let name;
     if (stateFromStores != null) {
@@ -38,15 +38,15 @@ function useAppearanceSettingTrailing() {
     return ActiveThemeType.DEFAULT === activeThemeType ? themeName : undefined;
   }
 }
-const ActiveThemeType = fn(1195).ActiveThemeType;
-const SettingBuilders = fn(11619);
+const ActiveThemeType = fn(1196).ActiveThemeType;
+const SettingBuilders = fn(11686);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["iHH+ky"]);
   },
   parent: null,
-  IconComponent: fn(17113).PaintPaletteIcon,
+  IconComponent: fn(17176).PaintPaletteIcon,
   useTrailing: useAppearanceSettingTrailing,
   screen: {
     route: fn(1071).UserSettingsSections.APPEARANCE,

@@ -1,23 +1,23 @@
-// === Module 8203: ChannelSectionStore ===
+// === Module 8268: ChannelSectionStore ===
 
-// Module 8203 (ChannelSectionStore)
+// Module 8268 (ChannelSectionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8205 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8206 */;
-import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8207 */;
-import ApplicationStore from "ApplicationStore" /* 2168 */;
-import ExperimentStore from "ExperimentStore" /* 5570 */;
-import SearchMessageStore from "SearchMessageStore" /* 8204 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import PermissionStore from "PermissionStore" /* 5086 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5187 */;
-import UserStore from "UserStore" /* 1388 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8270 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8271 */;
+import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8272 */;
+import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ExperimentStore from "ExperimentStore" /* 5634 */;
+import SearchMessageStore from "SearchMessageStore" /* 8269 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5150 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function setIsFriendsOpen(arg0, trackClose) {
@@ -136,7 +136,7 @@ function handlePermissionsChange() {
 }
 const Constants = fn(1071);
 ({ ChannelSections: closure_12, ComponentActions: map1 } = Constants);
-const ChannelConstants = fn(5010);
+const ChannelConstants = fn(5074);
 ({ isStaticChannelRoute: closure_14, buildGuildStaticChannelId: closure_15 } = ChannelConstants);
 const Permissions = fn(1082).Permissions;
 let c17 = false;

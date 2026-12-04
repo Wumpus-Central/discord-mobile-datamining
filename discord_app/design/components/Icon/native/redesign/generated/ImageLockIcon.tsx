@@ -1,9 +1,9 @@
-// === Module 6713: ImageLockIcon ===
+// === Module 6777: ImageLockIcon ===
 
-// Module 6713 (ImageLockIcon)
+// Module 6777 (ImageLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5865 */;
-import _mod6693 from "module_6693" /* 6693 */;
+import BaseIconImage from "BaseIconImage" /* 5929 */;
+import _mod6757 from "module_6757" /* 6757 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ImageLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6693, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6757, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

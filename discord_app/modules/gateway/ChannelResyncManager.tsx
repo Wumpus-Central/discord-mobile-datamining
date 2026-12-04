@@ -1,17 +1,17 @@
-// === Module 20248: ChannelResyncManager ===
+// === Module 20317: ChannelResyncManager ===
 
-// Module 20248 (ChannelResyncManager)
+// Module 20317 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9704 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9767 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5003 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6007 */;
-import GuildStore from "GuildStore" /* 5025 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5726 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7522 */;
+import ChannelStore from "ChannelStore" /* 5067 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
+import GuildStore from "GuildStore" /* 5089 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
 
 const require = fn;
 function handleGuildCreate(guild) {
@@ -201,7 +201,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
                 }
                 if (null == guild.getGuild(id)) {
                   let obj2 = { guild_id: id, request_id: str, failure_reason: "guild_not_found" };
-                  closure_2_1(1257).track(constants.GUILD_CHANNEL_RESYNC_FAILED, obj2);
+                  closure_2_1(1258).track(constants.GUILD_CHANNEL_RESYNC_FAILED, obj2);
                   if (null != dependencyMap2[id]) {
                     let _clearTimeout2 = clearTimeout;
                     clearTimeout(tmp26[id]);
@@ -212,7 +212,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
                     clearTimeout(dependencyMap[id]);
                     delete tmp3[tmp2];
                   }
-                  const obj4 = closure_2_1(1257);
+                  const obj4 = closure_2_1(1258);
                 } else {
                   items = [];
                   mutableGuildChannelsForGuild = mutableGuildChannelsForGuild.getMutableGuildChannelsForGuild(id);
@@ -222,7 +222,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
                   if (keys !== undefined) {
                     num = num2;
                     while (keys[tmp] !== undefined) {
-                      let obj6 = closure_2_0(1406);
+                      let obj6 = closure_2_0(1407);
                       if (obj6.hasFlag(mutableGuildChannelsForGuild[tmp9].flags, constants2.OBFUSCATED)) {
                         let arr = items.push(tmp9);
                       }
@@ -231,7 +231,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
                     }
                   }
                   const obj3 = { guild_id: id, request_id: str, num_obfuscated_channels: items.length, num_total_channels: num };
-                  closure_2_1(1257).track(constants.GUILD_CHANNEL_RESYNC_EXECUTED, obj3);
+                  closure_2_1(1258).track(constants.GUILD_CHANNEL_RESYNC_EXECUTED, obj3);
                   socket = socket.getSocket();
                   const result = socket.triggerGuildChannelResync(id, items);
                   const guild_id = id;
@@ -256,7 +256,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
                     const obj = closure_2_1(dependencyMap[11]);
                     const obj2 = { guild_id, request_id: str, failure_reason: "timeout" };
                   }, closure_2_13);
-                  let obj = closure_2_1(1257);
+                  let obj = closure_2_1(1258);
                 }
               }, Math.ceil(Math.random() * closure_2_12));
             }
@@ -298,7 +298,7 @@ let closure_25 = async function _getResyncGuilds() {
   }, { eligible: [], ineligible: [] });
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ChannelFlags = fn(5010).ChannelFlags;
+const ChannelFlags = fn(5074).ChannelFlags;
 let closure_11 = new LoggerDefault("ChannelResyncManager");
 let closure_12 = 2 * DurationsDefault.Millis.SECOND;
 let closure_13 = 30 * DurationsDefault.Millis.SECOND;

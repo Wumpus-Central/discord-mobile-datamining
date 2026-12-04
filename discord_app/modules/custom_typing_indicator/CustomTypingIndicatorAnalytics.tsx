@@ -1,7 +1,7 @@
-// === Module 12715: CustomTypingIndicatorAnalytics ===
+// === Module 12782: CustomTypingIndicatorAnalytics ===
 
-// Module 12715 (CustomTypingIndicatorAnalytics)
-import user from "user" /* 1401 */;
+// Module 12782 (CustomTypingIndicatorAnalytics)
+import user from "user" /* 1402 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/CustomTypingIndicatorAnalytics.tsx");

@@ -1,23 +1,23 @@
-// === Module 14601: CollectiblesEditUserProfileListItems ===
+// === Module 14668: CollectiblesEditUserProfileListItems ===
 
-// Module 14601 (CollectiblesEditUserProfileListItems)
+// Module 14668 (CollectiblesEditUserProfileListItems)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import util from "util" /* 1112 */;
-import native from "native" /* 1187 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2177 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5581 */;
-import HapticUtils from "HapticUtils" /* 5583 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5584 */;
-import Text_Text from "Text/Text" /* 5672 */;
-import Pressables from "Pressables" /* 6768 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8243 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8256 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8615 */;
-import CollectiblesBadges from "CollectiblesBadges" /* 8649 */;
-import _modDef14602 from "module_14602" /* 14602 */;
+import util from "util" /* 1113 */;
+import native from "native" /* 1188 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import HapticUtils from "HapticUtils" /* 5647 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
+import Text_Text from "Text/Text" /* 5736 */;
+import Pressables from "Pressables" /* 6833 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8680 */;
+import CollectiblesBadges from "CollectiblesBadges" /* 8714 */;
+import _modDef14669 from "module_14669" /* 14669 */;
 import noop from "module_19" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 class EditCollectibleListItem {
@@ -60,7 +60,7 @@ const View = fn(17).View;
 let closure_6 = fn(1073).CollectiblesMobileShopScreen;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { pressable: { marginTop: 10, borderRadius: nativeDefault.radii.sm }, item: null, selected: null, optionCell: null, optionCellText: null, newIcon: null, lockIcon: null };
 let obj3 = { marginTop: 10, borderRadius: nativeDefault.radii.sm };
 obj2.item = { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, alignItems: "center", justifyContent: "center" };
@@ -79,7 +79,7 @@ export function EditCollectiblesListItemNone(asDefault) {
   const tmp = closure_9();
   const obj = { style: tmp.optionCell };
   const merged = Object.assign(asDefault);
-  items = [metroImportDefault(native.Icon, { source: _modDef14602, size: native.IconSizes.LARGE }), ];
+  items = [metroImportDefault(native.Icon, { source: _modDef14669, size: native.IconSizes.LARGE }), ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.optionCellText, children: null };
   const intl = util.intl;
   const string = intl.string;
@@ -99,7 +99,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged = Object.assign(analyticsSource, Object.assign({ analyticsSource: 0 }));
   let analyticsLocations;
   const tmp2 = closure_9();
-  analyticsLocations = analyticsLocations(7569)(analyticsSource).analyticsLocations;
+  analyticsLocations = analyticsLocations(7634)(analyticsSource).analyticsLocations;
   items = [analyticsLocations, analyticsSource];
   let obj = {
     style: tmp2.optionCell,
@@ -111,54 +111,52 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     }, items)
   };
   const merged1 = Object.assign(merged);
-  const items1 = [closure_7(analyticsSource(1187).Icon, { source: analyticsLocations(14603), size: analyticsSource(1187).IconSizes.LARGE }), , ];
+  const items1 = [closure_7(analyticsSource(1188).Icon, { source: analyticsLocations(14670), size: analyticsSource(1188).IconSizes.LARGE }), , ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: null };
-  const intl = analyticsSource(1112).intl;
-  obj3.children = intl.string(analyticsSource(1112).t.pWG4ze);
-  items1[1] = closure_7(analyticsSource(5672).Text, obj3);
-  items1[2] = closure_7(analyticsSource(8649).NewBadge, { style: tmp2.newIcon });
+  const intl = analyticsSource(1113).intl;
+  obj3.children = intl.string(analyticsSource(1113).t.pWG4ze);
+  items1[1] = closure_7(analyticsSource(5736).Text, obj3);
+  items1[2] = closure_7(analyticsSource(8714).NewBadge, { style: tmp2.newIcon });
   obj.children = items1;
   return closure_8(EditCollectibleListItem, obj);
 }
-export function EditCollectiblesListItemProduct(skuId) {
-  skuId = skuId.skuId;
-  ({ isSelected, isTryItOut, children } = skuId);
-  const merged = Object.assign(skuId, Object.assign({ isSelected: 0, isTryItOut: 0, skuId: 0, children: 0 }));
+export function EditCollectiblesListItemProduct(arg0) {
+  ({ isSelected, isTryItOut, skuId, children } = arg0);
+  const merged = Object.assign(arg0, Object.assign({ isSelected: 0, isTryItOut: 0, skuId: 0, children: 0 }));
   const tmp2 = closure_9();
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
   PremiumUtilsDefault.canUseCollectibles(stateFromStores);
   ({ purchase, product } = useCollectiblesDataDefault(skuId));
   const tmp7 = useCollectiblesDataDefault(skuId);
-  const isProductNewResult = CollectiblesUtils.isProductNew(skuId);
   let result = CollectiblesUtils.isPremiumCollectiblesProduct(product);
   if (!result) {
     result = CollectiblesUtils.isPremiumCollectiblesPurchase(purchase);
     const tmp3Result = CollectiblesUtils;
   }
-  const obj5 = { isSelected };
+  const obj4 = { isSelected };
   const merged1 = Object.assign(merged);
   const items1 = [children, ];
   if (null == purchase) {
     if (!result) {
-      const obj6 = { style: tmp2.lockIcon, isNew: isProductNewResult };
-      let tmp14 = metroImportDefault(CollectiblesBadges.LockBadge, obj6);
+      const obj5 = { style: tmp2.lockIcon };
+      let tmp13 = metroImportDefault(CollectiblesBadges.LockBadge, obj5);
     }
-    items1[1] = tmp14;
-    obj5.children = items1;
-    return React5(EditCollectibleListItem, obj5);
+    items1[1] = tmp13;
+    obj4.children = items1;
+    return React5(EditCollectibleListItem, obj4);
   }
-  let tmp15 = null;
+  let tmp14 = null;
   if (result) {
-    tmp15 = null;
+    tmp14 = null;
     if (!isTryItOut) {
       if (null == purchase) {
-        const obj7 = { style: tmp2.lockIcon, isNew: isProductNewResult };
-        tmp15 = metroImportDefault(CollectiblesBadges.PremiumBadge, obj7);
+        const obj6 = { style: tmp2.lockIcon };
+        tmp14 = metroImportDefault(CollectiblesBadges.PremiumBadge, obj6);
       } else {
-        tmp15 = null;
+        tmp14 = null;
       }
     }
   }
-  tmp14 = tmp15;
+  tmp13 = tmp14;
 }
