@@ -1,6 +1,6 @@
-// === Module 12213: MessageGameIconActionSheet ===
+// === Module 12214: MessageGameIconActionSheet ===
 
-// Module 12213 (MessageGameIconActionSheet)
+// Module 12214 (MessageGameIconActionSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import noop from "module_19" /* 19 */;
@@ -64,7 +64,7 @@ export default function MessageGameIconActionSheet(applicationId) {
     obj3.children = items1;
     obj2.children = closure_7(View, obj3);
     obj5.children = closure_6(View, obj2);
-    tmp5Result = closure_6(tmp2(7620).BottomSheet, obj5);
+    tmp5Result = closure_6(tmp2(7622).BottomSheet, obj5);
   }
   return tmp5Result;
 };

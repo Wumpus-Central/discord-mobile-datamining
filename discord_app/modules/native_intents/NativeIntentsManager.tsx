@@ -1,13 +1,13 @@
-// === Module 21034: NativeIntentsManager ===
+// === Module 21041: NativeIntentsManager ===
 
-// Module 21034 (NativeIntentsManager)
+// Module 21041 (NativeIntentsManager)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import getChannelIcon from "getChannelIcon" /* 14706 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21035 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 21036 */;
+import getChannelIcon from "getChannelIcon" /* 14708 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21042 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 21043 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -15,7 +15,7 @@ import PermissionStore from "PermissionStore" /* 5150 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 function indexingEnabled() {

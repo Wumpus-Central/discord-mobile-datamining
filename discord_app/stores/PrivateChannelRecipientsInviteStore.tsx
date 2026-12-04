@@ -1,13 +1,13 @@
-// === Module 15486: PrivateChannelRecipientsInviteStore ===
+// === Module 15487: PrivateChannelRecipientsInviteStore ===
 
-// Module 15486 (PrivateChannelRecipientsInviteStore)
+// Module 15487 (PrivateChannelRecipientsInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StringUtils from "StringUtils" /* 2157 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8984 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8985 */;
 import ExperimentStore from "ExperimentStore" /* 5634 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import ConsentStore from "ConsentStore" /* 5886 */;
 import FrecencyStore from "FrecencyStore" /* 6139 */;

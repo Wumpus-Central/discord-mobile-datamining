@@ -1,19 +1,19 @@
-// === Module 14528: ConjureAppChannelSheet ===
+// === Module 14530: ConjureAppChannelSheet ===
 
-// Module 14528 (ConjureAppChannelSheet)
+// Module 14530 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7706 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8236 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10659 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10674 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14526 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7708 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8237 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10566 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10660 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10675 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14528 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14525 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14527 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 
@@ -348,9 +348,9 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_10(ConjureAppChannelSheetContent, obj6);
     obj4.children = closure_10(tmp2(5735).Stack, obj5);
-    obj3.children = closure_10(tmp2(7592).SafeAreaPaddingView, obj4);
-    obj2.children = closure_10(tmp2(6963).BottomSheetScrollView, obj3);
-    tmp6 = closure_10(tmp2(7620).BottomSheet, obj2);
+    obj3.children = closure_10(tmp2(7594).SafeAreaPaddingView, obj4);
+    obj2.children = closure_10(tmp2(6965).BottomSheetScrollView, obj3);
+    tmp6 = closure_10(tmp2(7622).BottomSheet, obj2);
   }
   return tmp6;
 });

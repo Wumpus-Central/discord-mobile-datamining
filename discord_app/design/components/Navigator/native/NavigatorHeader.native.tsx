@@ -1,15 +1,15 @@
-// === Module 6852: NavigatorHeader ===
+// === Module 6854: NavigatorHeader ===
 
-// Module 6852 (NavigatorHeader)
+// Module 6854 (NavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useFontScale from "useFontScale" /* 5757 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6853 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6856 */;
-import _mod6859 from "module_6859" /* 6859 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import NavigatorConstants from "NavigatorConstants" /* 6910 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6855 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6858 */;
+import _mod6861 from "module_6861" /* 6861 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import NavigatorConstants from "NavigatorConstants" /* 6912 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,12 +51,12 @@ function CloseButton(onPress) {
     return timestampProducer(XSmallIcon.XSmallIcon, obj);
   };
   obj2.accessibilityLabel = stringResult;
-  return closure_6(require("module_6859").HeaderBackButton, obj2);
+  return closure_6(require("module_6861").HeaderBackButton, obj2);
 }
 function CustomHeaderBackButton(onPress) {
   onPress = onPress.onPress;
   const merged = Object.assign(onPress, Object.assign({ onPress: 0 }));
-  onPress(6858).useNavigatorBackPressHandler(() => {
+  onPress(6860).useNavigatorBackPressHandler(() => {
     if (null != onPress) {
       tmp();
     }
@@ -69,7 +69,7 @@ function CustomHeaderBackButton(onPress) {
   obj2.backImage = function backImage() {
     return closure_1_6(HeaderBackImage, {});
   };
-  return closure_6(onPress(6859).HeaderBackButton, obj2);
+  return closure_6(onPress(6861).HeaderBackButton, obj2);
 }
 function HeaderTextButton(text) {
   text = text.text;
@@ -87,7 +87,7 @@ function HeaderTextButton(text) {
     return null;
   };
   obj2.accessibilityLabel = text;
-  return timestampProducer(_mod6859.HeaderBackButton, obj2);
+  return timestampProducer(_mod6861.HeaderBackButton, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);

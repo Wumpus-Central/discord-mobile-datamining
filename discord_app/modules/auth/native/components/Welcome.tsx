@@ -1,6 +1,6 @@
-// === Module 17960: Welcome ===
+// === Module 17962: Welcome ===
 
-// Module 17960 (Welcome)
+// Module 17962 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,19 +11,19 @@ import Link from "Link" /* 1506 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9711 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13487 */;
-import _modDef14715 from "module_14715" /* 14715 */;
-import _mod15096 from "module_15096" /* 15096 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17957 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7295 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9712 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13488 */;
+import _modDef14717 from "module_14717" /* 14717 */;
+import _mod15097 from "module_15097" /* 15097 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17959 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 17961 */;
+import AgeGateStore from "AgeGateStore" /* 17963 */;
 import ExperimentStore from "ExperimentStore" /* 5634 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6038 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import InviteStore from "InviteStore" /* 5834 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9469 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9470 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ function InviteCard(invite) {
       let tmp18 = closure_1_19;
     } else if (null != tmp2) {
       _modDef38(null != inviter, "Null inviter");
-      const obj = { user: null, guildId: "isArray" };
+      const obj = { user: null, guildId: "t" };
       const tmp12 = new UserRecord(inviter);
       obj.user = tmp12;
       tmp14 = closure_1_19(native.Avatar, obj);
@@ -57,7 +57,7 @@ function InviteCard(invite) {
     } else if (null == inviter) {
       return null;
     } else {
-      const obj4 = { user: null, guildId: "isArray" };
+      const obj4 = { user: null, guildId: "t" };
       const tmp33 = new UserRecord(inviter);
       obj4.user = tmp33;
       const intl3 = util.intl;
@@ -89,7 +89,7 @@ function GuildTemplateCard(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.container, style];
   obj.style = items;
-  const obj2 = { source: _modDef14715 };
+  const obj2 = { source: _modDef14717 };
   const items1 = [closure_1_19(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.text, children: null };
   const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: null };
@@ -111,7 +111,7 @@ function Centerpiece(inlineButtons) {
   }
   const obj = { style: tmp4.centerpieceContainer, children: null };
   const obj2 = { alwaysBounceVertical: false, contentContainerStyle: tmp4.scrollViewContainer, children: null };
-  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15096 }), , ];
+  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15097 }), , ];
   const obj4 = { style: tmp4.header, lineClamp: null, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: null };
   let num = 2;
   if (tmp3) {

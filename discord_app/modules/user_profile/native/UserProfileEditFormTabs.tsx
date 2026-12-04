@@ -1,20 +1,22 @@
-// === Module 16463: UserProfileEditFormTabs ===
+// === Module 16464: UserProfileEditFormTabs ===
 
-// Module 16463 (UserProfileEditFormTabs)
+// Module 16464 (UserProfileEditFormTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7817 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14758 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 15653 */;
-import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 16368 */;
-import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 16462 */;
-import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 16464 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7819 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8837 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14760 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 15654 */;
+import UserProfileStickyTabsDefault from "UserProfileStickyTabs" /* 16369 */;
+import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext" /* 16463 */;
+import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 16465 */;
+import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice" /* 16467 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
 
 const require = globalThis.__r;
+const UserProfileClipsWidgetNoticeDefault = UserProfileClipsWidgetNotice;
 
 require = fn;
 function MainPage() {
@@ -22,8 +24,8 @@ function MainPage() {
   return React5(View, { style: closure_11().page, children: noop.useContext(UserProfileEditFormMainPageContextDefault) });
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8741).UserProfileSections;
-const PROFILE_SIDE_PADDING = fn(7685).PROFILE_SIDE_PADDING;
+const UserProfileSections = fn(8742).UserProfileSections;
+const PROFILE_SIDE_PADDING = fn(7687).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5218);
@@ -54,7 +56,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(14767)(userId);
+  arr = tmp2(14769)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);
@@ -112,19 +114,21 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
     const obj3 = { style: page.page, children: null };
     if (closure_6) {
       const obj4 = { children: null };
-      const items1 = [React5(UserProfileWidgetEditingHeaderDefault, {}), ];
-      const obj5 = { userId, isVisible: 1 === first, isEditing: true, cardStyle: null };
+      const items1 = [React5(UserProfileWidgetEditingHeaderDefault, {}), , ];
+      const obj5 = { userId, variant: UserProfileClipsWidgetNotice.ClipsWidgetNoticeVariant.EDIT };
+      items1[1] = React5(UserProfileClipsWidgetNoticeDefault, obj5);
+      const obj6 = { userId, isVisible: 1 === first, isEditing: true, cardStyle: null };
       const items2 = [card.card, ];
-      const obj6 = { backgroundColor };
-      items2[1] = obj6;
-      obj5.cardStyle = items2;
-      items1[1] = React5(UserProfileWidgetsBoardDefault, obj5);
+      const obj7 = { backgroundColor };
+      items2[1] = obj7;
+      obj6.cardStyle = items2;
+      items1[2] = React5(UserProfileWidgetsBoardDefault, obj6);
       obj4.children = items1;
-      let tmp2Result = refs(React6, obj4);
+      let tmp3Result = refs(React6, obj4);
     } else {
-      tmp2Result = React5(UserProfileWidgetsEmptyStateDefault, {});
+      tmp3Result = React5(UserProfileWidgetsEmptyStateDefault, {});
     }
-    obj3.children = tmp2Result;
+    obj3.children = tmp3Result;
     obj2.page = React5(View, obj3);
     items[1] = obj2;
     return items;

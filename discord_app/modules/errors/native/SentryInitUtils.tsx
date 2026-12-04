@@ -15,8 +15,8 @@ import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import DeviceUtils from "DeviceUtils" /* 5175 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5971 */;
 import MetricEvents from "MetricEvents" /* 5975 */;
-import AppCrashedReasons2 from "AppCrashedReasons" /* 15847 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 15848 */;
+import AppCrashedReasons2 from "AppCrashedReasons" /* 15848 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 15849 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -636,7 +636,7 @@ export function initSentry() {
             if (tmp15Result14.isAndroid()) {
               str2 = "android";
             }
-            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "35820400000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@358.4.0-2+358204", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
+            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "35820500000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@358.5.0-2+358205", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
             items = [PRIMARY_DOMAIN];
             obj3.tracePropagationTargets = items;
             const items1 = [registerSpanErrorInstrumentation, , ];
@@ -667,7 +667,7 @@ export function initSentry() {
             };
             tmp15Result13.init(obj3);
             const tmp15Result16 = _mod674;
-            _mod674.setTag("buildNumber", "35820400000000");
+            _mod674.setTag("buildNumber", "35820500000000");
             const tmp15Result17 = _mod674;
             _mod674.setTag("appVersion", constants.Version);
             const tmp15Result18 = _mod674;

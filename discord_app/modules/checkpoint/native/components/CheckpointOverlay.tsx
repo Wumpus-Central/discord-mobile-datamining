@@ -1,29 +1,29 @@
-// === Module 12670: CheckpointOverlay ===
+// === Module 12671: CheckpointOverlay ===
 
-// Module 12670 (CheckpointOverlay)
+// Module 12671 (CheckpointOverlay)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
 import _modDef3558 from "module_3558" /* 3558 */;
 import _modDef3590 from "module_3590" /* 3590 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
-import CheckpointNavigation from "CheckpointNavigation" /* 6514 */;
-import ChatIcon from "ChatIcon" /* 6763 */;
-import GameControllerIcon from "GameControllerIcon" /* 7889 */;
-import ServerIcon from "ServerIcon" /* 10636 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12446 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12454 */;
-import CheckpointWelcomeScreenDefault from "CheckpointWelcomeScreen" /* 12671 */;
-import CheckpointCharacterUnavailableScreenDefault from "CheckpointCharacterUnavailableScreen" /* 12686 */;
-import CheckpointStatsIntroScreenDefault from "CheckpointStatsIntroScreen" /* 12688 */;
-import CheckpointVoiceStatsScreenDefault from "CheckpointVoiceStatsScreen" /* 12689 */;
-import CheckpointMessagesStatsScreenDefault from "CheckpointMessagesStatsScreen" /* 12696 */;
-import CheckpointServersStatsScreenDefault from "CheckpointServersStatsScreen" /* 12699 */;
-import CheckpointTopServerStatsScreenDefault from "CheckpointTopServerStatsScreen" /* 12705 */;
-import CheckpointEmojiStatsScreenDefault from "CheckpointEmojiStatsScreen" /* 12706 */;
-import CheckpointGamesStatsScreenDefault from "CheckpointGamesStatsScreen" /* 12711 */;
-import CheckpointGameTimeStatsScreenDefault from "CheckpointGameTimeStatsScreen" /* 12713 */;
-import CheckpointFriendsStatsScreenDefault from "CheckpointFriendsStatsScreen" /* 12716 */;
-import CheckpointSummaryStatsScreenDefault from "CheckpointSummaryStatsScreen" /* 12724 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6515 */;
+import ChatIcon from "ChatIcon" /* 6765 */;
+import GameControllerIcon from "GameControllerIcon" /* 7890 */;
+import ServerIcon from "ServerIcon" /* 10637 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12447 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12455 */;
+import CheckpointWelcomeScreenDefault from "CheckpointWelcomeScreen" /* 12672 */;
+import CheckpointCharacterUnavailableScreenDefault from "CheckpointCharacterUnavailableScreen" /* 12687 */;
+import CheckpointStatsIntroScreenDefault from "CheckpointStatsIntroScreen" /* 12689 */;
+import CheckpointVoiceStatsScreenDefault from "CheckpointVoiceStatsScreen" /* 12690 */;
+import CheckpointMessagesStatsScreenDefault from "CheckpointMessagesStatsScreen" /* 12697 */;
+import CheckpointServersStatsScreenDefault from "CheckpointServersStatsScreen" /* 12700 */;
+import CheckpointTopServerStatsScreenDefault from "CheckpointTopServerStatsScreen" /* 12706 */;
+import CheckpointEmojiStatsScreenDefault from "CheckpointEmojiStatsScreen" /* 12707 */;
+import CheckpointGamesStatsScreenDefault from "CheckpointGamesStatsScreen" /* 12712 */;
+import CheckpointGameTimeStatsScreenDefault from "CheckpointGameTimeStatsScreen" /* 12714 */;
+import CheckpointFriendsStatsScreenDefault from "CheckpointFriendsStatsScreen" /* 12717 */;
+import CheckpointSummaryStatsScreenDefault from "CheckpointSummaryStatsScreen" /* 12725 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_PRIMARY = CheckpointConstants.CHECKPOINT_PRIMARY;

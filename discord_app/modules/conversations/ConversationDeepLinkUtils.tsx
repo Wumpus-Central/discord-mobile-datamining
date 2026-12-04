@@ -1,9 +1,9 @@
-// === Module 11782: ConversationDeepLinkUtils ===
+// === Module 11783: ConversationDeepLinkUtils ===
 
-// Module 11782 (ConversationDeepLinkUtils)
+// Module 11783 (ConversationDeepLinkUtils)
 import ChannelUtils from "ChannelUtils" /* 5823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8400 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8401 */;
 
 require = fn;
 function resolveConversationFocusLink() {
@@ -168,7 +168,7 @@ export function consumeConversationFocusParam(state) {
                       channelId = tmp4;
                       v2 = 1;
                       dependencyMap = 1;
-                      const obj4 = { value: v2(11787)(guildId), done: false };
+                      const obj4 = { value: v2(11788)(guildId), done: false };
                       return obj4;
                     }
                   } else if (1 === tmp4) {
@@ -195,8 +195,8 @@ export function consumeConversationFocusParam(state) {
                     return obj8;
                   } else {
                     if (value) {
-                      const conversationFocus = channelId(11783).requestConversationFocus();
-                      const obj = channelId(11783);
+                      const conversationFocus = channelId(11784).requestConversationFocus();
+                      const obj = channelId(11784);
                     }
                     dependencyMap = 3;
                     return { value: "JSON", done: null };

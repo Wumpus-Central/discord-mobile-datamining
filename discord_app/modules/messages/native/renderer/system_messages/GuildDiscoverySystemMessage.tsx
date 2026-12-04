@@ -1,8 +1,8 @@
-// === Module 8490: GuildDiscoverySystemMessage ===
+// === Module 8491: GuildDiscoverySystemMessage ===
 
-// Module 8490 (GuildDiscoverySystemMessage)
+// Module 8491 (GuildDiscoverySystemMessage)
 import util from "util" /* 1113 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
 

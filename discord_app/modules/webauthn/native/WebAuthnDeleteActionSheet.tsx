@@ -1,9 +1,9 @@
-// === Module 16580: WebAuthnDeleteActionSheet ===
+// === Module 16582: WebAuthnDeleteActionSheet ===
 
-// Module 16580 (WebAuthnDeleteActionSheet)
+// Module 16582 (WebAuthnDeleteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import deleteWebAuthnCredentialWithToast from "deleteWebAuthnCredentialWithToast" /* 16579 */;
+import deleteWebAuthnCredentialWithToast from "deleteWebAuthnCredentialWithToast" /* 16581 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,8 +31,8 @@ export default function WebAuthnDeleteActionSheet(credential) {
   const obj2 = { title: null, trailing: null };
   const intl = credential(1113).intl;
   obj2.title = intl.formatToPlainString(credential(1113).t.mI3CoL, { keyName: credential.name });
-  obj2.trailing = closure_4(credential(7676).ActionSheetCloseButton, { onPress: handleClose });
-  items = [closure_4(credential(7619).BottomSheetTitleHeader, obj2), , , ];
+  obj2.trailing = closure_4(credential(7678).ActionSheetCloseButton, { onPress: handleClose });
+  items = [closure_4(credential(7621).BottomSheetTitleHeader, obj2), , , ];
   const obj4 = { style: tmp.content, children: null };
   const obj5 = { variant: "heading-sm/medium", style: tmp.subtitle, children: null };
   const intl2 = credential(1113).intl;
@@ -63,5 +63,5 @@ export default function WebAuthnDeleteActionSheet(credential) {
   obj8.children = closure_4(credential(5750).Button, obj9);
   items[3] = closure_4(View, obj8);
   obj.children = items;
-  return closure_5(credential(7620).BottomSheet, obj);
+  return closure_5(credential(7622).BottomSheet, obj);
 };

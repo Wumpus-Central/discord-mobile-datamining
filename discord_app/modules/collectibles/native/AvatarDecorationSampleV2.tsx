@@ -1,12 +1,12 @@
-// === Module 8790: AvatarDecorationSampleV2 ===
+// === Module 8791: AvatarDecorationSampleV2 ===
 
-// Module 8790 (AvatarDecorationSampleV2)
+// Module 8791 (AvatarDecorationSampleV2)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef8791 from "module_8791" /* 8791 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8792 */;
+import _modDef8792 from "module_8792" /* 8792 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8793 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -42,7 +42,7 @@ export default function AvatarDecorationSampleV2(arg0) {
   const obj = { style: items, resizeMode: "contain", source: null, accessible: false };
   items[1] = solidAvatar;
   if (null == avatarSource) {
-    avatarSource = _modDef8791;
+    avatarSource = _modDef8792;
   }
   const obj2 = { children: null };
   obj.source = avatarSource;

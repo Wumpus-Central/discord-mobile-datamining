@@ -1,9 +1,9 @@
-// === Module 19133: ConjureDownstreamUpdatesSwitch ===
+// === Module 19135: ConjureDownstreamUpdatesSwitch ===
 
-// Module 19133 (ConjureDownstreamUpdatesSwitch)
+// Module 19135 (ConjureDownstreamUpdatesSwitch)
 import nativeDefault from "native" /* 575 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7854 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7855 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/conjure/managed_copy/native/C
 export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
-  const conjureDownstreamUpdates = projectId(19108).useConjureDownstreamUpdates(projectId);
+  const conjureDownstreamUpdates = projectId(19111).useConjureDownstreamUpdates(projectId);
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   importDefault = tmp5[1];
   [][0] = projectId;
@@ -35,8 +35,8 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     obj5.subLabel = intl2.string(_modDef4370.heoCNf);
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
     obj5.onValueChange = tmp6;
-    obj3.children = closure_6(tmp2(7678).TableSwitchRow, obj5);
-    items = [closure_6(tmp2(6915).TableRowGroup, obj3), ];
+    obj3.children = closure_6(tmp2(7680).TableSwitchRow, obj5);
+    items = [closure_6(tmp2(6917).TableRowGroup, obj3), ];
     if (tmp5[0]) {
       const obj6 = { accessibilityRole: "alert", children: null };
       const obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };

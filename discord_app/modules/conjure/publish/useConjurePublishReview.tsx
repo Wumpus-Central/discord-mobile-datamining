@@ -1,13 +1,13 @@
-// === Module 19105: useConjurePublishReview ===
+// === Module 19108: useConjurePublishReview ===
 
-// Module 19105 (useConjurePublishReview)
-import conjureAppInServer from "conjureAppInServer" /* 7814 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7826 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9155 */;
-import conjurePublishReview from "conjurePublishReview" /* 19099 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19106 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19109 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19110 */;
+// Module 19108 (useConjurePublishReview)
+import conjureAppInServer from "conjureAppInServer" /* 7816 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9156 */;
+import conjurePublishReview from "conjurePublishReview" /* 19102 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19109 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19112 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19113 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -16,11 +16,11 @@ import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7795 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19112);
+const useConjureViewPlacementDefault = tmp(19115);
 require = fn;
 const isProjectOwner = fn(5402).isProjectOwner;
 const Constants = fn(1071);
@@ -146,8 +146,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19111).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19111);
+    result = tmp4(19114).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19114);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -215,8 +215,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19100).conjureViewPlacementCreatedChannels(tmp26.draft, appChannels);
-    const tmp4Result13 = tmp4(19100);
+    length = tmp4(19103).conjureViewPlacementCreatedChannels(tmp26.draft, appChannels);
+    const tmp4Result13 = tmp4(19103);
   }
   let tmp28 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp29 = null;

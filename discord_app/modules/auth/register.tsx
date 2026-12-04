@@ -1,6 +1,6 @@
-// === Module 17968: auth/register ===
+// === Module 17970: auth/register ===
 
-// Module 17968 (auth/register)
+// Module 17970 (auth/register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -8,9 +8,9 @@ import _modDef2173 from "module_2173" /* 2173 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
 import APIErrorDefault from "APIError" /* 5890 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5968 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 17970 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 17971 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 17972 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 17972 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 17973 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 17974 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -278,7 +278,7 @@ function registerFull(giftCodeSKUId) {
     }
   });
 }
-const ParentalConsentStore = fn(17969);
+const ParentalConsentStore = fn(17971);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, AnalyticsSections: metroImportDefault, Endpoints: closure_8 } = Constants);
 const AgeGateConstants = fn(1096);

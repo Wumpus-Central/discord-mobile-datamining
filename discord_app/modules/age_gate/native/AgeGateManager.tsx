@@ -1,13 +1,13 @@
-// === Module 20286: AgeGateManager ===
+// === Module 20293: AgeGateManager ===
 
-// Module 20286 (AgeGateManager)
+// Module 20293 (AgeGateManager)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import AgeGateUtils from "AgeGateUtils" /* 5878 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 const AgeGateConstants = fn(1096);

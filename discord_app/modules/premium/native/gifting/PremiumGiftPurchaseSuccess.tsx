@@ -1,14 +1,14 @@
-// === Module 13786: PremiumGiftPurchaseSuccess ===
+// === Module 13787: PremiumGiftPurchaseSuccess ===
 
-// Module 13786 (PremiumGiftPurchaseSuccess)
+// Module 13787 (PremiumGiftPurchaseSuccess)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5962 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import showShareActionSheet from "showShareActionSheet" /* 8964 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 10316 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import showShareActionSheet from "showShareActionSheet" /* 8965 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10317 */;
 import noop from "module_19" /* 19 */;
-import SKUStore from "SKUStore" /* 6599 */;
+import SKUStore from "SKUStore" /* 6600 */;
 
 require = fn;
 const View = fn(17).View;
@@ -33,9 +33,9 @@ let result = size.fileFinishedImporting("modules/premium/native/gifting/PremiumG
 export default function PremiumGiftSuccessBody(giftCodeRecord) {
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   const tmp = closure_11();
-  const nativeGiftContext = giftCodeRecord(10318).useNativeGiftContext();
+  const nativeGiftContext = giftCodeRecord(10319).useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
-  let obj = giftCodeRecord(10318);
+  let obj = giftCodeRecord(10319);
   const giftCodeURL = giftCodeRecord(5962).getGiftCodeURL(giftCodeRecord.code);
   if (null != giftCodeRecord.giftStyle) {
     giftStyle = giftCodeRecord.giftStyle;
@@ -60,7 +60,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
     ClipboardUtils.copy(giftCodeURL);
     const result = ToastUtils.presentCopiedToClipboard();
   }, items);
-  obj3.children = closure_8(giftCodeURL(10418), { giftStyle });
+  obj3.children = closure_8(giftCodeURL(10419), { giftStyle });
   const items1 = [closure_8(View, obj3), , , , ];
   const obj6 = { style: tmp.title, variant: "heading-lg/semibold", children: null };
   const intl = tmp2(1113).intl;
@@ -82,7 +82,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   obj10.children = intl3.string(giftCodeRecord(1113).t["qS+yMo"]);
   const items2 = [closure_8(giftCodeRecord(5736).Text, obj10), ];
   obj5 = giftCodeURL(2178);
-  items2[1] = closure_8(giftCodeRecord(9118).InputButton, { text: giftCodeURL, icon: tmp6(5944), iconPosition: "end", onPress: callback });
+  items2[1] = closure_8(giftCodeRecord(9119).InputButton, { text: giftCodeURL, icon: tmp6(5944), iconPosition: "end", onPress: callback });
   obj9.children = items2;
   items1[3] = closure_10(View, obj9);
   const obj12 = { style: tmp.disclaimer, variant: "body-xs/normal", children: null };

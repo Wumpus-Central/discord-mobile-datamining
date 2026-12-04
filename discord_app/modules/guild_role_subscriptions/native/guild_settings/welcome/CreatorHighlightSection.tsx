@@ -1,14 +1,14 @@
-// === Module 20885: CreatorHighlightSection ===
+// === Module 20892: CreatorHighlightSection ===
 
-// Module 20885 (CreatorHighlightSection)
+// Module 20892 (CreatorHighlightSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import _mod7594 from "module_7594" /* 7594 */;
-import _modDef10943 from "module_10943" /* 10943 */;
-import EmojiIconDefault from "EmojiIcon" /* 17153 */;
+import _mod7596 from "module_7596" /* 7596 */;
+import _modDef10944 from "module_10944" /* 10944 */;
+import EmojiIconDefault from "EmojiIcon" /* 17155 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function GuildServerSubscriberCount(arg0) {
   ({ horizontalContainer: arr[0], subscriberCountContainer: arr[1] } = tmp);
   items[2] = style;
   obj.style = items;
-  const items1 = [hasOwnProperty(Text_Text.Text, { style: tmp.subscriberCount, variant: "body-sm/medium", color: "text-overlay-light", children: subscriberCount }), hasOwnProperty(native.Icon, { size: native.Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, style: tmp.subscriberCountIcon, source: _modDef10943 }), ];
+  const items1 = [hasOwnProperty(Text_Text.Text, { style: tmp.subscriberCount, variant: "body-sm/medium", color: "text-overlay-light", children: subscriberCount }), hasOwnProperty(native.Icon, { size: native.Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, style: tmp.subscriberCountIcon, source: _modDef10944 }), ];
   const obj4 = { variant: "body-sm/normal", color: "text-overlay-light", children: null };
   const intl = util.intl;
   obj4.children = intl.string(util.t["3NNXPW"]);
@@ -35,12 +35,12 @@ function CreatorGuildCard(highlightedCreatorGuild) {
   const guild_id = highlightedCreatorGuild.guild_id;
   let quote_attribution_title = highlightedCreatorGuild.quote_attribution_title;
   ({ quote, quote_attribution } = highlightedCreatorGuild);
-  const tmp4 = guild_id(20886)(guild_id, 3, 60);
+  const tmp4 = guild_id(20893)(guild_id, 3, 60);
   dependencyMap = tmp4;
   const hasAllImperativeDetails = tmp4.hasAllImperativeDetails;
   items = [hasAllImperativeDetails, tmp4];
   if (tmp4.isLoading) {
-    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20835), {}) };
+    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20842), {}) };
     return closure_5(View, obj2);
   } else if (hasAllImperativeDetails) {
     const details = tmp4.details;
@@ -161,7 +161,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/welcome/CreatorHighlightSection.tsx");
 
 export default function CreatorHighlightSection(data) {
-  return hasOwnProperty(_mod7594.FlashList, {
+  return hasOwnProperty(_mod7596.FlashList, {
     data: data.highlightedCreators,
     horizontal: true,
     keyExtractor(guild_id) {

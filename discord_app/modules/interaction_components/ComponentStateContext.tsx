@@ -1,22 +1,22 @@
-// === Module 8635: ComponentStateContext ===
+// === Module 8636: ComponentStateContext ===
 
-// Module 8635 (ComponentStateContext)
+// Module 8636 (ComponentStateContext)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
 import InteractionTypes from "InteractionTypes" /* 6149 */;
 import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6150 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6152 */;
-import InteractionUtils from "InteractionUtils" /* 8638 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6153 */;
+import InteractionUtils from "InteractionUtils" /* 8639 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8393 */;
+import InteractionStore from "InteractionStore" /* 8394 */;
 import LurkingStore from "LurkingStore" /* 5151 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8636 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8637 */;
 
 require = fn;
 function isInteractionComponent(type) {
@@ -140,11 +140,11 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8446);
-  const isThreadModerator = channel(7743).useIsThreadModerator(channel);
-  const tmpResult = channel(7743);
+  const obj5 = channel(8447);
+  const isThreadModerator = channel(7745).useIsThreadModerator(channel);
+  const tmpResult = channel(7745);
   let tmp9 = !stateFromStores;
-  const canUnarchiveThread = channel(7743).useCanUnarchiveThread(channel);
+  const canUnarchiveThread = channel(7745).useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp9 = stateFromStores1;
   }

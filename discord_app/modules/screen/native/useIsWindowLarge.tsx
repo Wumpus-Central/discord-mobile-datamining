@@ -1,6 +1,6 @@
-// === Module 7293: useIsWindowLarge ===
+// === Module 7295: useIsWindowLarge ===
 
-// Module 7293 (useIsWindowLarge)
+// Module 7295 (useIsWindowLarge)
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5398 */;
 import size from "module_2" /* 2 */;
 

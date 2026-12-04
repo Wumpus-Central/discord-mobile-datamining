@@ -3,7 +3,7 @@
 // Module 5164 (UnicodeEmojis)
 import applyDefault from "apply" /* 12 */;
 import EmojiTypes from "EmojiTypes" /* 5167 */;
-import _mod15752 from "module_15752" /* 15752 */;
+import _mod15753 from "module_15753" /* 15753 */;
 import defaultImageSrcGenerator from "defaultImageSrcGenerator" /* 5165 */;
 
 const require = globalThis.__r;
@@ -468,7 +468,7 @@ export default {
     hasOwnProperty = Object.prototype.hasOwnProperty;
     const call = hasOwnProperty.call;
     if (typeof call === "unknown" ? hasOwnProperty(key10009) : call(tmp3, key10009)) {
-      str = _mod15752[key10009];
+      str = _mod15753[key10009];
     }
     let combined = str;
     if (flag) {

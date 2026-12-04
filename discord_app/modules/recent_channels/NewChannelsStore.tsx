@@ -1,13 +1,13 @@
-// === Module 9752: NewChannelsStore ===
+// === Module 9753: NewChannelsStore ===
 
-// Module 9752 (NewChannelsStore)
+// Module 9753 (NewChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import NSFWContentGate from "NSFWContentGate" /* 5904 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8270 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8271 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

@@ -1,11 +1,11 @@
-// === Module 7318: JoinServer ===
+// === Module 7320: JoinServer ===
 
-// Module 7318 (JoinServer)
+// Module 7320 (JoinServer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,7 +28,7 @@ class OrSeparator {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const CreateGuildConstants = fn(7319);
+const CreateGuildConstants = fn(7321);
 ({ CREATE_GUILD_SMALL_SCREEN_MAX_HEIGHT: closure_6, CreateGuildModalStates: metroImportDefault } = CreateGuildConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
@@ -92,7 +92,7 @@ export default function JoinServer(arg0) {
   const intl4 = tmp3(1113).intl;
   obj8.accessibilityLabel = intl4.string(navigation(1113).t.qreV25);
   obj8.onSubmitEditing = onDone;
-  items3[1] = closure_8(navigation(6937).TextInput, obj8);
+  items3[1] = closure_8(navigation(6939).TextInput, obj8);
   const obj9 = { style: tmp.exampleText, variant: "body-sm/medium", color: "text-muted", children: null };
   const intl5 = tmp3(1113).intl;
   obj9.children = intl5.format(navigation(1113).t.vwWaTe, {

@@ -1,6 +1,6 @@
-// === Module 14120: DiscordEnvironment ===
+// === Module 14121: DiscordEnvironment ===
 
-// Module 14120 (DiscordEnvironment)
+// Module 14121 (DiscordEnvironment)
 import UserSettings from "UserSettings" /* 5043 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
@@ -40,7 +40,7 @@ function getDiscordCustomTheme() {
   }
   return null;
 }
-const UIDensityConstants = fn(14121);
+const UIDensityConstants = fn(14122);
 ({ RESPONSIVE_DENSITY_FALLBACK: hasOwnProperty, RESPONSIVE_DENSITY_MEDIA_QUERY: closure_6, resolveUIDensity: metroImportDefault } = UIDensityConstants);
 const frozen = Object.freeze({ baseTheme: "dark", customTheme: null, uiDensity: "default", messageDisplayCompact: false, fontScale: 100, reducedMotion: false, highContrast: false, forcedColors: false, underlineLinks: false, formFactor: "desktop", hidePersonalInformation: false });
 let closure_9 = ["custom-theme-background", "custom-client-theme"];

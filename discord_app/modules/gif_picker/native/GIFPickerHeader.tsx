@@ -1,15 +1,15 @@
-// === Module 11026: GIFPickerHeader ===
+// === Module 11027: GIFPickerHeader ===
 
-// Module 11026 (GIFPickerHeader)
+// Module 11027 (GIFPickerHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import timingPresets from "timingPresets" /* 6663 */;
-import Pressables from "Pressables" /* 6833 */;
-import Search_SearchBar from "Search/SearchBar" /* 7388 */;
-import GifProvider from "GifProvider" /* 11017 */;
-import ChevronLargeLeftIcon from "ChevronLargeLeftIcon" /* 11027 */;
+import timingPresets from "timingPresets" /* 6665 */;
+import Pressables from "Pressables" /* 6835 */;
+import Search_SearchBar from "Search/SearchBar" /* 7390 */;
+import GifProvider from "GifProvider" /* 11018 */;
+import ChevronLargeLeftIcon from "ChevronLargeLeftIcon" /* 11028 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -93,7 +93,7 @@ function FavoritesSearch(onQueryChange) {
     str2 = "no-hide-descendants";
   }
   obj4.importantForAccessibility = str2;
-  const obj5 = { variant: "icon-only", size: "md", icon: require("module_7390"), accessibilityLabel: null, onPress: null };
+  const obj5 = { variant: "icon-only", size: "md", icon: require("module_7392"), accessibilityLabel: null, onPress: null };
   const intl = tmp5(tmp6[14]).intl;
   obj5.accessibilityLabel = intl.string(require("util").t["+Kakw+"]);
   obj5.onPress = callback;
@@ -138,14 +138,14 @@ const jsxProd = fn(21);
 const createStyles = fn(5218);
 let obj = { container: { paddingVertical: nativeDefault.space.PX_8 }, headerContainer: null, header: null, favoritesSearch: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_8 };
-obj.headerContainer = { flexDirection: "row", justifyContent: "space-between", gap: fn(11021).GIF_PICKER_GUTTER_SPACING };
-let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11021).GIF_PICKER_GUTTER_SPACING };
-obj.header = { borderWidth: 1, borderColor: "transparent", paddingHorizontal: nativeDefault.space.PX_8, height: fn(6958).InputHeights.MD, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
+obj.headerContainer = { flexDirection: "row", justifyContent: "space-between", gap: fn(11022).GIF_PICKER_GUTTER_SPACING };
+let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11022).GIF_PICKER_GUTTER_SPACING };
+obj.header = { borderWidth: 1, borderColor: "transparent", paddingHorizontal: nativeDefault.space.PX_8, height: fn(6960).InputHeights.MD, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj.favoritesSearch = { position: "absolute", top: 0, end: 0, overflow: "hidden" };
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = { code: "(function GIFPickerHeaderTsx1(){let[progress]=this.__closure;return{opacity:1-progress.get()};})" };
 let closure_12 = { code: "(function GIFPickerHeaderTsx2(){let[progress,columnWidth]=this.__closure;return{width:progress.get()*columnWidth,opacity:progress.get()};})" };
-let obj5 = { borderWidth: 1, borderColor: "transparent", paddingHorizontal: nativeDefault.space.PX_8, height: fn(6958).InputHeights.MD, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
+let obj5 = { borderWidth: 1, borderColor: "transparent", paddingHorizontal: nativeDefault.space.PX_8, height: fn(6960).InputHeights.MD, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gif_picker/native/GIFPickerHeader.tsx");
 

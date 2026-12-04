@@ -1,13 +1,13 @@
-// === Module 7335: ChangeEmailComplete ===
+// === Module 7337: ChangeEmailComplete ===
 
-// Module 7335 (ChangeEmailComplete)
+// Module 7337 (ChangeEmailComplete)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6849 */;
-import _modDef6933 from "module_6933" /* 6933 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6851 */;
+import _modDef6935 from "module_6935" /* 6935 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ function handlePress() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
-const resetChangeEmailStore = fn(6851).resetChangeEmailStore;
+const resetChangeEmailStore = fn(6853).resetChangeEmailStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);
@@ -32,7 +32,7 @@ const result = size.fileFinishedImporting("modules/verification/native/component
 export default function ChangeEmailComplete(email) {
   const tmp = closure_8();
   const obj = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, contentContainerStyle: tmp.contentContainer, children: null };
-  const obj2 = { style: tmp.image, source: _modDef6933 };
+  const obj2 = { style: tmp.image, source: _modDef6935 };
   items = [timestampProducer(FastImageDefault, obj2), , , ];
   const obj3 = { style: tmp.bodyInner, children: null };
   const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };

@@ -1,6 +1,6 @@
-// === Module 19438: clarification/ConjureImageOptions ===
+// === Module 19439: clarification/ConjureImageOptions ===
 
-// Module 19438 (clarification/ConjureImageOptions)
+// Module 19439 (clarification/ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
@@ -8,15 +8,15 @@ import useA11yRolesNative from "useA11yRolesNative" /* 5280 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import TrashIcon from "TrashIcon" /* 5950 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6773 */;
-import Card from "Card" /* 6826 */;
-import FormCheckbox from "FormCheckbox" /* 6843 */;
-import FormRadio from "FormRadio" /* 6917 */;
-import IconButton from "IconButton" /* 8068 */;
-import openMediaModal from "openMediaModal" /* 8865 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19154 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19436 */;
-import MaximizeIcon2 from "MaximizeIcon" /* 19439 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6775 */;
+import Card from "Card" /* 6828 */;
+import FormCheckbox from "FormCheckbox" /* 6845 */;
+import FormRadio from "FormRadio" /* 6919 */;
+import IconButton from "IconButton" /* 8069 */;
+import openMediaModal from "openMediaModal" /* 8866 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19156 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19437 */;
+import MaximizeIcon2 from "MaximizeIcon" /* 19440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -420,7 +420,7 @@ export default function ConjureImageOptions(projectId) {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(19440).pickConjurePhotos("photo", 1), done: false };
+            const obj5 = { value: tmp2(19441).pickConjurePhotos("photo", 1), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -434,8 +434,8 @@ export default function ConjureImageOptions(projectId) {
           closure_128_0 = value;
           closure_128_1 = own(closure_128_0, 1)[0];
           if (null != closure_128_1) {
-            closure_129_4.onUpload(tmp2(19440).uploadConjurePickedFile(closure_129_0, closure_128_1));
-            const obj = tmp2(19440);
+            closure_129_4.onUpload(tmp2(19441).uploadConjurePickedFile(closure_129_0, closure_128_1));
+            const obj = tmp2(19441);
           }
           c3 = 3;
           return { value: "JSON", done: null };

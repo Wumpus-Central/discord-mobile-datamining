@@ -1,6 +1,6 @@
-// === Module 6699: MarkupLinkRule ===
+// === Module 6701: MarkupLinkRule ===
 
-// Module 6699 (MarkupLinkRule)
+// Module 6701 (MarkupLinkRule)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
@@ -9,7 +9,7 @@ import _modDef2073 from "module_2073" /* 2073 */;
 import MarkupTypes from "MarkupTypes" /* 5770 */;
 import findCodedLinks from "findCodedLinks" /* 5833 */;
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5859 */;
-import errorDefault from "error" /* 6700 */;
+import errorDefault from "error" /* 6702 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const findCodedLinksDefault = findCodedLinks;

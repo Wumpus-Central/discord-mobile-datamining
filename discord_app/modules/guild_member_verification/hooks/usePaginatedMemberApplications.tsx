@@ -1,6 +1,6 @@
-// === Module 19076: usePaginatedMemberApplications ===
+// === Module 19079: usePaginatedMemberApplications ===
 
-// Module 19076 (usePaginatedMemberApplications)
+// Module 19079 (usePaginatedMemberApplications)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -103,7 +103,7 @@ export function usePaginatedMemberApplications(guildId) {
                   const merged = Object.assign(tmp66);
                   limit = 3;
                   c7 = 1;
-                  const obj6 = { value: guildJoinRequests(6625).fetchGuildJoinRequests(obj5), done: false };
+                  const obj6 = { value: guildJoinRequests(6626).fetchGuildJoinRequests(obj5), done: false };
                   return obj6;
                 }
               }

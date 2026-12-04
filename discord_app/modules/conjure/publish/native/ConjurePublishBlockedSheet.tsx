@@ -1,6 +1,6 @@
-// === Module 10689: ConjurePublishBlockedSheet ===
+// === Module 10690: ConjurePublishBlockedSheet ===
 
-// Module 10689 (ConjurePublishBlockedSheet)
+// Module 10690 (ConjurePublishBlockedSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
 import noop from "module_19" /* 19 */;
@@ -13,8 +13,8 @@ function ConjurePublishBlockedSheet(onConfirm) {
   ({ reason, message } = onConfirm);
   const tmp = closure_7();
   const tmp2 = onConfirm;
-  const conjurePublishBlockedCopy = onConfirm(10690).getConjurePublishBlockedCopy(reason, message);
-  const obj2 = { header: closure_4(onConfirm(7619).BottomSheetTitleHeader, { title: conjurePublishBlockedCopy.title }), children: null };
+  const conjurePublishBlockedCopy = onConfirm(10691).getConjurePublishBlockedCopy(reason, message);
+  const obj2 = { header: closure_4(onConfirm(7621).BottomSheetTitleHeader, { title: conjurePublishBlockedCopy.title }), children: null };
   const obj4 = { style: tmp.content, children: null };
   items = [
     closure_4(onConfirm(5736).Text, { variant: "body-md/normal", color: "text-muted", children: conjurePublishBlockedCopy.body }),
@@ -41,7 +41,7 @@ function ConjurePublishBlockedSheet(onConfirm) {
   items[2] = tmp5Result;
   obj4.children = items;
   obj2.children = closure_5(View, obj4);
-  return closure_4(onConfirm(7675).ActionSheet, obj2);
+  return closure_4(onConfirm(7677).ActionSheet, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

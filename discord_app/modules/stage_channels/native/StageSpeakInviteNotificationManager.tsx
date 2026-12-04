@@ -1,15 +1,15 @@
-// === Module 20518: StageSpeakInviteNotificationManager ===
+// === Module 20525: StageSpeakInviteNotificationManager ===
 
-// Module 20518 (StageSpeakInviteNotificationManager)
+// Module 20525 (StageSpeakInviteNotificationManager)
 import util from "util" /* 1113 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5825 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 10746 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10759 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10761 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11462 */;
-import PushNotificationDefault from "PushNotification" /* 13201 */;
-import VoicePanelStore from "VoicePanelStore" /* 7970 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 10747 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10760 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10762 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11463 */;
+import PushNotificationDefault from "PushNotification" /* 13202 */;
+import VoicePanelStore from "VoicePanelStore" /* 7971 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -17,7 +17,7 @@ import RelationshipStore from "RelationshipStore" /* 5160 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
 import StageInstanceStore from "StageInstanceStore" /* 5072 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;

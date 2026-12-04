@@ -1,8 +1,8 @@
-// === Module 6707: MarkupAttachmentLinkRule ===
+// === Module 6709: MarkupAttachmentLinkRule ===
 
-// Module 6707 (MarkupAttachmentLinkRule)
+// Module 6709 (MarkupAttachmentLinkRule)
 import _modDef2073 from "module_2073" /* 2073 */;
-import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6708 */;
+import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6710 */;
 import size from "module_2" /* 2 */;
 
 const mapped = Array.from(AttachmentUrlConstants.ATTACHMENT_PATH_PREFIXES).map((item) => item.replaceAll("/", ""));

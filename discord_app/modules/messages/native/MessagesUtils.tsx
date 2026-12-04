@@ -1,6 +1,6 @@
-// === Module 11351: messages/MessagesUtils ===
+// === Module 11352: messages/MessagesUtils ===
 
-// Module 11351 (messages/MessagesUtils)
+// Module 11352 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -25,26 +25,26 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6144 */;
 import InteractionTypes from "InteractionTypes" /* 6149 */;
-import Client from "Client" /* 6530 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6751 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
-import Tracking from "Tracking" /* 8240 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8415 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8420 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8623 */;
-import QuestActionCreators from "QuestActionCreators" /* 9689 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11352 */;
-import computeScrollData from "computeScrollData" /* 11393 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11394 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11397 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11398 */;
+import Client from "Client" /* 6531 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6654 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6753 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8239 */;
+import Tracking from "Tracking" /* 8241 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8416 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8417 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8421 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8624 */;
+import QuestActionCreators from "QuestActionCreators" /* 9690 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11353 */;
+import computeScrollData from "computeScrollData" /* 11394 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11395 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11398 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11399 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8396 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8397 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6048 */;
@@ -211,8 +211,8 @@ function parseVoiceStateChannelIdSummary(prop) {
   }
   return map;
 }
-let closure_5 = fn(9896).updateShouldShowJumpToPresentButton;
-const RowGeneratorConstants = fn(8374);
+let closure_5 = fn(9897).updateShouldShowJumpToPresentButton;
+const RowGeneratorConstants = fn(8375);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, MessageEmbedTypes: closure_18, MessageTypes: closure_19, Permissions: closure_20, MAX_MESSAGES_PER_CHANNEL: closure_21 } = Constants);

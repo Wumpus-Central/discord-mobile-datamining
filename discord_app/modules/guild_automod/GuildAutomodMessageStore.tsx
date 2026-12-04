@@ -1,13 +1,13 @@
-// === Module 8379: GuildAutomodMessageStore ===
+// === Module 8380: GuildAutomodMessageStore ===
 
-// Module 8379 (GuildAutomodMessageStore)
+// Module 8380 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import MessageQueue from "MessageQueue" /* 6536 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8380 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8381 */;
+import MessageQueue from "MessageQueue" /* 6537 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8381 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8382 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MessageStore from "MessageStore" /* 6140 */;
 

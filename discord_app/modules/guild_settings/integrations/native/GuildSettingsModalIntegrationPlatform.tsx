@@ -1,6 +1,6 @@
-// === Module 20695: GuildSettingsModalIntegrationPlatform ===
+// === Module 20702: GuildSettingsModalIntegrationPlatform ===
 
-// Module 20695 (GuildSettingsModalIntegrationPlatform)
+// Module 20702 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
@@ -8,16 +8,16 @@ import shared from "shared" /* 5225 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import common_AlertDefault from "common/Alert" /* 5768 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import PlatformsDefault from "Platforms" /* 7445 */;
-import TableSwitchRow from "TableSwitchRow" /* 7678 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
-import IntegrationTypes from "IntegrationTypes" /* 20597 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20627 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import PlatformsDefault from "Platforms" /* 7447 */;
+import TableSwitchRow from "TableSwitchRow" /* 7680 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
+import IntegrationTypes from "IntegrationTypes" /* 20604 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20634 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -237,7 +237,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     items3[1] = closure_11(tmp(5736).Text, obj11);
     obj8.children = items3;
     obj7.children = closure_12(tmp(5735).Stack, obj8);
-    const items4 = [closure_11(tmp(8212).Form, obj7), closure_11(tmp(7377).NavScrim, {})];
+    const items4 = [closure_11(tmp(8213).Form, obj7), closure_11(tmp(7379).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

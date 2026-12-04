@@ -1,17 +1,17 @@
-// === Module 13750: CollectiblesShopGiftBadgePostPurchaseModal ===
+// === Module 13751: CollectiblesShopGiftBadgePostPurchaseModal ===
 
-// Module 13750 (CollectiblesShopGiftBadgePostPurchaseModal)
+// Module 13751 (CollectiblesShopGiftBadgePostPurchaseModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef3000 from "module_3000" /* 3000 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import ModalScreen from "ModalScreen" /* 8012 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
-import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 13751 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import ModalScreen from "ModalScreen" /* 8013 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
+import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 13752 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

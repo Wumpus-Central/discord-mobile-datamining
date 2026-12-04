@@ -1,6 +1,6 @@
-// === Module 7786: conjureProjectMute ===
+// === Module 7788: conjureProjectMute ===
 
-// Module 7786 (conjureProjectMute)
+// Module 7788 (conjureProjectMute)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 

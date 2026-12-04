@@ -1,12 +1,12 @@
-// === Module 20117: useConsoleConnectedAccountForVoiceUpsell ===
+// === Module 20118: useConsoleConnectedAccountForVoiceUpsell ===
 
-// Module 20117 (useConsoleConnectedAccountForVoiceUpsell)
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+// Module 20118 (useConsoleConnectedAccountForVoiceUpsell)
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
 import GameConsoleStore from "GameConsoleStore" /* 5422 */;
 
 const require = fn;
-const CONSOLE_VOICE_PLATFORMS = fn(7900).CONSOLE_VOICE_PLATFORMS;
+const CONSOLE_VOICE_PLATFORMS = fn(7901).CONSOLE_VOICE_PLATFORMS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_console/useConsoleConnectedAccountForVoiceUpsell.tsx");
 

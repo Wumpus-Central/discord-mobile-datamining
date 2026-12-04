@@ -1,6 +1,6 @@
-// === Module 7941: DomainVerifyModal ===
+// === Module 7942: DomainVerifyModal ===
 
-// Module 7941 (DomainVerifyModal)
+// Module 7942 (DomainVerifyModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -8,8 +8,8 @@ import useNavigation from "useNavigation" /* 1505 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
-import DomainVerifyUtils from "DomainVerifyUtils" /* 7942 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
+import DomainVerifyUtils from "DomainVerifyUtils" /* 7943 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -330,7 +330,7 @@ export default function DomainVerifyModal(arg0) {
     const obj2 = { headerTitle: null, headerLeft: null, render: null };
     const intl = onClose(1113).intl;
     obj2.headerTitle = intl.string(onClose(1113).t["7lo8+e"]);
-    obj2.headerLeft = onClose(6852).getHeaderBackButton(onClose);
+    obj2.headerLeft = onClose(6854).getHeaderBackButton(onClose);
     obj2.render = function render() {
       return React5(DomainScreen, { onClose });
     };
@@ -338,8 +338,8 @@ export default function DomainVerifyModal(arg0) {
     const obj4 = { headerTitle: null, headerLeft: null, render: null };
     const intl2 = onClose(1113).intl;
     obj4.headerTitle = intl2.string(onClose(1113).t["7lo8+e"]);
-    const obj3 = onClose(6852);
-    obj4.headerLeft = onClose(6852).getHeaderBackButton(onClose);
+    const obj3 = onClose(6854);
+    obj4.headerLeft = onClose(6854).getHeaderBackButton(onClose);
     obj4.render = function render(domain) {
       return React5(DNSProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
@@ -347,8 +347,8 @@ export default function DomainVerifyModal(arg0) {
     const obj6 = { headerTitle: null, headerLeft: null, render: null };
     const intl3 = onClose(1113).intl;
     obj6.headerTitle = intl3.string(onClose(1113).t["7lo8+e"]);
-    const obj5 = onClose(6852);
-    obj6.headerLeft = onClose(6852).getHeaderBackButton(onClose);
+    const obj5 = onClose(6854);
+    obj6.headerLeft = onClose(6854).getHeaderBackButton(onClose);
     obj6.render = function render(domain) {
       return React5(HTTPProofScreen, { domain: domain.domain, proof: domain.proof, onClose });
     };
@@ -356,6 +356,6 @@ export default function DomainVerifyModal(arg0) {
     const obj8 = { screens: obj, initialRouteName: constants2.DOMAIN, headerBackTitle: null };
     const intl4 = onClose(1113).intl;
     obj8.headerBackTitle = intl4.string(onClose(1113).t["13/7kX"]);
-    return closure_8(onClose(7336).Navigator, obj8);
+    return closure_8(onClose(7338).Navigator, obj8);
   }
 };

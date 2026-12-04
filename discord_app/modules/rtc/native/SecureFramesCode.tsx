@@ -1,6 +1,6 @@
-// === Module 9312: SecureFramesCode ===
+// === Module 9313: SecureFramesCode ===
 
-// Module 9312 (SecureFramesCode)
+// Module 9313 (SecureFramesCode)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import noop from "module_19" /* 19 */;

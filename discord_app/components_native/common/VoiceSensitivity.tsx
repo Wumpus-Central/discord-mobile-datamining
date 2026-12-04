@@ -1,6 +1,6 @@
-// === Module 14252: VoiceSensitivity ===
+// === Module 14253: VoiceSensitivity ===
 
-// Module 14252 (VoiceSensitivity)
+// Module 14253 (VoiceSensitivity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
@@ -15,7 +15,7 @@ import AppStateStore from "AppStateStore" /* 2123 */;
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
-const NativePermissionTypes = fn(6552).NativePermissionTypes;
+const NativePermissionTypes = fn(6553).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5218);
@@ -117,7 +117,7 @@ export default function VoiceSensitivity(auto) {
               closure_0 = tmp4;
               c1 = 1;
               c2 = 1;
-              const obj4 = { value: onThresholdChange(6559).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
+              const obj4 = { value: onThresholdChange(6560).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {

@@ -1,6 +1,6 @@
-// === Module 18881: useIsConnectedToVoiceChannel ===
+// === Module 18884: useIsConnectedToVoiceChannel ===
 
-// Module 18881 (useIsConnectedToVoiceChannel)
+// Module 18884 (useIsConnectedToVoiceChannel)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;

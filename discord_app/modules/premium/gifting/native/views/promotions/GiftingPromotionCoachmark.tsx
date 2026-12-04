@@ -1,15 +1,15 @@
-// === Module 19922: GiftingPromotionCoachmark ===
+// === Module 19923: GiftingPromotionCoachmark ===
 
-// Module 19922 (GiftingPromotionCoachmark)
+// Module 19923 (GiftingPromotionCoachmark)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import usePreviousDefault from "usePrevious" /* 5876 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10316 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import PromotionsStore from "PromotionsStore" /* 9586 */;
+import PromotionsStore from "PromotionsStore" /* 9587 */;
 
 require = fn;
 const View = fn(17).View;
@@ -46,10 +46,10 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (coachmarkComponent != null) {
     asset = coachmarkComponent.asset;
   }
-  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10347).useThemeAndReducedMotionAwareAssetUrl(asset);
-  const GiftPromotionReminderExperiment = markAsDismissed(10337).GiftPromotionReminderExperiment;
+  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10348).useThemeAndReducedMotionAwareAssetUrl(asset);
+  const GiftPromotionReminderExperiment = markAsDismissed(10338).GiftPromotionReminderExperiment;
   let enabled = GiftPromotionReminderExperiment.useConfig({ location: "GiftingPromotionCoachmarkActionSheet" }).enabled;
-  let obj2 = markAsDismissed(10347);
+  let obj2 = markAsDismissed(10348);
   const items1 = [PromotionsStore];
   const stateFromStores1 = markAsDismissed(504).useStateFromStores(items1, () => giftPromotion.getGiftPromotion());
   const tmp2Result = markAsDismissed(504);
@@ -57,7 +57,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (stateFromStores1 != null) {
     endDate = stateFromStores1.endDate;
   }
-  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10348).useTickingFormattedLimitedOfferTimeLeft(endDate);
+  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10349).useTickingFormattedLimitedOfferTimeLeft(endDate);
   importDefault = tmp10;
   const tmp12 = usePreviousDefault(null != stateFromStores1);
   dependencyMap = tmp12;
@@ -80,7 +80,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       markAsDismissed(ContentDismissActionType.AUTO_DISMISS);
     }
   }, items2);
-  const tmp2Result2 = markAsDismissed(10348);
+  const tmp2Result2 = markAsDismissed(10349);
   analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.GIFTING_PROMOTION_COACHMARK).analyticsLocations;
   const items3 = [analyticsLocations, markAsDismissed];
   let tmp19Result2 = null;
@@ -108,7 +108,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     }
     if (enabled) {
       const obj7 = { text: tickingFormattedLimitedOfferTimeLeft, style: tmp.countdownBadge };
-      enabled = closure_11(tmp11(10350), obj7);
+      enabled = closure_11(tmp11(10351), obj7);
     }
     items4[1] = enabled;
     const obj8 = { style: tmp.textContainer, children: null };
@@ -120,14 +120,14 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     items4[2] = closure_12(closure_4, obj8);
     const obj11 = { grow: true, icon: null, text: null, onPress: null };
     const obj12 = { size: "sm", color: tmp11(575).colors.WHITE };
-    obj11.icon = closure_11(markAsDismissed(12406).GiftIcon, obj12);
+    obj11.icon = closure_11(markAsDismissed(12407).GiftIcon, obj12);
     const intl = markAsDismissed(1113).intl;
     obj11.text = intl.string(markAsDismissed(1113).t.Ve9Ge6);
     obj11.onPress = tmp17;
     items4[3] = closure_11(markAsDismissed(5750).Button, obj11);
     obj4.children = items4;
     obj3.children = closure_12(closure_4, obj4);
-    tmp19Result2 = closure_11(markAsDismissed(7620).BottomSheet, obj3);
+    tmp19Result2 = closure_11(markAsDismissed(7622).BottomSheet, obj3);
   }
   return tmp19Result2;
 };

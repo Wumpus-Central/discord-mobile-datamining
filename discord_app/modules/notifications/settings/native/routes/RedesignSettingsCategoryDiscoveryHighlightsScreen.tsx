@@ -1,13 +1,13 @@
-// === Module 17937: RedesignSettingsCategoryDiscoveryHighlightsScreen ===
+// === Module 17939: RedesignSettingsCategoryDiscoveryHighlightsScreen ===
 
-// Module 17937 (RedesignSettingsCategoryDiscoveryHighlightsScreen)
-import SettingBuilders from "SettingBuilders" /* 11686 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17928 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17929 */;
+// Module 17939 (RedesignSettingsCategoryDiscoveryHighlightsScreen)
+import SettingBuilders from "SettingBuilders" /* 11687 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17930 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17931 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8444).MobileUserSettings;
+const MobileUserSettings = fn(8445).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsCategoryDiscoveryHighlightsScreen.tsx");

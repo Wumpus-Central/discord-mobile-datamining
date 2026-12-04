@@ -1,17 +1,17 @@
-// === Module 18824: VoicePanelDockSlot ===
+// === Module 18826: VoicePanelDockSlot ===
 
-// Module 18824 (VoicePanelDockSlot)
+// Module 18826 (VoicePanelDockSlot)
 import _mod1658 from "module_1658" /* 1658 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5399 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8873 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11521 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11527 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 18825 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 18884 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8874 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11522 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11528 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 18827 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 18887 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 16982 */;
+import QuestDockStore from "QuestDockStore" /* 16984 */;
 
 const _modDef1658 = _mod1658;
 
@@ -86,7 +86,7 @@ function VoicePanelDockSlotDock(micLive) {
     VoicePanelDockSlotTsx3.__workletHash = 4300785804393;
     VoicePanelDockSlotTsx3.__initData = tmp23;
     const animatedReaction = _mod1658.useAnimatedReaction(VoicePanelDockSlotTsx2, VoicePanelDockSlotTsx3);
-    const tmp26 = tmp(8873)(sharedValue);
+    const tmp26 = tmp(8874)(sharedValue);
     importDefault = tmp26;
     const items4 = [isDockSlotEmpty, tmp26];
     const effect = noop.useEffect(() => {
@@ -142,7 +142,7 @@ function VoicePanelDockSlotDock(micLive) {
       const items12 = [StyleSheet.absoluteFill, animatedStyle];
       obj5.style = items12;
       obj5.onLayout = callback;
-      obj5.children = React5(tmp(18827), { isInSlot: true });
+      obj5.children = React5(tmp(18829), { isInSlot: true });
       items11[1] = React5(tmp(1658).View, obj5);
       const obj6 = { style: null, pointerEvents: "none", children: null };
       const items13 = [StyleSheet.absoluteFill, ];
@@ -316,11 +316,11 @@ function VoicePanelDockSlotContent(width) {
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
-const useVoicePanelDockState = fn(13235).useVoicePanelDockState;
+const useVoicePanelDockState = fn(13236).useVoicePanelDockState;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const slot = StyleSheet.create({ slot: { position: "absolute", left: 0, bottom: 0 } });
-let items = [{ code: "(function getSlotDockShouldMount_VoicePanelDockSlotTsx1(progress,isTouched,{gestureActive:gestureActive}){let[SLOT_DOCK_MOUNT_PROGRESS,SHEET_MORPH_PHYSICS]=this.__closure;if(isTouched||progress>=SLOT_DOCK_MOUNT_PROGRESS)return true;if(!gestureActive&&progress<=SHEET_MORPH_PHYSICS.restDisplacementThreshold)return false;return null;})" }, 0.5, fn(11527).SHEET_MORPH_PHYSICS];
+let items = [{ code: "(function getSlotDockShouldMount_VoicePanelDockSlotTsx1(progress,isTouched,{gestureActive:gestureActive}){let[SLOT_DOCK_MOUNT_PROGRESS,SHEET_MORPH_PHYSICS]=this.__closure;if(isTouched||progress>=SLOT_DOCK_MOUNT_PROGRESS)return true;if(!gestureActive&&progress<=SHEET_MORPH_PHYSICS.restDisplacementThreshold)return false;return null;})" }, 0.5, fn(11528).SHEET_MORPH_PHYSICS];
 let closure_129_0;
 let closure_129_1;
 [tmp4, tmp5, tmp6] = items;
@@ -361,10 +361,10 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePa
 
 export default noop.memo(function VoicePanelDockSlot(placement) {
   placement = placement.placement;
-  const isMobileRTCV2Enabled = placement(12778).useIsMobileRTCV2Enabled("VoicePanelDockSlot");
+  const isMobileRTCV2Enabled = placement(12779).useIsMobileRTCV2Enabled("VoicePanelDockSlot");
   const tmp2 = useVoicePanelDockState();
-  const obj = placement(12778);
-  const drawerWidth = placement(11709).useDrawerWidth({ whileSliding: "wider" });
+  const obj = placement(12779);
+  const drawerWidth = placement(11710).useDrawerWidth({ whileSliding: "wider" });
   let width = useBaseAppContainerDimensionsDefault().width;
   placement(504);
   [][0] = placement;

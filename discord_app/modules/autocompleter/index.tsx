@@ -1,12 +1,12 @@
-// === Module 8981: sortByMatchScore ===
+// === Module 8982: sortByMatchScore ===
 
-// Module 8981 (sortByMatchScore)
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6603 */;
-import AutocompleterDefault from "Autocompleter" /* 8982 */;
-import AutocompleterConstants2 from "AutocompleterConstants" /* 8991 */;
-import _modDef8992 from "module_8992" /* 8992 */;
+// Module 8982 (sortByMatchScore)
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6604 */;
+import AutocompleterDefault from "Autocompleter" /* 8983 */;
+import AutocompleterConstants2 from "AutocompleterConstants" /* 8992 */;
+import _modDef8993 from "module_8993" /* 8993 */;
 import size from "module_2" /* 2 */;
-import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6600 */;
+import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6601 */;
 
 const result = size.fileFinishedImporting("modules/autocompleter/index.tsx");
 for (const key10022 in _module1) {
@@ -16,5 +16,5 @@ for (const key10022 in _module1) {
 
 export default AutocompleterDefault;
 export const createHeaderResult = AutocompleterConstants2.createHeaderResult;
-export const findNextSelectedResult = _modDef8992;
+export const findNextSelectedResult = _modDef8993;
 export const sortByMatchScore = autocompleter_sortByMatchScoreDefault;

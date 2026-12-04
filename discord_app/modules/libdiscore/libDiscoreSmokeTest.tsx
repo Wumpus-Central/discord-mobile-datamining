@@ -1,6 +1,6 @@
-// === Module 21104: libDiscoreSmokeTest ===
+// === Module 21111: libDiscoreSmokeTest ===
 
-// Module 21104 (libDiscoreSmokeTest)
+// Module 21111 (libDiscoreSmokeTest)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import initLibdiscore from "initLibdiscore" /* 1371 */;

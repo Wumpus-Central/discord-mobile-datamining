@@ -1,18 +1,18 @@
-// === Module 17645: DevToolsCampaignsScreen ===
+// === Module 17647: DevToolsCampaignsScreen ===
 
-// Module 17645 (DevToolsCampaignsScreen)
+// Module 17647 (DevToolsCampaignsScreen)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import TextInput from "TextInput" /* 6937 */;
-import ActionSheet from "ActionSheet" /* 7675 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9636 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 17646 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17649 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import TextInput from "TextInput" /* 6939 */;
+import ActionSheet from "ActionSheet" /* 7677 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9637 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 17648 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17651 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 
 require = fn;
 function CampaignPicker() {
-  const tmp2 = loading(17646)();
+  const tmp2 = loading(17648)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -132,7 +132,7 @@ function NitroPicker() {
   let obj = { dismissAccessibilityLabel: "Dismiss Nitro status picker", children: null };
   const obj2 = { hasIcons: false, title: "Nitro status", children: null };
   const NITRO_OPTIONS = useCampaignDevTools.NITRO_OPTIONS;
-  obj2.children = NITRO_OPTIONS.map((label) => closure_7(label(6824).TableRow, {
+  obj2.children = NITRO_OPTIONS.map((label) => closure_7(label(6826).TableRow, {
     label: label.label,
     onPress() {
       require("useCampaignDevTools").setCampaignNitro(label.value);

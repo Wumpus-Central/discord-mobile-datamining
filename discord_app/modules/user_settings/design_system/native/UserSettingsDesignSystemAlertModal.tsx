@@ -1,6 +1,6 @@
-// === Module 17726: UserSettingsDesignSystemAlertModal ===
+// === Module 17728: UserSettingsDesignSystemAlertModal ===
 
-// Module 17726 (UserSettingsDesignSystemAlertModal)
+// Module 17728 (UserSettingsDesignSystemAlertModal)
 import useAlertStore from "useAlertStore" /* 5658 */;
 import AlertModal from "AlertModal" /* 5662 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;

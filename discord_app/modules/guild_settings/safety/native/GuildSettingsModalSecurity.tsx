@@ -1,12 +1,12 @@
-// === Module 20730: GuildSettingsModalSecurity ===
+// === Module 20737: GuildSettingsModalSecurity ===
 
-// Module 20730 (GuildSettingsModalSecurity)
+// Module 20737 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
@@ -100,7 +100,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   const obj10 = { style: tmp.center, children: null };
   const obj11 = { source: null, style: null, resizeMode: "contain" };
   let obj2 = guildId(504);
-  obj11.source = stateFromStores(16564);
+  obj11.source = stateFromStores(16566);
   obj11.style = tmp.image;
   const items6 = [closure_12(stateFromStores(5930), obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: null };
@@ -112,7 +112,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   obj10.children = items6;
   items5[1] = closure_13(closure_4, obj10);
   obj3.children = items5;
-  const items7 = [closure_13(closure_5, obj3), closure_12(guildId(7377).NavScrim, {})];
+  const items7 = [closure_13(closure_5, obj3), closure_12(guildId(7379).NavScrim, {})];
   obj9.children = items7;
   return closure_13(closure_14, obj9);
 };

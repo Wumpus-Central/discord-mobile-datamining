@@ -1,11 +1,11 @@
-// === Module 7619: BottomSheetTitleHeader ===
+// === Module 7621: BottomSheetTitleHeader ===
 
-// Module 7619 (BottomSheetTitleHeader)
+// Module 7621 (BottomSheetTitleHeader)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6853 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6855 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

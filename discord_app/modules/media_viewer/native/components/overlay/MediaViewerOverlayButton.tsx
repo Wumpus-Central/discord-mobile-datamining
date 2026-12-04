@@ -1,7 +1,7 @@
-// === Module 8972: MediaViewerOverlayButton ===
+// === Module 8973: MediaViewerOverlayButton ===
 
-// Module 8972 (MediaViewerOverlayButton)
-import IconButton from "IconButton" /* 8068 */;
+// Module 8973 (MediaViewerOverlayButton)
+import IconButton from "IconButton" /* 8069 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

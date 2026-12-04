@@ -1,12 +1,12 @@
-// === Module 10264: navigateToSocialLayerStorefront ===
+// === Module 10265: navigateToSocialLayerStorefront ===
 
-// Module 10264 (navigateToSocialLayerStorefront)
+// Module 10265 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1099 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7719 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10265 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7721 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10266 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7721 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7723 */;
 
 require = fn;
 function navigateToSocialLayerStorefrontWithGuildPreview() {

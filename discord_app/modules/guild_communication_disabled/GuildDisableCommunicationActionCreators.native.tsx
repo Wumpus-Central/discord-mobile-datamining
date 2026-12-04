@@ -1,6 +1,6 @@
-// === Module 12308: GuildDisableCommunicationActionCreators ===
+// === Module 12309: GuildDisableCommunicationActionCreators ===
 
-// Module 12308 (GuildDisableCommunicationActionCreators)
+// Module 12309 (GuildDisableCommunicationActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
@@ -17,14 +17,14 @@ export function openDisableCommunication(userId) {
   const user = UserStore.getUser(userId.userId);
   if (null != user) {
     const obj2 = { guildId, user, cancelButtonCallback };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12309, dependencyMap.paths), obj2);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12310, dependencyMap.paths), obj2);
   }
 }
 export function openEnableCommunication(arg0) {
   ({ guildId: require, userId: importDefault, cancelButtonCallback: dependencyMap } = arg0);
   actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(12312, dependencyMap.paths).then((result) => {
+      return asyncRequireImpl(12313, dependencyMap.paths).then((result) => {
         closure_0 = result.default;
         return (arg0) => {
           const obj = {};

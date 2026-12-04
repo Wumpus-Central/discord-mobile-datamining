@@ -1,25 +1,25 @@
-// === Module 15498: UserProfileActionSheet ===
+// === Module 15499: UserProfileActionSheet ===
 
-// Module 15498 (UserProfileActionSheet)
+// Module 15499 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import isChangelogUserDefault from "isChangelogUser" /* 5119 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import BottomSheetModal from "BottomSheetModal" /* 6963 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import UserActionCreators from "UserActionCreators" /* 7825 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8803 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8804 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8809 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15502 */;
+import BottomSheetModal from "BottomSheetModal" /* 6965 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import UserActionCreators from "UserActionCreators" /* 7827 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8804 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8805 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8810 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15503 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
 
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;
@@ -86,10 +86,10 @@ function ActionSheetAlignedView(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7685).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7687).UserProfileThemeTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, EMPTY_STRING_SNOWFLAKE_ID: map1, UserSettingsSections: closure_14 } = Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(7621).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7623).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
 const createStyles = fn(5218);

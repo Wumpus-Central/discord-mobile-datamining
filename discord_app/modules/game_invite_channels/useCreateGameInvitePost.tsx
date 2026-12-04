@@ -1,17 +1,17 @@
-// === Module 13641: useCreateGameInvitePost ===
+// === Module 13642: useCreateGameInvitePost ===
 
-// Module 13641 (useCreateGameInvitePost)
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12056 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12278 */;
+// Module 13642 (useCreateGameInvitePost)
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12057 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12279 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7771 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
-import SlowmodeStore from "SlowmodeStore" /* 9938 */;
+import LocalActivityStore from "LocalActivityStore" /* 7773 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
+import SlowmodeStore from "SlowmodeStore" /* 9939 */;
 
 require = fn;
-const SlowmodeType = fn(9938).SlowmodeType;
+const SlowmodeType = fn(9939).SlowmodeType;
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
 const ChannelFlags = fn(5074).ChannelFlags;
 const size = fn(2);

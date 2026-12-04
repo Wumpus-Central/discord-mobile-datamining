@@ -1,13 +1,13 @@
-// === Module 9038: SearchableDestinationListHeader ===
+// === Module 9039: SearchableDestinationListHeader ===
 
-// Module 9038 (SearchableDestinationListHeader)
+// Module 9039 (SearchableDestinationListHeader)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Link from "Link" /* 1506 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import _mod6859 from "module_6859" /* 6859 */;
-import HeaderShared from "HeaderShared" /* 9039 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import _mod6861 from "module_6861" /* 6861 */;
+import HeaderShared from "HeaderShared" /* 9040 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -67,7 +67,7 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight = num + nativeDefault.space.PX_8;
   }
   obj3.headerStatusBarHeight = headerStatusBarHeight;
-  return jsx(_mod6859.Header, {
+  return jsx(_mod6861.Header, {
     headerStyle: tmp.header,
     title,
     headerTitle(children) {

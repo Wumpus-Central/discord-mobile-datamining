@@ -1,8 +1,8 @@
-// === Module 10763: GuildAntiRaidPermissionsUtils ===
+// === Module 10764: GuildAntiRaidPermissionsUtils ===
 
-// Module 10763 (GuildAntiRaidPermissionsUtils)
+// Module 10764 (GuildAntiRaidPermissionsUtils)
 import PermissionStore from "PermissionStore" /* 5150 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10741 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10742 */;
 
 const require = globalThis.__r;
 
@@ -50,8 +50,8 @@ export function useCanReportRaid(guild) {
   }, items3);
   let hasDetectedActivityResult = null != stateFromStores1;
   if (hasDetectedActivityResult) {
-    hasDetectedActivityResult = tmp(8497).hasDetectedActivity(stateFromStores1);
-    const tmpResult = tmp(8497);
+    hasDetectedActivityResult = tmp(8498).hasDetectedActivity(stateFromStores1);
+    const tmpResult = tmp(8498);
   }
   let tmp6 = !hasDetectedActivityResult;
   if (!hasDetectedActivityResult) {

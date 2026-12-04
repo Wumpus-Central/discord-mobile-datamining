@@ -1,6 +1,6 @@
-// === Module 13874: ReferralProgramShareConfirmationActionSheet ===
+// === Module 13875: ReferralProgramShareConfirmationActionSheet ===
 
-// Module 13874 (ReferralProgramShareConfirmationActionSheet)
+// Module 13875 (ReferralProgramShareConfirmationActionSheet)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -8,7 +8,7 @@ import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
@@ -46,7 +46,7 @@ function SharedUser(user) {
   const intl2 = tmp5(1113).intl;
   obj9.text = intl2.string(user(1113).t["g33r/P"]);
   const obj3 = { style: items, size: user(1188).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "t" };
-  obj9.icon = closure_5(user(6763).ChatIcon, { size: "xs", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT });
+  obj9.icon = closure_5(user(6765).ChatIcon, { size: "xs", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT });
   obj9.onPress = function handlePress() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     ChannelActionCreatorsDefault.openPrivateChannel({ recipientIds: user.id });
@@ -89,17 +89,17 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   const obj = { helpdeskArticle: null };
   arr = Array.from(trialCreationResult.trialCreationResult.values());
   obj.helpdeskArticle = HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM);
-  const obj3 = { startExpanded: true, contentStyles: tmp.content, header: closure_5(tmp5(7619).BottomSheetTitleHeader, { title: null }), children: null };
+  const obj3 = { startExpanded: true, contentStyles: tmp.content, header: closure_5(tmp5(7621).BottomSheetTitleHeader, { title: null }), children: null };
   const obj4 = { children: null };
   const formatResult = intl3.format(tmp5(1113).t.AwGSWl, obj);
-  items = [closure_5(View, { style: tmp.headerAsset, children: closure_5(tmp5(13875).FistBumpSpotIllustration, {}) }), closure_5(tmp5(5736).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult }), closure_5(tmp5(5736).Text, { variant: "body-md/medium", color: "text-default", style: tmp.subheader, children: formatResult }), ];
+  items = [closure_5(View, { style: tmp.headerAsset, children: closure_5(tmp5(13876).FistBumpSpotIllustration, {}) }), closure_5(tmp5(5736).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult }), closure_5(tmp5(5736).Text, { variant: "body-md/medium", color: "text-default", style: tmp.subheader, children: formatResult }), ];
   const obj8 = { style: tmp.recipientContainer, children: null };
-  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(13875).FistBumpSpotIllustration, {}) };
+  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(13876).FistBumpSpotIllustration, {}) };
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult };
   const obj7 = { variant: "body-md/medium", color: "text-default", style: tmp.subheader, children: formatResult };
   obj8.children = Array.from(trialCreationResult.trialCreationResult.trialCreationResult.selectedUsers).map((user) => hasOwnProperty(SharedUser, { user, trialCreationResult: trialCreationResult.get(user.id) }, user.id));
   items[3] = closure_5(View, obj8);
   obj4.children = items;
   obj3.children = closure_7(tmp5(5735).Stack, obj4);
-  return closure_5(tmp5(7620).BottomSheet, obj3);
+  return closure_5(tmp5(7622).BottomSheet, obj3);
 };

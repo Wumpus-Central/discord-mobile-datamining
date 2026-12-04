@@ -1,6 +1,6 @@
-// === Module 8786: getAssetWHRatio ===
+// === Module 8787: getAssetWHRatio ===
 
-// Module 8786 (getAssetWHRatio)
+// Module 8787 (getAssetWHRatio)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_effects/native/getAssetWHRatio.tsx");

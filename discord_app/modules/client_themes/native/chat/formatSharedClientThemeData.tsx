@@ -1,10 +1,10 @@
-// === Module 14679: formatSharedClientThemeData ===
+// === Module 14681: formatSharedClientThemeData ===
 
-// Module 14679 (formatSharedClientThemeData)
+// Module 14681 (formatSharedClientThemeData)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1113 */;
 import _modDef3206 from "module_3206" /* 3206 */;
-import _modDef8569 from "module_8569" /* 8569 */;
+import _modDef8570 from "module_8570" /* 8570 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -21,7 +21,7 @@ export function formatSharedClientThemeData(message, ensureAvatarSourceResult, n
       str2 = ensureAvatarSourceResult.uri;
     }
     obj.createdByAvatarUrl = str2;
-    obj.nitroWheelIconUrl = Image.resolveAssetSource(_modDef8569).uri;
+    obj.nitroWheelIconUrl = Image.resolveAssetSource(_modDef8570).uri;
     const intl = util.intl;
     obj.previewLabel = intl.string(util.t.SKNnqq);
     const intl2 = util.intl;

@@ -1,10 +1,10 @@
-// === Module 6925: ResendEmail ===
+// === Module 6927: ResendEmail ===
 
-// Module 6925 (ResendEmail)
+// Module 6927 (ResendEmail)
 import util from "util" /* 1113 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6849 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6851 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
@@ -35,9 +35,9 @@ export default function ResendEmail() {
   const items1 = [UserRequiredActionStore];
   const stateFromStores1 = navigation(504).useStateFromStores(items1, () => action.getAction());
   let obj3 = navigation(504);
-  const result = verified(6926).isEmailReverification(stateFromStores1);
+  const result = verified(6928).isEmailReverification(stateFromStores1);
   let tmp16Result = !result;
-  const obj4 = verified(6926);
+  const obj4 = verified(6928);
   [tmp10, dependencyMap] = noop.useState(false);
   _slicedToArray = noop.useRef(verified);
   const items2 = [verified];
@@ -58,7 +58,7 @@ export default function ResendEmail() {
   const callback = noop.useCallback(() => {
     navigation.push(VerificationModalScenes.ENTER_EMAIL);
   }, items3);
-  const items4 = [closure_9(navigation(6927).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
+  const items4 = [closure_9(navigation(6929).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   let intl = navigation(1113).intl;
   obj6.children = intl.string(navigation(1113).t.fUtddV);

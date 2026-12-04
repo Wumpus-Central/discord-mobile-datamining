@@ -1,6 +1,6 @@
-// === Module 8664: avatar_decorations/AvatarDecorationUtils ===
+// === Module 8665: avatar_decorations/AvatarDecorationUtils ===
 
-// Module 8664 (avatar_decorations/AvatarDecorationUtils)
+// Module 8665 (avatar_decorations/AvatarDecorationUtils)
 import native from "native" /* 1188 */;
 import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1417 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
@@ -48,5 +48,5 @@ export function getDecorationCutoutForAvatarCutout(cutout, arg1) {
 export function openAvatarDecorationActionSheet(arg0) {
   ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
   ActionSheetActionCreatorsDefault.hideActionSheet();
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(8665, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(8666, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations });
 }

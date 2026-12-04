@@ -1,21 +1,21 @@
-// === Module 9692: captureAdUserAction ===
+// === Module 9693: captureAdUserAction ===
 
-// Module 9692 (captureAdUserAction)
+// Module 9693 (captureAdUserAction)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import getQuestLogger from "getQuestLogger" /* 9661 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import QuestDataUtils from "QuestDataUtils" /* 9698 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import AdDataUtils from "AdDataUtils" /* 9705 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9710 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9791 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9792 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
+import getQuestLogger from "getQuestLogger" /* 9662 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import QuestDataUtils from "QuestDataUtils" /* 9699 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import AdDataUtils from "AdDataUtils" /* 9706 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9711 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9792 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9793 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9794 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import QuestStore from "QuestStore" /* 9653 */;
+import QuestStore from "QuestStore" /* 9654 */;
 
 require = fn;
 function emitClickEventWithCreative() {

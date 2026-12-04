@@ -1,6 +1,6 @@
-// === Module 9330: GameActionCreators ===
+// === Module 9331: GameActionCreators ===
 
-// Module 9330 (GameActionCreators)
+// Module 9331 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameStore from "GameStore" /* 2145 */;
@@ -134,8 +134,8 @@ const batchInvocationManager = new fn(5062).BatchInvocationManager(function() {
   }
   return applyArgumentsResult;
 }, {
-  predicate(nextResult) {
-    return !GameStore.hasNoData(nextResult);
+  predicate(gameId) {
+    return !GameStore.hasNoData(gameId);
   },
   onQueued(gameIds) {
     return DispatcherDefault.dispatch({ type: "GAME_FETCH", gameIds });

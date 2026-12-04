@@ -1,6 +1,6 @@
-// === Module 12153: GameOrganizationCharacterList ===
+// === Module 12154: GameOrganizationCharacterList ===
 
-// Module 12153 (GameOrganizationCharacterList)
+// Module 12154 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2708 from "module_2708" /* 2708 */;
@@ -8,9 +8,9 @@ import useA11yRolesNative from "useA11yRolesNative" /* 5280 */;
 import useToken from "useToken" /* 5727 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Card from "Card" /* 6826 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11999 */;
+import Card from "Card" /* 6828 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6943 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12000 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -164,7 +164,7 @@ export default function GameOrganizationCharacterList(characters) {
     str = "other";
   }
   obj2.title = intl.formatToPlainString(_modDef2708["Xm+emB"], { displayNoun: str });
-  const items1 = [closure_5(characters(6915).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
+  const items1 = [closure_5(characters(6917).TableRowGroupTitle, obj2), closure_5(closure_4, { accessibilityRole: "radiogroup", style: tmp.cards, children: memo.map((character) => hasOwnProperty(closure_9, { character, selected: character.id === importDefault, onSelect, displayNoun }, character.id)) }), ];
   if (someResult) {
     const intl2 = tmp4(1113).intl;
     if (displayNoun == null) {

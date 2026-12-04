@@ -1,6 +1,6 @@
-// === Module 9593: localized_string ===
+// === Module 9594: localized_string ===
 
-// Module 9593 (localized_string)
+// Module 9594 (localized_string)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "module_32" /* 32 */;
 

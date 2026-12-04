@@ -1,6 +1,6 @@
-// === Module 18975: ICYMIShared ===
+// === Module 18978: ICYMIShared ===
 
-// Module 18975 (ICYMIShared)
+// Module 18978 (ICYMIShared)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -9,18 +9,18 @@ import timing_timing from "timing/timing" /* 5762 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import useThemeDefault from "useTheme" /* 6022 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
-import Client from "Client" /* 6530 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7700 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import ClipView from "ClipView" /* 8793 */;
-import ICYMIUtils from "ICYMIUtils" /* 8948 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8949 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 18976 */;
+import Client from "Client" /* 6531 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7702 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import ClipView from "ClipView" /* 8794 */;
+import ICYMIUtils from "ICYMIUtils" /* 8949 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8950 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 18979 */;
 import noop from "module_19" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8247 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8248 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
@@ -150,7 +150,7 @@ const Constants = fn(1071);
 ({ AnalyticsObjects: closure_10, AnalyticsObjectTypes: closure_11, AnalyticsPages: closure_12, DEFAULT_ROLE_COLOR_HEX: map1, MAX_MESSAGES_FOR_JUMP: closure_14, MessageFlags: closure_15, Permissions: closure_16, Routes: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createICYMIStyles = fn(18936);
+const createICYMIStyles = fn(18939);
 const nativeID2 = createICYMIStyles.createICYMIStyles((paddingBottom) => {
   let num = 0;
   if (obj.isAndroid()) {
@@ -598,15 +598,15 @@ export function ThreadAsComments(arg0) {
         items4[1] = closure_18(parentMessage(5736).Text, obj5);
         const obj7 = { style: tmp.commentCount, children: null };
         const obj8 = { style: tmp.commentsIcon };
-        const items5 = [closure_18(parentMessage(6763).ChatIcon, obj8), , ];
+        const items5 = [closure_18(parentMessage(6765).ChatIcon, obj8), , ];
         const obj9 = { variant: "body-sm/semibold", color: "interactive-text-default", children: str };
         items5[1] = closure_18(parentMessage(5736).Text, obj9);
         const obj10 = { style: tmp.chevron, size: "xxs" };
-        items5[2] = closure_18(parentMessage(7686).ChevronSmallRightIcon, obj10);
+        items5[2] = closure_18(parentMessage(7688).ChevronSmallRightIcon, obj10);
         obj7.children = items5;
         items4[2] = closure_19(View, obj7);
         obj3.children = items4;
-        return closure_19(parentMessage(6833).PressableHighlight, obj3);
+        return closure_19(parentMessage(6835).PressableHighlight, obj3);
       }
     }
     const obj11 = { style: null, onPress: null, children: null };
@@ -619,13 +619,13 @@ export function ThreadAsComments(arg0) {
     const items7 = [closure_18(parentMessage(5736).Text, obj12), ];
     const obj13 = { style: tmp.commentCount, children: null };
     const obj14 = { style: tmp.commentsIcon };
-    const items8 = [closure_18(parentMessage(6763).ChatIcon, obj14), ];
+    const items8 = [closure_18(parentMessage(6765).ChatIcon, obj14), ];
     const obj15 = { style: tmp.chevron, size: "xxs" };
-    items8[1] = closure_18(parentMessage(7686).ChevronSmallRightIcon, obj15);
+    items8[1] = closure_18(parentMessage(7688).ChevronSmallRightIcon, obj15);
     obj13.children = items8;
     items7[1] = closure_19(View, obj13);
     obj11.children = items7;
-    return closure_19(parentMessage(6833).PressableHighlight, obj11);
+    return closure_19(parentMessage(6835).PressableHighlight, obj11);
   } else {
     return null;
   }

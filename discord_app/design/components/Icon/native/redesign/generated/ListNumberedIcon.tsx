@@ -1,9 +1,9 @@
-// === Module 19538: ListNumberedIcon ===
+// === Module 19539: ListNumberedIcon ===
 
-// Module 19538 (ListNumberedIcon)
+// Module 19539 (ListNumberedIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod19539 from "module_19539" /* 19539 */;
+import _mod19540 from "module_19540" /* 19540 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ListNumberedIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19539, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19540, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

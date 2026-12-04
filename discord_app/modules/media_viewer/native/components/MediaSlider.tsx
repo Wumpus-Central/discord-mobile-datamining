@@ -1,6 +1,6 @@
-// === Module 8878: MediaSlider ===
+// === Module 8879: MediaSlider ===
 
-// Module 8878 (MediaSlider)
+// Module 8879 (MediaSlider)
 import applyDefault from "apply" /* 12 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

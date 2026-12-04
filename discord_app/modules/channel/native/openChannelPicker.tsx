@@ -1,6 +1,6 @@
-// === Module 11473: openChannelPicker ===
+// === Module 11474: openChannelPicker ===
 
-// Module 11473 (openChannelPicker)
+// Module 11474 (openChannelPicker)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
@@ -37,5 +37,5 @@ export default function openChannelPicker(onClose) {
   obj2.channels = found.map((channel) => channel.channel);
   obj2.selectedChannel = selectedChannel;
   const merged1 = Object.assign(merged);
-  obj.openLazy(asyncRequireImpl(11474, dependencyMap.paths), "ChannelPicker", obj2);
+  obj.openLazy(asyncRequireImpl(11475, dependencyMap.paths), "ChannelPicker", obj2);
 };

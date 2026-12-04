@@ -1,8 +1,8 @@
-// === Module 10275: ? ===
+// === Module 10276: ? ===
 
-// Module 10275
+// Module 10276
 import initialize from "initialize" /* 504 */;
-import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 10276 */;
+import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 10277 */;
 import DevSettingsStore from "DevSettingsStore" /* 5739 */;
 
 require = fn;

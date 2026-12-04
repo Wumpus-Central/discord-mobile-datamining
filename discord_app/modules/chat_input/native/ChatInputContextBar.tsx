@@ -1,19 +1,19 @@
-// === Module 13216: ChatInputContextBar ===
+// === Module 13217: ChatInputContextBar ===
 
-// Module 13216 (ChatInputContextBar)
+// Module 13217 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import _modDef7288 from "module_7288" /* 7288 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8264 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9969 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9971 */;
+import Pressables from "Pressables" /* 6835 */;
+import _modDef7290 from "module_7290" /* 7290 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8265 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9970 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9972 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import DraftStore from "DraftStore" /* 8241 */;
+import DraftStore from "DraftStore" /* 8242 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -36,7 +36,7 @@ function ChatInputReplyBarNoAuthor(onCancelReplying) {
   }
   obj6.hitSlop = tmp10;
   obj6.onPress = onCancelReplying.onCancelReplying;
-  obj6.children = application_id(native.Icon, { source: _modDef7288, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon });
+  obj6.children = application_id(native.Icon, { source: _modDef7290, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon });
   obj5.children = application_id(Pressables.PressableOpacity, obj6);
   items[1] = application_id(component, obj5);
   obj3.children = items;
@@ -330,11 +330,11 @@ function ChatInputEditBar(onCancelEditing) {
   obj4.hitSlop = tmp9;
   obj4.onPress = onCancelEditing.onCancelEditing;
   const tmp8 = application_id(Text_Text.Text, obj3);
-  obj4.children = application_id(native.Icon, { source: _modDef7288, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon });
+  obj4.children = application_id(native.Icon, { source: _modDef7290, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon });
   const obj6 = { style: tmp.contextBarRow, children: null };
   const obj7 = { children: null };
   items = [tmp8, ];
-  const obj5 = { source: _modDef7288, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon };
+  const obj5 = { source: _modDef7290, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon };
   items[1] = application_id(component, { style: tmp.floatingRightActions, children: application_id(Pressables.PressableOpacity, obj4) });
   obj7.children = items;
   obj6.children = state(gesture, obj7);
@@ -365,11 +365,11 @@ function ChatInputScheduledMessageBar(scheduledTimestamp) {
   obj5.hitSlop = tmp10;
   obj5.onPress = onCancelScheduling;
   const tmp9 = application_id(Pressables.PressableOpacity, obj4);
-  obj5.children = application_id(native.Icon, { source: _modDef7288, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon });
+  obj5.children = application_id(native.Icon, { source: _modDef7290, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon });
   const obj7 = { style: tmp.contextBarRow, children: null };
   const obj8 = { children: null };
   items = [tmp9, ];
-  const obj6 = { source: _modDef7288, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon };
+  const obj6 = { source: _modDef7290, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon };
   items[1] = application_id(component, { style: tmp.floatingRightActions, children: application_id(Pressables.PressableOpacity, obj5) });
   obj8.children = items;
   obj7.children = state(gesture, obj8);
@@ -445,7 +445,7 @@ function ContextBarItem(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8241).DraftType;
+const DraftType = fn(8242).DraftType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, Routes: closure_11 } = Constants);
 const jsxProd = fn(21);

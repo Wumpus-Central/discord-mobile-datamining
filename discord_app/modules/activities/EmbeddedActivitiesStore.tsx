@@ -6,17 +6,17 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
 import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9889 */;
-import ContentClassificationReference from "ContentClassificationReference" /* 9890 */;
-import getPlatformDefault from "getPlatform" /* 12060 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9890 */;
+import ContentClassificationReference from "ContentClassificationReference" /* 9891 */;
+import getPlatformDefault from "getPlatform" /* 12061 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
 
-const isVoiceEmbeddedActivityDefault = combined(11641);
+const isVoiceEmbeddedActivityDefault = combined(11642);
 require = fn;
 function participantFromServer(userId) {
   return { userId: userId.user_id, sessionId: userId.session_id, nonce: userId.nonce };
@@ -226,7 +226,7 @@ function updateEmbeddedActivities(content_classification) {
                 const ComponentDispatch2 = application_id(1108).ComponentDispatch;
                 const obj8 = { location: _location, applicationId: application_id, isFirstActivityInChannel: 0 === arr2.length, isStart: tmp78, participants: mapped, embeddedActivity: obj7, inviterUserId };
                 ComponentDispatch2.dispatch(constants.OPEN_EMBEDDED_ACTIVITY, obj8);
-                application_id(12074);
+                application_id(12075);
                 if (true === renderInFramePool) {
                   let ACTIVITY_POPOUT_WINDOW = ActivityPanelModes.DISCONNECTED;
                   const _HermesInternal2 = HermesInternal;

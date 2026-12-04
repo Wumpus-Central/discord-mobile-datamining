@@ -1,21 +1,22 @@
-// === Module 17003: QuestDisclosureModalActionCreators ===
+// === Module 17005: QuestDisclosureModalActionCreators ===
 
-// Module 17003 (QuestDisclosureModalActionCreators)
+// Module 17005 (QuestDisclosureModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import captureAdUserAction from "captureAdUserAction" /* 9692 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9793 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 16992 */;
+import captureAdUserAction from "captureAdUserAction" /* 9693 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9794 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 16994 */;
 import size from "module_2" /* 2 */;
 
 const QUEST_DISCLOSURE_MODAL = "QUEST_DISCLOSURE_MODAL";
 const result = size.fileFinishedImporting("modules/quests/native/QuestDisclosureModal/QuestDisclosureModalActionCreators.tsx");
 
 export default {
-  showModal(isTargetedDisclosure) {
-    ({ creative, trackingCtx } = isTargetedDisclosure);
+  showModal(arg0) {
+    ({ creative, trackingCtx } = arg0);
+    ({ isTargetedDisclosure, returnRef } = arg0);
     const obj = captureAdUserAction;
     const obj5 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL };
     const merged = Object.assign(AdCreativeUtils.getCreativeAnalyticsParams(creative));
@@ -47,9 +48,10 @@ export default {
     }
     const obj9 = {};
     const merged1 = Object.assign(tmp6);
-    obj9.isTargetedDisclosure = isTargetedDisclosure.isTargetedDisclosure;
-    obj4.pushLazy(asyncRequireImpl(17004, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
-    const tmp5 = asyncRequireImpl(17004, dependencyMap.paths);
+    obj9.isTargetedDisclosure = isTargetedDisclosure;
+    obj9.returnRef = returnRef;
+    obj4.pushLazy(asyncRequireImpl(17006, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
+    const tmp5 = asyncRequireImpl(17006, dependencyMap.paths);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(QUEST_DISCLOSURE_MODAL);

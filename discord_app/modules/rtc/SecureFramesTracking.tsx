@@ -1,9 +1,9 @@
-// === Module 9302: SecureFramesTracking ===
+// === Module 9303: SecureFramesTracking ===
 
-// Module 9302 (SecureFramesTracking)
+// Module 9303 (SecureFramesTracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8856 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8857 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;

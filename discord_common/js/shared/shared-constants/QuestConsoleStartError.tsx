@@ -1,6 +1,6 @@
-// === Module 9863: QuestConsoleStartError ===
+// === Module 9864: QuestConsoleStartError ===
 
-// Module 9863 (QuestConsoleStartError)
+// Module 9864 (QuestConsoleStartError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestConsoleStartError.tsx");

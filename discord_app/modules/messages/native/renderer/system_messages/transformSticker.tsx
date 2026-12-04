@@ -1,6 +1,6 @@
-// === Module 8465: transformSticker ===
+// === Module 8466: transformSticker ===
 
-// Module 8465 (transformSticker)
+// Module 8466 (transformSticker)
 import util from "util" /* 1113 */;
 import StickersConstants from "StickersConstants" /* 5046 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ export function transformSticker(tmp2Result4) {
     str2 = "";
   }
   obj.url = str2;
-  const NativeLottieRenderMode = tmp(8466).NativeLottieRenderMode;
+  const NativeLottieRenderMode = tmp(8467).NativeLottieRenderMode;
   obj.renderMode = setting === StickerAnimationSettings.ALWAYS_ANIMATE ? NativeLottieRenderMode.LOOP : NativeLottieRenderMode.STILL;
   const obj2 = { isPreview: setting !== StickerAnimationSettings.ALWAYS_ANIMATE };
   const tmpResult = require("StickersUtils");

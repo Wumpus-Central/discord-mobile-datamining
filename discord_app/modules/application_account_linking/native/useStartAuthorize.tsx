@@ -1,13 +1,13 @@
-// === Module 7637: useStartAuthorize ===
+// === Module 7639: useStartAuthorize ===
 
-// Module 7637 (useStartAuthorize)
+// Module 7639 (useStartAuthorize)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const AuthorizeFlow = fn(7638).AuthorizeFlow;
+const AuthorizeFlow = fn(7640).AuthorizeFlow;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_account_linking/native/useStartAuthorize.tsx");
@@ -114,7 +114,7 @@ export default function useStartAuthorize(getOfficialApplicationId) {
           parentId(1258).track(constants2.ON_PLATFORM_ACCOUNT_LINK_FLOW_STARTED, obj8);
           const obj = parentId(1258);
           const obj9 = { onSuccess: closure_129_0.onSuccess, onError: closure_129_0.onError };
-          const result = closure_0(7643).accountLinkAuthorizationStarted(closure_1, obj9);
+          const result = closure_0(7645).accountLinkAuthorizationStarted(closure_1, obj9);
           c4 = 0;
           c6 = 3;
           return { value: true, done: true };

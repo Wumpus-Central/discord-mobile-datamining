@@ -1,9 +1,9 @@
-// === Module 16647: ContactSyncNameUpdateModal ===
+// === Module 16649: ContactSyncNameUpdateModal ===
 
-// Module 16647 (ContactSyncNameUpdateModal)
+// Module 16649 (ContactSyncNameUpdateModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import Navigator from "Navigator" /* 7336 */;
+import Navigator from "Navigator" /* 7338 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ function ContactSyncNameInputScreen() {
   }
   dependencyMap = async function _onNext(arg0) {
     _require(true);
-    await tmp3(13506).updateName(closure_0);
+    await tmp3(13507).updateName(closure_0);
     if (1 === tmp7) {
       c3 = 0;
       const obj7 = { text: null, variant: "critical" };
@@ -67,7 +67,7 @@ function ContactSyncNameInputScreen() {
     str = "";
   }
   obj3.initialName = str;
-  obj2.children = jsx(onNext(13520), {
+  obj2.children = jsx(onNext(13521), {
     onNext,
     onRemoveName() {
       return onNext(null);
@@ -78,10 +78,10 @@ function ContactSyncNameInputScreen() {
   return <View style={tmp.container}>{null}</View>;
 }
 const View = fn(17).View;
-const ContactSyncScenes = fn(13500).ContactSyncScenes;
+const ContactSyncScenes = fn(13501).ContactSyncScenes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
-let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(6910).NAV_BAR_HEIGHT + 32 } };
+let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(6912).NAV_BAR_HEIGHT + 32 } };
 let closure_10 = createStyles.createStyles(obj2);
 const obj4 = {};
 const obj5 = {
@@ -93,7 +93,7 @@ const obj5 = {
   headerLeft: null,
   title: ""
 };
-const NavigatorHeader = fn(6852);
+const NavigatorHeader = fn(6854);
 obj5.headerLeft = NavigatorHeader.getHeaderCloseButton(onClose);
 obj4[ContactSyncScenes.NAME_INPUT] = obj5;
 const size = fn(2);

@@ -1,11 +1,11 @@
-// === Module 15207: markGuildsAsRead ===
+// === Module 15208: markGuildsAsRead ===
 
-// Module 15207 (markGuildsAsRead)
+// Module 15208 (markGuildsAsRead)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7436 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7438 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
@@ -82,7 +82,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
   });
   AnalyticsUtilsDefault.track(AnalyticEvents.MARK_AS_READ, { source, type: "guild" });
   let obj3 = { source, type: "guild" };
-  return mapped(7579).bulkAck(mapped, onFinished);
+  return mapped(7581).bulkAck(mapped, onFinished);
 };
 export function markChannelsAsRead(arr, source, onFinished) {
   const mapped = arr.map((channelId) => {

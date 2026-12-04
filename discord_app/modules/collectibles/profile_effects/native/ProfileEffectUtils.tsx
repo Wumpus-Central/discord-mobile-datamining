@@ -1,7 +1,7 @@
-// === Module 8785: ProfileEffectUtils ===
+// === Module 8786: ProfileEffectUtils ===
 
-// Module 8785 (ProfileEffectUtils)
-import getAssetWHRatio from "getAssetWHRatio" /* 8786 */;
+// Module 8786 (ProfileEffectUtils)
+import getAssetWHRatio from "getAssetWHRatio" /* 8787 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_effects/native/ProfileEffectUtils.tsx");

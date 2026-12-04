@@ -1,28 +1,28 @@
-// === Module 16161: ActivitySessionAnalytics ===
+// === Module 16162: ActivitySessionAnalytics ===
 
-// Module 16161 (ActivitySessionAnalytics)
+// Module 16162 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ThermalUtilsDefault from "ThermalUtils" /* 5629 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
 import MetricEvents from "MetricEvents" /* 5975 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7871 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9861 */;
-import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9870 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9928 */;
-import getPlatformDefault from "getPlatform" /* 12060 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12076 */;
-import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 12079 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14052 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7872 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9862 */;
+import activityLaunchErrorUtils from "activityLaunchErrorUtils" /* 9871 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9929 */;
+import getPlatformDefault from "getPlatform" /* 12061 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12077 */;
+import EmbeddedActivityLocationKind from "EmbeddedActivityLocationKind" /* 12080 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14053 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import QuestStore from "QuestStore" /* 9653 */;
+import QuestStore from "QuestStore" /* 9654 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16162 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16163 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 
 require = fn;

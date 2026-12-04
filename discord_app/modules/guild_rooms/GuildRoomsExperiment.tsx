@@ -1,6 +1,6 @@
-// === Module 11845: GuildRoomsExperiment ===
+// === Module 11846: GuildRoomsExperiment ===
 
-// Module 11845 (GuildRoomsExperiment)
+// Module 11846 (GuildRoomsExperiment)
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 
 const require = globalThis.__r;

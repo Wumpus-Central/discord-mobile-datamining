@@ -1,15 +1,15 @@
-// === Module 11378: ReactionEmojiOptionsActionSheet ===
+// === Module 11379: ReactionEmojiOptionsActionSheet ===
 
-// Module 11378 (ReactionEmojiOptionsActionSheet)
+// Module 11379 (ReactionEmojiOptionsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8415 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9841 */;
-import StarIcon from "StarIcon" /* 9843 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 10983 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8416 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9842 */;
+import StarIcon from "StarIcon" /* 9844 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 10984 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
@@ -17,7 +17,7 @@ import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 
 require = fn;
 const View = fn(17).View;
-const EmojiSourceDataTypes = fn(6676).EmojiSourceDataTypes;
+const EmojiSourceDataTypes = fn(6678).EmojiSourceDataTypes;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

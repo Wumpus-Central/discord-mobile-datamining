@@ -1,11 +1,11 @@
-// === Module 11744: ChannelsAndRolesModal ===
+// === Module 11745: ChannelsAndRolesModal ===
 
-// Module 11744 (ChannelsAndRolesModal)
+// Module 11745 (ChannelsAndRolesModal)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10530 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11745 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10531 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11746 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -69,7 +69,7 @@ function ChannelsAndRolesScreen(guildId) {
   obj2 = segmentedControlState;
 }
 const View = fn(17).View;
-const GuildOnboardingTab = fn(7437).GuildOnboardingTab;
+const GuildOnboardingTab = fn(7439).GuildOnboardingTab;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5218);

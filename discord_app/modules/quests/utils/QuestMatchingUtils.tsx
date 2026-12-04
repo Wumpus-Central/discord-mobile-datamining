@@ -1,14 +1,14 @@
-// === Module 9861: QuestMatchingUtils ===
+// === Module 9862: QuestMatchingUtils ===
 
-// Module 9861 (QuestMatchingUtils)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7901 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9660 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9699 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9862 */;
+// Module 9862 (QuestMatchingUtils)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7902 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9661 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9700 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 9863 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
-import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7772 */;
+import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7774 */;
 
 require = fn;
 function questMatchesActivity(arg0, id) {

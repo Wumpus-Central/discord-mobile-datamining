@@ -1,15 +1,15 @@
-// === Module 20055: ActivityInviteSheet ===
+// === Module 20056: ActivityInviteSheet ===
 
-// Module 20055 (ActivityInviteSheet)
+// Module 20056 (ActivityInviteSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 5848 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10574 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10580 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10575 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10581 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10578 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10579 */;
 
 require = fn;
 function Loading() {
@@ -27,7 +27,7 @@ function Loading() {
   return gesture(state, obj2);
 }
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10628);
+const InstantInviteSendStateStore = fn(10629);
 ({ setSendState: closure_6, useInstantInviteSendStates: metroImportDefault } = InstantInviteSendStateStore);
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
 const InviteSendStates = fn(5847).InviteSendStates;
@@ -52,9 +52,9 @@ export default function ActivityInviteSheet(activity) {
   dependencyMap = undefined;
   noop = undefined;
   const tmp = closure_15();
-  analyticsLocations = analyticsLocations(7634)(analyticsLocations(7661).ACTIVITY_INVITE_SHEET).analyticsLocations;
+  analyticsLocations = analyticsLocations(7636)(analyticsLocations(7663).ACTIVITY_INVITE_SHEET).analyticsLocations;
   const tmp2 = analyticsLocations;
-  const tmp4 = analyticsLocations(7634);
+  const tmp4 = analyticsLocations(7636);
   [tmp6, c2] = noop.useState(null);
   const tmp7 = closure_7((arg0) => arg0);
   _slicedToArray = tmp7;
@@ -152,19 +152,19 @@ export default function ActivityInviteSheet(activity) {
   let obj4 = { title: null };
   const intl = tmp11(1113).intl;
   obj4.title = intl.string(activity(1113).t["OzOM/q"]);
-  obj3.header = closure_12(activity(7619).BottomSheetTitleHeader, obj4);
+  obj3.header = closure_12(activity(7621).BottomSheetTitleHeader, obj4);
   if (null != tmp6) {
-    const obj5 = { style: tmp.emptyState, Illustration: tmp11(10581).AppCrash, title: tmp6 };
+    const obj5 = { style: tmp.emptyState, Illustration: tmp11(10582).AppCrash, title: tmp6 };
     let tmp19Result = closure_12(tmp11(1188).EmptyState, obj5);
   } else if (tmp15) {
     tmp19Result = closure_12(Loading, {});
   } else {
     const obj6 = { children: null };
     const obj7 = { style: tmp.searchAndShareContainer, children: null };
-    const obj8 = { size: "md", round: true, onChange: tmp11(10580).searchInviteSuggestions, placeholder: null };
+    const obj8 = { size: "md", round: true, onChange: tmp11(10581).searchInviteSuggestions, placeholder: null };
     const intl2 = tmp11(1113).intl;
     obj8.placeholder = intl2.string(tmp11(1113).t.iI1gMg);
-    obj7.children = closure_12(tmp11(7388).SearchBar, obj8);
+    obj7.children = closure_12(tmp11(7390).SearchBar, obj8);
     obj6.children = closure_12(View, obj7);
     const items4 = [closure_12(View, obj6), ];
     if (tmp16) {
@@ -174,7 +174,7 @@ export default function ActivityInviteSheet(activity) {
       let tmp17Result2 = closure_12(tmp11(1188).EmptyState, obj9);
     } else {
       const obj10 = { data: stateFromStores, error: tmp6, getSendState: callback, onInviteSent: callback2, onPressAvatar: callback1 };
-      tmp17Result2 = closure_12(tmp2(20056), obj10);
+      tmp17Result2 = closure_12(tmp2(20057), obj10);
     }
     const obj11 = { children: null };
     items4[1] = tmp17Result2;
@@ -182,6 +182,6 @@ export default function ActivityInviteSheet(activity) {
     tmp19Result = closure_14(closure_13, obj11);
   }
   obj3.children = tmp19Result;
-  obj2.children = closure_12(activity(7620).BottomSheet, obj3);
-  return closure_12(activity(7634).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_12(activity(7622).BottomSheet, obj3);
+  return closure_12(activity(7636).AnalyticsLocationProvider, obj2);
 };

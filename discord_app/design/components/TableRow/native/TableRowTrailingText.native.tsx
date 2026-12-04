@@ -1,6 +1,6 @@
-// === Module 6839: TableRowTrailingText ===
+// === Module 6841: TableRowTrailingText ===
 
-// Module 6839 (TableRowTrailingText)
+// Module 6841 (TableRowTrailingText)
 import Text_Text from "Text/Text" /* 5736 */;
 import noop from "module_19" /* 19 */;
 

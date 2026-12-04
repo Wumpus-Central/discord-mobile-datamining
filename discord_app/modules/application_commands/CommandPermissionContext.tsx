@@ -1,9 +1,9 @@
-// === Module 9928: CommandPermissionContext ===
+// === Module 9929: CommandPermissionContext ===
 
-// Module 9928 (CommandPermissionContext)
+// Module 9929 (CommandPermissionContext)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2122 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7697 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7699 */;
 import noop from "module_19" /* 19 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

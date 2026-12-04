@@ -1,11 +1,11 @@
-// === Module 7653: ProviderConnectionCard ===
+// === Module 7655: ProviderConnectionCard ===
 
-// Module 7653 (ProviderConnectionCard)
+// Module 7655 (ProviderConnectionCard)
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import shared from "shared" /* 5225 */;
 import LinkIcon from "LinkIcon" /* 5939 */;
-import PlatformsDefault from "Platforms" /* 7445 */;
+import PlatformsDefault from "Platforms" /* 7447 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

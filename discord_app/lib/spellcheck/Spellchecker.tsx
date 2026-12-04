@@ -1,10 +1,10 @@
-// === Module 6638: Spellchecker ===
+// === Module 6639: Spellchecker ===
 
-// Module 6638 (Spellchecker)
+// Module 6639 (Spellchecker)
 import LoggerDefault from "Logger" /* 3 */;
 import DOMUtils from "DOMUtils" /* 2160 */;
-import fallbackLocalesDefault from "fallbackLocales" /* 6639 */;
-import _mod6640 from "module_6640" /* 6640 */;
+import fallbackLocalesDefault from "fallbackLocales" /* 6640 */;
+import _mod6641 from "module_6641" /* 6641 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
@@ -59,7 +59,7 @@ class Spellchecker {
       if (str2 == null) {
         str2 = str;
       }
-      obj = _mod6640;
+      obj = _mod6641;
       const parsed = obj.parse(str2.replace(/[_-]/g, "-"));
       if (null != parsed) {
         if (null != parsed.langtag.language) {
@@ -226,7 +226,7 @@ prototype["applyLanguages"] = function applyLanguages(locale) {
     if (str2 == null) {
       str2 = str;
     }
-    const parsed = _mod6640.parse(str2.replace(/[_-]/g, "-"));
+    const parsed = _mod6641.parse(str2.replace(/[_-]/g, "-"));
     if (null != parsed) {
       if (null != parsed.langtag.language) {
         if (null != parsed.langtag.region) {

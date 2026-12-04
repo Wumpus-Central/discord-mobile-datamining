@@ -1,6 +1,6 @@
-// === Module 6754: isRoleRequired ===
+// === Module 6756: isRoleRequired ===
 
-// Module 6754 (isRoleRequired)
+// Module 6756 (isRoleRequired)
 import Constants from "Constants" /* 1082 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;

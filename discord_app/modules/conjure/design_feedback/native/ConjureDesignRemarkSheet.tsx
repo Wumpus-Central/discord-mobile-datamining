@@ -1,15 +1,15 @@
-// === Module 19246: ConjureDesignRemarkSheet ===
+// === Module 19248: ConjureDesignRemarkSheet ===
 
-// Module 19246 (ConjureDesignRemarkSheet)
+// Module 19248 (ConjureDesignRemarkSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19224 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19226 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7828).sendUserMessage;
+const sendUserMessage = fn(7830).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const ConjureDesignRemarkSheet = "ConjureDesignRemarkSheet";

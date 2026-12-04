@@ -1,10 +1,10 @@
-// === Module 9760: AppDatabaseManager ===
+// === Module 9761: AppDatabaseManager ===
 
-// Module 9760 (AppDatabaseManager)
+// Module 9761 (AppDatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5113 */;
-import actions2 from "actions" /* 9761 */;
+import actions2 from "actions" /* 9762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 

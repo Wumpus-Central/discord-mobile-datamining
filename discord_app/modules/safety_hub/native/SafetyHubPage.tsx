@@ -1,6 +1,6 @@
-// === Module 16537: SafetyHubPage ===
+// === Module 16539: SafetyHubPage ===
 
-// Module 16537 (SafetyHubPage)
+// Module 16539 (SafetyHubPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -12,15 +12,15 @@ import Text_Text from "Text/Text" /* 5736 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
 import MetricEvents from "MetricEvents" /* 5975 */;
-import InlineNotice from "InlineNotice" /* 8065 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8207 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12357 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12360 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16538 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16539 */;
+import InlineNotice from "InlineNotice" /* 8066 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8208 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12358 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12361 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 16540 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 16541 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 8036 */;
+import SafetyHubStore from "SafetyHubStore" /* 8037 */;
 
 const require = globalThis.__r;
 
@@ -169,7 +169,7 @@ function AutomatedUnderageAppealStatus() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const AgeCheckStatus = fn(8010).AgeCheckStatus;
+const AgeCheckStatus = fn(8011).AgeCheckStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
 const jsxProd = fn(21);
@@ -213,7 +213,7 @@ export default function SafetyHubPage(visible) {
   const effect = noop.useEffect(() => {
     if (visible) {
       if (null != safetyHubFetchError) {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16541, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16543, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     ActionSheetActionCreatorsDefault.hideActionSheet("SafetyHubErrorActionSheet");

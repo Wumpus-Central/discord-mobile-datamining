@@ -1,6 +1,6 @@
-// === Module 12021: ChatListNativeComponent ===
+// === Module 12022: ChatListNativeComponent ===
 
-// Module 12021 (ChatListNativeComponent)
+// Module 12022 (ChatListNativeComponent)
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

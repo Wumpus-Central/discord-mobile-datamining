@@ -1,22 +1,22 @@
-// === Module 13671: ChannelTabsActionCreators ===
+// === Module 13672: ChannelTabsActionCreators ===
 
-// Module 13671 (ChannelTabsActionCreators)
+// Module 13672 (ChannelTabsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 13669 */;
-import TabsExperiment from "TabsExperiment" /* 13670 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 13670 */;
+import TabsExperiment from "TabsExperiment" /* 13671 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import TypingStore from "TypingStore" /* 12271 */;
+import TypingStore from "TypingStore" /* 12272 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 13668 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 13669 */;
 
 const require = globalThis.__r;
 

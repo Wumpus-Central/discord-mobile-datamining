@@ -1,13 +1,13 @@
-// === Module 7991: SurveyStore ===
+// === Module 7992: SurveyStore ===
 
-// Module 7991 (SurveyStore)
+// Module 7992 (SurveyStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2173 from "module_2173" /* 2173 */;
-import surveyFetch from "surveyFetch" /* 7992 */;
+import surveyFetch from "surveyFetch" /* 7993 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

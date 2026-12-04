@@ -1,6 +1,6 @@
-// === Module 10478: isGameActivity ===
+// === Module 10479: isGameActivity ===
 
-// Module 10478 (isGameActivity)
+// Module 10479 (isGameActivity)
 import ActivityTypes from "ActivityTypes" /* 5602 */;
 import size from "module_2" /* 2 */;
 

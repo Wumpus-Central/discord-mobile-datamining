@@ -1,8 +1,8 @@
-// === Module 14237: CameraLottie ===
+// === Module 14238: CameraLottie ===
 
-// Module 14237 (CameraLottie)
-import LottieIcon from "LottieIcon" /* 10291 */;
-import _mod14238 from "module_14238" /* 14238 */;
+// Module 14238 (CameraLottie)
+import LottieIcon from "LottieIcon" /* 10292 */;
+import _mod14239 from "module_14239" /* 14239 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function CameraLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod14238, ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod14239, ref: ref.ref, layers, markers: items });
 }

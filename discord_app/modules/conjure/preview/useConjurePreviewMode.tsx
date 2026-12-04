@@ -1,10 +1,10 @@
-// === Module 19082: useConjurePreviewMode ===
+// === Module 19085: useConjurePreviewMode ===
 
-// Module 19082 (useConjurePreviewMode)
+// Module 19085 (useConjurePreviewMode)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7796 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7797 */;
-import leaveFrame from "leaveFrame" /* 7813 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7798 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7799 */;
+import leaveFrame from "leaveFrame" /* 7815 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

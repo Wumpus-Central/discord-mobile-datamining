@@ -1,12 +1,12 @@
-// === Module 14732: GamePartyStore ===
+// === Module 14734: GamePartyStore ===
 
-// Module 14732 (GamePartyStore)
+// Module 14734 (GamePartyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
 
 function updateParty(id, id2, activities, status) {
   const found = activities.find((party) => {

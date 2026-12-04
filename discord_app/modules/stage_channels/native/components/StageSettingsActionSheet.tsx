@@ -1,12 +1,12 @@
-// === Module 8211: StageSettingsActionSheet ===
+// === Module 8212: StageSettingsActionSheet ===
 
-// Module 8211 (StageSettingsActionSheet)
+// Module 8212 (StageSettingsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5075 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7969 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8236 */;
-import ReportModals from "ReportModals" /* 8282 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7970 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8237 */;
+import ReportModals from "ReportModals" /* 8283 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

@@ -1,6 +1,6 @@
-// === Module 6473: ? ===
+// === Module 6474: ? ===
 
-// Module 6473
+// Module 6474
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/deviant_tail.png.js");

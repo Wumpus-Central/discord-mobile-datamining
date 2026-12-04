@@ -1,10 +1,10 @@
-// === Module 10966: EmojiPickerListComponent ===
+// === Module 10967: EmojiPickerListComponent ===
 
-// Module 10966 (EmojiPickerListComponent)
+// Module 10967 (EmojiPickerListComponent)
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import PortalToNativeViewDefault from "PortalToNativeView" /* 7408 */;
-import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 10956 */;
-import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 10967 */;
+import PortalToNativeViewDefault from "PortalToNativeView" /* 7410 */;
+import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 10957 */;
+import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 10968 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import module_1658 from "module_1658" /* 1658 */;
@@ -14,15 +14,15 @@ const EmojiPickerNativeComponentDefault = EmojiPickerNativeComponent2;
 
 require = fn;
 const EmojiCategoryTypes = fn(6093).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(10934).IMAGE_SIZE;
+const IMAGE_SIZE = fn(10935).IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1229).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5218);
 let closure_11 = createStyles.createStyles({ container: { flex: 1 } });
 const EmojiPickerNativeComponent = module_1658.createAnimatedComponent(EmojiPickerNativeComponentDefault);
-const BottomSheetModal = fn(6963);
-let closure_12 = BottomSheetModal.createBottomSheetScrollableComponent(fn(6963).SCROLLABLE_TYPE.SCROLLVIEW, EmojiPickerNativeComponent);
+const BottomSheetModal = fn(6965);
+let closure_12 = BottomSheetModal.createBottomSheetScrollableComponent(fn(6965).SCROLLABLE_TYPE.SCROLLVIEW, EmojiPickerNativeComponent);
 const MetaQuestUtils = fn(1630);
 let closure_13 = MetaQuestUtils.isMetaQuest();
 let closure_14 = { code: "(function EmojiPickerListComponentAndroidTsx1(){let[bottomSheetIndex]=this.__closure;return bottomSheetIndex.get();})" };

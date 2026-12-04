@@ -1,6 +1,6 @@
-// === Module 20077: shouldShowSpeakingWhileMutedWarning ===
+// === Module 20078: shouldShowSpeakingWhileMutedWarning ===
 
-// Module 20077 (shouldShowSpeakingWhileMutedWarning)
+// Module 20078 (shouldShowSpeakingWhileMutedWarning)
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5825 */;
 import size from "module_2" /* 2 */;
 

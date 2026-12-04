@@ -1,14 +1,14 @@
-// === Module 12257: ForumPostUsername ===
+// === Module 12258: ForumPostUsername ===
 
-// Module 12257 (ForumPostUsername)
+// Module 12258 (ForumPostUsername)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1188 */;
 import ForumLayout from "ForumLayout" /* 5077 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8431 */;
-import ForumHooks from "ForumHooks" /* 9070 */;
-import useChatWidthDefault from "useChatWidth" /* 11707 */;
-import ForumPostGridBody from "ForumPostGridBody" /* 12258 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8432 */;
+import ForumHooks from "ForumHooks" /* 9071 */;
+import useChatWidthDefault from "useChatWidth" /* 11708 */;
+import ForumPostGridBody from "ForumPostGridBody" /* 12259 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
@@ -68,7 +68,7 @@ function ForumPostUsername(arg0) {
   const tmp2Result = initialize;
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12253).useForumChannelStore;
+const useForumChannelStore = fn(12254).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);

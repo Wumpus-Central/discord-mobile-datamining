@@ -1,6 +1,6 @@
-// === Module 7584: LastMentionTimestampStore ===
+// === Module 7586: LastMentionTimestampStore ===
 
-// Module 7584 (LastMentionTimestampStore)
+// Module 7586 (LastMentionTimestampStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

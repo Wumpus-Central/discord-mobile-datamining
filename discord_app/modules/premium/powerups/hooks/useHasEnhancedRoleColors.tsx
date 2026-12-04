@@ -1,6 +1,6 @@
-// === Module 6701: useHasEnhancedRoleColors ===
+// === Module 6703: useHasEnhancedRoleColors ===
 
-// Module 6701 (useHasEnhancedRoleColors)
+// Module 6703 (useHasEnhancedRoleColors)
 import GuildStore from "GuildStore" /* 5089 */;
 
 const require = globalThis.__r;

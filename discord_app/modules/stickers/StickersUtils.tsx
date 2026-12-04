@@ -1,6 +1,6 @@
-// === Module 6526: StickersUtils ===
+// === Module 6527: StickersUtils ===
 
-// Module 6526 (StickersUtils)
+// Module 6527 (StickersUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;

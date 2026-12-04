@@ -1,6 +1,6 @@
-// === Module 14487: Timer ===
+// === Module 14489: Timer ===
 
-// Module 14487 (Timer)
+// Module 14489 (Timer)
 import applyDefault from "apply" /* 12 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;

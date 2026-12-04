@@ -1,10 +1,10 @@
-// === Module 11505: VoicePanelPIPStateContext ===
+// === Module 11506: VoicePanelPIPStateContext ===
 
-// Module 11505 (VoicePanelPIPStateContext)
+// Module 11506 (VoicePanelPIPStateContext)
 import noop from "module_19" /* 19 */;
 
-let size = { id: "fileBytes", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: null };
-const ReanimatedHelperTypes = fn(7411);
+let size = { id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: null };
+const ReanimatedHelperTypes = fn(7413);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);
 const context = noop.createContext(size);
 size = fn(2);

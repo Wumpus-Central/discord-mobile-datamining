@@ -1,6 +1,6 @@
-// === Module 12102: useHasVideoPermission ===
+// === Module 12103: useHasVideoPermission ===
 
-// Module 12102 (useHasVideoPermission)
+// Module 12103 (useHasVideoPermission)
 import StreamPermissionUtils from "StreamPermissionUtils" /* 5821 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

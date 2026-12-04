@@ -1,6 +1,6 @@
-// === Module 8712: AnimatedEnterExitItem ===
+// === Module 8713: AnimatedEnterExitItem ===
 
-// Module 8712 (AnimatedEnterExitItem)
+// Module 8713 (AnimatedEnterExitItem)
 import native from "native" /* 5279 */;
 import noop from "module_19" /* 19 */;
 

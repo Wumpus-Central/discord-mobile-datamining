@@ -1,10 +1,10 @@
-// === Module 19401: ConjureNativeCollapsibleSection ===
+// === Module 19402: ConjureNativeCollapsibleSection ===
 
-// Module 19401 (ConjureNativeCollapsibleSection)
+// Module 19402 (ConjureNativeCollapsibleSection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7686 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12745 */;
+import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7688 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12746 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -68,7 +68,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
         obj5.onPress = onToggleExpanded;
         const obj7 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
         obj5.children = React4(ChevronSmallRightIcon, obj7);
-        tmp9Result = React4(tmp4(9118).PressableScale, obj5);
+        tmp9Result = React4(tmp4(9119).PressableScale, obj5);
       }
     }
     items1[1] = tmp9Result;

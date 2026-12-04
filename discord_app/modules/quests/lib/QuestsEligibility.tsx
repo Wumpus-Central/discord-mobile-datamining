@@ -1,6 +1,6 @@
-// === Module 9678: QuestsEligibility ===
+// === Module 9679: QuestsEligibility ===
 
-// Module 9678 (QuestsEligibility)
+// Module 9679 (QuestsEligibility)
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;
 

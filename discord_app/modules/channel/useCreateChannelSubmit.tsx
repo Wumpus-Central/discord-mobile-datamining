@@ -1,7 +1,7 @@
-// === Module 9153: useCreateChannelSubmit ===
+// === Module 9154: useCreateChannelSubmit ===
 
-// Module 9153 (useCreateChannelSubmit)
-import CreateChannelActionCreatorsDefault from "CreateChannelActionCreators" /* 9154 */;
+// Module 9154 (useCreateChannelSubmit)
+import CreateChannelActionCreatorsDefault from "CreateChannelActionCreators" /* 9155 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

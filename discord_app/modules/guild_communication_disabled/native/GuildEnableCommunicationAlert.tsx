@@ -1,8 +1,8 @@
-// === Module 12312: GuildEnableCommunicationAlert ===
+// === Module 12313: GuildEnableCommunicationAlert ===
 
-// Module 12312 (GuildEnableCommunicationAlert)
+// Module 12313 (GuildEnableCommunicationAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CountDownDefault from "CountDown" /* 10546 */;
+import CountDownDefault from "CountDown" /* 10547 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -52,7 +52,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           } else {
             v1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: v1(12311).setCommunicationDisabledDuration(guildId, userId), done: false };
+            const obj5 = { value: v1(12312).setCommunicationDisabledDuration(guildId, userId), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -78,7 +78,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   };
   const tmp2 = closure_12();
   dependencyMap = tmp2;
-  closure_3 = _slicedToArray(userId(8446)(userId, guildId), 1)[0];
+  closure_3 = _slicedToArray(userId(8447)(userId, guildId), 1)[0];
   userId(5745)(() => {
     AnalyticsUtilsDefault.track(constants.OPEN_MODAL, { type, guild_id: guildId, other_user_id: userId });
   });

@@ -1,9 +1,9 @@
-// === Module 19124: ConjurePublishRemixRow ===
+// === Module 19127: ConjurePublishRemixRow ===
 
-// Module 19124 (ConjurePublishRemixRow)
+// Module 19127 (ConjurePublishRemixRow)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15014 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15015 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ export default function ConjurePublishRemixRow(remix) {
     const obj = { label: label.label, trailingIndicator: null, action: null };
     let CheckmarkLargeIcon;
     if (label.value === closure_1) {
-      CheckmarkLargeIcon = options(6847).CheckmarkLargeIcon;
+      CheckmarkLargeIcon = options(6849).CheckmarkLargeIcon;
     }
     obj.trailingIndicator = CheckmarkLargeIcon;
     obj.action = function action() {

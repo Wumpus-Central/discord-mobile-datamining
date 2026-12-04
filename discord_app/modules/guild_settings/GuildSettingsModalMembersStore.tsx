@@ -1,6 +1,6 @@
-// === Module 12305: GuildSettingsModalMembersStore ===
+// === Module 12306: GuildSettingsModalMembersStore ===
 
-// Module 12305 (GuildSettingsModalMembersStore)
+// Module 12306 (GuildSettingsModalMembersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

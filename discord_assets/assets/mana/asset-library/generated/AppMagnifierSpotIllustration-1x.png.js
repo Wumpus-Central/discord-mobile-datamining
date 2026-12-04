@@ -1,6 +1,6 @@
-// === Module 20634: ? ===
+// === Module 20641: ? ===
 
-// Module 20634
+// Module 20641
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AppMagnifierSpotIllustration-1x.png.js");

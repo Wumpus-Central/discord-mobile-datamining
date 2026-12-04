@@ -1,12 +1,12 @@
-// === Module 15886: RoleDot ===
+// === Module 15887: RoleDot ===
 
-// Module 15886 (RoleDot)
+// Module 15887 (RoleDot)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useFontScale from "useFontScale" /* 5757 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6701 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6703 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

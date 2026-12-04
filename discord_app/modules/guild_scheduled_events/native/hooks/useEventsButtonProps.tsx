@@ -1,11 +1,11 @@
-// === Module 13159: useEventsButtonProps ===
+// === Module 13160: useEventsButtonProps ===
 
-// Module 13159 (useEventsButtonProps)
+// Module 13160 (useEventsButtonProps)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9093 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9103 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6654 */;
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9094 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9104 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
@@ -41,7 +41,7 @@ export default function useEventsButtonProps(id) {
   }, items3);
   const handleLongPress = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13160, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, { guildId: user.id });
+    obj.openLazy(asyncRequireImpl(13161, dependencyMap.paths), "UpcomingEventsLongPress-" + user.id, { guildId: user.id });
   }, items4);
   if (arr4.length > 0) {
     const intl2 = tmp(1113).intl;
@@ -51,13 +51,13 @@ export default function useEventsButtonProps(id) {
     const intl = tmp(1113).intl;
     name = intl.string(tmp(1113).t.tlopTM);
   }
-  let mode = tmp(13164).ChannelModes.DEFAULT;
+  let mode = tmp(13165).ChannelModes.DEFAULT;
   let tmp8 = hasUnread;
   if (hasUnread) {
     tmp8 = !eventsMuted;
   }
   if (tmp8) {
-    mode = tmp(13164).ChannelModes.UNREAD_IMPORTANT;
+    mode = tmp(13165).ChannelModes.UNREAD_IMPORTANT;
   }
   return { hasUnread, mentionCount, mode, name, eventsMuted, handlePress, handleLongPress };
 };

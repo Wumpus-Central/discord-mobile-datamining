@@ -1,19 +1,19 @@
-// === Module 18879: VoicePanelDockPTTButton ===
+// === Module 18882: VoicePanelDockPTTButton ===
 
-// Module 18879 (VoicePanelDockPTTButton)
+// Module 18882 (VoicePanelDockPTTButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11485 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11486 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11519);
+const VoicePanelDockConstants = fn(11520);
 ({ DOCK_ROW_HEIGHT, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);

@@ -1,6 +1,6 @@
-// === Module 12288: CheckboxGroupActionComponent ===
+// === Module 12289: CheckboxGroupActionComponent ===
 
-// Module 12288 (CheckboxGroupActionComponent)
+// Module 12289 (CheckboxGroupActionComponent)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

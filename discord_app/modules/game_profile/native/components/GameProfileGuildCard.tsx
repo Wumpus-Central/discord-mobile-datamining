@@ -1,15 +1,15 @@
-// === Module 9467: GameProfileGuildCard ===
+// === Module 9468: GameProfileGuildCard ===
 
-// Module 9467 (GameProfileGuildCard)
+// Module 9468 (GameProfileGuildCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9344 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9462 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7295 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9345 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9463 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;

@@ -1,6 +1,6 @@
-// === Module 9329: useGame ===
+// === Module 9330: useGame ===
 
-// Module 9329 (useGame)
+// Module 9330 (useGame)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -11,13 +11,13 @@ const initialize = fn(504);
 const obj2 = {
   getQueryId: fn(1071).QueryIds.GAME,
   failureStaleAfter: 15 * DurationsDefault.Seconds.SECOND,
-  get(nextResult) {
-    if (null == nextResult) {
+  get(gameId) {
+    if (null == gameId) {
       return null;
-    } else if (GameStore.hasNoData(nextResult)) {
+    } else if (GameStore.hasNoData(gameId)) {
       let NO_DATA = require("initialize").NO_DATA;
     } else {
-      NO_DATA = GameStore.getGame(nextResult);
+      NO_DATA = GameStore.getGame(gameId);
       if (NO_DATA == null) {
         NO_DATA = null;
       }

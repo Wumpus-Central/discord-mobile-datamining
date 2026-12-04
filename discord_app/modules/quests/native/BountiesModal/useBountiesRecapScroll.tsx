@@ -1,6 +1,6 @@
-// === Module 16828: useBountiesRecapScroll ===
+// === Module 16830: useBountiesRecapScroll ===
 
-// Module 16828 (useBountiesRecapScroll)
+// Module 16830 (useBountiesRecapScroll)
 import noop from "module_19" /* 19 */;
 
 let items = [{ code: "(function getRevealProgress_useBountiesRecapScrollTsx1(scrollOffset,startOffset,revealHeight){if(revealHeight<=0){return 0;}return(scrollOffset-startOffset)/revealHeight;})" }];

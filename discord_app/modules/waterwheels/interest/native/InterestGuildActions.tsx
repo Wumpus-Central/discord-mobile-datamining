@@ -1,8 +1,8 @@
-// === Module 18328: InterestGuildActions ===
+// === Module 18330: InterestGuildActions ===
 
-// Module 18328 (InterestGuildActions)
+// Module 18330 (InterestGuildActions)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5069 */;

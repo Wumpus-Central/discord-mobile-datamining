@@ -1,6 +1,6 @@
-// === Module 13488: GuildDirectoryNicknameUpsellModalActionCreators ===
+// === Module 13489: GuildDirectoryNicknameUpsellModalActionCreators ===
 
-// Module 13488 (GuildDirectoryNicknameUpsellModalActionCreators)
+// Module 13489 (GuildDirectoryNicknameUpsellModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import size from "module_2" /* 2 */;
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/directory_channels/native/com
 
 export default {
   open(merged) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13489, dependencyMap.paths), merged, c3);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13490, dependencyMap.paths), merged, c3);
   },
   close() {
     ModalActionCreatorsDefault.popWithKey(c3);

@@ -1,6 +1,6 @@
-// === Module 14586: useEntranceAnimation ===
+// === Module 14588: useEntranceAnimation ===
 
-// Module 14586 (useEntranceAnimation)
+// Module 14588 (useEntranceAnimation)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import timing_timing from "timing/timing" /* 5762 */;

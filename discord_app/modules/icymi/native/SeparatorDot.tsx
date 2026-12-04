@@ -1,6 +1,6 @@
-// === Module 18994: SeparatorDot ===
+// === Module 18997: SeparatorDot ===
 
-// Module 18994 (SeparatorDot)
+// Module 18997 (SeparatorDot)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

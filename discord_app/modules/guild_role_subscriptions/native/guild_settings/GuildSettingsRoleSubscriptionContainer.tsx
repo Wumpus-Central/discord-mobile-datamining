@@ -1,11 +1,11 @@
-// === Module 20913: GuildSettingsRoleSubscriptionContainer ===
+// === Module 20920: GuildSettingsRoleSubscriptionContainer ===
 
-// Module 20913 (GuildSettingsRoleSubscriptionContainer)
-import ErrorBlockDefault from "ErrorBlock" /* 12997 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17127 */;
-import WarningNoticeDefault from "WarningNotice" /* 20838 */;
-import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20888 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20905 */;
+// Module 20920 (GuildSettingsRoleSubscriptionContainer)
+import ErrorBlockDefault from "ErrorBlock" /* 12998 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17129 */;
+import WarningNoticeDefault from "WarningNotice" /* 20845 */;
+import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20895 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20912 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 

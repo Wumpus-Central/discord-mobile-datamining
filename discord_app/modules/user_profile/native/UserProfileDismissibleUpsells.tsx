@@ -1,6 +1,6 @@
-// === Module 15688: UserProfileDismissibleUpsells ===
+// === Module 15689: UserProfileDismissibleUpsells ===
 
-// Module 15688 (UserProfileDismissibleUpsells)
+// Module 15689 (UserProfileDismissibleUpsells)
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import noop from "module_19" /* 19 */;
@@ -10,13 +10,13 @@ const util = ShopIcon(1113);
 const native = ShopIcon(1188);
 const Text_Text = ShopIcon(5736);
 const components_Button_Button = ShopIcon(5750);
-const Pressables = ShopIcon(6833);
-const XSmallIcon = ShopIcon(6908);
-const NitroWheelIcon = ShopIcon(8715);
-const ShopIcon2 = ShopIcon(12923);
+const Pressables = ShopIcon(6835);
+const XSmallIcon = ShopIcon(6910);
+const NitroWheelIcon = ShopIcon(8716);
+const ShopIcon2 = ShopIcon(12924);
 require = fn;
 const View = fn(17).View;
-const TrackUserProfileActions = fn(8741).TrackUserProfileActions;
+const TrackUserProfileActions = fn(8742).TrackUserProfileActions;
 const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);

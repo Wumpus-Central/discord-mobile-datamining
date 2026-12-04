@@ -1,12 +1,12 @@
-// === Module 19645: SmartSearchFeedback ===
+// === Module 19646: SmartSearchFeedback ===
 
-// Module 19645 (SmartSearchFeedback)
+// Module 19646 (SmartSearchFeedback)
 import nativeDefault from "native" /* 575 */;
 import _modDef4594 from "module_4594" /* 4594 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13113 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13132 */;
-import SmartSearchActionCreators from "SmartSearchActionCreators" /* 13153 */;
-import IconActionButtonDefault from "IconActionButton" /* 14497 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13114 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13133 */;
+import SmartSearchActionCreators from "SmartSearchActionCreators" /* 13154 */;
+import IconActionButtonDefault from "IconActionButton" /* 14499 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -46,7 +46,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
     if (tmp7Result) {
       const obj5 = { style: tmp.buttonContainer, children: null };
       const obj6 = {
-        IconComponent: tmp2(11794).ThumbsUpIcon,
+        IconComponent: tmp2(11795).ThumbsUpIcon,
         onPress() {
               const obj = SmartSearchActionCreators;
               obj.setResultFeedback({ smartSearchQuery, hasPositiveFeedback: true, SearchSessionAnalyticsManager: SearchSessionAnalyticsManagerDefault });
@@ -57,7 +57,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
       obj6.accessibilityLabel = intl2.string(_modDef4594["x/H32X"]);
       const items4 = [closure_6(IconActionButtonDefault, obj6), ];
       const obj7 = { IconComponent: null, noMargin: true, onPress: null, accessibilityLabel: null };
-      obj7.IconComponent = tmp2(11796).ThumbsDownIcon;
+      obj7.IconComponent = tmp2(11797).ThumbsDownIcon;
       obj7.onPress = function onPress() {
         const obj = SmartSearchActionCreators;
         obj.setResultFeedback({ smartSearchQuery, hasPositiveFeedback: false, SearchSessionAnalyticsManager: SearchSessionAnalyticsManagerDefault });

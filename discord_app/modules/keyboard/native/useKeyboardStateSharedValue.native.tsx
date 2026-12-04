@@ -1,12 +1,12 @@
-// === Module 12811: useKeyboardStateSharedValue ===
+// === Module 12812: useKeyboardStateSharedValue ===
 
-// Module 12811 (useKeyboardStateSharedValue)
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11499 */;
+// Module 12812 (useKeyboardStateSharedValue)
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11500 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
 
 const module_1658 = fn(1658);
 const obj2 = { customKeyboardHeight: null, keyboardHeight: null, keyboardType: null };
-const useCustomKeyboardHeight = fn(6671);
+const useCustomKeyboardHeight = fn(6673);
 obj2.customKeyboardHeight = useCustomKeyboardHeight.getCustomKeyboardHeight();
 const useSystemKeyboardHeight = fn(2026);
 obj2.keyboardHeight = useSystemKeyboardHeight.getSystemKeyboardHeight();

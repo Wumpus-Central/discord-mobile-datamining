@@ -1,15 +1,15 @@
-// === Module 10479: PresenceActivityStatus ===
+// === Module 10480: PresenceActivityStatus ===
 
-// Module 10479 (PresenceActivityStatus)
+// Module 10480 (PresenceActivityStatus)
 import ActivityTypes from "ActivityTypes" /* 5602 */;
-import AppsIcon from "AppsIcon" /* 6798 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7889 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9324 */;
-import ActivityStatusIconDefault from "ActivityStatusIcon" /* 10474 */;
-import TvIcon from "TvIcon" /* 10475 */;
-import ActivityStatusTextDefault from "ActivityStatusText" /* 10477 */;
-import MusicIcon from "MusicIcon" /* 10480 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10481 */;
+import AppsIcon from "AppsIcon" /* 6800 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 7890 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9325 */;
+import ActivityStatusIconDefault from "ActivityStatusIcon" /* 10475 */;
+import TvIcon from "TvIcon" /* 10476 */;
+import ActivityStatusTextDefault from "ActivityStatusText" /* 10478 */;
+import MusicIcon from "MusicIcon" /* 10481 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10482 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 11812: NsfwGateGuildAlert ===
+// === Module 11813: NsfwGateGuildAlert ===
 
-// Module 11812 (NsfwGateGuildAlert)
+// Module 11813 (NsfwGateGuildAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7697 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7699 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -63,7 +63,7 @@ class NsfwGateGuildAlert {
     return jsx(guildId(closure_2[8]).AlertModal, obj);
   }
 }
-const NsfwGateSource = fn(7696).NsfwGateSource;
+const NsfwGateSource = fn(7698).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, HelpdeskArticles: closure_8 } = Constants);
 const jsx = fn(21).jsx;

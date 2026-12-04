@@ -1,11 +1,11 @@
-// === Module 19924: GooglePlayPriceChangeActionSheet ===
+// === Module 19925: GooglePlayPriceChangeActionSheet ===
 
-// Module 19924 (GooglePlayPriceChangeActionSheet)
+// Module 19925 (GooglePlayPriceChangeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19925 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19926 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -78,5 +78,5 @@ export default function GooglePlayPriceChangeActionSheet(markAsDismissed) {
   items3[1] = closure_8(markAsDismissed(5750).Button, obj9);
   obj4.children = items3;
   obj3.children = closure_9(View, obj4);
-  return closure_8(markAsDismissed(7620).BottomSheet, obj3);
+  return closure_8(markAsDismissed(7622).BottomSheet, obj3);
 };

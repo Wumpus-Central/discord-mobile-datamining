@@ -1,6 +1,6 @@
-// === Module 12671: CheckpointWelcomeScreen ===
+// === Module 12672: CheckpointWelcomeScreen ===
 
-// Module 12671 (CheckpointWelcomeScreen)
+// Module 12672 (CheckpointWelcomeScreen)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,11 +9,11 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _modDef3558 from "module_3558" /* 3558 */;
 import _modDef3590 from "module_3590" /* 3590 */;
 import UserUtils from "UserUtils" /* 5274 */;
-import CheckpointScreen from "CheckpointScreen" /* 12662 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12672 */;
-import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12673 */;
-import TextWritingAnimation from "TextWritingAnimation" /* 12684 */;
-import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12685 */;
+import CheckpointScreen from "CheckpointScreen" /* 12663 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12673 */;
+import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12674 */;
+import TextWritingAnimation from "TextWritingAnimation" /* 12685 */;
+import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12686 */;
 import UserStore from "UserStore" /* 1389 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import jsxProd from "jsxProd" /* 21 */;

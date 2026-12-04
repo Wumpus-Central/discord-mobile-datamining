@@ -1,6 +1,6 @@
-// === Module 15769: BitRateStore ===
+// === Module 15770: BitRateStore ===
 
-// Module 15769 (BitRateStore)
+// Module 15770 (BitRateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 5430 */;

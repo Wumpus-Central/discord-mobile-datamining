@@ -1,14 +1,14 @@
-// === Module 20666: GuildSettingsModalSoundboard ===
+// === Module 20673: GuildSettingsModalSoundboard ===
 
-// Module 20666 (GuildSettingsModalSoundboard)
+// Module 20673 (GuildSettingsModalSoundboard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8473 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12422 */;
-import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20667 */;
-import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20679 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8474 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12423 */;
+import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20674 */;
+import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20686 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5427 */;
@@ -26,7 +26,7 @@ function SoundboardSoundRow(arg0) {
   const obj2 = { style: tmp.soundEmoji, children: null };
   if (null == sound.emojiId) {
     if (null == sound.emojiName) {
-      let tmp5Result = closure_11(sound(6779).ImageIcon, { size: "lg", color: "icon-subtle" });
+      let tmp5Result = closure_11(sound(6781).ImageIcon, { size: "lg", color: "icon-subtle" });
     }
     const obj3 = { icon: null, label: null, trailing: null, onPress: null };
     obj2.children = tmp5Result;
@@ -49,7 +49,7 @@ function SoundboardSoundRow(arg0) {
     obj3.label = closure_12(closure_6, obj8);
     let tmp5Result2;
     if (canManage) {
-      tmp5Result2 = closure_11(sound(6837).TableRowArrow, {});
+      tmp5Result2 = closure_11(sound(6839).TableRowArrow, {});
     }
     obj3.trailing = tmp5Result2;
     obj3.onPress = onPress;

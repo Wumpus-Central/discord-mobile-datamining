@@ -1,10 +1,10 @@
-// === Module 16917: HexagonCampaignThemeLegal ===
+// === Module 16919: HexagonCampaignThemeLegal ===
 
-// Module 16917 (HexagonCampaignThemeLegal)
+// Module 16919 (HexagonCampaignThemeLegal)
 import nativeDefault from "native" /* 575 */;
 import _modDef4754 from "module_4754" /* 4754 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16432 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16433 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -61,7 +61,7 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: null };
     const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    const items1 = [closure_6(tmp4(16918).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
+    const items1 = [closure_6(tmp4(16920).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
     obj3.children = items1;
     tmp8 = closure_7(View, obj3);
   }

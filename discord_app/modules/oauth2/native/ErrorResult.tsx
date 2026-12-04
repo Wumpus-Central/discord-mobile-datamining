@@ -1,14 +1,14 @@
-// === Module 7875: ? ===
+// === Module 7876: ? ===
 
-// Module 7875
+// Module 7876
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
-import _modDef7876 from "module_7876" /* 7876 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
+import _modDef7877 from "module_7877" /* 7877 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,7 +28,7 @@ export default function ErrorResult(error) {
   const tmp = closure_6();
   const obj = { bottom: true, style: tmp.container, children: null };
   const obj2 = { style: tmp.inner, children: null };
-  const obj3 = { source: _modDef7876, style: tmp.image };
+  const obj3 = { source: _modDef7877, style: tmp.image };
   items = [React4(FastImageDefault, obj3), ];
   const obj4 = { style: tmp.text, variant: "body-md/medium", children: null };
   if (error == null) {

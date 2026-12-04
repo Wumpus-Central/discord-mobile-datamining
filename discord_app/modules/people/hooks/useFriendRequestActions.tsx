@@ -1,7 +1,7 @@
-// === Module 15721: useFriendRequestActions ===
+// === Module 15722: useFriendRequestActions ===
 
-// Module 15721 (useFriendRequestActions)
-import PeopleUtilsDefault from "PeopleUtils" /* 10463 */;
+// Module 15722 (useFriendRequestActions)
+import PeopleUtilsDefault from "PeopleUtils" /* 10464 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

@@ -1,14 +1,14 @@
-// === Module 18315: WaterwheelsCard ===
+// === Module 18317: WaterwheelsCard ===
 
-// Module 18315 (WaterwheelsCard)
+// Module 18317 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8952 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18316 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8953 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18318 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13200 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13201 */;
 
 const require = globalThis.__r;
 
@@ -117,10 +117,10 @@ function WaterwheelsCardContent(card) {
       if (action != null) {
         type = action.type;
       }
-      if (type === tmp2(8952).WaterwheelsActionType.OPEN_CONNECTION) {
+      if (type === tmp2(8953).WaterwheelsActionType.OPEN_CONNECTION) {
         const obj12 = { style: tmp.card, children: null };
         const obj13 = { post: layout, action, onAction: handleAction };
-        obj12.children = closure_10(onAction(18317), obj13);
+        obj12.children = closure_10(onAction(18319), obj13);
         let tmp26Result = closure_10(closure_5, obj12);
       } else {
         const obj14 = { style: tmp.card, children: null };
@@ -280,7 +280,7 @@ function WaterwheelsServerRowRenderer(server) {
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const GuildFeatures = fn(1071).GuildFeatures;
-const constants = fn(6552).NotificationAuthorizationStatus;
+const constants = fn(6553).NotificationAuthorizationStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const createStyles = fn(5218);

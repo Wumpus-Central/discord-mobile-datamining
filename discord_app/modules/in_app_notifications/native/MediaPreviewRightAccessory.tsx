@@ -1,6 +1,6 @@
-// === Module 10819: MediaPreviewRightAccessory ===
+// === Module 10820: MediaPreviewRightAccessory ===
 
-// Module 10819 (MediaPreviewRightAccessory)
+// Module 10820 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -9,19 +9,19 @@ import VisualEffectViewDefault from "VisualEffectView" /* 5722 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6773 */;
-import EyeIcon from "EyeIcon" /* 6953 */;
-import PlayIcon from "PlayIcon" /* 7931 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8618 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8623 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8624 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8648 */;
-import ClipView from "ClipView" /* 8793 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8871 */;
-import common_VideoDefault from "common/Video" /* 8904 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10798 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 10820 */;
-import StickerDefault from "Sticker" /* 10821 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6775 */;
+import EyeIcon from "EyeIcon" /* 6955 */;
+import PlayIcon from "PlayIcon" /* 7932 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8619 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8624 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8625 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8649 */;
+import ClipView from "ClipView" /* 8794 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8872 */;
+import common_VideoDefault from "common/Video" /* 8905 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10799 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 10821 */;
+import StickerDefault from "Sticker" /* 10822 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
@@ -281,7 +281,7 @@ createStyles = fn(5218);
 let closure_14 = createStyles.createStyles({ container: { overflow: "visible" } });
 createStyles = fn(5218);
 let obj11 = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, justifyContent: "center", alignItems: "center" };
-let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(10760).RIGHT_ACCESSORY_LEFT_MARGIN } });
+let closure_15 = createStyles.createStyles({ rightAccessoryContainer: { marginLeft: fn(10761).RIGHT_ACCESSORY_LEFT_MARGIN } });
 size = fn(2);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/MediaPreviewRightAccessory.tsx");
 

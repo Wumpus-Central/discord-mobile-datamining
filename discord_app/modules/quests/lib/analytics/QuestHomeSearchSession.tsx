@@ -1,8 +1,8 @@
-// === Module 9791: QuestHomeSearchSession ===
+// === Module 9792: QuestHomeSearchSession ===
 
-// Module 9791 (QuestHomeSearchSession)
+// Module 9792 (QuestHomeSearchSession)
 import v1 from "v1" /* 1271 */;
-import SessionUtils from "SessionUtils" /* 9697 */;
+import SessionUtils from "SessionUtils" /* 9698 */;
 import size from "module_2" /* 2 */;
 
 let c2 = null;

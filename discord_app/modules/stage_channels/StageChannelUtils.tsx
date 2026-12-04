@@ -1,6 +1,6 @@
-// === Module 7976: StageChannelUtils ===
+// === Module 7977: StageChannelUtils ===
 
-// Module 7976 (StageChannelUtils)
+// Module 7977 (StageChannelUtils)
 import apply from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
@@ -11,7 +11,7 @@ import StageInstanceStore from "StageInstanceStore" /* 5072 */;
 require = fn;
 const constants = fn(6049).RequestToSpeakPermissionStates;
 const Permissions = fn(1071).Permissions;
-const RowType = fn(7977).RowType;
+const RowType = fn(7978).RowType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/StageChannelUtils.tsx");
 

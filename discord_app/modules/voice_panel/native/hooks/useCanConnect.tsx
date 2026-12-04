@@ -1,6 +1,6 @@
-// === Module 20120: useCanConnect ===
+// === Module 20121: useCanConnect ===
 
-// Module 20120 (useCanConnect)
+// Module 20121 (useCanConnect)
 import ChannelUtils from "ChannelUtils" /* 5823 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;

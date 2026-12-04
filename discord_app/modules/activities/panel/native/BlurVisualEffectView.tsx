@@ -1,6 +1,6 @@
-// === Module 20053: BlurVisualEffectView ===
+// === Module 20054: BlurVisualEffectView ===
 
-// Module 20053 (BlurVisualEffectView)
+// Module 20054 (BlurVisualEffectView)
 import nativeDefault from "native" /* 575 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5722 */;
 import useToken from "useToken" /* 5727 */;

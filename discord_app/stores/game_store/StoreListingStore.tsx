@@ -1,11 +1,11 @@
-// === Module 16197: StoreListingStore ===
+// === Module 16198: StoreListingStore ===
 
-// Module 16197 (StoreListingStore)
+// Module 16198 (StoreListingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
-import StoreListingRecord from "StoreListingRecord" /* 16198 */;
+import StoreListingRecord from "StoreListingRecord" /* 16199 */;
 
 require = fn;
 function addRegularStoreListing(id) {

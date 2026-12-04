@@ -1,10 +1,10 @@
-// === Module 17742: UserSettingsDesignSystemTooltip ===
+// === Module 17744: UserSettingsDesignSystemTooltip ===
 
-// Module 17742 (UserSettingsDesignSystemTooltip)
+// Module 17744 (UserSettingsDesignSystemTooltip)
 import Text_Text from "Text/Text" /* 5736 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
-import LayerScope from "LayerScope" /* 7628 */;
-import DeviceOrientation from "DeviceOrientation" /* 8934 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
+import LayerScope from "LayerScope" /* 7630 */;
+import DeviceOrientation from "DeviceOrientation" /* 8935 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,7 +45,7 @@ function Content() {
     }
   }), items1);
   const tmp8 = first2(items, 2);
-  const tooltip = visible(8707).useTooltip(ref, memo);
+  const tooltip = visible(8708).useTooltip(ref, memo);
   const obj3 = { children: null };
   const obj4 = {
     style: tmp.container,
@@ -59,8 +59,8 @@ function Content() {
       size: "md"
     })
   };
-  const items2 = [closure_5(View, obj4), closure_5(visible(7678).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
-  const obj2 = visible(8707);
+  const items2 = [closure_5(View, obj4), closure_5(visible(7680).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
+  const obj2 = visible(8708);
   const obj5 = {
     ref,
     onPress() {
@@ -70,7 +70,7 @@ function Content() {
     text: str,
     size: "md"
   };
-  items2[2] = closure_5(visible(6913).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(6916).TableRadioRow, { label, value: label }, label)) });
+  items2[2] = closure_5(visible(6915).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(6918).TableRadioRow, { label, value: label }, label)) });
   items2[3] = closure_5(TooltipNote, {});
   obj3.children = items2;
   return closure_7(closure_6, obj3);

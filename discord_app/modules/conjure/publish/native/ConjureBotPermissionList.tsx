@@ -1,10 +1,10 @@
-// === Module 10709: ConjureBotPermissionList ===
+// === Module 10710: ConjureBotPermissionList ===
 
-// Module 10709 (ConjureBotPermissionList)
+// Module 10710 (ConjureBotPermissionList)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ShieldIcon from "ShieldIcon" /* 10710 */;
+import ShieldIcon from "ShieldIcon" /* 10711 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

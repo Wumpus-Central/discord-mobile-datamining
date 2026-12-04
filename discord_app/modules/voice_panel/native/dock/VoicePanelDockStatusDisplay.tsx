@@ -1,13 +1,13 @@
-// === Module 18850: VoicePanelDockStatusDisplay ===
+// === Module 18852: VoicePanelDockStatusDisplay ===
 
-// Module 18850 (VoicePanelDockStatusDisplay)
+// Module 18852 (VoicePanelDockStatusDisplay)
 import _mod1658 from "module_1658" /* 1658 */;
 import _modDef3526 from "module_3526" /* 3526 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CallStore from "CallStore" /* 7999 */;
+import CallStore from "CallStore" /* 8000 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
@@ -162,9 +162,9 @@ function StatusText(status) {
       ringing = dm2.ringing;
     }
     obj5.ringing = ringing;
-    let tmp53Result = closure_11(tmp26(18852).DockUserTitle, obj5);
+    let tmp53Result = closure_11(tmp26(18854).DockUserTitle, obj5);
   } else {
-    tmp53Result = closure_11(tmp26(18852).DockChannelTitle, {});
+    tmp53Result = closure_11(tmp26(18854).DockChannelTitle, {});
   }
   obj4.children = tmp53Result;
   const items7 = [closure_11(c5, obj4), ];
@@ -475,10 +475,10 @@ function StatusLayer(exit) {
     }
     obj4.dimmed = tmp35;
     obj4.entered = tmp12[0];
-    let tmp32Result = tmp32(tmp2(18852).DockFace, obj4);
+    let tmp32Result = tmp32(tmp2(18854).DockFace, obj4);
   } else {
     let obj5 = { streaming: status.streaming };
-    tmp32Result = tmp32(tmp2(18852).DockChannelIcon, obj5);
+    tmp32Result = tmp32(tmp2(18854).DockChannelIcon, obj5);
   }
   obj3.children = tmp32Result;
   const items6 = [sharedValue5(_modDef1658.View, obj3), ];
@@ -498,9 +498,9 @@ function getStatusItemKey(status) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(18851);
+const VoicePanelDockStatusStore = fn(18853);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
-const VoicePanelDockConstants = fn(11519);
+const VoicePanelDockConstants = fn(11520);
 ({ DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);

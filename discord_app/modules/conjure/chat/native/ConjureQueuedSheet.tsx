@@ -1,16 +1,16 @@
-// === Module 19464: ConjureQueuedSheet ===
+// === Module 19465: ConjureQueuedSheet ===
 
-// Module 19464 (ConjureQueuedSheet)
+// Module 19465 (ConjureQueuedSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19262 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19264 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
 
 require = fn;
 function ConjureQueuedRow(content) {
@@ -98,10 +98,10 @@ export default function ConjureQueuedSheet(projectId) {
     const obj3 = { title: null };
     const intl = tmp2(1113).intl;
     obj3.title = intl.string(stateFromStores(4370).hzgPbZ);
-    obj2.header = closure_8(tmp2(7619).BottomSheetTitleHeader, obj3);
+    obj2.header = closure_8(tmp2(7621).BottomSheetTitleHeader, obj3);
     const obj4 = { style: tmp.scroller, nestedScrollEnabled: true, children: memo.map((content, index) => closure_1_8(ConjureQueuedRow, { content: content.content, divided: index > 0 }, content.render_id)) };
     obj2.children = closure_8(closure_5, obj4);
-    tmp7 = closure_8(tmp2(7675).ActionSheet, obj2);
+    tmp7 = closure_8(tmp2(7677).ActionSheet, obj2);
   }
   return tmp7;
 };

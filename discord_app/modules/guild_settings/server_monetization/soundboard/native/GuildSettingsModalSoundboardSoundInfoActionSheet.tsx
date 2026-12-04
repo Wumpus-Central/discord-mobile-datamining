@@ -1,7 +1,7 @@
-// === Module 20680: GuildSettingsModalSoundboardSoundInfoActionSheet ===
+// === Module 20687: GuildSettingsModalSoundboardSoundInfoActionSheet ===
 
-// Module 20680 (GuildSettingsModalSoundboardSoundInfoActionSheet)
-import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20670 */;
+// Module 20687 (GuildSettingsModalSoundboardSoundInfoActionSheet)
+import showSoundboardSoundEditModalDefault from "showSoundboardSoundEditModal" /* 20677 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,8 +1,8 @@
-// === Module 19469: ConjureSetupAskBar ===
+// === Module 19470: ConjureSetupAskBar ===
 
-// Module 19469 (ConjureSetupAskBar)
+// Module 19470 (ConjureSetupAskBar)
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19336 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19337 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -40,10 +40,10 @@ export default function ConjureSetupAskBar(onPress) {
   obj6.text = intl3.string(ask(4370).OCzOAI);
   obj6.onPress = callback;
   items2[1] = closure_5(projectId(5750).Button, obj6);
-  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6908).XSmallIcon, { size: "sm" }), onPress: onPress.onDismiss, accessibilityLabel: null };
+  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6910).XSmallIcon, { size: "sm" }), onPress: onPress.onDismiss, accessibilityLabel: null };
   const intl4 = projectId(1113).intl;
   obj7.accessibilityLabel = intl4.string(ask(4370)["920tul"]);
-  items2[2] = closure_5(projectId(8068).IconButton, obj7);
+  items2[2] = closure_5(projectId(8069).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(19137), obj);
+  return closure_6(ask(19139), obj);
 };

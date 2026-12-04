@@ -1,8 +1,8 @@
-// === Module 10161: openLinkedUsersChannel ===
+// === Module 10162: openLinkedUsersChannel ===
 
-// Module 10161 (openLinkedUsersChannel)
+// Module 10162 (openLinkedUsersChannel)
 import transitionToChannel from "transitionToChannel" /* 5776 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 

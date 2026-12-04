@@ -1,6 +1,6 @@
-// === Module 15097: RemoteAuthModal ===
+// === Module 15098: RemoteAuthModal ===
 
-// Module 15097 (RemoteAuthModal)
+// Module 15098 (RemoteAuthModal)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -13,12 +13,12 @@ import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import ButtonGroup from "ButtonGroup" /* 6064 */;
-import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6661 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13580 */;
-import _modDef15096 from "module_15096" /* 15096 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15098 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15102 */;
+import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6663 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13581 */;
+import _modDef15097 from "module_15097" /* 15097 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15099 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15103 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -202,7 +202,7 @@ export default function RemoteAuth(arg0) {
   const obj2 = { style: null, source: null };
   const items1 = [tmp.logo, { marginTop: useSafeAreaInsetsDefault().top }];
   obj2.style = items1;
-  obj2.source = _modDef15096;
+  obj2.source = _modDef15097;
   items[1] = metroImportDefault(FastImageDefault, obj2);
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { skipEntering: true, children: null };

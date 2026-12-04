@@ -1,13 +1,13 @@
-// === Module 10806: InAppNotificationSettingsModal ===
+// === Module 10807: InAppNotificationSettingsModal ===
 
-// Module 10806 (InAppNotificationSettingsModal)
+// Module 10807 (InAppNotificationSettingsModal)
 import util from "util" /* 1113 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7588 */;
-import Form from "Form" /* 8212 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10807 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7585 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7590 */;
+import Form from "Form" /* 8213 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10808 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -148,7 +148,7 @@ export default noop.memo(function InAppNotificationSettingsModal(channelId) {
           channelName = tmp3Result.computeChannelName(closure_0, UserStore, RelationshipStore, true);
         }
         obj.subtitle = channelName;
-        return closure_2_11(channelId(6852).NavigatorHeader, obj);
+        return closure_2_11(channelId(6854).NavigatorHeader, obj);
       },
       headerLeft: NavigatorHeader.getHeaderCloseButton(onClose),
       render() {
@@ -158,5 +158,5 @@ export default noop.memo(function InAppNotificationSettingsModal(channelId) {
     obj.IN_APP_NOTIFICATION_SETTINGS = obj2;
     return obj;
   }, items);
-  return closure_11(channelId(7336).Navigator, { screens, initialRouteName: "IN_APP_NOTIFICATION_SETTINGS" });
+  return closure_11(channelId(7338).Navigator, { screens, initialRouteName: "IN_APP_NOTIFICATION_SETTINGS" });
 });

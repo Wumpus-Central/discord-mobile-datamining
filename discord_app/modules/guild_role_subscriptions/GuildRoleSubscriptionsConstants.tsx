@@ -1,6 +1,6 @@
-// === Module 17119: GuildRoleSubscriptionsConstants ===
+// === Module 17121: GuildRoleSubscriptionsConstants ===
 
-// Module 17119 (GuildRoleSubscriptionsConstants)
+// Module 17121 (GuildRoleSubscriptionsConstants)
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;

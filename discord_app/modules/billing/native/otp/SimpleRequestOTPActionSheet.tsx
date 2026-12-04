@@ -1,16 +1,16 @@
-// === Module 17632: SimpleRequestOTPActionSheet ===
+// === Module 17634: SimpleRequestOTPActionSheet ===
 
-// Module 17632 (SimpleRequestOTPActionSheet)
+// Module 17634 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10135 */;
-import NativePaymentContext from "NativePaymentContext" /* 10410 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8322 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10136 */;
+import NativePaymentContext from "NativePaymentContext" /* 10411 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6599 */;
+import SKUStore from "SKUStore" /* 6600 */;
 
 require = fn;
 function GiftPurchaseSKUView(selectedSkuId) {
@@ -117,14 +117,14 @@ function GiftPurchaseSKUView(selectedSkuId) {
   [first, dependencyMap] = noop.useState(false);
   const currentUser = memo1.getCurrentUser();
   _slicedToArray = noop.useRef({});
-  const giftStyle = selectedSkuId(10318).useNativeGiftContext().giftStyle;
+  const giftStyle = selectedSkuId(10319).useNativeGiftContext().giftStyle;
   let obj = noop;
-  let obj2 = selectedSkuId(10318);
+  let obj2 = selectedSkuId(10319);
   const tmp3 = _slicedToArray;
   items = [closure_8];
   const stateFromStores = selectedSkuId(504).useStateFromStores(items, () => SKUStore.get(selectedSkuId));
   let obj3 = selectedSkuId(504);
-  const fetchCollectiblesProduct = selectedSkuId(11664).useFetchCollectiblesProduct(selectedSkuId);
+  const fetchCollectiblesProduct = selectedSkuId(11665).useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   noop = product;
   let isFetching = fetchCollectiblesProduct.isFetching;
@@ -265,9 +265,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
     },
     giftParams: { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } }
   };
-  closure_8 = tmp(13737)(obj6);
+  closure_8 = tmp(13738)(obj6);
   const items5 = [product];
-  let obj4 = selectedSkuId(11664);
+  let obj4 = selectedSkuId(11665);
   const obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
   [tmp16, tmp17] = tmp3(obj.useMemo(() => {
     if (null == c5) {
@@ -321,14 +321,14 @@ function GiftPurchaseSKUView(selectedSkuId) {
       disabled: isFetching
     })
   };
-  items7[1] = closure_12(selectedSkuId(6826).Card, obj9);
+  items7[1] = closure_12(selectedSkuId(6828).Card, obj9);
   const obj11 = { children: null };
   const obj12 = { variant: "body-md/medium", color: "text-overlay-light", children: null };
   const items8 = ["Select style: ", giftStyle];
   obj12.children = items8;
-  const items9 = [closure_11(selectedSkuId(5736).Text, obj12), closure_12(first(10417), {})];
+  const items9 = [closure_11(selectedSkuId(5736).Text, obj12), closure_12(first(10418), {})];
   obj11.children = items9;
-  items7[2] = closure_11(selectedSkuId(6826).Card, obj11);
+  items7[2] = closure_11(selectedSkuId(6828).Card, obj11);
   obj8.children = items7;
   return closure_11(selectedSkuId(5735).Stack, obj8);
 }
@@ -353,11 +353,11 @@ function SimpleRequestOTPActionSheet(giftMessage) {
         };
         const obj3 = { selectedSkuId, giftRecipientId, giftMessage: giftMessage.giftMessage };
         obj2.children = closure_12(GiftPurchaseSKUView, obj3);
-        let tmp6Result = closure_12(tmp(10318).NativeGiftContextProvider, obj2);
+        let tmp6Result = closure_12(tmp(10319).NativeGiftContextProvider, obj2);
         let tmp8 = closure_12;
       }
       const obj4 = { children: tmp6Result };
-      return tmp8(tmp(7620).BottomSheet, obj4);
+      return tmp8(tmp(7622).BottomSheet, obj4);
     }
   }
   tmp8 = closure_12;

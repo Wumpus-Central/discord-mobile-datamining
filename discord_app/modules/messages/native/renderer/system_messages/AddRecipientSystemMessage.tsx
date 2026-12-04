@@ -1,11 +1,11 @@
-// === Module 8448: AddRecipientSystemMessage ===
+// === Module 8449: AddRecipientSystemMessage ===
 
-// Module 8448 (AddRecipientSystemMessage)
+// Module 8449 (AddRecipientSystemMessage)
 import util from "util" /* 1113 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

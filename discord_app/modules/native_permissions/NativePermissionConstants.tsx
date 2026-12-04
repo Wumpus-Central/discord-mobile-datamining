@@ -1,6 +1,6 @@
-// === Module 6552: NativePermissionConstants ===
+// === Module 6553: NativePermissionConstants ===
 
-// Module 6552 (NativePermissionConstants)
+// Module 6553 (NativePermissionConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/native_permissions/NativePermissionConstants.tsx");

@@ -1,21 +1,21 @@
-// === Module 16568: AccountViewBackupCodesSetting ===
+// === Module 16570: AccountViewBackupCodesSetting ===
 
-// Module 16568 (AccountViewBackupCodesSetting)
+// Module 16570 (AccountViewBackupCodesSetting)
 import util from "util" /* 1113 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 16561 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 16563 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ NOOP_NULL: closure_4, UserSettingsSections } = Constants);
-const SettingBuilders = fn(11686);
+const SettingBuilders = fn(11687);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.xZEzbu);
   },
-  parent: fn(8444).MobileUserSettings.ACCOUNT,
-  usePredicate: fn(16479).useIs2FAEnabled,
+  parent: fn(8445).MobileUserSettings.ACCOUNT,
+  usePredicate: fn(16481).useIs2FAEnabled,
   usePreNavigationAction: function useOnViewBackups() {
     return noop.useCallback((arg0) => {
       closure_0 = arg0;
@@ -47,7 +47,7 @@ const route = SettingBuilders.createRoute({
             const intl4 = onSuccess(1113).intl;
             obj.actionText = intl4.string(onSuccess(1113).t.geKm7t);
             obj.confirmColor = onSuccess(1188).ButtonColors.BRAND;
-            closure_2_1(16569)(obj);
+            closure_2_1(16571)(obj);
           });
         },
         onSuccess,
@@ -65,7 +65,7 @@ const route = SettingBuilders.createRoute({
       let intl3 = closure_0(1113).intl;
       obj.actionText = intl3.string(closure_0(1113).t.PDTjLN);
       obj.confirmColor = closure_0(1188).ButtonColors.BRAND;
-      closure_1(16569)(obj);
+      closure_1(16571)(obj);
       return false;
     }, []);
   },

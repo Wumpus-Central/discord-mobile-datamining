@@ -1,8 +1,8 @@
-// === Module 6842: TableRowBadge ===
+// === Module 6844: TableRowBadge ===
 
-// Module 6842 (TableRowBadge)
+// Module 6844 (TableRowBadge)
 import native from "native" /* 5383 */;
-import Badge from "Badge" /* 6840 */;
+import Badge from "Badge" /* 6842 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRowBadge.native.tsx");

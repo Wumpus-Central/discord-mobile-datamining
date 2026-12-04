@@ -1,21 +1,21 @@
-// === Module 10777: MessagePreviewText ===
+// === Module 10778: MessagePreviewText ===
 
-// Module 10777 (MessagePreviewText)
+// Module 10778 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import useMessageAuthor from "useMessageAuthor" /* 6517 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6598 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9062 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10759 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10778 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 10779 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10798 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 10803 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10804 */;
+import useMessageAuthor from "useMessageAuthor" /* 6518 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6599 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9063 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10760 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10779 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 10780 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10799 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 10804 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10805 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
@@ -133,7 +133,7 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10760);
+const InAppNotificationConstants = fn(10761);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 10350: PremiumGiftCountdownBadge ===
+// === Module 10351: PremiumGiftCountdownBadge ===
 
-// Module 10350 (PremiumGiftCountdownBadge)
+// Module 10351 (PremiumGiftCountdownBadge)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Text_Text from "Text/Text" /* 5736 */;

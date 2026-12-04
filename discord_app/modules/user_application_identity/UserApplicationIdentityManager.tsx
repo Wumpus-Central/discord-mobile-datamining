@@ -1,8 +1,8 @@
-// === Module 21064: UserApplicationIdentityManager ===
+// === Module 21071: UserApplicationIdentityManager ===
 
-// Module 21064 (UserApplicationIdentityManager)
-import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14878 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+// Module 21071 (UserApplicationIdentityManager)
+import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14880 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 function handleUserApplicationIdentityGatewayEvent(user_id) {

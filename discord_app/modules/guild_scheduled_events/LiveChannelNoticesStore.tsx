@@ -1,6 +1,6 @@
-// === Module 18207: LiveChannelNoticesStore ===
+// === Module 18209: LiveChannelNoticesStore ===
 
-// Module 18207 (LiveChannelNoticesStore)
+// Module 18209 (LiveChannelNoticesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;

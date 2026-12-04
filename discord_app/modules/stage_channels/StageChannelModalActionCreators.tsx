@@ -1,8 +1,8 @@
-// === Module 7968: StageChannelModalActionCreators ===
+// === Module 7969: StageChannelModalActionCreators ===
 
-// Module 7968 (StageChannelModalActionCreators)
+// Module 7969 (StageChannelModalActionCreators)
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7969 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7970 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -199,15 +199,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(7969).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(7970).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(7969);
+    const obj2 = flag2(7970);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(7969).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(7969);
+      flag2(7970).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(7970);
     }
   }
 }

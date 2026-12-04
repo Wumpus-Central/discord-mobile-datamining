@@ -1,6 +1,6 @@
-// === Module 8567: PremiumGroupUtils ===
+// === Module 8568: PremiumGroupUtils ===
 
-// Module 8567 (PremiumGroupUtils)
+// Module 8568 (PremiumGroupUtils)
 import util from "util" /* 1113 */;
 import _modDef3786 from "module_3786" /* 3786 */;
 import UserUtils from "UserUtils" /* 5274 */;
@@ -11,8 +11,8 @@ const PremiumGroupConstants = fn(2191);
 ({ getPremiumGroupProductName: closure_4, HELP_CENTER_LINK: hasOwnProperty } = PremiumGroupConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/premium_group/PremiumGroupUtils.native.tsx");
-for (const key10025 in require("module_8568")) {
-  arg5[key10025] = require("module_8568")[key10025];
+for (const key10025 in require("module_8569")) {
+  arg5[key10025] = require("module_8569")[key10025];
   continue;
 }
 

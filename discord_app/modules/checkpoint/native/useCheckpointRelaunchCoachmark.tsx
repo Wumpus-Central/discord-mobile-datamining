@@ -1,6 +1,6 @@
-// === Module 18783: useCheckpointRelaunchCoachmark ===
+// === Module 18785: useCheckpointRelaunchCoachmark ===
 
-// Module 18783 (useCheckpointRelaunchCoachmark)
+// Module 18785 (useCheckpointRelaunchCoachmark)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -9,7 +9,7 @@ const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/useCheckpointRelaunchCoachmark.tsx");
 
-export const useIsCheckpointRelaunchCoachmarkEligible = fn(18784).useIsCheckpointRelaunchCoachmarkEligible;
+export const useIsCheckpointRelaunchCoachmarkEligible = fn(18786).useIsCheckpointRelaunchCoachmarkEligible;
 export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
   visibleContent = visibleContent.visibleContent;
   const markAsDismissed = visibleContent.markAsDismissed;
@@ -53,7 +53,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
             } else {
               v1 = 1;
               c2 = 1;
-              const obj5 = { value: tmp4(12434).openCheckpoint(tmp4(18784).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE), done: false };
+              const obj5 = { value: tmp4(12435).openCheckpoint(tmp4(18786).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {

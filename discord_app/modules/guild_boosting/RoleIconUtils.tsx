@@ -1,6 +1,6 @@
-// === Module 7666: RoleIconUtils ===
+// === Module 7668: RoleIconUtils ===
 
-// Module 7666 (RoleIconUtils)
+// Module 7668 (RoleIconUtils)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;

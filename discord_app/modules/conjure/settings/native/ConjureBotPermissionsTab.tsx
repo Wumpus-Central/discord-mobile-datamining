@@ -1,6 +1,6 @@
-// === Module 19179: ConjureBotPermissionsTab ===
+// === Module 19181: ConjureBotPermissionsTab ===
 
-// Module 19179 (ConjureBotPermissionsTab)
+// Module 19181 (ConjureBotPermissionsTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import noop from "module_19" /* 19 */;
@@ -69,7 +69,7 @@ export default function ConjureBotPermissionsTab(permissions) {
           stringResult = stringResult1;
         })
     };
-    tmp3Result = closure_4(canChange(6915).TableRowGroup, obj4);
+    tmp3Result = closure_4(canChange(6917).TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
   let tmp3Result2 = null;

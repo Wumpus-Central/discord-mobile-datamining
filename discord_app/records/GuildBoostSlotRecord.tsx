@@ -1,6 +1,6 @@
-// === Module 8478: GuildBoostSlotRecord ===
+// === Module 8479: GuildBoostSlotRecord ===
 
-// Module 8478 (GuildBoostSlotRecord)
+// Module 8479 (GuildBoostSlotRecord)
 import Record from "Record" /* 1409 */;
 
 let GuildBoostSlotRecord;

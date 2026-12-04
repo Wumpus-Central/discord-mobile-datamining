@@ -1,9 +1,9 @@
-// === Module 19641: EnglishAnalyzer ===
+// === Module 19642: EnglishAnalyzer ===
 
-// Module 19641 (EnglishAnalyzer)
+// Module 19642 (EnglishAnalyzer)
 import applyDefault from "apply" /* 12 */;
-import snowballStemmer from "snowballStemmer" /* 19642 */;
-import Search from "Search" /* 19644 */;
+import snowballStemmer from "snowballStemmer" /* 19643 */;
+import Search from "Search" /* 19645 */;
 import size from "module_2" /* 2 */;
 
 function stripPossessive(item10009) {

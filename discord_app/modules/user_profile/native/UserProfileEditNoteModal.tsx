@@ -1,8 +1,8 @@
-// === Module 15609: UserProfileEditNoteModal ===
+// === Module 15610: UserProfileEditNoteModal ===
 
-// Module 15609 (UserProfileEditNoteModal)
+// Module 15610 (UserProfileEditNoteModal)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import UserProfileEditNote from "UserProfileEditNote" /* 15610 */;
+import UserProfileEditNote from "UserProfileEditNote" /* 15611 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -49,11 +49,11 @@ export default function UserProfileEditNoteModal(arg0) {
     return jsx(navigation(5736).Text, { variant: "heading-md/semibold", accessibilityRole: "header", children: null });
   };
   tmpResult = navigation(1361);
-  obj6.headerLeft = navigation(6852).getHeaderCloseButton(handleClose);
+  obj6.headerLeft = navigation(6854).getHeaderCloseButton(handleClose);
   obj6.render = function render() {
     return jsx(UserProfileEditNote.default, { userId: navigation, onSave, onClose: handleClose, shouldFocusInput });
   };
   obj5.root = obj6;
   obj3.screens = obj5;
-  return jsx(navigation(7336).Navigator, { initialRouteName: "root", headerStatusBarHeight: 12, headerStyle: null, screens: null });
+  return jsx(navigation(7338).Navigator, { initialRouteName: "root", headerStatusBarHeight: 12, headerStyle: null, screens: null });
 };

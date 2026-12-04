@@ -1,12 +1,12 @@
-// === Module 19303: ConjureTipHint ===
+// === Module 19305: ConjureTipHint ===
 
-// Module 19303 (ConjureTipHint)
+// Module 19305 (ConjureTipHint)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import IconButton from "IconButton" /* 8068 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19304 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import IconButton from "IconButton" /* 8069 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19306 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

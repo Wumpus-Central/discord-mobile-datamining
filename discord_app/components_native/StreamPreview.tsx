@@ -1,14 +1,14 @@
-// === Module 14348: StreamPreview ===
+// === Module 14349: StreamPreview ===
 
-// Module 14348 (StreamPreview)
+// Module 14349 (StreamPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import Pressables from "Pressables" /* 6833 */;
-import _modDef14349 from "module_14349" /* 14349 */;
+import Pressables from "Pressables" /* 6835 */;
 import _modDef14350 from "module_14350" /* 14350 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14351 */;
+import _modDef14351 from "module_14351" /* 14351 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14352 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
@@ -38,9 +38,9 @@ DefaultFallback.prototype["render"] = function render() {
   const obj2 = { resizeMode: "contain", style: tmp.fallbackImage, source: null };
   const tmp6 = FastImageDefault;
   if (obj3.isThemeDark(this.props.theme)) {
-    let tmp4Result = _modDef14349;
+    let tmp4Result = _modDef14350;
   } else {
-    tmp4Result = _modDef14350;
+    tmp4Result = _modDef14351;
   }
   obj2.source = tmp4Result;
   obj.children = hasOwnProperty(tmp6, obj2);
@@ -49,7 +49,7 @@ DefaultFallback.prototype["render"] = function render() {
 DefaultFallback.contextType = fn(5279).ThemeContext;
 createStyles = fn(5218);
 const obj6 = { touchable: null, imageContainer: null, image: null };
-let size = { flex: 1, width: "100%", height: "__initData", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
+let size = { flex: 1, width: "100%", height: "set", aspectRatio: true, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj6.touchable = size;
 let obj4 = { textAlign: "center", fontSize: 14, lineHeight: 18, marginTop: 16, color: nativeDefault.colors.TEXT_MUTED };
 obj6.imageContainer = { flex: 1, backgroundColor: nativeDefault.unsafe_rawColors.BLACK };

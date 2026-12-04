@@ -1,6 +1,6 @@
-// === Module 10204: ? ===
+// === Module 10205: ? ===
 
-// Module 10204
+// Module 10205
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_emojis-2x.png.js");

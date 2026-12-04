@@ -1,8 +1,8 @@
-// === Module 9801: BountyTypes ===
+// === Module 9802: BountyTypes ===
 
-// Module 9801 (BountyTypes)
-import BountyAspectRatio from "BountyAspectRatio" /* 9802 */;
-import AssetUtils from "AssetUtils" /* 9803 */;
+// Module 9802 (BountyTypes)
+import BountyAspectRatio from "BountyAspectRatio" /* 9803 */;
+import AssetUtils from "AssetUtils" /* 9804 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 12959: AppLauncherAutocompleteActionSheet ===
+// === Module 12960: AppLauncherAutocompleteActionSheet ===
 
-// Module 12959 (AppLauncherAutocompleteActionSheet)
+// Module 12960 (AppLauncherAutocompleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,12 +8,12 @@ import native from "native" /* 1188 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import _mod5987 from "module_5987" /* 5987 */;
-import TableRow from "TableRow" /* 6824 */;
-import executeCommandDefault from "executeCommand" /* 11080 */;
-import _modDef12956 from "module_12956" /* 12956 */;
+import TableRow from "TableRow" /* 6826 */;
+import executeCommandDefault from "executeCommand" /* 11081 */;
+import _modDef12957 from "module_12957" /* 12957 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8266 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8267 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import apply from "apply" /* 12 */;
 
@@ -126,7 +126,7 @@ function Item(arg0) {
   }).exhaustive();
 }
 function AutocompleteFailedEmptyState() {
-  const obj = { style: closure_12().emptyState, lightSource: _modDef12956, darkSource: _modDef12956, title: null };
+  const obj = { style: closure_12().emptyState, lightSource: _modDef12957, darkSource: _modDef12957, title: null };
   const intl = util.intl;
   obj.title = intl.string(util.t.rTAbPn);
   return React6(native.EmptyState, obj);
@@ -135,7 +135,7 @@ const View = fn(17).View;
 fn(1071).AutoCompleteResultTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const executeCommand = apply.debounce(executeCommandDefault, fn(6697).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, { leading: true, trailing: true });
+const executeCommand = apply.debounce(executeCommandDefault, fn(6699).AUTOCOMPLETE_OPTION_DEBOUNCE_TIME, { leading: true, trailing: true });
 const createStyles = fn(5218);
 let obj = { commandChoiceLoadingContainer: { flex: 1, justifyContent: "center" }, commandChoiceLoadingItem: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, height: 16, borderRadius: nativeDefault.radii.lg, alignSelf: "flex-start" }, emptyState: { backgroundColor: "transparent" } };
 let closure_12 = createStyles.createStyles(obj);

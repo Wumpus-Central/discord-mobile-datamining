@@ -1,25 +1,25 @@
-// === Module 19237: ConjureNativePreview ===
+// === Module 19239: ConjureNativePreview ===
 
-// Module 19237 (ConjureNativePreview)
+// Module 19239 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import Card from "Card" /* 6826 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7796 */;
-import leaveFrame from "leaveFrame" /* 7813 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7819 */;
-import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7859 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9865 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14820 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19238 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19239 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19247 */;
+import Card from "Card" /* 6828 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7798 */;
+import leaveFrame from "leaveFrame" /* 7815 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7821 */;
+import ConjurePlatformUtils from "ConjurePlatformUtils" /* 7860 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8837 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9866 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14822 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19240 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19241 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19249 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -364,7 +364,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_25();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  const obj = applicationId(8745);
+  const obj = applicationId(8746);
   items = [AuthenticationStore];
   const stateFromStores = applicationId(504).useStateFromStores(items, () => id.getId());
   const items1 = [applicationId];
@@ -507,10 +507,10 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: null };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true };
-    const items8 = [closure_23(previewApplicationId(11486), obj7, stateFromStores.id), ];
+    const items8 = [closure_23(previewApplicationId(11487), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_23(tmp7(19248).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_23(tmp7(19250).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -521,7 +521,7 @@ function PreviewBot(projectId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19223);
+const conjureDesignFeedbackStore = fn(19225);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_17, AnalyticsObjectTypes: closure_18, AnalyticsSections: closure_19, AppStates: closure_20, ME: closure_21 } = Constants);

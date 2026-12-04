@@ -1,6 +1,6 @@
-// === Module 19694: ChannelNameHeader ===
+// === Module 19695: ChannelNameHeader ===
 
-// Module 19694 (ChannelNameHeader)
+// Module 19695 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef4306 from "module_4306" /* 4306 */;
@@ -8,8 +8,8 @@ import Text_Text from "Text/Text" /* 5736 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -218,7 +218,7 @@ function ChannelNameHeaderContent(channel) {
 function DMChannelNameHeader(channel) {
   channel = channel.channel;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7634)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7636)().analyticsLocations;
   items = [channel, analyticsLocations];
   const callback = noop.useCallback(() => {
     const recipientId = channel.getRecipientId();
@@ -230,7 +230,7 @@ function DMChannelNameHeader(channel) {
   let obj = { style: null, onPress: callback, children: closure_12(ChannelNameHeaderContent, { channel }) };
   const items1 = [closure_15().container, channel.containerStyle];
   obj.style = items1;
-  return closure_12(channel(6833).PressableOpacity, obj);
+  return closure_12(channel(6835).PressableOpacity, obj);
 }
 function DefaultChannelNameHeader(arg0) {
   ({ channel, containerStyle } = arg0);

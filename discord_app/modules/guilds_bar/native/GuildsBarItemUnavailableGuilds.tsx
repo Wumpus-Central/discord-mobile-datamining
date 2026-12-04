@@ -1,11 +1,11 @@
-// === Module 18767: GuildsBarItemUnavailableGuilds ===
+// === Module 18769: GuildsBarItemUnavailableGuilds ===
 
-// Module 18767 (GuildsBarItemUnavailableGuilds)
+// Module 18769 (GuildsBarItemUnavailableGuilds)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef18756 from "module_18756" /* 18756 */;
+import _modDef18758 from "module_18758" /* 18758 */;
 import noop from "module_19" /* 19 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
 
@@ -40,8 +40,8 @@ export default noop.memo(function GuildsBarItemUnavailableGuilds() {
       AlertActionCreatorsDefault.show(obj2);
     };
     obj2.style = tmp.unavailableGuilds;
-    const obj4 = { style: tmp.unavailableGuildsIcon, source: _modDef18756 };
-    obj2.children = jsx(FastImageDefault, { style: tmp.unavailableGuildsIcon, source: _modDef18756 });
+    const obj4 = { style: tmp.unavailableGuildsIcon, source: _modDef18758 };
+    obj2.children = jsx(FastImageDefault, { style: tmp.unavailableGuildsIcon, source: _modDef18758 });
     tmp5 = <Pressable accessibilityRole="button" accessibilityLabel={null} onPress={null} style={null}>{null}</Pressable>;
   }
   return tmp5;

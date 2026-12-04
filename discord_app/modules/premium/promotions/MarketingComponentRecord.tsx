@@ -1,12 +1,12 @@
-// === Module 9588: MarketingComponentRecord ===
+// === Module 9589: MarketingComponentRecord ===
 
-// Module 9588 (MarketingComponentRecord)
+// Module 9589 (MarketingComponentRecord)
 import DurationsDefault from "Durations" /* 1088 */;
 import ProtoUtils from "ProtoUtils" /* 1236 */;
 import MurmurHashV3Default from "MurmurHashV3" /* 1253 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9589 */;
-import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9591 */;
-import constants from "constants" /* 9635 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9590 */;
+import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9592 */;
+import constants from "constants" /* 9636 */;
 import Record from "Record" /* 1409 */;
 
 require = fn;

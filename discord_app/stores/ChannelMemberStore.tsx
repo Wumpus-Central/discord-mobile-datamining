@@ -1,6 +1,6 @@
-// === Module 7769: ChannelMemberStore ===
+// === Module 7771: ChannelMemberStore ===
 
-// Module 7769 (ChannelMemberStore)
+// Module 7771 (ChannelMemberStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,7 +16,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
 import UserStore from "UserStore" /* 1389 */;
 
 let require = fn;
@@ -195,7 +195,7 @@ prototype["insert"] = function insert(arg0, arg1) {
           if (null != guild) {
             role = GuildRoleStore.getRole(guild.id, id);
           }
-          let obj2 = { type: obj.GROUP, key: id, id, title: null, count: null, index: "d" };
+          let obj2 = { type: obj.GROUP, key: id, id, title: null, count: null, index: "backgroundColor" };
           let str = "";
           if (null != role) {
             str = role.name;
@@ -290,7 +290,7 @@ prototype["update"] = function update(arg0, arg1) {
           if (null != guild) {
             role = GuildRoleStore.getRole(guild.id, id2);
           }
-          let obj2 = { type: obj.GROUP, key: id2, id: id2, title: null, count: null, index: "d" };
+          let obj2 = { type: obj.GROUP, key: id2, id: id2, title: null, count: null, index: "backgroundColor" };
           let str = "";
           if (null != role) {
             str = role.name;

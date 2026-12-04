@@ -1,6 +1,6 @@
-// === Module 10260: useScrollToSection ===
+// === Module 10261: useScrollToSection ===
 
-// Module 10260 (useScrollToSection)
+// Module 10261 (useScrollToSection)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

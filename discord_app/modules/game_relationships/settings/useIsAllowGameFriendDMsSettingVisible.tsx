@@ -1,8 +1,8 @@
-// === Module 17892: useIsAllowGameFriendDMsSettingVisible ===
+// === Module 17894: useIsAllowGameFriendDMsSettingVisible ===
 
-// Module 17892 (useIsAllowGameFriendDMsSettingVisible)
+// Module 17894 (useIsAllowGameFriendDMsSettingVisible)
 import initialize from "initialize" /* 504 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9773 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9774 */;
 
 require = fn;
 const size = fn(2);

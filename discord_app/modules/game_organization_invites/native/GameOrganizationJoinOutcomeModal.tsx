@@ -1,20 +1,20 @@
-// === Module 12157: GameOrganizationJoinOutcomeModal ===
+// === Module 12158: GameOrganizationJoinOutcomeModal ===
 
-// Module 12157 (GameOrganizationJoinOutcomeModal)
+// Module 12158 (GameOrganizationJoinOutcomeModal)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import ModalScreen from "ModalScreen" /* 8012 */;
-import ModalContent from "ModalContent" /* 8014 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12146 */;
-import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12147 */;
-import ModalFooter from "ModalFooter" /* 12154 */;
-import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12158 */;
-import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12159 */;
-import GameOrganizationJoinOutcomeChecklistDefault from "GameOrganizationJoinOutcomeChecklist" /* 12163 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import ModalScreen from "ModalScreen" /* 8013 */;
+import ModalContent from "ModalContent" /* 8015 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12147 */;
+import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12148 */;
+import ModalFooter from "ModalFooter" /* 12155 */;
+import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12159 */;
+import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12160 */;
+import GameOrganizationJoinOutcomeChecklistDefault from "GameOrganizationJoinOutcomeChecklist" /* 12164 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -49,7 +49,7 @@ function GameOrganizationJoinOutcomeScreen(arg0) {
   return metroImportDefault(ModalScreen.ModalScreen, obj6);
 }
 const View = fn(17).View;
-const GameOrganizationInviteConstants = fn(11400);
+const GameOrganizationInviteConstants = fn(11401);
 ({ GameOrganizationInviteJoinImpressionSteps: closure_4, GAME_ORGANIZATION_JOIN_OUTCOME_MODAL_KEY: hasOwnProperty } = GameOrganizationInviteConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -68,7 +68,7 @@ export default function GameOrganizationJoinOutcomeModal(code) {
   obj.type = code(1266).ImpressionTypes.MODAL;
   useTrackGameOrganizationInviteJoinImpressionDefault(obj);
   items = [code, result];
-  const navigatorScreens = code(7336).useNavigatorScreens(() => {
+  const navigatorScreens = code(7338).useNavigatorScreens(() => {
     const obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closeGameOrganizationJoinOutcomeModal),
@@ -82,5 +82,5 @@ export default function GameOrganizationJoinOutcomeModal(code) {
     obj[constants.OUTCOME] = obj2;
     return obj;
   }, items);
-  return closure_6(code(11954).Modal, { screens: navigatorScreens, initialRouteName: constants2.OUTCOME, gradientColor: "purple" });
+  return closure_6(code(11955).Modal, { screens: navigatorScreens, initialRouteName: constants2.OUTCOME, gradientColor: "purple" });
 };

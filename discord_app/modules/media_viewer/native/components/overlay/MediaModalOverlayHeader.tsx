@@ -1,6 +1,6 @@
-// === Module 14558: MediaModalOverlayHeader ===
+// === Module 14560: MediaModalOverlayHeader ===
 
-// Module 14558 (MediaModalOverlayHeader)
+// Module 14560 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,14 +8,14 @@ import _mod1658 from "module_1658" /* 1658 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import MediaShareActions from "MediaShareActions" /* 8936 */;
-import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 8971 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8972 */;
-import ContextMenu from "ContextMenu" /* 9990 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 11885 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14555 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14559 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import MediaShareActions from "MediaShareActions" /* 8937 */;
+import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 8972 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8973 */;
+import ContextMenu from "ContextMenu" /* 9991 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 11886 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14557 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14561 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -23,7 +23,7 @@ const _modDef1658 = _mod1658;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const SHARE_PREPARING_MODAL_KEY = fn(8967).SHARE_PREPARING_MODAL_KEY;
+const SHARE_PREPARING_MODAL_KEY = fn(8968).SHARE_PREPARING_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);
@@ -115,11 +115,11 @@ export function MediaModalOverlayHeader(arg0) {
               const obj = { accessibilityLabel: null, icon: null, ref: null };
               const intl = _undefined(1113).intl;
               obj.accessibilityLabel = intl.string(_undefined(1113).t.PdRCRg);
-              const tmp4 = _undefined2(8972);
+              const tmp4 = _undefined2(8973);
               if (obj2.isAndroid()) {
-                let tmp2Result = closure_1_6(_undefined(14560).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
+                let tmp2Result = closure_1_6(_undefined(14562).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
               } else {
-                tmp2Result = closure_1_6(_undefined(7878).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
+                tmp2Result = closure_1_6(_undefined(7879).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
               }
               obj.icon = tmp2Result;
               obj.ref = ref.ref;

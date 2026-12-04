@@ -1,6 +1,6 @@
-// === Module 18216: AccountLinkBanner ===
+// === Module 18218: AccountLinkBanner ===
 
-// Module 18216 (AccountLinkBanner)
+// Module 18218 (AccountLinkBanner)
 import nativeDefault from "native" /* 575 */;
 import ButtonConstants from "ButtonConstants" /* 5755 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
@@ -83,8 +83,8 @@ const PX_82 = nativeDefault.space.PX_8;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_4 = nativeDefault.space.PX_4;
-const NORMAL = fn(7644).GameIconSizes.NORMAL;
-let closure_14 = fn(7644).GameIconImageSize[NORMAL];
+const NORMAL = fn(7646).GameIconSizes.NORMAL;
+let closure_14 = fn(7646).GameIconImageSize[NORMAL];
 let c15 = "heading-sm/semibold";
 let c16 = "body-sm/medium";
 const PX_162 = nativeDefault.space.PX_16;

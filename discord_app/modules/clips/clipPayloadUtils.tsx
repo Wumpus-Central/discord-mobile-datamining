@@ -1,7 +1,7 @@
-// === Module 6544: clipPayloadUtils ===
+// === Module 6545: clipPayloadUtils ===
 
-// Module 6544 (clipPayloadUtils)
-import ClipsSpeakerVolume from "ClipsSpeakerVolume" /* 6546 */;
+// Module 6545 (clipPayloadUtils)
+import ClipsSpeakerVolume from "ClipsSpeakerVolume" /* 6547 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -160,7 +160,7 @@ function getClipSpeakingEvents(editMetadata) {
   }
   return items;
 }
-const ClipsConstants = fn(6545);
+const ClipsConstants = fn(6546);
 ({ CLIPS_MAX_PARTICIPANTS: closure_4, CLIPS_MAX_TIMELINE_EVENTS: hasOwnProperty, ClipSignalTypes: closure_6, GameEventType: metroImportDefault, CLIP_RUNTIME: closure_8 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const SpeakingFlags = fn(5430).SpeakingFlags;

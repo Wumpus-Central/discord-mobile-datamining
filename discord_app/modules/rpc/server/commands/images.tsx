@@ -1,10 +1,10 @@
-// === Module 16175: images ===
+// === Module 16176: images ===
 
-// Module 16175 (images)
+// Module 16176 (images)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageUtils from "ImageUtils" /* 1496 */;
-import RPCErrorDefault from "RPCError" /* 7759 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14136 */;
+import RPCErrorDefault from "RPCError" /* 7761 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14137 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

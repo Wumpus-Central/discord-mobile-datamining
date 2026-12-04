@@ -1,6 +1,6 @@
-// === Module 14467: DeleteEventAlert ===
+// === Module 14469: DeleteEventAlert ===
 
-// Module 14467 (DeleteEventAlert)
+// Module 14469 (DeleteEventAlert)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
@@ -44,7 +44,7 @@ export default function DeleteEventAlert(eventException) {
             return obj4;
           } else {
             closure_0 = tmp4;
-            const obj8 = v1(9108);
+            const obj8 = v1(9109);
             if (GuildScheduledEventStore) {
               v1 = 2;
               dependencyMap = 1;

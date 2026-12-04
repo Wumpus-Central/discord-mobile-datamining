@@ -1,6 +1,6 @@
-// === Module 19828: ChannelSettingsChangeCategory ===
+// === Module 19829: ChannelSettingsChangeCategory ===
 
-// Module 19828 (ChannelSettingsChangeCategory)
+// Module 19829 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,15 +8,15 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import Form from "Form" /* 8212 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import Form from "Form" /* 8213 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7582 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -286,7 +286,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const obj = channelId(504);
   const navigation = channelId(1505).useNavigation();
   const obj2 = channelId(1505);
-  const appChannelBotUserId = channelId(11991).useAppChannelBotUserId(channel);
+  const appChannelBotUserId = channelId(11992).useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });
 };

@@ -1,6 +1,6 @@
-// === Module 20304: setAudioInputEnabled ===
+// === Module 20311: setAudioInputEnabled ===
 
-// Module 20304 (setAudioInputEnabled)
+// Module 20311 (setAudioInputEnabled)
 import NativeMediaEngineModuleDefault from "NativeMediaEngineModule" /* 2141 */;
 import size from "module_2" /* 2 */;
 

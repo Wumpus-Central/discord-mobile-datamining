@@ -1,22 +1,22 @@
-// === Module 20568: GuildSettingsModalModeration ===
+// === Module 20575: GuildSettingsModalModeration ===
 
-// Module 20568 (GuildSettingsModalModeration)
+// Module 20575 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import TableRadioRow from "TableRadioRow" /* 6916 */;
-import NavScrim from "NavScrim" /* 7377 */;
-import TableSwitchRow from "TableSwitchRow" /* 7678 */;
-import HeaderActionButton from "HeaderActionButton" /* 7884 */;
-import Form from "Form" /* 8212 */;
-import useUserIsTeen from "useUserIsTeen" /* 8302 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import TableRadioRow from "TableRadioRow" /* 6918 */;
+import NavScrim from "NavScrim" /* 7379 */;
+import TableSwitchRow from "TableSwitchRow" /* 7680 */;
+import HeaderActionButton from "HeaderActionButton" /* 7885 */;
+import Form from "Form" /* 8213 */;
+import useUserIsTeen from "useUserIsTeen" /* 8303 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9202 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
 
 require = fn;
 function GuildSettingsOwnerConfiguredContentLevel(guild) {
@@ -115,7 +115,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     return self.handleVerificationLevelChange(verificationLevel);
   };
   const features = guild.features;
-  const verificationLevelOptions = self(16639).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
+  const verificationLevelOptions = self(16641).generateVerificationLevelOptions(features.has(constants.COMMUNITY));
   obj.children = verificationLevelOptions.map((item) => {
     ({ name, color, value } = item);
     ({ desc, disabled } = item);
@@ -138,7 +138,7 @@ prototype["renderVerificationLevelSection"] = function renderVerificationLevelSe
     obj.disabled = tmp5;
     return refs(TableRadioRow.TableRadioRow, obj, "level-" + value);
   });
-  return closure_10(self(6913).TableRadioGroup, obj, "level-section");
+  return closure_10(self(6915).TableRadioGroup, obj, "level-section");
 };
 prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter() {
   const self = this;
@@ -154,7 +154,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     return self.handleExplicitContentFilterChange(explicitContentFilter);
   };
   const features = guild.features;
-  const contentFilterOptions = self(16639).generateContentFilterOptions(features.has(constants.COMMUNITY));
+  const contentFilterOptions = self(16641).generateContentFilterOptions(features.has(constants.COMMUNITY));
   obj.children = contentFilterOptions.map((value) => {
     value = value.value;
     ({ name, desc, disabled } = value);
@@ -167,7 +167,7 @@ prototype["renderExplicitContentFilter"] = function renderExplicitContentFilter(
     obj.disabled = tmp2;
     return refs(TableRadioRow.TableRadioRow, obj, "filter-" + value);
   });
-  return closure_10(self(6913).TableRadioGroup, obj, "filter-section");
+  return closure_10(self(6915).TableRadioGroup, obj, "filter-section");
 };
 prototype["render"] = function render() {
   const props = this.props;

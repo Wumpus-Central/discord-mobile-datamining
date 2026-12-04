@@ -1,15 +1,15 @@
-// === Module 20204: VoicePanelConnectButton ===
+// === Module 20205: VoicePanelConnectButton ===
 
-// Module 20204 (VoicePanelConnectButton)
+// Module 20205 (VoicePanelConnectButton)
 import nativeDefault from "native" /* 575 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7968 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14917 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20205 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20208 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20209 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7969 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14919 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20206 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20209 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20210 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 

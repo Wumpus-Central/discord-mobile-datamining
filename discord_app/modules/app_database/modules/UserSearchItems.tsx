@@ -1,12 +1,12 @@
-// === Module 9772: UserSearchItems ===
+// === Module 9773: UserSearchItems ===
 
-// Module 9772 (UserSearchItems)
+// Module 9773 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
-import UserSearchUtils from "UserSearchUtils" /* 9774 */;
+import UserSearchUtils from "UserSearchUtils" /* 9775 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9773 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9774 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
 

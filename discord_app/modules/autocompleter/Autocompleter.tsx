@@ -1,6 +1,6 @@
-// === Module 8982: Autocompleter ===
+// === Module 8983: Autocompleter ===
 
-// Module 8982 (Autocompleter)
+// Module 8983 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import _modDef2073 from "module_2073" /* 2073 */;
@@ -8,11 +8,11 @@ import StringUtils from "StringUtils" /* 2157 */;
 import findCodedLinks from "findCodedLinks" /* 5833 */;
 import CodedLink from "CodedLink" /* 5837 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6076 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6603 */;
-import GuildUtilsDefault from "GuildUtils" /* 6604 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8984 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7744 */;
-import LinkRecord from "LinkRecord" /* 8983 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6604 */;
+import GuildUtilsDefault from "GuildUtils" /* 6605 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8985 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7746 */;
+import LinkRecord from "LinkRecord" /* 8984 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -28,7 +28,7 @@ function getAutocompleterBoosterMap(USER, options) {
   return boosterMap;
 }
 const GUILD_VOCAL_CHANNELS_KEY = fn(5148).GUILD_VOCAL_CHANNELS_KEY;
-fn(6600).AutocompleterResultTypes;
+fn(6601).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");

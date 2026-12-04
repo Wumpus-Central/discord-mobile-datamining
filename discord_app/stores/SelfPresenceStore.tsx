@@ -1,23 +1,23 @@
-// === Module 7770: SelfPresenceStore ===
+// === Module 7772: SelfPresenceStore ===
 
-// Module 7770 (SelfPresenceStore)
+// Module 7772 (SelfPresenceStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8358 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10484 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14983 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8359 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10485 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14984 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import SpotifyStore from "SpotifyStore" /* 7746 */;
+import SpotifyStore from "SpotifyStore" /* 7748 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import DetectableGameStore from "DetectableGameStore" /* 2163 */;
 import IdleStore from "IdleStore" /* 6045 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2167 */;
-import LocalActivityStore from "LocalActivityStore" /* 7771 */;
+import LocalActivityStore from "LocalActivityStore" /* 7773 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
 import SessionsStore from "SessionsStore" /* 5423 */;
 

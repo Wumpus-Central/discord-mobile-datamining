@@ -1,13 +1,13 @@
-// === Module 16461: UserProfilePremiumTryItOutSection ===
+// === Module 16462: UserProfilePremiumTryItOutSection ===
 
-// Module 16461 (UserProfilePremiumTryItOutSection)
+// Module 16462 (UserProfilePremiumTryItOutSection)
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16372 */;
-import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16396 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16397 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10065 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10096 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16373 */;
+import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16397 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16398 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default function UserProfilePremiumTryItOutSection(arg0) {
   const obj4 = { style: tmp.lockCircle, children: null };
   const obj3 = { style: tmp.dividerLine };
   const tmp4 = UserProfileUpsellCardV2Default;
-  obj4.children = closure_5(analyticsLocations(6787).LockIcon, { size: "xs", color: nativeDefault.colors.ICON_MUTED, style: tmp.lockIcon });
+  obj4.children = closure_5(analyticsLocations(6789).LockIcon, { size: "xs", color: nativeDefault.colors.ICON_MUTED, style: tmp.lockIcon });
   items1[1] = closure_5(View, obj4);
   obj2.children = items1;
   const items2 = [closure_6(View, obj2), closure_5(UserProfileTryItOutFieldsDefault, { currentUser, mode: "entrypoint" })];

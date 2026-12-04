@@ -1,8 +1,8 @@
-// === Module 19326: ConjureAttachmentPills ===
+// === Module 19328: ConjureAttachmentPills ===
 
-// Module 19326 (ConjureAttachmentPills)
+// Module 19328 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19152 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19154 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -43,7 +43,7 @@ export default function ConjureAttachmentPills(projectId) {
       obj.accessibilityLabel = intl.formatToPlainString(closure_1(4370).GtNukg, obj2);
       const obj3 = { variant: "body-xs/medium", color: "text-default", children: id.name };
       obj.children = jsx(projectId(5736).Text, { variant: "body-xs/medium", color: "text-default", children: id.name });
-      let tmp12 = jsx(projectId(6826).Card, {
+      let tmp12 = jsx(projectId(6828).Card, {
         style: closure_1.attachmentPill,
         onPress() {
             return closure_2(id.id);

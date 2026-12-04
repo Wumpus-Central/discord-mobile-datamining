@@ -1,9 +1,9 @@
-// === Module 14201: MusicSlashIcon ===
+// === Module 14202: MusicSlashIcon ===
 
-// Module 14201 (MusicSlashIcon)
+// Module 14202 (MusicSlashIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod14202 from "module_14202" /* 14202 */;
+import _mod14203 from "module_14203" /* 14203 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MusicSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14202, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14203, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

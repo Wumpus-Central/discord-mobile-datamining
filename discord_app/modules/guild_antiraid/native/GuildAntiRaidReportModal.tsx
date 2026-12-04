@@ -1,13 +1,13 @@
-// === Module 15219: GuildAntiRaidReportModal ===
+// === Module 15220: GuildAntiRaidReportModal ===
 
-// Module 15219 (GuildAntiRaidReportModal)
+// Module 15220 (GuildAntiRaidReportModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -75,7 +75,7 @@ function ReportModal(onSubmit) {
   return closure_11(View, obj);
 }
 const View = fn(17).View;
-const GuildReportRaidModalConstants = fn(15220);
+const GuildReportRaidModalConstants = fn(15221);
 ({ getReportRaidHelpArticleURL: metroImportDefault, getReportRaidTypeLabel: closure_8, REPORT_RAID_OPTIONS: closure_9 } = GuildReportRaidModalConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -125,9 +125,9 @@ export default function GuildAntiRaidReportModal(onCloseModal) {
             dependencyMap = 3;
           } else {
             tmp21.current = true;
-            const result = tmp2(12298).trackReportRaidViewed(guildId, first);
-            const obj2 = tmp2(12298);
-            tmp2(12298).handleReportRaid(guildId);
+            const result = tmp2(12299).trackReportRaidViewed(guildId, first);
+            const obj2 = tmp2(12299);
+            tmp2(12299).handleReportRaid(guildId);
             const intl = tmp2(1113).intl;
             c1 = 1;
             dependencyMap = 1;

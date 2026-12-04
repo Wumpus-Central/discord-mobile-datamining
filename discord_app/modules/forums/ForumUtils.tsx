@@ -1,6 +1,6 @@
-// === Module 8252: ForumUtils ===
+// === Module 8253: ForumUtils ===
 
-// Module 8252 (ForumUtils)
+// Module 8253 (ForumUtils)
 import util from "util" /* 1113 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5076 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -14,7 +14,7 @@ function getCreationDefaultFormatter() {
   time.month = intl.string(util.t["nBNJ/L"]);
   return time;
 }
-const ForumTimestampFormats = fn(8253).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8254).ForumTimestampFormats;
 const ChannelFlags = fn(5074).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/ForumUtils.tsx");

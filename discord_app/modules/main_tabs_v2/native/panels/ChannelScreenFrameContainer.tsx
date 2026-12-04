@@ -1,10 +1,10 @@
-// === Module 19018: ChannelScreenFrameContainer ===
+// === Module 19021: ChannelScreenFrameContainer ===
 
-// Module 19018 (ChannelScreenFrameContainer)
+// Module 19021 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useToken from "useToken" /* 5727 */;
-import useAppFrameDefault from "useAppFrame" /* 11790 */;
+import useAppFrameDefault from "useAppFrame" /* 11791 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

@@ -1,12 +1,12 @@
-// === Module 20522: SubscriptionManager ===
+// === Module 20529: SubscriptionManager ===
 
-// Module 20522 (SubscriptionManager)
+// Module 20529 (SubscriptionManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import BillingInfoStore from "BillingInfoStore" /* 2179 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
-import EntitlementStore from "EntitlementStore" /* 8357 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import EntitlementStore from "EntitlementStore" /* 8358 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 let require = fn;
 const PremiumConstants = fn(1391);
@@ -94,7 +94,7 @@ const prototype = function SubscriptionManager() {
         if (!hasItem) {
           c2 = 2;
           currentUser = 1;
-          const obj8 = { value: tmp2(8360).fetchUserEntitlementsForApplication(closure_1_7), done: false };
+          const obj8 = { value: tmp2(8361).fetchUserEntitlementsForApplication(closure_1_7), done: false };
           return obj8;
         }
       } catch (tmp22) {

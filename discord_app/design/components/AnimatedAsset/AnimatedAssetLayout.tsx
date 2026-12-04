@@ -1,6 +1,6 @@
-// === Module 17774: AnimatedAssetLayout ===
+// === Module 17776: AnimatedAssetLayout ===
 
-// Module 17774 (AnimatedAssetLayout)
+// Module 17776 (AnimatedAssetLayout)
 import size from "module_2" /* 2 */;
 
 function getAnimatedAssetBox(padColor) {

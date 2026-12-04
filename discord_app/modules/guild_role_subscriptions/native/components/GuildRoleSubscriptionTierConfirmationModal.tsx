@@ -1,19 +1,19 @@
-// === Module 20941: GuildRoleSubscriptionTierConfirmationModal ===
+// === Module 20948: GuildRoleSubscriptionTierConfirmationModal ===
 
-// Module 20941 (GuildRoleSubscriptionTierConfirmationModal)
+// Module 20948 (GuildRoleSubscriptionTierConfirmationModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import FormStylesDefault from "FormStyles" /* 20910 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20912 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20920 */;
-import GuildRoleSubscriptionListingPreview from "GuildRoleSubscriptionListingPreview" /* 20942 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import FormStylesDefault from "FormStyles" /* 20917 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20919 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20927 */;
+import GuildRoleSubscriptionListingPreview from "GuildRoleSubscriptionListingPreview" /* 20949 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20909 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20916 */;
 
 require = fn;
 const View = fn(17).View;

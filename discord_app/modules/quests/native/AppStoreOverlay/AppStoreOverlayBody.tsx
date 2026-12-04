@@ -1,19 +1,19 @@
-// === Module 9837: AppStoreOverlayBody ===
+// === Module 9838: AppStoreOverlayBody ===
 
-// Module 9837 (AppStoreOverlayBody)
+// Module 9838 (AppStoreOverlayBody)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9838 */;
-import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9845 */;
-import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9850 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9839 */;
+import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9846 */;
+import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9851 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const VerticalGradient = fn(1071).VerticalGradient;
-let closure_6 = fn(7621).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_6 = fn(7623).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5218);

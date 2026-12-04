@@ -1,8 +1,8 @@
-// === Module 17406: SystemNotificationsSetting ===
+// === Module 17408: SystemNotificationsSetting ===
 
-// Module 17406 (SystemNotificationsSetting)
+// Module 17408 (SystemNotificationsSetting)
 import util from "util" /* 1113 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6566 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6567 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -79,16 +79,16 @@ let closure_8 = async function _handleEnableSystemNotification() {
   }
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_5 = fn(6552).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13205);
+let closure_5 = fn(6553).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13206);
 ({ EventActionType: closure_6, EventActionLocation: metroImportDefault } = NotificationPermissionConstants);
-const SettingBuilders = fn(11686);
+const SettingBuilders = fn(11687);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.nl2Dqx);
   },
-  parent: fn(8444).MobileUserSettings.NOTIFICATIONS,
+  parent: fn(8445).MobileUserSettings.NOTIFICATIONS,
   onPress: function handleEnableSystemNotification() {
     const self = this;
     const apply = closure_8.apply;

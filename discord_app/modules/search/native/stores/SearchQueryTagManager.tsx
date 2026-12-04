@@ -1,8 +1,8 @@
-// === Module 13125: SearchQueryTagManager ===
+// === Module 13126: SearchQueryTagManager ===
 
-// Module 13125 (SearchQueryTagManager)
-import TrackingConstants from "TrackingConstants" /* 9060 */;
-import SearchConstants from "SearchConstants" /* 9061 */;
+// Module 13126 (SearchQueryTagManager)
+import TrackingConstants from "TrackingConstants" /* 9061 */;
+import SearchConstants from "SearchConstants" /* 9062 */;
 import size from "module_2" /* 2 */;
 
 function isComplete(type) {

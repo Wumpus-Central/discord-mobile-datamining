@@ -1,6 +1,6 @@
-// === Module 15404: VoiceChannelAnimationStateStore ===
+// === Module 15405: VoiceChannelAnimationStateStore ===
 
-// Module 15404 (VoiceChannelAnimationStateStore)
+// Module 15405 (VoiceChannelAnimationStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;

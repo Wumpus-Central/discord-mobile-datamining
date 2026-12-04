@@ -1,6 +1,6 @@
-// === Module 14461: StartEventUtils ===
+// === Module 14463: StartEventUtils ===
 
-// Module 14461 (StartEventUtils)
+// Module 14463 (StartEventUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;

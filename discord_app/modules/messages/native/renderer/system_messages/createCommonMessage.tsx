@@ -1,14 +1,14 @@
-// === Module 8434: createCommonMessage ===
+// === Module 8435: createCommonMessage ===
 
-// Module 8434 (createCommonMessage)
+// Module 8435 (createCommonMessage)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5040 */;
 import ColorUtils from "ColorUtils" /* 5215 */;
 import shared from "shared" /* 5225 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
-import _modDef8435 from "module_8435" /* 8435 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8407 */;
 import _modDef8436 from "module_8436" /* 8436 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8437 */;
+import _modDef8437 from "module_8437" /* 8437 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8438 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
@@ -36,8 +36,8 @@ export default function createCommonMessage(reactions) {
   obj.dark = shared.isThemeDark(theme);
   obj.highlightColor = tmp.highlightColor;
   obj.reactions = reactions.reactions;
-  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8435);
-  obj.swipeToEditIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8436);
+  obj.swipeToReplyIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8436);
+  obj.swipeToEditIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8437);
   obj.accessibilityActions = MessageAccessibilityActions.createMessageAccessibilityActions(message, channel);
   return obj;
 };

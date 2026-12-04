@@ -1,20 +1,20 @@
-// === Module 13558: LeafIllocon ===
+// === Module 13559: LeafIllocon ===
 
-// Module 13558 (LeafIllocon)
+// Module 13559 (LeafIllocon)
 import FastImageDefault from "FastImage" /* 5930 */;
-import assetHelpers from "assetHelpers" /* 6924 */;
-import _modDef13559 from "module_13559" /* 13559 */;
+import assetHelpers from "assetHelpers" /* 6926 */;
 import _modDef13560 from "module_13560" /* 13560 */;
 import _modDef13561 from "module_13561" /* 13561 */;
+import _modDef13562 from "module_13562" /* 13562 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13559 }, 3: null };
-const obj2 = { uri: _modDef13559 };
-obj[2] = { uri: _modDef13560 };
-const obj3 = { uri: _modDef13560 };
-obj[3] = { uri: _modDef13561 };
+let obj = { 1: null, 2: { uri: _modDef13560 }, 3: null };
+const obj2 = { uri: _modDef13560 };
+obj[2] = { uri: _modDef13561 };
+const obj3 = { uri: _modDef13561 };
+obj[3] = { uri: _modDef13562 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LeafIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function LeafIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6924).getAssetSource(obj);
+  obj.source = num(6926).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

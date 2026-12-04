@@ -1,10 +1,10 @@
-// === Module 10677: publishConjureCopy ===
+// === Module 10678: publishConjureCopy ===
 
-// Module 10677 (publishConjureCopy)
+// Module 10678 (publishConjureCopy)
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
-import transitionToGuild from "transitionToGuild" /* 8962 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10678 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
+import transitionToGuild from "transitionToGuild" /* 8963 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10679 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 

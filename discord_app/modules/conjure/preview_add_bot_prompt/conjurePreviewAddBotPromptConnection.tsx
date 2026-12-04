@@ -1,10 +1,10 @@
-// === Module 14965: conjurePreviewAddBotPromptConnection ===
+// === Module 14967: conjurePreviewAddBotPromptConnection ===
 
-// Module 14965 (conjurePreviewAddBotPromptConnection)
+// Module 14967 (conjurePreviewAddBotPromptConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7789 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7826 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
@@ -21,7 +21,7 @@ function conjurePreviewBotAdded(arg0) {
     let obj = require;
     let result = dependencyMap;
     if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-      obj = obj(7826);
+      obj = obj(7828);
       result = obj.conjurePendingBotPermissions(integrationStatus);
       let tmp5 = null == result;
     } else {
@@ -156,7 +156,7 @@ export const previewAddBotPromptFrameHandlers = {
         let obj = require;
         let result1 = dependencyMap;
         if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-          obj = obj(7826);
+          obj = obj(7828);
           result1 = obj.conjurePendingBotPermissions(integrationStatus);
           let tmp9 = null == result1;
         } else {

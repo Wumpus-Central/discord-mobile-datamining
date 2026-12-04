@@ -1,6 +1,6 @@
-// === Module 7736: guildHasOnboardingHome ===
+// === Module 7738: guildHasOnboardingHome ===
 
-// Module 7736 (guildHasOnboardingHome)
+// Module 7738 (guildHasOnboardingHome)
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

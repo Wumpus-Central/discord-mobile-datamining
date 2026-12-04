@@ -1,6 +1,6 @@
-// === Module 14463: StartStageChannelModal ===
+// === Module 14465: StartStageChannelModal ===
 
-// Module 14463 (StartStageChannelModal)
+// Module 14465 (StartStageChannelModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -9,12 +9,12 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import Pressables from "Pressables" /* 6833 */;
-import _modDef7426 from "module_7426" /* 7426 */;
-import HotspotStore2 from "HotspotStore" /* 7690 */;
-import Form from "Form" /* 8212 */;
-import StageSparkleDefault from "StageSparkle" /* 9246 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import Pressables from "Pressables" /* 6835 */;
+import _modDef7428 from "module_7428" /* 7428 */;
+import HotspotStore2 from "HotspotStore" /* 7692 */;
+import Form from "Form" /* 8213 */;
+import StageSparkleDefault from "StageSparkle" /* 9247 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -38,7 +38,7 @@ function NavigationBar(guild) {
     const intl = util.intl;
     obj2.accessibilityLabel = intl.string(util.t.cpT0Cq);
     obj2.onPress = closeModal;
-    const obj3 = { source: _modDef7426 };
+    const obj3 = { source: _modDef7428 };
     obj2.children = gesture(native.Icon, obj3);
     obj.children = gesture(Pressables.PressableOpacity, obj2);
     tmp2 = gesture(metroImportDefault, obj);
@@ -179,10 +179,10 @@ export default function StartStageChannelModal(arg0) {
                 if (null != memo) {
                   c4 = 3;
                   c5 = 1;
-                  const obj8 = { value: tmp66(7974).editStage(channel, first1, first2), done: false };
+                  const obj8 = { value: tmp66(7975).editStage(channel, first1, first2), done: false };
                   return obj8;
                 } else {
-                  obj5 = tmp66(7974);
+                  obj5 = tmp66(7975);
                   c4 = 2;
                   c5 = 1;
                   const obj9 = { value: obj5.startStage(channel, first1, first2, first3), done: false };
@@ -211,8 +211,8 @@ export default function StartStageChannelModal(arg0) {
                   tmp8 = closure_129_13;
                 }
                 if (tmp8) {
-                  tmp66(7693).hideHotspot(closure_0(7690).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
-                  const obj2 = tmp66(7693);
+                  tmp66(7695).hideHotspot(closure_0(7692).HotspotLocations.LIVE_STAGE_NOTIFICATION_BADGE);
+                  const obj2 = tmp66(7695);
                 }
               }
             } else if (arg0 === 1) {
@@ -260,7 +260,7 @@ export default function StartStageChannelModal(arg0) {
       const tmp = c16();
       const intl = require("util").intl;
       obj.accessibilityLabel = intl.string(require("util").t.cpT0Cq);
-      obj.source = require("module_7426");
+      obj.source = require("module_7428");
       obj.onPress = onPress;
       return obj5(require("TouchableHitBox"), obj);
     }

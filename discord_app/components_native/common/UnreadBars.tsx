@@ -1,13 +1,13 @@
-// === Module 18773: UnreadBars ===
+// === Module 18775: UnreadBars ===
 
-// Module 18773 (UnreadBars)
+// Module 18775 (UnreadBars)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
-import TransitionGroup from "TransitionGroup" /* 13218 */;
+import TransitionGroup from "TransitionGroup" /* 13219 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import TextStyles from "TextStyles" /* 5820 */;

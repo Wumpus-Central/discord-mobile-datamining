@@ -1,15 +1,15 @@
-// === Module 16808: OrbChallengeListItem ===
+// === Module 16810: OrbChallengeListItem ===
 
-// Module 16808 (OrbChallengeListItem)
+// Module 16810 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2444 from "module_2444" /* 2444 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7686 */;
-import OrbsIcon from "OrbsIcon" /* 8719 */;
-import _modDef9815 from "module_9815" /* 9815 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14383 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 15471 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7688 */;
+import OrbsIcon from "OrbsIcon" /* 8720 */;
+import _modDef9816 from "module_9816" /* 9816 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14384 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 15472 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ function OrbChallengeAsset(achievementStatus) {
   const tmp = closure_12();
   if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.COMPLETED) {
     if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.CLAIMED) {
-      const size = { assetUrl: _modDef9815, isAnimatedAsset, height: 40, width: 40 };
+      const size = { assetUrl: _modDef9816, isAnimatedAsset, height: 40, width: 40 };
       let tmp8 = React5(QuestDockRewardTileDefault, size);
     }
     return tmp8;
@@ -28,7 +28,7 @@ function OrbChallengeAsset(achievementStatus) {
   const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: null, children: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(_modDef2444.k6h2J3);
-  const size1 = { assetUrl: _modDef9815, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
+  const size1 = { assetUrl: _modDef9816, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   obj.children = React5(QuestDockRewardTileDefault, size1);
   tmp8 = React5(metroImportDefault, obj);
 }

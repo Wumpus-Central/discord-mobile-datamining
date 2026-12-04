@@ -1,19 +1,19 @@
-// === Module 20372: FrecencyUserSettingsManager ===
+// === Module 20379: FrecencyUserSettingsManager ===
 
-// Module 20372 (FrecencyUserSettingsManager)
+// Module 20379 (FrecencyUserSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9925 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9924 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9926 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9925 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import SoundboardStore from "SoundboardStore" /* 5427 */;
 import StickersPersistedStore from "StickersPersistedStore" /* 6130 */;
 import FrecencyStore from "FrecencyStore" /* 6139 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 function handleConnectionOpen() {

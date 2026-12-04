@@ -1,6 +1,6 @@
-// === Module 7797: conjurePreviewFrameSurfaces ===
+// === Module 7799: conjurePreviewFrameSurfaces ===
 
-// Module 7797 (conjurePreviewFrameSurfaces)
+// Module 7799 (conjurePreviewFrameSurfaces)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
 import size from "module_2" /* 2 */;

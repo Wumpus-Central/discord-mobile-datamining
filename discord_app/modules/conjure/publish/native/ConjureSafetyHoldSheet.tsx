@@ -1,11 +1,11 @@
-// === Module 19094: ConjureSafetyHoldSheet ===
+// === Module 19097: ConjureSafetyHoldSheet ===
 
-// Module 19094 (ConjureSafetyHoldSheet)
+// Module 19097 (ConjureSafetyHoldSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 10682 */;
-import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 19095 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10683 */;
+import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 19098 */;
 import noop from "module_19" /* 19 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -15,14 +15,14 @@ function ConjureSafetyHoldSheet(projectId) {
   projectId = projectId.projectId;
   const tmp4 = useConjureSafetyRecheckDefault(projectId);
   const tmp = closure_8();
-  const conjureSafetyRecheckNotice = projectId(19095).getConjureSafetyRecheckNotice(tmp4);
-  const obj = projectId(19095);
-  const conjureSafetyHoldCopy = projectId(19095).getConjureSafetyHoldCopy(tmp4);
+  const conjureSafetyRecheckNotice = projectId(19098).getConjureSafetyRecheckNotice(tmp4);
+  const obj = projectId(19098);
+  const conjureSafetyHoldCopy = projectId(19098).getConjureSafetyHoldCopy(tmp4);
   let status;
   if (tmp4 != null) {
     status = tmp4.status;
   }
-  const obj3 = { header: closure_4(projectId(7619).BottomSheetTitleHeader, { title: conjureSafetyHoldCopy.title }), children: null };
+  const obj3 = { header: closure_4(projectId(7621).BottomSheetTitleHeader, { title: conjureSafetyHoldCopy.title }), children: null };
   const obj5 = { style: tmp.content, children: null };
   items = [closure_4(projectId(5736).Text, { variant: "body-md/normal", color: "text-muted", children: conjureSafetyHoldCopy.body }), , , ];
   let tmp9Result = null;
@@ -66,7 +66,7 @@ function ConjureSafetyHoldSheet(projectId) {
   items[3] = closure_4(projectId(5750).Button, obj9);
   obj5.children = items;
   obj3.children = closure_5(View, obj5);
-  return closure_4(projectId(7675).ActionSheet, obj3);
+  return closure_4(projectId(7677).ActionSheet, obj3);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

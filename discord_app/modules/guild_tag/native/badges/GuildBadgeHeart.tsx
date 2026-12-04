@@ -1,8 +1,8 @@
-// === Module 15172: GuildBadgeHeart ===
+// === Module 15173: GuildBadgeHeart ===
 
-// Module 15172 (GuildBadgeHeart)
-import inlineStyles from "inlineStyles" /* 8070 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15164 */;
+// Module 15173 (GuildBadgeHeart)
+import inlineStyles from "inlineStyles" /* 8071 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15165 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,19 +1,19 @@
-// === Module 13776: GiftBoxSpotIllustration ===
+// === Module 13777: GiftBoxSpotIllustration ===
 
-// Module 13776 (GiftBoxSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6924 */;
-import _modDef13777 from "module_13777" /* 13777 */;
+// Module 13777 (GiftBoxSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6926 */;
 import _modDef13778 from "module_13778" /* 13778 */;
 import _modDef13779 from "module_13779" /* 13779 */;
+import _modDef13780 from "module_13780" /* 13780 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13777 }, 3: null };
-let obj2 = { uri: _modDef13777 };
-obj[2] = { uri: _modDef13778 };
-const obj3 = { uri: _modDef13778 };
-obj[3] = { uri: _modDef13779 };
+let obj = { 1: null, 2: { uri: _modDef13778 }, 3: null };
+let obj2 = { uri: _modDef13778 };
+obj[2] = { uri: _modDef13779 };
+const obj3 = { uri: _modDef13779 };
+obj[3] = { uri: _modDef13780 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GiftBoxSpotIllustration.native.tsx");
 

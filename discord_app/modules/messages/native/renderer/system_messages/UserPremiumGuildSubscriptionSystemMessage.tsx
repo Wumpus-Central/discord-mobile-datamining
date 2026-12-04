@@ -1,11 +1,11 @@
-// === Module 8470: UserPremiumGuildSubscriptionSystemMessage ===
+// === Module 8471: UserPremiumGuildSubscriptionSystemMessage ===
 
-// Module 8470 (UserPremiumGuildSubscriptionSystemMessage)
+// Module 8471 (UserPremiumGuildSubscriptionSystemMessage)
 import util from "util" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
-import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8471 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
+import getNumSubscriptionsPurchasedFromSystemMessageDefault from "getNumSubscriptionsPurchasedFromSystemMessage" /* 8472 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/UserPremiumGuildSubscriptionSystemMessage.tsx");

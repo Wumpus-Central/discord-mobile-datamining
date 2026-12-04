@@ -1,10 +1,10 @@
-// === Module 20331: DeviceSilentModeManager ===
+// === Module 20338: DeviceSilentModeManager ===
 
-// Module 20331 (DeviceSilentModeManager)
+// Module 20338 (DeviceSilentModeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import NativeDeviceSilentModeModuleDefault from "NativeDeviceSilentModeModule" /* 20332 */;
+import NativeDeviceSilentModeModuleDefault from "NativeDeviceSilentModeModule" /* 20339 */;
 import FramesStore from "FramesStore" /* 5413 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 function handleSilentModeChanged(muted) {
   DispatcherDefault.dispatch({ type: "FRAME_SET_DEVICE_MUTED", muted });

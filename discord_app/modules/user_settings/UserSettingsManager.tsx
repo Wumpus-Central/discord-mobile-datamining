@@ -1,8 +1,8 @@
-// === Module 20531: UserSettingsManager ===
+// === Module 20538: UserSettingsManager ===
 
-// Module 20531 (UserSettingsManager)
+// Module 20538 (UserSettingsManager)
 import UserSettings from "UserSettings" /* 5043 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 let c2 = false;

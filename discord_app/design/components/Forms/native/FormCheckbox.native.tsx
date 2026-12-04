@@ -1,13 +1,13 @@
-// === Module 6843: FormCheckbox ===
+// === Module 6845: FormCheckbox ===
 
-// Module 6843 (FormCheckbox)
+// Module 6845 (FormCheckbox)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5232 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import IconDefault from "Icon" /* 5752 */;
 import springPresets from "springPresets" /* 5753 */;
-import _modDef6844 from "module_6844" /* 6844 */;
+import _modDef6846 from "module_6846" /* 6846 */;
 import noop from "module_19" /* 19 */;
 
 const module_1658 = _mod1658;
@@ -110,9 +110,9 @@ export function FormCheckbox(checked) {
   const obj2 = { style: null, children: null };
   const items4 = [tmp.checkbox, animatedStyle];
   obj2.style = items4;
-  const obj3 = { source: _modDef6844, size: IconDefault.Sizes.SMALL_20, style: null };
+  const obj3 = { source: _modDef6846, size: IconDefault.Sizes.SMALL_20, style: null };
   const items5 = [tmp.checkmark, animatedStyle1];
   obj3.style = items5;
-  obj2.children = <Icon source={_modDef6844} size={IconDefault.Sizes.SMALL_20} style={null} />;
+  obj2.children = <Icon source={_modDef6846} size={IconDefault.Sizes.SMALL_20} style={null} />;
   return jsx(module_1658.View, { style: null, children: null });
 }

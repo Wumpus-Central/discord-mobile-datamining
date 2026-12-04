@@ -1,12 +1,12 @@
-// === Module 17866: ManageSponsoredContentScreen ===
+// === Module 17868: ManageSponsoredContentScreen ===
 
-// Module 17866 (ManageSponsoredContentScreen)
+// Module 17868 (ManageSponsoredContentScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import _modDef2315 from "module_2315" /* 2315 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ function AdTopicRow(adTopic) {
     items = [...set];
     AdTopicOptOuts2.updateSetting(items);
   };
-  return closure_5(adTopic(7678).TableSwitchRow, obj);
+  return closure_5(adTopic(7680).TableSwitchRow, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;

@@ -1,8 +1,8 @@
-// === Module 17678: ScrollBenchmark ===
+// === Module 17680: ScrollBenchmark ===
 
-// Module 17678 (ScrollBenchmark)
-import TableRow from "TableRow" /* 6824 */;
-import useFrameMonitorDefault from "useFrameMonitor" /* 17675 */;
+// Module 17680 (ScrollBenchmark)
+import TableRow from "TableRow" /* 6826 */;
+import useFrameMonitorDefault from "useFrameMonitor" /* 17677 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

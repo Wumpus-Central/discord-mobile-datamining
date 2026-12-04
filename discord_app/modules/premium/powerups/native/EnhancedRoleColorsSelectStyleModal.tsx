@@ -1,6 +1,6 @@
-// === Module 20758: EnhancedRoleColorsSelectStyleModal ===
+// === Module 20765: EnhancedRoleColorsSelectStyleModal ===
 
-// Module 20758 (EnhancedRoleColorsSelectStyleModal)
+// Module 20765 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1113 */;
@@ -9,16 +9,16 @@ import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5127 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6701 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import RowGeneratorDefault from "RowGenerator" /* 8373 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8431 */;
-import _modDef11454 from "module_11454" /* 11454 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20737 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20738 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20740 */;
-import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20759 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6703 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import RowGeneratorDefault from "RowGenerator" /* 8374 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8432 */;
+import _modDef11455 from "module_11455" /* 11455 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20744 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20745 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20747 */;
+import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20766 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
@@ -117,7 +117,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
               const result = EnhancedRoleColorUtils.extractColorStringsFromServerColors(id.colors);
               message.message.roleColors = enhanced_role_colors_EnhancedRoleColorUtils.processColorStrings(result);
               message.message.shouldShowRoleOnName = true;
-              message.message.avatarURL = _modDef11454;
+              message.message.avatarURL = _modDef11455;
             }
           }),
 

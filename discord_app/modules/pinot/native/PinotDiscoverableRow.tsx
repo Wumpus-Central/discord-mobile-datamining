@@ -1,17 +1,17 @@
-// === Module 9174: PinotDiscoverableRow ===
+// === Module 9175: PinotDiscoverableRow ===
 
-// Module 9174 (PinotDiscoverableRow)
+// Module 9175 (PinotDiscoverableRow)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import _modDef3658 from "module_3658" /* 3658 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import PinotDiscoverable from "PinotDiscoverable" /* 9159 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9175 */;
-import PinotEligibility from "PinotEligibility" /* 9179 */;
-import useIsPinotNewChannelPrivate from "useIsPinotNewChannelPrivate" /* 9182 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import PinotDiscoverable from "PinotDiscoverable" /* 9160 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9176 */;
+import PinotEligibility from "PinotEligibility" /* 9180 */;
+import useIsPinotNewChannelPrivate from "useIsPinotNewChannelPrivate" /* 9183 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,23 +44,23 @@ function PinotDiscoverableSelectRow(value) {
   obj.arrow = !readOnly;
   obj.disabled = readOnly;
   obj.onPress = function handlePress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9177, dependencyMap.paths), "PinotDiscoverableSheet", { options, value, onChange });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9178, dependencyMap.paths), "PinotDiscoverableSheet", { options, value, onChange });
   };
   return <PinotDiscoverableTableRow value={value} description={null} arrow={null} disabled={null} onPress={null} />;
 }
 function PinotDiscoverableRow(onChange) {
   onChange = onChange.onChange;
   ({ guildId, isPrivate, flags } = onChange);
-  const pinotDiscoverableRowState = onChange(9178).usePinotDiscoverableRowState(guildId, flags, isPrivate);
+  const pinotDiscoverableRowState = onChange(9179).usePinotDiscoverableRowState(guildId, flags, isPrivate);
   const kind = pinotDiscoverableRowState.kind;
   if ("hidden" === kind) {
     return null;
   } else if ("private" === kind) {
-    const obj3 = { value: tmp(9159).PinotDiscoverableOption.NONE, description: null, accessible: true, accessibilityState: null };
+    const obj3 = { value: tmp(9160).PinotDiscoverableOption.NONE, description: null, accessible: true, accessibilityState: null };
     const intl = tmp(1113).intl;
     obj3.description = intl.string(pinotDiscoverableRowState(3658)["MrI+fw"]);
     obj3.accessibilityState = { disabled: true };
-    return <PinotDiscoverableTableRow value={tmp(9159).PinotDiscoverableOption.NONE} description={null} accessible accessibilityState={null} />;
+    return <PinotDiscoverableTableRow value={tmp(9160).PinotDiscoverableOption.NONE} description={null} accessible accessibilityState={null} />;
   } else if ("select" === kind) {
     const obj5 = { value: null, options: null, readOnly: null, onChange: null };
     ({ value: obj2.value, options: obj2.options, readOnly: obj2.readOnly } = pinotDiscoverableRowState);
@@ -69,7 +69,7 @@ function PinotDiscoverableRow(onChange) {
     };
     return <PinotDiscoverableSelectRow value={null} options={null} readOnly={null} onChange={null} />;
   }
-  const obj = onChange(9178);
+  const obj = onChange(9179);
 }
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;

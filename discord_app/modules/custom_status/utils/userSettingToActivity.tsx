@@ -1,6 +1,6 @@
-// === Module 8837: userSettingToActivity ===
+// === Module 8838: userSettingToActivity ===
 
-// Module 8837 (userSettingToActivity)
+// Module 8838 (userSettingToActivity)
 import _mod19 from "module_19" /* 19 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;

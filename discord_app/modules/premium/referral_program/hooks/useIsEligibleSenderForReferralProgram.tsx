@@ -1,8 +1,8 @@
-// === Module 8575: useIsEligibleSenderForReferralProgram ===
+// === Module 8576: useIsEligibleSenderForReferralProgram ===
 
-// Module 8575 (useIsEligibleSenderForReferralProgram)
+// Module 8576 (useIsEligibleSenderForReferralProgram)
 import initialize from "initialize" /* 504 */;
-import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8576 */;
+import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8577 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6031 */;
 
 require = fn;

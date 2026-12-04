@@ -1,14 +1,14 @@
-// === Module 19004: NewContentPill ===
+// === Module 19007: NewContentPill ===
 
-// Module 19004 (NewContentPill)
+// Module 19007 (NewContentPill)
 import nativeDefault from "native" /* 575 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import ClipView from "ClipView" /* 8793 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import ClipView from "ClipView" /* 8794 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import ICYMIStore from "ICYMIStore" /* 8937 */;
+import ICYMIStore from "ICYMIStore" /* 8938 */;
 
 const require = globalThis.__r;
 const GuildIconDefault = GuildIcon;
@@ -189,13 +189,13 @@ export default function NewContentPill(onPress) {
     obj5.style = items11;
     obj5.animatedProps = animatedProps;
     const obj6 = { onPress: callback, style: tmp.container, children: null };
-    const items12 = [first2(tmp2(17700).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" }), ];
+    const items12 = [first2(tmp2(17702).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" }), ];
     const obj7 = { style: { marginLeft: 4 }, variant: "heading-sm/semibold", color: "interactive-text-active", children: null };
     const intl = tmp2(1113).intl;
     obj7.children = intl.string(tmp2(1113).t["4Nl0Rl"]);
     items12[1] = first2(tmp2(5736).Text, obj7);
     obj6.children = items12;
-    obj5.children = closure_10(tmp2(6833).PressableOpacity, obj6);
+    obj5.children = closure_10(tmp2(6835).PressableOpacity, obj6);
     let tmp36Result2 = first2(tmp9(1658).View, obj5);
   } else {
     const obj8 = { style: null, animatedProps: null, children: null };
@@ -213,7 +213,7 @@ export default function NewContentPill(onPress) {
       tmp36(tmp27, unsafe_rawColors);
       const tmp29 = tmp2(5225).isThemeDark(tmp10) ? unsafe_rawColors.WHITE : unsafe_rawColors.PRIMARY_500;
     } else {
-      const items14 = [tmp36(tmp2(17700).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" }), , ];
+      const items14 = [tmp36(tmp2(17702).ArrowSmallUpIcon, { size: "md", color: "interactive-text-active" }), , ];
       const substr = stateFromStoresArray1.slice(0, stateFromStoresArray1.length - 1);
       items14[1] = substr.map((guild, index) => {
         let num = 4;
@@ -230,13 +230,13 @@ export default function NewContentPill(onPress) {
       const obj10 = { style: null, children: null };
       const obj11 = { marginLeft: num2 };
       obj10.style = obj11;
-      const obj12 = { guild: stateFromStoresArray1[stateFromStoresArray1.length - 1], size: tmp2(6675).GuildIconSizes.XSMALL, style: tmp.guildIconBG };
-      obj10.children = tmp36(tmp9(6675), obj12);
+      const obj12 = { guild: stateFromStoresArray1[stateFromStoresArray1.length - 1], size: tmp2(6677).GuildIconSizes.XSMALL, style: tmp.guildIconBG };
+      obj10.children = tmp36(tmp9(6677), obj12);
       items14[2] = tmp36(closure_6, obj10);
       obj9.children = items14;
       obj8.children = tmp37(tmp38, obj9);
       tmp36Result2 = tmp36(tmp9(1658).View, obj8);
-      const tmp9Result = tmp9(6675);
+      const tmp9Result = tmp9(6677);
     }
     tmp37 = closure_10;
   }

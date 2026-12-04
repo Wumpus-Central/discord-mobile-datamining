@@ -1,6 +1,6 @@
-// === Module 20376: NewMemberActionsCompletedModal ===
+// === Module 20383: NewMemberActionsCompletedModal ===
 
-// Module 20376 (NewMemberActionsCompletedModal)
+// Module 20383 (NewMemberActionsCompletedModal)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import noop from "module_19" /* 19 */;
@@ -49,7 +49,7 @@ export default function NewMemberActionsCompleted(arg0) {
   NewMemberActionsCompletedModalTsx1.__initData = tmp6;
   const animatedStyle = require("module_1658").useAnimatedStyle(NewMemberActionsCompletedModalTsx1);
   const effect1 = noop.useEffect(() => {
-    const timerId = setTimeout(() => _undefined2(5783).popWithKey(_undefined(7734).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY), 2500);
+    const timerId = setTimeout(() => _undefined2(5783).popWithKey(_undefined(7736).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY), 2500);
   }, []);
   const obj4 = { style: tmp.screen, children: null };
   const obj5 = { style: tmp.text, variant: "heading-xl/semibold", color: "text-overlay-light", children: null };

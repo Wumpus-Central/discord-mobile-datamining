@@ -1,11 +1,11 @@
-// === Module 13640: CreateGameInvitePostModal ===
+// === Module 13641: CreateGameInvitePostModal ===
 
-// Module 13640 (CreateGameInvitePostModal)
+// Module 13641 (CreateGameInvitePostModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -17,7 +17,7 @@ function CreateGameInvitePostContent(parentChannel) {
   dependencyMap = undefined;
   let noMicTag;
   const tmp = closure_11();
-  const insets = tags(7320)({ includeKeyboardHeight: true }).insets;
+  const insets = tags(7322)({ includeKeyboardHeight: true }).insets;
   let availableTags = parentChannel.availableTags;
   if (availableTags == null) {
     availableTags = [];
@@ -29,7 +29,7 @@ function CreateGameInvitePostContent(parentChannel) {
   items = [tags];
   const memo = noop.useMemo(() => new Set(first.map((id) => id.id)), items);
   const tmp4 = noMicTag(noop.useState(""), 2);
-  const createGameInvitePost = parentChannel(13641).useCreateGameInvitePost({
+  const createGameInvitePost = parentChannel(13642).useCreateGameInvitePost({
     parentChannel,
     description: tmp5,
     appliedTagIds: memo,
@@ -69,7 +69,7 @@ function CreateGameInvitePostContent(parentChannel) {
     const intl = util.intl;
     obj2.title = intl.string(util.t.HPu3kq);
     obj2.tags = tags;
-    obj.openLazy(asyncRequireImpl(11347, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(11348, dependencyMap.paths), "ForumPostTagsActionSheet", obj2);
   }, items2);
   const obj5 = { style: tmp.closeButton, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
   let intl = parentChannel(1113).intl;
@@ -77,8 +77,8 @@ function CreateGameInvitePostContent(parentChannel) {
   obj5.onPress = function onPress() {
     return parentChannel(onSave[11]).closeCreateGameInvitePostModal();
   };
-  obj5.children = closure_8(parentChannel(6908).XSmallIcon, {});
-  const items4 = [closure_8(parentChannel(6833).PressableOpacity, obj5), ];
+  obj5.children = closure_8(parentChannel(6910).XSmallIcon, {});
+  const items4 = [closure_8(parentChannel(6835).PressableOpacity, obj5), ];
   const obj6 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl2 = parentChannel(1113).intl;
   obj6.children = intl2.string(tags(4306).tOsHsu);
@@ -93,8 +93,8 @@ function CreateGameInvitePostContent(parentChannel) {
   obj8.placeholder = intl4.string(tags(4306)["SU/IAE"]);
   obj8.value = tmp5;
   obj8.onChange = tmp6;
-  obj8.maxLength = parentChannel(12278).GAME_INVITE_POST_MESSAGE_MAX_LENGTH;
-  const items6 = [closure_8(parentChannel(7422).TextArea, obj8), , ];
+  obj8.maxLength = parentChannel(12279).GAME_INVITE_POST_MESSAGE_MAX_LENGTH;
+  const items6 = [closure_8(parentChannel(7424).TextArea, obj8), , ];
   let tmp15Result = availableTags.length > 0;
   if (tmp15Result) {
     const obj9 = { label: null, subLabel: null, arrow: true, trailing: null, onPress: null };
@@ -111,7 +111,7 @@ function CreateGameInvitePostContent(parentChannel) {
     obj10.children = closure_8(tmp9(5736).Text, obj11);
     obj9.trailing = closure_8(View, obj10);
     obj9.onPress = callback1;
-    tmp15Result = closure_8(tmp9(6824).TableRow, obj9);
+    tmp15Result = closure_8(tmp9(6826).TableRow, obj9);
   }
   const obj12 = { hasIcons: false, children: null };
   const items7 = [tmp15Result, ];
@@ -123,9 +123,9 @@ function CreateGameInvitePostContent(parentChannel) {
   obj13.value = voiceChatEnabled;
   obj13.onValueChange = callback;
   obj13.disabled = voiceToggleDisabled;
-  items7[1] = closure_8(parentChannel(7678).TableSwitchRow, obj13);
+  items7[1] = closure_8(parentChannel(7680).TableSwitchRow, obj13);
   obj12.children = items7;
-  items6[1] = closure_9(parentChannel(6915).TableRowGroup, obj12);
+  items6[1] = closure_9(parentChannel(6917).TableRowGroup, obj12);
   let tmp15Result3 = null;
   if (hasTagRequiredError) {
     const obj14 = { variant: "body-sm/medium", color: "text-feedback-critical", children: null };
@@ -143,7 +143,7 @@ function CreateGameInvitePostContent(parentChannel) {
   if (isSlowmodeEnabled) {
     const obj16 = { style: tmp.slowmodeRow, children: null };
     const obj17 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
-    obj16.children = closure_8(tmp2(12797), obj17);
+    obj16.children = closure_8(tmp2(12798), obj17);
     tmp15Result4 = closure_8(View, obj16);
   }
   const obj18 = { children: null };
@@ -157,12 +157,12 @@ function CreateGameInvitePostContent(parentChannel) {
   items9[1] = closure_8(parentChannel(5750).Button, obj19);
   obj15.children = items9;
   obj18.children = closure_9(View, obj15);
-  items5[2] = closure_8(parentChannel(7628).LayerScope, obj18);
+  items5[2] = closure_8(parentChannel(7630).LayerScope, obj18);
   obj3.children = items5;
   return closure_9(View, obj3);
 }
 const View = fn(17).View;
-const SlowmodeType = fn(9938).SlowmodeType;
+const SlowmodeType = fn(9939).SlowmodeType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 function NOOP_UPLOAD() {
@@ -193,7 +193,7 @@ export default function CreateGameInvitePostModal(parentChannelId) {
   const stateFromStores = parentChannelId(504).useStateFromStores(items, () => ChannelStore.getChannel(parentChannelId), items1);
   const obj = parentChannelId(504);
   const tmp2 = parentChannelId;
-  parentChannelId(6858).useNavigatorBackPressHandler(() => {
+  parentChannelId(6860).useNavigatorBackPressHandler(() => {
     const result = parentChannelId(dependencyMap[11]).closeCreateGameInvitePostModal();
     return true;
   });
@@ -204,7 +204,7 @@ export default function CreateGameInvitePostModal(parentChannelId) {
       const obj2 = { value: useAnalyticsLocationsDefault(parentChannelId.analyticsLocations).analyticsLocations, children: null };
       const obj4 = { parentChannel: stateFromStores };
       obj2.children = closure_8(CreateGameInvitePostContent, obj4);
-      tmp4 = closure_8(tmp2(7634).AnalyticsLocationProvider, obj2);
+      tmp4 = closure_8(tmp2(7636).AnalyticsLocationProvider, obj2);
     }
   }
   return tmp4;

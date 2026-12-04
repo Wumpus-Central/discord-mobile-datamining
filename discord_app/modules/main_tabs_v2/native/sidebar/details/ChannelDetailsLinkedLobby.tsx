@@ -1,9 +1,9 @@
-// === Module 19696: ChannelDetailsLinkedLobby ===
+// === Module 19697: ChannelDetailsLinkedLobby ===
 
-// Module 19696 (ChannelDetailsLinkedLobby)
+// Module 19697 (ChannelDetailsLinkedLobby)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7640 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7642 */;
 import noop from "module_19" /* 19 */;
 
 const util = BPDKoA(1113);

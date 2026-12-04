@@ -1,17 +1,17 @@
-// === Module 17398: SettingsNotificationScreen ===
+// === Module 17400: SettingsNotificationScreen ===
 
-// Module 17398 (SettingsNotificationScreen)
+// Module 17400 (SettingsNotificationScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Card from "Card" /* 6826 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13206 */;
-import SettingLayoutDefault from "SettingLayout" /* 16484 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17400 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17401 */;
-import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17402 */;
+import Card from "Card" /* 6828 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6943 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13207 */;
+import SettingLayoutDefault from "SettingLayout" /* 16486 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17402 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17403 */;
+import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17404 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,8 +51,8 @@ function SystemNotificationsSubLabel() {
   return React5(React6, { children });
 }
 const View = fn(17).View;
-let closure_5 = fn(17399).initializeAndroidNotificationSettingsStore;
-const MobileUserSettings = fn(8444).MobileUserSettings;
+let closure_5 = fn(17401).initializeAndroidNotificationSettingsStore;
+const MobileUserSettings = fn(8445).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5218);

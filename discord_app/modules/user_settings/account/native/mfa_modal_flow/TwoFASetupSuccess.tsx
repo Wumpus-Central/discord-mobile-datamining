@@ -1,14 +1,14 @@
-// === Module 16563: TwoFASetupSuccess ===
+// === Module 16565: TwoFASetupSuccess ===
 
-// Module 16563 (TwoFASetupSuccess)
+// Module 16565 (TwoFASetupSuccess)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16553 */;
-import _mod16564 from "module_16564" /* 16564 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16555 */;
+import _mod16566 from "module_16566" /* 16566 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -94,9 +94,9 @@ export default function TwoFASetupSuccess() {
               c6 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              setError(16552).close();
+              setError(16554).close();
               c4 = 0;
-              const obj = setError(16552);
+              const obj = setError(16554);
             }
             c4 = 0;
             c6 = 3;
@@ -134,7 +134,7 @@ export default function TwoFASetupSuccess() {
   let obj3 = { source: null, style: null };
   let obj2 = { style: tmp.flex };
   const tmp4 = _slicedToArray(noop.useState(""), 2);
-  obj3.source = _mod16564;
+  obj3.source = _mod16566;
   obj3.style = tmp.image;
   items[1] = closure_7(FastImageDefault, obj3);
   let obj4 = { style: tmp.success, variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: null };

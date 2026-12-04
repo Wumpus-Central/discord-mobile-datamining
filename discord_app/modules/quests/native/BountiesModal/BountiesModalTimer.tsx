@@ -1,6 +1,6 @@
-// === Module 16864: BountiesModalTimer ===
+// === Module 16866: BountiesModalTimer ===
 
-// Module 16864 (BountiesModalTimer)
+// Module 16866 (BountiesModalTimer)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
@@ -22,7 +22,7 @@ const Easing2 = fn(1658).Easing;
 let closure_11 = Easing2.bezier(0.61, 0, 0.58, 1);
 const Easing3 = fn(1658).Easing;
 let closure_12 = Easing3.bezier(0.42, 0, 0.58, 1);
-let closure_13 = module_1658.createAnimatedComponent(fn(8070).Circle);
+let closure_13 = module_1658.createAnimatedComponent(fn(8071).Circle);
 const createStyles = fn(5218);
 let obj = { progress: null, ring: null, trackPath: null, countdownText: null, checkmarkLayer: null, checkmarkBackground: null, checkmarkIcon: null };
 let size = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.round, width: fn(5755).SMALL_BUTTON_HEIGHT, height: fn(5755).SMALL_BUTTON_HEIGHT };

@@ -1,6 +1,6 @@
-// === Module 14146: makeShellBridgeSecret ===
+// === Module 14147: makeShellBridgeSecret ===
 
-// Module 14146 (makeShellBridgeSecret)
+// Module 14147 (makeShellBridgeSecret)
 import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 

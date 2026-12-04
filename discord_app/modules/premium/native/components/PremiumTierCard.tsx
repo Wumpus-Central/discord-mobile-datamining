@@ -1,18 +1,18 @@
-// === Module 14041: PremiumTierCard ===
+// === Module 14042: PremiumTierCard ===
 
-// Module 14041 (PremiumTierCard)
+// Module 14042 (PremiumTierCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2178 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import Card from "Card" /* 6826 */;
-import _modDef8585 from "module_8585" /* 8585 */;
-import _modDef10088 from "module_10088" /* 10088 */;
-import _modDef10142 from "module_10142" /* 10142 */;
+import Card from "Card" /* 6828 */;
+import _modDef8586 from "module_8586" /* 8586 */;
+import _modDef10089 from "module_10089" /* 10089 */;
 import _modDef10143 from "module_10143" /* 10143 */;
-import _modDef14042 from "module_14042" /* 14042 */;
+import _modDef10144 from "module_10144" /* 10144 */;
 import _modDef14043 from "module_14043" /* 14043 */;
+import _modDef14044 from "module_14044" /* 14044 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,11 +45,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14042;
+    let tmp5Result = _modDef14043;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14043;
+    tmp5Result = _modDef14044;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8585;
+    tmp5Result = _modDef8586;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);
@@ -65,11 +65,11 @@ export default function _default(premiumType) {
   const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, source: null };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result4 = _modDef10088;
+    let tmp5Result4 = _modDef10089;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result4 = _modDef10142;
-  } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result4 = _modDef10143;
+  } else if (PremiumTypes.TIER_2 === premiumType) {
+    tmp5Result4 = _modDef10144;
   }
   const obj5 = { children: null };
   obj4.source = tmp5Result4;

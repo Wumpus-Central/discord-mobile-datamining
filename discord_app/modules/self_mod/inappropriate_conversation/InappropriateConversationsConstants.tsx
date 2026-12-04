@@ -1,6 +1,6 @@
-// === Module 11588: InappropriateConversationsConstants ===
+// === Module 11589: InappropriateConversationsConstants ===
 
-// Module 11588 (InappropriateConversationsConstants)
+// Module 11589 (InappropriateConversationsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/InappropriateConversationsConstants.tsx");

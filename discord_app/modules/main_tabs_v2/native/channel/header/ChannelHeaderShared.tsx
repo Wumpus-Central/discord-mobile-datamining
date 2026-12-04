@@ -1,6 +1,6 @@
-// === Module 11617: ChannelHeaderShared ===
+// === Module 11618: ChannelHeaderShared ===
 
-// Module 11617 (ChannelHeaderShared)
+// Module 11618 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -10,14 +10,14 @@ import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import Pressables from "Pressables" /* 6833 */;
-import BotTagDefault from "BotTag" /* 9251 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10307 */;
-import _modDef11618 from "module_11618" /* 11618 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11619 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11620 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import Pressables from "Pressables" /* 6835 */;
+import BotTagDefault from "BotTag" /* 9252 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10308 */;
+import _modDef11619 from "module_11619" /* 11619 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11620 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11621 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -75,7 +75,7 @@ function ChannelTitle(guildId) {
   items[1] = tmp8;
   let tmp5Result = !disableArrow;
   if (!disableArrow) {
-    const obj6 = { source: _modDef11618, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
+    const obj6 = { source: _modDef11619, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
     tmp5Result = tmp5(native.Icon, obj6);
   }
   items[2] = tmp5Result;

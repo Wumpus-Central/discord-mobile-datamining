@@ -1,9 +1,9 @@
-// === Module 15300: TagGraphic ===
+// === Module 15301: TagGraphic ===
 
-// Module 15300 (TagGraphic)
+// Module 15301 (TagGraphic)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import TagGroupTypes from "TagGroupTypes" /* 15297 */;
+import TagGroupTypes from "TagGroupTypes" /* 15298 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

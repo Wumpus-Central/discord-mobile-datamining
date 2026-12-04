@@ -1,13 +1,13 @@
-// === Module 15440: GuildMediaStateStore ===
+// === Module 15441: GuildMediaStateStore ===
 
-// Module 15440 (GuildMediaStateStore)
+// Module 15441 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 15441 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 15442 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
 import StageInstanceStore from "StageInstanceStore" /* 5072 */;
@@ -256,7 +256,7 @@ function computeGuildMediaState(id) {
           _location = first.location;
         }
         let embeddedActivityLocationChannelId = obj5.getEmbeddedActivityLocationChannelId(_location);
-        let tmp29Result = tmp29(12086);
+        let tmp29Result = tmp29(12087);
         if (tmp29Result.isActivitiesInTextEnabled(ChannelStore.getChannel(embeddedActivityLocationChannelId))) {
           let someResult2 = found.length > 0;
         } else {
@@ -270,7 +270,7 @@ function computeGuildMediaState(id) {
           });
         }
         let obj4 = { audio: flag2, video: flag, screenshare: someResult, liveStage: someResult1, activeEvent: null, activity: null, isCurrentUserConnected: false };
-        let tmp29Result2 = tmp29(9093);
+        let tmp29Result2 = tmp29(9094);
         obj4.activeEvent = null != tmp29Result2.getGuildActiveEvent(arg0);
         obj4.activity = someResult2;
         return obj4;

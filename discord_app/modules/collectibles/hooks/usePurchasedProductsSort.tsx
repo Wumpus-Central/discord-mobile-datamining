@@ -1,8 +1,8 @@
-// === Module 16895: usePurchasedProductsSort ===
+// === Module 16897: usePurchasedProductsSort ===
 
-// Module 16895 (usePurchasedProductsSort)
+// Module 16897 (usePurchasedProductsSort)
 import _mod19 from "module_19" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8325 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8326 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

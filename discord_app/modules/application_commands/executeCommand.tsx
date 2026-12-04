@@ -1,21 +1,21 @@
-// === Module 11080: executeCommand ===
+// === Module 11081: executeCommand ===
 
-// Module 11080 (executeCommand)
-import MessageQueue from "MessageQueue" /* 6536 */;
-import UploadUtils from "UploadUtils" /* 6542 */;
-import FileUtils from "FileUtils" /* 6547 */;
-import UploadLimits from "UploadLimits" /* 6576 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7825 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8639 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11086 */;
+// Module 11081 (executeCommand)
+import MessageQueue from "MessageQueue" /* 6537 */;
+import UploadUtils from "UploadUtils" /* 6543 */;
+import FileUtils from "FileUtils" /* 6548 */;
+import UploadLimits from "UploadLimits" /* 6577 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7827 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8640 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11087 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8267 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
 
 const MessageQueueDefault = MessageQueue;
 
@@ -723,8 +723,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce: null, attachments: null, maxSizeCallback: null, analytics_location: null, sectionName: null, source: null };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(10663).createNonce();
-      let obj2 = onMessageSuccess(10663);
+      nonce = onMessageSuccess(10664).createNonce();
+      let obj2 = onMessageSuccess(10664);
     }
     message.nonce = nonce;
     message.attachments = attachments;
@@ -785,8 +785,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     }
     closure_129_0 = message;
     closure_129_1 = onMessageSuccess;
-    const obj10 = { type: onMessageSuccess(6536).MessageDataType.COMMAND, message };
-    message(6536).enqueue(obj10, (ok) => {
+    const obj10 = { type: onMessageSuccess(6537).MessageDataType.COMMAND, message };
+    message(6537).enqueue(obj10, (ok) => {
       ({ nonce, applicationId, channelId, guildId } = closure_0);
       if (guildId == null) {
         guildId = null;
@@ -801,7 +801,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       }
       const obj = onMessageSuccess(dependencyMap[27]);
     });
-    const obj6 = message(6536);
+    const obj6 = message(6537);
   }
 }
 function displayInteractionLifecycleInChat() {
@@ -1131,10 +1131,10 @@ let closure_24 = async function _stageAttachments(arg0) {
             }
             const intl = closure_0(1113).intl;
             const obj2 = { maxSize: null };
-            const obj = closure_2(8639);
-            obj2.maxSize = closure_0(6547).sizeString(dependencyMap);
+            const obj = closure_2(8640);
+            obj2.maxSize = closure_0(6548).sizeString(dependencyMap);
             obj.setFailed(closure_1_1, constants.ENTITY_TOO_LARGE, intl.formatToPlainString(closure_0(1113).t.fxEKdS, obj2));
-            const obj3 = closure_0(6547);
+            const obj3 = closure_0(6548);
           };
           const obj11 = UploadLimits;
           effectiveUploadLimit = obj11.getEffectiveUploadLimit(FileUtils.maxFileSize(closure_2));

@@ -1,9 +1,9 @@
-// === Module 18032: getJankScreenName ===
+// === Module 18034: getJankScreenName ===
 
-// Module 18032 (getJankScreenName)
+// Module 18034 (getJankScreenName)
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import getScreenAnalyticsName from "getScreenAnalyticsName" /* 18034 */;
-import JankScreenConstants from "JankScreenConstants" /* 18033 */;
+import getScreenAnalyticsName from "getScreenAnalyticsName" /* 18036 */;
+import JankScreenConstants from "JankScreenConstants" /* 18035 */;
 import size from "module_2" /* 2 */;
 
 function resolveScreenName(items) {
@@ -212,7 +212,7 @@ export default function getJankScreenName() {
         obj7.chatScreens = mapped.join(",");
         ({ focused, rendered } = obj7);
         if (0 === focused.length) {
-          let obj9 = { screen, expectedScreenIds: "", focusedRoute: "t", chatScreens: "NUF Connect Guardian" };
+          let obj9 = { screen, expectedScreenIds: "", focusedRoute: "t", chatScreens: "PassTheController" };
           let obj10 = obj9;
         } else {
           obj10 = { screen: resolveScreenName(focused), expectedScreenIds: null, focusedRoute: null, chatScreens: null };

@@ -1,8 +1,8 @@
-// === Module 7778: conjureChatHistory ===
+// === Module 7780: conjureChatHistory ===
 
-// Module 7778 (conjureChatHistory)
+// Module 7780 (conjureChatHistory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7777 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7779 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -84,7 +84,11 @@ function newMessageFromHistory(ts) {
       }
     }
   }
-  if (null != ts.kind) {
+  let tmp7 = null != ts.kind;
+  if (tmp7) {
+    tmp7 = "context_boundary" !== ts.kind;
+  }
+  if (tmp7) {
     tmp.kind = ts.kind;
   }
   if ("interrupted" === ts.kind) {
@@ -95,7 +99,7 @@ function newMessageFromHistory(ts) {
   if (null != ts.proposal) {
     tmp.proposal = ts.proposal;
   }
-  if (tmp7) {
+  if (tmp8) {
     tmp.ideas = ts.ideas;
   }
   if (null != ts.publish_cta) {
@@ -107,13 +111,7 @@ function newMessageFromHistory(ts) {
   if (null != ts.project_event) {
     tmp.projectEvent = ts.project_event;
   }
-  if ("context_boundary" === ts.kind) {
-    tmp.finished = true;
-  }
-  if (null != ts.context_switch) {
-    tmp.contextSwitch = ts.context_switch;
-  }
-  if (tmp8) {
+  if (tmp9) {
     tmp.clarification = ts.clarification;
   }
   if (null != ts.restore_proposal) {
@@ -131,7 +129,7 @@ function newMessageFromHistory(ts) {
   if (null != ts.source_sha) {
     tmp.sourceSha = ts.source_sha;
   }
-  if (tmp9) {
+  if (tmp10) {
     tmp.todos = ts.todos;
   }
   if (null != ts.steps) {
@@ -149,13 +147,13 @@ function newMessageFromHistory(ts) {
       return items1;
     });
   }
-  if (tmp12) {
+  if (tmp13) {
     tmp.secretRequest = ts.secret_request;
   }
   if (null != ts.settings_request) {
     tmp.settingsRequest = ts.settings_request;
   }
-  if (tmp13) {
+  if (tmp14) {
     tmp.intake = ts.intake;
   }
   let steps = ts.steps;
@@ -165,21 +163,21 @@ function newMessageFromHistory(ts) {
   const iter = steps[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tmp15 = nextResult;
-    let tmp16 = "publish_schedule_proposal" === nextResult.kind;
-    if (tmp16) {
-      tmp16 = null != tmp15.publish_schedule_proposal;
+    let tmp16 = nextResult;
+    let tmp17 = "publish_schedule_proposal" === nextResult.kind;
+    if (tmp17) {
+      tmp17 = null != tmp16.publish_schedule_proposal;
     }
-    if (tmp16) {
-      tmp.publishScheduleProposal = tmp15.publish_schedule_proposal;
+    if (tmp17) {
+      tmp.publishScheduleProposal = tmp16.publish_schedule_proposal;
     }
-    let tmp20 = "awaiting_user" === tmp15.kind;
-    if (tmp20) {
-      tmp20 = "secrets" === tmp15.action;
+    let tmp21 = "awaiting_user" === tmp16.kind;
+    if (tmp21) {
+      tmp21 = "secrets" === tmp16.action;
     }
-    if (tmp20) {
+    if (tmp21) {
       let obj3 = { action: null };
-      obj3.action = tmp15.action;
+      obj3.action = tmp16.action;
       tmp.awaitingUser = obj3;
     }
     continue;
@@ -194,22 +192,23 @@ let result = size.fileFinishedImporting("modules/conjure/chat/conjureChatHistory
 export { newMessage };
 export { newMessageFromHistory };
 export function messagesFromHistory(entries) {
-  const mapped = entries.map(newMessageFromHistory);
+  let found = entries.filter((kind) => "context_boundary" !== kind.kind);
+  const mapped = found.map(newMessageFromHistory);
   const map = new Map();
   _slicedToArray = [];
   function _loop(id) {
-    entries = id;
-    const tmp3 = (function interruptionAt(kind, created_at) {
-      if ("publish_notice" === kind.kind) {
+    let created_at = id;
+    const tmp3 = (function interruptionAt(found, created_at) {
+      if ("publish_notice" === found.kind) {
         created_at = null;
-        if (null != kind.ts) {
+        if (null != found.ts) {
           created_at = created_at.created_at;
         }
         let tmp2 = created_at;
       } else {
         tmp2 = null;
-        if ("user" === kind.role) {
-          let steered_at = kind.steered_at;
+        if ("user" === found.role) {
+          let steered_at = found.steered_at;
           if (steered_at == null) {
             steered_at = null;
           }
@@ -217,7 +216,7 @@ export function messagesFromHistory(entries) {
         }
       }
       return tmp2;
-    })(entries[index], id);
+    })(found[index], id);
     if (null != tmp3) {
       const obj3 = { index, at: tmp3 };
       closure_3.push(obj3);
@@ -229,7 +228,7 @@ export function messagesFromHistory(entries) {
         if (num == null) {
           num = -Infinity;
         }
-        const found = closure_3.filter((item) => {
+        found = closure_3.filter((item) => {
           let tmp = created_at.created_at < item.at;
           if (tmp) {
             tmp = item.at < num;
@@ -283,7 +282,7 @@ export function messagesFromHistory(entries) {
             const id1 = id.id;
             const substr1 = id1.slice(length.length);
             let at = id.created_at;
-            entries = sorted.entries();
+            const entries = sorted.entries();
             const tmp14 = entries[Symbol.iterator]();
             while (tmp14 !== undefined) {
               let tmp20 = _slicedToArray(tmp17, 2);
@@ -318,7 +317,7 @@ export function messagesFromHistory(entries) {
         return 0;
       }
     }
-    tmp = entries;
+    tmp = found;
   }
   entries = mapped.entries();
   while (tmp3 !== undefined) {
@@ -339,56 +338,5 @@ export function messagesFromHistory(entries) {
     });
   }
   return flatMapResult;
-}
-export function foldDividers(items) {
-  const map = new Map();
-  const iter = items[Symbol.iterator]();
-  const nextResult = iter.next();
-  while (iter !== undefined) {
-    let tmp2 = nextResult;
-    if (null != nextResult.contextSwitch) {
-      let result = map.set(tmp2.contextSwitch.id, tmp2.contextSwitch);
-    }
-    continue;
-  }
-  if (0 === map.size) {
-    return items;
-  } else {
-    const _Set = Set;
-    set = new Set();
-    return items.flatMap((contextSwitch) => {
-      contextSwitch = contextSwitch.contextSwitch;
-      let id;
-      if (contextSwitch != null) {
-        id = contextSwitch.id;
-      }
-      if (null == id) {
-        items = [contextSwitch];
-        return items;
-      } else if (set.has(id)) {
-        return [];
-      } else {
-        set.add(id);
-        value = map.get(id);
-        let status;
-        if (value != null) {
-          status = value.status;
-        }
-        if ("undone" === status) {
-          let items1 = [];
-        } else {
-          let tmp6 = contextSwitch;
-          if (value !== contextSwitch.contextSwitch) {
-            const obj = {};
-            const merged = Object.assign(contextSwitch);
-            obj.contextSwitch = value;
-            tmp6 = obj;
-          }
-          items1 = [tmp6];
-        }
-        return items1;
-      }
-    });
-  }
 }
 export const TURN_ENTRY_PREFIX = "turn:";

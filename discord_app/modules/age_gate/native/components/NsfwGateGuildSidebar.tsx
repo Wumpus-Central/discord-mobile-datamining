@@ -1,9 +1,9 @@
-// === Module 18701: NsfwGateGuildSidebar ===
+// === Module 18703: NsfwGateGuildSidebar ===
 
-// Module 18701 (NsfwGateGuildSidebar)
+// Module 18703 (NsfwGateGuildSidebar)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7697 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7699 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -11,7 +11,7 @@ import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const NsfwGateSource = fn(7696).NsfwGateSource;
+const NsfwGateSource = fn(7698).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, HelpdeskArticles: closure_10, Fonts: closure_11 } = Constants);
 const jsxProd = fn(21);

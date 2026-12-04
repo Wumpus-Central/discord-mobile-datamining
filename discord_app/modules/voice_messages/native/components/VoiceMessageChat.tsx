@@ -1,12 +1,12 @@
-// === Module 13475: VoiceMessageChat ===
+// === Module 13476: VoiceMessageChat ===
 
-// Module 13475 (VoiceMessageChat)
+// Module 13476 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import springPresets from "springPresets" /* 5753 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6583 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6584 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -223,8 +223,8 @@ function DurationLabel(durationMillis) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(12774).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(12775);
+const useVoiceMessagesUIStore = fn(12775).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(12776);
 ({ VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8, VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9, VOICE_RECORDING_REALLY_WARN_DURATION_MILLIS: closure_10, VOICE_RECORDING_WARN_DURATION_MILLIS: closure_11, WAVEFORM_WAVE_MAX_VALUE: closure_12 } = VoiceMessageConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);

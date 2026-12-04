@@ -1,9 +1,9 @@
-// === Module 14458: GuildEventCard ===
+// === Module 14460: GuildEventCard ===
 
-// Module 14458 (GuildEventCard)
+// Module 14460 (GuildEventCard)
 import nativeDefault from "native" /* 575 */;
 import ButtonGroup from "ButtonGroup" /* 6064 */;
-import GuildEventCardComponents from "GuildEventCardComponents" /* 9214 */;
+import GuildEventCardComponents from "GuildEventCardComponents" /* 9215 */;
 import noop from "module_19" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 

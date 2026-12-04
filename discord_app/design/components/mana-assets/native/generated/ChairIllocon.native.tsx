@@ -1,20 +1,20 @@
-// === Module 13563: ChairIllocon ===
+// === Module 13564: ChairIllocon ===
 
-// Module 13563 (ChairIllocon)
+// Module 13564 (ChairIllocon)
 import FastImageDefault from "FastImage" /* 5930 */;
-import assetHelpers from "assetHelpers" /* 6924 */;
-import _modDef13564 from "module_13564" /* 13564 */;
+import assetHelpers from "assetHelpers" /* 6926 */;
 import _modDef13565 from "module_13565" /* 13565 */;
 import _modDef13566 from "module_13566" /* 13566 */;
+import _modDef13567 from "module_13567" /* 13567 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13564 }, 3: null };
-const obj2 = { uri: _modDef13564 };
-obj[2] = { uri: _modDef13565 };
-const obj3 = { uri: _modDef13565 };
-obj[3] = { uri: _modDef13566 };
+let obj = { 1: null, 2: { uri: _modDef13565 }, 3: null };
+const obj2 = { uri: _modDef13565 };
+obj[2] = { uri: _modDef13566 };
+const obj3 = { uri: _modDef13566 };
+obj[3] = { uri: _modDef13567 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChairIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function ChairIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6924).getAssetSource(obj);
+  obj.source = num(6926).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

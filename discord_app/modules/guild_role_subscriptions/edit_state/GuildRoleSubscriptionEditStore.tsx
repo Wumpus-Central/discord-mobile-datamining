@@ -1,6 +1,6 @@
-// === Module 17140: GuildRoleSubscriptionEditStore ===
+// === Module 17142: GuildRoleSubscriptionEditStore ===
 
-// Module 17140 (GuildRoleSubscriptionEditStore)
+// Module 17142 (GuildRoleSubscriptionEditStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

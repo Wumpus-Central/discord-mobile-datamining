@@ -1,8 +1,8 @@
-// === Module 8402: GuildTagConstants ===
+// === Module 8403: GuildTagConstants ===
 
-// Module 8402 (GuildTagConstants)
+// Module 8403 (GuildTagConstants)
 import Constants from "Constants" /* 1071 */;
-import Powerups from "Powerups" /* 8403 */;
+import Powerups from "Powerups" /* 8404 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

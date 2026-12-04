@@ -1,6 +1,6 @@
-// === Module 8850: Banner ===
+// === Module 8851: Banner ===
 
-// Module 8850 (Banner)
+// Module 8851 (Banner)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import noop from "module_19" /* 19 */;

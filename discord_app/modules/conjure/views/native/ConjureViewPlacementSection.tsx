@@ -1,15 +1,15 @@
-// === Module 19123: ConjureViewPlacementSection ===
+// === Module 19126: ConjureViewPlacementSection ===
 
-// Module 19123 (ConjureViewPlacementSection)
+// Module 19126 (ConjureViewPlacementSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import TrashIcon from "TrashIcon" /* 5950 */;
-import TextInput from "TextInput" /* 6937 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7795 */;
-import IconButton from "IconButton" /* 8068 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15014 */;
+import TextInput from "TextInput" /* 6939 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7797 */;
+import IconButton from "IconButton" /* 8069 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,7 +45,7 @@ function ViewPicker(label) {
   }
   const items1 = [
     label(label(5736).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
-    label(label(9990).ContextMenu, {
+    label(label(9991).ContextMenu, {
       items: memo,
       title: label,
       enabled: !disabled,
@@ -226,7 +226,7 @@ export default function ConjureViewPlacementSection(placement) {
     const obj14 = { variant: "secondary", size: "sm", text: null, icon: null, disabled: null, onPress: null };
     const intl8 = tmp5(1113).intl;
     obj14.text = intl8.string(tmp7(4370)["3g7BVY"]);
-    obj14.icon = closure_5(tmp5(9522).PlusSmallIcon, { size: "xs" });
+    obj14.icon = closure_5(tmp5(9523).PlusSmallIcon, { size: "xs" });
     if (!disabled) {
       disabled = !placement.canAddAppChannel;
     }

@@ -1,6 +1,6 @@
-// === Module 9661: getQuestLogger ===
+// === Module 9662: getQuestLogger ===
 
-// Module 9661 (getQuestLogger)
+// Module 9662 (getQuestLogger)
 import LoggerDefault from "Logger" /* 3 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
 

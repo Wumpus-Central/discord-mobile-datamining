@@ -1,6 +1,6 @@
-// === Module 9082: NUFChannelsManager ===
+// === Module 9083: NUFChannelsManager ===
 
-// Module 9082 (NUFChannelsManager)
+// Module 9083 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
@@ -12,7 +12,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
@@ -86,7 +86,7 @@ class NUFChannelsManager extends tmp2 {
               const tmpResult4 = UserUtils;
             }
             if (isNewUserResult) {
-              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9083, dependencyMap.paths), "NUFChannelsActionSheet");
+              ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9084, dependencyMap.paths), "NUFChannelsActionSheet");
               const Storage2 = Storage3.Storage;
               const result = Storage2.set(c10, true);
             }

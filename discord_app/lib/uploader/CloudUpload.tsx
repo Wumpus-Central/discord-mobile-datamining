@@ -1,15 +1,15 @@
-// === Module 6539: CloudUpload ===
+// === Module 6540: CloudUpload ===
 
-// Module 6539 (CloudUpload)
+// Module 6540 (CloudUpload)
 import LoggerDefault from "Logger" /* 3 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Upload2 from "Upload" /* 6540 */;
-import UploadPlatform from "UploadPlatform" /* 6541 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6549 */;
-import InlineUploaderDefault from "InlineUploader" /* 6584 */;
+import Upload2 from "Upload" /* 6541 */;
+import UploadPlatform from "UploadPlatform" /* 6542 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6550 */;
+import InlineUploaderDefault from "InlineUploader" /* 6585 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -985,7 +985,7 @@ prototype["upload"] = function upload() {
                   let tmp151 = null;
                   if (closure_133_0.allowOptimization) {
                     tmp151 = null;
-                    if (closure_133_0.item.platform === v0(6541).UploadPlatform.WEB) {
+                    if (closure_133_0.item.platform === v0(6542).UploadPlatform.WEB) {
                       tmp151 = null;
                       if (true !== closure_133_0.item.imageConversionEvaluated) {
                         tmp151 = null;
@@ -997,17 +997,17 @@ prototype["upload"] = function upload() {
                               str2 = "jxr";
                             }
                             str = str2;
-                            obj16 = v0(6586);
+                            obj16 = v0(6587);
                           }
                           tmp151 = str;
-                          obj15 = v0(6586);
+                          obj15 = v0(6587);
                         }
                       }
                     }
                   }
                   closure_132_1 = tmp151;
                   if (null != closure_132_1) {
-                    if (closure_133_0.item.platform === v0(6541).UploadPlatform.WEB) {
+                    if (closure_133_0.item.platform === v0(6542).UploadPlatform.WEB) {
                       if (null != closure_133_0.item.file) {
                         let tmp195 = null != closure_133_0.mimeType;
                         if (tmp195) {
@@ -1029,11 +1029,11 @@ prototype["upload"] = function upload() {
                           return obj7;
                         } else {
                           if ("heic" === closure_132_1) {
-                            let heicMimeTypeResult = v0(6586).heicMimeType(closure_133_0.item.file);
-                            const obj20 = v0(6586);
+                            let heicMimeTypeResult = v0(6587).heicMimeType(closure_133_0.item.file);
+                            const obj20 = v0(6587);
                           } else {
-                            heicMimeTypeResult = v0(6586).jxrMimeType(closure_133_0.item.file);
-                            const obj19 = v0(6586);
+                            heicMimeTypeResult = v0(6587).jxrMimeType(closure_133_0.item.file);
+                            const obj19 = v0(6587);
                           }
                           closure_133_0.mimeType = heicMimeTypeResult;
                         }
@@ -1044,7 +1044,7 @@ prototype["upload"] = function upload() {
                     closure_133_0.handleComplete(closure_133_0.id);
                   } else {
                     if (closure_133_0.allowOptimization) {
-                      if (closure_133_0.item.platform === v0(6541).UploadPlatform.WEB) {
+                      if (closure_133_0.item.platform === v0(6542).UploadPlatform.WEB) {
                         if (!closure_132_0) {
                           if (true !== closure_133_0.item.imageConversionEvaluated) {
                             c8 = 5;
@@ -1055,7 +1055,7 @@ prototype["upload"] = function upload() {
                         }
                       }
                     }
-                    const uploadPayload = v0(6587).default.getUploadPayload(closure_133_0);
+                    const uploadPayload = v0(6588).default.getUploadPayload(closure_133_0);
                     c8 = 6;
                     c9 = 1;
                     c9 = 3;
@@ -1111,10 +1111,10 @@ prototype["upload"] = function upload() {
                   }
                   if (tmp119) {
                     closure_3 = closure_133_0;
-                    const obj10 = status(6571);
+                    const obj10 = status(6572);
                     c8 = 4;
                     c9 = 1;
-                    const obj14 = { value: status(6571).fromBlob(file).catch(() => null), done: false };
+                    const obj14 = { value: status(6572).fromBlob(file).catch(() => null), done: false };
                     return obj14;
                   } else {
                     closure_133_0.item.file = closure_132_3.convertedFile;
@@ -1170,7 +1170,7 @@ prototype["upload"] = function upload() {
               return obj21;
             } else {
               closure_132_5 = value;
-              uploadTarget = v0(6588).getUploadTarget(closure_133_0.item.target);
+              uploadTarget = v0(6589).getUploadTarget(closure_133_0.item.target);
               if (null != closure_132_5.filename) {
                 if ("" !== closure_132_5.filename) {
                   const currentSize2 = closure_133_0.currentSize;
@@ -1393,7 +1393,7 @@ prototype["reactNativeCompressAndExtractData"] = function reactNativeCompressAnd
               const obj7 = { value: self, done: true };
               return obj7;
             }
-            obj16 = size(6588);
+            obj16 = size(6589);
           }
         } else {
           if (1 === tmp5) {
@@ -1470,7 +1470,7 @@ prototype["reactNativeCompressAndExtractData"] = function reactNativeCompressAnd
                         if (fileSize == null) {
                           c3 = 2;
                           c4 = 1;
-                          const obj9 = { value: size(6542).getFileData(uri), done: false };
+                          const obj9 = { value: size(6543).getFileData(uri), done: false };
                           return obj9;
                         }
                       }
@@ -1762,7 +1762,7 @@ prototype["delete"] = function delete() {
             const obj4 = { value, done: true };
             return obj4;
           } else if (null != self.uploadedFilename) {
-            const uploadTarget = v3(6588).getUploadTarget(self.item.target);
+            const uploadTarget = v3(6589).getUploadTarget(self.item.target);
             dependencyMap = 1;
             const deleteUploadURL = uploadTarget.getDeleteUploadURL(self.uploadedFilename);
             const HTTP = v3(1287).HTTP;

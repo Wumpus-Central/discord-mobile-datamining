@@ -1,9 +1,9 @@
-// === Module 19584: pages/ErrorScreen ===
+// === Module 19585: pages/ErrorScreen ===
 
-// Module 19584 (pages/ErrorScreen)
+// Module 19585 (pages/ErrorScreen)
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

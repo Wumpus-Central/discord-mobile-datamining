@@ -1,15 +1,15 @@
-// === Module 11773: ConnectionMetadataVanityItems ===
+// === Module 11774: ConnectionMetadataVanityItems ===
 
-// Module 11773 (ConnectionMetadataVanityItems)
+// Module 11774 (ConnectionMetadataVanityItems)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import NumberUtils from "NumberUtils" /* 2030 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7658 */;
-import _modDef11774 from "module_11774" /* 11774 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7660 */;
 import _modDef11775 from "module_11775" /* 11775 */;
+import _modDef11776 from "module_11776" /* 11776 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -83,7 +83,7 @@ function VanityDate(arg0) {
   return timestampProducer(Text_Text.Text, obj);
 }
 const View = fn(17).View;
-const Constants = fn(7659);
+const Constants = fn(7661);
 ({ MetadataFields: closure_4, MetadataItemTypes: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -214,7 +214,7 @@ export function generateSteamMetadataItems(metadata) {
     const intl = util.intl;
     const obj3 = { count: NumberResult1 };
     obj2.label = intl.format(util.t.Y88M5x, obj3);
-    obj2.imageSrc = _modDef11774;
+    obj2.imageSrc = _modDef11775;
     const intl2 = util.intl;
     obj2.imageAlt = intl2.string(util.t.HKUEZo);
     items.push(timestampProducer(VanityItem, obj2, constants.STEAM_ITEM_COUNT_DOTA2));
@@ -224,7 +224,7 @@ export function generateSteamMetadataItems(metadata) {
     const intl3 = util.intl;
     const obj5 = { count: NumberResult2 };
     obj4.label = intl3.format(util.t.Y88M5x, obj5);
-    obj4.imageSrc = _modDef11775;
+    obj4.imageSrc = _modDef11776;
     const intl4 = util.intl;
     obj4.imageAlt = intl4.string(util.t.C8p1Sh);
     items.push(timestampProducer(VanityItem, obj4, constants.STEAM_ITEM_COUNT_TF2));

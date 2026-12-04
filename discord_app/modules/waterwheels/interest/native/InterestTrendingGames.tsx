@@ -1,6 +1,6 @@
-// === Module 18363: InterestTrendingGames ===
+// === Module 18365: InterestTrendingGames ===
 
-// Module 18363 (InterestTrendingGames)
+// Module 18365 (InterestTrendingGames)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

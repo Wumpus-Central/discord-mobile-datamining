@@ -1,6 +1,6 @@
-// === Module 16899: useIsCarouselInView ===
+// === Module 16901: useIsCarouselInView ===
 
-// Module 16899 (useIsCarouselInView)
+// Module 16901 (useIsCarouselInView)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

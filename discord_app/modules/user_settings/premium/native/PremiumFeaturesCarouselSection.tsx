@@ -1,16 +1,16 @@
-// === Module 13917: PremiumFeaturesCarouselSection ===
+// === Module 13918: PremiumFeaturesCarouselSection ===
 
-// Module 13917 (PremiumFeaturesCarouselSection)
+// Module 13918 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 13918 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 13921 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 13924 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 13927 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 13919 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 13922 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 13925 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 13928 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -137,7 +137,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp7
       };
-      let tmp19 = closure_10(currentIndex(10352), obj3);
+      let tmp19 = closure_10(currentIndex(10353), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -181,9 +181,9 @@ export default function PremiumFeaturesCarouselSection(style) {
   first = undefined;
   dependencyMap = undefined;
   const tmp = closure_14();
-  const analyticsLocations = first(7634)().analyticsLocations;
+  const analyticsLocations = first(7636)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
-  ({ width, ref, onLayout } = first(8828)());
+  ({ width, ref, onLayout } = first(8829)());
   if (undefined === width) {
     width = analyticsLocations(1499).getWindowDimensions().width;
     let obj2 = analyticsLocations(1499);

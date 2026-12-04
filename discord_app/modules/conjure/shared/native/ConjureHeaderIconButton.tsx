@@ -1,7 +1,7 @@
-// === Module 19233: ConjureHeaderIconButton ===
+// === Module 19235: ConjureHeaderIconButton ===
 
-// Module 19233 (ConjureHeaderIconButton)
-import ClipView from "ClipView" /* 8793 */;
+// Module 19235 (ConjureHeaderIconButton)
+import ClipView from "ClipView" /* 8794 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
@@ -71,6 +71,6 @@ export default function ConjureHeaderIconButton(ref) {
     tmp3Result = closure_5(View, obj5);
   }
   obj.children = tmp3Result;
-  return closure_5(badgeSize(6833).PressableOpacity, obj);
+  return closure_5(badgeSize(6835).PressableOpacity, obj);
 };
 export const CONJURE_HEADER_BADGE_SIZE = 8;

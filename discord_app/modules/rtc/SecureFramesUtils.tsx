@@ -1,6 +1,6 @@
-// === Module 9299: SecureFramesUtils ===
+// === Module 9300: SecureFramesUtils ===
 
-// Module 9299 (SecureFramesUtils)
+// Module 9300 (SecureFramesUtils)
 import _modDef38 from "module_38" /* 38 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -10,10 +10,10 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import _mod9284 from "module_9284" /* 9284 */;
-import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9301 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9302 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9303 */;
+import _mod9285 from "module_9285" /* 9285 */;
+import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9302 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9303 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9304 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -419,7 +419,7 @@ function getIsSecureFramesKeyInconsistent(userId, items) {
   }
   const tmp = _slicedToArray(items, 2);
 }
-const SecureFramesConstants = fn(9300);
+const SecureFramesConstants = fn(9301);
 ({ AnalyticsSecureFramesUserVerification: closure_11, SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_12 } = SecureFramesConstants);
 const Constants = fn(1071);
 ({ LinkingTypes: map1, Routes: closure_14, Endpoints: closure_15, HelpdeskArticles: closure_16 } = Constants);
@@ -449,7 +449,7 @@ export function deleteVerification(userId, arg1, isOtherUserKeyPersistent) {
   if (isOtherUserKeyPersistent) {
     const _Uint8Array = Uint8Array;
     const uint8Array = new Uint8Array(arg1);
-    const serializeKeyResult = _mod9284.serializeKey(uint8Array);
+    const serializeKeyResult = _mod9285.serializeKey(uint8Array);
     const result = SecureFramesActionCreatorsDefault.deleteSecureFramesVerifiedKey(userId, serializeKeyResult);
   } else {
     const result1 = SecureFramesActionCreatorsDefault.deleteSecureFramesTransientKey(userId);

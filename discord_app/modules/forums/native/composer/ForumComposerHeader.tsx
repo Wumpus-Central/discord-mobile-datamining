@@ -1,14 +1,14 @@
-// === Module 10911: ForumComposerHeader ===
+// === Module 10912: ForumComposerHeader ===
 
-// Module 10911 (ForumComposerHeader)
+// Module 10912 (ForumComposerHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import BookCheckIcon from "BookCheckIcon" /* 6767 */;
-import ForumIcon from "ForumIcon" /* 6780 */;
-import Pressables from "Pressables" /* 6833 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
+import BookCheckIcon from "BookCheckIcon" /* 6769 */;
+import ForumIcon from "ForumIcon" /* 6782 */;
+import Pressables from "Pressables" /* 6835 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

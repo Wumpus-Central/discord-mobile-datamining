@@ -1,9 +1,9 @@
-// === Module 19245: ConjureDesignFeedbackOverlay ===
+// === Module 19247: ConjureDesignFeedbackOverlay ===
 
-// Module 19245 (ConjureDesignFeedbackOverlay)
+// Module 19247 (ConjureDesignFeedbackOverlay)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19246 */;
+import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19248 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -57,14 +57,14 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     return () => {
       closure_1_9.current = false;
       if (ref.current) {
-        size(5645).hideActionSheet(projectId(19246).CONJURE_DESIGN_REMARK_SHEET_KEY);
+        size(5645).hideActionSheet(projectId(19248).CONJURE_DESIGN_REMARK_SHEET_KEY);
         const obj = size(5645);
       }
     };
   }, []);
   const items1 = [projectId];
   const effect2 = noop.useEffect(() => () => {
-    const result = projectId(7859).inspectConjurePreviewPoint(closure_1_0, projectId(14953).CONJURE_INSPECT_CLEAR_POINT);
+    const result = projectId(7860).inspectConjurePreviewPoint(closure_1_0, projectId(14955).CONJURE_INSPECT_CLEAR_POINT);
   }, items1);
   const items2 = [first2];
   const effect3 = noop.useEffect(() => {
@@ -106,7 +106,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
         point.y = Math.round(nativeEvent.nativeEvent.locationY);
         closure_4(point);
         closure_8(false);
-        const result = projectId(7859).inspectConjurePreviewPoint(point, point);
+        const result = projectId(7860).inspectConjurePreviewPoint(point, point);
         result.then((status) => {
           if (ref.current) {
             closure_4(null);
@@ -135,7 +135,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
             closure_8(true);
           }
         });
-        const obj2 = projectId(7859);
+        const obj2 = projectId(7860);
       }
     }
   }, items4);

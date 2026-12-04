@@ -1,6 +1,6 @@
-// === Module 8519: isCrosspost ===
+// === Module 8520: isCrosspost ===
 
-// Module 8519 (isCrosspost)
+// Module 8520 (isCrosspost)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

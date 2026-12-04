@@ -1,6 +1,6 @@
-// === Module 9938: SlowmodeStore ===
+// === Module 9939: SlowmodeStore ===
 
-// Module 9938 (SlowmodeStore)
+// Module 9939 (SlowmodeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

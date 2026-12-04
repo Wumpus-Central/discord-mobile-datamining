@@ -1,12 +1,12 @@
-// === Module 17718: UserSettingsDesignSystemButtonGroup ===
+// === Module 17720: UserSettingsDesignSystemButtonGroup ===
 
-// Module 17718 (UserSettingsDesignSystemButtonGroup)
+// Module 17720 (UserSettingsDesignSystemButtonGroup)
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ButtonGroup from "ButtonGroup" /* 6064 */;
-import IconButton from "IconButton" /* 8068 */;
-import _modDef10588 from "module_10588" /* 10588 */;
+import IconButton from "IconButton" /* 8069 */;
+import _modDef10589 from "module_10589" /* 10589 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -56,7 +56,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
     hasOwnProperty(IconButton.IconButton, {
       accessibilityLabel: "Settings",
       variant: "secondary",
-      icon: _modDef10588,
+      icon: _modDef10589,
       onPress() {
 
       }
@@ -66,7 +66,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   const obj12 = {
     accessibilityLabel: "Settings",
     variant: "secondary",
-    icon: _modDef10588,
+    icon: _modDef10589,
     onPress() {
 
     }
@@ -88,7 +88,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   items4[1] = hasOwnProperty(IconButton.IconButton, {
     accessibilityLabel: "Settings",
     variant: "secondary",
-    icon: _modDef10588,
+    icon: _modDef10589,
     onPress() {
 
     }
@@ -116,7 +116,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   const obj13 = {
     accessibilityLabel: "Settings",
     variant: "secondary",
-    icon: _modDef10588,
+    icon: _modDef10589,
     onPress() {
 
     }
@@ -132,7 +132,7 @@ export default function UserSettingsDesignSystemButtonGroup() {
   items6[1] = hasOwnProperty(IconButton.IconButton, {
     accessibilityLabel: "Cancel",
     variant: "secondary",
-    icon: _modDef10588,
+    icon: _modDef10589,
     onPress() {
 
     }

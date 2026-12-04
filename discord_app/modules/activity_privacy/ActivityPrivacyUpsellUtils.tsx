@@ -1,10 +1,10 @@
-// === Module 16653: ActivityPrivacyUpsellUtils ===
+// === Module 16655: ActivityPrivacyUpsellUtils ===
 
-// Module 16653 (ActivityPrivacyUpsellUtils)
+// Module 16655 (ActivityPrivacyUpsellUtils)
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
 import FrecencyStore from "FrecencyStore" /* 6139 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -42,7 +42,7 @@ function computeAffectedGuilds(setting, ACTIVITY_STATUS_OFF) {
         } else {
           EXPANDING = obj.EXPANDING;
         }
-        dependencyMap = tmp8(7332).getSanitizedActivityRestrictedGuilds();
+        dependencyMap = tmp8(7334).getSanitizedActivityRestrictedGuilds();
         const flattenedGuildIds = SortedGuildStore.getFlattenedGuildIds();
         if (setting !== tmp8(1197).GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_OFF) {
           if (setting !== tmp8(1197).GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_ON_FOR_LARGE_GUILDS) {

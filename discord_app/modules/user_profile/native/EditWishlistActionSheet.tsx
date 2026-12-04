@@ -1,24 +1,24 @@
-// === Module 15710: EditWishlistActionSheet ===
+// === Module 15711: EditWishlistActionSheet ===
 
-// Module 15710 (EditWishlistActionSheet)
+// Module 15711 (EditWishlistActionSheet)
 import Discord from "Discord" /* 0 */;
 import nativeDefault from "native" /* 575 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8755 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8856 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 15681 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8756 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8857 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 15682 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import WishlistStore from "WishlistStore" /* 8748 */;
+import WishlistStore from "WishlistStore" /* 8749 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const getWishlistProductLines = fn(8749).getWishlistProductLines;
-let closure_12 = fn(8741).TrackUserProfileWishlistActions;
-const ACTION_SHEET_MAX_WIDTH = fn(7621).ACTION_SHEET_MAX_WIDTH;
+const getWishlistProductLines = fn(8750).getWishlistProductLines;
+let closure_12 = fn(8742).TrackUserProfileWishlistActions;
+const ACTION_SHEET_MAX_WIDTH = fn(7623).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const createStyles = fn(5218);
@@ -78,15 +78,15 @@ export default function EditWishlistActionSheet(wishlistId) {
   if (analyticsLocations1 == null) {
     analyticsLocations1 = [];
   }
-  analyticsLocations = analyticsContext(7634)(analyticsLocations1, tmp4(7661).USER_PROFILE_EDIT_WISHLIST_ACTION_SHEET).analyticsLocations;
+  analyticsLocations = analyticsContext(7636)(analyticsLocations1, tmp4(7663).USER_PROFILE_EDIT_WISHLIST_ACTION_SHEET).analyticsLocations;
   let obj2 = { maxWidth: ACTION_SHEET_MAX_WIDTH };
-  let tmp5 = analyticsContext(7634);
-  ({ cardWidth: c5, rowWidth } = analyticsContext(15527)({ maxWidth: ACTION_SHEET_MAX_WIDTH }));
+  let tmp5 = analyticsContext(7636);
+  ({ cardWidth: c5, rowWidth } = analyticsContext(15528)({ maxWidth: ACTION_SHEET_MAX_WIDTH }));
   if (null != rowWidth) {
     let obj3 = { width: rowWidth };
     const tmp7 = obj3;
   }
-  let tmp6 = analyticsContext(15527)({ maxWidth: ACTION_SHEET_MAX_WIDTH });
+  let tmp6 = analyticsContext(15528)({ maxWidth: ACTION_SHEET_MAX_WIDTH });
   const items1 = [value];
   stateFromStores = wishlistId(504).useStateFromStores(items1, () => WishlistStore.getWishlist(wishlistId));
   let tmp2Result = wishlistId(504);
@@ -166,8 +166,8 @@ export default function EditWishlistActionSheet(wishlistId) {
   obj10.subLabel = intl3.string(wishlistId(1113).t.dw58pE);
   obj10.value = value;
   obj10.onValueChange = callback;
-  obj9.children = closure_14(wishlistId(7678).TableSwitchRow, obj10);
-  obj8.children = closure_14(wishlistId(6915).TableRowGroup, obj9);
+  obj9.children = closure_14(wishlistId(7680).TableSwitchRow, obj10);
+  obj8.children = closure_14(wishlistId(6917).TableRowGroup, obj9);
   const items8 = [closure_14(stateFromStores, obj8), ];
   if (stateFromStores1) {
     if (null == stateFromStores) {
@@ -177,7 +177,7 @@ export default function EditWishlistActionSheet(wishlistId) {
     items8[1] = tmp16Result;
     obj6.children = items8;
     obj5.children = closure_15(tmp19, obj6);
-    obj4.children = closure_14(tmp2(6963).BottomSheetScrollView, obj5);
+    obj4.children = closure_14(tmp2(6965).BottomSheetScrollView, obj5);
     return closure_14(tmp4Result, obj4);
   }
   tmp16Result = null;
@@ -240,5 +240,5 @@ export default function EditWishlistActionSheet(wishlistId) {
     });
     tmp16Result = closure_14(tmp19, obj12);
   }
-  tmp4Result = analyticsContext(13423);
+  tmp4Result = analyticsContext(13424);
 };

@@ -1,24 +1,24 @@
-// === Module 19743: YouScreen ===
+// === Module 19744: YouScreen ===
 
-// Module 19743 (YouScreen)
+// Module 19744 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import Pressables from "Pressables" /* 6833 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8757 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9584 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10613 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15511 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16349 */;
+import Pressables from "Pressables" /* 6835 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9585 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10614 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15512 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16350 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16486 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16488 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9043 */;
 import UserStore from "UserStore" /* 1389 */;
 import module_1658_mod from "module_1658" /* 1658 */;
 
@@ -556,12 +556,12 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(18793);
+const YouConstants = fn(18795);
 ({ YOU_ACTION_SHEET_TOP_INSET: closure_12, YOU_AVATAR_SIZE: map1, YOU_SCREEN_ID: closure_14, YOU_SCROLL_EVENT_THROTTLE: closure_15 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;
 const ContentDismissActionType = fn(5064).ContentDismissActionType;
-const Constants = fn(7685);
+const Constants = fn(7687);
 ({ BANNER_ASPECT_RATIO: closure_19, UserProfileThemeTypes: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);

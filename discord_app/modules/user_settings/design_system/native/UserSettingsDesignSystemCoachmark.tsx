@@ -1,9 +1,9 @@
-// === Module 17744: UserSettingsDesignSystemCoachmark ===
+// === Module 17746: UserSettingsDesignSystemCoachmark ===
 
-// Module 17744 (UserSettingsDesignSystemCoachmark)
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
-import LayerScope from "LayerScope" /* 7628 */;
-import _modDef17745 from "module_17745" /* 17745 */;
+// Module 17746 (UserSettingsDesignSystemCoachmark)
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
+import LayerScope from "LayerScope" /* 7630 */;
+import _modDef17747 from "module_17747" /* 17747 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -53,7 +53,7 @@ function Content() {
       buttonVariant: null,
       gradientColor: null
     };
-    const obj2 = { type: "image", src: { uri: _modDef17745 }, aspectRatio: first5 };
+    const obj2 = { type: "image", src: { uri: _modDef17747 }, aspectRatio: first5 };
     obj.graphic = obj2;
     obj.experimental_withBlurBackground = first1;
     let str2;

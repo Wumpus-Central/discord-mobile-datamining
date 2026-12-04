@@ -1,18 +1,18 @@
-// === Module 14379: BountyActionCreators ===
+// === Module 14380: BountyActionCreators ===
 
-// Module 14379 (BountyActionCreators)
+// Module 14380 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6044 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9696 */;
-import QuestDataUtils from "QuestDataUtils" /* 9698 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9697 */;
+import QuestDataUtils from "QuestDataUtils" /* 9699 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9687 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9688 */;
 import NetworkStore from "NetworkStore" /* 5565 */;
-import BountyStore from "BountyStore" /* 9688 */;
-import QuestStore from "QuestStore" /* 9653 */;
+import BountyStore from "BountyStore" /* 9689 */;
+import QuestStore from "QuestStore" /* 9654 */;
 
 require = fn;
 function fetchBountiesAndDispatch() {
@@ -191,7 +191,7 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
           value: closure_131_13({ placement: closure_130_0, sharedAdRefresh: closure_130_1 }, closure_131_3(async () => {
                   await tmp2(6044).getSession();
                   closure_128_0 = value;
-                  const orRefreshAdSession = tmp2(9696).getOrRefreshAdSession();
+                  const orRefreshAdSession = tmp2(9697).getOrRefreshAdSession();
                   const HTTP = tmp2(1287).HTTP;
                   const request = { url: constants.QUESTS_GET_DECISIONS, query: null, rejectWithError: false, context: null };
                   const obj7 = { placement: closure_129_0, client_ad_session_id: orRefreshAdSession.uuid, client_heartbeat_session_id: null, num_decisions_requested: 5 };

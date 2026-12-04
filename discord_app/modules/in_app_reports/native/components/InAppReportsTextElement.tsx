@@ -1,6 +1,6 @@
-// === Module 8371: InAppReportsTextElement ===
+// === Module 8372: InAppReportsTextElement ===
 
-// Module 8371 (InAppReportsTextElement)
+// Module 8372 (InAppReportsTextElement)
 import Text_Text from "Text/Text" /* 5736 */;
 import CustomMarkupAll from "CustomMarkup" /* 5769 */;
 import noop from "module_19" /* 19 */;

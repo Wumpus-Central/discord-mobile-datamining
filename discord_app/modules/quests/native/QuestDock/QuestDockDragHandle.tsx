@@ -1,13 +1,13 @@
-// === Module 17078: QuestDockDragHandle ===
+// === Module 17080: QuestDockDragHandle ===
 
-// Module 17078 (QuestDockDragHandle)
+// Module 17080 (QuestDockDragHandle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7625 */;
-import QuestDockUtils from "QuestDockUtils" /* 16983 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16985 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7627 */;
+import QuestDockUtils from "QuestDockUtils" /* 16985 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 16987 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -16,7 +16,7 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const QuestDockMode = fn(6078).QuestDockMode;
-let closure_6 = fn(16984).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_6 = fn(16986).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5218);

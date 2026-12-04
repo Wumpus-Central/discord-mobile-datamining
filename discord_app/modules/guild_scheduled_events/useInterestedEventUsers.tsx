@@ -1,6 +1,6 @@
-// === Module 9235: useInterestedEventUsers ===
+// === Module 9236: useInterestedEventUsers ===
 
-// Module 9235 (useInterestedEventUsers)
+// Module 9236 (useInterestedEventUsers)
 import _mod19 from "module_19" /* 19 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5073 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;

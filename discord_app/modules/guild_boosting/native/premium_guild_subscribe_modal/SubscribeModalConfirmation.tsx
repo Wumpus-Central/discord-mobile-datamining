@@ -1,6 +1,6 @@
-// === Module 15029: SubscribeModalConfirmation ===
+// === Module 15030: SubscribeModalConfirmation ===
 
-// Module 15029 (SubscribeModalConfirmation)
+// Module 15030 (SubscribeModalConfirmation)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,15 +8,15 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8473 */;
-import _modDef15030 from "module_15030" /* 15030 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8474 */;
 import _modDef15031 from "module_15031" /* 15031 */;
-import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15032 */;
+import _modDef15032 from "module_15032" /* 15032 */;
+import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15033 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13375 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13376 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8474 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8475 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ function PendingCancellationWarning(slots) {
     tmp5 = null;
     if (null != stateFromStores) {
       const obj2 = { style: tmp.pendingCancellation, children: null };
-      const obj3 = { style: tmp.pendingCancellationIcon, source: _modDef15030 };
+      const obj3 = { style: tmp.pendingCancellationIcon, source: _modDef15031 };
       const items1 = [closure_1_17(FastImageDefault, obj3), ];
       const obj4 = { style: tmp.pendingCancellationMessage, variant: "body-sm/medium", children: null };
       const intl = util.intl;
@@ -51,7 +51,7 @@ function SubscribeConfirmation(arg0) {
   ({ guild, isModifyingSubscription } = arg0);
   const tmp = closure_20();
   const obj = { children: null };
-  const obj2 = { style: tmp.subscribeImage, source: _modDef15031 };
+  const obj2 = { style: tmp.subscribeImage, source: _modDef15032 };
   items = [closure_1_17(FastImageDefault, obj2), , , , , ];
   const obj3 = { style: tmp.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
@@ -84,8 +84,8 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
   const onPremiumGuildSubscribe = previousGuildSubscriptionSlots.onPremiumGuildSubscribe;
   ({ guild, isModifyingSubscription } = previousGuildSubscriptionSlots);
   const tmp = closure_20();
-  const guildSubscriptionRemovalSource = prop(15041).useGuildSubscriptionRemovalSource();
-  const obj = prop(15041);
+  const guildSubscriptionRemovalSource = prop(15042).useGuildSubscriptionRemovalSource();
+  const obj = prop(15042);
   items = [GuildStore];
   const stateFromStores = prop(504).useStateFromStores(items, () => {
     const found = prop.find((premiumGuildSubscription) => null != premiumGuildSubscription.premiumGuildSubscription);
@@ -120,7 +120,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     obj10.children = intl3.format(tmp2(1113).t["5zQYEz"], { guildCount: 1 });
     const items2 = [closure_17(tmp2(5736).Text, obj10), , , ];
     const obj11 = { style: tmp.guildPreview, guild: stateFromStores };
-    items2[1] = closure_17(onPremiumGuildSubscribe(15032), obj11);
+    items2[1] = closure_17(onPremiumGuildSubscribe(15033), obj11);
     const obj12 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: null };
     const intl4 = tmp2(1113).intl;
     const obj13 = { slotCount: prop.length };
@@ -134,7 +134,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     obj14.end = tmp2(1091).HorizontalGradient.END;
     obj14.colors = Gradients.PREMIUM_GUILD;
     const obj15 = { guild };
-    obj14.children = closure_17(onPremiumGuildSubscribe(15032), obj15);
+    obj14.children = closure_17(onPremiumGuildSubscribe(15033), obj15);
     items2[3] = closure_17(onPremiumGuildSubscribe(5763), obj14);
     obj9.children = items2;
     items1[3] = closure_18(closure_6, obj9);

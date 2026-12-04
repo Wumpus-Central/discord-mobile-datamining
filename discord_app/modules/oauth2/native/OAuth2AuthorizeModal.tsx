@@ -1,6 +1,6 @@
-// === Module 7863: OAuth2AuthorizeModal ===
+// === Module 7864: OAuth2AuthorizeModal ===
 
-// Module 7863 (OAuth2AuthorizeModal)
+// Module 7864 (OAuth2AuthorizeModal)
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ let result = size.fileFinishedImporting("modules/oauth2/native/OAuth2AuthorizeMo
 
 export default function OAuth2AuthorizeModal(arg0) {
   const tmp = closure_8();
-  const tmp4 = sharedValue(7864)(arg0);
+  const tmp4 = sharedValue(7865)(arg0);
   _require = tmp4;
   sharedValue = require("module_1658").useSharedValue(0);
   let obj = require("module_1658");
@@ -82,10 +82,10 @@ export default function OAuth2AuthorizeModal(arg0) {
   };
   if (null != tmp4.backStep) {
     const obj7 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    let tmp13Result = closure_5(tmp5(12679).ArrowSmallLeftIcon, obj7);
+    let tmp13Result = closure_5(tmp5(12680).ArrowSmallLeftIcon, obj7);
   } else {
     const obj8 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    tmp13Result = closure_5(tmp5(6908).XSmallIcon, obj8);
+    tmp13Result = closure_5(tmp5(6910).XSmallIcon, obj8);
   }
   obj6.children = tmp13Result;
   const items4 = [closure_5(require("Pressables").PressableOpacity, obj6), , ];
@@ -107,7 +107,7 @@ export default function OAuth2AuthorizeModal(arg0) {
   const merged = Object.assign(tmp4);
   obj13.onScroll = callback;
   obj13.centerContent = true;
-  obj12.children = closure_5(sharedValue(14951), obj13);
+  obj12.children = closure_5(sharedValue(14953), obj13);
   items6[1] = closure_5(require("common/SafeAreaView").SafeAreaPaddingView, obj12);
   obj3.children = items6;
   return closure_6(View, obj3);

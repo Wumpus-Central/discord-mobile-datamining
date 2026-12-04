@@ -1,6 +1,6 @@
-// === Module 12360: AutomatedUnderageAppealModalActionCreators ===
+// === Module 12361: AutomatedUnderageAppealModalActionCreators ===
 
-// Module 12360 (AutomatedUnderageAppealModalActionCreators)
+// Module 12361 (AutomatedUnderageAppealModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
@@ -8,14 +8,14 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const ModalActionCreatorsDefault = tmp(5783);
 require = fn;
-const SafetyHubConstants = fn(8010);
+const SafetyHubConstants = fn(8011);
 ({ AGE_APPEAL_ACTION_SHEET_NAME: closure_4, AGE_CHECK_POLL_DELAY_MS: hasOwnProperty } = SafetyHubConstants);
 let closure_6 = fn(5871).AGE_VERIFICATION_GET_STARTED_MODAL_KEY;
 const jsx = fn(21).jsx;
 let obj = {
   open(classificationId, onClose) {
     DispatcherDefault.dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_MODAL_OPEN" });
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12361, dependencyMap.paths), React4, { classificationId, onClose });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12362, dependencyMap.paths), React4, { classificationId, onClose });
   },
   openV2(classificationId, onClose) {
     _require = classificationId;
@@ -55,7 +55,7 @@ let obj = {
                   classificationId = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj6 = { value: classificationId(8034).shouldShowManualReviewFallback(classificationId(5872).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
+                  const obj6 = { value: classificationId(8035).shouldShowManualReviewFallback(classificationId(5872).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS), done: false };
                   return obj6;
                 }
               } else if (arg0 === 1) {
@@ -67,8 +67,8 @@ let obj = {
                 return obj7;
               } else {
                 if (value) {
-                  const result = onClose(8004).showManualReviewFallbackModal(classificationId(5872).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_1);
-                  const obj3 = onClose(8004);
+                  const result = onClose(8005).showManualReviewFallbackModal(classificationId(5872).AgeVerificationModalEntryPoint.AUTOMATED_UNDERAGE_APPEALS, closure_129_1);
+                  const obj3 = onClose(8005);
                 } else {
                   const obj8 = { onClose: closure_129_1 };
                   onClose(5783).pushLazy(v3(async () => {
@@ -85,12 +85,12 @@ let obj = {
                       },
                       onComplete() {
                         closure_0 = dependencyMap;
-                        closure_2_0(12357).resetAgeCheckStatus();
-                        obj = closure_2_0(12357);
+                        closure_2_0(12358).resetAgeCheckStatus();
+                        obj = closure_2_0(12358);
                         closure_2_1(572).dispatch({ type: "SAFETY_HUB_EXPRESSIVE_MODAL_V2_VERIFICATION_SUBMITTED" });
                         const obj2 = closure_2_1(572);
                         closure_2_1(572).dispatch({ type: "SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_START_POLL" });
-                        const timerId = setTimeout(/* F146828 */ function() { ... }, closure_2_5);
+                        const timerId = setTimeout(/* F146860 */ function() { ... }, closure_2_5);
                       }
                     });
                   }), obj8, closure_1_6);
@@ -105,7 +105,7 @@ let obj = {
           }
         })();
       }
-      tmp4Result = tmp4(12359);
+      tmp4Result = tmp4(12360);
     }
     obj2 = require("SafetyHubUtils");
     ModalActionCreatorsDefault.pushLazy(asyncGeneratorStep(async () => {

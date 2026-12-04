@@ -1,6 +1,6 @@
-// === Module 10397: redirectToSlayerStorefrontWeb ===
+// === Module 10398: redirectToSlayerStorefrontWeb ===
 
-// Module 10397 (redirectToSlayerStorefrontWeb)
+// Module 10398 (redirectToSlayerStorefrontWeb)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

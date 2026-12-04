@@ -1,9 +1,9 @@
-// === Module 20101: useVoicePanelDockStatus ===
+// === Module 20102: useVoicePanelDockStatus ===
 
-// Module 20101 (useVoicePanelDockStatus)
+// Module 20102 (useVoicePanelDockStatus)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
@@ -15,10 +15,10 @@ import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(18851);
+const VoicePanelDockStatusStore = fn(18853);
 ({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16 } = VoicePanelDockStatusStore);
 const ParticipantTypes = fn(5426).ParticipantTypes;
-let result = fn(6712).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
+let result = fn(6714).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
 let closure_18 = result + 3 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");

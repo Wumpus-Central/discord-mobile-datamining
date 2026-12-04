@@ -1,6 +1,6 @@
-// === Module 13502: ContactSyncUtils ===
+// === Module 13503: ContactSyncUtils ===
 
-// Module 13502 (ContactSyncUtils)
+// Module 13503 (ContactSyncUtils)
 import initialize from "initialize" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -11,9 +11,9 @@ import UserSettings from "UserSettings" /* 5043 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import ContactSyncManager from "ContactSyncManager" /* 13503 */;
+import ContactSyncManager from "ContactSyncManager" /* 13504 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 
 require = fn;
 let closure_18 = async function _uploadContacts(arg0) {
@@ -99,9 +99,9 @@ let closure_18 = async function _uploadContacts(arg0) {
   }
 };
 const NativeModules = fn(17).NativeModules;
-const ContactSyncPersistedStore = fn(13501);
+const ContactSyncPersistedStore = fn(13502);
 ({ useContactSyncStore: closure_6, clearDismissState: metroImportDefault, deleteStoredContacts: closure_8 } = ContactSyncPersistedStore);
-const ContactSyncConstants = fn(13500);
+const ContactSyncConstants = fn(13501);
 ({ CONTACT_SYNC_MODAL_KEY: closure_9, ContactPermissions: closure_10, ContactSyncSuggestionsSetting: closure_11 } = ContactSyncConstants);
 const Constants = fn(1071);
 ({ Endpoints: closure_12, PlatformTypes: map1, FriendDiscoveryFlags: closure_14, HelpdeskArticles: closure_15 } = Constants);

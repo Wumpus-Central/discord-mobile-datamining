@@ -1,12 +1,12 @@
-// === Module 7596: GuildOnboardingPromptOptionButton ===
+// === Module 7598: GuildOnboardingPromptOptionButton ===
 
-// Module 7596 (GuildOnboardingPromptOptionButton)
+// Module 7598 (GuildOnboardingPromptOptionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7597 */;
+import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7599 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -478,9 +478,9 @@ export default function PromptOptionButton(option) {
       str = "";
     }
     obj8.name = str;
-    obj7.children = ref(tmp14(7600), obj8);
+    obj7.children = ref(tmp14(7602), obj8);
     tmp71Result = tmp71(c5, obj7);
-    const tmp14Result = tmp14(7600);
+    const tmp14Result = tmp14(7602);
   }
   const items19 = [tmp71Result, ];
   const obj10 = { style: tmp.optionText, children: null };

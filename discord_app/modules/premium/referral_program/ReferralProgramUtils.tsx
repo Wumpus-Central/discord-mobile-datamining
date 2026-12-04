@@ -1,6 +1,6 @@
-// === Module 8574: ReferralProgramUtils ===
+// === Module 8575: ReferralProgramUtils ===
 
-// Module 8574 (ReferralProgramUtils)
+// Module 8575 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
@@ -77,8 +77,8 @@ export function markReferralProgramPopoverSeen(promotionId) {
   }
 }
 export function useIsReferralProgramPopoverShowable() {
-  let isEligibleSenderForReferralProgram = stateFromStores1(8575).useIsEligibleSenderForReferralProgram(false);
-  let obj = stateFromStores1(8575);
+  let isEligibleSenderForReferralProgram = stateFromStores1(8576).useIsEligibleSenderForReferralProgram(false);
+  let obj = stateFromStores1(8576);
   items = [ReferralTrialStore];
   const stateFromStores = stateFromStores1(504).useStateFromStores(items, () => ReferralTrialStore.getReferralsRemaining());
   const obj2 = stateFromStores1(504);

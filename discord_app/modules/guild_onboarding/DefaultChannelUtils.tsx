@@ -1,6 +1,6 @@
-// === Module 7438: DefaultChannelUtils ===
+// === Module 7440: DefaultChannelUtils ===
 
-// Module 7438 (DefaultChannelUtils)
+// Module 7440 (DefaultChannelUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
 import GatedChannelStore from "GatedChannelStore" /* 5122 */;

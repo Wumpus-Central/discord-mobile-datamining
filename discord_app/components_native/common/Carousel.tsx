@@ -1,9 +1,9 @@
-// === Module 10063: Carousel ===
+// === Module 10064: Carousel ===
 
-// Module 10063 (Carousel)
+// Module 10064 (Carousel)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

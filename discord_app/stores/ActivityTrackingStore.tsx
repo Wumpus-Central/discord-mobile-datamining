@@ -1,12 +1,12 @@
-// === Module 15475: ActivityTrackingStore ===
+// === Module 15476: ActivityTrackingStore ===
 
-// Module 15475 (ActivityTrackingStore)
+// Module 15476 (ActivityTrackingStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5912 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11690 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11691 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

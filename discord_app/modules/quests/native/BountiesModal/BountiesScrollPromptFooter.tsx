@@ -1,14 +1,14 @@
-// === Module 16824: BountiesScrollPromptFooter ===
+// === Module 16826: BountiesScrollPromptFooter ===
 
-// Module 16824 (BountiesScrollPromptFooter)
+// Module 16826 (BountiesScrollPromptFooter)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import timingPresets from "timingPresets" /* 6663 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8712 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16825 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16826 */;
+import timingPresets from "timingPresets" /* 6665 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8713 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16827 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 16828 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
@@ -63,7 +63,7 @@ let closure_9 = createStyles.createStyles(() => {
   obj.gradient = {};
   return obj;
 });
-let items = [{ code: "(function BountiesScrollPromptFooterTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5762).withTiming, fn(6663).timingStandard];
+let items = [{ code: "(function BountiesScrollPromptFooterTsx1(visible){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings')};})" }, fn(5762).withTiming, fn(6665).timingStandard];
 let closure_129_0;
 let closure_129_1;
 [tmp3, tmp4, tmp5] = items;
@@ -77,7 +77,7 @@ let items1 = [tmp4, tmp5];
 BountiesScrollPromptFooterTsx1.__closure = items1;
 BountiesScrollPromptFooterTsx1.__workletHash = 6190498486460;
 BountiesScrollPromptFooterTsx1.__initData = tmp3;
-let items2 = [{ code: "(function BountiesScrollPromptFooterTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5762).withTiming, fn(6663).timingStandard];
+let items2 = [{ code: "(function BountiesScrollPromptFooterTsx2(visible,cleanUp){let[withTiming,timingStandard]=this.__closure;return{opacity:withTiming(visible,timingStandard,'respect-motion-settings',cleanUp)};})" }, fn(5762).withTiming, fn(6665).timingStandard];
 let closure_130_0;
 let closure_130_1;
 [tmp6, tmp7, tmp8] = items2;

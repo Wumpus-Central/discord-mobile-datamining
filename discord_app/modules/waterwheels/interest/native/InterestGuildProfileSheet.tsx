@@ -1,17 +1,17 @@
-// === Module 18324: InterestGuildProfileSheet ===
+// === Module 18326: InterestGuildProfileSheet ===
 
-// Module 18324 (InterestGuildProfileSheet)
+// Module 18326 (InterestGuildProfileSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import BottomSheetModal from "BottomSheetModal" /* 6963 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7625 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9334 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18327 */;
+import BottomSheetModal from "BottomSheetModal" /* 6965 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7627 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9335 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18329 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,11 +51,11 @@ export default function InterestGuildProfileSheet(guildId) {
   let obj = guildId(5727);
   const token = guildId(5727).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let obj2 = guildId(5727);
-  const bottomSheetRef1 = guildId(8677).useBottomSheetRef();
+  const bottomSheetRef1 = guildId(8678).useBottomSheetRef();
   const bottomSheetRef = bottomSheetRef1.bottomSheetRef;
   const bottomSheetClose = bottomSheetRef1.bottomSheetClose;
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const obj3 = guildId(8677);
+  const obj3 = guildId(8678);
   [tmp7, c9] = noop.useState(0);
   const tmp6 = _slicedToArray(noop.useState(0), 2);
   [tmp9, c10] = noop.useState(0);
@@ -66,7 +66,7 @@ export default function InterestGuildProfileSheet(guildId) {
   }
   obj6.footerHeight = sum;
   obj6.safeAreaBottom = bottom;
-  interestGuildProfileSheetLayout = guildId(18325).getInterestGuildProfileSheetLayout(obj6);
+  interestGuildProfileSheetLayout = guildId(18327).getInterestGuildProfileSheetLayout(obj6);
   closure_12 = c9(bottom, interestGuildProfileSheetLayout.reservedBottom);
   onLayout = noop.useCallback((nativeEvent) => {
     _undefined(nativeEvent.nativeEvent.layout.height);

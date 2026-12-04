@@ -1,12 +1,12 @@
-// === Module 20008: ParentalConsentWarningBanner ===
+// === Module 20009: ParentalConsentWarningBanner ===
 
-// Module 20008 (ParentalConsentWarningBanner)
+// Module 20009 (ParentalConsentWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8306 */;
-import tinycolorDefault from "tinycolor" /* 8319 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8307 */;
+import tinycolorDefault from "tinycolor" /* 8320 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, StyleSheet } = get_ActivityIndicator);
 const View = get_ActivityIndicator.View;
-const FamilyCenterSubPages = fn(8305).FamilyCenterSubPages;
+const FamilyCenterSubPages = fn(8306).FamilyCenterSubPages;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, UserSettingsSections: closure_9, VerticalGradient: closure_10 } = Constants);
 const jsxProd = fn(21);

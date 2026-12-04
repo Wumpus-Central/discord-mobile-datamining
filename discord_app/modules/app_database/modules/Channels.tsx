@@ -1,6 +1,6 @@
-// === Module 9762: Channels ===
+// === Module 9763: Channels ===
 
-// Module 9762 (Channels)
+// Module 9763 (Channels)
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

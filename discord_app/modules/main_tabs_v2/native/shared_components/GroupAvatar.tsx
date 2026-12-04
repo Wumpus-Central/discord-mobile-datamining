@@ -1,6 +1,6 @@
-// === Module 15591: GroupAvatar ===
+// === Module 15592: GroupAvatar ===
 
-// Module 15591 (GroupAvatar)
+// Module 15592 (GroupAvatar)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;

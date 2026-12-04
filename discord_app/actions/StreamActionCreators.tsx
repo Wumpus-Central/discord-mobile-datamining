@@ -1,6 +1,6 @@
-// === Module 11817: StreamActionCreators ===
+// === Module 11818: StreamActionCreators ===
 
-// Module 11817 (StreamActionCreators)
+// Module 11818 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -10,14 +10,14 @@ import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7984 */;
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11820 */;
-import transitionToStreamDefault from "transitionToStream" /* 11846 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7985 */;
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11821 */;
+import transitionToStreamDefault from "transitionToStream" /* 11847 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5422 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11818 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11819 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11819 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11820 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -369,7 +369,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(11846)(closure_1_1);
+          closure_1(11847)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

@@ -1,9 +1,9 @@
-// === Module 19100: conjureViewPlacement ===
+// === Module 19103: conjureViewPlacement ===
 
-// Module 19100 (conjureViewPlacement)
+// Module 19103 (conjureViewPlacement)
 import apply from "apply" /* 12 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7795 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19101 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7797 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19104 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -121,7 +121,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               items1 = [obj];
             }
             return items1;
-          }).slice(0, set(7795).CONJURE_MAX_VIEW_APP_CHANNELS);
+          }).slice(0, set(7797).CONJURE_MAX_VIEW_APP_CHANNELS);
           tmp6 = obj;
           const flatMapResult = found.flatMap((name) => {
             items = [name.name.trim(), name.id];
@@ -264,7 +264,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               let merged = Object.assign(tmp6);
               let items1 = [];
               HermesBuiltin.arraySpread(flatMapResult1, HermesBuiltin.arraySpread(tmp6.appChannels, 0));
-              obj5.appChannels = items1.slice(0, set(7795).CONJURE_MAX_VIEW_APP_CHANNELS);
+              obj5.appChannels = items1.slice(0, set(7797).CONJURE_MAX_VIEW_APP_CHANNELS);
               tmp25 = obj5;
             }
             tmp22 = tmp25;
@@ -278,7 +278,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
   closure_130_0 = channelName;
   const obj6 = { activity: mounts.activity, voiceChannel: mounts.voiceChannel, appChannels: null };
   const appChannels1 = mounts.appChannels;
-  const substr = appChannels1.slice(0, set(7795).CONJURE_MAX_VIEW_APP_CHANNELS);
+  const substr = appChannels1.slice(0, set(7797).CONJURE_MAX_VIEW_APP_CHANNELS);
   obj6.appChannels = substr.map((name) => {
     name = name.name;
     let tmp = set(name.id);
@@ -383,7 +383,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             currentName = existing.currentName;
           }
           if (currentName == null) {
-            currentName = appChannels1(19101)(existing.name);
+            currentName = appChannels1(19104)(existing.name);
           }
           return currentName;
         }),
@@ -398,7 +398,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             if (recordedName == null) {
               recordedName = name.trim();
             }
-            return name.name === appChannels1(19101)(recordedName);
+            return name.name === appChannels1(19104)(recordedName);
           });
         })
       };
@@ -418,7 +418,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             currentName = existing.currentName;
           }
           if (currentName == null) {
-            currentName = appChannels1(19101)(existing.name);
+            currentName = appChannels1(19104)(existing.name);
           }
           return currentName;
         }),
@@ -433,7 +433,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             if (recordedName == null) {
               recordedName = name.trim();
             }
-            return name.name === appChannels1(19101)(recordedName);
+            return name.name === appChannels1(19104)(recordedName);
           });
         })
       };
@@ -571,7 +571,7 @@ export function conjureViewPlacementCreatedChannels(draft, appChannels) {
       if (recordedName == null) {
         recordedName = name.trim();
       }
-      return name.name === appChannels1(19101)(recordedName);
+      return name.name === appChannels1(19104)(recordedName);
     });
   }).length;
 }

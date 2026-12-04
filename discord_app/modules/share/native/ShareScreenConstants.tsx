@@ -1,6 +1,6 @@
-// === Module 15086: ShareScreenConstants ===
+// === Module 15087: ShareScreenConstants ===
 
-// Module 15086 (ShareScreenConstants)
+// Module 15087 (ShareScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/share/native/ShareScreenConstants.tsx");

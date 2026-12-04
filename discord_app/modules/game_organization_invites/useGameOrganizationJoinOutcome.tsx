@@ -1,7 +1,7 @@
-// === Module 12158: useGameOrganizationJoinOutcome ===
+// === Module 12159: useGameOrganizationJoinOutcome ===
 
-// Module 12158 (useGameOrganizationJoinOutcome)
-import transitionToGuild from "transitionToGuild" /* 8962 */;
+// Module 12159 (useGameOrganizationJoinOutcome)
+import transitionToGuild from "transitionToGuild" /* 8963 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -9,7 +9,7 @@ import GuildStore from "GuildStore" /* 5089 */;
 const require = globalThis.__r;
 
 require = fn;
-const GameOrganizationInviteConstants = fn(11400);
+const GameOrganizationInviteConstants = fn(11401);
 ({ GameOrganizationInviteAcceptFailureReason: closure_6, GameOrganizationInviteAcceptStatus: metroImportDefault, GameOrganizationLinkedGuildJoinStatus: closure_8 } = GameOrganizationInviteConstants);
 const GameOrganizationJoinOutcomeRowStatus = { SUCCESS: "SUCCESS", PENDING: "PENDING", ERROR: "ERROR" };
 const size = fn(2);

@@ -1,17 +1,17 @@
-// === Module 12226: OverflowMenuComponentActionSheet ===
+// === Module 12227: OverflowMenuComponentActionSheet ===
 
-// Module 12226 (OverflowMenuComponentActionSheet)
+// Module 12227 (OverflowMenuComponentActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import ComponentStateContext from "ComponentStateContext" /* 8635 */;
-import renderComponents from "renderComponents" /* 12228 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import ComponentStateContext from "ComponentStateContext" /* 8636 */;
+import renderComponents from "renderComponents" /* 12229 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function OverflowMenuSheetContent(component) {
   component = component.component;
   let obj = component(6144);
-  const overflowMenuComponentActionSheetKey = obj.getOverflowMenuComponentActionSheetKey(component(8635).useComponentContainerId(), component.id);
+  const overflowMenuComponentActionSheetKey = obj.getOverflowMenuComponentActionSheetKey(component(8636).useComponentContainerId(), component.id);
   const groups = component.groups;
   dependencyMap = groups.some((components) => {
     components = components.components;
@@ -28,8 +28,8 @@ function OverflowMenuSheetContent(component) {
     items = [component];
     return items;
   }, items1);
-  const obj2 = component(8635);
-  const isComponentTreeLoading = component(12227).useIsComponentTreeLoading(memo, callback);
+  const obj2 = component(8636);
+  const isComponentTreeLoading = component(12228).useIsComponentTreeLoading(memo, callback);
   const obj4 = { children: null };
   const groups1 = component.groups;
   obj4.children = groups1.map((label, index) => {
@@ -38,7 +38,7 @@ function OverflowMenuSheetContent(component) {
     obj.children = renderComponents.renderComponents(components.filter((type) => type.type === component(hasIcons[9]).ComponentType.MENU_ACTION_ITEM));
     return jsx(TableRowGroup.TableRowGroup, { title: label.label, hasIcons, children: null }, index);
   });
-  return jsx(component(7675).ActionSheet, { children: null });
+  return jsx(component(7677).ActionSheet, { children: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

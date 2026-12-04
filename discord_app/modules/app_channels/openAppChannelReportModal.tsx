@@ -1,7 +1,7 @@
-// === Module 14505: openAppChannelReportModal ===
+// === Module 14507: openAppChannelReportModal ===
 
-// Module 14505 (openAppChannelReportModal)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
+// Module 14507 (openAppChannelReportModal)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7637 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 

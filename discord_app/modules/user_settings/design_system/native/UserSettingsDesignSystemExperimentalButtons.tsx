@@ -1,6 +1,6 @@
-// === Module 17722: UserSettingsDesignSystemExperimentalButtons ===
+// === Module 17724: UserSettingsDesignSystemExperimentalButtons ===
 
-// Module 17722 (UserSettingsDesignSystemExperimentalButtons)
+// Module 17724 (UserSettingsDesignSystemExperimentalButtons)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5279 */;
 import useToken from "useToken" /* 5727 */;
@@ -9,12 +9,12 @@ import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import _modDef5944 from "module_5944" /* 5944 */;
-import _modDef6838 from "module_6838" /* 6838 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import _modDef7390 from "module_7390" /* 7390 */;
-import RowButton from "RowButton" /* 8214 */;
-import native2 from "native" /* 9118 */;
-import _modDef10588 from "module_10588" /* 10588 */;
+import _modDef6840 from "module_6840" /* 6840 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import _modDef7392 from "module_7392" /* 7392 */;
+import RowButton from "RowButton" /* 8215 */;
+import native2 from "native" /* 9119 */;
+import _modDef10589 from "module_10589" /* 10589 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,7 +41,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef6838,
+    icon: _modDef6840,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -55,7 +55,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef6838,
+    icon: _modDef6840,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -67,7 +67,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
       },
       size: "lg",
       text: "Search",
-      icon: _modDef7390,
+      icon: _modDef7392,
       round: true
     }),
 
@@ -78,7 +78,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "Search",
-    icon: _modDef7390,
+    icon: _modDef7392,
     round: true
   };
   items1[1] = timestampProducer(native2.InputButton, {
@@ -154,7 +154,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   const obj23 = { title: "Experimental Blur Background Row Button", description: "Row Button Row Buttons are full-width, high-emphasis buttons that are used as primary CTAs in a page.", hasIcons: false, children: timestampProducer(React3, {}) };
   const tmp3 = LinearGradientDefault;
   obj25.children = timestampProducer(RowButton.RowButton, {
-    icon: _modDef10588,
+    icon: _modDef10589,
     label: "Row Button",
     subLabel: "With a blur background",
     experimental_withBlurBackground: true,
@@ -165,7 +165,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   obj24.children = timestampProducer(tmp3, obj25);
   items[5] = timestampProducer(native.ThemeContextProvider, obj24);
   const obj26 = {
-    icon: _modDef10588,
+    icon: _modDef10589,
     label: "Row Button",
     subLabel: "With a blur background",
     experimental_withBlurBackground: true,
@@ -179,7 +179,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   const items3 = [timestampProducer(React4, obj5), ];
   const obj27 = { title: "Collapsible Floating Action Button", description: "A variation of the FloatingActionButton which will display some text until the user scrolls. We currently recommend the use of the FloatingActionButton over the CollapsibleFloatingActionButton, as a singular icon button without animation is more compact, understandable, and predictable.", hasIcons: false, children: timestampProducer(React3, { style: { padding: 48 } }) };
   items3[1] = timestampProducer(native2.CollapsibleFloatingActionButton, {
-    icon: _modDef10588,
+    icon: _modDef10589,
     onPress() {
 
     },

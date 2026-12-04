@@ -1,9 +1,9 @@
-// === Module 18803: YouSwitchClientsRadioGroup ===
+// === Module 18805: YouSwitchClientsRadioGroup ===
 
-// Module 18803 (YouSwitchClientsRadioGroup)
+// Module 18805 (YouSwitchClientsRadioGroup)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import DiscordVariants from "DiscordVariants" /* 18804 */;
-import DiscordVariantTypes from "DiscordVariantTypes" /* 18805 */;
+import DiscordVariants from "DiscordVariants" /* 18806 */;
+import DiscordVariantTypes from "DiscordVariantTypes" /* 18807 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,13 +13,13 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/YouSwitchClientsRadioGroup.tsx");
 
 export default function YouSwitchClientsRadioGroup() {
-  const memo = noop.useMemo(() => memo(18804).getCurrentVariant(), []);
+  const memo = noop.useMemo(() => memo(18806).getCurrentVariant(), []);
   [arr, importDefault] = noop.useState(null);
   items = [memo];
   const effect = noop.useEffect(() => {
     if (null != c0) {
       c0 = false;
-      let DISCORD_VARIANT_LIST = memo(18805).DISCORD_VARIANT_LIST;
+      let DISCORD_VARIANT_LIST = memo(18807).DISCORD_VARIANT_LIST;
       const allPromises = Promise.all(DISCORD_VARIANT_LIST.map((item) => _true(dependencyMap[3]).isVariantInstalled(item)));
       Promise.all(DISCORD_VARIANT_LIST.map((item) => _true(dependencyMap[3]).isVariantInstalled(item))).then((result) => {
         closure_0 = result;
@@ -50,18 +50,18 @@ export default function YouSwitchClientsRadioGroup() {
           onChange: tmp4,
           hasIcons: true,
           children: arr.map((value) => {
-                  const obj = { value, label: memo(18805).DISCORD_VARIANTS[value].label, icon: jsx(memo(10406).ClydeIcon, { color: memo(18805).DISCORD_VARIANTS[value].color }) };
-                  return jsx(memo(6916).TableRadioRow, { value, label: memo(18805).DISCORD_VARIANTS[value].label, icon: jsx(memo(10406).ClydeIcon, { color: memo(18805).DISCORD_VARIANTS[value].color }) }, value);
+                  const obj = { value, label: memo(18807).DISCORD_VARIANTS[value].label, icon: jsx(memo(10407).ClydeIcon, { color: memo(18807).DISCORD_VARIANTS[value].color }) };
+                  return jsx(memo(6918).TableRadioRow, { value, label: memo(18807).DISCORD_VARIANTS[value].label, icon: jsx(memo(10407).ClydeIcon, { color: memo(18807).DISCORD_VARIANTS[value].color }) }, value);
                 })
         };
-        tmp5 = jsx(memo(6913).TableRadioGroup, {
+        tmp5 = jsx(memo(6915).TableRadioGroup, {
           title: "Switch Clients",
           value: memo,
           onChange: tmp4,
           hasIcons: true,
           children: arr.map((value) => {
-                  const obj = { value, label: memo(18805).DISCORD_VARIANTS[value].label, icon: jsx(memo(10406).ClydeIcon, { color: memo(18805).DISCORD_VARIANTS[value].color }) };
-                  return jsx(memo(6916).TableRadioRow, { value, label: memo(18805).DISCORD_VARIANTS[value].label, icon: jsx(memo(10406).ClydeIcon, { color: memo(18805).DISCORD_VARIANTS[value].color }) }, value);
+                  const obj = { value, label: memo(18807).DISCORD_VARIANTS[value].label, icon: jsx(memo(10407).ClydeIcon, { color: memo(18807).DISCORD_VARIANTS[value].color }) };
+                  return jsx(memo(6918).TableRadioRow, { value, label: memo(18807).DISCORD_VARIANTS[value].label, icon: jsx(memo(10407).ClydeIcon, { color: memo(18807).DISCORD_VARIANTS[value].color }) }, value);
                 })
         });
       }

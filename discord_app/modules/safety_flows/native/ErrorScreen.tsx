@@ -1,6 +1,6 @@
-// === Module 21063: ErrorScreen ===
+// === Module 21070: ErrorScreen ===
 
-// Module 21063 (ErrorScreen)
+// Module 21070 (ErrorScreen)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

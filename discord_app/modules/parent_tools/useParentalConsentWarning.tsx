@@ -1,8 +1,8 @@
-// === Module 16668: useParentalConsentWarning ===
+// === Module 16670: useParentalConsentWarning ===
 
-// Module 16668 (useParentalConsentWarning)
+// Module 16670 (useParentalConsentWarning)
 import initialize from "initialize" /* 504 */;
-import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16669 */;
+import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16671 */;
 
 require = fn;
 const size = fn(2);

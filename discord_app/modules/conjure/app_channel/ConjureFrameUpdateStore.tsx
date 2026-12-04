@@ -1,6 +1,6 @@
-// === Module 19550: ConjureFrameUpdateStore ===
+// === Module 19551: ConjureFrameUpdateStore ===
 
-// Module 19550 (ConjureFrameUpdateStore)
+// Module 19551 (ConjureFrameUpdateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FramesStore from "FramesStore" /* 5413 */;

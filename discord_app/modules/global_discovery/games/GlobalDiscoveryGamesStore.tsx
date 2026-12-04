@@ -1,10 +1,10 @@
-// === Module 18365: GlobalDiscoveryGamesStore ===
+// === Module 18367: GlobalDiscoveryGamesStore ===
 
-// Module 18365 (GlobalDiscoveryGamesStore)
+// Module 18367 (GlobalDiscoveryGamesStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18366 */;
+import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18368 */;
 import size from "module_2" /* 2 */;
 
 ({ GLOBAL_DISCOVERY_GAMES_LATEST_ANNOUNCEMENT_BACKOFF_MAX_MS: c2, GLOBAL_DISCOVERY_GAMES_LATEST_ANNOUNCEMENT_BACKOFF_MIN_MS: c3 } = GlobalDiscoveryGamesConstants);

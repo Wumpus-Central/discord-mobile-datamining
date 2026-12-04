@@ -1,11 +1,11 @@
-// === Module 18291: useChannelNoticeRows ===
+// === Module 18293: useChannelNoticeRows ===
 
-// Module 18291 (useChannelNoticeRows)
+// Module 18293 (useChannelNoticeRows)
 import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildProgressStore from "GuildProgressStore" /* 13284 */;
+import GuildProgressStore from "GuildProgressStore" /* 13285 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -13,7 +13,7 @@ import UserStore from "UserStore" /* 1389 */;
 const require = globalThis.__r;
 
 require = fn;
-let closure_9 = fn(9754).ChannelListChannelNoticeRow;
+let closure_9 = fn(9755).ChannelListChannelNoticeRow;
 const MFALevels = fn(1071).MFALevels;
 const DismissibleContentConstants = fn(5064);
 ({ ContentDismissActionType: closure_11, DismissibleContentGroupName: closure_12 } = DismissibleContentConstants);

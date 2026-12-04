@@ -1,20 +1,20 @@
-// === Module 19497: ConjureProjectList ===
+// === Module 19498: ConjureProjectList ===
 
-// Module 19497 (ConjureProjectList)
+// Module 19498 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10659 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13708 */;
-import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18240 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19085 */;
-import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 19233 */;
-import ConjureCreateSheet from "ConjureCreateSheet" /* 19501 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10660 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13709 */;
+import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18242 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19088 */;
+import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 19235 */;
+import ConjureCreateSheet from "ConjureCreateSheet" /* 19502 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,8 +30,8 @@ function ProjectRow(project) {
   project = project.project;
   const onMore = project.onMore;
   const tmp = closure_13(0);
-  const conjureProjectBadge = project(7785).useConjureProjectBadge(project.id);
-  const obj = project(7785);
+  const conjureProjectBadge = project(7787).useConjureProjectBadge(project.id);
+  const obj = project(7787);
   items = [ConjureProjectStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(items, () => ConjureProjectStore.isProjectDeleting(project.id), items1);
@@ -41,9 +41,9 @@ function ProjectRow(project) {
     const obj3 = { time: null };
     const _Date = Date;
     const date = new Date(project.updated_at);
-    obj3.time = tmp2(9047).getRelativeTimestamp(date.getTime());
+    obj3.time = tmp2(9048).getRelativeTimestamp(date.getTime());
     formatToPlainStringResult = intl.formatToPlainString(_modDef4370.AXydi3, obj3);
-    const tmp2Result = tmp2(9047);
+    const tmp2Result = tmp2(9048);
   }
   const obj4 = { label: project.name, subLabel: null, accessibilityHint: null, disabled: null, icon: null, trailing: null, onPress: null, onLongPress: null };
   if (stateFromStores) {
@@ -69,7 +69,7 @@ function ProjectRow(project) {
       tmp15Result3 = closure_11(ConjureNumberBadgeDefault, obj6);
     }
     const items2 = [tmp15Result3, ];
-    const obj7 = { IconComponent: tmp2(7878).MoreHorizontalIcon, onPress: onMore, accessibilityLabel: null };
+    const obj7 = { IconComponent: tmp2(7879).MoreHorizontalIcon, onPress: onMore, accessibilityLabel: null };
     const intl4 = tmp2(1113).intl;
     obj7.accessibilityLabel = intl4.string(tmp2(1113).t["UKOtz+"]);
     items2[1] = closure_11(ConjureHeaderIconButtonDefault, obj7);
@@ -80,7 +80,7 @@ function ProjectRow(project) {
   obj4.trailing = tmp13Result;
   obj4.onPress = project.onPress;
   obj4.onLongPress = onMore;
-  const children = [closure_11(project(6824).TableRow, obj4), ];
+  const children = [closure_11(project(6826).TableRow, obj4), ];
   let tmp15Result4 = null;
   if (null != conjureProjectBadge) {
     tmp15Result4 = null;
@@ -158,7 +158,7 @@ export default function ConjureProjectList(guildId) {
     const obj2 = { key: ConjureRemixSheet.CONJURE_REMIX_SHEET_KEY, content: closure_2_11(ConjureRemixSheetDefault, { project, currentGuildId, onRemixed: memo1 }) };
     ActionSheetActionCreators.showActionSheet(obj2);
   }, items4);
-  let obj4 = { latest: null, route: "t", loading: -1 };
+  let obj4 = { latest: null, route: "t", loading: 1979711849 };
   let obj3 = require("useConjureProjects");
   obj4.loading = new Set();
   const ref = memo1.useRef(obj4);

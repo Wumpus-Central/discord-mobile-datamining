@@ -1,9 +1,9 @@
-// === Module 19502: ConjureTemplates ===
+// === Module 19503: ConjureTemplates ===
 
-// Module 19502 (ConjureTemplates)
+// Module 19503 (ConjureTemplates)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7828 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7830 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

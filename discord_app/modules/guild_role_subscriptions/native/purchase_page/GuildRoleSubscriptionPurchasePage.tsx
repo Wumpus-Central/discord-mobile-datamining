@@ -1,14 +1,14 @@
-// === Module 19027: GuildRoleSubscriptionPurchasePage ===
+// === Module 19030: GuildRoleSubscriptionPurchasePage ===
 
-// Module 19027 (GuildRoleSubscriptionPurchasePage)
+// Module 19030 (GuildRoleSubscriptionPurchasePage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import _modDef13280 from "module_13280" /* 13280 */;
-import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19037 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import _modDef13281 from "module_13281" /* 13281 */;
+import GuildRoleSubscriptionPurchasePreviewCardDefault from "GuildRoleSubscriptionPurchasePreviewCard" /* 19040 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -40,7 +40,7 @@ function SocialBadge(onPress) {
   obj.onPress = onPress;
   items = [gesture(native.Icon, { source: iconSource, style: tmp.socialBadgeIcon, resizeMode: "contain", disableColor: true }), gesture(Text_Text.Text, { variant: "body-sm/medium", color: "text-default", children: text }), ];
   if (tmp5Result) {
-    const obj3 = { source: _modDef13280, style: tmp.socialBadgeArrow };
+    const obj3 = { source: _modDef13281, style: tmp.socialBadgeArrow };
     tmp5Result = gesture(native.Icon, obj3);
   }
   items[2] = tmp5Result;

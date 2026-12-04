@@ -1,17 +1,17 @@
-// === Module 11087: CommandPermissionUtils ===
+// === Module 11088: CommandPermissionUtils ===
 
-// Module 11087 (CommandPermissionUtils)
+// Module 11088 (CommandPermissionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2122 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6697 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7861 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8274 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9928 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6699 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7862 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8275 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9929 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,13 @@
-// === Module 15032: PremiumGuildPreview ===
+// === Module 15033: PremiumGuildPreview ===
 
-// Module 15032 (PremiumGuildPreview)
+// Module 15033 (PremiumGuildPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import shared from "shared" /* 5225 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8473 */;
-import _modDef15033 from "module_15033" /* 15033 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8474 */;
 import _modDef15034 from "module_15034" /* 15034 */;
 import _modDef15035 from "module_15035" /* 15035 */;
 import _modDef15036 from "module_15036" /* 15036 */;
@@ -16,6 +15,7 @@ import _modDef15037 from "module_15037" /* 15037 */;
 import _modDef15038 from "module_15038" /* 15038 */;
 import _modDef15039 from "module_15039" /* 15039 */;
 import _modDef15040 from "module_15040" /* 15040 */;
+import _modDef15041 from "module_15041" /* 15041 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
@@ -28,32 +28,32 @@ function PremiumGuildTierPill(arg0) {
   const obj = { style: tmp.tierPill, children: null };
   const obj2 = { style: tmp.tierPillImage, source: null };
   if (BoostedGuildTiers.NONE === tier) {
-    let tmp5Result8 = _modDef15034;
-    const tmp5Result = _modDef15033;
+    let tmp5Result8 = _modDef15035;
+    const tmp5Result = _modDef15034;
     if (obj5.isThemeDark(theme)) {
       tmp5Result8 = tmp5Result;
     }
     let tmp9 = tmp5Result8;
     obj5 = shared;
   } else if (BoostedGuildTiers.TIER_1 === tier) {
-    let tmp5Result10 = _modDef15036;
-    const tmp5Result9 = _modDef15035;
+    let tmp5Result10 = _modDef15037;
+    const tmp5Result9 = _modDef15036;
     if (obj4.isThemeDark(theme)) {
       tmp5Result10 = tmp5Result9;
     }
     tmp9 = tmp5Result10;
     obj4 = shared;
   } else if (BoostedGuildTiers.TIER_2 === tier) {
-    let tmp5Result12 = _modDef15038;
-    const tmp5Result11 = _modDef15037;
+    let tmp5Result12 = _modDef15039;
+    const tmp5Result11 = _modDef15038;
     if (obj3.isThemeDark(theme)) {
       tmp5Result12 = tmp5Result11;
     }
     tmp9 = tmp5Result12;
     obj3 = shared;
   } else if (BoostedGuildTiers.TIER_3 === tier) {
-    let tmp5Result14 = _modDef15040;
-    const tmp5Result13 = _modDef15039;
+    let tmp5Result14 = _modDef15041;
+    const tmp5Result13 = _modDef15040;
     if (obj8.isThemeDark(theme)) {
       tmp5Result14 = tmp5Result13;
     }

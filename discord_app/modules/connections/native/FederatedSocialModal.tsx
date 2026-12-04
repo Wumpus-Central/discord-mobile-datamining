@@ -1,7 +1,7 @@
-// === Module 7943: FederatedSocialModal ===
+// === Module 7944: FederatedSocialModal ===
 
-// Module 7943 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 7445 */;
+// Module 7944 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7447 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

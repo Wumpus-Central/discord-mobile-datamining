@@ -1,11 +1,11 @@
-// === Module 19306: ConjureShimmer ===
+// === Module 19308: ConjureShimmer ===
 
-// Module 19306 (ConjureShimmer)
+// Module 19308 (ConjureShimmer)
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import _modDef6892 from "module_6892" /* 6892 */;
+import _modDef6894 from "module_6894" /* 6894 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -130,7 +130,7 @@ export default function ConjureShimmer(epoch) {
     const obj10 = { style: tmp.fill, start, end, colors: memo, locations };
     obj8.children = closure_8(LinearGradientDefault, obj10);
     obj6.children = closure_8(_modDef1658.View, obj8);
-    obj5.children = closure_8(_modDef6892, obj6);
+    obj5.children = closure_8(_modDef6894, obj6);
     tmp18 = closure_8(closure_6, obj5);
   }
   items5[1] = tmp18;

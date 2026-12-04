@@ -1,9 +1,9 @@
-// === Module 10657: PaperPlusIcon ===
+// === Module 10658: PaperPlusIcon ===
 
-// Module 10657 (PaperPlusIcon)
+// Module 10658 (PaperPlusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod10658 from "module_10658" /* 10658 */;
+import _mod10659 from "module_10659" /* 10659 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PaperPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10658, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10659, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

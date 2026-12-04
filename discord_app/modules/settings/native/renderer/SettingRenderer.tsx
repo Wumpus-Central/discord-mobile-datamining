@@ -1,6 +1,6 @@
-// === Module 16487: SettingRenderer ===
+// === Module 16489: SettingRenderer ===
 
-// Module 16487 (SettingRenderer)
+// Module 16489 (SettingRenderer)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
@@ -10,24 +10,24 @@ import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRadioGroup from "TableRadioGroup" /* 6913 */;
-import TableRadioRow from "TableRadioRow" /* 6916 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import TableSwitchRow from "TableSwitchRow" /* 7678 */;
-import FormSwitch from "FormSwitch" /* 7679 */;
-import ClydeIcon from "ClydeIcon" /* 10406 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14254 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16488 */;
-import useHighlightSettingItem from "useHighlightSettingItem" /* 16490 */;
-import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 16491 */;
-import Tracking from "Tracking" /* 16492 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRadioGroup from "TableRadioGroup" /* 6915 */;
+import TableRadioRow from "TableRadioRow" /* 6918 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import TableSwitchRow from "TableSwitchRow" /* 7680 */;
+import FormSwitch from "FormSwitch" /* 7681 */;
+import ClydeIcon from "ClydeIcon" /* 10407 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14255 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16490 */;
+import useHighlightSettingItem from "useHighlightSettingItem" /* 16492 */;
+import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 16493 */;
+import Tracking from "Tracking" /* 16494 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16486 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16488 */;
 import GuildStore from "GuildStore" /* 5089 */;
 
 const GuildIconDefault = GuildIcon;
@@ -208,7 +208,7 @@ function SettingSearchResultPlaceholder(arg0) {
 let closure_3 = ["onChangeEnd", "step", "startIcon", "endIcon", "minValue", "maxValue", "valueLabel", "defaultValue", "onChange"];
 let closure_4 = ["settingData"];
 const View = fn(17).View;
-const SettingRendererConstants = fn(11687);
+const SettingRendererConstants = fn(11688);
 ({ GUILD_SELECT_ALL_SERVERS_OPTION_ID: closure_12, NodeType: map1 } = SettingRendererConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
@@ -499,8 +499,8 @@ let closure_26 = noop.memo(function StaticSetting(arg0) {
   ({ variant, useTrailing, useIsDisabled, useDescription, start, end, IconComponent } = arg0);
   let trailing;
   ({ setting, useTitle } = arg0);
-  let highlightSettingItem = trailing(16490).useHighlightSettingItem(setting);
-  let obj = trailing(16490);
+  let highlightSettingItem = trailing(16492).useHighlightSettingItem(setting);
+  let obj = trailing(16492);
   items = [LocaleStore];
   const stateFromStores = trailing(504).useStateFromStores(items, () => callback.locale);
   trailing = undefined;
@@ -534,18 +534,18 @@ let closure_26 = noop.memo(function StaticSetting(arg0) {
   let tmp12Result = null;
   if (null != IconComponent) {
     const obj4 = { IconComponent, variant };
-    tmp12Result = closure_14(tmp(6824).TableRow.Icon, obj4);
+    tmp12Result = closure_14(tmp(6826).TableRow.Icon, obj4);
   }
   obj3.icon = tmp12Result;
   let tmp12Result2 = null;
   if (null != trailing) {
     const obj5 = { text: trailing };
-    tmp12Result2 = closure_14(tmp(6824).TableRow.TrailingText, obj5);
+    tmp12Result2 = closure_14(tmp(6826).TableRow.TrailingText, obj5);
   }
   obj3.trailing = tmp12Result2;
   obj3.start = start;
   obj3.end = end;
-  const children = [closure_14(trailing(6824).TableRow, obj3), ];
+  const children = [closure_14(trailing(6826).TableRow, obj3), ];
   if (highlightSettingItem) {
     const obj6 = { start, end };
     highlightSettingItem = closure_14(SettingListItemHighlightDefault, obj6);

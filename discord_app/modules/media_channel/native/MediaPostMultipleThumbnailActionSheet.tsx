@@ -1,6 +1,6 @@
-// === Module 10910: MediaPostMultipleThumbnailActionSheet ===
+// === Module 10911: MediaPostMultipleThumbnailActionSheet ===
 
-// Module 10910 (MediaPostMultipleThumbnailActionSheet)
+// Module 10911 (MediaPostMultipleThumbnailActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import noop from "module_19" /* 19 */;
@@ -64,7 +64,7 @@ export default function MediaPostThumbnailActionSheet(markAsDismissed) {
   };
   items2[5] = closure_5(markAsDismissed(5750).Button, obj9);
   obj3.children = items2;
-  obj2.children = closure_6(markAsDismissed(6963).BottomSheetScrollView, obj3);
+  obj2.children = closure_6(markAsDismissed(6965).BottomSheetScrollView, obj3);
   obj.children = closure_5(View, obj2);
-  return closure_5(markAsDismissed(7620).BottomSheet, obj);
+  return closure_5(markAsDismissed(7622).BottomSheet, obj);
 };

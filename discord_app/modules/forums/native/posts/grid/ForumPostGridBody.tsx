@@ -1,31 +1,31 @@
-// === Module 12258: ForumPostGridBody ===
+// === Module 12259: ForumPostGridBody ===
 
-// Module 12258 (ForumPostGridBody)
+// Module 12259 (ForumPostGridBody)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8957 */;
-import _modDef11344 from "module_11344" /* 11344 */;
-import _modDef12259 from "module_12259" /* 12259 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8958 */;
+import _modDef11345 from "module_11345" /* 11345 */;
 import _modDef12260 from "module_12260" /* 12260 */;
-import ForumPostMedia from "ForumPostMedia" /* 12261 */;
+import _modDef12261 from "module_12261" /* 12261 */;
+import ForumPostMedia from "ForumPostMedia" /* 12262 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function GIFIcon() {
   const tmp = closure_8();
-  return timestampProducer(native.Icon, { size: native.Icon.Sizes.CUSTOM, source: _modDef12259, disableColor: true, style: closure_8().gifIcon });
+  return timestampProducer(native.Icon, { size: native.Icon.Sizes.CUSTOM, source: _modDef12260, disableColor: true, style: closure_8().gifIcon });
 }
 function PlayIcon() {
-  return timestampProducer(native.Icon, { size: native.Icon.Sizes.SMALL_20, source: _modDef12260, disableColor: true });
+  return timestampProducer(native.Icon, { size: native.Icon.Sizes.SMALL_20, source: _modDef12261, disableColor: true });
 }
 function ExtraMediaIcon(extraMediaCount) {
   const tmp = closure_8();
   const obj = { style: tmp.extraMediaCountContainer, children: null };
-  items = [timestampProducer(native.Icon, { source: _modDef11344, color: tmp.icon.color, size: native.Icon.Sizes.REFRESH_SMALL_16 }), ];
-  const obj2 = { source: _modDef11344, color: tmp.icon.color, size: native.Icon.Sizes.REFRESH_SMALL_16 };
+  items = [timestampProducer(native.Icon, { source: _modDef11345, color: tmp.icon.color, size: native.Icon.Sizes.REFRESH_SMALL_16 }), ];
+  const obj2 = { source: _modDef11345, color: tmp.icon.color, size: native.Icon.Sizes.REFRESH_SMALL_16 };
   items[1] = timestampProducer(Text_Text.Text, { style: tmp.extraMediaCount, lineClamp: 1, variant: "body-xs/normal", color: "text-default", children: "+" + extraMediaCount.extraMediaCount });
   obj.children = items;
   return metroImportDefault(View, obj);
@@ -84,7 +84,7 @@ export default function ForumPostGridBody(thread) {
   const media = thread.media;
   const tmp = closure_8();
   dependencyMap = tmp;
-  const tmp4 = _slicedToArray(thread(10884).useSomeAppliedTags(thread, 2), 2);
+  const tmp4 = _slicedToArray(thread(10885).useSomeAppliedTags(thread, 2), 2);
   const first = tmp4[0];
   let tmp14Result = first.length > 0;
   items = [media];
@@ -93,7 +93,7 @@ export default function ForumPostGridBody(thread) {
   const isMediaPostResult = thread.isMediaPost();
   closure_129_0 = memo;
   closure_129_1 = isMediaPostResult;
-  const tmp9 = media(11707)();
+  const tmp9 = media(11708)();
   closure_129_2 = tmp9;
   const items1 = [memo];
   const memo1 = noop.useMemo(() => {
@@ -139,7 +139,7 @@ export default function ForumPostGridBody(thread) {
   if (isMediaPostResult) {
     wideAspectRatioGrid = tmp.wideAspectRatioGrid;
   }
-  let obj = thread(10884);
+  let obj = thread(10885);
   let tmp2 = thread;
   items5[1] = wideAspectRatioGrid;
   const items6 = [
@@ -164,7 +164,7 @@ export default function ForumPostGridBody(thread) {
   if (tmp14Result) {
     const obj4 = { style: tmp.footerLeftContainer, children: null };
     const obj5 = { appliedTags: first, additionalTagsCount: tmp4[1], hasUnreads: thread.hasUnreads };
-    obj4.children = closure_6(tmp2(12265).ForumPostAppliedTagPills, obj5);
+    obj4.children = closure_6(tmp2(12266).ForumPostAppliedTagPills, obj5);
     tmp14Result = closure_6(View, obj4);
   }
   items6[1] = tmp14Result;

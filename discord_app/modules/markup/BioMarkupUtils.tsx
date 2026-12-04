@@ -1,13 +1,13 @@
-// === Module 12933: BioMarkupUtils ===
+// === Module 12934: BioMarkupUtils ===
 
-// Module 12933 (BioMarkupUtils)
+// Module 12934 (BioMarkupUtils)
 import privDefault from "priv" /* 1458 */;
 import _modDef2073 from "module_2073" /* 2073 */;
 import MarkupReactRulesDefault from "MarkupReactRules" /* 5771 */;
-import MarkupRulesDefault from "MarkupRules" /* 6696 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6695 */;
-import MarkupParser from "markup/MarkupParser" /* 6818 */;
-import MarkupUtils_mod from "MarkupUtils" /* 6691 */;
+import MarkupRulesDefault from "MarkupRules" /* 6698 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6697 */;
+import MarkupParser from "markup/MarkupParser" /* 6820 */;
+import MarkupUtils_mod from "MarkupUtils" /* 6693 */;
 import apply from "apply" /* 12 */;
 
 let combineMarkupRules = combineMarkupRules_mod;

@@ -1,11 +1,11 @@
-// === Module 19429: ConjurePlanAutomodExamples ===
+// === Module 19430: ConjurePlanAutomodExamples ===
 
-// Module 19429 (ConjurePlanAutomodExamples)
+// Module 19430 (ConjurePlanAutomodExamples)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import ConjurePlanAutomodOutcomes from "ConjurePlanAutomodOutcomes" /* 19430 */;
+import ConjurePlanAutomodOutcomes from "ConjurePlanAutomodOutcomes" /* 19431 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

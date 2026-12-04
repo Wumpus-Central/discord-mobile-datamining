@@ -1,6 +1,6 @@
-// === Module 7800: EmbeddedAppCSPStore ===
+// === Module 7802: EmbeddedAppCSPStore ===
 
-// Module 7800 (EmbeddedAppCSPStore)
+// Module 7802 (EmbeddedAppCSPStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,6 +1,6 @@
-// === Module 16501: UserSettingsChangeUsername ===
+// === Module 16503: UserSettingsChangeUsername ===
 
-// Module 16501 (UserSettingsChangeUsername)
+// Module 16503 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
@@ -13,11 +13,11 @@ require = fn;
 function UsernameStatusMessage(showHint) {
   showHint = showHint.showHint;
   const match = showHint(5987).match(showHint.usernameStatus);
-  let obj = { type: showHint(16502).NameValidationState.ERROR, message: null };
+  let obj = { type: showHint(16504).NameValidationState.ERROR, message: null };
   const P = showHint(5987).P;
   obj.message = P.select();
   const str = showHint(5987);
-  const obj2 = { type: showHint(16502).NameValidationState.AVAILABLE, message: null };
+  const obj2 = { type: showHint(16504).NameValidationState.AVAILABLE, message: null };
   const P2 = showHint(5987).P;
   obj2.message = P2.select();
   const withResult = match.with(obj, (children) => closure_1_11(showHint(5736).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }));
@@ -138,7 +138,7 @@ export default function UserSettingsChangeUsername() {
           const tmp34 = first1;
         }
         user.discriminator = tmp34;
-        yield closure_2_2(7323).saveAccountChanges(user, { close: false });
+        yield closure_2_2(7325).saveAccountChanges(user, { close: false });
         closure_129_0 = value;
         if (!closure_129_0.ok) {
           const v6OrEarlierAPIError = new closure_0(1287).V6OrEarlierAPIError(closure_129_0);

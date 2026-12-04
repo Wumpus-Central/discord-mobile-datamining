@@ -1,12 +1,12 @@
-// === Module 20689: GuildSettingsServerTagColorGrid ===
+// === Module 20696: GuildSettingsServerTagColorGrid ===
 
-// Module 20689 (GuildSettingsServerTagColorGrid)
+// Module 20696 (GuildSettingsServerTagColorGrid)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const GuildTagConstants = fn(8402);
+const GuildTagConstants = fn(8403);
 ({ GUILD_TAG_BADGE_PALETTE_PRESETS: closure_4, GUILD_TAG_BADGE_NUM_CUSTOMIZABLE_COLORS: hasOwnProperty, GuildTagBadgeSize: closure_6 } = GuildTagConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

@@ -1,9 +1,9 @@
-// === Module 21052: AgeVerificationScreen ===
+// === Module 21059: AgeVerificationScreen ===
 
-// Module 21052 (AgeVerificationScreen)
+// Module 21059 (AgeVerificationScreen)
 import Server from "Server" /* 2122 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import types from "types" /* 21040 */;
+import types from "types" /* 21047 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 

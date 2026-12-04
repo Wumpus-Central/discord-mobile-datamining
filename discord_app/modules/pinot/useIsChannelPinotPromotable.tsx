@@ -1,9 +1,9 @@
-// === Module 11601: useIsChannelPinotPromotable ===
+// === Module 11602: useIsChannelPinotPromotable ===
 
-// Module 11601 (useIsChannelPinotPromotable)
+// Module 11602 (useIsChannelPinotPromotable)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
-import PinotEligibility from "PinotEligibility" /* 9179 */;
+import PinotEligibility from "PinotEligibility" /* 9180 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;
 import GuildStore from "GuildStore" /* 5089 */;

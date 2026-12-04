@@ -1,11 +1,11 @@
-// === Module 16655: BaseUpsellActionSheet ===
+// === Module 16657: BaseUpsellActionSheet ===
 
-// Module 16655 (BaseUpsellActionSheet)
+// Module 16657 (BaseUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16653 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16655 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 
@@ -16,7 +16,7 @@ function StoreGuildIcon(guildId) {
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
   const obj2 = { guild: stateFromStores, size: null };
   const obj = guildId(504);
-  obj2.size = guildId(6675).GuildIconSizes.XSMALL;
+  obj2.size = guildId(6677).GuildIconSizes.XSMALL;
   return closure_7(GuildIconDefault, obj2);
 }
 function GuildCard(guildIds) {
@@ -153,5 +153,5 @@ export default function BaseUpsellActionSheet(toastContent) {
   items1[3] = closure_8(closure_5, obj5);
   obj2.children = items1;
   obj.children = closure_8(closure_5, obj2);
-  return closure_7(toastContent(7620).BottomSheet, obj);
+  return closure_7(toastContent(7622).BottomSheet, obj);
 };

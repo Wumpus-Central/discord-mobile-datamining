@@ -1,9 +1,9 @@
-// === Module 9595: cta_button ===
+// === Module 9596: cta_button ===
 
-// Module 9595 (cta_button)
+// Module 9596 (cta_button)
 import _mod1198 from "module_1198" /* 1198 */;
 import wrappers from "wrappers" /* 1228 */;
-import localized_string from "localized_string" /* 9593 */;
+import localized_string from "localized_string" /* 9594 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

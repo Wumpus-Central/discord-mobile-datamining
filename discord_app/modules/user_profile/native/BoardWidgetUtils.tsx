@@ -1,9 +1,10 @@
-// === Module 14890: BoardWidgetUtils ===
+// === Module 14892: BoardWidgetUtils ===
 
-// Module 14890 (BoardWidgetUtils)
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7817 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7819 */;
-import WidgetUtils from "WidgetUtils" /* 14771 */;
+// Module 14892 (BoardWidgetUtils)
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7819 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7821 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7822 */;
+import WidgetUtils from "WidgetUtils" /* 14773 */;
 import size from "module_2" /* 2 */;
 
 function isBoardWidget(widget) {
@@ -19,4 +20,7 @@ let result = size.fileFinishedImporting("modules/user_profile/native/BoardWidget
 export { isBoardWidget };
 export function reorderBoardWidgets(dragIndex, dropIndex) {
   const result = WidgetUtils.reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex);
+}
+export function hasClipsGalleryWidget(arr) {
+  return arr.some((item) => item instanceof UserProfileClipsGalleryWidgetTypes.ClipsGalleryWidget);
 }

@@ -1,16 +1,16 @@
-// === Module 17801: HeroBlock ===
+// === Module 17803: HeroBlock ===
 
-// Module 17801 (HeroBlock)
+// Module 17803 (HeroBlock)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8701 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9485 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9528 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16938 */;
-import HeroBlockHeaderDefault from "HeroBlockHeader" /* 17802 */;
-import HeroBlockOrbsArcadeHeaderDefault from "HeroBlockOrbsArcadeHeader" /* 17805 */;
-import FeaturedFirstCardCoachmarkAnchorDefault from "FeaturedFirstCardCoachmarkAnchor" /* 17820 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8702 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9486 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9529 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16940 */;
+import HeroBlockHeaderDefault from "HeroBlockHeader" /* 17804 */;
+import HeroBlockOrbsArcadeHeaderDefault from "HeroBlockOrbsArcadeHeader" /* 17807 */;
+import FeaturedFirstCardCoachmarkAnchorDefault from "FeaturedFirstCardCoachmarkAnchor" /* 17822 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8309 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
 
 require = fn;
 function SkeletonLoading(accessibilityLabel) {

@@ -1,21 +1,21 @@
-// === Module 14819: UserProfileWidgetSuggestedGames ===
+// === Module 14821: UserProfileWidgetSuggestedGames ===
 
-// Module 14819 (UserProfileWidgetSuggestedGames)
+// Module 14821 (UserProfileWidgetSuggestedGames)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5729 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14785 */;
-import GameCoverImageDefault from "GameCoverImage" /* 14787 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14787 */;
+import GameCoverImageDefault from "GameCoverImage" /* 14789 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const AccessibilityAnnouncer2 = trackUserProfileEditAction(5227);
-const UserProfileAnalyticsUtils = trackUserProfileEditAction(8856);
-const WidgetUtils = trackUserProfileEditAction(14771);
+const UserProfileAnalyticsUtils = trackUserProfileEditAction(8857);
+const WidgetUtils = trackUserProfileEditAction(14773);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_7 = fn(8741).TrackUserProfileEditActions;
+let closure_7 = fn(8742).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;

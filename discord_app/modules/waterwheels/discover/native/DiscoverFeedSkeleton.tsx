@@ -1,6 +1,6 @@
-// === Module 18686: DiscoverFeedSkeleton ===
+// === Module 18688: DiscoverFeedSkeleton ===
 
-// Module 18686 (DiscoverFeedSkeleton)
+// Module 18688 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
@@ -188,6 +188,6 @@ export default function DiscoverFeedSkeleton() {
   }
   obj9.children = tmp19Result;
   obj8.children = closure_7(sharedValue, obj9);
-  obj7.children = closure_7(require("module_6892"), obj8);
+  obj7.children = closure_7(require("module_6894"), obj8);
   return closure_7(sharedValue, obj7);
 };

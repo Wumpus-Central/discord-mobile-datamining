@@ -1,16 +1,16 @@
-// === Module 11086: ApplicationCommandQueryApi ===
+// === Module 11087: ApplicationCommandQueryApi ===
 
-// Module 11086 (ApplicationCommandQueryApi)
+// Module 11087 (ApplicationCommandQueryApi)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9929 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 9931 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11087 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9930 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 9932 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9923 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9924 */;
 
 const require = globalThis.__r;
 const CommandPermissionUtilsAll = CommandPermissionUtils;
@@ -175,20 +175,20 @@ function useCommandsForApplication(isUserInstalled, arg1, arg2) {
     return obj;
   }, items);
 }
-let ApplicationCommandIndexStore = fn(9923);
+let ApplicationCommandIndexStore = fn(9924);
 ({ useContextIndexState: closure_6, useDiscoveryState: metroImportDefault, useQueryState: closure_8, useUserIndexState: closure_9 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
-const BuiltInSectionId = fn(6697).BuiltInSectionId;
+const BuiltInSectionId = fn(6699).BuiltInSectionId;
 const NOOP = fn(1071).NOOP;
 let items = [fn(2122).ApplicationCommandType.CHAT];
-let section = { id: "placeholder-section", type: fn(8275).ApplicationCommandSectionType.APPLICATION, name: "" };
+let section = { id: "placeholder-section", type: fn(8276).ApplicationCommandSectionType.APPLICATION, name: "" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandQueryApi.tsx");
 
 export function getCachedCommand(type, commandId, applicationId) {
   closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "AnalyticEvents", command: "Symbol", section: "clearTimeout" };
+    return { application: "t", command: "code", section: "paddingTop" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -235,7 +235,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "AnalyticEvents", command: "Symbol", section: "clearTimeout" };
+    return { application: "t", command: "code", section: "paddingTop" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -540,7 +540,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "fileBytes", application: "AnalyticEvents" };
+    return { command: "getGuild", application: "defineProperty" };
   }, items);
 }
 export { useCommandsForApplication };

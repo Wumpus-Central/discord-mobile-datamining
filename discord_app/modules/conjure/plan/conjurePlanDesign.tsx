@@ -1,9 +1,9 @@
-// === Module 19405: conjurePlanDesign ===
+// === Module 19406: conjurePlanDesign ===
 
-// Module 19405 (conjurePlanDesign)
+// Module 19406 (conjurePlanDesign)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import conjurePlanTags from "conjurePlanTags" /* 19406 */;
+import conjurePlanTags from "conjurePlanTags" /* 19407 */;
 
 require = fn;
 const CONJURE_PLAN_DESIGN_ALTS = {};

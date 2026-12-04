@@ -1,6 +1,6 @@
-// === Module 13996: PremiumPlanSelect ===
+// === Module 13997: PremiumPlanSelect ===
 
-// Module 13996 (PremiumPlanSelect)
+// Module 13997 (PremiumPlanSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -13,21 +13,21 @@ import Text_Text from "Text/Text" /* 5736 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import TextStylesDefault from "TextStyles" /* 5820 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5965 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7714 */;
-import ProductIds from "ProductIds" /* 8572 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10080 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10135 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10168 */;
-import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10197 */;
-import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10198 */;
-import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 13998 */;
-import _modDef14002 from "module_14002" /* 14002 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7716 */;
+import ProductIds from "ProductIds" /* 8573 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8716 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10081 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10136 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10169 */;
+import openPremiumPlanWhatYouLoseActionSheetDefault from "openPremiumPlanWhatYouLoseActionSheet" /* 10198 */;
+import PremiumPlanWhatYouLoseActionSheet from "PremiumPlanWhatYouLoseActionSheet" /* 10199 */;
+import TreasureChestBannerSpotIllustration from "TreasureChestBannerSpotIllustration" /* 13999 */;
 import _modDef14003 from "module_14003" /* 14003 */;
 import _modDef14004 from "module_14004" /* 14004 */;
 import _modDef14005 from "module_14005" /* 14005 */;
 import _modDef14006 from "module_14006" /* 14006 */;
 import _modDef14007 from "module_14007" /* 14007 */;
+import _modDef14008 from "module_14008" /* 14008 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -181,21 +181,21 @@ function PlanRow(plan) {
     tmp20 = 0 !== plan.numPremiumGuild;
   }
   if (null == plan.premiumTier) {
-    let tmp7Result = require("module_14002");
+    let tmp7Result = require("module_14003");
   } else if (0 !== plan.numPremiumGuild) {
     if (plan.premiumTier === closure_19.TIER_1) {
-      tmp7Result = require("module_14006");
-    } else {
       tmp7Result = require("module_14007");
+    } else {
+      tmp7Result = require("module_14008");
     }
   } else {
     const premiumTier = plan.premiumTier;
     if (closure_19.TIER_0 === premiumTier) {
-      tmp7Result = require("module_14003");
-    } else if (closure_19.TIER_1 === premiumTier) {
       tmp7Result = require("module_14004");
-    } else if (closure_19.TIER_2 === premiumTier) {
+    } else if (closure_19.TIER_1 === premiumTier) {
       tmp7Result = require("module_14005");
+    } else if (closure_19.TIER_2 === premiumTier) {
+      tmp7Result = require("module_14006");
     }
   }
   const intl2 = tmp5(subscription[22]).intl;
@@ -420,7 +420,7 @@ function PlanSection(showBoostOnlyLabels) {
                   importer() {
                               return shouldShowModernBoostFlow(recommendedBoostCount[51])(recommendedBoostCount[50], recommendedBoostCount.paths).then((result) => {
                                 closure_0 = result.default;
-                                return /* F146511 */ function() { ... };
+                                return /* F146543 */ function() { ... };
                               });
                             },
                   hideActionSheet: true,
@@ -440,7 +440,7 @@ function PlanSection(showBoostOnlyLabels) {
   }, plan.productId));
   if (shouldShowModernBoostFlow) {
     let obj2 = { title: showBoostOnlyLabels.label, hasIcons: true, children: mapped };
-    let tmp7Result = closure_30(shouldShowModernBoostFlow(6915).TableRowGroup, obj2);
+    let tmp7Result = closure_30(shouldShowModernBoostFlow(6917).TableRowGroup, obj2);
   } else {
     let obj3 = { children: mapped };
     tmp7Result = closure_30(closure_6, obj3);
@@ -679,7 +679,7 @@ function PlanSections(showCurrentPlan) {
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
 let useNativeCheckoutStore = fn(5998).useNativeCheckoutStore;
-const PremiumPlanSelectStore = fn(13997);
+const PremiumPlanSelectStore = fn(13998);
 ({ setIsPurchasing: map1, usePremiumPlanSelectStore: closure_14 } = PremiumPlanSelectStore);
 const PremiumConstants = fn(1391);
 ({ GUILD_BOOST_COST_FOR_PREMIUM_USER_DISCOUNT_PERCENT: closure_15, NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_16, PRICE_PLACEHOLDER: closure_17, PremiumSubscriptionSKUs: closure_18, PremiumTypes: closure_19, SubscriptionIntervalTypes: closure_20, SubscriptionPlans: closure_21 } = PremiumConstants);
@@ -727,7 +727,7 @@ obj2.nitroBannerText = { textAlign: "center" };
 let obj8 = { alignItems: "center", paddingTop: nativeDefault.space.PX_16, paddingHorizontal: USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING };
 obj2.recommendedText = { color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
 let closure_33 = createStyles.createStyles(obj2);
-let closure_36 = { [_modDef14005]: "imgWumpusNitro", [_modDef14007]: "imgWumpusNitroBoost", [_modDef14004]: "imgWumpusNitroClassic", [_modDef14006]: "imgWumpusNitroClassicBoost", [_modDef14003]: "imgWumpusNitroTier0", [_modDef14002]: "imgBoost" };
+let closure_36 = { [_modDef14006]: "imgWumpusNitro", [_modDef14008]: "imgWumpusNitroBoost", [_modDef14005]: "imgWumpusNitroClassic", [_modDef14007]: "imgWumpusNitroClassicBoost", [_modDef14004]: "imgWumpusNitroTier0", [_modDef14003]: "imgBoost" };
 let items = [
   {
     id: "premium",
@@ -981,7 +981,7 @@ function PremiumPlanSelect(isBoostPurchaseFlow) {
                 const obj2 = { tags: { source: "showPremiumActivatedAlert.nullSubscription" } };
                 const result = premiumTypeSubscription(5030).captureBillingException(error, obj2);
                 const obj4 = premiumTypeSubscription(5030);
-                closure_1(5783).popWithKey(premiumTypeSubscription(10096).PREMIUM_KEY);
+                closure_1(5783).popWithKey(premiumTypeSubscription(10097).PREMIUM_KEY);
                 if (navigation.canGoBack()) {
                   navigation.goBack();
                 }
@@ -989,7 +989,7 @@ function PremiumPlanSelect(isBoostPurchaseFlow) {
               } else {
                 const obj3 = {
                   importer() {
-                        return premiumTypeSubscription(basePurchaseFlowAnalyticsFields[51])(basePurchaseFlowAnalyticsFields[58], basePurchaseFlowAnalyticsFields.paths).then(/* F146813 */ function() { ... });
+                        return premiumTypeSubscription(basePurchaseFlowAnalyticsFields[51])(basePurchaseFlowAnalyticsFields[58], basePurchaseFlowAnalyticsFields.paths).then(/* F146845 */ function() { ... });
                       },
                   isDismissable: false
                 };

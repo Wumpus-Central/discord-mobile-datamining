@@ -1,8 +1,8 @@
-// === Module 8702: useShallowObjectMemo ===
+// === Module 8703: useShallowObjectMemo ===
 
-// Module 8702 (useShallowObjectMemo)
+// Module 8703 (useShallowObjectMemo)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import useMemoWithEqualityFunctionDefault from "useMemoWithEqualityFunction" /* 8703 */;
+import useMemoWithEqualityFunctionDefault from "useMemoWithEqualityFunction" /* 8704 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/hooks/useShallowObjectMemo.tsx");

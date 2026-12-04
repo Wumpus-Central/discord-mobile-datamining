@@ -1,11 +1,11 @@
-// === Module 8408: ForumPostActions ===
+// === Module 8409: ForumPostActions ===
 
-// Module 8408 (ForumPostActions)
+// Module 8409 (ForumPostActions)
 import Constants from "Constants" /* 1071 */;
 import ReactionUtils from "ReactionUtils" /* 5162 */;
-import _modDef6848 from "module_6848" /* 6848 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
-import _modDef8409 from "module_8409" /* 8409 */;
+import _modDef6850 from "module_6850" /* 6850 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8407 */;
+import _modDef8410 from "module_8410" /* 8410 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
@@ -26,7 +26,7 @@ export function createDefaultReaction(arg0) {
         if (str2 == null) {
           str2 = "";
         }
-        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: true, displayName: "_installSetStateHooks" };
+        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: true, displayName: "-14" };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
         const obj6 = emojiId(str2[10]);
@@ -72,17 +72,17 @@ export function createForumPostActions(arg0) {
   ({ hasReactions, showMediaPostSharePrompt } = arg0);
   const getAssetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed;
   if (isFollowing) {
-    let assetUriForEmbed = getAssetUriForEmbed(_modDef6848);
+    let assetUriForEmbed = getAssetUriForEmbed(_modDef6850);
     let tmp6 = importDefault;
     let tmp8 = require;
   } else {
-    assetUriForEmbed = getAssetUriForEmbed(_modDef8409);
+    assetUriForEmbed = getAssetUriForEmbed(_modDef8410);
     tmp6 = importDefault;
     tmp8 = require;
   }
   if (null != assetUriForEmbed) {
     let stringResult;
-    const assetUriForEmbed1 = tmp8(8406).getAssetUriForEmbed(tmp6(5940));
+    const assetUriForEmbed1 = tmp8(8407).getAssetUriForEmbed(tmp6(5940));
     if (!hasReactions) {
       let emoji;
       if (defaultReaction != null) {
@@ -106,11 +106,11 @@ export function createForumPostActions(arg0) {
       const intl4 = tmp8(1113).intl;
       obj.cta = intl4.string(tmp8(1113).t.C5UQC9);
       const tmp6Result = tmp6(2192);
-      obj.icon = tmp8(8406).getAssetUriForEmbed(tmp6(8410));
-      const tmp8Result3 = tmp8(8406);
-      obj.closeIcon = tmp8(8406).getAssetUriForEmbed(tmp6(7426));
+      obj.icon = tmp8(8407).getAssetUriForEmbed(tmp6(8411));
+      const tmp8Result3 = tmp8(8407);
+      obj.closeIcon = tmp8(8407).getAssetUriForEmbed(tmp6(7428));
       tmp14 = obj;
-      const tmp8Result4 = tmp8(8406);
+      const tmp8Result4 = tmp8(8407);
     }
     const obj4 = { numDisplayedReactions: 3, isFollowing, followIcon: assetUriForEmbed, followLabel: null, shareIcon: null, shareLabel: null, defaultReaction: null, addReactLabel: null, sharePrompt: null };
     const intl5 = tmp8(1113).intl;
@@ -131,7 +131,7 @@ export function createForumPostActions(arg0) {
     return obj4;
   } else {
     const _HermesInternal = HermesInternal;
-    tmp6(1244).captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 6848 : 8409));
+    tmp6(1244).captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 6850 : 8410));
     const tmp6Result2 = tmp6(1244);
   }
 }

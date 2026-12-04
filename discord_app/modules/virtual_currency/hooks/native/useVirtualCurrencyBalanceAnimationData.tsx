@@ -1,6 +1,6 @@
-// === Module 10288: useVirtualCurrencyBalanceAnimationData ===
+// === Module 10289: useVirtualCurrencyBalanceAnimationData ===
 
-// Module 10288 (useVirtualCurrencyBalanceAnimationData)
+// Module 10289 (useVirtualCurrencyBalanceAnimationData)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;

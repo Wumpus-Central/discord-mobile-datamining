@@ -1,6 +1,6 @@
-// === Module 7725: SKUPricesStore ===
+// === Module 7727: SKUPricesStore ===
 
-// Module 7725 (SKUPricesStore)
+// Module 7727 (SKUPricesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;

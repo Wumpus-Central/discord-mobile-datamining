@@ -1,9 +1,9 @@
-// === Module 20280: useIsInRestrictedHours ===
+// === Module 20287: useIsInRestrictedHours ===
 
-// Module 20280 (useIsInRestrictedHours)
+// Module 20287 (useIsInRestrictedHours)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8304 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
 
 require = fn;
 const size = fn(2);

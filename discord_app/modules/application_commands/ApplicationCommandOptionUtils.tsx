@@ -1,11 +1,11 @@
-// === Module 11081: ApplicationCommandOptionUtils ===
+// === Module 11082: ApplicationCommandOptionUtils ===
 
-// Module 11081 (ApplicationCommandOptionUtils)
+// Module 11082 (ApplicationCommandOptionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2122 */;
 import RegexUtilsDefault from "RegexUtils" /* 5782 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6697 */;
-import numberParts from "numberParts" /* 11082 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6699 */;
+import numberParts from "numberParts" /* 11083 */;
 import size from "module_2" /* 2 */;
 
 function getString(arg0, arg1) {

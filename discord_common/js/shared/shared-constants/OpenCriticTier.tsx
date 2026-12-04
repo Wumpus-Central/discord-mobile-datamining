@@ -1,6 +1,6 @@
-// === Module 9418: OpenCriticTier ===
+// === Module 9419: OpenCriticTier ===
 
-// Module 9418 (OpenCriticTier)
+// Module 9419 (OpenCriticTier)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/OpenCriticTier.tsx");

@@ -1,6 +1,6 @@
-// === Module 9723: KvMessage ===
+// === Module 9724: KvMessage ===
 
-// Module 9723 (KvMessage)
+// Module 9724 (KvMessage)
 import _slicedToArray from "module_32" /* 32 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;

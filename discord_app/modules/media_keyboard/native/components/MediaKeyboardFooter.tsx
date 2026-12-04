@@ -1,12 +1,12 @@
-// === Module 11324: MediaKeyboardFooter ===
+// === Module 11325: MediaKeyboardFooter ===
 
-// Module 11324 (MediaKeyboardFooter)
+// Module 11325 (MediaKeyboardFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef11325 from "module_11325" /* 11325 */;
+import _modDef11326 from "module_11326" /* 11326 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,7 +41,7 @@ export default noop.memo(function MediaKeyboardFooter(arg0) {
     obj5.disabled = disabled;
     obj4.children = hasOwnProperty(components_Button_Button.Button, obj5);
     items[1] = hasOwnProperty(React3, obj4);
-    const obj6 = { source: _modDef11325 };
+    const obj6 = { source: _modDef11326 };
     items[2] = hasOwnProperty(FastImageDefault, obj6);
     obj2.children = items;
     let tmp6 = timestampProducer(React3, obj2);

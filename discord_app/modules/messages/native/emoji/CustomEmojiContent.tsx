@@ -1,6 +1,6 @@
-// === Module 10985: CustomEmojiContent ===
+// === Module 10986: CustomEmojiContent ===
 
-// Module 10985 (CustomEmojiContent)
+// Module 10986 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -9,12 +9,12 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
 import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5172 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9841 */;
-import StarIcon from "StarIcon" /* 9843 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 10983 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 10988 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9842 */;
+import StarIcon from "StarIcon" /* 9844 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10096 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 10984 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 10989 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5173 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
@@ -23,7 +23,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const EmojiSourceDataTypes = fn(6676).EmojiSourceDataTypes;
+const EmojiSourceDataTypes = fn(6678).EmojiSourceDataTypes;
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_11, AnalyticEvents: closure_12, AnalyticsPages: map1, AnalyticsSections: closure_14 } = Constants);
 const jsxProd = fn(21);
@@ -208,7 +208,7 @@ export default function CustomEmojiContent(emojiNode) {
     if (sourceType !== isFavoriteEmoji.PACK) {
       const obj17 = { accessibilityLabel: null, style: null, onPress: null, children: null };
       function handleOpenEmojiOptionsMenu() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10987, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10988, dependencyMap.paths), "EmojiOptionsActionSheet", { emojiSrc: emojiNode.src }, "stack");
       }
       const intl4 = tmp2(nonce[27]).intl;
       obj17.accessibilityLabel = intl4.string(tmp2(nonce[27]).t.PdRCRg);

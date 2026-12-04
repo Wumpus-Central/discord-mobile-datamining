@@ -1,17 +1,17 @@
-// === Module 18007: handleRegisterErrorRedirection ===
+// === Module 18009: handleRegisterErrorRedirection ===
 
-// Module 18007 (handleRegisterErrorRedirection)
+// Module 18009 (handleRegisterErrorRedirection)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import getErrorDefault from "getError" /* 7305 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17957 */;
-import RegistrationUtils from "RegistrationUtils" /* 17965 */;
-import RegistrationConstants from "RegistrationConstants" /* 17959 */;
+import getErrorDefault from "getError" /* 7307 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17959 */;
+import RegistrationUtils from "RegistrationUtils" /* 17967 */;
+import RegistrationConstants from "RegistrationConstants" /* 17961 */;
 import size from "module_2" /* 2 */;
 
 function getRedirectStepForErrorKey(item10023) {
   if ("email" !== item10023) {
-    if ("phoneToken" !== item10023) {
+    if ("phone_token" !== item10023) {
       if ("global_name" === item10023) {
         return ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME;
       } else {
@@ -28,7 +28,7 @@ function getRedirectStepForErrorKey(item10023) {
 }
 ({ RegisterTransitionSteps: c3, RegistrationTransitionActionTypes: closure_4, authStateToRegisterTransitionStep: hasOwnProperty } = RegistrationConstants);
 const AbortCodes = Constants.AbortCodes;
-let closure_7 = { [ConstantsIOS.AuthStates.REGISTER_IDENTITY]: ["email", "phoneToken"], [ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME]: ["global_name"], [ConstantsIOS.AuthStates.REGISTER_ACCOUNT_INFORMATION]: ["username", "password"] };
+let closure_7 = { [ConstantsIOS.AuthStates.REGISTER_IDENTITY]: ["email", "phone_token"], [ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME]: ["global_name"], [ConstantsIOS.AuthStates.REGISTER_ACCOUNT_INFORMATION]: ["username", "password"] };
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/handleRegisterErrorRedirection.tsx");
 
 export default function handleRegisterErrorRedirection(popTo, fn, code, step) {

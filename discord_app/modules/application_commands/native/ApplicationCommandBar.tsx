@@ -1,14 +1,14 @@
-// === Module 13194: ApplicationCommandBar ===
+// === Module 13195: ApplicationCommandBar ===
 
-// Module 13194 (ApplicationCommandBar)
+// Module 13195 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import usePreviousDefault from "usePrevious" /* 5876 */;
-import Pressables from "Pressables" /* 6833 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13006 */;
-import DescriptionEllipsisDefault from "DescriptionEllipsis" /* 13195 */;
+import Pressables from "Pressables" /* 6835 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13007 */;
+import DescriptionEllipsisDefault from "DescriptionEllipsis" /* 13196 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
@@ -380,7 +380,7 @@ export default function _default(command) {
   }
   items5[3] = tmp19Result;
   obj3.children = items5;
-  const items8 = [c10(closure_6, obj3), ref(command(8212).FormDivider, { style: tmp.applicationDescriptionDivider }), ref(stateFromStores, { command, option: currentOption, optionState: tmp17 }), ref(command(8212).FormDivider, { style: tmp.applicationDescriptionDivider })];
+  const items8 = [c10(closure_6, obj3), ref(command(8213).FormDivider, { style: tmp.applicationDescriptionDivider }), ref(stateFromStores, { command, option: currentOption, optionState: tmp17 }), ref(command(8213).FormDivider, { style: tmp.applicationDescriptionDivider })];
   obj2.children = items8;
   return c10(onPressOption, obj2);
 };

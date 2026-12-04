@@ -1,17 +1,17 @@
-// === Module 14726: createConjureProjectLinkEmbed ===
+// === Module 14728: createConjureProjectLinkEmbed ===
 
-// Module 14726 (createConjureProjectLinkEmbed)
+// Module 14728 (createConjureProjectLinkEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8404 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11622 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11720 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11721 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11724 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12751 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12753 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8405 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11623 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11721 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11722 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11725 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12752 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12754 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// === Module 10331: GPlayManager ===
+// === Module 10332: GPlayManager ===
 
-// Module 10331 (GPlayManager)
+// Module 10332 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5965 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10068 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10069 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10104 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10105 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
 import IAPStore from "IAPStore" /* 6012 */;
@@ -741,7 +741,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
 const PremiumPlanPurchasedStore = fn(5995);
 ({ setPaymentSuccess: metroImportDefault, showOldPaymentFlowSuccess: closure_8 } = PremiumPlanPurchasedStore);
-const useGPlayAnalyticsStore = fn(10069).useGPlayAnalyticsStore;
+const useGPlayAnalyticsStore = fn(10070).useGPlayAnalyticsStore;
 let Constants = fn(6013);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);
@@ -757,7 +757,7 @@ let closure_26 = null;
 let closure_27 = null;
 let closure_28 = null;
 let closure_29 = null;
-const items = [fn(8572).ProductIds.PREMIUM_TIER_2_MONTHLY];
+const items = [fn(8573).ProductIds.PREMIUM_TIER_2_MONTHLY];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gplay/native/GPlayManager.android.tsx");
 

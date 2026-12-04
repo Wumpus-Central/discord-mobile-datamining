@@ -1,9 +1,9 @@
-// === Module 19727: ContactSuggestionRow ===
+// === Module 19728: ContactSuggestionRow ===
 
-// Module 19727 (ContactSuggestionRow)
+// Module 19728 (ContactSuggestionRow)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18071 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18073 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 

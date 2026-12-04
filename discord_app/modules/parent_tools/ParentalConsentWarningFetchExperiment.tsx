@@ -1,6 +1,6 @@
-// === Module 20488: ParentalConsentWarningFetchExperiment ===
+// === Module 20495: ParentalConsentWarningFetchExperiment ===
 
-// Module 20488 (ParentalConsentWarningFetchExperiment)
+// Module 20495 (ParentalConsentWarningFetchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

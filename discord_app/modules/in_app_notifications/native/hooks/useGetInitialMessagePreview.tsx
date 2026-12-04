@@ -1,7 +1,7 @@
-// === Module 10804: useGetInitialMessagePreview ===
+// === Module 10805: useGetInitialMessagePreview ===
 
-// Module 10804 (useGetInitialMessagePreview)
-import isForwardMessageDefault from "isForwardMessage" /* 6598 */;
+// Module 10805 (useGetInitialMessagePreview)
+import isForwardMessageDefault from "isForwardMessage" /* 6599 */;
 import noop from "module_19" /* 19 */;
 import MessageRecord from "MessageRecord" /* 5161 */;
 

@@ -1,13 +1,13 @@
-// === Module 19920: AppIconsCoachmark ===
+// === Module 19921: AppIconsCoachmark ===
 
-// Module 19920 (AppIconsCoachmark)
+// Module 19921 (AppIconsCoachmark)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef10004 from "module_10004" /* 10004 */;
-import AppIconUtils from "AppIconUtils" /* 13887 */;
-import _modDef19921 from "module_19921" /* 19921 */;
+import _modDef10005 from "module_10005" /* 10005 */;
+import AppIconUtils from "AppIconUtils" /* 13888 */;
+import _modDef19922 from "module_19922" /* 19922 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -47,11 +47,11 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const obj4 = { style: tmp.info, children: null };
   const obj5 = { source: null, style: null };
   const isPremiumResult = PremiumUtilsDefault.isPremium(stateFromStores);
-  obj5.source = _modDef19921;
+  obj5.source = _modDef19922;
   obj5.style = tmp.image;
   const items2 = [closure_7(FastImageDefault, obj5), , ];
   const obj6 = { style: tmp.titleContainer, children: null };
-  const items3 = [closure_7(markAsDismissed(1188).Icon, { source: _modDef10004, size: markAsDismissed(1188).IconSizes.MEDIUM, style: tmp.nitroWheel, disableColor: true }), ];
+  const items3 = [closure_7(markAsDismissed(1188).Icon, { source: _modDef10005, size: markAsDismissed(1188).IconSizes.MEDIUM, style: tmp.nitroWheel, disableColor: true }), ];
   const obj8 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = markAsDismissed(1113).intl;
   obj8.children = intl.string(markAsDismissed(1113).t.EfA4Cq);
@@ -91,5 +91,5 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   obj10.children = items5;
   items4[1] = closure_8(View, obj10);
   obj3.children = items4;
-  return closure_8(markAsDismissed(7620).BottomSheet, obj3);
+  return closure_8(markAsDismissed(7622).BottomSheet, obj3);
 };

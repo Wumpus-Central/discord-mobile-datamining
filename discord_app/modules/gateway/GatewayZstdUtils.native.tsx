@@ -1,7 +1,7 @@
-// === Module 15357: GatewayZstdUtils ===
+// === Module 15358: GatewayZstdUtils ===
 
-// Module 15357 (GatewayZstdUtils)
-import NativeCompressionModuleDefault from "NativeCompressionModule" /* 15358 */;
+// Module 15358 (GatewayZstdUtils)
+import NativeCompressionModuleDefault from "NativeCompressionModule" /* 15359 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/GatewayZstdUtils.native.tsx");

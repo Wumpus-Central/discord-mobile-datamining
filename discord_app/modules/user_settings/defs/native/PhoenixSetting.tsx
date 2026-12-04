@@ -1,15 +1,15 @@
-// === Module 17680: PhoenixSetting ===
+// === Module 17682: PhoenixSetting ===
 
-// Module 17680 (PhoenixSetting)
+// Module 17682 (PhoenixSetting)
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import _modDef4850 from "module_4850" /* 4850 */;
-import Badge from "Badge" /* 6840 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
-import BeakerIcon from "BeakerIcon" /* 17511 */;
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 17682 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import Badge from "Badge" /* 6842 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8716 */;
+import BeakerIcon from "BeakerIcon" /* 17513 */;
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 17684 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

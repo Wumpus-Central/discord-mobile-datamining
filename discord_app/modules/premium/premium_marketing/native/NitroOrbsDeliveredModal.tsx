@@ -1,11 +1,11 @@
-// === Module 15083: NitroOrbsDeliveredModal ===
+// === Module 15084: NitroOrbsDeliveredModal ===
 
-// Module 15083 (NitroOrbsDeliveredModal)
+// Module 15084 (NitroOrbsDeliveredModal)
 import nativeDefault from "native" /* 575 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -59,7 +59,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
   const obj2 = { style: tmp.root, children: null };
   const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const callback2 = noop.useCallback(() => _undefined(true), []);
-  obj3.children = closure_10(onClose(14396).OrbsRewardBackground, { style: tmp.background, onReady: callback2 });
+  obj3.children = closure_10(onClose(14397).OrbsRewardBackground, { style: tmp.background, onReady: callback2 });
   const items2 = [closure_10(View, obj3), , ];
   let tmp14Result = !tmp12Result;
   if (!tmp12Result) {
@@ -71,10 +71,10 @@ export default function NitroOrbsDeliveredModal(arg0) {
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: null };
     const obj6 = { style: tmp.header, children: null };
     const obj7 = { onPress: onClose, variant: "overlay" };
-    obj6.children = closure_10(onClose(7676).ActionSheetCloseButton, obj7);
+    obj6.children = closure_10(onClose(7678).ActionSheetCloseButton, obj7);
     const items3 = [closure_10(View, obj6), , ];
     const obj8 = { style: tmp.body, children: null };
-    const obj9 = { source: tmp2(15084), style: tmp.orbGraphic, resizeMode: "contain" };
+    const obj9 = { source: tmp2(15085), style: tmp.orbGraphic, resizeMode: "contain" };
     const items4 = [closure_10(tmp2(5930), obj9), ];
     const obj10 = { children: null };
     const obj11 = { variant: "heading-lg/semibold", color: "text-overlay-light", style: tmp.title, children: null };
@@ -105,7 +105,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
     obj15.children = items6;
     items3[2] = closure_11(View, obj15);
     rect.children = items3;
-    tmp12Result = closure_11(onClose(7592).SafeAreaPaddingView, rect);
+    tmp12Result = closure_11(onClose(7594).SafeAreaPaddingView, rect);
     const tmp2Result = tmp2(5930);
   }
   items2[2] = tmp12Result;

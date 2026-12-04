@@ -1,6 +1,6 @@
-// === Module 19801: AddModeratorsActionSheet ===
+// === Module 19802: AddModeratorsActionSheet ===
 
-// Module 19801 (AddModeratorsActionSheet)
+// Module 19802 (AddModeratorsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -9,7 +9,7 @@ import GuildStore from "GuildStore" /* 5089 */;
 
 const require = fn;
 const View = fn(17).View;
-const RowType = fn(7977).RowType;
+const RowType = fn(7978).RowType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 } };
@@ -101,12 +101,12 @@ export default function AddModeratorsActionSheet(channel) {
       }
       const obj4 = { scrollable: true, header: null, startExpanded: true, children: null };
       obj2.trailing = <tmp13 {...obj7} />;
-      obj4.header = jsx(tmp4(7619).BottomSheetTitleHeader, obj2);
+      obj4.header = jsx(tmp4(7621).BottomSheetTitleHeader, obj2);
       const obj5 = { style: tmp.container, children: null };
       const obj6 = { inActionSheet: true, channel, guild: stateFromStores, permission: tmp4(5075).MODERATE_STAGE_CHANNEL_PERMISSIONS, pendingAdditions, setPendingAdditions: tmp2[1] };
-      obj5.children = jsx(tmp7(9198), { inActionSheet: true, channel, guild: stateFromStores, permission: tmp4(5075).MODERATE_STAGE_CHANNEL_PERMISSIONS, pendingAdditions, setPendingAdditions: tmp2[1] });
+      obj5.children = jsx(tmp7(9199), { inActionSheet: true, channel, guild: stateFromStores, permission: tmp4(5075).MODERATE_STAGE_CHANNEL_PERMISSIONS, pendingAdditions, setPendingAdditions: tmp2[1] });
       obj4.children = <View style={tmp.container}>{null}</View>;
-      return jsx(tmp4(7620).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
+      return jsx(tmp4(7622).BottomSheet, { scrollable: true, header: null, startExpanded: true, children: null });
     }
     obj7 = { size: "sm", disabled: tmp11, text: null, onPress: null };
     const intl = tmp4(1113).intl;

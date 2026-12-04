@@ -1,6 +1,6 @@
-// === Module 20975: SelectInviteRolesActionSheet ===
+// === Module 20982: SelectInviteRolesActionSheet ===
 
-// Module 20975 (SelectInviteRolesActionSheet)
+// Module 20982 (SelectInviteRolesActionSheet)
 import apply from "apply" /* 12 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import _slicedToArray from "module_32" /* 32 */;

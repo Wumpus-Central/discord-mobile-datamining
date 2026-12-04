@@ -1,6 +1,6 @@
-// === Module 21069: QuestProgressManager ===
+// === Module 21076: QuestProgressManager ===
 
-// Module 21069 (QuestProgressManager)
+// Module 21076 (QuestProgressManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5912 */;
@@ -9,12 +9,12 @@ import RobloxSubgameTypes from "RobloxSubgameTypes" /* 5914 */;
 import QuestVariants from "QuestVariants" /* 6079 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
 import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6086 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9660 */;
-import QuestActionCreators from "QuestActionCreators" /* 9689 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9699 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9861 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9661 */;
+import QuestActionCreators from "QuestActionCreators" /* 9690 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9700 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9862 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
@@ -23,9 +23,9 @@ import RunningGameStore from "RunningGameStore" /* 2144 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import DetectableGameStore from "DetectableGameStore" /* 2163 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
-import QuestStore from "QuestStore" /* 9653 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20060 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import QuestStore from "QuestStore" /* 9654 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20061 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 function isQuestProgressable(nextResult) {
@@ -74,7 +74,7 @@ const QuestConstants = fn(6078);
 const isLaunched = fn(5414).isLaunched;
 const MINUTE = DurationsDefault.Millis.MINUTE;
 const SECOND = DurationsDefault.Millis.SECOND;
-const getQuestLogger = fn(9661);
+const getQuestLogger = fn(9662);
 const logger = getQuestLogger.getQuestLogger({ location: QuestsExperimentLocations.QUESTS_MANAGER });
 class QuestProgressManager extends tmp4 {
   constructor() {
@@ -94,7 +94,7 @@ class QuestProgressManager extends tmp4 {
       if (null != value) {
         if (null != value.config) {
           if (null != value.userStatus) {
-            const questTaskDetails = applyArgumentsResult(9701).getQuestTaskDetails(value, applyArgumentsResult(6086).FirstPartyQuestTaskTypesSets.DESKTOP);
+            const questTaskDetails = applyArgumentsResult(9702).getQuestTaskDetails(value, applyArgumentsResult(6086).FirstPartyQuestTaskTypesSets.DESKTOP);
             const _Math = Math;
             const diff = questTaskDetails.targetSeconds - questTaskDetails.progressSeconds;
             const bound = Math.max(0, diff * DurationsDefault.Millis.SECOND);
@@ -158,15 +158,15 @@ class QuestProgressManager extends tmp4 {
                 logger.log("~ initiateHeartbeat -> Sending heartbeat for questId: " + questId);
                 const encodeStreamKeyResult = timerId(5797).encodeStreamKey(currentUserActiveStream);
                 const obj2 = { questId, streamKey: encodeStreamKeyResult, applicationId, executablePath, executableFingerprint: prop };
-                timerId(9689).sendHeartbeat(obj2);
-                const timerIdResult1 = timerId(9689);
+                timerId(9690).sendHeartbeat(obj2);
+                const timerIdResult1 = timerId(9690);
               }
             } else {
               const _HermesInternal2 = HermesInternal;
               logger.log("~ initiateHeartbeat -> Sending heartbeat for questId: " + questId);
               const obj3 = { questId, applicationId, executablePath, executableFingerprint: prop };
-              timerId(9689).sendHeartbeat(obj3);
-              const timerIdResult2 = timerId(9689);
+              timerId(9690).sendHeartbeat(obj3);
+              const timerIdResult2 = timerId(9690);
             }
             prop = applyArgumentsResult.calculateHeartbeatDurationMs(questId);
             const _window = window;

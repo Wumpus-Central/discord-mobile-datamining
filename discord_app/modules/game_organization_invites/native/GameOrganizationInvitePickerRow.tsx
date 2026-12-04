@@ -1,23 +1,23 @@
-// === Module 11997: GameOrganizationInvitePickerRow ===
+// === Module 11998: GameOrganizationInvitePickerRow ===
 
-// Module 11997 (GameOrganizationInvitePickerRow)
+// Module 11998 (GameOrganizationInvitePickerRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2708 from "module_2708" /* 2708 */;
 import useToken from "useToken" /* 5727 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GroupIcon from "GroupIcon" /* 6781 */;
-import TableRow from "TableRow" /* 6824 */;
-import InviteButtonDefault from "InviteButton" /* 10630 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 11998 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 11999 */;
+import GroupIcon from "GroupIcon" /* 6783 */;
+import TableRow from "TableRow" /* 6826 */;
+import InviteButtonDefault from "InviteButton" /* 10631 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 11999 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12000 */;
 import noop from "module_19" /* 19 */;
 
 const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSendStateKey;
 
 require = fn;
-let closure_4 = fn(10628).useInstantInviteSendStates;
+let closure_4 = fn(10629).useInstantInviteSendStates;
 const InviteSendStates = fn(5847).InviteSendStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);

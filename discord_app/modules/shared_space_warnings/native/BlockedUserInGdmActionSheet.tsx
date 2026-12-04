@@ -1,15 +1,15 @@
-// === Module 20513: BlockedUserInGdmActionSheet ===
+// === Module 20520: BlockedUserInGdmActionSheet ===
 
-// Module 20513 (BlockedUserInGdmActionSheet)
+// Module 20520 (BlockedUserInGdmActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import TableRow from "TableRow" /* 6824 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20514 */;
+import TableRow from "TableRow" /* 6826 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20521 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -88,11 +88,11 @@ function UserCalloutAvatars(userIds) {
       obj3.size = REFRESH_MEDIUM_32;
       let tmp6 = closure_10(tmp(1188).Avatar, obj3);
     } else {
-      tmp6 = closure_10(tmp(12223).UserIcon, {});
+      tmp6 = closure_10(tmp(12224).UserIcon, {});
     }
   } else {
     const obj4 = { users: found, size: tmp(1188).AvatarSizes.REFRESH_MEDIUM_32 };
-    return closure_10(tmp(9977).FacepileGroupDMAvatar, obj4);
+    return closure_10(tmp(9978).FacepileGroupDMAvatar, obj4);
   }
   const obj = userIds(504);
 }
@@ -134,7 +134,7 @@ function BlockedUserInGDMDescription(arg0) {
   }
 }
 const View = fn(17).View;
-const SharedSpaceWarningConstants = fn(15465);
+const SharedSpaceWarningConstants = fn(15466);
 ({ BlockWarningEngagements: metroImportDefault, GdmWarningMedium: closure_8 } = SharedSpaceWarningConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 7973: StartStageChannelActionSheet ===
+// === Module 7974: StartStageChannelActionSheet ===
 
-// Module 7973 (StartStageChannelActionSheet)
+// Module 7974 (StartStageChannelActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -65,10 +65,10 @@ export default function StartStageChannelEventActionSheet(channel) {
               if (null != stateFromStores) {
                 c4 = 3;
                 c5 = 1;
-                const obj6 = { value: tmp45(7974).editStage(channel, importAll, constants.GUILD_ONLY), done: false };
+                const obj6 = { value: tmp45(7975).editStage(channel, importAll, constants.GUILD_ONLY), done: false };
                 return obj6;
               } else {
-                const tmp33Result2 = tmp45(7974);
+                const tmp33Result2 = tmp45(7975);
                 c4 = 2;
                 c5 = 1;
                 const obj7 = { value: tmp33Result2.startStage(channel, importAll, constants.GUILD_ONLY, false), done: false };
@@ -193,8 +193,8 @@ export default function StartStageChannelEventActionSheet(channel) {
   const intl7 = tmp2(1113).intl;
   obj8.placeholder = intl7.string(channel(1113).t.ZwWruY);
   obj8.onSubmitEditing = handleSave;
-  items2[1] = closure_13(channel(6937).TextInput, obj8);
-  items2[2] = closure_13(tmp11(8003), {
+  items2[1] = closure_13(channel(6939).TextInput, obj8);
+  items2[2] = closure_13(tmp11(8004), {
     onConfirmPress() {
       return stateFromStores(_undefined[17]).hideActionSheet(closure_1_10);
     },
@@ -235,5 +235,5 @@ export default function StartStageChannelEventActionSheet(channel) {
   const tmp13Result = closure_14(View, obj4);
   items2[5] = tmp15Result2;
   obj7.children = items2;
-  return closure_13(channel(7620).BottomSheet, { keyboardShouldPersistTaps: "always", children: closure_14(channel(7592).SafeAreaPaddingView, obj7) });
+  return closure_13(channel(7622).BottomSheet, { keyboardShouldPersistTaps: "always", children: closure_14(channel(7594).SafeAreaPaddingView, obj7) });
 };

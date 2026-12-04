@@ -1,19 +1,19 @@
-// === Module 16978: QuestHooks ===
+// === Module 16980: QuestHooks ===
 
-// Module 16978 (QuestHooks)
+// Module 16980 (QuestHooks)
 import QuestTypes from "QuestTypes" /* 6081 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import AssetUtils from "AssetUtils" /* 9803 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17010 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7637 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import AssetUtils from "AssetUtils" /* 9804 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17012 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5646 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
-import BountyStore from "BountyStore" /* 9688 */;
-import QuestStore from "QuestStore" /* 9653 */;
-import PlayableStore from "PlayableStore" /* 16979 */;
+import BountyStore from "BountyStore" /* 9689 */;
+import QuestStore from "QuestStore" /* 9654 */;
+import PlayableStore from "PlayableStore" /* 16981 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ require = fn;
 function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   _require = mobileQuestDock;
   const questDockQuest = require("AdCreativeUtils").getQuestDockQuest(mobileQuestDock);
-  const tmp4 = questDockAdCreativeId(7293)();
+  const tmp4 = questDockAdCreativeId(7295)();
   const obj = require("AdCreativeUtils");
   items = [QuestStore];
   let userStatus1;
@@ -31,8 +31,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    isDismissedResult = tmp(9698).isDismissed(questDockQuest.userStatus, tmp(6081).QuestContent.QUEST_BAR_MOBILE);
-    const tmpResult = tmp(9698);
+    isDismissedResult = tmp(9699).isDismissed(questDockQuest.userStatus, tmp(6081).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9699);
   }
   let claimedAt;
   if (questDockQuest != null) {

@@ -1,13 +1,13 @@
-// === Module 7664: UserProfileRolesCard ===
+// === Module 7666: UserProfileRolesCard ===
 
-// Module 7664 (UserProfileRolesCard)
+// Module 7666 (UserProfileRolesCard)
 import nativeDefault from "native" /* 575 */;
 import GuildRoleUtils from "GuildRoleUtils" /* 5128 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7681 */;
-import RoleIconDefault from "RoleIcon" /* 7683 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7683 */;
+import RoleIconDefault from "RoleIcon" /* 7685 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;
@@ -182,8 +182,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7684), obj2);
-    const tmp7 = guildId(7684);
+    tmp4 = closure_9(guildId(7686), obj2);
+    const tmp7 = guildId(7686);
   }
   return tmp4;
 };

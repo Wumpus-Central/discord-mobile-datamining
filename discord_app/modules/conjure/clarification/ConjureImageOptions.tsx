@@ -1,9 +1,9 @@
-// === Module 19436: ConjureImageOptions ===
+// === Module 19437: ConjureImageOptions ===
 
-// Module 19436 (ConjureImageOptions)
+// Module 19437 (ConjureImageOptions)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 7948 */;
+import MaskedLinkStoreMethodsAdditional from "MaskedLinkStoreMethodsAdditional" /* 7949 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

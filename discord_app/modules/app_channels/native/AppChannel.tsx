@@ -1,6 +1,6 @@
-// === Module 19549: AppChannel ===
+// === Module 19550: AppChannel ===
 
-// Module 19549 (AppChannel)
+// Module 19550 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -8,15 +8,15 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7635 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7857 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9064 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 10754 */;
-import useChannelContentGate from "useChannelContentGate" /* 11487 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11620 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19239 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19558 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19560 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7637 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7858 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9065 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 10755 */;
+import useChannelContentGate from "useChannelContentGate" /* 11488 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11621 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19241 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19559 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19561 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -171,7 +171,7 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19550).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19551).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let createStyles = fn(5218);

@@ -1,13 +1,13 @@
-// === Module 16317: CustomColorPickerActionSheet ===
+// === Module 16318: CustomColorPickerActionSheet ===
 
-// Module 16317 (CustomColorPickerActionSheet)
+// Module 16318 (CustomColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import ColorUtils from "ColorUtils" /* 5215 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 16319 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 16320 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -125,7 +125,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   obj9.text = intl2.string(onSelect(1113).t.XqMe3N);
   obj9.onPress = callback1;
   obj7.trailing = sharedValue2(onSelect(5750).Button, obj9);
-  obj5.header = sharedValue2(onSelect(7619).BottomSheetTitleHeader, obj7);
+  obj5.header = sharedValue2(onSelect(7621).BottomSheetTitleHeader, obj7);
   const obj10 = { style: tmp.container, children: null };
   const obj11 = { accessibilityLabel: null, value: null, onChange: null, maxLength: 7 };
   const intl3 = onSelect(1113).intl;
@@ -148,7 +148,7 @@ export default function CustomColorPickerActionSheet(arg0) {
       const result2 = sharedValue2.set(hex2rgb2hsvResult.v / 100);
     }
   };
-  const items3 = [sharedValue2(onSelect(6937).TextInput, obj11), , ];
+  const items3 = [sharedValue2(onSelect(6939).TextInput, obj11), , ];
   const obj12 = { suggestedColors: null, onSelect: null, color: null };
   const obj8 = onSelect(1658);
   const tmp13 = updateInputHexValueFromHsv;
@@ -171,7 +171,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   }
   obj12.color = memo;
   items3[1] = sharedValue2(SuggestedColors, obj12);
-  items3[2] = sharedValue2(tmp16(16320), {
+  items3[2] = sharedValue2(tmp16(16321), {
     hue: sharedValue,
     saturation: sharedValue1,
     value: sharedValue2,
@@ -182,5 +182,5 @@ export default function CustomColorPickerActionSheet(arg0) {
   });
   obj10.children = items3;
   obj5.children = tmp13(tmp14, obj10);
-  return sharedValue2(onSelect(7620).BottomSheet, obj5);
+  return sharedValue2(onSelect(7622).BottomSheet, obj5);
 };

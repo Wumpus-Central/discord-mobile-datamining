@@ -1,13 +1,13 @@
-// === Module 18062: MessagesItemChannelAvatar ===
+// === Module 18064: MessagesItemChannelAvatar ===
 
-// Module 18062 (MessagesItemChannelAvatar)
+// Module 18064 (MessagesItemChannelAvatar)
 import nativeDefault from "native" /* 575 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
-import TypingStore from "TypingStore" /* 12271 */;
+import TypingStore from "TypingStore" /* 12272 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
@@ -105,7 +105,7 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
   } else {
     tmp11Result = null;
     if (null != stateFromStores2) {
-      const obj7 = { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "24a5231183ec0e9b5d2b7e037fbffe5f", style: "es-419.messages.24a5231183ec0e9b5d2b7e037fbffe5f.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true };
+      const obj7 = { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "63fc4409c63cd64f191baacc1637414e", style: "lt.messages.63fc4409c63cd64f191baacc1637414e.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true };
       let tmp12 = null;
       if (!stateFromStores2.isSystemUser()) {
         tmp12 = status;
@@ -116,7 +116,7 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
       obj7.size = REFRESH_MEDIUM_32;
       obj7.animate = stateFromStores1;
       obj7.typing = stateFromStores;
-      tmp11Result = jsx(tmp3(1188).Avatar, { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "24a5231183ec0e9b5d2b7e037fbffe5f", style: "es-419.messages.24a5231183ec0e9b5d2b7e037fbffe5f.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true });
+      tmp11Result = jsx(tmp3(1188).Avatar, { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: null, streaming: "63fc4409c63cd64f191baacc1637414e", style: "lt.messages.63fc4409c63cd64f191baacc1637414e.compiled.messages", size: "jsona", animate: "VOICE_CATEGORY_EXPAND", typing: null, autoStatusCutout: true });
     }
   }
   return tmp11Result;

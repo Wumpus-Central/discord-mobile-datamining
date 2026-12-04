@@ -1,11 +1,11 @@
-// === Module 8714: CollectiblesBadges ===
+// === Module 8715: CollectiblesBadges ===
 
-// Module 8714 (CollectiblesBadges)
+// Module 8715 (CollectiblesBadges)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import LockIcon from "LockIcon" /* 6787 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
+import LockIcon from "LockIcon" /* 6789 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8716 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

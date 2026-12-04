@@ -1,6 +1,6 @@
-// === Module 10347: MarketingComponentHooks ===
+// === Module 10348: MarketingComponentHooks ===
 
-// Module 10347 (MarketingComponentHooks)
+// Module 10348 (MarketingComponentHooks)
 import initialize from "initialize" /* 504 */;
 import themes from "themes" /* 5240 */;
 import useThemeDefault from "useTheme" /* 6022 */;

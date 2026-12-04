@@ -1,10 +1,10 @@
-// === Module 20838: WarningNotice ===
+// === Module 20845: WarningNotice ===
 
-// Module 20838 (WarningNotice)
+// Module 20845 (WarningNotice)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6941 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6943 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

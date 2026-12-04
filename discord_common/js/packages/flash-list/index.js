@@ -1,8 +1,8 @@
-// === Module 7594: ? ===
+// === Module 7596: ? ===
 
-// Module 7594
+// Module 7596
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import _mod7199 from "module_7199" /* 7199 */;
+import _mod7201 from "module_7201" /* 7201 */;
 import noop_mod from "module_19" /* 19 */;
 import module_1658_mod from "module_1658" /* 1658 */;
 
@@ -19,13 +19,13 @@ noop = function noop() {
 
 };
 let module_1658 = module_1658_mod;
-let closure_8 = module_1658.createAnimatedComponent(fn(7199).FlashList);
+let closure_8 = module_1658.createAnimatedComponent(fn(7201).FlashList);
 let module_1658 = module_1658_mod;
-let closure_9 = module_1658.createAnimatedComponent(fn(7199).FlashList);
+let closure_9 = module_1658.createAnimatedComponent(fn(7201).FlashList);
 const size = fn(2);
 const result = size.fileFinishedImporting("../discord_common/js/packages/flash-list/index.js");
-for (const key10048 in require("module_7199")) {
-  arg5[key10048] = require("module_7199")[key10048];
+for (const key10048 in require("module_7201")) {
+  arg5[key10048] = require("module_7201")[key10048];
   continue;
 }
 
@@ -33,7 +33,7 @@ export const defaultMVCPConfig = obj2;
 export (ref) => {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(_mod7199.FlashList, { maintainVisibleContentPosition: obj2, ref: ref.ref });
+  return jsx(_mod7201.FlashList, { maintainVisibleContentPosition: obj2, ref: ref.ref });
 }
 export (ref) => {
   const merged = Object.assign(Object.assign(ref, Object.assign({ ref: 0 })));
@@ -42,7 +42,7 @@ export (ref) => {
 export (ref) => {
   const merged = Object.assign(ref, Object.assign({ preventNativeModalDismiss: 0, ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(_mod7199.FlashList, { ref: ref.ref, maintainVisibleContentPosition: obj2, masonry: true });
+  return jsx(_mod7201.FlashList, { ref: ref.ref, maintainVisibleContentPosition: obj2, masonry: true });
 }
 export (ref) => {
   ({ preventNativeModalDismiss, refreshControl } = ref);
@@ -66,7 +66,7 @@ export (ref) => {
   const obj = { ref: ref.ref, maintainVisibleContentPosition: obj2 };
   const merged1 = Object.assign(merged);
   obj.refreshControl = memo;
-  return jsx(refreshControl(7198), { ref: ref.ref, maintainVisibleContentPosition: obj2 });
+  return jsx(refreshControl(7200), { ref: ref.ref, maintainVisibleContentPosition: obj2 });
 }
 export (ref) => {
   ({ preventNativeModalDismiss, refreshControl } = ref);
@@ -88,7 +88,7 @@ export (ref) => {
     }
     return tmp2;
   }, items);
-  obj.renderScrollComponent = preventNativeModalDismiss(6963).BottomSheetScrollView;
+  obj.renderScrollComponent = preventNativeModalDismiss(6965).BottomSheetScrollView;
   const merged1 = Object.assign(merged);
   obj.refreshControl = memo;
   return <closure_9 ref={ref.ref} maintainVisibleContentPosition={obj2} masonry renderScrollComponent={null} />;

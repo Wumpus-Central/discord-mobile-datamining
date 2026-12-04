@@ -1,12 +1,12 @@
-// === Module 15706: useProfileWishlistReadState ===
+// === Module 15707: useProfileWishlistReadState ===
 
-// Module 15706 (useProfileWishlistReadState)
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7824 */;
-import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 15707 */;
+// Module 15707 (useProfileWishlistReadState)
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7826 */;
+import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 15708 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WishlistStore from "WishlistStore" /* 8748 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import WishlistStore from "WishlistStore" /* 8749 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 
 require = fn;
 const size = fn(2);

@@ -1,18 +1,18 @@
-// === Module 16800: useOrbBalanceEntrypoint ===
+// === Module 16802: useOrbBalanceEntrypoint ===
 
-// Module 16800 (useOrbBalanceEntrypoint)
+// Module 16802 (useOrbBalanceEntrypoint)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5961 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16802 */;
-import OrbchievementsExperiment from "OrbchievementsExperiment" /* 16814 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16804 */;
+import OrbchievementsExperiment from "OrbchievementsExperiment" /* 16816 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(16801).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_5 = fn(16803).ORB_WALLET_ACTION_SHEET_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/virtual_currency/native/useOrbBalanceEntrypoint.tsx");
 
@@ -168,10 +168,10 @@ export function useOrbBalanceEntrypoint(location) {
   const tmp3 = require("OrbchievementsExperiment").useIsOrbchievementsMobileEnabled({ location: location.location }) && obj.useVirtualCurrencyMobileEnabled().enabled;
   _require = tmp3;
   let obj2 = require("OrbchievementsExperiment");
-  const orbChallengeUnreadState = tmp(16805).useOrbChallengeUnreadState({ enabled: tmp3 });
+  const orbChallengeUnreadState = tmp(16807).useOrbChallengeUnreadState({ enabled: tmp3 });
   items = [tmp3];
   ({ hasUnreadUpdate, notificationType } = orbChallengeUnreadState);
-  const tmpResult = tmp(16805);
+  const tmpResult = tmp(16807);
   return {
     isOrbchievementsEnabled: tmp3,
     hasUnreadUpdate,

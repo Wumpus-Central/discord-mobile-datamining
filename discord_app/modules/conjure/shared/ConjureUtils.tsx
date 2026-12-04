@@ -1,9 +1,9 @@
-// === Module 7703: ConjureUtils ===
+// === Module 7705: ConjureUtils ===
 
-// Module 7703 (ConjureUtils)
+// Module 7705 (ConjureUtils)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7704 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7706 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7706 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7708 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5148 */;
 import GuildStore from "GuildStore" /* 5089 */;

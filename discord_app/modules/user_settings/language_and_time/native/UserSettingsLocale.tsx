@@ -1,11 +1,11 @@
-// === Module 17339: UserSettingsLocale ===
+// === Module 17341: UserSettingsLocale ===
 
-// Module 17339 (UserSettingsLocale)
+// Module 17341 (UserSettingsLocale)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import TableRadioRow from "TableRadioRow" /* 6916 */;
-import flags from "flags" /* 17340 */;
+import TableRadioRow from "TableRadioRow" /* 6918 */;
+import flags from "flags" /* 17342 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2193 */;

@@ -1,11 +1,11 @@
-// === Module 15301: ContextMenuItem ===
+// === Module 15302: ContextMenuItem ===
 
-// Module 15301 (ContextMenuItem)
+// Module 15302 (ContextMenuItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import IconDefault from "Icon" /* 5752 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 9991 */;
-import ContextMenuState from "ContextMenuState" /* 9992 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 9992 */;
+import ContextMenuState from "ContextMenuState" /* 9993 */;
 import noop from "module_19" /* 19 */;
 import module_1658 from "module_1658" /* 1658 */;
 
@@ -275,7 +275,7 @@ export function ContextMenuItem(children) {
   const items11 = [c5(require("Text/Text").Text, { animated: true, variant: "body-md/medium", color: str2, children: children.label }), ];
   let tmp39Result = null != subLabel;
   if (tmp39Result) {
-    const obj9 = { variant: tmp(9991).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT, color: null, children: null };
+    const obj9 = { variant: tmp(9992).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT, color: null, children: null };
     let str3 = "text-subtle";
     if (tmp41) {
       str3 = "text-feedback-critical";

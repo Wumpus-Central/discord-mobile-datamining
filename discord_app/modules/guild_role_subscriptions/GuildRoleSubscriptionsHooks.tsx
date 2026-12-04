@@ -1,10 +1,10 @@
-// === Module 17126: GuildRoleSubscriptionsHooks ===
+// === Module 17128: GuildRoleSubscriptionsHooks ===
 
-// Module 17126 (GuildRoleSubscriptionsHooks)
+// Module 17128 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7712 */;
-import useRequestDefault from "useRequest" /* 12991 */;
-import subscriptionUtils from "subscriptionUtils" /* 17128 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7714 */;
+import useRequestDefault from "useRequest" /* 12992 */;
+import subscriptionUtils from "subscriptionUtils" /* 17130 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

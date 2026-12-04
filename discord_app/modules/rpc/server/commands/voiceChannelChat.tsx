@@ -1,10 +1,10 @@
-// === Module 16214: voiceChannelChat ===
+// === Module 16215: voiceChannelChat ===
 
-// Module 16214 (voiceChannelChat)
+// Module 16215 (voiceChannelChat)
 import Constants2 from "Constants" /* 5894 */;
-import RPCErrorDefault from "RPCError" /* 7759 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14136 */;
-import toggleVoiceChannelChat from "toggleVoiceChannelChat" /* 16215 */;
+import RPCErrorDefault from "RPCError" /* 7761 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14137 */;
+import toggleVoiceChannelChat from "toggleVoiceChannelChat" /* 16216 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

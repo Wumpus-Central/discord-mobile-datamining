@@ -1,6 +1,6 @@
-// === Module 11914: PollMessageChatDataTypes ===
+// === Module 11915: PollMessageChatDataTypes ===
 
-// Module 11914 (PollMessageChatDataTypes)
+// Module 11915 (PollMessageChatDataTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/chat/PollMessageChatDataTypes.tsx");

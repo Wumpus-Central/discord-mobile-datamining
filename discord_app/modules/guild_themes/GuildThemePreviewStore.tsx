@@ -1,6 +1,6 @@
-// === Module 15156: GuildThemePreviewStore ===
+// === Module 15157: GuildThemePreviewStore ===
 
-// Module 15156 (GuildThemePreviewStore)
+// Module 15157 (GuildThemePreviewStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ function handleEnd() {
   }
   return flag;
 }
-const GuildThemePreviewConstants = fn(15157);
+const GuildThemePreviewConstants = fn(15158);
 ({ GuildThemePreviewOrigin, GuildThemePreviewOwner } = GuildThemePreviewConstants);
 const timeout = new fn(5062).Timeout();
 let closure_5 = { guildId: null, draft: null, original: null, draftEnabled: false, originalEnabled: false, origin: null, owner: null, isSaving: false, isAwaitingGuildUpdate: false, saveError: null };
@@ -130,7 +130,7 @@ const guildThemePreviewStore = new GuildThemePreviewStore(DispatcherDefault, {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: tmp, customUserThemeSettings: "isArray" };
+      const obj2 = { presetId: tmp, customUserThemeSettings: "t" };
       const isEqualResult = apply.isEqual(closure_5.draft, obj2);
       let flag = !isEqualResult;
       if (isEqualResult) {

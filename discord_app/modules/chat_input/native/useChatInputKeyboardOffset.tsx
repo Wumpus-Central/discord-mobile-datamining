@@ -1,6 +1,6 @@
-// === Module 13226: useChatInputKeyboardOffset ===
+// === Module 13227: useChatInputKeyboardOffset ===
 
-// Module 13226 (useChatInputKeyboardOffset)
+// Module 13227 (useChatInputKeyboardOffset)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
@@ -8,7 +8,7 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
 import useToken from "useToken" /* 5727 */;
 import useKeyboardTypeDefault from "useKeyboardType" /* 5803 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6671 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6673 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/chat_input/native/useChatInputKeyboardOffset.tsx");

@@ -1,6 +1,6 @@
-// === Module 18125: MessagesItemSeparator ===
+// === Module 18127: MessagesItemSeparator ===
 
-// Module 18125 (MessagesItemSeparator)
+// Module 18127 (MessagesItemSeparator)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

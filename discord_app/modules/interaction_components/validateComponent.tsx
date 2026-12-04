@@ -1,6 +1,6 @@
-// === Module 8641: validateComponent ===
+// === Module 8642: validateComponent ===
 
-// Module 8641 (validateComponent)
+// Module 8642 (validateComponent)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1113 */;
 import Server from "Server" /* 2122 */;

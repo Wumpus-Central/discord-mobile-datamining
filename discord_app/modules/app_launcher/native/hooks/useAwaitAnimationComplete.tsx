@@ -1,6 +1,6 @@
-// === Module 12950: useAwaitAnimationComplete ===
+// === Module 12951: useAwaitAnimationComplete ===
 
-// Module 12950 (useAwaitAnimationComplete)
+// Module 12951 (useAwaitAnimationComplete)
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

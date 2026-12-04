@@ -1,6 +1,6 @@
-// === Module 8030: AgeVerificationAuthSession ===
+// === Module 8031: AgeVerificationAuthSession ===
 
-// Module 8030 (AgeVerificationAuthSession)
+// Module 8031 (AgeVerificationAuthSession)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5956 */;

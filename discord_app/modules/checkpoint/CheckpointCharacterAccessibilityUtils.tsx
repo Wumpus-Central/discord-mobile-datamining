@@ -1,11 +1,11 @@
-// === Module 6511: CheckpointCharacterAccessibilityUtils ===
+// === Module 6512: CheckpointCharacterAccessibilityUtils ===
 
-// Module 6511 (CheckpointCharacterAccessibilityUtils)
+// Module 6512 (CheckpointCharacterAccessibilityUtils)
 import util from "util" /* 1113 */;
 import _modDef3590 from "module_3590" /* 3590 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6189 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
-import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6513 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6190 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6513 */;
+import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6514 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

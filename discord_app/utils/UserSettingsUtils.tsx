@@ -1,11 +1,11 @@
-// === Module 7332: UserSettingsUtils ===
+// === Module 7334: UserSettingsUtils ===
 
-// Module 7332 (UserSettingsUtils)
+// Module 7334 (UserSettingsUtils)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7333 */;
+import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7335 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
 import GuildStore from "GuildStore" /* 5089 */;
 

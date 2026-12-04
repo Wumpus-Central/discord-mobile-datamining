@@ -1,16 +1,16 @@
-// === Module 14060: StreamTile ===
+// === Module 14061: StreamTile ===
 
-// Module 14060 (StreamTile)
+// Module 14061 (StreamTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 14058 */;
-import useVideoStreamErrorDefault from "useVideoStreamError" /* 14061 */;
-import VideoRenderer from "VideoRenderer" /* 14068 */;
-import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 14078 */;
-import _modDef14080 from "module_14080" /* 14080 */;
+import Pressables from "Pressables" /* 6835 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 14059 */;
+import useVideoStreamErrorDefault from "useVideoStreamError" /* 14062 */;
+import VideoRenderer from "VideoRenderer" /* 14069 */;
+import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 14079 */;
+import _modDef14081 from "module_14081" /* 14081 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -79,11 +79,11 @@ let closure_15 = noop.memo(function StreamContent(participant) {
   if (null != stateFromStores) {
     state = stateFromStores.state;
     if (ApplicationStreamStates.FAILED === state) {
-      const obj2 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: tmp(14063).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill };
-      return closure_10(tmp4(14063), obj2);
+      const obj2 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: tmp(14064).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill };
+      return closure_10(tmp4(14064), obj2);
     } else if (ApplicationStreamStates.ENDED === state) {
-      const obj3 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: tmp(14063).VideoEmptyTypes.STREAM_ENDED, style: StyleSheet.absoluteFill };
-      return closure_10(tmp4(14063), obj3);
+      const obj3 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: tmp(14064).VideoEmptyTypes.STREAM_ENDED, style: StyleSheet.absoluteFill };
+      return closure_10(tmp4(14064), obj3);
     } else {
       if (ApplicationStreamStates.RECONNECTING === state) {
         const obj4 = { title: null };
@@ -104,8 +104,8 @@ let closure_15 = noop.memo(function StreamContent(participant) {
         }
       }
       if (null != tmp5) {
-        const obj7 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: tmp(14063).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill, avError: tmp5 };
-        return closure_10(tmp4(14063), obj7);
+        const obj7 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: tmp(14064).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill, avError: tmp5 };
+        return closure_10(tmp4(14064), obj7);
       } else {
         const id = AuthenticationStore.getId();
         const obj8 = {
@@ -120,15 +120,15 @@ let closure_15 = noop.memo(function StreamContent(participant) {
           paused: null
         };
         if (stateFromStores.ownerId === id) {
-          let REMOTE_STREAM = tmp(14070).VideoSpinnerContext.SELF_STREAM;
+          let REMOTE_STREAM = tmp(14071).VideoSpinnerContext.SELF_STREAM;
         } else {
-          REMOTE_STREAM = tmp(14070).VideoSpinnerContext.REMOTE_STREAM;
+          REMOTE_STREAM = tmp(14071).VideoSpinnerContext.REMOTE_STREAM;
         }
         const obj9 = { children: null };
         obj8.videoSpinnerContext = REMOTE_STREAM;
         obj8.userId = user.id;
         obj8.paused = stateFromStores.state === ApplicationStreamStates.PAUSED;
-        const items1 = [closure_10(tmp4(14068), obj8), tmp9];
+        const items1 = [closure_10(tmp4(14069), obj8), tmp9];
         obj9.children = items1;
         return closure_11(closure_12, obj9);
       }
@@ -144,7 +144,7 @@ let closure_16 = noop.memo(function Fullscreen(arg0) {
   items = [closure_13().statusWrapper, style];
   obj.style = items;
   const tmp = closure_13();
-  obj.children = refs(native.Icon, { source: _modDef14080, size: native.Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE });
+  obj.children = refs(native.Icon, { source: _modDef14081, size: native.Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE });
   return refs(Pressables.PressableOpacity, obj);
 });
 size = fn(2);

@@ -1,26 +1,26 @@
-// === Module 19567: layout/SearchBar ===
+// === Module 19568: layout/SearchBar ===
 
-// Module 19567 (layout/SearchBar)
+// Module 19568 (layout/SearchBar)
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13109 */;
-import TrackingDefault from "Tracking" /* 13131 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13138 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13110 */;
+import TrackingDefault from "Tracking" /* 13132 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13139 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
 
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9061);
+const SearchConstants = fn(9062);
 ({ SEARCH_BAR_HEIGHT: closure_10, SearchQueryTagTypes: closure_11 } = SearchConstants);
-const SearchFilterAddLocations = fn(9060).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9061).SearchFilterAddLocations;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);

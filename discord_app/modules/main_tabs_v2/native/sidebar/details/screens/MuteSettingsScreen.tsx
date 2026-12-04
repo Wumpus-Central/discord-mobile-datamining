@@ -1,9 +1,9 @@
-// === Module 19838: MuteSettingsScreen ===
+// === Module 19839: MuteSettingsScreen ===
 
-// Module 19838 (MuteSettingsScreen)
+// Module 19839 (MuteSettingsScreen)
 import nativeDefault from "native" /* 575 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 10810 */;
-import threadActionSheets from "threadActionSheets" /* 11409 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 10811 */;
+import threadActionSheets from "threadActionSheets" /* 11410 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -26,20 +26,20 @@ function UnmuteOptions(channel) {
   }, items);
   const obj2 = { icon: null, label: null, onPress: null, start: true, end: true };
   const tmp = closure_13();
-  obj2.icon = closure_10(channel(1188).Icon, { disableColor: true, source: navigation(10812) });
+  obj2.icon = closure_10(channel(1188).Icon, { disableColor: true, source: navigation(10813) });
   const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = channel(1113).intl;
   const obj5 = { name: null };
-  const obj3 = { disableColor: true, source: navigation(10812) };
+  const obj3 = { disableColor: true, source: navigation(10813) };
   obj5.name = channel(5832).computeChannelName(channel, UserStore, RelationshipStore, true);
   obj4.children = intl.format(channel(1113).t["eC+9rj"], obj5);
   obj2.label = closure_10(channel(5736).Text, obj4);
   obj2.onPress = callback;
-  const items1 = [closure_10(channel(6824).TableRow, obj2), ];
+  const items1 = [closure_10(channel(6826).TableRow, obj2), ];
   const obj7 = { muteConfig: channel.muteConfig, type: null };
   const obj6 = channel(5832);
-  const tmp6 = navigation(10813);
-  const MuteSettingType = channel(10813).MuteSettingType;
+  const tmp6 = navigation(10814);
+  const MuteSettingType = channel(10814).MuteSettingType;
   obj7.type = channel.isPrivate() ? MuteSettingType.DM : MuteSettingType.CHANNEL;
   items1[1] = closure_10(tmp6, obj7);
   obj.children = items1;
@@ -159,7 +159,7 @@ const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const createStyles = fn(5218);
-let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, padding: 16 }, options: { marginBottom: 16 }, trailing: { flexDirection: "row", alignItems: "center" }, hint: { marginTop: 8, paddingHorizontal: 12 }, headerRightSpacer: { width: fn(9040).MIN_HEADER_HEIGHT } };
+let obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, padding: 16 }, options: { marginBottom: 16 }, trailing: { flexDirection: "row", alignItems: "center" }, hint: { marginTop: 8, paddingHorizontal: 12 }, headerRightSpacer: { width: fn(9041).MIN_HEADER_HEIGHT } };
 let closure_13 = createStyles.createStyles(obj);
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, padding: 16 };
 const size = fn(2);

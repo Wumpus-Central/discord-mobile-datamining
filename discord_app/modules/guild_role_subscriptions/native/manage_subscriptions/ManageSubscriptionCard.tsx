@@ -1,6 +1,6 @@
-// === Module 17130: ManageSubscriptionCard ===
+// === Module 17132: ManageSubscriptionCard ===
 
-// Module 17130 (ManageSubscriptionCard)
+// Module 17132 (ManageSubscriptionCard)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
@@ -8,11 +8,11 @@ import PremiumUtils from "PremiumUtils" /* 2178 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import Pressables from "Pressables" /* 6833 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12745 */;
-import FormSeparatorDefault from "FormSeparator" /* 17131 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17135 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import Pressables from "Pressables" /* 6835 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12746 */;
+import FormSeparatorDefault from "FormSeparator" /* 17133 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17137 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -404,7 +404,7 @@ export default function ManageSubscriptionCard(subscription) {
         }
         items[1] = expanded;
         obj2.children = items;
-        tmp6Result = closure_12(tmp4(6826).Card, obj2);
+        tmp6Result = closure_12(tmp4(6828).Card, obj2);
       }
     }
   }

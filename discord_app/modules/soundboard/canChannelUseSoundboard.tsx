@@ -1,6 +1,6 @@
-// === Module 14265: canChannelUseSoundboard ===
+// === Module 14266: canChannelUseSoundboard ===
 
-// Module 14265 (canChannelUseSoundboard)
+// Module 14266 (canChannelUseSoundboard)
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
@@ -42,20 +42,20 @@ export function canSelectedVoiceChannelUseSoundboard() {
   }
   return flag;
 }
-export function useCanChannelUseSoundboard(arg0) {
-  _require = arg0;
+export function useCanChannelUseSoundboard(stateFromStores2) {
+  _require = stateFromStores2;
   items = [PermissionStore];
-  const items1 = [arg0];
+  const items1 = [stateFromStores2];
   return require("initialize").useStateFromStores(items, () => {
     let flag = false;
-    if (null != guildVoiceOrThread) {
+    if (null != stateFromStores2) {
       const CALLABLE = constants.CALLABLE;
       flag = true;
-      if (!CALLABLE.has(guildVoiceOrThread.type)) {
-        const canResult = PermissionStore.can(constants2.USE_SOUNDBOARD, guildVoiceOrThread);
-        const canResult1 = PermissionStore.can(constants2.SPEAK, guildVoiceOrThread);
-        flag = guildVoiceOrThread.isGuildVoiceOrThread() && canResult && PermissionStore.can(constants2.SPEAK, guildVoiceOrThread);
-        const tmp6 = guildVoiceOrThread.isGuildVoiceOrThread() && canResult && PermissionStore.can(constants2.SPEAK, guildVoiceOrThread);
+      if (!CALLABLE.has(stateFromStores2.type)) {
+        const canResult = PermissionStore.can(constants2.USE_SOUNDBOARD, stateFromStores2);
+        const canResult1 = PermissionStore.can(constants2.SPEAK, stateFromStores2);
+        flag = stateFromStores2.isGuildVoiceOrThread() && canResult && PermissionStore.can(constants2.SPEAK, stateFromStores2);
+        const tmp6 = stateFromStores2.isGuildVoiceOrThread() && canResult && PermissionStore.can(constants2.SPEAK, stateFromStores2);
       }
     }
     return flag;

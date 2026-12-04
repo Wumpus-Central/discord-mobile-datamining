@@ -1,10 +1,10 @@
-// === Module 7678: TableSwitchRow ===
+// === Module 7680: TableSwitchRow ===
 
-// Module 7678 (TableSwitchRow)
+// Module 7680 (TableSwitchRow)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowBadge from "TableRowBadge" /* 6842 */;
-import FormSwitch from "FormSwitch" /* 7679 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowBadge from "TableRowBadge" /* 6844 */;
+import FormSwitch from "FormSwitch" /* 7681 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

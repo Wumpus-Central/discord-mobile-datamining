@@ -1,15 +1,15 @@
-// === Module 20979: clips/ClipsManager ===
+// === Module 20986: clips/ClipsManager ===
 
-// Module 20979 (clips/ClipsManager)
+// Module 20986 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import isClipsEnabled from "isClipsEnabled" /* 15327 */;
-import ClipsExperiment from "ClipsExperiment" /* 15328 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20981 */;
-import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 20982 */;
+import isClipsEnabled from "isClipsEnabled" /* 15328 */;
+import ClipsExperiment from "ClipsExperiment" /* 15329 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20988 */;
+import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 20989 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
@@ -20,7 +20,7 @@ import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
 import UserStore from "UserStore" /* 1389 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 const StreamKeyUtilsAll = StreamKeyUtils;
 
@@ -145,7 +145,7 @@ let closure_26 = async function _probeHardware() {
   return { classification: closure_132_0(closure_132_3[15]).classifyClipsHardware(closure_131_6, closure_131_4), gpuModels: closure_131_5, videoEncoders: closure_131_6 };
 };
 const getSystemAnalyticsInfo = fn(5445).getSystemAnalyticsInfo;
-const ClipsConstants = fn(6545);
+const ClipsConstants = fn(6546);
 ({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: closure_15, CLIPS_DEFAULT_SETTINGS_VERSION: closure_16, ClipsHardwareClassification: closure_17, ClipsLogger: closure_18, CLIP_RUNTIME: closure_19 } = ClipsConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, RTCConnectionStates: closure_21 } = Constants);

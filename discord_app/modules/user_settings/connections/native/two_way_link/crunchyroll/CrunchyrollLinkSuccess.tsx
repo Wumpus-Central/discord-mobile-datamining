@@ -1,13 +1,13 @@
-// === Module 7938: CrunchyrollLinkSuccess ===
+// === Module 7939: CrunchyrollLinkSuccess ===
 
-// Module 7938 (CrunchyrollLinkSuccess)
+// Module 7939 (CrunchyrollLinkSuccess)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7893 */;
-import _modDef7939 from "module_7939" /* 7939 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7894 */;
+import _modDef7940 from "module_7940" /* 7940 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function CrunchyrollLinkDiscordSuccess(onClose) {
   const obj2 = { style: twoWayLinkStyles.container, children: null };
   const obj3 = { style: twoWayLinkStyles.content, children: null };
   const obj4 = { source: null, style: null };
-  obj4.source = _modDef7939;
+  obj4.source = _modDef7940;
   obj4.style = tmp.image;
   items = [React4(FastImageDefault, obj4), , ];
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: null };

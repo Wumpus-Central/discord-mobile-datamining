@@ -1,10 +1,10 @@
-// === Module 9859: MobileQuestVideoWatchCtaCopy ===
+// === Module 9860: MobileQuestVideoWatchCtaCopy ===
 
-// Module 9859 (MobileQuestVideoWatchCtaCopy)
+// Module 9860 (MobileQuestVideoWatchCtaCopy)
 import util from "util" /* 1113 */;
 import QuestConstants from "QuestConstants" /* 6078 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9701 */;
-import VQRemainingTimeTruncationExperimentDefault from "VQRemainingTimeTruncationExperiment" /* 9860 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9702 */;
+import VQRemainingTimeTruncationExperimentDefault from "VQRemainingTimeTruncationExperiment" /* 9861 */;
 import size from "module_2" /* 2 */;
 
 function formatWatchRemainingDurationShort(percentComplete, truncate) {

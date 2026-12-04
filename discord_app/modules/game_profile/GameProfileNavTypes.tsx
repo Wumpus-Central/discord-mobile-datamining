@@ -1,6 +1,6 @@
-// === Module 9388: GameProfileNavTypes ===
+// === Module 9389: GameProfileNavTypes ===
 
-// Module 9388 (GameProfileNavTypes)
+// Module 9389 (GameProfileNavTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileNavTypes.tsx");

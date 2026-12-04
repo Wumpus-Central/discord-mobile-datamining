@@ -1,6 +1,6 @@
-// === Module 19293: conjureBotPermissionsTip ===
+// === Module 19295: conjureBotPermissionsTip ===
 
-// Module 19293 (conjureBotPermissionsTip)
+// Module 19295 (conjureBotPermissionsTip)
 import size from "module_2" /* 2 */;
 
 function resolveBotPermissionsTip(publish) {

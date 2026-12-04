@@ -1,11 +1,11 @@
-// === Module 17780: UserSettingsDesignSystemAIShimmer ===
+// === Module 17782: UserSettingsDesignSystemAIShimmer ===
 
-// Module 17780 (UserSettingsDesignSystemAIShimmer)
+// Module 17782 (UserSettingsDesignSystemAIShimmer)
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import Card from "Card" /* 6826 */;
-import AIShimmer from "AIShimmer" /* 15256 */;
+import Card from "Card" /* 6828 */;
+import AIShimmer from "AIShimmer" /* 15257 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

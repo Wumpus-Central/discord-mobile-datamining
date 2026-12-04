@@ -1,6 +1,6 @@
-// === Module 20798: EnableCommunitySharedStyles ===
+// === Module 20805: EnableCommunitySharedStyles ===
 
-// Module 20798 (EnableCommunitySharedStyles)
+// Module 20805 (EnableCommunitySharedStyles)
 import _mod17 from "module_17" /* 17 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

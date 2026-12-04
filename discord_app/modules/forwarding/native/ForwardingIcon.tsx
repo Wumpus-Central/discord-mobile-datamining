@@ -1,8 +1,8 @@
-// === Module 9035: ForwardingIcon ===
+// === Module 9036: ForwardingIcon ===
 
-// Module 9035 (ForwardingIcon)
+// Module 9036 (ForwardingIcon)
 import jsxProd from "jsxProd" /* 21 */;
-import ArrowAngleRightUpIcon from "ArrowAngleRightUpIcon" /* 9036 */;
+import ArrowAngleRightUpIcon from "ArrowAngleRightUpIcon" /* 9037 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

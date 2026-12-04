@@ -1,14 +1,14 @@
-// === Module 8507: GuildProductPurchaseSystemMessage ===
+// === Module 8508: GuildProductPurchaseSystemMessage ===
 
-// Module 8507 (GuildProductPurchaseSystemMessage)
+// Module 8508 (GuildProductPurchaseSystemMessage)
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import useMessageAuthor from "useMessageAuthor" /* 6517 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8461 */;
+import useMessageAuthor from "useMessageAuthor" /* 6518 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8462 */;
 import MessageRecord from "MessageRecord" /* 5161 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 

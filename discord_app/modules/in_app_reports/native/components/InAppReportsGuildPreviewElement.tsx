@@ -1,11 +1,11 @@
-// === Module 14892: InAppReportsGuildPreviewElement ===
+// === Module 14894: InAppReportsGuildPreviewElement ===
 
-// Module 14892 (InAppReportsGuildPreviewElement)
+// Module 14894 (InAppReportsGuildPreviewElement)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ColorUtils from "ColorUtils" /* 5215 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;

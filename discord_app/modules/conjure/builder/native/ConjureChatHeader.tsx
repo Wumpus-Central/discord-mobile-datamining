@@ -1,16 +1,16 @@
-// === Module 19231: ConjureChatHeader ===
+// === Module 19233: ConjureChatHeader ===
 
-// Module 19231 (ConjureChatHeader)
+// Module 19233 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9041 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9055 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9042 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9056 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const MIN_HEADER_HEIGHT = fn(9040).MIN_HEADER_HEIGHT;
+const MIN_HEADER_HEIGHT = fn(9041).MIN_HEADER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);

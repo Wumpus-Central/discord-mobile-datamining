@@ -1,15 +1,15 @@
-// === Module 8265: ApplicationCommandActionCreators ===
+// === Module 8266: ApplicationCommandActionCreators ===
 
-// Module 8265 (ApplicationCommandActionCreators)
+// Module 8266 (ApplicationCommandActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import InteractionTypes from "InteractionTypes" /* 6149 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8273 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8266 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8267 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;

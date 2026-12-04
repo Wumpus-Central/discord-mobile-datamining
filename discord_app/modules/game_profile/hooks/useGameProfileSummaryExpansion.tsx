@@ -1,7 +1,7 @@
-// === Module 9426: useGameProfileSummaryExpansion ===
+// === Module 9427: useGameProfileSummaryExpansion ===
 
-// Module 9426 (useGameProfileSummaryExpansion)
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
+// Module 9427 (useGameProfileSummaryExpansion)
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

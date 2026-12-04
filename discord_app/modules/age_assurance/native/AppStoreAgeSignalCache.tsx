@@ -1,12 +1,12 @@
-// === Module 8192: AppStoreAgeSignalCache ===
+// === Module 8193: AppStoreAgeSignalCache ===
 
-// Module 8192 (AppStoreAgeSignalCache)
+// Module 8193 (AppStoreAgeSignalCache)
 import Storage2 from "Storage" /* 510 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8191 */;
-import _asyncLoop from "_asyncLoop" /* 8193 */;
-import _mod8196 from "module_8196" /* 8196 */;
+import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8192 */;
+import _asyncLoop from "_asyncLoop" /* 8194 */;
+import _mod8197 from "module_8197" /* 8197 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -68,7 +68,7 @@ function hashAgeSignal(ageUpper) {
   items[7] = str6;
   const joined = items.join("|");
   const obj = _asyncLoop;
-  const obj2 = _mod8196;
+  const obj2 = _mod8197;
   return obj.bytesToHex(obj2.sha256(_asyncLoop.utf8ToBytes(joined)));
 }
 const set = new Set(["no_change", "stronger_verification", "underage_banned", "no_age_signal", "auto_collected_outside_mandate"]);

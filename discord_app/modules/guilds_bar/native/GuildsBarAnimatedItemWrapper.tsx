@@ -1,13 +1,13 @@
-// === Module 18714: GuildsBarAnimatedItemWrapper ===
+// === Module 18716: GuildsBarAnimatedItemWrapper ===
 
-// Module 18714 (GuildsBarAnimatedItemWrapper)
+// Module 18716 (GuildsBarAnimatedItemWrapper)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 5279 */;
 import useToken from "useToken" /* 5727 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
-import usePressabilityDefault from "usePressability" /* 18715 */;
-import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 18716 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
+import usePressabilityDefault from "usePressability" /* 18717 */;
+import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 18718 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -199,7 +199,7 @@ function renderUnreadIndicator(arg0, sharedId, transitionState, cleanUp) {
   return React5(UnreadIndicator, { sharedId: sharedId.sharedId, id: sharedId.id, selected: sharedId.selected, transitionState, cleanUp }, arg0);
 }
 const IOS_POINTER_STYLE = fn(5759).IOS_POINTER_STYLE;
-const GuildsBarConstants = fn(18021);
+const GuildsBarConstants = fn(18023);
 ({ GUILD_ITEM_HIT_SLOP: hasOwnProperty, GUILD_ITEM_INSET_LEFT: closure_6, useGuildWrapperSize: metroImportDefault } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -328,7 +328,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
   GuildsBarAnimatedItemWrapperTsx4.__workletHash = 1300086607522;
   GuildsBarAnimatedItemWrapperTsx4.__initData = tmp9;
   const animatedStyle = require("module_1658").useAnimatedStyle(GuildsBarAnimatedItemWrapperTsx4);
-  const enableHome = noop.useContext(tmp2(18050).HomeDrawerStateContext).enableHome;
+  const enableHome = noop.useContext(tmp2(18052).HomeDrawerStateContext).enableHome;
   const obj3 = require("module_1658");
   const drawerOpen = require("useDrawerState").useDrawerOpen(enableHome);
   const items2 = [isDragTarget, dragState, num, overState, zIndex, tmp];
@@ -542,8 +542,8 @@ export default function GuildsBarAnimatedItemWrapper(id) {
       tmp41 = expandedChildren;
     }
     obj10.children = tmp41;
-    tmp29Result = tmp29(tmp4(6678), obj10);
-    const tmp4Result6 = tmp4(6678);
+    tmp29Result = tmp29(tmp4(6680), obj10);
+    const tmp4Result6 = tmp4(6680);
   }
   items14[1] = tmp29Result;
   obj9.children = items14;

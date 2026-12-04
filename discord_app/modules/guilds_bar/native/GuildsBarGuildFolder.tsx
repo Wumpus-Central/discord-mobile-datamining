@@ -1,6 +1,6 @@
-// === Module 18713: GuildsBarGuildFolder ===
+// === Module 18715: GuildsBarGuildFolder ===
 
-// Module 18713 (GuildsBarGuildFolder)
+// Module 18715 (GuildsBarGuildFolder)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -9,17 +9,17 @@ import ColorUtils from "ColorUtils" /* 5215 */;
 import native from "native" /* 5279 */;
 import useToken from "useToken" /* 5727 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
-import _modDef6725 from "module_6725" /* 6725 */;
-import ListUtils from "ListUtils" /* 13443 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18707 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18714 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18717 */;
-import isGuildsBarGuildLabelEqualDefault from "isGuildsBarGuildLabelEqual" /* 18724 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
+import _modDef6727 from "module_6727" /* 6727 */;
+import ListUtils from "ListUtils" /* 13444 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18709 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18716 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18719 */;
+import isGuildsBarGuildLabelEqualDefault from "isGuildsBarGuildLabelEqual" /* 18726 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9043 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import SortedGuildStore from "SortedGuildStore" /* 6069 */;
@@ -189,7 +189,7 @@ function GuildFolderIcon(item) {
   item = item.item;
   let tmp = null;
   if ("icon" === item.type) {
-    const obj = { source: _modDef6725, style: item.tintStyle };
+    const obj = { source: _modDef6727, style: item.tintStyle };
     tmp = closure_1_17(FastImageDefault, obj);
   }
   return tmp;
@@ -229,11 +229,11 @@ function renderGuildFolderContent(arg0, type, state, cleanUp) {
   }
 }
 const GuildsNodeType = fn(6069).GuildsNodeType;
-const GuildsBarDnDStore = fn(18705);
+const GuildsBarDnDStore = fn(18707);
 ({ useItemDragState: closure_10, useFolderBGHeightOffset: closure_11 } = GuildsBarDnDStore);
-let GuildsBarConstants = fn(18710);
+let GuildsBarConstants = fn(18712);
 ({ DEFAULT_FOLDER_COLOR: closure_12, isDefaultFolderColor: map1, normalizeFolderColor: closure_14 } = GuildsBarConstants);
-GuildsBarConstants = fn(18021);
+GuildsBarConstants = fn(18023);
 ({ TRANSITION_PHYSICS: closure_15, FOLDER_SPRING_PHYSICS: closure_16 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
@@ -538,8 +538,8 @@ export default noop.memo(function GuildsBarGuildFolder(id) {
       }
       const result1 = c0(5647).triggerHapticFeedback(c0(5647).HapticFeedbackTypes.IMPACT_LIGHT);
       const obj4 = c0(5647);
-      const result2 = c1(6605).toggleGuildFolderExpand(_undefined);
-      const obj5 = c1(6605);
+      const result2 = c1(6606).toggleGuildFolderExpand(_undefined);
+      const obj5 = c1(6606);
     }
   }), items7);
   const items9 = [expanded, tmp4.guildPreviewWrapper, folderPreviewStyle];
@@ -695,7 +695,7 @@ export default noop.memo(function GuildsBarGuildFolder(id) {
   let tmp28Result2;
   if (!flag2) {
     const obj11 = { folderId: id, expanded };
-    tmp28Result2 = closure_17(tmp3(18725), obj11);
+    tmp28Result2 = closure_17(tmp3(18727), obj11);
   }
   obj9.expandedChildren = tmp28Result2;
   obj9.children = closure_17(tmp(5279).TransitionGroup, { renderItem: renderGuildFolderContent, getItemKey, items: memo3, wrapChildren: callback });

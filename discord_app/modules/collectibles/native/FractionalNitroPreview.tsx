@@ -1,13 +1,13 @@
-// === Module 14626: FractionalNitroPreview ===
+// === Module 14628: FractionalNitroPreview ===
 
-// Module 14626 (FractionalNitroPreview)
+// Module 14628 (FractionalNitroPreview)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7603 */;
-import _modDef14627 from "module_14627" /* 14627 */;
-import NitroIconDefault from "NitroIcon" /* 14628 */;
+import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7605 */;
+import _modDef14629 from "module_14629" /* 14629 */;
+import NitroIconDefault from "NitroIcon" /* 14630 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ export function FractionalNitroPreview() {
   const obj8 = { uri: null };
   const obj4 = require("PremiumUtils");
   const obj6 = { colors: ["#000000", "#36266d"], start: VerticalGradient.START, end: VerticalGradient.END, style: tmp.gradient };
-  obj8.uri = _modDef14627;
+  obj8.uri = _modDef14629;
   obj7.source = obj8;
   obj7.style = tmp.headerImage;
   items1[1] = closure_6(FastImageDefault, obj7);

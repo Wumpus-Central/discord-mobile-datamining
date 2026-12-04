@@ -1,14 +1,14 @@
-// === Module 13849: BadgeUnlockAnimation ===
+// === Module 13850: BadgeUnlockAnimation ===
 
-// Module 13849 (BadgeUnlockAnimation)
+// Module 13850 (BadgeUnlockAnimation)
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import ColorUtils from "ColorUtils" /* 5215 */;
 import shared from "shared" /* 5225 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import BadgeUtils from "BadgeUtils" /* 13827 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13842 */;
-import useTimeoutDefault from "useTimeout" /* 13852 */;
+import BadgeUtils from "BadgeUtils" /* 13828 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13843 */;
+import useTimeoutDefault from "useTimeout" /* 13853 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -336,7 +336,7 @@ export default function BadgeUnlockAnimation(badge) {
   const tmp2Result14 = require("module_1658");
   FALLBACK_BADGE_COLOR = require("useBadgeColor").useBadgeColor(badgeUnlockArt.rasterUrl);
   if (FALLBACK_BADGE_COLOR == null) {
-    FALLBACK_BADGE_COLOR = tmp2(13850).FALLBACK_BADGE_COLOR;
+    FALLBACK_BADGE_COLOR = tmp2(13851).FALLBACK_BADGE_COLOR;
   }
   const items5 = [FALLBACK_BADGE_COLOR];
   const memo = noop.useMemo(() => ({ fill: FALLBACK_BADGE_COLOR }), items5);

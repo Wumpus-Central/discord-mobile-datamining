@@ -1,16 +1,16 @@
-// === Module 19476: ConjureHomeCarousel ===
+// === Module 19477: ConjureHomeCarousel ===
 
-// Module 19476 (ConjureHomeCarousel)
+// Module 19477 (ConjureHomeCarousel)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8828 */;
-import LocalSvgDefault from "LocalSvg" /* 16812 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19479 */;
-import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 19480 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19488 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8829 */;
+import LocalSvgDefault from "LocalSvg" /* 16814 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19480 */;
+import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 19481 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19489 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
@@ -28,7 +28,7 @@ let closure_10 = 240 + nativeDefault.space.PX_24;
 const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-let obj = { games: fn(7889).GameControllerIcon, apps: fn(6798).AppsIcon, profile_widget: fn(19477).WidgetsIcon, overlay_widget: fn(9542).ScreenIcon, automod: fn(10710).ShieldIcon, chat_bot: fn(11936).RobotIcon };
+let obj = { games: fn(7890).GameControllerIcon, apps: fn(6800).AppsIcon, profile_widget: fn(19478).WidgetsIcon, overlay_widget: fn(9543).ScreenIcon, automod: fn(10711).ShieldIcon, chat_bot: fn(11937).RobotIcon };
 const createStyles = fn(5218);
 let obj2 = { carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" }, item: null, promptRow: null, avatar: null, bubble: null, card: null, thumbnail: null, footer: null, categoryIcon: null, footerText: null };
 const rect = { position: "absolute", top: 0, left: 0, width: 240, gap: nativeDefault.space.PX_12 };

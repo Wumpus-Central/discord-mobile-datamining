@@ -1,6 +1,6 @@
-// === Module 14550: DestinationFailedAlertModal ===
+// === Module 14552: DestinationFailedAlertModal ===
 
-// Module 14550 (DestinationFailedAlertModal)
+// Module 14552 (DestinationFailedAlertModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,7 +8,7 @@ import UserUtilsDefault from "UserUtils" /* 5274 */;
 import AlertModal from "AlertModal" /* 5662 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -41,7 +41,7 @@ function FailedUserRow(user) {
   let tmp9Result = null;
   if (null != user) {
     const obj3 = { style: tmp.row, children: null };
-    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: false, isVROnline: null, size: true, avatarDecoration: "none", autoStatusCutout: null };
+    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: false, isVROnline: null, size: true, avatarDecoration: "channel-header-search", autoStatusCutout: null };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {
       tmp13 = status;
@@ -77,7 +77,7 @@ function FailedChannelRow(channel) {
   const obj2 = { style: tmp.row, children: null };
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
-  const items1 = [closure_10(channel(13721).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(13721).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5736).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
+  const items1 = [closure_10(channel(13722).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(13722).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5736).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
   obj2.children = items1;
   return closure_11(View, obj2);
 }

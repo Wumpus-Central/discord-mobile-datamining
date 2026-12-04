@@ -1,10 +1,10 @@
-// === Module 20298: AutomodRemovedContentManager ===
+// === Module 20305: AutomodRemovedContentManager ===
 
-// Module 20298 (AutomodRemovedContentManager)
-import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20299 */;
+// Module 20305 (AutomodRemovedContentManager)
+import AutomodRemovedContentActionCreators from "AutomodRemovedContentActionCreators" /* 20306 */;
 import MessageStore from "MessageStore" /* 6140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 function handleAutomodContentDeleted(message) {

@@ -1,6 +1,6 @@
-// === Module 9676: markScopedDismissibleContentAsDismissed ===
+// === Module 9677: markScopedDismissibleContentAsDismissed ===
 
-// Module 9676 (markScopedDismissibleContentAsDismissed)
+// Module 9677 (markScopedDismissibleContentAsDismissed)
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5052 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
 import size from "module_2" /* 2 */;

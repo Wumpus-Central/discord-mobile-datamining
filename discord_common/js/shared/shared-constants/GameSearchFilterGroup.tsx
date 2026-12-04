@@ -1,6 +1,6 @@
-// === Module 8990: GameSearchFilterGroup ===
+// === Module 8991: GameSearchFilterGroup ===
 
-// Module 8990 (GameSearchFilterGroup)
+// Module 8991 (GameSearchFilterGroup)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameSearchFilterGroup.tsx");

@@ -1,6 +1,6 @@
-// === Module 11726: MessagesRenderer ===
+// === Module 11727: MessagesRenderer ===
 
-// Module 11726 (MessagesRenderer)
+// Module 11727 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
@@ -11,20 +11,20 @@ import CodedLink from "CodedLink" /* 5837 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 5845 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
-import Client from "Client" /* 6530 */;
-import QuestActionCreators from "QuestActionCreators" /* 9689 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11351 */;
-import computeScrollData from "computeScrollData" /* 11393 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11394 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11396 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11398 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11712 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11727 */;
-import MessagesHandlers from "MessagesHandlers" /* 11737 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11741 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12017 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12769 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12770 */;
+import Client from "Client" /* 6531 */;
+import QuestActionCreators from "QuestActionCreators" /* 9690 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11352 */;
+import computeScrollData from "computeScrollData" /* 11394 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11395 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11397 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11399 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11713 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11728 */;
+import MessagesHandlers from "MessagesHandlers" /* 11738 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11742 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12018 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12770 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12771 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -54,9 +54,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9896).updateShouldShowJumpToPresentButton;
+let closure_6 = fn(9897).updateShouldShowJumpToPresentButton;
 let closure_7 = fn(5130).getUserCommunicationDisabledVersion;
-const Changeset = fn(8374).Changeset;
+const Changeset = fn(8375).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);

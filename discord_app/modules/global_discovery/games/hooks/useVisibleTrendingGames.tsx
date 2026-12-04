@@ -1,6 +1,6 @@
-// === Module 18367: useVisibleTrendingGames ===
+// === Module 18369: useVisibleTrendingGames ===
 
-// Module 18367 (useVisibleTrendingGames)
+// Module 18369 (useVisibleTrendingGames)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;

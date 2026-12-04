@@ -1,14 +1,14 @@
-// === Module 18757: GuildsBarDirectMessage ===
+// === Module 18759: GuildsBarDirectMessage ===
 
-// Module 18757 (GuildsBarDirectMessage)
+// Module 18759 (GuildsBarDirectMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9212 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9213 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7999 */;
+import CallStore from "CallStore" /* 8000 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9042 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9043 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
 

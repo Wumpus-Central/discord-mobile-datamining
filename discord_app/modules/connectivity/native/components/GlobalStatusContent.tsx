@@ -1,15 +1,15 @@
-// === Module 14184: GlobalStatusContent ===
+// === Module 14185: GlobalStatusContent ===
 
-// Module 14184 (GlobalStatusContent)
+// Module 14185 (GlobalStatusContent)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 9883 */;
-import StatusBarDefault from "StatusBar" /* 9892 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9917 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11460 */;
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14181 */;
-import GlobalStageChannelStatusDefault from "GlobalStageChannelStatus" /* 14185 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 9884 */;
+import StatusBarDefault from "StatusBar" /* 9893 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9918 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11461 */;
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14182 */;
+import GlobalStageChannelStatusDefault from "GlobalStageChannelStatus" /* 14186 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const RTC_PANEL_HEIGHT = fn(14180).RTC_PANEL_HEIGHT;
+const RTC_PANEL_HEIGHT = fn(14181).RTC_PANEL_HEIGHT;
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

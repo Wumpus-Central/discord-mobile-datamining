@@ -1,9 +1,9 @@
-// === Module 10718: ChannelActionSheetUtils ===
+// === Module 10719: ChannelActionSheetUtils ===
 
-// Module 10718 (ChannelActionSheetUtils)
+// Module 10719 (ChannelActionSheetUtils)
 import ChannelUtils from "ChannelUtils" /* 5823 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/native/ChannelActionSheetUtils.tsx");

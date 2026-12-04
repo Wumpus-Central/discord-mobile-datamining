@@ -1,12 +1,12 @@
-// === Module 20455: RedesignAddAvatarModal ===
+// === Module 20462: RedesignAddAvatarModal ===
 
-// Module 20455 (RedesignAddAvatarModal)
+// Module 20462 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20433 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
 
 const require = globalThis.__r;
 
@@ -67,7 +67,7 @@ export default function RedesignAddAvatarModal(route) {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6551).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6552).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (arg0 === 1) {
@@ -83,23 +83,23 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16312);
-              obj11.description = tmp2(8676).generateAvatarDescription();
+              const obj = tmp2(16313);
+              obj11.description = tmp2(8677).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8676);
+              const obj3 = tmp2(8677);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8671).setPendingChanges(obj12);
-            const obj4 = tmp2(8671);
+            tmp2(8672).setPendingChanges(obj12);
+            const obj4 = tmp2(8672);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8673).announcePendingAvatarChange(str);
+            const result = tmp2(8674).announcePendingAvatarChange(str);
             closure_129_3(undefined);
             c3 = 3;
-            const obj6 = tmp2(8673);
+            const obj6 = tmp2(8674);
           }
           closure_129_1(true);
         }

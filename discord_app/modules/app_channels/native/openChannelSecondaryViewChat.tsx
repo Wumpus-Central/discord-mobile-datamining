@@ -1,9 +1,9 @@
-// === Module 9064: openChannelSecondaryViewChat ===
+// === Module 9065: openChannelSecondaryViewChat ===
 
-// Module 9064 (openChannelSecondaryViewChat)
+// Module 9065 (openChannelSecondaryViewChat)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import MessageManagerDefault from "MessageManager" /* 9001 */;
+import MessageManagerDefault from "MessageManager" /* 9002 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

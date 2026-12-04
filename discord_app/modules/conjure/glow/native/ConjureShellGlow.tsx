@@ -1,11 +1,11 @@
-// === Module 19287: ConjureShellGlow ===
+// === Module 19289: ConjureShellGlow ===
 
-// Module 19287 (ConjureShellGlow)
+// Module 19289 (ConjureShellGlow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import ConjureDitherDefault from "ConjureDither" /* 19288 */;
+import ConjureDitherDefault from "ConjureDither" /* 19290 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -382,7 +382,7 @@ export default function ConjureShellGlow(thinking) {
     obj16.style = c5.absoluteFill;
     obj16.maskElement = tmp55;
     obj16.children = tmp57;
-    tmp50Result5 = tmp50(tmp51(6892), obj16);
+    tmp50Result5 = tmp50(tmp51(6894), obj16);
   }
   obj14.children = tmp50Result5;
   const items20 = [sharedValue4(_modDef1658.View, obj14), , ];
@@ -394,7 +394,7 @@ export default function ConjureShellGlow(thinking) {
     let tmp50Result6 = tmp50Result;
     if (!closure_12) {
       const obj18 = { style: tmp62.absoluteFill, maskElement: tmp55, children: tmp50Result };
-      tmp50Result6 = tmp50(tmp51(6892), obj18);
+      tmp50Result6 = tmp50(tmp51(6894), obj18);
     }
     obj17.children = tmp50Result6;
     tmp50Result7 = tmp50(tmp51(1658).View, obj17);

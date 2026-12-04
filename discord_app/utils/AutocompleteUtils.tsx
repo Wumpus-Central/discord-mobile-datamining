@@ -12,13 +12,13 @@ import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import RegexUtilsDefault from "RegexUtils" /* 5782 */;
 import StickersTypes from "StickersTypes" /* 6133 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6602 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6603 */;
-import GuildUtilsDefault from "GuildUtils" /* 6604 */;
-import isSoundValidDefault from "isSoundValid" /* 6711 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7732 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 11745 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 14990 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6603 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6604 */;
+import GuildUtilsDefault from "GuildUtils" /* 6605 */;
+import isSoundValidDefault from "isSoundValid" /* 6713 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7734 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 11746 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 14991 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import SoundboardStore from "SoundboardStore" /* 5427 */;
@@ -40,7 +40,7 @@ import RelationshipStore from "RelationshipStore" /* 5160 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6599 */;
+import SKUStore from "SKUStore" /* 6600 */;
 
 const require = globalThis.__r;
 
@@ -427,18 +427,18 @@ let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6600).AutocompleterResultTypes;
+fn(6601).AutocompleterResultTypes;
 const StaticChannelId = fn(5074).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6601).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6601).default.MENTION_HERE;
-const MENTION_GAME = fn(6601).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6601).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6601).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6602).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6602).default.MENTION_HERE;
+const MENTION_GAME = fn(6602).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6602).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6602).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({ lastFrecencyVersion: null, lastRelationshipVersion: null, lastPrivateChannelsVersion: null, cache: null });
@@ -1933,7 +1933,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11041);
+              obj2 = flag(11042);
             }
           });
         });

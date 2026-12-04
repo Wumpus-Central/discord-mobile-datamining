@@ -1,19 +1,19 @@
-// === Module 9959: ReactionsSpotIllustration ===
+// === Module 9960: ReactionsSpotIllustration ===
 
-// Module 9959 (ReactionsSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6924 */;
-import _modDef9960 from "module_9960" /* 9960 */;
+// Module 9960 (ReactionsSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6926 */;
 import _modDef9961 from "module_9961" /* 9961 */;
 import _modDef9962 from "module_9962" /* 9962 */;
+import _modDef9963 from "module_9963" /* 9963 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef9960 }, 3: null };
-let obj2 = { uri: _modDef9960 };
-obj[2] = { uri: _modDef9961 };
-const obj3 = { uri: _modDef9961 };
-obj[3] = { uri: _modDef9962 };
+let obj = { 1: null, 2: { uri: _modDef9961 }, 3: null };
+let obj2 = { uri: _modDef9961 };
+obj[2] = { uri: _modDef9962 };
+const obj3 = { uri: _modDef9962 };
+obj[3] = { uri: _modDef9963 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ReactionsSpotIllustration.native.tsx");
 

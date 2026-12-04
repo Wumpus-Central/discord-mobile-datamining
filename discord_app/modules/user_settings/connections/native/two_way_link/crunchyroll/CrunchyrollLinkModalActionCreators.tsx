@@ -1,6 +1,6 @@
-// === Module 7927: CrunchyrollLinkModalActionCreators ===
+// === Module 7928: CrunchyrollLinkModalActionCreators ===
 
-// Module 7927 (CrunchyrollLinkModalActionCreators)
+// Module 7928 (CrunchyrollLinkModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import size from "module_2" /* 2 */;
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 
 export default {
   showModal(locationStack) {
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7928, dependencyMap.paths), { locationStack }, c3);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7929, dependencyMap.paths), { locationStack }, c3);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(c3);

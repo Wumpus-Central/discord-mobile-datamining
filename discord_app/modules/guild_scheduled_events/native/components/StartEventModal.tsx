@@ -1,14 +1,14 @@
-// === Module 14459: StartEventModal ===
+// === Module 14461: StartEventModal ===
 
-// Module 14459 (StartEventModal)
+// Module 14461 (StartEventModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import Pressables from "Pressables" /* 6833 */;
-import _modDef7426 from "module_7426" /* 7426 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14458 */;
+import Pressables from "Pressables" /* 6835 */;
+import _modDef7428 from "module_7428" /* 7428 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14460 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ function NavigationBar(onClose) {
   obj2.onPress = function onPress() {
     return onClose();
   };
-  obj2.children = application_id(native.Icon, { source: _modDef7426 });
+  obj2.children = application_id(native.Icon, { source: _modDef7428 });
   obj.children = application_id(Pressables.PressableOpacity, obj2);
   return application_id(View, obj);
 }
@@ -49,7 +49,7 @@ class PreviewEventCard {
 const View = fn(17).View;
 const GuildScheduledEventsConstants = fn(5073);
 ({ AGE_VERIFICATION_STAGE_CHANNEL_TYPES: closure_9, GuildScheduledEventEntityTypes: closure_10 } = GuildScheduledEventsConstants);
-const START_EVENT_MODAL_KEY = fn(9104).START_EVENT_MODAL_KEY;
+const START_EVENT_MODAL_KEY = fn(9105).START_EVENT_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5218);

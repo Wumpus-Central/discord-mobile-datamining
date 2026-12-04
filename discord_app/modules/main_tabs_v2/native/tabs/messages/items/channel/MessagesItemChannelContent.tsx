@@ -1,24 +1,24 @@
-// === Module 18063: MessagesItemChannelContent ===
+// === Module 18065: MessagesItemChannelContent ===
 
-// Module 18063 (MessagesItemChannelContent)
+// Module 18065 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import _modDef6952 from "module_6952" /* 6952 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7949 */;
-import BotTagDefault from "BotTag" /* 9251 */;
-import GuildTagDefault from "GuildTag" /* 9332 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10307 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10468 */;
-import _modDef10717 from "module_10717" /* 10717 */;
-import _modDef10812 from "module_10812" /* 10812 */;
-import _modDef11567 from "module_11567" /* 11567 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17232 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18065 */;
-import MessagesItemChannelWaveDefault from "MessagesItemChannelWave" /* 18067 */;
+import _modDef6954 from "module_6954" /* 6954 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7950 */;
+import BotTagDefault from "BotTag" /* 9252 */;
+import GuildTagDefault from "GuildTag" /* 9333 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10308 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10469 */;
+import _modDef10718 from "module_10718" /* 10718 */;
+import _modDef10813 from "module_10813" /* 10813 */;
+import _modDef11568 from "module_11568" /* 11568 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17234 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18067 */;
+import MessagesItemChannelWaveDefault from "MessagesItemChannelWave" /* 18069 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 
@@ -27,19 +27,19 @@ function MessagesItemChannelContentIcon(selected) {
   ({ muted, favorite, ignored, blocked } = selected);
   const tmp = closure_11(selected.selected);
   if (blocked) {
-    const obj2 = { source: _modDef11567, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj2 = { source: _modDef11568, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     items = [, ];
     ({ channelIcon: arr4[0], channelMutedIcon: arr4[1] } = tmp);
     obj2.style = items;
     let tmp2 = timestampProducer(native.Icon, obj2);
   } else if (ignored) {
-    const obj3 = { source: _modDef6952, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj3 = { source: _modDef6954, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     const items1 = [, ];
     ({ channelIcon: arr3[0], channelIgnoredIcon: arr3[1] } = tmp);
     obj3.style = items1;
     tmp2 = timestampProducer(native.Icon, obj3);
   } else if (muted) {
-    const obj4 = { source: _modDef10812, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+    const obj4 = { source: _modDef10813, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
     const items2 = [, ];
     ({ channelIcon: arr2[0], channelMutedIcon: arr2[1] } = tmp);
     obj4.style = items2;
@@ -47,7 +47,7 @@ function MessagesItemChannelContentIcon(selected) {
   } else {
     tmp2 = null;
     if (favorite) {
-      const obj = { source: _modDef10717, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
+      const obj = { source: _modDef10718, size: native.Icon.Sizes.EXTRA_SMALL, style: null };
       const items3 = [, ];
       ({ channelIcon: arr[0], channelFavoriteIcon: arr[1] } = tmp);
       obj.style = items3;
@@ -139,7 +139,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
     tmp12 = !isChangelogChannelDefault(channel.id);
   }
   const tmpResult = channel(504);
-  const tmpResult3 = channel(18064);
+  const tmpResult3 = channel(18066);
   let id = stateFromStores;
   if (stateFromStores == null) {
     id = channel.id;
@@ -166,7 +166,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
     if (null != channel.recipients) {
       if (channel.recipients.length > 0) {
         const obj8 = { userId: channel.recipients[0], userName: tmp16, effectDisplayType: null };
-        const EffectDisplayType = tmp(10308).EffectDisplayType;
+        const EffectDisplayType = tmp(10309).EffectDisplayType;
         obj8.effectDisplayType = channelSelected ? EffectDisplayType.STATIC : EffectDisplayType.PLAIN;
         obj4 = Object.assign(obj4);
         closure_6(UsernameWithEffectsDefault, obj8);
@@ -250,9 +250,9 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
         str7 = str6;
       }
       obj19.color = str7;
-      obj19.layout = tmp(9062).ChannelListLayoutTypes.COZY_DRAWER_SMOL;
+      obj19.layout = tmp(9063).ChannelListLayoutTypes.COZY_DRAWER_SMOL;
       obj19.muted = muted;
-      let tmp20Result7 = closure_6(tmp(10779).ChannelRowPreview, obj19);
+      let tmp20Result7 = closure_6(tmp(10780).ChannelRowPreview, obj19);
     } else if (channel.isDM()) {
       const obj20 = { textStyle: tmp9.channelText, userId: channel.getRecipientId(), guildId: null };
       let guild_id;

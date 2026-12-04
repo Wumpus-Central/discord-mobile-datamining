@@ -1,12 +1,12 @@
-// === Module 17167: SoundboardVolumeSetting ===
+// === Module 17169: SoundboardVolumeSetting ===
 
-// Module 17167 (SoundboardVolumeSetting)
+// Module 17169 (SoundboardVolumeSetting)
 import util from "util" /* 1113 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11666 */;
-import SoundboardUtils from "SoundboardUtils" /* 14259 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11667 */;
+import SoundboardUtils from "SoundboardUtils" /* 14260 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const volumeSlider = SettingBuilders.createVolumeSlider({

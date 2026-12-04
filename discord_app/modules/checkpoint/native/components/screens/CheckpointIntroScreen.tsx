@@ -1,14 +1,14 @@
-// === Module 12660: CheckpointIntroScreen ===
+// === Module 12661: CheckpointIntroScreen ===
 
-// Module 12660 (CheckpointIntroScreen)
+// Module 12661 (CheckpointIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _modDef3590 from "module_3590" /* 3590 */;
-import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12661 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12662 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12663 */;
-import CheckpointTextDefault from "CheckpointText" /* 12664 */;
+import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12662 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12663 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12664 */;
+import CheckpointTextDefault from "CheckpointText" /* 12665 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -127,7 +127,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp20Result = !tmp8;
   if (!tmp8) {
     const obj8 = { style: tmp.globe };
-    tmp20Result = closure_11(tmp2(12665), obj8);
+    tmp20Result = closure_11(tmp2(12666), obj8);
   }
   items6[1] = tmp20Result;
   obj7.children = items6;
@@ -146,8 +146,8 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
     const obj11 = { variant: "heading-lg/medium", children: null };
     const intl2 = tmp9(1113).intl;
     obj11.children = intl2.string(tmp2(3590)["2GRr6H"]);
-    tmp20Result2 = closure_11(tmp2(12664), obj11);
-    const tmp2Result6 = tmp2(12664);
+    tmp20Result2 = closure_11(tmp2(12665), obj11);
+    const tmp2Result6 = tmp2(12665);
   }
   items9[1] = tmp20Result2;
   obj9.children = items9;

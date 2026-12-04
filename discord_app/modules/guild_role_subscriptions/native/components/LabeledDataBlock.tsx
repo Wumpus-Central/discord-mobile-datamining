@@ -1,9 +1,9 @@
-// === Module 17134: LabeledDataBlock ===
+// === Module 17136: LabeledDataBlock ===
 
-// Module 17134 (LabeledDataBlock)
+// Module 17136 (LabeledDataBlock)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
+import Pressables from "Pressables" /* 6835 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

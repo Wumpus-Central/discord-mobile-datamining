@@ -1,8 +1,8 @@
-// === Module 12265: ForumPostAppliedTags ===
+// === Module 12266: ForumPostAppliedTags ===
 
-// Module 12265 (ForumPostAppliedTags)
+// Module 12266 (ForumPostAppliedTags)
 import nativeDefault from "native" /* 575 */;
-import AppliedForumTag from "AppliedForumTag" /* 11296 */;
+import AppliedForumTag from "AppliedForumTag" /* 11297 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -38,7 +38,7 @@ export function ForumPostAppliedTagPills(additionalTagsCount) {
     obj2.tag = obj3;
     obj2.containerStyle = tmp.tag;
     obj2.hasUnreads = hasUnreads;
-    tmp4 = closure_3(hasUnreads(11296).AppliedForumTagPill, obj2);
+    tmp4 = closure_3(hasUnreads(11297).AppliedForumTagPill, obj2);
   }
   items1[1] = tmp4;
   obj.children = items1;

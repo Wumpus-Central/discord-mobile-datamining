@@ -1,16 +1,16 @@
-// === Module 8357: EntitlementStore ===
+// === Module 8358: EntitlementStore ===
 
-// Module 8357 (EntitlementStore)
+// Module 8358 (EntitlementStore)
 import applyDefault from "apply" /* 12 */;
 import initializeAll from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import EntitlementTypes from "EntitlementTypes" /* 2177 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8358 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8359 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8359 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8360 */;
 import EntitlementRecord from "EntitlementRecord" /* 2170 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2167 */;
-import SKUStore from "SKUStore" /* 6599 */;
+import SKUStore from "SKUStore" /* 6600 */;
 
 require = fn;
 function addEntitlement(entitlement) {

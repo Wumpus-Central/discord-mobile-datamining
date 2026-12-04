@@ -1,6 +1,6 @@
-// === Module 11477: ChannelFollowSuccessAlert ===
+// === Module 11478: ChannelFollowSuccessAlert ===
 
-// Module 11477 (ChannelFollowSuccessAlert)
+// Module 11478 (ChannelFollowSuccessAlert)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import common_AlertDefault from "common/Alert" /* 5768 */;
@@ -13,8 +13,8 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-let items = [fn(11478), fn(11479), fn(11480)];
-let items1 = [fn(11481), fn(11482), fn(11483)];
+let items = [fn(11479), fn(11480), fn(11481)];
+let items1 = [fn(11482), fn(11483), fn(11484)];
 const items2 = [
   () => {
     const intl = util.intl;

@@ -1,17 +1,17 @@
-// === Module 17927: RedesignSettingsNotificationScreen ===
+// === Module 17929: RedesignSettingsNotificationScreen ===
 
-// Module 17927 (RedesignSettingsNotificationScreen)
+// Module 17929 (RedesignSettingsNotificationScreen)
 import util from "util" /* 1113 */;
 import _modDef3302 from "module_3302" /* 3302 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17928 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17929 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17930 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17931 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_4 = fn(17399).initializeAndroidNotificationSettingsStore;
-const MobileUserSettings = fn(8444).MobileUserSettings;
+let closure_4 = fn(17401).initializeAndroidNotificationSettingsStore;
+const MobileUserSettings = fn(8445).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsNotificationScreen.tsx");

@@ -1,6 +1,6 @@
-// === Module 18046: useGuildsRouteGuildId ===
+// === Module 18048: useGuildsRouteGuildId ===
 
-// Module 18046 (useGuildsRouteGuildId)
+// Module 18048 (useGuildsRouteGuildId)
 import Link from "Link" /* 1506 */;
 import size from "module_2" /* 2 */;
 

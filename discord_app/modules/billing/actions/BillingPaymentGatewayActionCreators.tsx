@@ -642,7 +642,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
                 if (closure_135_25.has(closure_134_3)) {
                   current = closure_134_4.current;
                   if (null != current) {
-                    const obj8 = { setupIntent: current, error: "isArray" };
+                    const obj8 = { setupIntent: current, error: "t" };
                     closure_134_10 = obj8;
                     error = closure_134_10.error;
                     if (!(function shouldRecreateSetupIntentForPaymentElement(code) {

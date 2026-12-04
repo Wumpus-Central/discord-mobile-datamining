@@ -1,6 +1,6 @@
-// === Module 15103: ? ===
+// === Module 15104: ? ===
 
-// Module 15103
+// Module 15104
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/QrSuccessSpotIllustration-1x.png.js");

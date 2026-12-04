@@ -1,6 +1,6 @@
-// === Module 15826: LowLatencyRateControlExperiment ===
+// === Module 15827: LowLatencyRateControlExperiment ===
 
-// Module 15826 (LowLatencyRateControlExperiment)
+// Module 15827 (LowLatencyRateControlExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 
 const obj = { kind: "user", name: "2025-10-low-latency-rate-control", defaultConfig: { enabled: false }, variations: null };

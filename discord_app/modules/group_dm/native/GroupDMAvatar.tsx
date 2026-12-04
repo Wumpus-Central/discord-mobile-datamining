@@ -1,8 +1,8 @@
-// === Module 9977: GroupDMAvatar ===
+// === Module 9978: GroupDMAvatar ===
 
-// Module 9977 (GroupDMAvatar)
+// Module 9978 (GroupDMAvatar)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ClipView from "ClipView" /* 8793 */;
+import ClipView from "ClipView" /* 8794 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -70,7 +70,7 @@ class FacepileGroupDMAvatar {
     merged = Object.assign(obj11);
     items3 = [, ];
     items3[0] = tmp11(tmp2(tmp3[4]).Avatar, obj9);
-    obj12 = { status, statusSizeOverride: tmp2(tmp3[4]).StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate: 6946204 };
+    obj12 = { status, statusSizeOverride: tmp2(tmp3[4]).StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate: 16 };
     obj12.animate = animate;
     if (null == users) {
       obj13 = { source: null };

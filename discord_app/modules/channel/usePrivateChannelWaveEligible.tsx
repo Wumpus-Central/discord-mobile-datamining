@@ -1,6 +1,6 @@
-// === Module 18066: usePrivateChannelWaveEligible ===
+// === Module 18068: usePrivateChannelWaveEligible ===
 
-// Module 18066 (usePrivateChannelWaveEligible)
+// Module 18068 (usePrivateChannelWaveEligible)
 import MessageStore from "MessageStore" /* 6140 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 

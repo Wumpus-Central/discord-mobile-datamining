@@ -1,6 +1,6 @@
-// === Module 19853: useMessageRequestTimestampText ===
+// === Module 19854: useMessageRequestTimestampText ===
 
-// Module 19853 (useMessageRequestTimestampText)
+// Module 19854 (useMessageRequestTimestampText)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
@@ -53,8 +53,8 @@ export function useMessageRequestRelativeTimestampText(channel) {
     }
     let str = "";
     if (null != extractTimestampResult) {
-      str = tmp(8276).getTimestampString(extractTimestampResult);
-      const tmpResult = tmp(8276);
+      str = tmp(8277).getTimestampString(extractTimestampResult);
+      const tmpResult = tmp(8277);
     }
     return str;
   }

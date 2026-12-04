@@ -1,16 +1,16 @@
-// === Module 18069: MessagesItemSuggestedFriend ===
+// === Module 18071: MessagesItemSuggestedFriend ===
 
-// Module 18069 (MessagesItemSuggestedFriend)
+// Module 18071 (MessagesItemSuggestedFriend)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
-import _mod7594 from "module_7594" /* 7594 */;
-import _mod13725 from "module_13725" /* 13725 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18070 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18071 */;
+import _mod7596 from "module_7596" /* 7596 */;
+import _mod13726 from "module_13726" /* 13726 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18072 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18073 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -132,7 +132,7 @@ const memoResult = noop.memo(function MessagesItemSuggestedFriendFast(arg0) {
 const memoResult1 = noop.memo(function MessagesItemSuggestedFriendFlash(suggestedFriend) {
   items = [suggestedFriend.suggestedFriend.user.id];
   const obj2 = {};
-  [tmp2, tmp3] = _mod7594.useRecyclingState(false, items);
+  [tmp2, tmp3] = _mod7596.useRecyclingState(false, items);
   const merged = Object.assign(suggestedFriend);
   obj2.addedPressed = tmp2;
   obj2.setAddedPressed = tmp3;
@@ -150,7 +150,7 @@ export const MessagesItemSuggestedFriendFast = memoResult;
 export const MessagesItemSuggestedFriendFlash = memoResult1;
 export const MessagesItemSuggestedFriendLegend = noop.memo(function MessagesItemSuggestedFriendLegend(arg0) {
   const obj2 = {};
-  [tmp2, tmp3] = _mod13725.useRecyclingState(false);
+  [tmp2, tmp3] = _mod13726.useRecyclingState(false);
   const merged = Object.assign(arg0);
   obj2.addedPressed = tmp2;
   obj2.setAddedPressed = tmp3;

@@ -1,14 +1,14 @@
-// === Module 7432: doGuildOnboarding ===
+// === Module 7434: doGuildOnboarding ===
 
-// Module 7432 (doGuildOnboarding)
+// Module 7434 (doGuildOnboarding)
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2027 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import _mod7434 from "module_7434" /* 7434 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7441 */;
+import _mod7436 from "module_7436" /* 7436 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7443 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
@@ -16,7 +16,7 @@ import GuildOnboardingStore from "GuildOnboardingStore" /* 5407 */;
 
 require = fn;
 function getBaseAnimationData() {
-  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7434)));
+  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7436)));
 }
 let closure_14 = async function _doGuildOnboarding(arg0) {
   let guildId = arg0;
@@ -226,7 +226,7 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: dependencyMap[guildId],
       isFirstOpen: true
     };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7590, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7592, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -240,7 +240,7 @@ function openAndWaitForOnboarding(guildId) {
         const obj = closure_0(dependencyMap[21]);
       }
     });
-    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7590, dependencyMap.paths), {
+    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7592, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -252,7 +252,7 @@ function openAndWaitForOnboarding(guildId) {
   });
 }
 const Image = fn(17).Image;
-let closure_8 = fn(7433).GUILD_ONBOARDING_MODAL_KEY;
+let closure_8 = fn(7435).GUILD_ONBOARDING_MODAL_KEY;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_9, Routes: closure_10 } = Constants);
 let closure_12 = {};

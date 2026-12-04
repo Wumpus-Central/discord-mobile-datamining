@@ -1,6 +1,6 @@
-// === Module 6626: GuildJoinRequestAnalyticUtils ===
+// === Module 6627: GuildJoinRequestAnalyticUtils ===
 
-// Module 6626 (GuildJoinRequestAnalyticUtils)
+// Module 6627 (GuildJoinRequestAnalyticUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

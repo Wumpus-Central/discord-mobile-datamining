@@ -1,6 +1,6 @@
-// === Module 16530: SettingsAgeGroupResetAlert ===
+// === Module 16532: SettingsAgeGroupResetAlert ===
 
-// Module 16530 (SettingsAgeGroupResetAlert)
+// Module 16532 (SettingsAgeGroupResetAlert)
 import _modDef3594 from "module_3594" /* 3594 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

@@ -1,8 +1,8 @@
-// === Module 15270: MicrophoneLottie ===
+// === Module 15271: MicrophoneLottie ===
 
-// Module 15270 (MicrophoneLottie)
-import LottieIcon from "LottieIcon" /* 10291 */;
-import _mod15271 from "module_15271" /* 15271 */;
+// Module 15271 (MicrophoneLottie)
+import LottieIcon from "LottieIcon" /* 10292 */;
+import _mod15272 from "module_15272" /* 15272 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function MicrophoneLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15271, ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15272, ref: ref.ref, layers, markers: items });
 }

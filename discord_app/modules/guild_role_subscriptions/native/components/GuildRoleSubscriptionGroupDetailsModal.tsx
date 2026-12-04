@@ -1,19 +1,19 @@
-// === Module 20908: GuildRoleSubscriptionGroupDetailsModal ===
+// === Module 20915: GuildRoleSubscriptionGroupDetailsModal ===
 
-// Module 20908 (GuildRoleSubscriptionGroupDetailsModal)
+// Module 20915 (GuildRoleSubscriptionGroupDetailsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import TextArea from "TextArea" /* 7422 */;
-import FormSeparatorDefault from "FormSeparator" /* 17131 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20905 */;
-import FormStylesDefault from "FormStyles" /* 20910 */;
-import FormImagePicker from "FormImagePicker" /* 20911 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20912 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import TextArea from "TextArea" /* 7424 */;
+import FormSeparatorDefault from "FormSeparator" /* 17133 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20912 */;
+import FormStylesDefault from "FormStyles" /* 20917 */;
+import FormImagePicker from "FormImagePicker" /* 20918 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20919 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20909 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20916 */;
 
 require = fn;
 class Content {
@@ -55,7 +55,7 @@ class Content {
   }
 }
 const View = fn(17).View;
-const GuildRoleSubscriptionsConstants = fn(17119);
+const GuildRoleSubscriptionsConstants = fn(17121);
 ({ GuildRoleSubscriptionsTierScenes: closure_6, MAX_SUBSCRIPTION_TIER_DESCRIPTION_LENGTH: metroImportDefault } = GuildRoleSubscriptionsConstants);
 const UPLOAD_BANNER_SIZE = fn(1071).UPLOAD_BANNER_SIZE;
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 10751: NavigationHistoryStore ===
+// === Module 10752: NavigationHistoryStore ===
 
-// Module 10751 (NavigationHistoryStore)
+// Module 10752 (NavigationHistoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;

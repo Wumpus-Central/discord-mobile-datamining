@@ -1,16 +1,16 @@
-// === Module 10676: ConjureServerPickerSheet ===
+// === Module 10677: ConjureServerPickerSheet ===
 
-// Module 10676 (ConjureServerPickerSheet)
+// Module 10677 (ConjureServerPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import TableRadioGroup from "TableRadioGroup" /* 6913 */;
-import TableRadioRow from "TableRadioRow" /* 6916 */;
-import Search_SearchBar from "Search/SearchBar" /* 7388 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
-import ActionSheet from "ActionSheet" /* 7675 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import TableRadioGroup from "TableRadioGroup" /* 6915 */;
+import TableRadioRow from "TableRadioRow" /* 6918 */;
+import Search_SearchBar from "Search/SearchBar" /* 7390 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
+import ActionSheet from "ActionSheet" /* 7677 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -125,7 +125,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     ...memo.map((guild) => {
       const obj = { value: guild.id, label: guild.name, labelLineClamp: 1, icon: null };
       const obj2 = { guild, size: GuildIcon.GuildIconSizes.SMALL_32 };
-      obj.icon = closure_1_6(guilds(6675), obj2);
+      obj.icon = closure_1_6(guilds(6677), obj2);
       return closure_1_6(TableRadioRow.TableRadioRow, obj, guild.id);
     })
   ];

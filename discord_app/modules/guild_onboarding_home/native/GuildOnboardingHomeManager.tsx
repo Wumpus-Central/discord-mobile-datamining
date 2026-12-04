@@ -1,11 +1,11 @@
-// === Module 20375: GuildOnboardingHomeManager ===
+// === Module 20382: GuildOnboardingHomeManager ===
 
-// Module 20375 (GuildOnboardingHomeManager)
+// Module 20382 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7734 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7736 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
@@ -14,9 +14,9 @@ import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7733 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8258 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7735 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8259 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 const GuildMemberFlags = fn(5136).GuildMemberFlags;
@@ -91,7 +91,7 @@ const prototype = function GuildOnboardingHomeManager() {
           }
           if (0 !== num) {
             const obj2 = ModalActionCreatorsDefault;
-            const tmp9 = asyncRequireImpl(20376, dependencyMap.paths);
+            const tmp9 = asyncRequireImpl(20383, dependencyMap.paths);
             const obj3 = { initialPercent: (num - 1) / num, numActions: num };
             const obj4 = { animation: ConstantsIOS.ModalAnimation.FADE };
             obj2.pushLazy(tmp9, obj3, GuildOnboardingHomeTypes.NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY, obj4);
@@ -185,11 +185,11 @@ const prototype = function GuildOnboardingHomeManager() {
               tmp13 = null != closure_129_5;
             }
             if (tmp13) {
-              tmp13 = closure_129_5.actionType === applyArgumentsResult(7734).NewMemberActionTypes.VIEW;
+              tmp13 = closure_129_5.actionType === applyArgumentsResult(7736).NewMemberActionTypes.VIEW;
             }
             if (tmp13) {
-              const result = applyArgumentsResult(13055).completeNewMemberAction(closure_129_0, closure_129_1);
-              const obj = applyArgumentsResult(13055);
+              const result = applyArgumentsResult(13056).completeNewMemberAction(closure_129_0, closure_129_1);
+              const obj = applyArgumentsResult(13056);
             }
             arr = memberActions;
           }

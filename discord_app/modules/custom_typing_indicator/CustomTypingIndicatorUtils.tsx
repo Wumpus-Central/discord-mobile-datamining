@@ -1,6 +1,6 @@
-// === Module 12781: CustomTypingIndicatorUtils ===
+// === Module 12782: CustomTypingIndicatorUtils ===
 
-// Module 12781 (CustomTypingIndicatorUtils)
+// Module 12782 (CustomTypingIndicatorUtils)
 import initialize from "initialize" /* 504 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import user2 from "user" /* 1402 */;
@@ -9,7 +9,7 @@ import _modDef4372 from "module_4372" /* 4372 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import DevSettingsStore from "DevSettingsStore" /* 5739 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SortedGuildStore from "SortedGuildStore" /* 6069 */;
 import UserStore from "UserStore" /* 1389 */;

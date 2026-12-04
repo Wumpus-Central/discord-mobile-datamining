@@ -1,6 +1,6 @@
-// === Module 20602: BlockMessageActionSheet ===
+// === Module 20609: BlockMessageActionSheet ===
 
-// Module 20602 (BlockMessageActionSheet)
+// Module 20609 (BlockMessageActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 const require = fn;
-const Constants = fn(12338);
+const Constants = fn(12339);
 ({ AutomodActionType: hasOwnProperty, MAX_BLOCK_ACTION_CUSTOM_MESSAGE_LENGTH: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

@@ -1,6 +1,6 @@
-// === Module 17996: PromotionalEmailCheckBox ===
+// === Module 17998: PromotionalEmailCheckBox ===
 
-// Module 17996 (PromotionalEmailCheckBox)
+// Module 17998 (PromotionalEmailCheckBox)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ export default function PromotionalEmailCheckBox(style) {
       children: null
     };
     const obj5 = { checked: tmp3 };
-    items = [closure_6(tmp4(6843).FormCheckbox, obj5), ];
+    items = [closure_6(tmp4(6845).FormCheckbox, obj5), ];
     const obj6 = { variant: "body-xs/medium", color: "text-muted", style: tmp.checkboxLabel, children: promoEmailOptInLabel };
     items[1] = closure_6(tmp4(5736).Text, obj6);
     obj4.children = items;

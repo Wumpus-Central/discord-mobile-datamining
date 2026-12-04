@@ -1,6 +1,6 @@
-// === Module 9640: MarketingComponentPlatform ===
+// === Module 9641: MarketingComponentPlatform ===
 
-// Module 9640 (MarketingComponentPlatform)
+// Module 9641 (MarketingComponentPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx");

@@ -1,11 +1,11 @@
-// === Module 11625: PinotMemberNoticeBar ===
+// === Module 11626: PinotMemberNoticeBar ===
 
-// Module 11625 (PinotMemberNoticeBar)
+// Module 11626 (PinotMemberNoticeBar)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinkingDefault from "Linking" /* 5922 */;
-import PinotAnalytics from "PinotAnalytics" /* 11615 */;
+import PinotAnalytics from "PinotAnalytics" /* 11616 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const hitSlop = { top: 8, bottom: 8, left: 8, right: 8 };
 const createStyles = fn(5218);
 let obj2 = { underlay: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, bar: null, text: null, link: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
-obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(11626).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
+obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(11627).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
 obj2.text = { flex: 1 };
 obj2.link = { textDecorationLine: "underline" };
 let closure_9 = createStyles.createStyles(obj2);
@@ -57,8 +57,8 @@ export function PinotMemberNoticeBar(channel) {
     const result = PinotAnalytics.trackPinotNoticeAction({ noticeType: "member_channel", channel }, "dismiss");
     onDismiss();
   };
-  obj5.children = closure_6(channel(6908).XSmallIcon, { size: "sm", color: "icon-muted" });
-  items1[1] = closure_6(channel(6833).PressableOpacity, obj5);
+  obj5.children = closure_6(channel(6910).XSmallIcon, { size: "sm", color: "icon-muted" });
+  items1[1] = closure_6(channel(6835).PressableOpacity, obj5);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
   return closure_6(View, obj);

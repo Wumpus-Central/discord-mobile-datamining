@@ -1,6 +1,6 @@
-// === Module 9709: NativeAdsModule ===
+// === Module 9710: NativeAdsModule ===
 
-// Module 9709 (NativeAdsModule)
+// Module 9710 (NativeAdsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

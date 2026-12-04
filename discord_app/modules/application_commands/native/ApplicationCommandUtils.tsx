@@ -1,16 +1,16 @@
-// === Module 13006: application_commands/ApplicationCommandUtils ===
+// === Module 13007: application_commands/ApplicationCommandUtils ===
 
-// Module 13006 (application_commands/ApplicationCommandUtils)
+// Module 13007 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2112 from "module_2112" /* 2112 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6697 */;
-import DraftStore from "DraftStore" /* 8241 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8275 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9940 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11302 */;
-import _modDef13007 from "module_13007" /* 13007 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6699 */;
+import DraftStore from "DraftStore" /* 8242 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9941 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11303 */;
 import _modDef13008 from "module_13008" /* 13008 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
+import _modDef13009 from "module_13009" /* 13009 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
 import size from "module_2" /* 2 */;
 
 const DraftType = DraftStore.DraftType;
@@ -23,9 +23,9 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   } else {
     const id = section.id;
     if (BuiltInSectionId.BUILT_IN === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13007);
-    } else if (tmp10.FRECENCY === id) {
       return AvatarUtilsDefault.makeSource(_modDef13008);
+    } else if (tmp10.FRECENCY === id) {
+      return AvatarUtilsDefault.makeSource(_modDef13009);
     } else {
       if (section.type === ApplicationCommandTypes.ApplicationCommandSectionType.APPLICATION) {
         const obj5 = { id: null, icon: null, bot: null, botIconFirst: true, guildMember: null };

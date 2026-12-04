@@ -1,9 +1,9 @@
-// === Module 10987: EmojiOptionsActionSheet ===
+// === Module 10988: EmojiOptionsActionSheet ===
 
-// Module 10987 (EmojiOptionsActionSheet)
+// Module 10988 (EmojiOptionsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function EmojiOptionsActionSheet(emojiSrc) {
   const intl = emojiSrc(1113).intl;
   obj3.label = intl.string(emojiSrc(1113).t.cIoudn);
   obj3.onPress = callback;
-  obj2.children = jsx(emojiSrc(6824).TableRow, { icon: jsx(emojiSrc(5939).LinkIcon, {}), label: null, onPress: null });
-  obj.children = jsx(emojiSrc(6915).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(emojiSrc(7675).ActionSheet, { children: null });
+  obj2.children = jsx(emojiSrc(6826).TableRow, { icon: jsx(emojiSrc(5939).LinkIcon, {}), label: null, onPress: null });
+  obj.children = jsx(emojiSrc(6917).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(emojiSrc(7677).ActionSheet, { children: null });
 };

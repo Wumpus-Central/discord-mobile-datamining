@@ -1,6 +1,6 @@
-// === Module 13369: useGuildPowerupTier3OverrideConfig ===
+// === Module 13370: useGuildPowerupTier3OverrideConfig ===
 
-// Module 13369 (useGuildPowerupTier3OverrideConfig)
+// Module 13370 (useGuildPowerupTier3OverrideConfig)
 import _modDef2936 from "module_2936" /* 2936 */;
 import GuildStore from "GuildStore" /* 5089 */;
 

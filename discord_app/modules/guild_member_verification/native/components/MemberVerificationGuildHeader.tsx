@@ -1,6 +1,6 @@
-// === Module 6674: MemberVerificationGuildHeader ===
+// === Module 6676: MemberVerificationGuildHeader ===
 
-// Module 6674 (MemberVerificationGuildHeader)
+// Module 6676 (MemberVerificationGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -9,8 +9,8 @@ import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import GuildBadgeDefault from "GuildBadge" /* 6679 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import GuildBadgeDefault from "GuildBadge" /* 6681 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -18,7 +18,7 @@ const GuildIconDefault = GuildIcon;
 
 require = fn;
 const View = fn(17).View;
-const MemberVerificationFormConstants = fn(6657);
+const MemberVerificationFormConstants = fn(6659);
 ({ AVATAR_BORDER_WIDTH, AVATAR_SIZE } = MemberVerificationFormConstants);
 ({ useBannerHeight: hasOwnProperty, SHEET_RADIUS } = MemberVerificationFormConstants);
 const jsxProd = fn(21);

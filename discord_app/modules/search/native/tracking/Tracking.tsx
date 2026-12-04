@@ -1,21 +1,21 @@
-// === Module 13131: Tracking ===
+// === Module 13132: Tracking ===
 
-// Module 13131 (Tracking)
+// Module 13132 (Tracking)
 import v1 from "v1" /* 1271 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import SearchUtils from "SearchUtils" /* 13117 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13132 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13135 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13136 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13137 */;
+import SearchUtils from "SearchUtils" /* 13118 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13133 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13136 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13137 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13138 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
 
 require = fn;
-let closure_6 = fn(9060).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
+let closure_6 = fn(9061).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 const Constants = fn(1071);
 ({ SearchTokenTypes: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
 const size = fn(2);

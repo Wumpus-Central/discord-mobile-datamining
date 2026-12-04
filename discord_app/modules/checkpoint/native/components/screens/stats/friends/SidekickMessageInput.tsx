@@ -1,12 +1,12 @@
-// === Module 12719: SidekickMessageInput ===
+// === Module 12720: SidekickMessageInput ===
 
-// Module 12719 (SidekickMessageInput)
+// Module 12720 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5398 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10315 */;
-import Tracking from "Tracking" /* 12427 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10316 */;
+import Tracking from "Tracking" /* 12428 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;

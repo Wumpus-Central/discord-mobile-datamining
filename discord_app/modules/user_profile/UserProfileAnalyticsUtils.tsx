@@ -1,21 +1,21 @@
-// === Module 8856: UserProfileAnalyticsUtils ===
+// === Module 8857: UserProfileAnalyticsUtils ===
 
-// Module 8856 (UserProfileAnalyticsUtils)
+// Module 8857 (UserProfileAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;
-import useDisplayProfile from "useDisplayProfile" /* 8760 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8863 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7576 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8589 */;
+import useDisplayProfile from "useDisplayProfile" /* 8761 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8864 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7578 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 
 require = fn;
 function getProfileProperties(guildMemberProfile) {
@@ -261,8 +261,8 @@ function trackUserProfileAction(dependencyMap) {
   obj2.has_unread_indicator = hasUnreadIndicator;
   obj.track(AnalyticEvents.USER_PROFILE_ACTION, obj2);
 }
-const FetchState = fn(7576).FetchState;
-const constants = fn(8741).TrackUserProfileProperties;
+const FetchState = fn(7578).FetchState;
+const constants = fn(8742).TrackUserProfileProperties;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const StatusTypes = fn(1082).StatusTypes;
 const size = fn(2);

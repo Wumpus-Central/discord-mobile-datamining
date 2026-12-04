@@ -1,6 +1,6 @@
-// === Module 11476: ChannelFollowerActionCreators ===
+// === Module 11477: ChannelFollowerActionCreators ===
 
-// Module 11476 (ChannelFollowerActionCreators)
+// Module 11477 (ChannelFollowerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

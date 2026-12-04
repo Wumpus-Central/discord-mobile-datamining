@@ -1,9 +1,9 @@
-// === Module 12059: AppLauncherStore ===
+// === Module 12060: AppLauncherStore ===
 
-// Module 12059 (AppLauncherStore)
+// Module 12060 (AppLauncherStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12029 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12030 */;
 
 require = fn;
 function handleDismissWithDismissed() {
@@ -28,7 +28,7 @@ function handleSetActiveCommand() {
   obj.initialState = undefined;
   obj.activeChannelId = null;
 }
-const obj = { show: false, entrypoint: fn(12029).AppLauncherEntrypoint.NONE, lastShownEntrypoint: fn(12029).AppLauncherEntrypoint.NONE, activeViewType: null, activeChannelId: null, closeReason: fn(12029).AppLauncherCloseReason.DISMISSED, initialState: "apply" };
+const obj = { show: false, entrypoint: fn(12030).AppLauncherEntrypoint.NONE, lastShownEntrypoint: fn(12030).AppLauncherEntrypoint.NONE, activeViewType: null, activeChannelId: null, closeReason: fn(12030).AppLauncherCloseReason.DISMISSED, initialState: "backgroundColor" };
 const Store = initializeDefault.Store;
 class AppLauncherStore extends Store {
 }

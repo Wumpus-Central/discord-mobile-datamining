@@ -1,6 +1,6 @@
-// === Module 16905: openHexagonCampaignSheet ===
+// === Module 16907: openHexagonCampaignSheet ===
 
-// Module 16905 (openHexagonCampaignSheet)
+// Module 16907 (openHexagonCampaignSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import size from "module_2" /* 2 */;
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting("modules/hexagon_campaign/native/openH
 
 export const HEXAGON_CAMPAIGN_SHEET_KEY = "HexagonCampaignSheet";
 export function openHexagonCampaignSheet() {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16906, dependencyMap.paths), HexagonCampaignSheet);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16908, dependencyMap.paths), HexagonCampaignSheet);
 }

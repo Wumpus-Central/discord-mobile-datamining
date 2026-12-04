@@ -1,10 +1,10 @@
-// === Module 15388: notification_settings ===
+// === Module 15389: notification_settings ===
 
-// Module 15388 (notification_settings)
+// Module 15389 (notification_settings)
 import _mod1198 from "module_1198" /* 1198 */;
 import user_settings_shared from "user_settings_shared" /* 1226 */;
 import wrappers from "wrappers" /* 1228 */;
-import mute from "mute" /* 15389 */;
+import mute from "mute" /* 15390 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

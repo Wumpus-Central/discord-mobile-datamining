@@ -1,6 +1,6 @@
-// === Module 13117: SearchUtils ===
+// === Module 13118: SearchUtils ===
 
-// Module 13117 (SearchUtils)
+// Module 13118 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,8 +8,8 @@ import util from "util" /* 1113 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 13115 */;
-import SearchTokens from "SearchTokens" /* 13118 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 13116 */;
+import SearchTokens from "SearchTokens" /* 13119 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
@@ -22,7 +22,7 @@ import UserStore from "UserStore" /* 1389 */;
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(9061).SearchTabs;
+const SearchTabs = fn(9062).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({ SearchPopoutModes: map1, IS_SEARCH_ANSWER_TOKEN: closure_14, IS_SEARCH_FILTER_TOKEN: closure_15, SearchModes: closure_16, ME, GuildFeatures: closure_17 } = Constants);

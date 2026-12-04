@@ -1,10 +1,10 @@
-// === Module 10596: InstantInviteQRCodeActionSheet ===
+// === Module 10597: InstantInviteQRCodeActionSheet ===
 
-// Module 10596 (InstantInviteQRCodeActionSheet)
+// Module 10597 (InstantInviteQRCodeActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10597 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10598 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -55,7 +55,7 @@ export default function InstantInviteQRCodeActionSheet(location) {
     if (null != channel2) {
       tmp13 = null;
       if (null != GuildStore.getGuild(channel2.guild_id)) {
-        const obj4 = { guild: GuildStore.getGuild(channel2.guild_id), size: tmp6(6675).GuildIconSizes.LARGE };
+        const obj4 = { guild: GuildStore.getGuild(channel2.guild_id), size: tmp6(6677).GuildIconSizes.LARGE };
         tmp13 = closure_9(GuildIconDefault, obj4);
       }
     }
@@ -75,7 +75,7 @@ export default function InstantInviteQRCodeActionSheet(location) {
     }, items1);
     const obj5 = { header: null, children: null };
     const obj6 = { title: stringResult };
-    obj5.header = closure_9(tmp6(7619).BottomSheetTitleHeader, obj6);
+    obj5.header = closure_9(tmp6(7621).BottomSheetTitleHeader, obj6);
     const obj7 = { style: tmp.container, children: null };
     const obj9 = { text: location.link, size: 240, style: tmp.code, accessibilityLabel: null };
     let plainText;
@@ -103,7 +103,7 @@ export default function InstantInviteQRCodeActionSheet(location) {
     items3[1] = tmp19Result2;
     obj7.children = items3;
     obj5.children = closure_10(View, obj7);
-    return closure_9(tmp6(7675).ActionSheet, obj5);
+    return closure_9(tmp6(7677).ActionSheet, obj5);
   }
   tmp12 = null;
   if (_location === constants.ADD_FRIENDS_MODAL) {

@@ -1,6 +1,6 @@
-// === Module 19851: MessageRequestList ===
+// === Module 19852: MessageRequestList ===
 
-// Module 19851 (MessageRequestList)
+// Module 19852 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
@@ -170,17 +170,17 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   let data;
   const tmp = closure_9();
   const bottom = data(1633)().bottom;
-  data = data(19857)();
-  dependencyMap = goToMessageRequestPreview(19859).useListHasSingleMessageRequest();
-  let obj = goToMessageRequestPreview(19859);
+  data = data(19858)();
+  dependencyMap = goToMessageRequestPreview(19860).useListHasSingleMessageRequest();
+  let obj = goToMessageRequestPreview(19860);
   const tmp2 = data;
-  const isRestricted = goToMessageRequestPreview(13249).useIsMessageRequestRestrictedViewer();
+  const isRestricted = goToMessageRequestPreview(13250).useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: null };
     const intl2 = tmp4(1113).intl;
     obj3.bodyText = intl2.string(tmp4(1113).t.SXrqTf);
-    let tmp9Result = closure_7(tmp2(19862), obj3);
-    const tmp2Result = tmp2(19862);
+    let tmp9Result = closure_7(tmp2(19863), obj3);
+    const tmp2Result = tmp2(19863);
   } else {
     items = [tmp.list, ];
     let num = 0;
@@ -225,7 +225,7 @@ export default function MessageRequestList(goToMessageRequestPreview) {
     obj8.children = intl.format(tmp4(1113).t.evH4Yb, obj9);
     obj7.children = closure_7(tmp4(5736).Text, obj8);
     obj4.ListHeaderComponent = closure_7(closure_5, obj7);
-    tmp9Result = closure_7(tmp4(7594).FlashList, obj4);
+    tmp9Result = closure_7(tmp4(7596).FlashList, obj4);
     tmp4Result = tmp4(1381);
   }
   return tmp9Result;

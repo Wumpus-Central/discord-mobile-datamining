@@ -1,32 +1,32 @@
-// === Module 19250: MediaKeyboard ===
+// === Module 19252: MediaKeyboard ===
 
-// Module 19250 (MediaKeyboard)
+// Module 19252 (MediaKeyboard)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import Upload from "Upload" /* 6540 */;
-import ThreadIcon from "ThreadIcon" /* 6765 */;
-import ImageIcon from "ImageIcon" /* 6779 */;
-import AppsIcon from "AppsIcon" /* 6798 */;
-import AttachmentIcon from "AttachmentIcon" /* 9983 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11304 */;
-import PollsIcon from "PollsIcon" /* 11307 */;
-import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11309 */;
-import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11311 */;
-import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 12985 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19253 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19254 */;
+import Upload from "Upload" /* 6541 */;
+import ThreadIcon from "ThreadIcon" /* 6767 */;
+import ImageIcon from "ImageIcon" /* 6781 */;
+import AppsIcon from "AppsIcon" /* 6800 */;
+import AttachmentIcon from "AttachmentIcon" /* 9984 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11305 */;
+import PollsIcon from "PollsIcon" /* 11308 */;
+import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11310 */;
+import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11312 */;
+import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 12986 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19255 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19256 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
 
 require = fn;
-const DraftType = fn(8241).DraftType;
+const DraftType = fn(8242).DraftType;
 const MediaKeyboardConstants = fn(1629);
 ({ MediaKeyboardTarget: closure_6, MediaPickerActionSheetEngagedActions: metroImportDefault } = MediaKeyboardConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, ChatInputComponentViewedTypes: closure_9 } = Constants);
 const AppLauncherRouteName = fn(1504).AppLauncherRouteName;
-const KEYBOARD_ANIMATION_CONFIG = fn(12815).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(12816).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const size = fn(2);

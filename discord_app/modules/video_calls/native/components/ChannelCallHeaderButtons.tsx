@@ -1,14 +1,14 @@
-// === Module 14326: ChannelCallHeaderButtons ===
+// === Module 14327: ChannelCallHeaderButtons ===
 
-// Module 14326 (ChannelCallHeaderButtons)
+// Module 14327 (ChannelCallHeaderButtons)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9880 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14219 */;
-import _modDef14327 from "module_14327" /* 14327 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 9881 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14220 */;
 import _modDef14328 from "module_14328" /* 14328 */;
+import _modDef14329 from "module_14329" /* 14329 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
@@ -26,7 +26,7 @@ export function CameraButton() {
     const obj2 = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
     const intl = util.intl;
     obj2.accessibilityLabel = intl.string(util.t["t9eQ/g"]);
-    obj2.source = _modDef14327;
+    obj2.source = _modDef14328;
     obj2.onPress = function handleCamera() {
       const keys = Object.keys(closure_1_1);
       const found = keys.find((item) => item !== closure_1_0);
@@ -47,7 +47,7 @@ export function GridButton(channel) {
       const obj = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
       const intl = channel(1113).intl;
       obj.accessibilityLabel = intl.string(channel(1113).t.HK4JIu);
-      obj.source = _modDef14328;
+      obj.source = _modDef14329;
       obj.onPress = function onPress() {
         return ChannelRTCActionCreatorsDefault.selectParticipant(channel.id, null);
       };

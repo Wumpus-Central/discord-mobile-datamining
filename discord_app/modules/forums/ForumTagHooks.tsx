@@ -1,8 +1,8 @@
-// === Module 10884: ForumTagHooks ===
+// === Module 10885: ForumTagHooks ===
 
-// Module 10884 (ForumTagHooks)
+// Module 10885 (ForumTagHooks)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ReportToModUtils from "ReportToModUtils" /* 10885 */;
+import ReportToModUtils from "ReportToModUtils" /* 10886 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

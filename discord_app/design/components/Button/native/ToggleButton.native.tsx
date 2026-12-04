@@ -1,8 +1,8 @@
-// === Module 15292: ToggleButton ===
+// === Module 15293: ToggleButton ===
 
-// Module 15292 (ToggleButton)
+// Module 15293 (ToggleButton)
 import BaseTextButton from "BaseTextButton" /* 5751 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15293 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15294 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

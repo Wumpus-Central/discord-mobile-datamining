@@ -1,15 +1,15 @@
-// === Module 6658: MemberVerificationModalHooks ===
+// === Module 6660: MemberVerificationModalHooks ===
 
-// Module 6658 (MemberVerificationModalHooks)
+// Module 6660 (MemberVerificationModalHooks)
 import initialize from "initialize" /* 504 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import InitialMemberVerificationStore from "InitialMemberVerificationStore" /* 6659 */;
+import InitialMemberVerificationStore from "InitialMemberVerificationStore" /* 6661 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const setInitialVerification = fn(6659).setInitialVerification;
+const setInitialVerification = fn(6661).setInitialVerification;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/MemberVerificationModalHooks.tsx");
 

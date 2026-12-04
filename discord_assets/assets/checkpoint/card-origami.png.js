@@ -1,6 +1,6 @@
-// === Module 6160: ? ===
+// === Module 6161: ? ===
 
-// Module 6160
+// Module 6161
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-origami.png.js");

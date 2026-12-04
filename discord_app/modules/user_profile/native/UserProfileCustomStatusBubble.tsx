@@ -1,6 +1,6 @@
-// === Module 14596: UserProfileCustomStatusBubble ===
+// === Module 14598: UserProfileCustomStatusBubble ===
 
-// Module 14596 (UserProfileCustomStatusBubble)
+// Module 14598 (UserProfileCustomStatusBubble)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -8,10 +8,10 @@ import UserSettings from "UserSettings" /* 5043 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import inlineStyles from "inlineStyles" /* 8070 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14597 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import inlineStyles from "inlineStyles" /* 8071 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14599 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -182,7 +182,7 @@ let closure_13 = createStyles.createStyles((arg0) => {
   return obj;
 });
 let closure_15 = { textVariant: "body-md/normal", emojiOnlyEmojiSize: 32, textMinWidth: 42, statusBubblePaddingHorizontal: 12, statusBubblePaddingVertical: 7 };
-let closure_16 = { [fn(7685).UserProfileThemeTypes.PREVIEW]: { textVariant: "body-sm/normal", emojiOnlyEmojiSize: 26, textMinWidth: 53, statusBubblePaddingHorizontal: 10, statusBubblePaddingVertical: 6 } };
+let closure_16 = { [fn(7687).UserProfileThemeTypes.PREVIEW]: { textVariant: "body-sm/normal", emojiOnlyEmojiSize: 26, textMinWidth: 53, statusBubblePaddingHorizontal: 10, statusBubblePaddingVertical: 6 } };
 createStyles = fn(5218);
 let closure_19 = createStyles.createStyles(() => ({ container: { alignItems: "center" } }));
 let size = fn(2);

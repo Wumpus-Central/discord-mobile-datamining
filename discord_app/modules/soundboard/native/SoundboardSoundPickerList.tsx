@@ -1,24 +1,24 @@
-// === Module 18868: SoundboardSoundPickerList ===
+// === Module 18871: SoundboardSoundPickerList ===
 
-// Module 18868 (SoundboardSoundPickerList)
+// Module 18871 (SoundboardSoundPickerList)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import ClockIcon from "ClockIcon" /* 5952 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import SoundboardTypes from "SoundboardTypes" /* 6714 */;
-import Badge from "Badge" /* 6840 */;
-import FastListDefault from "FastList" /* 7410 */;
-import TrophyIcon from "TrophyIcon" /* 9401 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10021 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 10948 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10949 */;
-import chunkDefault from "chunk" /* 10991 */;
-import _modDef11045 from "module_11045" /* 11045 */;
-import SoundButton from "SoundButton" /* 18869 */;
-import _modDef18876 from "module_18876" /* 18876 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import SoundboardTypes from "SoundboardTypes" /* 6716 */;
+import Badge from "Badge" /* 6842 */;
+import FastListDefault from "FastList" /* 7412 */;
+import TrophyIcon from "TrophyIcon" /* 9402 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10022 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 10949 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10950 */;
+import chunkDefault from "chunk" /* 10992 */;
+import _modDef11046 from "module_11046" /* 11046 */;
+import SoundButton from "SoundButton" /* 18872 */;
+import _modDef18879 from "module_18879" /* 18879 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -68,13 +68,13 @@ function SoundPickerButtonRow(section) {
   } else {
     let result = !stateFromStores;
     if (!stateFromStores) {
-      result = tmp2(10021).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
-      const tmp2Result = tmp2(10021);
+      result = tmp2(10022).isSoundboardSectionNitroLocked(channel.guild_id, section.category.categoryInfo);
+      const tmp2Result = tmp2(10022);
     }
     c5 = result;
     const obj2 = { style: tmp.row, children: null };
     if (result) {
-      result = closure_8(tmp2(10949).PremiumUpsellGradientBackground, {});
+      result = closure_8(tmp2(10950).PremiumUpsellGradientBackground, {});
     }
     const items1 = [
       result,
@@ -110,7 +110,7 @@ function SoundPickerButtonRow(section) {
   let obj = section(504);
 }
 const View = fn(17).View;
-const SoundboardStyleConstants = fn(18863);
+const SoundboardStyleConstants = fn(18866);
 ({ SOUND_ROW_HORIZONTAL_PADDING, SOUNDS_PER_ROW: metroImportDefault, SOUND_BUTTON_HEIGHT, SOUND_ROW_SPACING } = SoundboardStyleConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -515,7 +515,7 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
   closure_34 = noop.useEffectEvent((offsetY) => {
     forEachSectionInView(offsetY, (arg0) => {
       const categoryInfo = memo1[arg0].category.categoryInfo;
-      let hasItem = categoryInfo.type === c0(6714).SoundboardSoundGridSectionType.GUILD;
+      let hasItem = categoryInfo.type === c0(6716).SoundboardSoundGridSectionType.GUILD;
       if (hasItem) {
         hasItem = set.has(categoryInfo.guild.id);
       }
@@ -567,7 +567,7 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
               return !closure_1_0.includes(tmp);
             }));
           });
-        }, channel(18869).NEW_SOUND_SHEEN_TOTAL_MS));
+        }, channel(18872).NEW_SOUND_SHEEN_TOTAL_MS));
       }
     }
   });
@@ -640,10 +640,10 @@ export const SoundboardSoundPickerList = noop.memo(function SoundboardSoundPicke
         const obj3 = { size: GuildIcon.GuildIconSizes.XXSMALL_12, guild: tmp2.category.categoryInfo.guild, style: sectionHeader.sectionIcon };
         let tmp12Result = React5(GuildIconDefault, obj3);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
-        const obj4 = { source: _modDef18876, style: sectionHeader.sectionIcon };
+        const obj4 = { source: _modDef18879, style: sectionHeader.sectionIcon };
         tmp12Result = React5(native.Icon, obj4);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
-        const obj5 = { source: _modDef11045, style: sectionHeader.sectionIcon };
+        const obj5 = { source: _modDef11046, style: sectionHeader.sectionIcon };
         tmp12Result = React5(native.Icon, obj5);
       } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
         const obj6 = { style: sectionHeader.sectionIcon };

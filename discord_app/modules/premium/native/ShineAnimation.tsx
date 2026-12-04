@@ -1,6 +1,6 @@
-// === Module 10159: ShineAnimation ===
+// === Module 10160: ShineAnimation ===
 
-// Module 10159 (ShineAnimation)
+// Module 10160 (ShineAnimation)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;

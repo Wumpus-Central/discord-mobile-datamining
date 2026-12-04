@@ -1,9 +1,9 @@
-// === Module 18213: GameClaimCardStack ===
+// === Module 18215: GameClaimCardStack ===
 
-// Module 18213 (GameClaimCardStack)
+// Module 18215 (GameClaimCardStack)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9522 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9523 */;
 import noop from "module_19" /* 19 */;
 import n_mod from "module_671" /* 671 */;
 

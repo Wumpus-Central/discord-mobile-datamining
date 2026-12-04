@@ -1,6 +1,6 @@
-// === Module 16278: AppContainer ===
+// === Module 16279: AppContainer ===
 
-// Module 16278 (AppContainer)
+// Module 16279 (AppContainer)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -18,23 +18,23 @@ import BackPressTracking from "BackPressTracking" /* 5733 */;
 import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5786 */;
 import Portal from "Portal" /* 5808 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import useNavigationTheme from "useNavigationTheme" /* 7379 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 9918 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 10752 */;
-import StartupProfiler from "StartupProfiler" /* 11725 */;
-import WebViewContext from "WebViewContext" /* 14149 */;
-import MemoryRouter from "MemoryRouter" /* 14366 */;
-import RouteManagerDefault from "RouteManager" /* 14372 */;
-import DiscordGestureHandlerRootViewDefault from "DiscordGestureHandlerRootView" /* 16279 */;
-import MainNavigationLoggerDefault from "MainNavigationLogger" /* 16282 */;
-import ReanimatedScreenProvider from "ReanimatedScreenProvider" /* 16284 */;
-import RootThemeContextProvider from "RootThemeContextProvider" /* 16292 */;
-import AccessibilityPreferencesContextProviderDefault from "AccessibilityPreferencesContextProvider" /* 16294 */;
-import ErrorBoundaryDefault from "ErrorBoundary" /* 16295 */;
-import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16296 */;
-import ThemedStatusBarDefault from "ThemedStatusBar" /* 16298 */;
-import SafeAreaProvider from "SafeAreaProvider" /* 16299 */;
-import DevToolsLazyDefault from "DevToolsLazy" /* 16300 */;
+import useNavigationTheme from "useNavigationTheme" /* 7381 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 9919 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 10753 */;
+import StartupProfiler from "StartupProfiler" /* 11726 */;
+import WebViewContext from "WebViewContext" /* 14150 */;
+import MemoryRouter from "MemoryRouter" /* 14367 */;
+import RouteManagerDefault from "RouteManager" /* 14373 */;
+import DiscordGestureHandlerRootViewDefault from "DiscordGestureHandlerRootView" /* 16280 */;
+import MainNavigationLoggerDefault from "MainNavigationLogger" /* 16283 */;
+import ReanimatedScreenProvider from "ReanimatedScreenProvider" /* 16285 */;
+import RootThemeContextProvider from "RootThemeContextProvider" /* 16293 */;
+import AccessibilityPreferencesContextProviderDefault from "AccessibilityPreferencesContextProvider" /* 16295 */;
+import ErrorBoundaryDefault from "ErrorBoundary" /* 16296 */;
+import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16297 */;
+import ThemedStatusBarDefault from "ThemedStatusBar" /* 16299 */;
+import SafeAreaProvider from "SafeAreaProvider" /* 16300 */;
+import DevToolsLazyDefault from "DevToolsLazy" /* 16301 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -192,7 +192,7 @@ function AppNavigationContainerOrEmpty(arg0) {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let closure_7 = fn(10751).handleHistoryStoreNavigationChange;
+let closure_7 = fn(10752).handleHistoryStoreNavigationChange;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, Routes: map1 } = Constants);
 const isStaticChannelRoute = fn(5074).isStaticChannelRoute;
@@ -207,15 +207,15 @@ let result = module_1658.configureReanimatedLogger({ level: fn(1658).ReanimatedL
 try {
   fn(5664).enableFreeze();
   let obj6 = fn(5664);
-  let obj8 = { useTrackNavigatorScreenImpression: fn(16281).useTrackNavigatorScreenImpression };
-  fn(7373).setDesignConfig(obj8);
+  let obj8 = { useTrackNavigatorScreenImpression: fn(16282).useTrackNavigatorScreenImpression };
+  fn(7375).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = { code: "(function AppContainerTsx1(){let[RNScreensTurboModule]=this.__closure;global.RNScreensTurboModule=RNScreensTurboModule;})" };
-  let obj7 = fn(7373);
+  let obj7 = fn(7375);
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
-    const requestGatewaySocket = appEntryKey(16283).useRequestGatewaySocket("AppContainer:" + appEntryKey);
+    const requestGatewaySocket = appEntryKey(16284).useRequestGatewaySocket("AppContainer:" + appEntryKey);
     const effect = noop.useEffect(() => {
       if (!c23) {
         items = [closure_24, RNScreensTurboModule.RNScreensTurboModule];
@@ -247,8 +247,8 @@ try {
       }
       const obj = appEntryKey(1381);
     }, []);
-    let obj = appEntryKey(16283);
-    const riveAppStatePlaybackExperiment = appEntryKey(17951).useRiveAppStatePlaybackExperiment("AppContainer");
+    let obj = appEntryKey(16284);
+    const riveAppStatePlaybackExperiment = appEntryKey(17953).useRiveAppStatePlaybackExperiment("AppContainer");
     closure_129_0 = riveAppStatePlaybackExperiment;
     items = [riveAppStatePlaybackExperiment];
     const memo = noop.useMemo(() => {

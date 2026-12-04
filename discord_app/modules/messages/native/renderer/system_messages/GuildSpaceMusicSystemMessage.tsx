@@ -1,16 +1,16 @@
-// === Module 8614: GuildSpaceMusicSystemMessage ===
+// === Module 8615: GuildSpaceMusicSystemMessage ===
 
-// Module 8614 (GuildSpaceMusicSystemMessage)
+// Module 8615 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8406 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8420 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8421 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8430 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8432 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8434 */;
-import _modDef8615 from "module_8615" /* 8615 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8407 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8421 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8422 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
+import _modDef8616 from "module_8616" /* 8616 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6057 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -65,7 +65,7 @@ export function createGuildSpaceMusicSystemMessage(message) {
             const obj5 = { content: null, iconUrl: null, iconTintColor: null };
             obj2.usernameOnClick = obj6;
             obj5.content = intl.formatToParts(mobileMusicSystemMessage.message, obj2);
-            obj5.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8615);
+            obj5.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8616);
             obj5.iconTintColor = tmp15.iconTintColor;
             const merged1 = Object.assign(createCommonMessageDefault(message));
             return obj5;

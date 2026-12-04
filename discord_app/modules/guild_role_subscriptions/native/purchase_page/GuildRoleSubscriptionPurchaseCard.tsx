@@ -1,17 +1,17 @@
-// === Module 19038: GuildRoleSubscriptionPurchaseCard ===
+// === Module 19041: GuildRoleSubscriptionPurchaseCard ===
 
-// Module 19038 (GuildRoleSubscriptionPurchaseCard)
+// Module 19041 (GuildRoleSubscriptionPurchaseCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import BottomSheetModal from "BottomSheetModal" /* 6963 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17139 */;
-import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17149 */;
-import Elements from "Elements" /* 19033 */;
-import SubscribeButtonDefault from "SubscribeButton" /* 19039 */;
+import BottomSheetModal from "BottomSheetModal" /* 6965 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17141 */;
+import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17151 */;
+import Elements from "Elements" /* 19036 */;
+import SubscribeButtonDefault from "SubscribeButton" /* 19042 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

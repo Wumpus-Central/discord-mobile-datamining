@@ -1,23 +1,23 @@
-// === Module 16876: BountiesModalContent ===
+// === Module 16878: BountiesModalContent ===
 
-// Module 16876 (BountiesModalContent)
+// Module 16878 (BountiesModalContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import QuestContent from "QuestContent" /* 6083 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import timingPresets from "timingPresets" /* 6663 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import QuestDataUtils from "QuestDataUtils" /* 9698 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9831 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9858 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14389 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16819 */;
+import timingPresets from "timingPresets" /* 6665 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import QuestDataUtils from "QuestDataUtils" /* 9699 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9832 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9859 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14390 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16821 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BountyStore from "BountyStore" /* 9688 */;
+import BountyStore from "BountyStore" /* 9689 */;
 
 require = fn;
 function BountiesModalContentInner(bounty) {
@@ -188,7 +188,7 @@ function BountiesModalContentInner(bounty) {
                 do {
                   let _Math = Math;
                   let result = arr[num3] / tmp4;
-                  let rounded = Math.round(result * (closure_1_0(10296).EXPECTED_ORB_LOTTIE_ANIMATION_DURATION_MS - 100));
+                  let rounded = Math.round(result * (closure_1_0(10297).EXPECTED_ORB_LOTTIE_ANIMATION_DURATION_MS - 100));
                   let obj2 = { time: num4, type: "continuous", duration: rounded, intensity: num + tmp5 * (num3 / 5), sharpness: 0.5 };
                   let arr4 = items.push(obj2);
                   sum = num4 + rounded;
@@ -414,7 +414,7 @@ function BountiesModalContentWithAppStore(arg0) {
 const View = fn(17).View;
 const QuestConstants = fn(6078);
 ({ BOUNTY_ORB_AMOUNT: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
-const BountiesModalConstants = fn(16823);
+const BountiesModalConstants = fn(16825);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_10, getBountyVideoEndPeekTargetScale: closure_11 } = BountiesModalConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, ComponentActions: map1 } = Constants);

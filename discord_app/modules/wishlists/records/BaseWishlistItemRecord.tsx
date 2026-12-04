@@ -1,6 +1,6 @@
-// === Module 8750: BaseWishlistItemRecord ===
+// === Module 8751: BaseWishlistItemRecord ===
 
-// Module 8750 (BaseWishlistItemRecord)
+// Module 8751 (BaseWishlistItemRecord)
 import Record from "Record" /* 1409 */;
 import SKURecord from "SKURecord" /* 2171 */;
 

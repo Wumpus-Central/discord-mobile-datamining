@@ -1,9 +1,9 @@
-// === Module 12878: TrackSectionHeader ===
+// === Module 12879: TrackSectionHeader ===
 
-// Module 12878 (TrackSectionHeader)
+// Module 12879 (TrackSectionHeader)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
-import AppLauncherStore from "AppLauncherStore" /* 12059 */;
+import AppLauncherStore from "AppLauncherStore" /* 12060 */;
 
 require = fn;
 const size = fn(2);

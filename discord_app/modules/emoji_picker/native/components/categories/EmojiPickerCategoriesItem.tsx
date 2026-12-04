@@ -1,15 +1,15 @@
-// === Module 10994: EmojiPickerCategoriesItem ===
+// === Module 10995: EmojiPickerCategoriesItem ===
 
-// Module 10994 (EmojiPickerCategoriesItem)
+// Module 10995 (EmojiPickerCategoriesItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import timingPresets from "timingPresets" /* 6663 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import LockIcon from "LockIcon" /* 6787 */;
-import Pressables from "Pressables" /* 6833 */;
-import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 10995 */;
+import timingPresets from "timingPresets" /* 6665 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import LockIcon from "LockIcon" /* 6789 */;
+import Pressables from "Pressables" /* 6835 */;
+import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 10996 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

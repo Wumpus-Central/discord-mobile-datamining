@@ -1,6 +1,6 @@
-// === Module 15620: useBadgeDirectoryNuxEntryPoint ===
+// === Module 15621: useBadgeDirectoryNuxEntryPoint ===
 
-// Module 15620 (useBadgeDirectoryNuxEntryPoint)
+// Module 15621 (useBadgeDirectoryNuxEntryPoint)
 import noop from "module_19" /* 19 */;
 
 const ContentDismissActionType = fn(5064).ContentDismissActionType;

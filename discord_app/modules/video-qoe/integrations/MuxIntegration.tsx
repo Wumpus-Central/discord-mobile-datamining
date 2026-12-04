@@ -1,6 +1,6 @@
-// === Module 17033: MuxIntegration ===
+// === Module 17035: MuxIntegration ===
 
-// Module 17033 (MuxIntegration)
+// Module 17035 (MuxIntegration)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/video-qoe/integrations/MuxIntegration.tsx");
@@ -44,7 +44,7 @@ prototype["mapDiscordToMuxMetadata"] = function mapDiscordToMuxMetadata(config, 
   return obj;
 };
 prototype["getAppVersion"] = function getAppVersion() {
-  return "35820400000000";
+  return "35820500000000";
 };
 prototype["getBuildChannel"] = function getBuildChannel() {
   try {

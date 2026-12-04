@@ -1,10 +1,10 @@
-// === Module 10316: PremiumGiftModal ===
+// === Module 10317: PremiumGiftModal ===
 
-// Module 10316 (PremiumGiftModal)
+// Module 10317 (PremiumGiftModal)
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10135 */;
-import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 10317 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10136 */;
+import PremiumGiftPlanSelectDefault from "PremiumGiftPlanSelect" /* 10318 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -12,7 +12,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 const jsx = fn(21).jsx;
 const PremiumGiftScreens = { PLAN_SELECT: "PremiumGiftPlanSelect", REWARD_SELECT: "GiftingSKUSelect", CUSTOMIZATION: "PremiumGiftCustomization", SUCCESS: "PremiumGiftSuccess", GIFTING_BADGE: "GiftingBadgePostPurchase" };
-let obj2 = { [PLAN_SELECT]: fn(10135).PaymentFlowStep.SKU_SELECT, [REWARD_SELECT]: fn(10135).PaymentFlowStep.REWARD_SKU_SELECT, [CUSTOMIZATION]: fn(10135).PaymentFlowStep.PLAN_SELECT, [SUCCESS]: fn(10135).PaymentFlowStep.CONFIRM, [GIFTING_BADGE]: fn(10135).PaymentFlowStep.CONFIRM };
+let obj2 = { [PLAN_SELECT]: fn(10136).PaymentFlowStep.SKU_SELECT, [REWARD_SELECT]: fn(10136).PaymentFlowStep.REWARD_SKU_SELECT, [CUSTOMIZATION]: fn(10136).PaymentFlowStep.PLAN_SELECT, [SUCCESS]: fn(10136).PaymentFlowStep.CONFIRM, [GIFTING_BADGE]: fn(10136).PaymentFlowStep.CONFIRM };
 ({ PLAN_SELECT, REWARD_SELECT, CUSTOMIZATION, SUCCESS, GIFTING_BADGE } = PremiumGiftScreens);
 const createStyles = fn(5218);
 let obj4 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" } };
@@ -156,9 +156,9 @@ export default function PremiumGiftModal(analyticsLocations) {
         currentProgress: currentProgress.currentProgress,
         onSendGift() {
           obj2 = { analyticsLocations: null };
-          items = [analyticsLocations(7661).GIFTING_BADGE_POST_PURCHASE];
+          items = [analyticsLocations(7663).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
-          analyticsLocation(10315).openGiftModal(obj2);
+          analyticsLocation(10316).openGiftModal(obj2);
         }
       });
     };

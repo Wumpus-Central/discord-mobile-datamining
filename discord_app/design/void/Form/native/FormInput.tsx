@@ -1,6 +1,6 @@
-// === Module 8220: FormInput ===
+// === Module 8221: FormInput ===
 
-// Module 8220 (FormInput)
+// Module 8221 (FormInput)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import native2 from "native" /* 5279 */;
@@ -8,9 +8,9 @@ import noop from "module_19" /* 19 */;
 
 const native = TextArea(1188);
 const shared = TextArea(5225);
-const RedesignCompat = TextArea(6914);
-const TextInput = TextArea(6937);
-const TextArea2 = TextArea(7422);
+const RedesignCompat = TextArea(6916);
+const TextInput = TextArea(6939);
+const TextArea2 = TextArea(7424);
 require = fn;
 const KeyboardThemes = fn(1071).KeyboardThemes;
 const jsx = fn(21).jsx;

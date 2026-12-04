@@ -1,6 +1,6 @@
-// === Module 14139: RPCHelpers ===
+// === Module 14140: RPCHelpers ===
 
-// Module 14139 (RPCHelpers)
+// Module 14140 (RPCHelpers)
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -9,11 +9,11 @@ import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
-import transformUserDefault from "transformUser" /* 7757 */;
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7758 */;
-import RPCErrorDefault from "RPCError" /* 7759 */;
-import transformMessage from "transformMessage" /* 14140 */;
-import LeakyBucketDefault from "LeakyBucket" /* 14142 */;
+import transformUserDefault from "transformUser" /* 7759 */;
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7760 */;
+import RPCErrorDefault from "RPCError" /* 7761 */;
+import transformMessage from "transformMessage" /* 14141 */;
+import LeakyBucketDefault from "LeakyBucket" /* 14143 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
@@ -420,7 +420,7 @@ export function transformChannel(channel, result, arg2) {
           const obj = { nick: closure_1(5831).getName(dependencyMap, id.id, user), mute: MediaEngineStore.isLocalMute(user.id), volume: MediaEngineStore.getLocalVolume(user.id), pan: MediaEngineStore.getLocalPan(user.id), voice_state: null, user: null };
           const obj3 = { mute, deaf, self_mute: selfMute, self_deaf: selfDeaf, suppress };
           obj.voice_state = obj3;
-          obj.user = closure_1(7757)(user);
+          obj.user = closure_1(7759)(user);
           return obj;
         }
       });

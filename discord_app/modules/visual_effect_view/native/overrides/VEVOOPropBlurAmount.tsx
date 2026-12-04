@@ -1,8 +1,8 @@
-// === Module 17947: VEVOOPropBlurAmount ===
+// === Module 17949: VEVOOPropBlurAmount ===
 
-// Module 17947 (VEVOOPropBlurAmount)
-import FormSwitch from "FormSwitch" /* 7679 */;
-import Form from "Form" /* 8212 */;
+// Module 17949 (VEVOOPropBlurAmount)
+import FormSwitch from "FormSwitch" /* 7681 */;
+import Form from "Form" /* 8213 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -69,7 +69,7 @@ export default noop.memo(function VEVOOPropBlurAmount() {
     }
   };
   const ref = noop.useRef(first);
-  obj.subLabel = jsx(first(17948), { disabled: !tmp3, disabledOpacity: !tmp3, initialValue: noop.useRef(first), onValueChange, accessibilityLabel: "Blur Amount" });
+  obj.subLabel = jsx(first(17950), { disabled: !tmp3, disabledOpacity: !tmp3, initialValue: noop.useRef(first), onValueChange, accessibilityLabel: "Blur Amount" });
   return jsx(Form.FormRow, {
     label: "Blur Amount " + str,
     leadingStyle: tmp.enabledSwitchStyle,

@@ -1,21 +1,21 @@
-// === Module 18712: useGuildsBarProps ===
+// === Module 18714: useGuildsBarProps ===
 
-// Module 18712 (useGuildsBarProps)
+// Module 18714 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18766 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18768 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import LurkingStore from "LurkingStore" /* 5151 */;
 import MessageRequestStore from "MessageRequestStore" /* 5409 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15477 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15478 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15485 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15486 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
 import SortedGuildStore from "SortedGuildStore" /* 6069 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18705 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18707 */;
 
 const require = globalThis.__r;
 
@@ -76,7 +76,7 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   return tmp;
 }
 const GuildsNodeType = fn(6069).GuildsNodeType;
-const GuildsBarConstants = fn(18021);
+const GuildsBarConstants = fn(18023);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsx = fn(21).jsx;
 let closure_21 = { MESSAGES: "section-messages", FAVORITES: "section-favorites", PENDING_JOIN_REQUESTS: "section-pending-join-requests", LURKING_GUILDS: "section-lurking-guilds", GUEST_GUILDS: "section-guest-guilds", UNREAD_PRIVATE_CHANNELS: "section-private-channels", CHECKPOINT_INTRO: "section-checkpoint-intro", SEPARATOR: "section-separator", GUILDS: "section-guilds" };
@@ -469,26 +469,26 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18767), {}, item);
-            } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18768), {}, item);
-            } else if ("waterwheels" === item) {
               return pendingFolderNode(closure_1_1(18769), {}, item);
-            } else if ("create-join-guild" === item) {
+            } else if ("empty-nux" === item) {
               return pendingFolderNode(closure_1_1(18770), {}, item);
+            } else if ("waterwheels" === item) {
+              return pendingFolderNode(closure_1_1(18771), {}, item);
+            } else if ("create-join-guild" === item) {
+              return pendingFolderNode(closure_1_1(18772), {}, item);
             }
           })
         };
         return jsx(GuildsBarFooterWrapperDefault, {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18767), {}, item);
-            } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18768), {}, item);
-            } else if ("waterwheels" === item) {
               return pendingFolderNode(closure_1_1(18769), {}, item);
-            } else if ("create-join-guild" === item) {
+            } else if ("empty-nux" === item) {
               return pendingFolderNode(closure_1_1(18770), {}, item);
+            } else if ("waterwheels" === item) {
+              return pendingFolderNode(closure_1_1(18771), {}, item);
+            } else if ("create-join-guild" === item) {
+              return pendingFolderNode(closure_1_1(18772), {}, item);
             }
           })
         });

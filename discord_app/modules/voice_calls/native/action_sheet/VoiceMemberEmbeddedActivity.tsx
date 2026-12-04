@@ -1,9 +1,9 @@
-// === Module 14474: VoiceMemberEmbeddedActivity ===
+// === Module 14476: VoiceMemberEmbeddedActivity ===
 
-// Module 14474 (VoiceMemberEmbeddedActivity)
+// Module 14476 (VoiceMemberEmbeddedActivity)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14117 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14118 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
@@ -12,7 +12,7 @@ import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_SHEET_MAX_WIDTH = fn(7621).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7623).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const XSMALL = fn(1188).AvatarSizes.XSMALL;

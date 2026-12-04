@@ -1,6 +1,6 @@
-// === Module 17956: RegistrationHandoff ===
+// === Module 17958: RegistrationHandoff ===
 
-// Module 17956 (RegistrationHandoff)
+// Module 17958 (RegistrationHandoff)
 import size from "module_2" /* 2 */;
 
 let c0 = false;

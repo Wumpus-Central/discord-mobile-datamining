@@ -1,16 +1,16 @@
-// === Module 20084: useVoicePanelDockMorphState ===
+// === Module 20085: useVoicePanelDockMorphState ===
 
-// Module 20084 (useVoicePanelDockMorphState)
+// Module 20085 (useVoicePanelDockMorphState)
 import spring_spring from "spring/spring" /* 5747 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11527 */;
-import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 20085 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11528 */;
+import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 20086 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11495).VoicePanelModes;
-const VoicePanelDockConstants = fn(11519);
+const VoicePanelModes = fn(11496).VoicePanelModes;
+const VoicePanelDockConstants = fn(11520);
 ({ DOCK_PRESS_PHYSICS: hasOwnProperty, getVoicePanelDockHeight: closure_6 } = VoicePanelDockConstants);
 let closure_7 = { code: "(function useVoicePanelDockMorphStateTsx1(){let[isDockEnabled,getVoicePanelDockHeight,safeArea]=this.__closure;return isDockEnabled?getVoicePanelDockHeight(safeArea.get().bottom):0;})" };
 let closure_8 = { code: "(function useVoicePanelDockMorphStateTsx2(){let[mode]=this.__closure;return mode.get();})" };

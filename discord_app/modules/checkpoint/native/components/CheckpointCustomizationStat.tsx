@@ -1,25 +1,25 @@
-// === Module 12729: CheckpointCustomizationStat ===
+// === Module 12730: CheckpointCustomizationStat ===
 
-// Module 12729 (CheckpointCustomizationStat)
+// Module 12730 (CheckpointCustomizationStat)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3558 from "module_3558" /* 3558 */;
 import _modDef3590 from "module_3590" /* 3590 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6515 */;
-import ChatIcon from "ChatIcon" /* 6763 */;
-import GameControllerIcon from "GameControllerIcon" /* 7889 */;
-import CalendarIcon from "CalendarIcon" /* 9228 */;
-import ServerIcon from "ServerIcon" /* 10636 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12446 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12454 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12663 */;
-import CheckpointTextDefault from "CheckpointText" /* 12664 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12694 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12703 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6513 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6516 */;
+import ChatIcon from "ChatIcon" /* 6765 */;
+import GameControllerIcon from "GameControllerIcon" /* 7890 */;
+import CalendarIcon from "CalendarIcon" /* 9229 */;
+import ServerIcon from "ServerIcon" /* 10637 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12447 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12455 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12664 */;
+import CheckpointTextDefault from "CheckpointText" /* 12665 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12695 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12704 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12429 */;
+import CheckpointStore from "CheckpointStore" /* 12430 */;
 
 require = fn;
 const View = fn(17).View;

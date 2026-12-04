@@ -1,8 +1,8 @@
-// === Module 15046: SequencedLottieAnimationView ===
+// === Module 15047: SequencedLottieAnimationView ===
 
-// Module 15046 (SequencedLottieAnimationView)
+// Module 15047 (SequencedLottieAnimationView)
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
-import _modDef6614 from "module_6614" /* 6614 */;
+import _modDef6615 from "module_6615" /* 6615 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -87,7 +87,7 @@ prototype["render"] = function render() {
     obj7.style = items1;
     const merged = Object.assign(tmp);
     ({ handleSetRef: obj4.ref, handleComplete: obj4.onAnimationFinish } = this);
-    obj3.children = jsx(_modDef6614, { source: lottieJson, style: null });
+    obj3.children = jsx(_modDef6615, { source: lottieJson, style: null });
     return <View style={null}>{null}</View>;
   }
 };

@@ -1,6 +1,6 @@
-// === Module 15333: DatagramEvent ===
+// === Module 15334: DatagramEvent ===
 
-// Module 15333 (DatagramEvent)
+// Module 15334 (DatagramEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webtransport_datagrams/DatagramEvent.tsx");

@@ -1,9 +1,9 @@
-// === Module 10892: BackgroundTaskManager ===
+// === Module 10893: BackgroundTaskManager ===
 
-// Module 10892 (BackgroundTaskManager)
+// Module 10893 (BackgroundTaskManager)
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10893 */;
-import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 10896 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10894 */;
+import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 10897 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

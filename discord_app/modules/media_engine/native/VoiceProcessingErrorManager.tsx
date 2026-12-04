@@ -1,7 +1,7 @@
-// === Module 20534: VoiceProcessingErrorManager ===
+// === Module 20541: VoiceProcessingErrorManager ===
 
-// Module 20534 (VoiceProcessingErrorManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+// Module 20541 (VoiceProcessingErrorManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 let require = fn;
 const prototype = function VoiceProcessingErrorManager() {

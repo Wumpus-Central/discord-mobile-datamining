@@ -1,6 +1,6 @@
-// === Module 12251: UploaderError ===
+// === Module 12252: UploaderError ===
 
-// Module 12251 (UploaderError)
+// Module 12252 (UploaderError)
 import APIError from "APIError" /* 5890 */;
 
 const prototype = function UploaderError(body, arg1) {

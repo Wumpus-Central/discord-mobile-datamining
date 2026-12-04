@@ -1,16 +1,16 @@
-// === Module 13780: GiftingPostPurchaseBadgeSection ===
+// === Module 13781: GiftingPostPurchaseBadgeSection ===
 
-// Module 13780 (GiftingPostPurchaseBadgeSection)
+// Module 13781 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3000 from "module_3000" /* 3000 */;
 import _modDef3006 from "module_3006" /* 3006 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import _modDef8606 from "module_8606" /* 8606 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10343 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13774 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13781 */;
+import _modDef8607 from "module_8607" /* 8607 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10344 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13775 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13782 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -106,7 +106,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(13781).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(13782).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {
@@ -137,7 +137,7 @@ function GiftingBadgeTierTrack(tiers) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(8857).getSingleRequirementThreshold;
+let closure_7 = fn(8858).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5218);
@@ -181,7 +181,7 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     let tmp9Result = null != isExpanded;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: null };
-      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8606, text: null, onPress: null };
+      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8607, text: null, onPress: null };
       const intl = util.intl;
       obj9.text = intl.string(_modDef3006.pDCIPB);
       obj9.onPress = onSendGift;

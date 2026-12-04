@@ -1,21 +1,21 @@
-// === Module 8238: ThreadActionCreators ===
+// === Module 8239: ThreadActionCreators ===
 
-// Module 8238 (ThreadActionCreators)
+// Module 8239 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8264 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8265 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8265 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8266 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8239 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8240 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8263 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8264 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ function dispatchThreadMemberLocalUpdate(id, isJoining) {
   obj.dispatch({ type: "THREAD_MEMBER_LOCAL_UPDATE", id: id.id, guildId: id.getGuildId(), userId: AuthenticationStore.getId(), isJoining });
 }
 let closure_4 = fn(5071).createChannelRecordFromServer;
-const PAGE_SIZE = fn(8239).PAGE_SIZE;
+const PAGE_SIZE = fn(8240).PAGE_SIZE;
 const Constants = fn(1071);
 ({ Endpoints: closure_12, AbortCodes: map1, AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
 const ChannelFlags = fn(5074).ChannelFlags;

@@ -1,13 +1,13 @@
-// === Module 13887: AppIconUtils ===
+// === Module 13888: AppIconUtils ===
 
-// Module 13887 (AppIconUtils)
+// Module 13888 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import AppIconTypes from "AppIconTypes" /* 5244 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import NativeAppIconModuleDefault from "NativeAppIconModule" /* 13888 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import NativeAppIconModuleDefault from "NativeAppIconModule" /* 13889 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -196,7 +196,7 @@ let closure_16 = async function _setAppIcon(arg0) {
     }
   }
 };
-const AppIconConstants = fn(10026);
+const AppIconConstants = fn(10027);
 ({ getDefaultIcon: closure_6, getIconById: metroImportDefault, getLimitedAlternateIcons: closure_8, getOfficialAlternateIcons: closure_9 } = AppIconConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, UserSettingsSections: closure_11 } = Constants);

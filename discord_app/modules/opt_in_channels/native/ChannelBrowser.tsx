@@ -1,17 +1,17 @@
-// === Module 11752: ChannelBrowser ===
+// === Module 11753: ChannelBrowser ===
 
-// Module 11752 (ChannelBrowser)
+// Module 11753 (ChannelBrowser)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10794 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10795 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9752 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7580 */;
+import NewChannelsStore from "NewChannelsStore" /* 9753 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7582 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
-import MarkupUtils from "MarkupUtils" /* 6691 */;
+import MarkupUtils from "MarkupUtils" /* 6693 */;
 
 const require = globalThis.__r;
 
@@ -44,9 +44,9 @@ if (PlatformUtils) {
     return application_id(ChannelTopicMention, obj, key.key);
   };
   obj.channelMention = obj3;
-  let obj4 = { react: fn(6817).smartOutput };
+  let obj4 = { react: fn(6819).smartOutput };
   obj.guild = obj4;
-  let obj5 = { react: fn(10794).inlineChannelReact };
+  let obj5 = { react: fn(10795).inlineChannelReact };
   obj.channel = obj5;
   let parseTopic = MarkupUtils.reactParserFor(obj);
 } else {
@@ -103,13 +103,13 @@ let closure_20 = noop.memo(function CategoryRow(channel) {
     accessibilityState = checkboxA11yNative.accessibilityState;
   }
   obj3.accessibilityState = accessibilityState;
-  const items1 = [closure_12(channel(6915).TableRowGroupTitle, { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 }), ];
+  const items1 = [closure_12(channel(6917).TableRowGroupTitle, { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 }), ];
   let tmp10Result = null;
   if ("null" !== channel.id) {
     const obj5 = { style: tmp.selectAllContainer, children: null };
     const obj6 = { style: tmp.selectAllCheckbox, children: null };
     const obj7 = { checked: stateFromStores };
-    obj6.children = closure_12(tmp4(6843).FormCheckbox, obj7);
+    obj6.children = closure_12(tmp4(6845).FormCheckbox, obj7);
     const items2 = [closure_12(View, obj6), ];
     const obj8 = { variant: "body-xs/semibold", color: "interactive-text-default", children: null };
     const intl = tmp4(1113).intl;
@@ -120,7 +120,7 @@ let closure_20 = noop.memo(function CategoryRow(channel) {
   }
   items1[1] = tmp10Result;
   obj3.children = closure_13(closure_14, { children: items1 });
-  return closure_12(channel(6833).PressableOpacity, obj3);
+  return closure_12(channel(6835).PressableOpacity, obj3);
 });
 let closure_21 = noop.memo(function ChannelRow(channel) {
   channel = channel.channel;

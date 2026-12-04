@@ -1,9 +1,9 @@
-// === Module 11822: GuildRoomStore ===
+// === Module 11823: GuildRoomStore ===
 
-// Module 11822 (GuildRoomStore)
+// Module 11823 (GuildRoomStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRoomTypes from "GuildRoomTypes" /* 11823 */;
+import GuildRoomTypes from "GuildRoomTypes" /* 11824 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;

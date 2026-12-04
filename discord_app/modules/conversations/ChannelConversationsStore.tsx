@@ -1,12 +1,12 @@
-// === Module 8397: ChannelConversationsStore ===
+// === Module 8398: ChannelConversationsStore ===
 
-// Module 8397 (ChannelConversationsStore)
+// Module 8398 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1458 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8398 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8399 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -461,7 +461,7 @@ const channelConversationsStore = new ChannelConversationsStore(DispatcherDefaul
     ({ channelId, rawConversations, direction, anchor, isJump, fullyHydrated, selectedConversationId } = requestKey);
     set = undefined;
     if (removePendingListFetch(channelId, requestKey.requestKey)) {
-      const mapped = rawConversations.map(set(8399).mapConversation);
+      const mapped = rawConversations.map(set(8400).mapConversation);
       const found = mapped.filter(set(1257).isNotNullish);
       const peekResult = navigation.peek(channelId);
       if (isJump) {

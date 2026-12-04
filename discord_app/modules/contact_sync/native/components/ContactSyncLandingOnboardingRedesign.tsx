@@ -1,22 +1,22 @@
-// === Module 13515: ContactSyncLandingOnboardingRedesign ===
+// === Module 13516: ContactSyncLandingOnboardingRedesign ===
 
-// Module 13515 (ContactSyncLandingOnboardingRedesign)
+// Module 13516 (ContactSyncLandingOnboardingRedesign)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13508 */;
-import _modDef13516 from "module_13516" /* 13516 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13517 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13509 */;
+import _modDef13517 from "module_13517" /* 13517 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 13518 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const NativePermissionTypes = fn(6552).NativePermissionTypes;
+const NativePermissionTypes = fn(6553).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5218);
 let obj2 = { content: null, headerImage: null, title: null, subtitle: null, buttonContainer: null, trailing: null };
-let obj3 = { flex: 1, justifyContent: "center", alignItems: "center", textAlign: "center", marginTop: -nativeDefault.space.PX_32 - fn(6910).NAV_BAR_HEIGHT };
+let obj3 = { flex: 1, justifyContent: "center", alignItems: "center", textAlign: "center", marginTop: -nativeDefault.space.PX_32 - fn(6912).NAV_BAR_HEIGHT };
 obj2.content = obj3;
 let size = { height: 135, width: 216, marginBottom: nativeDefault.space.PX_24 };
 obj2.headerImage = size;
@@ -90,7 +90,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
       }
     }
   }), items);
-  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13516 };
+  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13517 };
   const items1 = [closure_7(FastImageDefault, obj3), , , , ];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", children: null };
   const intl = onNext(1113).intl;

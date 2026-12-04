@@ -1,16 +1,16 @@
-// === Module 20171: VoicePanelDockPIPWatchPrompt ===
+// === Module 20172: VoicePanelDockPIPWatchPrompt ===
 
-// Module 20171 (VoicePanelDockPIPWatchPrompt)
+// Module 20172 (VoicePanelDockPIPWatchPrompt)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import native from "native" /* 5279 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
-import StreamActionCreators from "StreamActionCreators" /* 11817 */;
-import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20172 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import StreamActionCreators from "StreamActionCreators" /* 11818 */;
+import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20173 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -23,7 +23,7 @@ function WatchPrompt(ownerId) {
   let sharedValue;
   ({ hideContent, transitionState } = ownerId);
   const tmp = closure_10();
-  const context = sharedValue.useContext(cleanUp(11494));
+  const context = sharedValue.useContext(cleanUp(11495));
   ({ channelId, guildId } = context);
   items = [UserStore];
   let items1 = [ownerId];
@@ -33,13 +33,13 @@ function WatchPrompt(ownerId) {
   closure_129_1 = streamKey;
   closure_129_2 = isConnecting;
   const name = cleanUp(5831).useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11494));
+  const context1 = sharedValue.useContext(cleanUp(11495));
   const channelId2 = context1.channelId;
   closure_129_3 = channelId2;
   const guildId2 = context1.guildId;
   closure_129_4 = guildId2;
   let obj2 = cleanUp(5831);
-  const analyticsLocations = cleanUp(7634)(cleanUp(7661).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
+  const analyticsLocations = cleanUp(7636)(cleanUp(7663).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
   closure_129_5 = analyticsLocations;
   const items2 = [ownerId, guildId2, isConnecting, analyticsLocations];
   const items3 = [guildId2, channelId2, isConnecting, streamKey, analyticsLocations];
@@ -68,7 +68,7 @@ function WatchPrompt(ownerId) {
   }, items3);
   const tmp12 = transitionState !== require("native").TransitionStates.YEETED;
   dependencyMap = tmp12;
-  const tmp9 = cleanUp(7634);
+  const tmp9 = cleanUp(7636);
   sharedValue = require("module_1658").useSharedValue(1);
   const items4 = [sharedValue, tmp12, cleanUp];
   const effect = sharedValue.useEffect(() => {
@@ -124,7 +124,7 @@ function WatchPrompt(ownerId) {
     str = "none";
   }
   obj5.pointerEvents = str;
-  const items8 = [closure_7(cleanUp(6678), { style: tmp.border, pointerEvents: "none" }), , ];
+  const items8 = [closure_7(cleanUp(6680), { style: tmp.border, pointerEvents: "none" }), , ];
   const items9 = [tmp.content, ];
   let hidden = null;
   let obj4 = require("module_1658");
@@ -156,10 +156,10 @@ function WatchPrompt(ownerId) {
   obj12.loading = isConnecting;
   items10[2] = closure_7(require("components/Button/Button").Button, obj12);
   obj7.children = items10;
-  items8[1] = closure_8(cleanUp(6678), obj7);
+  items8[1] = closure_8(cleanUp(6680), obj7);
   const items11 = [tmp.dismissButton, ];
   let hidden1 = null;
-  const tmp2Result = cleanUp(6678);
+  const tmp2Result = cleanUp(6680);
   if (tmp18) {
     hidden1 = tmp.hidden;
   }
@@ -169,7 +169,7 @@ function WatchPrompt(ownerId) {
   const intl4 = tmp5(1113).intl;
   obj14.accessibilityLabel = intl4.string(require("util").t.WAI6xu);
   obj13.children = closure_7(require("IconButton").IconButton, obj14);
-  items8[2] = closure_7(cleanUp(6678), obj13);
+  items8[2] = closure_7(cleanUp(6680), obj13);
   obj5.children = items8;
   return closure_8(cleanUp(1658).View, obj5);
 }

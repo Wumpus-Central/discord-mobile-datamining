@@ -1,14 +1,14 @@
-// === Module 20411: MessageCodedLinkManager ===
+// === Module 20418: MessageCodedLinkManager ===
 
-// Module 20411 (MessageCodedLinkManager)
+// Module 20418 (MessageCodedLinkManager)
 import findCodedLinksDefault from "findCodedLinks" /* 5833 */;
-import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20419 */;
-import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20422 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20423 */;
+import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20426 */;
+import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20429 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20430 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6038 */;
 import InviteStore from "InviteStore" /* 5834 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 const require = fn;
 function resolveMessageCodedLinks(content) {
@@ -169,7 +169,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj3 = { value, done: true };
                                                         return obj3;
                                                       } else {
-                                                        const useGameOrganizationInviteFetch = tmp4(20421).useGameOrganizationInviteFetch;
+                                                        const useGameOrganizationInviteFetch = tmp4(20428).useGameOrganizationInviteFetch;
                                                         items = [code];
                                                         v1 = 1;
                                                         dependencyMap = 1;
@@ -184,7 +184,7 @@ function resolveMessageCodedLinks(content) {
                                                       const obj = { value, done: true };
                                                       return obj;
                                                     } else {
-                                                      v1(12185)(closure_128_0).catch(closure_1_6);
+                                                      v1(12186)(closure_128_0).catch(closure_1_6);
                                                       dependencyMap = 3;
                                                       return { value: "JSON", done: null };
                                                     }
@@ -387,7 +387,7 @@ function resolveMessageCodedLinks(content) {
                                                             const obj3 = { value, done: true };
                                                             return obj3;
                                                           } else {
-                                                            const useGameOrganizationInviteFetch = tmp4(20421).useGameOrganizationInviteFetch;
+                                                            const useGameOrganizationInviteFetch = tmp4(20428).useGameOrganizationInviteFetch;
                                                             items = [code];
                                                             v1 = 1;
                                                             dependencyMap = 1;
@@ -402,7 +402,7 @@ function resolveMessageCodedLinks(content) {
                                                           const obj = { value, done: true };
                                                           return obj;
                                                         } else {
-                                                          v1(12185)(closure_128_0).catch(closure_1_6);
+                                                          v1(12186)(closure_128_0).catch(closure_1_6);
                                                           dependencyMap = 3;
                                                           return { value: "JSON", done: null };
                                                         }

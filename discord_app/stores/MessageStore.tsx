@@ -12,18 +12,18 @@ import ReactionUtils from "ReactionUtils" /* 5162 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
 import InteractionTypes from "InteractionTypes" /* 6149 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6528 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6533 */;
-import MessageQueue from "MessageQueue" /* 6536 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6595 */;
-import canEditMessageDefault from "canEditMessage" /* 6596 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6529 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6534 */;
+import MessageQueue from "MessageQueue" /* 6537 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6596 */;
+import canEditMessageDefault from "canEditMessage" /* 6597 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6141 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import DimensionStore from "DimensionStore" /* 6527 */;
+import DimensionStore from "DimensionStore" /* 6528 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -844,7 +844,7 @@ const messageStore = new MessageStore(DispatcherDefault, {
   MESSAGE_DELETE_BULK: function handleMessageDeleteBulk(ids) {
     ids = ids.ids;
     let mutation;
-    const orCreate = mutation(6528).getOrCreate(ids.channelId);
+    const orCreate = mutation(6529).getOrCreate(ids.channelId);
     if (null == orCreate) {
       return false;
     } else {
@@ -893,14 +893,14 @@ const messageStore = new MessageStore(DispatcherDefault, {
           }
           tmpResult = tmp(12);
         }
-        tmp(6528).commit(tmp3);
+        tmp(6529).commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
         });
-        const tmpResult2 = tmp(6528);
+        const tmpResult2 = tmp(6529);
       }
     }
-    let obj = mutation(6528);
+    let obj = mutation(6529);
   },
   MESSAGE_REVEAL: function handleMessageReveal(arg0) {
     ({ channelId, messageId } = arg0);

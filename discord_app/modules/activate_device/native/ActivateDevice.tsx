@@ -1,11 +1,11 @@
-// === Module 15113: ActivateDevice ===
+// === Module 15114: ActivateDevice ===
 
-// Module 15113 (ActivateDevice)
+// Module 15114 (ActivateDevice)
 import nativeDefault from "native" /* 575 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
-import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 7903 */;
-import _modDef15117 from "module_15117" /* 15117 */;
+import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 7904 */;
 import _modDef15118 from "module_15118" /* 15118 */;
+import _modDef15119 from "module_15119" /* 15119 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -81,11 +81,11 @@ export (onClose) => {
       const userCodeData = first.userCodeData;
       items = [ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_APPLICATION_ID, ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_STAGING_APPLICATION_ID];
       if (items.includes(userCodeData.clientId)) {
-        closure_3(_modDef15117);
+        closure_3(_modDef15118);
       } else {
         const scopes = userCodeData.scopes;
         if (scopes.some((item) => first(first1[11]).isSocialLayerUmbrellaScope(item))) {
-          closure_3(_modDef15118);
+          closure_3(_modDef15119);
         }
       }
     }
@@ -121,7 +121,7 @@ export (onClose) => {
   const obj7 = { source: null, style: null };
   let obj2 = first(first1[7]);
   const tmp23 = require("FastImage");
-  obj7.source = first(first1[18]).makeSource(require("module_15125"));
+  obj7.source = first(first1[18]).makeSource(require("module_15126"));
   obj7.style = tmp.imageStyle;
   const items6 = [closure_8(tmp23, obj7), ];
   const rect = { bottom: true, top: true, style: tmp.safeArea, children: null };

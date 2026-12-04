@@ -1,17 +1,17 @@
-// === Module 17656: DevToolsShopScreen ===
+// === Module 17658: DevToolsShopScreen ===
 
-// Module 17656 (DevToolsShopScreen)
+// Module 17658 (DevToolsShopScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
-import TableSwitchRow from "TableSwitchRow" /* 7678 */;
-import FormSwitch from "FormSwitch" /* 7679 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17544 */;
-import DevSettingsActions from "DevSettingsActions" /* 17629 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
+import TableSwitchRow from "TableSwitchRow" /* 7680 */;
+import FormSwitch from "FormSwitch" /* 7681 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17546 */;
+import DevSettingsActions from "DevSettingsActions" /* 17631 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5739 */;
 

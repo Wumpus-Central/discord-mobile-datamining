@@ -18,14 +18,14 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 57
 import LinkingDefault from "Linking" /* 5922 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6817 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import MarkupInlineChannelMentionRules2 from "MarkupInlineChannelMentionRules" /* 10794 */;
-import TimestampDefault from "Timestamp" /* 10795 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 10975 */;
-import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 11743 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11879 */;
-import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12025 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6819 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import MarkupInlineChannelMentionRules2 from "MarkupInlineChannelMentionRules" /* 10795 */;
+import TimestampDefault from "Timestamp" /* 10796 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 10976 */;
+import openStaticChannelRouteDefault from "openStaticChannelRoute" /* 11744 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11880 */;
+import MarkupReactCommandRuleDefault from "MarkupReactCommandRule" /* 12026 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -49,7 +49,7 @@ class MarkupText {
     tmp3 = closure_0;
     tmp4 = closure_2;
     if (closure_3.useContext(closure_0(closure_2[10]).SpoilerHiddenContext)) {
-      obj = { style: null, onPress: "applicationId", onLongPress: "entries", accessibilityRole: "metadata" };
+      obj = { style: null, onPress: "assign", onLongPress: "PX_16", accessibilityRole: "Icon" };
       items = [, ];
       items[0] = merged.style;
       tmp5 = closure_14;
@@ -106,11 +106,11 @@ function MarkupLink(arg0) {
               return LinkingDefault.openURL(formatResult);
             },
           trusted() {
-              return node(11809).isLinkTrusted(formatResult);
+              return node(11810).isLinkTrusted(formatResult);
             }
         };
-        node(7945).handleClick(obj);
-        const obj2 = node(7945);
+        node(7946).handleClick(obj);
+        const obj2 = node(7946);
       }
     },
     onLongPress(stopPropagation) {
@@ -142,7 +142,7 @@ function MarkupLink(arg0) {
   let obj3 = {};
   const merged = Object.assign(state);
   obj3.inLink = true;
-  obj.children = node(6817).smartOutput(node, output, obj3);
+  obj.children = node(6819).smartOutput(node, output, obj3);
   return closure_12(MarkupText, obj, state.key);
 }
 function MarkupMention(styles) {
@@ -222,13 +222,13 @@ function MarkupMention(styles) {
           const obj5 = ActionSheetActionCreatorsDefault;
           const obj3 = { guildId: null, roleId: null, channelId: null };
           ({ guildId: obj6.guildId, roleId: obj6.roleId, channelId: obj6.channelId } = node);
-          obj5.openLazy(asyncRequireImpl(11955, dependencyMap.paths), "RoleMembersActionSheet", obj3, "stack");
+          obj5.openLazy(asyncRequireImpl(11956, dependencyMap.paths), "RoleMembersActionSheet", obj3, "stack");
         }
       }
       if ("@everyone" === node.roleName) {
         if (null != node.guildId) {
           const obj2 = ActionSheetActionCreatorsDefault;
-          const tmp12 = asyncRequireImpl(11955, dependencyMap.paths);
+          const tmp12 = asyncRequireImpl(11956, dependencyMap.paths);
           const obj8 = { guildId: node.guildId, roleId: SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(node.guildId), channelId: node.channelId };
           obj2.openLazy(tmp12, "RoleMembersActionSheet", obj8, "stack");
         }
@@ -332,7 +332,7 @@ function MarkupInlineCode(arg0) {
   }
   obj2.onPress = fn;
   tmp3 = closure_16();
-  obj2.children = node(6817).smartOutput(node, output, state);
+  obj2.children = node(6819).smartOutput(node, output, state);
   return closure_12(MarkupText, obj2, state.key);
 }
 function MarkupCodeBlock(state) {
@@ -451,7 +451,7 @@ function MarkupChannelMention(state) {
   items = [outputResult, , ];
   if (null == node.inContent) {
     items[1] = null;
-    items[2] = tmp4(6817).smartOutput(node, output, obj);
+    items[2] = tmp4(6819).smartOutput(node, output, obj);
     obj2.children = items;
     const tmp3Result = closure_13(state(5736).Text, obj2, state.key);
     let tmp14Result = tmp3Result;
@@ -522,7 +522,7 @@ function MarkupChannelMention(state) {
       size = fontScale < 2 ? { width: 12, height: 12 } : { width: 16, height: 16 };
     }
     obj6.style = size;
-    obj6.source = node(11761);
+    obj6.source = node(11762);
     obj6.size = tmp4(1188).Icon.Sizes.CUSTOM;
     closure_12(tmp4(1188).ThemedIcon, obj6);
   }
@@ -532,7 +532,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(15733).SignPostIcon;
+  let SignPostIcon = state(15734).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -543,7 +543,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(15735).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(15736).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -567,7 +567,7 @@ function MarkupStaticRouteLink(state) {
     }
     obj3.size = str3;
     obj2.children = closure_12(SignPostIcon, obj3);
-    items = [closure_12(closure_6, obj2), tmp2(6817).smartOutput(node, output, state)];
+    items = [closure_12(closure_6, obj2), tmp2(6819).smartOutput(node, output, state)];
     obj.children = items;
     const tmp5Result = closure_13(tmp2(5736).Text, obj, state.key);
     if (state.disablePressableChannelMention) {
@@ -611,9 +611,9 @@ function MarkupStaticRouteLink(state) {
       }
       return tmp7Result;
     }
-    const tmp2Result = tmp2(6817);
+    const tmp2Result = tmp2(6819);
   }
-  SignPostIcon = tmp2(15733).SignPostIcon;
+  SignPostIcon = tmp2(15734).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   state = state.state;
@@ -629,7 +629,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: null };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15737), size: null };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(15738), size: null };
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {
     let SMALL = tmp3(1188).Icon.Sizes.EXTRA_SMALL_10;
@@ -639,7 +639,7 @@ function MarkupAttachmentLink(state) {
     SMALL = tmp3(1188).Icon.Sizes.SMALL;
   }
   obj2.size = SMALL;
-  items = [closure_12(state(1188).ThemedIcon, obj2), state(6817).smartOutput(node, output, state)];
+  items = [closure_12(state(1188).ThemedIcon, obj2), state(6819).smartOutput(node, output, state)];
   obj.children = items;
   const tmp2Result = closure_13(state(5736).Text, obj, state.key);
   let tmp5Result = tmp2Result;
@@ -708,10 +708,10 @@ style.listItem = { paddingTop: 4 };
 style.bullet = { fontFamily: Fonts.CODE_BOLD };
 style.strong = { fontFamily: Fonts.PRIMARY_BOLD };
 let obj3 = { translateY: nativeDefault.space.PX_4 };
-style.spoilerHiddenText = { color: fn(5772).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "isArray" };
+style.spoilerHiddenText = { color: fn(5772).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "t" };
 const createStyles = fn(5218);
 let obj6 = { link: null, channelMention: null, channelMentionText: null, mention: null, inlineCode: null, codeBlock: null, blockQuote: null };
-let obj4 = { color: fn(5772).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "isArray" };
+let obj4 = { color: fn(5772).SPOILER_HIDDEN_TEXT_COLOR, backgroundColor: "t" };
 obj6.link = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.TEXT_LINK };
 let obj7 = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.TEXT_LINK };
 obj6.channelMention = { backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, borderRadius: 3, paddingHorizontal: 2, alignItems: "center" };
@@ -727,7 +727,7 @@ const obj12 = { fontFamily: Fonts.CODE_BOLD, color: nativeDefault.colors.TEXT_DE
 obj6.blockQuote = { borderLeftWidth: 4, borderLeftColor: nativeDefault.colors.SPINE_DEFAULT, paddingLeft: 8 };
 let closure_16 = createStyles.createStyles(obj6);
 let c17 = "  ";
-const MarkupInlineChannelMentionRules = fn(10794);
+const MarkupInlineChannelMentionRules = fn(10795);
 let closure_28 = MarkupInlineChannelMentionRules.createInlineChannelReact();
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/markup/MarkupReactRules.native.tsx");
@@ -784,9 +784,9 @@ export default function createRules() {
             textColor = textColor.textColor;
           }
           const obj = { color: textColor, children: null };
-          obj.children = obj(6817).smartOutput(content, output, textColor);
+          obj.children = obj(6819).smartOutput(content, output, textColor);
           content = closure_1_12(MarkupText, obj, textColor.key);
-          obj2 = obj(6817);
+          obj2 = obj(6819);
         }
         return content;
       }
@@ -800,7 +800,7 @@ export default function createRules() {
         }
         obj.color = textColor;
         obj.variant = textColor.textVariant;
-        obj.children = obj(6817).smartOutput(node, output, textColor);
+        obj.children = obj(6819).smartOutput(node, output, textColor);
         return closure_1_12(MarkupText, obj, textColor.key);
       }
     },
@@ -813,7 +813,7 @@ export default function createRules() {
         }
         obj.color = textColor;
         obj.variant = textColor.textVariant;
-        obj.children = obj(6817).smartOutput(node, output, textColor);
+        obj.children = obj(6819).smartOutput(node, output, textColor);
         return closure_1_12(MarkupText, obj, textColor.key);
       }
     },
@@ -873,7 +873,7 @@ export default function createRules() {
         if (textColor != null) {
           textColor = textColor.textColor;
         }
-        obj = { color: textColor, children: obj(6817).smartOutput(node, output, textColor) };
+        obj = { color: textColor, children: obj(6819).smartOutput(node, output, textColor) };
         return closure_1_12(MarkupText, obj, textColor.key);
       }
     },
@@ -890,7 +890,7 @@ export default function createRules() {
         if (textColor != null) {
           textColor = textColor.textColor;
         }
-        obj = { color: textColor, children: obj(6817).smartOutput(node, output, textColor) };
+        obj = { color: textColor, children: obj(6819).smartOutput(node, output, textColor) };
         return closure_1_12(MarkupText, obj, textColor.key);
       }
     },
@@ -911,7 +911,7 @@ export default function createRules() {
                 accessibilityLabel: surrogate.content,
                 onPress(stopPropagation) {
                         stopPropagation.stopPropagation();
-                        obj2(10975)({ surrogate: children, content: surrogate.content });
+                        obj2(10976)({ surrogate: children, content: surrogate.content });
                       },
                 children
               };
@@ -975,11 +975,11 @@ export default function createRules() {
     },
     [closure_0(closure_2[48]).AST_KEY.CODE_BLOCK]: {
       parse(arg0, arg1, arg2) {
-        obj = obj2(6696).RULES[obj(undefined, 5770).AST_KEY.CODE_BLOCK];
+        obj = obj2(6698).RULES[obj(undefined, 5770).AST_KEY.CODE_BLOCK];
         const parsed = obj.parse(arg0, arg1, arg2);
         if ("ansi" === str.toLowerCase()) {
           const content = parsed.content;
-          parsed.content = content.replaceAll(obj(6817).ANSI_CONTROL_SEQUENCE_RE_GLOBAL, "");
+          parsed.content = content.replaceAll(obj(6819).ANSI_CONTROL_SEQUENCE_RE_GLOBAL, "");
         }
         return parsed;
       },
@@ -1041,7 +1041,7 @@ export default function createRules() {
     [closure_0(closure_2[48]).AST_KEY.SOUNDBOARD]: {
       react(node, output, key) {
         const obj = { variant: "body-md/semibold", children: null };
-        items = ["<sound:", obj(6817).smartOutput(node, output, key), ">"];
+        items = ["<sound:", obj(6819).smartOutput(node, output, key), ">"];
         obj.children = items;
         return closure_1_13(obj(5736).Text, obj, key.key);
       }
@@ -1110,7 +1110,7 @@ export default function createRules() {
             num = 0;
           }
           const obj = { themedColor: obj2(575).colors.MENTION_FOREGROUND, source: null, size: null, style: null };
-          obj2 = obj(6722);
+          obj2 = obj(6724);
           obj.source = obj2.getChannelMentionIcon(str);
           const fontScale = closure_1_4.getFontScale();
           if (fontScale < 1) {
@@ -1133,7 +1133,7 @@ export default function createRules() {
           obj4.children = closure_1_12(obj(1188).ThemedIcon, obj);
           items = [closure_1_12(closure_1_6, obj4), ];
           const tmp2Result = closure_1_12(obj(1188).ThemedIcon, obj);
-          items[1] = obj(6817).smartOutput(iconType, output, insideSpoiler);
+          items[1] = obj(6819).smartOutput(iconType, output, insideSpoiler);
           obj3.children = items;
           return closure_1_13(MarkupText, obj3, insideSpoiler.key);
         }
@@ -1161,7 +1161,7 @@ export default function createRules() {
           let combined = "<@$" + gameId.gameId + ">";
         } else {
           const obj = { node: gameId, state: insideSpoiler };
-          combined = closure_1_12(obj2(10791), obj, insideSpoiler.key);
+          combined = closure_1_12(obj2(10792), obj, insideSpoiler.key);
         }
         return combined;
       }
@@ -1304,7 +1304,7 @@ export default function createRules() {
           const obj3 = {};
           const merged = Object.assign(formatInline);
           obj3.textVariant = "body-sm/semibold";
-          items = [obj(6817).smartOutput(level, output, obj3), " "];
+          items = [obj(6819).smartOutput(level, output, obj3), " "];
           obj2.children = items;
           return closure_1_13(MarkupText, obj2, formatInline.key);
         } else {
@@ -1325,7 +1325,7 @@ export default function createRules() {
           const obj4 = {};
           const merged1 = Object.assign(formatInline);
           obj4.textVariant = str;
-          const items1 = [obj(6817).smartOutput(level, output, obj4), "\n"];
+          const items1 = [obj(6819).smartOutput(level, output, obj4), "\n"];
           obj.children = items1;
           return closure_1_13(obj(5736).Text, obj, formatInline.key);
         }
@@ -1334,7 +1334,7 @@ export default function createRules() {
     [closure_0(closure_2[48]).AST_KEY.SUBTEXT]: {
       react(node, output, key) {
         const obj = { variant: "body-sm/normal", color: "text-muted", children: null };
-        items = [obj(6817).smartOutput(node, output, key), "\n"];
+        items = [obj(6819).smartOutput(node, output, key), "\n"];
         obj.children = items;
         return closure_1_13(obj(5736).Text, obj, key.key);
       }
@@ -1349,9 +1349,9 @@ export default function createRules() {
             textColor = textColor.textColor;
           }
           const obj = { color: textColor, children: null };
-          obj.children = obj(6817).smartOutput(content, output, textColor);
+          obj.children = obj(6819).smartOutput(content, output, textColor);
           content = closure_1_12(MarkupText, obj, textColor.key);
-          obj2 = obj(6817);
+          obj2 = obj(6819);
         }
         return content;
       }
@@ -1374,4 +1374,4 @@ export function plainSpoilerRenderer(content) {
   }
   return str;
 }
-export const createFetchingGameMentionRule = fn(10791).createFetchingGameMentionRule;
+export const createFetchingGameMentionRule = fn(10792).createFetchingGameMentionRule;

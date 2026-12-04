@@ -1,9 +1,9 @@
-// === Module 11925: DoubleTapEmojiEditNudge ===
+// === Module 11926: DoubleTapEmojiEditNudge ===
 
-// Module 11925 (DoubleTapEmojiEditNudge)
+// Module 11926 (DoubleTapEmojiEditNudge)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8438 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8439 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -89,7 +89,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
               return obj16;
             } else {
               const obj17 = { emoji: closure_129_0 };
-              const result = _location(11367).showDoubleTapEmojiUpdatedToast(obj17);
+              const result = _location(11368).showDoubleTapEmojiUpdatedToast(obj17);
               c4 = 3;
               return { value: "JSON", done: null };
             }
@@ -110,7 +110,7 @@ function DoubleTapEmojiEditNudgeInner(location) {
       }
       return applyArgumentsResult;
     };
-    let result = _location(11364).openEmojiPickerActionSheet(obj2, "stack");
+    let result = _location(11365).openEmojiPickerActionSheet(obj2, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: null };
   const intl = _location(1113).intl;
@@ -123,13 +123,13 @@ function DoubleTapEmojiEditNudgeInner(location) {
     str = emoji.surrogates;
   }
   obj5.name = str;
-  items3[1] = closure_11(emoji(7600), obj5);
+  items3[1] = closure_11(emoji(7602), obj5);
   let obj6 = { accessibilityRole: "button", onPress: callback, hitSlop, style: tmp5.editButton, children: null };
   const obj7 = { color: "text-brand", variant: "body-sm/normal", children: null };
   const intl2 = tmp(1113).intl;
   obj7.children = intl2.string(_location(1113).t.bt75uw);
   obj6.children = closure_11(_location(5736).Text, obj7);
-  items3[2] = closure_11(_location(6833).PressableOpacity, obj6);
+  items3[2] = closure_11(_location(6835).PressableOpacity, obj6);
   obj3.children = items3;
   return closure_12(View, obj3);
 }

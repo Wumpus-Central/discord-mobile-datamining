@@ -1,6 +1,6 @@
-// === Module 11500: participantHasVideo ===
+// === Module 11501: participantHasVideo ===
 
-// Module 11500 (participantHasVideo)
+// Module 11501 (participantHasVideo)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 

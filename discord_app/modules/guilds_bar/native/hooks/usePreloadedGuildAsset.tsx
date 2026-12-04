@@ -1,8 +1,8 @@
-// === Module 18752: usePreloadedGuildAsset ===
+// === Module 18754: usePreloadedGuildAsset ===
 
-// Module 18752 (usePreloadedGuildAsset)
+// Module 18754 (usePreloadedGuildAsset)
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
-import useRefValueDefault from "useRefValue" /* 6677 */;
+import useRefValueDefault from "useRefValue" /* 6679 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

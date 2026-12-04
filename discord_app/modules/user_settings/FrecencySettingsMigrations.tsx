@@ -1,6 +1,6 @@
-// === Module 16139: FrecencySettingsMigrations ===
+// === Module 16140: FrecencySettingsMigrations ===
 
-// Module 16139 (FrecencySettingsMigrations)
+// Module 16140 (FrecencySettingsMigrations)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;

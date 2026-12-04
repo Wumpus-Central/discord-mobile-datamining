@@ -1,20 +1,20 @@
-// === Module 18264: StageVoiceChannel ===
+// === Module 18266: StageVoiceChannel ===
 
-// Module 18264 (StageVoiceChannel)
+// Module 18266 (StageVoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
 import StageMediaHooks from "StageMediaHooks" /* 6051 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6751 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9079 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
-import ChannelItemDefault from "ChannelItem" /* 18144 */;
-import VoiceUsersDefault from "VoiceUsers" /* 18149 */;
-import ChannelInfoDefault from "ChannelInfo" /* 18254 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18265 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6654 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6753 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9080 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10520 */;
+import ChannelItemDefault from "ChannelItem" /* 18146 */;
+import VoiceUsersDefault from "VoiceUsers" /* 18151 */;
+import ChannelInfoDefault from "ChannelInfo" /* 18256 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18267 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9747 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9748 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
@@ -71,11 +71,11 @@ export default noop.memo(function StageVoiceChannel(channel) {
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
   const tmp2Result = channel(6062);
-  const isConnectedToVoiceChannel = channel(9881).useIsConnectedToVoiceChannel(channel);
+  const isConnectedToVoiceChannel = channel(9882).useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     const topic = stageInstance.topic;
   }
-  const tmp2Result2 = channel(9881);
+  const tmp2Result2 = channel(9882);
   const intl = tmp2(1113).intl;
   const tmp5Result = ChannelItemDefault;
   if (null != channel.userLimit) {

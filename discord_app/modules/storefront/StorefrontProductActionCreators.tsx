@@ -1,12 +1,12 @@
-// === Module 9535: StorefrontProductActionCreators ===
+// === Module 9536: StorefrontProductActionCreators ===
 
-// Module 9535 (StorefrontProductActionCreators)
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9533 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9536 */;
+// Module 9536 (StorefrontProductActionCreators)
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9534 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9537 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2193 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9531 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8329 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9532 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8330 */;
 
 require = fn;
 let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
@@ -179,8 +179,8 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
             closure_129_4 = closure_129_0.filter((item) => {
               let storefrontPricingKey = closure_1_3;
               if (closure_1_3 === undefined) {
-                storefrontPricingKey = closure_0(9533).getStorefrontPricingKey();
-                const obj = closure_0(9533);
+                storefrontPricingKey = closure_0(9534).getStorefrontPricingKey();
+                const obj = closure_0(9534);
               }
               let diff = globalThis;
               let flag = false;
@@ -193,9 +193,9 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
                     flag = true;
                     if (null != fetchedAtForSku) {
                       if ("error" === fetchStateForSku) {
-                        let TWELVE_HOURS_MS = closure_0(9536).ERROR_STALE_THRESHOLD_MS;
+                        let TWELVE_HOURS_MS = closure_0(9537).ERROR_STALE_THRESHOLD_MS;
                       } else {
-                        TWELVE_HOURS_MS = closure_0(9536).TWELVE_HOURS_MS;
+                        TWELVE_HOURS_MS = closure_0(9537).TWELVE_HOURS_MS;
                       }
                       const _Date = diff.Date;
                       diff = _Date.now() - fetchedAtForSku;

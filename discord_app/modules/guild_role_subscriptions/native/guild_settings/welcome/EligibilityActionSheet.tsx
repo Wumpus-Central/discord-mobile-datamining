@@ -1,9 +1,9 @@
-// === Module 20841: EligibilityActionSheet ===
+// === Module 20848: EligibilityActionSheet ===
 
-// Module 20841 (EligibilityActionSheet)
+// Module 20848 (EligibilityActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 20842 */;
-import EligibilityChecklistDefault from "EligibilityChecklist" /* 20846 */;
+import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 20849 */;
+import EligibilityChecklistDefault from "EligibilityChecklist" /* 20853 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -25,9 +25,9 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
       onEnableMFAClick() {
         closure_1_1(5645).hideActionSheet(closure_1_7);
         const obj = closure_1_1(5645);
-        closure_1_1(9201).close();
-        const obj2 = closure_1_1(9201);
-        onRequireModeratorMFAClick(8233).openUserSettings({ screen: constants.ACCOUNT });
+        closure_1_1(9202).close();
+        const obj2 = closure_1_1(9202);
+        onRequireModeratorMFAClick(8234).openUserSettings({ screen: constants.ACCOUNT });
       },
       onRequireModeratorMFAClick() {
         ActionSheetActionCreatorsDefault.hideActionSheet(EligibilityActionSheet);
@@ -44,6 +44,6 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   const tmp3 = useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo);
   items1[1] = closure_5(EligibilityChecklistDefault, { style: tmp.container, items: useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo) });
   obj.children = items1;
-  return closure_6(onRequireModeratorMFAClick(7620).BottomSheet, obj);
+  return closure_6(onRequireModeratorMFAClick(7622).BottomSheet, obj);
 };
 export const ELIGIBILITY_ACTION_SHEET_KEY = "EligibilityActionSheet";

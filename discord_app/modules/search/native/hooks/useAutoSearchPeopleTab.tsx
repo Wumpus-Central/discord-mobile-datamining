@@ -1,15 +1,15 @@
-// === Module 19685: useAutoSearchPeopleTab ===
+// === Module 19686: useAutoSearchPeopleTab ===
 
-// Module 19685 (useAutoSearchPeopleTab)
+// Module 19686 (useAutoSearchPeopleTab)
 import apply from "apply" /* 12 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10450 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13109 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13138 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10451 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13110 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13139 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
 
 require = fn;
-let closure_5 = fn(13126).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
+let closure_5 = fn(13127).SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/hooks/useAutoSearchPeopleTab.tsx");
 
@@ -28,8 +28,8 @@ export function useAutoSearchPeopleTab(searchContext, arg1) {
     if (!closure_1) {
       const debounceResult = apply.debounce((searchQueryString) => {
         if (!autocompleteVisible.isAutocompleteVisible(searchContext)) {
-          closure_1(13138).searchPeopleTab(searchContext, searchQueryString);
-          const obj = closure_1(13138);
+          closure_1(13139).searchPeopleTab(searchContext, searchQueryString);
+          const obj = closure_1(13139);
         }
       }, closure_5);
       return SearchPlatformUtilsDefault.subscribeTextInputValue(closure_0, debounceResult);
@@ -37,6 +37,6 @@ export function useAutoSearchPeopleTab(searchContext, arg1) {
   }, items1);
   const items2 = [searchContext];
   const effect2 = noop.useEffect(() => () => {
-    closure_1(13138).cleanupPeopleTab(searchContext);
+    closure_1(13139).cleanupPeopleTab(searchContext);
   }, items2);
 }

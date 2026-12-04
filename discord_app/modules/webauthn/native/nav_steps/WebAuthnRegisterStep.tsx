@@ -1,10 +1,10 @@
-// === Module 16584: WebAuthnRegisterStep ===
+// === Module 16586: WebAuthnRegisterStep ===
 
-// Module 16584 (WebAuthnRegisterStep)
+// Module 16586 (WebAuthnRegisterStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7297 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7299 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -73,11 +73,11 @@ export default function WebAuthnRegisterStep() {
   const items2 = [onRegisterSuccess, tmp11, tmp8];
   closure_6 = obj2.useMemo(() => ({ onRegisterSuccess, setError, setRegistering }), items2);
   const obj3 = navigation(1381);
-  const announceError = navigation(16585).useAnnounceError(tmp10);
+  const announceError = navigation(16587).useAnnounceError(tmp10);
   obj4 = { contentContainerStyle: tmp4.scrollContent, alwaysBounceVertical: false, children: null };
   const rect = { bottom: true, left: true, right: true, style: tmp4.flexContainer, children: null };
   obj5 = { style: tmp4.centerFlex, children: null };
-  const items3 = [closure_8(navigation(16586).KeyImage, {}), , ];
+  const items3 = [closure_8(navigation(16588).KeyImage, {}), , ];
   const obj6 = { style: tmp4.margin, variant: "body-md/normal", children: null };
   const intl = tmp(1113).intl;
   const string = intl.string;
@@ -124,6 +124,6 @@ export default function WebAuthnRegisterStep() {
   };
   items4[2] = closure_8(navigation(6064).ButtonGroup, obj9);
   rect.children = items4;
-  obj4.children = closure_9(navigation(7592).SafeAreaPaddingView, rect);
+  obj4.children = closure_9(navigation(7594).SafeAreaPaddingView, rect);
   return closure_8(closure_5, obj4);
 };

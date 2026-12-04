@@ -1,6 +1,6 @@
-// === Module 11374: MessageReactionsContent ===
+// === Module 11375: MessageReactionsContent ===
 
-// Module 11374 (MessageReactionsContent)
+// Module 11375 (MessageReactionsContent)
 import applyDefault from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,23 +16,23 @@ import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import BottomSheetModal from "BottomSheetModal" /* 6963 */;
-import FastListDefault from "FastList" /* 7410 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8415 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 11376 */;
-import generated_NoResults from "generated/NoResults" /* 11380 */;
-import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11384 */;
-import SwipeableFastListDefault from "SwipeableFastList" /* 11386 */;
+import BottomSheetModal from "BottomSheetModal" /* 6965 */;
+import FastListDefault from "FastList" /* 7412 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8416 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8417 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 11377 */;
+import generated_NoResults from "generated/NoResults" /* 11381 */;
+import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11385 */;
+import SwipeableFastListDefault from "SwipeableFastList" /* 11387 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8414 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8415 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 
 const ReactionActionCreatorsAll = ReactionActionCreators;
@@ -204,13 +204,13 @@ function EmojiOptionsButton(channelId) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const tmp3 = messageId(11377)(stateFromStores);
+  const tmp3 = messageId(11378)(stateFromStores);
   const canRemoveReactions = tmp3;
   dependencyMap = tmp4;
   const items2 = [channelId, messageId, reactions[reactionSelectedIndex], tmp3];
   const obj2 = {
     onPress: noop.useCallback(() => {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11378, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", { channelId, messageId, reaction, canRemoveReactions }, "replaceTopSheet");
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11379, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", { channelId, messageId, reaction, canRemoveReactions }, "replaceTopSheet");
     }, items2),
     style: tmp.emojiOptionsButton,
     children: null
@@ -220,7 +220,7 @@ function EmojiOptionsButton(channelId) {
   obj3.children = intl.string(channelId(1113).t.pCaYID);
   const items3 = [closure_17(channelId(5736).Text, obj3), ];
   const obj = channelId(504);
-  items3[1] = closure_17(channelId(7686).ChevronSmallRightIcon, { color: messageId(575).colors.ICON_SUBTLE, size: "xs" });
+  items3[1] = closure_17(channelId(7688).ChevronSmallRightIcon, { color: messageId(575).colors.ICON_SUBTLE, size: "xs" });
   obj2.children = items3;
   return closure_18(closure_7, obj2);
 }
@@ -251,10 +251,10 @@ function ReactionTabs(setReactionSelectedIndex) {
     }
   };
   ({ tab: obj2.tabStyle, tabActive: obj2.tabStyleActive, tabSelected: obj2.tabStyleSelected } = tmp);
-  items = [closure_17(setReactionSelectedIndex(11379), obj3), closure_17(setReactionSelectedIndex(8218), { outer: true }), ];
+  items = [closure_17(setReactionSelectedIndex(11380), obj3), closure_17(setReactionSelectedIndex(8219), { outer: true }), ];
   const obj4 = { style: tmp.removeButtonContainer, children: null };
   const obj6 = { style: tmp.emojiTextIdentifier, variant: "body-sm/medium", color: "text-default", children: null };
-  const tmp2 = setReactionSelectedIndex(11379);
+  const tmp2 = setReactionSelectedIndex(11380);
   obj6.children = reactionSelectedIndex(5162).getReactionEmojiName(reactions[reactionSelectedIndex].emoji);
   const items1 = [closure_17(reactionSelectedIndex(5736).Text, obj6), ];
   const merged = Object.assign(setReactionSelectedIndex);
@@ -371,15 +371,15 @@ export function MessageReactionsContent(channelId) {
   }), 2);
   const bound = Math.min(tmp3[0], reactions.length - 1);
   if (null != reactions[bound].me_vote) {
-    let NORMAL = channelId(8416).ReactionTypes.VOTE;
+    let NORMAL = channelId(8417).ReactionTypes.VOTE;
     let tmp8 = channelId;
     let tmp10 = channelId;
   } else if (tmp5.burst_count > 0) {
-    NORMAL = channelId(8416).ReactionTypes.BURST;
+    NORMAL = channelId(8417).ReactionTypes.BURST;
     tmp8 = channelId;
     tmp10 = channelId;
   } else {
-    NORMAL = channelId(8416).ReactionTypes.NORMAL;
+    NORMAL = channelId(8417).ReactionTypes.NORMAL;
     tmp8 = channelId;
     tmp10 = channelId;
   }
@@ -390,9 +390,9 @@ export function MessageReactionsContent(channelId) {
   const items1 = [channelId];
   const stateFromStores = tmp10(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp10Result = tmp10(504);
-  const isActiveChannelOrUnarchivableThread = tmp10(7743).useIsActiveChannelOrUnarchivableThread(stateFromStores);
+  const isActiveChannelOrUnarchivableThread = tmp10(7745).useIsActiveChannelOrUnarchivableThread(stateFromStores);
   closure_130_0 = channelId;
-  const tmp10Result3 = tmp10(7743);
+  const tmp10Result3 = tmp10(7745);
   const tmp20 = useSafeAreaInsetsDefault();
   const items2 = [PermissionStore];
   const items3 = [channelId];
@@ -546,7 +546,7 @@ export function MessageReactionsContent(channelId) {
   const tmp10Result4 = tmp10(1381);
   let obj3 = { scrollable: true, backdropOpacity: tmp10(5176).BACKDROP_OPACITY, backdropChildren: null, header: null, children: null };
   let tmp27Result = null;
-  if (NORMAL === tmp8(8416).ReactionTypes.BURST) {
+  if (NORMAL === tmp8(8417).ReactionTypes.BURST) {
     let obj4 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: null };
     let obj5 = { emoji: tmp5.emoji, reactionType: NORMAL, messageId, channelId };
     obj4.children = closure_17(BurstReactionAnimationPreviewDefault, obj5);
@@ -571,5 +571,5 @@ export function MessageReactionsContent(channelId) {
     const tmp19Result2 = FastListDefault;
   }
   obj3.children = tmp27Result4;
-  return closure_17(tmp10(7620).BottomSheet, obj3);
+  return closure_17(tmp10(7622).BottomSheet, obj3);
 }

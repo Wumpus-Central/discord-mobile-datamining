@@ -1,6 +1,6 @@
-// === Module 13350: useGuildBoostPurchaseHandler ===
+// === Module 13351: useGuildBoostPurchaseHandler ===
 
-// Module 13350 (useGuildBoostPurchaseHandler)
+// Module 13351 (useGuildBoostPurchaseHandler)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -43,8 +43,8 @@ export default function useGuildBoostPurchaseHandler(arg0) {
           } else {
             let newAnalyticsLoadId = tmp2;
             newAnalyticsLoadId = undefined;
-            newAnalyticsLoadId = args(10135).getNewAnalyticsLoadId();
-            const obj7 = args(10227);
+            newAnalyticsLoadId = args(10136).getNewAnalyticsLoadId();
+            const obj7 = args(10228);
             c3 = 1;
             c4 = 1;
             const obj4 = {

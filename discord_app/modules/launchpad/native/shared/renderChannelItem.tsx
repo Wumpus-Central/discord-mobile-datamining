@@ -1,16 +1,16 @@
-// === Module 19608: renderChannelItem ===
+// === Module 19609: renderChannelItem ===
 
-// Module 19608 (renderChannelItem)
+// Module 19609 (renderChannelItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9047 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9212 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9977 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19609 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19610 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19612 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9048 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9213 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19610 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19611 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19613 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -26,7 +26,7 @@ function LaunchpadChannelIcon(channel) {
   const obj3 = { style: tmp.guildBadgeIcon, children: null };
   const stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj3.children = closure_8(GuildIconDefault, { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize });
-  const items1 = [closure_8(View, obj3), closure_8(channel(12979).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  const items1 = [closure_8(View, obj3), closure_8(channel(12980).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   obj2.children = items1;
   return closure_10(closure_9, obj2);
 }

@@ -1,11 +1,11 @@
-// === Module 19697: ChannelDetailsTopic ===
+// === Module 19698: ChannelDetailsTopic ===
 
-// Module 19697 (ChannelDetailsTopic)
+// Module 19698 (ChannelDetailsTopic)
 import _modDef1658 from "module_1658" /* 1658 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import ChannelUtils from "ChannelUtils" /* 5823 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import MentionPillOffset from "MentionPillOffset" /* 6820 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import MentionPillOffset from "MentionPillOffset" /* 6822 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -167,7 +167,7 @@ function GuildChannelDetailsTopic(channel) {
   if (null == memo) {
     let PressableOpacity = c5;
   } else {
-    PressableOpacity = tmp2(6833).PressableOpacity;
+    PressableOpacity = tmp2(6835).PressableOpacity;
   }
   const obj7 = { style: tmp.hidden, pointerEvents: "none", importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: closure_11(require("Text/Text").Text, { variant: "heading-xs/medium", style: tmp.topicText, onTextLayout: callback, onLayout: callback2, children: memo2 }) };
   const items13 = [closure_11(c5, obj7), , ];
@@ -274,7 +274,7 @@ function GroupDMChannelDetailsTopic(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const ChannelDetailsConstants = fn(10522);
+const ChannelDetailsConstants = fn(10523);
 ({ CHANNEL_TOPIC_LINE_CLAMP: closure_8, SPRING_CHANNEL_DETAILS: closure_9 } = ChannelDetailsConstants);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);

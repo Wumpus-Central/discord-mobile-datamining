@@ -1,7 +1,7 @@
-// === Module 10487: UserProfileVoiceActivityIcon ===
+// === Module 10488: UserProfileVoiceActivityIcon ===
 
-// Module 10487 (UserProfileVoiceActivityIcon)
-import isRoleRequiredDefault from "isRoleRequired" /* 6754 */;
+// Module 10488 (UserProfileVoiceActivityIcon)
+import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 
@@ -33,23 +33,23 @@ export default function UserProfileVoiceActivityIcon(channel) {
         if (tmp6) {
           const obj2 = {};
           const merged1 = Object.assign(merged);
-          let tmp8Result = jsx(tmp2(6788).StageLockIcon, {});
+          let tmp8Result = jsx(tmp2(6790).StageLockIcon, {});
         }
         return tmp8Result;
       }
       if (isGuildStageVoiceResult) {
         const obj3 = {};
         const merged2 = Object.assign(merged);
-        tmp8Result = jsx(tmp2(6789).StageIcon, {});
+        tmp8Result = jsx(tmp2(6791).StageIcon, {});
       } else if (channel.isNSFW()) {
         const obj4 = {};
         const merged3 = Object.assign(merged);
-        tmp8Result = jsx(tmp2(6791).VoiceWarningIcon, {});
+        tmp8Result = jsx(tmp2(6793).VoiceWarningIcon, {});
       } else {
         if (tmp6) {
-          let VoiceNormalIcon = tmp2(6790).VoiceLockIcon;
+          let VoiceNormalIcon = tmp2(6792).VoiceLockIcon;
         } else {
-          VoiceNormalIcon = tmp2(6793).VoiceNormalIcon;
+          VoiceNormalIcon = tmp2(6795).VoiceNormalIcon;
         }
         const obj5 = {};
         const merged4 = Object.assign(merged);
@@ -58,5 +58,5 @@ export default function UserProfileVoiceActivityIcon(channel) {
     }
   }
   const merged5 = Object.assign(merged);
-  return jsx(channel(9065).PhoneCallIcon, {});
+  return jsx(channel(9066).PhoneCallIcon, {});
 };

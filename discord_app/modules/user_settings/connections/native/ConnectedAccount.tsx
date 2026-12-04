@@ -1,6 +1,6 @@
-// === Module 16749: ConnectedAccount ===
+// === Module 16751: ConnectedAccount ===
 
-// Module 16749 (ConnectedAccount)
+// Module 16751 (ConnectedAccount)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native2 from "native" /* 1188 */;
@@ -10,23 +10,23 @@ import shared from "shared" /* 5225 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import common_AlertDefault from "common/Alert" /* 5768 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import TableRowDivider from "TableRowDivider" /* 6821 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 6825 */;
-import PlatformsDefault from "Platforms" /* 7445 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7657 */;
-import TableSwitchRow from "TableSwitchRow" /* 7678 */;
-import IconButton from "IconButton" /* 8068 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9318 */;
-import InfoBoxDefault from "InfoBox" /* 11671 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 16750 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 16751 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 16754 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import TableRowDivider from "TableRowDivider" /* 6823 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 6827 */;
+import PlatformsDefault from "Platforms" /* 7447 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7659 */;
+import TableSwitchRow from "TableSwitchRow" /* 7680 */;
+import IconButton from "IconButton" /* 8069 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9319 */;
+import InfoBoxDefault from "InfoBox" /* 11672 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 16752 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 16753 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 16756 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import TextStyles from "TextStyles" /* 5820 */;
 
@@ -55,7 +55,7 @@ function Integration(integration) {
     }
     const obj5 = { style: legacyClassComponentStyles.integrationContainer, children: null };
     const obj6 = { style: legacyClassComponentStyles.integrationContainerInternal, children: null };
-    const obj7 = { guild: integration.guild, size: tmp(6675).GuildIconSizes.SMALL, style: legacyClassComponentStyles.integrationGuildIcon };
+    const obj7 = { guild: integration.guild, size: tmp(6677).GuildIconSizes.SMALL, style: legacyClassComponentStyles.integrationGuildIcon };
     const items4 = [closure_14(GuildIconDefault, obj7), , ];
     const obj8 = { style: legacyClassComponentStyles.integrationTextRowContainer, children: null };
     const obj9 = { lineClamp: 1, variant: "body-sm/medium", children: integration.guild.name };
@@ -125,7 +125,7 @@ function RowGroup(children) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ FRIEND_SYNC_PLATFORM_TYPES: closure_9, ACTIVITY_PLATFORM_TYPES: closure_10, PlatformTypes: closure_11, HelpdeskArticles: closure_12, Fonts } = Constants);
-const MetadataFields = fn(7659).MetadataFields;
+const MetadataFields = fn(7661).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const createStyles = fn(5218);
@@ -450,39 +450,39 @@ prototype["renderMetadata"] = function renderMetadata() {
     metadata = {};
   }
   let stringResult = dependencyMap;
-  const createdAtDate = account(7658).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], props.locale);
+  const createdAtDate = account(7660).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], props.locale);
   const type = account.type;
   if (constants.REDDIT === type) {
-    let redditMetadataItems = tmp2(11773).generateRedditMetadataItems(metadata);
-    const tmp2Result = tmp2(11773);
+    let redditMetadataItems = tmp2(11774).generateRedditMetadataItems(metadata);
+    const tmp2Result = tmp2(11774);
   } else if (constants.STEAM === type) {
-    redditMetadataItems = tmp2(11773).generateSteamMetadataItems(metadata);
-    const tmp2Result7 = tmp2(11773);
+    redditMetadataItems = tmp2(11774).generateSteamMetadataItems(metadata);
+    const tmp2Result7 = tmp2(11774);
   } else if (constants.LETTERBOXD === type) {
-    redditMetadataItems = tmp2(11773).generateLetterboxdMetadataItems(metadata);
-    const tmp2Result8 = tmp2(11773);
+    redditMetadataItems = tmp2(11774).generateLetterboxdMetadataItems(metadata);
+    const tmp2Result8 = tmp2(11774);
   } else {
     if (constants.BLUESKY !== type) {
       if (constants.TWITTER !== type) {
         if (constants.MASTODON !== type) {
           if (constants.EBAY === type) {
-            redditMetadataItems = tmp2(11773).generateEbayMetadataItems(metadata);
-            const tmp2Result9 = tmp2(11773);
+            redditMetadataItems = tmp2(11774).generateEbayMetadataItems(metadata);
+            const tmp2Result9 = tmp2(11774);
           } else if (constants.PAYPAL === type) {
-            redditMetadataItems = tmp2(11773).generatePaypalMetadataItems(metadata);
-            const tmp2Result10 = tmp2(11773);
+            redditMetadataItems = tmp2(11774).generatePaypalMetadataItems(metadata);
+            const tmp2Result10 = tmp2(11774);
           } else {
             redditMetadataItems = [];
             if (constants.TIKTOK === type) {
-              redditMetadataItems = tmp2(11773).generateTikTokMetadataItems(metadata);
-              const tmp2Result11 = tmp2(11773);
+              redditMetadataItems = tmp2(11774).generateTikTokMetadataItems(metadata);
+              const tmp2Result11 = tmp2(11774);
             }
           }
         }
       }
     }
-    redditMetadataItems = tmp2(11773).generateTwitterMetadataItems(metadata);
-    const tmp2Result12 = tmp2(11773);
+    redditMetadataItems = tmp2(11774).generateTwitterMetadataItems(metadata);
+    const tmp2Result12 = tmp2(11774);
   }
   if (null !== createdAtDate) {
     let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
@@ -501,7 +501,7 @@ prototype["renderMetadata"] = function renderMetadata() {
     });
   }
   if (0 === redditMetadataItems.length) {
-    value = self(7445).get(account.type);
+    value = self(7447).get(account.type);
     let hasMetadata;
     if (value != null) {
       hasMetadata = value.hasMetadata;
@@ -555,12 +555,12 @@ prototype["renderMetadata"] = function renderMetadata() {
       obj4.children = items1;
       closure_15(View, obj4);
     }
-    const obj15 = self(7445);
+    const obj15 = self(7447);
   } else {
     if (self.state.metadataAlreadyRefreshed) {
-      let tmp19Result = closure_14(tmp2(8774).CheckmarkLargeBoldIcon, { size: "sm" });
+      let tmp19Result = closure_14(tmp2(8775).CheckmarkLargeBoldIcon, { size: "sm" });
     } else {
-      tmp19Result = closure_14(tmp2(13715).RefreshIcon, { size: "sm" });
+      tmp19Result = closure_14(tmp2(13716).RefreshIcon, { size: "sm" });
     }
     const obj12 = { size: "sm", variant: "icon-only", icon: tmp19Result, accessibilityLabel: null, onPress: null, disabled: null };
     const intl3 = tmp2(1113).intl;
@@ -570,12 +570,12 @@ prototype["renderMetadata"] = function renderMetadata() {
     const obj13 = { style: tmp.metadataContainer, children: null };
     const obj14 = { style: tmp.metadataItemsContainer, children: redditMetadataItems };
     const items2 = [closure_14(View, obj14), ];
-    const obj16 = { style: tmp.refreshButtonContainer, children: closure_14(tmp2(8068).IconButton, obj12) };
+    const obj16 = { style: tmp.refreshButtonContainer, children: closure_14(tmp2(8069).IconButton, obj12) };
     items2[1] = closure_14(View, obj16);
     obj13.children = items2;
     return closure_15(View, obj13);
   }
-  const obj2 = account(7658);
+  const obj2 = account(7660);
 };
 prototype["renderFriendSyncCheckRow"] = function renderFriendSyncCheckRow() {
   let tmp2 = null;

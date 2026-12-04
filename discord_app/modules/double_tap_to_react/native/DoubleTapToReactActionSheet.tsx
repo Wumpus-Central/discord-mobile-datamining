@@ -1,6 +1,6 @@
-// === Module 13167: DoubleTapToReactActionSheet ===
+// === Module 13168: DoubleTapToReactActionSheet ===
 
-// Module 13167 (DoubleTapToReactActionSheet)
+// Module 13168 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -9,7 +9,7 @@ import UserSettings from "UserSettings" /* 5043 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8438 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8439 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -356,7 +356,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
           const obj = { value, done: true };
           return obj;
         }
-        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7661).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
+        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7663).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
         tmp22(1258).track(constants.DOUBLE_TAP_REACT_EMOJI_UPDATED, obj7);
         const _setTimeout = setTimeout;
         const timerId = setTimeout(() => closure_0(emoji[24]).showDoubleTapEmojiUpdatedToast({ emoji }), 500);

@@ -1,24 +1,24 @@
-// === Module 10774: InAppNotificationContainer ===
+// === Module 10775: InAppNotificationContainer ===
 
-// Module 10774 (InAppNotificationContainer)
+// Module 10775 (InAppNotificationContainer)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10759 */;
-import MessageNotificationDefault from "MessageNotification" /* 10776 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 10822 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 10825 */;
-import BugReporterNotification from "BugReporterNotification" /* 10826 */;
-import AlertNotificationDefault from "AlertNotification" /* 10870 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 10871 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 11418 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11455 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11458 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11459 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10760 */;
+import MessageNotificationDefault from "MessageNotification" /* 10777 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 10823 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 10826 */;
+import BugReporterNotification from "BugReporterNotification" /* 10827 */;
+import AlertNotificationDefault from "AlertNotification" /* 10871 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 10872 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 11419 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11456 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11459 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11460 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10775 */;
+import NativeMenuStore from "NativeMenuStore" /* 10776 */;
 
 const require = globalThis.__r;
 
@@ -67,7 +67,7 @@ function NotificationWrapper(notification) {
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(10760);
+const InAppNotificationConstants = fn(10761);
 ({ DEFAULT_ANIMATION_TIMING: metroImportDefault, extrapolateConfig: closure_8, MIN_SWIPE_DISTANCE: closure_9, MIN_SWIPE_VELOCITY: closure_10, PAN_INPUT_RANGE: closure_11, NOTIFICATION_CONTAINER_MARGIN } = InAppNotificationConstants);
 const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
@@ -104,8 +104,8 @@ export default function InAppNotificationContainer(notification) {
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(11466).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(11466);
+    isIOSResult = tmp2(11467).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(11467);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);
@@ -175,7 +175,7 @@ export default function InAppNotificationContainer(notification) {
       AnalyticsUtilsDefault.track(constants2.IN_APP_NOTIFICATION_SHOWN, obj2);
     }
   }, items3);
-  const Gesture = tmp2(6991).Gesture;
+  const Gesture = tmp2(6993).Gesture;
   const tmp2Result11 = require("initialize");
   const items4 = [closure_19, sharedValue2, sharedValue, sharedValue1, require("module_1711").scheduleOnRN, tmp12[1]];
   _require = undefined;

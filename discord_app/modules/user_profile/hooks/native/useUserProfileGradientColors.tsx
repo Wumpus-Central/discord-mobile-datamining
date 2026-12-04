@@ -1,7 +1,7 @@
-// === Module 14595: useUserProfileGradientColors ===
+// === Module 14597: useUserProfileGradientColors ===
 
-// Module 14595 (useUserProfileGradientColors)
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8746 */;
+// Module 14597 (useUserProfileGradientColors)
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8747 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 

@@ -1,8 +1,8 @@
-// === Module 9165: useGuildEmbeddedApplications ===
+// === Module 9166: useGuildEmbeddedApplications ===
 
-// Module 9165 (useGuildEmbeddedApplications)
+// Module 9166 (useGuildEmbeddedApplications)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7635 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7637 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;

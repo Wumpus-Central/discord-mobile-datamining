@@ -1,6 +1,6 @@
-// === Module 13606: HubEmailConnectionGuildSelect ===
+// === Module 13607: HubEmailConnectionGuildSelect ===
 
-// Module 13606 (HubEmailConnectionGuildSelect)
+// Module 13607 (HubEmailConnectionGuildSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,8 +8,8 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5081 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
-import Form from "Form" /* 8212 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
+import Form from "Form" /* 8213 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -70,7 +70,7 @@ function HubEmailConnectionGuildSelectFooter(onFooterButtonPressed) {
   return React5(View, obj);
 }
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(13582).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13583).HubEmailConnectionSteps;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5218);
@@ -168,7 +168,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                   c3 = 2;
                   c4 = 3;
                   v3 = 1;
-                  const obj5 = { value: email(13598).sendVerificationEmail(email, true, id), done: false };
+                  const obj5 = { value: email(13599).sendVerificationEmail(email, true, id), done: false };
                   return obj5;
                 }
               } else if (1 === tmp8) {

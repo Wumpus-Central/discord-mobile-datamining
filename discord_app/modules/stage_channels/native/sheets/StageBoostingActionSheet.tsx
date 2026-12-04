@@ -146,15 +146,15 @@ export default function StageBoostingActionSheet(channel) {
     }
     const obj8 = { title: string3Result1, description: stringResult, illustration: null, actions: null };
     if (tmp9) {
-      let tmp24Result2 = tmp24(tmp(15050).HoldingGemSpotIllustration, { accessible: false });
+      let tmp24Result2 = tmp24(tmp(15051).HoldingGemSpotIllustration, { accessible: false });
     } else {
-      const obj9 = { source: tmp22(15054) };
+      const obj9 = { source: tmp22(15055) };
       tmp24Result2 = tmp24(tmp22(5930), obj9);
       const tmp22Result = tmp22(5930);
     }
     obj8.illustration = tmp24Result2;
     obj8.actions = tmp24Result;
-    return tmp24(tmp(10645).PromoSheet, obj8);
+    return tmp24(tmp(10646).PromoSheet, obj8);
   }
   const tmpResult = channel(504);
 };

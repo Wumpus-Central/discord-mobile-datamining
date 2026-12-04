@@ -1,9 +1,9 @@
-// === Module 9228: CalendarIcon ===
+// === Module 9229: CalendarIcon ===
 
-// Module 9228 (CalendarIcon)
+// Module 9229 (CalendarIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod9229 from "module_9229" /* 9229 */;
+import _mod9230 from "module_9230" /* 9230 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CalendarIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9229, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9230, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

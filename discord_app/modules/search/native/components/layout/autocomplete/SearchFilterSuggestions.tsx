@@ -1,11 +1,11 @@
-// === Module 19569: SearchFilterSuggestions ===
+// === Module 19570: SearchFilterSuggestions ===
 
-// Module 19569 (SearchFilterSuggestions)
+// Module 19570 (SearchFilterSuggestions)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import native from "native" /* 5279 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13109 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19570 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13110 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19571 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -126,7 +126,7 @@ function AnimatedEnterExitContainer(state) {
   return jsx(_modDef1658.View, { style, children });
 }
 const View = fn(17).View;
-const SearchFilterAddLocations = fn(9060).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9061).SearchFilterAddLocations;
 let jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let obj = { card: null };

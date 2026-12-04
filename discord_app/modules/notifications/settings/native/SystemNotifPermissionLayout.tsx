@@ -1,16 +1,16 @@
-// === Module 17929: SystemNotifPermissionLayout ===
+// === Module 17931: SystemNotifPermissionLayout ===
 
-// Module 17929 (SystemNotifPermissionLayout)
+// Module 17931 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef3302 from "module_3302" /* 3302 */;
-import openNotificationSettingsDefault from "openNotificationSettings" /* 13204 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13206 */;
+import openNotificationSettingsDefault from "openNotificationSettings" /* 13205 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13207 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13200 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 17930 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13201 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 17932 */;
 
 require = fn;
 function SystemNotifPermissionHeader() {
@@ -127,8 +127,8 @@ function SystemNotifPermissionHeader() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, NOOP: closure_9 } = Constants);
-let closure_10 = fn(6552).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13205);
+let closure_10 = fn(6553).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13206);
 ({ EventActionLocation: closure_11, EventActionType: closure_12, NotificationNudgeAnalyticsAction: map1, NotificationNudgeSurface: closure_14 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
@@ -157,7 +157,7 @@ export default function SystemNotifPermissionLayout(node) {
   const effect = noop.useEffect(() => {
     closure_1 = async function _loadPermissionStatus() {
       closure_1 = tmp3;
-      await closure_2_1(6566).getNotificationAuthorizationStatus();
+      await closure_2_1(6567).getNotificationAuthorizationStatus();
       if (1 === tmp7) {
         c2 = 0;
         if (closure_129_0) {
@@ -171,8 +171,8 @@ export default function SystemNotifPermissionLayout(node) {
         closure_128_0 = value;
         if (closure_129_0) {
           if (null != closure_128_0) {
-            const result = node(13207).updateNotificationAuthorizationStatus(closure_128_0);
-            node(13207);
+            const result = node(13208).updateNotificationAuthorizationStatus(closure_128_0);
+            node(13208);
           }
           v2(true);
           c2 = 0;

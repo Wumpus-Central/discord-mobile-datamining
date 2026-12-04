@@ -1,19 +1,19 @@
-// === Module 19077: ConjureStandaloneScreen ===
+// === Module 19080: ConjureStandaloneScreen ===
 
-// Module 19077 (ConjureStandaloneScreen)
+// Module 19080 (ConjureStandaloneScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ConjureActivity from "ConjureActivity" /* 5405 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7783 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9041 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19078 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19085 */;
-import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19475 */;
-import ConjureProjectListDefault from "ConjureProjectList" /* 19497 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19512 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9042 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19081 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19088 */;
+import ConjureHomeLandingDefault from "ConjureHomeLanding" /* 19476 */;
+import ConjureProjectListDefault from "ConjureProjectList" /* 19498 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19513 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
@@ -59,7 +59,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19078), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19081), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;

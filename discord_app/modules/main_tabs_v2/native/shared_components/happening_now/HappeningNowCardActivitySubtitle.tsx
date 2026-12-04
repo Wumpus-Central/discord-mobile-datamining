@@ -1,13 +1,13 @@
-// === Module 18109: HappeningNowCardActivitySubtitle ===
+// === Module 18111: HappeningNowCardActivitySubtitle ===
 
-// Module 18109 (HappeningNowCardActivitySubtitle)
+// Module 18111 (HappeningNowCardActivitySubtitle)
 import util from "util" /* 1113 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import isStreamingDefault from "isStreaming" /* 8854 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9212 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10484 */;
-import HappeningNowCard from "HappeningNowCard" /* 17211 */;
+import isStreamingDefault from "isStreaming" /* 8855 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9213 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10485 */;
+import HappeningNowCard from "HappeningNowCard" /* 17213 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
     const obj3 = { channel: stateFromStores };
     tmp8 = getChannelA11yLabelDefault(obj3);
   }
-  obj2.children = jsx(voiceState(17211).HappeningNowCardSubtitle, { lineClamp: 1, accessibilityLabel: tmp8, children: useChannelNameDefault(stateFromStores) });
+  obj2.children = jsx(voiceState(17213).HappeningNowCardSubtitle, { lineClamp: 1, accessibilityLabel: tmp8, children: useChannelNameDefault(stateFromStores) });
   return <View style={tmp.cardDetails}>{null}</View>;
 }
 export function HappeningNowActivityCardSubtitle(activity) {

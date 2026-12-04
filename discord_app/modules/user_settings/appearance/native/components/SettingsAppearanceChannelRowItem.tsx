@@ -1,9 +1,9 @@
-// === Module 17206: SettingsAppearanceChannelRowItem ===
+// === Module 17208: SettingsAppearanceChannelRowItem ===
 
-// Module 17206 (SettingsAppearanceChannelRowItem)
+// Module 17208 (SettingsAppearanceChannelRowItem)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1188 */;
-import GroupDMAvatar from "GroupDMAvatar" /* 9977 */;
+import GroupDMAvatar from "GroupDMAvatar" /* 9978 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,15 +1,15 @@
-// === Module 19119: ConjureAppIdentity ===
+// === Module 19122: ConjureAppIdentity ===
 
-// Module 19119 (ConjureAppIdentity)
+// Module 19122 (ConjureAppIdentity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import ImagePickerDefault from "ImagePicker" /* 6553 */;
-import Card from "Card" /* 6826 */;
-import UploadIcon from "UploadIcon" /* 10072 */;
-import MagicWandIcon from "MagicWandIcon" /* 10712 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 19121 */;
+import ImagePickerDefault from "ImagePicker" /* 6554 */;
+import Card from "Card" /* 6828 */;
+import UploadIcon from "UploadIcon" /* 10073 */;
+import MagicWandIcon from "MagicWandIcon" /* 10713 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 19124 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -386,7 +386,7 @@ export function ConjureAppIdentitySection(nameError) {
   obj4.maxLength = nameError(5403).MAX_PROJECT_NAME_LENGTH;
   obj4.disabled = flag;
   obj4.errorMessage = nameError;
-  obj3.children = closure_7(nameError(6937).TextInput, obj4);
+  obj3.children = closure_7(nameError(6939).TextInput, obj4);
   items1[1] = closure_7(View, obj3);
   obj2.children = items1;
   const items2 = [closure_8(View, obj2), ];
@@ -410,7 +410,7 @@ export function ConjureAppIdentitySection(nameError) {
   obj8.onChange = onDescriptionChange;
   obj8.maxLength = nameError(5403).MAX_APP_DESCRIPTION_LENGTH;
   obj8.disabled = flag;
-  items3[1] = closure_7(nameError(7422).TextArea, obj8);
+  items3[1] = closure_7(nameError(7424).TextArea, obj8);
   obj7.children = items3;
   return closure_8(closure_9, obj7);
 }

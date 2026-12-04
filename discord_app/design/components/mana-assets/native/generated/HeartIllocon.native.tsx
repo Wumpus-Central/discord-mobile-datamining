@@ -1,20 +1,20 @@
-// === Module 13542: HeartIllocon ===
+// === Module 13543: HeartIllocon ===
 
-// Module 13542 (HeartIllocon)
+// Module 13543 (HeartIllocon)
 import FastImageDefault from "FastImage" /* 5930 */;
-import assetHelpers from "assetHelpers" /* 6924 */;
-import _modDef13543 from "module_13543" /* 13543 */;
+import assetHelpers from "assetHelpers" /* 6926 */;
 import _modDef13544 from "module_13544" /* 13544 */;
 import _modDef13545 from "module_13545" /* 13545 */;
+import _modDef13546 from "module_13546" /* 13546 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13543 }, 3: null };
-const obj2 = { uri: _modDef13543 };
-obj[2] = { uri: _modDef13544 };
-const obj3 = { uri: _modDef13544 };
-obj[3] = { uri: _modDef13545 };
+let obj = { 1: null, 2: { uri: _modDef13544 }, 3: null };
+const obj2 = { uri: _modDef13544 };
+obj[2] = { uri: _modDef13545 };
+const obj3 = { uri: _modDef13545 };
+obj[3] = { uri: _modDef13546 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HeartIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function HeartIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6924).getAssetSource(obj);
+  obj.source = num(6926).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

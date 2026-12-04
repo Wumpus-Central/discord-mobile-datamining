@@ -1,9 +1,9 @@
-// === Module 21022: AVErrorAudioCaptureSampleRateMismatch ===
+// === Module 21029: AVErrorAudioCaptureSampleRateMismatch ===
 
-// Module 21022 (AVErrorAudioCaptureSampleRateMismatch)
+// Module 21029 (AVErrorAudioCaptureSampleRateMismatch)
 import DurationsDefault from "Durations" /* 1088 */;
 import AVError from "AVError" /* 5622 */;
-import AVErrorContext from "AVErrorContext" /* 21010 */;
+import AVErrorContext from "AVErrorContext" /* 21017 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5443 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;

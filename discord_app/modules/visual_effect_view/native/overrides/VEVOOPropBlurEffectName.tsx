@@ -1,6 +1,6 @@
-// === Module 17950: VEVOOPropBlurEffectName ===
+// === Module 17952: VEVOOPropBlurEffectName ===
 
-// Module 17950 (VEVOOPropBlurEffectName)
+// Module 17952 (VEVOOPropBlurEffectName)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

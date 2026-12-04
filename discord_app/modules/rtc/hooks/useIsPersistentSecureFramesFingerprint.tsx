@@ -1,12 +1,12 @@
-// === Module 9308: useIsPersistentSecureFramesFingerprint ===
+// === Module 9309: useIsPersistentSecureFramesFingerprint ===
 
-// Module 9308 (useIsPersistentSecureFramesFingerprint)
+// Module 9309 (useIsPersistentSecureFramesFingerprint)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_5 = fn(9300).SECURE_FRAMES_PUBLIC_KEY_VERSION;
+let closure_5 = fn(9301).SECURE_FRAMES_PUBLIC_KEY_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/hooks/useIsPersistentSecureFramesFingerprint.tsx");
 

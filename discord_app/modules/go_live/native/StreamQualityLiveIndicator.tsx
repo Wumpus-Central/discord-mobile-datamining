@@ -1,10 +1,10 @@
-// === Module 14078: StreamQualityLiveIndicator ===
+// === Module 14079: StreamQualityLiveIndicator ===
 
-// Module 14078 (StreamQualityLiveIndicator)
+// Module 14079 (StreamQualityLiveIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10095 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10065 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10096 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

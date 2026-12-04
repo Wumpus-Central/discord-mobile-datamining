@@ -1,15 +1,15 @@
-// === Module 19189: useConjureProjects ===
+// === Module 19191: useConjureProjects ===
 
-// Module 19189 (useConjureProjects)
+// Module 19191 (useConjureProjects)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 const require = globalThis.__r;
@@ -97,10 +97,10 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
           value = map.get(result);
           if (null == value) {
             const obj6 = { guildId: result, location: _location };
-            const result1 = nextExpiry(7704).isConjureGuildEnabled(obj6);
+            const result1 = nextExpiry(7706).isConjureGuildEnabled(obj6);
             const result2 = map.set(result, result1);
             value = result1;
-            const tmpResult2 = nextExpiry(7704);
+            const tmpResult2 = nextExpiry(7706);
           }
         }
         const obj2 = nextExpiry(5405);
@@ -112,7 +112,7 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
         return value;
       } else {
         const obj3 = { guildId: id, location: _location };
-        const result = nextExpiry(7704).isConjureGuildEnabled(obj3);
+        const result = nextExpiry(7706).isConjureGuildEnabled(obj3);
         const result1 = map.set(id, result);
         return result;
       }

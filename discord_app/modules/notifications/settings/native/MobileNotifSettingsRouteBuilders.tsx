@@ -1,9 +1,9 @@
-// === Module 17928: MobileNotifSettingsRouteBuilders ===
+// === Module 17930: MobileNotifSettingsRouteBuilders ===
 
-// Module 17928 (MobileNotifSettingsRouteBuilders)
+// Module 17930 (MobileNotifSettingsRouteBuilders)
 import util from "util" /* 1113 */;
 import _modDef3302 from "module_3302" /* 3302 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17405 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17407 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings/native/MobileNotifSettingsRouteBuilders.tsx");

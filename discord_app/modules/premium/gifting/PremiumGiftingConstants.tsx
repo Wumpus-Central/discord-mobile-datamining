@@ -1,6 +1,6 @@
-// === Module 13740: PremiumGiftingConstants ===
+// === Module 13741: PremiumGiftingConstants ===
 
-// Module 13740 (PremiumGiftingConstants)
+// Module 13741 (PremiumGiftingConstants)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _modDef2968 from "module_2968" /* 2968 */;
 import size from "module_2" /* 2 */;

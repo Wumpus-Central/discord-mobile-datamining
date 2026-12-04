@@ -1,6 +1,6 @@
-// === Module 10646: Graphic ===
+// === Module 10647: Graphic ===
 
-// Module 10646 (Graphic)
+// Module 10647 (Graphic)
 import GraphicTypes from "GraphicTypes" /* 5381 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import noop from "module_19" /* 19 */;

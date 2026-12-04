@@ -1,6 +1,6 @@
-// === Module 10920: PortalKeyboardFooterIOS ===
+// === Module 10921: PortalKeyboardFooterIOS ===
 
-// Module 10920 (PortalKeyboardFooterIOS)
+// Module 10921 (PortalKeyboardFooterIOS)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
@@ -10,7 +10,7 @@ import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useKeyboardType from "useKeyboardType" /* 5803 */;
 import Portal from "Portal" /* 5808 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

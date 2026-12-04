@@ -1,6 +1,6 @@
-// === Module 13351: GuildBoostPurchasingUtils ===
+// === Module 13352: GuildBoostPurchasingUtils ===
 
-// Module 13351 (GuildBoostPurchasingUtils)
+// Module 13352 (GuildBoostPurchasingUtils)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;

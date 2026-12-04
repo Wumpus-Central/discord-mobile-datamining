@@ -1,9 +1,9 @@
-// === Module 8445: canReplyToMessage ===
+// === Module 8446: canReplyToMessage ===
 
-// Module 8445 (canReplyToMessage)
+// Module 8446 (canReplyToMessage)
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ThreadHooks from "ThreadHooks" /* 7743 */;
-import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8446 */;
+import ThreadHooks from "ThreadHooks" /* 7745 */;
+import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8447 */;
 import _slicedToArray from "module_32" /* 32 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import UserStore from "UserStore" /* 1389 */;

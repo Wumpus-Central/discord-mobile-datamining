@@ -1,20 +1,20 @@
-// === Module 18807: YouBarNameplate ===
+// === Module 18809: YouBarNameplate ===
 
-// Module 18807 (YouBarNameplate)
+// Module 18809 (YouBarNameplate)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useToken from "useToken" /* 5727 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import NameplateDefault from "Nameplate" /* 8798 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17074 */;
+import NameplateDefault from "Nameplate" /* 8799 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17076 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 
 const _modDef1658 = _mod1658;
 
 require = fn;
-const YOU_BAR_SPRING_CONFIG = fn(16987).YOU_BAR_SPRING_CONFIG;
+const YOU_BAR_SPRING_CONFIG = fn(16989).YOU_BAR_SPRING_CONFIG;
 const jsx = fn(21).jsx;
 let closure_6 = { code: "(function YouBarNameplateTsx1(){let[withSpring,isQuestRendered,questDockAnimatedBorderRadius,borderRadius,YOU_BAR_SPRING_CONFIG]=this.__closure;return{borderTopRightRadius:withSpring(isQuestRendered?questDockAnimatedBorderRadius.get():borderRadius,YOU_BAR_SPRING_CONFIG)};})" };
 const size = fn(2);

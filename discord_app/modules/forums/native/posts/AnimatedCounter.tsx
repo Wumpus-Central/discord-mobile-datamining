@@ -1,11 +1,11 @@
-// === Module 11416: AnimatedCounter ===
+// === Module 11417: AnimatedCounter ===
 
-// Module 11416 (AnimatedCounter)
+// Module 11417 (AnimatedCounter)
 import _modDef38 from "module_38" /* 38 */;
 import native from "native" /* 5279 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import springPresets from "springPresets" /* 5753 */;
-import AnimatedCounterUtils from "AnimatedCounterUtils" /* 11417 */;
+import AnimatedCounterUtils from "AnimatedCounterUtils" /* 11418 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

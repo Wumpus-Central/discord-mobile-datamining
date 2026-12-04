@@ -1,12 +1,12 @@
-// === Module 19826: IconLabelBlock ===
+// === Module 19827: IconLabelBlock ===
 
-// Module 19826 (IconLabelBlock)
+// Module 19827 (IconLabelBlock)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import shared from "shared" /* 5225 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import IconUploaderDefault from "IconUploader" /* 10544 */;
+import IconUploaderDefault from "IconUploader" /* 10545 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

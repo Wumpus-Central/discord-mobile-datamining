@@ -1,6 +1,6 @@
-// === Module 15070: ClipAnalyticsUtils ===
+// === Module 15071: ClipAnalyticsUtils ===
 
-// Module 15070 (ClipAnalyticsUtils)
+// Module 15071 (ClipAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1412 from "module_1412" /* 1412 */;
 import VideoQualityStats from "VideoQualityStats" /* 5625 */;
@@ -139,7 +139,7 @@ function getPostSaveClipAnalytics(arg0, framesEncodedByEncoder) {
   ({ audioTrackCount: obj2.audio_track_count, savedAt: obj2.saved_at } = framesEncodedByEncoder);
   return obj;
 }
-const ClipsConstants = fn(6545);
+const ClipsConstants = fn(6546);
 ({ ClipSignalTypes: closure_8, CLIP_RUNTIME: closure_9 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

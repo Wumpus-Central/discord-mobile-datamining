@@ -1,6 +1,6 @@
-// === Module 8879: MediaViewerVideoPerfExperiment ===
+// === Module 8880: MediaViewerVideoPerfExperiment ===
 
-// Module 8879 (MediaViewerVideoPerfExperiment)
+// Module 8880 (MediaViewerVideoPerfExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;

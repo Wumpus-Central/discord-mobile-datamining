@@ -1,6 +1,6 @@
-// === Module 18687: GuildsEmpty ===
+// === Module 18689: GuildsEmpty ===
 
-// Module 18687 (GuildsEmpty)
+// Module 18689 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import FavoritesUtils from "FavoritesUtils" /* 5092 */;
@@ -8,8 +8,8 @@ import getInitialNavigationState from "getInitialNavigationState" /* 5396 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13531 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18688 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13532 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 18690 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -188,8 +188,8 @@ export default noop.memo(function GuildsEmpty(arg0) {
     }
   }, items1);
   const tmp7 = selectedGuildId(5743);
-  const isScreenLandscape = navigation(9918).useIsScreenLandscape();
-  navigation(16990);
+  const isScreenLandscape = navigation(9919).useIsScreenLandscape();
+  navigation(16992);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: null, children: null };

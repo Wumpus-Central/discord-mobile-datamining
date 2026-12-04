@@ -1,16 +1,16 @@
-// === Module 20012: FrameView ===
+// === Module 20013: FrameView ===
 
-// Module 20012 (FrameView)
+// Module 20013 (FrameView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import leaveFrame from "leaveFrame" /* 7813 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16233 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20014 */;
+import leaveFrame from "leaveFrame" /* 7815 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16234 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20015 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7804 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7806 */;
 
 require = fn;
 const FrameLayoutModes = fn(5414).FrameLayoutModes;

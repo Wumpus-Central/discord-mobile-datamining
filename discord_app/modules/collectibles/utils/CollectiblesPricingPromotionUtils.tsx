@@ -1,11 +1,11 @@
-// === Module 8723: CollectiblesPricingPromotionUtils ===
+// === Module 8724: CollectiblesPricingPromotionUtils ===
 
-// Module 8723 (CollectiblesPricingPromotionUtils)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
-import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8724 */;
-import CollectiblesSequencedOfferPromotionUtils from "CollectiblesSequencedOfferPromotionUtils" /* 8726 */;
-import SKUPricesStore from "SKUPricesStore" /* 7725 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8691 */;
+// Module 8724 (CollectiblesPricingPromotionUtils)
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8321 */;
+import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8725 */;
+import CollectiblesSequencedOfferPromotionUtils from "CollectiblesSequencedOfferPromotionUtils" /* 8727 */;
+import SKUPricesStore from "SKUPricesStore" /* 7727 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8692 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -58,14 +58,14 @@ export function getPricingPromotionForCollectiblesProduct(arg0) {
   return tmp2;
 }
 export function useCollectiblesPricingPromotionForProduct(skuId) {
-  collectiblesStorefrontPricingIntegrationEnabled = collectiblesStorefrontPricingIntegrationEnabled(8725).useCollectiblesStorefrontPricingIntegrationEnabled(c7);
+  collectiblesStorefrontPricingIntegrationEnabled = collectiblesStorefrontPricingIntegrationEnabled(8726).useCollectiblesStorefrontPricingIntegrationEnabled(c7);
   skuId = undefined;
   if (skuId != null) {
     skuId = skuId.skuId;
   }
-  let obj = collectiblesStorefrontPricingIntegrationEnabled(8725);
-  const collectiblesStorefrontPrices = collectiblesStorefrontPricingIntegrationEnabled(8724).useCollectiblesStorefrontPrices(skuId, c7);
-  const tmpResult = collectiblesStorefrontPricingIntegrationEnabled(8724);
+  let obj = collectiblesStorefrontPricingIntegrationEnabled(8726);
+  const collectiblesStorefrontPrices = collectiblesStorefrontPricingIntegrationEnabled(8725).useCollectiblesStorefrontPrices(skuId, c7);
+  const tmpResult = collectiblesStorefrontPricingIntegrationEnabled(8725);
   items = [SKUPricesStore];
   const stateFromStores = collectiblesStorefrontPricingIntegrationEnabled(504).useStateFromStores(items, () => {
     let promotionIdsForSkuId;

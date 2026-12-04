@@ -1,18 +1,18 @@
-// === Module 13139: SearchTabsLayoutStore ===
+// === Module 13140: SearchTabsLayoutStore ===
 
-// Module 13139 (SearchTabsLayoutStore)
+// Module 13140 (SearchTabsLayoutStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13112 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13113 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13114 */;
-import SearchUtils from "SearchUtils" /* 13117 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13113 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13114 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13115 */;
+import SearchUtils from "SearchUtils" /* 13118 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import SearchMessageStore from "SearchMessageStore" /* 8269 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13140 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 13141 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13142 */;
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
+import SearchMessageStore from "SearchMessageStore" /* 8270 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13141 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 13142 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13143 */;
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
 
 require = fn;
 function handleSearchQuery(searchContext) {
@@ -194,7 +194,7 @@ function computeLayoutForAll() {
   return flag;
 }
 SmartSearchResultsStoreDefault;
-const SearchConstants = fn(9061);
+const SearchConstants = fn(9062);
 ({ SearchTabs: closure_10, SEARCH_TYPE_TO_SEARCH_INITIAL_TABS: closure_11, SEARCH_TYPE_TO_SEARCH_RESULT_TABS: closure_12 } = SearchConstants);
 let closure_13 = [];
 const map = new Map();

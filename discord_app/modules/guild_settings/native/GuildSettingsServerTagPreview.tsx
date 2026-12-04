@@ -1,6 +1,6 @@
-// === Module 15159: GuildSettingsServerTagPreview ===
+// === Module 15160: GuildSettingsServerTagPreview ===
 
-// Module 15159 (GuildSettingsServerTagPreview)
+// Module 15160 (GuildSettingsServerTagPreview)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -9,7 +9,7 @@ import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8402).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8403).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const createStyles = fn(5218);
@@ -98,7 +98,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
             dependencyMap(true);
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(15160).adoptGuildIdentity(guildId, true), done: false };
+            const obj5 = { value: tmp2(15161).adoptGuildIdentity(guildId, true), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -143,7 +143,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   obj6.style = items3;
   const obj7 = { source: null, style: null, importantForAccessibility: "no" };
   const tmp10 = _slicedToArray(noop.useState(false), 2);
-  obj7.source = onAdopted(15161);
+  obj7.source = onAdopted(15162);
   obj7.style = tmp.avatar;
   const items4 = [closure_9(onAdopted(5930), obj7), ];
   const obj8 = { style: tmp.messageBody, children: null };
@@ -171,10 +171,10 @@ export default function GuildSettingsServerTagPreview(guildId) {
     if (null != badge) {
       const size = { badge, primaryTintColor: primaryColor, secondaryTintColor: secondaryColor, width: null, height: null };
       ({ SIZE_12: obj16.width, SIZE_12: obj16.height } = GuildTagBadgeSize);
-      tmp15Result = closure_9(tmp2(15162).GuildBadge, size);
+      tmp15Result = closure_9(tmp2(15163).GuildBadge, size);
     }
     obj14.guildBadge = tmp15Result;
-    tmp15Result3 = closure_9(tmp2(9332).BaseGuildTagChiplet, obj14);
+    tmp15Result3 = closure_9(tmp2(9333).BaseGuildTagChiplet, obj14);
   }
   items8[1] = tmp15Result3;
   obj13.children = items8;
@@ -194,7 +194,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   const obj18 = { source: null, style: null, importantForAccessibility: "no" };
   const obj11 = { source, style: tmp.avatar, importantForAccessibility: "no" };
   const tmp4Result = onAdopted(5930);
-  obj18.source = onAdopted(15206);
+  obj18.source = onAdopted(15207);
   obj18.style = tmp.avatar;
   const items11 = [closure_9(onAdopted(5930), obj18), ];
   const obj19 = { style: tmp.messageBody, children: null };
@@ -234,7 +234,7 @@ export default function GuildSettingsServerTagPreview(guildId) {
   let tmp15Result4 = tmp13Result;
   if ("plain" !== variant) {
     const obj23 = { variant: "secondary", radius: 16, style: tmp.card, children: tmp13Result };
-    tmp15Result4 = closure_9(tmp2(6826).Card, obj23);
+    tmp15Result4 = closure_9(tmp2(6828).Card, obj23);
   }
   return tmp15Result4;
 };

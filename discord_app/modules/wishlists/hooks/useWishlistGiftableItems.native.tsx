@@ -1,6 +1,6 @@
-// === Module 8771: useWishlistGiftableItems ===
+// === Module 8772: useWishlistGiftableItems ===
 
-// Module 8771 (useWishlistGiftableItems)
+// Module 8772 (useWishlistGiftableItems)
 import noop from "module_19" /* 19 */;
 
 let items = [, , ];

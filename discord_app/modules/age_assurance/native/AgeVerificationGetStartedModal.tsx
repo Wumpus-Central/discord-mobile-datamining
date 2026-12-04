@@ -1,9 +1,9 @@
-// === Module 12362: AgeVerificationGetStartedModal ===
+// === Module 12363: AgeVerificationGetStartedModal ===
 
-// Module 12362 (AgeVerificationGetStartedModal)
+// Module 12363 (AgeVerificationGetStartedModal)
 import nativeDefault from "native" /* 575 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

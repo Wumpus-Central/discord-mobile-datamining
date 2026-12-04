@@ -1,11 +1,11 @@
-// === Module 18762: GuildsBarSeparator ===
+// === Module 18764: GuildsBarSeparator ===
 
-// Module 18762 (GuildsBarSeparator)
+// Module 18764 (GuildsBarSeparator)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useToken from "useToken" /* 5727 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18050 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18052 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

@@ -1,15 +1,15 @@
-// === Module 8526: MarkupParsers ===
+// === Module 8527: MarkupParsers ===
 
-// Module 8526 (MarkupParsers)
+// Module 8527 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6818 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8527 */;
-import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8531 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8545 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8548 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6820 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8528 */;
+import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8532 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8546 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8549 */;
 import priv from "priv" /* 1458 */;
 import size from "module_2" /* 2 */;
 

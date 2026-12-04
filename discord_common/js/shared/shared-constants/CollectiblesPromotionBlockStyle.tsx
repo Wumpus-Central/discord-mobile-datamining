@@ -1,6 +1,6 @@
-// === Module 8696: CollectiblesPromotionBlockStyle ===
+// === Module 8697: CollectiblesPromotionBlockStyle ===
 
-// Module 8696 (CollectiblesPromotionBlockStyle)
+// Module 8697 (CollectiblesPromotionBlockStyle)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionBlockStyle.tsx");

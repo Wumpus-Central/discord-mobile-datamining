@@ -9,7 +9,7 @@ import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
 import StreamRTCConnection from "StreamRTCConnection" /* 5795 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
 import canSpectateDefault from "canSpectate" /* 5907 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9323 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9324 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -296,7 +296,7 @@ if (MediaEngineStore.isSupported()) {
     STREAM_STOP: function handleStreamStop(appContext) {
         appContext = appContext.appContext;
         const streamKey = appContext.streamKey;
-        closure_11[streamKey] = { appContext, analyticsLocations: "isArray" };
+        closure_11[streamKey] = { appContext, analyticsLocations: "t" };
         const item = applyDefault.forEach(closure_18, (analyticsContext) => {
           analyticsContext = analyticsContext.analyticsContext;
           analyticsContext.setActionContext(appContext);

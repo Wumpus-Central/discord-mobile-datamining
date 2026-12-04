@@ -1,14 +1,14 @@
-// === Module 20198: useControlsTranslation ===
+// === Module 20199: useControlsTranslation ===
 
-// Module 20198 (useControlsTranslation)
+// Module 20199 (useControlsTranslation)
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11494 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MODE_CHANGE_PHYSICS = fn(11495).MODE_CHANGE_PHYSICS;
-const CALL_TILE_GUTTER = fn(11498).CALL_TILE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(11496).MODE_CHANGE_PHYSICS;
+const CALL_TILE_GUTTER = fn(11499).CALL_TILE_GUTTER;
 let closure_6 = { code: "(function useControlsTranslationTsx1(){let[withSpring,wrapperSpecs,MODE_CHANGE_PHYSICS,useReducedMotion,CALL_TILE_GUTTER,viewHeight]=this.__closure;return{transform:[{translateX:withSpring(wrapperSpecs.get().x,MODE_CHANGE_PHYSICS)},{translateY:withSpring(!useReducedMotion.get()&&wrapperSpecs.get().hidden?wrapperSpecs.get().height+CALL_TILE_GUTTER+viewHeight.get():wrapperSpecs.get().y,MODE_CHANGE_PHYSICS)}]};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useControlsTranslation.tsx");

@@ -1,15 +1,15 @@
-// === Module 16481: SettingsAccountHeader ===
+// === Module 16483: SettingsAccountHeader ===
 
-// Module 16481 (SettingsAccountHeader)
+// Module 16483 (SettingsAccountHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import TableRow from "TableRow" /* 6824 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6849 */;
-import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7334 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16482 */;
+import TableRow from "TableRow" /* 6826 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6851 */;
+import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7336 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16484 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -27,7 +27,7 @@ function RestrictedAccountRedirect() {
 }
 const View = fn(17).View;
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const SafetySettingsNoticeType = fn(7975).SafetySettingsNoticeType;
+const SafetySettingsNoticeType = fn(7976).SafetySettingsNoticeType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5218);

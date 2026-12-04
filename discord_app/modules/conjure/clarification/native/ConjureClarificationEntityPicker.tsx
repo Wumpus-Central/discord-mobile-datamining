@@ -1,18 +1,18 @@
-// === Module 19441: ConjureClarificationEntityPicker ===
+// === Module 19442: ConjureClarificationEntityPicker ===
 
-// Module 19441 (ConjureClarificationEntityPicker)
+// Module 19442 (ConjureClarificationEntityPicker)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import ConjureUtils from "ConjureUtils" /* 7703 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10676 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11474 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19165 */;
-import ConjureClarification from "ConjureClarification" /* 19264 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19281 */;
-import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19442 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import ConjureUtils from "ConjureUtils" /* 7705 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10677 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11475 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19167 */;
+import ConjureClarification from "ConjureClarification" /* 19266 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19283 */;
+import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19443 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import GuildStore from "GuildStore" /* 5089 */;

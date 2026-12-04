@@ -1,6 +1,6 @@
-// === Module 7625: ActionSheetHeaderBar ===
+// === Module 7627: ActionSheetHeaderBar ===
 
-// Module 7625 (ActionSheetHeaderBar)
+// Module 7627 (ActionSheetHeaderBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;

@@ -1,8 +1,8 @@
-// === Module 17967: useIdentityRegistrationStep ===
+// === Module 17969: useIdentityRegistrationStep ===
 
-// Module 17967 (useIdentityRegistrationStep)
+// Module 17969 (useIdentityRegistrationStep)
 import util from "util" /* 1113 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7311 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7313 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -10,9 +10,9 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const RegistrationUIStore = fn(17958);
+const RegistrationUIStore = fn(17960);
 ({ setRegistrationErrors: closure_6, updateRegistrationOptions: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
-const RegistrationConstants = fn(17959);
+const RegistrationConstants = fn(17961);
 ({ authStateToRegisterTransitionStep: closure_9, RegisterTransitionSteps: closure_10, RegistrationTransitionActionTypes: closure_11 } = RegistrationConstants);
 const AbortCodes = fn(1071).AbortCodes;
 const size = fn(2);
@@ -189,7 +189,12 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
     return applyArgumentsResult;
   }, items1);
   if (inputMode === require("PhoneOrEmailUtils").PhoneOrEmailSelectorForceMode.PHONE) {
-    let tmp13 = require("getError")("phone", tmp9);
+    let tmp15 = require("getError")("phone", tmp9);
+    if (tmp15 == null) {
+      tmp15 = tmp14(tmp[17])("phone_token", tmp9);
+    }
+    let tmp13 = tmp15;
+    tmp14 = importDefault;
   } else {
     tmp13 = require("getError")("email", tmp9);
   }

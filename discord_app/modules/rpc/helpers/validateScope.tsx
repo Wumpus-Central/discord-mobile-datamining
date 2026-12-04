@@ -1,6 +1,6 @@
-// === Module 7761: validateScope ===
+// === Module 7763: validateScope ===
 
-// Module 7761 (validateScope)
+// Module 7763 (validateScope)
 import Constants from "Constants" /* 5894 */;
 import size from "module_2" /* 2 */;
 

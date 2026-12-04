@@ -1,6 +1,6 @@
-// === Module 10307: UsernameWithEffects ===
+// === Module 10308: UsernameWithEffects ===
 
-// Module 10307 (UsernameWithEffects)
+// Module 10308 (UsernameWithEffects)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
@@ -102,7 +102,7 @@ export default noop.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10308).EffectDisplayType.STATIC;
+    STATIC = userName(10309).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -110,13 +110,13 @@ export default noop.memo(function UsernameWithEffects(userName) {
   }
   const merged = Object.assign(userName, Object.assign({ userId: 0, guildId: 0, userName: 0, effectDisplayType: 0, pendingDisplayNameStyles: 0, defaultColor: 0, containerStyle: 0, ignoreDisabledStylesSetting: 0 }));
   let num2;
-  const tmp6 = num2(6518)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
-  const displayNameStylesEnabled = userName(6519).useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
-  const obj = userName(6519);
-  const displayNameStylesFont = userName(9321).useDisplayNameStylesFont({ displayNameStyles: tmp6, ignoreDisabledStylesSetting });
+  const tmp6 = num2(6519)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
+  const displayNameStylesEnabled = userName(6520).useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
+  const obj = userName(6520);
+  const displayNameStylesFont = userName(9322).useDisplayNameStylesFont({ displayNameStyles: tmp6, ignoreDisabledStylesSetting });
   let tmp10;
   if (null != displayNameStylesFont) {
-    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "isArray" };
+    const obj3 = { fontFamily: displayNameStylesFont, lineHeight: "t" };
     tmp10 = obj3;
   }
   let num = merged.lineClamp;
@@ -132,12 +132,12 @@ export default noop.memo(function UsernameWithEffects(userName) {
     }
     tmp11 = tmp12;
   }
-  const obj2 = userName(9321);
+  const obj2 = userName(9322);
   const token = userName(5727).useToken(tmp4(575).colors.BACKGROUND_BASE_LOW);
   const tmp7Result = userName(5727);
   const token1 = userName(5727).useToken(tmp4(575).colors.WHITE);
   const tmp7Result6 = userName(5727);
-  const displayNameStylesAccessibleColors = userName(10309).useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp6, backgroundColor: token });
+  const displayNameStylesAccessibleColors = userName(10310).useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp6, backgroundColor: token });
   let first;
   if (displayNameStylesAccessibleColors.length > 0) {
     first = displayNameStylesAccessibleColors[0];
@@ -209,14 +209,14 @@ export default noop.memo(function UsernameWithEffects(userName) {
   const tmp26Result = closure_12(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp6) {
-      if (STATIC !== tmp7(10308).EffectDisplayType.PLAIN) {
+      if (STATIC !== tmp7(10309).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           const items1 = [merged.style, tmp11];
           if (tmp7Result9.doesEffectImpactLayout(effectId)) {
             const layoutImpact = tmp26Result.layoutImpact;
           }
           if (effectId === tmp7(1400).DisplayNameEffect.GUMMY) {
-            const tmp4Result = tmp4(10312);
+            const tmp4Result = tmp4(10313);
             let str3 = tmp7(5384).getNodeText(userName);
             if (str3 == null) {
               str3 = "";

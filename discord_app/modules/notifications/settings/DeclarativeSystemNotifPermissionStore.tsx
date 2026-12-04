@@ -1,10 +1,10 @@
-// === Module 17930: DeclarativeSystemNotifPermissionStore ===
+// === Module 17932: DeclarativeSystemNotifPermissionStore ===
 
-// Module 17930 (DeclarativeSystemNotifPermissionStore)
+// Module 17932 (DeclarativeSystemNotifPermissionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 17931 */;
-import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 17932 */;
+import DeclarativeSystemNotifPermissionHelpersDefault from "DeclarativeSystemNotifPermissionHelpers" /* 17933 */;
+import DeclarativeSystemNotifPermissionAnalytics from "DeclarativeSystemNotifPermissionAnalytics" /* 17934 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

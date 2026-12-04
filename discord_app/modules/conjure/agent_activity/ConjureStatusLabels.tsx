@@ -1,9 +1,9 @@
-// === Module 19286: ConjureStatusLabels ===
+// === Module 19288: ConjureStatusLabels ===
 
-// Module 19286 (ConjureStatusLabels)
+// Module 19288 (ConjureStatusLabels)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7831 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7833 */;
 
 require = fn;
 function thinkingLabel(saving) {

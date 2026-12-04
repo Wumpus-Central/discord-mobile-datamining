@@ -1,19 +1,19 @@
-// === Module 10912: ForumGuidelinesActionSheet ===
+// === Module 10913: ForumGuidelinesActionSheet ===
 
-// Module 10912 (ForumGuidelinesActionSheet)
+// Module 10913 (ForumGuidelinesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import LinkUtils from "LinkUtils" /* 5780 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8236 */;
-import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 10914 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8237 */;
+import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 10915 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(8253).FORUM_GUIDELINES_ACTION_SHEET;
+let closure_6 = fn(8254).FORUM_GUIDELINES_ACTION_SHEET;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5218);
@@ -179,5 +179,5 @@ export function openForumGuidelinesActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = {};
   const merged = Object.assign(arg0);
-  obj.openLazy(asyncRequireImpl(10912, dependencyMap.paths), closure_6, obj2);
+  obj.openLazy(asyncRequireImpl(10913, dependencyMap.paths), closure_6, obj2);
 }

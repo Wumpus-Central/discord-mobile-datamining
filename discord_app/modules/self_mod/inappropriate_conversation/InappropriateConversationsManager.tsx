@@ -1,9 +1,9 @@
-// === Module 20987: InappropriateConversationsManager ===
+// === Module 20994: InappropriateConversationsManager ===
 
-// Module 20987 (InappropriateConversationsManager)
+// Module 20994 (InappropriateConversationsManager)
 import _modDef5520 from "module_5520" /* 5520 */;
-import SoundUtils from "SoundUtils" /* 10767 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import SoundUtils from "SoundUtils" /* 10768 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 import size from "module_2" /* 2 */;
 
 function fadeIn() {

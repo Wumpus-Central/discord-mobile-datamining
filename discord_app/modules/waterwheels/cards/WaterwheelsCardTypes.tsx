@@ -1,6 +1,6 @@
-// === Module 8952: WaterwheelsCardTypes ===
+// === Module 8953: WaterwheelsCardTypes ===
 
-// Module 8952 (WaterwheelsCardTypes)
+// Module 8953 (WaterwheelsCardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/cards/WaterwheelsCardTypes.tsx");

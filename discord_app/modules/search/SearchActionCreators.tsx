@@ -1,10 +1,10 @@
-// === Module 13148: SearchActionCreators ===
+// === Module 13149: SearchActionCreators ===
 
-// Module 13148 (SearchActionCreators)
+// Module 13149 (SearchActionCreators)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5048 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13149 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13150 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/search/SearchActionCreators.tsx");
@@ -16,36 +16,36 @@ export default {
     let guildIdFromSearchContext;
     let mapped;
     ({ pagination, trackExactTotalHits, getLimit, searchMode } = searchContext);
-    let obj = searchContext(13117);
-    const tokenizeQueryResult = searchContext(13117).tokenizeQuery(searchQueryString);
-    const searchQueryFromTokens = searchContext(13117).getSearchQueryFromTokens(tokenizeQueryResult);
+    let obj = searchContext(13118);
+    const tokenizeQueryResult = searchContext(13118).tokenizeQuery(searchQueryString);
+    const searchQueryFromTokens = searchContext(13118).getSearchQueryFromTokens(tokenizeQueryResult);
     if (Array.isArray(searchQueryFromTokens.pinned)) {
       const pinned = searchQueryFromTokens.pinned;
       searchQueryFromTokens.pinned = pinned.some((item) => true === item);
     }
-    const obj2 = searchContext(13117);
-    const result = searchContext(13117).searchModeToSearchQueryParams(searchMode);
+    const obj2 = searchContext(13118);
+    const result = searchContext(13118).searchModeToSearchQueryParams(searchMode);
     let obj3 = {};
     const merged = Object.assign(searchQueryFromTokens);
     const merged1 = Object.assign(result);
     const merged2 = Object.assign(searchAnalyticsIds);
-    const tmpResult = searchContext(13117);
-    guildIdFromSearchContext = searchContext(13117).getGuildIdFromSearchContext(searchContext);
+    const tmpResult = searchContext(13118);
+    guildIdFromSearchContext = searchContext(13118).getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      tmp(13117).setIncludeNSFW(obj3, guildIdFromSearchContext);
-      const tmpResult5 = tmp(13117);
+      tmp(13118).setIncludeNSFW(obj3, guildIdFromSearchContext);
+      const tmpResult5 = tmp(13118);
     }
-    const tmpResult4 = searchContext(13117);
+    const tmpResult4 = searchContext(13118);
     const obj4 = { id: null, searchContext: null, searchQuery: null, searchTabs: null, getLimit: null, pagination: null, trackExactTotalHits: null };
     const obj7 = SearchTabsFetchManagerDefault;
-    obj4.id = searchContext(13117).getSearchContextId(searchContext);
+    obj4.id = searchContext(13118).getSearchContextId(searchContext);
     obj4.searchContext = searchContext;
     obj4.searchQuery = obj3;
     obj4.searchTabs = searchTabs;
     obj4.getLimit = getLimit;
     obj4.pagination = pagination;
     obj4.trackExactTotalHits = trackExactTotalHits;
-    const tmpResult6 = searchContext(13117);
+    const tmpResult6 = searchContext(13118);
     if (onFetchStart != null) {
       const obj6 = { searchContext, searchQueryString, searchQuery: obj3 };
       onFetchStart(obj6);
@@ -107,33 +107,33 @@ export default {
     let searchContextId;
     ({ pagination, searchMode, searchEverywhere } = arg0);
     let obj2 = {};
-    const obj = guildIdFromSearchContext(13117);
-    const tokenizeQueryResult = guildIdFromSearchContext(13117).tokenizeQuery(searchQueryString);
-    const merged = Object.assign(guildIdFromSearchContext(13117).getSearchQueryFromTokens(tokenizeQueryResult));
-    let obj3 = guildIdFromSearchContext(13117);
-    const merged1 = Object.assign(guildIdFromSearchContext(13117).searchModeToSearchQueryParams(searchMode));
+    const obj = guildIdFromSearchContext(13118);
+    const tokenizeQueryResult = guildIdFromSearchContext(13118).tokenizeQuery(searchQueryString);
+    const merged = Object.assign(guildIdFromSearchContext(13118).getSearchQueryFromTokens(tokenizeQueryResult));
+    let obj3 = guildIdFromSearchContext(13118);
+    const merged1 = Object.assign(guildIdFromSearchContext(13118).searchModeToSearchQueryParams(searchMode));
     const merged2 = Object.assign(searchAnalyticsIds);
     obj2.offset = pagination.offset;
-    const obj4 = guildIdFromSearchContext(13117);
-    guildIdFromSearchContext = guildIdFromSearchContext(13117).getGuildIdFromSearchContext(searchContext);
+    const obj4 = guildIdFromSearchContext(13118);
+    guildIdFromSearchContext = guildIdFromSearchContext(13118).getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      tmp(13117).setIncludeNSFW(obj2, guildIdFromSearchContext);
-      const tmpResult = tmp(13117);
+      tmp(13118).setIncludeNSFW(obj2, guildIdFromSearchContext);
+      const tmpResult = tmp(13118);
     }
     if (searchEverywhere) {
       obj2.search_everywhere = true;
     }
-    const obj5 = guildIdFromSearchContext(13117);
-    searchContextId = guildIdFromSearchContext(13117).getSearchContextId(searchContext);
+    const obj5 = guildIdFromSearchContext(13118);
+    searchContextId = guildIdFromSearchContext(13118).getSearchContextId(searchContext);
     const tmp10 = searchContextId;
-    const tmpResult2 = guildIdFromSearchContext(13117);
+    const tmpResult2 = guildIdFromSearchContext(13118);
     const obj6 = { id: searchContextId, searchType: searchContext.type, searchQuery: obj2 };
-    const obj8 = searchContextId(13152);
+    const obj8 = searchContextId(13153);
     if (onFetchStart != null) {
       const obj9 = { searchContext, searchQueryString, searchQuery: obj2 };
       onFetchStart(obj9);
     }
-    const obj7 = searchContextId(13152).create({ id: searchContextId, searchType: searchContext.type, searchQuery: obj2 });
+    const obj7 = searchContextId(13153).create({ id: searchContextId, searchType: searchContext.type, searchQuery: obj2 });
     const obj10 = { type: "SEARCH_MESSAGES_START", ids: null };
     items = [searchContextId];
     obj10.ids = items;

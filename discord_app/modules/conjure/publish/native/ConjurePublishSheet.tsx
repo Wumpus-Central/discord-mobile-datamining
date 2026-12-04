@@ -1,14 +1,14 @@
-// === Module 19104: ConjurePublishSheet ===
+// === Module 19107: ConjurePublishSheet ===
 
-// Module 19104 (ConjurePublishSheet)
+// Module 19107 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10680 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19103 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10681 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19106 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;

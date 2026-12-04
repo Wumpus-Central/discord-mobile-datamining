@@ -1,9 +1,9 @@
-// === Module 6953: EyeIcon ===
+// === Module 6955: EyeIcon ===
 
-// Module 6953 (EyeIcon)
+// Module 6955 (EyeIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod6954 from "module_6954" /* 6954 */;
+import _mod6956 from "module_6956" /* 6956 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EyeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6954, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6956, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

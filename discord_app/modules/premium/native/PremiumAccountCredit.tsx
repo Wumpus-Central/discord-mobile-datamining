@@ -1,16 +1,16 @@
-// === Module 10230: PremiumAccountCredit ===
+// === Module 10231: PremiumAccountCredit ===
 
-// Module 10230 (PremiumAccountCredit)
+// Module 10231 (PremiumAccountCredit)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2178 */;
 import _modDef3786 from "module_3786" /* 3786 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import GameIcon from "GameIcon" /* 7644 */;
-import BoostGemIcon from "BoostGemIcon" /* 10076 */;
+import GameIcon from "GameIcon" /* 7646 */;
+import BoostGemIcon from "BoostGemIcon" /* 10077 */;
 import noop from "module_19" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8357 */;
+import EntitlementStore from "EntitlementStore" /* 8358 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 const GameIconDefault = GameIcon;
@@ -108,7 +108,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);
 let obj2 = { title: { marginBottom: 12 }, creditList: { borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, creditItem: { flexDirection: "row", alignItems: "center", padding: 16 }, boostIcon: null, textContainer: null, headerText: null, subText: null, timeText: null, divider: null, creditDescription: null };
-let size = { width: fn(7644).GameIconImageSize[fn(undefined, 7644).GameIconSizes.SMALL], height: fn(7644).GameIconImageSize[fn(undefined, 7644).GameIconSizes.SMALL], alignItems: "center", justifyContent: "center" };
+let size = { width: fn(7646).GameIconImageSize[fn(undefined, 7646).GameIconSizes.SMALL], height: fn(7646).GameIconImageSize[fn(undefined, 7646).GameIconSizes.SMALL], alignItems: "center", justifyContent: "center" };
 obj2.boostIcon = size;
 obj2.textContainer = { marginLeft: 16, marginRight: 16, flexDirection: "column", flex: 1 };
 obj2.headerText = { lineHeight: 20 };

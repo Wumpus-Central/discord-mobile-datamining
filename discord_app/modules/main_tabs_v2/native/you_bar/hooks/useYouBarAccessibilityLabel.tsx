@@ -1,18 +1,18 @@
-// === Module 18791: useYouBarAccessibilityLabel ===
+// === Module 18793: useYouBarAccessibilityLabel ===
 
-// Module 18791 (useYouBarAccessibilityLabel)
+// Module 18793 (useYouBarAccessibilityLabel)
 import util from "util" /* 1113 */;
 import UserUtils from "UserUtils" /* 5274 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10470 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10471 */;
-import isGameActivityDefault from "isGameActivity" /* 10478 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10481 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10471 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10472 */;
+import isGameActivityDefault from "isGameActivity" /* 10479 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10482 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7770 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
 
 const require = globalThis.__r;

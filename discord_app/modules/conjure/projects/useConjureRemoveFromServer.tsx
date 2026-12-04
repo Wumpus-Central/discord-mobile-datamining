@@ -1,10 +1,10 @@
-// === Module 12323: useConjureRemoveFromServer ===
+// === Module 12324: useConjureRemoveFromServer ===
 
-// Module 12323 (useConjureRemoveFromServer)
+// Module 12324 (useConjureRemoveFromServer)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12324 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12325 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -109,7 +109,7 @@ export default function useConjureRemoveFromServer(arg0) {
             obj4.alsoRemovePreviewBot = alsoRemovePreviewBot;
             c3 = 2;
             c4 = 1;
-            const obj5 = { value: closure_0(10692).unpublishProject(projectId, obj4), done: false };
+            const obj5 = { value: closure_0(10693).unpublishProject(projectId, obj4), done: false };
             return obj5;
           }
         } else {

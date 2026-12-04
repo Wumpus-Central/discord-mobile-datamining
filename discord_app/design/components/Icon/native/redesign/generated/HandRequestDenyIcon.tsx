@@ -1,9 +1,9 @@
-// === Module 14230: HandRequestDenyIcon ===
+// === Module 14231: HandRequestDenyIcon ===
 
-// Module 14230 (HandRequestDenyIcon)
+// Module 14231 (HandRequestDenyIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod14231 from "module_14231" /* 14231 */;
+import _mod14232 from "module_14232" /* 14232 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HandRequestDenyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14231, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14232, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

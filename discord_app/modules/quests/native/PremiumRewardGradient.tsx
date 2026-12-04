@@ -1,12 +1,12 @@
-// === Module 17057: PremiumRewardGradient ===
+// === Module 17059: PremiumRewardGradient ===
 
-// Module 17057 (PremiumRewardGradient)
+// Module 17059 (PremiumRewardGradient)
 import nativeDefault from "native" /* 575 */;
 import design_shared from "design/shared" /* 5226 */;
 import useToken from "useToken" /* 5727 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import _modDef6892 from "module_6892" /* 6892 */;
+import _modDef6894 from "module_6894" /* 6894 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -67,7 +67,7 @@ function PremiumRewardGlowGradient(arg0) {
   }
   const obj5 = { style: items2, maskElement: timestampProducer(LinearGradientDefault, { style: React4.absoluteFill, colors: ["transparent", "black"], start: start2, end: end2 }), children: timestampProducer(LinearGradientDefault, { style: React4.absoluteFill, colors: memo, start, end }) };
   items2[1] = glowLight;
-  const items3 = [timestampProducer(_modDef6892, obj5), children];
+  const items3 = [timestampProducer(_modDef6894, obj5), children];
   obj4.children = items3;
   return metroImportDefault(hasOwnProperty, obj4);
 }

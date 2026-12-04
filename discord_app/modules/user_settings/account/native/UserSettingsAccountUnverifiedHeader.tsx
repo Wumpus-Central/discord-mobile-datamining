@@ -1,12 +1,12 @@
-// === Module 7334: UserSettingsAccountUnverifiedHeader ===
+// === Module 7336: UserSettingsAccountUnverifiedHeader ===
 
-// Module 7334 (UserSettingsAccountUnverifiedHeader)
+// Module 7336 (UserSettingsAccountUnverifiedHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6849 */;
+import Pressables from "Pressables" /* 6835 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6851 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 

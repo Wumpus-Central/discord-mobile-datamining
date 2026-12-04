@@ -1,12 +1,12 @@
-// === Module 11010: EmojiPickerCategoriesUnicodeShortcutItem ===
+// === Module 11011: EmojiPickerCategoriesUnicodeShortcutItem ===
 
-// Module 11010 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11011 (EmojiPickerCategoriesUnicodeShortcutItem)
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import Pressables from "Pressables" /* 6833 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9906 */;
-import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 10995 */;
+import Pressables from "Pressables" /* 6835 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9907 */;
+import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 10996 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

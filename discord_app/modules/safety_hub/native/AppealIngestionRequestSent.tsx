@@ -1,16 +1,16 @@
-// === Module 12385: AppealIngestionRequestSent ===
+// === Module 12386: AppealIngestionRequestSent ===
 
-// Module 12385 (AppealIngestionRequestSent)
+// Module 12386 (AppealIngestionRequestSent)
 import FastImageDefault from "FastImage" /* 5930 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12380 */;
-import _modDef12386 from "module_12386" /* 12386 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12381 */;
+import _modDef12387 from "module_12387" /* 12387 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8010);
+const SafetyHubConstants = fn(8011);
 ({ SafetyHubAnalyticsActions: closure_4, SafetyHubLinks: hasOwnProperty } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -30,7 +30,7 @@ export default function AppealIngestionRequestSent() {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { source: null, style: null };
   const stringResult1 = intl2.string(require("util").t.Qdx8AP);
-  obj4.source = _modDef12386;
+  obj4.source = _modDef12387;
   obj4.style = tmp.checkboxPng;
   items = [closure_6(FastImageDefault, obj4), closure_6(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), , , ];
   const obj5 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", style: tmp.actionsHeader, children: null };

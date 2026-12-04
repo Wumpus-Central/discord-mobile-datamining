@@ -1,8 +1,8 @@
-// === Module 19948: NitroFileUploadUpsellPromoSheet ===
+// === Module 19949: NitroFileUploadUpsellPromoSheet ===
 
-// Module 19948 (NitroFileUploadUpsellPromoSheet)
+// Module 19949 (NitroFileUploadUpsellPromoSheet)
 import nativeDefault from "native" /* 575 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

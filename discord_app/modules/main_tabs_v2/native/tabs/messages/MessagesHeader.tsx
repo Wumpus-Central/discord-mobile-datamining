@@ -1,15 +1,15 @@
-// === Module 18055: MessagesHeader ===
+// === Module 18057: MessagesHeader ===
 
-// Module 18055 (MessagesHeader)
+// Module 18057 (MessagesHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import ButtonConstants from "ButtonConstants" /* 5755 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
 import _modDef5934 from "module_5934" /* 5934 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6853 */;
-import _modDef7390 from "module_7390" /* 7390 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 12975 */;
-import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18056 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6855 */;
+import _modDef7392 from "module_7392" /* 7392 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 12976 */;
+import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18058 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -125,7 +125,7 @@ export default noop.memo(function MessagesHeader(height) {
   obj6.children = closure_6(require("Text/Text").Text, { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: stringResult });
   const items3 = [closure_6(closure_4, obj6), , , ];
   const obj7 = { style: tmp.headerPanelButtons, children: null };
-  const obj8 = { onPress: callback2, variant: "secondary", size: "sm", icon: _modDef7390, accessibilityLabel: null };
+  const obj8 = { onPress: callback2, variant: "secondary", size: "sm", icon: _modDef7392, accessibilityLabel: null };
   const intl3 = tmp3(1113).intl;
   obj8.accessibilityLabel = intl3.string(require("util").t["5h0QOP"]);
   const items4 = [closure_6(require("IconButton").IconButton, obj8), closure_6(MessageRequestsButtonDefault, { noMargin: true, onPress: callback, alternateVariant: true }), , ];

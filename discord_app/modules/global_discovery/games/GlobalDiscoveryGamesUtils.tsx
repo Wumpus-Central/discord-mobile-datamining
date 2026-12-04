@@ -1,11 +1,11 @@
-// === Module 18368: GlobalDiscoveryGamesUtils ===
+// === Module 18370: GlobalDiscoveryGamesUtils ===
 
-// Module 18368 (GlobalDiscoveryGamesUtils)
+// Module 18370 (GlobalDiscoveryGamesUtils)
 import util from "util" /* 1113 */;
 import _modDef2347 from "module_2347" /* 2347 */;
-import CategoryId from "CategoryId" /* 18369 */;
-import _mod18370 from "module_18370" /* 18370 */;
-import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18366 */;
+import CategoryId from "CategoryId" /* 18371 */;
+import _mod18372 from "module_18372" /* 18372 */;
+import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants" /* 18368 */;
 import size from "module_2" /* 2 */;
 
 ({ GLOBAL_DISCOVERY_GAMES_TRENDING_MAX_CATEGORY_LABELS: c2, GLOBAL_DISCOVERY_GAMES_TRENDING_NEW_RELEASE_WINDOW_DAYS: c3 } = GlobalDiscoveryGamesConstants);
@@ -47,9 +47,9 @@ export function getTrendingCategoryLabels(arr) {
 export function isNewReleaseTrendingGame(total_players_pct_change, firstReleaseDate, arg2) {
   if (0 === total_players_pct_change) {
     if (null != firstReleaseDate) {
-      const parseISOResult = _mod18370.parseISO(firstReleaseDate.slice(0, 10));
-      const parseISOResult1 = _mod18370.parseISO(arg2);
-      return parseISOResult > _mod18370.subDays(parseISOResult1, React3) && parseISOResult <= parseISOResult1;
+      const parseISOResult = _mod18372.parseISO(firstReleaseDate.slice(0, 10));
+      const parseISOResult1 = _mod18372.parseISO(arg2);
+      return parseISOResult > _mod18372.subDays(parseISOResult1, React3) && parseISOResult <= parseISOResult1;
     }
   }
   return false;

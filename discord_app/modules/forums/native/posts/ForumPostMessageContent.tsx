@@ -1,8 +1,8 @@
-// === Module 12280: ForumPostMessageContent ===
+// === Module 12281: ForumPostMessageContent ===
 
-// Module 12280 (ForumPostMessageContent)
+// Module 12281 (ForumPostMessageContent)
 import Text_Text from "Text/Text" /* 5736 */;
-import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 12281 */;
+import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 12282 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

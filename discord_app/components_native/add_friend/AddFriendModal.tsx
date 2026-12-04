@@ -1,13 +1,13 @@
-// === Module 15088: AddFriendModal ===
+// === Module 15089: AddFriendModal ===
 
-// Module 15088 (AddFriendModal)
+// Module 15089 (AddFriendModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13502 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13503 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -109,7 +109,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, Fonts } = Constants);
-const ContactPermissions = fn(13500).ContactPermissions;
+const ContactPermissions = fn(13501).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const createStyles = fn(5218);

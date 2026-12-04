@@ -1,6 +1,6 @@
-// === Module 8277: threads/getTimestampString ===
+// === Module 8278: threads/getTimestampString ===
 
-// Module 8277 (threads/getTimestampString)
+// Module 8278 (threads/getTimestampString)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

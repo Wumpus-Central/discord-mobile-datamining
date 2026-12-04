@@ -1,15 +1,15 @@
-// === Module 11637: ChatBanner ===
+// === Module 11638: ChatBanner ===
 
-// Module 11637 (ChatBanner)
+// Module 11638 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7579 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7582 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8238 */;
-import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11639 */;
-import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11640 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8239 */;
+import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 11640 */;
+import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 11641 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
@@ -81,10 +81,10 @@ function ArchivedLockedThreadChatBanner(channel) {
     obj2.banner_type = "thread";
     obj.track(constants3.CHANNEL_BANNER_VIEWED, obj2);
   }, items);
-  let canUnarchiveThread = channel(7743).useCanUnarchiveThread(channel);
+  let canUnarchiveThread = channel(7745).useCanUnarchiveThread(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: null };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: null };
-  let obj = channel(7743);
+  let obj = channel(7745);
   const intl = channel(1113).intl;
   const string = intl.string;
   const t = channel(1113).t;
@@ -129,10 +129,10 @@ function LockedThreadChatBanner(channel) {
     obj2.banner_type = "thread";
     obj.track(constants3.CHANNEL_BANNER_VIEWED, obj2);
   }, items);
-  let isThreadModerator = channel(7743).useIsThreadModerator(channel);
+  let isThreadModerator = channel(7745).useIsThreadModerator(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: null };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: null };
-  let obj = channel(7743);
+  let obj = channel(7745);
   const intl = channel(1113).intl;
   const string = intl.string;
   const t = channel(1113).t;
@@ -186,8 +186,8 @@ function NewMessagesChatBar(channel) {
       const obj4 = { count: unreadCount, timestamp: channel.oldestUnreadTimestamp };
       obj3.children = intl.format(ReadStateStore.isEstimated(channel.id) ? t.wvtbbG : t["BctFH/"], obj4);
       obj2.children = closure_12(XSmallBoldIcon(5736).Text, obj3);
-      const items1 = [closure_12(XSmallBoldIcon(6833).PressableOpacity, obj2), ];
-      handleScrollToNewMessages = XSmallBoldIcon(6833).PressableOpacity;
+      const items1 = [closure_12(XSmallBoldIcon(6835).PressableOpacity, obj2), ];
+      handleScrollToNewMessages = XSmallBoldIcon(6835).PressableOpacity;
       const obj5 = { style: stringResult.newMessageBarCloseButton, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
       const intl2 = XSmallBoldIcon(1113).intl;
       stringResult = intl2.string(XSmallBoldIcon(1113).t.e6RscS);
@@ -195,7 +195,7 @@ function NewMessagesChatBar(channel) {
       obj5.onPress = function onPress() {
         return ReadStateActionCreators.ack(channel.id, { section: constants4.NEW_MESSAGES_BANNER, object: constants2.MARK_CHANNEL_AS_READ_BUTTON, objectType: constants.ACK_MANUAL });
       };
-      XSmallBoldIcon = XSmallBoldIcon(11642).XSmallBoldIcon;
+      XSmallBoldIcon = XSmallBoldIcon(11643).XSmallBoldIcon;
       const obj6 = { size: "sm", color: null };
       WHITE = nativeDefault.colors.WHITE;
       obj6.color = WHITE;
@@ -210,7 +210,7 @@ function NewMessagesChatBar(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
-const ChatOverlays = fn(11638).ChatOverlays;
+const ChatOverlays = fn(11639).ChatOverlays;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_8, AnalyticsObjects: closure_9, AnalyticEvents: closure_10, AnalyticsSections: closure_11 } = Constants);
 const jsxProd = fn(21);

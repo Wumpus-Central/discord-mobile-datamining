@@ -1,18 +1,18 @@
-// === Module 19901: PictureInPictureGlobal ===
+// === Module 19902: PictureInPictureGlobal ===
 
-// Module 19901 (PictureInPictureGlobal)
+// Module 19902 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import NavigatorConstants from "NavigatorConstants" /* 6910 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9079 */;
-import transitionToActivityDefault from "transitionToActivity" /* 9876 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9887 */;
-import PictureInPictureDefault from "PictureInPicture" /* 9899 */;
-import isChannelFocused from "isChannelFocused" /* 10750 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19902 */;
+import NavigatorConstants from "NavigatorConstants" /* 6912 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9080 */;
+import transitionToActivityDefault from "transitionToActivity" /* 9877 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9888 */;
+import PictureInPictureDefault from "PictureInPicture" /* 9900 */;
+import isChannelFocused from "isChannelFocused" /* 10751 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19903 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
@@ -25,7 +25,7 @@ const _modDef1658 = _mod1658;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, TouchableOpacity: metroImportDefault } = get_ActivityIndicator);
-let closure_10 = fn(9896).useBestActiveChatInputContainerHeight;
+let closure_10 = fn(9897).useBestActiveChatInputContainerHeight;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
 const ParticipantTypes = fn(5426).ParticipantTypes;
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 8043: AppStoreAgeSignalSupport ===
+// === Module 8044: AppStoreAgeSignalSupport ===
 
-// Module 8043 (AppStoreAgeSignalSupport)
+// Module 8044 (AppStoreAgeSignalSupport)
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import DeviceUtils from "DeviceUtils" /* 5175 */;
 import size from "module_2" /* 2 */;

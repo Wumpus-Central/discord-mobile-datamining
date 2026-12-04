@@ -1,12 +1,12 @@
-// === Module 9746: ChannelListStore ===
+// === Module 9747: ChannelListStore ===
 
-// Module 9746 (ChannelListStore)
+// Module 9747 (ChannelListStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import ChannelListStateDefault from "ChannelListState" /* 9748 */;
+import ChannelListStateDefault from "ChannelListState" /* 9749 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import GatedChannelStore from "GatedChannelStore" /* 5122 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5846 */;
@@ -14,9 +14,9 @@ import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7586 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7588 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9747 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9748 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;

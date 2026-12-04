@@ -1,12 +1,12 @@
-// === Module 17768: UserSettingsDesignSystemHaptics ===
+// === Module 17770: UserSettingsDesignSystemHaptics ===
 
-// Module 17768 (UserSettingsDesignSystemHaptics)
+// Module 17770 (UserSettingsDesignSystemHaptics)
 import HapticUtils from "HapticUtils" /* 5647 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
 import Patterns from "Patterns" /* 5649 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Card from "Card" /* 6826 */;
+import Card from "Card" /* 6828 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

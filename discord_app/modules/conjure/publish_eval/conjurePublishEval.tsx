@@ -1,20 +1,20 @@
-// === Module 10698: conjurePublishEval ===
+// === Module 10699: conjurePublishEval ===
 
-// Module 10698 (conjurePublishEval)
+// Module 10699 (conjurePublishEval)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10701 */;
-import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10703 */;
+import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10702 */;
+import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10704 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
-import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10699 */;
-import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10700 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7795 */;
+import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10700 */;
+import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10701 */;
 
 const require = globalThis.__r;
 
@@ -50,8 +50,8 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   }, items1);
   let result = null;
   if (null != stateFromStores) {
-    result = tmp(10701).conjurePublishEvalShowAt(stateFromStores, arg1);
-    const tmpResult = tmp(10701);
+    result = tmp(10702).conjurePublishEvalShowAt(stateFromStores, arg1);
+    const tmpResult = tmp(10702);
   }
   importDefault = result;
   const items2 = [stateFromStores, result];
@@ -73,7 +73,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   if (createdAt == null) {
     createdAt = null;
   }
-  const conjureTipClock = stateFromStores(10702).useConjureTipClock(createdAt, memo);
+  const conjureTipClock = stateFromStores(10703).useConjureTipClock(createdAt, memo);
   if (null != stateFromStores) {
     if (null != result) {
       if (!tmpResult4.isConjurePublishEvalExpired(stateFromStores, conjureTipClock)) {
@@ -83,7 +83,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
     }
   }
   obj2 = { active: null, soaked: false };
-  const tmpResult3 = stateFromStores(10702);
+  const tmpResult3 = stateFromStores(10703);
 }
 let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
   let projectId = arg0;

@@ -1,9 +1,9 @@
-// === Module 18327: InterestGuildJoinButton ===
+// === Module 18329: InterestGuildJoinButton ===
 
-// Module 18327 (InterestGuildJoinButton)
+// Module 18329 (InterestGuildJoinButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef2712 from "module_2712" /* 2712 */;
-import useGetIsMountedDefault from "useGetIsMounted" /* 8845 */;
+import useGetIsMountedDefault from "useGetIsMounted" /* 8846 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -105,7 +105,7 @@ export default function InterestGuildJoinButton(guildId) {
   const items1 = [guildId];
   let stateFromStores = guildId(504).useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
   let obj = guildId(504);
-  const currentUserGuildJoinRequest = guildId(6628).useCurrentUserGuildJoinRequest(guildId);
+  const currentUserGuildJoinRequest = guildId(6629).useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;

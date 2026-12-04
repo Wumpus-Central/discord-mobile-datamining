@@ -1,14 +1,14 @@
-// === Module 19051: OnboardingHomeResourcesSheet ===
+// === Module 19054: OnboardingHomeResourcesSheet ===
 
-// Module 19051 (OnboardingHomeResourcesSheet)
+// Module 19054 (OnboardingHomeResourcesSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13055 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19050 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13056 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19053 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_3 = fn(19049).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
+let closure_3 = fn(19052).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
 const jsx = fn(21).jsx;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/OnboardingHomeResourcesSheet.tsx");
@@ -19,7 +19,7 @@ export default function OnboardingHomeResourcesSheet(guildId) {
   let obj = guildId(5727);
   let obj2 = { children: null };
   const arr = useResourceChannelsDefault(guildId);
-  obj2.children = jsx(guildId(7677).ActionSheetRow.Group, {
+  obj2.children = jsx(guildId(7679).ActionSheetRow.Group, {
     hasIcons: true,
     children: useResourceChannelsDefault(guildId).map((label) => {
       const resourceChannelIconURL = height(dependencyMap[10]).getResourceChannelIconURL(label);
@@ -41,5 +41,5 @@ export default function OnboardingHomeResourcesSheet(guildId) {
       return jsx(guildId(dependencyMap[9]).ActionSheetRow, { label: label.title, icon: null, onPress: null, arrow: true }, label.channelId);
     })
   });
-  return jsx(guildId(7675).ActionSheet, { children: null });
+  return jsx(guildId(7677).ActionSheet, { children: null });
 };

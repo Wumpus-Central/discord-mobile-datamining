@@ -1,13 +1,13 @@
-// === Module 13052: VoicePanelHeaderGlassBlur ===
+// === Module 13053: VoicePanelHeaderGlassBlur ===
 
-// Module 13052 (VoicePanelHeaderGlassBlur)
+// Module 13053 (VoicePanelHeaderGlassBlur)
 import _mod1658 from "module_1658" /* 1658 */;
 import shared from "shared" /* 5225 */;
 import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5721 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import springPresets from "springPresets" /* 5753 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import NativeViewDefault from "NativeView" /* 6678 */;
+import NativeViewDefault from "NativeView" /* 6680 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

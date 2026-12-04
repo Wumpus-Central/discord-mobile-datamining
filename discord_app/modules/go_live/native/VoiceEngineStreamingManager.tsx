@@ -1,6 +1,6 @@
-// === Module 15325: VoiceEngineStreamingManager ===
+// === Module 15326: VoiceEngineStreamingManager ===
 
-// Module 15325 (VoiceEngineStreamingManager)
+// Module 15326 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,10 +11,10 @@ import useWindowDimensions from "useWindowDimensions" /* 1499 */;
 import inject from "inject" /* 2138 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import StreamActionCreators from "StreamActionCreators" /* 11817 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12103 */;
-import PushNotificationDefault from "PushNotification" /* 13201 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15326 */;
+import StreamActionCreators from "StreamActionCreators" /* 11818 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12104 */;
+import PushNotificationDefault from "PushNotification" /* 13202 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15327 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -158,7 +158,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(11817).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(11818).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5779);
@@ -176,7 +176,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp8Result = tmp8(5797);
       }
-      obj2 = currentUserActiveStream(11817);
+      obj2 = currentUserActiveStream(11818);
       tmp8 = currentUserActiveStream;
     } else {
       let result = closure_17.stopBroadcastWithError(-1, "Not currently in a voice channel");

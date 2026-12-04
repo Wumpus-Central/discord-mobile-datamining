@@ -1,10 +1,10 @@
-// === Module 8535: utils/ChangeLogUtils ===
+// === Module 8536: utils/ChangeLogUtils ===
 
-// Module 8535 (utils/ChangeLogUtils)
+// Module 8536 (utils/ChangeLogUtils)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6817 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8537 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6819 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8538 */;
 import noop from "module_19" /* 19 */;
 import CustomMarkup from "CustomMarkup" /* 5769 */;
 
@@ -80,7 +80,7 @@ function ChangeLogParagraph(state) {
   if (Paragraph == null) {
     Paragraph = output(5736).Text;
   }
-  const result = output(8536).splitParagraphAtImages(node.content);
+  const result = output(8537).splitParagraphAtImages(node.content);
   if (true !== state.changelogImagesDisabled) {
     if (tmp5Result.hasImageSegment(result)) {
       let obj2 = {
@@ -118,7 +118,7 @@ function ChangeLogParagraph(state) {
     }
     return tmp7;
   }
-  let obj = output(8536);
+  let obj = output(8537);
   tmp7 = <Paragraph key={state.key} variant="body-sm/normal" style={tmp.text}>{output(node.content, state)}</Paragraph>;
   let obj3 = { variant: "body-sm/normal", style: tmp.text, children: output(node.content, state) };
 }

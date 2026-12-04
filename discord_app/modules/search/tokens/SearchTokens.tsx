@@ -1,15 +1,15 @@
-// === Module 13118: SearchTokens ===
+// === Module 13119: SearchTokens ===
 
-// Module 13118 (SearchTokens)
+// Module 13119 (SearchTokens)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import _modDef2173 from "module_2173" /* 2173 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import useChannelName from "useChannelName" /* 5832 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6076 */;
-import QueryTokenizer from "QueryTokenizer" /* 13115 */;
-import SearchTokensUtils from "SearchTokensUtils" /* 13122 */;
-import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13123 */;
+import QueryTokenizer from "QueryTokenizer" /* 13116 */;
+import SearchTokensUtils from "SearchTokensUtils" /* 13123 */;
+import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13124 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5148 */;
@@ -17,8 +17,8 @@ import RelationshipStore from "RelationshipStore" /* 5160 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import StreamerModeStore from "StreamerModeStore" /* 5275 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13119 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13120 */;
+import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13120 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13121 */;
 
 require = fn;
 function getShortcuts() {
@@ -284,7 +284,7 @@ function isValidChannelAutocomplete(token, items) {
         flag = flag2;
       }
     }
-    obj2 = replaced(13121);
+    obj2 = replaced(13122);
   }
   return flag;
 }
@@ -555,12 +555,12 @@ function getChannelAutocompletions(arg0) {
       let obj = { query: substr1, type, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, includeAllThreads: true, boosters: null };
       const obj12 = AutocompleteUtilsDefault;
       const tmp7 = importDefault;
-      obj.boosters = tmp(6076).getBoosterMap(tmp(8981).AutocompleterResultTypes.TEXT_CHANNEL);
+      obj.boosters = tmp(6076).getBoosterMap(tmp(8982).AutocompleterResultTypes.TEXT_CHANNEL);
       const tmpResult = tmp(6076);
       const queryChannelsResult = obj12.queryChannels(obj);
       obj2 = { query: substr1, type: type2, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, boosters: null };
       const obj16 = AutocompleteUtilsDefault;
-      obj2.boosters = tmp(6076).getBoosterMap(tmp(8981).AutocompleterResultTypes.VOICE_CHANNEL);
+      obj2.boosters = tmp(6076).getBoosterMap(tmp(8982).AutocompleterResultTypes.VOICE_CHANNEL);
       const combined = queryChannelsResult.concat(obj16.queryChannels(obj2));
       const mapped = combined.map((record) => record.record);
       if (0 === substr1.length) {
@@ -600,15 +600,15 @@ function getChannelAutocompletions(arg0) {
         if (!StreamerModeStore.hidePersonalInformation) {
           const obj5 = { query: substr1, limit: maxResults, fuzzy: true, boosters: null };
           const obj4 = AutocompleteUtilsDefault;
-          obj5.boosters = tmp(6076).getBoosterMap(tmp(8981).AutocompleterResultTypes.GROUP_DM);
+          obj5.boosters = tmp(6076).getBoosterMap(tmp(8982).AutocompleterResultTypes.GROUP_DM);
           const tmpResult5 = tmp(6076);
           const queryGroupDMsResult = obj4.queryGroupDMs(obj5);
           const obj6 = { query: substr1, limit: maxResults, boosters: null };
           const obj8 = AutocompleteUtilsDefault;
-          obj6.boosters = tmp(6076).getBoosterMap(tmp(8981).AutocompleterResultTypes.USER);
+          obj6.boosters = tmp(6076).getBoosterMap(tmp(8982).AutocompleterResultTypes.USER);
           const tmpResult6 = tmp(6076);
           const queryDMChannelsResult = obj8.queryDMChannels(obj6);
-          const sorted = applyDefault(queryGroupDMsResult.concat(queryDMChannelsResult)).sort(tmp(8981).sortByMatchScore);
+          const sorted = applyDefault(queryGroupDMsResult.concat(queryDMChannelsResult)).sort(tmp(8982).sortByMatchScore);
           const mapped1 = sorted.map((record) => {
             record = record.record;
             const obj = { text: record.comparator, channel: record, key: null };

@@ -1,6 +1,6 @@
-// === Module 13104: CreateGuild ===
+// === Module 13105: CreateGuild ===
 
-// Module 13104 (CreateGuild)
+// Module 13105 (CreateGuild)
 import nativeDefault from "native" /* 575 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5729 */;
 import noop from "module_19" /* 19 */;
@@ -59,7 +59,7 @@ export default function CreateGuild(arg0) {
   }
   obj4.children = customDescription;
   items1[1] = closure_7(isScreenReaderEnabled(5736).Text, obj4);
-  items1[2] = closure_7(ref(12124), { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon });
+  items1[2] = closure_7(ref(12125), { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon });
   const obj6 = { clearable: true, label: null, errorMessage: null, value: null, onChange: null, autoFocus: null, autoCorrect: false, returnKeyType: "done" };
   const intl3 = tmp4(1113).intl;
   obj6.label = intl3.string(isScreenReaderEnabled(1113).t.dBih7e);
@@ -75,12 +75,12 @@ export default function CreateGuild(arg0) {
   }
   let tmp9Result = !!isStaffResult;
   obj6.autoFocus = autoFocus;
-  items1[3] = closure_7(isScreenReaderEnabled(6937).TextInput, obj6);
+  items1[3] = closure_7(isScreenReaderEnabled(6939).TextInput, obj6);
   if (tmp9Result) {
     const obj7 = { onValueChange: onStaffOnlyChange, value: guild.staffOnly, start: true, end: true, label: "Staff Only", subLabel: null };
     const intl4 = tmp4(1113).intl;
     obj7.subLabel = intl4.string(tmp4(1113).t.edQ5va);
-    tmp9Result = closure_7(tmp4(7678).TableSwitchRow, obj7);
+    tmp9Result = closure_7(tmp4(7680).TableSwitchRow, obj7);
   }
   items1[4] = tmp9Result;
   const obj8 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
@@ -119,8 +119,8 @@ export default function CreateGuild(arg0) {
           message2 = error.message;
         }
         const obj11 = { children: message2 };
-        tmp9Result2 = closure_7(ref(7289), obj11);
-        const tmp12Result = ref(7289);
+        tmp9Result2 = closure_7(ref(7291), obj11);
+        const tmp12Result = ref(7291);
       }
     }
   }

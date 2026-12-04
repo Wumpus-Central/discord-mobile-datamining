@@ -1,6 +1,6 @@
-// === Module 7387: useScaledRowHeight ===
+// === Module 7389: useScaledRowHeight ===
 
-// Module 7387 (useScaledRowHeight)
+// Module 7389 (useScaledRowHeight)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5727 */;
 import useFontScale from "useFontScale" /* 5757 */;

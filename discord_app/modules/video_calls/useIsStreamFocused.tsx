@@ -1,6 +1,6 @@
-// === Module 14166: useIsStreamFocused ===
+// === Module 14167: useIsStreamFocused ===
 
-// Module 14166 (useIsStreamFocused)
+// Module 14167 (useIsStreamFocused)
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// === Module 17588: DevToolsProfilingScreen ===
+// === Module 17590: DevToolsProfilingScreen ===
 
-// Module 17588 (DevToolsProfilingScreen)
+// Module 17590 (DevToolsProfilingScreen)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import ComponentProfiler from "ComponentProfiler" /* 10837 */;
-import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 17589 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import ComponentProfiler from "ComponentProfiler" /* 10838 */;
+import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 17591 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

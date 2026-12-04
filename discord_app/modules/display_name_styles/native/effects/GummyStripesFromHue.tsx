@@ -1,6 +1,6 @@
-// === Module 17263: GummyStripesFromHue ===
+// === Module 17265: GummyStripesFromHue ===
 
-// Module 17263 (GummyStripesFromHue)
+// Module 17265 (GummyStripesFromHue)
 import _modDef1658 from "module_1658" /* 1658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

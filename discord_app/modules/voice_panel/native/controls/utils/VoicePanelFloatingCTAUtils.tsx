@@ -1,23 +1,23 @@
-// === Module 20079: VoicePanelFloatingCTAUtils ===
+// === Module 20080: VoicePanelFloatingCTAUtils ===
 
-// Module 20079 (VoicePanelFloatingCTAUtils)
+// Module 20080 (VoicePanelFloatingCTAUtils)
 import util from "util" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7969 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7974 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9103 */;
-import speakOnStageDefault from "speakOnStage" /* 11465 */;
-import SoundboardIcon from "SoundboardIcon" /* 13338 */;
-import getDeviceSpecificString from "getDeviceSpecificString" /* 15750 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18860 */;
-import GuildScheduledEventsNoticesActionCreators from "GuildScheduledEventsNoticesActionCreators" /* 20081 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7970 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7975 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9104 */;
+import speakOnStageDefault from "speakOnStage" /* 11466 */;
+import SoundboardIcon from "SoundboardIcon" /* 13339 */;
+import getDeviceSpecificString from "getDeviceSpecificString" /* 15751 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18863 */;
+import GuildScheduledEventsNoticesActionCreators from "GuildScheduledEventsNoticesActionCreators" /* 20082 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import EventBannerStore from "EventBannerStore" /* 20080 */;
+import EventBannerStore from "EventBannerStore" /* 20081 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = globalThis.__r;
@@ -25,12 +25,12 @@ const require = globalThis.__r;
 require = fn;
 function useStageCTAProps(stateFromStores) {
   _require = stateFromStores;
-  const context = noop.useContext(showControls(11494));
+  const context = noop.useContext(showControls(11495));
   showControls = context.showControls;
-  const tmp4 = showControls(18881)(context.channelId);
+  const tmp4 = showControls(18884)(context.channelId);
   const isStageUnifiedCall = require("StageChannelUnifiedCallExperiment").useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   const obj2 = require("StageChannelUnifiedCallExperiment");
-  const tmp7 = showControls(11460)();
+  const tmp7 = showControls(11461)();
   let id;
   if (stateFromStores != null) {
     id = stateFromStores.id;
@@ -55,33 +55,33 @@ function useStageCTAProps(stateFromStores) {
     const intl = tmp5(1113).intl;
     obj4.label = intl.string(tmp5(1113).t.Ul1RJQ);
     if (stageBlockedUsersCount > 0) {
-      const tmp15 = tmp(14186)(stageBlockedUsersCount, stageIgnoredUsersCount);
+      const tmp15 = tmp(14187)(stageBlockedUsersCount, stageIgnoredUsersCount);
     }
     obj4.subLabel = tmp15;
-    const obj5 = { IconComponent: tmp5(11463).HandRequestSpeakIcon, variant: "translucent" };
-    obj4.icon = closure_11(tmp5(8214).RowButton.Icon, obj5);
+    const obj5 = { IconComponent: tmp5(11464).HandRequestSpeakIcon, variant: "translucent" };
+    obj4.icon = closure_11(tmp5(8215).RowButton.Icon, obj5);
     const obj6 = { direction: "horizontal", spacing: tmp(575).space.PX_8, children: null };
-    const obj7 = { size: "sm", variant: "secondary", icon: closure_11(tmp5(6908).XSmallIcon, {}), accessibilityLabel: null, onPress: null };
+    const obj7 = { size: "sm", variant: "secondary", icon: closure_11(tmp5(6910).XSmallIcon, {}), accessibilityLabel: null, onPress: null };
     const intl2 = tmp5(1113).intl;
     obj7.accessibilityLabel = intl2.string(tmp5(1113).t["1YDv7a"]);
     obj7.onPress = function onPress() {
       return StageChannelActionCreators.audienceAckRequestToSpeak(closure_0, true);
     };
-    const items1 = [closure_11(tmp5(8068).IconButton, obj7), ];
-    const obj8 = { size: "sm", variant: "primary", icon: closure_11(tmp5(7603).CheckmarkSmallIcon, { color: "white" }), accessibilityLabel: null, onPress: null };
+    const items1 = [closure_11(tmp5(8069).IconButton, obj7), ];
+    const obj8 = { size: "sm", variant: "primary", icon: closure_11(tmp5(7605).CheckmarkSmallIcon, { color: "white" }), accessibilityLabel: null, onPress: null };
     const intl3 = tmp5(1113).intl;
     obj8.accessibilityLabel = intl3.string(tmp5(1113).t.MpO0px);
     obj8.onPress = function onPress() {
       return speakOnStageDefault(closure_0);
     };
-    items1[1] = closure_11(tmp5(8068).IconButton, obj8);
+    items1[1] = closure_11(tmp5(8069).IconButton, obj8);
     obj6.children = items1;
     obj4.trailing = closure_12(tmp5(5735).Stack, obj6);
     tmp14 = obj4;
   }
   closure_129_0 = stateFromStores;
   const tmp5Result = require("useStageBlockedUsersCount");
-  const tmp18 = showControls(18881)(noop.useContext(showControls(11494)).channelId);
+  const tmp18 = showControls(18884)(noop.useContext(showControls(11495)).channelId);
   const isStageUnifiedCall1 = require("StageChannelUnifiedCallExperiment").useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   const tmp5Result3 = require("StageChannelUnifiedCallExperiment");
   let id2;
@@ -99,8 +99,8 @@ function useStageCTAProps(stateFromStores) {
             obj9.label = intl4.string(tmp5(1113).t.OYbHfv);
             const intl5 = tmp5(1113).intl;
             obj9.subLabel = intl5.string(tmp5(1113).t.yXwLMQ);
-            const obj10 = { IconComponent: tmp5(6789).StageIcon, variant: "translucent" };
-            obj9.icon = closure_11(tmp5(8214).RowButton.Icon, obj10);
+            const obj10 = { IconComponent: tmp5(6791).StageIcon, variant: "translucent" };
+            obj9.icon = closure_11(tmp5(8215).RowButton.Icon, obj10);
             obj9.onPress = function onPress() {
               return StageChannelActionCreatorExtras.openStageChannelSettings(closure_0);
             };
@@ -116,10 +116,10 @@ function useStageCTAProps(stateFromStores) {
   return tmp14;
 }
 function useFloatingCTAProps(stateFromStores) {
-  let tmp3 = setShowFloatingCTA(8873)(noop.useContext(setShowFloatingCTA(11494)).showFloatingCTA);
+  let tmp3 = setShowFloatingCTA(8874)(noop.useContext(setShowFloatingCTA(11495)).showFloatingCTA);
   _require = tmp3;
   setShowFloatingCTA = undefined;
-  setShowFloatingCTA = noop.useContext(setShowFloatingCTA(11494)).setShowFloatingCTA;
+  setShowFloatingCTA = noop.useContext(setShowFloatingCTA(11495)).setShowFloatingCTA;
   items = [setShowFloatingCTA, tmp3];
   let memo = noop.useMemo(() => {
     let tmp = null;
@@ -132,7 +132,7 @@ function useFloatingCTAProps(stateFromStores) {
   closure_129_1 = undefined;
   closure_129_2 = undefined;
   const tmp5 = setShowFloatingCTA(6022)();
-  const tmp6 = setShowFloatingCTA(18881)(noop.useContext(setShowFloatingCTA(11494)).channelId);
+  const tmp6 = setShowFloatingCTA(18884)(noop.useContext(setShowFloatingCTA(11495)).channelId);
   let id1;
   if (stateFromStores != null) {
     id1 = stateFromStores.id;
@@ -169,7 +169,7 @@ function useFloatingCTAProps(stateFromStores) {
     id2 = stateFromStores.id;
   }
   const items3 = [stateFromStores, nextRecurrenceIdInEvent];
-  const tmpResult = setShowFloatingCTA(9223);
+  const tmpResult = setShowFloatingCTA(9224);
   [][0] = stateFromStores;
   const callback = noop.useCallback(() => {
     if (null != setShowFloatingCTA) {
@@ -183,14 +183,14 @@ function useFloatingCTAProps(stateFromStores) {
         if (!tmp12) {
           ({ scheduled_start_time, name, entity_type } = stateFromStores);
           const obj3 = { eventTimeData: null, isStage: null, theme: null, event: null };
-          const tmp7Result9 = tmp7(9225);
-          obj3.eventTimeData = tmp7(9096).getEventTimeData(scheduled_start_time);
+          const tmp7Result9 = tmp7(9226);
+          obj3.eventTimeData = tmp7(9097).getEventTimeData(scheduled_start_time);
           obj3.isStage = entity_type === constants.STAGE_INSTANCE;
           obj3.theme = tmp5;
           obj3.event = stateFromStores;
           const obj4 = { onPress: callback, icon: null, label: null, subLabel: null, trailing: null };
-          const obj5 = { IconComponent: tmp7(9228).CalendarIcon, variant: "translucent" };
-          obj4.icon = closure_11(tmp7(8214).RowButton.Icon, obj5);
+          const obj5 = { IconComponent: tmp7(9229).CalendarIcon, variant: "translucent" };
+          obj4.icon = closure_11(tmp7(8215).RowButton.Icon, obj5);
           obj4.label = name;
           const intl = tmp7(1113).intl;
           const obj6 = { count: tmpResultResult };
@@ -200,19 +200,19 @@ function useFloatingCTAProps(stateFromStores) {
           const intl2 = tmp7(1113).intl;
           obj7.accessibilityLabel = intl2.string(tmp7(1113).t.cpT0Cq);
           obj7.onPress = tmp20;
-          obj7.children = closure_11(tmp7(6908).XSmallIcon, { color: "interactive-icon-default" });
+          obj7.children = closure_11(tmp7(6910).XSmallIcon, { color: "interactive-icon-default" });
           obj4.trailing = closure_11(Pressable, obj7);
           const tmp21 = obj4;
-          const tmp7Result10 = tmp7(9096);
+          const tmp7Result10 = tmp7(9097);
         }
       }
     }
   }
   closure_130_0 = stateFromStores;
-  const context = noop.useContext(tmp(11494));
+  const context = noop.useContext(tmp(11495));
   ({ channelId, isDockEnabled } = context);
-  tmpResultResult = setShowFloatingCTA(9223)(guild_id, id2, nextRecurrenceIdInEvent);
-  const tmp27 = setShowFloatingCTA(18881)(channelId);
+  tmpResultResult = setShowFloatingCTA(9224)(guild_id, id2, nextRecurrenceIdInEvent);
+  const tmp27 = setShowFloatingCTA(18884)(channelId);
   const items4 = [ChannelRTCStore];
   const stateFromStores1 = require("useStateFromStores").useStateFromStores(items4, () => {
     let id;
@@ -239,8 +239,8 @@ function useFloatingCTAProps(stateFromStores) {
             obj8.label = intl3.string(tmp7(1113).t.N4nebq);
             const intl4 = tmp7(1113).intl;
             obj8.subLabel = intl4.string(tmp7(1113).t.o2XPr2);
-            const obj9 = { IconComponent: tmp7(10714).GroupPlusIcon, variant: "translucent" };
-            obj8.icon = closure_11(tmp7(8214).RowButton.Icon, obj9);
+            const obj9 = { IconComponent: tmp7(10715).GroupPlusIcon, variant: "translucent" };
+            obj8.icon = closure_11(tmp7(8215).RowButton.Icon, obj9);
             obj8.onPress = tmp30;
             const tmp31 = obj8;
           }

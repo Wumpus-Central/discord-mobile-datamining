@@ -1,14 +1,14 @@
-// === Module 7774: ConjureRichPresenceStore ===
+// === Module 7776: ConjureRichPresenceStore ===
 
-// Module 7774 (ConjureRichPresenceStore)
+// Module 7776 (ConjureRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import conjureServerProject from "conjureServerProject" /* 5404 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7704 */;
-import conjureChatTurns from "conjureChatTurns" /* 7776 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7782 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7706 */;
+import conjureChatTurns from "conjureChatTurns" /* 7778 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 7784 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -16,8 +16,8 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import IdleStore from "IdleStore" /* 6045 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import ConjureChatStore from "ConjureChatStore" /* 7775 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7781 */;
+import ConjureChatStore from "ConjureChatStore" /* 7777 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7783 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
 
 require = fn;
@@ -303,7 +303,7 @@ function updateActivity(withGracePeriod) {
                       let merged = Object.assign(closure_1_16);
                       details = closure_1_16.details;
                       let prop = closure_1_0(closure_1_1[11]).CONJURE_PRESENCE_ACTIVITY_LINES;
-                      let found = prop.filter(/* F93976 */ function() { ... });
+                      let found = prop.filter(/* F93989 */ function() { ... });
                       let _Math = Math;
                       let _Math2 = Math;
                       obj.details = found[Math.floor(Math, Math.random(Math) * found.length)];
@@ -314,7 +314,7 @@ function updateActivity(withGracePeriod) {
                         timeout = null;
                       }
                       let _setTimeout = setTimeout;
-                      timeout = setTimeout(/* F93977 */ function() { ... }, closure_1_14);
+                      timeout = setTimeout(/* F93990 */ function() { ... }, closure_1_14);
                       closure_1_24.emitChange();
                     }
                   }, closure_1_14);

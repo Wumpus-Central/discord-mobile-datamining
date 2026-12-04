@@ -1,6 +1,6 @@
-// === Module 6166: checkpoint/CheckpointMessageComponentUtils ===
+// === Module 6167: checkpoint/CheckpointMessageComponentUtils ===
 
-// Module 6166 (checkpoint/CheckpointMessageComponentUtils)
+// Module 6167 (checkpoint/CheckpointMessageComponentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import Server from "Server" /* 2122 */;
@@ -8,11 +8,11 @@ import _modDef3558 from "module_3558" /* 3558 */;
 import _modDef3590 from "module_3590" /* 3590 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
 import TimeUtils from "TimeUtils" /* 5434 */;
-import CheckpointUtils from "CheckpointUtils" /* 6154 */;
-import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6167 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6169 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6189 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6515 */;
+import CheckpointUtils from "CheckpointUtils" /* 6155 */;
+import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6168 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6170 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6190 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6516 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 const require = globalThis.__r;
@@ -154,9 +154,9 @@ let closure_3 = ["powerLevel", "powerLevelUnits"];
 const CheckpointConstants = fn(6145);
 ({ CHECKPOINT_2026_POWER_BAR_MAX_FILLED_UNITS: hasOwnProperty, CHECKPOINT_2026_POWER_BAR_MIN_FILLED_UNITS: closure_6, CHECKPOINT_2026_POWER_BAR_UNITS: metroImportDefault, NATIVE_CHARACTER_LAYER_SIZE: closure_8, CheckpointVersions: closure_9 } = CheckpointConstants);
 let items = [fn(5434).TimeUnits.HOURS, fn(5434).TimeUnits.MINUTES];
-const items1 = [fn(6168).CheckpointCardTypes.DEFAULT, fn(6168).CheckpointCardTypes.CHARACTER_ONLY];
+const items1 = [fn(6169).CheckpointCardTypes.DEFAULT, fn(6169).CheckpointCardTypes.CHARACTER_ONLY];
 const set = new Set(items1);
-const items2 = [fn(6168).CheckpointCardTypes.DEFAULT, fn(6168).CheckpointCardTypes.STATS_ONLY];
+const items2 = [fn(6169).CheckpointCardTypes.DEFAULT, fn(6169).CheckpointCardTypes.STATS_ONLY];
 const set1 = new Set(items2);
 const items3 = [128, 256, 512, 768, 1024];
 const items4 = [...items3];

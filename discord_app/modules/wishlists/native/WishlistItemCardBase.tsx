@@ -1,19 +1,19 @@
-// === Module 8744: WishlistItemCardBase ===
+// === Module 8745: WishlistItemCardBase ===
 
-// Module 8744 (WishlistItemCardBase)
+// Module 8745 (WishlistItemCardBase)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import native from "native" /* 5279 */;
 import useToken from "useToken" /* 5727 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import LockIcon from "LockIcon" /* 6787 */;
-import useUserProfileColors from "useUserProfileColors" /* 8745 */;
-import useWishlistHooks from "useWishlistHooks" /* 8747 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8772 */;
-import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 8773 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8774 */;
-import IndicatorDot from "IndicatorDot" /* 8776 */;
+import LockIcon from "LockIcon" /* 6789 */;
+import useUserProfileColors from "useUserProfileColors" /* 8746 */;
+import useWishlistHooks from "useWishlistHooks" /* 8748 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8773 */;
+import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 8774 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8775 */;
+import IndicatorDot from "IndicatorDot" /* 8777 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function SourceIcon(toastText) {
     accessible: false,
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
-    children: closure_5(toastText(8737).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
+    children: closure_5(toastText(8738).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
   };
   return closure_5(closure_3, obj);
 }

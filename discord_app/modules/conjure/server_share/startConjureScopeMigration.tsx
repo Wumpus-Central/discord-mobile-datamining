@@ -1,14 +1,14 @@
-// === Module 10668: startConjureScopeMigration ===
+// === Module 10669: startConjureScopeMigration ===
 
-// Module 10668 (startConjureScopeMigration)
+// Module 10669 (startConjureScopeMigration)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import createNonce from "createNonce" /* 10663 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10669 */;
-import conjureSendToProject from "conjureSendToProject" /* 10670 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10673 */;
+import createNonce from "createNonce" /* 10664 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10670 */;
+import conjureSendToProject from "conjureSendToProject" /* 10671 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10674 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7793 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7795 */;
 
 require = fn;
 function sendConjureScopeMigrationMessage() {
@@ -176,8 +176,8 @@ function sendConjureScopeMigration(id, removed) {
     stringResult1 = string(obj2[removed]);
     tmp9 = require;
   }
-  tmp9(10672).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
-  const tmp9Result = tmp9(10672);
+  tmp9(10673).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
+  const tmp9Result = tmp9(10673);
 }
 const logger = new fn(4).Logger("startConjureScopeMigration");
 let obj = { added: _modDef4370.YXmrDJ, removed: _modDef4370.OYaecm, moved: _modDef4370.EmQX8f };

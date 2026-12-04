@@ -1,6 +1,6 @@
-// === Module 10749: ThreadNotificationSettings ===
+// === Module 10750: ThreadNotificationSettings ===
 
-// Module 10749 (ThreadNotificationSettings)
+// Module 10750 (ThreadNotificationSettings)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;

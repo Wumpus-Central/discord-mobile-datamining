@@ -1,18 +1,18 @@
-// === Module 17483: CopyClientInfoSetting ===
+// === Module 17485: CopyClientInfoSetting ===
 
-// Module 17483 (CopyClientInfoSetting)
+// Module 17485 (CopyClientInfoSetting)
 import util from "util" /* 1113 */;
 import DeviceUtils from "DeviceUtils" /* 5175 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
 import CopyIcon from "CopyIcon" /* 5943 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import ActionSheet from "ActionSheet" /* 7675 */;
-import ActionSheetRow from "ActionSheetRow" /* 7677 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9789 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12132 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11644 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import ActionSheet from "ActionSheet" /* 7677 */;
+import ActionSheetRow from "ActionSheetRow" /* 7679 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9790 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12133 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11645 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
 
 require = fn;
@@ -159,14 +159,14 @@ function ClientClientInfoActionSheet() {
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const Manifest = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(11686);
+const SettingBuilders = fn(11687);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.Na2lF9);
   },
   parent: null,
-  IconComponent: fn(6622).ClipboardListIcon,
+  IconComponent: fn(6623).ClipboardListIcon,
   onPress: function handleClientInfoPress() {
     ActionSheetActionCreatorsDefault.openLazy(Promise.resolve({ default: ClientClientInfoActionSheet }), "ClientClientInfoActionSheet");
   },

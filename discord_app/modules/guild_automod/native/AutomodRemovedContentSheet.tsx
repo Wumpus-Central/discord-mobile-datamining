@@ -1,10 +1,10 @@
-// === Module 20300: AutomodRemovedContentSheet ===
+// === Module 20307: AutomodRemovedContentSheet ===
 
-// Module 20300 (AutomodRemovedContentSheet)
+// Module 20307 (AutomodRemovedContentSheet)
 import nativeDefault from "native" /* 575 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import RowGeneratorDefault from "RowGenerator" /* 8373 */;
-import ChatItemDefault from "ChatItem" /* 9979 */;
+import RowGeneratorDefault from "RowGenerator" /* 8374 */;
+import ChatItemDefault from "ChatItem" /* 9980 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -64,7 +64,7 @@ export default function AutomodRemovedContentSheet(action) {
   if (thread != null) {
     name = thread.name;
   }
-  let obj2 = { header: jsx(message(7619).BottomSheetTitleHeader, { title: intl.string(StrErG), subtitle: null }), children: null };
+  let obj2 = { header: jsx(message(7621).BottomSheetTitleHeader, { title: intl.string(StrErG), subtitle: null }), children: null };
   obj.subtitle = name;
   const obj3 = { style: tmp.content, children: null };
   if (null != memo) {
@@ -78,5 +78,5 @@ export default function AutomodRemovedContentSheet(action) {
   }
   obj3.children = tmp4Result;
   obj2.children = <View style={tmp.content}>{null}</View>;
-  return jsx(message(7675).ActionSheet, { header: jsx(message(7619).BottomSheetTitleHeader, { title: intl.string(StrErG), subtitle: null }), children: null });
+  return jsx(message(7677).ActionSheet, { header: jsx(message(7621).BottomSheetTitleHeader, { title: intl.string(StrErG), subtitle: null }), children: null });
 };

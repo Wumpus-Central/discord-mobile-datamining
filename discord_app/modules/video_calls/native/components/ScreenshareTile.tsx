@@ -1,14 +1,14 @@
-// === Module 14057: ScreenshareTile ===
+// === Module 14058: ScreenshareTile ===
 
-// Module 14057 (ScreenshareTile)
+// Module 14058 (ScreenshareTile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
-import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 14058 */;
-import _modDef14059 from "module_14059" /* 14059 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 14059 */;
+import _modDef14060 from "module_14060" /* 14060 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -38,7 +38,7 @@ export default function ScreenShareTile(onSingleTap) {
   items = [hasOwnProperty(View, { style: tmp.liveContainer, children: hasOwnProperty(native.LiveTag, {}) }), , ];
   const obj4 = { source: null, style: null, resizeMode: "contain" };
   const obj3 = { style: tmp.liveContainer, children: hasOwnProperty(native.LiveTag, {}) };
-  obj4.source = _modDef14059;
+  obj4.source = _modDef14060;
   obj4.style = tmp.image;
   items[1] = hasOwnProperty(FastImageDefault, obj4);
   const obj5 = { style: tmp.label, variant: "body-xs/semibold", color: "text-overlay-light", children: null };

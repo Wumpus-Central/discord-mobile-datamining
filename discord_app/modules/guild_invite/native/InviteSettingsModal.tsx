@@ -1,18 +1,18 @@
-// === Module 20970: InviteSettingsModal ===
+// === Module 20977: InviteSettingsModal ===
 
-// Module 20970 (InviteSettingsModal)
+// Module 20977 (InviteSettingsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import Navigator from "Navigator" /* 7336 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10571 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20971 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import Navigator from "Navigator" /* 7338 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10572 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20978 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10566 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10567 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 
@@ -72,7 +72,7 @@ function AdvancedInstantInviteScreen() {
   }, items1);
   const tmp2Result = navigation(12);
   const unmountEffect = navigation(5745).useUnmountEffect(() => {
-    channel(10571).resetSettings();
+    channel(10572).resetSettings();
   });
   const items2 = [channel];
   callback = noop.useCallback(() => {
@@ -99,39 +99,39 @@ function AdvancedInstantInviteScreen() {
           const obj = { onPress, text: null };
           const intl = navigation(1113).intl;
           obj.text = intl.string(navigation(1113).t["R3BPH+"]);
-          tmp = jsx(navigation(7884).HeaderActionButton, { onPress, text: null });
+          tmp = jsx(navigation(7885).HeaderActionButton, { onPress, text: null });
         }
         return tmp;
       }
     });
   }, items3);
   const callback1 = noop.useCallback((maxUses) => {
-    channel(10571).updateSettings({ maxUses });
+    channel(10572).updateSettings({ maxUses });
   }, []);
   const callback2 = noop.useCallback((maxAge) => {
-    channel(10571).updateSettings({ maxAge });
+    channel(10572).updateSettings({ maxAge });
   }, []);
   const callback3 = noop.useCallback((temporary) => {
-    channel(10571).updateSettings({ temporary });
+    channel(10572).updateSettings({ temporary });
   }, []);
   const callback4 = noop.useCallback((flags) => {
-    channel(10571).updateSettings({ flags });
+    channel(10572).updateSettings({ flags });
   }, []);
   const callback5 = noop.useCallback((roleIds) => {
-    channel(10571).updateSettings({ roleIds });
+    channel(10572).updateSettings({ roleIds });
   }, []);
   let obj4 = { contentContainerStyle: tmp.formContainer, children: null };
   let obj5 = { style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: null, temporary: null, flags: null, roleIds: null, onChangeMaxAge: null, onChangeMaxUses: null, onChangeTemporary: null, onChangeFlags: null, onChangeRoleIds: null };
   const tmp2Result2 = navigation(5745);
-  obj5.maxUsesOptions = channel(10567).getMaxUsesOptions;
+  obj5.maxUsesOptions = channel(10568).getMaxUsesOptions;
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   obj5.onChangeMaxAge = callback2;
   obj5.onChangeMaxUses = callback1;
   obj5.onChangeTemporary = callback3;
   obj5.onChangeFlags = callback4;
   obj5.onChangeRoleIds = callback5;
-  obj4.children = jsx(channel(20972), { style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: null, temporary: null, flags: null, roleIds: null, onChangeMaxAge: null, onChangeMaxUses: null, onChangeTemporary: null, onChangeFlags: null, onChangeRoleIds: null });
-  return jsx(navigation(8212).Form, { contentContainerStyle: tmp.formContainer, children: null });
+  obj4.children = jsx(channel(20979), { style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: null, temporary: null, flags: null, roleIds: null, onChangeMaxAge: null, onChangeMaxUses: null, onChangeTemporary: null, onChangeFlags: null, onChangeRoleIds: null });
+  return jsx(navigation(8213).Form, { contentContainerStyle: tmp.formContainer, children: null });
 }
 const Constants = fn(1071);
 ({ InviteModalScenes: closure_9, Permissions: closure_10 } = Constants);

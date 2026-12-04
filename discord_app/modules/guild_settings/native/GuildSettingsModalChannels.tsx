@@ -1,6 +1,6 @@
-// === Module 18172: GuildSettingsModalChannels ===
+// === Module 18174: GuildSettingsModalChannels ===
 
-// Module 18172 (GuildSettingsModalChannels)
+// Module 18174 (GuildSettingsModalChannels)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -13,25 +13,25 @@ import shared from "shared" /* 5225 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import useFontScale from "useFontScale" /* 5757 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import Pressables from "Pressables" /* 6833 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7672 */;
-import HeaderActionButton from "HeaderActionButton" /* 7884 */;
-import Form from "Form" /* 8212 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8236 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10639 */;
-import _modDef12130 from "module_12130" /* 12130 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13682 */;
-import _modDef17213 from "module_17213" /* 17213 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18171 */;
-import _modDef18175 from "module_18175" /* 18175 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import Pressables from "Pressables" /* 6835 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7674 */;
+import HeaderActionButton from "HeaderActionButton" /* 7885 */;
+import Form from "Form" /* 8213 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8237 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10640 */;
+import _modDef12131 from "module_12131" /* 12131 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 13683 */;
+import _modDef17215 from "module_17215" /* 17215 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18173 */;
+import _modDef18177 from "module_18177" /* 18177 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18170 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18172 */;
 import TextStyles_mod from "TextStyles" /* 5820 */;
 
 require = fn;
@@ -62,10 +62,10 @@ function ChannelItem(isFavoritesGuild) {
     }
   }, items1);
   const obj3 = channel(504);
-  const channelIcon = channel(6722).getChannelIcon(channel);
-  const tmpResult = channel(6722);
-  const channelIconComponent = channel(6722).getChannelIconComponent(channel);
-  const tmpResult5 = channel(6722);
+  const channelIcon = channel(6724).getChannelIcon(channel);
+  const tmpResult = channel(6724);
+  const channelIconComponent = channel(6724).getChannelIconComponent(channel);
+  const tmpResult5 = channel(6724);
   const tmpResult6 = channel(5225);
   const isThemeDarkResult = channel(5225).isThemeDark(obj2.useThemeContext().theme);
   const hex2rgb = channel(1089).hex2rgb;
@@ -92,7 +92,7 @@ function ChannelItem(isFavoritesGuild) {
     let tmp7Result = closure_16(channelIconComponent, obj7);
   } else {
     const obj8 = { size: channel(1188).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
-    tmp7Result = closure_16(channel(8212).FormRow.Icon, obj8);
+    tmp7Result = closure_16(channel(8213).FormRow.Icon, obj8);
   }
   const obj9 = { leading: tmp7Result, style: legacyClassComponentStyles.formRowStyle, label: null, onPress: null, trailing: null, numberOfLines: null };
   const tmpResult7 = channel(1089);
@@ -106,8 +106,8 @@ function ChannelItem(isFavoritesGuild) {
   if (stateFromStores) {
     tmp7Result2 = null;
     if (sortingEnabled) {
-      const obj10 = { source: tmp13(18173), style: actionIconStyle };
-      tmp7Result2 = closure_16(channel(8212).FormRow.Icon, obj10);
+      const obj10 = { source: tmp13(18175), style: actionIconStyle };
+      tmp7Result2 = closure_16(channel(8213).FormRow.Icon, obj10);
     }
   }
   obj9.trailing = tmp7Result2;
@@ -116,7 +116,7 @@ function ChannelItem(isFavoritesGuild) {
     num3 = 1;
   }
   obj9.numberOfLines = num3;
-  obj6.children = closure_16(channel(8212).FormRow, obj9);
+  obj6.children = closure_16(channel(8213).FormRow, obj9);
   obj4.children = closure_16(closure_5, obj6);
   return closure_16(closure_6, obj4);
 }
@@ -145,20 +145,20 @@ function CreateButton(guild) {
       const intl2 = util.intl;
       obj4.label = intl2.string(util.t.vHCZwr);
       obj4.onPress = function onPress() {
-        bottom(9158).open(constants.GUILD_CATEGORY, user.id, null, null);
+        bottom(9159).open(constants.GUILD_CATEGORY, user.id, null, null);
       };
       items = [obj4, ];
       const obj5 = { label: null, onPress: null };
       const intl3 = util.intl;
       obj5.label = intl3.string(util.t.GK18KJ);
       obj5.onPress = function onPress() {
-        bottom(9158).open(null, user.id, null, null);
+        bottom(9159).open(null, user.id, null, null);
       };
       items[1] = obj5;
       obj2.options = items;
       const result = showSimpleActionSheet.showSimpleActionSheet(obj2);
     };
-    obj3.icon = closure_16(tmp(9522).PlusSmallIcon, { color: "white" });
+    obj3.icon = closure_16(tmp(9523).PlusSmallIcon, { color: "white" });
     obj2.children = closure_16(tmp(5750).Button, obj3);
     tmp5 = closure_16(closure_5, obj2);
   }
@@ -257,7 +257,7 @@ Category.prototype["render"] = function render() {
   } else {
     tmp3Result = null;
     if (null != sortHandlers) {
-      const obj6 = { source: tmp11(18173), style: actionIconStyle };
+      const obj6 = { source: tmp11(18175), style: actionIconStyle };
       tmp3Result = closure_1_16(native.Icon, obj6);
     }
   }
@@ -385,26 +385,26 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj = { label: null, icon: null, onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t.ffgJrs);
-        obj.icon = _modDef18175;
+        obj.icon = _modDef18177;
         obj.onPress = function onPress() {
-          closure_1_1(18171).startReordering(constants.GUILD_CATEGORY);
+          closure_1_1(18173).startReordering(constants.GUILD_CATEGORY);
         };
         items.push(obj);
       }
       const obj2 = { label: null, icon: null, onPress: null };
       const intl2 = util.intl;
       obj2.label = intl2.string(util.t.nIfr0Y);
-      obj2.icon = _modDef12130;
+      obj2.icon = _modDef12131;
       obj2.onPress = function onPress() {
-        closure_1_1(18171).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
+        closure_1_1(18173).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
       };
       items.push(obj2);
       const obj3 = { label: null, icon: null, onPress: null };
       const intl3 = util.intl;
       obj3.label = intl3.string(util.t.CYnO4s);
-      obj3.icon = _modDef17213;
+      obj3.icon = _modDef17215;
       obj3.onPress = function onPress() {
-        closure_1_1(18171).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
+        closure_1_1(18173).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
       };
       items.push(obj3);
       const obj5 = { key: "GuildSettingsChannelsSort", header: null, options: null, hasIcons: true };
@@ -474,8 +474,8 @@ class GuildSettingsModalChannels extends PureComponent3 {
                         if (null != channel) {
                           if (PermissionStore.can(constants2.MANAGE_ROLES, localChannel)) {
                             if (PermissionStore.can(constants2.MANAGE_ROLES, channel)) {
-                              const appChannelBotUserId = applyArgumentsResult(11991).getAppChannelBotUserId(localChannel);
-                              const obj2 = applyArgumentsResult(11991);
+                              const appChannelBotUserId = applyArgumentsResult(11992).getAppChannelBotUserId(localChannel);
+                              const obj2 = applyArgumentsResult(11992);
                               const areChannelsLockedResult = PermissionUtilsAll.areChannelsLocked(localChannel, channel, appChannelBotUserId);
                               let areChannelsLockedResult1 = PermissionUtilsAll.areChannelsLocked(localChannel, ChannelStore.getChannel(localChannel.parent_id), appChannelBotUserId);
                               let tmp9 = null == localChannel.parent_id && !areChannelsLockedResult;

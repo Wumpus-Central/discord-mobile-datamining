@@ -1,21 +1,21 @@
-// === Module 18020: MainTabs ===
+// === Module 18022: MainTabs ===
 
-// Module 18020 (MainTabs)
+// Module 18022 (MainTabs)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5279 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
 import useToken from "useToken" /* 5727 */;
-import useActiveTheme from "useActiveTheme" /* 9057 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10458 */;
-import useAppFrameDefault from "useAppFrame" /* 11790 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18022 */;
-import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19702 */;
+import useActiveTheme from "useActiveTheme" /* 9058 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
+import useAppFrameDefault from "useAppFrame" /* 11791 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18024 */;
+import AccountSwitcherRailDefault from "AccountSwitcherRail" /* 19703 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const GUILD_LIST_WIDTH = fn(18021).GUILD_LIST_WIDTH;
+const GUILD_LIST_WIDTH = fn(18023).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);

@@ -1,6 +1,6 @@
-// === Module 15244: Menu ===
+// === Module 15245: Menu ===
 
-// Module 15244 (Menu)
+// Module 15245 (Menu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -13,7 +13,7 @@ import setAccessibilityFocus from "setAccessibilityFocus" /* 5729 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5730 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import PassthroughTouchViewDefault from "PassthroughTouchView" /* 15247 */;
+import PassthroughTouchViewDefault from "PassthroughTouchView" /* 15248 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 const NOOP = fn(1071).NOOP;
 const jsx = fn(21).jsx;
 let closure_8 = { mass: 1, stiffness: 300, damping: 25 };
-let obj = { duration: 250, easing: fn(15245).STANDARD_EASING };
+let obj = { duration: 250, easing: fn(15246).STANDARD_EASING };
 const createStyles = fn(5218);
 let obj2 = { backdrop: null, menu: null };
 let obj4 = {};
@@ -147,7 +147,7 @@ export function Menu(toggleButtonRef) {
   const items4 = [menuClose, callback1];
   const memo = obj.useMemo(() => ({ menuClose, menuDismiss: callback1 }), items4);
   const obj3 = require("module_1658");
-  const boxShadowStyle = require("Shadows").generateBoxShadowStyle(tmp2(15246).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
+  const boxShadowStyle = require("Shadows").generateBoxShadowStyle(tmp2(15247).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
   if ("left" === position) {
     let str2 = "column";
   } else {

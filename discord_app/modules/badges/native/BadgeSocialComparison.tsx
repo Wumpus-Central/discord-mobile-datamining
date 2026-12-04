@@ -1,19 +1,19 @@
-// === Module 13854: BadgeSocialComparison ===
+// === Module 13855: BadgeSocialComparison ===
 
-// Module 13854 (BadgeSocialComparison)
+// Module 13855 (BadgeSocialComparison)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import StringUtils from "StringUtils" /* 2157 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import BadgeId from "BadgeId" /* 8742 */;
-import BadgeUtils from "BadgeUtils" /* 13827 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 13847 */;
-import BadgeUnit from "BadgeUnit" /* 13855 */;
+import BadgeId from "BadgeId" /* 8743 */;
+import BadgeUtils from "BadgeUtils" /* 13828 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 13848 */;
+import BadgeUnit from "BadgeUnit" /* 13856 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
 
 require = fn;
 function getActivityStatCount(badge) {
@@ -135,7 +135,7 @@ function EligibleBadgeSocialComparison(arg0) {
           tmp13Result = null;
         }
       }
-      tmp11 = badge_id === tmp2(8742).BadgeId.GAME_VARIETY || badge_id === tmp2(8742).BadgeId.STREAMING || badge_id === tmp2(8742).BadgeId.GAME_TIME;
+      tmp11 = badge_id === tmp2(8743).BadgeId.GAME_VARIETY || badge_id === tmp2(8743).BadgeId.STREAMING || badge_id === tmp2(8743).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;

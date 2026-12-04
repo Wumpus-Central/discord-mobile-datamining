@@ -1,12 +1,12 @@
-// === Module 18973: AnnouncementMessageRow ===
+// === Module 18976: AnnouncementMessageRow ===
 
-// Module 18973 (AnnouncementMessageRow)
+// Module 18976 (AnnouncementMessageRow)
 import nativeDefault from "native" /* 575 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8949 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11881 */;
-import ICYMIShared from "ICYMIShared" /* 18975 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8950 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10520 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11882 */;
+import ICYMIShared from "ICYMIShared" /* 18978 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -16,10 +16,10 @@ import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const ITEM_PADDING = fn(18974).ITEM_PADDING;
+const ITEM_PADDING = fn(18977).ITEM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createICYMIStyles = fn(18936);
+const createICYMIStyles = fn(18939);
 let closure_13 = createICYMIStyles.createICYMIStyles((paddingLeft) => {
   const obj = { pressable: { flex: 1, paddingLeft: paddingLeft.inset }, footer: { marginVertical: paddingLeft.margin, gap: nativeDefault.space.PX_8, paddingHorizontal: ITEM_PADDING, marginLeft: paddingLeft.inset } };
   return obj;

@@ -1,6 +1,6 @@
-// === Module 20962: GuildRoleSubscriptionTierTemplateRolePreview ===
+// === Module 20969: GuildRoleSubscriptionTierTemplateRolePreview ===
 
-// Module 20962 (GuildRoleSubscriptionTierTemplateRolePreview)
+// Module 20969 (GuildRoleSubscriptionTierTemplateRolePreview)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
@@ -9,7 +9,7 @@ import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import RoleIconDefault from "RoleIcon" /* 7683 */;
+import RoleIconDefault from "RoleIcon" /* 7685 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 

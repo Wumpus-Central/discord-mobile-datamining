@@ -1,6 +1,6 @@
-// === Module 11880: handleContentLinking ===
+// === Module 11881: handleContentLinking ===
 
-// Module 11880 (handleContentLinking)
+// Module 11881 (handleContentLinking)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

@@ -1,12 +1,12 @@
-// === Module 12366: AgeVerificationEmbeddedIntroScreen ===
+// === Module 12367: AgeVerificationEmbeddedIntroScreen ===
 
-// Module 12366 (AgeVerificationEmbeddedIntroScreen)
+// Module 12367 (AgeVerificationEmbeddedIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import _modDef3594 from "module_3594" /* 3594 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8004 */;
-import AgeVerificationGetStartedModal from "AgeVerificationGetStartedModal" /* 12362 */;
-import useAgeVerificationMethodsDefault from "useAgeVerificationMethods" /* 12367 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
+import AgeVerificationGetStartedModal from "AgeVerificationGetStartedModal" /* 12363 */;
+import useAgeVerificationMethodsDefault from "useAgeVerificationMethods" /* 12368 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   ({ onClose, modalSessionId, classificationId } = arg0);
   const tmp = closure_7();
   items = [navigation];
-  const isSuspendedUser = navigation(8009).useIsSuspendedUser();
+  const isSuspendedUser = navigation(8010).useIsSuspendedUser();
   const callback = noop.useCallback(() => {
     navigation.navigate(AgeVerificationGetStartedModal.AgeVerificationGetStartedModalScenes.GOOGLE_WALLET_VERIFICATION);
   }, items);
@@ -32,10 +32,10 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   const obj3 = { children: null };
   const obj4 = { align: "center", justify: "center", spacing: 24, children: null };
   const obj5 = { align: "center", justify: "center", spacing: 16, children: null };
-  const items1 = [closure_5(navigation(8015).ShieldSpotIllustration, { height: 100, width: 177 }), ];
+  const items1 = [closure_5(navigation(8016).ShieldSpotIllustration, { height: 100, width: 177 }), ];
   const obj6 = { align: "center", justify: "center", spacing: 8, children: null };
   const obj7 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
-  let obj = navigation(8009);
+  let obj = navigation(8010);
   obj7.children = navigation(5862).getAgeVerificationGetStartedTitle(entryPoint);
   const items2 = [closure_5(navigation(5736).Text, obj7), ];
   const obj9 = { variant: "body-md/medium", color: "text-strong", style: tmp.header, children: null };
@@ -45,7 +45,7 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   obj6.children = items2;
   items1[1] = closure_6(navigation(5735).Stack, obj6);
   obj5.children = items1;
-  const items3 = [closure_6(navigation(5735).Stack, obj5), closure_5(navigation(12369).AgeVerificationMethodsContainer, { ageVerificationMethods: useAgeVerificationMethodsDefault({ onClose, classificationId, onGoogleWalletSelect: callback }).ageVerificationMethods, modalSessionId })];
+  const items3 = [closure_6(navigation(5735).Stack, obj5), closure_5(navigation(12370).AgeVerificationMethodsContainer, { ageVerificationMethods: useAgeVerificationMethodsDefault({ onClose, classificationId, onGoogleWalletSelect: callback }).ageVerificationMethods, modalSessionId })];
   obj4.children = items3;
   const items4 = [closure_6(navigation(5735).Stack, obj4), ];
   const obj11 = { variant: "body-xs/medium", color: "text-muted", style: tmp.helpLink, children: null };
@@ -58,6 +58,6 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   });
   items4[1] = closure_5(navigation(5736).Text, obj11);
   obj3.children = items4;
-  obj2.children = closure_6(navigation(8014).ModalContent, obj3);
-  return closure_5(navigation(8012).ModalScreen, obj2);
+  obj2.children = closure_6(navigation(8015).ModalContent, obj3);
+  return closure_5(navigation(8013).ModalScreen, obj2);
 };

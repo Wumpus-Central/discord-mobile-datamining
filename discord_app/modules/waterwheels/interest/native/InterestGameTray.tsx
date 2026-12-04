@@ -1,12 +1,12 @@
-// === Module 18683: InterestGameTray ===
+// === Module 18685: InterestGameTray ===
 
-// Module 18683 (InterestGameTray)
+// Module 18685 (InterestGameTray)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import _modDef2712 from "module_2712" /* 2712 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6991 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -173,11 +173,11 @@ function TrayCover(game) {
   }
   obj4.pointerEvents = str;
   const tmp14Result4 = require("module_1658");
-  obj4.children = closure_14(sum2, { style: tmp.art, children: closure_14(tmp9(18356), { game, width: 66, imageWidth: 66, compact: true }) });
+  obj4.children = closure_14(sum2, { style: tmp.art, children: closure_14(tmp9(18358), { game, width: 66, imageWidth: 66, compact: true }) });
   return closure_14(tmp9(1658).View, obj4);
 }
 const View = fn(17).View;
-const InterestGamePickerConstants = fn(18335);
+const InterestGamePickerConstants = fn(18337);
 ({ MAX_SELECTIONS: closure_6, INTEREST_GAME_TRAY_CARD_HEIGHT: metroImportDefault, INTEREST_GAME_TRAY_HEIGHT } = InterestGamePickerConstants);
 ({ TRAY_ENTER_MS: closure_9, TRAY_HELPER_ENTER: closure_10, TRAY_HELPER_ENTER_DELAY_MS: closure_11, TRAY_HELPER_ENTER_SCALE: closure_12, TRAY_HELPER_EXIT_MS: map1 } = InterestGamePickerConstants);
 const jsxProd = fn(21);

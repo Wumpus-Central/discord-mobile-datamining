@@ -1,6 +1,6 @@
-// === Module 11819: ApplicationStreamPreviewStore ===
+// === Module 11820: ApplicationStreamPreviewStore ===
 
-// Module 11819 (ApplicationStreamPreviewStore)
+// Module 11820 (ApplicationStreamPreviewStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

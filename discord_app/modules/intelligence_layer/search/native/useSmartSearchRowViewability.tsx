@@ -1,9 +1,9 @@
-// === Module 19633: useSmartSearchRowViewability ===
+// === Module 19634: useSmartSearchRowViewability ===
 
-// Module 19633 (useSmartSearchRowViewability)
+// Module 19634 (useSmartSearchRowViewability)
 import useChatLayoutDefault from "useChatLayout" /* 5397 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13132 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13137 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13133 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13138 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 
@@ -13,7 +13,7 @@ let result = size.fileFinishedImporting("modules/intelligence_layer/search/nativ
 
 export function useSmartSearchRowViewability() {
   const currentNavigationRouteName = stateFromStores(5394).useCurrentNavigationRouteName();
-  const context = noop.useContext(stateFromStores(13230).SwipeForMemberListContext);
+  const context = noop.useContext(stateFromStores(13231).SwipeForMemberListContext);
   const obj = stateFromStores(5394);
   const isFocused = stateFromStores(1506).useIsFocused();
   let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;
@@ -48,7 +48,7 @@ export function useSmartSearchRowViewability() {
     SmartSearchAnalyticsManagerDefault.setIsAppActive(stateFromStores, SearchSessionAnalyticsManagerDefault);
   }, items2);
   const effect2 = noop.useEffect(() => () => {
-    closure_1_1(13137).setIsRowViewable(false, closure_1_1(13132));
+    closure_1_1(13138).setIsRowViewable(false, closure_1_1(13133));
   }, []);
   const tmpResult2 = stateFromStores(504);
 }

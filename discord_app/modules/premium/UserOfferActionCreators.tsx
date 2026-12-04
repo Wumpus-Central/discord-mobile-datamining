@@ -1,11 +1,11 @@
-// === Module 8581: UserOfferActionCreators ===
+// === Module 8582: UserOfferActionCreators ===
 
-// Module 8581 (UserOfferActionCreators)
+// Module 8582 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8582 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8583 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6033 */;
 import UserOfferStore from "UserOfferStore" /* 6029 */;
 
@@ -63,7 +63,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "fileBytes", paymentGatewayOverride: "AnalyticEvents" };
+            obj7 = { offerId: "getGuild", paymentGatewayOverride: "defineProperty" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;

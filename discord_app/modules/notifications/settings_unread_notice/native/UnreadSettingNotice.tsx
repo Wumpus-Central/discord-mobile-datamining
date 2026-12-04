@@ -1,9 +1,9 @@
-// === Module 11634: UnreadSettingNotice ===
+// === Module 11635: UnreadSettingNotice ===
 
-// Module 11634 (UnreadSettingNotice)
+// Module 11635 (UnreadSettingNotice)
 import nativeDefault from "native" /* 575 */;
-import UnreadSettingNoticeImpressionTrackingDefault from "UnreadSettingNoticeImpressionTracking" /* 11635 */;
-import updateChannelUnreadSettingsDefault from "updateChannelUnreadSettings" /* 11636 */;
+import UnreadSettingNoticeImpressionTrackingDefault from "UnreadSettingNoticeImpressionTracking" /* 11636 */;
+import updateChannelUnreadSettingsDefault from "updateChannelUnreadSettings" /* 11637 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

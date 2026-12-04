@@ -1,6 +1,6 @@
-// === Module 7613: Form/FormRadio ===
+// === Module 7615: Form/FormRadio ===
 
-// Module 7613 (Form/FormRadio)
+// Module 7615 (Form/FormRadio)
 import FastImageDefault from "FastImage" /* 5930 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,6 +13,6 @@ const result = size.fileFinishedImporting("design/void/Form/native/FormRadio.tsx
 export default function FormRadio(selected) {
   const obj = { style: closure_3().radio, source: null };
   const tmp = closure_3();
-  obj.source = importDefault(selected.selected ? 7614 : 7615);
+  obj.source = importDefault(selected.selected ? 7616 : 7617);
   return jsx(FastImageDefault, { style: closure_3().radio, source: null });
 };

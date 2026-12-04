@@ -1,21 +1,21 @@
-// === Module 13592: HubEmailConnectionModal ===
+// === Module 13593: HubEmailConnectionModal ===
 
-// Module 13592 (HubEmailConnectionModal)
+// Module 13593 (HubEmailConnectionModal)
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import useInitialValueDefault from "useInitialValue" /* 6686 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import Navigator from "Navigator" /* 7336 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
+import useInitialValueDefault from "useInitialValue" /* 6688 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import Navigator from "Navigator" /* 7338 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const HubEmailConnectionSteps = fn(13582).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13583).HubEmailConnectionSteps;
 let jsx = fn(21).jsx;
 const createStyles = fn(5218);
-let obj2 = { safeArea: { marginTop: fn(6910).NAV_BAR_HEIGHT, flex: 1 } };
+let obj2 = { safeArea: { marginTop: fn(6912).NAV_BAR_HEIGHT, flex: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hub/native/components/HubEmailConnectionModal.tsx");
@@ -75,7 +75,7 @@ export default function HubEmailConnectionModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return navigation(closure_1_1(13596), {});
+        return navigation(closure_1_1(13597), {});
       }
     };
     obj6[HubEmailConnectionSteps.EMAIL_WAITLIST] = {
@@ -85,7 +85,7 @@ export default function HubEmailConnectionModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return navigation(closure_1_1(13603), {});
+        return navigation(closure_1_1(13604), {});
       }
     };
     obj6[HubEmailConnectionSteps.SUBMIT_SCHOOL] = {
@@ -95,7 +95,7 @@ export default function HubEmailConnectionModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return navigation(closure_1_1(13605), {});
+        return navigation(closure_1_1(13606), {});
       }
     };
     obj6[HubEmailConnectionSteps.SELECT_SCHOOL] = {
@@ -105,7 +105,7 @@ export default function HubEmailConnectionModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return navigation(closure_1_1(13606), {});
+        return navigation(closure_1_1(13607), {});
       }
     };
     obj6[HubEmailConnectionSteps.VERIFY_PIN] = {
@@ -115,7 +115,7 @@ export default function HubEmailConnectionModal(arg0) {
       },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return navigation(closure_1_1(13607), {});
+        return navigation(closure_1_1(13608), {});
       }
     };
     obj6[HubEmailConnectionSteps.SELECT_SCHOOL_SEARCH] = {
@@ -123,7 +123,7 @@ export default function HubEmailConnectionModal(arg0) {
       headerShown: false,
       render(arg0) {
         const merged = Object.assign(arg0);
-        return navigation(closure_1_1(13610), {});
+        return navigation(closure_1_1(13611), {});
       }
     };
     obj5.screens = obj6;

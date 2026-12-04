@@ -1,6 +1,6 @@
-// === Module 11300: ImageCarousel ===
+// === Module 11301: ImageCarousel ===
 
-// Module 11300 (ImageCarousel)
+// Module 11301 (ImageCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,15 +8,15 @@ import useWindowDimensions from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import Upload from "Upload" /* 6540 */;
-import Pressables from "Pressables" /* 6833 */;
-import _modDef7288 from "module_7288" /* 7288 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9940 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 10852 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11302 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11304 */;
+import Upload from "Upload" /* 6541 */;
+import Pressables from "Pressables" /* 6835 */;
+import _modDef7290 from "module_7290" /* 7290 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9941 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 10853 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11303 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11305 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
@@ -329,8 +329,8 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8241).DraftType;
-const ImageCarouselConstants = fn(11301);
+const DraftType = fn(8242).DraftType;
+const ImageCarouselConstants = fn(11302);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;

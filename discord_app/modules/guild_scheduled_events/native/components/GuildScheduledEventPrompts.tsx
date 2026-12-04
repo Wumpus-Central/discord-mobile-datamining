@@ -1,10 +1,10 @@
-// === Module 14194: GuildScheduledEventPrompts ===
+// === Module 14195: GuildScheduledEventPrompts ===
 
-// Module 14194 (GuildScheduledEventPrompts)
+// Module 14195 (GuildScheduledEventPrompts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Form from "Form" /* 8212 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9103 */;
+import Form from "Form" /* 8213 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9104 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,7 +32,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
           const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
         },
-      iconSource: channel(9229),
+      iconSource: channel(9230),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -47,7 +47,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
           const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
         },
-      iconSource: channel(9229),
+      iconSource: channel(9230),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -69,7 +69,7 @@ export function StartEventPrompt(event) {
       onPress: function handleStartEvent() {
           const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
         },
-      iconSource: recurrenceId(9226),
+      iconSource: recurrenceId(9227),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,
@@ -86,12 +86,12 @@ export function StartEventPrompt(event) {
     const intl2 = tmp2(1113).intl;
     const obj4 = { startTime: tmp2(5040).calendarFormat(recurrenceId(2173)(scheduled_start_time)) };
     obj2.subtitle = intl2.formatToPlainString(tmp2(1113).t.PTebCR, obj4);
-    tmp4 = jsx(tmp2(8212).FormCTA, {
+    tmp4 = jsx(tmp2(8213).FormCTA, {
       style: tmp.actionBarCTAContainer,
       onPress: function handleStartEvent() {
           const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
         },
-      iconSource: recurrenceId(9226),
+      iconSource: recurrenceId(9227),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,

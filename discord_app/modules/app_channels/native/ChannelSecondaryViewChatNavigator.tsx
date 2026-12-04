@@ -1,12 +1,12 @@
-// === Module 19839: ChannelSecondaryViewChatNavigator ===
+// === Module 19840: ChannelSecondaryViewChatNavigator ===
 
-// Module 19839 (ChannelSecondaryViewChatNavigator)
+// Module 19840 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import HeaderShared from "HeaderShared" /* 9039 */;
-import ChannelContainer from "ChannelContainer" /* 10738 */;
-import ChatViewDefault from "ChatView" /* 11486 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19248 */;
+import HeaderShared from "HeaderShared" /* 9040 */;
+import ChannelContainer from "ChannelContainer" /* 10739 */;
+import ChatViewDefault from "ChatView" /* 11487 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19250 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,7 +28,7 @@ function ChannelSecondaryViewChatScreen(arg0) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const NativeStackNavigator = fn(10531);
+const NativeStackNavigator = fn(10532);
 let closure_6 = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5218);
 let obj3 = { actions: { marginRight: nativeDefault.space.PX_16 } };
@@ -42,7 +42,7 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
   const tmp = closure_7();
   dependencyMap = tmp;
   const tmp2 = params(5390)();
-  const accessibilityNativeStackOptions = navigation(7336).useAccessibilityNativeStackOptions();
+  const accessibilityNativeStackOptions = navigation(7338).useAccessibilityNativeStackOptions();
   const channelId = params.channelId;
   items = [channelId, tmp, navigation, accessibilityNativeStackOptions];
   const memo = accessibilityNativeStackOptions.useMemo(() => {

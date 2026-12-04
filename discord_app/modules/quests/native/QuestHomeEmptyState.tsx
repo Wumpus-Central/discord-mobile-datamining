@@ -1,6 +1,6 @@
-// === Module 16878: QuestHomeEmptyState ===
+// === Module 16880: QuestHomeEmptyState ===
 
-// Module 16878 (QuestHomeEmptyState)
+// Module 16880 (QuestHomeEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -8,8 +8,8 @@ import useChatLayoutDefault from "useChatLayout" /* 5397 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7592 */;
-import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 16879 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
+import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 16881 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

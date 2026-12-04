@@ -1,13 +1,13 @@
-// === Module 9304: SecureFramesUserVerificationModal ===
+// === Module 9305: SecureFramesUserVerificationModal ===
 
-// Module 9304 (SecureFramesUserVerificationModal)
+// Module 9305 (SecureFramesUserVerificationModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9299 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9302 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9300 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9303 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -15,7 +15,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const SecureFramesConstants = fn(9300);
+const SecureFramesConstants = fn(9301);
 ({ USER_VERIFICATION_CHUNK_SIZE: closure_8, USER_VERIFICATION_LENGTH: closure_9, USER_VERIFICATION_NUM_COLUMNS: closure_10, USER_VERIFIED_TOAST_KEY: closure_11 } = SecureFramesConstants);
 const Constants = fn(1071);
 ({ AnalyticsLocations: closure_12, AnalyticsSections: map1 } = Constants);
@@ -96,15 +96,15 @@ export default function SecureFramesUserVerificationModal(userId) {
         const obj = { userId, channelId };
         const result = SecureFramesTracking.trackE2EEUserVerificationShareClicked(obj);
         if (enabled) {
-          let userVerificationDeeplink = showShareActionSheet(9299).getUserVerificationDeeplink(userId, tmp);
-          const showShareActionSheetResult = showShareActionSheet(9299);
+          let userVerificationDeeplink = showShareActionSheet(9300).getUserVerificationDeeplink(userId, tmp);
+          const showShareActionSheetResult = showShareActionSheet(9300);
         } else {
           userVerificationDeeplink = readableSecureFramesFingerprint.join(" ");
         }
-        showShareActionSheet = showShareActionSheet(8964).showShareActionSheet;
+        showShareActionSheet = showShareActionSheet(8965).showShareActionSheet;
         obj2 = { message: userVerificationDeeplink };
         showShareActionSheet(obj2, constants.SECURE_FRAMES_VOICE_BOTTOM_SHEET);
-        const showShareActionSheetResult1 = showShareActionSheet(8964);
+        const showShareActionSheetResult1 = showShareActionSheet(8965);
       }
     }
   }, items4);

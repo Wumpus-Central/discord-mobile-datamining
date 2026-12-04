@@ -1,6 +1,6 @@
-// === Module 8418: FakePlaceholderPrivateChannel ===
+// === Module 8419: FakePlaceholderPrivateChannel ===
 
-// Module 8418 (FakePlaceholderPrivateChannel)
+// Module 8419 (FakePlaceholderPrivateChannel)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import size from "module_2" /* 2 */;

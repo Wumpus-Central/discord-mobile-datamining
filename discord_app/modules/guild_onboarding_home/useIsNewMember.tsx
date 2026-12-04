@@ -1,6 +1,6 @@
-// === Module 7735: useIsNewMember ===
+// === Module 7737: useIsNewMember ===
 
-// Module 7735 (useIsNewMember)
+// Module 7737 (useIsNewMember)
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import ImpersonateStore from "ImpersonateStore" /* 5123 */;

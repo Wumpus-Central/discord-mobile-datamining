@@ -1,7 +1,7 @@
-// === Module 19869: MessageRequestsSpamScreen ===
+// === Module 19870: MessageRequestsSpamScreen ===
 
-// Module 19869 (MessageRequestsSpamScreen)
-import SpamMessageListDefault from "SpamMessageList" /* 19867 */;
+// Module 19870 (MessageRequestsSpamScreen)
+import SpamMessageListDefault from "SpamMessageList" /* 19868 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

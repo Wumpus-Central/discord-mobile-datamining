@@ -1,9 +1,9 @@
-// === Module 9318: XLargeBoldIcon ===
+// === Module 9319: XLargeBoldIcon ===
 
-// Module 9318 (XLargeBoldIcon)
+// Module 9319 (XLargeBoldIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod9319 from "module_9319" /* 9319 */;
+import _mod9320 from "module_9320" /* 9320 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function XLargeBoldIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9319, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9320, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

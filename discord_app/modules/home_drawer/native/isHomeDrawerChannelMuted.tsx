@@ -1,6 +1,6 @@
-// === Module 18735: isHomeDrawerChannelMuted ===
+// === Module 18737: isHomeDrawerChannelMuted ===
 
-// Module 18735 (isHomeDrawerChannelMuted)
+// Module 18737 (isHomeDrawerChannelMuted)
 import initialize from "initialize" /* 504 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5152 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;

@@ -1,14 +1,14 @@
-// === Module 17452: AppIconRows ===
+// === Module 17454: AppIconRows ===
 
-// Module 17452 (AppIconRows)
+// Module 17454 (AppIconRows)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
 import AppIconTypes from "AppIconTypes" /* 5244 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5246 */;
-import AppIconUtils from "AppIconUtils" /* 13887 */;
-import AppIconRowDefault from "AppIconRow" /* 17453 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17454 */;
+import AppIconUtils from "AppIconUtils" /* 13888 */;
+import AppIconRowDefault from "AppIconRow" /* 17455 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17456 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -44,7 +44,7 @@ function BackwardsCompatibleAppIconRows(arg0) {
       obj.onLongPress = onLongPress;
       return createElement(AppIconRowDefault, {});
     });
-    obj.children = closure_8(merged(6915).TableRowGroup, obj2);
+    obj.children = closure_8(merged(6917).TableRowGroup, obj2);
     return closure_8(View, obj);
   }
 }

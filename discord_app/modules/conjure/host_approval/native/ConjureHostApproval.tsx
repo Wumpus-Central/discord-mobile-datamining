@@ -1,15 +1,15 @@
-// === Module 19136: host_approval/ConjureHostApproval ===
+// === Module 19138: host_approval/ConjureHostApproval ===
 
-// Module 19136 (host_approval/ConjureHostApproval)
+// Module 19138 (host_approval/ConjureHostApproval)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 7851 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19137 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 19138 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 7852 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19139 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 19140 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,7 +90,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  const conjureHostApprovals = projectId(7851).useConjureHostApprovals(projectId);
+  const conjureHostApprovals = projectId(7852).useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
     const obj2 = { style: tmp.cards, children: conjureHostApprovals.map((approval) => React4(ConjureHostApprovalCard, { projectId, approval }, approval.id)) };
@@ -102,7 +102,7 @@ export function ConjureAllowedHostsSetting(projectId) {
   projectId = projectId.projectId;
   let intl = projectId;
   let stringResult = dependencyMap;
-  const conjureAllowedHosts = projectId(7851).useConjureAllowedHosts(projectId);
+  const conjureAllowedHosts = projectId(7852).useConjureAllowedHosts(projectId);
   if (null == conjureAllowedHosts) {
     return null;
   } else {
@@ -116,7 +116,7 @@ export function ConjureAllowedHostsSetting(projectId) {
       intl = intl(1113).intl;
       stringResult = intl.string(_modDef4370.AweHIi);
       obj3.label = stringResult;
-      let mapped = closure_4(intl(6824).TableRow, obj3);
+      let mapped = closure_4(intl(6826).TableRow, obj3);
     } else {
       mapped = conjureAllowedHosts.map((label) => {
         closure_0 = label;
@@ -130,11 +130,11 @@ export function ConjureAllowedHostsSetting(projectId) {
           return ConjureHostApproval.removeAllowedHost(projectId, closure_0);
         };
         obj.trailing = closure_1_4(projectId(5750).Button, obj2);
-        return closure_1_4(projectId(6824).TableRow, obj, label);
+        return closure_1_4(projectId(6826).TableRow, obj, label);
       });
     }
     obj2.children = mapped;
-    closure_4(intl(6915).TableRowGroup, obj2);
+    closure_4(intl(6917).TableRowGroup, obj2);
   }
-  let obj = projectId(7851);
+  let obj = projectId(7852);
 }

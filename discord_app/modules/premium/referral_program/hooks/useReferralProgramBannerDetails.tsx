@@ -1,6 +1,6 @@
-// === Module 13865: useReferralProgramBannerDetails ===
+// === Module 13866: useReferralProgramBannerDetails ===
 
-// Module 13865 (useReferralProgramBannerDetails)
+// Module 13866 (useReferralProgramBannerDetails)
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6031 */;

@@ -1,6 +1,6 @@
-// === Module 20993: QuestMobileEmbedVisibilityManager ===
+// === Module 21000: QuestMobileEmbedVisibilityManager ===
 
-// Module 20993 (QuestMobileEmbedVisibilityManager)
+// Module 21000 (QuestMobileEmbedVisibilityManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import privDefault from "priv" /* 1458 */;
@@ -9,25 +9,25 @@ import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import useAlertStore2 from "useAlertStore" /* 5658 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import getQuestLogger from "getQuestLogger" /* 9661 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14390 */;
+import getQuestLogger from "getQuestLogger" /* 9662 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14391 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ActionSheetStore from "ActionSheetStore" /* 5646 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import VoicePanelStore from "VoicePanelStore" /* 7970 */;
+import VoicePanelStore from "VoicePanelStore" /* 7971 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import AlertStore from "AlertStore" /* 11739 */;
+import AlertStore from "AlertStore" /* 11740 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import QuestStore from "QuestStore" /* 9653 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import QuestStore from "QuestStore" /* 9654 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
-const ChannelDetailsStore = fn(9059);
+const ChannelDetailsStore = fn(9060);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: closure_8 } = ChannelDetailsStore);
 const isTextChannel = fn(5071).isTextChannel;
-let closure_16 = fn(9691).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+let closure_16 = fn(9692).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const MessageStates = fn(1071).MessageStates;
 function log() {
   if (questLogger == null) {
@@ -206,7 +206,7 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       return { channelId: tmp[0], messageId: tmp[1], questId: tmp[2] };
     };
     applyArgumentsResult.isOnChannelNavigationRoute = function isOnChannelNavigationRoute() {
-      let isChannelFocusedResult = applyArgumentsResult(10750).isChannelFocused();
+      let isChannelFocusedResult = applyArgumentsResult(10751).isChannelFocused();
       applyArgumentsResult(5394);
       if (isChannelFocusedResult) {
         isChannelFocusedResult = "channel" === tmp3;

@@ -1,6 +1,6 @@
-// === Module 13326: GuildPowerupsBottomSheet ===
+// === Module 13327: GuildPowerupsBottomSheet ===
 
-// Module 13326 (GuildPowerupsBottomSheet)
+// Module 13327 (GuildPowerupsBottomSheet)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -10,31 +10,34 @@ import GameServerHostingRive from "GameServerHostingRive" /* 5365 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import Powerups from "Powerups" /* 8403 */;
-import GameServerConstants from "GameServerConstants" /* 8485 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9204 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13321 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13327 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13328 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13329 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13330 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13331 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13333 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13334 */;
-import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13336 */;
-import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13337 */;
-import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13345 */;
-import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13346 */;
-import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13347 */;
-import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13352 */;
-import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13356 */;
-import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13358 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7636 */;
+import Powerups from "Powerups" /* 8404 */;
+import GameServerConstants from "GameServerConstants" /* 8486 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9205 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13322 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13328 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13329 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13330 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13331 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13332 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13334 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13335 */;
+import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13337 */;
+import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13338 */;
+import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13346 */;
+import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13347 */;
+import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13348 */;
+import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13353 */;
+import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13357 */;
+import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13359 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8484 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8485 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;
+
+const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
 function GuildPowerupsBottomSheetHeader(arg0) {
   ({ guildId, powerup } = arg0);
@@ -255,13 +258,21 @@ let closure_11 = createStyles.createStyles(obj);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/GuildPowerupsBottomSheet.tsx");
 
 export default function GuildPowerupsBottomSheet(arg0) {
-  ({ guildId, powerup } = arg0);
+  ({ guildId, powerup, sourceAnalyticsLocation } = arg0);
   const tmp = closure_11();
-  const logPowerupModalOpened = GuildPowerupAnalytics.useLogPowerupModalOpened(guildId, powerup, GuildPowerupAnalytics.ModalType.DETAIL);
-  const obj2 = { startExpanded: true, children: null };
-  const obj3 = { style: tmp.container, children: null };
-  items = [React5(GuildPowerupsBottomSheetHeader, { guildId, powerup }), React5(GuildPowerupsBottomSheetBody, { guildId, powerup }), React5(GuildPowerupsBottomSheetFooter, { guildId, powerup })];
-  obj3.children = items;
-  obj2.children = React6(View, obj3);
-  return React5(Sheet_BottomSheet.BottomSheet, obj2);
+  const logPowerupModalOpened = GuildPowerupAnalytics.useLogPowerupModalOpened(guildId, powerup, GuildPowerupAnalytics.ModalType.DETAIL, sourceAnalyticsLocation);
+  if (null != sourceAnalyticsLocation) {
+    items = [sourceAnalyticsLocation];
+    let items1 = items;
+  } else {
+    items1 = [];
+  }
+  const obj2 = { value: useAnalyticsLocationsDefault(items1).analyticsLocations, children: null };
+  const obj3 = { startExpanded: true, children: null };
+  const obj4 = { style: tmp.container, children: null };
+  const items2 = [React5(GuildPowerupsBottomSheetHeader, { guildId, powerup }), React5(GuildPowerupsBottomSheetBody, { guildId, powerup }), React5(GuildPowerupsBottomSheetFooter, { guildId, powerup })];
+  obj4.children = items2;
+  obj3.children = React6(View, obj4);
+  obj2.children = React5(Sheet_BottomSheet.BottomSheet, obj3);
+  return React5(useAnalyticsLocations.AnalyticsLocationProvider, obj2);
 };

@@ -1,12 +1,12 @@
-// === Module 14537: ShareFooterLayout ===
+// === Module 14539: ShareFooterLayout ===
 
-// Module 14537 (ShareFooterLayout)
+// Module 14539 (ShareFooterLayout)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import springPresets from "springPresets" /* 5753 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7320 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

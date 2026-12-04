@@ -1,6 +1,6 @@
-// === Module 9368: SteamReleaseStatus ===
+// === Module 9369: SteamReleaseStatus ===
 
-// Module 9368 (SteamReleaseStatus)
+// Module 9369 (SteamReleaseStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SteamReleaseStatus.tsx");

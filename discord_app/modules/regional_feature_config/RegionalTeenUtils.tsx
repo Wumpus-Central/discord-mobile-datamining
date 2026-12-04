@@ -1,7 +1,7 @@
-// === Module 13214: RegionalTeenUtils ===
+// === Module 13215: RegionalTeenUtils ===
 
-// Module 13214 (RegionalTeenUtils)
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 10722 */;
+// Module 13215 (RegionalTeenUtils)
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 10723 */;
 import noop from "module_19" /* 19 */;
 import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5863 */;
 
@@ -33,7 +33,7 @@ export function useIsTeenInCountrySet(set) {
     }
   }, items1);
   const obj = stateFromStores(504);
-  let userIsTeen = stateFromStores(8302).useUserIsTeen();
+  let userIsTeen = stateFromStores(8303).useUserIsTeen();
   if (userIsTeen) {
     userIsTeen = null != stateFromStores;
   }
@@ -52,7 +52,7 @@ export function useIsTeenInStrictCountry() {
     }
   }, items1);
   const obj2 = stateFromStores(504);
-  let userIsTeen = stateFromStores(8302).useUserIsTeen();
+  let userIsTeen = stateFromStores(8303).useUserIsTeen();
   if (userIsTeen) {
     userIsTeen = null != stateFromStores;
   }

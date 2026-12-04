@@ -1,9 +1,9 @@
-// === Module 14336: SpeakerTile ===
+// === Module 14337: SpeakerTile ===
 
-// Module 14336 (SpeakerTile)
+// Module 14337 (SpeakerTile)
 import nativeDefault from "native" /* 575 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7968 */;
-import StageTileTypes from "StageTileTypes" /* 14337 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7969 */;
+import StageTileTypes from "StageTileTypes" /* 14338 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 

@@ -1,6 +1,6 @@
-// === Module 19937: ? ===
+// === Module 19938: ? ===
 
-// Module 19937
+// Module 19938
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/collectibles/frames/announcement_sheet_frame.png.js");

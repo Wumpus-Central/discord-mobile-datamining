@@ -1,6 +1,6 @@
-// === Module 8866: useMediaViewerSources ===
+// === Module 8867: useMediaViewerSources ===
 
-// Module 8866 (useMediaViewerSources)
+// Module 8867 (useMediaViewerSources)
 import ZustandStore from "ZustandStore" /* 5805 */;
 import size from "module_2" /* 2 */;
 

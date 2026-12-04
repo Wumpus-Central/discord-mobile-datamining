@@ -1,18 +1,18 @@
-// === Module 16466: UserProfilePremiumTryItOutUpsell ===
+// === Module 16468: UserProfilePremiumTryItOutUpsell ===
 
-// Module 16466 (UserProfilePremiumTryItOutUpsell)
+// Module 16468 (UserProfilePremiumTryItOutUpsell)
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
-import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16396 */;
+import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 16397 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
 const UserProfileUpsellCardV2Default = UserProfileUpsellCardV2;
 
 require = fn;
-const PROFILE_SIDE_PADDING = fn(7685).PROFILE_SIDE_PADDING;
+const PROFILE_SIDE_PADDING = fn(7687).PROFILE_SIDE_PADDING;
 const jsx = fn(21).jsx;
 let closure_5 = { mass: 1, damping: 25, stiffness: 400, overshootClamping: false };
 const createStyles = fn(5218);

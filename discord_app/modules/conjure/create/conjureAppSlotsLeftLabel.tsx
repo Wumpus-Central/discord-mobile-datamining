@@ -1,6 +1,6 @@
-// === Module 19509: conjureAppSlotsLeftLabel ===
+// === Module 19510: conjureAppSlotsLeftLabel ===
 
-// Module 19509 (conjureAppSlotsLeftLabel)
+// Module 19510 (conjureAppSlotsLeftLabel)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
 import size from "module_2" /* 2 */;

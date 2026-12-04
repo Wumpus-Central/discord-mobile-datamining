@@ -1,13 +1,13 @@
-// === Module 17123: UserSettingsGuildRoleSubscriptions ===
+// === Module 17125: UserSettingsGuildRoleSubscriptions ===
 
-// Module 17123 (UserSettingsGuildRoleSubscriptions)
+// Module 17125 (UserSettingsGuildRoleSubscriptions)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useRestorePurchasesDefault from "useRestorePurchases" /* 17124 */;
-import useActiveGuildSubscriptionsDefault from "useActiveGuildSubscriptions" /* 17125 */;
-import LoadingIndicatorDefault from "LoadingIndicator" /* 17129 */;
-import ManageSubscriptionCardDefault from "ManageSubscriptionCard" /* 17130 */;
+import useRestorePurchasesDefault from "useRestorePurchases" /* 17126 */;
+import useActiveGuildSubscriptionsDefault from "useActiveGuildSubscriptions" /* 17127 */;
+import LoadingIndicatorDefault from "LoadingIndicator" /* 17131 */;
+import ManageSubscriptionCardDefault from "ManageSubscriptionCard" /* 17132 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

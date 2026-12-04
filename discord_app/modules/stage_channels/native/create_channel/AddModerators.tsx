@@ -1,15 +1,15 @@
-// === Module 9197: AddModerators ===
+// === Module 9198: AddModerators ===
 
-// Module 9197 (AddModerators)
+// Module 9198 (AddModerators)
 import nativeDefault from "native" /* 575 */;
-import HeaderActionButton from "HeaderActionButton" /* 7884 */;
+import HeaderActionButton from "HeaderActionButton" /* 7885 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 
 require = fn;
 const View = fn(17).View;
-const RowType = fn(7977).RowType;
+const RowType = fn(7978).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5218);

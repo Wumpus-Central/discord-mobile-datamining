@@ -1,16 +1,16 @@
-// === Module 13196: ChatInputAppCommandManager ===
+// === Module 13197: ChatInputAppCommandManager ===
 
-// Module 13196 (ChatInputAppCommandManager)
+// Module 13197 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import useGameProfileObscured from "useGameProfileObscured" /* 6803 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12247 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13197 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 6805 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12248 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13198 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8266 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8267 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8267 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
 import GameStore from "GameStore" /* 2145 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6800 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6802 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -303,7 +303,7 @@ class ChatInputAppCommandManager {
     return null;
   }
 }
-const ChannelAutocompleteConstants = fn(6698);
+const ChannelAutocompleteConstants = fn(6700);
 ({ extractGameMentionIds: closure_11, GAME_MENTION_RAW_RE_GLOBAL: closure_12, GAME_MENTION_SENTINEL: map1 } = ChannelAutocompleteConstants);
 const createStyles = fn(5218);
 let obj = { commandOption: { backgroundColor: nativeDefault.colors.KEYWORD_HIGHLIGHT_BACKGROUND, color: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.xs, fontSize: 14 }, commandErrorOption: null, gameMention: null, timestampMention: null, autocomplete: null };

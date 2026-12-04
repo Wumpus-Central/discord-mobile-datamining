@@ -1,14 +1,14 @@
-// === Module 10566: CreateInviteModalStore ===
+// === Module 10567: CreateInviteModalStore ===
 
-// Module 10566 (CreateInviteModalStore)
+// Module 10567 (CreateInviteModalStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10567 */;
-import DefaultInviteExpirationExperiments from "DefaultInviteExpirationExperiments" /* 10569 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10568 */;
+import DefaultInviteExpirationExperiments from "DefaultInviteExpirationExperiments" /* 10570 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import InstantInviteStore from "InstantInviteStore" /* 7954 */;
+import InstantInviteStore from "InstantInviteStore" /* 7955 */;
 
 require = fn;
 function updateWithLatestInvite(channelId, arg1) {

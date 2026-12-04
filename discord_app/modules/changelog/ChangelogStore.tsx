@@ -1,6 +1,6 @@
-// === Module 7983: ChangelogStore ===
+// === Module 7984: ChangelogStore ===
 
-// Module 7983 (ChangelogStore)
+// Module 7984 (ChangelogStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

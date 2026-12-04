@@ -1,12 +1,12 @@
-// === Module 13909: premium/Header ===
+// === Module 13910: premium/Header ===
 
-// Module 13909 (premium/Header)
+// Module 13910 (premium/Header)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import _modDef13910 from "module_13910" /* 13910 */;
 import _modDef13911 from "module_13911" /* 13911 */;
+import _modDef13912 from "module_13912" /* 13912 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -29,9 +29,9 @@ export default function Header(style) {
   obj2.accessibilityLabel = intl.string(util.t.lpNrPu);
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef13910;
+    let tmp2Result = _modDef13911;
   } else {
-    tmp2Result = _modDef13911;
+    tmp2Result = _modDef13912;
   }
   obj2.source = tmp2Result;
   const items1 = [React4(tmp8, obj2), ];

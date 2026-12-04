@@ -1,6 +1,6 @@
-// === Module 6821: TableRowDivider ===
+// === Module 6823: TableRowDivider ===
 
-// Module 6821 (TableRowDivider)
+// Module 6823 (TableRowDivider)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5727 */;
 import ButtonConstants from "ButtonConstants" /* 5755 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const TABLE_DIVIDER_WIDTH = fn(6822).TABLE_DIVIDER_WIDTH;
+const TABLE_DIVIDER_WIDTH = fn(6824).TABLE_DIVIDER_WIDTH;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles((arg0, arg1, arg2) => {

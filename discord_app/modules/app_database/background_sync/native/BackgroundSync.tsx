@@ -1,22 +1,22 @@
-// === Module 20307: background_sync/BackgroundSync ===
+// === Module 20314: background_sync/BackgroundSync ===
 
-// Module 20307 (background_sync/BackgroundSync)
+// Module 20314 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
-import modules_Messages from "modules/Messages" /* 9713 */;
-import GuildVersionsDefault from "GuildVersions" /* 9768 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9769 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9771 */;
+import modules_Messages from "modules/Messages" /* 9714 */;
+import GuildVersionsDefault from "GuildVersions" /* 9769 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9770 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9772 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import "ChannelStore";
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import FileSystemStore from "FileSystemStore" /* 9715 */;
+import FileSystemStore from "FileSystemStore" /* 9716 */;
 
 require = fn;
 let closure_17 = async function _backgroundSync(arg0) {

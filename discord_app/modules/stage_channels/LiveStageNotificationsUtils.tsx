@@ -1,6 +1,6 @@
-// === Module 14464: LiveStageNotificationsUtils ===
+// === Module 14466: LiveStageNotificationsUtils ===
 
-// Module 14464 (LiveStageNotificationsUtils)
+// Module 14466 (LiveStageNotificationsUtils)
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 

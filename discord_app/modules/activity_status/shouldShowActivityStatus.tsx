@@ -1,6 +1,6 @@
-// === Module 18812: shouldShowActivityStatus ===
+// === Module 18814: shouldShowActivityStatus ===
 
-// Module 18812 (shouldShowActivityStatus)
+// Module 18814 (shouldShowActivityStatus)
 import Constants from "Constants" /* 1082 */;
 import ActivityTypes from "ActivityTypes" /* 5602 */;
 import size from "module_2" /* 2 */;

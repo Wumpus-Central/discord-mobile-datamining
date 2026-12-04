@@ -1,12 +1,12 @@
-// === Module 8734: WishlistButton ===
+// === Module 8735: WishlistButton ===
 
-// Module 8734 (WishlistButton)
+// Module 8735 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import native from "native" /* 5279 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8824 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8825 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

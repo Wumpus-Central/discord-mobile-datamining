@@ -1,7 +1,7 @@
-// === Module 12190: conjureMakeYourOwnServerId ===
+// === Module 12191: conjureMakeYourOwnServerId ===
 
-// Module 12190 (conjureMakeYourOwnServerId)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7704 */;
+// Module 12191 (conjureMakeYourOwnServerId)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7706 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/create/conjureMakeYourOwnServerId.tsx");

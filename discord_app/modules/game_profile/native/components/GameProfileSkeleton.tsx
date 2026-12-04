@@ -1,9 +1,9 @@
-// === Module 9462: GameProfileSkeleton ===
+// === Module 9463: GameProfileSkeleton ===
 
-// Module 9462 (GameProfileSkeleton)
+// Module 9463 (GameProfileSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9463 */;
+import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9464 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

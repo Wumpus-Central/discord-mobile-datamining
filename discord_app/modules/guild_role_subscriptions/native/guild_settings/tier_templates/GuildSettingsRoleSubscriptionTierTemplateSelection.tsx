@@ -1,16 +1,16 @@
-// === Module 20958: GuildSettingsRoleSubscriptionTierTemplateSelection ===
+// === Module 20965: GuildSettingsRoleSubscriptionTierTemplateSelection ===
 
-// Module 20958 (GuildSettingsRoleSubscriptionTierTemplateSelection)
+// Module 20965 (GuildSettingsRoleSubscriptionTierTemplateSelection)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17127 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20918 */;
-import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 20959 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17129 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 20925 */;
+import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 20966 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17146 */;
+import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17148 */;
 
 require = fn;
 function TierTemplatesRenderer(groupListingId) {
@@ -42,11 +42,11 @@ function TierTemplatesRenderer(groupListingId) {
           obj.style = size;
           return closure_1_13(closure_1_8, obj);
         };
-        obj3.snapToInterval = guildId(20959).CARD_WIDTH + PX_16;
+        obj3.snapToInterval = guildId(20966).CARD_WIDTH + PX_16;
         obj3.renderItem = function renderItem(template) {
           return state(GuildRoleSubscriptionTierTemplatePreviewCardDefault, { template: template.item, priceTiers: tiers, guildId, groupListingId, editGroupId: guildId });
         };
-        tmp3 = closure_13(guildId(7594).FlashList, obj3);
+        tmp3 = closure_13(guildId(7596).FlashList, obj3);
       }
     }
   }
@@ -176,7 +176,7 @@ function GuildSettingsRoleSubscriptionTierTemplateSelectionComponent(guildId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, TouchableOpacity: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const usePriceTiers = fn(20909).usePriceTiers;
+const usePriceTiers = fn(20916).usePriceTiers;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, GuildSettingsSections: closure_12 } = Constants);
 const jsxProd = fn(21);

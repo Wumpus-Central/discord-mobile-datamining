@@ -1,8 +1,8 @@
-// === Module 19745: YouSettingsCoachmark ===
+// === Module 19746: YouSettingsCoachmark ===
 
-// Module 19745 (YouSettingsCoachmark)
-import useCoachmark from "useCoachmark" /* 11370 */;
-import useConsoleConnectionCoachmark from "useConsoleConnectionCoachmark" /* 19746 */;
+// Module 19746 (YouSettingsCoachmark)
+import useCoachmark from "useCoachmark" /* 11371 */;
+import useConsoleConnectionCoachmark from "useConsoleConnectionCoachmark" /* 19747 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/YouSettingsCoachmark.tsx");

@@ -1,6 +1,6 @@
-// === Module 13392: GuildPowerupsRecentActivitySection ===
+// === Module 13393: GuildPowerupsRecentActivitySection ===
 
-// Module 13392 (GuildPowerupsRecentActivitySection)
+// Module 13393 (GuildPowerupsRecentActivitySection)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -8,12 +8,12 @@ import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import DateUtils from "DateUtils" /* 5040 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8431 */;
-import BoostGemIcon from "BoostGemIcon" /* 10076 */;
-import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13393 */;
-import BoostTier1Icon from "BoostTier1Icon" /* 13395 */;
-import BoostGemSlashIcon2 from "BoostGemSlashIcon" /* 13397 */;
-import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13399 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8432 */;
+import BoostGemIcon from "BoostGemIcon" /* 10077 */;
+import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 13394 */;
+import BoostTier1Icon from "BoostTier1Icon" /* 13396 */;
+import BoostGemSlashIcon2 from "BoostGemSlashIcon" /* 13398 */;
+import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 13400 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5218 */;

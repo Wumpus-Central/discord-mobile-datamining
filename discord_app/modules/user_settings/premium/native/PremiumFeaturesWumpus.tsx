@@ -1,8 +1,8 @@
-// === Module 10087: PremiumFeaturesWumpus ===
+// === Module 10088: PremiumFeaturesWumpus ===
 
-// Module 10087 (PremiumFeaturesWumpus)
-import _modDef10088 from "module_10088" /* 10088 */;
-import _modDef10093 from "module_10093" /* 10093 */;
+// Module 10088 (PremiumFeaturesWumpus)
+import _modDef10089 from "module_10089" /* 10089 */;
+import _modDef10094 from "module_10094" /* 10094 */;
 import noop from "module_19" /* 19 */;
 
 const PremiumTypes = fn(1391).PremiumTypes;
@@ -21,19 +21,19 @@ const result = size.fileFinishedImporting("modules/user_settings/premium/native/
 export default function PremiumFeaturesWumpus(premiumType) {
   premiumType = premiumType.premiumType;
   const tmp = closure_7();
-  const tmp2 = premiumType(7293)();
+  const tmp2 = premiumType(7295)();
   dependencyMap = tmp2;
   items = [premiumType, tmp2];
   const memo = noop.useMemo(() => {
     if (premiumType === PremiumTypes.TIER_0) {
-      const obj2 = { wumpusImageSource: _modDef10088, cloudsImageSource: importDefault(closure_1 ? 10089 : 10090) };
+      const obj2 = { wumpusImageSource: _modDef10089, cloudsImageSource: importDefault(closure_1 ? 10090 : 10091) };
     } else {
       if (closure_1) {
-        let tmp4 = 10091;
+        let tmp4 = 10092;
       } else {
-        tmp4 = 10092;
+        tmp4 = 10093;
       }
-      const obj = { wumpusImageSource: _modDef10093, cloudsImageSource: importDefault(tmp4) };
+      const obj = { wumpusImageSource: _modDef10094, cloudsImageSource: importDefault(tmp4) };
       return obj;
     }
   }, items);

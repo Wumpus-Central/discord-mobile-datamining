@@ -1,6 +1,6 @@
-// === Module 19648: SmartSearchExpandButton ===
+// === Module 19649: SmartSearchExpandButton ===
 
-// Module 19648 (SmartSearchExpandButton)
+// Module 19649 (SmartSearchExpandButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef4594 from "module_4594" /* 4594 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
@@ -27,11 +27,11 @@ let result = size.fileFinishedImporting("modules/intelligence_layer/search/nativ
 
 export default noop.memo(function SmartSearchExpandButton(arg0) {
   ({ isCollapsed, onPress } = arg0);
-  const tmp3 = closure_10(onPress(19647).useSearchHostSurfaceColor());
+  const tmp3 = closure_10(onPress(19648).useSearchHostSurfaceColor());
   if (isCollapsed) {
-    let ChevronSmallUpIcon = onPress(12745).ChevronSmallDownIcon;
+    let ChevronSmallUpIcon = onPress(12746).ChevronSmallDownIcon;
   } else {
-    ChevronSmallUpIcon = onPress(13775).ChevronSmallUpIcon;
+    ChevronSmallUpIcon = onPress(13776).ChevronSmallUpIcon;
   }
   items = [onPress];
   const obj2 = { style: tmp3.block, hitSlop: rect, children: null };
@@ -52,7 +52,7 @@ export default noop.memo(function SmartSearchExpandButton(arg0) {
   obj3.accessibilityLabel = intl.string(FKLBbW);
   obj3.onPress = callback;
   const items1 = [closure_7(closure_6, { style: tmp3.surface, pointerEvents: "none" }), ];
-  const obj = onPress(19647);
+  const obj = onPress(19648);
   const obj4 = { style: tmp3.surface, pointerEvents: "none" };
   items1[1] = closure_7(ChevronSmallUpIcon, { size: "sm", color: tmp11(575).colors.INTERACTIVE_ICON_DEFAULT });
   obj3.children = items1;

@@ -1,6 +1,6 @@
-// === Module 10461: UserRow ===
+// === Module 10462: UserRow ===
 
-// Module 10461 (UserRow)
+// Module 10462 (UserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -11,23 +11,23 @@ import UserUtils from "UserUtils" /* 5274 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ToastUtils from "ToastUtils" /* 5924 */;
-import ChatIcon from "ChatIcon" /* 6763 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6847 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7985 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9065 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9776 */;
-import BoostGemIcon from "BoostGemIcon" /* 10076 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10463 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10464 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10468 */;
-import ActionButtonDefault from "ActionButton" /* 10489 */;
-import XLargeIcon from "XLargeIcon" /* 10490 */;
-import CrownIcon from "CrownIcon" /* 10493 */;
+import ChatIcon from "ChatIcon" /* 6765 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6849 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7986 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9066 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9777 */;
+import BoostGemIcon from "BoostGemIcon" /* 10077 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10464 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10465 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10469 */;
+import ActionButtonDefault from "ActionButton" /* 10490 */;
+import XLargeIcon from "XLargeIcon" /* 10491 */;
+import CrownIcon from "CrownIcon" /* 10494 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import ApplicationStore from "ApplicationStore" /* 2169 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9775 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9776 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -76,7 +76,7 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(8978).UserRowModes;
+const UserRowModes = fn(8979).UserRowModes;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_12, StatusTypes: map1 } = Constants);
 const jsxProd = fn(21);
@@ -192,7 +192,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag2.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "isArray" };
+      let obj2 = { accessibilityActions: items, actions: "t" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {
@@ -335,14 +335,14 @@ export default noop.memo(function UserRow(type) {
             channel = channel.getChannel(result);
             if (null != channel) {
               user(38)(channel.isPrivate(), "must be a DM");
-              const obj2 = user(10462)(channel, false);
+              const obj2 = user(10463)(channel, false);
               if (!obj2.inCall) {
                 obj2.onPress();
               }
               const tmp3 = user(38);
               obj = { recipientIds: current.id };
-              user(7982).openPrivateChannel(obj);
-              const tmpResult = user(7982);
+              user(7983).openPrivateChannel(obj);
+              const tmpResult = user(7983);
             }
           });
         };
@@ -385,14 +385,14 @@ export default noop.memo(function UserRow(type) {
         channel = channel.getChannel(result);
         if (null != channel) {
           user(38)(channel.isPrivate(), "must be a DM");
-          const obj2 = user(10462)(channel, false);
+          const obj2 = user(10463)(channel, false);
           if (!obj2.inCall) {
             obj2.onPress();
           }
           const tmp3 = user(38);
           obj = { recipientIds: current.id };
-          user(7982).openPrivateChannel(obj);
-          const tmpResult = user(7982);
+          user(7983).openPrivateChannel(obj);
+          const tmpResult = user(7983);
         }
       });
       const ensurePrivateChannelResult = ChannelActionCreatorsDefault.ensurePrivateChannel(user.id);

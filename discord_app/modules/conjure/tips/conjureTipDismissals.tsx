@@ -1,6 +1,6 @@
-// === Module 19294: conjureTipDismissals ===
+// === Module 19296: conjureTipDismissals ===
 
-// Module 19294 (conjureTipDismissals)
+// Module 19296 (conjureTipDismissals)
 import Storage4 from "Storage" /* 510 */;
 import noop from "module_19" /* 19 */;
 

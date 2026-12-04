@@ -1,20 +1,20 @@
-// === Module 9897: ChannelCallLifecycleStore ===
+// === Module 9898: ChannelCallLifecycleStore ===
 
-// Module 9897 (ChannelCallLifecycleStore)
+// Module 9898 (ChannelCallLifecycleStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 
-const VoiceCallOverlayType = fn(9878).VoiceCallOverlayType;
+const VoiceCallOverlayType = fn(9879).VoiceCallOverlayType;
 let c4 = false;
 let c5 = false;
 let c6 = false;
 let visible = false;
 let obj = {};
-let size = { x: "t", y: "Symbol", width: "clearTimeout", height: "_desired", screenOrientation: fn(8934).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "#000000", isInitialized: 0.24, isVisible: 32 };
+let size = { x: "t", y: "Symbol", width: "code", height: "code", screenOrientation: fn(8935).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004574275165834327, isInitialized: 1833276373818195000000000000000000000000000000000000000000000000000000, isVisible: 1867224963566816400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
 obj[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "clearTimeout", height: "_desired", screenOrientation: fn(8934).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "#000000", isInitialized: 0.24, isVisible: 32 };
+const size1 = { x: "t", y: "Symbol", width: "code", height: "code", screenOrientation: fn(8935).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004574275165834327, isInitialized: 1833276373818195000000000000000000000000000000000000000000000000000000, isVisible: 1867224963566816400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
 obj[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 let c10 = true;
 const Store = initializeDefault.Store;

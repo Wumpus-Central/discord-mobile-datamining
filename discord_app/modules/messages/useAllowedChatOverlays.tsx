@@ -1,14 +1,14 @@
-// === Module 11640: useAllowedChatOverlays ===
+// === Module 11641: useAllowedChatOverlays ===
 
-// Module 11640 (useAllowedChatOverlays)
+// Module 11641 (useAllowedChatOverlays)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11641 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11642 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
 require = fn;
-const ChatOverlays = fn(11638).ChatOverlays;
+const ChatOverlays = fn(11639).ChatOverlays;
 const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const no_text_activity = "no_text_activity";
 let obj = { no_text_activity: null };

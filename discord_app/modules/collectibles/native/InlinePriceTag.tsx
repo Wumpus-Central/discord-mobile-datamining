@@ -1,6 +1,6 @@
-// === Module 14632: InlinePriceTag ===
+// === Module 14634: InlinePriceTag ===
 
-// Module 14632 (InlinePriceTag)
+// Module 14634 (InlinePriceTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,17 +8,17 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8321 */;
-import useCurrentUser from "useCurrentUser" /* 8685 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
-import OrbsIcon from "OrbsIcon" /* 8719 */;
-import TagIcon from "TagIcon" /* 8825 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9502 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9505 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9517 */;
-import useProductDisableState from "useProductDisableState" /* 9524 */;
-import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14633 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8321 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8322 */;
+import useCurrentUser from "useCurrentUser" /* 8686 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8716 */;
+import OrbsIcon from "OrbsIcon" /* 8720 */;
+import TagIcon from "TagIcon" /* 8826 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9503 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9506 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9518 */;
+import useProductDisableState from "useProductDisableState" /* 9525 */;
+import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14635 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6012 */;
 

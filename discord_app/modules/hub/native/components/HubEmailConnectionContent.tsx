@@ -1,6 +1,6 @@
-// === Module 13596: HubEmailConnectionContent ===
+// === Module 13597: HubEmailConnectionContent ===
 
-// Module 13596 (HubEmailConnectionContent)
+// Module 13597 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,8 +8,8 @@ import useNavigation from "useNavigation" /* 1505 */;
 import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5232 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13592 */;
-import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13599 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13593 */;
+import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13600 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(13582);
+const HubConstants = fn(13583);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
@@ -274,10 +274,10 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(7320)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(7322)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(7320)().insets.bottom + invite(575).space.PX_16 };
+  let obj7 = { paddingBottom: invite(7322)().insets.bottom + invite(575).space.PX_16 };
   const tmp19 = ref;
   const items2 = [closure_12(c6, { style: tmp3.header, children: closure_12(InkQuillSpotIllustration.InkQuillSpotIllustration, { scale: 0.75 }) }), closure_12(Text_Text.Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp3.title, accessibilityRole: "header", children: formatToPlainStringResult }), , ];
   let obj11 = { style: tmp3.description, children: null };
@@ -329,7 +329,7 @@ export default function HubEmailConnectionContent(arg0) {
       }
     }, 100);
   };
-  items2[3] = closure_12(invite(6936), obj14);
+  items2[3] = closure_12(invite(6938), obj14);
   obj8.children = items2;
   const items3 = [closure_13(c6, obj8), closure_12(c6, { style: tmp3.growSpacing }), ];
   const obj17 = { style: tmp3.buttonContainer, children: null };

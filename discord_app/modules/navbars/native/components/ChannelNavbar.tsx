@@ -1,6 +1,6 @@
-// === Module 13643: ChannelNavbar ===
+// === Module 13644: ChannelNavbar ===
 
-// Module 13643 (ChannelNavbar)
+// Module 13644 (ChannelNavbar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -10,10 +10,10 @@ import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 525
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6722 */;
-import Pressables from "Pressables" /* 6833 */;
-import isStreamingDefault from "isStreaming" /* 8854 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10468 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
+import Pressables from "Pressables" /* 6835 */;
+import isStreamingDefault from "isStreaming" /* 8855 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10469 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -420,7 +420,7 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12355), obj), ];
+      const children1 = [closure_16(closure_1(12356), obj), ];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
@@ -440,8 +440,8 @@ export function ChannelButtons(buttons) {
           }
           return tmp2;
         };
-        tmp3Result = closure_16(closure_1(11294), obj2);
-        const tmp4Result = closure_1(11294);
+        tmp3Result = closure_16(closure_1(11295), obj2);
+        const tmp4Result = closure_1(11295);
       }
       children1[1] = tmp3Result;
       return closure_17(closure_4, { children: children1 }, index);

@@ -1,22 +1,22 @@
-// === Module 9117: GuildEventModalComponents ===
+// === Module 9118: GuildEventModalComponents ===
 
-// Module 9117 (GuildEventModalComponents)
+// Module 9118 (GuildEventModalComponents)
 import util from "util" /* 1113 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import StageIcon from "StageIcon" /* 6789 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6793 */;
-import TableRadioGroup from "TableRadioGroup" /* 6913 */;
-import TableRadioRow from "TableRadioRow" /* 6916 */;
-import TextInput from "TextInput" /* 6937 */;
-import TextArea from "TextArea" /* 7422 */;
-import _modDef8231 from "module_8231" /* 8231 */;
-import ScheduleUtils from "ScheduleUtils" /* 9096 */;
-import useGuildsUserCanStartStageIn from "useGuildsUserCanStartStageIn" /* 9130 */;
-import _modDef9131 from "module_9131" /* 9131 */;
+import StageIcon from "StageIcon" /* 6791 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6795 */;
+import TableRadioGroup from "TableRadioGroup" /* 6915 */;
+import TableRadioRow from "TableRadioRow" /* 6918 */;
+import TextInput from "TextInput" /* 6939 */;
+import TextArea from "TextArea" /* 7424 */;
+import _modDef8232 from "module_8232" /* 8232 */;
+import ScheduleUtils from "ScheduleUtils" /* 9097 */;
+import useGuildsUserCanStartStageIn from "useGuildsUserCanStartStageIn" /* 9131 */;
 import _modDef9132 from "module_9132" /* 9132 */;
-import LocationIcon from "LocationIcon" /* 9133 */;
+import _modDef9133 from "module_9133" /* 9133 */;
+import LocationIcon from "LocationIcon" /* 9134 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -68,7 +68,7 @@ export function GuildEventRecurrence(startDate) {
   const tmp = closure_13();
   items = [recurrenceRule, startDate];
   dependencyMap = recurrenceOptions.useMemo(() => ScheduleUtils.recurrenceRuleToOption(startDate, recurrenceRule), items);
-  recurrenceOptions = startDate(9096).getRecurrenceOptions(startDate);
+  recurrenceOptions = startDate(9097).getRecurrenceOptions(startDate);
   const found = recurrenceOptions.find((value) => value.value === closure_3);
   let label;
   if (found != null) {
@@ -94,7 +94,7 @@ export function GuildEventRecurrence(startDate) {
         recurrenceRule(closure_3[12]).hideActionSheet();
       };
       obj3.selectedItem = selectedItem;
-      obj2.openLazy(asyncRequireImpl(9128, dependencyMap.paths), "SelectRecurrenceOption", obj3);
+      obj2.openLazy(asyncRequireImpl(9129, dependencyMap.paths), "SelectRecurrenceOption", obj3);
     },
     text: null,
     value: null,
@@ -106,11 +106,11 @@ export function GuildEventRecurrence(startDate) {
   const intl2 = tmp2(1113).intl;
   obj5.text = intl2.string(startDate(1113).t["59TVxL"]);
   obj5.value = label;
-  obj5.icon = recurrenceRule(9129);
+  obj5.icon = recurrenceRule(9130);
   const intl3 = tmp2(1113).intl;
   obj5.accessibilityLabel = intl3.string(startDate(1113).t["59TVxL"]);
   obj5.accessibilityHint = label;
-  items1[1] = closure_11(startDate(9118).InputButton, obj5);
+  items1[1] = closure_11(startDate(9119).InputButton, obj5);
   obj2.children = items1;
   return closure_12(View, obj2);
 }
@@ -124,7 +124,7 @@ export function GuildEventEntityTypeSelection(arg0) {
   obj2.value = constants.VOICE;
   const intl2 = util.intl;
   obj2.description = intl2.string(util.t["EV//4f"]);
-  obj2.icon = _modDef9131;
+  obj2.icon = _modDef9132;
   obj2.IconComponent = VoiceNormalIcon.VoiceNormalIcon;
   obj2.disabled = disabled;
   items = [obj2, ];
@@ -134,7 +134,7 @@ export function GuildEventEntityTypeSelection(arg0) {
   obj3.value = constants.EXTERNAL;
   const intl4 = util.intl;
   obj3.description = intl4.string(util.t.DYxrHm);
-  obj3.icon = _modDef9132;
+  obj3.icon = _modDef9133;
   obj3.IconComponent = LocationIcon.LocationIcon;
   obj3.disabled = disabled;
   items[1] = obj3;
@@ -146,7 +146,7 @@ export function GuildEventEntityTypeSelection(arg0) {
     obj4.value = constants.STAGE_INSTANCE;
     const intl6 = util.intl;
     obj4.description = intl6.string(util.t.LgALpp);
-    obj4.icon = _modDef8231;
+    obj4.icon = _modDef8232;
     obj4.IconComponent = StageIcon.StageIcon;
     obj4.disabled = 0 === channelsUserCanStartStageIn.length || disabled;
     items.unshift(obj4);
@@ -210,7 +210,7 @@ export function GuildEventDatetime(dateLabel) {
   const obj4 = { style: tmp5.dateInput, children: null };
   items = [closure_11(time(5736).Text, { style: tmp5.formHeader, variant: "body-sm/semibold", color: "text-subtle", children: dateLabel }), ];
   time = "date";
-  items[1] = closure_11(time(9118).InputButton, {
+  items[1] = closure_11(time(9119).InputButton, {
     text: dateLabel,
     value: date.format("MMM Do YYYY"),
     () => {
@@ -299,7 +299,7 @@ export function GuildEventDatetime(dateLabel) {
   };
   const obj8 = { style: tmp5.formHeader, variant: "body-sm/semibold", color: "text-subtle", children: timeLabel };
   time = "time";
-  items2[1] = closure_11(time(9118).InputButton, {
+  items2[1] = closure_11(time(9119).InputButton, {
     text: timeLabel,
     value: date.format("LT"),
     () => {

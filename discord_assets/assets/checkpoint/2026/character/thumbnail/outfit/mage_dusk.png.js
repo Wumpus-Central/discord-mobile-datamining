@@ -1,6 +1,6 @@
-// === Module 6364: ? ===
+// === Module 6365: ? ===
 
-// Module 6364
+// Module 6365
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/mage_dusk.png.js");

@@ -1,9 +1,9 @@
-// === Module 12093: openFrame ===
+// === Module 12094: openFrame ===
 
-// Module 12093 (openFrame)
+// Module 12094 (openFrame)
 import router_utils from "router_utils" /* 1099 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9865 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9866 */;
 import FramesStore from "FramesStore" /* 5413 */;
 
 require = fn;

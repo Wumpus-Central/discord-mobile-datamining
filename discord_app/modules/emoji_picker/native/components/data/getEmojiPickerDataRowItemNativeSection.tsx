@@ -1,7 +1,7 @@
-// === Module 10946: getEmojiPickerDataRowItemNativeSection ===
+// === Module 10947: getEmojiPickerDataRowItemNativeSection ===
 
-// Module 10946 (getEmojiPickerDataRowItemNativeSection)
-import useEmojiPickerData from "useEmojiPickerData" /* 10945 */;
+// Module 10947 (getEmojiPickerDataRowItemNativeSection)
+import useEmojiPickerData from "useEmojiPickerData" /* 10946 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/data/getEmojiPickerDataRowItemNativeSection.tsx");

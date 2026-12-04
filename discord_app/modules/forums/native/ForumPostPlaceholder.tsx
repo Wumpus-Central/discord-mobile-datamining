@@ -1,11 +1,11 @@
-// === Module 12284: ForumPostPlaceholder ===
+// === Module 12285: ForumPostPlaceholder ===
 
-// Module 12284 (ForumPostPlaceholder)
+// Module 12285 (ForumPostPlaceholder)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import Card from "Card" /* 6826 */;
+import Card from "Card" /* 6828 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;

@@ -1,13 +1,13 @@
-// === Module 11436: ForLaterCardActionButtons ===
+// === Module 11437: ForLaterCardActionButtons ===
 
-// Module 11436 (ForLaterCardActionButtons)
+// Module 11437 (ForLaterCardActionButtons)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import _modDef7879 from "module_7879" /* 7879 */;
-import IconButton from "IconButton" /* 8068 */;
-import ContextMenu from "ContextMenu" /* 9990 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11430 */;
+import _modDef7880 from "module_7880" /* 7880 */;
+import IconButton from "IconButton" /* 8069 */;
+import ContextMenu from "ContextMenu" /* 9991 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11431 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ export default function ForLaterCardActionButtons(items) {
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.e1heBD);
       obj.size = "sm";
-      obj.icon = _modDef7879;
+      obj.icon = _modDef7880;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     }
   });
@@ -46,23 +46,23 @@ export function useForLaterCardMenuItems(savedMessage) {
   items = [savedMessage];
   const obj = { label: null, IconComponent: null, action: null };
   let tmp2Result = dependencyMap;
-  const callback = noop.useCallback(() => ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11437, dependencyMap.paths), "MessageReminderDurationActionSheet", {
+  const callback = noop.useCallback(() => ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11438, dependencyMap.paths), "MessageReminderDurationActionSheet", {
     createReminder(dueAt) {
       const obj2 = {};
       const merged = Object.assign(closure_1_0.saveData);
       obj2.dueAt = dueAt;
-      obj2.source = savedMessage(11439).SavedMessageSources.FOR_LATER_LIST;
-      return savedMessage(11430).addOrUpdateSavedMessage(obj2);
+      obj2.source = savedMessage(11440).SavedMessageSources.FOR_LATER_LIST;
+      return savedMessage(11431).addOrUpdateSavedMessage(obj2);
     },
     removeReminder() {
-      return savedMessage(11430).removeSavedMessage({ channelId: closure_1_0.saveData.channelId, messageId: closure_1_0.saveData.messageId, displayToast: true, isReminder: true });
+      return savedMessage(11431).removeSavedMessage({ channelId: closure_1_0.saveData.channelId, messageId: closure_1_0.saveData.messageId, displayToast: true, isReminder: true });
     },
     channelId: savedMessage.saveData.channelId,
     messageId: savedMessage.saveData.messageId
   }), items);
   const intl = savedMessage(1113).intl;
   obj.label = intl.string(savedMessage(1113).t["+TSRGD"]);
-  obj.IconComponent = savedMessage(11440).ChatArrowRightIcon;
+  obj.IconComponent = savedMessage(11441).ChatArrowRightIcon;
   obj.action = function action() {
     return jumpToMessage();
   };
@@ -75,7 +75,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   }
   items1[1] = {
     label: intl2.string(SvXS1Z),
-    IconComponent: savedMessage(6908).XSmallIcon,
+    IconComponent: savedMessage(6910).XSmallIcon,
     action() {
       return SavedMessageHelpers.removeSavedMessage(savedMessage.saveData);
     },
@@ -88,10 +88,10 @@ export function useForLaterCardMenuItems(savedMessage) {
     const t = tmp2(1113).t;
     let obj3 = { label: intl3.string(savedMessage.throttledNow > savedMessage.saveData.dueAt ? t.GtBCnz : t.vrbqs1), IconComponent: null, action: null };
     if (savedMessage.throttledNow > savedMessage.saveData.dueAt) {
-      tmp2Result = tmp2(11442);
+      tmp2Result = tmp2(11443);
       let PencilIcon = tmp2Result.BellZIcon;
     } else {
-      PencilIcon = tmp2(9989).PencilIcon;
+      PencilIcon = tmp2(9990).PencilIcon;
     }
     obj3.IconComponent = PencilIcon;
     obj3.action = callback;

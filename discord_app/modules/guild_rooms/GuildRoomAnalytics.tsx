@@ -1,15 +1,15 @@
-// === Module 11843: GuildRoomAnalytics ===
+// === Module 11844: GuildRoomAnalytics ===
 
-// Module 11843 (GuildRoomAnalytics)
+// Module 11844 (GuildRoomAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import GuildRoomUtils from "GuildRoomUtils" /* 11825 */;
-import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 11827 */;
+import GuildRoomUtils from "GuildRoomUtils" /* 11826 */;
+import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 11828 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import GuildRoomStore from "GuildRoomStore" /* 11822 */;
+import GuildRoomStore from "GuildRoomStore" /* 11823 */;
 
 require = fn;
 function getBaseProperties(merged) {

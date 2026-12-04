@@ -1,13 +1,13 @@
-// === Module 10277: useHandleUseNow ===
+// === Module 10278: useHandleUseNow ===
 
-// Module 10277 (useHandleUseNow)
+// Module 10278 (useHandleUseNow)
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const RootNavigatorScreen = fn(10278).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10279).RootNavigatorScreen;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/useHandleUseNow.tsx");
 

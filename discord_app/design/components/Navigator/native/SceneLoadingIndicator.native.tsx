@@ -1,8 +1,8 @@
-// === Module 7376: SceneLoadingIndicator ===
+// === Module 7378: SceneLoadingIndicator ===
 
-// Module 7376 (SceneLoadingIndicator)
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import NavScrim from "NavScrim" /* 7377 */;
+// Module 7378 (SceneLoadingIndicator)
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import NavScrim from "NavScrim" /* 7379 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 14521: ChatLoadingIndicatorExperiment ===
+// === Module 14523: ChatLoadingIndicatorExperiment ===
 
-// Module 14521 (ChatLoadingIndicatorExperiment)
+// Module 14523 (ChatLoadingIndicatorExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

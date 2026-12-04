@@ -1,8 +1,8 @@
-// === Module 13577: AcceptInviteContainer ===
+// === Module 13578: AcceptInviteContainer ===
 
-// Module 13577 (AcceptInviteContainer)
+// Module 13578 (AcceptInviteContainer)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6852 */;
+import NavigatorHeader from "NavigatorHeader" /* 6854 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;

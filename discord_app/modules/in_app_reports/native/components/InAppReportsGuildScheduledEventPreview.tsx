@@ -1,8 +1,8 @@
-// === Module 14893: InAppReportsGuildScheduledEventPreview ===
+// === Module 14895: InAppReportsGuildScheduledEventPreview ===
 
-// Module 14893 (InAppReportsGuildScheduledEventPreview)
+// Module 14895 (InAppReportsGuildScheduledEventPreview)
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6675 */;
+import GuildIconDefault from "GuildIcon" /* 6677 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 
@@ -43,7 +43,7 @@ export default function GuildScheduledEventPreview(event) {
     const obj6 = { style: tmp.guildInfo, children: null };
     const obj7 = { guild: stateFromStores, size: null, selected: false };
     const hexWithOpacityResult = tmp2(5215).hexWithOpacity(tmp.borderColor.color, 0.08);
-    obj7.size = tmp2(6675).GuildIconSizes.XXSMALL;
+    obj7.size = tmp2(6677).GuildIconSizes.XXSMALL;
     const items3 = [closure_5(GuildIconDefault, obj7), ];
     const obj8 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
     items3[1] = closure_5(tmp2(5736).Text, obj8);

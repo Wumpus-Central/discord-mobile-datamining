@@ -1,6 +1,6 @@
-// === Module 8598: FriendAnniversaryUtils ===
+// === Module 8599: FriendAnniversaryUtils ===
 
-// Module 8598 (FriendAnniversaryUtils)
+// Module 8599 (FriendAnniversaryUtils)
 import _modDef2173 from "module_2173" /* 2173 */;
 import size from "module_2" /* 2 */;
 

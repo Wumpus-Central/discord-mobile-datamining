@@ -1,19 +1,19 @@
-// === Module 18212: GameClaimCoachmark ===
+// === Module 18214: GameClaimCoachmark ===
 
-// Module 18212 (GameClaimCoachmark)
+// Module 18214 (GameClaimCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import ButtonConstants from "ButtonConstants" /* 5755 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5774 */;
-import Card from "Card" /* 6826 */;
-import Pressables from "Pressables" /* 6833 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12292 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14785 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18213 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18214 */;
+import Card from "Card" /* 6828 */;
+import Pressables from "Pressables" /* 6835 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12293 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14787 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18215 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18216 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -122,7 +122,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
               require(constants2.TAKE_ACTION);
               v1 = 1;
               v3 = 1;
-              const obj5 = { value: v1(9564).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9568).LoginHandoffSource.GAME_CLAIM), done: false };
+              const obj5 = { value: v1(9565).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9569).LoginHandoffSource.GAME_CLAIM), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {

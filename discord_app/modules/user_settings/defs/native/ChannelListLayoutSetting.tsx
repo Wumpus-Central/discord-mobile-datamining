@@ -1,11 +1,11 @@
-// === Module 17459: ChannelListLayoutSetting ===
+// === Module 17461: ChannelListLayoutSetting ===
 
-// Module 17459 (ChannelListLayoutSetting)
+// Module 17461 (ChannelListLayoutSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9062 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9063 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 function useChannelListLayoutPredicate() {

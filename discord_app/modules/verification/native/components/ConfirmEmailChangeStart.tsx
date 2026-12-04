@@ -1,6 +1,6 @@
-// === Module 6931: ConfirmEmailChangeStart ===
+// === Module 6933: ConfirmEmailChangeStart ===
 
-// Module 6931 (ConfirmEmailChangeStart)
+// Module 6933 (ConfirmEmailChangeStart)
 import Text_Text from "Text/Text" /* 5736 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -38,7 +38,7 @@ export default function ConfirmEmailChangeStart() {
     const obj5 = { style: tmp.container, children: null };
     let obj6 = { style: tmp.image, source: null };
     const formatResult = intl.format(tmp2(1113).t.oMFSgi, obj3);
-    obj6.source = navigation(6933);
+    obj6.source = navigation(6935);
     const items1 = [closure_9(navigation(5930), obj6), , , ];
     let obj7 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
     const intl2 = tmp2(1113).intl;

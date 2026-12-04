@@ -1,6 +1,6 @@
-// === Module 16896: BountiesCtaHeader ===
+// === Module 16898: BountiesCtaHeader ===
 
-// Module 16896 (BountiesCtaHeader)
+// Module 16898 (BountiesCtaHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,26 +8,26 @@ import Text_Text from "Text/Text" /* 5736 */;
 import components_Button_Button from "components/Button/Button" /* 5750 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
 import AdCreativeType from "AdCreativeType" /* 6085 */;
-import common_Video from "common/Video" /* 8904 */;
-import AnalyticsActions from "AnalyticsActions" /* 9693 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9704 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16819 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 16821 */;
-import _modDef16873 from "module_16873" /* 16873 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 16883 */;
-import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 16897 */;
-import _modDef16898 from "module_16898" /* 16898 */;
+import common_Video from "common/Video" /* 8905 */;
+import AnalyticsActions from "AnalyticsActions" /* 9694 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16821 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 16823 */;
+import _modDef16875 from "module_16875" /* 16875 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 16885 */;
+import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 16899 */;
+import _modDef16900 from "module_16900" /* 16900 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 9652 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 9653 */;
 
 require = fn;
 function StarfieldBackground() {
   items = [AccessibilityStore];
   const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: null, style: null, resizeMode: "cover", muted: true, disableFocus: true, paused: null, importantForAccessibility: "no-hide-descendants" };
-  obj2.source = { uri: _modDef16873 };
+  obj2.source = { uri: _modDef16875 };
   obj2.style = timestampProducer.absoluteFillObject;
   obj2.paused = stateFromStores;
   return application_id(common_Video.VideoComponent, obj2);
@@ -99,7 +99,7 @@ function BountiesCtaHeaderInner(bounties) {
   items3[1] = headerRoundedBottom;
   const obj4 = { uri: null, style: null, children: null };
   let obj = bounties(504);
-  obj4.uri = _modDef16898;
+  obj4.uri = _modDef16900;
   const items4 = [tmp.header, , ];
   let headerWithFooter = tmp7Result;
   if (tmp7Result) {
@@ -201,7 +201,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesCtaHeader.tsx");
 
 export default noop.memo(function BountiesCtaHeader(bounties) {
-  const tmp2 = bounties(16899)();
+  const tmp2 = bounties(16901)();
   const containerRef = tmp2.containerRef;
   bounties = bounties.bounties;
   const isEmptyOrCompleted = bounties.isEmptyOrCompleted;
@@ -211,8 +211,8 @@ export default noop.memo(function BountiesCtaHeader(bounties) {
   }
   dependencyMap = _objectWithoutProperties(bounties, closure_3);
   if (!tmp3) {
-    const bountyCarouselEmptyStateAnalytics = containerRef(16900).useBountyCarouselEmptyStateAnalytics(null);
-    const obj2 = { theme: containerRef(16429).ThemeTypes.DARK, children: null };
+    const bountyCarouselEmptyStateAnalytics = containerRef(16902).useBountyCarouselEmptyStateAnalytics(null);
+    const obj2 = { theme: containerRef(16430).ThemeTypes.DARK, children: null };
     if (tmp3) {
       const obj3 = { containerRef };
       let tmp9Result = closure_12(BountiesEmptyCard, obj3);
@@ -232,7 +232,7 @@ export default noop.memo(function BountiesCtaHeader(bounties) {
               return application_id(BountiesCtaHeaderInner, obj);
             }
       };
-      tmp9Result = closure_12(tmp7(14389).QuestContentImpressionTrackerNative, obj4);
+      tmp9Result = closure_12(tmp7(14390).QuestContentImpressionTrackerNative, obj4);
     }
     obj2.children = tmp9Result;
     return closure_12(containerRef(5279).ThemeContextProvider, obj2);

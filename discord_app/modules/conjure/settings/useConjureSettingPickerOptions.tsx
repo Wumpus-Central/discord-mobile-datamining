@@ -1,8 +1,8 @@
-// === Module 19140: useConjureSettingPickerOptions ===
+// === Module 19142: useConjureSettingPickerOptions ===
 
-// Module 19140 (useConjureSettingPickerOptions)
+// Module 19142 (useConjureSettingPickerOptions)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
-import ConjureUtils from "ConjureUtils" /* 7703 */;
+import ConjureUtils from "ConjureUtils" /* 7705 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;

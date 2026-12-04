@@ -1,6 +1,6 @@
-// === Module 17954: createChatPanelNativeStackNavigator ===
+// === Module 17956: createChatPanelNativeStackNavigator ===
 
-// Module 17954 (createChatPanelNativeStackNavigator)
+// Module 17956 (createChatPanelNativeStackNavigator)
 import Link from "Link" /* 1506 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
 import noop from "module_19" /* 19 */;

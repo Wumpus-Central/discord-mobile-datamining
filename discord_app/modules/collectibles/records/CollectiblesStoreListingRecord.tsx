@@ -1,8 +1,8 @@
-// === Module 8318: CollectiblesStoreListingRecord ===
+// === Module 8319: CollectiblesStoreListingRecord ===
 
-// Module 8318 (CollectiblesStoreListingRecord)
+// Module 8319 (CollectiblesStoreListingRecord)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import tinycolorDefault from "tinycolor" /* 8319 */;
+import tinycolorDefault from "tinycolor" /* 8320 */;
 import Record from "Record" /* 1409 */;
 
 require = fn;

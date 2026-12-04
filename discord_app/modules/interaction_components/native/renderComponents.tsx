@@ -1,18 +1,18 @@
-// === Module 12228: renderComponents ===
+// === Module 12229: renderComponents ===
 
-// Module 12228 (renderComponents)
+// Module 12229 (renderComponents)
 import Server from "Server" /* 2122 */;
-import ActionRowLayoutComponentDefault from "ActionRowLayoutComponent" /* 12229 */;
-import StringSelectActionComponentDefault from "StringSelectActionComponent" /* 12230 */;
-import TextInputActionComponentDefault from "TextInputActionComponent" /* 12233 */;
-import SearchableSelectActionComponentDefault from "SearchableSelectActionComponent" /* 12236 */;
-import TextDisplayComponentDefault from "TextDisplayComponent" /* 12237 */;
-import LabelLayoutComponentDefault from "LabelLayoutComponent" /* 12239 */;
-import FileUploadActionComponentDefault from "FileUploadActionComponent" /* 12240 */;
-import RadioGroupActionComponentDefault from "RadioGroupActionComponent" /* 12287 */;
-import CheckboxGroupActionComponentDefault from "CheckboxGroupActionComponent" /* 12288 */;
-import CheckboxActionComponentDefault from "CheckboxActionComponent" /* 12289 */;
-import MenuActionItemComponentDefault from "MenuActionItemComponent" /* 12291 */;
+import ActionRowLayoutComponentDefault from "ActionRowLayoutComponent" /* 12230 */;
+import StringSelectActionComponentDefault from "StringSelectActionComponent" /* 12231 */;
+import TextInputActionComponentDefault from "TextInputActionComponent" /* 12234 */;
+import SearchableSelectActionComponentDefault from "SearchableSelectActionComponent" /* 12237 */;
+import TextDisplayComponentDefault from "TextDisplayComponent" /* 12238 */;
+import LabelLayoutComponentDefault from "LabelLayoutComponent" /* 12240 */;
+import FileUploadActionComponentDefault from "FileUploadActionComponent" /* 12241 */;
+import RadioGroupActionComponentDefault from "RadioGroupActionComponent" /* 12288 */;
+import CheckboxGroupActionComponentDefault from "CheckboxGroupActionComponent" /* 12289 */;
+import CheckboxActionComponentDefault from "CheckboxActionComponent" /* 12290 */;
+import MenuActionItemComponentDefault from "MenuActionItemComponent" /* 12292 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -64,6 +64,8 @@ function renderComponent(component, key) {
               const obj10 = {};
               const merged8 = Object.assign(component);
               return jsx(CheckboxActionComponentDefault, {}, key);
+            } else if (Server.ComponentType.COLLAPSIBLE === type) {
+              return null;
             } else if (Server.ComponentType.MENU_ACTION_ITEM === type) {
               const obj = {};
               const merged9 = Object.assign(component);

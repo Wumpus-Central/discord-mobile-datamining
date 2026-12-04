@@ -1,20 +1,20 @@
-// === Module 16690: FamilyCenterFeatureRow ===
+// === Module 16692: FamilyCenterFeatureRow ===
 
-// Module 16690 (FamilyCenterFeatureRow)
+// Module 16692 (FamilyCenterFeatureRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2904 from "module_2904" /* 2904 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import EyeIcon from "EyeIcon" /* 6953 */;
-import _modDef10594 from "module_10594" /* 10594 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12402 */;
-import _modDef13161 from "module_13161" /* 13161 */;
-import QrCodeIcon from "QrCodeIcon" /* 16687 */;
-import _modDef16691 from "module_16691" /* 16691 */;
-import ChatCheckIcon from "ChatCheckIcon" /* 16692 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import EyeIcon from "EyeIcon" /* 6955 */;
+import _modDef10595 from "module_10595" /* 10595 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12403 */;
+import _modDef13162 from "module_13162" /* 13162 */;
+import QrCodeIcon from "QrCodeIcon" /* 16689 */;
+import _modDef16693 from "module_16693" /* 16693 */;
+import ChatCheckIcon from "ChatCheckIcon" /* 16694 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -44,18 +44,18 @@ export default function FamilyCenterFeatureRows() {
   const intl6 = util.intl;
   const obj4 = { icon: null, IconComponent: null, header: null, description: null };
   const ageSpecificText2 = obj3.useAgeSpecificText(intl5.string(_modDef2904["+pi4Yt"]), intl6.string(_modDef2904["1xPTwE"]));
-  obj4.icon = _modDef16691;
+  obj4.icon = _modDef16693;
   obj4.IconComponent = ChatCheckIcon.ChatCheckIcon;
   const intl7 = util.intl;
   obj4.header = intl7.string(_modDef2904["001l3m"]);
   obj4.description = ageSpecificText;
   items = [obj4, , ];
-  const obj5 = { icon: _modDef13161, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
+  const obj5 = { icon: _modDef13162, IconComponent: EyeIcon.EyeIcon, header: null, description: null };
   const intl8 = util.intl;
   obj5.header = intl8.string(_modDef2904.yipAeP);
   obj5.description = ageSpecificText1;
   items[1] = obj5;
-  const obj6 = { icon: _modDef10594, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
+  const obj6 = { icon: _modDef10595, IconComponent: QrCodeIcon.QrCodeIcon, header: null, description: null };
   const intl9 = util.intl;
   obj6.header = intl9.string(_modDef2904.hhOuMe);
   obj6.description = ageSpecificText2;

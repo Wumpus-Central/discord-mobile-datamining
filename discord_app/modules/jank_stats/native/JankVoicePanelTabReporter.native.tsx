@@ -1,14 +1,14 @@
-// === Module 20225: JankVoicePanelTabReporter ===
+// === Module 20232: JankVoicePanelTabReporter ===
 
-// Module 20225 (JankVoicePanelTabReporter)
-import getJankSurfaceName from "getJankSurfaceName" /* 18037 */;
+// Module 20232 (JankVoicePanelTabReporter)
+import getJankSurfaceName from "getJankSurfaceName" /* 18039 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11495).VoicePanelModes;
-const VoicePanelControlsModes = fn(11493).VoicePanelControlsModes;
+const VoicePanelModes = fn(11496).VoicePanelModes;
+const VoicePanelControlsModes = fn(11494).VoicePanelControlsModes;
 const map = new Map();
 let items = [{ code: "(function isDrawerShown_JankVoicePanelTabReporterNativeTsx1(wrapperSpecs,panelMode){let[VoicePanelModes]=this.__closure;return wrapperSpecs.drawerMode&&!wrapperSpecs.hidden&&panelMode===VoicePanelModes.PANEL;})" }, VoicePanelModes];
 let closure_129_0;

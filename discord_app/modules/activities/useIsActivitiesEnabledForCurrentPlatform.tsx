@@ -1,6 +1,6 @@
-// === Module 9913: useIsActivitiesEnabledForCurrentPlatform ===
+// === Module 9914: useIsActivitiesEnabledForCurrentPlatform ===
 
-// Module 9913 (useIsActivitiesEnabledForCurrentPlatform)
+// Module 9914 (useIsActivitiesEnabledForCurrentPlatform)
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5627 */;
 import size from "module_2" /* 2 */;
 

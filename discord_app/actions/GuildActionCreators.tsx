@@ -1,6 +1,6 @@
-// === Module 6605: GuildActionCreators ===
+// === Module 6606: GuildActionCreators ===
 
-// Module 6605 (GuildActionCreators)
+// Module 6606 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
@@ -11,12 +11,12 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import AgeGateUtils from "AgeGateUtils" /* 5878 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5888 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5905 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8000 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 14911 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 14988 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8001 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 14913 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 14989 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BulkBanStore from "BulkBanStore" /* 6606 */;
+import BulkBanStore from "BulkBanStore" /* 6607 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6070 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
@@ -723,7 +723,7 @@ export default {
               obj6(572).dispatch(obj10);
               const obj = obj6(572);
             }
-            const result = obj6(8000).checkGuildTemplateDirty(closure_132_0);
+            const result = obj6(8001).checkGuildTemplateDirty(closure_132_0);
             c6 = 0;
             c8 = 3;
             const obj11 = { value: body, done: true };
@@ -762,7 +762,7 @@ export default {
       request.rejectWithError = tmp5(1287).rejectWithMigratedError();
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = tmp2(8000).checkGuildTemplateDirty(closure_129_0);
+      const result = tmp2(8001).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -788,7 +788,7 @@ export default {
       const request = { url: closure_1_16.GUILD_CHANNELS(tmp5), body, oldFormErrors: true, rejectWithError: tmp5(1287).rejectWithMigratedError() };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(8000).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8001).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -801,7 +801,7 @@ export default {
       const request = { url: closure_1_16.GUILD_ROLES(tmp5), body, oldFormErrors: true, rejectWithError: tmp5(1287).rejectWithMigratedError() };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(8000).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8001).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },

@@ -1,10 +1,10 @@
-// === Module 19847: modal/ModalScreen ===
+// === Module 19848: modal/ModalScreen ===
 
-// Module 19847 (modal/ModalScreen)
+// Module 19848 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7293 */;
-import useAppFrameDefault from "useAppFrame" /* 11790 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7295 */;
+import useAppFrameDefault from "useAppFrame" /* 11791 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,8 +36,8 @@ export default function Modal(route) {
     isIpadOSResult = "modal" === params.presentation;
   }
   if (!isIpadOSResult) {
-    isIpadOSResult = modal(19848).shouldExcludeSafeAreaForModalKey(modal.key);
-    const obj2 = modal(19848);
+    isIpadOSResult = modal(19849).shouldExcludeSafeAreaForModalKey(modal.key);
+    const obj2 = modal(19849);
   }
   ({ insets, styles } = useAppFrameDefault({ enabled: !isIpadOSResult }));
   const tmp7 = closure_11(insets.left, insets.right);
@@ -79,7 +79,7 @@ export default function Modal(route) {
     }
     return currentResult;
   }, []);
-  const layoutEffect = noop.useLayoutEffect(() => modal(9711).trackAppUIViewed("ModalScreen"), []);
+  const layoutEffect = noop.useLayoutEffect(() => modal(9712).trackAppUIViewed("ModalScreen"), []);
   items = [absoluteFillObject.absoluteFillObject, , ];
   let containerWithPadding;
   if (!isIpadOSResult) {
@@ -117,7 +117,7 @@ export default function Modal(route) {
   const items4 = [closure_10(closure_6, obj7), ];
   const tmpResult = useTrackImpressionDefault;
   const tmp12Result = modal(1381);
-  items4[1] = modal(1381).isIOS() && closure_9(modal(19248).PortalKeyboardRenderer, { portal: false });
-  obj6.children = closure_10(modal(16299).SafeAreaProvider, { children: items4 });
+  items4[1] = modal(1381).isIOS() && closure_9(modal(19250).PortalKeyboardRenderer, { portal: false });
+  obj6.children = closure_10(modal(16300).SafeAreaProvider, { children: items4 });
   return closure_9(closure_6, obj6);
 };

@@ -1,6 +1,6 @@
-// === Module 6603: autocompleter/sortByMatchScore ===
+// === Module 6604: autocompleter/sortByMatchScore ===
 
-// Module 6603 (autocompleter/sortByMatchScore)
+// Module 6604 (autocompleter/sortByMatchScore)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/autocompleter/sortByMatchScore.tsx");

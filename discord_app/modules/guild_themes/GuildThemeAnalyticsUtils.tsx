@@ -1,6 +1,6 @@
-// === Module 19704: GuildThemeAnalyticsUtils ===
+// === Module 19705: GuildThemeAnalyticsUtils ===
 
-// Module 19704 (GuildThemeAnalyticsUtils)
+// Module 19705 (GuildThemeAnalyticsUtils)
 import GuildStore from "GuildStore" /* 5089 */;
 
 const size = fn(2);

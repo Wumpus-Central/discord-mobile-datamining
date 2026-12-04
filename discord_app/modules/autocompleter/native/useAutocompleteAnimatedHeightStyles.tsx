@@ -1,10 +1,10 @@
-// === Module 13184: useAutocompleteAnimatedHeightStyles ===
+// === Module 13185: useAutocompleteAnimatedHeightStyles ===
 
-// Module 13184 (useAutocompleteAnimatedHeightStyles)
+// Module 13185 (useAutocompleteAnimatedHeightStyles)
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import ScreenIndexFrozen from "ScreenIndexFrozen" /* 5802 */;
-import timingPresets from "timingPresets" /* 6663 */;
+import timingPresets from "timingPresets" /* 6665 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useAutocompleteAnimatedHeightStylesTsx1(){let[withTiming,height,timingStandard,isFrozenSharedValue]=this.__closure;return{height:withTiming(height,timingStandard),display:!isFrozenSharedValue.get()?'flex':'none'};})" };

@@ -1,6 +1,6 @@
-// === Module 13195: DescriptionEllipsis ===
+// === Module 13196: DescriptionEllipsis ===
 
-// Module 13195 (DescriptionEllipsis)
+// Module 13196 (DescriptionEllipsis)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

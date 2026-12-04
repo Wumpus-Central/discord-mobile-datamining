@@ -1,12 +1,12 @@
-// === Module 10287: virtual_currency/BalanceWidgetPill ===
+// === Module 10288: virtual_currency/BalanceWidgetPill ===
 
-// Module 10287 (virtual_currency/BalanceWidgetPill)
+// Module 10288 (virtual_currency/BalanceWidgetPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 10288 */;
-import OrbLottieAnimation from "OrbLottieAnimation" /* 10289 */;
-import BalanceCounter from "BalanceCounter" /* 10295 */;
-import AnimationUtils from "AnimationUtils" /* 10296 */;
+import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 10289 */;
+import OrbLottieAnimation from "OrbLottieAnimation" /* 10290 */;
+import BalanceCounter from "BalanceCounter" /* 10296 */;
+import AnimationUtils from "AnimationUtils" /* 10297 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

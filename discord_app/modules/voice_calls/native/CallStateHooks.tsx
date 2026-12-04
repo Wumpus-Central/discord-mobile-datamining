@@ -1,9 +1,9 @@
-// === Module 14484: CallStateHooks ===
+// === Module 14486: CallStateHooks ===
 
-// Module 14484 (CallStateHooks)
+// Module 14486 (CallStateHooks)
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7999 */;
+import CallStore from "CallStore" /* 8000 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ export default function _default() {
     }
     return tmp;
   });
-  const tmp3 = id(14181)();
+  const tmp3 = id(14182)();
   dependencyMap = tmp3;
   obj2 = require("initialize");
   const items2 = [RTCConnectionStore];

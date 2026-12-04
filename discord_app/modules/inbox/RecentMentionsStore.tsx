@@ -1,15 +1,15 @@
-// === Module 9043: RecentMentionsStore ===
+// === Module 9044: RecentMentionsStore ===
 
-// Module 9043 (RecentMentionsStore)
+// Module 9044 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TimeUtils from "TimeUtils" /* 5434 */;
 import AgeGateUtils from "AgeGateUtils" /* 5878 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import isMessageMentioned from "isMessageMentioned" /* 6522 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6597 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9044 */;
+import isMessageMentioned from "isMessageMentioned" /* 6523 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6598 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9045 */;
 import MessageRecord from "MessageRecord" /* 5161 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

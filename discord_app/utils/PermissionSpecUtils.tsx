@@ -1,18 +1,18 @@
-// === Module 19422: PermissionSpecUtils ===
+// === Module 19423: PermissionSpecUtils ===
 
-// Module 19422 (PermissionSpecUtils)
+// Module 19423 (PermissionSpecUtils)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6710 */;
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7708 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7742 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7977 */;
-import Tracking from "Tracking" /* 8240 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9201 */;
-import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19423 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19424 */;
-import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19426 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6712 */;
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7710 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7744 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7978 */;
+import Tracking from "Tracking" /* 8241 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9202 */;
+import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19424 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19425 */;
+import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19427 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -60,7 +60,7 @@ export default {
     const tmp3 = closure_11(stateFromStores, arg2, obj);
     const tmp4 = set;
     let channelEventsSection = dependencyMap;
-    const VoiceInThreadsExperiment = set(7743).VoiceInThreadsExperiment;
+    const VoiceInThreadsExperiment = set(7745).VoiceInThreadsExperiment;
     let enabled = VoiceInThreadsExperiment.getCurrentConfig({ guildId: guild_id, location: "3ad37d_1" }).enabled;
     if (enabled) {
       enabled = set.has(stateFromStores.type);
@@ -68,7 +68,7 @@ export default {
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
     const tmp4Result = tmp4(6051);
     const isStageVideoEnabledResult = tmp4(6051).isStageVideoEnabled(guild_id);
-    let result = tmp4(19425).canCurrentUserManageMessageFilters(guild_id);
+    let result = tmp4(19426).canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;
     set = new Set();
@@ -102,13 +102,13 @@ export default {
       items[4] = permissions_PermissionUtilsAll.generateChannelAppsSection(tmp3, intl27.string(tmp4(1113).t["rrh/W6"]));
       if (tmp.showStageChannelPermissions) {
         const intl28 = tmp4(1113).intl;
-        const items1 = [obj33(19426).generateChannelStageSection(tmp3, intl28.string(tmp4(1113).t.yniauk))];
+        const items1 = [obj33(19427).generateChannelStageSection(tmp3, intl28.string(tmp4(1113).t.yniauk))];
         let items2 = items1;
-        const obj33Result = obj33(19426);
+        const obj33Result = obj33(19427);
       } else {
         items2 = [];
       }
-      obj33 = obj33(19426);
+      obj33 = obj33(19427);
       const intl29 = tmp4(1113).intl;
       channelEventsSection = obj33.generateChannelEventsSection(tmp3, intl29.string(tmp4(1113).t.b8lplT));
       items[HermesBuiltin.arraySpread(items2, 5)] = channelEventsSection;
@@ -251,7 +251,7 @@ export default {
       }
       return mapped;
     }
-    const tmp4Result2 = tmp4(19425);
+    const tmp4Result2 = tmp4(19426);
   },
   generateGuildPermissionSpec(features) {
     set = new Set();

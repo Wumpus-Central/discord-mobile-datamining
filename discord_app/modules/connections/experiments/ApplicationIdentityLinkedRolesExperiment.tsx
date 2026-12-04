@@ -1,6 +1,6 @@
-// === Module 20771: ApplicationIdentityLinkedRolesExperiment ===
+// === Module 20778: ApplicationIdentityLinkedRolesExperiment ===
 
-// Module 20771 (ApplicationIdentityLinkedRolesExperiment)
+// Module 20778 (ApplicationIdentityLinkedRolesExperiment)
 import createExperiment from "module_5632" /* 5632 */;
 import size from "module_2" /* 2 */;
 

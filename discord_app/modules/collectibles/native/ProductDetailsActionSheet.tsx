@@ -1,18 +1,18 @@
-// === Module 8684: ProductDetailsActionSheet ===
+// === Module 8685: ProductDetailsActionSheet ===
 
-// Module 8684 (ProductDetailsActionSheet)
+// Module 8685 (ProductDetailsActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8320 */;
-import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8681 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8701 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9502 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8321 */;
+import ShopStandalonePdpMobileExperiment from "ShopStandalonePdpMobileExperiment" /* 8682 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8702 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9503 */;
 import _slicedToArray from "module_32" /* 32 */;
 import "module_19";
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8309 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
 
 require = fn;
 function PreviewProfileTrigger(handlePreviewPress) {
@@ -53,7 +53,7 @@ function PreviewProfileTrigger(handlePreviewPress) {
   const intl = tmp2(1113).intl;
   obj3.accessibilityLabel = intl.string(handlePreviewPress(1113).t["3Qcx6K"]);
   const obj2 = handlePreviewPress(5225);
-  obj3.children = closure_14(handlePreviewPress(6953).EyeIcon, { size: "md", color: onTrackPress(575).colors.INTERACTIVE_ICON_DEFAULT });
+  obj3.children = closure_14(handlePreviewPress(6955).EyeIcon, { size: "md", color: onTrackPress(575).colors.INTERACTIVE_ICON_DEFAULT });
   return closure_14(closure_7, obj3);
 }
 function ProductDetailsActionSheetContent(product) {
@@ -399,12 +399,12 @@ function ManagedProductDetailsActionSheetInner(skuId) {
   const initialVariantIndex = skuId.initialVariantIndex;
   let ref1;
   ({ analyticsLocations, stageCollectibleChangeForEditProfile } = skuId);
-  const collectiblesShopProduct = skuId(9530).useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
+  const collectiblesShopProduct = skuId(9531).useCollectiblesShopProduct(skuId, { needsCategory: false, seedCategoryStore: true });
   const product = collectiblesShopProduct.product;
   dependencyMap = product;
   ({ state, retry } = collectiblesShopProduct);
-  let obj = skuId(9530);
-  const getOrFetchPurchases = skuId(10335).useGetOrFetchPurchases();
+  let obj = skuId(9531);
+  const getOrFetchPurchases = skuId(10336).useGetOrFetchPurchases();
   items = [product];
   ({ hasPreviouslyFetched, fetchPurchasesError } = getOrFetchPurchases);
   const obj3 = closure_6(() => {
@@ -416,10 +416,10 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
     return googleSkuIds;
   }, items);
-  const obj2 = skuId(10335);
+  const obj2 = skuId(10336);
   const tmp5 = initialVariantIndex;
-  initialVariantIndex(10067).useLoadedGoogleSkuIds(obj3);
-  const obj4 = initialVariantIndex(10067);
+  initialVariantIndex(10068).useLoadedGoogleSkuIds(obj3);
+  const obj4 = initialVariantIndex(10068);
   const everyResult = obj3.every((item) => set.has(item));
   ref1 = ref1.useRef(null);
   const items1 = [product, skuId, initialVariantIndex];
@@ -453,12 +453,12 @@ function ManagedProductDetailsActionSheetInner(skuId) {
           ref,
           children: tmp11
         };
-        return tmp10(tmp(7620).BottomSheet, obj6);
+        return tmp10(tmp(7622).BottomSheet, obj6);
       }
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(11380).NoResults, body: null, children: null };
+    const obj7 = { Illustration: tmp(11381).NoResults, body: null, children: null };
     const intl = tmp(1113).intl;
     obj7.body = intl.string(tmp(1113).t.eAn6z2);
     const obj8 = { text: null, onPress: null };
@@ -470,7 +470,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(14660), {});
+    tmp11 = closure_14(tmp5(14662), {});
   }
   ref = ref1.useRef(null);
 }

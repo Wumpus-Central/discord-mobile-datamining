@@ -1,6 +1,6 @@
-// === Module 9750: FavoritesSuggestionStore ===
+// === Module 9751: FavoritesSuggestionStore ===
 
-// Module 9750 (FavoritesSuggestionStore)
+// Module 9751 (FavoritesSuggestionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

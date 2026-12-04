@@ -1,10 +1,10 @@
-// === Module 13726: SocialLayerStorefrontGiftProductDetails ===
+// === Module 13727: SocialLayerStorefrontGiftProductDetails ===
 
-// Module 13726 (SocialLayerStorefrontGiftProductDetails)
+// Module 13727 (SocialLayerStorefrontGiftProductDetails)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8819 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8820 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -28,9 +28,9 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
   sku = sku.sku;
   let getOrFetchApplication;
   const tmp = closure_8();
-  getOrFetchApplication = getOrFetchApplication(7640).useGetOrFetchApplication(sku.applicationId);
-  let obj = getOrFetchApplication(7640);
-  const userPrice = getOrFetchApplication(10396).useFormattedSKUPrice({ sku, priceSetAssignmentPurchaseType: constants.GIFT }).userPrice;
+  getOrFetchApplication = getOrFetchApplication(7642).useGetOrFetchApplication(sku.applicationId);
+  let obj = getOrFetchApplication(7642);
+  const userPrice = getOrFetchApplication(10397).useFormattedSKUPrice({ sku, priceSetAssignmentPurchaseType: constants.GIFT }).userPrice;
   items = [getOrFetchApplication];
   const memo = noop.useMemo(() => {
     let applicationIconSource = null;

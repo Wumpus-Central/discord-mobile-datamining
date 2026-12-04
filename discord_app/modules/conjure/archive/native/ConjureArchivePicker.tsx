@@ -1,11 +1,11 @@
-// === Module 19229: ConjureArchivePicker ===
+// === Module 19231: ConjureArchivePicker ===
 
-// Module 19229 (ConjureArchivePicker)
+// Module 19231 (ConjureArchivePicker)
 import util from "util" /* 1113 */;
 import _modDef4370 from "module_4370" /* 4370 */;
-import FilePickerUtils from "FilePickerUtils" /* 10840 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19120 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19152 */;
+import FilePickerUtils from "FilePickerUtils" /* 10841 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19123 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19154 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -97,7 +97,7 @@ let closure_8 = async function _sendConjureArchiveImport(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(7828);
+const ConjureConnectionStore = fn(7830);
 ({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 let closure_6 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
 const size = fn(2);

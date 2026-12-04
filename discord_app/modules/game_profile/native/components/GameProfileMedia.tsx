@@ -1,12 +1,12 @@
-// === Module 9403: GameProfileMedia ===
+// === Module 9404: GameProfileMedia ===
 
-// Module 9403 (GameProfileMedia)
+// Module 9404 (GameProfileMedia)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import openMediaModal from "openMediaModal" /* 8865 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8866 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9363 */;
-import GameProfileMediaSources from "GameProfileMediaSources" /* 9404 */;
+import openMediaModal from "openMediaModal" /* 8866 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8867 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9364 */;
+import GameProfileMediaSources from "GameProfileMediaSources" /* 9405 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -37,13 +37,13 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
-let closure_14 = 2 * (fn(9404).MEDIA_ITEM_MAX_WIDTH + PX_12);
+let closure_14 = 2 * (fn(9405).MEDIA_ITEM_MAX_WIDTH + PX_12);
 let closure_15 = { disabled: true };
 const createStyles = fn(5218);
 let obj = { container: { gap: nativeDefault.space.PX_12, marginHorizontal: -nativeDefault.space.PX_16 }, list: { overflow: "visible" }, separator: { width: PX_12 }, listPadding: { width: PX_16 }, mediaItem: null, mediaImage: null, portraitImage: null, imageBackdrop: null, mediaVideo: null, reducedMotionPoster: null, playIconWrapper: null };
 let obj3 = { gap: nativeDefault.space.PX_12, marginHorizontal: -nativeDefault.space.PX_16 };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
-obj.mediaItem = { maxWidth: fn(9404).MEDIA_ITEM_MAX_WIDTH, maxHeight: fn(9404).MEDIA_ITEM_MAX_HEIGHT, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
+obj.mediaItem = { maxWidth: fn(9405).MEDIA_ITEM_MAX_WIDTH, maxHeight: fn(9405).MEDIA_ITEM_MAX_HEIGHT, borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj.mediaImage = { width: "100%", height: "100%", resizeMode: "cover" };
 obj.portraitImage = { resizeMode: "contain" };
 let obj5 = {};

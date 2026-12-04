@@ -1,16 +1,16 @@
-// === Module 9485: CollectiblesShopCardV2 ===
+// === Module 9486: CollectiblesShopCardV2 ===
 
-// Module 9485 (CollectiblesShopCardV2)
+// Module 9486 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import v1 from "v1" /* 1271 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8683 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8701 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8684 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8702 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8309 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
 
 require = fn;
 function CollectiblesShopCardInternalV2(product) {

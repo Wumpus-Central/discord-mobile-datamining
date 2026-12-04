@@ -1,8 +1,8 @@
-// === Module 9215: useCanInviteForGuildEvent ===
+// === Module 9216: useCanInviteForGuildEvent ===
 
-// Module 9215 (useCanInviteForGuildEvent)
+// Module 9216 (useCanInviteForGuildEvent)
 import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import canViewInviteModal from "canViewInviteModal" /* 9216 */;
+import canViewInviteModal from "canViewInviteModal" /* 9217 */;
 import StageInstanceStore from "StageInstanceStore" /* 5072 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;

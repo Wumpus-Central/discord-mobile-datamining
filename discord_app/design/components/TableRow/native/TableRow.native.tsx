@@ -1,18 +1,18 @@
-// === Module 6824: TableRow ===
+// === Module 6826: TableRow ===
 
-// Module 6824 (TableRow)
+// Module 6826 (TableRow)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useFontScale from "useFontScale" /* 5757 */;
-import TableRowDivider from "TableRowDivider" /* 6821 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 6825 */;
-import Card from "Card" /* 6826 */;
-import TableRowArrow from "TableRowArrow" /* 6837 */;
-import TableRowTrailingText from "TableRowTrailingText" /* 6839 */;
-import Badge from "Badge" /* 6840 */;
-import TableRowBadge from "TableRowBadge" /* 6842 */;
+import TableRowDivider from "TableRowDivider" /* 6823 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 6827 */;
+import Card from "Card" /* 6828 */;
+import TableRowArrow from "TableRowArrow" /* 6839 */;
+import TableRowTrailingText from "TableRowTrailingText" /* 6841 */;
+import Badge from "Badge" /* 6842 */;
+import TableRowBadge from "TableRowBadge" /* 6844 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -321,9 +321,9 @@ const React5 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   obj2.trailingText = { flexShrink: 1, marginStart: num5 };
   return obj2;
 });
-TableRow.Icon = fn(6836).TableRowIcon;
-TableRow.Arrow = fn(6837).TableRowArrow;
-TableRow.TrailingText = fn(6839).TableRowTrailingText;
+TableRow.Icon = fn(6838).TableRowIcon;
+TableRow.Arrow = fn(6839).TableRowArrow;
+TableRow.TrailingText = fn(6841).TableRowTrailingText;
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRow.native.tsx");
 

@@ -1,7 +1,7 @@
-// === Module 15482: XboxApplicationRecord ===
+// === Module 15483: XboxApplicationRecord ===
 
-// Module 15482 (XboxApplicationRecord)
-import PlatformsDefault from "Platforms" /* 7445 */;
+// Module 15483 (XboxApplicationRecord)
+import PlatformsDefault from "Platforms" /* 7447 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 
 let c2 = "xbox:";

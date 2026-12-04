@@ -1,15 +1,15 @@
-// === Module 19060: GuildSettingsModalMembersWithTabs ===
+// === Module 19063: GuildSettingsModalMembersWithTabs ===
 
-// Module 19060 (GuildSettingsModalMembersWithTabs)
+// Module 19063 (GuildSettingsModalMembersWithTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7737 */;
-import ContextMenu from "ContextMenu" /* 9990 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19061 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19062 */;
-import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 19064 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19069 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7739 */;
+import ContextMenu from "ContextMenu" /* 9991 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19064 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19065 */;
+import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 19067 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19072 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
@@ -117,12 +117,12 @@ export default noop.memo(function GuildSettingsModalMembersWithTabs(guildId) {
       items: membersManagementActions,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-        const obj = { source: num2(9244), accessibilityLabel: null, ref: null };
+        const obj = { source: num2(9245), accessibilityLabel: null, ref: null };
         const intl = guildId(1113).intl;
         obj.accessibilityLabel = intl.string(guildId(1113).t.ogxXGq);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(guildId(7884).HeaderActionButton, obj);
+        return closure_1_8(guildId(7885).HeaderActionButton, obj);
       }
     });
   }, items5);

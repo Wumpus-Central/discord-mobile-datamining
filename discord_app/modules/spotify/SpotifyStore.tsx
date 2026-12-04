@@ -1,6 +1,6 @@
-// === Module 7746: SpotifyStore ===
+// === Module 7748: SpotifyStore ===
 
-// Module 7746 (SpotifyStore)
+// Module 7748 (SpotifyStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
@@ -9,18 +9,18 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Timers from "Timers" /* 5062 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7748 */;
-import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7765 */;
-import useIsSpeaking from "useIsSpeaking" /* 7766 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7767 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7750 */;
+import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7767 */;
+import useIsSpeaking from "useIsSpeaking" /* 7768 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7769 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7443 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7445 */;
 import IdleStore from "IdleStore" /* 6045 */;
 import PresenceStore from "PresenceStore" /* 5601 */;
 import SpeakingStore from "SpeakingStore" /* 6053 */;
 import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import Platforms from "Platforms" /* 7445 */;
+import Platforms from "Platforms" /* 7447 */;
 
 require = fn;
 function upsertAccount(accountId, accessToken) {
@@ -484,7 +484,7 @@ function updatePlayerState(accountId, arg1, device) {
     }
   }
 }
-const SpotifyConstants = fn(7747);
+const SpotifyConstants = fn(7749);
 ({ getSpotifyResourceType: map1, isSpotifyParty: closure_14, SPOTIFY_PARTY_PREFIX: closure_15, SpotifyEndpoints: closure_16, SpotifyResourceTypes: closure_17 } = SpotifyConstants);
 const Constants = fn(1071);
 const PlatformTypes = Constants.PlatformTypes;
@@ -574,7 +574,7 @@ prototype["connect"] = function connect() {
     ({ accountId, accessToken } = self);
     closure_129_0 = accountId;
     closure_129_1 = accessToken;
-    const SpotifyAPI = self(7748).SpotifyAPI;
+    const SpotifyAPI = self(7750).SpotifyAPI;
     const request = { url: constants.PLAYER, query: null, onlyRetryOnAuthorizationErrors: true };
     const obj = { additional_types: null };
     const _HermesInternal = HermesInternal;
@@ -1170,7 +1170,7 @@ const spotifyStore = new SpotifyStore(DispatcherDefault, {
           }
         }
         timeout1.start(100, () => closure_1_35.stop(), false);
-        obj9 = device(7766);
+        obj9 = device(7768);
       }
       if (null != tmp10) {
         if (!tmp22) {

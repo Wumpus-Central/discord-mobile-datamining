@@ -1,11 +1,11 @@
-// === Module 11488: NsfwGateChat ===
+// === Module 11489: NsfwGateChat ===
 
-// Module 11488 (NsfwGateChat)
+// Module 11489 (NsfwGateChat)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef11489 from "module_11489" /* 11489 */;
+import _modDef11490 from "module_11490" /* 11490 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ export default function NsfwGateChat() {
   const obj = { children: null };
   items = [React4(React3, { style: tmp.border }), ];
   const obj3 = { style: tmp.container, children: null };
-  const obj4 = { source: _modDef11489 };
+  const obj4 = { source: _modDef11490 };
   const items1 = [React4(FastImageDefault, obj4), ];
   const obj5 = { style: tmp.description, variant: "body-md/medium", color: "text-muted", children: null };
   const intl = util.intl;

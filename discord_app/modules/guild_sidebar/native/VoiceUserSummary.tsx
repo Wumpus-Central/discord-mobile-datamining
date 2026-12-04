@@ -1,8 +1,8 @@
-// === Module 18156: VoiceUserSummary ===
+// === Module 18158: VoiceUserSummary ===
 
-// Module 18156 (VoiceUserSummary)
+// Module 18158 (VoiceUserSummary)
 import native from "native" /* 1188 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9056 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9057 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,11 +25,11 @@ export default noop.memo(function UserSummaryItem(guildId) {
     transparentBorder = tmp.transparentBorder;
   }
   const obj2 = { style: null, children: null };
-  items = [noPadding ? tmp.containerNoPadding : tmp.container, guildId(9055).useClientThemesOverride()];
+  items = [noPadding ? tmp.containerNoPadding : tmp.container, guildId(9056).useClientThemesOverride()];
   obj2.style = items;
   if (renderIcon) {
     if (stageIcon) {
-      let VoiceNormalIcon = tmp4(6789).StageIcon;
+      let VoiceNormalIcon = tmp4(6791).StageIcon;
     }
     const obj3 = { size: "sm", color: "channel-icon", style: tmp.redesignChannelIcon };
     const items1 = [closure_4(VoiceNormalIcon, obj3), ];
@@ -52,7 +52,7 @@ export default noop.memo(function UserSummaryItem(guildId) {
     obj2.children = items1;
     return tmp5(tmp6, obj2);
   }
-  VoiceNormalIcon = tmp4(6793).VoiceNormalIcon;
-  let obj = guildId(9055);
+  VoiceNormalIcon = tmp4(6795).VoiceNormalIcon;
+  let obj = guildId(9056);
 });
 export const VOICE_USER_SUMMARY_HEIGHT = 40;

@@ -1,6 +1,6 @@
-// === Module 11293: HorizontalAutocomplete ===
+// === Module 11294: HorizontalAutocomplete ===
 
-// Module 11293 (HorizontalAutocomplete)
+// Module 11294 (HorizontalAutocomplete)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -10,9 +10,9 @@ import Text_Text from "Text/Text" /* 5736 */;
 import useMountEffectDefault from "useMountEffect" /* 5745 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import RoleIconUtils from "RoleIconUtils" /* 7666 */;
-import RoleIconDefault from "RoleIcon" /* 7683 */;
-import _modDef8647 from "module_8647" /* 8647 */;
+import RoleIconUtils from "RoleIconUtils" /* 7668 */;
+import RoleIconDefault from "RoleIcon" /* 7685 */;
+import _modDef8648 from "module_8648" /* 8648 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;
@@ -136,10 +136,10 @@ export default {
     channel(504);
     [][0] = channel;
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8647;
+      let channelIconWithGuild = _modDef8648;
     } else {
-      channelIconWithGuild = tmp2(6722).getChannelIconWithGuild(channel, tmp5);
-      const tmp2Result = tmp2(6722);
+      channelIconWithGuild = tmp2(6724).getChannelIconWithGuild(channel, tmp5);
+      const tmp2Result = tmp2(6724);
     }
     const tmp = closure_13();
     const tmp8 = closure_11(channel(1188).Icon, { source: channelIconWithGuild });

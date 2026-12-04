@@ -1,6 +1,6 @@
-// === Module 11891: SendMessageOptionsStore ===
+// === Module 11892: SendMessageOptionsStore ===
 
-// Module 11891 (SendMessageOptionsStore)
+// Module 11892 (SendMessageOptionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageConstants from "MessageConstants" /* 5223 */;

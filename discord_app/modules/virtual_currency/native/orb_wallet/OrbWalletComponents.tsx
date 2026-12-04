@@ -1,6 +1,6 @@
-// === Module 16806: OrbWalletComponents ===
+// === Module 16808: OrbWalletComponents ===
 
-// Module 16806 (OrbWalletComponents)
+// Module 16808 (OrbWalletComponents)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
@@ -10,15 +10,15 @@ import Text_Text from "Text/Text" /* 5736 */;
 import openURLDefault from "openURL" /* 5918 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import QuestTypes from "QuestTypes" /* 6081 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8715 */;
-import QuestUtils from "QuestUtils" /* 9683 */;
-import _modDef12924 from "module_12924" /* 12924 */;
-import _modDef14430 from "module_14430" /* 14430 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16802 */;
-import OrbWalletUtils from "OrbWalletUtils" /* 16804 */;
-import _modDef16807 from "module_16807" /* 16807 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8716 */;
+import QuestUtils from "QuestUtils" /* 9684 */;
+import _modDef12925 from "module_12925" /* 12925 */;
+import _modDef14431 from "module_14431" /* 14431 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 16804 */;
+import OrbWalletUtils from "OrbWalletUtils" /* 16806 */;
+import _modDef16809 from "module_16809" /* 16809 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,9 +33,9 @@ function OrbWalletPremiumHeaderInlineText(arg0) {
   return refs(React4, obj);
 }
 function OrbWalletNitroUpsellTag() {
-  orbWalletAnalyticsPage = orbWalletAnalyticsPage(16804).useOrbWalletAnalyticsPage();
-  let obj = orbWalletAnalyticsPage(16804);
-  openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(16804).useOpenNitroCheckoutFromOrbWallet(openNitroCheckoutFromOrbWallet(7661).ORB_WALLET_HEADER_NITRO_UPSELL_CTA);
+  orbWalletAnalyticsPage = orbWalletAnalyticsPage(16806).useOrbWalletAnalyticsPage();
+  let obj = orbWalletAnalyticsPage(16806);
+  openNitroCheckoutFromOrbWallet = orbWalletAnalyticsPage(16806).useOpenNitroCheckoutFromOrbWallet(openNitroCheckoutFromOrbWallet(7663).ORB_WALLET_HEADER_NITRO_UPSELL_CTA);
   items = [orbWalletAnalyticsPage, openNitroCheckoutFromOrbWallet];
   const obj3 = { text: null, onPress: null };
   const callback = noop.useCallback(() => {
@@ -105,7 +105,7 @@ export function OrbBalanceHeader(arg0) {
   const obj = { style: tmp.header, children: null };
   const obj2 = { style: tmp.headerAssetSlot, importantForAccessibility: "no-hide-descendants", children: null };
   const obj3 = { source: null, style: null, resizeMode: "contain" };
-  const obj4 = { uri: _modDef16807 };
+  const obj4 = { uri: _modDef16809 };
   obj3.source = obj4;
   obj3.style = tmp.headerAsset;
   obj2.children = refs(FastImageDefault, obj3);
@@ -120,7 +120,7 @@ export function OrbBalanceHeader(arg0) {
     stringResult = intl.formatToPlainString(util.t.zPaLL9, obj6);
     tmp10 = require;
   }
-  const obj7 = { accessible: true, accessibilityLabel: stringResult, accessibilityState: { busy: null == orbBalance }, children: refs(tmp10(10295).BalanceCounter, { value: orbBalance, onValueChange: onValueReached, onValueReached, targetTotalCounterTime: 1500, trimBottomFontSpace: true, textVariant: "display-md", textColor: "text-strong" }) };
+  const obj7 = { accessible: true, accessibilityLabel: stringResult, accessibilityState: { busy: null == orbBalance }, children: refs(tmp10(10296).BalanceCounter, { value: orbBalance, onValueChange: onValueReached, onValueReached, targetTotalCounterTime: 1500, trimBottomFontSpace: true, textVariant: "display-md", textColor: "text-strong" }) };
   const items1 = [refs(hasOwnProperty, obj7), refs(OrbWalletHeaderTags, { hideNitroUpsell })];
   obj5.children = items1;
   items[1] = closure_1_11(hasOwnProperty, obj5);
@@ -205,9 +205,9 @@ export function OrbChallengesCard(title) {
 }
 export function OrbWalletFooter() {
   const tmp = closure_13();
-  orbWalletAnalyticsPage = orbWalletAnalyticsPage(16804).useOrbWalletAnalyticsPage();
-  let obj = orbWalletAnalyticsPage(16804);
-  const totalRedeemed = orbWalletAnalyticsPage(9506).useFetchVirtualCurrencyTotalRedeemed().totalRedeemed;
+  orbWalletAnalyticsPage = orbWalletAnalyticsPage(16806).useOrbWalletAnalyticsPage();
+  let obj = orbWalletAnalyticsPage(16806);
+  const totalRedeemed = orbWalletAnalyticsPage(9507).useFetchVirtualCurrencyTotalRedeemed().totalRedeemed;
   items = [orbWalletAnalyticsPage];
   const items1 = [orbWalletAnalyticsPage];
   const callback = noop.useCallback(() => {
@@ -232,7 +232,7 @@ export function OrbWalletFooter() {
   const obj5 = { text: null, variant: "secondary", size: "md", icon: null, onPress: null };
   const intl = orbWalletAnalyticsPage(1113).intl;
   obj5.text = intl.string(orbWalletAnalyticsPage(1113).t.JALI2K);
-  obj5.icon = _modDef14430;
+  obj5.icon = _modDef14431;
   obj5.onPress = callback;
   obj4.children = closure_10(orbWalletAnalyticsPage(5750).Button, obj5);
   const items2 = [closure_10(closure_5, obj4), ];
@@ -240,7 +240,7 @@ export function OrbWalletFooter() {
   const obj7 = { text: null, variant: "secondary", size: "md", icon: null, onPress: null };
   const intl2 = orbWalletAnalyticsPage(1113).intl;
   obj7.text = intl2.string(orbWalletAnalyticsPage(1113).t.pWG4ze);
-  obj7.icon = _modDef12924;
+  obj7.icon = _modDef12925;
   obj7.onPress = callback1;
   obj6.children = closure_10(orbWalletAnalyticsPage(5750).Button, obj7);
   items2[1] = closure_10(closure_5, obj6);
@@ -251,7 +251,7 @@ export function OrbWalletFooter() {
   if (tmp7Result) {
     const obj9 = { children: null };
     const obj10 = { size: "xs", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-    const items4 = [closure_10(tmp2(9401).TrophyIcon, obj10), , ];
+    const items4 = [closure_10(tmp2(9402).TrophyIcon, obj10), , ];
     const obj11 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl3 = tmp2(1113).intl;
     const obj12 = { orbAmount: totalRedeemed };

@@ -1,6 +1,6 @@
-// === Module 10227: BillingStandaloneNativeUtils ===
+// === Module 10228: BillingStandaloneNativeUtils ===
 
-// Module 10227 (BillingStandaloneNativeUtils)
+// Module 10228 (BillingStandaloneNativeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import LinkingDefault from "Linking" /* 5922 */;

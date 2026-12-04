@@ -1,6 +1,6 @@
-// === Module 8601: MessageParser ===
+// === Module 8602: MessageParser ===
 
-// Module 8601 (MessageParser)
+// Module 8602 (MessageParser)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5043 */;
@@ -9,12 +9,12 @@ import EmojiUtilsDefault from "EmojiUtils" /* 5168 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import MarkupRulesDefault from "MarkupRules" /* 6696 */;
-import MarkupTextRule2 from "MarkupTextRule" /* 6703 */;
-import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8602 */;
-import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8603 */;
-import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8604 */;
-import IsolateString from "IsolateString" /* 8605 */;
+import MarkupRulesDefault from "MarkupRules" /* 6698 */;
+import MarkupTextRule2 from "MarkupTextRule" /* 6705 */;
+import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8603 */;
+import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8604 */;
+import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8605 */;
+import IsolateString from "IsolateString" /* 8606 */;
 import EmojiStore from "EmojiStore" /* 6090 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -355,7 +355,7 @@ function unparseWithMeta(content1, id, isNotification) {
 let closure_7 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ Permissions: closure_15, MARKDOWN_SPOILER_REGEXP, MARKDOWN_STATIC_ROUTE_NAME_REGEXP } = Constants);
-const GAME_MENTION_SENTINEL = fn(6698).GAME_MENTION_SENTINEL;
+const GAME_MENTION_SENTINEL = fn(6700).GAME_MENTION_SENTINEL;
 const EmojiIntention = fn(1392).EmojiIntention;
 let tmp3 = /^<@!?(\d+)>/;
 const tmp4 = /^<@&(\d+)>/;
@@ -963,7 +963,7 @@ obj12.parse = function parse(arg0, arg1, guild) {
 obj8.emoji = obj12;
 const obj13 = { match: null, parse: null };
 let t = t_mod;
-obj13.match = t.anyScopeRegex(fn(6709).soundmojiRawFormatRegex);
+obj13.match = t.anyScopeRegex(fn(6711).soundmojiRawFormatRegex);
 obj13.parse = function parse(arg0) {
   [, tmp, tmp2] = arg0;
   return { content: "<sound:" + tmp + ":" + tmp2 + ">" };

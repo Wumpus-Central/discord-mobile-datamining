@@ -1,8 +1,8 @@
-// === Module 13381: GuildPowerupsCard ===
+// === Module 13382: GuildPowerupsCard ===
 
-// Module 13381 (GuildPowerupsCard)
+// Module 13382 (GuildPowerupsCard)
 import nativeDefault from "native" /* 575 */;
-import Card from "Card" /* 6826 */;
+import Card from "Card" /* 6828 */;
 import noop from "module_19" /* 19 */;
 import n_mod from "module_671" /* 671 */;
 

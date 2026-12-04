@@ -1,9 +1,9 @@
-// === Module 12406: GiftIcon ===
+// === Module 12407: GiftIcon ===
 
-// Module 12406 (GiftIcon)
+// Module 12407 (GiftIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod8606 from "module_8606" /* 8606 */;
+import _mod8607 from "module_8607" /* 8607 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GiftIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8606, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8607, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

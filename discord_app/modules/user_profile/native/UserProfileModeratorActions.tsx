@@ -1,6 +1,6 @@
-// === Module 15603: UserProfileModeratorActions ===
+// === Module 15604: UserProfileModeratorActions ===
 
-// Module 15603 (UserProfileModeratorActions)
+// Module 15604 (UserProfileModeratorActions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
@@ -8,14 +8,14 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5075 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6605 */;
-import TableRow from "TableRow" /* 6824 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7974 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 12302 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12308 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 12329 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 12333 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13444 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6606 */;
+import TableRow from "TableRow" /* 6826 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7975 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 12303 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12309 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 12330 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 12334 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13445 */;
 import noop from "module_19" /* 19 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6054 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
@@ -310,7 +310,7 @@ export default function UserProfileModeratorActions(user) {
           obj2.onSelect = function onSelect(id) {
             return guildId(showUserProfile[34]).setChannel(id2.id, id.id, id.id);
           };
-          obj.openLazy(asyncRequireImpl(11474, dependencyMap.paths), "ChannelPicker", obj2, "stack");
+          obj.openLazy(asyncRequireImpl(11475, dependencyMap.paths), "ChannelPicker", obj2, "stack");
         };
         items7.push(<ModeratorActionRow key="move-to-channel" label={null} hint={null} sublabel={null} icon={null} onPress={null} />);
       }
@@ -339,7 +339,7 @@ export default function UserProfileModeratorActions(user) {
         obj11.onPress = function onPress() {
           trackUserProfileAction({ action: "PRESS_MANAGE_USER" });
           hideActionSheet();
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12304, dependencyMap.paths), {
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12305, dependencyMap.paths), {
             userId: user.id,
             guildId: stateFromStores.id,
             onClose() {

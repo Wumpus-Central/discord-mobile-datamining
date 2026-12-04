@@ -1,33 +1,36 @@
-// === Module 14443: GuildProfileCreateTagUpsell ===
+// === Module 14444: GuildProfileCreateTagUpsell ===
 
-// Module 14443 (GuildProfileCreateTagUpsell)
+// Module 14444 (GuildProfileCreateTagUpsell)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14447 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14448 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14449 */;
 import noop from "module_19" /* 19 */;
 
-const require = fn;
+require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let closure_5 = createStyles.createStyles({ upsell: { minHeight: 44, alignItems: "center", justifyContent: "center" } });
+const GuildProfileCreateTagUpsell = "GuildProfileCreateTagUpsell";
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/guild_profile/native/components/GuildProfileCreateTagUpsell.tsx");
+let result = size.fileFinishedImporting("modules/guild_profile/native/components/GuildProfileCreateTagUpsell.tsx");
 
 export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(14444).useGuildTagCreationUpsell("GuildProfileCreateTagUpsell", creatableGuilds(14446));
+  const guildTagCreationUpsell = guildId(14445).useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, creatableGuilds(14447));
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {
-    const obj2 = {
+    let obj2 = {
       style: tmp.upsell,
       role: "button",
       onPress: function handlePress() {
+          const result = GuildTagAnalytics.trackServerTagCreateClicked(GuildProfileCreateTagUpsell, false);
           ActionSheetActionCreatorsDefault.hideActionSheet("GuildProfileActionSheet:" + guildId);
-          openGuildTagCreateFlowDefault(creatableGuilds, AnalyticsLocationDefault.GUILD_PROFILE);
+          openGuildTagCreateFlowDefault(creatableGuilds, AnalyticsLocationDefault.GUILD_PROFILE_GUILD_TAG_CREATE_UPSELL);
         },
       children: null
     };
@@ -36,8 +39,9 @@ export default function GuildProfileCreateTagUpsell(guildId) {
     obj3.children = intl.string(tmp2(1113).t.J0YWRq);
     obj2.children = jsx(tmp2(5736).Text, { variant: "body-md/medium", color: "text-muted", children: null });
     tmp5 = <Pressable style={tmp.upsell} role="button" onPress={function handlePress() {
+      const result = GuildTagAnalytics.trackServerTagCreateClicked(GuildProfileCreateTagUpsell, false);
       ActionSheetActionCreatorsDefault.hideActionSheet("GuildProfileActionSheet:" + guildId);
-      openGuildTagCreateFlowDefault(creatableGuilds, AnalyticsLocationDefault.GUILD_PROFILE);
+      openGuildTagCreateFlowDefault(creatableGuilds, AnalyticsLocationDefault.GUILD_PROFILE_GUILD_TAG_CREATE_UPSELL);
     }}>{null}</Pressable>;
   }
   return tmp5;

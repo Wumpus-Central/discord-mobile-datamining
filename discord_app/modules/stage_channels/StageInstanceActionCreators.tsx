@@ -1,6 +1,6 @@
-// === Module 8002: StageInstanceActionCreators ===
+// === Module 8003: StageInstanceActionCreators ===
 
-// Module 8002 (StageInstanceActionCreators)
+// Module 8003 (StageInstanceActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

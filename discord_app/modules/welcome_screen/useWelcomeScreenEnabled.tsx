@@ -1,6 +1,6 @@
-// === Module 13483: useWelcomeScreenEnabled ===
+// === Module 13484: useWelcomeScreenEnabled ===
 
-// Module 13483 (useWelcomeScreenEnabled)
+// Module 13484 (useWelcomeScreenEnabled)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5071 */;
 import ChannelStore from "ChannelStore" /* 5067 */;

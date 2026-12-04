@@ -1,6 +1,6 @@
-// === Module 14801: UserProfileCustomDragReorderActionSheet ===
+// === Module 14803: UserProfileCustomDragReorderActionSheet ===
 
-// Module 14801 (UserProfileCustomDragReorderActionSheet)
+// Module 14803 (UserProfileCustomDragReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import noop from "module_19" /* 19 */;
@@ -28,6 +28,6 @@ export default function UserProfileCustomDragReorderActionSheet(returnFocusRef) 
   obj3.children = intl.string(returnFocusRef(1113).t["S7X7/T"]);
   const items2 = [closure_4(returnFocusRef(5736).Text, obj3), children];
   obj2.children = items2;
-  obj.children = closure_5(returnFocusRef(6963).BottomSheetScrollView, obj2);
-  return closure_4(returnFocusRef(7620).BottomSheet, obj);
+  obj.children = closure_5(returnFocusRef(6965).BottomSheetScrollView, obj2);
+  return closure_4(returnFocusRef(7622).BottomSheet, obj);
 };

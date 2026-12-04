@@ -1,6 +1,6 @@
-// === Module 8956: ContentInventoryAuthorType ===
+// === Module 8957: ContentInventoryAuthorType ===
 
-// Module 8956 (ContentInventoryAuthorType)
+// Module 8957 (ContentInventoryAuthorType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryAuthorType.tsx");

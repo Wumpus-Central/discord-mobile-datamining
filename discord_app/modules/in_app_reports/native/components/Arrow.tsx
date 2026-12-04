@@ -1,9 +1,9 @@
-// === Module 8292: Arrow ===
+// === Module 8293: Arrow ===
 
-// Module 8292 (Arrow)
+// Module 8293 (Arrow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import _modDef8293 from "module_8293" /* 8293 */;
+import _modDef8294 from "module_8294" /* 8294 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,5 +16,5 @@ const result = size.fileFinishedImporting("modules/in_app_reports/native/compone
 
 export default function Arrow() {
   const tmp = closure_4();
-  return jsx(native.Icon, { source: _modDef8293, size: native.Icon.Sizes.MEDIUM, style: closure_4().tintColor });
+  return jsx(native.Icon, { source: _modDef8294, size: native.Icon.Sizes.MEDIUM, style: closure_4().tintColor });
 };

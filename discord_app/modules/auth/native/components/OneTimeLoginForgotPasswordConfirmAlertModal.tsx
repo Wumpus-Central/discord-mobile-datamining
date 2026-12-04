@@ -1,6 +1,6 @@
-// === Module 7295: OneTimeLoginForgotPasswordConfirmAlertModal ===
+// === Module 7297: OneTimeLoginForgotPasswordConfirmAlertModal ===
 
-// Module 7295 (OneTimeLoginForgotPasswordConfirmAlertModal)
+// Module 7297 (OneTimeLoginForgotPasswordConfirmAlertModal)
 import util from "util" /* 1113 */;
 import AlertModal from "AlertModal" /* 5662 */;
 import noop from "module_19" /* 19 */;

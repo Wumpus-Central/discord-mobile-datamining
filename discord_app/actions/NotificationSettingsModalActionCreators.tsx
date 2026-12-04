@@ -1,12 +1,12 @@
-// === Module 7588: NotificationSettingsModalActionCreators ===
+// === Module 7590: NotificationSettingsModalActionCreators ===
 
-// Module 7588 (NotificationSettingsModalActionCreators)
+// Module 7590 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5225 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7583 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7585 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7585 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7587 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 

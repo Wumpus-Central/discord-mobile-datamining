@@ -1,6 +1,6 @@
-// === Module 21040: types ===
+// === Module 21047: types ===
 
-// Module 21040 (types)
+// Module 21047 (types)
 import util from "util" /* 1113 */;
 import _modDef3270 from "module_3270" /* 3270 */;
 import size from "module_2" /* 2 */;

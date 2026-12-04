@@ -1,9 +1,9 @@
-// === Module 12108: canUseStreamSetting ===
+// === Module 12109: canUseStreamSetting ===
 
-// Module 12108 (canUseStreamSetting)
+// Module 12109 (canUseStreamSetting)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8473 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8474 */;
 import size from "module_2" /* 2 */;
 
 const StreamQualities = PremiumConstants.StreamQualities;

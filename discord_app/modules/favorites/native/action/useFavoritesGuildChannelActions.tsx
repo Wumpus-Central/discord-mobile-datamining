@@ -1,6 +1,6 @@
-// === Module 11412: useFavoritesGuildChannelActions ===
+// === Module 11413: useFavoritesGuildChannelActions ===
 
-// Module 11412 (useFavoritesGuildChannelActions)
+// Module 11413 (useFavoritesGuildChannelActions)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import FavoriteStore from "FavoriteStore" /* 5070 */;

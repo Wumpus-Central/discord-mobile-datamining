@@ -1,18 +1,18 @@
-// === Module 17845: CollectiblesShopViewAllCategoryItems ===
+// === Module 17847: CollectiblesShopViewAllCategoryItems ===
 
-// Module 17845 (CollectiblesShopViewAllCategoryItems)
+// Module 17847 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import springPresets from "springPresets" /* 5753 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8361 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9502 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8362 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9503 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5739 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8730 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8731 */;
 import IAPStore from "IAPStore" /* 6012 */;
 
 require = fn;
@@ -220,7 +220,7 @@ function CategoryItemsBySku(categorySkuId) {
   if (category != null) {
     logoUrl = category.logoUrl;
   }
-  const obj8 = { logoUrl, buttonColor: "t", categoryName: -1 };
+  const obj8 = { logoUrl, buttonColor: "t", categoryName: 1979711849 };
   let name;
   if (category != null) {
     name = category.name;

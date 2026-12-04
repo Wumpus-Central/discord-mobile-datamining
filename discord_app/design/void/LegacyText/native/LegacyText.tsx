@@ -1,7 +1,7 @@
-// === Module 8229: LegacyText/LegacyText ===
+// === Module 8230: LegacyText/LegacyText ===
 
-// Module 8229 (LegacyText/LegacyText)
-import useLegacyTextMigrationHighlight from "useLegacyTextMigrationHighlight" /* 8230 */;
+// Module 8230 (LegacyText/LegacyText)
+import useLegacyTextMigrationHighlight from "useLegacyTextMigrationHighlight" /* 8231 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

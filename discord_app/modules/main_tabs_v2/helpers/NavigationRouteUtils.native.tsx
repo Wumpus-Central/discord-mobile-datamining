@@ -6,7 +6,7 @@ import Link from "Link" /* 1506 */;
 import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import Types from "Types" /* 5785 */;
 import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9784 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9785 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = globalThis.__r;

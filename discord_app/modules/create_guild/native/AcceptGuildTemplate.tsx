@@ -1,6 +1,6 @@
-// === Module 12121: AcceptGuildTemplate ===
+// === Module 12122: AcceptGuildTemplate ===
 
-// Module 12121 (AcceptGuildTemplate)
+// Module 12122 (AcceptGuildTemplate)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,14 +9,14 @@ import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5126 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6669 */;
-import FormDividerDefault from "FormDivider" /* 8218 */;
-import _modDef9131 from "module_9131" /* 9131 */;
-import RolePillDefault from "RolePill" /* 10632 */;
-import InvalidLink from "InvalidLink" /* 12122 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12124 */;
-import _modDef12129 from "module_12129" /* 12129 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6671 */;
+import FormDividerDefault from "FormDivider" /* 8219 */;
+import _modDef9132 from "module_9132" /* 9132 */;
+import RolePillDefault from "RolePill" /* 10633 */;
+import InvalidLink from "InvalidLink" /* 12123 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12125 */;
 import _modDef12130 from "module_12130" /* 12130 */;
+import _modDef12131 from "module_12131" /* 12131 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 5820 */;
 
@@ -51,7 +51,7 @@ function GuildTemplateResolved(guildTemplate) {
   obj5.errorMessage = name1;
   obj5.value = name;
   obj5.onChange = setName;
-  items1[3] = closure_11(guildTemplate(6937).TextInput, obj5);
+  items1[3] = closure_11(guildTemplate(6939).TextInput, obj5);
   const obj6 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
   const intl3 = tmp10(1113).intl;
   obj6.children = intl3.format(guildTemplate(1113).t["2bprXx"], { guidelinesURL: constants.GUIDELINES });
@@ -141,11 +141,11 @@ function Channels(channels) {
       items[1] = channelCategoryIcon;
       const type = children.type;
       if (isGuildVocalChannelType(type)) {
-        let tmp10Result = _modDef9131;
+        let tmp10Result = _modDef9132;
       } else if (type === constants2.GUILD_CATEGORY) {
-        tmp10Result = _modDef12129;
-      } else {
         tmp10Result = _modDef12130;
+      } else {
+        tmp10Result = _modDef12131;
       }
       obj2.source = tmp10Result;
       const items1 = [closure_2_11(native.Icon, obj2), ];

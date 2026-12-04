@@ -1,9 +1,9 @@
-// === Module 16764: UserSettingsAuthedAppPermissions ===
+// === Module 16766: UserSettingsAuthedAppPermissions ===
 
-// Module 16764 (UserSettingsAuthedAppPermissions)
+// Module 16766 (UserSettingsAuthedAppPermissions)
 import Text_Text from "Text/Text" /* 5736 */;
-import disclosures from "disclosures" /* 7867 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16758 */;
+import disclosures from "disclosures" /* 7868 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16760 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -49,7 +49,7 @@ export default function UserSettingsAuthedAppPermissions(oauth2Token) {
       children[2] = items.map((children, index) => {
         const obj = { style: items.permissionContainer, children: null };
         items = [, ];
-        items[0] = closure_2_5(items(7650).CircleCheckIcon, { style: items.permissionIcon, size: "xs", color: c1(575).colors.STATUS_POSITIVE });
+        items[0] = closure_2_5(items(7652).CircleCheckIcon, { style: items.permissionIcon, size: "xs", color: c1(575).colors.STATUS_POSITIVE });
         items[1] = closure_2_5(items(5736).Text, { style: items.permissionText, variant: "body-sm/normal", color: "text-default", children });
         obj.children = items;
         return closure_2_6(closure_2_4, obj, index);

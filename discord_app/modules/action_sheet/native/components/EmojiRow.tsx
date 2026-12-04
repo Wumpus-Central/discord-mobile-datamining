@@ -1,24 +1,24 @@
-// === Module 11922: EmojiRow ===
+// === Module 11923: EmojiRow ===
 
-// Module 11922 (EmojiRow)
+// Module 11923 (EmojiRow)
 import ReactionUtils from "ReactionUtils" /* 5162 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
 import useToken from "useToken" /* 5727 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8415 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11352 */;
-import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11366 */;
-import useEmojisForReactionRow from "useEmojisForReactionRow" /* 11923 */;
-import EmojiReactionRowButton from "EmojiReactionRowButton" /* 11924 */;
-import DoubleTapEmojiEditNudge from "DoubleTapEmojiEditNudge" /* 11925 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8416 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11353 */;
+import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11367 */;
+import useEmojisForReactionRow from "useEmojisForReactionRow" /* 11924 */;
+import EmojiReactionRowButton from "EmojiReactionRowButton" /* 11925 */;
+import DoubleTapEmojiEditNudge from "DoubleTapEmojiEditNudge" /* 11926 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_SHEET_MAX_WIDTH = fn(7621).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7623).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5218);
@@ -77,7 +77,7 @@ export default function EmojiRow(arg0) {
       return reactions_ReactionUtils.handleAddNewReactions(channel, id.id, ReactionActionCreators.ReactionLocations.MESSAGE);
     }
   };
-  items1[1] = token(DoubleTapEmojiEditNudge.DoubleTapEmojiEditNudge, { location: channel(7661).MESSAGE_LONG_PRESS_MENU });
+  items1[1] = token(DoubleTapEmojiEditNudge.DoubleTapEmojiEditNudge, { location: channel(7663).MESSAGE_LONG_PRESS_MENU });
   obj7.children = items1;
   return closure_6(emojiFontSize, obj7);
 };

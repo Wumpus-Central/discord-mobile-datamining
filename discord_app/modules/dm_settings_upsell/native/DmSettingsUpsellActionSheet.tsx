@@ -1,13 +1,13 @@
-// === Module 20337: DmSettingsUpsellActionSheet ===
+// === Module 20344: DmSettingsUpsellActionSheet ===
 
-// Module 20337 (DmSettingsUpsellActionSheet)
+// Module 20344 (DmSettingsUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15149 */;
-import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20334 */;
-import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20338 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15150 */;
+import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20341 */;
+import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20345 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 
@@ -41,7 +41,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
   if (null != stateFromStores) {
     let obj2 = { startExpanded: true, children: null };
     let obj3 = { style: tmp.container, children: null };
-    const obj4 = { source: stateFromStores(11551), style: tmp.headerImage };
+    const obj4 = { source: stateFromStores(11552), style: tmp.headerImage };
     const items2 = [closure_6(stateFromStores(5930), obj4), , , , , , ];
     const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
     let intl = tmp2(1113).intl;
@@ -60,8 +60,8 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     const obj10 = { style: tmp.guildInfo, children: null };
     const obj11 = { guild: stateFromStores, size: null };
     const tmp11 = stateFromStores(5930);
-    obj11.size = tmp2(6675).GuildIconSizes.SMALL_32;
-    const items4 = [closure_6(stateFromStores(6675), obj11), ];
+    obj11.size = tmp2(6677).GuildIconSizes.SMALL_32;
+    const items4 = [closure_6(stateFromStores(6677), obj11), ];
     const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stateFromStores.name };
     items4[1] = closure_6(tmp2(5736).Text, obj12);
     obj10.children = items4;
@@ -116,8 +116,8 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     items2[6] = closure_6(tmp2(5736).Text, obj15);
     obj3.children = items2;
     obj2.children = closure_7(View, obj3);
-    tmp6 = closure_6(tmp2(7675).ActionSheet, obj2);
-    const tmp12 = stateFromStores(6675);
+    tmp6 = closure_6(tmp2(7677).ActionSheet, obj2);
+    const tmp12 = stateFromStores(6677);
   }
   return tmp6;
 };

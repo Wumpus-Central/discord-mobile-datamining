@@ -1,9 +1,9 @@
-// === Module 8819: SlayerStorefrontItemCard ===
+// === Module 8820: SlayerStorefrontItemCard ===
 
-// Module 8819 (SlayerStorefrontItemCard)
+// Module 8820 (SlayerStorefrontItemCard)
 import nativeDefault from "native" /* 575 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7719 */;
-import tinycolorDefault from "tinycolor" /* 8319 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7721 */;
+import tinycolorDefault from "tinycolor" /* 8320 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

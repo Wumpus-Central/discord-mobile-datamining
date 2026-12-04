@@ -1,6 +1,6 @@
-// === Module 7723: SocialLayerStorefrontTypes ===
+// === Module 7725: SocialLayerStorefrontTypes ===
 
-// Module 7723 (SocialLayerStorefrontTypes)
+// Module 7725 (SocialLayerStorefrontTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/slayer_storefront/SocialLayerStorefrontTypes.tsx");

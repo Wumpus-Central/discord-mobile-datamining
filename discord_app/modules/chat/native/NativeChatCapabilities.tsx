@@ -1,9 +1,9 @@
-// === Module 8631: NativeChatCapabilities ===
+// === Module 8632: NativeChatCapabilities ===
 
-// Module 8631 (NativeChatCapabilities)
+// Module 8632 (NativeChatCapabilities)
 import _mod17 from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NativeChatModuleDefault from "NativeChatModule" /* 8632 */;
+import NativeChatModuleDefault from "NativeChatModule" /* 8633 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;
@@ -37,4 +37,21 @@ export function nativeChatSupportsAudioEmbeds() {
     closure_3 = tmp3;
     obj = PlatformUtils;
   }
+}
+export function nativeChatSupportsUserProfileEmbed() {
+  if (null == isAndroidResult) {
+    isAndroidResult = PlatformUtils.isAndroid();
+    if (isAndroidResult) {
+      const getConstants = NativeChatModuleDefault.getConstants;
+      let prop;
+      if (getConstants != null) {
+        constants = getConstants();
+        if (constants != null) {
+          prop = constants.supportsUserProfileEmbed;
+        }
+      }
+      isAndroidResult = true === prop;
+    }
+  }
+  return isAndroidResult;
 }

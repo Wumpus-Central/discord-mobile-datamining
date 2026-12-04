@@ -1,6 +1,6 @@
-// === Module 7904: XboxLinkSuccess ===
+// === Module 7905: XboxLinkSuccess ===
 
-// Module 7904 (XboxLinkSuccess)
+// Module 7905 (XboxLinkSuccess)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -11,8 +11,8 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Linking: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-const XboxLinkModalScenes = fn(7883).XboxLinkModalScenes;
-const GameConsoleConstants = fn(7900);
+const XboxLinkModalScenes = fn(7884).XboxLinkModalScenes;
+const GameConsoleConstants = fn(7901);
 ({ XBOX_ANDROID_APP_LINK: closure_9, XBOX_IOS_APP_LINK: closure_10, XBOX_URL_BASE: closure_11 } = GameConsoleConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -58,7 +58,7 @@ export default function XboxLinkDiscordSuccess() {
   }, items1);
   const obj5 = { source: null, style: null };
   const obj2 = first(navigation[10]);
-  obj5.source = require("module_7905");
+  obj5.source = require("module_7906");
   obj5.style = tmp.image;
   const items2 = [closure_12(require("FastImage"), obj5), , , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: null };
@@ -73,7 +73,7 @@ export default function XboxLinkDiscordSuccess() {
   const obj9 = { style: tmp.appLogoBox, children: null };
   const obj10 = { source: null, style: null };
   const tmp15 = require("FastImage");
-  obj10.source = require("module_7906");
+  obj10.source = require("module_7907");
   obj10.style = tmp.appLogo;
   obj9.children = closure_12(require("FastImage"), obj10);
   const items3 = [closure_12(closure_5, obj9), , ];

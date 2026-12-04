@@ -1,11 +1,11 @@
-// === Module 20145: ActivitiesDebugOverlay ===
+// === Module 20146: ActivitiesDebugOverlay ===
 
-// Module 20145 (ActivitiesDebugOverlay)
+// Module 20146 (ActivitiesDebugOverlay)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import useThermalStateDefault from "useThermalState" /* 16148 */;
-import ThermalStates from "ThermalStates" /* 16149 */;
+import useThermalStateDefault from "useThermalState" /* 16149 */;
+import ThermalStates from "ThermalStates" /* 16150 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

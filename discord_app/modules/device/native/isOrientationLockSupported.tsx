@@ -1,6 +1,6 @@
-// === Module 9882: isOrientationLockSupported ===
+// === Module 9883: isOrientationLockSupported ===
 
-// Module 9882 (isOrientationLockSupported)
+// Module 9883 (isOrientationLockSupported)
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import DeviceUtils from "DeviceUtils" /* 5175 */;
 import size from "module_2" /* 2 */;

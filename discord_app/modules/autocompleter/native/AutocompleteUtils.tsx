@@ -1,11 +1,11 @@
-// === Module 10907: autocompleter/AutocompleteUtils ===
+// === Module 10908: autocompleter/AutocompleteUtils ===
 
-// Module 10907 (autocompleter/AutocompleteUtils)
+// Module 10908 (autocompleter/AutocompleteUtils)
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import useChannelName from "useChannelName" /* 5832 */;
-import TimestampUtils from "TimestampUtils" /* 6717 */;
-import FormDividerDefault from "FormDivider" /* 8218 */;
+import TimestampUtils from "TimestampUtils" /* 6719 */;
+import FormDividerDefault from "FormDivider" /* 8219 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5148 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -19,9 +19,9 @@ function AutocompleteFormDivider() {
 let closure_3 = fn(5071).isGuildSelectableChannelType;
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: metroImportDefault, WHITESPACE_RE: closure_8 } = Constants);
-const ApplicationCommandsConstants = fn(10908);
+const ApplicationCommandsConstants = fn(10909);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_9, AUTOCOMPLETE_ROW_HEIGHT: closure_10 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(6698);
+const ChannelAutocompleteConstants = fn(6700);
 ({ CHANNEL_SENTINEL: closure_11, EMOJI_SENTINEL: closure_12, GAME_MENTION_SENTINEL: map1, MENTION_SENTINEL: closure_14 } = ChannelAutocompleteConstants);
 const jsx = fn(21).jsx;
 const hairlineWidth = fn(17).StyleSheet.hairlineWidth;

@@ -1,9 +1,9 @@
-// === Module 15237: RowGroup ===
+// === Module 15238: RowGroup ===
 
-// Module 15237 (RowGroup)
+// Module 15238 (RowGroup)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

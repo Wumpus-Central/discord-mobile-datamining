@@ -1,8 +1,8 @@
-// === Module 9716: ExtendedMemoryLru ===
+// === Module 9717: ExtendedMemoryLru ===
 
-// Module 9716 (ExtendedMemoryLru)
-import Lru from "Lru" /* 9717 */;
-import IterableAll from "Iterable" /* 9718 */;
+// Module 9717 (ExtendedMemoryLru)
+import Lru from "Lru" /* 9718 */;
+import IterableAll from "Iterable" /* 9719 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

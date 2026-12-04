@@ -1,20 +1,20 @@
-// === Module 19360: FrogIllocon ===
+// === Module 19361: FrogIllocon ===
 
-// Module 19360 (FrogIllocon)
+// Module 19361 (FrogIllocon)
 import FastImageDefault from "FastImage" /* 5930 */;
-import assetHelpers from "assetHelpers" /* 6924 */;
-import _modDef19361 from "module_19361" /* 19361 */;
+import assetHelpers from "assetHelpers" /* 6926 */;
 import _modDef19362 from "module_19362" /* 19362 */;
 import _modDef19363 from "module_19363" /* 19363 */;
+import _modDef19364 from "module_19364" /* 19364 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19361 }, 3: null };
-const obj2 = { uri: _modDef19361 };
-obj[2] = { uri: _modDef19362 };
-const obj3 = { uri: _modDef19362 };
-obj[3] = { uri: _modDef19363 };
+let obj = { 1: null, 2: { uri: _modDef19362 }, 3: null };
+const obj2 = { uri: _modDef19362 };
+obj[2] = { uri: _modDef19363 };
+const obj3 = { uri: _modDef19363 };
+obj[3] = { uri: _modDef19364 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FrogIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function FrogIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6924).getAssetSource(obj);
+  obj.source = num(6926).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

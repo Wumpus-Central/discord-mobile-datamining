@@ -1,7 +1,7 @@
-// === Module 19134: ConjureProjectServer ===
+// === Module 19136: ConjureProjectServer ===
 
-// Module 19134 (ConjureProjectServer)
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19135 */;
+// Module 19136 (ConjureProjectServer)
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19137 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
@@ -54,8 +54,8 @@ export default function ConjureProjectServer(projectId) {
         obj6.onPress = function onPress() {
           return openConjureUnpublishUserAppAlertDefault(stateFromStores);
         };
-        obj4.children = jsx(tmp(6824).TableRow, { label: null, variant: "danger", onPress: null });
-        tmp9Result = jsx(tmp(6915).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
+        obj4.children = jsx(tmp(6826).TableRow, { label: null, variant: "danger", onPress: null });
+        tmp9Result = jsx(tmp(6917).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
       }
     }
   }

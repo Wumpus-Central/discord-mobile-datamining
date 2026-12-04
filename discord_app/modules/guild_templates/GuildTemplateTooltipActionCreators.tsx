@@ -1,6 +1,6 @@
-// === Module 8000: GuildTemplateTooltipActionCreators ===
+// === Module 8001: GuildTemplateTooltipActionCreators ===
 
-// Module 8000 (GuildTemplateTooltipActionCreators)
+// Module 8001 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

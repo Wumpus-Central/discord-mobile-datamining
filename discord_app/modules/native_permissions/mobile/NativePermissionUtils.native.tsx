@@ -1,13 +1,13 @@
-// === Module 6565: mobile/NativePermissionUtils ===
+// === Module 6566: mobile/NativePermissionUtils ===
 
-// Module 6565 (mobile/NativePermissionUtils)
+// Module 6566 (mobile/NativePermissionUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
 import useAlertStore from "useAlertStore" /* 5658 */;
-import openPrivacySettingsDefault from "openPrivacySettings" /* 6567 */;
+import openPrivacySettingsDefault from "openPrivacySettings" /* 6568 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import NativePermissionManagerModule_mod from "NativePermissionManagerModule" /* 6566 */;
+import NativePermissionManagerModule_mod from "NativePermissionManagerModule" /* 6567 */;
 
 require = fn;
 function combineStatuses() {
@@ -99,7 +99,7 @@ let closure_8 = async function _combineStatuses(arg0) {
     }
   })();
 };
-const NativePermissionConstants = fn(6552);
+const NativePermissionConstants = fn(6553);
 ({ NativePermissionTypes, NativePermissionStatus: hasOwnProperty } = NativePermissionConstants);
 const jsx = fn(21).jsx;
 let PlatformUtils = fn(1381);
@@ -140,7 +140,7 @@ if (MetaQuestUtils) {
 }
 HermesBuiltin.arraySpread(items9, tmp8);
 let NativePermissionIOSUtils;
-const NativePermissionBaseUtils = fn(6562).NativePermissionBaseUtils;
+const NativePermissionBaseUtils = fn(6563).NativePermissionBaseUtils;
 class NativePermissionIOSUtils extends NativePermissionBaseUtils {
 }
 const prototype = NativePermissionIOSUtils.prototype;

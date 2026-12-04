@@ -1,11 +1,11 @@
-// === Module 12732: TraitOptionList ===
+// === Module 12733: TraitOptionList ===
 
-// Module 12732 (TraitOptionList)
+// Module 12733 (TraitOptionList)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5647 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6512 */;
-import inlineStyles from "inlineStyles" /* 8070 */;
-import TraitOptionItem from "TraitOptionItem" /* 12733 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6513 */;
+import inlineStyles from "inlineStyles" /* 8071 */;
+import TraitOptionItem from "TraitOptionItem" /* 12734 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -89,17 +89,17 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(12477)(options(12707));
-  const tmp4 = options(12477);
+  closure_7 = options(12478)(options(12708));
+  const tmp4 = options(12478);
   const isScreenReaderEnabled = size(5719).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
   closure_11 = noop.useRef(null);
   const bound = Math.max(options.findIndex((optionId) => optionId.optionId === dependencyMap), 0);
-  const tmp8 = options(6686)(bound);
+  const tmp8 = options(6688)(bound);
   let obj2 = size(5719);
   [tmp10, c13] = disabled(noop.useState(options(1499)().width), 2);
-  const width = size(12733).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(12734).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -232,13 +232,13 @@ export default function TraitOptionList(size) {
   const obj5 = { style: tmp.radioGroup, accessibilityRole: "radiogroup", accessibilityLabel: null, children: null };
   const tmp15 = ref;
   const tmp9 = disabled(noop.useState(options(1499)().width), 2);
-  obj5.accessibilityLabel = tmp2(6512).getCustomizationOptionName(size.customizationOption);
+  obj5.accessibilityLabel = tmp2(6513).getCustomizationOptionName(size.customizationOption);
   obj5.children = options.map((traitOption, index) => {
     size = traitOption;
     closure_1 = index;
     const obj = { size, traitOption, accessibilityLabel: null, isSelected: null, showSelectedBorder: null, hideCornerFlag: null, disabled: null, onPress: null };
-    const tmp2 = options(12733);
-    obj.accessibilityLabel = size(6512).getAssetAccessibilityLabel(traitOption, { skipRarity: skipDescription, skipDescription });
+    const tmp2 = options(12734);
+    obj.accessibilityLabel = size(6513).getAssetAccessibilityLabel(traitOption, { skipRarity: skipDescription, skipDescription });
     obj.isSelected = traitOption.optionId === closure_2;
     let tmp5 = isScreenReaderEnabled;
     if (isScreenReaderEnabled) {

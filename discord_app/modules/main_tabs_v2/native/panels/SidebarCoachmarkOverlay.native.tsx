@@ -1,8 +1,8 @@
-// === Module 18038: SidebarCoachmarkOverlay ===
+// === Module 18040: SidebarCoachmarkOverlay ===
 
-// Module 18038 (SidebarCoachmarkOverlay)
-import useInitialValueDefault from "useInitialValue" /* 6686 */;
-import LayerContext from "LayerContext" /* 7629 */;
+// Module 18040 (SidebarCoachmarkOverlay)
+import useInitialValueDefault from "useInitialValue" /* 6688 */;
+import LayerContext from "LayerContext" /* 7631 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

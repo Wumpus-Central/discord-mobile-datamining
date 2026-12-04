@@ -1,7 +1,7 @@
-// === Module 8333: CollectiblesMarketingBannerRecord ===
+// === Module 8334: CollectiblesMarketingBannerRecord ===
 
-// Module 8333 (CollectiblesMarketingBannerRecord)
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8332 */;
+// Module 8334 (CollectiblesMarketingBannerRecord)
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8333 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function CollectiblesMarketingBannerRecord(arg0) {

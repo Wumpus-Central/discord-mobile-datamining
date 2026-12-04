@@ -1,6 +1,6 @@
-// === Module 19530: ConjureDebugFormat ===
+// === Module 19531: ConjureDebugFormat ===
 
-// Module 19530 (ConjureDebugFormat)
+// Module 19531 (ConjureDebugFormat)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugFormat.tsx");

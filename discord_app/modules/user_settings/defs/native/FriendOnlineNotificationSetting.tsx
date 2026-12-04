@@ -1,11 +1,11 @@
-// === Module 17435: FriendOnlineNotificationSetting ===
+// === Module 17437: FriendOnlineNotificationSetting ===
 
-// Module 17435 (FriendOnlineNotificationSetting)
+// Module 17437 (FriendOnlineNotificationSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17436 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17438 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

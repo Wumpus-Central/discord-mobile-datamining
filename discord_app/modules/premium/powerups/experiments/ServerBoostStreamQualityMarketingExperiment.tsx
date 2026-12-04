@@ -1,6 +1,6 @@
-// === Module 15011: ServerBoostStreamQualityMarketingExperiment ===
+// === Module 15012: ServerBoostStreamQualityMarketingExperiment ===
 
-// Module 15011 (ServerBoostStreamQualityMarketingExperiment)
+// Module 15012 (ServerBoostStreamQualityMarketingExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 
 const obj = { name: "2026-04-server-boost-copy-1440p", kind: "user", defaultConfig: { streamQualityMarketingResolution: "1080p" }, variations: null };

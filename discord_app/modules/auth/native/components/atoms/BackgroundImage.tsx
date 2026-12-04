@@ -1,8 +1,8 @@
-// === Module 6664: BackgroundImage ===
+// === Module 6666: BackgroundImage ===
 
-// Module 6664 (BackgroundImage)
+// Module 6666 (BackgroundImage)
 import shared from "shared" /* 5225 */;
-import _modDef6666 from "module_6666" /* 6666 */;
+import _modDef6668 from "module_6668" /* 6668 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,10 +32,10 @@ export default function BackgroundImage(backgroundImageSource) {
     } else {
       let tmp2 = dependencyMap;
       if (obj2.isThemeDark(closure_2)) {
-        tmp2 = 6665;
+        tmp2 = 6667;
         let tmp4Result = importDefault(tmp2);
       } else {
-        tmp4Result = _modDef6666;
+        tmp4Result = _modDef6668;
       }
       obj2 = shared;
     }

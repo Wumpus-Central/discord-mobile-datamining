@@ -1,9 +1,9 @@
-// === Module 7429: MemberVerificationAlertIncomplete ===
+// === Module 7431: MemberVerificationAlertIncomplete ===
 
-// Module 7429 (MemberVerificationAlertIncomplete)
+// Module 7431 (MemberVerificationAlertIncomplete)
 import util from "util" /* 1113 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6611 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6652 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6612 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6654 */;
 import noop from "module_19" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
 
@@ -54,7 +54,7 @@ export default function MemberVerificationAlertIncomplete(guildId) {
   const obj3 = {};
   const obj = guildId(563);
   const merged1 = Object.assign(merged);
-  obj3.icon = guildId(7430).ListViewIcon;
+  obj3.icon = guildId(7432).ListViewIcon;
   obj3.header = formatToPlainStringResult;
   const obj4 = { children: null };
   const obj5 = { variant: "secondary", text: null, onPress: null };
@@ -69,5 +69,5 @@ export default function MemberVerificationAlertIncomplete(guildId) {
   items4[1] = closure_5(guildId(5750).Button, obj6);
   obj4.children = items4;
   obj3.buttons = closure_7(closure_6, obj4);
-  return closure_5(onClose(6621), obj3);
+  return closure_5(onClose(6622), obj3);
 };

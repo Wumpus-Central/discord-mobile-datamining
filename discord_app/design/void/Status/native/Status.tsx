@@ -1,21 +1,21 @@
-// === Module 15871: Status ===
+// === Module 15872: Status ===
 
-// Module 15871 (Status)
+// Module 15872 (Status)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5747 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import EllipsisDefault from "Ellipsis" /* 15857 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 15869 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15870 */;
-import _modDef15872 from "module_15872" /* 15872 */;
+import EllipsisDefault from "Ellipsis" /* 15858 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 15870 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15871 */;
 import _modDef15873 from "module_15873" /* 15873 */;
 import _modDef15874 from "module_15874" /* 15874 */;
 import _modDef15875 from "module_15875" /* 15875 */;
 import _modDef15876 from "module_15876" /* 15876 */;
 import _modDef15877 from "module_15877" /* 15877 */;
 import _modDef15878 from "module_15878" /* 15878 */;
-import useFlashListAnimationDisabler from "useFlashListAnimationDisabler" /* 15879 */;
+import _modDef15879 from "module_15879" /* 15879 */;
+import useFlashListAnimationDisabler from "useFlashListAnimationDisabler" /* 15880 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ require = fn;
 const View = fn(17).View;
 const STATUS_PADDING = fn(1189).STATUS_PADDING;
 const StatusTypes = fn(1071).StatusTypes;
-const ChannelAnimationConstants = fn(15319);
+const ChannelAnimationConstants = fn(15320);
 ({ TYPING_ENTERING: metroImportDefault, TYPING_EXITING: closure_8, CHANNEL_SPRING_CONFIG: closure_9 } = ChannelAnimationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -85,23 +85,23 @@ export default function Status(isMobileOnline) {
   const obj2 = { style: closure_12().statusIcon, source: null, resizeMode: "stretch" };
   const tmp = closure_12();
   if (streaming) {
-    let tmp4Result = _modDef15872;
+    let tmp4Result = _modDef15873;
   } else if (flag2) {
-    tmp4Result = _modDef15873;
-  } else if (flag) {
     tmp4Result = _modDef15874;
-  } else if (StatusTypes.IDLE === status) {
+  } else if (flag) {
     tmp4Result = _modDef15875;
-  } else if (StatusTypes.DND === status) {
+  } else if (StatusTypes.IDLE === status) {
     tmp4Result = _modDef15876;
+  } else if (StatusTypes.DND === status) {
+    tmp4Result = _modDef15877;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp4Result = _modDef15878;
+        tmp4Result = _modDef15879;
       }
     }
-    tmp4Result = _modDef15877;
+    tmp4Result = _modDef15878;
   }
   obj2.source = tmp4Result;
   obj.children = refs(FastImageDefault, obj2);
@@ -212,23 +212,23 @@ export function StatusWithTyping(status) {
   const obj6 = { style: tmp.statusIcon, source: null, resizeMode: "stretch" };
   const tmp5Result4 = _mod1658;
   if (streaming) {
-    let tmp3Result2 = _modDef15872;
+    let tmp3Result2 = _modDef15873;
   } else if (flag2) {
-    tmp3Result2 = _modDef15873;
-  } else if (flag) {
     tmp3Result2 = _modDef15874;
-  } else if (StatusTypes.IDLE === status) {
+  } else if (flag) {
     tmp3Result2 = _modDef15875;
-  } else if (StatusTypes.DND === status) {
+  } else if (StatusTypes.IDLE === status) {
     tmp3Result2 = _modDef15876;
+  } else if (StatusTypes.DND === status) {
+    tmp3Result2 = _modDef15877;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp3Result2 = _modDef15878;
+        tmp3Result2 = _modDef15879;
       }
     }
-    tmp3Result2 = _modDef15877;
+    tmp3Result2 = _modDef15878;
   }
   obj6.source = tmp3Result2;
   obj5.children = refs(FastImageDefault, obj6);

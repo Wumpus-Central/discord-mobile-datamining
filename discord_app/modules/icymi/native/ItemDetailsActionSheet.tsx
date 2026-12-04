@@ -1,22 +1,22 @@
-// === Module 18942: ItemDetailsActionSheet ===
+// === Module 18945: ItemDetailsActionSheet ===
 
-// Module 18942 (ItemDetailsActionSheet)
+// Module 18945 (ItemDetailsActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import GuildIcon from "GuildIcon" /* 6675 */;
-import TableRow from "TableRow" /* 6824 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6854 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import ActionSheet from "ActionSheet" /* 7675 */;
-import ICYMIUtils from "ICYMIUtils" /* 8948 */;
-import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11413 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18943 */;
+import GuildIcon from "GuildIcon" /* 6677 */;
+import TableRow from "TableRow" /* 6826 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6856 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import ActionSheet from "ActionSheet" /* 7677 */;
+import ICYMIUtils from "ICYMIUtils" /* 8949 */;
+import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11414 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18946 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
-import ICYMIStore from "ICYMIStore" /* 8937 */;
+import ICYMIStore from "ICYMIStore" /* 8938 */;
 
 const GuildIconDefault = GuildIcon;
 

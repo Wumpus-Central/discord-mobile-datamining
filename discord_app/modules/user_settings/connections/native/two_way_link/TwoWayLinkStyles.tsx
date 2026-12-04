@@ -1,6 +1,6 @@
-// === Module 7893: TwoWayLinkStyles ===
+// === Module 7894: TwoWayLinkStyles ===
 
-// Module 7893 (TwoWayLinkStyles)
+// Module 7894 (TwoWayLinkStyles)
 import nativeDefault from "native" /* 575 */;
 import createStyles from "createStyles" /* 5218 */;
 import size from "module_2" /* 2 */;

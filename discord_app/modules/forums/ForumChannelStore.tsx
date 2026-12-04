@@ -1,8 +1,8 @@
-// === Module 12253: ForumChannelStore ===
+// === Module 12254: ForumChannelStore ===
 
-// Module 12253 (ForumChannelStore)
+// Module 12254 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8250 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8251 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
 const require = fn;

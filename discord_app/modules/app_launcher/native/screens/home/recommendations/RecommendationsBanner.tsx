@@ -1,12 +1,12 @@
-// === Module 12874: RecommendationsBanner ===
+// === Module 12875: RecommendationsBanner ===
 
-// Module 12874 (RecommendationsBanner)
+// Module 12875 (RecommendationsBanner)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8654 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8760 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8842 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12837 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8655 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8761 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8843 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12838 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 
@@ -19,8 +19,8 @@ const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles({ imageContainer: { width: "100%", height: "100%" }, image: { width: "100%", height: "100%" } });
 let closure_10 = noop.memo(function RecommendationBannerEmbedded(applicationId) {
   let heroMediaDimensions;
-  let obj = heroMediaDimensions(12028);
-  heroMediaDimensions = heroMediaDimensions(12866).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
+  let obj = heroMediaDimensions(12029);
+  heroMediaDimensions = heroMediaDimensions(12867).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
   const tmp4 = useEmbeddedActivityBackgroundDefault({ applicationId: applicationId.applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] });
   importDefault = tmp4;
   items = [heroMediaDimensions, tmp4];

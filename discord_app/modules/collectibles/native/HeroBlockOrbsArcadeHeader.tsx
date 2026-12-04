@@ -1,6 +1,6 @@
-// === Module 17805: HeroBlockOrbsArcadeHeader ===
+// === Module 17807: HeroBlockOrbsArcadeHeader ===
 
-// Module 17805 (HeroBlockOrbsArcadeHeader)
+// Module 17807 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import shared from "shared" /* 5225 */;
@@ -9,9 +9,9 @@ import useToken from "useToken" /* 5727 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useThemeDefault from "useTheme" /* 6022 */;
 import QuestContent from "QuestContent" /* 6083 */;
-import inlineStyles from "inlineStyles" /* 8070 */;
-import QuestUtils from "QuestUtils" /* 9683 */;
-import _modDef17806 from "module_17806" /* 17806 */;
+import inlineStyles from "inlineStyles" /* 8071 */;
+import QuestUtils from "QuestUtils" /* 9684 */;
+import _modDef17808 from "module_17808" /* 17808 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
@@ -219,7 +219,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
   const obj22 = { source: null, style: null, accessible: false };
   const obj23 = { uri: null };
   const tmp2Result2 = require("useFontScale");
-  obj23.uri = require("module_17807");
+  obj23.uri = require("module_17809");
   obj22.source = obj23;
   obj22.style = tmp.image;
   tmp25Result = closure_10(require("FastImage"), obj22);
@@ -227,15 +227,15 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const QuestHomeSection = fn(9684).QuestHomeSection;
+const QuestHomeSection = fn(9685).QuestHomeSection;
 const Constants = fn(1071);
 ({ ThemeTypes: closure_8, VerticalGradient: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = 289;
 const PX_16 = nativeDefault.space.PX_16;
-const AssetUtils = fn(9803);
-const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17806);
+const AssetUtils = fn(9804);
+const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef17808);
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };

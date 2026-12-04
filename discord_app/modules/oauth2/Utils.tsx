@@ -1,10 +1,10 @@
-// === Module 7869: Utils ===
+// === Module 7870: Utils ===
 
-// Module 7869 (Utils)
+// Module 7870 (Utils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import utils from "utils" /* 6804 */;
-import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 7870 */;
+import utils from "utils" /* 6806 */;
+import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 7871 */;
 import size from "module_2" /* 2 */;
 
 const MarketingURLs = Constants.MarketingURLs;

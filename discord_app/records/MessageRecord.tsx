@@ -3,9 +3,9 @@
 // Module 5161 (MessageRecord)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import ReactionUtils from "ReactionUtils" /* 5162 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6598 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7861 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6599 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7862 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8417 */;
 import Record from "Record" /* 1409 */;
 
 require = fn;

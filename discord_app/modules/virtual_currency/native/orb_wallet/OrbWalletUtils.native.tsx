@@ -1,10 +1,10 @@
-// === Module 16804: OrbWalletUtils ===
+// === Module 16806: OrbWalletUtils ===
 
-// Module 16804 (OrbWalletUtils)
+// Module 16806 (OrbWalletUtils)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5996 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8308 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8309 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20281: logThirdPartyImportsDone ===
+// === Module 20288: logThirdPartyImportsDone ===
 
-// Module 20281 (logThirdPartyImportsDone)
+// Module 20288 (logThirdPartyImportsDone)
 import LoggerDefault from "Logger" /* 3 */;
 
 new LoggerDefault("app").log("Finished loading third party imports");

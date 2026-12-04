@@ -1,6 +1,6 @@
-// === Module 12345: AutomodUserProfileQuarantineAlert ===
+// === Module 12346: AutomodUserProfileQuarantineAlert ===
 
-// Module 12345 (AutomodUserProfileQuarantineAlert)
+// Module 12346 (AutomodUserProfileQuarantineAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,8 +8,8 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5156 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import common_AlertDefault from "common/Alert" /* 5768 */;
-import openUserSettings from "openUserSettings" /* 8233 */;
-import _modDef12346 from "module_12346" /* 12346 */;
+import openUserSettings from "openUserSettings" /* 8234 */;
+import _modDef12347 from "module_12347" /* 12347 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
@@ -36,7 +36,7 @@ function ChatBlockedAlert(arg0) {
   obj.onConfirm = onConfirm;
   const obj2 = { style: tmp2.body, children: null };
   const tmp6 = common_AlertDefault;
-  items = [closure_1_16(native.Icon, { source: _modDef12346, size: native.Icon.Sizes.CUSTOM, style: tmp2.mainIcon }), closure_1_16(Text_Text.Text, { style: tmp2.title, accessibilityRole: "header", variant: "heading-sm/medium", color: "mobile-text-heading-primary", children: title }), closure_1_16(Text_Text.Text, { style: tmp2.description, variant: "body-sm/medium", color: "text-default", children: description })];
+  items = [closure_1_16(native.Icon, { source: _modDef12347, size: native.Icon.Sizes.CUSTOM, style: tmp2.mainIcon }), closure_1_16(Text_Text.Text, { style: tmp2.title, accessibilityRole: "header", variant: "heading-sm/medium", color: "mobile-text-heading-primary", children: title }), closure_1_16(Text_Text.Text, { style: tmp2.description, variant: "body-sm/medium", color: "text-default", children: description })];
   obj2.children = items;
   obj.children = closure_1_17(View, obj2);
   return closure_1_16(tmp6, obj);
@@ -53,8 +53,8 @@ function PerServerProfileAlert(arg0) {
     stringResult = intl.string(util.t.TBeZmG);
   }
   const tmp = _objectWithoutProperties(arg0, closure_4);
-  const tmp2Result = tmp2(12347);
-  [require, tmp8] = tmp2(12347).useOpenFixQuarantinedProfileModal({ guildId });
+  const tmp2Result = tmp2(12348);
+  [require, tmp8] = tmp2(12348).useOpenFixQuarantinedProfileModal({ guildId });
   if (!tmp8) {
     const intl3 = tmp2(1113).intl;
     stringResult = intl3.string(tmp2(1113).t.FFj5Dt);
@@ -96,7 +96,7 @@ let closure_3 = ["title", "description", "buttonCta", "onConfirm"];
 let closure_4 = ["guildId", "guildName", "automodReason"];
 let closure_5 = ["guildName"];
 const View = fn(17).View;
-const QUARANTINE_USER_ALERT_KEY = fn(12338).QUARANTINE_USER_ALERT_KEY;
+const QUARANTINE_USER_ALERT_KEY = fn(12339).QUARANTINE_USER_ALERT_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, UserSettingsSections: closure_14 } = Constants);
 const GuildMemberFlags = fn(5136).GuildMemberFlags;

@@ -1,15 +1,15 @@
-// === Module 16335: UserProfileEditorV2RouteContext ===
+// === Module 16336: UserProfileEditorV2RouteContext ===
 
-// Module 16335 (UserProfileEditorV2RouteContext)
+// Module 16336 (UserProfileEditorV2RouteContext)
 import ContextUtilsDefault from "ContextUtils" /* 6007 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16336 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16337 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10283 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
 
 require = fn;
 let closure_5 = fn(1081).ProfileCustomizationSubsection;
-let UserProfileSections = fn(8741).UserProfileSections;
+let UserProfileSections = fn(8742).UserProfileSections;
 const jsx = fn(21).jsx;
 [closure_8, tmp4] = ContextUtilsDefault();
 const size = fn(2);
@@ -23,9 +23,9 @@ export function UserProfileEditorV2RouteProvider(children) {
   UserProfileSections = undefined;
   const tmp = memo.useField("subsection") === route.GUILD;
   dependencyMap = tmp;
-  const isMobileWidgetEditingEnabled = defaultSection(14808).useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
-  let obj = defaultSection(14808);
-  const params = defaultSection(7331).useSettingNavigationRoute().params;
+  const isMobileWidgetEditingEnabled = defaultSection(14810).useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
+  let obj = defaultSection(14810);
+  const params = defaultSection(7333).useSettingNavigationRoute().params;
   let initialTab;
   if (params != null) {
     initialTab = params.initialTab;
@@ -45,7 +45,7 @@ export function UserProfileEditorV2RouteProvider(children) {
   }), 2);
   route = tmp4[0];
   UserProfileSections = tmp6;
-  let obj2 = defaultSection(7331);
+  let obj2 = defaultSection(7333);
   const obj3 = initialTab;
   if (!tmp7) {
     const obj4 = { section: "content", tab: UserProfileSections.MAIN };

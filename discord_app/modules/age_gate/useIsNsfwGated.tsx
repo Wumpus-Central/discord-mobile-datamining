@@ -1,6 +1,6 @@
-// === Module 9069: useIsNsfwGated ===
+// === Module 9070: useIsNsfwGated ===
 
-// Module 9069 (useIsNsfwGated)
+// Module 9070 (useIsNsfwGated)
 import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5879 */;
 import UserStore from "UserStore" /* 1389 */;
 

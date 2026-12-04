@@ -1,19 +1,19 @@
-// === Module 19568: SearchBarActivityIcon ===
+// === Module 19569: SearchBarActivityIcon ===
 
-// Module 19568 (SearchBarActivityIcon)
+// Module 19569 (SearchBarActivityIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import SearchUtils from "SearchUtils" /* 13117 */;
+import SearchUtils from "SearchUtils" /* 13118 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8269 */;
-import SearchQueryStore from "SearchQueryStore" /* 13124 */;
+import SearchMessageStore from "SearchMessageStore" /* 8270 */;
+import SearchQueryStore from "SearchQueryStore" /* 13125 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-let closure_7 = fn(9061).SEARCH_MESSAGE_TAB_SENTINEL;
+let closure_7 = fn(9062).SEARCH_MESSAGE_TAB_SENTINEL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5218);

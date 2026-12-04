@@ -1,6 +1,6 @@
-// === Module 7391: ViewEmptyState ===
+// === Module 7393: ViewEmptyState ===
 
-// Module 7391 (ViewEmptyState)
+// Module 7393 (ViewEmptyState)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import FastImageDefault from "FastImage" /* 5930 */;

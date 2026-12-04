@@ -1,6 +1,6 @@
-// === Module 8572: ProductIds ===
+// === Module 8573: ProductIds ===
 
-// Module 8572 (ProductIds)
+// Module 8573 (ProductIds)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;

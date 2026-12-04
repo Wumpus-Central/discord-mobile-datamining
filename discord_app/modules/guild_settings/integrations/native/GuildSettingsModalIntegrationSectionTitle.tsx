@@ -1,6 +1,6 @@
-// === Module 20705: GuildSettingsModalIntegrationSectionTitle ===
+// === Module 20712: GuildSettingsModalIntegrationSectionTitle ===
 
-// Module 20705 (GuildSettingsModalIntegrationSectionTitle)
+// Module 20712 (GuildSettingsModalIntegrationSectionTitle)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;

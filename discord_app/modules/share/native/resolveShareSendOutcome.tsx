@@ -1,7 +1,7 @@
-// === Module 15140: resolveShareSendOutcome ===
+// === Module 15141: resolveShareSendOutcome ===
 
-// Module 15140 (resolveShareSendOutcome)
-import formatResults from "formatResults" /* 8979 */;
+// Module 15141 (resolveShareSendOutcome)
+import formatResults from "formatResults" /* 8980 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/share/native/resolveShareSendOutcome.tsx");
@@ -34,7 +34,7 @@ export function withoutSentDestinations(arr, arr2) {
     return items;
   } else {
     const _Set = Set;
-    set = new Set(arr2.map(set(8979).destinationKey));
+    set = new Set(arr2.map(set(8980).destinationKey));
     return arr.filter((item) => !set.has(formatResults.destinationKey(item)));
   }
 }

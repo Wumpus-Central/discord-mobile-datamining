@@ -1,9 +1,9 @@
-// === Module 10822: MessageFailedToSendNotification ===
+// === Module 10823: MessageFailedToSendNotification ===
 
-// Module 10822 (MessageFailedToSendNotification)
+// Module 10823 (MessageFailedToSendNotification)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
-import Client from "Client" /* 6530 */;
+import Client from "Client" /* 6531 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,14 +33,14 @@ export default noop.memo(function MessageFailedToSendNotification(notification) 
   const obj2 = { icon: null, children: null, header: null, onPress: null, notification: null };
   const obj3 = { style: closure_6().iconContainer, children: null };
   const tmp = closure_6();
-  obj3.children = jsx(channelId(10823).RetryIcon, { size: "md", color: messageId(575).colors.ICON_SUBTLE });
+  obj3.children = jsx(channelId(10824).RetryIcon, { size: "md", color: messageId(575).colors.ICON_SUBTLE });
   obj2.icon = <View style={closure_6().iconContainer}>{null}</View>;
   const obj5 = { text: null };
   const intl2 = channelId(1113).intl;
   obj5.text = intl2.string(channelId(1113).t.xxRPOT);
-  obj2.children = jsx(channelId(10777).SystemMessageText, { text: null });
+  obj2.children = jsx(channelId(10778).SystemMessageText, { text: null });
   obj2.header = obj;
   obj2.onPress = callback;
   obj2.notification = notification;
-  return jsx(channelId(10815).NotificationPressable, { icon: null, children: null, header: null, onPress: null, notification: null });
+  return jsx(channelId(10816).NotificationPressable, { icon: null, children: null, header: null, onPress: null, notification: null });
 });

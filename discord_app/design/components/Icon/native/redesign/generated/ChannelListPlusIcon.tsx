@@ -1,9 +1,9 @@
-// === Module 20583: ChannelListPlusIcon ===
+// === Module 20590: ChannelListPlusIcon ===
 
-// Module 20583 (ChannelListPlusIcon)
+// Module 20590 (ChannelListPlusIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod20584 from "module_20584" /* 20584 */;
+import _mod20591 from "module_20591" /* 20591 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChannelListPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20584, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20591, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

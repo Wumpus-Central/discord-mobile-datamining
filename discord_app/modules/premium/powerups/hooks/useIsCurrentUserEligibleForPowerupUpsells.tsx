@@ -1,10 +1,10 @@
-// === Module 18189: useIsCurrentUserEligibleForPowerupUpsells ===
+// === Module 18191: useIsCurrentUserEligibleForPowerupUpsells ===
 
-// Module 18189 (useIsCurrentUserEligibleForPowerupUpsells)
+// Module 18191 (useIsCurrentUserEligibleForPowerupUpsells)
 import GuildMemberStore from "GuildMemberStore" /* 5130 */;
 import SortedGuildStore from "SortedGuildStore" /* 6069 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8474 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8475 */;
 
 const require = fn;
 const PremiumTypes = fn(1391).PremiumTypes;

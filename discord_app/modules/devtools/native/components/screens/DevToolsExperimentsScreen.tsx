@@ -1,18 +1,18 @@
-// === Module 12199: DevToolsExperimentsScreen ===
+// === Module 12200: DevToolsExperimentsScreen ===
 
-// Module 12199 (DevToolsExperimentsScreen)
+// Module 12200 (DevToolsExperimentsScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;
 import ExperimentManager from "ExperimentManager" /* 5638 */;
 import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5841 */;
-import TableRow from "TableRow" /* 6824 */;
-import TableRowGroup from "TableRowGroup" /* 6915 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7620 */;
-import ClipboardUtils from "ClipboardUtils" /* 7667 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12197 */;
+import TableRow from "TableRow" /* 6826 */;
+import TableRowGroup from "TableRowGroup" /* 6917 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7622 */;
+import ClipboardUtils from "ClipboardUtils" /* 7669 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12198 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5634 */;
@@ -148,11 +148,11 @@ function GuildExperimentDebugView(arg0) {
   }
   const obj4 = applyDefault(obj3);
   obj6.subLabel = str;
-  const items1 = [closure_11(obj3(6915).TableRowGroup, { title: "Overview", hasIcons: false, children: closure_11(obj3(6824).TableRow, obj6) }), closure_11(obj3(1188).Spacer, { size: 16 }), , , , , , , ];
+  const items1 = [closure_11(obj3(6917).TableRowGroup, { title: "Overview", hasIcons: false, children: closure_11(obj3(6826).TableRow, obj6) }), closure_11(obj3(1188).Spacer, { size: 16 }), , , , , , , ];
   const obj8 = { title: "Guild Assignments", hasIcons: false, children: null };
-  const obj7 = { title: "Overview", hasIcons: false, children: closure_11(obj3(6824).TableRow, obj6) };
-  obj8.children = closure_11(obj3(6824).TableRow, { label: items.join("\n") });
-  items1[2] = closure_11(obj3(6915).TableRowGroup, obj8);
+  const obj7 = { title: "Overview", hasIcons: false, children: closure_11(obj3(6826).TableRow, obj6) };
+  obj8.children = closure_11(obj3(6826).TableRow, { label: items.join("\n") });
+  items1[2] = closure_11(obj3(6917).TableRowGroup, obj8);
   items1[3] = closure_11(obj3(1188).Spacer, { size: 16 });
   let str2 = "None";
   let str3 = "None";
@@ -161,21 +161,21 @@ function GuildExperimentDebugView(arg0) {
     str3 = JSON.stringify(loadedGuildExperiment, undefined, 2);
   }
   const obj9 = { label: items.join("\n") };
-  items1[4] = closure_11(obj3(6915).TableRowGroup, { title: "Server Descriptor", hasIcons: false, children: closure_11(obj3(6824).TableRow, { label: str3 }) });
+  items1[4] = closure_11(obj3(6917).TableRowGroup, { title: "Server Descriptor", hasIcons: false, children: closure_11(obj3(6826).TableRow, { label: str3 }) });
   items1[5] = closure_11(obj3(1188).Spacer, { size: 16 });
   if (null != override) {
     const _JSON2 = JSON;
     str2 = JSON.stringify(override, undefined, 2);
   }
-  const obj10 = { title: "Server Descriptor", hasIcons: false, children: closure_11(obj3(6824).TableRow, { label: str3 }) };
-  items1[6] = closure_11(obj3(6915).TableRowGroup, { title: "Override Descriptor", hasIcons: false, children: closure_11(obj3(6824).TableRow, { label: str2 }) });
+  const obj10 = { title: "Server Descriptor", hasIcons: false, children: closure_11(obj3(6826).TableRow, { label: str3 }) };
+  items1[6] = closure_11(obj3(6917).TableRowGroup, { title: "Override Descriptor", hasIcons: false, children: closure_11(obj3(6826).TableRow, { label: str2 }) });
   items1[7] = closure_11(obj3(1188).Spacer, { size: 16 });
   if (0 === mapped.length) {
-    let mapped3 = closure_11(tmp20(6824).TableRow, { label: "none" });
+    let mapped3 = closure_11(tmp20(6826).TableRow, { label: "none" });
   } else {
     mapped3 = mapped.map((label) => closure_1_11(obj3(dependencyMap[23]).TableRow, { label, labelLineClamp: 1 }, label));
   }
-  items1[8] = closure_11(obj3(6915).TableRowGroup, { title: "Recent Exposures", hasIcons: false, children: mapped3 });
+  items1[8] = closure_11(obj3(6917).TableRowGroup, { title: "Recent Exposures", hasIcons: false, children: mapped3 });
   obj5.children = items1;
   return closure_12(View, obj5);
 }
@@ -214,7 +214,7 @@ class ExperimentDetails {
             if (isDestructive) {
               variant = "danger";
             }
-            return closure_1_11(onCopyLink(6824).TableRow, { variant, label, onPress }, index);
+            return closure_1_11(onCopyLink(6826).TableRow, { variant, label, onPress }, index);
           })
     };
     items1 = [, , ];

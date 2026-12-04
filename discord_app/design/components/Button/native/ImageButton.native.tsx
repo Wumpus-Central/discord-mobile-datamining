@@ -1,6 +1,6 @@
-// === Module 10624: ImageButton ===
+// === Module 10625: ImageButton ===
 
-// Module 10624 (ImageButton)
+// Module 10625 (ImageButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5736 */;
@@ -10,7 +10,7 @@ import ButtonConstants from "ButtonConstants" /* 5755 */;
 import ButtonHooks from "ButtonHooks" /* 5756 */;
 import Button_BaseButton from "Button/BaseButton" /* 5758 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import BaseIconButton from "BaseIconButton" /* 6829 */;
+import BaseIconButton from "BaseIconButton" /* 6831 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

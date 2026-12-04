@@ -1,6 +1,6 @@
-// === Module 20419: resolveUserProfileCodedLink ===
+// === Module 20426: resolveUserProfileCodedLink ===
 
-// Module 20419 (resolveUserProfileCodedLink)
+// Module 20426 (resolveUserProfileCodedLink)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 
@@ -17,13 +17,13 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
   }
   let guild_id;
   if (flag) {
-    let isUserProfileEmbedRenderingMobileEnabled = tmp(11698).getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager);
+    let isUserProfileEmbedRenderingMobileEnabled = tmp(11699).getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager);
     let tmp6 = tmp;
-    const tmpResult = tmp(11698);
+    const tmpResult = tmp(11699);
   } else {
-    isUserProfileEmbedRenderingMobileEnabled = tmp(20420).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
+    isUserProfileEmbedRenderingMobileEnabled = tmp(20427).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
     tmp6 = tmp;
-    const tmpResult2 = tmp(20420);
+    const tmpResult2 = tmp(20427);
   }
   if (isUserProfileEmbedRenderingMobileEnabled) {
     let tmp10;
@@ -36,7 +36,7 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
       tmp10 = guild_id;
     }
     guild_id = tmp10;
-    const result = tmp6(20412).queueMessageLinkFetch(asyncGeneratorStep(async () => {
+    const result = tmp6(20419).queueMessageLinkFetch(asyncGeneratorStep(async () => {
       c2 = 1;
       await v2(c2[5])(closure_0, undefined, { guildId: guild_id, withMutualGuilds: true, withMutualFriends: true });
       if (1 === tmp6) {
@@ -51,6 +51,6 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
       c2 = 0;
       return value;
     }));
-    const tmp6Result = tmp6(20412);
+    const tmp6Result = tmp6(20419);
   }
 };

@@ -1,18 +1,20 @@
-// === Module 17004: QuestDisclosureModal ===
+// === Module 17006: QuestDisclosureModal ===
 
-// Module 17004 (QuestDisclosureModal)
+// Module 17006 (QuestDisclosureModal)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
-import Navigator from "Navigator" /* 7336 */;
-import HeaderActionButton from "HeaderActionButton" /* 7884 */;
-import _modDef7885 from "module_7885" /* 7885 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17003 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17005 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5729 */;
+import useMountEffect from "useMountEffect" /* 5745 */;
+import Navigator from "Navigator" /* 7338 */;
+import HeaderActionButton from "HeaderActionButton" /* 7885 */;
+import _modDef7886 from "module_7886" /* 7886 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17005 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17007 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {
   const obj = {
-    source: _modDef7885,
+    source: _modDef7886,
     onPress: function onClose() {
       return QuestDisclosureModalActionCreatorsDefault.hideModal();
     },
@@ -21,7 +23,7 @@ function CloseButton() {
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
   return jsx(HeaderActionButton.HeaderActionButton, {
-    source: _modDef7885,
+    source: _modDef7886,
     onPress: function onClose() {
       return QuestDisclosureModalActionCreatorsDefault.hideModal();
     },
@@ -33,11 +35,12 @@ const constants = { DISCLOSURE: "disclosure" };
 const result = size.fileFinishedImporting("modules/quests/native/QuestDisclosureModal/QuestDisclosureModal.tsx");
 
 export default function QuestDisclosureModal(arg0) {
-  ({ adCreativeType: require, isTargetedDisclosure: importDefault, gamePublisher: dependencyMap, gameTitle: jsx, cosponsorName: closure_4, isVideoQuest: CloseButton } = arg0);
+  ({ adCreativeType: require, isTargetedDisclosure: importDefault, gamePublisher: dependencyMap, gameTitle: jsx, cosponsorName: closure_4, isVideoQuest: CloseButton, returnRef: closure_6 } = arg0);
   function onClose() {
     return isTargetedDisclosure(gamePublisher[3]).hideModal();
   }
-  const obj2 = {
+  const unmountEffect = useMountEffect.useUnmountEffect(() => setAccessibilityFocus.setAccessibilityFocus({ ref, delay: 100 }));
+  const obj3 = {
     screens: {
       [closure_4.DISCLOSURE]: {
         headerLeft: CloseButton,
@@ -48,7 +51,7 @@ export default function QuestDisclosureModal(arg0) {
           const obj = { title: null };
           const intl = adCreativeType(gamePublisher[4]).intl;
           obj.title = intl.string(adCreativeType(gamePublisher[4]).t.GcsZKJ);
-          return gameTitle(adCreativeType(gamePublisher[5]).NavigatorHeader, obj);
+          return gameTitle(adCreativeType(gamePublisher[7]).NavigatorHeader, obj);
         },
         render() {
           return jsx(QuestDisclosureModalInnerDefault, { adCreativeType, isTargetedDisclosure, gamePublisher, gameTitle, onClose, cosponsorName, isVideoQuest });
@@ -59,7 +62,7 @@ export default function QuestDisclosureModal(arg0) {
     headerBackTitle: null
   };
   let intl = util.intl;
-  obj2.headerBackTitle = intl.string(util.t["13/7kX"]);
+  obj3.headerBackTitle = intl.string(util.t["13/7kX"]);
   return jsx(Navigator.Navigator, {
     screens: {
       [closure_4.DISCLOSURE]: {
@@ -71,7 +74,7 @@ export default function QuestDisclosureModal(arg0) {
           const obj = { title: null };
           const intl = adCreativeType(gamePublisher[4]).intl;
           obj.title = intl.string(adCreativeType(gamePublisher[4]).t.GcsZKJ);
-          return gameTitle(adCreativeType(gamePublisher[5]).NavigatorHeader, obj);
+          return gameTitle(adCreativeType(gamePublisher[7]).NavigatorHeader, obj);
         },
         render() {
           return jsx(QuestDisclosureModalInnerDefault, { adCreativeType, isTargetedDisclosure, gamePublisher, gameTitle, onClose, cosponsorName, isVideoQuest });

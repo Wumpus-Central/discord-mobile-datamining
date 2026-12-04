@@ -1,12 +1,12 @@
-// === Module 8214: RowButton ===
+// === Module 8215: RowButton ===
 
-// Module 8214 (RowButton)
+// Module 8215 (RowButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import TableRow from "TableRow" /* 6824 */;
-import Card from "Card" /* 6826 */;
-import TableRowIcon from "TableRowIcon" /* 6836 */;
-import BackgroundBlurView from "BackgroundBlurView" /* 8215 */;
+import TableRow from "TableRow" /* 6826 */;
+import Card from "Card" /* 6828 */;
+import TableRowIcon from "TableRowIcon" /* 6838 */;
+import BackgroundBlurView from "BackgroundBlurView" /* 8216 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -121,9 +121,9 @@ let closure_5 = createStyles.createStyles(() => {
   obj.cardWithBlur = { overflow: "hidden" };
   return obj;
 });
-RowButton.Icon = fn(6836).TableRowIcon;
+RowButton.Icon = fn(6838).TableRowIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/TableRow/native/RowButton.native.tsx");
 
-export const RowButtonIconProps = fn(6836).TableRowIconProps;
+export const RowButtonIconProps = fn(6838).TableRowIconProps;
 export { RowButton };

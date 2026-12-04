@@ -1,6 +1,6 @@
-// === Module 18183: GuildThemeNuxActionSheet ===
+// === Module 18185: GuildThemeNuxActionSheet ===
 
-// Module 18183 (GuildThemeNuxActionSheet)
+// Module 18185 (GuildThemeNuxActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
@@ -8,7 +8,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 9757 */;
+import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 9758 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -45,13 +45,13 @@ export default function GuildThemeNuxActionSheet(guildId) {
   let stateFromStores;
   let callback1;
   const tmp = closure_14();
-  [tmp5, c2] = noop.useState(guildId(18184).getInitialGuildThemeNuxSelection);
-  const tmp4 = _slicedToArray(noop.useState(guildId(18184).getInitialGuildThemeNuxSelection), 2);
+  [tmp5, c2] = noop.useState(guildId(18186).getInitialGuildThemeNuxSelection);
+  const tmp4 = _slicedToArray(noop.useState(guildId(18186).getInitialGuildThemeNuxSelection), 2);
   [tmp7, c3] = noop.useState(null);
   const tmp6 = _slicedToArray(noop.useState(null), 2);
   [tmp9, c4] = noop.useState(false);
   noop = noop.useRef(false);
-  const tmp10 = tmp5 === guildId(6530).GuildThemeSourcePreference.PERSONAL;
+  const tmp10 = tmp5 === guildId(6531).GuildThemeSourcePreference.PERSONAL;
   closure_6 = tmp10;
   const tmp8 = _slicedToArray(noop.useState(false), 2);
   items = [stateFromStores];
@@ -181,7 +181,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   obj3.dismissAccessibilityLabel = intl2.string(guildId(1113).t.cpT0Cq);
   obj3.onDismiss = callback3;
   obj3.contentStyles = tmp.container;
-  const items7 = [closure_10(markAsDismissed(18185), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
+  const items7 = [closure_10(markAsDismissed(18187), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
   const obj4 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
   const intl3 = tmp2(1113).intl;
   obj4.children = intl3.string(guildId(1113).t.Q9zFy9);
@@ -195,15 +195,15 @@ export default function GuildThemeNuxActionSheet(guildId) {
   const obj8 = { label: null, value: null };
   const intl5 = tmp2(1113).intl;
   obj8.label = intl5.string(guildId(1113).t.aN3RNQ);
-  obj8.value = guildId(6530).GuildThemeSourcePreference.GUILD;
-  const items8 = [closure_10(guildId(6916).TableRadioRow, obj8), ];
+  obj8.value = guildId(6531).GuildThemeSourcePreference.GUILD;
+  const items8 = [closure_10(guildId(6918).TableRadioRow, obj8), ];
   const obj9 = { label: null, value: null };
   const intl6 = tmp2(1113).intl;
   obj9.label = intl6.string(guildId(1113).t.js8y7t);
-  obj9.value = guildId(6530).GuildThemeSourcePreference.PERSONAL;
-  items8[1] = closure_10(guildId(6916).TableRadioRow, obj9);
+  obj9.value = guildId(6531).GuildThemeSourcePreference.PERSONAL;
+  items8[1] = closure_10(guildId(6918).TableRadioRow, obj9);
   obj7.children = items8;
-  obj6.children = closure_11(guildId(6913).TableRadioGroup, obj7);
+  obj6.children = closure_11(guildId(6915).TableRadioGroup, obj7);
   items7[3] = closure_10(closure_6, obj6);
   let tmp20Result = null;
   if (tmp10) {
@@ -211,7 +211,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
     const obj11 = { type: "warning", message: null, role: "status" };
     const intl7 = tmp2(1113).intl;
     obj11.message = intl7.string(tmp2(1113).t.tTHQAy);
-    obj10.children = closure_10(tmp2(8065).InlineNotice, obj11);
+    obj10.children = closure_10(tmp2(8066).InlineNotice, obj11);
     tmp20Result = closure_10(tmp21, obj10);
   }
   items7[4] = tmp20Result;
@@ -219,7 +219,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   if (null != tmp7) {
     const obj12 = { style: tmp.warning, children: null };
     const obj13 = { type: "critical", message: tmp7, role: "alert" };
-    obj12.children = closure_10(tmp2(8065).InlineNotice, obj13);
+    obj12.children = closure_10(tmp2(8066).InlineNotice, obj13);
     tmp20Result2 = closure_10(tmp21, obj12);
   }
   items7[5] = tmp20Result2;
@@ -236,6 +236,6 @@ export default function GuildThemeNuxActionSheet(guildId) {
   obj14.children = closure_10(guildId(5750).Button, obj15);
   items7[6] = closure_10(closure_6, obj14);
   obj3.children = items7;
-  return closure_11(guildId(7620).BottomSheet, obj3);
+  return closure_11(guildId(7622).BottomSheet, obj3);
 };
 export const GUILD_THEME_NUX_ACTION_SHEET_KEY = "GuildThemeNuxActionSheet";

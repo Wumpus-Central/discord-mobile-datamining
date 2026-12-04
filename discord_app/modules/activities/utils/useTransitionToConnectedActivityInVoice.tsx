@@ -1,6 +1,6 @@
-// === Module 20076: useTransitionToConnectedActivityInVoice ===
+// === Module 20077: useTransitionToConnectedActivityInVoice ===
 
-// Module 20076 (useTransitionToConnectedActivityInVoice)
+// Module 20077 (useTransitionToConnectedActivityInVoice)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -78,12 +78,12 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                 } else {
                   embeddedActivityLocationChannelId = handler(5139).getEmbeddedActivityLocationChannelId(_location2);
                   if (null != embeddedActivityLocationChannelId) {
-                    if (closure_2_1(11641)(embeddedActivityLocationChannelId)) {
+                    if (closure_2_1(11642)(embeddedActivityLocationChannelId)) {
                       if (voiceChannelId.getVoiceChannelId() !== embeddedActivityLocationChannelId) {
                         const obj5 = { channelId: embeddedActivityLocationChannelId };
                         c3 = 2;
                         c4 = 1;
-                        const obj6 = { value: closure_2_1(12085)(obj5), done: false };
+                        const obj6 = { value: closure_2_1(12086)(obj5), done: false };
                         return obj6;
                       }
                     }
@@ -107,7 +107,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
               closure_129_3 = guild_id;
               const _setTimeout = setTimeout;
               const timerId = setTimeout(() => {
-                closure_3_1(9876)(closure_1_3, _location);
+                closure_3_1(9877)(closure_1_3, _location);
                 if (closure_0 != null) {
                   closure_0();
                 }

@@ -1,6 +1,6 @@
-// === Module 9874: IntlLink ===
+// === Module 9875: IntlLink ===
 
-// Module 9874 (IntlLink)
+// Module 9875 (IntlLink)
 import nativeDefault from "native" /* 575 */;
 import _modDef2073 from "module_2073" /* 2073 */;
 import LinkingDefault from "Linking" /* 5922 */;

@@ -1,11 +1,11 @@
-// === Module 19985: LaunchPadUnreadServers ===
+// === Module 19986: LaunchPadUnreadServers ===
 
-// Module 19985 (LaunchPadUnreadServers)
+// Module 19986 (LaunchPadUnreadServers)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7982 */;
-import transitionToGuild from "transitionToGuild" /* 8962 */;
-import isGuildSelectableDefault from "isGuildSelectable" /* 19991 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import transitionToGuild from "transitionToGuild" /* 8963 */;
+import isGuildSelectableDefault from "isGuildSelectable" /* 19992 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
@@ -43,7 +43,7 @@ let closure_13 = noop.memo(function GuildItemInner(guildId) {
   const callback1 = noop.useCallback(() => {
     transitionToGuild.transitionToGuild(guildId);
   }, items1);
-  obj.children = closure_10(onGuildSelect(19986), { size: 48, borderRadius: 16, guildId, selected: guildId.selected, onPress: callback, onLongPress: callback1, backgroundColor: tmp.maskStrokeStyle.backgroundColor });
+  obj.children = closure_10(onGuildSelect(19987), { size: 48, borderRadius: 16, guildId, selected: guildId.selected, onPress: callback, onLongPress: callback1, backgroundColor: tmp.maskStrokeStyle.backgroundColor });
   return closure_10(closure_5, obj);
 });
 let closure_14 = noop.memo(function PrivateChannelItemInner(channelId) {

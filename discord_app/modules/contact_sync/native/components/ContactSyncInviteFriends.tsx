@@ -1,13 +1,13 @@
-// === Module 13523: ContactSyncInviteFriends ===
+// === Module 13524: ContactSyncInviteFriends ===
 
-// Module 13523 (ContactSyncInviteFriends)
+// Module 13524 (ContactSyncInviteFriends)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import showShareActionSheet from "showShareActionSheet" /* 8964 */;
-import _modDef13524 from "module_13524" /* 13524 */;
+import showShareActionSheet from "showShareActionSheet" /* 8965 */;
+import _modDef13525 from "module_13525" /* 13525 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -33,7 +33,7 @@ export default function ContactSyncInviteFriends() {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { style: tmp.art, source: null };
   let obj = require("initialize");
-  obj4.source = _modDef13524;
+  obj4.source = _modDef13525;
   const items1 = [closure_7(FastImageDefault, obj4), , ];
   const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   let intl = require("util").intl;

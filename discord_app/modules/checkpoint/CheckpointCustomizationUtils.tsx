@@ -1,15 +1,15 @@
-// === Module 6512: CheckpointCustomizationUtils ===
+// === Module 6513: CheckpointCustomizationUtils ===
 
-// Module 6512 (CheckpointCustomizationUtils)
+// Module 6513 (CheckpointCustomizationUtils)
 import util from "util" /* 1113 */;
 import _modDef3590 from "module_3590" /* 3590 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6146 */;
-import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6188 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6189 */;
-import CheckpointTrait from "CheckpointTrait" /* 6190 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6191 */;
-import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6513 */;
-import CheckpointNavigation from "CheckpointNavigation" /* 6514 */;
+import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6189 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6190 */;
+import CheckpointTrait from "CheckpointTrait" /* 6191 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6192 */;
+import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6514 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6515 */;
 import CheckpointConstants from "CheckpointConstants" /* 6145 */;
 import size from "module_2" /* 2 */;
 
@@ -225,14 +225,14 @@ export function getCheckpointRouteBlockedTrait(activeRoute, arr) {
     return arr[0];
   } else {
     if (tmpResult.isCheckpointCustomizationRoute(activeRoute)) {
-      const tmpResult2 = tmp(6514);
+      const tmpResult2 = tmp(6515);
       const tmp4 = obj4[tmpResult2.getCheckpointRoutePresentation(tmpResult2, activeRoute).characterStage];
       _require = tmp4;
       if (null != tmp4) {
         return arr.find((item) => item === obj3[closure_0]);
       }
     }
-    tmpResult = tmp(6514);
+    tmpResult = tmp(6515);
   }
 }
 export function getChamferedRectPoints(width, height, arg2) {

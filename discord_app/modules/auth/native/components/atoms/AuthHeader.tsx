@@ -1,6 +1,6 @@
-// === Module 7316: AuthHeader ===
+// === Module 7318: AuthHeader ===
 
-// Module 7316 (AuthHeader)
+// Module 7318 (AuthHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;

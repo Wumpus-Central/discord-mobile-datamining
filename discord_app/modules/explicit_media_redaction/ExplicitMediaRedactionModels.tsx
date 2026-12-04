@@ -1,6 +1,6 @@
-// === Module 8623: ExplicitMediaRedactionModels ===
+// === Module 8624: ExplicitMediaRedactionModels ===
 
-// Module 8623 (ExplicitMediaRedactionModels)
+// Module 8624 (ExplicitMediaRedactionModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaRedactionModels.tsx");

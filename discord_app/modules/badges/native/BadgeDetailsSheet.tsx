@@ -1,24 +1,24 @@
-// === Module 13825: BadgeDetailsSheet ===
+// === Module 13826: BadgeDetailsSheet ===
 
-// Module 13825 (BadgeDetailsSheet)
+// Module 13826 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import timing_timing from "timing/timing" /* 5762 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8862 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13824 */;
-import BadgeUtils from "BadgeUtils" /* 13827 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13842 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 13848 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8863 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13825 */;
+import BadgeUtils from "BadgeUtils" /* 13828 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13843 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 13849 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13826 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13827 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
 
 const _modDef1658 = _mod1658;
 
@@ -629,7 +629,7 @@ function BadgeDetailsPage(badgeId) {
 get_ActivityIndicator = fn(17);
 ({ Platform, View: closure_6 } = get_ActivityIndicator);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-let closure_12 = fn(7621).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_12 = fn(7623).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 const createStyles = fn(5218);

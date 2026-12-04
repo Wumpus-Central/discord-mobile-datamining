@@ -1,11 +1,11 @@
-// === Module 9630: announcement_modal_video_led ===
+// === Module 9631: announcement_modal_video_led ===
 
-// Module 9630 (announcement_modal_video_led)
+// Module 9631 (announcement_modal_video_led)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9593 */;
-import cta_button from "cta_button" /* 9595 */;
-import theme_aware_asset from "theme_aware_asset" /* 9597 */;
-import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9631 */;
+import localized_string from "localized_string" /* 9594 */;
+import cta_button from "cta_button" /* 9596 */;
+import theme_aware_asset from "theme_aware_asset" /* 9598 */;
+import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9632 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

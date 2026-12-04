@@ -1,16 +1,16 @@
-// === Module 11535: useStrangerDangerWarning ===
+// === Module 11536: useStrangerDangerWarning ===
 
-// Module 11535 (useStrangerDangerWarning)
+// Module 11536 (useStrangerDangerWarning)
 import initialize from "initialize" /* 504 */;
-import useUserIsTeen from "useUserIsTeen" /* 8302 */;
-import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 11536 */;
-import useIsMessageRequest from "useIsMessageRequest" /* 11537 */;
-import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11538 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11539 */;
+import useUserIsTeen from "useUserIsTeen" /* 8303 */;
+import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 11537 */;
+import useIsMessageRequest from "useIsMessageRequest" /* 11538 */;
+import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11539 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11540 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const SafetyWarningTypes = fn(10521).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10522).SafetyWarningTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/self_mod/stranger_danger/hooks/useStrangerDangerWarning.tsx");
 

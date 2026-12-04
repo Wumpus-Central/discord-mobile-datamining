@@ -1,10 +1,10 @@
-// === Module 18970: useICYMIItems ===
+// === Module 18973: useICYMIItems ===
 
-// Module 18970 (useICYMIItems)
-import ICYMITypes from "ICYMITypes" /* 8942 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8949 */;
+// Module 18973 (useICYMIItems)
+import ICYMITypes from "ICYMITypes" /* 8943 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8950 */;
 import noop from "module_19" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 8937 */;
+import ICYMIStore from "ICYMIStore" /* 8938 */;
 
 require = fn;
 function createItem(id, type, unread, waterwheelsDiscoverEnabled, isWaterwheelsCardEligible) {
@@ -114,8 +114,8 @@ export default function useICYMIItems() {
   }
   const isWaterwheelsCardEligible = obj.isWaterwheelsCardEligible;
   let stateFromStores1;
-  const waterwheelsDiscoverEnabled = stateFromStores1(8947).useWaterwheelsDiscoverEnabled("icymi_items");
-  const obj2 = stateFromStores1(8947);
+  const waterwheelsDiscoverEnabled = stateFromStores1(8948).useWaterwheelsDiscoverEnabled("icymi_items");
+  const obj2 = stateFromStores1(8948);
   items = [ICYMIStore];
   const stateFromStores = stateFromStores1(504).useStateFromStores(items, () => ICYMIStore.getUnreadDisplayItems());
   const obj3 = stateFromStores1(504);
@@ -153,7 +153,7 @@ export default function useICYMIItems() {
           let tmp10 = stateFromStoresObject[tmp7.id];
           let tmp11 = null == tmp10;
           if (tmp11) {
-            tmp11 = tmp7.type === stateFromStores1(8942).ICYMIItemTypes.MESSAGE;
+            tmp11 = tmp7.type === stateFromStores1(8943).ICYMIItemTypes.MESSAGE;
           }
           if (tmp11) {
             let message_context = tmp7.data.message_context;
@@ -200,7 +200,7 @@ export default function useICYMIItems() {
           let tmp27 = stateFromStoresObject[tmp24.id];
           let tmp28 = null == tmp27;
           if (tmp28) {
-            tmp28 = tmp24.type === stateFromStores1(8942).ICYMIItemTypes.MESSAGE;
+            tmp28 = tmp24.type === stateFromStores1(8943).ICYMIItemTypes.MESSAGE;
           }
           if (tmp28) {
             let message_context2 = tmp24.data.message_context;

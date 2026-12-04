@@ -1,6 +1,6 @@
-// === Module 13824: openBadgeDetailsSheet ===
+// === Module 13825: openBadgeDetailsSheet ===
 
-// Module 13824 (openBadgeDetailsSheet)
+// Module 13825 (openBadgeDetailsSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import size from "module_2" /* 2 */;
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting("modules/badges/native/openBadgeDetail
 
 export const BADGE_DETAILS_SHEET_KEY = "badge-details";
 export function openBadgeDetailsSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13825, dependencyMap.paths), c3, arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13826, dependencyMap.paths), c3, arg0);
 }

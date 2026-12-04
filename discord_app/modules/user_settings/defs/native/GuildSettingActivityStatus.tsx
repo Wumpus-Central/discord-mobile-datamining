@@ -1,12 +1,12 @@
-// === Module 17886: GuildSettingActivityStatus ===
+// === Module 17888: GuildSettingActivityStatus ===
 
-// Module 17886 (GuildSettingActivityStatus)
+// Module 17888 (GuildSettingActivityStatus)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5043 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7332 */;
-import SettingsConstants from "SettingsConstants" /* 8444 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17873 */;
-import SettingBuilders from "SettingBuilders" /* 11686 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
+import SettingsConstants from "SettingsConstants" /* 8445 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17875 */;
+import SettingBuilders from "SettingBuilders" /* 11687 */;
 import size from "module_2" /* 2 */;
 
 ({ getSelectedGuildId: c2, useUserSafetySettingsSelectedGuildStore: c3 } = UserSettingsSafetySelectedGuildStore);

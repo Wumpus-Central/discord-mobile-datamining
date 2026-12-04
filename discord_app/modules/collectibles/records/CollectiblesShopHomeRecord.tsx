@@ -1,12 +1,12 @@
-// === Module 8337: CollectiblesShopHomeRecord ===
+// === Module 8338: CollectiblesShopHomeRecord ===
 
-// Module 8337 (CollectiblesShopHomeRecord)
-import ShopBlockType from "ShopBlockType" /* 8339 */;
-import ShopBlockRecordFactory from "ShopBlockRecordFactory" /* 8340 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8310 */;
+// Module 8338 (CollectiblesShopHomeRecord)
+import ShopBlockType from "ShopBlockType" /* 8340 */;
+import ShopBlockRecordFactory from "ShopBlockRecordFactory" /* 8341 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8311 */;
 
 require = fn;
-const HeroBlockRecord = fn(8338).HeroBlockRecord;
+const HeroBlockRecord = fn(8339).HeroBlockRecord;
 const prototype = function CollectiblesShopHomeRecord(shop_blocks) {
   const obj = Object.create(new.target.prototype);
   shop_blocks = shop_blocks.shop_blocks;

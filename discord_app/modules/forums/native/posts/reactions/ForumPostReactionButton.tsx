@@ -1,6 +1,6 @@
-// === Module 10872: ForumPostReactionButton ===
+// === Module 10873: ForumPostReactionButton ===
 
-// Module 10872 (ForumPostReactionButton)
+// Module 10873 (ForumPostReactionButton)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1113 */;
@@ -8,14 +8,14 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserSettings from "UserSettings" /* 5043 */;
 import ReactionUtils from "ReactionUtils" /* 5162 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6833 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8416 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10873 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11352 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 11376 */;
-import useReactionPermissionsDefault from "useReactionPermissions" /* 11414 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11416 */;
+import Pressables from "Pressables" /* 6835 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8417 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 10874 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11353 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 11377 */;
+import useReactionPermissionsDefault from "useReactionPermissions" /* 11415 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 11417 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

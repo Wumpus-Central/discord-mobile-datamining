@@ -1,6 +1,6 @@
-// === Module 8422: GuildLeaderboardSystemMessageCopy ===
+// === Module 8423: GuildLeaderboardSystemMessageCopy ===
 
-// Module 8422 (GuildLeaderboardSystemMessageCopy)
+// Module 8423 (GuildLeaderboardSystemMessageCopy)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import _modDef2776 from "module_2776" /* 2776 */;

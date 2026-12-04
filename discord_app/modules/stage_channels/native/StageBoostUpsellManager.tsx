@@ -1,16 +1,16 @@
-// === Module 20515: StageBoostUpsellManager ===
+// === Module 20522: StageBoostUpsellManager ===
 
-// Module 20515 (StageBoostUpsellManager)
+// Module 20522 (StageBoostUpsellManager)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5075 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import StageMediaHooks from "StageMediaHooks" /* 6051 */;
-import useChannelVideoLimit from "useChannelVideoLimit" /* 9258 */;
+import useChannelVideoLimit from "useChannelVideoLimit" /* 9259 */;
 import ActionSheetStore from "ActionSheetStore" /* 5646 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import PermissionStore from "PermissionStore" /* 5150 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 const STAGE_BOOSTING_SHEET_KEY = fn(6049).STAGE_BOOSTING_SHEET_KEY;

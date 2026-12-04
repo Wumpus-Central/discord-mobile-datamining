@@ -1,6 +1,6 @@
-// === Module 7286: FreeFormLabel ===
+// === Module 7288: FreeFormLabel ===
 
-// Module 7286 (FreeFormLabel)
+// Module 7288 (FreeFormLabel)
 import Text_Text from "Text/Text" /* 5736 */;
 import noop from "module_19" /* 19 */;
 

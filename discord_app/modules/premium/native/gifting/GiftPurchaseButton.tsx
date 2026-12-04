@@ -1,6 +1,6 @@
-// === Module 14044: GiftPurchaseButton ===
+// === Module 14045: GiftPurchaseButton ===
 
-// Module 14044 (GiftPurchaseButton)
+// Module 14045 (GiftPurchaseButton)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2183 */;
@@ -54,7 +54,7 @@ export default function GiftPurchaseButton(style) {
     const premiumTypeFromPlanId = planId(2178).getPremiumTypeFromPlanId(closure_129_0);
     const premiumType = premiumTypeFromPlanId.premiumType;
     const planInterval = premiumTypeFromPlanId.planInterval;
-    planId(10315).openGiftModal({ recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order: closure_128_0 });
+    planId(10316).openGiftModal({ recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order: closure_128_0 });
     yield "JSON";
     const obj7 = { title: null, body: null };
     const intl = planId(1113).intl;

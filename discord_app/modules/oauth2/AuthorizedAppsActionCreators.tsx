@@ -1,13 +1,13 @@
-// === Module 7642: AuthorizedAppsActionCreators ===
+// === Module 7644: AuthorizedAppsActionCreators ===
 
-// Module 7642 (AuthorizedAppsActionCreators)
+// Module 7644 (AuthorizedAppsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Timers from "Timers" /* 5062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7576 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7578 */;
 
-require = fn;
+const require = globalThis.__r;
+
+const require = fn;
 function tokensToAppTokensMap(arg0, arr) {
   let mapped;
   if (arr != null) {
@@ -72,7 +72,7 @@ let closure_10 = async function _fetchAuthorizedApps() {
             closure_129_0 = application_ids;
             closure_129_1 = undefined;
             c3 = 1;
-            const HTTP = HTTPUtils.HTTP;
+            const HTTP = require("HTTPUtils").HTTP;
             const request = { url: OAUTH2_TOKENS.OAUTH2_TOKENS, oldFormErrors: true, rejectWithError: true, query: null };
             const obj4 = { application_ids };
             request.query = obj4;
@@ -120,7 +120,7 @@ let closure_10 = async function _fetchAuthorizedApps() {
     }
   })();
 };
-const FetchState = fn(7576).FetchState;
+const FetchState = fn(7578).FetchState;
 const Endpoints = fn(1071).Endpoints;
 const batchInvocationManager = new fn(5062).BatchInvocationManager(fetchAuthorizedApps, {
   predicate(arg0) {
@@ -142,7 +142,7 @@ export default {
     if (AuthorizedAppsStore.getFetchState() !== FetchState.FETCHING) {
       if (null != items) {
         batchInvocationManager.queue(items).catch((error) => {
-          if (!(error instanceof Timers.BatchInvocationManagerResetError)) {
+          if (!(error instanceof require("Timers").BatchInvocationManagerResetError)) {
             throw error;
           }
         });
@@ -155,12 +155,17 @@ export default {
       }
     }
   },
-  delete(arg0) {
-    const self = this;
-    const HTTP = HTTPUtils.HTTP;
-    const obj = { url: Endpoints.OAUTH2_TOKEN(arg0), oldFormErrors: true, rejectWithError: true };
-    HTTP.del({ url: Endpoints.OAUTH2_TOKEN(arg0), oldFormErrors: true, rejectWithError: true }).then(() => {
-      const response = self.fetch();
+  delete(id) {
+    _require = id;
+    const newestTokens = AuthorizedAppsStore.getNewestTokens();
+    closure_1 = newestTokens.find((id) => id.id === closure_0);
+    const HTTP = require("HTTPUtils").HTTP;
+    let obj = { url: Endpoints.OAUTH2_TOKEN(id), oldFormErrors: true, rejectWithError: true };
+    return HTTP.del({ url: Endpoints.OAUTH2_TOKEN(id), oldFormErrors: true, rejectWithError: true }).then(() => {
+      if (null != closure_1) {
+        const obj2 = { type: "OAUTH2_TOKEN_DELETE", id, applicationId: tmp.application.id };
+        DispatcherDefault.dispatch(obj2);
+      }
     });
   }
 };

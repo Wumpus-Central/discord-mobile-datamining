@@ -1,6 +1,6 @@
-// === Module 11909: PollVotesActionSheet ===
+// === Module 11910: PollVotesActionSheet ===
 
-// Module 11909 (PollVotesActionSheet)
+// Module 11910 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -10,13 +10,13 @@ import timing_timing from "timing/timing" /* 5762 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
 import FastImageDefault from "FastImage" /* 5930 */;
 import useThemeDefault from "useTheme" /* 6022 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6691 */;
-import EmojiDefault from "Emoji" /* 7600 */;
-import PollsUtils from "PollsUtils" /* 8413 */;
-import PollTextUtils from "PollTextUtils" /* 8525 */;
-import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 11910 */;
-import _modDef11917 from "module_11917" /* 11917 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
+import EmojiDefault from "Emoji" /* 7602 */;
+import PollsUtils from "PollsUtils" /* 8414 */;
+import PollTextUtils from "PollTextUtils" /* 8526 */;
+import chat_formatPollMessageChatData from "chat/formatPollMessageChatData" /* 11911 */;
 import _modDef11918 from "module_11918" /* 11918 */;
+import _modDef11919 from "module_11919" /* 11919 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -386,7 +386,7 @@ function VotersList(channelId) {
   PollVotesActionSheetTsx1.__workletHash = 11579760846087;
   PollVotesActionSheetTsx1.__initData = tmp11;
   const animatedStyle = require("module_1658").useAnimatedStyle(PollVotesActionSheetTsx1);
-  const obj6 = { style: animatedStyle, children: closure_13(require("module_7594").BottomSheetFlashList, { contentContainerStyle: tmp.list, data: reactors, renderItem: callback, onScroll: reactorsOnScrollNative }) };
+  const obj6 = { style: animatedStyle, children: closure_13(require("module_7596").BottomSheetFlashList, { contentContainerStyle: tmp.list, data: reactors, renderItem: callback, onScroll: reactorsOnScrollNative }) };
   return closure_13(tmp2(analyticsLocations[33]).View, obj6);
 }
 function NoResults() {
@@ -396,9 +396,9 @@ function NoResults() {
   const tmp4 = useThemeDefault();
   const tmp8 = FastImageDefault;
   if (obj3.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef11917;
+    let tmp2Result = _modDef11918;
   } else {
-    tmp2Result = _modDef11918;
+    tmp2Result = _modDef11919;
   }
   obj2.source = tmp2Result;
   items = [state(tmp8, obj2), , ];

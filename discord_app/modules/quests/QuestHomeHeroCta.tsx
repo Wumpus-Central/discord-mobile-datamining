@@ -1,6 +1,6 @@
-// === Module 9823: QuestHomeHeroCta ===
+// === Module 9824: QuestHomeHeroCta ===
 
-// Module 9823 (QuestHomeHeroCta)
+// Module 9824 (QuestHomeHeroCta)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/QuestHomeHeroCta.tsx");

@@ -1,6 +1,6 @@
-// === Module 7789: conjureProjectSockets ===
+// === Module 7791: conjureProjectSockets ===
 
-// Module 7789 (conjureProjectSockets)
+// Module 7791 (conjureProjectSockets)
 import size from "module_2" /* 2 */;
 
 const map = new Map();

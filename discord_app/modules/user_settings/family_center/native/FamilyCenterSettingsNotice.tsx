@@ -1,22 +1,22 @@
-// === Module 16614: FamilyCenterSettingsNotice ===
+// === Module 16616: FamilyCenterSettingsNotice ===
 
-// Module 16614 (FamilyCenterSettingsNotice)
+// Module 16616 (FamilyCenterSettingsNotice)
 import _modDef2904 from "module_2904" /* 2904 */;
-import LayerActionCreators from "LayerActionCreators" /* 8353 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10161 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16482 */;
+import LayerActionCreators from "LayerActionCreators" /* 8354 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10162 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16484 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SafetySettingsNoticeType = fn(7975).SafetySettingsNoticeType;
+const SafetySettingsNoticeType = fn(7976).SafetySettingsNoticeType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/family_center/native/FamilyCenterSettingsNotice.tsx");
 
 export default function FamilyCenterSettingsParentalControlsNotice() {
-  activeLinkUserIds = activeLinkUserIds(8303).useActiveLinkUserIds();
+  activeLinkUserIds = activeLinkUserIds(8304).useActiveLinkUserIds();
   const obj2 = { label: null, noticeType: null, labelHook: null, count: null };
-  const obj = activeLinkUserIds(8303);
+  const obj = activeLinkUserIds(8304);
   obj2.label = _modDef2904.i284fU;
   obj2.noticeType = SafetySettingsNoticeType.CONTENT_AND_SOCIAL_PARENTAL_CONTROLS_NOTICE;
   obj2.labelHook = function handleMessageParentClick() {

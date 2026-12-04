@@ -1,6 +1,6 @@
-// === Module 15890: Badge/Badge ===
+// === Module 15891: Badge/Badge ===
 
-// Module 15890 (Badge/Badge)
+// Module 15891 (Badge/Badge)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2193 */;

@@ -1,6 +1,6 @@
-// === Module 10978: useSharedMessageEmojiStyles ===
+// === Module 10979: useSharedMessageEmojiStyles ===
 
-// Module 10978 (useSharedMessageEmojiStyles)
+// Module 10979 (useSharedMessageEmojiStyles)
 import nativeDefault from "native" /* 575 */;
 import createStyles from "createStyles" /* 5218 */;
 import size_mod from "module_2" /* 2 */;

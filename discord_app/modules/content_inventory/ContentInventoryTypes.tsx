@@ -1,8 +1,8 @@
-// === Module 8765: ContentInventoryTypes ===
+// === Module 8766: ContentInventoryTypes ===
 
-// Module 8765 (ContentInventoryTypes)
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8653 */;
-import PlatformType from "PlatformType" /* 8766 */;
+// Module 8766 (ContentInventoryTypes)
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8654 */;
+import PlatformType from "PlatformType" /* 8767 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryTypes.tsx");

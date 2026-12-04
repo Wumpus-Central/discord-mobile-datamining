@@ -1,6 +1,6 @@
-// === Module 10318: NativeGiftContext ===
+// === Module 10319: NativeGiftContext ===
 
-// Module 10318 (NativeGiftContext)
+// Module 10319 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
@@ -8,15 +8,15 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import BillingUtils from "BillingUtils" /* 5030 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
 import ContextUtilsDefault from "ContextUtils" /* 6007 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10135 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10338 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10136 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10339 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8857 */;
-import PromotionsStore from "PromotionsStore" /* 9586 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10319 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8858 */;
+import PromotionsStore from "PromotionsStore" /* 9587 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10320 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -274,7 +274,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "metadata", giftInfo: "hut" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "default", giftInfo: "nl-SR" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);

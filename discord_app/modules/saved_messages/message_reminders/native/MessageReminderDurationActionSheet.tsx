@@ -1,17 +1,17 @@
-// === Module 11437: MessageReminderDurationActionSheet ===
+// === Module 11438: MessageReminderDurationActionSheet ===
 
-// Module 11437 (MessageReminderDurationActionSheet)
+// Module 11438 (MessageReminderDurationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import TableRow from "TableRow" /* 6824 */;
-import Pressables from "Pressables" /* 6833 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6856 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7619 */;
-import MessageRemindersTypes from "MessageRemindersTypes" /* 11438 */;
+import TableRow from "TableRow" /* 6826 */;
+import Pressables from "Pressables" /* 6835 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6858 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
+import MessageRemindersTypes from "MessageRemindersTypes" /* 11439 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11424 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11425 */;
 
 require = fn;
 const jsxProd = fn(21);
@@ -46,8 +46,8 @@ export default function MessageReminderDurationActionSheet(createReminder) {
   if (stateFromStores != null) {
     dueAt = stateFromStores.saveData.dueAt;
   }
-  let obj3 = createReminder(11434);
-  const dueInString = obj3.useDueInString({ dueAt, now: tmp7, type: createReminder(11434).DueInStringTypes.SHORT });
+  let obj3 = createReminder(11435);
+  const dueInString = obj3.useDueInString({ dueAt, now: tmp7, type: createReminder(11435).DueInStringTypes.SHORT });
   dueInText = dueInString.dueInText;
   isOverdue = dueInString.isOverdue;
   const items1 = [onBack, dueInText, isOverdue];
@@ -108,19 +108,19 @@ export default function MessageReminderDurationActionSheet(createReminder) {
     return mapped;
   }, items2);
   const obj5 = { header: memo, bodyStyles: tmp.body, startExpanded: true, children: null };
-  const items3 = [dueInText(createReminder(6915).TableRowGroup, { hasIcons: false, children: memo1 }), ];
+  const items3 = [dueInText(createReminder(6917).TableRowGroup, { hasIcons: false, children: memo1 }), ];
   let tmp14Result = null != removeReminder;
   if (tmp14Result) {
-    const obj6 = { icon: tmp14(tmp2(6847).CheckmarkLargeIcon, {}), label: null, onPress: null, start: true, end: true };
+    const obj6 = { icon: tmp14(tmp2(6849).CheckmarkLargeIcon, {}), label: null, onPress: null, start: true, end: true };
     let intl = tmp2(1113).intl;
     obj6.label = intl.string(tmp2(1113).t.yjGtdJ);
     obj6.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       removeReminder();
     };
-    tmp14Result = tmp14(tmp2(6824).TableRow, obj6, "remove-reminder");
+    tmp14Result = tmp14(tmp2(6826).TableRow, obj6, "remove-reminder");
   }
   items3[1] = tmp14Result;
   obj5.children = items3;
-  return isOverdue(createReminder(7620).BottomSheet, obj5);
+  return isOverdue(createReminder(7622).BottomSheet, obj5);
 };

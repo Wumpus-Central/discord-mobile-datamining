@@ -1,6 +1,6 @@
-// === Module 13603: HubEmailConnectionWaitlist ===
+// === Module 13604: HubEmailConnectionWaitlist ===
 
-// Module 13603 (HubEmailConnectionWaitlist)
+// Module 13604 (HubEmailConnectionWaitlist)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,14 +26,14 @@ export default function HubEmailConnectionWaitlist(school) {
         const intl = onClose(1113).intl;
         obj.text = intl.string(onClose(1113).t.cpT0Cq);
         obj.onPress = onPress;
-        return closure_2_5(onClose(7884).HeaderActionButton, obj);
+        return closure_2_5(onClose(7885).HeaderActionButton, obj);
       }
     });
   }, items);
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null };
   let obj = onClose(1505);
-  obj3.source = navigation(13604);
+  obj3.source = navigation(13605);
   obj3.style = tmp.header;
   const items1 = [closure_5(navigation(5930), obj3), , , ];
   const obj4 = { style: tmp.title, accessibilityRole: "header", children: null };

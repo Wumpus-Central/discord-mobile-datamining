@@ -1,6 +1,6 @@
-// === Module 9463: GameProfileSkeletonPulse ===
+// === Module 9464: GameProfileSkeletonPulse ===
 
-// Module 9463 (GameProfileSkeletonPulse)
+// Module 9464 (GameProfileSkeletonPulse)
 import initialize from "initialize" /* 504 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import noop from "module_19" /* 19 */;

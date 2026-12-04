@@ -1,6 +1,6 @@
-// === Module 19868: useSortedSpamMessageRequests ===
+// === Module 19869: useSortedSpamMessageRequests ===
 
-// Module 19868 (useSortedSpamMessageRequests)
+// Module 19869 (useSortedSpamMessageRequests)
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import UserStore from "UserStore" /* 1389 */;

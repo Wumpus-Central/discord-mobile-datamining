@@ -1,18 +1,18 @@
-// === Module 20538: VerificationModal ===
+// === Module 20545: VerificationModal ===
 
-// Module 20538 (VerificationModal)
+// Module 20545 (VerificationModal)
 import Link from "Link" /* 1506 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import PhoneVerificationStore from "PhoneVerificationStore" /* 20539 */;
+import PhoneVerificationStore from "PhoneVerificationStore" /* 20546 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 function PhoneThenEmailInterstitial(navigation) {
   navigation = navigation.navigation;
-  const obj = { Illustration: navigation(20540).VerifyPhone, title: null, body: null, children: null };
+  const obj = { Illustration: navigation(20547).VerifyPhone, title: null, body: null, children: null };
   const intl = navigation(1113).intl;
   obj.title = intl.string(navigation(1113).t.KLnLIP);
   const intl2 = navigation(1113).intl;
@@ -37,7 +37,7 @@ function PhoneThenEmailInterstitial(navigation) {
   };
   obj2.children = jsx(navigation(5750).Button, { text: null, onPress: null });
   obj.children = <View style={closure_12().button}>{null}</View>;
-  return jsx(navigation(1188).EmptyState, { Illustration: navigation(20540).VerifyPhone, title: null, body: null, children: null });
+  return jsx(navigation(1188).EmptyState, { Illustration: navigation(20547).VerifyPhone, title: null, body: null, children: null });
 }
 const View = fn(17).View;
 const Constants = fn(1071);
@@ -69,30 +69,30 @@ export default function VerificationModal() {
       let obj = {};
       let obj2 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_COLLECT_REASONS }, headerTitle: null, render: null };
       let obj3 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_COLLECT_REASONS };
-      obj2.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj2.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj2.render = function render() {
         return null;
       };
       obj[constants.CHANGE_EMAIL_COLLECT_REASONS] = obj2;
       let obj5 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      let obj4 = stateFromStores(6852);
+      let obj4 = stateFromStores(6854);
       obj5.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_WARNING };
       let obj6 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_WARNING };
-      obj5.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj5.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj5.render = function render() {
         return null;
       };
       obj[constants.CHANGE_EMAIL_WARNING] = obj5;
       let obj8 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, gestureEnabled: false, headerLeft: null, headerTitle: null, headerRight: null, render: null };
-      let obj7 = stateFromStores(6852);
+      let obj7 = stateFromStores(6854);
       obj8.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.OVERVIEW };
       obj8.headerLeft = function headerLeft() {
         return null;
       };
       let obj9 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.OVERVIEW };
-      obj8.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj8.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj8.headerRight = function headerRight() {
-        const obj = { source: closure_1_1(9244), accessibilityLabel: null, onPress: null };
+        const obj = { source: closure_1_1(9245), accessibilityLabel: null, onPress: null };
         let intl = stateFromStores(1113).intl;
         obj.accessibilityLabel = intl.string(stateFromStores(1113).t.PdRCRg);
         obj.onPress = function onPress() {
@@ -105,111 +105,111 @@ export default function VerificationModal() {
           };
           items = [obj3];
           obj2.options = items;
-          const result = closure_1_0(7672).showSimpleActionSheet(obj2);
+          const result = closure_1_0(7674).showSimpleActionSheet(obj2);
         };
-        return closure_1_11(stateFromStores(7884).HeaderActionButton, obj);
+        return closure_1_11(stateFromStores(7885).HeaderActionButton, obj);
       };
       obj8.render = function render() {
-        return closure_1_11(closure_1_1(20544), {});
+        return closure_1_11(closure_1_1(20551), {});
       };
       obj[constants.OVERVIEW] = obj8;
       const obj11 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      let obj10 = stateFromStores(6852);
+      let obj10 = stateFromStores(6854);
       obj11.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
       const obj12 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
-      obj11.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj11.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj11.render = function render() {
-        return closure_1_11(closure_1_1(6925), {});
+        return closure_1_11(closure_1_1(6927), {});
       };
       obj[constants.RESEND_EMAIL] = obj11;
       const obj14 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj13 = stateFromStores(6852);
+      const obj13 = stateFromStores(6854);
       obj14.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
       const obj15 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
-      obj14.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj14.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj14.render = function render() {
-        return closure_1_11(closure_1_1(6925), {});
+        return closure_1_11(closure_1_1(6927), {});
       };
       obj[constants.CHANGE_EMAIL_COMPLETE] = obj14;
       const obj17 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj16 = stateFromStores(6852);
+      const obj16 = stateFromStores(6854);
       obj17.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_CODE };
       const obj18 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_CODE };
-      obj17.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj17.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj17.render = function render() {
-        return closure_1_11(closure_1_1(6934), { isChangeEmail: false });
+        return closure_1_11(closure_1_1(6936), { isChangeEmail: false });
       };
       obj[constants.CONFIRM_EMAIL_CHANGE_CODE] = obj17;
       const obj20 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj19 = stateFromStores(6852);
+      const obj19 = stateFromStores(6854);
       obj20.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_START };
       const obj21 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_START };
-      obj20.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj20.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj20.render = function render() {
-        return closure_1_11(closure_1_1(6931), {});
+        return closure_1_11(closure_1_1(6933), {});
       };
       obj[constants.CONFIRM_EMAIL_CHANGE_START] = obj20;
       const obj23 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj22 = stateFromStores(6852);
+      const obj22 = stateFromStores(6854);
       obj23.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ENTER_EMAIL };
       const obj24 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ENTER_EMAIL };
-      obj23.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj23.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj23.render = function render() {
-        return closure_1_11(closure_1_1(7321), { isChangeEmail: false });
+        return closure_1_11(closure_1_1(7323), { isChangeEmail: false });
       };
       obj[constants.ENTER_EMAIL] = obj23;
       const obj26 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj25 = stateFromStores(6852);
+      const obj25 = stateFromStores(6854);
       obj26.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ADD_PHONE };
       const obj27 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ADD_PHONE };
-      obj26.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj26.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj26.render = function render(arg0, arg1) {
         closure_0 = arg1;
         let obj = {};
         const merged = Object.assign(arg0);
-        obj.reason = closure_0(7383).ChangePhoneReason.USER_ACTION_REQUIRED;
+        obj.reason = closure_0(7385).ChangePhoneReason.USER_ACTION_REQUIRED;
         obj.onComplete = function onComplete(phone) {
           return closure_0.push(constants.VERIFY_PHONE, {
             phone,
             onVerified(arg0) {
               closure_0 = arg0;
               let obj = { hideUnverifiedBanner: true, onSubmit: null, onSuccess: null };
-              closure_2 = closure_1_3(/* F146768 */ function() { ... });
+              closure_2 = closure_1_3(/* F146800 */ function() { ... });
               obj.onSubmit = function onSubmit() { ... };
-              closure_1 = closure_1_3(/* F146770 */ function() { ... });
+              closure_1 = closure_1_3(/* F146802 */ function() { ... });
               obj.onSuccess = function onSuccess() { ... };
               closure_0.push(constants.VERIFY_PASSWORD, obj);
             }
           });
         };
-        return closure_11(closure_1(7382), obj);
+        return closure_11(closure_1(7384), obj);
       };
       obj[constants.ADD_PHONE] = obj26;
       const obj29 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj28 = stateFromStores(6852);
+      const obj28 = stateFromStores(6854);
       obj29.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PHONE };
       const obj30 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PHONE };
-      obj29.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj29.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj29.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_11(closure_1_1(7415), { disableKeyboardAvoidingView: true });
+        return closure_1_11(closure_1_1(7417), { disableKeyboardAvoidingView: true });
       };
       obj[constants.VERIFY_PHONE] = obj29;
       const obj32 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj31 = stateFromStores(6852);
+      const obj31 = stateFromStores(6854);
       obj32.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PASSWORD };
       const obj33 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PASSWORD };
-      obj32.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj32.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj32.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_11(closure_1_1(7330), {});
+        return closure_1_11(closure_1_1(7332), {});
       };
       obj[constants.VERIFY_PASSWORD] = obj32;
       const obj35 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj34 = stateFromStores(6852);
+      const obj34 = stateFromStores(6854);
       obj35.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.PHONE_THEN_EMAIL_INTERSTITIAL };
       const obj36 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.PHONE_THEN_EMAIL_INTERSTITIAL };
-      obj35.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj35.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj35.render = function render(arg0, navigation) {
         return closure_1_11(closure_1_13, { navigation });
       };
@@ -221,35 +221,35 @@ export default function VerificationModal() {
   };
   let intl = stateFromStores(1113).intl;
   obj2.headerBackTitle = intl.string(stateFromStores(1113).t["13/7kX"]);
-  return jsx(stateFromStores(7336).Navigator, {
+  return jsx(stateFromStores(7338).Navigator, {
     screens: noop.useMemo(() => {
       let obj = {};
       let obj2 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_COLLECT_REASONS }, headerTitle: null, render: null };
       let obj3 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_COLLECT_REASONS };
-      obj2.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj2.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj2.render = function render() {
         return null;
       };
       obj[constants.CHANGE_EMAIL_COLLECT_REASONS] = obj2;
       let obj5 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      let obj4 = stateFromStores(6852);
+      let obj4 = stateFromStores(6854);
       obj5.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_WARNING };
       let obj6 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CHANGE_EMAIL_WARNING };
-      obj5.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj5.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj5.render = function render() {
         return null;
       };
       obj[constants.CHANGE_EMAIL_WARNING] = obj5;
       let obj8 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, gestureEnabled: false, headerLeft: null, headerTitle: null, headerRight: null, render: null };
-      let obj7 = stateFromStores(6852);
+      let obj7 = stateFromStores(6854);
       obj8.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.OVERVIEW };
       obj8.headerLeft = function headerLeft() {
         return null;
       };
       let obj9 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.OVERVIEW };
-      obj8.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj8.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj8.headerRight = function headerRight() {
-        const obj = { source: closure_1_1(9244), accessibilityLabel: null, onPress: null };
+        const obj = { source: closure_1_1(9245), accessibilityLabel: null, onPress: null };
         let intl = stateFromStores(1113).intl;
         obj.accessibilityLabel = intl.string(stateFromStores(1113).t.PdRCRg);
         obj.onPress = function onPress() {
@@ -262,111 +262,111 @@ export default function VerificationModal() {
           };
           items = [obj3];
           obj2.options = items;
-          const result = closure_1_0(7672).showSimpleActionSheet(obj2);
+          const result = closure_1_0(7674).showSimpleActionSheet(obj2);
         };
-        return closure_1_11(stateFromStores(7884).HeaderActionButton, obj);
+        return closure_1_11(stateFromStores(7885).HeaderActionButton, obj);
       };
       obj8.render = function render() {
-        return closure_1_11(closure_1_1(20544), {});
+        return closure_1_11(closure_1_1(20551), {});
       };
       obj[constants.OVERVIEW] = obj8;
       const obj11 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      let obj10 = stateFromStores(6852);
+      let obj10 = stateFromStores(6854);
       obj11.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
       const obj12 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
-      obj11.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj11.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj11.render = function render() {
-        return closure_1_11(closure_1_1(6925), {});
+        return closure_1_11(closure_1_1(6927), {});
       };
       obj[constants.RESEND_EMAIL] = obj11;
       const obj14 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj13 = stateFromStores(6852);
+      const obj13 = stateFromStores(6854);
       obj14.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
       const obj15 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.RESEND_EMAIL };
-      obj14.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj14.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj14.render = function render() {
-        return closure_1_11(closure_1_1(6925), {});
+        return closure_1_11(closure_1_1(6927), {});
       };
       obj[constants.CHANGE_EMAIL_COMPLETE] = obj14;
       const obj17 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj16 = stateFromStores(6852);
+      const obj16 = stateFromStores(6854);
       obj17.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_CODE };
       const obj18 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_CODE };
-      obj17.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj17.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj17.render = function render() {
-        return closure_1_11(closure_1_1(6934), { isChangeEmail: false });
+        return closure_1_11(closure_1_1(6936), { isChangeEmail: false });
       };
       obj[constants.CONFIRM_EMAIL_CHANGE_CODE] = obj17;
       const obj20 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj19 = stateFromStores(6852);
+      const obj19 = stateFromStores(6854);
       obj20.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_START };
       const obj21 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.CONFIRM_EMAIL_CHANGE_START };
-      obj20.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj20.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj20.render = function render() {
-        return closure_1_11(closure_1_1(6931), {});
+        return closure_1_11(closure_1_1(6933), {});
       };
       obj[constants.CONFIRM_EMAIL_CHANGE_START] = obj20;
       const obj23 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj22 = stateFromStores(6852);
+      const obj22 = stateFromStores(6854);
       obj23.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ENTER_EMAIL };
       const obj24 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ENTER_EMAIL };
-      obj23.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj23.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj23.render = function render() {
-        return closure_1_11(closure_1_1(7321), { isChangeEmail: false });
+        return closure_1_11(closure_1_1(7323), { isChangeEmail: false });
       };
       obj[constants.ENTER_EMAIL] = obj23;
       const obj26 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj25 = stateFromStores(6852);
+      const obj25 = stateFromStores(6854);
       obj26.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ADD_PHONE };
       const obj27 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.ADD_PHONE };
-      obj26.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj26.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj26.render = function render(arg0, arg1) {
         closure_0 = arg1;
         let obj = {};
         const merged = Object.assign(arg0);
-        obj.reason = closure_0(7383).ChangePhoneReason.USER_ACTION_REQUIRED;
+        obj.reason = closure_0(7385).ChangePhoneReason.USER_ACTION_REQUIRED;
         obj.onComplete = function onComplete(phone) {
           return closure_0.push(constants.VERIFY_PHONE, {
             phone,
             onVerified(arg0) {
               closure_0 = arg0;
               let obj = { hideUnverifiedBanner: true, onSubmit: null, onSuccess: null };
-              closure_2 = closure_1_3(/* F146768 */ function() { ... });
+              closure_2 = closure_1_3(/* F146800 */ function() { ... });
               obj.onSubmit = function onSubmit() { ... };
-              closure_1 = closure_1_3(/* F146770 */ function() { ... });
+              closure_1 = closure_1_3(/* F146802 */ function() { ... });
               obj.onSuccess = function onSuccess() { ... };
               closure_0.push(constants.VERIFY_PASSWORD, obj);
             }
           });
         };
-        return closure_11(closure_1(7382), obj);
+        return closure_11(closure_1(7384), obj);
       };
       obj[constants.ADD_PHONE] = obj26;
       const obj29 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj28 = stateFromStores(6852);
+      const obj28 = stateFromStores(6854);
       obj29.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PHONE };
       const obj30 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PHONE };
-      obj29.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj29.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj29.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_11(closure_1_1(7415), { disableKeyboardAvoidingView: true });
+        return closure_1_11(closure_1_1(7417), { disableKeyboardAvoidingView: true });
       };
       obj[constants.VERIFY_PHONE] = obj29;
       const obj32 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj31 = stateFromStores(6852);
+      const obj31 = stateFromStores(6854);
       obj32.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PASSWORD };
       const obj33 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.VERIFY_PASSWORD };
-      obj32.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj32.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj32.render = function render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_11(closure_1_1(7330), {});
+        return closure_1_11(closure_1_1(7332), {});
       };
       obj[constants.VERIFY_PASSWORD] = obj32;
       const obj35 = { impressionName: stateFromStores(1266).ImpressionNames.USER_VERIFICATION_MODAL, impressionProperties: null, headerTitle: null, render: null };
-      const obj34 = stateFromStores(6852);
+      const obj34 = stateFromStores(6854);
       obj35.impressionProperties = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.PHONE_THEN_EMAIL_INTERSTITIAL };
       const obj36 = { impression_group: stateFromStores(1266).ImpressionGroups.USER_VERIFICATION_MODAL_FLOW, step: constants.PHONE_THEN_EMAIL_INTERSTITIAL };
-      obj35.headerTitle = stateFromStores(6852).getHeaderNoTitle();
+      obj35.headerTitle = stateFromStores(6854).getHeaderNoTitle();
       obj35.render = function render(arg0, navigation) {
         return closure_1_11(closure_1_13, { navigation });
       };

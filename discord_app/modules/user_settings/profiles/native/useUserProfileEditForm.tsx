@@ -1,13 +1,13 @@
-// === Module 16338: useUserProfileEditForm ===
+// === Module 16339: useUserProfileEditForm ===
 
-// Module 16338 (useUserProfileEditForm)
+// Module 16339 (useUserProfileEditForm)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8667 */;
-import UserProfileStore from "UserProfileStore" /* 7815 */;
-import WidgetStore from "WidgetStore" /* 14766 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
+import UserProfileStore from "UserProfileStore" /* 7817 */;
+import WidgetStore from "WidgetStore" /* 14768 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
@@ -91,7 +91,7 @@ export default function useUserProfileEditForm() {
               const obj5 = { avatarDecoration: pendingChanges.pendingAvatarDecoration };
               dependencyMap = 1;
               c3 = 1;
-              const obj6 = { value: tmp5(7323).saveProfileAndAccountChanges(obj5), done: false };
+              const obj6 = { value: tmp5(7325).saveProfileAndAccountChanges(obj5), done: false };
               return obj6;
             }
           }
@@ -105,8 +105,8 @@ export default function useUserProfileEditForm() {
             ok = closure_128_0.ok;
           }
           if (ok) {
-            const result = tmp5(7323).resetPendingAccountChanges();
-            const obj = tmp5(7323);
+            const result = tmp5(7325).resetPendingAccountChanges();
+            const obj = tmp5(7325);
           }
         }
         c3 = 3;

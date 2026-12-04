@@ -1,6 +1,6 @@
-// === Module 12369: AgeVerificationMethodsContainer ===
+// === Module 12370: AgeVerificationMethodsContainer ===
 
-// Module 12369 (AgeVerificationMethodsContainer)
+// Module 12370 (AgeVerificationMethodsContainer)
 import nativeDefault from "native" /* 575 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
 import MetricEvents from "MetricEvents" /* 5975 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const VerificationMethod = fn(5871).VerificationMethod;
-const SafetyHubLinks = fn(8010).SafetyHubLinks;
+const SafetyHubLinks = fn(8011).SafetyHubLinks;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);
@@ -26,7 +26,7 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   const prop = ageVerificationMethods.ageVerificationMethods;
   const modalSessionId = ageVerificationMethods.modalSessionId;
   const tmp = closure_8();
-  const isSuspendedUser = prop(8009).useIsSuspendedUser();
+  const isSuspendedUser = prop(8010).useIsSuspendedUser();
   items = [prop];
   const effect = noop.useEffect(() => {
     let someResult;
@@ -42,10 +42,10 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   let obj3 = { type: "info", message: null, role: "none" };
   const intl = prop(1113).intl;
   obj3.message = intl.string(prop(1113).t.El4aXl);
-  const items1 = [closure_6(prop(8065).InlineNotice, obj3), ];
+  const items1 = [closure_6(prop(8066).InlineNotice, obj3), ];
   if (null != prop) {
     if (0 !== prop.length) {
-      let mapped = prop.map((label) => closure_1_6(prop(6824).TableRow, {
+      let mapped = prop.map((label) => closure_1_6(prop(6826).TableRow, {
         label: label.title,
         subLabel: label.description,
         onPress() {
@@ -64,7 +64,7 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
       const intl4 = tmp2(1113).intl;
       const obj6 = {
         handleOnHelpUrlHook() {
-              modalSessionId(8004).openUrl(constants.LEARN_MORE_UU_APPEAL_LINK);
+              modalSessionId(8005).openUrl(constants.LEARN_MORE_UU_APPEAL_LINK);
             }
       };
       obj5.children = intl4.format(modalSessionId(3594).htWh1G, obj6);
@@ -84,10 +84,10 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   const obj11 = { variant: "primary", size: "lg", text: null, onPress: null };
   const intl3 = tmp2(1113).intl;
   obj11.text = intl3.string(modalSessionId(3594).hDvmYP);
-  obj11.onPress = prop(8008).getAgeVerificationMethods;
+  obj11.onPress = prop(8009).getAgeVerificationMethods;
   obj10.children = closure_6(prop(5750).Button, obj11);
   items3[1] = closure_6(prop(6064).ButtonGroup, obj10);
   obj8.children = items3;
   mapped = closure_7(tmp2(5735).Stack, obj8);
-  const obj = prop(8009);
+  const obj = prop(8010);
 }

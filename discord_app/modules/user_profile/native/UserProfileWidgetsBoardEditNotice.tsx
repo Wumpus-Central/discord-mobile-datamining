@@ -1,15 +1,15 @@
-// === Module 15670: UserProfileWidgetsBoardEditNotice ===
+// === Module 15671: UserProfileWidgetsBoardEditNotice ===
 
-// Module 15670 (UserProfileWidgetsBoardEditNotice)
+// Module 15671 (UserProfileWidgetsBoardEditNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import Pressables from "Pressables" /* 6833 */;
-import XSmallIcon from "XSmallIcon" /* 6908 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8836 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11294 */;
+import Pressables from "Pressables" /* 6835 */;
+import XSmallIcon from "XSmallIcon" /* 6910 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8837 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11295 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

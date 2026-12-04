@@ -1,12 +1,12 @@
-// === Module 17759: UserSettingsDesignSystemTagGroup ===
+// === Module 17761: UserSettingsDesignSystemTagGroup ===
 
-// Module 17759 (UserSettingsDesignSystemTagGroup)
+// Module 17761 (UserSettingsDesignSystemTagGroup)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5727 */;
 import Stack_Stack from "Stack/Stack" /* 5735 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import Card from "Card" /* 6826 */;
-import TagGroup from "TagGroup" /* 15296 */;
+import Card from "Card" /* 6828 */;
+import TagGroup from "TagGroup" /* 15297 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

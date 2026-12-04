@@ -1,6 +1,6 @@
-// === Module 12761: sharedClientThemeViewed ===
+// === Module 12762: sharedClientThemeViewed ===
 
-// Module 12761 (sharedClientThemeViewed)
+// Module 12762 (sharedClientThemeViewed)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import useTrackImpression from "useTrackImpression" /* 5743 */;
 import size from "module_2" /* 2 */;

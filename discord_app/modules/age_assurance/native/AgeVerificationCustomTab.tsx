@@ -1,6 +1,6 @@
-// === Module 8029: AgeVerificationCustomTab ===
+// === Module 8030: AgeVerificationCustomTab ===
 
-// Module 8029 (AgeVerificationCustomTab)
+// Module 8030 (AgeVerificationCustomTab)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NativeBrowserManagerModuleDefault from "NativeBrowserManagerModule" /* 5955 */;

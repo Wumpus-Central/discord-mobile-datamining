@@ -1,6 +1,6 @@
-// === Module 9001: MessageManager ===
+// === Module 9002: MessageManager ===
 
-// Module 9001 (MessageManager)
+// Module 9002 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,23 +10,23 @@ import util from "util" /* 1113 */;
 import matchPathCompat from "matchPathCompat" /* 5256 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6528 */;
-import Client from "Client" /* 6530 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7949 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8270 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9002 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9032 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9033 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6529 */;
+import Client from "Client" /* 6531 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7950 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8271 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9003 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9033 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9034 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8268 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8269 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildStore from "GuildStore" /* 5089 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7587 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
 
 require = fn;
 function fetchMessages(arg0) {

@@ -1,12 +1,12 @@
-// === Module 11336: AddImageDescriptionModal ===
+// === Module 11337: AddImageDescriptionModal ===
 
-// Module 11336 (AddImageDescriptionModal)
+// Module 11337 (AddImageDescriptionModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10530 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10531 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8248 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
 
 require = fn;
 function AddDescription(id) {
@@ -66,9 +66,9 @@ function AddDescription(id) {
           const obj2 = {};
           const merged = Object.assign(dependencyMap);
           obj2.description = ref.current;
-          id(9940).update(closure_1_0, closure_1_1, ChannelMessage.ChannelMessage, obj2);
-          const obj = id(9940);
-          id(11335).close();
+          id(9941).update(closure_1_0, closure_1_1, ChannelMessage.ChannelMessage, obj2);
+          const obj = id(9941);
+          id(11336).close();
         });
         let merged = Object.assign(arg0);
         return renderHeaderTextButton({});
@@ -101,8 +101,8 @@ function AddDescription(id) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const DraftType = fn(8241).DraftType;
-const maxLength = fn(11337).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+const DraftType = fn(8242).DraftType;
+const maxLength = fn(11338).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5218);

@@ -1,16 +1,16 @@
-// === Module 13698: ConjureSharedProjectTypeTags ===
+// === Module 13699: ConjureSharedProjectTypeTags ===
 
-// Module 13698 (ConjureSharedProjectTypeTags)
+// Module 13699 (ConjureSharedProjectTypeTags)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11721 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11722 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { app: fn(6798).AppsIcon, overlay: fn(13699).WindowTopIcon, profile_widget: fn(10523).UserCircleIcon, bot: fn(11936).RobotIcon, automod: fn(10710).ShieldIcon };
+let obj = { app: fn(6800).AppsIcon, overlay: fn(13700).WindowTopIcon, profile_widget: fn(10524).UserCircleIcon, bot: fn(11937).RobotIcon, automod: fn(10711).ShieldIcon };
 const createStyles = fn(5218);
 let obj3 = { tags: { flexDirection: "row", flexShrink: 0, gap: nativeDefault.space.PX_4 }, tag: null };
 const obj4 = { flexDirection: "row", flexShrink: 0, gap: nativeDefault.space.PX_4 };

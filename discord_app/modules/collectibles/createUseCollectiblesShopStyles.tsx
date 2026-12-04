@@ -1,9 +1,9 @@
-// === Module 10271: createUseCollectiblesShopStyles ===
+// === Module 10272: createUseCollectiblesShopStyles ===
 
-// Module 10271 (createUseCollectiblesShopStyles)
+// Module 10272 (createUseCollectiblesShopStyles)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import tinycolorDefault from "tinycolor" /* 8319 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8746 */;
+import tinycolorDefault from "tinycolor" /* 8320 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8747 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5219 */;
 

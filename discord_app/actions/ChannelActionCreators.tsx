@@ -1,6 +1,6 @@
-// === Module 7982: ChannelActionCreators ===
+// === Module 7983: ChannelActionCreators ===
 
-// Module 7982 (ChannelActionCreators)
+// Module 7983 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -10,12 +10,12 @@ import RootNavigationRef from "RootNavigationRef" /* 5395 */;
 import transitionToChannel from "transitionToChannel" /* 5776 */;
 import preloadChannelDefault from "preloadChannel" /* 5778 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7949 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7990 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7997 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7950 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7991 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7998 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7983 */;
+import ChangelogStore from "ChangelogStore" /* 7984 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import ReadStateStore from "ReadStateStore" /* 5411 */;
 
@@ -305,8 +305,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(7990).fireSurveyAction(tmp2(7997).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(7990);
+        tmp5(7991).fireSurveyAction(tmp2(7998).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(7991);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -435,14 +435,14 @@ export default {
     if (flag3 == null) {
       flag3 = false;
     }
-    DispatcherDefault.dispatch({ type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 });
+    DispatcherDefault.dispatch({ type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "AnalyticEvents" }, silent: flag2 });
     if (flag) {
       flag3(1099).transitionTo(constants2.FRIENDS);
       const obj6 = flag3(1099);
     }
     const HTTP = flag3(1287).HTTP;
     const request = { url: closure_11.CHANNEL(id), query: { silent: flag2 }, oldFormErrors: true, rejectWithError: null };
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "AnalyticEvents" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     request.rejectWithError = flag3(1287).rejectWithMigratedError();
     const obj8 = flag3(1287);
@@ -559,8 +559,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(8000).checkGuildTemplateDirty(closure_128_2);
-        name(8000);
+        const result = name(8001).checkGuildTemplateDirty(closure_128_2);
+        name(8001);
       }
       return closure_128_1;
     })();

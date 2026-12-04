@@ -1,20 +1,20 @@
-// === Module 14483: VoiceChannelHeader ===
+// === Module 14485: VoiceChannelHeader ===
 
-// Module 14483 (VoiceChannelHeader)
+// Module 14485 (VoiceChannelHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5736 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6754 */;
-import Pressables from "Pressables" /* 6833 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10565 */;
-import _modDef10715 from "module_10715" /* 10715 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11969 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14232 */;
-import CallStateHooks from "CallStateHooks" /* 14484 */;
-import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14485 */;
-import OngoingCallTimerDefault from "OngoingCallTimer" /* 14486 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
+import Pressables from "Pressables" /* 6835 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10566 */;
+import _modDef10716 from "module_10716" /* 10716 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 11970 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14233 */;
+import CallStateHooks from "CallStateHooks" /* 14486 */;
+import OngoingCallStatusLabelDefault from "OngoingCallStatusLabel" /* 14487 */;
+import OngoingCallTimerDefault from "OngoingCallTimer" /* 14488 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
 import GuildStore from "GuildStore" /* 5089 */;
@@ -148,7 +148,7 @@ class VoiceChannelHeader {
   }
 }
 function AddMemberButton(onPress) {
-  const obj = { onPress: onPress.onPress, iconSource: _modDef10715, iconStyle: closure_12().icons, accessibilityLabel: null };
+  const obj = { onPress: onPress.onPress, iconSource: _modDef10716, iconStyle: closure_12().icons, accessibilityLabel: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t["6Qgrev"]);
   return refs(IconButton, obj);

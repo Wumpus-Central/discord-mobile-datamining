@@ -1,7 +1,7 @@
-// === Module 17791: useFeedBlockSkuIds ===
+// === Module 17793: useFeedBlockSkuIds ===
 
-// Module 17791 (useFeedBlockSkuIds)
-import ShopHomeSortType from "ShopHomeSortType" /* 17792 */;
+// Module 17793 (useFeedBlockSkuIds)
+import ShopHomeSortType from "ShopHomeSortType" /* 17794 */;
 import noop from "module_19" /* 19 */;
 import ConsentStore from "ConsentStore" /* 5886 */;
 

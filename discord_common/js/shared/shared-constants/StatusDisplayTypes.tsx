@@ -1,6 +1,6 @@
-// === Module 10482: StatusDisplayTypes ===
+// === Module 10483: StatusDisplayTypes ===
 
-// Module 10482 (StatusDisplayTypes)
+// Module 10483 (StatusDisplayTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/StatusDisplayTypes.tsx");

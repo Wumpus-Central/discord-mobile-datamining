@@ -1,6 +1,6 @@
-// === Module 7595: usePromptHelpText ===
+// === Module 7597: usePromptHelpText ===
 
-// Module 7595 (usePromptHelpText)
+// Module 7597 (usePromptHelpText)
 import ChannelStore from "ChannelStore" /* 5067 */;
 import GuildRoleStore from "GuildRoleStore" /* 5124 */;
 import PermissionStore from "PermissionStore" /* 5150 */;

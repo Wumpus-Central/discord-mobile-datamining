@@ -1,6 +1,6 @@
-// === Module 12855: ApplicationDirectorySimilarApplicationsStore ===
+// === Module 12856: ApplicationDirectorySimilarApplicationsStore ===
 
-// Module 12855 (ApplicationDirectorySimilarApplicationsStore)
+// Module 12856 (ApplicationDirectorySimilarApplicationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1458 */;

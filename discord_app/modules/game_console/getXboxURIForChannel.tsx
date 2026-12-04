@@ -1,6 +1,6 @@
-// === Module 14302: getXboxURIForChannel ===
+// === Module 14303: getXboxURIForChannel ===
 
-// Module 14302 (getXboxURIForChannel)
+// Module 14303 (getXboxURIForChannel)
 import util from "util" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import useChannelName from "useChannelName" /* 5832 */;
@@ -10,7 +10,7 @@ import RelationshipStore from "RelationshipStore" /* 5160 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const GameConsoleConstants = fn(7900);
+const GameConsoleConstants = fn(7901);
 ({ XBOX_HANDOFF_SEARCH_PARAMS: closure_6, XBOX_URL_BASE: metroImportDefault } = GameConsoleConstants);
 const Constants = fn(1071);
 ({ Endpoints: closure_8, ZERO_STRING_GUILD_ID: closure_9 } = Constants);

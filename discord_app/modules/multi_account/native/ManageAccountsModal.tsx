@@ -1,13 +1,13 @@
-// === Module 18798: ManageAccountsModal ===
+// === Module 18800: ManageAccountsModal ===
 
-// Module 18798 (ManageAccountsModal)
+// Module 18800 (ManageAccountsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import HeaderShared from "HeaderShared" /* 9039 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10541 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13212 */;
+import HeaderShared from "HeaderShared" /* 9040 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10542 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13213 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -71,8 +71,8 @@ function RemoveMultiAccountUserButton(user) {
           return obj8;
         } else {
           if (value) {
-            v3(13212).removeAccount(closure_128_0.id);
-            const obj = v3(13212);
+            v3(13213).removeAccount(closure_128_0.id);
+            const obj = v3(13213);
           }
           v3 = 3;
           return { value: "JSON", done: null };
@@ -118,8 +118,8 @@ function RemoveMultiAccountUserButton(user) {
       return applyArgumentsResult;
     };
     let obj4 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    obj3.children = closure_18(tmp(17227).CircleMinusIcon, obj4);
-    return closure_18(tmp(6833).PressableOpacity, obj3);
+    obj3.children = closure_18(tmp(17229).CircleMinusIcon, obj4);
+    return closure_18(tmp(6835).PressableOpacity, obj3);
   }
   let obj2 = user(504);
 }
@@ -271,15 +271,15 @@ function ManageAccounts(isEditing) {
   return closure_18(require("common/SafeAreaView").SafeAreaPaddingView, obj5);
 }
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13208).MultiAccountTokenStatus;
-let Constants = fn(13209);
+const MultiAccountTokenStatus = fn(13209).MultiAccountTokenStatus;
+let Constants = fn(13210);
 ({ MANAGE_EDIT_TRANSITION_DURATION: closure_12, MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
-const ManageAccountsScreens = fn(18799).ManageAccountsScreens;
+const ManageAccountsScreens = fn(18801).ManageAccountsScreens;
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AuthStates: closure_17 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
-const NativeStackNavigator = fn(10531);
+const NativeStackNavigator = fn(10532);
 let closure_20 = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5218);
 let obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1, paddingTop: 16 }, sortableListView: null, addAccountLabel: null, trailingIconContainer: null, trailingIcon: null };
@@ -361,7 +361,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return obj;
       },
       children() {
-        return closure_1_18(isEditing(17988), {
+        return closure_1_18(isEditing(17990), {
           handleLogin(login, password, undelete) {
             isEditing(5884).login({ login, password, undelete });
           },
@@ -377,7 +377,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return { headerShown: false };
       },
       children() {
-        return closure_1_18(isEditing(7290), { isMultiAccount: true });
+        return closure_1_18(isEditing(7292), { isMultiAccount: true });
       }
     }),
     closure_18(closure_20.Screen, {
@@ -386,7 +386,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return { headerShown: false };
       },
       children() {
-        return closure_1_18(isEditing(17987), { isMultiAccount: true });
+        return closure_1_18(isEditing(17989), { isMultiAccount: true });
       }
     })
   ];

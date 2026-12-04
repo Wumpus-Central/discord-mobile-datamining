@@ -1,9 +1,9 @@
-// === Module 12829: ApplicationsImage ===
+// === Module 12830: ApplicationsImage ===
 
-// Module 12829 (ApplicationsImage)
+// Module 12830 (ApplicationsImage)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12830 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12831 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

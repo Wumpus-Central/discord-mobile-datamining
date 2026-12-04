@@ -1,6 +1,6 @@
-// === Module 13045: useShowConvoStarterInDM ===
+// === Module 13046: useShowConvoStarterInDM ===
 
-// Module 13045 (useShowConvoStarterInDM)
+// Module 13046 (useShowConvoStarterInDM)
 import _mod19 from "module_19" /* 19 */;
 import ChannelConstants from "ChannelConstants" /* 5074 */;
 import MessageRequestStore from "MessageRequestStore" /* 5409 */;

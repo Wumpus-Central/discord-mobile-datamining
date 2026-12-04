@@ -1,6 +1,6 @@
-// === Module 6807: AgeRestrictionStatus ===
+// === Module 6809: AgeRestrictionStatus ===
 
-// Module 6807 (AgeRestrictionStatus)
+// Module 6809 (AgeRestrictionStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AgeRestrictionStatus.tsx");

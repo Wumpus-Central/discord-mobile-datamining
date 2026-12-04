@@ -1,6 +1,6 @@
-// === Module 8998: SlowmodeUtils ===
+// === Module 8999: SlowmodeUtils ===
 
-// Module 8998 (SlowmodeUtils)
+// Module 8999 (SlowmodeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import _modDef2173 from "module_2173" /* 2173 */;

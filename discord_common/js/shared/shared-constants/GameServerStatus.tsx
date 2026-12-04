@@ -1,6 +1,6 @@
-// === Module 13297: GameServerStatus ===
+// === Module 13298: GameServerStatus ===
 
-// Module 13297 (GameServerStatus)
+// Module 13298 (GameServerStatus)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameServerStatus.tsx");

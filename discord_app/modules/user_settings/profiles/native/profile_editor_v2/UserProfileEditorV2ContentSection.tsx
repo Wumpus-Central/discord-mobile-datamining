@@ -1,8 +1,8 @@
-// === Module 16355: UserProfileEditorV2ContentSection ===
+// === Module 16356: UserProfileEditorV2ContentSection ===
 
-// Module 16355 (UserProfileEditorV2ContentSection)
+// Module 16356 (UserProfileEditorV2ContentSection)
 import nativeDefault from "native" /* 575 */;
-import UserProfileEditorV2ContentTabPages from "UserProfileEditorV2ContentTabPages" /* 16356 */;
+import UserProfileEditorV2ContentTabPages from "UserProfileEditorV2ContentTabPages" /* 16357 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let obj2 = { tabsAnchor: { marginTop: nativeDefault.space.PX_12 }, page: null };
 let obj3 = { marginTop: nativeDefault.space.PX_12 };
-obj2.page = { paddingHorizontal: fn(7685).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 };
+obj2.page = { paddingHorizontal: fn(7687).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_16 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2ContentSection.tsx");

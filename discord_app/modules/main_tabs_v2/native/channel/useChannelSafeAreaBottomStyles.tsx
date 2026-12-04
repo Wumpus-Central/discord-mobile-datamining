@@ -1,6 +1,6 @@
-// === Module 11528: useChannelSafeAreaBottomStyles ===
+// === Module 11529: useChannelSafeAreaBottomStyles ===
 
-// Module 11528 (useChannelSafeAreaBottomStyles)
+// Module 11529 (useChannelSafeAreaBottomStyles)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;

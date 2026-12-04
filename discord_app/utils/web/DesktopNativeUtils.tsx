@@ -1,14 +1,14 @@
-// === Module 6643: DesktopNativeUtils ===
+// === Module 6644: DesktopNativeUtils ===
 
-// Module 6643 (DesktopNativeUtils)
+// Module 6644 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5431 */;
-import Client from "Client" /* 6530 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 6644 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6645 */;
-import IPCEvents from "IPCEvents" /* 6646 */;
-import FileExtensionUtils from "FileExtensionUtils" /* 6647 */;
+import Client from "Client" /* 6531 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 6645 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6647 */;
+import IPCEvents from "IPCEvents" /* 6648 */;
+import FileExtensionUtils from "FileExtensionUtils" /* 6649 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -164,59 +164,6 @@ let closure_28 = async function _transcodeImageToPng(arg0) {
     }
   })();
 };
-function normalizeRunningGame(id, arg1) {
-  let tmp = arg1;
-  if (arg1 === undefined) {
-    tmp = closure_13;
-  }
-  let str = id.id;
-  if (str == null) {
-    str = "";
-  }
-  const obj = { id: tmp[str], nativeProcessObserverId: null, name: null, origGameName: null, processName: null, hidden: null, elevated: null, sandboxed: null, lastFocused: null, exePath: null, exeName: null, cmdLine: null, distributor: null, sku: null, pid: null, pidPath: null, gameMetadata: null, windowHandle: null, fullscreenType: null, isLauncher: null, executableFingerprint: null };
-  let str2 = id.id;
-  if (str2 == null) {
-    str2 = "";
-  }
-  obj.nativeProcessObserverId = parseInt(str2, 10);
-  let name = id.gameName;
-  if (name == null) {
-    name = id.name;
-  }
-  obj.name = name;
-  ({ origGameName: obj.origGameName, name: name2 } = id);
-  if (name2 == null) {
-    name2 = "";
-  }
-  obj.processName = name2;
-  ({ hidden: obj.hidden, elevated: obj.elevated, sandboxed } = id);
-  if (sandboxed == null) {
-    sandboxed = false;
-  }
-  obj.sandboxed = sandboxed;
-  ({ lastFocused: obj.lastFocused, exePath: obj.exePath, exeName: obj.exeName, cmdLine: obj.cmdLine, distributor: obj.distributor, sku: obj.sku, pid: obj.pid, pidPath } = id);
-  if (pidPath == null) {
-    pidPath = [];
-  }
-  obj.pidPath = pidPath;
-  ({ gameMetadata: obj.gameMetadata, windowHandle } = id);
-  if (windowHandle == null) {
-    windowHandle = null;
-  }
-  obj.windowHandle = windowHandle;
-  let UNKNOWN = id.fullscreenType;
-  if (UNKNOWN == null) {
-    UNKNOWN = Client.RunningProcessFullscreenType.UNKNOWN;
-  }
-  obj.fullscreenType = UNKNOWN;
-  let flag = id.isLauncher;
-  if (flag == null) {
-    flag = false;
-  }
-  obj.isLauncher = flag;
-  obj.executableFingerprint = id.executableFingerprint;
-  return obj;
-}
 function backwardCompatSend(APP_ASYNC_INDEX_TSX_LOADED) {
   const substr = [...arguments].slice();
   if (obj.isDesktop()) {
@@ -432,40 +379,29 @@ obj2.openWaylandPortalShortcutSettings = function openWaylandPortalShortcutSetti
   }
 };
 obj2.setObservedGamesCallback = function setObservedGamesCallback(arr, arg1, arg2) {
-  closure_0 = arg1;
+  _require = arg1;
   try {
     const self = this;
-    closure_13 = {};
-    c1 = 0;
+    let idToApplicationId = {};
     const discordUtils = this.getDiscordUtils();
-    closure_2 = closure_13;
-    let tmp6 = null != arg2;
-    const mapped = arr.map((id) => {
-      const sum = c1 + 1;
-      c1 = sum;
-      if (null != id.id) {
-        closure_13[sum] = id.id;
-      }
-      const obj = {};
-      const merged = Object.assign(id);
-      obj.cmdline = id.cmdLine;
-      obj.id = sum;
-      return obj;
-    });
-    if (tmp6) {
-      tmp6 = null != discordUtils.setProcessObserverUserId;
+    const result = require("RunningGameDetectionTransforms").assignNativeProcessObserverIds(arr);
+    idToApplicationId = result.idToApplicationId;
+    let tmp7 = null != arg2;
+    if (tmp7) {
+      tmp7 = null != discordUtils.setProcessObserverUserId;
     }
-    if (tmp6) {
-      const result = discordUtils.setProcessObserverUserId(arg2);
+    if (tmp7) {
+      const result1 = discordUtils.setProcessObserverUserId(arg2);
     }
-    const result1 = discordUtils.setObservedGamesCallback2(mapped, function normalizeCallback(arr) {
-      return closure_0(arr.map((item) => normalizeRunningGame(item, closure_1_2)));
+    const result2 = discordUtils.setObservedGamesCallback2(result.entries, function normalizeCallback(arr) {
+      return closure_0(arr.map((item) => closure_0(dependencyMap[7]).normalizeRunningGame(item, idToApplicationId)));
     });
     if (discordUtils.setGameDetectionCallback != null) {
-      const result2 = setGameDetectionCallback(() => {
+      const result3 = setGameDetectionCallback(() => {
 
       });
     }
+    obj2 = require("RunningGameDetectionTransforms");
   } catch (err) {
   }
 };
@@ -533,7 +469,7 @@ obj2.setCandidateGamesCallback = function setCandidateGamesCallback(arg0) {
   closure_0 = arg0;
   const discordUtils = this.getDiscordUtils();
   const result = discordUtils.setCandidateGamesCallback((arr) => {
-    closure_0(arr.map((item) => closure_1_29(item)));
+    closure_0(arr.map((item) => closure_1_0(closure_1_2[7]).normalizeRunningGame(item, closure_1_13)));
   });
 };
 obj2.clearCandidateGamesCallback = function clearCandidateGamesCallback() {
@@ -826,7 +762,7 @@ obj2.copy = function copy(arg0) {
             v3 = 3;
             const obj3 = { value, done: true };
             return obj3;
-          } else if (v3(dependencyMap[5]).isPlatformEmbedded) {
+          } else if (v3(dependencyMap[4]).isPlatformEmbedded) {
             clipboard = clipboard.clipboard;
             c1 = 1;
             v3 = 1;
@@ -899,7 +835,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             return obj5;
           } else {
             closure_129_0 = value;
-            closure_129_1 = closure_0(6647).decideFileExtension(closure_130_0, closure_130_1);
+            closure_129_1 = closure_0(6649).decideFileExtension(closure_130_0, closure_130_1);
             if (null != closure_129_1) {
               if (set2.has(closure_129_1)) {
                 closure_0 = closure_130_1;
@@ -936,7 +872,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             }
             const _HermesInternal = HermesInternal;
             combined = "image." + closure_129_1;
-            const obj11 = closure_0(6647);
+            const obj11 = closure_0(6649);
           }
         } else if (2 === tmp5) {
           if (arg0 === 1) {
@@ -1133,7 +1069,7 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const str3 = str2.replace(closure_1_21, "");
               } else if (!str.includes(".")) {
-                const decideFileExtensionResult = unknown(6647).decideFileExtension(tmp54, closure_1);
+                const decideFileExtensionResult = unknown(6649).decideFileExtension(tmp54, closure_1);
                 dependencyMap = decideFileExtensionResult;
                 png = dependencyMap;
                 if (dependencyMap == null) {
@@ -1141,7 +1077,7 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const _HermesInternal = HermesInternal;
                 closure_133_0 = "" + str + "." + png;
-                const obj9 = unknown(6647);
+                const obj9 = unknown(6649);
               }
               tmp54 = getImageData(tmp54);
               c9 = 1;
@@ -1284,7 +1220,7 @@ obj2.saveFile = function saveFile(arg0, arg1) {
             closure_130_1 = undefined;
             closure_130_2 = undefined;
             closure_130_3 = undefined;
-            closure_1(tmp3[3])(unknown(tmp3[5]).isPlatformEmbedded, "Save file method called outside native app");
+            closure_1(tmp3[3])(unknown(tmp3[4]).isPlatformEmbedded, "Save file method called outside native app");
             const tmp29 = closure_1(tmp3[3]);
             const toURLSafeResult = closure_1(tmp3[12]).toURLSafe(closure_0);
             if (null == toURLSafeResult) {
@@ -3067,7 +3003,7 @@ obj2.GetSystemGpuStats = function GetSystemGpuStats(arg0) {
           } else {
             closure_1 = tmp5;
             closure_128_0 = undefined;
-            if (tmp2(c2[5]).isPlatformEmbedded) {
+            if (tmp2(c2[4]).isPlatformEmbedded) {
               c2 = 1;
               c3 = 1;
               const obj4 = { value: self.ensureModule("discord_media"), done: false };

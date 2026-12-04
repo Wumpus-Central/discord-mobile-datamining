@@ -1,6 +1,6 @@
-// === Module 9725: UserSettingsProto ===
+// === Module 9726: UserSettingsProto ===
 
-// Module 9725 (UserSettingsProto)
+// Module 9726 (UserSettingsProto)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;

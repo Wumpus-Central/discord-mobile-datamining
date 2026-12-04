@@ -1,6 +1,6 @@
-// === Module 13024: GiftingPromoMobileButtonAnimationDismissHoldoutExperiment ===
+// === Module 13025: GiftingPromoMobileButtonAnimationDismissHoldoutExperiment ===
 
-// Module 13024 (GiftingPromoMobileButtonAnimationDismissHoldoutExperiment)
+// Module 13025 (GiftingPromoMobileButtonAnimationDismissHoldoutExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// === Module 10298: BalanceWidgetActionSheet ===
+// === Module 10299: BalanceWidgetActionSheet ===
 
-// Module 10298 (BalanceWidgetActionSheet)
+// Module 10299 (BalanceWidgetActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import dismissible_content from "dismissible_content" /* 5051 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
-import _mod10299 from "module_10299" /* 10299 */;
 import _mod10300 from "module_10300" /* 10300 */;
 import _mod10301 from "module_10301" /* 10301 */;
+import _mod10302 from "module_10302" /* 10302 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -68,7 +68,7 @@ export default function _default(balance) {
   const memo = noop.useMemo(() => {
     let tmp = null;
     if (num > 4100) {
-      const obj = { backgroundVideo: _mod10299.default, backgroundImage: _mod10300.default, bannerImage: _mod10301.default, bannerText: null };
+      const obj = { backgroundVideo: _mod10300.default, backgroundImage: _mod10301.default, bannerImage: _mod10302.default, bannerText: null };
       const intl = util.intl;
       obj.bannerText = intl.string(util.t.LaMEFL);
       tmp = obj;

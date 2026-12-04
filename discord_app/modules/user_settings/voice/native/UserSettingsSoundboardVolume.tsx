@@ -1,10 +1,10 @@
-// === Module 14258: UserSettingsSoundboardVolume ===
+// === Module 14259: UserSettingsSoundboardVolume ===
 
-// Module 14258 (UserSettingsSoundboardVolume)
+// Module 14259 (UserSettingsSoundboardVolume)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11666 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14254 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11667 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14255 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ const result = size.fileFinishedImporting("modules/user_settings/voice/native/Us
 
 export default function SoundboardVolume() {
   const tmp = closure_8();
-  const amplitudinalSoundboardVolume = analyticsLocations(14259).getAmplitudinalSoundboardVolume();
+  const amplitudinalSoundboardVolume = analyticsLocations(14260).getAmplitudinalSoundboardVolume();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const obj2 = { title: null, hasIcons: false, children: null };
   const intl = analyticsLocations(1113).intl;
@@ -37,7 +37,7 @@ export default function SoundboardVolume() {
     },
     accessibilityLabel: null
   };
-  const obj = analyticsLocations(14259);
+  const obj = analyticsLocations(14260);
   const intl3 = analyticsLocations(1113).intl;
   obj6.accessibilityLabel = intl3.string(analyticsLocations(1113).t.wQKOBb);
   obj5.children = closure_5(VolumeSliderDefault, obj6);
@@ -50,6 +50,6 @@ export default function SoundboardVolume() {
   items[1] = closure_5(analyticsLocations(5736).Text, obj7);
   obj4.children = items;
   obj3.subLabel = closure_7(closure_6, obj4);
-  obj2.children = closure_5(analyticsLocations(6824).TableRow, obj3);
-  return closure_5(analyticsLocations(14245).UserSettingsTableRowGroup, obj2);
+  obj2.children = closure_5(analyticsLocations(6826).TableRow, obj3);
+  return closure_5(analyticsLocations(14246).UserSettingsTableRowGroup, obj2);
 };

@@ -1,10 +1,10 @@
-// === Module 15891: CarouselPagination ===
+// === Module 15892: CarouselPagination ===
 
-// Module 15891 (CarouselPagination)
+// Module 15892 (CarouselPagination)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5762 */;
-import Easing_Easing from "Easing/Easing" /* 15245 */;
+import Easing_Easing from "Easing/Easing" /* 15246 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

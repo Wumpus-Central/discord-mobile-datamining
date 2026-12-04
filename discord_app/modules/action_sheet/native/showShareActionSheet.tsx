@@ -1,10 +1,10 @@
-// === Module 8964: showShareActionSheet ===
+// === Module 8965: showShareActionSheet ===
 
-// Module 8964 (showShareActionSheet)
+// Module 8965 (showShareActionSheet)
 import _mod17 from "module_17" /* 17 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8965 */;
-import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 8966 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8966 */;
+import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 8967 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ export function showShareActionSheet(source, SECURE_FRAMES_STREAM_BOTTOM_SHEET) 
     let mediaShareParams = require("ShowShareActionSheetUtils").getMediaShareParams(source.source);
     const obj2 = require("ShowShareActionSheetUtils");
   } else {
-    mediaShareParams = { mediaFallbackUrl: "fileBytes", mediaStagingOptions: "AnalyticEvents" };
+    mediaShareParams = { mediaFallbackUrl: "getGuild", mediaStagingOptions: "defineProperty" };
   }
   ({ mediaFallbackUrl, mediaStagingOptions } = mediaShareParams);
   if (null == source.source) {

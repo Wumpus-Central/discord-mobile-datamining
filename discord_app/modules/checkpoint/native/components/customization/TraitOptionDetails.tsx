@@ -1,10 +1,10 @@
-// === Module 12735: TraitOptionDetails ===
+// === Module 12736: TraitOptionDetails ===
 
-// Module 12735 (TraitOptionDetails)
+// Module 12736 (TraitOptionDetails)
 import nativeDefault from "native" /* 575 */;
 import _modDef3590 from "module_3590" /* 3590 */;
 import Text_Text from "Text/Text" /* 5736 */;
-import RarityBadgeDefault from "RarityBadge" /* 12736 */;
+import RarityBadgeDefault from "RarityBadge" /* 12737 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,9 +22,9 @@ function OptionDescription(option) {
             style: subscribeLink.subscribeLink,
             onPress() {
               const obj = { analyticsLocations: null };
-              items = [closure_1_1(7661).CHECKPOINT, closure_1_1(7661).CHECKPOINT_TRAIT];
+              items = [closure_1_1(7663).CHECKPOINT, closure_1_1(7663).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
-              return closure_1_1(10095)(obj);
+              return closure_1_1(10096)(obj);
             },
             accessibilityRole: "link",
             children
@@ -33,8 +33,8 @@ function OptionDescription(option) {
     };
     let formatResult = intl.format(_modDef3590.E6AfCb, obj);
   } else {
-    formatResult = tmp2(6512).getPlaintextAssetDescription(option);
-    const tmp2Result = tmp2(6512);
+    formatResult = tmp2(6513).getPlaintextAssetDescription(option);
+    const tmp2Result = tmp2(6513);
   }
   return closure_4(require("Text/Text").Text, { variant: "body-md/medium", color: "text-subtle", style: tmp.description, accessibilityElementsHidden: null == formatResult, children: formatResult });
 }

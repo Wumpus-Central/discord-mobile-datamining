@@ -1,9 +1,9 @@
-// === Module 9722: withFallbacks ===
+// === Module 9723: withFallbacks ===
 
-// Module 9722 (withFallbacks)
-import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9716 */;
-import isReadableChannel from "isReadableChannel" /* 9720 */;
-import isLimitedChannel from "isLimitedChannel" /* 9721 */;
+// Module 9723 (withFallbacks)
+import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9717 */;
+import isReadableChannel from "isReadableChannel" /* 9721 */;
+import isLimitedChannel from "isLimitedChannel" /* 9722 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5067 */;
 import SortedGuildStore from "SortedGuildStore" /* 6069 */;

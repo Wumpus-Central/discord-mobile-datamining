@@ -1,21 +1,21 @@
-// === Module 7985: RelationshipActionCreators ===
+// === Module 7986: RelationshipActionCreators ===
 
-// Module 7985 (RelationshipActionCreators)
+// Module 7986 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import shared from "shared" /* 5225 */;
 import UserUtilsDefault from "UserUtils" /* 5274 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6607 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6636 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7980 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 7981 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7987 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7988 */;
-import FriendsUtils from "FriendsUtils" /* 7989 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7990 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7997 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6608 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6637 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7981 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 7982 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 7988 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7989 */;
+import FriendsUtils from "FriendsUtils" /* 7990 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7991 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 7998 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 5160 */;
@@ -100,8 +100,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const ClearFriendRequestFilters = fn(7986).ClearFriendRequestFilters;
-const SafetyToastType = fn(7975).SafetyToastType;
+const SafetyToastType = fn(7976).SafetyToastType;
+const items = [, ];
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(7987).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = { SHOW_ALWAYS: 0, [0]: "SHOW_ALWAYS", SHOW_ONLY_IF_ACTION_NEEDED: 1, [1]: "SHOW_ONLY_IF_ACTION_NEEDED" };
 let obj2 = {
   sendRequest(arg0) {
@@ -316,17 +317,13 @@ let obj2 = {
   },
   clearPendingSpamAndIgnored() {
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: React5.USER_RELATIONSHIPS(), query: null, body: null, rejectWithError: HTTPUtils.rejectWithMigratedError() };
+    const request = { url: React5.USER_RELATIONSHIPS(), query: null, body: { filters: items }, rejectWithError: HTTPUtils.rejectWithMigratedError() };
     const query = { relationship_type: constants2.PENDING_INCOMING };
     request.query = query;
-    obj2 = { filters: null };
-    items = [, ];
-    ({ SPAM: arr[0], IGNORED: arr[1] } = ClearFriendRequestFilters);
-    obj2.filters = items;
-    request.body = obj2;
+    obj2 = { filters: items };
     const delResult = HTTP.del(request);
     return HTTP.del(request).then(() => {
-      DispatcherDefault.dispatch({ type: "RELATIONSHIP_PENDING_INCOMING_REMOVED" });
+      DispatcherDefault.dispatch({ type: "RELATIONSHIP_PENDING_INCOMING_REMOVED", filters });
     }).catch(() => {
       const AccessibilityAnnouncer = require("shared").AccessibilityAnnouncer;
       const intl = require("util").intl;
@@ -348,7 +345,7 @@ let obj2 = {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       AccessibilityAnnouncer.announce(SafetyToastsUtils.getSafetyToastTypeContent(SafetyToastType.IGNORE_SUCCESS, userId, closure_1));
     }).catch(() => {
-      channelId(7980).showFailedToast();
+      channelId(7981).showFailedToast();
       const AccessibilityAnnouncer = userId(5225).AccessibilityAnnouncer;
       const intl = userId(1113).intl;
       AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
@@ -368,7 +365,7 @@ let obj2 = {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
       AccessibilityAnnouncer.announce(SafetyToastsUtils.getSafetyToastTypeContent(SafetyToastType.UNIGNORE_SUCCESS, userId, closure_1));
     }).catch(() => {
-      channelId(7980).showFailedToast();
+      channelId(7981).showFailedToast();
       const AccessibilityAnnouncer = userId(5225).AccessibilityAnnouncer;
       const intl = userId(1113).intl;
       AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));

@@ -1,6 +1,6 @@
-// === Module 7586: CategoryCollapseStore ===
+// === Module 7588: CategoryCollapseStore ===
 
-// Module 7586 (CategoryCollapseStore)
+// Module 7588 (CategoryCollapseStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;

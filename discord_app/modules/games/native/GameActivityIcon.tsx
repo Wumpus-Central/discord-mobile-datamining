@@ -1,12 +1,12 @@
-// === Module 9331: GameActivityIcon ===
+// === Module 9332: GameActivityIcon ===
 
-// Module 9331 (GameActivityIcon)
+// Module 9332 (GameActivityIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import shared from "shared" /* 5225 */;
 import native from "native" /* 5279 */;
 import FastImageDefault from "FastImage" /* 5930 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8182 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8183 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

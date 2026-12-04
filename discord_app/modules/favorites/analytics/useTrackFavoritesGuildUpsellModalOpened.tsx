@@ -1,9 +1,9 @@
-// === Module 10644: useTrackFavoritesGuildUpsellModalOpened ===
+// === Module 10645: useTrackFavoritesGuildUpsellModalOpened ===
 
-// Module 10644 (useTrackFavoritesGuildUpsellModalOpened)
+// Module 10645 (useTrackFavoritesGuildUpsellModalOpened)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7661 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
 import noop from "module_19" /* 19 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;

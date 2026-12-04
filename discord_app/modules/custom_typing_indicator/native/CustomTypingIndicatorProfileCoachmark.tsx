@@ -1,13 +1,13 @@
-// === Module 19754: CustomTypingIndicatorProfileCoachmark ===
+// === Module 19755: CustomTypingIndicatorProfileCoachmark ===
 
-// Module 19754 (CustomTypingIndicatorProfileCoachmark)
+// Module 19755 (CustomTypingIndicatorProfileCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import user from "user" /* 1402 */;
 import _modDef4372 from "module_4372" /* 4372 */;
-import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12785 */;
-import _modDef12788 from "module_12788" /* 12788 */;
+import CustomTypingIndicatorDynamicAssetDefault from "CustomTypingIndicatorDynamicAsset" /* 12786 */;
 import _modDef12789 from "module_12789" /* 12789 */;
+import _modDef12790 from "module_12790" /* 12790 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function CoachmarkPreview() {
   const tmp = closure_8();
   const obj = { style: tmp.coachmarkImageContainer, children: null };
   const obj2 = { name: "Locke", suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: null };
-  items = [_modDef12788, _modDef12789, _modDef12788];
+  items = [_modDef12789, _modDef12790, _modDef12789];
   obj2.emojiSource = items;
   obj.children = jsx(CustomTypingIndicatorDynamicAssetDefault, { name: "Locke", suggestion: user.TypingSuggestion.YAPPING, emojiSize: 16, spacing: 8, emojiGap: 4, textVariant: "body-xs/medium", textColor: "text-subtle", textStyle: tmp.typingText, emojiSource: null });
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;

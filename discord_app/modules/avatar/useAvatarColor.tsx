@@ -1,6 +1,6 @@
-// === Module 8654: useAvatarColor ===
+// === Module 8655: useAvatarColor ===
 
-// Module 8654 (useAvatarColor)
+// Module 8655 (useAvatarColor)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -218,11 +218,11 @@ export default function useAvatarColor(uri, arg1) {
     if (dependencyMap != null) {
       mapped = dependencyMap.map((item) => {
         [tmp, tmp2, tmp3] = item;
-        const obj = flag(8319)({ r: tmp, g: tmp2, b: tmp3 });
-        ({ h, s, l } = flag(8319)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
+        const obj = flag(8320)({ r: tmp, g: tmp2, b: tmp3 });
+        ({ h, s, l } = flag(8320)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
         const obj2 = { h, s: s * stateFromStores, l };
-        const toHslResult = flag(8319)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
-        return flag(8319)({ h, s: s * stateFromStores, l }).toHexString();
+        const toHslResult = flag(8320)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
+        return flag(8320)({ h, s: s * stateFromStores, l }).toHexString();
       });
     }
     return mapped;
@@ -296,11 +296,11 @@ export function useAvatarColors(pendingAvatarSrc, PRIMARY_530, arg2) {
     if (dependencyMap != null) {
       mapped = dependencyMap.map((item) => {
         [tmp, tmp2, tmp3] = item;
-        const obj = flag(8319)({ r: tmp, g: tmp2, b: tmp3 });
-        ({ h, s, l } = flag(8319)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
+        const obj = flag(8320)({ r: tmp, g: tmp2, b: tmp3 });
+        ({ h, s, l } = flag(8320)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
         const obj2 = { h, s: s * stateFromStores, l };
-        const toHslResult = flag(8319)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
-        return flag(8319)({ h, s: s * stateFromStores, l }).toHexString();
+        const toHslResult = flag(8320)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
+        return flag(8320)({ h, s: s * stateFromStores, l }).toHexString();
       });
     }
     return mapped;

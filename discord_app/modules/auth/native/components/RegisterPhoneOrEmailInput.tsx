@@ -1,13 +1,13 @@
-// === Module 17975: RegisterPhoneOrEmailInput ===
+// === Module 17977: RegisterPhoneOrEmailInput ===
 
-// Module 17975 (RegisterPhoneOrEmailInput)
+// Module 17977 (RegisterPhoneOrEmailInput)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7311 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7313 */;
 import noop from "module_19" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7291 */;
+import PhoneStore from "PhoneStore" /* 7293 */;
 
 require = fn;
-const RegistrationUIStore = fn(17958);
+const RegistrationUIStore = fn(17960);
 ({ setRegistrationErrors: hasOwnProperty, useRegistrationUIStore: closure_6 } = RegistrationUIStore);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -39,22 +39,25 @@ export function RegisterPhoneOrEmailInput(loginPhone) {
   const tmp9 = ref((errors) => errors.errors);
   closure_7 = tmp9;
   const items1 = [tmp9];
-  callback = obj2.useCallback((arg0) => {
-    if (null != closure_7[arg0]) {
+  callback = obj2.useCallback((arr) => {
+    if (arr.some((item) => null != closure_1_7[item])) {
       const obj = {};
       const merged = Object.assign(closure_7);
-      delete tmp2[tmp];
-      hasOwnProperty(obj);
+      const item = arr.forEach((item) => {
+        delete tmp3[tmp2];
+        return tmp;
+      });
+      navigation(obj);
     }
   }, items1);
   const items2 = [inputMode, callback, setLoginPhone, setLoginEmail];
   const items3 = [navigation];
   const callback1 = obj2.useCallback((arg0, arg1) => {
     if (inputMode === PhoneOrEmailUtils.PhoneOrEmailSelectorForceMode.PHONE) {
-      callback("phone");
+      callback(["phone", "phone_token"]);
       setLoginPhone(arg0, arg1);
     } else {
-      callback("email");
+      callback(["email"]);
       setLoginEmail(arg0);
     }
   }, items2);

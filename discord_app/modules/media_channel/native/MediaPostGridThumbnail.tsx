@@ -1,8 +1,8 @@
-// === Module 12263: MediaPostGridThumbnail ===
+// === Module 12264: MediaPostGridThumbnail ===
 
-// Module 12263 (MediaPostGridThumbnail)
+// Module 12264 (MediaPostGridThumbnail)
 import FastImageDefault from "FastImage" /* 5930 */;
-import ForumPostMedia from "ForumPostMedia" /* 12261 */;
+import ForumPostMedia from "ForumPostMedia" /* 12262 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 18965: ICYMIPopularGuildsStore ===
+// === Module 18968: ICYMIPopularGuildsStore ===
 
-// Module 18965 (ICYMIPopularGuildsStore)
+// Module 18968 (ICYMIPopularGuildsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildStore from "GuildStore" /* 5089 */;

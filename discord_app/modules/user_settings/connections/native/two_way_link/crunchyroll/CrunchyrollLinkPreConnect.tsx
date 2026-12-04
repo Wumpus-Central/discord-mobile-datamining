@@ -1,13 +1,13 @@
-// === Module 7934: CrunchyrollLinkPreConnect ===
+// === Module 7935: CrunchyrollLinkPreConnect ===
 
-// Module 7934 (CrunchyrollLinkPreConnect)
-import _modDef7936 from "module_7936" /* 7936 */;
+// Module 7935 (CrunchyrollLinkPreConnect)
+import _modDef7937 from "module_7937" /* 7937 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_4 = fn(7929).CrunchyrollLinkModalScenes;
+let closure_4 = fn(7930).CrunchyrollLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
-const redirectDestination = fn(7935).CRUNCHYROLL_LINK_DEST_ORIGIN;
+const redirectDestination = fn(7936).CRUNCHYROLL_LINK_DEST_ORIGIN;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles({ image: { width: 152, height: 123 } });
@@ -25,11 +25,11 @@ export default function CrunchyrollLinkPreConnect() {
   const callback1 = noop.useCallback(() => {
     navigation.push(constants.ERROR);
   }, items1);
-  const obj2 = { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7936, imgStyle: tmp.image, title: null, body: null, redirectDestination: null };
+  const obj2 = { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7937, imgStyle: tmp.image, title: null, body: null, redirectDestination: null };
   const intl = navigation(1113).intl;
   obj2.title = intl.string(navigation(1113).t.siPkNp);
   const intl2 = navigation(1113).intl;
   obj2.body = intl2.string(navigation(1113).t.oS4NEH);
   obj2.redirectDestination = redirectDestination;
-  return jsx(navigation(7897).TwoWayLinkPreConnect, { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7936, imgStyle: tmp.image, title: null, body: null, redirectDestination: null });
+  return jsx(navigation(7898).TwoWayLinkPreConnect, { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7937, imgStyle: tmp.image, title: null, body: null, redirectDestination: null });
 };

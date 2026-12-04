@@ -1,21 +1,21 @@
-// === Module 18134: RedesignCategory ===
+// === Module 18136: RedesignCategory ===
 
-// Module 18134 (RedesignCategory)
+// Module 18136 (RedesignCategory)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useChannelNameDefault from "useChannelName" /* 5832 */;
-import CircleXIcon from "CircleXIcon" /* 6947 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7582 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7673 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10519 */;
-import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 11754 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13660 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18135 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18136 */;
+import CircleXIcon from "CircleXIcon" /* 6949 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7675 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10520 */;
+import CategoryCollapseActionCreators from "CategoryCollapseActionCreators" /* 11755 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13661 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18137 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18138 */;
 import noop from "module_19" /* 19 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9751 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7586 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9752 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7588 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
 
 require = fn;
@@ -28,118 +28,130 @@ function renderCategoryItem(muted) {
   if (flag === undefined) {
     flag = false;
   }
-  ({ onPress, onLongPress, styles, trailingAction } = muted);
+  ({ onPress, onLongPress, withMarginTop, styles, trailingAction } = muted);
   const longPressAction = muted.longPressAction;
-  let tmp = null != onPress;
-  ({ withMarginTop, accessibilityState } = muted);
-  if (!tmp) {
-    tmp = null != onLongPress;
-  }
   items = [styles.categoryWrapper, ];
+  const obj = { paddingLeft: longPressAction(575).space.PX_16, marginTop: null, marginBottom: null };
   let num = 0;
   if (withMarginTop) {
     num = closure_9;
   }
-  items[1] = { paddingLeft: 16, marginTop: num, marginBottom };
-  let tmp34Result = name;
+  obj.marginTop = num;
+  obj.marginBottom = marginBottom;
+  items[1] = obj;
+  let tmp35Result = name;
   if (typeof name === "string") {
     let str = "text-subtle";
     if (flag) {
       str = "text-muted";
     }
     const obj2 = { experimental_useNativeText: true, variant: "body-sm/semibold", color: str, lineClamp: 1, style: styles.categoryText, children: name };
-    tmp34Result = closure_12(trailingAction(5736).Text, obj2);
+    tmp35Result = closure_12(trailingAction(5736).Text, obj2);
   }
-  let tmp3 = null;
+  let tmp5 = null;
   if (null != icon) {
     obj3 = { style: styles.iconWrapperStyles, children: icon };
-    tmp3 = closure_12(View, obj3);
+    tmp5 = closure_12(View, obj3);
   }
   let Icon;
   if (trailingAction != null) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(13622).PlusMediumIcon;
+    Icon = trailingAction(13623).PlusMediumIcon;
   }
   if (null == trailingAction) {
-    const items1 = [tmp34Result, , , ];
+    const items1 = [tmp35Result, , ];
     if (null == note) {
       obj4 = { children: null };
       items1[1] = null;
-      items1[2] = tmp3;
-      items1[3] = null;
+      items1[2] = tmp5;
       obj4.children = items1;
-      const tmp18Result = tmp18(tmp19, obj4);
+      const tmp16Result = closure_14(tmp17, obj4);
       const items2 = [];
       if (null != trailingAction) {
-        const obj5 = { name, label: trailingAction.label };
-        items2.push(obj5);
-      }
-      if (null != longPressAction) {
-        const obj6 = { name: name2, label: longPressAction.label };
+        const obj6 = { name, label: trailingAction.label };
         items2.push(obj6);
       }
-      if (tmp) {
-        const obj7 = { accessibilityRole: "header", accessibilityState, accessibilityActions: null, onAccessibilityAction: null, onPress: null, onLongPress: null, style: null, children: null };
-        let tmp33;
-        if (items2.length > 0) {
-          tmp33 = items2;
-        }
-        obj7.accessibilityActions = tmp33;
-        let handleAccessibilityAction;
-        if (items2.length > 0) {
-          handleAccessibilityAction = function handleAccessibilityAction(nativeEvent) {
-            const actionName = nativeEvent.nativeEvent.actionName;
-            if (c18 === actionName) {
-              if (trailingAction != null) {
-                trailingAction.perform();
-              }
-            } else if (c19 === actionName) {
-              if (longPressAction != null) {
-                longPressAction.perform();
-              }
-            }
-          };
-        }
-        obj7.onAccessibilityAction = handleAccessibilityAction;
-        obj7.onPress = onPress;
-        obj7.onLongPress = onLongPress;
-        obj7.style = items;
-        obj7.children = tmp18Result;
-        let tmp28Result = closure_12(trailingAction(6833).PressableHighlight, obj7);
-      } else {
-        const obj8 = { accessibilityRole: "header", style: items, children: tmp18Result };
-        tmp28Result = closure_12(View, obj8);
+      if (null != longPressAction) {
+        const obj7 = { name: name2, label: longPressAction.label };
+        items2.push(obj7);
       }
-      return tmp28Result;
+      if (null == onPress) {
+        if (null == onLongPress) {
+          let categoryMain = items;
+          if (tmp25) {
+            categoryMain = styles.categoryMain;
+          }
+          const obj8 = { accessibilityRole: "header", style: categoryMain, children: tmp16Result };
+          let tmp30Result = closure_12(View, obj8);
+        }
+        let tmp16Result2 = tmp30Result;
+        if (tmp25) {
+          const items3 = [styles.categoryRow, ];
+          let num2 = 0;
+          if (withMarginTop) {
+            num2 = closure_9;
+          }
+          const obj9 = { style: null, children: null };
+          const obj10 = { marginTop: num2, marginBottom };
+          items3[1] = obj10;
+          obj9.style = items3;
+          const items4 = [tmp30Result, null];
+          obj9.children = items4;
+          tmp16Result2 = closure_14(View, obj9);
+        }
+        return tmp16Result2;
+      }
+      const obj11 = { accessibilityRole: "header", accessibilityState: muted.accessibilityState, accessibilityActions: null, onAccessibilityAction: null, onPress: null, onLongPress: null, style: null, children: null };
+      let tmp32;
+      if (items2.length > 0) {
+        tmp32 = items2;
+      }
+      obj11.accessibilityActions = tmp32;
+      let handleAccessibilityAction;
+      if (items2.length > 0) {
+        handleAccessibilityAction = function handleAccessibilityAction(nativeEvent) {
+          const actionName = nativeEvent.nativeEvent.actionName;
+          if (c18 === actionName) {
+            if (trailingAction != null) {
+              trailingAction.perform();
+            }
+          } else if (c19 === actionName) {
+            if (longPressAction != null) {
+              longPressAction.perform();
+            }
+          }
+        };
+      }
+      obj11.onAccessibilityAction = handleAccessibilityAction;
+      obj11.onPress = onPress;
+      obj11.onLongPress = onLongPress;
+      if (null != null) {
+        items = styles.categoryMain;
+      }
+      obj11.style = items;
+      obj11.children = tmp16Result;
+      tmp30Result = closure_12(trailingAction(6835).PressableHighlight, obj11);
     } else {
-      styles = { style: null, children: null };
-      styles.style = "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper;
-      styles.children = note;
-      closure_12(View, styles);
-      const tmp21 = "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper;
+      const obj12 = { style: "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper, children: note };
+      closure_12(View, obj12);
     }
   } else {
-    const obj9 = { style: styles.endAlignedWrapper, children: null };
-    let obj10 = { accessible: !tmp, accessibilityRole: "button", accessibilityLabel: null, onPress: null, hitSlop: null, androidRippleConfig: null, children: null };
-    let label;
-    if (!tmp) {
-      label = trailingAction.label;
-    }
-    obj10.accessibilityLabel = label;
-    obj10.onPress = trailingAction.perform;
-    obj10.hitSlop = hitSlop;
-    obj10.androidRippleConfig = androidRippleConfig;
-    colors = longPressAction(575).colors;
-    const obj11 = { size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
-    colors = closure_12(Icon, obj11);
-    obj10.children = colors;
-    obj10 = closure_12(trailingAction(6833).PressableOpacity, obj10);
-    obj9.children = obj10;
-    closure_12(View, obj9);
+    const obj13 = { style: styles.endAlignedWrapper, children: null };
+    let obj14 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, hitSlop: null, androidRippleConfig: null, children: null };
+    ({ label: obj5.accessibilityLabel, perform: obj5.onPress } = trailingAction);
+    obj14.hitSlop = hitSlop;
+    obj14.androidRippleConfig = androidRippleConfig;
+    colors = tmp(575).colors;
+    const obj27 = { accessible: false, size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
+    colors = closure_12(Icon, obj27);
+    obj14.children = colors;
+    obj14 = closure_12(trailingAction(6835).PressableOpacity, obj14);
+    obj13.children = obj14;
+    closure_12(View, obj13);
   }
-  const obj = { paddingLeft: 16, marginTop: num, marginBottom };
+  tmp = longPressAction;
 }
 const View = fn(17).View;
 const RedesignChannelListConstants = fn(5773);
@@ -148,7 +160,8 @@ const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
 const createStyles = fn(5218);
 const styles = createStyles.createStyles(() => {
-  const obj = { categoryWrapper: { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical, paddingRight: 16 }, categoryText: null, noteWrapper: null, iconWrapperStyles: null, endAlignedWrapper: null };
+  const obj = { categoryWrapper: { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical, paddingRight: nativeDefault.space.PX_16 }, categoryText: null, noteWrapper: null, iconWrapperStyles: null, endAlignedWrapper: null, categoryRow: null, categoryMain: null };
+  const obj2 = { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical, paddingRight: nativeDefault.space.PX_16 };
   let num = 0;
   if (obj3.isAndroid()) {
     num = -1;
@@ -156,10 +169,13 @@ const styles = createStyles.createStyles(() => {
   obj.categoryText = { flexShrink: 1, marginTop: num, lineHeight };
   obj.noteWrapper = { marginLeft: 4 };
   obj.iconWrapperStyles = { marginLeft: 4 };
-  const obj2 = { display: "flex", flexDirection: "row", alignItems: "center", paddingVertical, paddingRight: 16 };
   obj3 = PlatformUtils;
   obj4 = { flexShrink: 1, marginTop: num, lineHeight };
-  obj.endAlignedWrapper = { paddingLeft: nativeDefault.space.PX_8, marginLeft: "auto" };
+  obj.endAlignedWrapper = { paddingLeft: nativeDefault.space.PX_8, marginLeft: "auto", alignSelf: "center" };
+  const obj5 = { paddingLeft: nativeDefault.space.PX_8, marginLeft: "auto", alignSelf: "center" };
+  obj.categoryRow = { flexDirection: "row", alignItems: "stretch", paddingRight: nativeDefault.space.PX_16 };
+  const obj6 = { flexDirection: "row", alignItems: "stretch", paddingRight: nativeDefault.space.PX_16 };
+  obj.categoryMain = { flex: 1, flexDirection: "row", alignItems: "center", alignSelf: "stretch", paddingLeft: nativeDefault.space.PX_16, paddingVertical };
   return obj;
 });
 const hitSlop = { top: 16, bottom: 16, left: 16, right: 16 };
@@ -244,7 +260,7 @@ export function CategoryChannel(channel) {
   colors = nativeDefault.colors;
   const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj7.icon = closure_12(channel(12745).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
+  obj7.icon = closure_12(channel(12746).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed2 ? obj3 : obj4 });
   obj7.accessibilityState = { expanded: !collapsed2 };
   return renderCategoryItem(obj7);
 }
@@ -268,7 +284,7 @@ export function RecentlyActiveCategory(guildId) {
   colors = stateFromStores(575).colors;
   obj3 = {};
   const merged1 = Object.assign(merged);
-  obj3.icon = closure_12(tmp2(12745).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
+  obj3.icon = closure_12(tmp2(12746).ChevronSmallDownIcon, { size: "xxs", color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE, style: collapsed ? obj3 : obj4 });
   obj3.accessibilityState = { expanded: !collapsed };
   return renderCategoryItem(obj3);
 }
