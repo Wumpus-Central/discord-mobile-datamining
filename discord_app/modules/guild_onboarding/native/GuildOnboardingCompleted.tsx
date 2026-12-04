@@ -291,7 +291,7 @@ export default function GuildOnboardingCompleted(guildId) {
       const items12 = [tmp27];
       const items13 = [tmp.container];
       let prop = null;
-      const SafeAreaPaddingView = tmp2(7592).SafeAreaPaddingView;
+      const SafeAreaPaddingView = tmp2(7594).SafeAreaPaddingView;
       if (null == guildSplashURL) {
         prop = tmp.containerWithoutSplash;
       }
@@ -375,8 +375,8 @@ export default function GuildOnboardingCompleted(guildId) {
       const obj22 = { style: null, children: null };
       const items18 = [tmp.animation, tmp25];
       obj22.style = items18;
-      const obj23 = { guild: stateFromStores1, size: tmp2(6675).GuildIconSizes.LARGE };
-      const items19 = [isScreenReaderEnabled(tmp7(6675), obj23), ,];
+      const obj23 = { guild: stateFromStores1, size: tmp2(6677).GuildIconSizes.LARGE };
+      const items19 = [isScreenReaderEnabled(tmp7(6677), obj23), ,];
       const obj24 = { style: tmp.animationText, children: null };
       const obj25 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", children: null };
       const intl4 = tmp2(1113).intl;
@@ -384,7 +384,7 @@ export default function GuildOnboardingCompleted(guildId) {
       obj25.children = intl4.format(tmp2(1113).t.FXREhf, obj26);
       const items20 = [isScreenReaderEnabled(tmp2(5736).Text, obj25)];
       const obj27 = { variant: "body-xs/normal", color: "text-muted", children: null };
-      const tmp7Result3 = tmp7(6675);
+      const tmp7Result3 = tmp7(6677);
       const _HermesInternal2 = HermesInternal;
       obj27.children = "" + tmp7(2173)().format("LL");
       items20[1] = isScreenReaderEnabled(tmp2(5736).Text, obj27);
@@ -392,7 +392,7 @@ export default function GuildOnboardingCompleted(guildId) {
       items19[1] = ref(c4, obj24);
       const obj28 = { source: null, style: null };
       const obj32 = tmp7(2173)();
-      obj28.source = tmp7(7688);
+      obj28.source = tmp7(7690);
       obj28.style = tmp.wave;
       items19[2] = isScreenReaderEnabled(tmp7(5930), obj28);
       obj22.children = items19;

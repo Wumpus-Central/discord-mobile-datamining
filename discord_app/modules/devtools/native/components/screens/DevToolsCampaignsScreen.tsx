@@ -19,7 +19,7 @@ const require = globalThis.__r;
 
 require = fn;
 function CampaignPicker() {
-  const tmp2 = loading(17646)();
+  const tmp2 = loading(17648)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -166,7 +166,7 @@ function NitroPicker() {
   const NITRO_OPTIONS = useCampaignDevTools.NITRO_OPTIONS;
   obj2.children = NITRO_OPTIONS.map((label) =>
     closure_7(
-      label(6824).TableRow,
+      label(6826).TableRow,
       {
         label: label.label,
         onPress() {

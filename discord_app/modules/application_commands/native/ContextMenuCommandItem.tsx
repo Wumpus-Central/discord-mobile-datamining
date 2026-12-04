@@ -46,7 +46,7 @@ export default function ContextMenuCommandItem(item) {
   }, items);
   const tmp = closure_6();
   const tmp5 = item;
-  const applicationCommandsIconSource = item(13006).getApplicationCommandsIconSource(section);
+  const applicationCommandsIconSource = item(13007).getApplicationCommandsIconSource(section);
   const obj2 = {
     accessibilityLabel: memo,
     onPress,
@@ -65,7 +65,7 @@ export default function ContextMenuCommandItem(item) {
   obj2.trailing = jsx(tmp5(5941).SendMessageIcon, {});
   obj2.start = start;
   obj2.end = end;
-  return jsx(item(6824).TableRow, {
+  return jsx(item(6826).TableRow, {
     accessibilityLabel: memo,
     onPress,
     label: item.displayName,

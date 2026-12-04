@@ -11,7 +11,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ChatInputActionType = fn(12776).ChatInputActionType;
+const ChatInputActionType = fn(12777).ChatInputActionType;
 const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

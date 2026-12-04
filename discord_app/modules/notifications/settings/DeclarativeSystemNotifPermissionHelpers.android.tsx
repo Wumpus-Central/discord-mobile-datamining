@@ -8,7 +8,7 @@ import NotifSettings from "../../../../discord_common/js/shared/shared-constants
 import size from "../../../../_runtime/metro/00002__.js";
 
 function refreshSystemNotifPermissions() {
-  const tmp = settings(16134);
+  const tmp = settings(16135);
   let androidNotifChannelStates;
   if (tmp != null) {
     const getAndroidNotifChannelStates = tmp.getAndroidNotifChannelStates;
@@ -34,9 +34,9 @@ function refreshSystemNotifPermissions() {
       }
       continue;
     }
-    settings = androidNotifChannelStates(16131).getAssignedNotifSettingsAndMappings().settings;
+    settings = androidNotifChannelStates(16132).getAssignedNotifSettingsAndMappings().settings;
     const _Map = Map;
-    const obj2 = androidNotifChannelStates(16131);
+    const obj2 = androidNotifChannelStates(16132);
     const _Object = Object;
     const entries = Object.entries(obj);
     let found = entries.filter((item) => {

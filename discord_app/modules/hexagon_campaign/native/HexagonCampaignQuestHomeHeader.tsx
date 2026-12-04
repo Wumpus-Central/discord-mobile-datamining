@@ -127,7 +127,7 @@ export default function HexagonCampaignQuestHomeHeader() {
     let obj4 = { style: tmp.container, children: null };
     const obj5 = { style: tmp.banner, children: null };
     const obj6 = { style: tmp.bannerImage, resizeMode: "cover", accessible: false };
-    const items2 = [closure_8(tmp2(16921).HexagonCampaignHeroBackgroundImage, obj6), , ,];
+    const items2 = [closure_8(tmp2(16923).HexagonCampaignHeroBackgroundImage, obj6), , ,];
     const obj7 = {
       colors: memo,
       locations: [0.716, 0.823, 1],
@@ -136,7 +136,7 @@ export default function HexagonCampaignQuestHomeHeader() {
     };
     items2[1] = closure_8(tmp5(5763), obj7);
     const obj8 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    items2[2] = closure_8(tmp2(16924).HexagonCampaignLogoImage, obj8);
+    items2[2] = closure_8(tmp2(16926).HexagonCampaignLogoImage, obj8);
     const obj9 = { style: tmp.sponsoredTag, children: null };
     const obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", children: null };
     const intl = tmp2(1113).intl;
@@ -147,7 +147,7 @@ export default function HexagonCampaignQuestHomeHeader() {
     const items3 = [closure_9(closure_5, obj5)];
     const obj11 = { style: tmp.cardShadow, children: null };
     const obj12 = { style: tmp.card, children: null };
-    const obj13 = { style: tmp.cardArt, children: closure_8(tmp2(16927).BundleAbstractUI, { accessible: false }) };
+    const obj13 = { style: tmp.cardArt, children: closure_8(tmp2(16929).BundleAbstractUI, { accessible: false }) };
     const items4 = [closure_8(closure_5, obj13)];
     const obj14 = { direction: "vertical", spacing: tmp5(575).space.PX_12, style: tmp.cardContent, children: null };
     const obj15 = { direction: "vertical", spacing: tmp5(575).space.PX_8, children: null };
@@ -172,7 +172,7 @@ export default function HexagonCampaignQuestHomeHeader() {
             variant: "body-xs/medium",
             color: "text-link",
             accessibilityRole: "link",
-            onPress: isHexagonCampaignQuestHomeHeaderEnabled(16432).openHexagonCampaignLearnMore,
+            onPress: isHexagonCampaignQuestHomeHeaderEnabled(16433).openHexagonCampaignLearnMore,
             children,
           },
           arg1,

@@ -96,7 +96,7 @@ export default function UserSettingsStartupTimings() {
               closure_128_1 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(9784).getAppFirstVisibleTimestamp(), done: false };
+              const obj5 = { value: tmp5(9785).getAppFirstVisibleTimestamp(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -108,9 +108,9 @@ export default function UserSettingsStartupTimings() {
             return obj6;
           } else {
             closure_128_0 = value;
-            closure_128_1 = tmp5(10836)(closure_128_0);
+            closure_128_1 = tmp5(10837)(closure_128_0);
             const obj7 = { message: closure_128_1 };
-            tmp2(8964).showShareActionSheet(obj7, "Startup Timing");
+            tmp2(8965).showShareActionSheet(obj7, "Startup Timing");
             c3 = 3;
             return { value: "JSON", done: null };
           }
@@ -294,6 +294,6 @@ export default function UserSettingsStartupTimings() {
   obj5.renderItem = function renderItem(children) {
     return closure_8(lastTrackedAppUiViewed2Properties, { children: children.item });
   };
-  obj4.children = closure_8(tmp10(7594).FlashList, obj5);
+  obj4.children = closure_8(tmp10(7596).FlashList, obj5);
   return closure_8(checked, obj4);
 }

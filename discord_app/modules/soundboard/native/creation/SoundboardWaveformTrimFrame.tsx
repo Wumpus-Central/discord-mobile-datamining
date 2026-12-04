@@ -1,7 +1,7 @@
 // discord_app/modules/soundboard/native/creation/SoundboardWaveformTrimFrame.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import LegacyBaseButton from "../../../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/06993_LegacyBaseButton.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const lg = nativeDefault.radii.lg;
-let closure_8 = 1 / fn(20668).WAVEFORM_BAR_COUNT;
+let closure_8 = 1 / fn(20675).WAVEFORM_BAR_COUNT;
 let items = [{ name: "increment" }, { name: "decrement" }];
 let items1 = [
   {

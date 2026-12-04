@@ -169,7 +169,7 @@ export function useReferralProgramEligibleUsers(searchQuery) {
                       closure_133_5 = closure_133_4[0];
                       if (closure_133_4[1] === searchQuery(6032).ReferralOfferStatus.PENDING) {
                         if (!closure_134_12.has(closure_133_5)) {
-                          obj3 = searchQuery(7825);
+                          obj3 = searchQuery(7827);
                           c9 = 5;
                           c10 = 1;
                           let obj7 = { value: obj3.getUser(closure_133_5), done: false };

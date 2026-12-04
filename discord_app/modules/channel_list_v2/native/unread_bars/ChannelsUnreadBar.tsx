@@ -265,11 +265,11 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   ChannelsUnreadBarTsx1.__initData = tmp25;
   const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(ChannelsUnreadBarTsx1);
   if (first) {
-    let ArrowSmallUpIcon = tmp7(6782).AtIcon;
+    let ArrowSmallUpIcon = tmp7(6784).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(17702).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(17704).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(17700).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(17702).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

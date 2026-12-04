@@ -314,10 +314,10 @@ function YouScreenPrimaryInfoSection(arg0) {
 }
 const View = fn(17).View;
 const useIsContentShown = fn(5059).useIsContentShown;
-const UserProfileSections = fn(8741).UserProfileSections;
-let UserProfileThemeTypes = fn(7685).UserProfileThemeTypes;
+const UserProfileSections = fn(8742).UserProfileSections;
+let UserProfileThemeTypes = fn(7687).UserProfileThemeTypes;
 const ContentDismissActionType = fn(5064).ContentDismissActionType;
-let closure_12 = fn(16419).UserProfileEditAutoFocusElement;
+let closure_12 = fn(16420).UserProfileEditAutoFocusElement;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 const size = fn(2);

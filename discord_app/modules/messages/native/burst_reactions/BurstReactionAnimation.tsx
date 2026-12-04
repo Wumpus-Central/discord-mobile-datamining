@@ -48,6 +48,6 @@ export default function BurstReactionAnimation(arg0) {
     const merged1 = Object.assign(merged);
     const merged2 = Object.assign(obj3);
     obj4.source = burstReactionAnimationSource;
-    return jsx(importDefault(withFadeOut ? 11362 : 6613), { style: tmp2.content, loop: false, speed: null });
+    return jsx(importDefault(withFadeOut ? 11363 : 6614), { style: tmp2.content, loop: false, speed: null });
   }
 }

@@ -383,7 +383,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_25();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  const obj = applicationId(8745);
+  const obj = applicationId(8746);
   items = [AuthenticationStore];
   const stateFromStores = applicationId(504).useStateFromStores(items, () => id.getId());
   const items1 = [applicationId];
@@ -551,10 +551,10 @@ function PreviewBot(projectId) {
       alwaysRespectKeyboard: true,
       disableGradient: true,
     };
-    const items8 = [closure_23(previewApplicationId(11486), obj7, stateFromStores.id)];
+    const items8 = [closure_23(previewApplicationId(11487), obj7, stateFromStores.id)];
     let tmp30Result = null;
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = closure_23(tmp7(19248).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = closure_23(tmp7(19250).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     obj6.children = items8;
@@ -565,7 +565,7 @@ function PreviewBot(projectId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const conjureDesignFeedbackStore = fn(19223);
+const conjureDesignFeedbackStore = fn(19225);
 ({ exitConjureDesignFeedback: closure_14, useConjureDesignFeedback: closure_15 } = conjureDesignFeedbackStore);
 const Constants = fn(1071);
 ({

@@ -270,17 +270,17 @@ export default function ChannelSettingsEditForumTag(channelId) {
             closure_6(null);
             closure_8("");
           },
-          children: tmp27(tmp3(6947).CircleXIcon, { size: "xs" }),
+          children: tmp27(tmp3(6949).CircleXIcon, { size: "xs" }),
         };
-        let tmp27Result = tmp27(tmp3(6833).PressableOpacity, obj12);
+        let tmp27Result = tmp27(tmp3(6835).PressableOpacity, obj12);
       } else {
         tmp27Result = null;
       }
       const obj13 = { children: null };
       const obj14 = { hasIcons: true, children: null };
       obj8.trailing = tmp27Result;
-      obj14.children = tmp27(tmp3(6824).TableRow, obj8);
-      const items6 = [tmp27(tmp3(6915).TableRowGroup, obj14)];
+      obj14.children = tmp27(tmp3(6826).TableRow, obj8);
+      const items6 = [tmp27(tmp3(6917).TableRowGroup, obj14)];
       const obj15 = { style: tmp.hint, children: null };
       const obj16 = { variant: "body-sm/medium", color: "text-muted", children: null };
       let intl2 = tmp3(1113).intl;
@@ -309,8 +309,8 @@ export default function ChannelSettingsEditForumTag(channelId) {
         }
         closure_10(tmp2);
       };
-      obj18.children = tmp27(tmp3(7678).TableSwitchRow, obj17);
-      items7[1] = tmp27(tmp3(6915).TableRowGroup, obj18);
+      obj18.children = tmp27(tmp3(7680).TableSwitchRow, obj17);
+      items7[1] = tmp27(tmp3(6917).TableRowGroup, obj18);
       let tmp27Result3 = null;
       if (!tmp2) {
         const obj19 = { hasIcons: false, children: null };
@@ -336,8 +336,8 @@ export default function ChannelSettingsEditForumTag(channelId) {
           };
           actions_AlertActionCreatorsDefault.show(obj2);
         };
-        obj19.children = tmp27(tmp3(6824).TableRow, obj20);
-        tmp27Result3 = tmp27(tmp3(6915).TableRowGroup, obj19);
+        obj19.children = tmp27(tmp3(6826).TableRow, obj20);
+        tmp27Result3 = tmp27(tmp3(6917).TableRowGroup, obj19);
       }
       items7[2] = tmp27Result3;
       obj6.children = items7;
@@ -363,9 +363,9 @@ export default function ChannelSettingsEditForumTag(channelId) {
       str2 = "";
     }
     obj21.name = str2;
-    tmp27Result4 = tmp27(tag(7600), obj21);
+    tmp27Result4 = tmp27(tag(7602), obj21);
     tmp31 = tag;
-    const tmp32 = tag(7600);
+    const tmp32 = tag(7602);
   }
-  tmp27Result4 = tmp27(tmp3(9478).ReactionIcon, {});
+  tmp27Result4 = tmp27(tmp3(9479).ReactionIcon, {});
 }

@@ -41,7 +41,7 @@ export default function AppLauncherAutocompleteOption(arg0) {
     }
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(12959, dependencyMap.paths),
+      asyncRequireImpl(12960, dependencyMap.paths),
       "AppLauncherAutocompleteActionSheet",
       {
         option,

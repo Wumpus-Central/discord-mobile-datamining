@@ -14,8 +14,9 @@ const result = size.fileFinishedImporting(
 );
 
 export default {
-  showModal(isTargetedDisclosure) {
-    ({ creative, trackingCtx } = isTargetedDisclosure);
+  showModal(arg0) {
+    ({ creative, trackingCtx } = arg0);
+    ({ isTargetedDisclosure, returnRef } = arg0);
     const obj = captureAdUserAction;
     const obj5 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL };
     const merged = Object.assign(AdCreativeUtils.getCreativeAnalyticsParams(creative));
@@ -64,9 +65,10 @@ export default {
     }
     const obj9 = {};
     const merged1 = Object.assign(tmp6);
-    obj9.isTargetedDisclosure = isTargetedDisclosure.isTargetedDisclosure;
-    obj4.pushLazy(asyncRequireImpl(17004, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
-    const tmp5 = asyncRequireImpl(17004, dependencyMap.paths);
+    obj9.isTargetedDisclosure = isTargetedDisclosure;
+    obj9.returnRef = returnRef;
+    obj4.pushLazy(asyncRequireImpl(17006, dependencyMap.paths), obj9, QUEST_DISCLOSURE_MODAL);
+    const tmp5 = asyncRequireImpl(17006, dependencyMap.paths);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(QUEST_DISCLOSURE_MODAL);

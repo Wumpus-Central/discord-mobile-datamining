@@ -25,7 +25,7 @@ export function showShareActionSheet(source, SECURE_FRAMES_STREAM_BOTTOM_SHEET) 
     let mediaShareParams = require("ShowShareActionSheetUtils").getMediaShareParams(source.source);
     const obj2 = require("ShowShareActionSheetUtils");
   } else {
-    mediaShareParams = { mediaFallbackUrl: "fileBytes", mediaStagingOptions: "AnalyticEvents" };
+    mediaShareParams = { mediaFallbackUrl: "getGuild", mediaStagingOptions: "defineProperty" };
   }
   ({ mediaFallbackUrl, mediaStagingOptions } = mediaShareParams);
   if (null == source.source) {

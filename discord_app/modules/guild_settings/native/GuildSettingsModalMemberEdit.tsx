@@ -406,8 +406,8 @@ prototype["updateNavigator"] = function updateNavigator(submitting) {
         return collapsedCategories(HeaderActionButton.HeaderActionButton, obj);
       };
     } else if (null != onClose) {
-      fn = self(6852).getHeaderCloseButton(onClose);
-      let obj = self(6852);
+      fn = self(6854).getHeaderCloseButton(onClose);
+      let obj = self(6854);
     }
     let obj2 = { headerLeft: fn, headerRight: null, headerTitle: null };
     if (submitting) {
@@ -616,7 +616,7 @@ export default function MemberModalEdit(onClose) {
   onClose = onClose.onClose;
   const onRemove = onClose.onRemove;
   ({ guildId, userId } = onClose);
-  const tmp = onRemove(6686)(guildId);
+  const tmp = onRemove(6688)(guildId);
   closure_2 = tmp;
   items = [onClose, onRemove, tmp];
   const memo = noop.useMemo(() => {
@@ -641,7 +641,7 @@ export default function MemberModalEdit(onClose) {
           const merged = Object.assign(arg0);
           obj.guildId = guildId;
           obj.onKick = onKick;
-          return closure_2_18(onRemove(12318), obj);
+          return closure_2_18(onRemove(12319), obj);
         },
       },
       [closure_2_17.MEMBER_BAN]: {
@@ -653,7 +653,7 @@ export default function MemberModalEdit(onClose) {
           const merged = Object.assign(arg0);
           obj.guildId = guildId;
           obj.onBan = onBan;
-          return closure_2_18(onRemove(12325), obj);
+          return closure_2_18(onRemove(12326), obj);
         },
       },
     };
@@ -661,6 +661,6 @@ export default function MemberModalEdit(onClose) {
   let obj = { screens: memo, initialRouteName: constants3.MEMBER_EDIT, initialRouteStack: null };
   const items1 = [{ name: constants3.MEMBER_EDIT, params: { userId } }];
   obj.initialRouteStack = items1;
-  return closure_18(onClose(7336).Navigator, obj);
+  return closure_18(onClose(7338).Navigator, obj);
 }
 export { GuildSettingsModalMemberEditScene };

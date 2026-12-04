@@ -7,7 +7,7 @@ import parseURLDefault from "../../../utils/native/parseURL.tsx";
 import QuestTypes from "../QuestTypes.tsx";
 import AdCreativeType from "../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
 import CheckmarkLargeIcon2 from "../../../design/components/Icon/native/redesign/generated/CheckmarkLargeIcon.tsx";
-import _modDef7879 from "../../../../_runtime/metro/07879__.js";
+import _modDef7880 from "../../../../_runtime/metro/07880__.js";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
 import QuestUtils from "QuestUtils.native.tsx";
 import QuestActionCreators from "../QuestActionCreators.tsx";
@@ -17,7 +17,7 @@ import captureAdUserActionTypes from "../../ads/analytics/captureAdUserActionTyp
 import QuestCopyUtils from "../utils/QuestCopyUtils.tsx";
 import QuestPlatformUtils from "../utils/QuestPlatformUtils.tsx";
 import LinkExternalSmallIcon from "../../../design/components/Icon/native/redesign/generated/LinkExternalSmallIcon.tsx";
-import _modDef16973 from "../../../../_runtime/metro/16973__.js";
+import _modDef16975 from "../../../../_runtime/metro/16975__.js";
 import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModal/QuestDisclosureModalActionCreators.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -27,7 +27,7 @@ require = fn;
 function renderDefaultButton(ref) {
   const obj = { ref: ref.ref };
   const merged = Object.assign(_objectWithoutProperties(ref, closure_3));
-  obj.icon = _modDef7879;
+  obj.icon = _modDef7880;
   obj.variant = "secondary";
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.CAgr1w);
@@ -44,7 +44,7 @@ let result = size.fileFinishedImporting("modules/quests/native/QuestContextMenu.
 export default noop.memo(function QuestContextMenu(children) {
   children = children.children;
   if (children === undefined) {
-    children = stateFromStores;
+    children = handleResetHasBeenSeenClick;
   }
   const quest = children.quest;
   let flag = children.showShareLink;
@@ -67,30 +67,35 @@ export default noop.memo(function QuestContextMenu(children) {
   let memo2;
   let shouldShowQuestPreviewOverrides;
   let memo3;
-  const questPreviewActions = quest(sourceQuestContent[8]).useQuestPreviewActions(quest.id);
+  const buttonRef = quest(sourceQuestContent[8]).useAnimatedRef();
+  let obj = quest(sourceQuestContent[8]);
+  const questPreviewActions = quest(sourceQuestContent[9]).useQuestPreviewActions(quest.id);
   const handleComplete = questPreviewActions.handleComplete;
   const handleProgress = questPreviewActions.handleProgress;
   const handleResetDismissibilityClick = questPreviewActions.handleResetDismissibilityClick;
   const handleResetStatusClick = questPreviewActions.handleResetStatusClick;
   const handleOverridePreviewClick = questPreviewActions.handleOverridePreviewClick;
-  const handleResetHasBeenSeenClick = questPreviewActions.handleResetHasBeenSeenClick;
-  let obj = quest(sourceQuestContent[8]);
-  items = [handleResetStatusClick];
-  stateFromStores = quest(sourceQuestContent[9]).useStateFromStores(
+  handleResetHasBeenSeenClick = questPreviewActions.handleResetHasBeenSeenClick;
+  let obj2 = quest(sourceQuestContent[9]);
+  items = [handleResetDismissibilityClick];
+  const stateFromStores = quest(sourceQuestContent[10]).useStateFromStores(
     items,
-    () => handleResetStatusClick.getQuestPreviewOverride(quest(sourceQuestContent[10]).QuestContent.QUEST_BAR_MOBILE),
+    () =>
+      handleResetDismissibilityClick.getQuestPreviewOverride(
+        quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE,
+      ),
     [],
   );
-  let obj2 = quest(sourceQuestContent[9]);
-  const getQuestImpressionId = quest(sourceQuestContent[11]).useGetQuestImpressionId();
-  let obj3 = quest(sourceQuestContent[11]);
-  const externalCtaLabel = quest(sourceQuestContent[12]).getExternalCtaLabel(quest);
+  let obj3 = quest(sourceQuestContent[10]);
+  const getQuestImpressionId = quest(sourceQuestContent[12]).useGetQuestImpressionId();
+  const obj4 = quest(sourceQuestContent[12]);
+  const externalCtaLabel = quest(sourceQuestContent[13]).getExternalCtaLabel(quest);
   if (flag) {
-    flag = tmp(tmp2[13]).isShareableQuest(quest.config);
-    let tmpResult = tmp(tmp2[13]);
+    flag = tmp(tmp2[14]).isShareableQuest(quest.config);
+    let tmpResult = tmp(tmp2[14]);
   }
   let items1 = [quest, getQuestImpressionId, sourceQuestContent];
-  action = handleResetDismissibilityClick.useCallback(() => {
+  action = handleProgress.useCallback(() => {
     let isIOSResult = PlatformUtils.isIOS();
     if (isIOSResult) {
       const tmp5 = parseURLDefault;
@@ -116,7 +121,7 @@ export default noop.memo(function QuestContextMenu(children) {
     };
   }, items1);
   let items2 = [flag, quest.id, getQuestImpressionId, sourceQuestContent];
-  callback1 = handleResetDismissibilityClick.useCallback(() => {
+  callback1 = handleProgress.useCallback(() => {
     if (flag) {
       const obj2 = {
         content: QuestTypes.QuestContent.QUEST_HOME_MOBILE,
@@ -130,11 +135,12 @@ export default noop.memo(function QuestContextMenu(children) {
       AccessibilityAnnouncer.announce(intl.string(util.t["+5kSoW"]));
     }
   }, items2);
-  let items3 = [quest, sourceQuestContent];
-  callback2 = handleResetDismissibilityClick.useCallback(() => {
-    const obj2 = { creative: null, isTargetedDisclosure: false, trackingCtx: null };
+  let items3 = [quest, sourceQuestContent, buttonRef];
+  callback2 = handleProgress.useCallback(() => {
+    const obj2 = { creative: null, isTargetedDisclosure: false, returnRef: null, trackingCtx: null };
     const obj = QuestDisclosureModalActionCreatorsDefault;
     obj2.creative = { type: AdCreativeType.AdCreativeType.QUEST, quest };
+    obj2.returnRef = buttonRef;
     const obj3 = { type: AdCreativeType.AdCreativeType.QUEST, quest };
     obj2.trackingCtx = {
       content: QuestTypes.QuestContent.QUEST_HOME_MOBILE,
@@ -144,17 +150,11 @@ export default noop.memo(function QuestContextMenu(children) {
     obj.showModal(obj2);
   }, items3);
   const items4 = [quest.id];
-  callback3 = handleResetDismissibilityClick.useCallback(
-    () => QuestActionCreators.manuallyStartConsoleQuest(quest.id, true),
-    items4,
-  );
+  callback3 = handleProgress.useCallback(() => QuestActionCreators.manuallyStartConsoleQuest(quest.id, true), items4);
   const items5 = [quest.id];
-  callback4 = handleResetDismissibilityClick.useCallback(
-    () => QuestActionCreators.manualStopConsoleQuest(quest.id),
-    items5,
-  );
+  callback4 = handleProgress.useCallback(() => QuestActionCreators.manualStopConsoleQuest(quest.id), items5);
   const items6 = [externalCtaLabel, action, callback2, flag, callback1];
-  memo = handleResetDismissibilityClick.useMemo(() => {
+  memo = handleProgress.useMemo(() => {
     items = [
       {
         label: externalCtaLabel,
@@ -167,7 +167,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef16973;
+    obj2.iconSource = _modDef16975;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };
@@ -184,7 +184,7 @@ export default noop.memo(function QuestContextMenu(children) {
     return items;
   }, items6);
   const items7 = [quest, callback3, callback4];
-  memo1 = handleResetDismissibilityClick.useMemo(() => {
+  memo1 = handleProgress.useMemo(() => {
     if (obj.isConsoleQuest(quest)) {
       const obj2 = { label: "Start Console Heartbeat", action: callback3 };
       items = [obj2];
@@ -205,7 +205,7 @@ export default noop.memo(function QuestContextMenu(children) {
     handleResetHasBeenSeenClick,
     quest.id,
   ];
-  memo2 = handleResetDismissibilityClick.useMemo(() => {
+  memo2 = handleProgress.useMemo(() => {
     items = [
       {
         label: "Set Random Quest Progress",
@@ -221,24 +221,24 @@ export default noop.memo(function QuestContextMenu(children) {
     items[HermesBuiltin.arraySpread(memo1, 5)] = {
       label: "Copy Quest ID",
       action() {
-        return quest(sourceQuestContent[27]).copy(id.id);
+        return quest(sourceQuestContent[28]).copy(id.id);
       },
     };
     return items;
   }, items8);
-  const obj4 = quest(sourceQuestContent[12]);
-  shouldShowQuestPreviewOverrides = quest(sourceQuestContent[8]).useShouldShowQuestPreviewOverrides(quest);
+  const obj5 = quest(sourceQuestContent[13]);
+  shouldShowQuestPreviewOverrides = quest(sourceQuestContent[9]).useShouldShowQuestPreviewOverrides(quest);
   const items9 = [handleOverridePreviewClick, quest.id];
   let id;
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
   items9[2] = id;
-  memo3 = handleResetDismissibilityClick.useMemo(() => {
+  memo3 = handleProgress.useMemo(() => {
     const obj = {
       label: "Show in Quest Bar",
       action() {
-        return handleOverridePreviewClick(quest(sourceQuestContent[10]).QuestContent.QUEST_BAR_MOBILE);
+        return handleOverridePreviewClick(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE);
       },
       IconComponent: null,
     };
@@ -255,7 +255,7 @@ export default noop.memo(function QuestContextMenu(children) {
   }, items9);
   const items10 = [memo, memo2, quest.preview, shouldShowQuestPreviewOverrides, memo3, additionalItems];
   const items11 = [quest.id, getQuestImpressionId, sourceQuestContent];
-  const items12 = obj6.useMemo(() => {
+  const items12 = obj7.useMemo(() => {
     if (null != additionalItems) {
       items = [memo, tmp];
       let items1 = items;
@@ -274,7 +274,7 @@ export default noop.memo(function QuestContextMenu(children) {
     }
     return tmp6;
   }, items10);
-  const onOpen = obj6.useCallback(() => {
+  const onOpen = obj7.useCallback(() => {
     const obj = captureAdUserAction;
     obj.captureAdUserAction({
       type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL,
@@ -286,9 +286,10 @@ export default noop.memo(function QuestContextMenu(children) {
       impressionId: getQuestImpressionId(),
     });
   }, items11);
-  return handleResetHasBeenSeenClick(quest(sourceQuestContent[31]).ContextMenu, {
+  return handleOverridePreviewClick(quest(sourceQuestContent[32]).ContextMenu, {
     items: items12,
     onOpen,
+    buttonRef,
     triggerOnTap: true,
     children,
   });

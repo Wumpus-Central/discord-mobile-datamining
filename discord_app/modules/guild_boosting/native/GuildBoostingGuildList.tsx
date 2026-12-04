@@ -7,7 +7,7 @@ import GuildIconDefault from "../../guild/native/GuildIcon.tsx";
 import UserSettingsModalActionCreatorsDefault from "../../../actions/UserSettingsModalActionCreators.tsx";
 import useGuildPowerupsBoostCountDefault from "../../premium/powerups/hooks/useGuildPowerupsBoostCount.tsx";
 import transitionToGuild from "../../routing/transitionToGuild.native.tsx";
-import _modDef11064 from "../../../../_runtime/metro/11064__.js";
+import _modDef11065 from "../../../../_runtime/metro/11065__.js";
 import TouchableHitBoxDefault from "../../../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
 import BoostedGuildTierProgressCircleDefault from "../../premium/native/BoostedGuildTierProgressCircle.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -39,7 +39,7 @@ function GuildBoostingGuildListItem(guildId) {
     };
     const obj3 = { guild: stateFromStores, size: null, style: null, selected: false };
     const tmp2Result = TouchableHitBoxDefault;
-    obj3.size = tmp5(6675).GuildIconSizes.LARGE;
+    obj3.size = tmp5(6677).GuildIconSizes.LARGE;
     obj3.style = tmp.guildIcon;
     const items1 = [closure_7(GuildIconDefault, obj3), ,];
     const obj4 = { style: tmp.guildCardDescription, children: null };
@@ -48,7 +48,7 @@ function GuildBoostingGuildListItem(guildId) {
     const obj6 = { style: tmp.subscriptionInfo, children: null };
     const obj7 = { source: null, style: null, resizeMode: "contain", resizeMethod: "resize" };
     const tmp2Result3 = GuildIconDefault;
-    obj7.source = _modDef11064;
+    obj7.source = _modDef11065;
     obj7.style = tmp.premiumGuildImage;
     const items3 = [closure_7(FastImageDefault, obj7)];
     const obj8 = { variant: "body-xs/medium", children: null };

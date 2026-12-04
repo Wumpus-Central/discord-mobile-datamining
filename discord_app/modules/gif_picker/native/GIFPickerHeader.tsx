@@ -100,7 +100,7 @@ function FavoritesSearch(onQueryChange) {
   const obj5 = {
     variant: "icon-only",
     size: "md",
-    icon: require("../../../../_runtime/metro/07390__.js"),
+    icon: require("../../../../_runtime/metro/07392__.js"),
     accessibilityLabel: null,
     onPress: null,
   };
@@ -162,14 +162,14 @@ let obj3 = { paddingVertical: nativeDefault.space.PX_8 };
 obj.headerContainer = {
   flexDirection: "row",
   justifyContent: "space-between",
-  gap: fn(11021).GIF_PICKER_GUTTER_SPACING,
+  gap: fn(11022).GIF_PICKER_GUTTER_SPACING,
 };
-let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11021).GIF_PICKER_GUTTER_SPACING };
+let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11022).GIF_PICKER_GUTTER_SPACING };
 obj.header = {
   borderWidth: 1,
   borderColor: "transparent",
   paddingHorizontal: nativeDefault.space.PX_8,
-  height: fn(6958).InputHeights.MD,
+  height: fn(6960).InputHeights.MD,
   flexDirection: "row",
   alignItems: "center",
   gap: nativeDefault.space.PX_8,
@@ -186,7 +186,7 @@ let obj5 = {
   borderWidth: 1,
   borderColor: "transparent",
   paddingHorizontal: nativeDefault.space.PX_8,
-  height: fn(6958).InputHeights.MD,
+  height: fn(6960).InputHeights.MD,
   flexDirection: "row",
   alignItems: "center",
   gap: nativeDefault.space.PX_8,

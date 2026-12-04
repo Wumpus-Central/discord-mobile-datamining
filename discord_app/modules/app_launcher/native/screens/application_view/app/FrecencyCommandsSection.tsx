@@ -13,7 +13,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);
 let obj2 = {
-  container: { marginBottom: fn(12910).BETWEEN_SECTIONS_MARGIN },
+  container: { marginBottom: fn(12911).BETWEEN_SECTIONS_MARGIN },
   header: { flexDirection: "row", alignItems: "center", gap: 4, marginBottom: 8 },
 };
 let closure_8 = createStyles.createStyles(obj2);

@@ -41,7 +41,7 @@ export default function GetStartedScreen(onComplete) {
   const modalSessionId = onComplete.modalSessionId;
   const entryPoint = onComplete.entryPoint;
   const tmp = closure_10();
-  let initiateAgeVerification = modalSessionId(8059).useInitiateAgeVerification({
+  let initiateAgeVerification = modalSessionId(8060).useInitiateAgeVerification({
     onComplete: onComplete.onClose,
     entryPoint,
   });
@@ -50,14 +50,14 @@ export default function GetStartedScreen(onComplete) {
   let obj3 = { children: null };
   let obj4 = { style: tmp.getStartedContainer, children: null };
   let obj5 = { style: tmp.getStartedHeaderContainer, children: null };
-  items = [closure_7(modalSessionId(8015).ShieldSpotIllustration, {}), ,];
+  items = [closure_7(modalSessionId(8016).ShieldSpotIllustration, {}), ,];
   const obj6 = {
     variant: "heading-xl/semibold",
     color: "mobile-text-heading-primary",
     style: tmp.getStartedHeaderText,
     children: null,
   };
-  let obj = modalSessionId(8059);
+  let obj = modalSessionId(8060);
   obj6.children = modalSessionId(5862).getAgeVerificationGetStartedTitle(entryPoint);
   items[1] = closure_7(modalSessionId(5736).Text, obj6);
   const obj8 = { variant: "heading-sm/medium", color: "text-default", style: tmp.getStartedHeaderText, children: null };
@@ -68,7 +68,7 @@ export default function GetStartedScreen(onComplete) {
   const items1 = [closure_8(closure_5, obj5), ,];
   const obj10 = { hasIcons: true, children: null };
   const obj9 = modalSessionId(5862);
-  const ageVerificationGetStartedSteps = modalSessionId(12364).getAgeVerificationGetStartedSteps(modalSessionId);
+  const ageVerificationGetStartedSteps = modalSessionId(12365).getAgeVerificationGetStartedSteps(modalSessionId);
   obj10.children = ageVerificationGetStartedSteps.map((children, index) => {
     const description = children.description;
     const obj = {
@@ -86,9 +86,9 @@ export default function GetStartedScreen(onComplete) {
       tmpResult = closure_1_7(modalSessionId(5736).Text, obj2);
     }
     obj.description = tmpResult;
-    return closure_1_7(initiateAgeVerification(11558), obj, index);
+    return closure_1_7(initiateAgeVerification(11559), obj, index);
   });
-  items1[1] = closure_7(modalSessionId(6915).TableRowGroup, obj10);
+  items1[1] = closure_7(modalSessionId(6917).TableRowGroup, obj10);
   const obj12 = { style: tmp.ageGroupLearnMoreContainer, children: null };
   const obj13 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const intl = modalSessionId(1113).intl;
@@ -175,7 +175,7 @@ export default function GetStartedScreen(onComplete) {
       }
     }
   });
-  const obj11 = modalSessionId(12364);
+  const obj11 = modalSessionId(12365);
   const obj14 = {
     handleOnHelpUrlHook() {
       const obj = AgeVerificationActionCreatorsDefault;
@@ -187,7 +187,7 @@ export default function GetStartedScreen(onComplete) {
       );
     },
   };
-  obj17.icon = closure_7(modalSessionId(12292).LinkExternalSmallIcon, {
+  obj17.icon = closure_7(modalSessionId(12293).LinkExternalSmallIcon, {
     color: initiateAgeVerification(575).colors.WHITE,
   });
   obj17.loading = initiateAgeVerification.loading;

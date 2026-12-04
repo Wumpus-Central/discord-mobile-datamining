@@ -739,7 +739,7 @@ get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
 const PremiumPlanPurchasedStore = fn(5995);
 ({ setPaymentSuccess: metroImportDefault, showOldPaymentFlowSuccess: closure_8 } = PremiumPlanPurchasedStore);
-const useGPlayAnalyticsStore = fn(10069).useGPlayAnalyticsStore;
+const useGPlayAnalyticsStore = fn(10070).useGPlayAnalyticsStore;
 let Constants = fn(6013);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);
@@ -755,7 +755,7 @@ let closure_26 = null;
 let closure_27 = null;
 let closure_28 = null;
 let closure_29 = null;
-const items = [fn(8572).ProductIds.PREMIUM_TIER_2_MONTHLY];
+const items = [fn(8573).ProductIds.PREMIUM_TIER_2_MONTHLY];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gplay/native/GPlayManager.android.tsx");
 

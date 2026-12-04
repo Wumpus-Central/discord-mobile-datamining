@@ -85,7 +85,7 @@ function ChangeSpendingLimitScreen(teenId) {
       str = "decimal-pad";
     }
     obj6.keyboardType = str;
-    const items2 = [closure_7(tmp2(6937).TextInput, obj6)];
+    const items2 = [closure_7(tmp2(6939).TextInput, obj6)];
     let tmp19Result = null;
     if (isOverspending) {
       let obj7 = { style: formatToPlainStringResult.warningOverlay, pointerEvents: "none" };
@@ -112,7 +112,7 @@ function ChangeSpendingLimitScreen(teenId) {
       items[1] = closure_8(tmp2(5735).Stack, obj4);
       obj2.children = items;
       obj9.children = closure_8(tmp2(5735).Stack, obj2);
-      const items3 = [closure_7(tmp2(8014).ModalContent, obj9)];
+      const items3 = [closure_7(tmp2(8015).ModalContent, obj9)];
       if (tmp9) {
         const obj10 = { variant: "destructive", text: null, onPress: null, disabled: null, loading: null };
         const intl9 = tmp2(1113).intl;
@@ -144,13 +144,13 @@ function ChangeSpendingLimitScreen(teenId) {
       items4[1] = closure_7(tmp2(5750).Button, obj15);
       obj14.children = items4;
       obj13.children = closure_8(tmp2(6064).ButtonGroup, obj14);
-      items3[1] = closure_7(tmp2(12154).ModalFooter, obj13);
+      items3[1] = closure_7(tmp2(12155).ModalFooter, obj13);
       obj12.children = items3;
-      return closure_8(tmp2(8012).ModalScreen, obj12);
+      return closure_8(tmp2(8013).ModalScreen, obj12);
     } else if (isOverspending) {
       const obj16 = { style: formatToPlainStringResult.warningRow, children: null };
       const obj17 = { size: "xs", color: tmp20(575).colors.ICON_FEEDBACK_WARNING };
-      const items5 = [closure_7(tmp2(8066).WarningIcon, obj17)];
+      const items5 = [closure_7(tmp2(8067).WarningIcon, obj17)];
       const obj18 = { variant: "body-sm/normal", style: formatToPlainStringResult.warningText, children: null };
       const intl7 = tmp2(1113).intl;
       const obj19 = { amount: formatPriceResult, date: tmp10 };
@@ -170,24 +170,24 @@ function ChangeSpendingLimitScreen(teenId) {
   } else {
     const obj22 = { children: null };
     const obj23 = { children: null };
-    const obj24 = { style: formatToPlainStringResult.loading, children: closure_7(tmp2(6669).ActivityIndicator, {}) };
+    const obj24 = { style: formatToPlainStringResult.loading, children: closure_7(tmp2(6671).ActivityIndicator, {}) };
     obj23.children = closure_7(closure_5, obj24);
-    const items6 = [closure_7(tmp2(8014).ModalContent, obj23)];
+    const items6 = [closure_7(tmp2(8015).ModalContent, obj23)];
     const obj25 = { children: null };
     const obj26 = { variant: "tertiary", text: null, onPress: null };
     let intl = tmp2(1113).intl;
     obj26.text = intl.string(tmp2(1113).t["ETE/oC"]);
     obj26.onPress = ModalActionCreatorsDefault.pop;
     obj25.children = closure_7(tmp2(5750).Button, obj26);
-    items6[1] = closure_7(tmp2(12154).ModalFooter, obj25);
+    items6[1] = closure_7(tmp2(12155).ModalFooter, obj25);
     obj22.children = items6;
-    return closure_8(tmp2(8012).ModalScreen, obj22);
+    return closure_8(tmp2(8013).ModalScreen, obj22);
   }
   const obj = require("ChangeSpendingLimitFormState");
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(8305).CHANGE_SPENDING_LIMIT_MODAL_KEY;
+let closure_6 = fn(8306).CHANGE_SPENDING_LIMIT_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5218);
@@ -232,5 +232,5 @@ export default function ChangeSpendingLimitModal(teenId) {
   let obj = { initialRouteName: "CHANGE_SPENDING_LIMIT", screens: memo, headerBackTitle: null };
   let intl = teenId(1113).intl;
   obj.headerBackTitle = intl.string(teenId(1113).t["13/7kX"]);
-  return closure_7(teenId(11954).Modal, obj);
+  return closure_7(teenId(11955).Modal, obj);
 }

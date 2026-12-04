@@ -10,7 +10,7 @@ const _modDef1658 = _mod1658;
 
 require = fn;
 const QuestDockMode = fn(6078).QuestDockMode;
-let closure_5 = fn(16984).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_5 = fn(16986).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 const obj = { wrapper: null };

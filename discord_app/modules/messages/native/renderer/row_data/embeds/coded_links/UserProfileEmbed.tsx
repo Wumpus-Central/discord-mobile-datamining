@@ -1,11 +1,15 @@
 // discord_app/modules/messages/native/renderer/row_data/embeds/coded_links/UserProfileEmbed.tsx
+import utils_ColorUtils from "../../../../../../../../discord_common/js/shared/utils/ColorUtils.tsx";
 import util from "../../../../../../../intl/index.native.tsx";
 import Constants from "../../../../../../instant_invite/Constants.tsx";
+import RowGeneratorStyleSheet from "../../../RowGeneratorStyleSheet.tsx";
 import getEmbedThemeColorsDefault from "../getEmbedThemeColors.tsx";
 import UserProfileEmbedCard from "../../../../../../user_profile/native/UserProfileEmbedCard.tsx";
 import UserProfileEmbedRenderingMobileExperiment from "../../../../../../user_profile/experiments/UserProfileEmbedRenderingMobileExperiment.tsx";
+import CodedLinksConstants from "CodedLinksConstants.tsx";
 import size from "../../../../../../../../_runtime/metro/00002__.js";
 
+const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;
 const InviteTypes = Constants.InviteTypes;
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/coded_links/UserProfileEmbed.tsx",
@@ -24,44 +28,44 @@ export function createUserProfileEmbed(code, guild_id, theme) {
     const userProfileEmbedCard = UserProfileEmbedCard.readUserProfileEmbedCard(code, guild_id, id);
     const type = userProfileEmbedCard.type;
     if ("loading" === type) {
-      const tmp23 = getEmbedThemeColorsDefault(theme);
+      const tmp27 = getEmbedThemeColorsDefault(theme);
       const obj2 = { headerText: null, resolvingGradientEnd: null, resolvingGradientStart: null, type: null };
-      const intl8 = util.intl;
-      obj2.headerText = intl8.string(util.t.ZTNur7).toUpperCase();
-      ({ resolvingGradientEnd: obj7.resolvingGradientEnd, resolvingGradientStart: obj7.resolvingGradientStart } =
-        tmp23.colors);
+      const intl9 = util.intl;
+      obj2.headerText = intl9.string(util.t.ZTNur7).toUpperCase();
+      ({ resolvingGradientEnd: obj11.resolvingGradientEnd, resolvingGradientStart: obj11.resolvingGradientStart } =
+        tmp27.colors);
       obj2.type = InviteTypes.GUILD;
-      const merged = Object.assign(tmp23.baseColors);
+      const merged = Object.assign(tmp27.baseColors);
       return obj2;
     } else if ("hidden" === type) {
       return null;
     } else if ("restricted" === type) {
       ({ speedBumpType, displayName, avatarUri: avatarUri2 } = userProfileEmbedCard);
-      const tmp17 = getEmbedThemeColorsDefault(theme);
-      const colors2 = tmp17.colors;
+      const tmp21 = getEmbedThemeColorsDefault(theme);
+      const colors2 = tmp21.colors;
       const obj3 = {};
-      const merged1 = Object.assign(tmp17.baseColors);
+      const merged1 = Object.assign(tmp21.baseColors);
       obj3.thumbnailCornerRadius = 25;
       obj3.thumbnailUrl = avatarUri2;
-      const intl4 = util.intl;
-      obj3.headerText = intl4.string(util.t.JxM9jQ).toUpperCase();
       const intl5 = util.intl;
-      obj3.titleText = intl5.string(util.t.b33pLD);
-      obj3.titleColor = colors2.titleColor;
+      obj3.headerText = intl5.string(util.t.JxM9jQ).toUpperCase();
       const intl6 = util.intl;
+      obj3.titleText = intl6.string(util.t.b33pLD);
+      obj3.titleColor = colors2.titleColor;
+      const intl7 = util.intl;
       if ("block" === speedBumpType) {
         let prop = util.t["8F+WNz"];
       } else {
         prop = util.t["/cZp5s"];
       }
-      const obj6 = { username: displayName };
-      obj3.subtitle = intl6.formatToPlainString(prop, obj6);
+      const obj4 = { username: displayName };
+      obj3.subtitle = intl7.formatToPlainString(prop, obj4);
       obj3.subtitleColor = colors2.subtitleColor;
-      const intl7 = util.intl;
-      obj3.acceptLabelText = intl7.string(util.t.iXAna6);
+      const intl8 = util.intl;
+      obj3.acceptLabelText = intl8.string(util.t.iXAna6);
       ({
-        acceptLabelGreenColor: obj5.acceptLabelColor,
-        acceptLabelGreenBackgroundColor: obj5.acceptLabelBackgroundColor,
+        acceptLabelGreenColor: obj9.acceptLabelColor,
+        acceptLabelGreenBackgroundColor: obj9.acceptLabelBackgroundColor,
       } = colors2);
       obj3.canBeAccepted = true;
       obj3.embedCanBeTapped = true;
@@ -69,36 +73,51 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       return obj3;
     } else if ("card" === type) {
       ({ username, pronouns } = userProfileEmbedCard);
-      ({ title, avatarUri, isPrivate } = userProfileEmbedCard);
+      ({ title: title2, avatarUri, isPrivate } = userProfileEmbedCard);
       ({ colors, baseColors } = getEmbedThemeColorsDefault(theme));
       let formatToPlainStringResult = username;
       if ("" !== pronouns) {
-        const intl = util.intl;
-        const obj12 = { username, pronouns };
-        formatToPlainStringResult = intl.formatToPlainString(util.t["lD2bO/"], obj12);
+        const intl2 = util.intl;
+        const obj5 = { username, pronouns };
+        formatToPlainStringResult = intl2.formatToPlainString(util.t["lD2bO/"], obj5);
       }
-      const obj13 = {};
+      const obj6 = {};
       const merged2 = Object.assign(baseColors);
-      obj13.thumbnailCornerRadius = 25;
-      obj13.thumbnailUrl = avatarUri;
-      const intl2 = util.intl;
-      const t = util.t;
-      const tmp10 = getEmbedThemeColorsDefault(theme);
-      obj13.headerText = intl2.string(isPrivate ? t.KPnd2O : t.JxM9jQ).toUpperCase();
-      obj13.titleText = title;
-      obj13.titleColor = colors.titleColor;
-      obj13.subtitle = formatToPlainStringResult;
-      obj13.subtitleColor = colors.subtitleColor;
+      obj6.thumbnailCornerRadius = 25;
+      obj6.thumbnailUrl = avatarUri;
       const intl3 = util.intl;
-      obj13.acceptLabelText = intl3.string(util.t.iXAna6);
+      const t = util.t;
+      const tmp14 = getEmbedThemeColorsDefault(theme);
+      obj6.headerText = intl3.string(isPrivate ? t.KPnd2O : t.JxM9jQ).toUpperCase();
+      obj6.titleText = title2;
+      obj6.titleColor = colors.titleColor;
+      obj6.subtitle = formatToPlainStringResult;
+      obj6.subtitleColor = colors.subtitleColor;
+      const intl4 = util.intl;
+      obj6.acceptLabelText = intl4.string(util.t.iXAna6);
       ({
-        acceptLabelGreenColor: obj4.acceptLabelColor,
-        acceptLabelGreenBackgroundColor: obj4.acceptLabelBackgroundColor,
+        acceptLabelGreenColor: obj8.acceptLabelColor,
+        acceptLabelGreenBackgroundColor: obj8.acceptLabelBackgroundColor,
       } = colors);
-      obj13.canBeAccepted = true;
-      obj13.embedCanBeTapped = true;
-      obj13.type = InviteTypes.GUILD;
-      return obj13;
+      obj6.canBeAccepted = true;
+      obj6.embedCanBeTapped = true;
+      obj6.type = InviteTypes.GUILD;
+      return obj6;
+    } else if ("native_card" === type) {
+      const obj7 = {};
+      ({ title, bannerUri, bannerColor } = userProfileEmbedCard);
+      const merged3 = Object.assign(getEmbedThemeColorsDefault(theme).baseColors);
+      obj7.headerText = null;
+      obj7.type = null;
+      obj7.extendedType = CodedLinkExtendedType.USER_PROFILE_EMBED;
+      obj7.embedCanBeTapped = true;
+      obj7.bannerUrl = bannerUri;
+      const tmpResult3 = RowGeneratorStyleSheet;
+      obj7.bannerColor = tmpResult3.processColorOrThrow(utils_ColorUtils.int2hex(bannerColor));
+      const intl = util.intl;
+      const obj10 = { name: title };
+      obj7.accessibilityLabel = intl.formatToPlainString(util.t["8yRya1"], obj10);
+      return obj7;
     }
     const tmpResult = UserProfileEmbedCard;
   } else {

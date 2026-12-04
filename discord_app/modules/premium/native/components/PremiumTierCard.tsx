@@ -5,12 +5,12 @@ import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05763_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef8585 from "../../../../../_runtime/metro/08585__.js";
-import _modDef10088 from "../../../../../_runtime/metro/10088__.js";
-import _modDef10142 from "../../../../../_runtime/metro/10142__.js";
+import _modDef8586 from "../../../../../_runtime/metro/08586__.js";
+import _modDef10089 from "../../../../../_runtime/metro/10089__.js";
 import _modDef10143 from "../../../../../_runtime/metro/10143__.js";
-import _modDef14042 from "../../../../../_runtime/metro/14042__.js";
+import _modDef10144 from "../../../../../_runtime/metro/10144__.js";
 import _modDef14043 from "../../../../../_runtime/metro/14043__.js";
+import _modDef14044 from "../../../../../_runtime/metro/14044__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -63,11 +63,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14042;
+    let tmp5Result = _modDef14043;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14043;
+    tmp5Result = _modDef14044;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8585;
+    tmp5Result = _modDef8586;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);
@@ -83,11 +83,11 @@ export default function _default(premiumType) {
   const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, source: null };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result4 = _modDef10088;
+    let tmp5Result4 = _modDef10089;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result4 = _modDef10142;
-  } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result4 = _modDef10143;
+  } else if (PremiumTypes.TIER_2 === premiumType) {
+    tmp5Result4 = _modDef10144;
   }
   const obj5 = { children: null };
   obj4.source = tmp5Result4;

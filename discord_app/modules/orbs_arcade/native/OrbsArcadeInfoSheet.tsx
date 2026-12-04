@@ -34,10 +34,10 @@ export default function OrbsArcadeInfoSheet(gameId) {
       secondaryAction: null,
       direction: "vertical",
     };
-    tmpResult = tmp(16962);
-    obj4.location = tmp(16942).OrbsArcadeCtaLocation.INFO_SHEET;
+    tmpResult = tmp(16964);
+    obj4.location = tmp(16944).OrbsArcadeCtaLocation.INFO_SHEET;
     obj4.surface = gameId.surface;
-    obj4.secondaryAction = tmp(16952).OrbsArcadeSheetSecondaryAction.CLOSE;
+    obj4.secondaryAction = tmp(16954).OrbsArcadeSheetSecondaryAction.CLOSE;
     obj3.actions = jsx(OrbsArcadeSheetActionsDefault, {
       game: stateFromStores,
       sheetKey: "OrbsArcadeInfoSheet",
@@ -46,7 +46,7 @@ export default function OrbsArcadeInfoSheet(gameId) {
       secondaryAction: null,
       direction: "vertical",
     });
-    tmp5Result2 = jsx(tmp(10645).PromoSheet, {
+    tmp5Result2 = jsx(tmp(10646).PromoSheet, {
       gradientColor: "blue",
       illustration: tmp5Result,
       title: null,

@@ -9,7 +9,7 @@ import size from "../../../../../../_runtime/metro/00002__.js";
 
 function getRedirectStepForErrorKey(item10023) {
   if ("email" !== item10023) {
-    if ("phoneToken" !== item10023) {
+    if ("phone_token" !== item10023) {
       if ("global_name" === item10023) {
         return ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME;
       } else {
@@ -31,7 +31,7 @@ function getRedirectStepForErrorKey(item10023) {
 } = RegistrationConstants);
 const AbortCodes = Constants.AbortCodes;
 let closure_7 = {
-  [ConstantsIOS.AuthStates.REGISTER_IDENTITY]: ["email", "phoneToken"],
+  [ConstantsIOS.AuthStates.REGISTER_IDENTITY]: ["email", "phone_token"],
   [ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME]: ["global_name"],
   [ConstantsIOS.AuthStates.REGISTER_ACCOUNT_INFORMATION]: ["username", "password"],
 };

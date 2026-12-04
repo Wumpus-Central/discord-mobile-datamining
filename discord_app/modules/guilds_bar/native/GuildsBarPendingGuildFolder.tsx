@@ -14,9 +14,9 @@ let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPend
 export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18714);
+  let obj = id(18716);
   importDefault = usePendingFolderGuildIdsDefault();
-  const guildsBarAnimatedWrapperStyles = id(18714).useGuildsBarAnimatedWrapperStyles({
+  const guildsBarAnimatedWrapperStyles = id(18716).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
     disableBGColor: false,
   });
@@ -54,7 +54,7 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
       onPress() {
         const result = id(5647).triggerHapticFeedback(id(5647).HapticFeedbackTypes.IMPACT_LIGHT);
         const obj = id(5647);
-        const result1 = closure_1(6605).toggleGuildFolderExpand(closure_1_0);
+        const result1 = closure_1(6606).toggleGuildFolderExpand(closure_1_0);
       },
     }),
     items2,
@@ -71,9 +71,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping: 95032,
-    config: null,
-    externalChildren: null,
+    preventClipping: "latn",
+    config: "tamldec",
+    externalChildren: "taml",
     children: null,
   };
   const obj3 = id(1658);
@@ -89,10 +89,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   let tmp8Result = null;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = jsx(tmp(18713).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
+    tmp8Result = jsx(tmp(18715).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
   }
   obj4.externalChildren = tmp8Result;
-  obj4.children = jsx(id(14886).HourglassIcon, {});
+  obj4.children = jsx(id(14888).HourglassIcon, {});
   return jsx(GuildsBarAnimatedItemWrapperDefault, {
     id: null,
     accessibilityActions: null,
@@ -105,9 +105,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping: 95032,
-    config: null,
-    externalChildren: null,
+    preventClipping: "latn",
+    config: "tamldec",
+    externalChildren: "taml",
     children: null,
   });
 });

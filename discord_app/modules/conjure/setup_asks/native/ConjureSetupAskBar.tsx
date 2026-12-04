@@ -62,13 +62,13 @@ export default function ConjureSetupAskBar(onPress) {
   const obj7 = {
     variant: "tertiary",
     size: "sm",
-    icon: closure_5(projectId(6908).XSmallIcon, { size: "sm" }),
+    icon: closure_5(projectId(6910).XSmallIcon, { size: "sm" }),
     onPress: onPress.onDismiss,
     accessibilityLabel: null,
   };
   const intl4 = projectId(1113).intl;
   obj7.accessibilityLabel = intl4.string(ask(4370)["920tul"]);
-  items2[2] = closure_5(projectId(8068).IconButton, obj7);
+  items2[2] = closure_5(projectId(8069).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(19137), obj);
+  return closure_6(ask(19139), obj);
 }

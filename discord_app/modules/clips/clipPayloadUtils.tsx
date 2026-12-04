@@ -160,7 +160,7 @@ function getClipSpeakingEvents(editMetadata) {
   }
   return items;
 }
-const ClipsConstants = fn(6545);
+const ClipsConstants = fn(6546);
 ({
   CLIPS_MAX_PARTICIPANTS: closure_4,
   CLIPS_MAX_TIMELINE_EVENTS: hasOwnProperty,

@@ -25,7 +25,7 @@ export function ErrorText(children) {
   }, items);
   const obj2 = { direction: "horizontal", spacing: 4, align: "flex-start", style: children.style, children: null };
   const items1 = [
-    closure_3(nodeText(6941).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }),
+    closure_3(nodeText(6943).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }),
     closure_3(nodeText(5736).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }),
   ];
   obj2.children = items1;

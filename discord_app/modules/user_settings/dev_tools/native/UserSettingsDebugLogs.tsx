@@ -32,8 +32,8 @@ let size = {
   backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT,
   marginLeft: nativeDefault.space.PX_8,
   borderRadius: nativeDefault.radii.md,
-  height: fn(6958).InputHeights.MD,
-  width: fn(6958).InputHeights.MD,
+  height: fn(6960).InputHeights.MD,
+  width: fn(6960).InputHeights.MD,
   justifyContent: "center",
   alignItems: "center",
 };

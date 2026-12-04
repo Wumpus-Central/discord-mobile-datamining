@@ -3,7 +3,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import _modDef1658 from "../../../../_runtime/metro/01658__.js";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06993_LegacyBaseButton.js";
 import useSortable from "../../../design/components/DragAndDrop/native/useSortable.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 

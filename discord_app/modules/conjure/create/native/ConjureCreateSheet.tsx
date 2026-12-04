@@ -14,7 +14,7 @@ const ConjureTemplateWizardSheetDefault = ConjureTemplateWizardSheet;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7828).sendUserMessage;
+const sendUserMessage = fn(7830).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureCreateSheet = "ConjureCreateSheet";
@@ -420,7 +420,7 @@ export default function ConjureCreateSheet(guildId) {
                 const obj7 = tmp3(5645);
                 c3 = 2;
                 c4 = 1;
-                const obj6 = { value: guildId(19229).pickConjureArchive(), done: false };
+                const obj6 = { value: guildId(19231).pickConjureArchive(), done: false };
                 return obj6;
               }
             }
@@ -444,12 +444,12 @@ export default function ConjureCreateSheet(guildId) {
               closure_128_0 = value;
               dependencyMap = 0;
               if (null != closure_128_0) {
-                closure_128_1 = guildId(19229).describeConjureArchiveRejection(closure_128_0);
+                closure_128_1 = guildId(19231).describeConjureArchiveRejection(closure_128_0);
                 if (null != closure_128_1) {
                   guildId(5924).presentError(closure_128_1);
                   const obj2 = guildId(5924);
                 }
-                const obj12 = guildId(19229);
+                const obj12 = guildId(19231);
               }
               c3 = 3;
               c4 = 1;

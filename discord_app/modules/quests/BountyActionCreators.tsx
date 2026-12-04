@@ -222,7 +222,7 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
             closure_131_3(async () => {
               await tmp2(6044).getSession();
               closure_128_0 = value;
-              const orRefreshAdSession = tmp2(9696).getOrRefreshAdSession();
+              const orRefreshAdSession = tmp2(9697).getOrRefreshAdSession();
               const HTTP = tmp2(1287).HTTP;
               const request = {
                 url: constants.QUESTS_GET_DECISIONS,

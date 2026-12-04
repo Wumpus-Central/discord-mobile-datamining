@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const GuildProfileFetchStatus = fn(9171).GuildProfileFetchStatus;
+const GuildProfileFetchStatus = fn(9172).GuildProfileFetchStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/native/ServerT
 export default function ServerTagPreviewActionSheet(guildId) {
   guildId = guildId.guildId;
   const tmp = closure_8();
-  const guildProfile1 = guildId(9172).useGuildProfile(guildId);
+  const guildProfile1 = guildId(9173).useGuildProfile(guildId);
   let guildProfile = guildProfile1.guildProfile;
   items = [guildId];
   const effect = noop.useEffect(() => {
@@ -66,14 +66,14 @@ export default function ServerTagPreviewActionSheet(guildId) {
     tmp7 = closure_7(View, obj3);
     tmp8 = closure_6;
   } else {
-    tmp7 = closure_6(tmp2(7376).SceneLoadingIndicator, {});
+    tmp7 = closure_6(tmp2(7378).SceneLoadingIndicator, {});
     tmp8 = closure_6;
   }
   const obj7 = { children: null };
   const obj13 = { title: null };
   const intl3 = tmp2(1113).intl;
   obj13.title = intl3.string(guildId(1113).t["2QmKZ2"]);
-  const items2 = [tmp8(guildId(7619).BottomSheetTitleHeader, obj13), tmp7];
+  const items2 = [tmp8(guildId(7621).BottomSheetTitleHeader, obj13), tmp7];
   obj7.children = items2;
-  return closure_7(guildId(7675).ActionSheet, obj7);
+  return closure_7(guildId(7677).ActionSheet, obj7);
 }

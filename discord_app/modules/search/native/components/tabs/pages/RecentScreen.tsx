@@ -36,7 +36,7 @@ function ClearAllHistory(searchContext) {
   const intl2 = searchContext(1113).intl;
   obj2.children = intl2.string(searchContext(1113).t.LFTAUp);
   obj.children = jsx(searchContext(5736).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
-  return jsx(searchContext(6833).PressableHighlight, {
+  return jsx(searchContext(6835).PressableHighlight, {
     onPress() {
       return SearchPlatformActionCreatorsDefault.clearSearchHistory(searchContext);
     },
@@ -68,14 +68,14 @@ function ViewAll(onJumpToMedia) {
     children: null,
   });
 }
-const SearchConstants = fn(9061);
+const SearchConstants = fn(9062);
 ({
   EMPTY_SEARCH_QUERY_STRING: closure_10,
   MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_11,
   SearchListItemTypes: closure_12,
   SearchTabs: map1,
 } = SearchConstants);
-const EMPTY_MEDIA_RESULTS = fn(13126).EMPTY_MEDIA_RESULTS;
+const EMPTY_MEDIA_RESULTS = fn(13127).EMPTY_MEDIA_RESULTS;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
 let closure_19 = noop.memo(function RecentScreen(searchContext) {

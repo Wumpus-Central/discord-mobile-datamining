@@ -72,13 +72,13 @@ function ChannelBenefitShowCase(description) {
   let title = intl.string(channelId(1113).t.bz1PZX);
   if (null != stateFromStores) {
     const obj2 = { style: { flexDirection: "row", alignItems: "center" }, children: null };
-    const obj3 = { size: tmp(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp(6722).getChannelIcon(stateFromStores) };
+    const obj3 = { size: tmp(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp(6724).getChannelIcon(stateFromStores) };
     const items2 = [closure_8(tmp(1188).Icon, obj3), closure_8(tmp(1188).Spacer, { size: 4 })];
     const obj4 = { variant: "body-md/semibold", color: "text-default", children: tmp4 };
     items2[2] = closure_8(tmp(5736).Text, obj4);
     obj2.children = items2;
     title = closure_9(closure_6, obj2);
-    const tmpResult = tmp(6722);
+    const tmpResult = tmp(6724);
   }
   return closure_8(BenefitShowCase, { title, description: description.description });
 }
@@ -201,8 +201,8 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
   const size = first.size;
   const obj7 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.header, children: null };
-  const formattedSubscriptionPlan = listingId(19033).useFormattedSubscriptionPlan(listingId);
-  const obj6 = listingId(19033);
+  const formattedSubscriptionPlan = listingId(19036).useFormattedSubscriptionPlan(listingId);
+  const obj6 = listingId(19036);
   const tmp11 = guildId;
   if (str == null) {
     str = "";
@@ -228,7 +228,7 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
   const items2 = [
     closure_9(closure_6, obj8),
     closure_8(listingId(1188).Spacer, { size: 16 }),
-    closure_8(tmp11(19039), { listingId }),
+    closure_8(tmp11(19042), { listingId }),
   ];
   let tmp8Result6 = length > 0 || size > 0 || length2 > 0;
   if (tmp8Result6) {
@@ -290,12 +290,12 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
     const obj44 = { children: null };
     items6[2] = tmp8Result5;
     obj12.children = items6;
-    obj11.children = closure_9(tmp4(17150).SeparatedList, obj12);
+    obj11.children = closure_9(tmp4(17152).SeparatedList, obj12);
     items3[1] = closure_8(closure_6, obj11);
     const obj45 = {
       onPress: function handleShowAllPerks() {
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequireImpl(19038, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
+        obj.openLazy(asyncRequireImpl(19041, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
       },
     };
     items3[2] = closure_8(ShowAllButton, obj45);

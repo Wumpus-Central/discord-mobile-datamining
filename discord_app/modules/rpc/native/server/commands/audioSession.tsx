@@ -7,7 +7,7 @@ let Constants = fn(5894);
 Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16151);
+const CONTEXT_MENU_ICON_NAMES = fn(16152);
 let obj3 = {
   scope: null,
   handler(socket) {

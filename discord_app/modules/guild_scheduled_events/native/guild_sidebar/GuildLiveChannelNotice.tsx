@@ -85,8 +85,8 @@ function UserSummaryRow(arg0) {
       const items2 = [,];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       obj3.style = items2;
-      let obj4 = { size: "custom", style: max(10784).makeSizeStyle(14) };
-      const items3 = [closure_13(max(13340).HeadphonesIcon, obj4)];
+      let obj4 = { size: "custom", style: max(10785).makeSizeStyle(14) };
+      const items3 = [closure_13(max(13341).HeadphonesIcon, obj4)];
       let obj6 = {
         variant: "body-xs/semibold",
         style: { marginLeft: 4 },
@@ -97,7 +97,7 @@ function UserSummaryRow(arg0) {
       obj3.children = items3;
       obj2.children = closure_14(View, obj3);
       tmp8Result = closure_13(View, obj2);
-      let obj5 = max(10784);
+      let obj5 = max(10785);
       const tmp9 = users.length > 0 && { marginLeft: 4 };
     }
     items[1] = tmp8Result;
@@ -121,7 +121,7 @@ function JoinChannelButton(label) {
   const tmp = closure_29();
   let isChannelContentGated;
   const tmp2 = isChannelContentGated(6022)();
-  const tmp3 = isChannelContentGated(9056)();
+  const tmp3 = isChannelContentGated(9057)();
   isChannelContentGated = channel(5878).useIsChannelContentGated(channel);
   items = [channel, isChannelContentGated];
   const obj2 = { style: tmp.button, children: null };
@@ -184,8 +184,8 @@ function GuildVoiceEventNotice(channel) {
   obj4.topic = channel.guildEvent.name;
   obj4.location = tmp2;
   const obj3 = channel(504);
-  obj4.LocationIcon = channel(6722).getChannelIconComponent(channel);
-  obj4.LiveIcon = channel(9228).CalendarIcon;
+  obj4.LocationIcon = channel(6724).getChannelIconComponent(channel);
+  obj4.LiveIcon = channel(9229).CalendarIcon;
   obj4.voiceUsers = closure_13(UserSummaryRow, {
     guildId: channel.guild_id,
     users: stateFromStoresArray,
@@ -266,7 +266,7 @@ function GuildLiveStageNotice(channel) {
   const obj3 = channel(504);
   const stageHasStream = channel(6051).useStageHasStream(channel.id);
   const obj4 = channel(6051);
-  const guildActiveEvent = channel(9093).useGuildActiveEvent(channel.guild_id);
+  const guildActiveEvent = channel(9094).useGuildActiveEvent(channel.guild_id);
   const obj6 = {
     heading: null,
     location: null,
@@ -281,14 +281,14 @@ function GuildLiveStageNotice(channel) {
   obj6.location = tmp2;
   let channelIconComponent;
   if (null != guildActiveEvent) {
-    channelIconComponent = tmp3(6722).getChannelIconComponent(channel);
-    const tmp3Result = tmp3(6722);
+    channelIconComponent = tmp3(6724).getChannelIconComponent(channel);
+    const tmp3Result = tmp3(6724);
   }
   obj6.LocationIcon = channelIconComponent;
   if (null != guildActiveEvent) {
-    let StageIcon = tmp3(9228).CalendarIcon;
+    let StageIcon = tmp3(9229).CalendarIcon;
   } else {
-    StageIcon = tmp3(6789).StageIcon;
+    StageIcon = tmp3(6791).StageIcon;
   }
   obj6.LiveIcon = StageIcon;
   obj6.topic = channel.stageInstance.topic;
@@ -328,7 +328,7 @@ let obj = {};
 const merged = Object.assign(guildEventRules);
 let obj2 = {};
 const merged1 = Object.assign(guildEventRules.channelMention);
-obj2.react = fn(10794).inlineChannelMentionReact;
+obj2.react = fn(10795).inlineChannelMentionReact;
 obj.channelMention = obj2;
 obj.guild = {
   react(content, output, state) {
@@ -340,7 +340,7 @@ obj.guild = {
     return content;
   },
 };
-obj.channel = { react: fn(10794).inlineChannelReact };
+obj.channel = { react: fn(10795).inlineChannelReact };
 let closure_26 = MarkupUtils.reactParserFor(obj);
 let createStyles = fn(5218);
 let closure_27 = createStyles.createStyles((height) => {
@@ -511,7 +511,7 @@ let closure_31 = noop.memo(function GuildNoticeBody(arg0) {
   obj11.children = items2;
   return gesture(View, obj11);
 });
-let obj3 = { react: fn(10794).inlineChannelReact };
+let obj3 = { react: fn(10795).inlineChannelReact };
 size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/guild_scheduled_events/native/guild_sidebar/GuildLiveChannelNotice.tsx",
@@ -522,12 +522,12 @@ export default noop.memo(function GuildLiveChannelNotice(guild) {
   let activeEventOrStageInstanceChannel;
   const tmp = closure_29();
   const tmp2 = activeEventOrStageInstanceChannel;
-  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18209).useActiveEventOrStageInstanceChannel(
+  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18211).useActiveEventOrStageInstanceChannel(
     guild.id,
   );
-  let obj = activeEventOrStageInstanceChannel(18209);
-  const guildActiveEvent = activeEventOrStageInstanceChannel(9093).useGuildActiveEvent(guild.id);
-  let obj2 = activeEventOrStageInstanceChannel(9093);
+  let obj = activeEventOrStageInstanceChannel(18211);
+  const guildActiveEvent = activeEventOrStageInstanceChannel(9094).useGuildActiveEvent(guild.id);
+  let obj2 = activeEventOrStageInstanceChannel(9094);
   items = [StageInstanceStore];
   const items1 = [activeEventOrStageInstanceChannel];
   const stateFromStores = activeEventOrStageInstanceChannel(504).useStateFromStores(
@@ -609,7 +609,7 @@ export default noop.memo(function GuildLiveChannelNotice(guild) {
     obj8.onPress = callback;
     obj8.onLongPress = callback1;
     obj8.children = tmp14;
-    tmp21 = closure_13(tmp2(6826).Card, obj8);
+    tmp21 = closure_13(tmp2(6828).Card, obj8);
   }
   return tmp21;
 });

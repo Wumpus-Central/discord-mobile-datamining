@@ -12,7 +12,7 @@ import SafetyHubStore from "../SafetyHubStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8010);
+const SafetyHubConstants = fn(8011);
 ({ AGE_APPEAL_ACTION_SHEET_NAME: closure_6, SafetyHubLinks: metroImportDefault } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -129,7 +129,7 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
   const items6 = [closure_9(callback, obj7), , ,];
   const obj10 = { children: null };
   let obj2 = onClose(504);
-  obj10.children = closure_8(onClose(6915).TableRowGroup, {
+  obj10.children = closure_8(onClose(6917).TableRowGroup, {
     hasIcons: true,
     children: items.map((item, index) => {
       ({ title, description } = item);
@@ -155,8 +155,8 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
   obj14.onPress = function openForm() {
     return classificationId(number[19]).openURL(constants.AGE_VERIFICATION_LINK);
   };
-  obj13.children = closure_8(onClose(6824).TableRow, obj14);
-  obj12.children = closure_8(onClose(6915).TableRowGroup, obj13);
+  obj13.children = closure_8(onClose(6826).TableRow, obj14);
+  obj12.children = closure_8(onClose(6917).TableRowGroup, obj13);
   items6[2] = closure_8(callback, obj12);
   const obj15 = { style: tmp.footer, children: null };
   const obj16 = {
@@ -178,6 +178,6 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
   items6[3] = closure_9(callback, obj15);
   obj5.children = items6;
   obj4.children = closure_9(callback, obj5);
-  obj3.children = closure_8(onClose(6963).BottomSheetScrollView, obj4);
-  return closure_8(onClose(7620).BottomSheet, obj3);
+  obj3.children = closure_8(onClose(6965).BottomSheetScrollView, obj4);
+  return closure_8(onClose(7622).BottomSheet, obj3);
 }

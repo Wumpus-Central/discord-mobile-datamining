@@ -73,7 +73,7 @@ obj4.handler = function handler(args) {
             closure_128_3 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(11666).maybeFetchSoundboardSounds(), done: false };
+            const obj5 = { value: tmp2(11667).maybeFetchSoundboardSounds(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -86,37 +86,37 @@ obj4.handler = function handler(args) {
         } else {
           currentUser2 = currentUser.getCurrentUser();
           sound2 = sound.getSound(closure_129_0, closure_129_1);
-          closure_128_2 = tmp5(14263)();
+          closure_128_2 = tmp5(14264)();
           let result = null != sound2;
           if (result) {
             result = null != currentUser2;
           }
           if (result) {
-            result = tmp2(14259).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
-            const obj = tmp2(14259);
+            result = tmp2(14260).canUseSoundboardSound(currentUser2, sound2, closure_128_2);
+            const obj = tmp2(14260);
           }
           closure_128_3 = result;
           if (null == closure_128_2) {
             const obj8 = { errorCode: constants.INVALID_CHANNEL };
-            const tmp52 = new tmp5(7759)(obj8, "Invalid Channel.");
+            const tmp52 = new tmp5(7761)(obj8, "Invalid Channel.");
             throw tmp52;
           } else if (closure_128_3) {
-            if (tmp5(14265)(closure_128_2)) {
+            if (tmp5(14266)(closure_128_2)) {
               if (null != sound2) {
-                items = [tmp5(7661).RPC];
-                tmp2(14259).playSound(sound2, closure_128_2.id, items);
-                const obj4 = tmp2(14259);
+                items = [tmp5(7663).RPC];
+                tmp2(14260).playSound(sound2, closure_128_2.id, items);
+                const obj4 = tmp2(14260);
               }
               c3 = 3;
               return { value: "JSON", done: null };
             } else {
               const obj9 = { errorCode: constants.INVALID_PERMISSIONS };
-              const tmp32 = new tmp5(7759)(obj9, "Invalid Permissions.");
+              const tmp32 = new tmp5(7761)(obj9, "Invalid Permissions.");
               throw tmp32;
             }
           } else {
             const obj10 = { errorCode: constants.INVALID_SOUND };
-            const tmp22 = new tmp5(7759)(obj10, "Invalid Sound.");
+            const tmp22 = new tmp5(7761)(obj10, "Invalid Sound.");
             throw tmp22;
           }
         }

@@ -189,7 +189,7 @@ function GuildChannelDetailsTopic(channel) {
   if (null == memo) {
     let PressableOpacity = c5;
   } else {
-    PressableOpacity = tmp2(6833).PressableOpacity;
+    PressableOpacity = tmp2(6835).PressableOpacity;
   }
   const obj7 = {
     style: tmp.hidden,
@@ -339,7 +339,7 @@ function GroupDMChannelDetailsTopic(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const ChannelDetailsConstants = fn(10522);
+const ChannelDetailsConstants = fn(10523);
 ({ CHANNEL_TOPIC_LINE_CLAMP: closure_8, SPRING_CHANNEL_DETAILS: closure_9 } = ChannelDetailsConstants);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);

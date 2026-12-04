@@ -13,7 +13,7 @@ let StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const colors = ["rgba(0,0,0,0)", "rgba(0,0,0,0.7)", "rgba(0,0,0,1)"];
-let closure_9 = 5000 + fn(6663).timingSlowDuration;
+let closure_9 = 5000 + fn(6665).timingSlowDuration;
 const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles(() => {
   const obj = { scrollIndicator: null, scrollIndicatorContent: null, scrollIndicatorText: null };
@@ -71,7 +71,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
             if (closure_1_0) {
               num = closure_2_9;
             }
-            let timeout = setTimeout(/* F145824 */ function() { ... }, num);
+            let timeout = setTimeout(/* F145856 */ function() { ... }, num);
           }, num);
         }, num);
       }, closure_1_9);

@@ -273,7 +273,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
     const obj20 = { maskElement: tmp32Result6, children: null };
     const obj21 = { variant: "body-sm/medium", color: "text-default", lineClamp: num4, children: memo };
     obj20.children = tmp32(tmp2(5736).Text, obj21);
-    const items12 = [tmp32(tmp25(6892), obj20), ,];
+    const items12 = [tmp32(tmp25(6894), obj20), ,];
     let tmp32Result7 = null;
     if (tmp29) {
       const obj22 = { style: tmp.viewMoreCTA, children: null };
@@ -312,7 +312,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
     items12[2] = tmp32Result8;
     obj11.children = items12;
     tmp30Result4 = tmp30(sharedValue, obj11);
-    const tmp25Result = tmp25(6892);
+    const tmp25Result = tmp25(6894);
   }
   items7[1] = tmp30Result4;
   obj6.children = items7;

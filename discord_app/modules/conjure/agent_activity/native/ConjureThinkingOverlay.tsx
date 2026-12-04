@@ -106,13 +106,13 @@ export default function ConjureThinkingOverlay(projectId) {
   if (tmp5) {
     tmp5 = "end" !== stateFromStores.phase;
   }
-  const text = projectId(19212).useConjureRevealedText(str, { streaming: tmp5 }).text;
+  const text = projectId(19214).useConjureRevealedText(str, { streaming: tmp5 }).text;
   const obj3 = { style: tmp.root, children: null };
   const obj4 = { style: tmp.opaque, children: null };
   const obj5 = { style: tmp.body, children: null };
   const obj6 = { style: tmp.header, children: null };
-  const obj2 = projectId(19212);
-  const items2 = [closure_7(projectId(10996).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND })];
+  const obj2 = projectId(19214);
+  const items2 = [closure_7(projectId(10997).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND })];
   const obj8 = { variant: "body-sm/semibold", color: "text-strong", children: null };
   const intl = tmp2(1113).intl;
   obj8.children = intl.string(_modDef4370.XXYIeI);
@@ -131,7 +131,7 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj7 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
   items3[1] = tmp6Result;
   obj5.children = items3;
-  obj4.children = closure_7(projectId(6826).Card, {
+  obj4.children = closure_7(projectId(6828).Card, {
     variant: "primary",
     shadow: "high",
     children: closure_8(closure_5, obj5),

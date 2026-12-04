@@ -384,7 +384,7 @@ export function ConjureAppIdentitySection(nameError) {
   obj4.maxLength = nameError(5403).MAX_PROJECT_NAME_LENGTH;
   obj4.disabled = flag;
   obj4.errorMessage = nameError;
-  obj3.children = closure_7(nameError(6937).TextInput, obj4);
+  obj3.children = closure_7(nameError(6939).TextInput, obj4);
   items1[1] = closure_7(View, obj3);
   obj2.children = items1;
   const items2 = [closure_8(View, obj2), ];
@@ -408,7 +408,7 @@ export function ConjureAppIdentitySection(nameError) {
   obj8.onChange = onDescriptionChange;
   obj8.maxLength = nameError(5403).MAX_APP_DESCRIPTION_LENGTH;
   obj8.disabled = flag;
-  items3[1] = closure_7(nameError(7422).TextArea, obj8);
+  items3[1] = closure_7(nameError(7424).TextArea, obj8);
   obj7.children = items3;
   return closure_8(closure_9, obj7);
 }

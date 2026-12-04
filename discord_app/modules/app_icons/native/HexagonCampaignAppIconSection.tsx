@@ -86,13 +86,13 @@ export default function HexagonCampaignAppIconSection(isPending) {
     "HexagonCampaignAppIconSection",
   );
   const obj = onSelect(5248);
-  const trackHexagonCampaignContentViewed = onSelect(16340).useTrackHexagonCampaignContentViewed(
+  const trackHexagonCampaignContentViewed = onSelect(16341).useTrackHexagonCampaignContentViewed(
     onSelect(6081).QuestContent.APP_ICON_SETTINGS,
-    onSelect(16340).HexagonCampaignContentSurface.APP_ICON_PICKER,
+    onSelect(16341).HexagonCampaignContentSurface.APP_ICON_PICKER,
     true,
   );
   const tmp7 = isPending.currentAppIcon === onSelect(5244).LimitedTimeAppIconIds.HEXAGON;
-  const obj2 = onSelect(16340);
+  const obj2 = onSelect(16341);
   const radioA11yNative = onSelect(5280).useRadioA11yNative({ selected: tmp7, busy: flag });
   const intl = onSelect(1113).intl;
   const stringResult = intl.string(_modDef4754.JC4Pii);
@@ -112,7 +112,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
   items[1] = tmp14Result;
   obj6.children = items;
   const items1 = [closure_10(closure_4, obj6)];
-  const obj9 = { theme: onSelect(16429).ThemeTypes.DARK, children: null };
+  const obj9 = { theme: onSelect(16430).ThemeTypes.DARK, children: null };
   const obj10 = {
     onPress() {
       return onSelect(AppIconTypes.LimitedTimeAppIconIds.HEXAGON);
@@ -135,10 +135,10 @@ export default function HexagonCampaignAppIconSection(isPending) {
   });
   if (flag) {
     const obj13 = { size: "small", color: token };
-    let tmp14Result2 = closure_9(tmp2(6669).ActivityIndicator, obj13);
+    let tmp14Result2 = closure_9(tmp2(6671).ActivityIndicator, obj13);
   } else {
     const obj14 = { selected: tmp7 };
-    tmp14Result2 = closure_9(tmp2(6917).FormRadio, obj14);
+    tmp14Result2 = closure_9(tmp2(6919).FormRadio, obj14);
   }
   const obj15 = { children: null };
   items2[3] = tmp14Result2;
@@ -158,7 +158,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
           variant: "body-xs/medium",
           color: "text-link",
           accessibilityRole: "link",
-          onPress: onSelect(16432).openHexagonCampaignLearnMore,
+          onPress: onSelect(16433).openHexagonCampaignLearnMore,
           children,
         },
         arg1,

@@ -32,7 +32,7 @@ let obj3 = {
   justifyContent: "center",
   gap: nativeDefault.space.PX_16,
 };
-obj2.buttonWrapper = { width: "100%", maxWidth: fn(11491).BUTTON_GROUP_MAX_WIDTH };
+obj2.buttonWrapper = { width: "100%", maxWidth: fn(11492).BUTTON_GROUP_MAX_WIDTH };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/AgeGateVerify.tsx");

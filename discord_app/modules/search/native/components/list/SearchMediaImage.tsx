@@ -179,9 +179,9 @@ export function SearchAttachmentMediaImage(attachment) {
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
   const enabledHarmTypesBitmaskForChannelAndAuthorId = attachment(
-    10820,
+    10821,
   ).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, attachment.authorId);
-  const obj = attachment(10820);
+  const obj = attachment(10821);
   let num = attachment.flags;
   if (num == null) {
     num = 0;
@@ -204,7 +204,7 @@ export function SearchAttachmentMediaImage(attachment) {
   );
   const obj2 = attachment(1407);
   const obj3 = {};
-  const attachmentUrl = attachment(8871).getAttachmentUrl(attachment);
+  const attachmentUrl = attachment(8872).getAttachmentUrl(attachment);
   const merged1 = Object.assign(merged);
   obj3.channelId = channelId;
   obj3.obscureReason = memo;
@@ -216,8 +216,8 @@ export function SearchEmbedMediaImage(embed) {
   embed = embed.embed;
   ({ sources: importDefault, messageId: dependencyMap, channelId } = embed);
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
-  closure_3 = embed(10820).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
-  const obj = embed(10820);
+  closure_3 = embed(10821).useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, embed.authorId);
+  const obj = embed(10821);
   const tmp2 = embed;
   closure_4 = embed(5905).useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
   const obj2 = embed(5905);
@@ -252,9 +252,9 @@ export function SearchEmbedMediaImage(embed) {
   let embedUrl = null;
   if (null != video) {
     ({ proxyURL: obj5.proxyURL, url: obj5.url } = video);
-    embedUrl = tmp2(8871).getEmbedUrl({ proxyURL: null, url: null });
+    embedUrl = tmp2(8872).getEmbedUrl({ proxyURL: null, url: null });
     const obj4 = { proxyURL: null, url: null };
-    let tmp2Result = tmp2(8871);
+    let tmp2Result = tmp2(8872);
   }
   let height;
   if (video != null) {

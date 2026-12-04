@@ -77,7 +77,7 @@ let closure_18 = async function _openInviteModal() {
               type: "DISPLAYED_INVITE_SHOW",
               code,
               username: "t",
-              deeplinkAttemptId: "JSON",
+              deeplinkAttemptId: "assign",
               invite_instance_id,
             };
             c3 = 1;
@@ -270,7 +270,7 @@ const Constants = fn(1071);
 ({ AbortCodes, AnalyticEvents: closure_12, AppContext, InviteStates: map1, JoinGuildSources, Routes } = Constants);
 const CollectiblesShopConstants = fn(1073);
 ({ CollectibleShopTab: closure_14, CollectiblesMobileShopScreen: closure_15 } = CollectiblesShopConstants);
-const isGameShopPath = fn(7722).isGameShopPath;
+const isGameShopPath = fn(7724).isGameShopPath;
 let obj = { skipExtensionCheck: "t", analyticsLocations: [] };
 const size = fn(2);
 let result = size.fileFinishedImporting("lib/getOnClick.tsx");
@@ -315,7 +315,7 @@ export default function getOnClick(assetURL) {
         if (_undefined.type !== CodedLink.CodedLinkType.APP_DIRECTORY_STOREFRONT) {
           let result = storefrontMessageEmbedCodedLink.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "fileBytes", skuId: "AnalyticEvents" };
+            result = { applicationId: "getGuild", skuId: "defineProperty" };
           }
           const tmp3Result = storefrontMessageEmbedCodedLink;
         }
@@ -333,7 +333,7 @@ export default function getOnClick(assetURL) {
         openURLDefault(closure_0);
         return true;
       }
-      result = { applicationId: code, skuId: "isArray" };
+      result = { applicationId: code, skuId: "t" };
     };
   }
   if (null != findCodedLinkResult) {
@@ -436,7 +436,7 @@ export default function getOnClick(assetURL) {
         }
         [closure_0, closure_1] = _undefined.code.split("-");
         const tmp2 = _slicedToArray(_undefined.code.split("-"), 2);
-        asyncRequireImpl(14924, dependencyMap.paths).then((openGuildProductLink) => {
+        asyncRequireImpl(14926, dependencyMap.paths).then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(assetURL, analyticsLocations);
         });
         return true;
@@ -525,7 +525,7 @@ export default function getOnClick(assetURL) {
           return true;
         };
       }
-      tmp2Result = tmp2(9678);
+      tmp2Result = tmp2(9679);
     }
   }
   if (null != findCodedLinkResult) {
@@ -658,7 +658,7 @@ export default function getOnClick(assetURL) {
         return true;
       };
     }
-    tmp2Result4 = tmp2(8650);
+    tmp2Result4 = tmp2(8651);
   }
   const tmp2Result3 = require("LinkUtils");
 }

@@ -15,11 +15,7 @@ function findOpenTurn(messages) {
         tmp = messages[diff];
         let tmp4 = flag2;
         if ("assistant" === tmp.role) {
-          let tmp5 =
-            "side_reply" === tmp.kind ||
-            "publish_notice" === tmp.kind ||
-            "project_event" === tmp.kind ||
-            "context_boundary" === tmp.kind;
+          let tmp5 = "side_reply" === tmp.kind || "publish_notice" === tmp.kind || "project_event" === tmp.kind;
           tmp4 = flag2;
           if (!tmp5) {
             let flag = flag2;
@@ -253,9 +249,6 @@ export function isOutsideTurn(value) {
   if (!tmp) {
     tmp = "project_event" === value.kind;
   }
-  if (!tmp) {
-    tmp = "context_boundary" === value.kind;
-  }
   return tmp;
 }
 export function stoppable(role) {
@@ -267,9 +260,6 @@ export function stoppable(role) {
     }
     if (!tmp2) {
       tmp2 = "project_event" === role.kind;
-    }
-    if (!tmp2) {
-      tmp2 = "context_boundary" === role.kind;
     }
     tmp = !tmp2;
   }

@@ -10,7 +10,7 @@ function OverflowMenuSheetContent(component) {
   component = component.component;
   let obj = component(6144);
   const overflowMenuComponentActionSheetKey = obj.getOverflowMenuComponentActionSheetKey(
-    component(8635).useComponentContainerId(),
+    component(8636).useComponentContainerId(),
     component.id,
   );
   const groups = component.groups;
@@ -29,8 +29,8 @@ function OverflowMenuSheetContent(component) {
     items = [component];
     return items;
   }, items1);
-  const obj2 = component(8635);
-  const isComponentTreeLoading = component(12227).useIsComponentTreeLoading(memo, callback);
+  const obj2 = component(8636);
+  const isComponentTreeLoading = component(12228).useIsComponentTreeLoading(memo, callback);
   const obj4 = { children: null };
   const groups1 = component.groups;
   obj4.children = groups1.map((label, index) => {
@@ -41,7 +41,7 @@ function OverflowMenuSheetContent(component) {
     );
     return jsx(TableRowGroup.TableRowGroup, { title: label.label, hasIcons, children: null }, index);
   });
-  return jsx(component(7675).ActionSheet, { children: null });
+  return jsx(component(7677).ActionSheet, { children: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

@@ -141,6 +141,8 @@ export const ComponentType = {
   [22]: "CHECKBOX_GROUP",
   CHECKBOX: 23,
   [23]: "CHECKBOX",
+  COLLAPSIBLE: 24,
+  [24]: "COLLAPSIBLE",
   OVERFLOW_MENU: 25,
   [25]: "OVERFLOW_MENU",
   MENU_ACTION_ITEM: 26,

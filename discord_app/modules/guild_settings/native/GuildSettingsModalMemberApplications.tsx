@@ -62,7 +62,7 @@ let closure_12 = noop.memo(function GuildSettingsModalMemberApplication(joinRequ
       obj2.onPress = tmp;
       obj2.start = start;
       obj2.end = end;
-      return closure_7(joinRequest(6824).TableRow, obj2);
+      return closure_7(joinRequest(6826).TableRow, obj2);
     }
   }
 });
@@ -76,7 +76,7 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  let obj = guildId(19075);
+  let obj = guildId(19078);
   const tmp2 = applicationStatus;
   const guildJoinRequests = obj.useSortedMemberApplications({
     guildId,
@@ -84,8 +84,8 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
     sortOrder: guildId(5254).GuildJoinRequestSortOrders.TIMESTAMP_DESC,
   }).guildJoinRequests;
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5254).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
-  const fetchNextPage = guildId(19076).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
-  const obj3 = guildId(19076);
+  const fetchNextPage = guildId(19079).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
+  const obj3 = guildId(19079);
   items = [onEndReached];
   const items1 = [guildId, applicationStatus];
   const stateFromStores = guildId(504).useStateFromStores(
@@ -154,14 +154,14 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
       }
       return tmp;
     };
-    let tmp13Result = closure_7(tmp4(7594).FlashList, obj8);
+    let tmp13Result = closure_7(tmp4(7596).FlashList, obj8);
   } else {
-    const obj10 = { Illustration: tmp4(11380).NoResults, body: stringResult };
+    const obj10 = { Illustration: tmp4(11381).NoResults, body: stringResult };
     tmp13Result = closure_7(tmp4(1188).EmptyState, obj10);
   }
   const obj11 = { children: null };
   obj7.children = tmp13Result;
-  const items5 = [closure_7(stateFromStores, obj7), closure_7(guildId(7377).NavScrim, {})];
+  const items5 = [closure_7(stateFromStores, obj7), closure_7(guildId(7379).NavScrim, {})];
   obj11.children = items5;
   return closure_8(closure_9, obj11);
 });

@@ -1,7 +1,7 @@
 // discord_app/modules/devtools/native/components/screens/DevToolsTogglesScreen.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import ToastActionCreatorsDefault from "../../../../toast/native/ToastActionCreators.tsx";
-import fuzzysearchDefault from "../../../../../../_runtime/06602_fuzzysearch.js";
+import fuzzysearchDefault from "../../../../../../_runtime/06603_fuzzysearch.js";
 import useSafeAreaInsetsKeyboardAwareDefault from "../../../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -28,7 +28,7 @@ function ToggleTableRow(toggleName) {
   const description = toggleName.description;
   ({ value, onValueChange } = toggleName);
   return closure_9(
-    toggleName(6824).TableRow,
+    toggleName(6826).TableRow,
     {
       label: description,
       labelLineClamp: 1,
@@ -37,7 +37,7 @@ function ToggleTableRow(toggleName) {
       onPress() {
         ToastActionCreatorsDefault.open(toggleName, { text: description });
       },
-      trailing: closure_9(toggleName(7679).FormSwitch, { value, onValueChange }),
+      trailing: closure_9(toggleName(7681).FormSwitch, { value, onValueChange }),
     },
     toggleName,
   );
@@ -77,7 +77,7 @@ function DevTogglesForCategory(title) {
         );
       }),
     };
-    tmp3 = closure_9(category(6915).TableRowGroup, obj2);
+    tmp3 = closure_9(category(6917).TableRowGroup, obj2);
   }
   return tmp3;
 }
@@ -100,8 +100,8 @@ export default function DevToolsTogglesScreen() {
   let tmp = closure_12();
   const tmp3 = _slicedToArray(noop.useState(""), 2);
   const query = tmp3[0];
-  const manaTextMigrationHighlightRestartNotice = query(15304).useManaTextMigrationHighlightRestartNotice();
-  let obj = query(15304);
+  const manaTextMigrationHighlightRestartNotice = query(15305).useManaTextMigrationHighlightRestartNotice();
+  let obj = query(15305);
   const tmp5 = query;
   items = [DesignTogglesStore];
   const items1 = [query];
@@ -136,13 +136,13 @@ export default function DevToolsTogglesScreen() {
   obj3.contentContainerStyle = items2;
   const obj5 = { title: "Actions", hasIcons: false, children: null };
   const items3 = [
-    closure_9(query(6824).TableRow, {
+    closure_9(query(6826).TableRow, {
       label: "Clear All",
       variant: "danger",
       onPress() {
-        first(17654).clearAll();
-        const obj = first(17654);
-        first(17629).clearAll();
+        first(17656).clearAll();
+        const obj = first(17656);
+        first(17631).clearAll();
       },
       arrow: true,
     }),
@@ -155,17 +155,17 @@ export default function DevToolsTogglesScreen() {
     label: "Clear All",
     variant: "danger",
     onPress() {
-      first(17654).clearAll();
-      const obj = first(17654);
-      first(17629).clearAll();
+      first(17656).clearAll();
+      const obj = first(17656);
+      first(17631).clearAll();
     },
     arrow: true,
   };
-  items3[1] = closure_9(query(6824).TableRow, {
-    label: closure_9(query(7388).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }),
+  items3[1] = closure_9(query(6826).TableRow, {
+    label: closure_9(query(7390).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }),
   });
   obj5.children = items3;
-  const items4 = [closure_10(query(6915).TableRowGroup, obj5), ,];
+  const items4 = [closure_10(query(6917).TableRowGroup, obj5), ,];
   let tmp7Result = null;
   if (stateFromStores.length > 0) {
     const obj8 = {
@@ -180,14 +180,14 @@ export default function DevToolsTogglesScreen() {
             description: tmp3,
             value: tmp2,
             onValueChange(arg0) {
-              return first(17654).toggle(query, arg0);
+              return first(17656).toggle(query, arg0);
             },
           },
           tmp,
         );
       }),
     };
-    tmp7Result = closure_9(tmp5(6915).TableRowGroup, obj8);
+    tmp7Result = closure_9(tmp5(6917).TableRowGroup, obj8);
   }
   const obj9 = { spacing: 16, children: null };
   items4[1] = tmp7Result;

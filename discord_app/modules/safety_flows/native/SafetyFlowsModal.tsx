@@ -12,22 +12,22 @@ export default function SafetyFlowsModal(initialRouteName) {
   setTask = undefined;
   [task, setTask] = noop.useState(initialRouteName.task);
   items = [task];
-  const navigatorScreens = task(7336).useNavigatorScreens(() => {
+  const navigatorScreens = task(7338).useNavigatorScreens(() => {
     const obj = {
       [closure_1_0(closure_1_2[4]).SafetyFlowScreens.OVERVIEW]: obj2,
       [closure_1_0(closure_1_2[4]).SafetyFlowScreens.ENTER_EMAIL]: obj3,
     };
     const obj4 = {
-      headerLeft: first(6852).getHeaderBackButton(),
+      headerLeft: first(6854).getHeaderBackButton(),
       headerTitle() {
         return null;
       },
       render() {
-        return closure_1_5(setTask(21049), {});
+        return closure_1_5(setTask(21056), {});
       },
     };
-    obj[first(21040).SafetyFlowScreens.VERIFY_EMAIL] = obj4;
-    obj[first(21040).SafetyFlowScreens.UPDATE_APP] = {
+    obj[first(21047).SafetyFlowScreens.VERIFY_EMAIL] = obj4;
+    obj[first(21047).SafetyFlowScreens.UPDATE_APP] = {
       headerLeft() {
         return null;
       },
@@ -35,10 +35,10 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(21051), {});
+        return closure_1_5(setTask(21058), {});
       },
     };
-    obj[first(21040).SafetyFlowScreens.AGE_VERIFICATION] = {
+    obj[first(21047).SafetyFlowScreens.AGE_VERIFICATION] = {
       headerLeft() {
         return null;
       },
@@ -46,25 +46,25 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(21052), {});
+        return closure_1_5(setTask(21059), {});
       },
     };
-    obj[first(21040).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION] = {
+    obj[first(21047).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION] = {
       headerShown: false,
       customNavbar() {
-        return closure_1_5(task(21053).ParentalConsentConnectionNavbar, {});
+        return closure_1_5(task(21060).ParentalConsentConnectionNavbar, {});
       },
       render() {
-        return closure_1_5(setTask(21054), {});
+        return closure_1_5(setTask(21061), {});
       },
     };
-    obj[first(21040).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION] = {
+    obj[first(21047).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION] = {
       headerShown: false,
       render() {
-        return closure_1_5(setTask(21062), {});
+        return closure_1_5(setTask(21069), {});
       },
     };
-    obj[first(21040).SafetyFlowScreens.ERROR] = {
+    obj[first(21047).SafetyFlowScreens.ERROR] = {
       headerLeft() {
         return null;
       },
@@ -72,7 +72,7 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(21063), {});
+        return closure_1_5(setTask(21070), {});
       },
     };
     return obj;
@@ -99,10 +99,10 @@ export default function SafetyFlowsModal(initialRouteName) {
     }
   }, items);
   const memo1 = noop.useMemo(() => ({ task, setTask }), items1);
-  let obj = task(7336);
-  return jsx(task(21044).SafetyFlowTaskContext.Provider, {
+  let obj = task(7338);
+  return jsx(task(21051).SafetyFlowTaskContext.Provider, {
     value: memo1,
-    children: jsx(task(12182).StepModal, {
+    children: jsx(task(12183).StepModal, {
       initialRouteName: initialRouteName.initialScreen,
       screens: navigatorScreens,
       steps: memo,

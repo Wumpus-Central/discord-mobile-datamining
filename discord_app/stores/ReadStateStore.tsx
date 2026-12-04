@@ -1923,14 +1923,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(15745, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(15746, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(15745, dependencyMap.paths);
+          const promise = asyncRequireImpl(15746, dependencyMap.paths);
         }
       }
     });
@@ -3231,7 +3231,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "external-pip", isExplicitUserAction: true, trackAnalytics: "/assets/images/platforms" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "auto.browser.global_handlers.onunhandledrejection", isExplicitUserAction: true, trackAnalytics: "/assets/images/platforms" });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3618,7 +3618,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "SEARCH_QUERY_NATIVE_DELETE", trackAnalytics: null });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "CONJURE_SETTINGS_SET", trackAnalytics: null });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

@@ -83,7 +83,7 @@ export default function UserSettingsPremium(applicationId) {
   }
   const items2 = [...items1, AnalyticsLocationDefault.PREMIUM_MARKETING];
   analyticsLocations = useAnalyticsLocationsDefault(items2).analyticsLocations;
-  navigation = applicationId(7331).useSettingNavigationRoute();
+  navigation = applicationId(7333).useSettingNavigationRoute();
   useMountEffectDefault(() => {
     const params = navigation.params;
     let analyticsLocation;
@@ -109,7 +109,7 @@ export default function UserSettingsPremium(applicationId) {
       guild_id,
     });
   });
-  let obj = applicationId(7331);
+  let obj = applicationId(7333);
   const items3 = [premiumTrialOffer];
   let obj2 = applicationId(504);
   [tmp9, tmp10] = applicationId(504).useStateFromStoresArray(items3, () => {
@@ -172,7 +172,7 @@ export default function UserSettingsPremium(applicationId) {
     return flag;
   });
   const obj10 = applicationId(504);
-  const isPaymentsBlocked = applicationId(10101).useIsPaymentsBlocked();
+  const isPaymentsBlocked = applicationId(10102).useIsPaymentsBlocked();
   callback = analyticsLocations.useCallback(() => {
     activity_session_id(channel_id[25]).init();
     const obj = activity_session_id(channel_id[25]);
@@ -198,11 +198,11 @@ export default function UserSettingsPremium(applicationId) {
     }
     ref.current = stateFromStores;
   }, items11);
-  const obj11 = applicationId(10101);
+  const obj11 = applicationId(10102);
   premiumTrialOffer = applicationId(6026).usePremiumTrialOffer();
   const obj12 = applicationId(6026);
-  premiumDiscountOffer = applicationId(10171).usePremiumDiscountOffer();
-  const obj13 = applicationId(10171);
+  premiumDiscountOffer = applicationId(10172).usePremiumDiscountOffer();
+  const obj13 = applicationId(10172);
   const premiumTrialOfferPremiumType = applicationId(6025).usePremiumTrialOfferPremiumType();
   const items12 = [premiumTrialOffer, premiumDiscountOffer];
   const effect2 = analyticsLocations.useEffect(() => {
@@ -246,7 +246,7 @@ export default function UserSettingsPremium(applicationId) {
         const obj2 = { tags: null };
         const obj3 = {
           source: "UserSettingsPremium",
-          iap_product_missing: String(null == product.getProduct(closure_0(10099).ProductIds.PREMIUM_TIER_2_MONTHLY)),
+          iap_product_missing: String(null == product.getProduct(closure_0(10100).ProductIds.PREMIUM_TIER_2_MONTHLY)),
           has_fetched_subscription_plans: String(loadedForPremiumSKUs.isLoadedForPremiumSKUs()),
           has_fetched_subscriptions: String(premiumTrialOffer.hasFetchedSubscriptions()),
           has_fetched_entitlements: null,
@@ -354,7 +354,7 @@ export default function UserSettingsPremium(applicationId) {
       obj21.accountCredit = stateFromStores3;
       obj21.onClose = onClose;
       if (TIER_2_LEADING == null) {
-        TIER_2_LEADING = tmp6(10064).PremiumFeatureCardOrder.TIER_2_LEADING;
+        TIER_2_LEADING = tmp6(10065).PremiumFeatureCardOrder.TIER_2_LEADING;
       }
       obj21.premiumFeatureCardOrder = TIER_2_LEADING;
       obj21.entitlements = stateFromStores2;
@@ -376,9 +376,9 @@ export default function UserSettingsPremium(applicationId) {
       });
       const tmp2Result = PremiumMarketingPageDefault;
     } else if (premiumTrialOfferPremiumType === TIER_0.TIER_0) {
-      premiumFeatureCardOrder = tmp6(10064).PremiumFeatureCardOrder.TIER_0_LEADING;
+      premiumFeatureCardOrder = tmp6(10065).PremiumFeatureCardOrder.TIER_0_LEADING;
     } else if (premiumTrialOfferPremiumType === tmp33.TIER_2) {
-      premiumFeatureCardOrder = tmp6(10064).PremiumFeatureCardOrder.TIER_2_LEADING;
+      premiumFeatureCardOrder = tmp6(10065).PremiumFeatureCardOrder.TIER_2_LEADING;
     }
     tmp6Result2 = tmp6(1381);
   }

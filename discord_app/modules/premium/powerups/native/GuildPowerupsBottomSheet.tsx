@@ -9,6 +9,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import CircleInformationIcon from "../../../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
 import Sheet_BottomSheet from "../../../../design/components/Sheet/native/BottomSheet.native.tsx";
+import useAnalyticsLocations from "../../../app_analytics/useAnalyticsLocations.tsx";
 import Powerups from "../../../../../discord_common/js/shared/shared-constants/Powerups.tsx";
 import GameServerConstants from "../../../game_server/GameServerConstants.tsx";
 import GuildSettingsServerTagUtils from "../../../guild_settings/GuildSettingsServerTagUtils.tsx";
@@ -33,6 +34,8 @@ import GuildPowerupsConstants from "../constants/GuildPowerupsConstants.tsx";
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";
 import createStyles from "../../../../design/components/Styles/native/createStyles.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
+
+const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
 function GuildPowerupsBottomSheetHeader(arg0) {
   ({ guildId, powerup } = arg0);
@@ -296,21 +299,30 @@ let closure_11 = createStyles.createStyles(obj);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/GuildPowerupsBottomSheet.tsx");
 
 export default function GuildPowerupsBottomSheet(arg0) {
-  ({ guildId, powerup } = arg0);
+  ({ guildId, powerup, sourceAnalyticsLocation } = arg0);
   const tmp = closure_11();
   const logPowerupModalOpened = GuildPowerupAnalytics.useLogPowerupModalOpened(
     guildId,
     powerup,
     GuildPowerupAnalytics.ModalType.DETAIL,
+    sourceAnalyticsLocation,
   );
-  const obj2 = { startExpanded: true, children: null };
-  const obj3 = { style: tmp.container, children: null };
-  items = [
+  if (null != sourceAnalyticsLocation) {
+    items = [sourceAnalyticsLocation];
+    let items1 = items;
+  } else {
+    items1 = [];
+  }
+  const obj2 = { value: useAnalyticsLocationsDefault(items1).analyticsLocations, children: null };
+  const obj3 = { startExpanded: true, children: null };
+  const obj4 = { style: tmp.container, children: null };
+  const items2 = [
     React5(GuildPowerupsBottomSheetHeader, { guildId, powerup }),
     React5(GuildPowerupsBottomSheetBody, { guildId, powerup }),
     React5(GuildPowerupsBottomSheetFooter, { guildId, powerup }),
   ];
-  obj3.children = items;
-  obj2.children = React6(View, obj3);
-  return React5(Sheet_BottomSheet.BottomSheet, obj2);
+  obj4.children = items2;
+  obj3.children = React6(View, obj4);
+  obj2.children = React5(Sheet_BottomSheet.BottomSheet, obj3);
+  return React5(useAnalyticsLocations.AnalyticsLocationProvider, obj2);
 }

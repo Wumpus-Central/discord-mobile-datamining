@@ -87,7 +87,7 @@ export default function FamilyCenterActivityBanner() {
   const formatResult = intl3.format(_modDef2904.MXjDSv, {
     articleLink: "https://support.discord.com/hc/articles/14155060633623",
   });
-  obj5.source = importDefault(tmp3 ? 16688 : 16689);
+  obj5.source = importDefault(tmp3 ? 16690 : 16691);
   obj5.style = tmp4.art;
   items = [
     React4(FastImageDefault, obj5),

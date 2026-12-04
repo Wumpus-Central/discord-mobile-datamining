@@ -10,7 +10,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const GuildTagConstants = fn(8402);
+const GuildTagConstants = fn(8403);
 ({
   GUILD_TAG_BADGE_NUM_CUSTOMIZABLE_COLORS: closure_6,
   GUILD_TAG_BADGE_PALETTE_PRESETS,
@@ -28,7 +28,7 @@ let closure_9 = found.map((item) => {
   return { name, value };
 });
 let items = [
-  { label: "Untinted", primary: "fileBytes", secondary: "PX_12" },
+  { label: "Untinted", primary: "fill", secondary: "PX_12" },
   ...GUILD_TAG_BADGE_PALETTE_PRESETS.map((primary, index) => ({
     label: "P" + index + 1,
     primary: primary.primary,

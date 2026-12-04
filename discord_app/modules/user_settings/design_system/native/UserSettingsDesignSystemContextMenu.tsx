@@ -5,13 +5,13 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import _modDef5953 from "../../../../../_runtime/metro/05953__.js";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef7431 from "../../../../../_runtime/metro/07431__.js";
-import _modDef8436 from "../../../../../_runtime/metro/08436__.js";
-import _modDef11760 from "../../../../../_runtime/metro/11760__.js";
-import _modDef11765 from "../../../../../_runtime/metro/11765__.js";
-import _modDef13642 from "../../../../../_runtime/metro/13642__.js";
-import _modDef17735 from "../../../../../_runtime/metro/17735__.js";
-import _modDef17736 from "../../../../../_runtime/metro/17736__.js";
+import _modDef7433 from "../../../../../_runtime/metro/07433__.js";
+import _modDef8437 from "../../../../../_runtime/metro/08437__.js";
+import _modDef11761 from "../../../../../_runtime/metro/11761__.js";
+import _modDef11766 from "../../../../../_runtime/metro/11766__.js";
+import _modDef13643 from "../../../../../_runtime/metro/13643__.js";
+import _modDef17737 from "../../../../../_runtime/metro/17737__.js";
+import _modDef17738 from "../../../../../_runtime/metro/17738__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -51,7 +51,7 @@ function DemoContextMenu(align) {
             IconComponent: "Array",
             iconSource: length2[index % length2.length],
             variant: true,
-            action: "_installSetStateHooks",
+            action: "-14",
           };
           let str = "default";
           if (index === closure_0 - 1) {
@@ -75,7 +75,7 @@ function DemoContextMenu(align) {
           IconComponent: "Array",
           iconSource: length2[index % length2.length],
           variant: true,
-          action: "_installSetStateHooks",
+          action: "-14",
         };
         let str = "default";
         if (index === closure_0 - 1) {
@@ -110,14 +110,14 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  _modDef13642,
-  _modDef7431,
-  _modDef8436,
-  _modDef11765,
+  _modDef13643,
+  _modDef7433,
+  _modDef8437,
+  _modDef11766,
   _modDef5953,
-  _modDef17735,
-  _modDef17736,
-  _modDef11760,
+  _modDef17737,
+  _modDef17738,
+  _modDef11761,
 ];
 let closure_8 = [
   "Launch Probe!",

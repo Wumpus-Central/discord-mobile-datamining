@@ -40,7 +40,7 @@ const NativeChatUtilsDefault = NativeChatUtils;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const RowGeneratorConstants = fn(8374);
+const RowGeneratorConstants = fn(8375);
 ({ Changeset: closure_10, RowType: closure_11, SeparatorType: closure_12 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
@@ -285,9 +285,9 @@ class ChatPreviewBase extends PureComponent {
           jumpTargetId,
           jumpType: "String",
           shouldInitialScroll: "t",
-          animated: "VOICE_CHANNEL_SHOW_FEEDBACK",
-          scrollPosition: null,
-          focusTargetId: "body-sm/semibold",
+          animated: "Select a guild channel first",
+          scrollPosition: "critical",
+          focusTargetId: null,
         };
         applyArgumentsResult.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
@@ -322,11 +322,11 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(11783).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(11784).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(11783);
+          const obj = applyArgumentsResult(11784);
           applyArgumentsResult(5776).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }

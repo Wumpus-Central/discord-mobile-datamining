@@ -10,7 +10,7 @@ import PermissionUtilsAll from "PermissionUtils.tsx";
 import UserUtilsDefault from "UserUtils.tsx";
 import RegexUtilsDefault from "RegexUtils.tsx";
 import StickersTypes from "../modules/stickers/StickersTypes.tsx";
-import fuzzysearchDefault from "../../_runtime/06602_fuzzysearch.js";
+import fuzzysearchDefault from "../../_runtime/06603_fuzzysearch.js";
 import autocompleter_sortByMatchScoreDefault from "../modules/autocompleter/sortByMatchScore.tsx";
 import GuildUtilsDefault from "GuildUtils.tsx";
 import isSoundValidDefault from "../modules/premium/sounds/soundmoji/utils/isSoundValid.tsx";
@@ -455,18 +455,18 @@ let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6600).AutocompleterResultTypes;
+fn(6601).AutocompleterResultTypes;
 const StaticChannelId = fn(5074).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6601).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6601).default.MENTION_HERE;
-const MENTION_GAME = fn(6601).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6601).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6601).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6602).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6602).default.MENTION_HERE;
+const MENTION_GAME = fn(6602).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6602).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6602).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({
@@ -2071,7 +2071,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11041);
+              obj2 = flag(11042);
             }
           });
         });

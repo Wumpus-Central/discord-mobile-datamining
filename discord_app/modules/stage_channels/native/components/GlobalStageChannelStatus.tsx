@@ -49,14 +49,14 @@ class StageChannelRaiseHandAck {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
                   const obj5 = { entryPoint: tmp3(5872).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(8004).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(8004);
+                  const result = v2(8005).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(8005);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;
                   v2 = 2;
                   c4 = 1;
-                  const obj6 = { value: tmp3(7974).audienceAckRequestToSpeak(id, false), done: false };
+                  const obj6 = { value: tmp3(7975).audienceAckRequestToSpeak(id, false), done: false };
                   return obj6;
                 }
                 obj9 = tmp3(6055);
@@ -74,8 +74,8 @@ class StageChannelRaiseHandAck {
             dependencyMap = 0;
             closure_128_3(false);
             if (null == key.getKey()) {
-              tmp29(7969).openStageChannel(closure_128_0);
-              const obj8 = tmp29(7969);
+              tmp29(7970).openStageChannel(closure_128_0);
+              const obj8 = tmp29(7970);
             }
           }
           dependencyMap = 0;
@@ -349,7 +349,7 @@ export default function GlobalStageChannelStatus(arg0) {
           const obj5 = {
             style: activeSpeakerIcon,
             size: tmp8(1188).Icon.Sizes.REFRESH_SMALL_16,
-            source: tmp8(6722).getChannelIconWithGuild(channel, guild),
+            source: tmp8(6724).getChannelIconWithGuild(channel, guild),
           };
           items2[1] = closure_10(tmp8(1188).Icon, obj5);
           let tmp13Result = "" !== str2;
@@ -389,7 +389,7 @@ export default function GlobalStageChannelStatus(arg0) {
           items2[2] = closure_11(tmp8(1188).LegacyText, obj8);
           obj3.children = items2;
           tmp13Result2 = closure_11(View, obj3);
-          const tmp8Result2 = tmp8(6722);
+          const tmp8Result2 = tmp8(6724);
         }
         return tmp13Result2;
       }

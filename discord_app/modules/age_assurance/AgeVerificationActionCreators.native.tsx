@@ -38,13 +38,13 @@ function openIncodeAgeVerificationModal(arg0) {
   if (flag) {
     (async () => {
       closure_0 = tmp3;
-      await tmp3(6559).requestPermission(constants.CAMERA, { showAuthorizationError: true });
+      await tmp3(6560).requestPermission(constants.CAMERA, { showAuthorizationError: true });
       if (1 === tmp7) {
         dependencyMap = 0;
-        tmp3(7980).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
+        tmp3(7981).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
         closure_129_0();
         c4 = 3;
-        tmp3(7980);
+        tmp3(7981);
       } else if (2 === tmp7) {
         if (arg0 === 1) {
           c4 = 3;
@@ -204,9 +204,9 @@ const AgeVerificationConstants = fn(5871);
   MANUAL_REVIEW_PENDING_ALERT_KEY: closure_10,
   VerificationVendorName: closure_11,
 } = AgeVerificationConstants);
-let closure_12 = fn(8005).AGE_VERIFICATION_INCODE_PATH;
-const NativePermissionTypes = fn(6552).NativePermissionTypes;
-const SafetyToastType = fn(7975).SafetyToastType;
+let closure_12 = fn(8006).AGE_VERIFICATION_INCODE_PATH;
+const NativePermissionTypes = fn(6553).NativePermissionTypes;
+const SafetyToastType = fn(7976).SafetyToastType;
 const jsx = fn(21).jsx;
 let c18 = false;
 const size = fn(2);
@@ -279,7 +279,7 @@ export default {
                   entryPoint = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj5 = { value: entryPoint(8034).shouldShowManualReviewFallback(entryPoint), done: false };
+                  const obj5 = { value: entryPoint(8035).shouldShowManualReviewFallback(entryPoint), done: false };
                   return obj5;
                 }
               } else if (arg0 === 1) {

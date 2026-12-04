@@ -17,7 +17,7 @@ export default function useEaseInEaseOutLayoutAnimations() {
   const items1 = [stateFromStores];
   return noop.useMemo(() => {
     if (obj.isAndroid()) {
-      return { entering: "AnalyticEvents", exiting: "Symbol", layout: "clearTimeout" };
+      return { entering: "t", exiting: "code", layout: "paddingTop" };
     } else {
       const ReduceMotion = _mod1658.ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
@@ -50,7 +50,7 @@ export function useTriggeredLayoutTransition() {
   if (tmp3) {
     layout = noop.useMemo(() => {
       if (obj.isAndroid()) {
-        return { entering: "AnalyticEvents", exiting: "Symbol", layout: "clearTimeout" };
+        return { entering: "t", exiting: "code", layout: "paddingTop" };
       } else {
         const ReduceMotion = _mod1658.ReduceMotion;
         const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;

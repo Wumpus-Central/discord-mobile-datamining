@@ -10,7 +10,7 @@ function MoreRow(row) {
     const obj2 = { label: null, subLabel: null, icon: null, value: null, disabled: null, onValueChange: null };
     ({ label: obj3.label, subLabel: obj3.subLabel } = row);
     const obj4 = { IconComponent: row.IconComponent };
-    obj2.icon = jsx(row(6836).TableRowIcon, { IconComponent: row.IconComponent });
+    obj2.icon = jsx(row(6838).TableRowIcon, { IconComponent: row.IconComponent });
     ({ value: obj3.value, disabled: obj3.disabled } = row);
     obj2.onValueChange = function onValueChange(arg0) {
       let tmp = arg0;
@@ -22,7 +22,7 @@ function MoreRow(row) {
       }
       row.onValueChange(arg0);
     };
-    return jsx(row(7678).TableSwitchRow, {
+    return jsx(row(7680).TableSwitchRow, {
       label: null,
       subLabel: null,
       icon: null,
@@ -37,15 +37,15 @@ function MoreRow(row) {
     }
     let obj = { label: row.label, variant: str, icon: null, onPress: null };
     const obj7 = { IconComponent: row.IconComponent, variant: str };
-    obj.icon = jsx(row(6836).TableRowIcon, { IconComponent: row.IconComponent, variant: str });
+    obj.icon = jsx(row(6838).TableRowIcon, { IconComponent: row.IconComponent, variant: str });
     obj.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureChatMoreSheet);
       row.onPress();
     };
-    return jsx(row(6824).TableRow, { label: row.label, variant: str, icon: null, onPress: null });
+    return jsx(row(6826).TableRow, { label: row.label, variant: str, icon: null, onPress: null });
   }
 }
-const conjureDesignFeedbackStore = fn(19223);
+const conjureDesignFeedbackStore = fn(19225);
 ({
   enterConjureDesignFeedback: c3,
   exitConjureDesignFeedback: closure_4,
@@ -60,10 +60,10 @@ export default function ConjureChatMoreSheet(canAnnotate) {
   let tmp = null;
   const merged = Object.assign(canAnnotate, Object.assign({ canAnnotate: 0 }));
   const id = merged.project.id;
-  const isConjureProjectMuted = id(7786).useIsConjureProjectMuted(id);
-  const obj = id(7786);
-  const conjureControlActive = id(14954).useConjureControlActive(id);
-  const obj2 = id(14954);
+  const isConjureProjectMuted = id(7788).useIsConjureProjectMuted(id);
+  const obj = id(7788);
+  const conjureControlActive = id(14956).useConjureControlActive(id);
+  const obj2 = id(14956);
   const obj4 = {};
   const merged1 = Object.assign(merged);
   obj4.muted = isConjureProjectMuted;
@@ -83,7 +83,7 @@ export default function ConjureChatMoreSheet(canAnnotate) {
     tmp = obj5;
   }
   obj4.annotate = tmp;
-  const result = id(19225).conjureChatMoreSections(obj4);
+  const result = id(19227).conjureChatMoreSections(obj4);
   const obj6 = { dismissAccessibilityLabel: null, children: null };
   const intl = tmp3(1113).intl;
   obj6.dismissAccessibilityLabel = intl.string(_modDef4370.OsD9T0);
@@ -94,6 +94,6 @@ export default function ConjureChatMoreSheet(canAnnotate) {
       arr[0].key,
     ),
   );
-  return jsx(id(7675).ActionSheet, { dismissAccessibilityLabel: null, children: null });
+  return jsx(id(7677).ActionSheet, { dismissAccessibilityLabel: null, children: null });
 }
 export const CONJURE_CHAT_MORE_SHEET_KEY = "ConjureChatMoreSheet";

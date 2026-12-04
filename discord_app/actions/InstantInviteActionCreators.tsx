@@ -540,12 +540,12 @@ export default {
                     closure_2 = closure_1_2;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F94349 */ function() { ... });
+                      let nextPromise = resolved.then(/* F94360 */ function() { ... });
                     } else {
                       let obj2 = { type: "INVITE_RESOLVE", code: closure_1_0 };
                       closure_2_1(closure_2_3[39]).dispatch(obj2);
                       let tmp4Result = closure_2_1(closure_2_3[39]);
-                      nextPromise = closure_2_1(closure_2_3[40])(closure_1_0, closure_1_1, closure_1_2).then(/* F94350 */ function() { ... });
+                      nextPromise = closure_2_1(closure_2_3[40])(closure_1_0, closure_1_1, closure_1_2).then(/* F94361 */ function() { ... });
                       let promise = closure_2_1(closure_2_3[40])(closure_1_0, closure_1_1, closure_1_2);
                     }
                     return nextPromise;
@@ -617,7 +617,7 @@ export default {
       const obj2 = { type: "INVITE_RESOLVE", code };
       tmp(572).dispatch(obj2);
       const tmpResult = tmp(572);
-      nextPromise = tmp(14915)(code, arg1, arg2).then((result) => {
+      nextPromise = tmp(14917)(code, arg1, arg2).then((result) => {
         ({ invite, code } = result);
         if (null != invite) {
           const obj2 = { type: "INVITE_RESOLVE_SUCCESS", invite, code };
@@ -630,7 +630,7 @@ export default {
         }
         return { invite, code };
       });
-      const promise = tmp(14915)(code, arg1, arg2);
+      const promise = tmp(14917)(code, arg1, arg2);
     }
     return nextPromise;
   },
@@ -1848,27 +1848,27 @@ export default {
         hasItem = features.includes(constants2.HUB);
       }
       if (hasItem) {
-        obj(14918).onOpenHubInvite(flags);
-        const obj6 = obj(14918);
+        obj(14920).onOpenHubInvite(flags);
+        const obj6 = obj(14920);
       }
     }
     let num = flags.flags;
     if (num == null) {
       num = 0;
     }
-    let hasFlagResult = dMFromUserId(1407).hasFlag(num, dMFromUserId(7967).GuildInviteFlags.IS_GUEST_INVITE);
+    let hasFlagResult = dMFromUserId(1407).hasFlag(num, dMFromUserId(7968).GuildInviteFlags.IS_GUEST_INVITE);
     if (!hasFlagResult) {
-      hasFlagResult = tmp6(1407).hasFlag(num, tmp6(7967).GuildInviteFlags.IS_APPLICATION_BYPASS);
+      hasFlagResult = tmp6(1407).hasFlag(num, tmp6(7968).GuildInviteFlags.IS_APPLICATION_BYPASS);
       const tmp6Result = tmp6(1407);
     }
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const result1 = tmp6(14919).openVerificationModalOrTransitionToApplication(guild.id);
-            const tmp6Result4 = tmp6(14919);
+            const result1 = tmp6(14921).openVerificationModalOrTransitionToApplication(guild.id);
+            const tmp6Result4 = tmp6(14921);
           }
-          tmp6Result3 = tmp6(14919);
+          tmp6Result3 = tmp6(14921);
         }
       }
     }
@@ -2332,9 +2332,9 @@ export default {
       const obj4 = require("DynamicLinkTemplates");
     }
     let obj3 = { type: "INVITE_APP_OPENING", code };
-    const attemptId = tmp18(14921).generateAttemptId();
+    const attemptId = tmp18(14923).generateAttemptId();
     inviteType = undefined;
-    const tmp18Result = tmp18(14921);
+    const tmp18Result = tmp18(14923);
     if (inviteType != null) {
       inviteType = inviteType.inviteType;
     }

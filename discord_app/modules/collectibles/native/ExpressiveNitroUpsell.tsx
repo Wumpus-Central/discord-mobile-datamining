@@ -97,8 +97,8 @@ export default function _default(onTrackPress) {
     obj2.title = intl.string(util.t.XcOMLu);
     const intl2 = util.intl;
     obj2.description = intl2.string(util.t.JhE8nA);
-    obj.openLazy(asyncRequireImpl(14634, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
-    const tmp4 = asyncRequireImpl(14634, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(14636, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
+    const tmp4 = asyncRequireImpl(14636, dependencyMap.paths);
   }, items);
   const callback1 = noop.useCallback(
     (children, id) =>
@@ -147,7 +147,7 @@ export default function _default(onTrackPress) {
   const obj6 = { style: tmp.nitroUpsellCta, children: null };
   obj9 = onTrackPress(1381);
   const items5 = [
-    closure_7(onTrackPress(8715).NitroWheelIcon, {
+    closure_7(onTrackPress(8716).NitroWheelIcon, {
       color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE,
       size: "sm",
       style: tmp.nitroUpsellIcon,
@@ -169,7 +169,7 @@ export default function _default(onTrackPress) {
   obj8.children = intl2.string(onTrackPress(1113).t["8x0jKT"]);
   items5[1] = closure_7(onTrackPress(5736).Text, obj8);
   tmp5Result = onTrackPress(1381);
-  items5[2] = closure_7(onTrackPress(7686).ChevronSmallRightIcon, {
+  items5[2] = closure_7(onTrackPress(7688).ChevronSmallRightIcon, {
     color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE,
     size: "xs",
     style: tmp.nitroUpsellChevron,

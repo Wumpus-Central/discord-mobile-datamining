@@ -5,7 +5,7 @@ import Text_Text from "../../Text/native/Text.tsx";
 import useFontScale from "../../../../modules/screen/native/useFontScale.tsx";
 import HeaderDebugOverlayDefault from "../../../../modules/devtools/design_toggles/HeaderDebugOverlay.native.tsx";
 import ArrowLargeLeftIcon from "../../Icon/native/redesign/generated/ArrowLargeLeftIcon.tsx";
-import _mod6859 from "../../../../../_runtime/metro/06859__.js";
+import _mod6861 from "../../../../../_runtime/metro/06861__.js";
 import XSmallIcon from "../../Icon/native/redesign/generated/XSmallIcon.tsx";
 import NavigatorConstants from "NavigatorConstants.native.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -49,12 +49,12 @@ function CloseButton(onPress) {
     return timestampProducer(XSmallIcon.XSmallIcon, obj);
   };
   obj2.accessibilityLabel = stringResult;
-  return closure_6(require("../../../../../_runtime/metro/06859__.js").HeaderBackButton, obj2);
+  return closure_6(require("../../../../../_runtime/metro/06861__.js").HeaderBackButton, obj2);
 }
 function CustomHeaderBackButton(onPress) {
   onPress = onPress.onPress;
   const merged = Object.assign(onPress, Object.assign({ onPress: 0 }));
-  onPress(6858).useNavigatorBackPressHandler(() => {
+  onPress(6860).useNavigatorBackPressHandler(() => {
     if (null != onPress) {
       tmp();
     }
@@ -67,7 +67,7 @@ function CustomHeaderBackButton(onPress) {
   obj2.backImage = function backImage() {
     return closure_1_6(HeaderBackImage, {});
   };
-  return closure_6(onPress(6859).HeaderBackButton, obj2);
+  return closure_6(onPress(6861).HeaderBackButton, obj2);
 }
 function HeaderTextButton(text) {
   text = text.text;
@@ -85,7 +85,7 @@ function HeaderTextButton(text) {
     return null;
   };
   obj2.accessibilityLabel = text;
-  return timestampProducer(_mod6859.HeaderBackButton, obj2);
+  return timestampProducer(_mod6861.HeaderBackButton, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);

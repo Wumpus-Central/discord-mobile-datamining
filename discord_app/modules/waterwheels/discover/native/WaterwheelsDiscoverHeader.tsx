@@ -159,9 +159,9 @@ export default function WaterwheelsDiscoverHeader(status) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1113).intl;
     obj4.accessibilityLabel = intl2.string(tmp4(2712).SCFT8N);
-    obj4.icon = closure_7(tmp(7889).GameControllerIcon, { size: "sm" });
+    obj4.icon = closure_7(tmp(7890).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8068).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8069).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = {

@@ -2,7 +2,7 @@
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import TextStylesDefault from "../../rebrand/native/TextStyles.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef14012 from "../../../../_runtime/metro/14012__.js";
+import _modDef14013 from "../../../../_runtime/metro/14013__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import LocaleStore from "../../user_settings/LocaleStore.tsx";
@@ -10,7 +10,7 @@ import IAPStore from "../../../stores/native/IAPStore.android.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const usePremiumPlanSelectStore = fn(13997).usePremiumPlanSelectStore;
+const usePremiumPlanSelectStore = fn(13998).usePremiumPlanSelectStore;
 let closure_9 = fn(1391).PREMIUM_YEARLY_DISCOUNT_PERCENT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -54,8 +54,8 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
   [tmp4, c3] = noop.useState(null);
   const obj = noop;
   const tmp3 = _slicedToArray(noop.useState(null), 2);
-  const premiumBundledItemsFromProductId = productId(10080).getPremiumBundledItemsFromProductId(productId);
-  const obj2 = productId(10080);
+  const premiumBundledItemsFromProductId = productId(10081).getPremiumBundledItemsFromProductId(productId);
+  const obj2 = productId(10081);
   items = [LocaleStore];
   const stateFromStores = productId(504).useStateFromStores(items, () => locale.locale);
   const obj3 = productId(504);
@@ -95,7 +95,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
     const tmp5Result = productId(2030);
     const obj7 = { style: tmp.image, source: null };
     const tmp19 = common_AlertDefault;
-    obj7.source = _modDef14012;
+    obj7.source = _modDef14013;
     const items2 = [closure_10(FastImageDefault, obj7), , , , ,];
     const obj8 = { style: tmp.header, accessibilityRole: "header", children: null };
     const intl = productId(1113).intl;

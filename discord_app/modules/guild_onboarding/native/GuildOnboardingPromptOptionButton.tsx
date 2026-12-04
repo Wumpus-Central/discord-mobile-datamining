@@ -571,9 +571,9 @@ export default function PromptOptionButton(option) {
       str = "";
     }
     obj8.name = str;
-    obj7.children = ref(tmp14(7600), obj8);
+    obj7.children = ref(tmp14(7602), obj8);
     tmp71Result = tmp71(c5, obj7);
-    const tmp14Result = tmp14(7600);
+    const tmp14Result = tmp14(7602);
   }
   const items19 = [tmp71Result];
   const obj10 = { style: tmp.optionText, children: null };

@@ -507,13 +507,13 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                   if (true === ok.ok) {
                     return ok;
                   } else {
-                    if (ok.code === closure_0(10697).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                      project = closure_0(7783).getProject(projectId);
+                    if (ok.code === closure_0(10698).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                      project = closure_0(7785).getProject(projectId);
                       project.catch(() => {});
-                      const tmp9Result = closure_0(7783);
+                      const tmp9Result = closure_0(7785);
                     }
                     const _Error = Error;
-                    const error = new Error(closure_1(10697)(ok));
+                    const error = new Error(closure_1(10698)(ok));
                     throw error;
                   }
                 })
@@ -522,18 +522,18 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                     const channel_skipped = result;
                     const intl = project(1113).intl;
                     closure_5.showConfirmation(intl.string(closure_1_1(4370).S6Px3n));
-                    const conjurePublishEval = project(10698).requestConjurePublishEval(projectId);
+                    const conjurePublishEval = project(10699).requestConjurePublishEval(projectId);
                     if (null != channel_skipped.guildId) {
-                      const tmpResult = project(7825);
-                      const profile = tmpResult.fetchProfile(project(7814).conjureProductionBotUserId(closure_4), {
+                      const tmpResult = project(7827);
+                      const profile = tmpResult.fetchProfile(project(7816).conjureProductionBotUserId(closure_4), {
                         withMutualGuilds: true,
                       });
                       profile.catch(() => {});
-                      const tmpResult3 = project(7814);
+                      const tmpResult3 = project(7816);
                     }
-                    const obj = project(10698);
-                    result = project(10692).refreshPublishedProject(projectId, { isPreview: false });
-                    const tmpResult4 = project(10692);
+                    const obj = project(10699);
+                    result = project(10693).refreshPublishedProject(projectId, { isPreview: false });
+                    const tmpResult4 = project(10693);
                     const catchPromise1 = result.catch(() => {});
                     const nextPromise = result
                       .catch(() => {})
@@ -605,13 +605,13 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                   if (true === ok.ok) {
                     return ok;
                   } else {
-                    if (ok.code === closure_0(10697).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                      project = closure_0(7783).getProject(projectId);
+                    if (ok.code === closure_0(10698).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                      project = closure_0(7785).getProject(projectId);
                       project.catch(() => {});
-                      const tmp9Result = closure_0(7783);
+                      const tmp9Result = closure_0(7785);
                     }
                     const _Error = Error;
-                    const error = new Error(closure_1(10697)(ok));
+                    const error = new Error(closure_1(10698)(ok));
                     throw error;
                   }
                 });
@@ -1034,15 +1034,15 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f142032 = requestConsent;
+                f142064 = requestConsent;
                 if (requestConsent == null) {
-                  f142032 = (arg0) => closure_2_20(arg0, closure_1_4);
+                  f142064 = (arg0) => closure_2_20(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f142032(closure_0), done: false };
+                const obj4 = { value: f142064(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_19(closure_133_0, closure_133_4);

@@ -4,7 +4,7 @@ import design_shared from "../../../../discord_common/js/packages/design/shared.
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import LinearGradientDefault from "../../../../_runtime/05763_LinearGradient.js";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
-import _modDef6892 from "../../../../_runtime/metro/06892__.js";
+import _modDef6894 from "../../../../_runtime/metro/06894__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -84,7 +84,7 @@ function PremiumRewardGlowGradient(arg0) {
     children: timestampProducer(LinearGradientDefault, { style: React4.absoluteFill, colors: memo, start, end }),
   };
   items2[1] = glowLight;
-  const items3 = [timestampProducer(_modDef6892, obj5), children];
+  const items3 = [timestampProducer(_modDef6894, obj5), children];
   obj4.children = items3;
   return metroImportDefault(hasOwnProperty, obj4);
 }

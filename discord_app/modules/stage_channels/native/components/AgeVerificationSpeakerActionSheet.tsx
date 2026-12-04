@@ -38,7 +38,7 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
     contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom },
     header: closure_4(View, {
       style: tmp.header,
-      children: closure_4(onClose(6920).TrafficConeSpotIllustration, { width: 120, height: 120 }),
+      children: closure_4(onClose(6922).TrafficConeSpotIllustration, { width: 120, height: 120 }),
     }),
     children: null,
   };
@@ -79,6 +79,6 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
   items[1] = closure_5(View, obj5);
   obj3.children = items;
   obj.children = closure_5(View, obj3);
-  return closure_4(onClose(7675).ActionSheet, obj);
+  return closure_4(onClose(7677).ActionSheet, obj);
 }
 export const AGE_VERIFICATION_SPEAKER_SHEET_KEY = "AgeVerificationSpeakerActionSheet";

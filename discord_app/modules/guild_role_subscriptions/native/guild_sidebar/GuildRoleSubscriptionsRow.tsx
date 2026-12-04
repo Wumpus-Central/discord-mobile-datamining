@@ -4,7 +4,7 @@ import router_utils from "../../../routing/router_utils.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import BaseChannelItemDefault from "../../../guild_sidebar/native/BaseChannelItem.tsx";
-import _modDef13648 from "../../../../../_runtime/metro/13648__.js";
+import _modDef13649 from "../../../../../_runtime/metro/13649__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -35,14 +35,14 @@ export default function GuildRoleSubscriptionsRow(selected) {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
   }, items);
   const callback1 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18228, dependencyMap.paths), c1, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18230, dependencyMap.paths), c1, {
       guildId: id,
       onClose() {
         c1(dependencyMap[8]).hideActionSheet(closure_1_1);
       },
     });
   }, items1);
-  const ChannelModes = id(13164).ChannelModes;
+  const ChannelModes = id(13165).ChannelModes;
   if (selected) {
     let DEFAULT = ChannelModes.SELECTED;
     let tmp6 = tmp4;
@@ -70,8 +70,8 @@ export default function GuildRoleSubscriptionsRow(selected) {
   const intl2 = tmp6(1113).intl;
   obj2.name = intl2.string(tmp6(1113).t["KzCF/6"]);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp6(13164).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp6(13164).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef13648 });
+  obj.name = jsx(tmp6(13165).BaseChannelName, { name: null, mode: null });
+  obj.icon = jsx(tmp6(13165).BaseChannelIcon, { disableColor: true, mode: DEFAULT, source: _modDef13649 });
   return (
     <tmp8
       onPress={callback}

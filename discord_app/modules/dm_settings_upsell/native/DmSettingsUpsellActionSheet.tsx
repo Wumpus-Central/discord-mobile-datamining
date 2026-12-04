@@ -63,7 +63,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
   if (null != stateFromStores) {
     let obj2 = { startExpanded: true, children: null };
     let obj3 = { style: tmp.container, children: null };
-    const obj4 = { source: stateFromStores(11551), style: tmp.headerImage };
+    const obj4 = { source: stateFromStores(11552), style: tmp.headerImage };
     const items2 = [closure_6(stateFromStores(5930), obj4), , , , , ,];
     const obj5 = {
       variant: "heading-lg/semibold",
@@ -87,8 +87,8 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     const obj10 = { style: tmp.guildInfo, children: null };
     const obj11 = { guild: stateFromStores, size: null };
     const tmp11 = stateFromStores(5930);
-    obj11.size = tmp2(6675).GuildIconSizes.SMALL_32;
-    const items4 = [closure_6(stateFromStores(6675), obj11)];
+    obj11.size = tmp2(6677).GuildIconSizes.SMALL_32;
+    const items4 = [closure_6(stateFromStores(6677), obj11)];
     const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stateFromStores.name };
     items4[1] = closure_6(tmp2(5736).Text, obj12);
     obj10.children = items4;
@@ -146,8 +146,8 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     items2[6] = closure_6(tmp2(5736).Text, obj15);
     obj3.children = items2;
     obj2.children = closure_7(View, obj3);
-    tmp6 = closure_6(tmp2(7675).ActionSheet, obj2);
-    const tmp12 = stateFromStores(6675);
+    tmp6 = closure_6(tmp2(7677).ActionSheet, obj2);
+    const tmp12 = stateFromStores(6677);
   }
   return tmp6;
 }

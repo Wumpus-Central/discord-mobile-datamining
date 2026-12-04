@@ -50,7 +50,7 @@ let result = size.fileFinishedImporting("modules/premium/native/gifting/PremiumG
 
 export default function PremiumGiftSuccess() {
   const tmp3 = closure_10(useSafeAreaInsetsDefault().bottom);
-  const nativeGiftContext = selectedGiftingPromotionReward(10318).useNativeGiftContext();
+  const nativeGiftContext = selectedGiftingPromotionReward(10319).useNativeGiftContext();
   ({ recipientUser, giftCodeRecord, selectedGiftingPromotionReward } = nativeGiftContext);
   ({ order, recipientUserId, premiumType, planInterval, prePurchaseGiftingBadgeProgress } = nativeGiftContext);
   _modDef38(null != giftCodeRecord, "Gift code record cannot be null on success screen");
@@ -64,7 +64,7 @@ export default function PremiumGiftSuccess() {
     }
     return items1;
   }, items);
-  let obj = selectedGiftingPromotionReward(10318);
+  let obj = selectedGiftingPromotionReward(10319);
   let obj2 = stateFromStores;
   const obj4 = {
     location: "PremiumGiftSuccess",
@@ -75,7 +75,7 @@ export default function PremiumGiftSuccess() {
     quantity: 1,
     hasOrbsReward: null,
   };
-  const obj3 = selectedGiftingPromotionReward(13770);
+  const obj3 = selectedGiftingPromotionReward(13771);
   obj4.planId = selectedGiftingPromotionReward(2178).getPlanIdForPremiumType(premiumType, planInterval);
   obj4.selectedRewardSkuIds = memo;
   obj4.prePurchaseGiftingBadgeProgress = prePurchaseGiftingBadgeProgress;
@@ -103,11 +103,11 @@ export default function PremiumGiftSuccess() {
   const tmp11 = useShouldShowGiftingPromotionDecoDefault();
   dependencyMap = tmp11;
   const obj5 = selectedGiftingPromotionReward(2178);
-  const getOrFetchPurchase = selectedGiftingPromotionReward(10335).useGetOrFetchPurchase(
+  const getOrFetchPurchase = selectedGiftingPromotionReward(10336).useGetOrFetchPurchase(
     selectedGiftingPromotionReward,
     false,
   );
-  const tmp4Result = selectedGiftingPromotionReward(10335);
+  const tmp4Result = selectedGiftingPromotionReward(10336);
   let items1 = [PromotionsStore];
   stateFromStores = selectedGiftingPromotionReward(504).useStateFromStores(items1, () => {
     giftPromotion = giftPromotion.getGiftPromotion();
@@ -134,24 +134,24 @@ export default function PremiumGiftSuccess() {
   }, items2);
   if (null != giftingPostPurchaseState) {
     const obj6 = { state: giftingPostPurchaseState };
-    return closure_7(tmp(13773), obj6);
+    return closure_7(tmp(13774), obj6);
   } else {
     if (null == recipientUser) {
       const obj7 = { giftCodeRecord };
-      let tmp16 = closure_7(tmp(13786), obj7);
+      let tmp16 = closure_7(tmp(13787), obj7);
       let tmp17 = closure_7;
     } else {
-      tmp16 = closure_7(tmp(13787), {});
+      tmp16 = closure_7(tmp(13788), {});
       tmp17 = closure_7;
     }
     if (null != getOrFetchPurchase) {
       const obj8 = { purchase: getOrFetchPurchase };
-      let tmp17Result = tmp17(tmp(13788), obj8);
+      let tmp17Result = tmp17(tmp(13789), obj8);
     } else if (null == recipientUser) {
       const obj9 = { giftCodeRecord };
-      tmp17Result = tmp17(selectedGiftingPromotionReward(13786).PremiumGiftSuccessActions, obj9);
+      tmp17Result = tmp17(selectedGiftingPromotionReward(13787).PremiumGiftSuccessActions, obj9);
     } else {
-      tmp17Result = tmp17(selectedGiftingPromotionReward(13787).PremiumGiftDMSuccessActions, {});
+      tmp17Result = tmp17(selectedGiftingPromotionReward(13788).PremiumGiftDMSuccessActions, {});
     }
     const obj10 = { children: null };
     const obj11 = { style: tmp3.bodyContainer, children: tmp16 };

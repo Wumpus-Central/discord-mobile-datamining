@@ -5,7 +5,7 @@ import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.nati
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05763_LinearGradient.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import BottomSheetModal from "../../../../../_runtime/06963_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../_runtime/06965_BottomSheetModal.js";
 import Sheet_BottomSheet from "../../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import ActionSheetHeaderBar from "../../../../design/components/Sheet/native/ActionSheetHeaderBar.native.tsx";
 import GuildProfileSheetBodyDefault from "../../../guild_profile/native/components/GuildProfileSheetBody.tsx";
@@ -61,11 +61,11 @@ export default function InterestGuildProfileSheet(guildId) {
   let obj = guildId(5727);
   const token = guildId(5727).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let obj2 = guildId(5727);
-  const bottomSheetRef1 = guildId(8677).useBottomSheetRef();
+  const bottomSheetRef1 = guildId(8678).useBottomSheetRef();
   const bottomSheetRef = bottomSheetRef1.bottomSheetRef;
   const bottomSheetClose = bottomSheetRef1.bottomSheetClose;
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const obj3 = guildId(8677);
+  const obj3 = guildId(8678);
   [tmp7, c9] = noop.useState(0);
   const tmp6 = _slicedToArray(noop.useState(0), 2);
   [tmp9, c10] = noop.useState(0);
@@ -81,7 +81,7 @@ export default function InterestGuildProfileSheet(guildId) {
   }
   obj6.footerHeight = sum;
   obj6.safeAreaBottom = bottom;
-  interestGuildProfileSheetLayout = guildId(18325).getInterestGuildProfileSheetLayout(obj6);
+  interestGuildProfileSheetLayout = guildId(18327).getInterestGuildProfileSheetLayout(obj6);
   closure_12 = c9(bottom, interestGuildProfileSheetLayout.reservedBottom);
   onLayout = noop.useCallback((nativeEvent) => {
     _undefined(nativeEvent.nativeEvent.layout.height);

@@ -13,7 +13,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_9 = fn(8305).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
+let closure_9 = fn(8306).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "https://support.discord.com/hc/articles/14155060633623";
@@ -197,7 +197,7 @@ export default function ParentalConsentConnectionScreen() {
     obj2.title = intl.string(_modDef3270.dMMSA0);
     const intl2 = util.intl;
     obj2.body = intl2.format(_modDef3270["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(16684, dependencyMap.paths), closure_9, obj2);
+    obj.openLazy(asyncRequireImpl(16686, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = {
     title: null,

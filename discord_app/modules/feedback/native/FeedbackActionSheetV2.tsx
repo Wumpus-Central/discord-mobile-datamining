@@ -17,7 +17,7 @@ function closeActionSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet();
 }
 const View = fn(17).View;
-const FeedbackRating = fn(11856).FeedbackRating;
+const FeedbackRating = fn(11857).FeedbackRating;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5218);
@@ -165,8 +165,8 @@ export default function FeedbackActionSheetV2(optionsTree) {
         }
       }
       obj4.hideHelpdeskLink = hideHelpdeskLink;
-      obj2.pushLazy(asyncRequireImpl(11878, dependencyMap.paths), obj4);
-      const tmp11 = asyncRequireImpl(11878, dependencyMap.paths);
+      obj2.pushLazy(asyncRequireImpl(11879, dependencyMap.paths), obj4);
+      const tmp11 = asyncRequireImpl(11879, dependencyMap.paths);
     } else {
       let obj = { rating: first2, category: null, reason: null, dontShowAgain: null, feedback: "" };
       let value2;
@@ -238,7 +238,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
       obj6.onPress = function onPress() {
         return closure_9(!first1);
       };
-      tmp37Result = tmp37(tmp20(6823).TableCheckboxRow, obj6);
+      tmp37Result = tmp37(tmp20(6825).TableCheckboxRow, obj6);
     }
     const obj7 = { children: null };
     items2[2] = tmp37Result;
@@ -256,7 +256,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
           children: first.map((label, index) => {
             closure_0 = label;
             return closure_7(
-              optionsTree(6824).TableRow,
+              optionsTree(6826).TableRow,
               {
                 label: label.label,
                 labelLineClamp: 2,
@@ -268,7 +268,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
             );
           }),
         };
-        obj9.children = closure_7(tmp20(6915).TableRowGroup, obj10);
+        obj9.children = closure_7(tmp20(6917).TableRowGroup, obj10);
         const items3 = [closure_7(closure_5, obj9)];
         const obj11 = { variant: "secondary", size: "sm", text: null, onPress: null };
         const intl2 = tmp20(1113).intl;
@@ -292,7 +292,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
       obj14.children = problemOptions.map((label, index) => {
         closure_0 = label;
         return closure_7(
-          optionsTree(6824).TableRow,
+          optionsTree(6826).TableRow,
           {
             label: label.label,
             labelLineClamp: 2,
@@ -303,7 +303,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
           index,
         );
       });
-      obj13.children = closure_7(tmp20(6915).TableRowGroup, obj14);
+      obj13.children = closure_7(tmp20(6917).TableRowGroup, obj14);
       const items4 = [closure_7(closure_5, obj13)];
       const obj15 = { variant: "secondary", size: "sm", text: null, onPress: null };
       let intl = tmp20(1113).intl;
@@ -338,13 +338,13 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let tmp40Result = null;
   if (showHeaderCloseButton) {
     const obj18 = { onPress };
-    tmp40Result = tmp40(tmp20(7676).ActionSheetCloseButton, obj18);
+    tmp40Result = tmp40(tmp20(7678).ActionSheetCloseButton, obj18);
   }
   obj17.trailing = tmp40Result;
-  obj16.header = closure_7(optionsTree(7619).BottomSheetTitleHeader, obj17);
+  obj16.header = closure_7(optionsTree(7621).BottomSheetTitleHeader, obj17);
   const obj19 = { contentContainerStyle: null, children: tmp33Result };
   const items5 = [tmp.container, { paddingBottom: tmp.container.padding + bottom }];
   obj19.contentContainerStyle = items5;
-  obj16.children = closure_7(optionsTree(6963).BottomSheetScrollView, obj19);
-  return closure_7(optionsTree(7620).BottomSheet, obj16);
+  obj16.children = closure_7(optionsTree(6965).BottomSheetScrollView, obj19);
+  return closure_7(optionsTree(7622).BottomSheet, obj16);
 }

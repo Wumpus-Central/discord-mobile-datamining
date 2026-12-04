@@ -20,7 +20,7 @@ const createStyles = fn(5218);
 let obj2 = { tabsAnchor: { marginTop: nativeDefault.space.PX_12 }, page: null };
 let obj3 = { marginTop: nativeDefault.space.PX_12 };
 obj2.page = {
-  paddingHorizontal: fn(7685).PROFILE_SIDE_PADDING,
+  paddingHorizontal: fn(7687).PROFILE_SIDE_PADDING,
   paddingTop: nativeDefault.space.PX_24,
   gap: nativeDefault.space.PX_16,
 };

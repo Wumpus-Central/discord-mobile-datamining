@@ -6,9 +6,8 @@ import shared from "../../../design/shared.tsx";
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
-import _modDef8585 from "../../../../_runtime/metro/08585__.js";
-import _modDef10088 from "../../../../_runtime/metro/10088__.js";
-import _modDef10137 from "../../../../_runtime/metro/10137__.js";
+import _modDef8586 from "../../../../_runtime/metro/08586__.js";
+import _modDef10089 from "../../../../_runtime/metro/10089__.js";
 import _modDef10138 from "../../../../_runtime/metro/10138__.js";
 import _modDef10139 from "../../../../_runtime/metro/10139__.js";
 import _modDef10140 from "../../../../_runtime/metro/10140__.js";
@@ -30,6 +29,7 @@ import _modDef10155 from "../../../../_runtime/metro/10155__.js";
 import _modDef10156 from "../../../../_runtime/metro/10156__.js";
 import _modDef10157 from "../../../../_runtime/metro/10157__.js";
 import _modDef10158 from "../../../../_runtime/metro/10158__.js";
+import _modDef10159 from "../../../../_runtime/metro/10159__.js";
 import ShineAnimationDefault from "ShineAnimation.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -153,37 +153,37 @@ export default function PremiumActivatedAlert(onClose) {
   const obj7 = { style: tmp.header, children: null };
   const tmp4Result = common_AlertDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result15 = _modDef10137;
+    let tmp4Result15 = _modDef10138;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result15 = _modDef10138;
-  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     tmp4Result15 = _modDef10139;
-  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
+  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     tmp4Result15 = _modDef10140;
-  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
     tmp4Result15 = _modDef10141;
+  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+    tmp4Result15 = _modDef10142;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp4Result15, style: tmp.headerBackground }), , ,];
   const obj8 = { source: tmp4Result15, style: tmp.headerBackground };
   const tmp4Result14 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result17 = _modDef10146;
+    let tmp4Result17 = _modDef10147;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result17 = _modDef10147;
+    tmp4Result17 = _modDef10148;
   } else {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tmp4Result17 = _modDef10148;
+          tmp4Result17 = _modDef10149;
         }
       }
     }
-    tmp4Result17 = _modDef8585;
+    tmp4Result17 = _modDef8586;
   }
   items[1] = hasOwnProperty(FastImageDefault, { source: tmp4Result17, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef10158, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10159, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result18 = FastImageDefault;
   }
@@ -191,15 +191,15 @@ export default function PremiumActivatedAlert(onClose) {
   const obj9 = { source: tmp4Result17, style: tmp9.logo };
   const tmp4Result16 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result20 = _modDef10088;
+    let tmp4Result20 = _modDef10089;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result20 = _modDef10142;
-  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     tmp4Result20 = _modDef10143;
-  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
+  } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     tmp4Result20 = _modDef10144;
-  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+  } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
     tmp4Result20 = _modDef10145;
+  } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
+    tmp4Result20 = _modDef10146;
   }
   const obj11 = { source: tmp4Result20, style: null };
   const items1 = [tmp10.headerImage, tmp.headerImage];
@@ -211,38 +211,38 @@ export default function PremiumActivatedAlert(onClose) {
   const tmp4Result19 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
     if (tmp7Result.isThemeDark(tmp6)) {
-      let tmp4Result22 = _modDef10149;
+      let tmp4Result22 = _modDef10150;
     } else {
-      tmp4Result22 = _modDef10150;
+      tmp4Result22 = _modDef10151;
     }
     tmp7Result = shared;
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result23 = _modDef10151;
+        let tmp4Result23 = _modDef10152;
       } else {
-        tmp4Result23 = _modDef10152;
+        tmp4Result23 = _modDef10153;
       }
       let tmp4Result26 = tmp4Result23;
       tmp7Result5 = shared;
     } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
       if (tmp7Result6.isThemeDark(tmp6)) {
-        let tmp4Result24 = _modDef10153;
+        let tmp4Result24 = _modDef10154;
       } else {
-        tmp4Result24 = _modDef10154;
+        tmp4Result24 = _modDef10155;
       }
       tmp4Result26 = tmp4Result24;
       tmp7Result6 = shared;
     } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
       if (tmp7Result7.isThemeDark(tmp6)) {
-        let tmp4Result25 = _modDef10155;
+        let tmp4Result25 = _modDef10156;
       } else {
-        tmp4Result25 = _modDef10156;
+        tmp4Result25 = _modDef10157;
       }
       tmp4Result26 = tmp4Result25;
       tmp7Result7 = shared;
     } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-      tmp4Result26 = _modDef10157;
+      tmp4Result26 = _modDef10158;
     }
     const obj13 = { source: tmp4Result26, style: tmp11.animation };
     const items3 = [hasOwnProperty(tmp4Result21, obj13)];

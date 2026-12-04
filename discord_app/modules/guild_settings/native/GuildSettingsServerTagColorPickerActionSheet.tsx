@@ -8,7 +8,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const GuildTagConstants = fn(8402);
+const GuildTagConstants = fn(8403);
 ({
   GUILD_TAG_BADGE_NUM_CUSTOMIZABLE_COLORS: closure_6,
   GUILD_TAG_BADGE_PALETTE_PRESETS: metroImportDefault,

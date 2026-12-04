@@ -48,11 +48,11 @@ export default function TieredTenureBadgeCoachmark(arg0) {
   let first;
   dependencyMap = undefined;
   ({ targetRef, badgeId } = arg0);
-  const tieredTenureBadge = tieredTenureBadgeData(7821).getTieredTenureBadge(badgeId);
+  const tieredTenureBadge = tieredTenureBadgeData(7823).getTieredTenureBadge(badgeId);
   tieredTenureBadgeData = null;
   if (null != tieredTenureBadge) {
-    tieredTenureBadgeData = tmp(7821).getTieredTenureBadgeData(tieredTenureBadge);
-    const tmpResult = tmp(7821);
+    tieredTenureBadgeData = tmp(7823).getTieredTenureBadgeData(tieredTenureBadge);
+    const tmpResult = tmp(7823);
   }
   if (null != tieredTenureBadgeData) {
     items = [tmp(5051).DismissibleContent.TIERED_TENURE_BADGE_COACHMARK];
@@ -60,8 +60,8 @@ export default function TieredTenureBadgeCoachmark(arg0) {
   } else {
     items1 = [];
   }
-  let obj = tieredTenureBadgeData(7821);
-  const tmp5 = _slicedToArray(tieredTenureBadgeData(9671).useSelectedDismissibleContent(items1), 2);
+  let obj = tieredTenureBadgeData(7823);
+  const tmp5 = _slicedToArray(tieredTenureBadgeData(9672).useSelectedDismissibleContent(items1), 2);
   first = tmp5[0];
   dependencyMap = tmp7;
   const items2 = [tmp5[1], first, tieredTenureBadgeData];
@@ -91,13 +91,13 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     };
     obj.onButtonPress = function onButtonPress() {
       dependencyMap(constants2.TAKE_ACTION);
-      tieredTenureBadgeData(8233).openUserSettings({ screen: constants.PREMIUM });
+      tieredTenureBadgeData(8234).openUserSettings({ screen: constants.PREMIUM });
     };
     const intl3 = util.intl;
     obj.buttonLabel = intl3.string(util.t.RzWDqY);
     return obj;
   }, items2);
-  const tmpResult3 = tieredTenureBadgeData(9671);
-  const coachmark = tieredTenureBadgeData(11370).useCoachmark(targetRef, memo);
+  const tmpResult3 = tieredTenureBadgeData(9672);
+  const coachmark = tieredTenureBadgeData(11371).useCoachmark(targetRef, memo);
   return null;
 }

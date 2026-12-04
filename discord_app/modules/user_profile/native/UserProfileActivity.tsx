@@ -766,7 +766,7 @@ function VoiceCallActivityCard(arg0) {
   ({ isInChannel, style } = arg0);
   const tmp = closure_24();
   const tmp5 = stateFromStores(5832)(channel);
-  const tmp4 = stateFromStores(15583)(channel);
+  const tmp4 = stateFromStores(15584)(channel);
   items = [GuildStore];
   stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   let obj = channel(504);
@@ -779,11 +779,11 @@ function VoiceCallActivityCard(arg0) {
     return isPrivateResult;
   });
   let obj2 = channel(504);
-  const tmp9 = stateFromStores(7634);
-  ({ newestAnalyticsLocation: c2, analyticsLocations } = stateFromStores(7634)(
-    stateFromStores(7661).USER_PROFILE_VOICE_ACTIVITY_CARD,
+  const tmp9 = stateFromStores(7636);
+  ({ newestAnalyticsLocation: c2, analyticsLocations } = stateFromStores(7636)(
+    stateFromStores(7663).USER_PROFILE_VOICE_ACTIVITY_CARD,
   ));
-  const tmp11 = stateFromStores(15573)({
+  const tmp11 = stateFromStores(15574)({
     display: "voice",
     activity: { type: "VOICE" },
     voiceChannelId: channel.id,
@@ -791,13 +791,13 @@ function VoiceCallActivityCard(arg0) {
     analyticsLocations,
   });
   closure_3 = tmp11;
-  stateFromStores(15574)({ userId: user.id, onAction: tmp11 });
+  stateFromStores(15575)({ userId: user.id, onAction: tmp11 });
   const obj5 = { style: null, title: null, titleStyle: null, children: null };
   const items2 = [tmp.card, style];
   obj5.style = items2;
   const obj3 = { display: "voice", activity: { type: "VOICE" }, voiceChannelId: channel.id, user, analyticsLocations };
   const obj4 = { userId: user.id, onAction: tmp11 };
-  const tmp9Result = stateFromStores(7634)(stateFromStores(7661).USER_PROFILE_VOICE_ACTIVITY_CARD);
+  const tmp9Result = stateFromStores(7636)(stateFromStores(7663).USER_PROFILE_VOICE_ACTIVITY_CARD);
   if (!channel.isDM()) {
     if (!channel.isGroupDM()) {
       const intl = channel(1113).intl;
@@ -819,7 +819,7 @@ function VoiceCallActivityCard(arg0) {
       id = stateFromStores.id;
     }
     obj7.guildId = id;
-    const items3 = [closure_21(tmp2(15591), obj7)];
+    const items3 = [closure_21(tmp2(15592), obj7)];
     const obj8 = { style: tmp.voiceCallContent, children: null };
     if (stateFromStores1) {
       const obj9 = {
@@ -830,7 +830,7 @@ function VoiceCallActivityCard(arg0) {
         children: null,
       };
       const obj10 = { channel };
-      obj9.accessibilityLabel = tmp2(9212)(obj10);
+      obj9.accessibilityLabel = tmp2(9213)(obj10);
       const intl3 = channel(1113).intl;
       obj9.accessibilityHint = intl3.string(channel(1113).t["9C444m"]);
       obj9.onPress = function onPress() {
@@ -842,16 +842,16 @@ function VoiceCallActivityCard(arg0) {
       const obj11 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
       const obj12 = { style: tmp.voiceCallNameIconWrapper, children: null };
       const obj13 = { channel, size: "sm", color: "mobile-text-heading-primary" };
-      obj12.children = closure_21(tmp2(10487), obj13);
+      obj12.children = closure_21(tmp2(10488), obj13);
       const items4 = [closure_21(closure_7, obj12), tmp5];
       obj11.children = items4;
       obj9.children = closure_22(channel(5736).Text, obj11);
-      let tmp13Result = closure_21(channel(6833).PressableOpacity, obj9);
+      let tmp13Result = closure_21(channel(6835).PressableOpacity, obj9);
     } else {
       const obj14 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
       const obj15 = { style: tmp.voiceCallNameIconWrapper, children: null };
       const obj16 = { channel, size: "sm", color: "mobile-text-heading-primary" };
-      obj15.children = closure_21(tmp2(10487), obj16);
+      obj15.children = closure_21(tmp2(10488), obj16);
       const items5 = [closure_21(closure_7, obj15), tmp5];
       obj14.children = items5;
       tmp13Result = closure_22(channel(5736).Text, obj14);
@@ -882,7 +882,7 @@ function VoiceCallActivityCard(arg0) {
       const obj20 = { guildName: stateFromStores.name };
       obj19.children = intl6.format(channel(1113).t["hq/Qze"], obj20);
       obj17.children = closure_21(channel(5736).Text, obj19);
-      tmp18Result2 = closure_21(channel(6833).PressableOpacity, obj17);
+      tmp18Result2 = closure_21(channel(6835).PressableOpacity, obj17);
     }
     items6[1] = tmp18Result2;
     obj8.children = items6;
@@ -890,13 +890,13 @@ function VoiceCallActivityCard(arg0) {
     obj6.children = items3;
     const items7 = [closure_22(closure_7, obj6)];
     const obj21 = { channel, isInChannel, onAction: tmp11 };
-    items7[1] = closure_21(channel(15585).VoiceChannelButtons, obj21);
+    items7[1] = closure_21(channel(15586).VoiceChannelButtons, obj21);
     obj5.children = items7;
     return closure_22(tmp14, obj5);
   }
   const intl2 = channel(1113).intl;
   stringResult = intl2.string(channel(1113).t["9FaEzi"]);
-  tmp14 = stateFromStores(7684);
+  tmp14 = stateFromStores(7686);
 }
 get_ActivityIndicator = fn(17);
 ({
@@ -904,7 +904,7 @@ get_ActivityIndicator = fn(17);
   TouchableWithoutFeedback: closure_6,
   View: metroImportDefault,
 } = get_ActivityIndicator);
-const CARD_PADDING = fn(7685).CARD_PADDING;
+const CARD_PADDING = fn(7687).CARD_PADDING;
 const Constants = fn(1071);
 ({ Permissions: closure_18, PlatformTypes: closure_19, StatusTypes: closure_20 } = Constants);
 const jsxProd = fn(21);

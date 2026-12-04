@@ -238,7 +238,7 @@ function CategoryItemsBySku(categorySkuId) {
   if (category != null) {
     logoUrl = category.logoUrl;
   }
-  const obj8 = { logoUrl, buttonColor: "t", categoryName: -1 };
+  const obj8 = { logoUrl, buttonColor: "t", categoryName: 1979711849 };
   let name;
   if (category != null) {
     name = category.name;

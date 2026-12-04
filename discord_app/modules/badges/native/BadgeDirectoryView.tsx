@@ -233,12 +233,12 @@ export default function BadgeDirectoryView(arg0) {
   if (!(null != targetUserId && targetUserId !== stateFromStores)) {
     someResult = stateFromStoresArray.some((has_updates) => true === has_updates.has_updates);
   }
-  isBadgeUnreadStateEnabled = targetUsername(13754).useIsBadgeUnreadStateEnabled({
+  isBadgeUnreadStateEnabled = targetUsername(13755).useIsBadgeUnreadStateEnabled({
     location: "BadgeDirectoryView",
     hasUnread: someResult,
   });
-  const tmp5Result7 = targetUsername(13754);
-  badgeIndicatorIds = targetUsername(13848).useBadgeDirectoryBadgeIndicators({
+  const tmp5Result7 = targetUsername(13755);
+  badgeIndicatorIds = targetUsername(13849).useBadgeDirectoryBadgeIndicators({
     badges: stateFromStoresArray,
     enabled: tmp31Result,
   }).badgeIndicatorIds;
@@ -318,7 +318,7 @@ export default function BadgeDirectoryView(arg0) {
       }
     }
     if (!stateFromStores1) {
-      const obj9 = { style: tmp.centered, children: closure_10(targetUsername(6669).ActivityIndicator, {}) };
+      const obj9 = { style: tmp.centered, children: closure_10(targetUsername(6671).ActivityIndicator, {}) };
       closure_10(isBadgeUnreadStateEnabled, obj9);
     }
     let result1 = (diff - result) / 4;
@@ -381,5 +381,5 @@ export default function BadgeDirectoryView(arg0) {
   }
   const intl = targetUsername(1113).intl;
   formatToPlainStringResult = intl.string(targetUsername(1113).t.UqnlQF);
-  const tmp5Result8 = targetUsername(13848);
+  const tmp5Result8 = targetUsername(13849);
 }

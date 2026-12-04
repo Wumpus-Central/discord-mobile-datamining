@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "String",
-  notifCenterActive: 3965,
-  notifCenterTabFocused: 3966,
+  notifCenterActive: 24,
+  notifCenterTabFocused: 128,
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 3965,
-      notifCenterTabFocused: 3966,
+      notifCenterActive: 24,
+      notifCenterTabFocused: 128,
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 3965,
-      notifCenterTabFocused: 3966,
+      notifCenterActive: 24,
+      notifCenterTabFocused: 128,
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -599,7 +599,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9047);
+        obj = id(9048);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(
           user,
           since,
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 3965,
-      notifCenterTabFocused: 3966,
+      notifCenterActive: 24,
+      notifCenterTabFocused: 128,
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

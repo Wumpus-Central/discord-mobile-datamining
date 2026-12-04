@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import FreeFormTextInputDefault from "../../../../design/void/Form/native/FreeFormTextInput.tsx";
 import InstantInviteUtilsDefault from "../../../../utils/InstantInviteUtils.tsx";
-import _modDef10586 from "../../../../../_runtime/metro/10586__.js";
+import _modDef10587 from "../../../../../_runtime/metro/10587__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import CreateInviteModalStore from "../../../../stores/CreateInviteModalStore.tsx";
 
@@ -46,7 +46,7 @@ export default function InstantInviteEmptyState(link) {
     containerStyle: tmp.emptyStateContainer,
     imageStyle: tmp.emptyStateArt,
     titleStyle: tmp.emptyStateTitle,
-    source: _modDef10586,
+    source: _modDef10587,
     title: null,
     body: null,
   };
@@ -78,8 +78,8 @@ export default function InstantInviteEmptyState(link) {
   obj6.accessibilityLabel = intl3.string(stateFromStores(1113).t["3D5yo/"]);
   obj6.onPress = onPressSettings;
   obj6.style = tmp.settingsButton;
-  obj6.children = closure_5(stateFromStores(10587).SettingsIcon, {});
-  items2[1] = closure_5(stateFromStores(6833).PressableOpacity, obj6);
+  obj6.children = closure_5(stateFromStores(10588).SettingsIcon, {});
+  items2[1] = closure_5(stateFromStores(6835).PressableOpacity, obj6);
   obj4.children = items2;
   items1[1] = closure_6(View, obj4);
   const obj7 = { style: tmp.expireCaption, variant: "body-xs/medium", color: "text-muted", children: null };

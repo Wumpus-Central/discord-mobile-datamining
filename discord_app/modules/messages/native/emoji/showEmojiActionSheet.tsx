@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/messages/native/emoji/showEmo
 
 export default function showEmojiActionSheet(emojiNode) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10976, dependencyMap.paths),
+    asyncRequireImpl(10977, dependencyMap.paths),
     "MessageEmojiActionSheet",
     { emojiNode },
     "stack",

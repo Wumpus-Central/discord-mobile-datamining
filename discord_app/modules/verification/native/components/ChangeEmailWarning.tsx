@@ -8,7 +8,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const hcArticle = fn(6912).COMMON_SCAMS_EDUCATION_HC_ARTICLE;
+const hcArticle = fn(6914).COMMON_SCAMS_EDUCATION_HC_ARTICLE;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -41,7 +41,7 @@ export default function ChangeEmailWarning(changeEmailReason) {
   if (null != stateFromStores) {
     const obj3 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: null };
     const obj4 = { style: tmp.container, children: null };
-    const items2 = [closure_9(tmp2(6920).TrafficConeSpotIllustration, {}), , ,];
+    const items2 = [closure_9(tmp2(6922).TrafficConeSpotIllustration, {}), , ,];
     const obj5 = {
       style: tmp.title,
       accessibilityRole: "header",

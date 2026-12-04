@@ -13,7 +13,7 @@ const InviteQueueDefault = InviteQueue;
 
 require = fn;
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10628);
+const InstantInviteSendStateStore = fn(10629);
 ({ setSendState: closure_9, useInstantInviteSendStates: closure_10 } = InstantInviteSendStateStore);
 const InviteSendStates = fn(5847).InviteSendStates;
 const jsx = fn(21).jsx;
@@ -70,21 +70,21 @@ export default noop.memo(function InstantInviteRow(row) {
     return null;
   } else {
     let type = row.type;
-    if (tmp2(tmp3[14]).RowTypes.DM !== type) {
-      if (tmp2(tmp3[14]).RowTypes.FRIEND !== type) {
-        if (tmp2(tmp3[14]).RowTypes.GROUP_DM === type) {
+    if (tmp2(tmp3[16]).RowTypes.DM !== type) {
+      if (tmp2(tmp3[16]).RowTypes.FRIEND !== type) {
+        if (tmp2(tmp3[16]).RowTypes.GROUP_DM === type) {
           let tmp19 = null;
           if (null != stateFromStores2) {
             let obj4 = { source: null, size: null };
-            const tmp8Result = tmp8(tmp3[21]);
+            const tmp8Result = tmp8(tmp3[22]);
             ({ id: obj14.id, icon: obj14.icon, application_id: obj14.applicationId } = stateFromStores2);
             obj4.source = tmp8Result.makeSource(
-              tmp8(tmp3[21]).getChannelIconURL({ id: null, icon: null, applicationId: null, size: 32 }),
+              tmp8(tmp3[22]).getChannelIconURL({ id: null, icon: null, applicationId: null, size: 32 }),
             );
-            obj4.size = tmp2(tmp3[17]).AvatarSizes.REFRESH_MEDIUM_32;
-            tmp19 = jsx(tmp2(tmp3[17]).Avatar, { source: null, size: null });
+            obj4.size = tmp2(tmp3[19]).AvatarSizes.REFRESH_MEDIUM_32;
+            tmp19 = jsx(tmp2(tmp3[19]).Avatar, { source: null, size: null });
             let obj5 = { id: null, icon: null, applicationId: null, size: 32 };
-            const tmp8Result6 = tmp8(tmp3[21]);
+            const tmp8Result6 = tmp8(tmp3[22]);
           }
           if (str == null) {
             str = "";
@@ -92,7 +92,7 @@ export default noop.memo(function InstantInviteRow(row) {
           let str2 = str;
           let T;
           let tmp15 = tmp19;
-        } else if (tmp2(tmp3[14]).RowTypes.CHANNEL === type) {
+        } else if (tmp2(tmp3[16]).RowTypes.CHANNEL === type) {
           let guild_id;
           if (stateFromStores2 != null) {
             guild_id = stateFromStores2.guild_id;
@@ -106,20 +106,20 @@ export default noop.memo(function InstantInviteRow(row) {
           } else {
             if (null != guild.icon) {
               let obj6 = { source: null, size: null };
-              const tmp8Result7 = tmp8(tmp3[21]);
+              const tmp8Result7 = tmp8(tmp3[22]);
               ({ id: obj10.id, icon: obj10.icon } = guild);
-              obj6.source = tmp8Result7.makeSource(tmp8(tmp3[21]).getGuildIconURL({ id: null, icon: null, size: 32 }));
-              obj6.size = tmp2(tmp3[17]).AvatarSizes.REFRESH_MEDIUM_32;
-              tmp15 = jsx(tmp2(tmp3[17]).Avatar, { source: null, size: null });
+              obj6.source = tmp8Result7.makeSource(tmp8(tmp3[22]).getGuildIconURL({ id: null, icon: null, size: 32 }));
+              obj6.size = tmp2(tmp3[19]).AvatarSizes.REFRESH_MEDIUM_32;
+              tmp15 = jsx(tmp2(tmp3[19]).Avatar, { source: null, size: null });
               let obj7 = { id: null, icon: null, size: 32 };
-              const tmp8Result8 = tmp8(tmp3[21]);
+              const tmp8Result8 = tmp8(tmp3[22]);
             } else {
               let obj8 = { style: tmp.acronym, children: null };
-              const acronym = tmp2(tmp3[22]).getAcronym(guild.name);
+              const acronym = tmp2(tmp3[23]).getAcronym(guild.name);
               let obj9 = { variant: "body-sm/semibold", children: acronym };
-              obj8.children = jsx(tmp2(tmp3[23]).Text, { variant: "body-sm/semibold", children: acronym });
+              obj8.children = jsx(tmp2(tmp3[24]).Text, { variant: "body-sm/semibold", children: acronym });
               tmp15 = <View style={tmp.acronym}>{null}</View>;
-              const tmp2Result = tmp2(tmp3[22]);
+              const tmp2Result = tmp2(tmp3[23]);
             }
             str2 = "";
             if (null != str) {
@@ -138,6 +138,9 @@ export default noop.memo(function InstantInviteRow(row) {
             if (null != code) {
               closure_2_9(tmp, id, arg0 ? InviteSendStates.SENT : InviteSendStates.ERROR);
               if (arg0) {
+                const AccessibilityAnnouncer = row(onPressAvatar[14]).AccessibilityAnnouncer;
+                const intl = row(onPressAvatar[15]).intl;
+                AccessibilityAnnouncer.announce(intl.string(row(onPressAvatar[15]).t.PuLLzP));
                 if (closure_1_3 != null) {
                   closure_1_3();
                 }
@@ -203,7 +206,7 @@ export default noop.memo(function InstantInviteRow(row) {
         onAccessibilityAction: null,
       };
       const obj12 = { sendState: tmp6, onPressSend: handlePress };
-      obj11.trailing = jsx(tmp8(tmp3[25]), { sendState: tmp6, onPressSend: handlePress });
+      obj11.trailing = jsx(tmp8(tmp3[26]), { sendState: tmp6, onPressSend: handlePress });
       obj11.onPress = handlePress;
       let tmp30 = null != stateFromStores1 || stateFromStores;
       if (!tmp30) {
@@ -212,7 +215,7 @@ export default noop.memo(function InstantInviteRow(row) {
       obj11.disabled = tmp30;
       obj11.accessibilityActions = tmp18;
       obj11.onAccessibilityAction = T;
-      return jsx(tmp2(tmp3[24]).TableRow, {
+      return jsx(tmp2(tmp3[25]).TableRow, {
         start,
         end,
         icon: tmp15,
@@ -244,13 +247,13 @@ export default noop.memo(function InstantInviteRow(row) {
     if (avatarSource == null) {
       avatarSource = null;
     }
-    const obj15 = { source: avatarSource, size: tmp2(tmp3[17]).AvatarSizes.REFRESH_MEDIUM_32 };
-    obj13.children = jsx(tmp2(tmp3[17]).Avatar, {
+    const obj15 = { source: avatarSource, size: tmp2(tmp3[19]).AvatarSizes.REFRESH_MEDIUM_32 };
+    obj13.children = jsx(tmp2(tmp3[19]).Avatar, {
       source: avatarSource,
-      size: tmp2(tmp3[17]).AvatarSizes.REFRESH_MEDIUM_32,
+      size: tmp2(tmp3[19]).AvatarSizes.REFRESH_MEDIUM_32,
     });
     const obj16 = { nick: null, user: null };
-    const tmp22Result = jsx(tmp2(tmp3[16]).PressableOpacity, {
+    const tmp22Result = jsx(tmp2(tmp3[18]).PressableOpacity, {
       importantForAccessibility: "no-hide-descendants",
       accessibilityElementsHidden: true,
       onPress(stopPropagation) {
@@ -262,20 +265,20 @@ export default noop.memo(function InstantInviteRow(row) {
       style: { padding: 8, margin: -8 },
       children: null,
     });
-    const tmp8Result9 = tmp8(tmp3[18]);
-    obj16.nick = tmp8(tmp3[19]).getGlobalName(user);
+    const tmp8Result9 = tmp8(tmp3[20]);
+    obj16.nick = tmp8(tmp3[21]).getGlobalName(user);
     obj16.user = user;
     let tmp27;
-    const tmp8Result10 = tmp8(tmp3[19]);
+    const tmp8Result10 = tmp8(tmp3[21]);
     if (null != onPressAvatar) {
-      const intl = tmp2(tmp3[20]).intl;
+      let intl = tmp2(tmp3[15]).intl;
       let tag;
       if (user != null) {
         tag = user.tag;
       }
       const obj17 = { name: "viewProfile", label: null };
       const obj18 = { username: tag };
-      obj17.label = intl.formatToPlainString(tmp2(tmp3[20]).t.uCenkh, obj18);
+      obj17.label = intl.formatToPlainString(tmp2(tmp3[15]).t.uCenkh, obj18);
       const items3 = [obj17];
       tmp27 = items3;
     }

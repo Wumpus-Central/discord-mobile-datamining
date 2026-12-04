@@ -168,7 +168,7 @@ function GuildVoiceChannelExtras(arg0) {
   return <View style={tmp.subtitle}>{null}</View>;
 }
 const View = fn(17).View;
-const layout = fn(9061).CHANNEL_LIST_SEARCH_LAYOUT;
+const layout = fn(9062).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let closure_8 = createStyles.createStyles({

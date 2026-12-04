@@ -1,6 +1,6 @@
 // discord_app/components_native/common/LottieAnimationView.tsx
 import AssetJsonUtils from "../../modules/asset_json/native/AssetJsonUtils.tsx";
-import _modDef6614 from "../../../_runtime/metro/06614__.js";
+import _modDef6615 from "../../../_runtime/metro/06615__.js";
 import _objectWithoutProperties from "../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -79,7 +79,7 @@ prototype["render"] = function render() {
     const items1 = [tmp4, style];
     obj4.style = items1;
     const merged = Object.assign(tmp);
-    obj3.children = jsx(_modDef6614, { ref: this.setRef, source: lottieJson, style: null });
+    obj3.children = jsx(_modDef6615, { ref: this.setRef, source: lottieJson, style: null });
     return (
       <View style={null} collapsable={null}>
         {null}

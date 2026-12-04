@@ -34,10 +34,10 @@ export default {
             isUserInCreatorMonetizationEligibleCountry: null,
             shouldRestrictUpdatingRoleSubscriptionSettings: null,
           };
-          const obj = closure_1_0(7717);
+          const obj = closure_1_0(7719);
           obj2.isUserInCreatorMonetizationEligibleCountry =
-            closure_1_0(7718).isUserInCreatorMonetizationEligibleCountry();
-          const obj3 = closure_1_0(7718);
+            closure_1_0(7720).isUserInCreatorMonetizationEligibleCountry();
+          const obj3 = closure_1_0(7720);
           obj2.shouldRestrictUpdatingRoleSubscriptionSettings = closure_1_0(
             5142,
           ).shouldRestrictUpdatingCreatorMonetizationSettings(guild.id);

@@ -13,7 +13,7 @@ const createStyles = fn(5218);
 const obj2 = {
   wrapper: {
     position: "relative",
-    backgroundColor: fn(13283).PROGRESS_BACKGROUND_COLOR,
+    backgroundColor: fn(13284).PROGRESS_BACKGROUND_COLOR,
     borderRadius: nativeDefault.radii.xs,
     height: 8,
   },
@@ -21,7 +21,7 @@ const obj2 = {
 };
 let obj3 = {
   position: "relative",
-  backgroundColor: fn(13283).PROGRESS_BACKGROUND_COLOR,
+  backgroundColor: fn(13284).PROGRESS_BACKGROUND_COLOR,
   borderRadius: nativeDefault.radii.xs,
   height: 8,
 };

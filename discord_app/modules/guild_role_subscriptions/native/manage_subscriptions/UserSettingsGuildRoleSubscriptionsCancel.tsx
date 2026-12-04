@@ -10,7 +10,7 @@ import GuildRoleSubscriptionsHooks from "../../GuildRoleSubscriptionsHooks.tsx";
 import FormSeparatorDefault from "../components/FormSeparator.tsx";
 import useManageSubscriptionCardDataDefault from "../../manage_subscriptions/useManageSubscriptionCardData.tsx";
 import GuildRoleSubscriptionListingEditStateUtilsAll from "../../edit_state/GuildRoleSubscriptionListingEditStateUtils.tsx";
-import _modDef17147 from "../../../../../_runtime/metro/17147__.js";
+import _modDef17149 from "../../../../../_runtime/metro/17149__.js";
 import FastAssetImageDefault from "../components/FastAssetImage.tsx";
 import GuildRoleSubscriptionCardAll from "../components/listing_elements/GuildRoleSubscriptionCard.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -87,7 +87,7 @@ function WhatYouLose(subscription) {
     numIntangibles: _slicedToArray(obj3.useIntangibleBenefits(listingId), 1)[0].length,
   });
   const obj10 = { variant: "body-sm/medium", color: "interactive-text-default", children: guild.name };
-  obj13.source = _modDef17147;
+  obj13.source = _modDef17149;
   obj13.style = tmp.cactus;
   items2[6] = refs(FastImageDefault, obj13);
   obj7.children = items2;
@@ -103,11 +103,11 @@ function CancelSubscriptionButtonFooter(guild) {
   const tmp = closure_13();
   [tmp3, c3] = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
-  const analyticsLocations = subscription(7634)(
-    subscription(7661).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL,
+  const analyticsLocations = subscription(7636)(
+    subscription(7663).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL,
   ).analyticsLocations;
-  const tmp5 = subscription(7634);
-  const cancelSubscription1 = subscription(10067).useCancelSubscription(subscription.id, subscription.isACOM);
+  const tmp5 = subscription(7636);
+  const cancelSubscription1 = subscription(10068).useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;
   items = [guild.name, , , , , , ,];
@@ -338,7 +338,7 @@ let createStyles = fn(5218);
 let obj2 = {
   container: { flex: 1 },
   body: { marginVertical: 24, marginHorizontal: 16 },
-  heroImage: { width: "100%", height: "__initData", aspectRatio: "<string:2353406737>" },
+  heroImage: { width: "100%", height: "set", aspectRatio: "<string:2353406737>" },
   footer: { borderTopColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, borderTopWidth: 1, padding: 16 },
 };
 let closure_13 = createStyles.createStyles(obj2);

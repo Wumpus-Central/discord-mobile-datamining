@@ -54,7 +54,7 @@ export default function ConjureAttachmentPills(projectId) {
             children: id.name,
           });
           let tmp12 = jsx(
-            projectId(6826).Card,
+            projectId(6828).Card,
             {
               style: closure_1.attachmentPill,
               onPress() {

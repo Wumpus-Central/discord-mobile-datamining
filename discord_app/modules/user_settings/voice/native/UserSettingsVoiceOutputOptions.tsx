@@ -67,7 +67,7 @@ export default function UserSettingsVoiceOutputOptions() {
   obj7.accessibilityLabel = intl3.string(stateFromStores1(1113).t.xPHVBs);
   obj6.children = closure_9(VolumeSliderDefault, obj7);
   obj5.subLabel = closure_9(View, obj6);
-  const items4 = [closure_9(stateFromStores1(6824).TableRow, obj5)];
+  const items4 = [closure_9(stateFromStores1(6826).TableRow, obj5)];
   let tmp9Result = null != stateFromStores1;
   if (tmp9Result) {
     const obj8 = { label: null, subLabel: null };
@@ -79,10 +79,10 @@ export default function UserSettingsVoiceOutputOptions() {
     obj10.accessibilityLabel = intl5.string(tmp2(1113).t.pEAl4b);
     obj9.children = closure_9(VolumeSliderDefault, obj10);
     obj8.subLabel = closure_9(View, obj9);
-    tmp9Result = closure_9(tmp2(6824).TableRow, obj8);
+    tmp9Result = closure_9(tmp2(6826).TableRow, obj8);
     const tmp11Result = VolumeSliderDefault;
   }
   items4[1] = tmp9Result;
   obj4.children = items4;
-  return closure_10(stateFromStores1(14245).UserSettingsTableRowGroup, obj4);
+  return closure_10(stateFromStores1(14246).UserSettingsTableRowGroup, obj4);
 }

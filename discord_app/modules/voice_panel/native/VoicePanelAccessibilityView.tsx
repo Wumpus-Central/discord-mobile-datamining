@@ -2,7 +2,7 @@
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const VoicePanelPIPModes = fn(20028).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(20029).VoicePanelPIPModes;
 const jsx = fn(21).jsx;
 let closure_4 = noop.memo(fn(5716).AccessibilityViewAnimated);
 const size = fn(2);

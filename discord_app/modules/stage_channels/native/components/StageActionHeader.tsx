@@ -15,16 +15,16 @@ import StageChannelParticipants from "../../StageChannelParticipants.tsx";
 import StageChannelParticipantStoreHooks from "../../StageChannelParticipantStoreHooks.tsx";
 import NavigatorConstants from "../../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
 import StageChannelActionCreatorExtras from "../../StageChannelActionCreatorExtras.native.tsx";
-import _modDef8209 from "../../../../../_runtime/metro/08209__.js";
-import _modDef8231 from "../../../../../_runtime/metro/08231__.js";
+import _modDef8210 from "../../../../../_runtime/metro/08210__.js";
+import _modDef8232 from "../../../../../_runtime/metro/08232__.js";
 import PrivateChannelCallUtils from "../../../../utils/native/PrivateChannelCallUtils.tsx";
 import StatusBarDefault from "../../../status_bar/native/components/StatusBar.android.tsx";
 import instant_invite_InstantInviteUtils from "../../../instant_invite/native/InstantInviteUtils.tsx";
 import StageMusicActionCreators from "../../StageMusicActionCreators.tsx";
 import ChannelCallNavigatorIconDefault from "../../../video_calls/native/components/ChannelCallNavigatorIcon.tsx";
-import _modDef14322 from "../../../../../_runtime/metro/14322__.js";
 import _modDef14323 from "../../../../../_runtime/metro/14323__.js";
 import _modDef14324 from "../../../../../_runtime/metro/14324__.js";
+import _modDef14325 from "../../../../../_runtime/metro/14325__.js";
 import useMyCurrentStageChannelRoleDefault from "../../useMyCurrentStageChannelRole.tsx";
 import ChannelCallHeaderButtons from "../../../video_calls/native/components/ChannelCallHeaderButtons.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -50,7 +50,7 @@ function HideStageChannelCallIcon(channel) {
     children: null,
   };
   let obj = channel(504);
-  obj2.source = _modDef14322;
+  obj2.source = _modDef14323;
   const intl = channel(1113).intl;
   obj2.accessibilityLabel = intl.string(channel(1113).t.cpT0Cq);
   obj2.onPress = function handleClose() {
@@ -87,12 +87,12 @@ function StageParticipantCounts(channelId) {
     children: null,
   };
   items = [
-    state(native.Icon, { source: _modDef8209, size: native.Icon.Sizes.SMALL, style: tmp.icon }),
+    state(native.Icon, { source: _modDef8210, size: native.Icon.Sizes.SMALL, style: tmp.icon }),
     state(Text_Text.Text, { variant: "body-xs/normal", children: actualStageSpeakerCount }),
     ,
   ];
-  const obj4 = { source: _modDef8209, size: native.Icon.Sizes.SMALL, style: tmp.icon };
-  items[2] = state(native.Icon, { source: _modDef14323, size: native.Icon.Sizes.SMALL, style: tmp.icon });
+  const obj4 = { source: _modDef8210, size: native.Icon.Sizes.SMALL, style: tmp.icon };
+  items[2] = state(native.Icon, { source: _modDef14324, size: native.Icon.Sizes.SMALL, style: tmp.icon });
   items[3] = state(Text_Text.Text, { variant: "body-xs/normal", children: stageParticipantsCount });
   obj3.children = items;
   return gesture(React4, obj3);

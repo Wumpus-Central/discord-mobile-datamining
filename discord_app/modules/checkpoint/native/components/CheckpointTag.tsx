@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import CheckpointCustomizationUtils from "../../CheckpointCustomizationUtils.tsx";
-import inlineStyles from "../../../../../_runtime/08070_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08071_inlineStyles.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 

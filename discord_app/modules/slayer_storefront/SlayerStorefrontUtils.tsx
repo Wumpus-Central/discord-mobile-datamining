@@ -181,8 +181,8 @@ function getSKUShareURL(guildId, applicationId) {
     window.GLOBAL_ENV.WEBAPP_ENDPOINT +
     gesture.COLLECTIBLES_SHOP_GAME_SHOP(applicationId.applicationId, undefined, applicationId.id, applicationId.slug);
 }
-let closure_4 = fn(7720).WishlistRecommendationReason;
-const SocialLayerStorefrontConstants = fn(7722);
+let closure_4 = fn(7722).WishlistRecommendationReason;
+const SocialLayerStorefrontConstants = fn(7724);
 ({
   BLOONS_TD6_SPLIT_TENDER_PROMOTION_ID: closure_9,
   getChannelsGameShopPrefix: closure_10,
@@ -482,7 +482,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       if (0 !== tenantMetadata.tenantMetadata.socialLayer.carouselItems.length) {
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          let obj4 = { primaryIconAsset: "fileBytes", primaryIconLabel: "AnalyticEvents" };
+          let obj4 = { primaryIconAsset: "getGuild", primaryIconLabel: "defineProperty" };
         } else {
           const obj3 = StoreUtils;
           obj4 = {
@@ -495,7 +495,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "fileBytes", primaryIconLabel: "AnalyticEvents" };
+  return { primaryIconAsset: "getGuild", primaryIconLabel: "defineProperty" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;

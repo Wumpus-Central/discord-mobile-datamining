@@ -141,7 +141,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     returnKeyType: true,
     multiline: null,
     keyboardType: null,
-    onPressIn: "NOTIFICATION_CENTER_ITEM_COMPLETED",
+    onPressIn: "__notifyAnimationEnd",
   };
   const items4 = [inputStyles.text, tmp.stringOptionInput];
   obj6.style = items4;

@@ -37,7 +37,7 @@ export function useIntegrationPermissionCommandSearch() {
         let hasItem = null == integration_types.integration_types;
         if (!hasItem) {
           integration_types = integration_types.integration_types;
-          hasItem = integration_types.includes(stateFromStoresObject(7861).ApplicationIntegrationType.GUILD_INSTALL);
+          hasItem = integration_types.includes(stateFromStoresObject(7862).ApplicationIntegrationType.GUILD_INSTALL);
         }
         if (hasItem) {
           let tmp4 = null == integration_types.contexts;

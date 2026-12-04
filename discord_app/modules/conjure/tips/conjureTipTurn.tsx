@@ -7,9 +7,6 @@ function isTranscriptNote(kind) {
   if (!tmp) {
     tmp = "project_event" === kind.kind;
   }
-  if (!tmp) {
-    tmp = "context_boundary" === kind.kind;
-  }
   return tmp;
 }
 function endsOnAsk(proposal) {
@@ -25,9 +22,6 @@ export function newestSettledTurn(arr) {
       let tmp3 = "publish_notice" === tmp2.kind;
       if (!tmp3) {
         tmp3 = "project_event" === tmp2.kind;
-      }
-      if (!tmp3) {
-        tmp3 = "context_boundary" === tmp2.kind;
       }
       if (!tmp3) {
         if ("user" === tmp2.role) {

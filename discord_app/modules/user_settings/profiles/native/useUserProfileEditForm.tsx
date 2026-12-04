@@ -108,7 +108,7 @@ export default function useUserProfileEditForm() {
                 const obj5 = { avatarDecoration: pendingChanges.pendingAvatarDecoration };
                 dependencyMap = 1;
                 c3 = 1;
-                const obj6 = { value: tmp5(7323).saveProfileAndAccountChanges(obj5), done: false };
+                const obj6 = { value: tmp5(7325).saveProfileAndAccountChanges(obj5), done: false };
                 return obj6;
               }
             }
@@ -122,8 +122,8 @@ export default function useUserProfileEditForm() {
               ok = closure_128_0.ok;
             }
             if (ok) {
-              const result = tmp5(7323).resetPendingAccountChanges();
-              const obj = tmp5(7323);
+              const result = tmp5(7325).resetPendingAccountChanges();
+              const obj = tmp5(7325);
             }
           }
           c3 = 3;

@@ -30,7 +30,7 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
     children: null,
   };
   const obj2 = {
-    illustration: jsx(markAsDismissed(9085).ServerChannelsAbstractUI, {}),
+    illustration: jsx(markAsDismissed(9086).ServerChannelsAbstractUI, {}),
     title: null,
     description: null,
     CTALabel: null,
@@ -44,13 +44,13 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
   obj2.CTALabel = intl3.string(markAsDismissed(1113).t.BddRzS);
   obj2.onCTAPress = callback;
   obj.children = jsx(NUFTemplateV2Default, {
-    illustration: jsx(markAsDismissed(9085).ServerChannelsAbstractUI, {}),
+    illustration: jsx(markAsDismissed(9086).ServerChannelsAbstractUI, {}),
     title: null,
     description: null,
     CTALabel: null,
     onCTAPress: null,
   });
-  return jsx(markAsDismissed(7620).BottomSheet, {
+  return jsx(markAsDismissed(7622).BottomSheet, {
     onDismiss() {
       let tmpResult;
       if (markAsDismissed != null) {

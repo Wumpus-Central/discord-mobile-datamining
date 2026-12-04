@@ -50,8 +50,8 @@ export default function EmojiOverflowActionSheet(emoji) {
     EmojiActionCreators.deleteEmoji(importDefault, emoji.id);
     onClose();
   };
-  const items2 = [closure_6(emoji(6824).TableRow, obj7), , ,];
-  const obj9 = { icon: closure_6(emoji(9989).PencilIcon, {}), label: null, onPress: null };
+  const items2 = [closure_6(emoji(6826).TableRow, obj7), , ,];
+  const obj9 = { icon: closure_6(emoji(9990).PencilIcon, {}), label: null, onPress: null };
   const obj10 = { variant: "body-md/semibold", children: null };
   const intl2 = emoji(1113).intl;
   obj10.children = intl2.string(emoji(1113).t.bt75uw);
@@ -60,10 +60,10 @@ export default function EmojiOverflowActionSheet(emoji) {
     dependencyMap();
     onClose();
   };
-  items2[1] = closure_6(emoji(6824).TableRow, obj9);
+  items2[1] = closure_6(emoji(6826).TableRow, obj9);
   let tmp5Result = null;
   if (null != onSelectRolesForEmoji) {
-    const obj11 = { icon: closure_6(tmp3(9989).PencilIcon, {}), label: null, onPress: null };
+    const obj11 = { icon: closure_6(tmp3(9990).PencilIcon, {}), label: null, onPress: null };
     const obj12 = { variant: "body-md/semibold", children: null };
     const intl3 = tmp3(1113).intl;
     obj12.children = intl3.string(tmp3(1113).t["+riKdA"]);
@@ -115,20 +115,20 @@ export default function EmojiOverflowActionSheet(emoji) {
       }
       return value;
     });
-    tmp5Result = closure_6(tmp3(6824).TableRow, obj11);
+    tmp5Result = closure_6(tmp3(6826).TableRow, obj11);
   }
   const obj13 = { children: null };
   const obj14 = { hasIcons: true, children: null };
   items2[2] = tmp5Result;
-  const obj15 = { icon: closure_6(emoji(6908).XSmallIcon, {}), label: null, onPress: null };
+  const obj15 = { icon: closure_6(emoji(6910).XSmallIcon, {}), label: null, onPress: null };
   const obj16 = { variant: "body-md/semibold", children: null };
   const intl4 = tmp3(1113).intl;
   obj16.children = intl4.string(emoji(1113).t["ETE/oC"]);
   obj15.label = closure_6(emoji(5736).Text, obj16);
   obj15.onPress = onClose;
-  items2[3] = closure_6(emoji(6824).TableRow, obj15);
+  items2[3] = closure_6(emoji(6826).TableRow, obj15);
   obj14.children = items2;
-  items1[1] = closure_7(emoji(6915).TableRowGroup, obj14);
+  items1[1] = closure_7(emoji(6917).TableRowGroup, obj14);
   obj13.children = items1;
-  return closure_7(emoji(7675).ActionSheet, obj13);
+  return closure_7(emoji(7677).ActionSheet, obj13);
 }

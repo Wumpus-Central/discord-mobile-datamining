@@ -15,7 +15,7 @@ function markAllUserIdListsStale() {
 }
 function flushStaleUserIdLists() {
   for (const item10005 of set3) {
-    closure_20[item10005] = undefined;
+    closure_21[item10005] = undefined;
     continue;
   }
   set3.clear();
@@ -82,19 +82,41 @@ function recountPending() {
   if (num == null) {
     num = 0;
   }
-  closure_17 = Math.max(num - size - size, 0);
-  closure_15 = closure_15 + 1;
+  closure_18 = Math.max(num - size - size, 0);
+  closure_16 = closure_16 + 1;
+}
+function matchesClearFilters(arg0, arr) {
+  let tmp = null == arr;
+  if (!tmp) {
+    tmp = 0 === arr.length;
+  }
+  if (!tmp) {
+    let hasItem = arr.includes(ClearFriendRequestFilters.SPAM);
+    if (hasItem) {
+      hasItem = set.has(arg0);
+    }
+    if (!hasItem) {
+      let hasItem1 = arr.includes(ClearFriendRequestFilters.IGNORED);
+      if (hasItem1) {
+        hasItem1 = set2.has(arg0);
+      }
+      hasItem = hasItem1;
+    }
+    tmp = hasItem;
+  }
+  return tmp;
 }
 const RelationshipTypes = fn(1071).RelationshipTypes;
+const ClearFriendRequestFilters = fn(7987).ClearFriendRequestFilters;
 const map = new Map();
 let set = new Set();
 const set1 = new Set();
 const set2 = new Set();
-let closure_15 = 0;
+let closure_16 = 0;
 const dependencyMap = {};
-let closure_17 = 0;
+let closure_18 = 0;
 let size = 0;
-let closure_20 = { friends: "t", blocked: "Symbol", ignored: "clearTimeout", blockedOrIgnored: "_desired" };
+let closure_21 = { friends: "t", blocked: "Symbol", ignored: "code", blockedOrIgnored: "code" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = initializeDefault.Store;
@@ -251,7 +273,7 @@ prototype["isUnfilteredPendingIncoming"] = function isUnfilteredPendingIncoming(
   );
 };
 prototype["getPendingCount"] = function getPendingCount() {
-  return closure_17;
+  return closure_18;
 };
 prototype["getSpamCount"] = function getSpamCount() {
   return size;
@@ -288,7 +310,7 @@ prototype["getMutableRelationships"] = function getMutableRelationships() {
   return map;
 };
 prototype["getVersion"] = function getVersion() {
-  return closure_15;
+  return closure_16;
 };
 prototype["isSpam"] = function isSpam(arg0) {
   return set.has(arg0);
@@ -313,37 +335,37 @@ prototype["getNote"] = function getNote(arg0) {
   return obj4[arg0];
 };
 prototype["getFriendIDs"] = function getFriendIDs() {
-  if (null == closure_20.friends) {
+  if (null == closure_21.friends) {
     items = map1.get(RelationshipTypes.FRIEND);
     if (items == null) {
       items = [];
     }
-    closure_20.friends = Array.from(items);
+    closure_21.friends = Array.from(items);
   }
-  return closure_20.friends;
+  return closure_21.friends;
 };
 prototype["getBlockedIDs"] = function getBlockedIDs() {
-  if (null == closure_20.blocked) {
+  if (null == closure_21.blocked) {
     items = map1.get(RelationshipTypes.BLOCKED);
     if (items == null) {
       items = [];
     }
-    closure_20.blocked = Array.from(items);
+    closure_21.blocked = Array.from(items);
   }
-  return closure_20.blocked;
+  return closure_21.blocked;
 };
 prototype["getIgnoredIDs"] = function getIgnoredIDs() {
   const self = this;
-  if (null == closure_20.ignored) {
+  if (null == closure_21.ignored) {
     const _Array = Array;
-    closure_20.ignored = Array.from(set1.values()).filter((item) => self.isIgnored(item));
+    closure_21.ignored = Array.from(set1.values()).filter((item) => self.isIgnored(item));
     const arr = Array.from(set1.values());
   }
-  return closure_20.ignored;
+  return closure_21.ignored;
 };
 prototype["getBlockedOrIgnoredIDs"] = function getBlockedOrIgnoredIDs() {
-  let tmp = closure_20;
-  if (null == closure_20.blockedOrIgnored) {
+  let tmp = closure_21;
+  if (null == closure_21.blockedOrIgnored) {
     const _Set = Set;
     set = new Set(set1);
     value = map1.get(RelationshipTypes.BLOCKED);
@@ -353,8 +375,8 @@ prototype["getBlockedOrIgnoredIDs"] = function getBlockedOrIgnoredIDs() {
         continue;
       }
     }
-    closure_20.blockedOrIgnored = set;
-    tmp = closure_20;
+    closure_21.blockedOrIgnored = set;
+    tmp = closure_21;
   }
   return tmp.blockedOrIgnored;
 };
@@ -383,7 +405,7 @@ const relationshipStore = new RelationshipStore(DispatcherDefault, {
     set3.add("blocked");
     set3.add("ignored");
     set3.add("blockedOrIgnored");
-    closure_16 = {};
+    closure_17 = {};
     relationships = relationships.relationships;
     const item = relationships.forEach((id) => {
       upsertRelationship(id.id, id.type);
@@ -424,8 +446,8 @@ const relationshipStore = new RelationshipStore(DispatcherDefault, {
     if (num == null) {
       num = 0;
     }
-    closure_17 = Math.max(num - size - size, 0);
-    closure_15 = closure_15 + 1;
+    closure_18 = Math.max(num - size - size, 0);
+    closure_16 = closure_16 + 1;
   },
   OVERLAY_INITIALIZE: function handleOverlayInitialize(arg0) {
     map.clear();
@@ -502,8 +524,8 @@ const relationshipStore = new RelationshipStore(DispatcherDefault, {
     if (num == null) {
       num = 0;
     }
-    closure_17 = Math.max(num - size - size, 0);
-    closure_15 = closure_15 + 1;
+    closure_18 = Math.max(num - size - size, 0);
+    closure_16 = closure_16 + 1;
     if (tmp35) {
       const obj8 = { type: "FRIEND_REQUEST_ACCEPTED", user: relationship.relationship.user };
       DispatcherDefault.dispatch(obj8);
@@ -569,8 +591,8 @@ const relationshipStore = new RelationshipStore(DispatcherDefault, {
     if (num == null) {
       num = 0;
     }
-    closure_17 = Math.max(num - size - size, 0);
-    closure_15 = closure_15 + 1;
+    closure_18 = Math.max(num - size - size, 0);
+    closure_16 = closure_16 + 1;
   },
   RELATIONSHIP_UPDATE: function handleRelationshipUpdate(relationship) {
     relationship = relationship.relationship;
@@ -635,25 +657,35 @@ const relationshipStore = new RelationshipStore(DispatcherDefault, {
     if (num == null) {
       num = 0;
     }
-    closure_17 = Math.max(num - size - size, 0);
-    closure_15 = closure_15 + 1;
+    closure_18 = Math.max(num - size - size, 0);
+    closure_16 = closure_16 + 1;
   },
-  RELATIONSHIP_PENDING_INCOMING_REMOVED: function handlePendingIncomingRemoved() {
+  RELATIONSHIP_PENDING_INCOMING_REMOVED: function handlePendingIncomingRemoved(arg0) {
+    let flag = false;
     const keys = map.keys();
     const iter = keys[Symbol.iterator]();
     const nextResult = iter.next();
     while (iter !== undefined) {
-      let tmp5 = nextResult;
-      if (map.get(nextResult) === RelationshipTypes.PENDING_INCOMING) {
-        let tmp10 = removeRelationship(tmp5);
-        let deleteResult = set.delete(tmp5);
-        let deleteResult1 = set2.delete(tmp5);
+      let tmp6 = nextResult;
+      let tmp9 = map.get(nextResult) === RelationshipTypes.PENDING_INCOMING;
+      if (tmp9) {
+        tmp9 = matchesClearFilters(tmp6, tmp3);
+      }
+      if (tmp9) {
+        let tmp14 = removeRelationship(tmp6);
+        let deleteResult = set.delete(tmp6);
+        let deleteResult1 = set2.delete(tmp6);
         delete tmp[tmp2];
+        flag = true;
       }
       continue;
     }
-    flushStaleUserIdLists();
-    recountPending();
+    if (flag) {
+      flushStaleUserIdLists();
+      recountPending();
+    } else {
+      return false;
+    }
   },
   RELATIONSHIP_IGNORE_USER_SUCCESS: function handleIgnoreUserSuccess(userId) {
     userId = userId.userId;
@@ -675,8 +707,8 @@ const relationshipStore = new RelationshipStore(DispatcherDefault, {
     if (num == null) {
       num = 0;
     }
-    closure_17 = Math.max(num - size - size, 0);
-    closure_15 = closure_15 + 1;
+    closure_18 = Math.max(num - size - size, 0);
+    closure_16 = closure_16 + 1;
   },
   RELATIONSHIP_UNIGNORE_USER_SUCCESS: function handleUnignoreUserSuccess(userId) {
     userId = userId.userId;
@@ -695,11 +727,11 @@ const relationshipStore = new RelationshipStore(DispatcherDefault, {
     if (num == null) {
       num = 0;
     }
-    closure_17 = Math.max(num - size - size, 0);
-    closure_15 = closure_15 + 1;
+    closure_18 = Math.max(num - size - size, 0);
+    closure_16 = closure_16 + 1;
   },
   UPDATE_STRANGER_STATUS: function handleUpdateStrangerStatus(isStranger) {
-    closure_16[isStranger.userId] = { expiry: Date.now() + 300000, isStranger: isStranger.isStranger };
+    closure_17[isStranger.userId] = { expiry: Date.now() + 300000, isStranger: isStranger.isStranger };
   },
 });
 size = fn(2);

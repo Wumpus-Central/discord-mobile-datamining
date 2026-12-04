@@ -14,12 +14,12 @@ require = fn;
 let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
-  wishlistId: "metadata",
-  wishlist: "hut",
-  updatedAt: "construction_site",
-  storedUpdatedAt: "building_construction",
-  fetching: "factory",
-  error: "office",
+  wishlistId: "default",
+  wishlist: "nl-SR",
+  updatedAt: "nl",
+  storedUpdatedAt: false,
+  fetching: null,
+  error: null,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting(

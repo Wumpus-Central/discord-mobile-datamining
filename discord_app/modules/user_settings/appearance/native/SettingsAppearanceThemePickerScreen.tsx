@@ -253,7 +253,7 @@ function ThemePicker(defaultIndex) {
   [tmp12, c13] = noop.useState(str);
   const tmp8Result = _slicedToArray(noop.useState(str), 2);
   closure_14 = tmp14;
-  const headerHeight = require("../../../../../_runtime/metro/06859__.js").useHeaderHeight();
+  const headerHeight = require("../../../../../_runtime/metro/06861__.js").useHeaderHeight();
   const tmp15 = useMeasuredLayoutDefault();
   const width = tmp15.width;
   let num = 0;
@@ -263,7 +263,7 @@ function ThemePicker(defaultIndex) {
   }
   const memo = obj2.useMemo(getSegmentedControlItems, []);
   const memo1 = obj2.useMemo(() => closure_21.findIndex((item) => item === theme.theme), []);
-  const tmp3Result = require("../../../../../_runtime/metro/06859__.js");
+  const tmp3Result = require("../../../../../_runtime/metro/06861__.js");
   items = [themeIndex];
   stateFromStores = require("useStateFromStores").useStateFromStores(items, () =>
     closure_0(_undefined2[26]).isThemeLight(first.systemTheme) ? activeIndex.LIGHT : activeIndex.DARK,
@@ -823,7 +823,7 @@ function ThemePicker(defaultIndex) {
           }
           const obj = { theme: tmp4, children: null };
           const obj2 = { navigation };
-          obj.children = obj4(dependencyMap(9053), obj2);
+          obj.children = obj4(dependencyMap(9054), obj2);
           return obj4(closure_0(5279).ThemeContextProvider, obj);
         } else {
           return null;
@@ -896,7 +896,7 @@ function ThemePicker(defaultIndex) {
       hasOnyxNux,
       onThemeSelected: callback4,
     };
-    let tmp62 = obj4(tmp6(17187), obj5);
+    let tmp62 = obj4(tmp6(17189), obj5);
     let tmp63 = obj4;
   } else {
     let tmp58;
@@ -910,7 +910,7 @@ function ThemePicker(defaultIndex) {
     let obj6 = { style: tmp.segmentedControlContainer, ref, onLayout, children: null };
     let obj7 = { theme: tmp58, children: null };
     let obj8 = { variant: "experimental_Large", state: segmentedControlState };
-    obj7.children = obj4(tmp3(9237).SegmentedControl, obj8);
+    obj7.children = obj4(tmp3(9238).SegmentedControl, obj8);
     const items15 = [obj4(tmp3(5279).ThemeContextProvider, obj7)];
     const obj9 = { animated: true, variant: "body-xs/medium", style: null, children: null };
     const items16 = [obj4.headerSecondary, tmp.textCentered];
@@ -940,7 +940,7 @@ function ThemePicker(defaultIndex) {
     }
     _undefined(str);
   }, items17);
-  const memo3 = obj2.useMemo(tmp6(17193), []);
+  const memo3 = obj2.useMemo(tmp6(17195), []);
   const obj10 = {
     themes: mobileThemes,
     themeIndex,
@@ -955,8 +955,8 @@ function ThemePicker(defaultIndex) {
     result = isPreview;
   }
   if (result) {
-    result = tmp3(15748).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
-    const tmp3Result16 = tmp3(15748);
+    result = tmp3(15749).isNitroGatedMobileTheme(mobileThemes[themeIndex]);
+    const tmp3Result16 = tmp3(15749);
   }
   obj10.isNitroLocked = result;
   const tmp63Result = tmp63(SettingsAppearanceChannelListDefault, obj10);
@@ -970,7 +970,7 @@ function ThemePicker(defaultIndex) {
   let tmp63Result2 = null;
   if ("nitro" === themeSelector) {
     const obj12 = { themes: mobileThemes, themeIndex, isDimmed: true };
-    tmp63Result2 = tmp63(tmp6(17214), obj12);
+    tmp63Result2 = tmp63(tmp6(17216), obj12);
   }
   const items19 = [tmp63Result2];
   const items20 = [tmp.container, ,];

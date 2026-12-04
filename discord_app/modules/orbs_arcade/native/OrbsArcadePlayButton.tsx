@@ -18,7 +18,7 @@ function OrbsArcadePaidPlayLabel(count) {
     count: count.orbCost,
     orbIconHook() {
       return jsx(
-        size(8719).OrbsIcon,
+        size(8720).OrbsIcon,
         { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT },
         "orbs-icon",
       );
@@ -60,7 +60,7 @@ function OrbsArcadePaidPlayLabel(count) {
   );
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9684).QuestHomeSection;
+const QuestHomeSection = fn(9685).QuestHomeSection;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles({

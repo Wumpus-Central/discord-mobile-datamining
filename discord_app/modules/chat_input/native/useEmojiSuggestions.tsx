@@ -100,7 +100,7 @@ function findWordSpan(text, selectionStart, selectionEnd) {
   }
 }
 const LoadState = fn(6090).LoadState;
-const EnglishEmojiSuggestionsConstants = fn(13223);
+const EnglishEmojiSuggestionsConstants = fn(13224);
 ({ QUERY_DENYLIST: metroImportDefault, SHORT_QUERY_ALLOWLIST: closure_8 } = EnglishEmojiSuggestionsConstants);
 const EmojiIntention = fn(1392).EmojiIntention;
 const re10 = /(\S+)\s$/;

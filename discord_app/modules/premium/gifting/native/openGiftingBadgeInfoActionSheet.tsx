@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/openGi
 
 export default function openGiftingBadgeInfoActionSheet() {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10341, dependencyMap.paths),
+    asyncRequireImpl(10342, dependencyMap.paths),
     "GiftingBadgeInfoActionSheet",
   );
 }

@@ -11,10 +11,9 @@ import SlayerStorefrontItemCardDefault from "../../../slayer_storefront/native/S
 import GiftCodeActionCreatorsDefault from "../../../../actions/GiftCodeActionCreators.tsx";
 import SubscriptionUtils from "../../../../utils/SubscriptionUtils.tsx";
 import ChevronSmallDownIcon from "../../../../design/components/Icon/native/redesign/generated/ChevronSmallDownIcon.tsx";
-import _modDef13745 from "../../../../../discord_assets/assets/premium/gifting/halloween-card-small.png.js";
-import _modDef14026 from "../../../../../_runtime/metro/14026__.js";
+import _modDef13746 from "../../../../../discord_assets/assets/premium/gifting/halloween-card-small.png.js";
+import _modDef14027 from "../../../../../_runtime/metro/14027__.js";
 import GiftCodeRowDefault from "GiftCodeRow.tsx";
-import _modDef14030 from "../../../../../_runtime/metro/14030__.js";
 import _modDef14031 from "../../../../../_runtime/metro/14031__.js";
 import _modDef14032 from "../../../../../_runtime/metro/14032__.js";
 import _modDef14033 from "../../../../../_runtime/metro/14033__.js";
@@ -24,6 +23,7 @@ import _modDef14036 from "../../../../../_runtime/metro/14036__.js";
 import _modDef14037 from "../../../../../_runtime/metro/14037__.js";
 import _modDef14038 from "../../../../../_runtime/metro/14038__.js";
 import _modDef14039 from "../../../../../_runtime/metro/14039__.js";
+import _modDef14040 from "../../../../../_runtime/metro/14040__.js";
 import getOneTimeGiftCodesDefault from "../getOneTimeGiftCodes.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ApplicationStore from "../../../applications/ApplicationStore.tsx";
@@ -258,35 +258,35 @@ prototype["renderHeader"] = function renderHeader(source, children) {
 };
 prototype["getCardHeaderThumbnail"] = function getCardHeaderThumbnail(id, giftStyle) {
   if (constants2.STANDARD_BOX === giftStyle) {
-    return _modDef14030;
-  } else if (constants2.CAKE === giftStyle) {
     return _modDef14031;
-  } else if (constants2.CHEST === giftStyle) {
+  } else if (constants2.CAKE === giftStyle) {
     return _modDef14032;
-  } else if (constants2.COFFEE === giftStyle) {
+  } else if (constants2.CHEST === giftStyle) {
     return _modDef14033;
-  } else if (constants2.SEASONAL_STANDARD_BOX === giftStyle) {
+  } else if (constants2.COFFEE === giftStyle) {
     return _modDef14034;
-  } else if (constants2.SEASONAL_CAKE === giftStyle) {
+  } else if (constants2.SEASONAL_STANDARD_BOX === giftStyle) {
     return _modDef14035;
-  } else if (constants2.SEASONAL_CHEST === giftStyle) {
+  } else if (constants2.SEASONAL_CAKE === giftStyle) {
     return _modDef14036;
-  } else if (constants2.SEASONAL_COFFEE === giftStyle) {
+  } else if (constants2.SEASONAL_CHEST === giftStyle) {
     return _modDef14037;
+  } else if (constants2.SEASONAL_COFFEE === giftStyle) {
+    return _modDef14038;
   } else if (constants2.NITROWEEN_STANDARD === giftStyle) {
-    const obj = { uri: _modDef13745 };
+    const obj = { uri: _modDef13746 };
     return obj;
   } else if (TIER_0.TIER_0 === id) {
-    return _modDef14038;
-  } else if (TIER_0.TIER_1 === id) {
     return _modDef14039;
+  } else if (TIER_0.TIER_1 === id) {
+    return _modDef14040;
   } else {
     if (TIER_0.TIER_2 !== id) {
       if (TIER_0.LEGACY !== id) {
         return null;
       }
     }
-    return _modDef14026;
+    return _modDef14027;
   }
 };
 prototype["renderCardHeader"] = function renderCardHeader(sku) {

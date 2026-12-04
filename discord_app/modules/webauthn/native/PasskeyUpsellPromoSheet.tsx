@@ -17,7 +17,7 @@ let result = size.fileFinishedImporting("modules/webauthn/native/PasskeyUpsellPr
 
 export default function PasswordlessUpsellPromoSheet() {
   let obj = {
-    source: require("../../../../_runtime/metro/17613__.js"),
+    source: require("../../../../_runtime/metro/17615__.js"),
     style: { height: 190, width: 220, resizeMode: "contain" },
   };
   _require = noop.useRef(false);
@@ -61,7 +61,7 @@ export default function PasswordlessUpsellPromoSheet() {
             const intl = ref(1113).intl;
             obj3.name = intl.string(ref(1113).t["8H5RmH"]);
             obj2.params = obj3;
-            ref(8233).openUserSettings(obj2);
+            ref(8234).openUserSettings(obj2);
           },
         };
         NativeCeremoniesDefault.registerPasskey(obj4).catch(() => {});

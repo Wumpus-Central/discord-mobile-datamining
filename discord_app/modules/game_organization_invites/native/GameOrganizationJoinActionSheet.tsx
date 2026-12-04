@@ -9,7 +9,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 const require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-const GameOrganizationInviteConstants = fn(11400);
+const GameOrganizationInviteConstants = fn(11401);
 ({ GameOrganizationInviteJoinImpressionSteps: metroImportDefault, GAME_ORGANIZATION_JOIN_ACTION_SHEET_KEY: closure_8 } =
   GameOrganizationInviteConstants);
 const jsxProd = fn(21);

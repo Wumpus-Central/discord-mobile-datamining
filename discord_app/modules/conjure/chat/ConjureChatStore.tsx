@@ -177,9 +177,9 @@ function purgeProject(projectId) {
   }
   return deleteResult;
 }
-function applyAgentReactions(arr) {
+function applyAgentReactions(items) {
   map = new Map();
-  const iter = arr[Symbol.iterator]();
+  const iter = items[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
     if ("assistant" === nextResult.role) {
@@ -187,7 +187,7 @@ function applyAgentReactions(arr) {
       for (const item10022 of steps) {
         if ("reaction" === item10022.kind) {
           if (null != item10022.message_id) {
-            let obj2 = map(7779);
+            let obj2 = map(7781);
             let result = obj2.agentReactionFromStep(item10022);
             if (null != result) {
               let result1 = map.set(item10022.message_id, tmp10);
@@ -199,9 +199,9 @@ function applyAgentReactions(arr) {
     }
     continue;
   }
-  let mapped = arr;
+  let mapped = items;
   if (0 !== map.size) {
-    mapped = arr.map((role) => {
+    mapped = items.map((role) => {
       value = undefined;
       if ("user" === role.role) {
         value = map.get(role.id);
@@ -399,19 +399,18 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       }
       const result1 = map5.set(projectId, value);
     }
-    let tmp20 = messagesFromHistoryResult;
+    let tmp18 = messagesFromHistoryResult;
     if (-1 !== num2) {
       const items1 = [];
       HermesBuiltin.arraySpread(
         messagesFromHistoryResult.slice(num),
         HermesBuiltin.arraySpread(items.slice(0, num2), 0),
       );
-      tmp20 = items1;
+      tmp18 = items1;
       const arraySpreadResult = HermesBuiltin.arraySpread(items.slice(0, num2), 0);
     }
-    const result2 = map.set(projectId, applyAgentReactions(conjureChatHistory.foldDividers(tmp20)));
+    const result2 = map.set(projectId, applyAgentReactions(tmp18));
     recordThinkingTransition(projectId);
-    const tmp15Result = conjureChatHistory;
   },
   CONJURE_CHAT_HISTORY_PREPEND: function handleChatHistoryPrepend(cursor) {
     ({ projectId, entries } = cursor);
@@ -433,17 +432,22 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
           return items;
         }),
       );
-      const found = conjureChatHistory.messagesFromHistory(entries).filter((id) => {
-        let tmp = null == id.id;
-        if (!tmp) {
-          tmp = !set.has(id.id);
-        }
-        return tmp;
-      });
-      const messagesFromHistoryResult = conjureChatHistory.messagesFromHistory(entries);
       items = [];
-      HermesBuiltin.arraySpread(items1, HermesBuiltin.arraySpread(found, 0));
-      const result1 = map.set(projectId, applyAgentReactions(conjureChatHistory.foldDividers(items)));
+      HermesBuiltin.arraySpread(
+        items1,
+        HermesBuiltin.arraySpread(
+          conjureChatHistory.messagesFromHistory(entries).filter((id) => {
+            let tmp = null == id.id;
+            if (!tmp) {
+              tmp = !set.has(id.id);
+            }
+            return tmp;
+          }),
+          0,
+        ),
+      );
+      const result1 = map.set(projectId, applyAgentReactions(items));
+      const messagesFromHistoryResult = conjureChatHistory.messagesFromHistory(entries);
     }
   },
   CONJURE_CHAT_MESSAGE_APPEND: function handleChatMessageAppend(optimisticId) {
@@ -458,7 +462,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id, userId, attachments };
-      const newMessageResult = id(7778).newMessage("user", content, obj3);
+      const newMessageResult = id(7780).newMessage("user", content, obj3);
       let num2 = -1;
       if (null != optimisticId) {
         num2 = items2.findIndex((id) => id.id === optimisticId);
@@ -474,10 +478,10 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       } else {
         const items1 = [];
         items1[HermesBuiltin.arraySpread(items2, 0)] = newMessageResult;
-        let result1 = id(7780).isConjureAgentHiddenMessage(content);
+        let result1 = id(7782).isConjureAgentHiddenMessage(content);
         if (!result1) {
-          result1 = id(7776).hasOpenTurn(items1);
-          const tmpResult3 = id(7776);
+          result1 = id(7778).hasOpenTurn(items1);
+          const tmpResult3 = id(7778);
         }
         let tmp5 = items1;
         if (!result1) {
@@ -492,15 +496,15 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
               }
             });
           }
-          mapped.push(id(7778).newMessage("assistant", ""));
+          mapped.push(id(7780).newMessage("assistant", ""));
           tmp5 = mapped;
-          const tmpResult4 = id(7778);
+          const tmpResult4 = id(7780);
         }
         const result2 = map.set(projectId, tmp5);
         recordThinkingTransition(projectId);
-        const tmpResult = id(7780);
+        const tmpResult = id(7782);
       }
-      const obj2 = id(7778);
+      const obj2 = id(7780);
     }
   },
   CONJURE_CHAT_MESSAGE_DISPOSITION: function handleChatMessageDisposition(arg0) {
@@ -721,7 +725,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id, attachments };
-      const newMessageResult = id(7778).newMessage("assistant", content, obj3);
+      const newMessageResult = id(7780).newMessage("assistant", content, obj3);
       newMessageResult.kind = "side_reply";
       newMessageResult.in_reply_to = inReplyTo;
       const findIndexResult = value.findIndex((id) => id.id === inReplyTo);
@@ -738,12 +742,12 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             everyResult = steps.every((kind) => "preview_ready" === kind.kind);
           }
           if (everyResult) {
-            everyResult = !id(7776).isOutsideTurn(tmp10);
-            const tmpResult = id(7776);
+            everyResult = !id(7778).isOutsideTurn(tmp10);
+            const tmpResult = id(7778);
           }
           if (everyResult) {
-            everyResult = !id(7776).turnSettled(tmp10);
-            const tmpResult3 = id(7776);
+            everyResult = !id(7778).turnSettled(tmp10);
+            const tmpResult3 = id(7778);
           }
           tmp9 = everyResult;
         }
@@ -771,7 +775,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
               if (!tmpResult4.turnSettled(items[findLastIndexResult])) {
                 items.splice(findIndexResult + 1, 0, _slicedToArray(items.splice(findLastIndexResult, 1), 1)[0]);
               }
-              tmpResult4 = id(7776);
+              tmpResult4 = id(7778);
             }
           }
         }
@@ -784,7 +788,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         items1[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
         const result1 = map.set(projectId, items1);
       }
-      const obj2 = id(7778);
+      const obj2 = id(7780);
     }
   },
   CONJURE_CHAT_PUBLISH_NOTICE: function handleChatPublishNotice(arg0) {
@@ -797,7 +801,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id };
-      const newMessageResult = id(7778).newMessage("assistant", content, obj3);
+      const newMessageResult = id(7780).newMessage("assistant", content, obj3);
       newMessageResult.kind = "publish_notice";
       newMessageResult.publishNotice = publishNotice;
       newMessageResult.finished = true;
@@ -815,7 +819,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         if (!tmpResult.turnSettled(value[findLastIndexResult])) {
           turn_id = value[findLastIndexResult];
         }
-        tmpResult = id(7776);
+        tmpResult = id(7778);
       }
       if (null != turn_id) {
         if (0 !== turn_id.steps.length) {
@@ -845,9 +849,9 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             obj6 = {};
           }
           arraySpreadResult4 = arraySpreadResult4 + 1;
-          items[arraySpreadResult4] = id(7778).newMessage("assistant", "", obj6);
+          items[arraySpreadResult4] = id(7780).newMessage("assistant", "", obj6);
           items = map.set(projectId, items);
-          const tmpResult2 = id(7778);
+          const tmpResult2 = id(7780);
         } else {
           const items1 = [,];
           const arraySpreadResult6 = HermesBuiltin.arraySpread(
@@ -864,7 +868,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         items2[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
         const result1 = map.set(projectId, items2);
       }
-      const obj2 = id(7778);
+      const obj2 = id(7780);
     }
   },
   CONJURE_CHAT_PROJECT_EVENT: function handleChatProjectEvent(arg0) {
@@ -886,72 +890,6 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       const obj2 = { ts: null, id: null };
     }
   },
-  CONJURE_CHAT_CONTEXT_SWITCH: function handleChatContextSwitch(arg0) {
-    ({ projectId, contextSwitch } = arg0);
-    value = map.get(projectId);
-    if (null == value) {
-      return false;
-    } else {
-      const findIndexResult = value.findIndex((contextSwitch) => {
-        contextSwitch = contextSwitch.contextSwitch;
-        let id;
-        if (contextSwitch != null) {
-          id = contextSwitch.id;
-        }
-        return id === contextSwitch.id;
-      });
-      if ("undone" === contextSwitch.status) {
-        if (-1 !== findIndexResult) {
-          items = [];
-          HermesBuiltin.arraySpread(
-            value.slice(findIndexResult + 1),
-            HermesBuiltin.arraySpread(value.slice(0, findIndexResult), 0),
-          );
-          const result = map.set(projectId, items);
-          const arraySpreadResult = HermesBuiltin.arraySpread(value.slice(0, findIndexResult), 0);
-        }
-        return -1 !== findIndexResult;
-      } else if (-1 === findIndexResult) {
-        if ("active" !== contextSwitch.status) {
-          if ("reverted" !== contextSwitch.status) {
-            return false;
-          }
-        }
-        ({ ts: obj5.ts, id: obj5.id } = contextSwitch);
-        const newMessageResult = conjureChatHistory.newMessage("assistant", "", { ts: null, id: null });
-        newMessageResult.kind = "context_boundary";
-        newMessageResult.contextSwitch = contextSwitch;
-        newMessageResult.finished = true;
-        let num = -1;
-        if ("reverted" !== contextSwitch.status) {
-          num = value.findIndex((role) => {
-            let tmp = "user" === role.role;
-            if (tmp) {
-              tmp = role.id === contextSwitch.message_id;
-            }
-            return tmp;
-          });
-        }
-        if (-1 !== num) {
-          const items1 = [];
-          const arraySpreadResult5 = HermesBuiltin.arraySpread(value.slice(0, num), 0);
-          items1[arraySpreadResult5] = newMessageResult;
-          HermesBuiltin.arraySpread(value.slice(num), arraySpreadResult5 + 1);
-          const result1 = map.set(projectId, items1);
-        } else {
-          const items2 = [];
-          items2[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
-          const result2 = map.set(projectId, items2);
-        }
-        const obj3 = { ts: null, id: null };
-      } else {
-        const obj7 = {};
-        const merged = Object.assign(value[findIndexResult]);
-        obj7.contextSwitch = contextSwitch;
-        const result3 = map.set(projectId, conjureChatTurns.replaceAt(value, findIndexResult, obj7));
-      }
-    }
-  },
   CONJURE_CHAT_STEP_APPEND: function handleChatStepAppend(turnId) {
     ({ projectId, step } = turnId);
     turnId = turnId.turnId;
@@ -963,8 +901,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (!tmp2) {
       let tmp5 = null != value;
       if (tmp5) {
-        tmp5 = -1 !== step(7776).resolveTurnIndex(value, undefined);
-        let obj2 = step(7776);
+        tmp5 = -1 !== step(7778).resolveTurnIndex(value, undefined);
+        let obj2 = step(7778);
       }
       tmp2 = tmp5;
     }

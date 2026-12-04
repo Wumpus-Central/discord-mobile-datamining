@@ -4,7 +4,7 @@ import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacter
 import GameOrganizationInviteStore from "GameOrganizationInviteStore.tsx";
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(11400);
+const GameOrganizationInviteConstants = fn(11401);
 ({
   GameOrganizationCharacterMode: closure_6,
   GameOrganizationInviteAcceptFailureReason: metroImportDefault,

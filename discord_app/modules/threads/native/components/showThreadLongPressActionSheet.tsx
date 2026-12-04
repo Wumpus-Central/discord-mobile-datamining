@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/threads/native/components/sho
 
 export default function showThreadLongPressActionSheet(channelId) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(18143, dependencyMap.paths),
+    asyncRequireImpl(18145, dependencyMap.paths),
     "ThreadLongPressActionSheet",
     {
       channelId,

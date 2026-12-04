@@ -39,14 +39,14 @@ function GuildEventsListHeader(arg0) {
         const result1 = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(guild, obj3);
       }
     };
-    tmp3Result = jsx(guild(9136).ActionSheetHeaderPressableText, {
+    tmp3Result = jsx(guild(9137).ActionSheetHeaderPressableText, {
       accessibilityLabel: null,
       label: null,
       onPress: null,
     });
   }
   obj2.trailing = tmp3Result;
-  return jsx(guild(7619).BottomSheetTitleHeader, { title: formatToPlainStringResult, trailing: null });
+  return jsx(guild(7621).BottomSheetTitleHeader, { title: formatToPlainStringResult, trailing: null });
 }
 const View = fn(17).View;
 let closure_6 = fn(5073).ANALYTICS_GUILD_EVENTS_MODAL_NAME;
@@ -63,16 +63,16 @@ let result = size.fileFinishedImporting(
 export default function GuildEventsListActionSheet(guild) {
   guild = guild.guild;
   let events;
-  events = events(9093)(guild.id);
+  events = events(9094)(guild.id);
   items = [events, guild.id];
   const tmp = closure_10();
   const effect = noop.useEffect(() => {
-    const item = arr.forEach((id) => arr(9224).getGuildEventUserCounts(id.id, id.id, []));
+    const item = arr.forEach((id) => arr(9225).getGuildEventUserCounts(id.id, id.id, []));
     const guildEventsForCurrentUser = GuildScheduledEventManagerDefault.getGuildEventsForCurrentUser(guild.id);
   }, items);
   const items1 = [guild];
   const callback = noop.useCallback(() => {
-    const result = guild(9103).closeGuildEventListActionSheet();
+    const result = guild(9104).closeGuildEventListActionSheet();
   }, []);
   const callback1 = noop.useCallback((eventId, recurrenceId) => {
     let result = guild_scheduled_events_GuildScheduledEventModalActionCreators.openGuildEventDetails({
@@ -80,7 +80,7 @@ export default function GuildEventsListActionSheet(guild) {
       event: eventId,
       recurrenceId,
       onClose() {
-        const result = guild(9103).openGuildEventListActionSheet(closure_1_0);
+        const result = guild(9104).openGuildEventListActionSheet(closure_1_0);
       },
     });
   }, items1);
@@ -119,8 +119,8 @@ export default function GuildEventsListActionSheet(guild) {
   };
   const obj2 = { eventCount: events.length, guild };
   const ref = noop.useRef(ReadStateStore.ackMessageId(guild.id, ReadStateTypes.GUILD_EVENT));
-  obj4.lastAckedId = events(6677)(ref);
-  obj3.children = jsx(events(14456), {
+  obj4.lastAckedId = events(6679)(ref);
+  obj3.children = jsx(events(14458), {
     inActionSheet: true,
     events,
     onPressEvent: callback1,
@@ -129,7 +129,7 @@ export default function GuildEventsListActionSheet(guild) {
     lastAckedId: null,
   });
   obj.children = <View style={tmp.container}>{null}</View>;
-  return jsx(guild(7620).BottomSheet, {
+  return jsx(guild(7622).BottomSheet, {
     showGradient: true,
     scrollable: events.length > 0,
     startExpanded: true,

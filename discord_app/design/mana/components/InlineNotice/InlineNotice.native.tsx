@@ -43,7 +43,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
   critical: {
-    Icon: fn(6941).CircleErrorIcon,
+    Icon: fn(6943).CircleErrorIcon,
     iconColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL,
     background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
     border: nativeDefault.colors.INLINENOTICE_BORDER_CRITICAL,
@@ -54,21 +54,21 @@ let obj = {
   success: null,
 };
 let obj2 = {
-  Icon: fn(6941).CircleErrorIcon,
+  Icon: fn(6943).CircleErrorIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
   border: nativeDefault.colors.INLINENOTICE_BORDER_CRITICAL,
   typeLabel: _modDef2228.uKMqrF,
 };
 obj.warning = {
-  Icon: fn(8066).WarningIcon,
+  Icon: fn(8067).WarningIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING,
   border: nativeDefault.colors.INLINENOTICE_BORDER_WARNING,
   typeLabel: _modDef2228["7vL/d/"],
 };
 let obj3 = {
-  Icon: fn(8066).WarningIcon,
+  Icon: fn(8067).WarningIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING,
   border: nativeDefault.colors.INLINENOTICE_BORDER_WARNING,
@@ -89,7 +89,7 @@ let obj4 = {
   typeLabel: _modDef2228.BReS7U,
 };
 obj.success = {
-  Icon: fn(7650).CircleCheckIcon,
+  Icon: fn(7652).CircleCheckIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_POSITIVE,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
   border: nativeDefault.colors.INLINENOTICE_BORDER_POSITIVE,
@@ -143,7 +143,7 @@ let closure_9 = createStyles.createStyles((arg0, height) => {
 createStyles = fn(5218);
 let obj8 = { stack: null, listItem: null, listItemText: null };
 let obj5 = {
-  Icon: fn(7650).CircleCheckIcon,
+  Icon: fn(7652).CircleCheckIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_POSITIVE,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
   border: nativeDefault.colors.INLINENOTICE_BORDER_POSITIVE,

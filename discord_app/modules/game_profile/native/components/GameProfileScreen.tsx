@@ -394,9 +394,9 @@ export default function GameProfileScreen(hideClaim) {
   const items20 = [gameId, source, sourceUserId, viewId];
   const effect4 = obj2.useEffect(
     () => () => {
-      const guildIdAndVerifiedFromInvite = c0(9363).getGuildIdAndVerifiedFromInvite(ref2.current);
+      const guildIdAndVerifiedFromInvite = c0(9364).getGuildIdAndVerifiedFromInvite(ref2.current);
       ({ guildId, isVerified } = guildIdAndVerifiedFromInvite);
-      const obj = c0(9363);
+      const obj = c0(9364);
       const obj3 = {
         viewId,
         gameId,
@@ -421,8 +421,8 @@ export default function GameProfileScreen(hideClaim) {
       obj3.similarGames = similarGames;
       obj3.guildId = guildId;
       obj3.isVerified = isVerified;
-      const result = c0(9363).trackGameProfileClose(obj3);
-      const obj2 = c0(9363);
+      const result = c0(9364).trackGameProfileClose(obj3);
+      const obj2 = c0(9364);
     },
     items20,
   );
@@ -465,7 +465,7 @@ export default function GameProfileScreen(hideClaim) {
         children: null,
       };
       const obj6 = { obscured: tmp12, children: null };
-      let tmp76Result = selectedTab === tmp2(9388).GameProfileNavTab.OVERVIEW;
+      let tmp76Result = selectedTab === tmp2(9389).GameProfileNavTab.OVERVIEW;
       if (tmp76Result) {
         const obj7 = {
           hideClaim: flag,
@@ -488,11 +488,11 @@ export default function GameProfileScreen(hideClaim) {
         obj7.websiteButtons = memo;
         obj7.onStoreLinksMeasured = callback5;
         obj7.onHeaderHeightMeasured = callback4;
-        tmp76Result = tmp76(tmp5(9392), obj7);
-        const tmp5Result5 = tmp5(9392);
+        tmp76Result = tmp76(tmp5(9393), obj7);
+        const tmp5Result5 = tmp5(9393);
       }
       const items24 = [tmp76Result];
-      let tmp76Result4 = selectedTab === tmp2(9388).GameProfileNavTab.COMMUNITIES;
+      let tmp76Result4 = selectedTab === tmp2(9389).GameProfileNavTab.COMMUNITIES;
       if (tmp76Result4) {
         const obj8 = {
           game: data,
@@ -501,14 +501,14 @@ export default function GameProfileScreen(hideClaim) {
           trackAction: callback1,
           closeModal: tmp5(5645).hideAllActionSheets,
         };
-        tmp76Result4 = tmp76(tmp5(9572), obj8);
-        const tmp5Result6 = tmp5(9572);
+        tmp76Result4 = tmp76(tmp5(9573), obj8);
+        const tmp5Result6 = tmp5(9573);
       }
       items24[1] = tmp76Result4;
       obj6.children = items24;
-      obj5.children = tmp69(tmp5(9390), obj6);
-      let tmp76Result5 = tmp76(tmp2(6963).BottomSheetScrollView, obj5);
-      const tmp5Result4 = tmp5(9390);
+      obj5.children = tmp69(tmp5(9391), obj6);
+      let tmp76Result5 = tmp76(tmp2(6965).BottomSheetScrollView, obj5);
+      const tmp5Result4 = tmp5(9391);
     }
     const items25 = [tmp76Result5, , ,];
     const obj9 = {
@@ -532,7 +532,7 @@ export default function GameProfileScreen(hideClaim) {
     }
     obj9.importantForAccessibility = str2;
     const obj10 = { game: data, headerRight: memo2 };
-    obj9.children = tmp76(tmp5(9582), obj10);
+    obj9.children = tmp76(tmp5(9583), obj10);
     items25[1] = tmp76(tmp5(1658).View, obj9);
     let tmp76Result6 = !isLoading;
     if (!isLoading) {
@@ -540,11 +540,11 @@ export default function GameProfileScreen(hideClaim) {
     }
     if (tmp76Result6) {
       const obj11 = { game: data, navigation, onLayout: callback2 };
-      tmp76Result6 = tmp76(tmp5(9583), obj11);
+      tmp76Result6 = tmp76(tmp5(9584), obj11);
     }
     items25[2] = tmp76Result6;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };
-    items25[3] = tmp76(tmp2(7625).ActionSheetHeaderBar, obj12);
+    items25[3] = tmp76(tmp2(7627).ActionSheetHeaderBar, obj12);
     obj4.children = items25;
     return tmp69(tmp70, obj4);
   }

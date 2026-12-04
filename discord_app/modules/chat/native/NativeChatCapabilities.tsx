@@ -36,3 +36,20 @@ export function nativeChatSupportsAudioEmbeds() {
     obj = PlatformUtils;
   }
 }
+export function nativeChatSupportsUserProfileEmbed() {
+  if (null == isAndroidResult) {
+    isAndroidResult = PlatformUtils.isAndroid();
+    if (isAndroidResult) {
+      const getConstants = NativeChatModuleDefault.getConstants;
+      let prop;
+      if (getConstants != null) {
+        constants = getConstants();
+        if (constants != null) {
+          prop = constants.supportsUserProfileEmbed;
+        }
+      }
+      isAndroidResult = true === prop;
+    }
+  }
+  return isAndroidResult;
+}

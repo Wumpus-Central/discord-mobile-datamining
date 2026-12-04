@@ -28,8 +28,8 @@ export default function UserProfileWidgetContainer(style) {
   const obj = userId(504);
   const tmp = userId;
   if (title == null) {
-    title = tmp(14771).getWidgetTitle(widget);
-    const tmpResult = tmp(14771);
+    title = tmp(14773).getWidgetTitle(widget);
+    const tmpResult = tmp(14773);
   }
   obj2.title = title;
   obj2.titleLeadingIcon = titleLeadingIcon;

@@ -214,7 +214,7 @@ let obj11 = {
 obj5.input = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
 let obj12 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
 obj5.inputStacked = { paddingHorizontal: nativeDefault.space.PX_4 };
-obj5.draftCarousel = { marginTop: -fn(11301).IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 };
+obj5.draftCarousel = { marginTop: -fn(11302).IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 };
 let obj14 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj14.alignItems = "center";
@@ -708,9 +708,9 @@ export default function ConjureNativeComposer(projectId) {
               c1 = 1;
               dependencyMap = 1;
               const obj5 = {
-                value: projectId(19440).pickConjurePhotos(
+                value: projectId(19441).pickConjurePhotos(
                   "mixed",
-                  projectId(19120).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE,
+                  projectId(19123).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE,
                 ),
                 done: false,
               };
@@ -951,13 +951,13 @@ export default function ConjureNativeComposer(projectId) {
               return obj5;
             } else {
               if (c43) {
-                const obj2 = tmp4(19314);
+                const obj2 = tmp4(19316);
                 const conjureTypedMentions = obj2.resolveConjureTypedMentions(
-                  tmp4(19471).encodeConjurePills(str, ref.current),
+                  tmp4(19472).encodeConjurePills(str, ref.current),
                   closure_34,
                 );
                 if (null == onSendFiles) {
-                  const result = tmp4(19276).takeConjureAttachmentRefs(tmp4, "chat");
+                  const result = tmp4(19278).takeConjureAttachmentRefs(tmp4, "chat");
                   if (onSend != null) {
                     let tmp21;
                     if (result.length > 0) {
@@ -966,7 +966,7 @@ export default function ConjureNativeComposer(projectId) {
                     tmp20(conjureTypedMentions, tmp21);
                   }
                   callback11();
-                  const tmp10Result = tmp4(19276);
+                  const tmp10Result = tmp4(19278);
                 } else {
                   c1 = 1;
                   dependencyMap = 1;
@@ -979,7 +979,7 @@ export default function ConjureNativeComposer(projectId) {
                   };
                   return obj6;
                 }
-                const obj3 = tmp4(19471);
+                const obj3 = tmp4(19472);
               }
               dependencyMap = 3;
             }

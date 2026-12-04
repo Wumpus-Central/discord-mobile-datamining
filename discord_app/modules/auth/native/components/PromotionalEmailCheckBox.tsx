@@ -44,7 +44,7 @@ export default function PromotionalEmailCheckBox(style) {
       children: null,
     };
     const obj5 = { checked: tmp3 };
-    items = [closure_6(tmp4(6843).FormCheckbox, obj5)];
+    items = [closure_6(tmp4(6845).FormCheckbox, obj5)];
     const obj6 = {
       variant: "body-xs/medium",
       color: "text-muted",

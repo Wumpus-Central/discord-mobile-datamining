@@ -65,7 +65,7 @@ function Integration(integration) {
     const obj6 = { style: legacyClassComponentStyles.integrationContainerInternal, children: null };
     const obj7 = {
       guild: integration.guild,
-      size: tmp(6675).GuildIconSizes.SMALL,
+      size: tmp(6677).GuildIconSizes.SMALL,
       style: legacyClassComponentStyles.integrationGuildIcon,
     };
     const items4 = [closure_14(GuildIconDefault, obj7), ,];
@@ -143,7 +143,7 @@ const Constants = fn(1071);
   HelpdeskArticles: closure_12,
   Fonts,
 } = Constants);
-const MetadataFields = fn(7659).MetadataFields;
+const MetadataFields = fn(7661).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const createStyles = fn(5218);
@@ -572,39 +572,39 @@ prototype["renderMetadata"] = function renderMetadata() {
     metadata = {};
   }
   let stringResult = dependencyMap;
-  const createdAtDate = account(7658).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], props.locale);
+  const createdAtDate = account(7660).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], props.locale);
   const type = account.type;
   if (constants.REDDIT === type) {
-    let redditMetadataItems = tmp2(11773).generateRedditMetadataItems(metadata);
-    const tmp2Result = tmp2(11773);
+    let redditMetadataItems = tmp2(11774).generateRedditMetadataItems(metadata);
+    const tmp2Result = tmp2(11774);
   } else if (constants.STEAM === type) {
-    redditMetadataItems = tmp2(11773).generateSteamMetadataItems(metadata);
-    const tmp2Result7 = tmp2(11773);
+    redditMetadataItems = tmp2(11774).generateSteamMetadataItems(metadata);
+    const tmp2Result7 = tmp2(11774);
   } else if (constants.LETTERBOXD === type) {
-    redditMetadataItems = tmp2(11773).generateLetterboxdMetadataItems(metadata);
-    const tmp2Result8 = tmp2(11773);
+    redditMetadataItems = tmp2(11774).generateLetterboxdMetadataItems(metadata);
+    const tmp2Result8 = tmp2(11774);
   } else {
     if (constants.BLUESKY !== type) {
       if (constants.TWITTER !== type) {
         if (constants.MASTODON !== type) {
           if (constants.EBAY === type) {
-            redditMetadataItems = tmp2(11773).generateEbayMetadataItems(metadata);
-            const tmp2Result9 = tmp2(11773);
+            redditMetadataItems = tmp2(11774).generateEbayMetadataItems(metadata);
+            const tmp2Result9 = tmp2(11774);
           } else if (constants.PAYPAL === type) {
-            redditMetadataItems = tmp2(11773).generatePaypalMetadataItems(metadata);
-            const tmp2Result10 = tmp2(11773);
+            redditMetadataItems = tmp2(11774).generatePaypalMetadataItems(metadata);
+            const tmp2Result10 = tmp2(11774);
           } else {
             redditMetadataItems = [];
             if (constants.TIKTOK === type) {
-              redditMetadataItems = tmp2(11773).generateTikTokMetadataItems(metadata);
-              const tmp2Result11 = tmp2(11773);
+              redditMetadataItems = tmp2(11774).generateTikTokMetadataItems(metadata);
+              const tmp2Result11 = tmp2(11774);
             }
           }
         }
       }
     }
-    redditMetadataItems = tmp2(11773).generateTwitterMetadataItems(metadata);
-    const tmp2Result12 = tmp2(11773);
+    redditMetadataItems = tmp2(11774).generateTwitterMetadataItems(metadata);
+    const tmp2Result12 = tmp2(11774);
   }
   if (null !== createdAtDate) {
     let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
@@ -623,7 +623,7 @@ prototype["renderMetadata"] = function renderMetadata() {
     });
   }
   if (0 === redditMetadataItems.length) {
-    value = self(7445).get(account.type);
+    value = self(7447).get(account.type);
     let hasMetadata;
     if (value != null) {
       hasMetadata = value.hasMetadata;
@@ -677,12 +677,12 @@ prototype["renderMetadata"] = function renderMetadata() {
       obj4.children = items1;
       closure_15(View, obj4);
     }
-    const obj15 = self(7445);
+    const obj15 = self(7447);
   } else {
     if (self.state.metadataAlreadyRefreshed) {
-      let tmp19Result = closure_14(tmp2(8774).CheckmarkLargeBoldIcon, { size: "sm" });
+      let tmp19Result = closure_14(tmp2(8775).CheckmarkLargeBoldIcon, { size: "sm" });
     } else {
-      tmp19Result = closure_14(tmp2(13715).RefreshIcon, { size: "sm" });
+      tmp19Result = closure_14(tmp2(13716).RefreshIcon, { size: "sm" });
     }
     const obj12 = {
       size: "sm",
@@ -699,12 +699,12 @@ prototype["renderMetadata"] = function renderMetadata() {
     const obj13 = { style: tmp.metadataContainer, children: null };
     const obj14 = { style: tmp.metadataItemsContainer, children: redditMetadataItems };
     const items2 = [closure_14(View, obj14)];
-    const obj16 = { style: tmp.refreshButtonContainer, children: closure_14(tmp2(8068).IconButton, obj12) };
+    const obj16 = { style: tmp.refreshButtonContainer, children: closure_14(tmp2(8069).IconButton, obj12) };
     items2[1] = closure_14(View, obj16);
     obj13.children = items2;
     return closure_15(View, obj13);
   }
-  const obj2 = account(7658);
+  const obj2 = account(7660);
 };
 prototype["renderFriendSyncCheckRow"] = function renderFriendSyncCheckRow() {
   let tmp2 = null;

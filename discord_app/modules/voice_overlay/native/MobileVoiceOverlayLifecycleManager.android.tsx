@@ -22,15 +22,15 @@ require = fn;
 const GUILD_VOCAL_CHANNELS_KEY = fn(5148).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-fn(16248);
 fn(16249);
 fn(16250);
 fn(16251);
-fn(7885);
-fn(14476);
 fn(16252);
+fn(7886);
+fn(14478);
 fn(16253);
-const registerAsset = fn(8232);
+fn(16254);
+const registerAsset = fn(8233);
 let items = [VoiceStateStore, RTCConnectionStore, MediaEngineStore];
 const constants3 = {
   DISABLED: 0,

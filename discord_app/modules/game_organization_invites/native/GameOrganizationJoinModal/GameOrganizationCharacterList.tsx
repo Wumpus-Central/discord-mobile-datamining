@@ -203,7 +203,7 @@ export default function GameOrganizationCharacterList(characters) {
   }
   obj2.title = intl.formatToPlainString(_modDef2708["Xm+emB"], { displayNoun: str });
   const items1 = [
-    closure_5(characters(6915).TableRowGroupTitle, obj2),
+    closure_5(characters(6917).TableRowGroupTitle, obj2),
     closure_5(closure_4, {
       accessibilityRole: "radiogroup",
       style: tmp.cards,

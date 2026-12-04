@@ -34,8 +34,8 @@ export default function StageAudienceButton(props) {
   props = props.props;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const voicePanelButtonStyles = channelId(20202).useVoicePanelButtonStyles(props.wrapperSpecs);
-  const obj = channelId(20202);
+  const voicePanelButtonStyles = channelId(20203).useVoicePanelButtonStyles(props.wrapperSpecs);
+  const obj = channelId(20203);
   const canModerateRequestToSpeak = channelId(6050).useCanModerateRequestToSpeak(channelId);
   const obj2 = channelId(6050);
   let num = 0;
@@ -87,7 +87,7 @@ export default function StageAudienceButton(props) {
     scaleToPixelDensity: true,
   };
   const tmpResult = VoicePanelAnimatedButtonWrapperDefault;
-  obj6.children = closure_4(channelId(6781).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
+  obj6.children = closure_4(channelId(6783).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
   items[1] = closure_4(NativeViewDefault, obj6);
   const obj8 = { style: tmp3.badge, pointerEvents: "none", children: null };
   const obj7 = { color: voicePanelButtonStyles.iconFill.color };

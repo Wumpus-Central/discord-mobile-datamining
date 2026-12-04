@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const Stack_Stack = tmp3(5735);
 const Text_Text = tmp3(5736);
-const Pressables = tmp3(6833);
+const Pressables = tmp3(6835);
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);

@@ -736,16 +736,16 @@ function TrialOfferSheetExample() {
           markAsDismissed() {},
         };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(17622, dependencyMap.paths),
+          asyncRequireImpl(17624, dependencyMap.paths),
           "PremiumTrialOfferActionSheet",
           obj2,
         );
       }
     },
   };
-  items = [closure_17(premiumTrialOffer(6824).TableRow, obj2)];
+  items = [closure_17(premiumTrialOffer(6826).TableRow, obj2)];
   const obj3 = { title: "Trial Offers", hasIcons: false, children: null };
-  items[1] = closure_17(premiumTrialOffer(6824).TableRow, {
+  items[1] = closure_17(premiumTrialOffer(6826).TableRow, {
     label: "Trial Offer Nitro",
     subLabel: "No trial offer in store",
     disabled: null == premiumTrialOffer,
@@ -757,7 +757,7 @@ function TrialOfferSheetExample() {
           markAsDismissed() {},
         };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(17622, dependencyMap.paths),
+          asyncRequireImpl(17624, dependencyMap.paths),
           "PremiumTrialOfferActionSheet",
           obj2,
         );
@@ -765,7 +765,7 @@ function TrialOfferSheetExample() {
     },
   });
   obj3.children = items;
-  return closure_18(premiumTrialOffer(6915).TableRowGroup, obj3);
+  return closure_18(premiumTrialOffer(6917).TableRowGroup, obj3);
 }
 function PremiumToggles() {
   items = [DevSettingsStore];
@@ -785,7 +785,7 @@ function PremiumToggles() {
     children: stateFromStores.map((item) => {
       [tmp, tmp2] = item;
       return closure_17(
-        closure_0(7678).TableSwitchRow,
+        closure_0(7680).TableSwitchRow,
         {
           label: tmp3,
           subLabel: tmp,

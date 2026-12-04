@@ -94,5 +94,5 @@ export default function InterestReviewGamesSheet(onRemove) {
   items1[1] = closure_6(GameProfileHorizontalScrollViewDefault, obj7);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
-  return closure_6(onRemove(7675).ActionSheet, obj);
+  return closure_6(onRemove(7677).ActionSheet, obj);
 }

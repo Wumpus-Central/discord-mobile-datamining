@@ -67,7 +67,7 @@ function CommandPermissions(guildId) {
     id2(function* () {
       _undefined(null);
       closure_10(true);
-      yield tmp26(20703).saveCommandPermissions({
+      yield tmp26(20710).saveCommandPermissions({
         applicationId: id,
         command,
         editedPermissions: editedTargetPermissions,

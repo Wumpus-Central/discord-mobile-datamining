@@ -48,8 +48,8 @@ const obj2 = {
   getLaunchSignature() {
     return AnalyticsUtils2.launchSignature;
   },
-  scheduleWhenIdle: fn(10895).requestSafeIdleCallback,
-  sendUnloadRequest: fn(15061).sendUnloadRequest,
+  scheduleWhenIdle: fn(10896).requestSafeIdleCallback,
+  sendUnloadRequest: fn(15062).sendUnloadRequest,
 };
 const items = [AuthenticationStore];
 obj2.waitFor = items;

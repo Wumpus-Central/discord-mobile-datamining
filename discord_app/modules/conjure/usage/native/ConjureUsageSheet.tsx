@@ -52,15 +52,15 @@ export default function ConjureUsageSheet(projectId) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const tmp2Result = tmp2(7831);
-    const tmp2Result8 = tmp2(7831);
-    const sumTokenUsageResult = tmp2(7831).sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
-    const tmp2Result9 = tmp2(7831);
+    const tmp2Result = tmp2(7833);
+    const tmp2Result8 = tmp2(7833);
+    const sumTokenUsageResult = tmp2(7833).sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
+    const tmp2Result9 = tmp2(7833);
     const obj2 = { header: null, children: null };
     const obj3 = { title: null };
     const intl = tmp2(1113).intl;
     obj3.title = intl.string(_modDef4370.p5EGzq);
-    obj2.header = closure_5(tmp2(7619).BottomSheetTitleHeader, obj3);
+    obj2.header = closure_5(tmp2(7621).BottomSheetTitleHeader, obj3);
     const obj4 = { children: null };
     const obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_12, children: null };
     const obj6 = { variant: "body-md/semibold", color: "text-default", children: null };
@@ -68,10 +68,10 @@ export default function ConjureUsageSheet(projectId) {
     const obj7 = { runes: null };
     const sumTokenUsageResult1 = tmp2Result.sumTokenUsage(
       sumTokenUsageResult,
-      tmp2(7831).usageOrEmpty(stateFromStores.compaction),
+      tmp2(7833).usageOrEmpty(stateFromStores.compaction),
     );
-    const tmp2Result10 = tmp2(7831);
-    obj7.runes = tmp2(7831).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
+    const tmp2Result10 = tmp2(7833);
+    obj7.runes = tmp2(7833).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
     obj6.children = intl2.formatToPlainString(_modDef4370.gMuw5d, obj7);
     const items2 = [closure_5(tmp2(5736).Text, obj6), ,];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: null };
@@ -88,20 +88,20 @@ export default function ConjureUsageSheet(projectId) {
     const obj11 = { label: null, usage: null };
     const intl5 = tmp2(1113).intl;
     obj11.label = intl5.string(_modDef4370.ANCEo3);
-    const runesFromUsdResult = tmp2(7831).runesFromUsd(stateFromStores.cost_usd);
-    obj11.usage = tmp2(7831).usageOrEmpty(stateFromStores.compaction);
+    const runesFromUsdResult = tmp2(7833).runesFromUsd(stateFromStores.cost_usd);
+    obj11.usage = tmp2(7833).usageOrEmpty(stateFromStores.compaction);
     items3[2] = closure_5(RoleRow, obj11);
     const obj12 = { label: null, usage: null };
     const intl6 = tmp2(1113).intl;
     obj12.label = intl6.string(_modDef4370.ugL6D4);
-    const tmp2Result11 = tmp2(7831);
-    obj12.usage = tmp2(7831).usageOrEmpty(stateFromStores.classifier);
+    const tmp2Result11 = tmp2(7833);
+    obj12.usage = tmp2(7833).usageOrEmpty(stateFromStores.classifier);
     items3[3] = closure_5(RoleRow, obj12);
     const obj13 = { label: null, usage: null };
     const intl7 = tmp2(1113).intl;
     obj13.label = intl7.string(_modDef4370.DHr5On);
-    const tmp2Result12 = tmp2(7831);
-    obj13.usage = tmp2(7831).usageOrEmpty(stateFromStores.image);
+    const tmp2Result12 = tmp2(7833);
+    obj13.usage = tmp2(7833).usageOrEmpty(stateFromStores.image);
     items3[4] = closure_5(RoleRow, obj13);
     obj8.children = items3;
     items2[1] = closure_6(tmp2(5735).Stack, obj8);
@@ -114,16 +114,16 @@ export default function ConjureUsageSheet(projectId) {
     const items4 = [closure_5(View, obj15)];
     const obj17 = { variant: "body-sm/medium", color: "text-default", children: null };
     const _Math = Math;
-    const tmp2Result13 = tmp2(7831);
+    const tmp2Result13 = tmp2(7833);
     const _HermesInternal = HermesInternal;
-    obj17.children = "" + Math.round(100 * tmp2(7831).cacheHitRate(sumTokenUsageResult1)) + "%";
+    obj17.children = "" + Math.round(100 * tmp2(7833).cacheHitRate(sumTokenUsageResult1)) + "%";
     items4[1] = closure_5(tmp2(5736).Text, obj17);
     obj14.children = items4;
     items2[2] = closure_6(View, obj14);
     obj5.children = items2;
     obj4.children = closure_6(tmp2(5735).Stack, obj5);
     obj2.children = closure_5(View, obj4);
-    return closure_5(tmp2(7675).ActionSheet, obj2);
+    return closure_5(tmp2(7677).ActionSheet, obj2);
   }
   const obj = projectId(504);
 }

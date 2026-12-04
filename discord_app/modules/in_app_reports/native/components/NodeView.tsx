@@ -142,8 +142,8 @@ function NullComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const REMEDIATION_ELEMENT_TYPES = fn(8290).REMEDIATION_ELEMENT_TYPES;
-const IN_APP_REPORTS_NODE = fn(8288).IN_APP_REPORTS_NODE;
+const REMEDIATION_ELEMENT_TYPES = fn(8291).REMEDIATION_ELEMENT_TYPES;
+const IN_APP_REPORTS_NODE = fn(8289).IN_APP_REPORTS_NODE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, ChannelTypes: closure_14 } = Constants);
 const Permissions = fn(1082).Permissions;

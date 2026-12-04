@@ -12,11 +12,11 @@ import components_Button_Button from "../../../design/components/Button/native/B
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
 import NavigatorHeader2 from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _modDef7885 from "../../../../_runtime/metro/07885__.js";
+import _modDef7886 from "../../../../_runtime/metro/07886__.js";
 import ModalScreen from "../../../design/components/Modal/native/ModalScreen.native.tsx";
 import ModalContent from "../../../design/components/Modal/native/ModalContent.native.tsx";
 import FamilyCenterActionCreatorsDefault from "../FamilyCenterActionCreators.tsx";
-import _modDef11760 from "../../../../_runtime/metro/11760__.js";
+import _modDef11761 from "../../../../_runtime/metro/11761__.js";
 import ModalFooter from "../../../design/components/Modal/native/ModalFooter.native.tsx";
 import FamilyCenterModalRequestRouting from "../FamilyCenterModalRequestRouting.tsx";
 import useIsParentExperienceDefault from "../hooks/useIsParentExperience.tsx";
@@ -515,7 +515,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   const obj2 = navigation(563);
   const syncMessages = navigation(1113).useSyncMessages(navigation(3626).messagesLoader);
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(8004);
+    const obj = stateFromStores(8005);
     const result = obj.showAgeVerificationGetStartedModal({
       entryPoint: navigation(5872).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
     });
@@ -523,7 +523,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   const obj4 = { style: tmp.content, children: null };
   const obj3 = navigation(1113);
   const items2 = [
-    closure_11(View, { style: tmp.art, children: closure_11(navigation(12413).FamilyShieldSpotIllustration, {}) }),
+    closure_11(View, { style: tmp.art, children: closure_11(navigation(12414).FamilyShieldSpotIllustration, {}) }),
     ,
   ];
   const obj6 = {
@@ -574,9 +574,9 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   items4[1] = closure_11(navigation(5750).Button, obj12);
   obj10.children = items4;
   obj9.children = closure_12(navigation(6064).ButtonGroup, obj10);
-  items3[1] = closure_11(navigation(12154).ModalFooter, obj9);
+  items3[1] = closure_11(navigation(12155).ModalFooter, obj9);
   obj7.children = items3;
-  return closure_12(navigation(8012).ModalScreen, obj7);
+  return closure_12(navigation(8013).ModalScreen, obj7);
 }
 function FamilyCenterVerifyingScreen() {
   const tmp = closure_20();
@@ -670,7 +670,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   }, items1);
   const obj3 = { title: null, description: null, primaryButton: null };
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(8004);
+    const obj = stateFromStores(8005);
     const result = obj.showAgeVerificationGetStartedModal({
       entryPoint: navigation(5872).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION,
     });
@@ -687,7 +687,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   return closure_11(FamilyCenterPrereqScreen, obj3);
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8305);
+const FamilyCenterConstants = fn(8306);
 ({
   FAMILY_CENTER_AGE_VERIFICATION_RESUME_TIMEOUT: metroImportDefault,
   FAMILY_CENTER_LINK_REQUEST_ERROR_EXPERIENCES: closure_8,
@@ -841,7 +841,7 @@ obj19.title = { textAlign: "center", marginBottom: nativeDefault.space.PX_8 };
 obj19.description = { textAlign: "center" };
 let closure_24 = createStyles.createStyles(obj19);
 let obj24 = { headerShown: true, headerLeft: null, headerTitle: null };
-const NavigatorHeader = fn(6852);
+const NavigatorHeader = fn(6854);
 obj24.headerLeft = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
 obj24.headerTitle = function headerTitle() {
   return null;
@@ -927,13 +927,13 @@ export default function FamilyCenterRequestModal(userId) {
     return obj;
   }, items);
   let obj = {
-    initialRouteName: userId(12398).FamilyCenterModalRequestSections.PREREQ_LOADING,
+    initialRouteName: userId(12399).FamilyCenterModalRequestSections.PREREQ_LOADING,
     screens: memo,
     headerBackTitle: null,
   };
   const intl = userId(1113).intl;
   obj.headerBackTitle = intl.string(userId(1113).t["13/7kX"]);
-  return closure_11(userId(11954).Modal, obj);
+  return closure_11(userId(11955).Modal, obj);
 }
 export { FamilyCenterModalRequestConfirm };
 export { FamilyCenterModalRequestSuccess };

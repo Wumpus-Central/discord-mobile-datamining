@@ -58,10 +58,10 @@ prototype["shouldSuppressFetch"] = function shouldSuppressFetch(result, filter_g
       result1 = !set.has(combined);
     }
     if (result1) {
-      result1 = tmp(6801).shouldSuppressAutocompleteFetch(result, (arg0) =>
+      result1 = tmp(6803).shouldSuppressAutocompleteFetch(result, (arg0) =>
         closure_3.peek("" + closure_0 + ":" + arg0),
       );
-      const tmpResult = tmp(6801);
+      const tmpResult = tmp(6803);
     }
     return result1;
   }

@@ -7,7 +7,7 @@ const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, NOOP: closure_6 } = Constants);
-const NotificationPermissionConstants = fn(13205);
+const NotificationPermissionConstants = fn(13206);
 ({
   EventActionLocation: metroImportDefault,
   EventActionType: closure_8,
@@ -43,7 +43,7 @@ const result = size.fileFinishedImporting(
 
 export default function NotificationPermissionSettingsHeader() {
   const tmp = closure_13();
-  canSeePushNotificationNudge = canSeePushNotificationNudge(13206).useCanSeePushNotificationNudge();
+  canSeePushNotificationNudge = canSeePushNotificationNudge(13207).useCanSeePushNotificationNudge();
   items = [canSeePushNotificationNudge];
   const effect = noop.useEffect(() => {
     if (canSeePushNotificationNudge) {
@@ -58,7 +58,7 @@ export default function NotificationPermissionSettingsHeader() {
     const obj4 = { style: tmp.cardContent, children: null };
     const obj5 = { style: tmp.iconCircle, children: null };
     const obj6 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-    obj5.children = closure_11(tmp2(10729).BellSlashIcon, obj6);
+    obj5.children = closure_11(tmp2(10730).BellSlashIcon, obj6);
     const items1 = [closure_11(View, obj5), , ,];
     const obj7 = { variant: "heading-lg/semibold", color: "text-default", children: null };
     const intl = tmp2(1113).intl;
@@ -77,7 +77,7 @@ export default function NotificationPermissionSettingsHeader() {
     items1[3] = closure_11(View, obj9);
     obj4.children = items1;
     obj3.children = closure_12(View, obj4);
-    obj2.children = closure_11(tmp2(6826).Card, obj3);
+    obj2.children = closure_11(tmp2(6828).Card, obj3);
     tmp7 = closure_11(View, obj2);
   }
   return tmp7;

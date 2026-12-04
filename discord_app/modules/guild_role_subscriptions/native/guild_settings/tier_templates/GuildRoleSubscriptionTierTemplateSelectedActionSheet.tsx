@@ -52,5 +52,5 @@ export default function GuildRoleSubscriptionTierTemplateSelectedActionSheet(mar
   items1[1] = closure_5(markAsDismissed(5750).Button, obj6);
   obj2.children = items1;
   obj.children = closure_6(View, obj2);
-  return closure_5(markAsDismissed(7620).BottomSheet, obj);
+  return closure_5(markAsDismissed(7622).BottomSheet, obj);
 }

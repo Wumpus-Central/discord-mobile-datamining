@@ -94,7 +94,7 @@ let obj6 = {
   placeholder: "Choose...",
   options: null,
 };
-let InteractionComponentTypes = fn(6152);
+let InteractionComponentTypes = fn(6153);
 obj6.id = InteractionComponentTypes.asComponentId(0);
 let items = [
   { label: "test with a long label", value: "test" },
@@ -110,7 +110,7 @@ let obj8 = {
   content:
     "hello world! :eyes: **bold** `code` https://cdn.discordapp.com/attachments/1408191424968523819/1408191500277387274/advaith.webp\nhttps://discord.com [google](https://google.com) ||spoiler|| <t:1755730638:t> <a:wumpus_party:393564669765353483>",
 };
-InteractionComponentTypes = fn(6152);
+InteractionComponentTypes = fn(6153);
 obj8.id = InteractionComponentTypes.asComponentId(1);
 items1[1] = obj8;
 const transformComponentsResult = InteractionComponentUtils.transformComponents(items1);

@@ -31,7 +31,7 @@ export function useIsTeenInCountrySet(set) {
     }
   }, items1);
   const obj = stateFromStores(504);
-  let userIsTeen = stateFromStores(8302).useUserIsTeen();
+  let userIsTeen = stateFromStores(8303).useUserIsTeen();
   if (userIsTeen) {
     userIsTeen = null != stateFromStores;
   }
@@ -50,7 +50,7 @@ export function useIsTeenInStrictCountry() {
     }
   }, items1);
   const obj2 = stateFromStores(504);
-  let userIsTeen = stateFromStores(8302).useUserIsTeen();
+  let userIsTeen = stateFromStores(8303).useUserIsTeen();
   if (userIsTeen) {
     userIsTeen = null != stateFromStores;
   }

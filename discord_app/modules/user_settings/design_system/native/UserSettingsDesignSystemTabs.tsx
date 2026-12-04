@@ -81,25 +81,25 @@ export default function UserSettingsDesignSystemTabs() {
     return items;
   }, items);
   const tmp13 = closure_9();
-  const segmentedControlState = first(9236).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
-  let obj = first(9236);
+  const segmentedControlState = first(9237).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
+  let obj = first(9237);
   const token = first(5727).useToken(tmp(575).colors.BACKGROUND_BASE_LOW);
   let items1 = [token];
   let obj2 = first(5727);
   items1[1] = first(5215).hexWithOpacity(token, 0);
   const obj4 = { style: tmp13.container, ref, onLayout, children: null };
-  const items2 = [closure_8(first(13435).Tabs, { state: segmentedControlState, grow: first1 })];
+  const items2 = [closure_8(first(13436).Tabs, { state: segmentedControlState, grow: first1 })];
   let tmp19Result = first2;
   if (first2) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp19Result = closure_8(tmp(13629), obj5);
+    tmp19Result = closure_8(tmp(13630), obj5);
   }
   const obj6 = { children: null };
   const obj7 = { spacing: 24, children: null };
   items2[1] = tmp19Result;
   const items3 = [
     closure_7(closure_5, { children: items2 }),
-    closure_8(first(13438).SegmentedControlPages, { state: segmentedControlState }),
+    closure_8(first(13439).SegmentedControlPages, { state: segmentedControlState }),
     ,
   ];
   const obj8 = { spacing: 8, direction: "horizontal", children: null };
@@ -127,9 +127,9 @@ export default function UserSettingsDesignSystemTabs() {
   items3[2] = closure_7(first(5735).Stack, obj8);
   const obj11 = { children: null };
   const items5 = [
-    closure_8(first(7678).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp6[1] }),
-    closure_8(first(7678).TableSwitchRow, { label: "Enable Counts", value: tmp9, onValueChange: tmp10 }),
-    closure_8(first(7678).TableSwitchRow, {
+    closure_8(first(7680).TableSwitchRow, { start: true, label: "Enable Grow", value: first1, onValueChange: tmp6[1] }),
+    closure_8(first(7680).TableSwitchRow, { label: "Enable Counts", value: tmp9, onValueChange: tmp10 }),
+    closure_8(first(7680).TableSwitchRow, {
       end: true,
       label: "Enable Overflow Gradient",
       value: first2,

@@ -5,7 +5,7 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import MessageActionCreatorsDefault from "../../../actions/MessageActionCreators.tsx";
 import GuildOnboardingHomeActionCreators from "../GuildOnboardingHomeActionCreators.tsx";
 import useResourceChannelsDefault from "../useResourceChannels.tsx";
-import _modDef19058 from "../../../../_runtime/metro/19058__.js";
+import _modDef19061 from "../../../../_runtime/metro/19061__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildChannelStore from "../../../stores/GuildChannelStore.tsx";
@@ -30,10 +30,10 @@ function ResourceChannelRow(channelId) {
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => MessageStore.getMessages(channelId));
   const firstResult = stateFromStores2.first();
   const obj3 = channelId(504);
-  const forumPostMediaProperties = channelId(8957).useForumPostMediaProperties(firstResult, false);
-  const obj5 = channelId(8957);
+  const forumPostMediaProperties = channelId(8958).useForumPostMediaProperties(firstResult, false);
+  const obj5 = channelId(8958);
   length = undefined;
-  const firstMediaIsEmbed = channelId(8957).useFirstMediaIsEmbed(firstResult, false);
+  const firstMediaIsEmbed = channelId(8958).useFirstMediaIsEmbed(firstResult, false);
   if (forumPostMediaProperties != null) {
     length = forumPostMediaProperties.length;
   }
@@ -41,9 +41,9 @@ function ResourceChannelRow(channelId) {
   if (length > 0) {
     first = forumPostMediaProperties[0];
   }
-  const obj6 = channelId(8957);
-  let flag = channelId(12261).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(19057)(firstResult);
+  const obj6 = channelId(8958);
+  let flag = channelId(12262).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
+  const tmp11 = stateFromStores(19060)(firstResult);
   const tmp12 =
     null != stateFromStores &&
     null == stateFromStores2.first() &&
@@ -81,10 +81,10 @@ function ResourceChannelRow(channelId) {
           children: null,
         };
         ({ guild_id: obj15.guildId, id: obj15.channelId } = stateFromStores);
-        obj10.children = tmp10(6691).parse(tmp11, true, { guildId: null, channelId: null });
+        obj10.children = tmp10(6693).parse(tmp11, true, { guildId: null, channelId: null });
         tmp19Result = closure_11(tmp2(5736).Text, obj10);
         const obj11 = { guildId: null, channelId: null };
-        const tmp10Result3 = tmp10(6691);
+        const tmp10Result3 = tmp10(6693);
       }
       items4[1] = tmp19Result;
       let tmp19Result4 = !tmp16;
@@ -98,10 +98,10 @@ function ResourceChannelRow(channelId) {
           children: null,
         };
         ({ guild_id: obj18.guildId, id: obj18.channelId } = stateFromStores);
-        obj12.children = tmp10(6691).parse(description, true, { guildId: null, channelId: null });
+        obj12.children = tmp10(6693).parse(description, true, { guildId: null, channelId: null });
         tmp19Result4 = closure_11(tmp2(5736).Text, obj12);
         const obj13 = { guildId: null, channelId: null };
-        const tmp10Result4 = tmp10(6691);
+        const tmp10Result4 = tmp10(6693);
       }
       items4[2] = tmp19Result4;
       obj8.children = items4;
@@ -141,22 +141,22 @@ function ResourceChannelRow(channelId) {
               if (flag == null) {
                 flag = false;
               }
-              obj17.embedLeftBorderColor = tmp2(8957).getEmbedColor(firstResult, flag);
+              obj17.embedLeftBorderColor = tmp2(8958).getEmbedColor(firstResult, flag);
               let id;
               if (firstResult != null) {
                 id = firstResult.id;
               }
               obj17.firstMessageId = id;
               obj17.containerStyle = tmp.thumbnail;
-              tmp19Result6 = closure_11(tmp2(12261).ForumPostMediaThumbnail, obj17);
-              const tmp2Result2 = tmp2(8957);
+              tmp19Result6 = closure_11(tmp2(12262).ForumPostMediaThumbnail, obj17);
+              const tmp2Result2 = tmp2(8958);
             }
           }
         }
       }
       items5[2] = tmp19Result6;
       obj7.children = items5;
-      return closure_12(tmp2(6833).PressableOpacity, obj7);
+      return closure_12(tmp2(6835).PressableOpacity, obj7);
     }
   }
   return null;
@@ -199,7 +199,7 @@ export default function GuildHomeResources(guildId) {
     const intl = guildId(1113).intl;
     obj3.children = intl.string(guildId(1113).t.owvC9U);
     items = [closure_11(guildId(5736).Text, obj3), ,];
-    const obj4 = { style: tmp.emptyStateImage, source: _modDef19058 };
+    const obj4 = { style: tmp.emptyStateImage, source: _modDef19061 };
     items[1] = closure_11(FastImageDefault, obj4);
     const obj5 = {
       onPress() {

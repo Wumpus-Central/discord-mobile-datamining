@@ -29,9 +29,9 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
         onEnableMFAClick() {
           closure_1_1(5645).hideActionSheet(closure_1_7);
           const obj = closure_1_1(5645);
-          closure_1_1(9201).close();
-          const obj2 = closure_1_1(9201);
-          onRequireModeratorMFAClick(8233).openUserSettings({ screen: constants.ACCOUNT });
+          closure_1_1(9202).close();
+          const obj2 = closure_1_1(9202);
+          onRequireModeratorMFAClick(8234).openUserSettings({ screen: constants.ACCOUNT });
         },
         onRequireModeratorMFAClick() {
           ActionSheetActionCreatorsDefault.hideActionSheet(EligibilityActionSheet);
@@ -53,6 +53,6 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
     items: useCreatorMonetizationEligibilityItemsDefault(onRequireModeratorMFAClick.eligibility, memo),
   });
   obj.children = items1;
-  return closure_6(onRequireModeratorMFAClick(7620).BottomSheet, obj);
+  return closure_6(onRequireModeratorMFAClick(7622).BottomSheet, obj);
 }
 export const ELIGIBILITY_ACTION_SHEET_KEY = "EligibilityActionSheet";

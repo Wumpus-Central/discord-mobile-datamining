@@ -4,7 +4,7 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-let closure_5 = fn(6676).ExpressionSourceGuildRecord;
+let closure_5 = fn(6678).ExpressionSourceGuildRecord;
 const GuildRecord = fn(5085);
 ({ getGuildIconSource: closure_6, getGuildAcronym: metroImportDefault } = GuildRecord);
 const Fonts = fn(1071).Fonts;

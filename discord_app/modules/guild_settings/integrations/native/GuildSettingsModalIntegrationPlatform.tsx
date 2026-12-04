@@ -279,7 +279,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     items3[1] = closure_11(tmp(5736).Text, obj11);
     obj8.children = items3;
     obj7.children = closure_12(tmp(5735).Stack, obj8);
-    const items4 = [closure_11(tmp(8212).Form, obj7), closure_11(tmp(7377).NavScrim, {})];
+    const items4 = [closure_11(tmp(8213).Form, obj7), closure_11(tmp(7379).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

@@ -123,8 +123,8 @@ let obj2 = {
   creditDescription: null,
 };
 let size = {
-  width: fn(7644).GameIconImageSize[fn(undefined, 7644).GameIconSizes.SMALL],
-  height: fn(7644).GameIconImageSize[fn(undefined, 7644).GameIconSizes.SMALL],
+  width: fn(7646).GameIconImageSize[fn(undefined, 7646).GameIconSizes.SMALL],
+  height: fn(7646).GameIconImageSize[fn(undefined, 7646).GameIconSizes.SMALL],
   alignItems: "center",
   justifyContent: "center",
 };

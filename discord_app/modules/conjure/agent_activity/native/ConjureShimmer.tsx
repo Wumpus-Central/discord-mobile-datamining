@@ -3,7 +3,7 @@ import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05763_LinearGradient.js";
-import _modDef6892 from "../../../../../_runtime/metro/06892__.js";
+import _modDef6894 from "../../../../../_runtime/metro/06894__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -140,7 +140,7 @@ export default function ConjureShimmer(epoch) {
     const obj10 = { style: tmp.fill, start, end, colors: memo, locations };
     obj8.children = closure_8(LinearGradientDefault, obj10);
     obj6.children = closure_8(_modDef1658.View, obj8);
-    obj5.children = closure_8(_modDef6892, obj6);
+    obj5.children = closure_8(_modDef6894, obj6);
     tmp18 = closure_8(closure_6, obj5);
   }
   items5[1] = tmp18;

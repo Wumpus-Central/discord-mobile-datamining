@@ -1,7 +1,7 @@
 // discord_app/modules/checkpoint/native/components/share/CheckpointShareCardFooter.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
-import inlineStyles from "../../../../../../_runtime/08070_inlineStyles.js";
+import inlineStyles from "../../../../../../_runtime/08071_inlineStyles.js";
 import CheckpointShareCardContext from "CheckpointShareCardContext.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 

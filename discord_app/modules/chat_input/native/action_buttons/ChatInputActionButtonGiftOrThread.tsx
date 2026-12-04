@@ -25,7 +25,7 @@ function renderChatInputActionButtonGiftAndThread(key, styleButton, state, clean
     const intl = onPress(1113).intl;
     obj2.accessibilityLabel = intl.string(onPress(1113).t["4WNcpu"]);
     obj2.disabled = !canStartThreads;
-    obj2.IconComponent = onPress(13012).ThreadPlusIcon;
+    obj2.IconComponent = onPress(13013).ThreadPlusIcon;
     obj2.onPress = function onPress(arg0) {
       return onPress(arg0, ChatInputActionType.THREAD);
     };
@@ -60,7 +60,7 @@ function getChatInputActionButtonGiftAndThreadKey(shouldShowThread) {
   return str;
 }
 const View = fn(17).View;
-const ChatInputActionType = fn(12776).ChatInputActionType;
+const ChatInputActionType = fn(12777).ChatInputActionType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles((height, arg1) => {

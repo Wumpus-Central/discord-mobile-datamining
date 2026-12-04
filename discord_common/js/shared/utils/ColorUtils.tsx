@@ -39,8 +39,8 @@ function int2hslRaw(initialColor) {
 const re2 = /rgba?\((\d{1,3}), ?(\d{1,3}), ?(\d{1,3})\)?(?:, ?(\d(?:\.\d*)?)\))?/;
 let result = size.fileFinishedImporting("../discord_common/js/shared/utils/ColorUtils.tsx");
 
-export function hex2int(c8) {
-  return _modDef671(c8).num();
+export function hex2int(PRIMARY_800) {
+  return _modDef671(PRIMARY_800).num();
 }
 export function int2hex(color) {
   if (color <= 16777215) {

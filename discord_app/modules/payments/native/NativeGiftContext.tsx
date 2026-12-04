@@ -282,7 +282,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "metadata", giftInfo: "hut" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "default", giftInfo: "nl-SR" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);

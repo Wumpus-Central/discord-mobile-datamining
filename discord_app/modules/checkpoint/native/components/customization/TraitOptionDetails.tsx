@@ -22,9 +22,9 @@ function OptionDescription(option) {
             style: subscribeLink.subscribeLink,
             onPress() {
               const obj = { analyticsLocations: null };
-              items = [closure_1_1(7661).CHECKPOINT, closure_1_1(7661).CHECKPOINT_TRAIT];
+              items = [closure_1_1(7663).CHECKPOINT, closure_1_1(7663).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
-              return closure_1_1(10095)(obj);
+              return closure_1_1(10096)(obj);
             },
             accessibilityRole: "link",
             children,
@@ -35,8 +35,8 @@ function OptionDescription(option) {
     };
     let formatResult = intl.format(_modDef3590.E6AfCb, obj);
   } else {
-    formatResult = tmp2(6512).getPlaintextAssetDescription(option);
-    const tmp2Result = tmp2(6512);
+    formatResult = tmp2(6513).getPlaintextAssetDescription(option);
+    const tmp2Result = tmp2(6513);
   }
   return closure_4(require("Text/Text").Text, {
     variant: "body-md/medium",

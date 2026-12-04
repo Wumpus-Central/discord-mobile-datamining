@@ -23,7 +23,7 @@ function LinkedLobbyFormSection(channel) {
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7640).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7642).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
@@ -35,8 +35,8 @@ function LinkedLobbyFormSection(channel) {
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(6824).TableRow, obj4);
-    tmp5 = closure_6(tmp(6915).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(6826).TableRow, obj4);
+    tmp5 = closure_6(tmp(6917).TableRowGroup, obj3);
   }
   return tmp5;
 }

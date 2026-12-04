@@ -44,7 +44,7 @@ function BotDetails(arg0) {
     const obj8 = { verified: null };
     const tmp4Result3 = tmp4(1416);
     obj8.verified = bot.isVerifiedBot();
-    items[2] = closure_4(tmp4(9251), obj8);
+    items[2] = closure_4(tmp4(9252), obj8);
     obj3.children = items;
     const items1 = [closure_5(application(5735).Stack, obj3), ,];
     let tmp7Result = null;
@@ -56,7 +56,7 @@ function BotDetails(arg0) {
       obj10.children = intl.formatToPlainString(application(1113).t.PCs0oo, obj11);
       const items2 = [closure_4(application(5736).Text, obj10)];
       const obj13 = { guildId: guild.id, guildMemberRoleIds: roleIds };
-      items2[1] = closure_4(application(7664).RolesList, obj13);
+      items2[1] = closure_4(application(7666).RolesList, obj13);
       obj9.children = items2;
       tmp7Result = closure_5(application(5735).Stack, obj9);
     }
@@ -70,7 +70,7 @@ function BotDetails(arg0) {
     obj14.onPress = function onPress() {
       return closure_1.push(GuildSettingsSections.INTEGRATION_BOT_PERMISSIONS, { applicationId: application.id });
     };
-    items1[2] = closure_4(application(6824).TableRow, obj14);
+    items1[2] = closure_4(application(6826).TableRow, obj14);
     obj2.children = items1;
     return closure_5(application(5735).Stack, obj2);
   }

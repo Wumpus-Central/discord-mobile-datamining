@@ -71,8 +71,8 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15209).useLinkedGameOrganization(guildId).data;
-  const tmp6Result = guildId(15209);
+  const data = guildId(15210).useLinkedGameOrganization(guildId).data;
+  const tmp6Result = guildId(15210);
   const items1 = [GameOrganizationStore];
   const items2 = [guildId];
   const stateFromStores1 = guildId(504).useStateFromStores(
@@ -133,7 +133,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     str4 = "other";
   }
   obj11.placeholder = intl5.formatToPlainString(_modDef2708.cRK6SQ, { displayNoun: str4 });
-  items4[1] = closure_6(guildId(7388).SearchBar, obj11);
+  items4[1] = closure_6(guildId(7390).SearchBar, obj11);
   obj7.children = items4;
   obj6.header = closure_7(guildId(5735).Stack, obj7);
   if (isLoading) {
@@ -146,5 +146,5 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     tmp14Result = closure_6(GameOrganizationInviteListDefault, obj13);
   }
   obj6.children = tmp14Result;
-  return closure_6(guildId(7675).ActionSheet, obj6);
+  return closure_6(guildId(7677).ActionSheet, obj6);
 }

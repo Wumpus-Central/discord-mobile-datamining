@@ -27,12 +27,12 @@ const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
 let obj = {
-  games: fn(7889).GameControllerIcon,
-  apps: fn(6798).AppsIcon,
-  profile_widget: fn(19477).WidgetsIcon,
-  overlay_widget: fn(9542).ScreenIcon,
-  automod: fn(10710).ShieldIcon,
-  chat_bot: fn(11936).RobotIcon,
+  games: fn(7890).GameControllerIcon,
+  apps: fn(6800).AppsIcon,
+  profile_widget: fn(19478).WidgetsIcon,
+  overlay_widget: fn(9543).ScreenIcon,
+  automod: fn(10711).ShieldIcon,
+  chat_bot: fn(11937).RobotIcon,
 };
 const createStyles = fn(5218);
 let obj2 = {

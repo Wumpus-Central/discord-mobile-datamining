@@ -168,7 +168,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(11817).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(11818).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5779);
@@ -194,7 +194,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp8Result = tmp8(5797);
       }
-      obj2 = currentUserActiveStream(11817);
+      obj2 = currentUserActiveStream(11818);
       tmp8 = currentUserActiveStream;
     } else {
       let result = closure_17.stopBroadcastWithError(-1, "Not currently in a voice channel");

@@ -15,12 +15,12 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  const scheduleRuleDateRange = rule(10744).getScheduleRuleDateRange(rule);
-  let obj = rule(10744);
-  const obj2 = rule(10744);
+  const scheduleRuleDateRange = rule(10745).getScheduleRuleDateRange(rule);
+  let obj = rule(10745);
+  const obj2 = rule(10745);
   const obj3 = {
     label: scheduleRuleDateRange,
-    subLabel: rule(10744).formatDays(rule.days),
+    subLabel: rule(10745).formatDays(rule.days),
     trailing: null,
     arrow: null,
     onPress: null,
@@ -49,7 +49,7 @@ function ScheduleRuleRow(rule) {
     };
   }
   obj3.onPress = fn;
-  return closure_5(rule(6824).TableRow, obj3);
+  return closure_5(rule(6826).TableRow, obj3);
 }
 const View = _mod17.View;
 const UserSettingsSections = Constants.UserSettingsSections;

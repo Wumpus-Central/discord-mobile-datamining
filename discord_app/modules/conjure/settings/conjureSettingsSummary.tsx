@@ -6,7 +6,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 const require = globalThis.__r;
 
 const util = intl(1113);
-const conjureSettingValues = intl(14969);
+const conjureSettingValues = intl(14971);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSummary.tsx");
 
 export function conjureSettingsSummary(request2, settings, arg2) {

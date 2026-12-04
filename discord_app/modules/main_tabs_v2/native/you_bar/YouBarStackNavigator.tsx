@@ -16,10 +16,10 @@ function getICYMIComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const YouBarNavigatorScreens = fn(10278).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10279).YouBarNavigatorScreens;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const NativeStackNavigator = fn(10531);
+const NativeStackNavigator = fn(10532);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 const createStyles = fn(5218);
 let closure_13 = createStyles.createStyles((marginTop) => {
@@ -45,14 +45,14 @@ export default noop.memo(function YouBarStackNavigator() {
     ref.current = obj3;
   }
   current = ref.current;
-  iCYMIEnabled(19006)();
+  iCYMIEnabled(19009)();
   let obj2 = current(504);
   tmp5 = null == ref.current && null != stateFromStores;
-  iCYMIEnabled = current(8954).useICYMIEnabled("TabsNavigator");
-  const tmp10 = closure_13(iCYMIEnabled(11790)().topGap);
+  iCYMIEnabled = current(8955).useICYMIEnabled("TabsNavigator");
+  const tmp10 = closure_13(iCYMIEnabled(11791)().topGap);
   dependencyMap = tmp10;
-  const tmp2Result = current(8954);
-  accessibilityNativeStackOptions = current(7336).useAccessibilityNativeStackOptions();
+  const tmp2Result = current(8955);
+  accessibilityNativeStackOptions = current(7338).useAccessibilityNativeStackOptions();
   const items1 = [accessibilityNativeStackOptions, tmp10];
   const obj4 = { style: tmp10.container, children: null };
   const memo = obj.useMemo(() => {
@@ -106,6 +106,6 @@ export default noop.memo(function YouBarStackNavigator() {
     return closure_2_11(refs, obj3);
   }, items2);
   obj5.children = closure_9(Navigator.Navigator, obj6);
-  obj4.children = closure_9(current(7628).LayerScope, obj5);
+  obj4.children = closure_9(current(7630).LayerScope, obj5);
   return closure_9(closure_5, obj4);
 });

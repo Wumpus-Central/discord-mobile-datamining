@@ -602,15 +602,15 @@ export default function DevToolsInAppNotificationTestingScreen() {
       obj2.children = options.map((label) => {
         closure_0 = label;
         return closure_1_14(
-          closure_1_0(6824).TableRow,
+          closure_1_0(6826).TableRow,
           {
             label: label.label,
             subLabel: label.subLabel,
-            icon: closure_1_14(closure_1_0(17511).BeakerIcon, {}),
+            icon: closure_1_14(closure_1_0(17513).BeakerIcon, {}),
             onPress() {
               return closure_2_0(closure_0);
             },
-            trailing: closure_1_14(closure_1_0(6837).TableRowArrow, {}),
+            trailing: closure_1_14(closure_1_0(6839).TableRowArrow, {}),
           },
           label.label,
         );
@@ -626,15 +626,15 @@ export default function DevToolsInAppNotificationTestingScreen() {
     hasIcons: true,
     children: items3.map((label) =>
       closure_1_14(
-        label(6824).TableRow,
+        label(6826).TableRow,
         {
           label: label.label,
           subLabel: label.subLabel,
-          icon: closure_1_14(label(17511).BeakerIcon, {}),
+          icon: closure_1_14(label(17513).BeakerIcon, {}),
           onPress() {
             return label(label);
           },
-          trailing: closure_1_14(label(6837).TableRowArrow, {}),
+          trailing: closure_1_14(label(6839).TableRowArrow, {}),
         },
         label.label,
       ),

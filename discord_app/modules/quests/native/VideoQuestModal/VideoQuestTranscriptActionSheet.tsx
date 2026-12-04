@@ -7,7 +7,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-const VideoQuestUIStore = fn(9655);
+const VideoQuestUIStore = fn(9656);
 ({ FetchStatus: hasOwnProperty, useVideoQuestUIStore: closure_6 } = VideoQuestUIStore);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
@@ -73,7 +73,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   const obj2 = { title: null };
   const intl = quest(1113).intl;
   obj2.title = intl.string(quest(1113).t["1YS80z"]);
-  obj.header = closure_7(quest(7619).BottomSheetTitleHeader, obj2);
+  obj.header = closure_7(quest(7621).BottomSheetTitleHeader, obj2);
   const obj3 = { contentContainerStyle: { paddingBottom: useSafeAreaInsetsDefault().bottom }, children: null };
   const obj4 = { spacing: 16, style: tmp.content, children: null };
   let fetchStatus;
@@ -98,6 +98,6 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   ];
   obj4.children = items2;
   obj3.children = closure_8(quest(5735).Stack, obj4);
-  obj.children = closure_7(quest(6963).BottomSheetScrollView, obj3);
-  return closure_7(quest(7675).ActionSheet, obj);
+  obj.children = closure_7(quest(6965).BottomSheetScrollView, obj3);
+  return closure_7(quest(7677).ActionSheet, obj);
 }

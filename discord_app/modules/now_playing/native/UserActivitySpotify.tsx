@@ -3,13 +3,13 @@ import native from "../../../design/void/native.tsx";
 import HTTPUtils from "../../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import ClientInfoUtilsAll from "../../../utils/native/ClientInfoUtils.tsx";
 import LinkingDefault from "../../../lib/native/Linking.tsx";
-import _modDef8660 from "../../../../_runtime/metro/08660__.js";
+import _modDef8661 from "../../../../_runtime/metro/08661__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Linking: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const SpotifyConstants = fn(7747);
+const SpotifyConstants = fn(7749);
 ({
   SPOTIFY_APP_PROTOCOL: closure_6,
   SpotifyEndpoints: metroImportDefault,
@@ -263,7 +263,7 @@ export function SpotifyPlayButton(activity) {
   activity = activity.activity;
   let obj = { style: activity.style, children: null };
   let obj2 = {
-    icon: closure_9(activity(5750).Button.Icon, { source: _modDef8660 }),
+    icon: closure_9(activity(5750).Button.Icon, { source: _modDef8661 }),
     text: null,
     size: "sm",
     onPress: null,

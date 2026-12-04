@@ -25,7 +25,7 @@ export default noop.memo(function MediaModalPortal(paused) {
   const muted = paused.muted;
   ({ onLoad: dependencyMap, portal } = paused);
   ({ style, pointerEvents } = paused);
-  const tmp2 = muted(7313)(() => {
+  const tmp2 = muted(7315)(() => {
     let tmp;
     if (dependencyMap != null) {
       tmp = dependencyMap();
@@ -54,7 +54,7 @@ export default noop.memo(function MediaModalPortal(paused) {
       MediaPlayerManager.setLoopPlayback(tmp, true);
       return () => {
         loopPlayback.setLoopPlayback(portal, false);
-        muted(8876).unregisterView(portal);
+        muted(8877).unregisterView(portal);
         set.add(portal);
       };
     }

@@ -381,10 +381,10 @@ const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
   ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_12,
   LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: map1,
 } = ActivityPanelConstants);
-let closure_14 = fn(19887).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_14 = fn(19888).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 let ThemeTypes = fn(1071).ThemeTypes;
-const PIP_WINDOW_OFFSET = fn(11496).PIP_WINDOW_OFFSET;
-const ActivityLayoutMode = fn(12068).ActivityLayoutMode;
+const PIP_WINDOW_OFFSET = fn(11497).PIP_WINDOW_OFFSET;
+const ActivityLayoutMode = fn(12069).ActivityLayoutMode;
 let jsx = fn(21).jsx;
 let closure_19 = { duration: 300 };
 const native = fn(1188);

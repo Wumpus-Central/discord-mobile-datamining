@@ -119,8 +119,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             closure_128_0 = undefined;
                             closure_128_1 = undefined;
                             if (closure_2_1) {
-                              const result = displayNameStyles(16339).saveHexagonCampaignPreviousDisplayNameStyles();
-                              const obj6 = displayNameStyles(16339);
+                              const result = displayNameStyles(16340).saveHexagonCampaignPreviousDisplayNameStyles();
+                              const obj6 = displayNameStyles(16340);
                             }
                             if (closure_1_10) {
                               closure_1_12.current = true;
@@ -140,17 +140,17 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               colors = 3;
                               c5 = 1;
                               const obj5 = {
-                                value: displayNameStyles(7323).saveProfileAndAccountChanges(obj4),
+                                value: displayNameStyles(7325).saveProfileAndAccountChanges(obj4),
                                 done: false,
                               };
                               return obj5;
                             } else if (closure_1_7) {
-                              const result1 = tmp41(8674).setTryItOutDisplayNameStyles(displayNameStyles);
-                              const tmp41Result = tmp41(8674);
+                              const result1 = tmp41(8675).setTryItOutDisplayNameStyles(displayNameStyles);
+                              const tmp41Result = tmp41(8675);
                             } else {
                               const obj7 = { guildId, displayNameStyles };
-                              tmp41(8671).setPendingChanges(obj7);
-                              const tmp41Result2 = tmp41(8671);
+                              tmp41(8672).setPendingChanges(obj7);
+                              const tmp41Result2 = tmp41(8672);
                             }
                           }
                         } else if (1 === tmp9) {
@@ -198,9 +198,9 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                               obj15.perks = items;
                               obj15.content = displayNameStyles(6081).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
                               obj15.contentSurface =
-                                displayNameStyles(16340).HexagonCampaignContentSurface.USER_PROFILE;
-                              const result2 = displayNameStyles(16340).trackHexagonCampaignPerkAction(obj15);
-                              const obj = displayNameStyles(16340);
+                                displayNameStyles(16341).HexagonCampaignContentSurface.USER_PROFILE;
+                              const result2 = displayNameStyles(16341).trackHexagonCampaignPerkAction(obj15);
+                              const obj = displayNameStyles(16341);
                             }
                             c3 = 0;
                             closure_1_12.current = false;
@@ -214,10 +214,10 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         };
                         closure_2_1(1258).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
                         if (closure_129_1) {
-                          const result3 = displayNameStyles(16339).markHexagonCampaignPerkApplied(
+                          const result3 = displayNameStyles(16340).markHexagonCampaignPerkApplied(
                             constants2.DISPLAY_NAME_STYLE,
                           );
-                          const obj12 = displayNameStyles(16339);
+                          const obj12 = displayNameStyles(16340);
                         }
                         if (closure_1_8 != null) {
                           closure_1_8();

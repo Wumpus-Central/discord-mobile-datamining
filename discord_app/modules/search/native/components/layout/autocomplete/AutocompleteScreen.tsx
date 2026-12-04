@@ -14,7 +14,7 @@ import SearchAutocompleteStore from "../../../../SearchAutocompleteStore.tsx";
 import SearchQueryStore from "../../../stores/SearchQueryStore.tsx";
 
 require = fn;
-const SearchConstants = fn(9061);
+const SearchConstants = fn(9062);
 ({
   SearchListItemTypes: closure_10,
   SearchQueryTagTypes: closure_11,

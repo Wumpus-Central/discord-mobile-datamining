@@ -30,7 +30,7 @@ function AttachmentPreviewAppLauncher(arg0) {
   });
 }
 const View = fn(17).View;
-const DraftType = fn(8241).DraftType;
+const DraftType = fn(8242).DraftType;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let obj2 = { imageIconWrapper: null, selectedImage: null };

@@ -1,5 +1,5 @@
 // discord_app/modules/safety_hub/hooks/useAvailableAgeVerificationMethods.tsx
-import AgeVerificationMethodsV2 from "../../age_assurance/AgeVerificationMethodsV2.tsx";
+import AgeVerificationMethodsV2ActionCreators from "../../age_assurance/AgeVerificationMethodsV2ActionCreators.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -13,40 +13,12 @@ export function useAvailableAgeVerificationMethods() {
   [tmp2, require] = noop.useState({ methods: null, loading: true });
   const effect = noop.useEffect(() => {
     c0 = false;
-    const ageVerificationMethodsV2SuspendedUser = AgeVerificationMethodsV2.fetchAgeVerificationMethodsV2SuspendedUser();
-    const nextPromise = ageVerificationMethodsV2SuspendedUser.then((methods) => {
-      closure_1_1(572).dispatch({
-        type: "AGE_VERIFICATION_METHODS_V2_LOAD_SUCCESS",
-        methods: methods.methods,
-        footerMessage: methods.footerMessage,
-        outageBannerMessage: methods.outageBannerMessage,
-      });
-      const obj = closure_1_1(572);
-      const obj2 = {
-        type: "AGE_VERIFICATION_METHODS_V2_LOAD_SUCCESS",
-        methods: methods.methods,
-        footerMessage: methods.footerMessage,
-        outageBannerMessage: methods.outageBannerMessage,
-      };
-      return _true(8042).getAvailableMethodsV2(methods.methods);
-    });
-    ageVerificationMethodsV2SuspendedUser
-      .then((methods) => {
-        closure_1_1(572).dispatch({
-          type: "AGE_VERIFICATION_METHODS_V2_LOAD_SUCCESS",
-          methods: methods.methods,
-          footerMessage: methods.footerMessage,
-          outageBannerMessage: methods.outageBannerMessage,
-        });
-        const obj = closure_1_1(572);
-        const obj2 = {
-          type: "AGE_VERIFICATION_METHODS_V2_LOAD_SUCCESS",
-          methods: methods.methods,
-          footerMessage: methods.footerMessage,
-          outageBannerMessage: methods.outageBannerMessage,
-        };
-        return _true(8042).getAvailableMethodsV2(methods.methods);
-      })
+    const ageVerificationMethodsV2 = AgeVerificationMethodsV2ActionCreators.getAgeVerificationMethodsV2();
+    const nextPromise = ageVerificationMethodsV2.then((methods) =>
+      _true(closure_1_1[3]).getAvailableMethodsV2(methods.methods),
+    );
+    ageVerificationMethodsV2
+      .then((methods) => _true(closure_1_1[3]).getAvailableMethodsV2(methods.methods))
       .then((methods) => {
         if (!c0) {
           const obj = { methods, loading: false };

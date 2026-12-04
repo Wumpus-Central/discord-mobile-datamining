@@ -114,7 +114,7 @@ export default function ConjureQueuedSheet(projectId) {
     const obj3 = { title: null };
     const intl = tmp2(1113).intl;
     obj3.title = intl.string(stateFromStores(4370).hzgPbZ);
-    obj2.header = closure_8(tmp2(7619).BottomSheetTitleHeader, obj3);
+    obj2.header = closure_8(tmp2(7621).BottomSheetTitleHeader, obj3);
     const obj4 = {
       style: tmp.scroller,
       nestedScrollEnabled: true,
@@ -123,7 +123,7 @@ export default function ConjureQueuedSheet(projectId) {
       ),
     };
     obj2.children = closure_8(closure_5, obj4);
-    tmp7 = closure_8(tmp2(7675).ActionSheet, obj2);
+    tmp7 = closure_8(tmp2(7677).ActionSheet, obj2);
   }
   return tmp7;
 }

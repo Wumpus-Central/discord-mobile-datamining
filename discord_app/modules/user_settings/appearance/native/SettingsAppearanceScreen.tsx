@@ -10,9 +10,9 @@ import ThemeStore from "../../ThemeStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const FontScaleStore = fn(17179);
+const FontScaleStore = fn(17181);
 ({ DEFAULT_FONT_SCALE_STORE_STATE: metroImportDefault, useFontScaleStore: closure_8 } = FontScaleStore);
-const MobileUserSettings = fn(8444).MobileUserSettings;
+const MobileUserSettings = fn(8445).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -21,8 +21,8 @@ const result = size.fileFinishedImporting("modules/user_settings/appearance/nati
 export default noop.memo(function SettingsAppearanceScreen() {
   nativeStackNavigation(5745)(() => {
     if (SelectivelySyncedUserSettingsStore.shouldSync("appearance")) {
-      const userCustomThemes = closure_0(17180).fetchUserCustomThemes();
-      const obj = closure_0(17180);
+      const userCustomThemes = closure_0(17182).fetchUserCustomThemes();
+      const obj = closure_0(17182);
     }
   });
   items = [ThemeStore, ClientThemesBackgroundStore];
@@ -112,7 +112,7 @@ export default noop.memo(function SettingsAppearanceScreen() {
     obj7.settings = items5;
     const intl3 = closure_0(1113).intl;
     const obj8 = { helpCenterLink: null };
-    const obj = closure_0(11686);
+    const obj = closure_0(11687);
     obj8.helpCenterLink = nativeStackNavigation(2192).getArticleURL(constants2.FAVORITES_GUILD);
     obj7.subLabel = intl3.format(nativeStackNavigation(3952).GR2KOG, obj8);
     items1[4] = obj7;
@@ -136,5 +136,5 @@ export default noop.memo(function SettingsAppearanceScreen() {
     return obj.createList(obj2);
   }, []);
   let obj2 = require("useNavigation");
-  return jsx(nativeStackNavigation(16484), { node }, "" + theme + "-" + gradientPresetId);
+  return jsx(nativeStackNavigation(16486), { node }, "" + theme + "-" + gradientPresetId);
 });

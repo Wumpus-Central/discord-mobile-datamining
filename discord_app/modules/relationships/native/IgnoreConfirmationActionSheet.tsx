@@ -12,7 +12,7 @@ import TableRowGroup from "../../../design/components/TableRow/native/TableRowGr
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
 import RelationshipActionCreatorsDefault from "../../../actions/RelationshipActionCreators.tsx";
-import _modDef11566 from "../../../../_runtime/metro/11566__.js";
+import _modDef11567 from "../../../../_runtime/metro/11567__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -37,8 +37,8 @@ function IgnoredInformationTable() {
   });
 }
 const View = fn(17).View;
-const UserRemediationAction = fn(7986).UserRemediationAction;
-const RestrictionConfirmationConstants = fn(11564);
+const UserRemediationAction = fn(7987).UserRemediationAction;
+const RestrictionConfirmationConstants = fn(11565);
 ({ BLOCK_CONFIRMATION_ACTION_SHEET_KEY: closure_9, RESTRICTION_CONFIRMATION_ACTION_SHEET_HEIGHT: closure_10 } =
   RestrictionConfirmationConstants);
 const Constants = fn(1071);
@@ -86,7 +86,7 @@ let closure_15 = createStyles.createStyles(obj);
 let obj9 = { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
 let items = [
   {
-    icon: _modDef11566,
+    icon: _modDef11567,
     text() {
       const intl = util.intl;
       return intl.string(util.t.ruhGkg);
@@ -103,7 +103,7 @@ let items = [
   ,
 ];
 let obj10 = {
-  icon: _modDef11566,
+  icon: _modDef11567,
   text() {
     const intl = util.intl;
     return intl.string(util.t.ruhGkg);
@@ -118,7 +118,7 @@ let obj10 = {
   },
 };
 items[1] = {
-  icon: _modDef11566,
+  icon: _modDef11567,
   text() {
     const intl = util.intl;
     return intl.string(util.t.N9v3eq);
@@ -133,7 +133,7 @@ items[1] = {
   },
 };
 let obj11 = {
-  icon: _modDef11566,
+  icon: _modDef11567,
   text() {
     const intl = util.intl;
     return intl.string(util.t.N9v3eq);
@@ -189,8 +189,8 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
   [tmp3, c5] = noop.useState(false);
   const bottom = channelId(1633)().bottom;
   let tmp2 = _slicedToArray(noop.useState(false), 2);
-  items = [channelId(7661).IGNORE_CONFIRMATION_ACTION_SHEET];
-  const tmp6 = channelId(7634);
+  items = [channelId(7663).IGNORE_CONFIRMATION_ACTION_SHEET];
+  const tmp6 = channelId(7636);
   const items1 = [UserStore];
   const items2 = [userId];
   const stateFromStores = userId(504).useStateFromStores(items1, () => UserStore.getUser(userId), items2);
@@ -243,7 +243,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
     };
     const items6 = [closure_13(tmp7(1188).Avatar, obj9)];
     const obj10 = { style: tmp.avatarIconContainer, children: null };
-    const obj11 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(6952) };
+    const obj11 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(6954) };
     obj10.children = closure_13(tmp7(1188).Icon, obj11);
     items6[1] = closure_13(c5, obj10);
     obj7.children = items6;
@@ -286,7 +286,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
       onPress: null,
       arrow: true,
     };
-    const obj19 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(11567), color: tmp.destructiveIcon.color };
+    const obj19 = { size: tmp7(1188).Icon.Sizes.MEDIUM, source: tmp4(11568), color: tmp.destructiveIcon.color };
     obj18.icon = closure_13(tmp7(1188).Icon, obj19);
     const intl4 = tmp7(1113).intl;
     obj18.label = intl4.string(tmp7(1113).t.bwxY30);
@@ -303,7 +303,7 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
       });
       const obj2 = { action: UserRemediationAction.GOTO_BLOCK, location: "user-profile-context-menu" };
       const obj3 = ActionSheetActionCreatorsDefault;
-      const tmp2 = asyncRequireImpl(11565, dependencyMap.paths);
+      const tmp2 = asyncRequireImpl(11566, dependencyMap.paths);
       obj3.openLazy(
         tmp2,
         React6,
@@ -318,8 +318,8 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
         "replaceTopSheet",
       );
     };
-    obj17.children = closure_13(tmp7(6824).TableRow, obj18);
-    obj16.children = closure_13(tmp7(6915).TableRowGroup, obj17);
+    obj17.children = closure_13(tmp7(6826).TableRow, obj18);
+    obj16.children = closure_13(tmp7(6917).TableRowGroup, obj17);
     items8[2] = closure_13(c5, obj16);
     const obj21 = { style: tmp.button, children: null };
     const obj22 = { size: "lg", text: null, onPress: null, disabled: null, loading: null };
@@ -375,9 +375,9 @@ export default noop.memo(function IgnoreConfirmationActionSheet(userId) {
     obj21.children = items9;
     items8[3] = closure_14(c5, obj21);
     obj8.children = items8;
-    obj4.children = closure_14(tmp7(6963).BottomSheetScrollView, obj8);
-    obj3.children = closure_13(tmp7(7620).BottomSheet, obj4);
-    tmp12Result = closure_13(tmp7(7634).AnalyticsLocationProvider, obj3);
+    obj4.children = closure_14(tmp7(6965).BottomSheetScrollView, obj8);
+    obj3.children = closure_13(tmp7(7622).BottomSheet, obj4);
+    tmp12Result = closure_13(tmp7(7636).AnalyticsLocationProvider, obj3);
     const tmp4Result = tmp4(5831);
   }
   return tmp12Result;

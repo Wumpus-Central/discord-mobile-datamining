@@ -134,8 +134,8 @@ const batchInvocationManager = new fn(5062).BatchInvocationManager(
     return applyArgumentsResult;
   },
   {
-    predicate(nextResult) {
-      return !GameStore.hasNoData(nextResult);
+    predicate(gameId) {
+      return !GameStore.hasNoData(gameId);
     },
     onQueued(gameIds) {
       return DispatcherDefault.dispatch({ type: "GAME_FETCH", gameIds });

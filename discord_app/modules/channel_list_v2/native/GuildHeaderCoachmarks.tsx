@@ -20,12 +20,12 @@ export default function GuildHeaderCoachmarks(arg0) {
     () => PermissionStore.can(Permissions.MANAGE_GUILD, guild),
     items1,
   );
-  stateFromStores(18182)(guild.id);
+  stateFromStores(18184)(guild.id);
   const obj = guild(504);
-  const tmp6 = stateFromStores(13321)(guild.id);
-  const tmp8 = stateFromStores(13314)(guild.id);
+  const tmp6 = stateFromStores(13322)(guild.id);
+  const tmp8 = stateFromStores(13315)(guild.id);
   const items2 = [stateFromStores, guild.premiumProgressBarEnabled];
-  const tmp7 = stateFromStores(18189)();
+  const tmp7 = stateFromStores(18191)();
   const memo = noop.useMemo(() => {
     let tmp = stateFromStores;
     if (stateFromStores) {
@@ -37,12 +37,12 @@ export default function GuildHeaderCoachmarks(arg0) {
     }
     return items;
   }, items2);
-  const tmp9 = stateFromStores(13315)();
-  const obj2 = guild(9671);
+  const tmp9 = stateFromStores(13316)();
+  const obj2 = guild(9672);
   const obj3 = { groupName: constants.GUILD_HEADER_TOOLTIPS };
-  [tmp14, tmp15] = guild(9671).useSelectedDismissibleContent(memo, { groupName: constants.GUILD_HEADER_TOOLTIPS });
+  [tmp14, tmp15] = guild(9672).useSelectedDismissibleContent(memo, { groupName: constants.GUILD_HEADER_TOOLTIPS });
   const tmp13 = _slicedToArray(
-    guild(9671).useSelectedDismissibleContent(memo, { groupName: constants.GUILD_HEADER_TOOLTIPS }),
+    guild(9672).useSelectedDismissibleContent(memo, { groupName: constants.GUILD_HEADER_TOOLTIPS }),
     2,
   );
   let tmp16 = false === tmp6;
@@ -56,7 +56,7 @@ export default function GuildHeaderCoachmarks(arg0) {
     tmp16 = tmp9;
   }
   const tmp12Result = _slicedToArray(
-    guild(13311).useBoostToUnlockCoachmarkDCF(tmp16, guild.id, constants.GUILD_HEADER_TOOLTIPS),
+    guild(13312).useBoostToUnlockCoachmarkDCF(tmp16, guild.id, constants.GUILD_HEADER_TOOLTIPS),
     2,
   );
   if (first == null) {
@@ -64,16 +64,16 @@ export default function GuildHeaderCoachmarks(arg0) {
   }
   if (guild(5051).DismissibleContent.BOOST_PROGRESS_BAR_MOBILE_COACHMARK === first) {
     const obj5 = { targetRef, guild, markAsDismissed: tmp15 };
-    return jsx(tmp4(18190), { targetRef, guild, markAsDismissed: tmp15 });
+    return jsx(tmp4(18192), { targetRef, guild, markAsDismissed: tmp15 });
   } else if (guild(5051).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK === first) {
     let tmp19 = null;
     if (null != tmp8) {
       const obj6 = { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp12Result[1] };
-      tmp19 = jsx(tmp4(18191), { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp12Result[1] });
+      tmp19 = jsx(tmp4(18193), { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp12Result[1] });
     }
     return tmp19;
   } else {
     return null;
   }
-  const obj4 = guild(13311);
+  const obj4 = guild(13312);
 }

@@ -6,7 +6,7 @@ import components_Button_Button from "../../../../../design/components/Button/na
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import common_SafeAreaView from "../../../../../components_native/common/SafeAreaView.tsx";
 import TwoWayLinkStyles from "TwoWayLinkStyles.tsx";
-import _modDef7914 from "../../../../../../_runtime/metro/07914__.js";
+import _modDef7915 from "../../../../../../_runtime/metro/07915__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -25,7 +25,7 @@ export function TwoWayLinkError(arg0) {
   const obj2 = { style: twoWayLinkStyles.container, children: null };
   const obj3 = { style: twoWayLinkStyles.content, children: null };
   const obj4 = { source: null, style: null };
-  obj4.source = _modDef7914;
+  obj4.source = _modDef7915;
   obj4.style = tmp.image;
   items = [
     React4(FastImageDefault, obj4),

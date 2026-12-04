@@ -280,7 +280,7 @@ export default function ConversationListScreen() {
   obj8.ListFooterComponent = memo1;
   obj8.onViewableItemsChanged = callback1;
   obj8.viewabilityConfig = viewabilityConfig;
-  obj7.children = jsx(tmp(7594).FlashList, {
+  obj7.children = jsx(tmp(7596).FlashList, {
     data: memo,
     renderItem,
     keyExtractor,

@@ -77,17 +77,17 @@ export function useShouldForcePipOrientation(channel) {
   if (null != focusedEmbeddedActivityParticipant) {
     if (closure_6(focusedEmbeddedActivityParticipant)) {
       if (null == stateFromStores) {
-        return tmp2(8934).OrientationType.LANDSCAPE;
+        return tmp2(8935).OrientationType.LANDSCAPE;
       }
     }
   }
   if (activityLockOrientation === channel(2150).EmbeddedActivityOrientationLockState.LANDSCAPE) {
-    OrientationType = tmp2(8934).OrientationType;
+    OrientationType = tmp2(8935).OrientationType;
     let LANDSCAPE = OrientationType.LANDSCAPE;
   } else {
     LANDSCAPE = null;
     if (activityLockOrientation === tmp2(2150).EmbeddedActivityOrientationLockState.PORTRAIT) {
-      LANDSCAPE = tmp2(8934).OrientationType.PORTRAIT;
+      LANDSCAPE = tmp2(8935).OrientationType.PORTRAIT;
     }
   }
   const obj3 = channel(504);

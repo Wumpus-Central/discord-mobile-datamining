@@ -49,12 +49,12 @@ const Constants = fn(1071);
 } = Constants);
 const StaticChannelRoute = fn(5074).StaticChannelRoute;
 const StreamTypes = fn(5793).StreamTypes;
-const NativePermissionTypes = fn(6552).NativePermissionTypes;
-let closure_21 = fn(12202).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_22 = fn(8305).FAMILY_CENTER_LINK_REQUEST_REGEX;
+const NativePermissionTypes = fn(6553).NativePermissionTypes;
+let closure_21 = fn(12203).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_22 = fn(8306).FAMILY_CENTER_LINK_REQUEST_REGEX;
 let closure_23 = fn(5960).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15086).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8444).MobileUserSettings;
+const SHARE_SCREEN_MODAL_KEY = fn(15087).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8445).MobileUserSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
 
@@ -256,18 +256,18 @@ export default function handleSupportedURL(payload) {
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
                 tmp2(5783).popAll();
-                const tmp42 = tmp3(10392);
+                const tmp42 = tmp3(10393);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
                 if (null != payload.skuId) {
-                  closure_128_2 = tmp3(6599).default;
+                  closure_128_2 = tmp3(6600).default;
                   ({ guildId, skuId } = payload);
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(10265).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10266).default()),
+                    value: tmp3(10266).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10267).default()),
                     done: false,
                   };
                   return obj4;
@@ -287,7 +287,7 @@ export default function handleSupportedURL(payload) {
             } else if (null != closure_128_2.get(closure_129_0.skuId)) {
               if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-                items = [tmp2(7661).URI_SCHEME];
+                items = [tmp2(7663).URI_SCHEME];
                 obj.analyticsLocations = items;
                 closure_128_1(obj);
               }
@@ -387,7 +387,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15097, dependencyMap.paths),
+                    asyncRequireImpl(15098, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -762,11 +762,11 @@ export default function handleSupportedURL(payload) {
                         const obj5 = closure_1(5783);
                         tmp10 = tmp50;
                         const obj10 = { screen: constants.CONNECTIONS };
-                        dependencyMap(8233).openUserSettings(obj10);
-                        const obj6 = dependencyMap(8233);
+                        dependencyMap(8234).openUserSettings(obj10);
+                        const obj6 = dependencyMap(8234);
                         c7 = 1;
                         c8 = 1;
-                        const obj11 = { value: closure_1(7657).callback(payload.provider, obj7), done: false };
+                        const obj11 = { value: closure_1(7659).callback(payload.provider, obj7), done: false };
                         return obj11;
                       } else {
                         c8 = 3;

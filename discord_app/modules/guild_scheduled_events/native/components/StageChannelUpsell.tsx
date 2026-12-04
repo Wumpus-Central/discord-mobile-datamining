@@ -9,16 +9,16 @@ import components_Button_Button from "../../../../design/components/Button/nativ
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
-import _modDef7885 from "../../../../../_runtime/metro/07885__.js";
-import _modDef9149 from "../../../../../_runtime/metro/09149__.js";
+import _modDef7886 from "../../../../../_runtime/metro/07886__.js";
+import _modDef9150 from "../../../../../_runtime/metro/09150__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const createChannelRecord = fn(5071).createChannelRecord;
-let closure_6 = fn(9148).useStageChannelUpsellCardStore;
-let closure_7 = fn(9104).CREATE_GUILD_EVENT_MODAL_KEY;
+let closure_6 = fn(9149).useStageChannelUpsellCardStore;
+let closure_7 = fn(9105).CREATE_GUILD_EVENT_MODAL_KEY;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -52,10 +52,10 @@ export default function StageChannelUpsell(arg0) {
   if (!tmp2[0]) {
     let obj = { style: tmp.container, children: null };
     let obj2 = { onPress: tmp3, accessibilityRole: "button", style: tmp.closeContainer, children: null };
-    let obj3 = { source: _modDef7885 };
+    let obj3 = { source: _modDef7886 };
     obj2.children = closure_9(native.Icon, obj3);
     items = [closure_9(Pressables.PressableOpacity, obj2), , , , ,];
-    const obj4 = { source: _modDef9149, style: tmp.image };
+    const obj4 = { source: _modDef9150, style: tmp.image };
     items[1] = closure_9(FastImageDefault, obj4);
     const obj5 = {
       style: tmp.header,
@@ -90,7 +90,7 @@ export default function StageChannelUpsell(arg0) {
     obj10.onPress = function handleCreateChannel() {
       ModalActionCreatorsDefault.popWithKey(closure_7);
       ModalActionCreatorsDefault.pushLazy(
-        asyncRequireImpl(9150, dependencyMap.paths),
+        asyncRequireImpl(9151, dependencyMap.paths),
         {
           guildId,
           channelType: ChannelTypes.GUILD_STAGE_VOICE,

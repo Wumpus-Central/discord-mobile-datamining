@@ -41,7 +41,7 @@ export function useCanSeeOnboardingHome(guild_id) {
             return tmp7;
           } else if (ImpersonateStore.isFullServerPreview(closure_0)) {
             const id = has.id;
-            const isSettingsEmptyResult = enabled(7734).isSettingsEmpty(
+            const isSettingsEmptyResult = enabled(7736).isSettingsEmpty(
               GuildOnboardingHomeSettingsStore.getSettings(id),
             );
             hasItem1 = !isSettingsEmptyResult;
@@ -57,7 +57,7 @@ export function useCanSeeOnboardingHome(guild_id) {
               const tmp23 = has(constants.GUILD_ONBOARDING) && !enabled;
             }
             let tmp10 = hasItem1;
-            const enabledResult = enabled(7734);
+            const enabledResult = enabled(7736);
           } else {
             tmp10 = guildHasOnboardingHomeDefault(has);
             if (tmp10) {

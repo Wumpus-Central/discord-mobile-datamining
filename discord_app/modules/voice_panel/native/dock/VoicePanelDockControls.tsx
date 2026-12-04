@@ -6,10 +6,10 @@ import ButtonHooks from "../../../../design/components/Button/native/ButtonHooks
 import SelectedChannelActionCreatorsDefault from "../../../../actions/SelectedChannelActionCreators.tsx";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
 import IndicatorDot from "../../../../design/components/IndicatorDot/native/IndicatorDot.native.tsx";
-import _modDef9068 from "../../../../../_runtime/metro/09068__.js";
+import _modDef9069 from "../../../../../_runtime/metro/09069__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
-import _modDef13339 from "../../../../../_runtime/metro/13339__.js";
+import _modDef13340 from "../../../../../_runtime/metro/13340__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import SoundboardNewSoundsBadgeMobileExperiment from "../../../soundboard/native/SoundboardNewSoundsBadgeMobileExperiment.tsx";
 import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
@@ -92,9 +92,9 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1113).intl;
   obj.accessibilityLabel = intl.string(channelId(1113).t["6vrfgt"]);
-  obj.icon = _modDef9068;
+  obj.icon = _modDef9069;
   obj.onPress = callback;
-  return closure_9(channelId(8068).IconButton, obj);
+  return closure_9(channelId(8069).IconButton, obj);
 }
 function DockSoundboardButton(disabled) {
   disabled = disabled.disabled;
@@ -120,7 +120,7 @@ function DockSoundboardButton(disabled) {
       accessibilityLabel: stringResult,
       variant: "secondary",
       size: "sm",
-      icon: _modDef13339,
+      icon: _modDef13340,
       onPress,
       disabled,
       accessibilityHint: disabledAccessibilityHint,
@@ -143,7 +143,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5218);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(11519).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(11520).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
   soundboardButton: { justifyContent: "center", alignItems: "center" },
   newSoundsDotBox: { position: "absolute", justifyContent: "flex-end", alignItems: "flex-end", direction: "ltr" },

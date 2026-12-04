@@ -69,7 +69,7 @@ let closure_8 = async function _allowConjurePlanPermissions(arg0) {
                     }
                     closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                     const str3 = bot_permissions.reduce((acc, item) => {
-                      const result = closure_2_0(19412).conjurePlanPermissionFlag(item);
+                      const result = closure_2_0(19413).conjurePlanPermissionFlag(item);
                       let addResult = acc;
                       if (null != result) {
                         addResult = acc;
@@ -88,12 +88,12 @@ let closure_8 = async function _allowConjurePlanPermissions(arg0) {
                     const deserializeResult = deserializer.deserialize(str);
                     let result = null;
                     if (!tmp6Result.equals(str3, closure_1(1083).EMPTY_FLAG)) {
-                      result = tmp9(7814).conjureChangeableBotPermissions(project, guild, str3.toString());
-                      const tmp9Result = tmp9(7814);
+                      result = tmp9(7816).conjureChangeableBotPermissions(project, guild, str3.toString());
+                      const tmp9Result = tmp9(7816);
                     }
                     return result;
                   }
-                  obj5 = closure_0(7826);
+                  obj5 = closure_0(7828);
                   tmp9 = closure_0;
                 }
               }

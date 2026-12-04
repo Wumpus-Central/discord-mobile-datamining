@@ -232,8 +232,8 @@ export default noop.memo(function GuildsEmpty(arg0) {
     }
   }, items1);
   const tmp7 = selectedGuildId(5743);
-  const isScreenLandscape = navigation(9918).useIsScreenLandscape();
-  navigation(16990);
+  const isScreenLandscape = navigation(9919).useIsScreenLandscape();
+  navigation(16992);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: null, children: null };

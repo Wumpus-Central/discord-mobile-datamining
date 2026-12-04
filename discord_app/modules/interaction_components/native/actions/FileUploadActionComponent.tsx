@@ -99,7 +99,7 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8241).DraftType;
+const DraftType = fn(8242).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -313,7 +313,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11305).hideMediaKeyboardActionSheet();
+        return InteractionModal(11306).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -346,7 +346,7 @@ export default function FileUploadActionComponent(maxValues) {
           const result = InteractionModal(customId[29]).hideMediaKeyboardActionSheet();
           if (item.isIncluded) {
             const found = currentUploads.find((item) =>
-              InteractionModal(6549).doesImageMatchUpload(item.node.image, item),
+              InteractionModal(6550).doesImageMatchUpload(item.node.image, item),
             );
             if (null != found) {
               callback1(found.id);
@@ -367,9 +367,9 @@ export default function FileUploadActionComponent(maxValues) {
           obj.handleViewAllDialog(obj2);
         },
         onManageLimited() {
-          obj = InteractionModal(11304);
+          obj = InteractionModal(11305);
           const result = obj.handleLimitedPickerDialog({
-            onDismissKeyboard: InteractionModal(11305).hideMediaKeyboardActionSheet,
+            onDismissKeyboard: InteractionModal(11306).hideMediaKeyboardActionSheet,
             onRestoreKeyboard,
           });
         },

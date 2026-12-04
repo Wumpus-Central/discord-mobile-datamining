@@ -569,4 +569,6 @@ export const ShopCtaEnum = {
   OPEN_DETAILS: "open_details",
   VARIANT_CLICK: "variant_click",
   VARIANT_CLICK_MORE: "variant_click_more",
+  OPEN_RECOMMENDATION_TRAY: "open_recommendation_tray",
+  CLOSE_RECOMMENDATION_TRAY: "close_recommendation_tray",
 };

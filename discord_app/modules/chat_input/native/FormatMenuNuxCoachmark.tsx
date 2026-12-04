@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
-const useChatInputKeyboardOffsetDefault = tmp5(13226);
+const useChatInputKeyboardOffsetDefault = tmp5(13227);
 require = fn;
 const View = fn(17).View;
 const ContentDismissActionType = fn(5064).ContentDismissActionType;
@@ -64,7 +64,7 @@ export default function FormatMenuNuxCoachmark() {
       return obj;
     }, items1);
     const ref = coachmark.useRef(null);
-    coachmark = tmp2(11370).useCoachmark(ref, memo);
+    coachmark = tmp2(11371).useCoachmark(ref, memo);
     const items2 = [coachmark];
     const obj2 = {
       style: tmp.anchor,

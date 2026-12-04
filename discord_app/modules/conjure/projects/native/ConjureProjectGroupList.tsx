@@ -271,8 +271,8 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     hideServer = false;
   }
   let tmp = closure_11();
-  const conjureHomeProjectState = project(14405).useConjureHomeProjectState(project.id);
-  let obj = project(14405);
+  const conjureHomeProjectState = project(14406).useConjureHomeProjectState(project.id);
+  let obj = project(14406);
   items = [ConjurePublishStatusStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(
@@ -291,11 +291,11 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     items1,
   );
   let obj2 = project(504);
-  let result = project(14405).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj3 = project(14405);
-  let result1 = project(14405).conjureProjectLastActivityTime(project);
-  let obj4 = project(14405);
-  const conjureProjectShareTargetDetails = project(14423).useConjureProjectShareTargetDetails(project);
+  let result = project(14406).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
+  let obj3 = project(14406);
+  let result1 = project(14406).conjureProjectLastActivityTime(project);
+  let obj4 = project(14406);
+  const conjureProjectShareTargetDetails = project(14424).useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     let tmp11 = conjureProjectShareTargetDetails;
   } else {
@@ -307,7 +307,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
   }
   let tmp14Result = null;
   if (null != result1) {
-    const obj6 = { since: result1, getFormatter: tmp2(6155).getAbbreviatedFormatter, includeWeeks: true };
+    const obj6 = { since: result1, getFormatter: tmp2(6156).getAbbreviatedFormatter, includeWeeks: true };
     tmp14Result = getTimestampStringDefault(obj6);
   }
   let stringResult = null;
@@ -334,7 +334,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         stringResult2 = intl2.string(_modDef4370.poYQxw);
       }
       label = stringResult2;
-      tmp2Result = tmp2(14423);
+      tmp2Result = tmp2(14424);
     }
     items2[1] = label;
     items2[2] = stringResult;
@@ -380,7 +380,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         if ("guild" === tmp11.kind) {
           const obj10 = {
             guild: tmp11.guild,
-            size: tmp2(6675).GuildIconSizes.XXSMALL,
+            size: tmp2(6677).GuildIconSizes.XXSMALL,
             selected: false,
             style: tmp.shareTargetIcon,
           };
@@ -388,7 +388,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         } else {
           const obj11 = { style: tmp.userIconWrapper, children: null };
           const obj12 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE };
-          obj11.children = closure_8(tmp2(12223).UserIcon, obj12);
+          obj11.children = closure_8(tmp2(12224).UserIcon, obj12);
           tmp28Result4 = closure_8(View, obj11);
         }
         items4[1] = tmp28Result4;
@@ -441,7 +441,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     tmp41 = stringResult1;
   }
   tmp45Result = tmp41;
-  const obj5 = project(14423);
+  const obj5 = project(14424);
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectGroupList.tsx");
@@ -484,7 +484,7 @@ export default function ConjureProjectGroupList(query) {
           tmp14Result1 = closure_9(View, obj4);
         } else {
           if ("success" !== stateFromStores) {
-            const obj7 = { style: tmp.state, children: closure_8(tmp5(6669).ActivityIndicator, {}) };
+            const obj7 = { style: tmp.state, children: closure_8(tmp5(6671).ActivityIndicator, {}) };
             let obj8 = obj7;
           } else {
             obj8 = { style: tmp.state, children: null };
@@ -505,11 +505,11 @@ export default function ConjureProjectGroupList(query) {
     const intl5 = tmp5(1113).intl;
     obj11.title = intl5.string(_modDef4370.w9wAEy);
     obj11.children = personal.map((project) => closure_1_8(closure_1_15, { project }, project.id));
-    const items2 = [closure_8(tmp5(6915).TableRowGroup, obj11)];
+    const items2 = [closure_8(tmp5(6917).TableRowGroup, obj11)];
     let tmp18Result = null;
     if (collaborating.length > 0) {
       const obj12 = {
-        groupKey: tmp5(14426).CONJURE_COLLABORATING_GROUP_KEY,
+        groupKey: tmp5(14427).CONJURE_COLLABORATING_GROUP_KEY,
         title: null,
         projects: null,
         forceExpanded: null,

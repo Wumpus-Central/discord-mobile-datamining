@@ -5,7 +5,7 @@ import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/desi
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06993_LegacyBaseButton.js";
 import useStableCallbackDefault from "../../../hooks/useStableCallback.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

@@ -24,11 +24,11 @@ const prototype = function PushNotificationCacheManager() {
   applyArgumentsResult.handleUserUpdate = function handleUserUpdate() {
     currentUser = currentUser.getCurrentUser();
     if (null != currentUser) {
-      applyArgumentsResult(13201).setCurrentUser(currentUser.username, currentUser.id);
-      const obj2 = applyArgumentsResult(13201);
+      applyArgumentsResult(13202).setCurrentUser(currentUser.username, currentUser.id);
+      const obj2 = applyArgumentsResult(13202);
     } else {
-      applyArgumentsResult(13201).setCurrentUser(null, null);
-      const obj = applyArgumentsResult(13201);
+      applyArgumentsResult(13202).setCurrentUser(null, null);
+      const obj = applyArgumentsResult(13202);
     }
   };
   applyArgumentsResult.syncMultiAccountUsers = function syncMultiAccountUsers() {
@@ -47,8 +47,8 @@ const prototype = function PushNotificationCacheManager() {
     } else {
       obj3 = {};
     }
-    obj4(13201).setMultiAccountUsers(obj3);
-    const obj = obj4(13201);
+    obj4(13202).setMultiAccountUsers(obj3);
+    const obj = obj4(13202);
   };
   applyArgumentsResult.handleLogout = function handleLogout() {
     const result = PushNotificationDefault.clearPushNotificationLogs();

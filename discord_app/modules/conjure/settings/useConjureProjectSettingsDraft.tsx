@@ -28,11 +28,8 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
   const commit = tmp6.commit;
   let obj2 = require("useConjureLiveReloadSetting");
   const tmp5 = importDefault;
-  const conjureSmartContextSetting = require("ConjureSmartContext").useConjureSmartContextSetting(arg0);
-  save2 = conjureSmartContextSetting.save;
-  let obj3 = require("ConjureSmartContext");
   const conjureRequireHostApprovalSetting = require("ConjureHostApproval").useConjureRequireHostApprovalSetting(arg0);
-  const save3 = conjureRequireHostApprovalSetting.save;
+  save2 = conjureRequireHostApprovalSetting.save;
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.collaborator_role_ids;
@@ -47,13 +44,13 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
   if (str == null) {
     str = "";
   }
-  let obj4 = require("ConjureHostApproval");
-  [tmp11, closure_9] = changes(commit.useState(str), 2);
-  const tmp10 = changes(commit.useState(str), 2);
-  [tmp13, tmp14] = changes(commit.useState(null), 2);
-  closure_10 = tmp14;
-  const tmp12 = changes(commit.useState(null), 2);
-  [str2, closure_11] = changes(commit.useState(tmp11), 2);
+  let obj3 = require("ConjureHostApproval");
+  [tmp10, closure_8] = changes(commit.useState(str), 2);
+  const tmp9 = changes(commit.useState(str), 2);
+  [tmp12, tmp13] = changes(commit.useState(null), 2);
+  closure_9 = tmp13;
+  const tmp11 = changes(commit.useState(null), 2);
+  [str2, closure_10] = changes(commit.useState(tmp10), 2);
   let num;
   if (stateFromStores != null) {
     num = stateFromStores.flags;
@@ -61,39 +58,39 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
   if (num == null) {
     num = 0;
   }
-  const tmp9Result = changes(commit.useState(num), 2);
-  let flags = tmp9Result[0];
-  closure_13 = tmp18;
-  const tmp9Result11 = changes(
+  const tmp8Result = changes(commit.useState(num), 2);
+  let flags = tmp8Result[0];
+  closure_12 = tmp17;
+  const tmp8Result11 = changes(
     commit.useState(() => {
       items = [...prop];
       return items;
     }),
     2,
   );
-  const first1 = tmp9Result11[0];
+  const first1 = tmp8Result11[0];
+  closure_14 = tmp19;
+  const tmp20 = tmp5(stateFromStores[8])(arg0);
   closure_15 = tmp20;
-  const tmp21 = tmp5(stateFromStores[9])(arg0);
-  closure_16 = tmp21;
-  const memo = obj5.useMemo(() => closure_0(stateFromStores[10]).conjureSharingOptions(), []);
-  const tmp9Result12 = changes(commit.useState(null), 2);
-  const first2 = tmp9Result12[0];
-  closure_18 = tmp25;
+  const memo = obj4.useMemo(() => closure_0(stateFromStores[9]).conjureSharingOptions(), []);
+  const tmp8Result12 = changes(commit.useState(null), 2);
+  const first2 = tmp8Result12[0];
+  closure_17 = tmp24;
   let install_scope;
   if (stateFromStores != null) {
     install_scope = stateFromStores.install_scope;
   }
-  let tmp27 = null;
+  let tmp26 = null;
   if ("guild" === install_scope) {
     let guild_id = stateFromStores.guild_id;
     if (guild_id == null) {
       guild_id = null;
     }
-    tmp27 = guild_id;
+    tmp26 = guild_id;
   }
-  const tmp9Result13 = changes(commit.useState(tmp27), 2);
-  if (tmp27 !== tmp9Result13[0]) {
-    tmp9Result13[1](tmp27);
+  const tmp8Result13 = changes(commit.useState(tmp26), 2);
+  if (tmp26 !== tmp8Result13[0]) {
+    tmp8Result13[1](tmp26);
     let num2;
     if (stateFromStores != null) {
       num2 = stateFromStores.flags;
@@ -101,85 +98,85 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     if (num2 == null) {
       num2 = 0;
     }
-    tmp18(num2);
+    tmp17(num2);
     const items2 = [];
     HermesBuiltin.arraySpread(prop, 0);
-    tmp20(items2);
-    tmp25(null);
-    tmp14(null);
+    tmp19(items2);
+    tmp24(null);
+    tmp13(null);
   }
   let uses_preview_app;
   if (stateFromStores != null) {
     uses_preview_app = stateFromStores.uses_preview_app;
   }
-  const tmp15 = changes(commit.useState(tmp11), 2);
-  [tmp40, tmp41] = changes(commit.useState(null), 2);
-  if (tmp42) {
-    tmp41(null);
+  const tmp14 = changes(commit.useState(tmp10), 2);
+  [tmp39, tmp40] = changes(commit.useState(null), 2);
+  if (tmp41) {
+    tmp40(null);
   }
-  const tmp9Result15 = changes(commit.useState(false), 2);
-  const first3 = tmp9Result15[0];
-  closure_21 = tmp9Result15[1];
-  tmp42 = null != tmp40 && tmp40 === uses_preview_app;
-  const tmp9Result14 = changes(commit.useState(null), 2);
-  [tmp47, closure_22] = changes(commit.useState(null), 2);
-  const tmp9Result16 = changes(commit.useState(null), 2);
-  [tmp49, closure_23] = changes(commit.useState(null), 2);
-  const tmp9Result17 = changes(commit.useState(null), 2);
-  [tmp51, closure_24] = changes(commit.useState(null), 2);
-  const tmp9Result18 = changes(commit.useState(null), 2);
-  [tmp53, closure_25] = changes(commit.useState(null), 2);
-  const tmp9Result19 = changes(commit.useState(null), 2);
-  [tmp55, closure_26] = changes(commit.useState(false), 2);
-  closure_27 = obj5.useRef(null);
-  closure_28 = obj5.useRef(false);
+  const tmp8Result15 = changes(commit.useState(false), 2);
+  const first3 = tmp8Result15[0];
+  closure_20 = tmp8Result15[1];
+  tmp41 = null != tmp39 && tmp39 === uses_preview_app;
+  const tmp8Result14 = changes(commit.useState(null), 2);
+  [tmp46, closure_21] = changes(commit.useState(null), 2);
+  const tmp8Result16 = changes(commit.useState(null), 2);
+  [tmp48, closure_22] = changes(commit.useState(null), 2);
+  const tmp8Result17 = changes(commit.useState(null), 2);
+  [tmp50, closure_23] = changes(commit.useState(null), 2);
+  const tmp8Result18 = changes(commit.useState(null), 2);
+  [tmp52, closure_24] = changes(commit.useState(null), 2);
+  const tmp8Result19 = changes(commit.useState(null), 2);
+  [tmp54, closure_25] = changes(commit.useState(false), 2);
+  closure_26 = obj4.useRef(null);
+  closure_27 = obj4.useRef(false);
   const trimmed = str2.trim();
   let result = null != stateFromStores;
   if (result) {
-    result = tmp(tmp2[11]).projectSupportsVisibility(stateFromStores);
-    const tmpResult = tmp(tmp2[11]);
+    result = tmp(tmp2[10]).projectSupportsVisibility(stateFromStores);
+    const tmpResult = tmp(tmp2[10]);
   }
-  let result1 = tmp58;
+  let result1 = tmp57;
   if (null != stateFromStores && "guild" === stateFromStores.install_scope) {
     result1 = null != arg1;
   }
   if (result1) {
-    result1 = tmp(tmp2[11]).projectSupportsCollaboratorRoles(stateFromStores);
-    const tmpResult4 = tmp(tmp2[11]);
+    result1 = tmp(tmp2[10]).projectSupportsCollaboratorRoles(stateFromStores);
+    const tmpResult4 = tmp(tmp2[10]);
   }
-  const tmp9Result20 = changes(commit.useState(false), 2);
+  const tmp8Result20 = changes(commit.useState(false), 2);
   const conjureProjectAccessSettings = require("ConjureUtils").getConjureProjectAccessSettings(flags);
   let isGuildCollaboration = conjureProjectAccessSettings.isGuildCollaboration;
   let shareLinksEnabled = first2;
   if (first2 == null) {
-    shareLinksEnabled = tmp21.shareLinksEnabled;
+    shareLinksEnabled = tmp20.shareLinksEnabled;
   }
   let str3 = "public";
   if (!conjureProjectAccessSettings.isPublic) {
-    let tmp61 = null;
+    let tmp60 = null;
     if (null != shareLinksEnabled) {
       let str4 = "collaborators";
       if (shareLinksEnabled) {
         str4 = "link";
       }
-      tmp61 = str4;
+      tmp60 = str4;
     }
-    str3 = tmp61;
+    str3 = tmp60;
   }
-  let tmp62 = result;
+  let tmp61 = result;
   if (result) {
-    tmp62 = null != first2;
+    tmp61 = null != first2;
   }
-  if (tmp62) {
-    tmp62 = first2 !== tmp21.shareLinksEnabled;
+  if (tmp61) {
+    tmp61 = first2 !== tmp20.shareLinksEnabled;
   }
+  closure_30 = tmp61;
   closure_31 = tmp62;
-  closure_32 = tmp63;
-  let tmp64 = result;
+  let tmp63 = result;
   if (result) {
     let num4;
-    if (tmp13 != null) {
-      num4 = tmp13.flags;
+    if (tmp12 != null) {
+      num4 = tmp12.flags;
     }
     if (num4 == null) {
       flags = undefined;
@@ -191,46 +188,46 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     if (num4 == null) {
       num4 = 0;
     }
-    tmp64 = flags !== num4;
+    tmp63 = flags !== num4;
   }
-  closure_33 = tmp64;
-  let tmp66 = result1;
+  closure_32 = tmp63;
+  let tmp65 = result1;
   if (result1) {
     let roleIds;
-    if (tmp13 != null) {
-      roleIds = tmp13.roleIds;
+    if (tmp12 != null) {
+      roleIds = tmp12.roleIds;
     }
     if (roleIds == null) {
       roleIds = prop;
     }
-    tmp66 = !tmp(tmp2[13]).haveSameRoleIds(first1, roleIds);
-    const tmpResult6 = tmp(tmp2[13]);
+    tmp65 = !tmp(tmp2[12]).haveSameRoleIds(first1, roleIds);
+    const tmpResult6 = tmp(tmp2[12]);
   }
-  closure_34 = tmp66;
-  let flag = tmp40;
-  if (tmp40 == null) {
+  closure_33 = tmp65;
+  let flag = tmp39;
+  if (tmp39 == null) {
     flag = uses_preview_app;
   }
   if (flag == null) {
     flag = false;
   }
-  let tmp69 = tmp68;
+  let tmp68 = tmp67;
   if (null != uses_preview_app) {
-    tmp69 = null != tmp40;
+    tmp68 = null != tmp39;
   }
-  closure_36 = tmp69;
-  let changed = tmp63;
-  if (!(null != stateFromStores && trimmed !== tmp11)) {
-    changed = tmp64;
-  }
-  if (!changed) {
-    changed = tmp62;
+  closure_35 = tmp68;
+  let changed = tmp62;
+  if (!(null != stateFromStores && trimmed !== tmp10)) {
+    changed = tmp63;
   }
   if (!changed) {
-    changed = tmp66;
+    changed = tmp61;
   }
   if (!changed) {
-    changed = tmp69;
+    changed = tmp65;
+  }
+  if (!changed) {
+    changed = tmp68;
   }
   if (!changed) {
     changed = tmp6.changed;
@@ -240,35 +237,31 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     changed2 = conjureLiveReloadSetting.changed;
   }
   if (!changed2) {
-    changed2 = conjureSmartContextSetting.changed;
-  }
-  if (!changed2) {
     changed2 = conjureRequireHostApprovalSetting.changed;
   }
   const setIcon = tmp6.setIcon;
   const setDescription = tmp6.setDescription;
   const setChecked = conjureLiveReloadSetting.setChecked;
-  const setChecked2 = conjureSmartContextSetting.setChecked;
-  const setChecked3 = conjureRequireHostApprovalSetting.setChecked;
+  const setChecked2 = conjureRequireHostApprovalSetting.setChecked;
   const items3 = [setIcon];
   const items4 = [setDescription];
-  const callback = obj5.useCallback((channelId) => {
+  const callback = obj4.useCallback((channelId) => {
     setIcon(channelId);
-    closure_1_24(null);
+    closure_1_23(null);
   }, items3);
-  const callback1 = obj5.useCallback((description) => {
+  const callback1 = obj4.useCallback((description) => {
     setDescription(description);
-    closure_1_24(null);
+    closure_1_23(null);
   }, items4);
-  const callback2 = obj5.useCallback((arg0) => {
-    closure_1_11(arg0);
-    closure_1_22(null);
-    closure_1_24(null);
+  const callback2 = obj4.useCallback((arg0) => {
+    closure_1_10(arg0);
+    closure_1_21(null);
+    closure_1_23(null);
   }, []);
-  const callback3 = obj5.useCallback((arg0, arg1) => {
+  const callback3 = obj4.useCallback((arg0, arg1) => {
     closure_0 = arg0;
     closure_1 = arg1;
-    closure_13((arg0) => {
+    closure_12((arg0) => {
       if (closure_1) {
         let tmp2 = arg0 | closure_0;
       } else {
@@ -276,16 +269,16 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
       }
       return tmp2;
     });
+    closure_1_22(null);
     closure_1_23(null);
-    closure_1_24(null);
   }, []);
-  const callback4 = obj5.useCallback((arg0) => {
+  const callback4 = obj4.useCallback((arg0) => {
     closure_0 = arg0;
-    closure_13((arg0) => {
+    closure_12((arg0) => {
       if ("public" === closure_0) {
-        let tmp3 = arg0 | closure_0(stateFromStores[11]).ConjureProjectFlags.PUBLIC;
+        let tmp3 = arg0 | closure_0(stateFromStores[10]).ConjureProjectFlags.PUBLIC;
       } else {
-        tmp3 = arg0 & ~closure_0(stateFromStores[11]).ConjureProjectFlags.PUBLIC;
+        tmp3 = arg0 & ~closure_0(stateFromStores[10]).ConjureProjectFlags.PUBLIC;
       }
       return tmp3;
     });
@@ -293,20 +286,20 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     if ("public" !== arg0) {
       tmp3 = "link" === arg0;
     }
-    closure_18(tmp3);
-    closure_1_24(null);
+    closure_17(tmp3);
+    closure_1_23(null);
   }, []);
   const items5 = [setChecked];
-  const callback5 = obj5.useCallback((arg0) => {
-    tmp41(arg0);
-    closure_1_24(null);
+  const callback5 = obj4.useCallback((arg0) => {
+    tmp40(arg0);
+    closure_1_23(null);
   }, []);
-  const callback6 = obj5.useCallback((arg0) => {
+  const callback6 = obj4.useCallback((arg0) => {
     setChecked(arg0);
-    closure_1_24(null);
+    closure_1_23(null);
   }, items5);
   const items6 = [arg1, stateFromStores];
-  const callback7 = obj5.useCallback(
+  const callback7 = obj4.useCallback(
     save(function* () {
       if (c5 === 2) {
         c5 = 3;
@@ -350,18 +343,18 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                           return { value: false, done: true };
                         } else {
                           ref2.current = true;
-                          closure_2_26(true);
+                          closure_2_25(true);
                           c3 = 1;
                           c4 = 2;
                           c5 = 1;
                           const obj5 = {
-                            value: closure_0(tmp63[15]).fetchConjureAppInGuild(stateFromStores, closure_1),
+                            value: closure_0(tmp63[14]).fetchConjureAppInGuild(stateFromStores, closure_1),
                             done: false,
                           };
                           return obj5;
                         }
                       }
-                      obj13 = closure_0(tmp63[14]);
+                      obj13 = closure_0(tmp63[13]);
                     }
                   }
                 }
@@ -371,8 +364,8 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
             }
           } else if (1 === tmp7) {
             c3 = 0;
-            closure_129_28.current = false;
-            closure_129_26(false);
+            closure_129_27.current = false;
+            closure_129_25(false);
             throw tmp63;
           } else if (2 === tmp7) {
             if (arg0 === 1) {
@@ -380,8 +373,8 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
-              closure_129_28.current = false;
-              closure_129_26(false);
+              closure_129_27.current = false;
+              closure_129_25(false);
               c5 = 3;
               const obj7 = { value, done: true };
               return obj7;
@@ -389,18 +382,18 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
               closure_128_0 = value;
               if (false !== closure_128_0) {
                 if (true === closure_128_0) {
-                  closure_129_27.current = closure_129_1;
+                  closure_129_26.current = closure_129_1;
                 }
                 c3 = 0;
-                closure_129_28.current = false;
-                closure_129_26(false);
+                closure_129_27.current = false;
+                closure_129_25(false);
                 c5 = 3;
                 return { value: true, done: true };
               } else {
                 c4 = 3;
                 c5 = 1;
                 const obj8 = {
-                  value: closure_0(tmp63[16]).requestConjureInstallConsent(closure_129_2.id, closure_129_1),
+                  value: closure_0(tmp63[15]).requestConjureInstallConsent(closure_129_2.id, closure_129_1),
                   done: false,
                 };
                 return obj8;
@@ -412,8 +405,8 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
-              closure_129_28.current = false;
-              closure_129_26(false);
+              closure_129_27.current = false;
+              closure_129_25(false);
               c5 = 3;
               const obj10 = { value, done: true };
               return obj10;
@@ -421,7 +414,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
               c4 = 4;
               c5 = 1;
               const obj11 = {
-                value: closure_0(tmp63[15]).fetchConjureAppInGuild(closure_129_2, closure_129_1),
+                value: closure_0(tmp63[14]).fetchConjureAppInGuild(closure_129_2, closure_129_1),
                 done: false,
               };
               return obj11;
@@ -431,19 +424,19 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            closure_129_28.current = false;
-            closure_129_26(false);
+            closure_129_27.current = false;
+            closure_129_25(false);
             c5 = 3;
             const obj12 = { value, done: true };
             return obj12;
           } else {
             closure_128_1 = tmp71;
             if (closure_128_1) {
-              closure_129_27.current = closure_129_1;
+              closure_129_26.current = closure_129_1;
             }
             c3 = 0;
-            closure_129_28.current = false;
-            closure_129_26(false);
+            closure_129_27.current = false;
+            closure_129_25(false);
             c5 = 3;
             const obj = { value: closure_128_1, done: true };
             return obj;
@@ -487,18 +480,18 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
           } else {
             closure_129_0 = closure_0;
             closure_129_1 = undefined;
-            if (closure_0.length > closure_0(stateFromStores[11]).MAX_PROJECT_COLLABORATOR_ROLES) {
-              const intl = closure_0(stateFromStores[17]).intl;
-              const obj4 = { max: closure_0(stateFromStores[11]).MAX_PROJECT_COLLABORATOR_ROLES };
-              closure_1_23(intl.formatToPlainString(tmp16(stateFromStores[18])["dH7+/Z"], obj4));
+            if (closure_0.length > closure_0(stateFromStores[10]).MAX_PROJECT_COLLABORATOR_ROLES) {
+              const intl = closure_0(stateFromStores[16]).intl;
+              const obj4 = { max: closure_0(stateFromStores[10]).MAX_PROJECT_COLLABORATOR_ROLES };
+              closure_1_22(intl.formatToPlainString(tmp16(stateFromStores[17])["dH7+/Z"], obj4));
             } else {
               function apply() {
-                closure_2_15(closure_1_0);
+                closure_2_14(closure_1_0);
+                closure_2_22(null);
                 closure_2_23(null);
-                closure_2_24(null);
               }
               closure_129_1 = apply;
-              if (closure_0.some((item) => !closure_1_14.includes(item))) {
+              if (closure_0.some((item) => !closure_1_13.includes(item))) {
                 c3 = 1;
                 c2 = 2;
                 c4 = 1;
@@ -539,7 +532,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
   });
   const items7 = [callback7, first1];
   const items8 = [setChecked2];
-  const callback8 = obj5.useCallback(function () {
+  const callback8 = obj4.useCallback(function () {
     const self = this;
     const apply = closure_0.apply;
     if (typeof apply === "unknown") {
@@ -549,49 +542,42 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     }
     return applyArgumentsResult;
   }, items7);
-  const items9 = [setChecked3];
-  const callback9 = obj5.useCallback((arg0) => {
+  const callback9 = obj4.useCallback((arg0) => {
     setChecked2(arg0);
-    closure_1_25(null);
+    closure_1_24(null);
   }, items8);
-  const callback10 = obj5.useCallback((arg0) => {
-    setChecked3(arg0);
-    closure_1_25(null);
-  }, items9);
-  const items10 = [
+  const items9 = [
     commit,
     flags,
-    tmp64,
+    tmp63,
     arg1,
     changed2,
     changes,
     isGuildCollaboration,
-    null != stateFromStores && trimmed !== tmp11,
-    tmp69,
+    null != stateFromStores && trimmed !== tmp10,
+    tmp68,
     flag,
     stateFromStores,
     arg0,
     changed,
-    tmp66,
-    save3,
-    save,
+    tmp65,
     save2,
+    save,
     first3,
     first1,
-    tmp21,
-    tmp62,
+    tmp20,
+    tmp61,
     first2,
     trimmed,
   ];
-  let obj6 = {
+  let obj5 = {
     iconURL: tmp6.iconURL,
     description: tmp6.description,
     liveReload: conjureLiveReloadSetting,
-    smartContext: conjureSmartContextSetting,
     hostApproval: conjureRequireHostApprovalSetting,
     name: str2,
-    nameError: tmp47,
-    nameChanged: null != stateFromStores && trimmed !== tmp11,
+    nameError: tmp46,
+    nameChanged: null != stateFromStores && trimmed !== tmp10,
     sharingMode: str3,
     sharingOptions: memo,
     canChangeSharing: null,
@@ -618,12 +604,11 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
     handleLiveReloadChange: null,
     handleRoleSelectionChange: null,
     ensureAppInGuild: null,
-    handleSmartContextChange: null,
     handleRequireHostApprovalChange: null,
     submit: null,
   };
-  let tmp82 = result;
-  const callback11 = obj5.useCallback(
+  let tmp80 = result;
+  const callback10 = obj4.useCallback(
     save(function* () {
       if (c4 === 2) {
         c4 = 3;
@@ -653,37 +638,37 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                 if (changed2) {
                   if (!first3) {
                     let result = null;
-                    if (closure_32) {
-                      result = tmp4(tmp92[19]).conjureProjectNameError(trimmed);
-                      const obj2 = tmp4(tmp92[19]);
+                    if (closure_31) {
+                      result = tmp4(tmp89[18]).conjureProjectNameError(trimmed);
+                      const obj2 = tmp4(tmp89[18]);
                     }
                     if (null != result) {
-                      experimental_accessibilityOrder(result);
+                      nativeID2(result);
                       c4 = 3;
                       return { value: "project", done: true };
                     } else {
                       const obj6 = {};
                       const merged = Object.assign(changes);
-                      if (closure_32) {
+                      if (closure_31) {
                         obj6.name = trimmed;
                       }
-                      let tmp43 = closure_33;
-                      if (closure_33) {
+                      let tmp43 = closure_32;
+                      if (closure_32) {
                         obj6.flags = flags;
                       }
-                      if (closure_31) {
+                      if (closure_30) {
                         obj6.share_links_enabled = first2;
                       }
-                      let tmp47 = closure_34;
-                      if (closure_34) {
+                      let tmp47 = closure_33;
+                      if (closure_33) {
                         items = [];
                         HermesBuiltin.arraySpread(first1, 0);
                         obj6.collaborator_role_ids = items.sort();
                       }
-                      if (closure_36) {
+                      if (closure_35) {
                         obj6.uses_preview_app = flag;
                       }
-                      let tmp53 = null == tmp111.guild_id;
+                      let tmp53 = null == tmp108.guild_id;
                       if (tmp53) {
                         tmp53 = null != guild_id;
                       }
@@ -699,14 +684,14 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                       if (tmp53) {
                         obj6.guild_id = guild_id;
                       }
-                      closure_21(true);
+                      closure_20(true);
+                      set(null);
                       dependencyMap(null);
-                      closure_2_25(null);
                       c3 = 2;
                       if (changed) {
                         guild_id = 3;
                         c4 = 1;
-                        const obj7 = { value: tmp4(tmp92[20]).updateProjectSettings(tmp4, obj6), done: false };
+                        const obj7 = { value: tmp4(tmp89[19]).updateProjectSettings(tmp4, obj6), done: false };
                         return obj7;
                       }
                     }
@@ -718,14 +703,14 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
             }
           } else if (1 === tmp8) {
             c3 = 0;
-            closure_128_21(false);
-            throw tmp92;
+            closure_128_20(false);
+            throw tmp89;
           } else if (2 === tmp8) {
             c3 = 1;
-            const intl = tmp4(tmp92[17]).intl;
-            closure_128_24(intl.string(guild_id(tmp92[18])["9JPr8h"]));
+            const intl = tmp4(tmp89[16]).intl;
+            closure_128_23(intl.string(guild_id(tmp89[17])["9JPr8h"]));
             c3 = 0;
-            closure_128_21(false);
+            closure_128_20(false);
             c4 = 3;
             return { value: "project", done: true };
           } else if (arg0 === 1) {
@@ -733,41 +718,41 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            closure_128_21(false);
+            closure_128_20(false);
             c4 = 3;
             const obj = { value, done: true };
             return obj;
           } else {
-            closure_128_9(closure_128_29);
-            const obj8 = { flags: closure_128_12, roleIds: null };
+            closure_128_8(closure_128_28);
+            const obj8 = { flags: closure_128_11, roleIds: null };
             const items1 = [];
-            HermesBuiltin.arraySpread(closure_128_14, 0);
+            HermesBuiltin.arraySpread(closure_128_13, 0);
             obj8.roleIds = items1;
-            closure_128_10(obj8);
-            if (null != closure_128_17) {
-              closure_128_16.setShareLinksEnabled(closure_128_17);
+            closure_128_9(obj8);
+            if (null != closure_128_16) {
+              closure_128_15.setShareLinksEnabled(closure_128_16);
             }
-            closure_128_18(null);
+            closure_128_17(null);
             closure_128_5();
           }
           if (closure_128_3()) {
             if (!closure_128_6()) {
-              const intl3 = tmp4(tmp92[17]).intl;
-              closure_128_25(intl3.string(guild_id(tmp92[18])["9JPr8h"]));
-              const tmp75 = "experimental";
+              const intl3 = tmp4(tmp89[16]).intl;
+              closure_128_24(intl3.string(guild_id(tmp89[17])["9JPr8h"]));
+              const str2 = "experimental";
             }
           } else {
-            const intl2 = tmp4(tmp92[17]).intl;
-            closure_128_24(intl2.string(guild_id(tmp92[18]).XzkNBw));
+            const intl2 = tmp4(tmp89[16]).intl;
+            closure_128_23(intl2.string(guild_id(tmp89[17]).XzkNBw));
           }
           c3 = 0;
-          closure_128_21(false);
+          closure_128_20(false);
           c4 = 3;
-        } catch (tmp92) {
+        } catch (tmp89) {
           if (tmp5 === c3) {
             c4 = tmp3;
-            throw tmp92;
-          } else if (tmp2 === tmp94) {
+            throw tmp89;
+          } else if (tmp2 === tmp91) {
             guild_id = tmp2;
           } else {
             guild_id = tmp;
@@ -775,44 +760,43 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
         }
       }
     }),
-    items10,
+    items9,
   );
   if (result) {
-    tmp82 = null != tmp21.shareLinksEnabled || tmp21.loadFailed;
-    const tmp83 = null != tmp21.shareLinksEnabled || tmp21.loadFailed;
+    tmp80 = null != tmp20.shareLinksEnabled || tmp20.loadFailed;
+    const tmp81 = null != tmp20.shareLinksEnabled || tmp20.loadFailed;
   }
-  obj6.canChangeSharing = tmp82;
-  obj6.isGuildCollaboration = isGuildCollaboration;
-  obj6.usesPreviewApp = flag;
-  obj6.canChangePreviewApp = null != uses_preview_app;
-  obj6.selectedRoleIds = first1;
+  obj5.canChangeSharing = tmp80;
+  obj5.isGuildCollaboration = isGuildCollaboration;
+  obj5.usesPreviewApp = flag;
+  obj5.canChangePreviewApp = null != uses_preview_app;
+  obj5.selectedRoleIds = first1;
   if (isGuildCollaboration) {
     isGuildCollaboration = 0 === first1.length;
   }
-  obj6.showsManageServerDefault = isGuildCollaboration;
-  obj6.supportsVisibility = result;
-  obj6.supportsCollaboration = null != stateFromStores && "guild" === stateFromStores.install_scope;
-  obj6.supportsCollaboratorRoles = result1;
-  obj6.checkingAppInGuild = tmp55;
-  obj6.saving = first3;
-  obj6.selectionError = tmp49;
-  obj6.saveError = tmp51;
-  obj6.experimentalError = tmp53;
+  obj5.showsManageServerDefault = isGuildCollaboration;
+  obj5.supportsVisibility = result;
+  obj5.supportsCollaboration = null != stateFromStores && "guild" === stateFromStores.install_scope;
+  obj5.supportsCollaboratorRoles = result1;
+  obj5.checkingAppInGuild = tmp54;
+  obj5.saving = first3;
+  obj5.selectionError = tmp48;
+  obj5.saveError = tmp50;
+  obj5.experimentalError = tmp52;
   if (changed2) {
     changed2 = "" !== trimmed;
   }
-  obj6.canSave = changed2;
-  obj6.handleIconChange = callback;
-  obj6.handleNameChange = callback2;
-  obj6.handleDescriptionChange = callback1;
-  obj6.handleFlagChange = callback3;
-  obj6.handleSharingModeChange = callback4;
-  obj6.handleUsesPreviewAppChange = callback5;
-  obj6.handleLiveReloadChange = callback6;
-  obj6.handleRoleSelectionChange = callback8;
-  obj6.ensureAppInGuild = callback7;
-  obj6.handleSmartContextChange = callback9;
-  obj6.handleRequireHostApprovalChange = callback10;
-  obj6.submit = callback11;
-  return obj6;
+  obj5.canSave = changed2;
+  obj5.handleIconChange = callback;
+  obj5.handleNameChange = callback2;
+  obj5.handleDescriptionChange = callback1;
+  obj5.handleFlagChange = callback3;
+  obj5.handleSharingModeChange = callback4;
+  obj5.handleUsesPreviewAppChange = callback5;
+  obj5.handleLiveReloadChange = callback6;
+  obj5.handleRoleSelectionChange = callback8;
+  obj5.ensureAppInGuild = callback7;
+  obj5.handleRequireHostApprovalChange = callback9;
+  obj5.submit = callback10;
+  return obj5;
 }

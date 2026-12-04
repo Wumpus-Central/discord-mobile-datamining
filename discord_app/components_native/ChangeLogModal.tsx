@@ -8,9 +8,9 @@ import Navigator from "../design/components/Navigator/native/Navigator.native.ts
 import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate.tsx";
 import openMediaModal from "../modules/media_viewer/native/components/openMediaModal.tsx";
 import common_VideoDefault from "common/Video.tsx";
-import _modDef11051 from "../../_runtime/metro/11051__.js";
+import _modDef11052 from "../../_runtime/metro/11052__.js";
 import TouchableHitBoxDefault from "../design/void/TouchableHitBox/native/TouchableHitBox.tsx";
-import _modDef17469 from "../../_runtime/metro/17469__.js";
+import _modDef17471 from "../../_runtime/metro/17471__.js";
 import noop from "../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -308,7 +308,7 @@ prototype["renderVideo"] = function renderVideo() {
         },
         useLocalHTML: true,
       };
-      items = [closure_7(_modDef17469, obj4)];
+      items = [closure_7(_modDef17471, obj4)];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };
@@ -358,14 +358,14 @@ prototype["renderVideo"] = function renderVideo() {
     const obj10 = {
       accessibilityLabel: "Play Video",
       accessibilityRole: "button",
-      source: _modDef11051,
+      source: _modDef11052,
       onPress: self.playVideo,
       style: tmp.playButton,
       iconSize: tmp18(1188).IconSizes.CUSTOM,
       iconStyle: tmp.playIcon,
     };
     obj9.children = closure_7(TouchableHitBoxDefault, obj10);
-    tmp12Result = closure_7(tmp18(6833).PressableOpacity, obj9);
+    tmp12Result = closure_7(tmp18(6835).PressableOpacity, obj9);
     const tmp15Result = TouchableHitBoxDefault;
   }
   items1[1] = tmp12Result;

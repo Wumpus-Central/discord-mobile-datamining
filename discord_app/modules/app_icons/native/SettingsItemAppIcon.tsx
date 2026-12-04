@@ -7,7 +7,7 @@ import AppIconDefault from "AppIcon.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const getIconById = fn(10026).getIconById;
+const getIconById = fn(10027).getIconById;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let obj2 = { icon: { borderRadius: nativeDefault.radii.round } };

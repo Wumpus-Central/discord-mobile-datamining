@@ -3,13 +3,13 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import native from "../../../design/void/native.tsx";
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import LinkingDefault from "../../../lib/native/Linking.tsx";
-import _modDef7908 from "../../../../_runtime/metro/07908__.js";
+import _modDef7909 from "../../../../_runtime/metro/07909__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
 require = fn;
-const GameConsoleConstants = fn(7900);
+const GameConsoleConstants = fn(7901);
 ({ XBOX_ANDROID_APP_LINK: c3, XBOX_IOS_APP_LINK: closure_4 } = GameConsoleConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
@@ -34,7 +34,7 @@ export default function XboxInstallAlert(arg0) {
   obj.cancelText = intl4.string(require("util").t.kYaBOg);
   obj.fillCancelText = true;
   obj.renderConfirmRightIcon = function renderConfirmRightIcon() {
-    return jsx(native.Icon, { source: _modDef7908, style: closure_0.externalLinkIcon });
+    return jsx(native.Icon, { source: _modDef7909, style: closure_0.externalLinkIcon });
   };
   obj.onConfirm = function onConfirm() {
     const obj = closure_0(1381);

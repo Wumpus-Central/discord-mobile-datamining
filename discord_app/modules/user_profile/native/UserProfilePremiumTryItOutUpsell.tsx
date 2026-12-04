@@ -10,7 +10,7 @@ const _modDef1658 = _mod1658;
 const UserProfileUpsellCardV2Default = UserProfileUpsellCardV2;
 
 require = fn;
-const PROFILE_SIDE_PADDING = fn(7685).PROFILE_SIDE_PADDING;
+const PROFILE_SIDE_PADDING = fn(7687).PROFILE_SIDE_PADDING;
 const jsx = fn(21).jsx;
 let closure_5 = { mass: 1, damping: 25, stiffness: 400, overshootClamping: false };
 const createStyles = fn(5218);

@@ -26,7 +26,7 @@ obj2.bar = {
   gap: nativeDefault.space.PX_12,
   paddingVertical: nativeDefault.space.PX_12,
   paddingHorizontal: nativeDefault.space.PX_16,
-  borderBottomWidth: fn(11626).PINOT_MEMBER_NOTICE_BORDER_WIDTH,
+  borderBottomWidth: fn(11627).PINOT_MEMBER_NOTICE_BORDER_WIDTH,
   borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO,
   backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO,
 };
@@ -80,8 +80,8 @@ export function PinotMemberNoticeBar(channel) {
     const result = PinotAnalytics.trackPinotNoticeAction({ noticeType: "member_channel", channel }, "dismiss");
     onDismiss();
   };
-  obj5.children = closure_6(channel(6908).XSmallIcon, { size: "sm", color: "icon-muted" });
-  items1[1] = closure_6(channel(6833).PressableOpacity, obj5);
+  obj5.children = closure_6(channel(6910).XSmallIcon, { size: "sm", color: "icon-muted" });
+  items1[1] = closure_6(channel(6835).PressableOpacity, obj5);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
   return closure_6(View, obj);

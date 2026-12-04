@@ -69,14 +69,14 @@ function ChannelPermissionSyncModule(channel) {
               const obj8 = PermissionUtilsAll;
               const syncedPermissionOverwrites = obj8.getSyncedPermissionOverwrites(
                 tmp5,
-                tmp2(11991).getAppChannelBotUserId(tmp2),
+                tmp2(11992).getAppChannelBotUserId(tmp2),
               );
               closure_128_0 = syncedPermissionOverwrites;
-              const obj9 = tmp2(11991);
+              const obj9 = tmp2(11992);
               c2 = 1;
               c3 = 1;
               const obj5 = {
-                value: tmp2(9157).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
+                value: tmp2(9158).checkChattableChannelThresholdMetAfterChannelPermissionDeny(
                   tmp2,
                   syncedPermissionOverwrites[guild_id].deny,
                   syncedPermissionOverwrites[guild_id].allow,
@@ -95,7 +95,7 @@ function ChannelPermissionSyncModule(channel) {
           } else {
             if (value) {
               const obj7 = { permissionOverwrites: null };
-              const obj = tmp2(8236);
+              const obj = tmp2(8237);
               obj7.permissionOverwrites = category(12).values(closure_128_0);
               obj.saveChannel(tmp2.id, obj7);
               const obj3 = category(12);
@@ -135,12 +135,12 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   let obj5 = { title: formatToPlainStringResult, hasIcons: true, children: null };
-  let obj6 = { icon: closure_16(channel(13715).RefreshIcon, {}), label: null, onPress: null };
+  let obj6 = { icon: closure_16(channel(13716).RefreshIcon, {}), label: null, onPress: null };
   let intl2 = tmp3(1113).intl;
   obj6.label = intl2.string(channel(1113).t.NVwuHq);
   obj6.onPress = callback;
-  obj5.children = closure_16(channel(6824).TableRow, obj6);
-  obj2.children = closure_16(channel(6915).TableRowGroup, obj5);
+  obj5.children = closure_16(channel(6826).TableRow, obj6);
+  obj2.children = closure_16(channel(6917).TableRowGroup, obj5);
   return closure_16(View, obj2);
 }
 function AddPermission() {
@@ -238,7 +238,7 @@ function RoleOverwrites(guild) {
       role.id,
     );
   });
-  obj4.children = closure_16(guild(6915).TableRowGroup, obj5);
+  obj4.children = closure_16(guild(6917).TableRowGroup, obj5);
   return closure_16(View, obj4);
 }
 function MemberRow(arg0) {
@@ -294,7 +294,7 @@ function MemberOverwrites(channel) {
         user.id,
       );
     });
-    obj2.children = closure_16(guild_id(6915).TableRowGroup, obj3);
+    obj2.children = closure_16(guild_id(6917).TableRowGroup, obj3);
     tmp4 = closure_16(View, obj2);
   }
   return tmp4;

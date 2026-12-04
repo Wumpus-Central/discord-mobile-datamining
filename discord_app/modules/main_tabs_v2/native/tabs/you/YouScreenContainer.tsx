@@ -11,7 +11,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const RootNavigatorScreen = fn(10278).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10279).RootNavigatorScreen;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let obj = {

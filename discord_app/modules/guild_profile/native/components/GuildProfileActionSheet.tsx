@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import LinearGradientDefault from "../../../../../_runtime/05763_LinearGradient.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import BottomSheetModal from "../../../../../_runtime/06963_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../_runtime/06965_BottomSheetModal.js";
 import Sheet_BottomSheet from "../../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import ActionSheetHeaderBar from "../../../../design/components/Sheet/native/ActionSheetHeaderBar.native.tsx";
 import GuildProfileSheetBodyDefault from "GuildProfileSheetBody.tsx";
@@ -36,9 +36,9 @@ export default function GuildProfileActionSheet(guildId) {
   const tmp = useThemeDefault();
   const backgroundColor = guildId(5727).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
   let obj = guildId(5727);
-  const bottomSheetRef = guildId(8677).useBottomSheetRef();
+  const bottomSheetRef = guildId(8678).useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
-  const obj2 = guildId(8677);
+  const obj2 = guildId(8678);
   const token = guildId(5727).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   items = [token];
   colors = noop.useMemo(() => {

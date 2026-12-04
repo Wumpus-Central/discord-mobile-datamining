@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useFontScale from "../../../screen/native/useFontScale.tsx";
 import useScaledTextLineHeight from "../../../screen/native/useScaledTextLineHeight.android.tsx";
-import inlineStyles from "../../../../../_runtime/08070_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08071_inlineStyles.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const inlineStylesDefault = inlineStyles;
@@ -15,7 +15,7 @@ const CHECKPOINT_PRIMARY = fn(6145).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PlatformUtils = fn(1361);
-const CheckpointCustomizationUtils = fn(6512);
+const CheckpointCustomizationUtils = fn(6513);
 const points = CheckpointCustomizationUtils.getChamferedRectPoints(75, 22, 5.5);
 const createStyles = fn(5218);
 let obj4 = {

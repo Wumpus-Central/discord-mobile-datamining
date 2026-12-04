@@ -10,7 +10,7 @@ import GuildStore from "../../../stores/GuildStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let useStickerPickerStore = fn(11043).useStickerPickerStore;
+let useStickerPickerStore = fn(11044).useStickerPickerStore;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_8,
@@ -272,9 +272,9 @@ export default function _default(categories) {
   );
   let obj = { portalHostName: "expression-footer", style: categories.style, children: null };
   const tmp17 = categoryIndex;
-  const tmp19 = categoryIndex(11008)();
+  const tmp19 = categoryIndex(11009)();
   const items9 = [
-    closure_14(categoryIndex(7393), {
+    closure_14(categoryIndex(7395), {
       estimatedListSize: "windowSize",
       horizontal: true,
       itemSize: EXPRESSION_FOOTER_HEIGHT,
@@ -300,12 +300,12 @@ export default function _default(categories) {
     const items10 = [,];
     ({ item: arr11[0], fadedItem: arr11[1] } = tmp);
     obj4.style = items10;
-    const obj5 = { style: tmp.guildIcon, source: tmp17(11075) };
+    const obj5 = { style: tmp.guildIcon, source: tmp17(11076) };
     obj4.children = closure_14(categories(1188).Icon, obj5);
     obj3.children = closure_14(closure_5, obj4);
-    tmp22Result = closure_14(categories(6833).PressableOpacity, obj3);
+    tmp22Result = closure_14(categories(6835).PressableOpacity, obj3);
   }
   items9[1] = tmp22Result;
   obj.children = items9;
-  return closure_15(categoryIndex(11009), obj);
+  return closure_15(categoryIndex(11010), obj);
 }

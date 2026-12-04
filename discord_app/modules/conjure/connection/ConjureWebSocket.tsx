@@ -445,34 +445,6 @@ prototype["sendForceCompaction"] = function sendForceCompaction() {
   const error = new Error("WebSocket not open");
   throw error;
 };
-prototype["sendUndoContextSwitch"] = function sendUndoContextSwitch(id) {
-  const self = this;
-  if (null != this.socket) {
-    const _WebSocket = WebSocket;
-    if (self.socket.readyState === WebSocket.OPEN) {
-      const socket = self.socket;
-      const _JSON = JSON;
-      const obj = { type: "undo_context_switch", id };
-      socket.send(JSON.stringify(obj));
-    }
-  }
-  const error = new Error("WebSocket not open");
-  throw error;
-};
-prototype["sendSmartContext"] = function sendSmartContext(enabled) {
-  const self = this;
-  if (null != this.socket) {
-    const _WebSocket = WebSocket;
-    if (self.socket.readyState === WebSocket.OPEN) {
-      const socket = self.socket;
-      const _JSON = JSON;
-      const obj = { type: "set_smart_context", enabled };
-      socket.send(JSON.stringify(obj));
-    }
-  }
-  const error = new Error("WebSocket not open");
-  throw error;
-};
 prototype["sendDownstreamUpdates"] = function sendDownstreamUpdates(enabled) {
   const self = this;
   if (null != this.socket) {

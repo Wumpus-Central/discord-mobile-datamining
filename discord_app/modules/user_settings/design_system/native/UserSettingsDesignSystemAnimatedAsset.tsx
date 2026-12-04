@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(17772, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(17774, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -313,7 +313,7 @@ let closure_13 = {
   "300 × 300": { width: 300, height: 300 },
   "340 × 120": { width: 340, height: 120 },
 };
-let closure_14 = { "Asset's own": "unicodeVersion", "1/1": "Text", "16/9": "Error", "4/3": "apply", "9/16": "Array" };
+let closure_14 = { "Asset's own": "color", "1/1": null, "16/9": null, "4/3": null, "9/16": null };
 let items = [
   "Asset default",
   "center",
@@ -327,11 +327,11 @@ let items = [
   "bottom-right",
 ];
 let obj = {
-  "Asset default": "unicodeVersion",
-  Transparent: false,
-  "Opaque #5865f2": false,
-  "Translucent #5865f280": false,
-  "Translucent red #ff000080": 0.00000009313235189231132,
+  "Asset default": "color",
+  Transparent: 1094846053,
+  "Opaque #5865f2": 1996489129,
+  "Translucent #5865f280": 16777564,
+  "Translucent red #ff000080": 301490257,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5218);

@@ -48,10 +48,10 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: "FRAME",
-    externalChildren: null,
-    expandedChildren: null,
-    children: false,
+    label: "guild",
+    externalChildren: "2026-04_voice_call_trigger_point",
+    expandedChildren: "Voice Call Trigger Point Experiment",
+    children: null,
   };
   const tmp6 = useGuildsBarBottomRightBadgeDefault({ mentionCount: 0 });
   const tmp7 = stateFromStores ? colors.WHITE : colors.MOBILE_GUILDBAR_ICON_DEFAULT;
@@ -68,9 +68,9 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: "FRAME",
-    externalChildren: null,
-    expandedChildren: null,
-    children: false,
+    label: "guild",
+    externalChildren: "2026-04_voice_call_trigger_point",
+    expandedChildren: "Voice Call Trigger Point Experiment",
+    children: null,
   });
 });

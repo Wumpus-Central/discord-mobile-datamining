@@ -149,13 +149,13 @@ export default function QuestHomeSortingFilteringBottomSheet(onSortMethodChange)
       const options = heading.options;
       obj.children = options.map((item, index) => {
         const obj = {
-          label: onSortMethodChange(9813).getFilterTypeText(item.filter),
+          label: onSortMethodChange(9814).getFilterTypeText(item.filter),
           onPress(arg0) {
             return closure_2_8(closure_0, arg0);
           },
           checked: closure_4.some((group) => group.group === item.group && group.filter === arr.filter),
         };
-        return ref(onSortMethodChange(6823).TableCheckboxRow, obj, index);
+        return ref(onSortMethodChange(6825).TableCheckboxRow, obj, index);
       });
       return metroImportDefault(TableRowGroup.TableRowGroup, obj, index);
     }),

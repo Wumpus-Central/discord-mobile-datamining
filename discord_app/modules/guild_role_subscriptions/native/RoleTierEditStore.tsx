@@ -78,7 +78,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0) => {
     return (async () => {
       closure_1 = tmp3;
       priceTiers(1265).batchUpdates(() => priceTiers({ priceTierState: constants.LOADING }));
-      await closure_2_2(7713).getPriceTiers(priceTiers);
+      await closure_2_2(7715).getPriceTiers(priceTiers);
       if (1 === tmp7) {
         c2 = 0;
         priceTiers(1265).batchUpdates(() => priceTiers({ priceTierState: constants.ERROR }));

@@ -86,7 +86,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
   });
   AnalyticsUtilsDefault.track(AnalyticEvents.MARK_AS_READ, { source, type: "guild" });
   let obj3 = { source, type: "guild" };
-  return mapped(7579).bulkAck(mapped, onFinished);
+  return mapped(7581).bulkAck(mapped, onFinished);
 }
 export function markChannelsAsRead(arr, source, onFinished) {
   const mapped = arr.map((channelId) => {

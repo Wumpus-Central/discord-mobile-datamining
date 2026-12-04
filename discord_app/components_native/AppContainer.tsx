@@ -21,11 +21,11 @@ import useIsScreenLandscape from "../modules/screen/useIsScreenLandscape.native.
 import getChannelDetailsFromRouteDefault from "../modules/navigation/native/getChannelDetailsFromRoute.tsx";
 import StartupProfiler from "../modules/app_startup/StartupProfiler.tsx";
 import WebViewContext from "../modules/embedded_apps/native/WebViewContext.tsx";
-import MemoryRouter from "../../_runtime/14366_MemoryRouter.js";
+import MemoryRouter from "../../_runtime/14367_MemoryRouter.js";
 import RouteManagerDefault from "../modules/routing/RouteManager.tsx";
 import DiscordGestureHandlerRootViewDefault from "../modules/gesture_handler/native/DiscordGestureHandlerRootView.android.tsx";
 import MainNavigationLoggerDefault from "../modules/main_tabs_v2/helpers/MainNavigationLogger.tsx";
-import ReanimatedScreenProvider from "../../_runtime/16284_ReanimatedScreenProvider.js";
+import ReanimatedScreenProvider from "../../_runtime/16285_ReanimatedScreenProvider.js";
 import RootThemeContextProvider from "../modules/themes/RootThemeContextProvider.native.tsx";
 import AccessibilityPreferencesContextProviderDefault from "../modules/a11y/native/AccessibilityPreferencesContextProvider.native.tsx";
 import ErrorBoundaryDefault from "ErrorBoundary.tsx";
@@ -207,7 +207,7 @@ function AppNavigationContainerOrEmpty(arg0) {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let closure_7 = fn(10751).handleHistoryStoreNavigationChange;
+let closure_7 = fn(10752).handleHistoryStoreNavigationChange;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ComponentActions: closure_12, Routes: map1 } = Constants);
 const isStaticChannelRoute = fn(5074).isStaticChannelRoute;
@@ -225,17 +225,17 @@ let result = module_1658.configureReanimatedLogger({ level: fn(1658).ReanimatedL
 try {
   fn(5664).enableFreeze();
   let obj6 = fn(5664);
-  let obj8 = { useTrackNavigatorScreenImpression: fn(16281).useTrackNavigatorScreenImpression };
-  fn(7373).setDesignConfig(obj8);
+  let obj8 = { useTrackNavigatorScreenImpression: fn(16282).useTrackNavigatorScreenImpression };
+  fn(7375).setDesignConfig(obj8);
   let c23 = false;
   let closure_24 = {
     code: "(function AppContainerTsx1(){let[RNScreensTurboModule]=this.__closure;global.RNScreensTurboModule=RNScreensTurboModule;})",
   };
-  let obj7 = fn(7373);
+  let obj7 = fn(7375);
   const result1 = SentryUtilsDefault.profiledRootComponent(function AppContainer(children) {
     children = children.children;
     const appEntryKey = children.appEntryKey;
-    const requestGatewaySocket = appEntryKey(16283).useRequestGatewaySocket("AppContainer:" + appEntryKey);
+    const requestGatewaySocket = appEntryKey(16284).useRequestGatewaySocket("AppContainer:" + appEntryKey);
     const effect = noop.useEffect(() => {
       if (!c23) {
         items = [closure_24, RNScreensTurboModule.RNScreensTurboModule];
@@ -267,8 +267,8 @@ try {
       }
       const obj = appEntryKey(1381);
     }, []);
-    let obj = appEntryKey(16283);
-    const riveAppStatePlaybackExperiment = appEntryKey(17951).useRiveAppStatePlaybackExperiment("AppContainer");
+    let obj = appEntryKey(16284);
+    const riveAppStatePlaybackExperiment = appEntryKey(17953).useRiveAppStatePlaybackExperiment("AppContainer");
     closure_129_0 = riveAppStatePlaybackExperiment;
     items = [riveAppStatePlaybackExperiment];
     const memo = noop.useMemo(() => {

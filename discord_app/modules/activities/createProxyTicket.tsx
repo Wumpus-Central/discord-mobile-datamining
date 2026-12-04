@@ -261,9 +261,9 @@ let closure_15 = async function _mintProxyTicket(arg0) {
         const _fetch = fetch;
         const obj = closure_1_0(5338);
         obj.ignoreErrors(
-          fetch(closure_1_0(7803).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }),
+          fetch(closure_1_0(7805).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }),
         );
-        const obj2 = closure_1_0(7803);
+        const obj2 = closure_1_0(7805);
       }
     })(closure_0);
     const obj4 = { use_stateless_ticket: true };
@@ -309,7 +309,7 @@ function getPrewarmURL(arg0) {
   }
 }
 const Endpoints = fn(1071).Endpoints;
-const TRACE_GRANT_HEADER = fn(7805).TRACE_GRANT_HEADER;
+const TRACE_GRANT_HEADER = fn(7807).TRACE_GRANT_HEADER;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/createProxyTicket.tsx");

@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/BookmarkOutlineIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod11935 from "../../../../../../../_runtime/metro/11935__.js";
+import _mod11936 from "../../../../../../../_runtime/metro/11936__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,5 +16,5 @@ export function BookmarkOutlineIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11935, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11936, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

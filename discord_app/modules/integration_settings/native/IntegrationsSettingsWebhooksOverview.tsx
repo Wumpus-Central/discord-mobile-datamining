@@ -254,7 +254,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   }
   items[1] = tmp4Result;
   if (0 === found.length) {
-    const obj2 = { Illustration: webhookType(19821).WebhookEmpty, title: null };
+    const obj2 = { Illustration: webhookType(19822).WebhookEmpty, title: null };
     if (webhookType === constants3.CHANNEL_FOLLOWER) {
       const intl2 = webhookType(1113).intl;
       dkHRkE = webhookType(1113).t.dkHRkE;
@@ -285,7 +285,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
       }),
     };
     const obj4 = { children: null };
-    items[2] = closure_18(webhookType(6915).TableRowGroup, obj3);
+    items[2] = closure_18(webhookType(6917).TableRowGroup, obj3);
     obj4.children = items;
     return closure_20(closure_19, obj4);
   }

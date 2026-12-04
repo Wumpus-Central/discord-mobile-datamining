@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/user_settings/quests/native/Q
 
 export function QuestCardPreview(quest) {
   quest = quest.quest;
-  return jsx(quest(14389).QuestContentImpressionTrackerNative, {
+  return jsx(quest(14390).QuestContentImpressionTrackerNative, {
     questOrQuests: quest,
     questContent: quest(6081).QuestContent.INTERNAL_PREVIEW_TOOL,
     sourceQuestContent: quest(6081).QuestContent.INTERNAL_PREVIEW_TOOL,

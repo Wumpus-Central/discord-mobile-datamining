@@ -29,12 +29,12 @@ class VoiceNotificationManager {
     obj.voiceServiceHandlerId = 9000;
     obj.state = {
       channelId: "Symbol",
-      connectionState: "metadata",
+      connectionState: "default",
       selfMute: false,
-      deafened: "staff",
-      isPushToTalk: null,
-      embeddedActivity: "\u{1F469}\u{1F3FC}\u200D\u2764\uFE0F\u200D\u{1F48B}\u200D\u{1F468}\u{1F3FD}",
-      isStreaming: true,
+      deafened: "no-hide-descendants",
+      isPushToTalk: "body-xs/semibold",
+      embeddedActivity: "text-overlay-light",
+      isStreaming: null,
     };
     obj.handleVoiceStateChange = function handleVoiceStateChange() {
       const channelId = RTCConnectionStore.getChannelId();
@@ -154,8 +154,8 @@ class VoiceNotificationManager {
               name = application.name;
             }
             const _HermesInternal = HermesInternal;
-            str2 = " - " + tmp16(10483)(name);
-            const tmp16Result = tmp16(10483);
+            str2 = " - " + tmp16(10484)(name);
+            const tmp16Result = tmp16(10484);
           }
           obj = {
             title: null,
@@ -175,7 +175,7 @@ class VoiceNotificationManager {
           obj.title = obj2(5832).computeChannelName(channel, UserStore, RelationshipStore);
           const _HermesInternal2 = HermesInternal;
           obj.content = "" + obj3.getStatus(connectionState).connectionStatusText + str2;
-          obj.priority = obj2(10896).ServiceNotificationPriority.HIGH;
+          obj.priority = obj2(10897).ServiceNotificationPriority.HIGH;
           obj.contentAction = updateServiceHandlerResult.createAction(channel, "SelectVoiceChannel", undefined);
           const intl = obj2(1113).intl;
           const string = intl.string;
@@ -196,21 +196,21 @@ class VoiceNotificationManager {
           }
           items[1] = updateServiceHandlerResult.createAction(channel, "ToggleDeafen", string2Result);
           obj.auxiliaryActions = items;
-          let intl3 = tmp23(10896).ServiceNotificationType;
+          let intl3 = tmp23(10897).ServiceNotificationType;
           obj.type = isStreaming ? intl3.SCREEN_SHARE : intl3.VOICE_CALL;
           obj.icon = stringResult1;
           obj.color = callIcon;
           const obj5 = obj2(5832);
-          obj.acquireWifiLock = obj2(16136).shouldAcquireCallWifiLock();
+          obj.acquireWifiLock = obj2(16137).shouldAcquireCallWifiLock();
           intl3 = tmp23(1113).intl;
           stringResult1 = intl3.string(obj2(1113).t["6vrfgt"]);
           obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
           callIcon = updateServiceHandlerResult.getCallIcon(channel);
           obj.callIcon = callIcon;
-          tmp16 = tmp16(10893);
+          tmp16 = tmp16(10894);
           updateServiceHandler = tmp16.updateServiceHandler;
           updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-          const tmp23Result = obj2(16136);
+          const tmp23Result = obj2(16137);
         } else {
           obj2 = ForegroundServiceManagerDefault;
           obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);
@@ -249,8 +249,8 @@ prototype["getCallIcon"] = function getCallIcon(channel) {
   if (null != guild) {
     let channelIconURL = React5(guild, 128);
   } else {
-    channelIconURL = obj2(14706).getChannelIconURL(channel, 128);
-    const obj = obj2(14706);
+    channelIconURL = obj2(14708).getChannelIconURL(channel, 128);
+    const obj = obj2(14708);
   }
   let tmp6 = channelIconURL;
   if (typeof channelIconURL === "number") {
@@ -273,12 +273,12 @@ obj2 = Object.create(VoiceNotificationManager.prototype);
 obj2.voiceServiceHandlerId = 9000;
 obj2.state = {
   channelId: "Symbol",
-  connectionState: "metadata",
+  connectionState: "default",
   selfMute: false,
-  deafened: "staff",
-  isPushToTalk: null,
-  embeddedActivity: "\u{1F469}\u{1F3FC}\u200D\u2764\uFE0F\u200D\u{1F48B}\u200D\u{1F468}\u{1F3FD}",
-  isStreaming: true,
+  deafened: "no-hide-descendants",
+  isPushToTalk: "body-xs/semibold",
+  embeddedActivity: "text-overlay-light",
+  isStreaming: null,
 };
 obj2.handleVoiceStateChange = function handleVoiceStateChange() {
   const channelId = RTCConnectionStore.getChannelId();
@@ -398,8 +398,8 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
           name = application.name;
         }
         const _HermesInternal = HermesInternal;
-        str2 = " - " + tmp16(10483)(name);
-        const tmp16Result = tmp16(10483);
+        str2 = " - " + tmp16(10484)(name);
+        const tmp16Result = tmp16(10484);
       }
       obj = {
         title: null,
@@ -419,7 +419,7 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       obj.title = obj2(5832).computeChannelName(channel, UserStore, RelationshipStore);
       const _HermesInternal2 = HermesInternal;
       obj.content = "" + obj3.getStatus(connectionState).connectionStatusText + str2;
-      obj.priority = obj2(10896).ServiceNotificationPriority.HIGH;
+      obj.priority = obj2(10897).ServiceNotificationPriority.HIGH;
       obj.contentAction = updateServiceHandlerResult.createAction(channel, "SelectVoiceChannel", undefined);
       const intl = obj2(1113).intl;
       const string = intl.string;
@@ -440,21 +440,21 @@ obj2.handleUpdate = function handleUpdate(connectionState) {
       }
       items[1] = updateServiceHandlerResult.createAction(channel, "ToggleDeafen", string2Result);
       obj.auxiliaryActions = items;
-      let intl3 = tmp23(10896).ServiceNotificationType;
+      let intl3 = tmp23(10897).ServiceNotificationType;
       obj.type = isStreaming ? intl3.SCREEN_SHARE : intl3.VOICE_CALL;
       obj.icon = stringResult1;
       obj.color = callIcon;
       const obj5 = obj2(5832);
-      obj.acquireWifiLock = obj2(16136).shouldAcquireCallWifiLock();
+      obj.acquireWifiLock = obj2(16137).shouldAcquireCallWifiLock();
       intl3 = tmp23(1113).intl;
       stringResult1 = intl3.string(obj2(1113).t["6vrfgt"]);
       obj.hangUpAction = updateServiceHandlerResult.createAction(channel, "Disconnect", stringResult1);
       callIcon = updateServiceHandlerResult.getCallIcon(channel);
       obj.callIcon = callIcon;
-      tmp16 = tmp16(10893);
+      tmp16 = tmp16(10894);
       updateServiceHandler = tmp16.updateServiceHandler;
       updateServiceHandlerResult = updateServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId, obj);
-      const tmp23Result = obj2(16136);
+      const tmp23Result = obj2(16137);
     } else {
       obj2 = ForegroundServiceManagerDefault;
       obj2.removeServiceHandler(updateServiceHandlerResult.voiceServiceHandlerId);

@@ -504,15 +504,17 @@ function fetchDiscoverDehydrated(arg0) {
             closure_129_4 = closure_3;
             if (closure_130_10) {
               if (closure_130_15()) {
-                closure_129_0 = canRun.fail();
-                const _Date = Date;
-                let num7 = 0;
-                const sum = Date.now() + closure_129_0;
-                if (closure_129_0 === canRun.max) {
-                  const _Math = Math;
-                  num7 = Math.random() * closure_129_0;
+                if (null == closure_130_11) {
+                  closure_129_0 = canRun.fail();
+                  const _Date = Date;
+                  let num7 = 0;
+                  const sum = Date.now() + closure_129_0;
+                  if (closure_129_0 === canRun.max) {
+                    const _Math = Math;
+                    num7 = Math.random() * closure_129_0;
+                  }
+                  closure_13 = sum + num7;
                 }
-                closure_13 = sum + num7;
                 if (null != closure_129_4) {
                   if (typeof closure_129_4 === "object") {
                     if ("status" in closure_129_4) {
@@ -591,14 +593,14 @@ function fetchDiscoverDehydrated(arg0) {
           notifyDiscoverRequestListeners();
           c6 = 3;
         }
-      } catch (tmp78) {
-        closure_3 = tmp78;
+      } catch (tmp80) {
+        closure_3 = tmp80;
         if (tmp5 === c4) {
           c6 = tmp3;
-          throw tmp78;
-        } else if (tmp2 === tmp80) {
+          throw tmp80;
+        } else if (tmp2 === tmp82) {
           c5 = tmp2;
-        } else if (tmp === tmp80) {
+        } else if (tmp === tmp82) {
           c5 = tmp;
         } else {
           c5 = tmp6;
@@ -952,11 +954,11 @@ export default {
                 }
                 closure_16 = {};
                 { picks: null }.picks = tmp3.getPicks();
-                const discoverRequestGuard = _null(8946).discoverRequestGuard;
-                discoverRequestGuard.observeGate(_null(8947).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
-                const discoverRequestGuard2 = _null(8946).discoverRequestGuard;
+                const discoverRequestGuard = _null(8947).discoverRequestGuard;
+                discoverRequestGuard.observeGate(_null(8948).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+                const discoverRequestGuard2 = _null(8947).discoverRequestGuard;
                 discoverRequestGuard2.commitPicker();
-                const discoverRequestGuard3 = _null(8946).discoverRequestGuard;
+                const discoverRequestGuard3 = _null(8947).discoverRequestGuard;
                 authSessionIdHash = tmp48.getAuthSessionIdHash();
                 let _null2 = authSessionIdHash;
                 if (authSessionIdHash == null) {
@@ -965,7 +967,7 @@ export default {
                 const clearDiscoverSnapshot = tmp66.clearDiscoverSnapshot;
                 dependencyMap = clearDiscoverSnapshot;
                 const obj7 = { picks: null };
-                const obj8 = _null(8947);
+                const obj8 = _null(8948);
                 if (clearDiscoverSnapshot == null) {
                   dependencyMap = false;
                 }
@@ -1007,9 +1009,9 @@ export default {
                   const obj13 = { value: HTTP.get(request), done: false };
                   return obj13;
                 }
-                tmp38Result = tmp38(8947);
+                tmp38Result = tmp38(8948);
               }
-              obj9 = _null(8954);
+              obj9 = _null(8955);
             }
           } else {
             if (1 === tmp8) {

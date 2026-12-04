@@ -176,9 +176,9 @@ const CheckpointConstants = fn(6145);
   CheckpointVersions: closure_9,
 } = CheckpointConstants);
 let items = [fn(5434).TimeUnits.HOURS, fn(5434).TimeUnits.MINUTES];
-const items1 = [fn(6168).CheckpointCardTypes.DEFAULT, fn(6168).CheckpointCardTypes.CHARACTER_ONLY];
+const items1 = [fn(6169).CheckpointCardTypes.DEFAULT, fn(6169).CheckpointCardTypes.CHARACTER_ONLY];
 const set = new Set(items1);
-const items2 = [fn(6168).CheckpointCardTypes.DEFAULT, fn(6168).CheckpointCardTypes.STATS_ONLY];
+const items2 = [fn(6169).CheckpointCardTypes.DEFAULT, fn(6169).CheckpointCardTypes.STATS_ONLY];
 const set1 = new Set(items2);
 const items3 = [128, 256, 512, 768, 1024];
 const items4 = [...items3];

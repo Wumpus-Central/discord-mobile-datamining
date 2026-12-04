@@ -21,7 +21,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const EmojiCategoryTypes = fn(6093).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(10934).IMAGE_SIZE;
+const IMAGE_SIZE = fn(10935).IMAGE_SIZE;
 const Constants = fn(1071);
 ({
   AnalyticsObjects: closure_6,

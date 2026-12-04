@@ -24,11 +24,11 @@ function MessageContent(arg0) {
   let roleStyle;
   const tmp = closure_13();
   items = [message.author.id];
-  const subscribeGuildMembers = message(12279).useSubscribeGuildMembers(
+  const subscribeGuildMembers = message(12280).useSubscribeGuildMembers(
     { [thread.guild_id]: items },
     "ThreadBrowserRowSubtext",
   );
-  let obj = message(12279);
+  let obj = message(12280);
   const items1 = [UserStore];
   const stateFromStores = message(504).useStateFromStores(items1, () => {
     let author = UserStore.getUser(message.author.id);
@@ -44,9 +44,9 @@ function MessageContent(arg0) {
   ({ nick: c2, colorString: c3, colorStrings: c4 } = useMessageAuthorDefault(message));
   let tmp4 = useMessageAuthorDefault(message);
   const extractTimestampResult = SnowflakeUtilsDefault.extractTimestamp(message.id);
-  const timestampString = message(8276).getTimestampString(extractTimestampResult);
-  const obj5 = message(8276);
-  const timestampAccessibilityLabel = message(8276).getTimestampAccessibilityLabel(extractTimestampResult);
+  const timestampString = message(8277).getTimestampString(extractTimestampResult);
+  const obj5 = message(8277);
+  const timestampAccessibilityLabel = message(8277).getTimestampAccessibilityLabel(extractTimestampResult);
   roleStyle = useHasEnhancedRoleColorsDefault(thread.guild_id, stateFromStores.id);
   const obj7 = {
     user: stateFromStores,
@@ -307,7 +307,7 @@ export function ThreadSubtext(thread) {
   const items1 = [id];
   const stateFromStores = id(504).useStateFromStores(items, () => ThreadMessageStore.getMostRecentMessage(id), items1);
   const obj = id(504);
-  const lastMessageTimestamp = id(8276).useLastMessageTimestamp(thread);
+  const lastMessageTimestamp = id(8277).useLastMessageTimestamp(thread);
   if (null != stateFromStores) {
     if (!items.includes(stateFromStores.type)) {
       if (!thread.isArchivedThread()) {
@@ -316,13 +316,13 @@ export function ThreadSubtext(thread) {
       }
     }
   }
-  const obj2 = id(8276);
-  const timestampString = id(8276).getTimestampString(lastMessageTimestamp);
-  const tmpResult = id(8276);
-  const tmpResult2 = id(8276);
+  const obj2 = id(8277);
+  const timestampString = id(8277).getTimestampString(lastMessageTimestamp);
+  const tmpResult = id(8277);
+  const tmpResult2 = id(8277);
   return closure_9(closure_14, {
     thread,
     timestamp: timestampString,
-    accessibilityLabel: id(8276).getTimestampAccessibilityLabel(lastMessageTimestamp),
+    accessibilityLabel: id(8277).getTimestampAccessibilityLabel(lastMessageTimestamp),
   });
 }

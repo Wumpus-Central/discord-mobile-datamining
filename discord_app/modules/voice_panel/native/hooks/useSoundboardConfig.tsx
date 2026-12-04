@@ -1,4 +1,6 @@
 // discord_app/modules/voice_panel/native/hooks/useSoundboardConfig.tsx
+import dismissible_content from "../../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
+import DismissibleContentUnsafeUtils from "../../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import canChannelUseSoundboardDefault from "../../../soundboard/canChannelUseSoundboard.tsx";
 import soundboard_SoundboardActionCreators from "../../../soundboard/native/SoundboardActionCreators.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -8,6 +10,7 @@ import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const SoundboardButtonLocation = {
   VOICE_CONTROLS: "call control drawer",
   VOICE_PANEL_CONTROLS: "voice panel controls",
@@ -25,25 +28,33 @@ export default function useSoundboardConfig(channelId, analyticsSource) {
     if (tmp4.VOICE_PANEL_CONTROLS !== analyticsSource) {
       let flag = false;
     }
-    const items1 = [channelId, analyticsSource];
+    enabled = tmp(tmp2[5]).useSoundboardMobileNUXConfig({ location: "useSoundboardConfig" }).enabled;
+    const items1 = [channelId, analyticsSource, enabled];
     const items2 = [channelId];
     const callback = noop.useCallback(() => {
       const channel = ChannelStore.getChannel(closure_0);
       if (null != channel) {
-        const obj = soundboard_SoundboardActionCreators;
-        const obj2 = { channel, analyticsSource, startExpanded: null };
+        const obj = { channel, analyticsSource, startExpanded: null };
         let flag = true;
         if (obj.VOICE_CONTROLS !== analyticsSource) {
           flag = true;
-          if (tmp5.VOICE_PANEL_CONTROLS !== analyticsSource) {
+          if (tmp9.VOICE_PANEL_CONTROLS !== analyticsSource) {
             flag = true;
-            if (tmp5.VOICE_PANEL_DOCK === analyticsSource) {
+            if (tmp9.VOICE_PANEL_DOCK === analyticsSource) {
               flag = false;
             }
           }
         }
-        obj2.startExpanded = flag;
-        const result = obj.showSoundboardSoundPickerActionSheet(obj2);
+        obj.startExpanded = flag;
+        const result = soundboard_SoundboardActionCreators.showSoundboardSoundPickerActionSheet(obj);
+        if (enabled) {
+          const obj2 = { dismissAction: ContentDismissActionType.INDIRECT_ACTION };
+          const result1 = DismissibleContentUnsafeUtils.UNSAFE_markDismissibleContentAsDismissed(
+            dismissible_content.DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX,
+            obj2,
+          );
+          const tmp6Result = DismissibleContentUnsafeUtils;
+        }
       }
     }, items1);
     let obj2 = { visible: flag, handlePress: callback, disabled: null, disabledAccessibilityHint: null };
@@ -54,8 +65,8 @@ export default function useSoundboardConfig(channelId, analyticsSource) {
     obj2.disabled = tmp7;
     let stringResult;
     if (stateFromStores) {
-      const intl = tmp(1113).intl;
-      stringResult = intl.string(tmp(1113).t.X1lQli);
+      const intl = tmp(tmp2[10]).intl;
+      stringResult = intl.string(tmp(tmp2[10]).t.X1lQli);
     }
     obj2.disabledAccessibilityHint = stringResult;
     return obj2;

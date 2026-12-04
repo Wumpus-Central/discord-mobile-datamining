@@ -48,7 +48,7 @@ export default function MuteAppDMActionSheet(channel) {
     children: closure_4(View, {
       style: tmp.iconBackground,
       "aria-hidden": true,
-      children: closure_4(channel(9219).BellIcon, { size: "md", color: "interactive-text-default" }),
+      children: closure_4(channel(9220).BellIcon, { size: "md", color: "interactive-text-default" }),
     }),
   };
   items = [closure_4(View, obj3), , , ,];
@@ -101,5 +101,5 @@ export default function MuteAppDMActionSheet(channel) {
   items[4] = closure_4(View, obj8);
   obj2.children = items;
   obj.children = closure_5(View, obj2);
-  return closure_4(channel(7620).BottomSheet, obj);
+  return closure_4(channel(7622).BottomSheet, obj);
 }

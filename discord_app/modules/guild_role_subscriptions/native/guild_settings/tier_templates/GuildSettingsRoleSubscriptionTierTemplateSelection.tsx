@@ -49,7 +49,7 @@ function TierTemplatesRenderer(groupListingId) {
           obj.style = size;
           return closure_1_13(closure_1_8, obj);
         };
-        obj3.snapToInterval = guildId(20959).CARD_WIDTH + PX_16;
+        obj3.snapToInterval = guildId(20966).CARD_WIDTH + PX_16;
         obj3.renderItem = function renderItem(template) {
           return state(GuildRoleSubscriptionTierTemplatePreviewCardDefault, {
             template: template.item,
@@ -59,7 +59,7 @@ function TierTemplatesRenderer(groupListingId) {
             editGroupId: guildId,
           });
         };
-        tmp3 = closure_13(guildId(7594).FlashList, obj3);
+        tmp3 = closure_13(guildId(7596).FlashList, obj3);
       }
     }
   }
@@ -206,7 +206,7 @@ function GuildSettingsRoleSubscriptionTierTemplateSelectionComponent(guildId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, TouchableOpacity: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-const usePriceTiers = fn(20909).usePriceTiers;
+const usePriceTiers = fn(20916).usePriceTiers;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, GuildSettingsSections: closure_12 } = Constants);
 const jsxProd = fn(21);

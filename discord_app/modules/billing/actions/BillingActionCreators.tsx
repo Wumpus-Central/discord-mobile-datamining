@@ -543,31 +543,7 @@ let closure_27 = async function _fetchSubscriptions() {
     }
   }
 };
-let closure_28 = async function _getPerksRelevance() {
-  closure_1 = tmp3;
-  DispatcherDefault.dispatch({ type: "BILLING_PERKS_RELEVANCE_FETCH_START" });
-  const HTTP = HTTPUtils.HTTP;
-  await HTTP.get({ url: constants.BILLING_PERKS_RELEVANCE, rejectWithError: true });
-  if (1 === tmp7) {
-    c3 = 0;
-    closure_129_1(closure_129_2[8]).dispatch({ type: "BILLING_PERKS_RELEVANCE_FETCH_FAIL" });
-    c5 = 3;
-    closure_129_1(closure_129_2[8]);
-  } else if (arg0 === 1) {
-    c5 = 3;
-    throw value;
-  } else if (arg0 !== 2) {
-    closure_128_0 = value;
-    closure_129_1(closure_129_2[8]).dispatch({
-      type: "BILLING_PERKS_RELEVANCE_FETCH_SUCCESS",
-      res: closure_128_0.body,
-    });
-    c3 = 0;
-    closure_129_1(closure_129_2[8]);
-  }
-  return value;
-};
-let closure_29 = async function _fetchMostRecentSubscription() {
+let closure_28 = async function _fetchMostRecentSubscription() {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -665,7 +641,7 @@ let closure_29 = async function _fetchMostRecentSubscription() {
     }
   }
 };
-let closure_30 = async function _createSubscription(arg0) {
+let closure_29 = async function _createSubscription(arg0) {
   if (c11 === 2) {
     c11 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -787,7 +763,7 @@ let closure_30 = async function _createSubscription(arg0) {
               throw closure_135_14;
             } else if (closure_135_15.body.payment_id) {
               c11 = 3;
-              const obj8 = { value: closure_134_32(closure_135_15.body, closure_135_1), done: true };
+              const obj8 = { value: closure_134_31(closure_135_15.body, closure_135_1), done: true };
               return obj8;
             } else {
               throw closure_134_0(closure_134_2[14]).failBillingConfirmation(
@@ -900,7 +876,7 @@ let closure_30 = async function _createSubscription(arg0) {
     }
   }
 };
-let closure_31 = async function _payInvoiceManually(arg0) {
+let closure_30 = async function _payInvoiceManually(arg0) {
   if (c15 === 2) {
     c15 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -981,7 +957,7 @@ let closure_31 = async function _payInvoiceManually(arg0) {
             throw closure_139_8;
           } else if (closure_139_9.body.payment_id) {
             c15 = 3;
-            const obj10 = { value: closure_138_32(closure_139_9.body, closure_139_2), done: true };
+            const obj10 = { value: closure_138_31(closure_139_9.body, closure_139_2), done: true };
             return obj10;
           } else {
             throw closure_138_0(closure_138_2[14]).failBillingConfirmation(
@@ -1081,7 +1057,7 @@ function handlePaymentConfirmation(body, type) {
     body,
   );
 }
-let closure_33 = async function _redirectedPaymentSucceeded() {
+let closure_32 = async function _redirectedPaymentSucceeded() {
   closure_2 = tmp5;
   closure_1 = tmp2;
   closure_129_0 = closure_0;
@@ -1116,7 +1092,7 @@ let closure_33 = async function _redirectedPaymentSucceeded() {
   }
   return result;
 };
-let closure_34 = async function _cancelSubscription(arg0) {
+let closure_33 = async function _cancelSubscription(arg0) {
   closure_0 = arg0;
   c7 = 0;
   c8 = 0;
@@ -1204,7 +1180,7 @@ let closure_34 = async function _cancelSubscription(arg0) {
 };
 function updateSubscription() {
   const self = this;
-  const apply = closure_36.apply;
+  const apply = closure_35.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1212,7 +1188,7 @@ function updateSubscription() {
   }
   return applyArgumentsResult;
 }
-let closure_36 = async function _updateSubscription(arg0) {
+let closure_35 = async function _updateSubscription(arg0) {
   if (c14 === 2) {
     c14 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1285,7 +1261,7 @@ let closure_36 = async function _updateSubscription(arg0) {
           throw closure_137_10;
         } else if (closure_137_11.body.payment_id) {
           c14 = 3;
-          const obj9 = { value: closure_138_32(closure_137_11.body, closure_137_1.paymentSource), done: true };
+          const obj9 = { value: closure_138_31(closure_137_11.body, closure_137_1.paymentSource), done: true };
           return obj9;
         } else {
           throw closure_138_0(closure_138_2[14]).failBillingConfirmation(
@@ -1427,7 +1403,7 @@ let closure_36 = async function _updateSubscription(arg0) {
     }
   }
 };
-let closure_37 = async function _voidPendingPayment(arg0) {
+let closure_36 = async function _voidPendingPayment(arg0) {
   if (c1 === 2) {
     c1 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1476,7 +1452,7 @@ let closure_37 = async function _voidPendingPayment(arg0) {
     }
   }
 };
-let closure_38 = async function _fetchIpCountryCode() {
+let closure_37 = async function _fetchIpCountryCode() {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1579,7 +1555,7 @@ let closure_38 = async function _fetchIpCountryCode() {
     }
   }
 };
-let closure_39 = async function _fetchIpLocation() {
+let closure_38 = async function _fetchIpLocation() {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1692,7 +1668,7 @@ let closure_39 = async function _fetchIpLocation() {
     }
   }
 };
-let closure_40 = async function _redeemReactivationOffer(arg0, arg1) {
+let closure_39 = async function _redeemReactivationOffer(arg0, arg1) {
   let id = arg0;
   let id2 = arg1;
   c6 = 0;
@@ -1779,7 +1755,7 @@ let closure_40 = async function _redeemReactivationOffer(arg0, arg1) {
     }
   })();
 };
-let closure_41 = async function _redeemUserDiscountOffer(arg0) {
+let closure_40 = async function _redeemUserDiscountOffer(arg0) {
   let id = arg0;
   c5 = 0;
   c6 = 0;
@@ -1878,12 +1854,12 @@ Constants = fn(1082);
 } = Constants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/billing/actions/BillingActionCreators.tsx");
-for (const key10069 in require("BillingPaymentGatewayActionCreators")) {
-  arg5[key10069] = require("BillingPaymentGatewayActionCreators")[key10069];
+for (const key10068 in require("BillingPaymentGatewayActionCreators")) {
+  arg5[key10068] = require("BillingPaymentGatewayActionCreators")[key10068];
   continue;
 }
-for (const key10073 in require("BillingSharedActionCreators")) {
-  arg5[key10073] = require("BillingSharedActionCreators")[key10073];
+for (const key10072 in require("BillingSharedActionCreators")) {
+  arg5[key10072] = require("BillingSharedActionCreators")[key10072];
   continue;
 }
 
@@ -1948,7 +1924,7 @@ export function fetchSubscriptions() {
   }
   return applyArgumentsResult;
 }
-export function getPerksRelevance() {
+export function fetchMostRecentSubscription() {
   const self = this;
   const apply = closure_28.apply;
   if (typeof apply === "unknown") {
@@ -1958,7 +1934,7 @@ export function getPerksRelevance() {
   }
   return applyArgumentsResult;
 }
-export function fetchMostRecentSubscription() {
+export function createSubscription() {
   const self = this;
   const apply = closure_29.apply;
   if (typeof apply === "unknown") {
@@ -1968,19 +1944,9 @@ export function fetchMostRecentSubscription() {
   }
   return applyArgumentsResult;
 }
-export function createSubscription() {
-  const self = this;
-  const apply = closure_30.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
-}
 export function payInvoiceManually() {
   const self = this;
-  const apply = closure_31.apply;
+  const apply = closure_30.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1991,7 +1957,7 @@ export function payInvoiceManually() {
 export { handlePaymentConfirmation };
 export function redirectedPaymentSucceeded() {
   const self = this;
-  const apply = closure_33.apply;
+  const apply = closure_32.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -2001,7 +1967,7 @@ export function redirectedPaymentSucceeded() {
 }
 export function cancelSubscription() {
   const self = this;
-  const apply = closure_34.apply;
+  const apply = closure_33.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -2085,7 +2051,7 @@ export function cancelPaymentAuthentication() {
 }
 export function voidPendingPayment() {
   const self = this;
-  const apply = closure_37.apply;
+  const apply = closure_36.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -2111,7 +2077,7 @@ export function popupBridgeCallback(paymentSourceType) {
 }
 export function fetchIpCountryCode() {
   const self = this;
-  const apply = closure_38.apply;
+  const apply = closure_37.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -2169,7 +2135,7 @@ export function clearAndFetchPaymentSourceCreationContext() {
 }
 export function fetchIpLocation() {
   const self = this;
-  const apply = closure_39.apply;
+  const apply = closure_38.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -2188,7 +2154,7 @@ export function startBrowserCheckout(loadId) {
 }
 export function redeemReactivationOffer() {
   const self = this;
-  const apply = closure_40.apply;
+  const apply = closure_39.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -2198,7 +2164,7 @@ export function redeemReactivationOffer() {
 }
 export function redeemUserDiscountOffer() {
   const self = this;
-  const apply = closure_41.apply;
+  const apply = closure_40.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

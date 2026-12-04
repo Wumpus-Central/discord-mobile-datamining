@@ -84,7 +84,7 @@ function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
 const View = fn(17).View;
-let closure_7 = fn(17953).StackNavigationAnimationSettings;
+let closure_7 = fn(17955).StackNavigationAnimationSettings;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, DrawerSourceTypes: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -134,9 +134,9 @@ function getChannelScreen() {
       },
     },
     options(arg0) {
-      const obj = { headerShown: true, header: styles(9039).renderHeader };
+      const obj = { headerShown: true, header: styles(9040).renderHeader };
       ({ navigation, route } = arg0);
-      const merged = Object.assign(styles(9039).getDefaultChannelStackHeaderProps(navigation, route));
+      const merged = Object.assign(styles(9040).getDefaultChannelStackHeaderProps(navigation, route));
       const merged1 = Object.assign(animation2);
       obj.animation = animation;
       return obj;
@@ -213,7 +213,7 @@ export default noop.memo(function StackNavigator() {
               if (closure_1_15) {
                 str = "default";
               }
-              const merged = Object.assign(animation(9039).getDefaultStackHeaderProps(navigation.navigation));
+              const merged = Object.assign(animation(9040).getDefaultStackHeaderProps(navigation.navigation));
               const merged1 = Object.assign(animation2);
               return { orientation: str, headerShown: false };
             },
@@ -262,9 +262,9 @@ export default noop.memo(function StackNavigator() {
               },
             },
             options(arg0) {
-              const obj = { headerShown: true, header: styles(9039).renderHeader };
+              const obj = { headerShown: true, header: styles(9040).renderHeader };
               ({ navigation, route } = arg0);
-              const merged = Object.assign(styles(9039).getDefaultChannelStackHeaderProps(navigation, route));
+              const merged = Object.assign(styles(9040).getDefaultChannelStackHeaderProps(navigation, route));
               const merged1 = Object.assign(animation2);
               obj.animation = animation;
               return obj;
@@ -285,7 +285,7 @@ export default noop.memo(function StackNavigator() {
         name: "conversations",
         getComponent: getConversationsComponent,
         options() {
-          return stateFromStores(10541)();
+          return stateFromStores(10542)();
         },
       }),
       ,
@@ -305,7 +305,7 @@ export default noop.memo(function StackNavigator() {
       name: "channel-secondary-view-chat",
       getComponent: getChannelSecondaryViewChatComponent,
       options() {
-        return stateFromStores(10541)();
+        return stateFromStores(10542)();
       },
       listeners: { beforeRemove: resetChatKeyboard },
     };
@@ -384,7 +384,7 @@ export default noop.memo(function StackNavigator() {
           str = "modal";
         }
         const obj = {};
-        const merged = Object.assign(stateFromStores(10541)({ presentation: str }));
+        const merged = Object.assign(stateFromStores(10542)({ presentation: str }));
         const params3 = route.params;
         let presentation;
         if (params3 != null) {
@@ -465,7 +465,7 @@ export default noop.memo(function StackNavigator() {
             if (closure_1_15) {
               str = "default";
             }
-            const merged = Object.assign(animation(9039).getDefaultStackHeaderProps(navigation.navigation));
+            const merged = Object.assign(animation(9040).getDefaultStackHeaderProps(navigation.navigation));
             const merged1 = Object.assign(animation2);
             return { orientation: str, headerShown: false };
           },
@@ -514,9 +514,9 @@ export default noop.memo(function StackNavigator() {
             },
           },
           options(arg0) {
-            const obj = { headerShown: true, header: styles(9039).renderHeader };
+            const obj = { headerShown: true, header: styles(9040).renderHeader };
             ({ navigation, route } = arg0);
-            const merged = Object.assign(styles(9039).getDefaultChannelStackHeaderProps(navigation, route));
+            const merged = Object.assign(styles(9040).getDefaultChannelStackHeaderProps(navigation, route));
             const merged1 = Object.assign(animation2);
             obj.animation = animation;
             return obj;
@@ -534,7 +534,7 @@ export default noop.memo(function StackNavigator() {
       name: "conversations",
       getComponent: getConversationsComponent,
       options() {
-        return stateFromStores(10541)();
+        return stateFromStores(10542)();
       },
     };
     const obj9 = { beforeRemove: resetChatKeyboard };
@@ -555,7 +555,7 @@ export default noop.memo(function StackNavigator() {
     items1[10] = refs(closure_16.Screen, {
       name: "settings",
       options() {
-        const tmp2 = stateFromStores(10541);
+        const tmp2 = stateFromStores(10542);
         let obj2;
         if (obj.isIpadOS()) {
           if (!tmp3Result.isDuo()) {
@@ -575,13 +575,13 @@ export default noop.memo(function StackNavigator() {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
-        return stateFromStores(10541)({ lockOrientation: false });
+        return stateFromStores(10542)({ lockOrientation: false });
       },
     });
     const obj20 = {
       name: "settings",
       options() {
-        const tmp2 = stateFromStores(10541);
+        const tmp2 = stateFromStores(10542);
         let obj2;
         if (obj.isIpadOS()) {
           if (!tmp3Result.isDuo()) {
@@ -601,7 +601,7 @@ export default noop.memo(function StackNavigator() {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
-        return stateFromStores(10541)({ lockOrientation: false });
+        return stateFromStores(10542)({ lockOrientation: false });
       },
     };
     tmp5Result = PlatformUtils2;
@@ -648,7 +648,7 @@ export default noop.memo(function StackNavigator() {
           }
           str2 = str3;
         }
-        const merged = Object.assign(stateFromStores(10541)({ presentation: str2 }));
+        const merged = Object.assign(stateFromStores(10542)({ presentation: str2 }));
         return obj;
       },
       getComponent: getModalComponent,

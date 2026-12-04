@@ -76,12 +76,12 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     small = false;
   }
   let VJlc0S = dependencyMap;
-  const tmp = voiceStates(9056)();
+  const tmp = voiceStates(9057)();
   const tmp2 = voiceStates(6022)();
   let joinButtonText = closure_11(tmp, channel(5225).isThemeLight(tmp2));
   const obj = channel(5225);
-  const isConnectedToVoiceChannel = channel(9881).useIsConnectedToVoiceChannel(channel);
-  const obj2 = channel(9881);
+  const isConnectedToVoiceChannel = channel(9882).useIsConnectedToVoiceChannel(channel);
+  const obj2 = channel(9882);
   items = [PermissionStore];
   const stateFromStores = channel(563).useStateFromStores(
     items,
@@ -112,9 +112,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
     tmp12 = tmp8;
   }
   const tmp3Result = channel(563);
-  const connectedUserLimit = channel(13064).useConnectedUserLimit({ channel, video: tmp12 });
-  const tmp3Result3 = channel(13064);
-  let connectedUserLimitFormatted = channel(13064).useConnectedUserLimitFormatted({
+  const connectedUserLimit = channel(13065).useConnectedUserLimit({ channel, video: tmp12 });
+  const tmp3Result3 = channel(13065);
+  let connectedUserLimitFormatted = channel(13065).useConnectedUserLimitFormatted({
     channel,
     video: tmp12,
     userCount: sum,
@@ -201,9 +201,9 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
         }
         const items3 = [joinButtonIconActive, { marginRight: 3, marginLeft: -1 }];
         if (isGuildStageVoiceResult) {
-          let VoiceNormalIcon = tmp3(6789).StageIcon;
+          let VoiceNormalIcon = tmp3(6791).StageIcon;
         } else {
-          VoiceNormalIcon = tmp3(6793).VoiceNormalIcon;
+          VoiceNormalIcon = tmp3(6795).VoiceNormalIcon;
         }
         const obj10 = { size: "xs", style: items3 };
         <VoiceNormalIcon size="xs" style={items3} />;
@@ -242,5 +242,5 @@ export default noop.memo(function VocalChannelJoinButton(channel) {
       formatted = str(toUpperCase.VJlc0S);
     }
   }
-  const tmp3Result4 = channel(13064);
+  const tmp3Result4 = channel(13065);
 });

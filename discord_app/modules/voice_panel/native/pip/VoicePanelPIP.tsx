@@ -4,7 +4,7 @@ import _mod1711 from "../../../../../_runtime/metro/01711__.js";
 import embeddedActivityLocationUtils from "../../../activities/utils/embeddedActivityLocationUtils.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import ExternalPipDefault from "../../../external_pip/ExternalPip.android.tsx";
-import LegacyBaseButton from "../../../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/06993_LegacyBaseButton.js";
 import FramesActionCreatorsDefault from "../../../frames/FramesActionCreators.native.tsx";
 import EmbeddedActivitiesActionCreatorsAll from "../../../activities/EmbeddedActivitiesActionCreators.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -469,7 +469,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F146595 */ function() { ... });
+          found = allTouches.filter(/* F146627 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1131,10 +1131,10 @@ function renderPIPWrapper(arg0, arg1, transitionState, transitionCleanUp) {
 }
 get_ActivityIndicator = fn(17);
 let StyleSheet = get_ActivityIndicator.StyleSheet;
-const VoicePanelConstants = fn(11495);
+const VoicePanelConstants = fn(11496);
 ({ DRAWER_SPRING_PHYSICS: closure_9, VoicePanelModes: closure_10, SECONDARY_PIP_TOP_MARGIN } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11493).VoicePanelControlsModes;
-const VoicePanelPIPConstants = fn(20028);
+const VoicePanelControlsModes = fn(11494).VoicePanelControlsModes;
+const VoicePanelPIPConstants = fn(20029);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
 const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const isLaunched = fn(5414).isLaunched;
@@ -1228,12 +1228,12 @@ function usePIPTileHandoff() {
 let closure_41 = noop.memo(function PIPWrapper(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
-  const pipHandoff = noop.useContext(transitionCleanUp(11494)).pipHandoff;
-  const mode = transitionState(11505).usePIPState().mode;
-  const obj = transitionState(11505);
-  const pIPCardsSettled = transitionState(11503).usePIPCardsSettled(pipHandoff);
-  const obj2 = transitionState(11503);
-  const pIPPanelLayoutCommitted = transitionState(11503).usePIPPanelLayoutCommitted(pipHandoff);
+  const pipHandoff = noop.useContext(transitionCleanUp(11495)).pipHandoff;
+  const mode = transitionState(11506).usePIPState().mode;
+  const obj = transitionState(11506);
+  const pIPCardsSettled = transitionState(11504).usePIPCardsSettled(pipHandoff);
+  const obj2 = transitionState(11504);
+  const pIPPanelLayoutCommitted = transitionState(11504).usePIPPanelLayoutCommitted(pipHandoff);
   items = [transitionState, pIPPanelLayoutCommitted, transitionCleanUp];
   const effect = noop.useEffect(() => {
     if (tmp) {

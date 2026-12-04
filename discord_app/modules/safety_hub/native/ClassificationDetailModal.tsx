@@ -22,14 +22,14 @@ export default function ClassificationDetailModal(classificationId) {
   }
   const tmp = closure_7();
   dependencyMap = tmp;
-  const safetyHubInitialized = classificationId(12389).useSafetyHubInitialized();
+  const safetyHubInitialized = classificationId(12390).useSafetyHubInitialized();
   items = [safetyHubInitialized];
   const effect = safetyHubInitialized.useEffect(() => {
     if (!safetyHubInitialized) {
       const safetyHubData = SafetyHubActionCreatorsAll.getSafetyHubData();
     }
   }, items);
-  let obj = classificationId(12389);
+  let obj = classificationId(12390);
   const isFocused = classificationId(1506).useIsFocused();
   const items1 = [classificationId, flag, tmp, source];
   const memo = safetyHubInitialized.useMemo(() => {
@@ -44,21 +44,21 @@ export default function ClassificationDetailModal(classificationId) {
         return closure_1(5783).pop();
       }),
       render() {
-        return jsx(source(12354), {
+        return jsx(source(12355), {
           classificationId,
           source,
           onClose() {
             closure_1(5783).pop();
             if (closure_1_1) {
-              closure_0(12388).openAccountStanding();
-              const obj = closure_0(12388);
+              closure_0(12389).openAccountStanding();
+              const obj = closure_0(12389);
             }
             const arr = closure_1(5783);
           },
           onError() {
             closure_1_1(5783).pop();
             const arr = closure_1_1(5783);
-            classificationId(12388).openAccountStanding();
+            classificationId(12389).openAccountStanding();
           },
         });
       },
@@ -69,7 +69,7 @@ export default function ClassificationDetailModal(classificationId) {
   const obj3 = { screens: memo, initialRouteName: constants.CLASSIFICATION_DETAIL, headerBackTitle: null };
   const intl = classificationId(1113).intl;
   obj3.headerBackTitle = intl.string(classificationId(1113).t["13/7kX"]);
-  return jsx(classificationId(7336).Navigator, {
+  return jsx(classificationId(7338).Navigator, {
     screens: memo,
     initialRouteName: constants.CLASSIFICATION_DETAIL,
     headerBackTitle: null,

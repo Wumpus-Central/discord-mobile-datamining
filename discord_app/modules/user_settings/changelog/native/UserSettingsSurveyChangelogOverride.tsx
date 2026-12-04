@@ -42,7 +42,7 @@ function SurveyOverrideInfoActionSheet(survey) {
       }
       require("ClipboardUtils").copy(str);
     };
-    return closure_9(closure_0(7677).ActionSheetRow, obj, tmp);
+    return closure_9(closure_0(7679).ActionSheetRow, obj, tmp);
   });
   obj.children = React6(ActionSheetRow.ActionSheetRow.Group, obj2);
   return React6(ActionSheet.ActionSheet, obj);
@@ -59,9 +59,9 @@ function SurveyOverrideActionSheet() {
     2,
   );
   const first = tmp[0];
-  let obj = { header: closure_9(first(7619).BottomSheetTitleHeader, { title: "Survey Override" }), children: null };
+  let obj = { header: closure_9(first(7621).BottomSheetTitleHeader, { title: "Survey Override" }), children: null };
   items = [
-    closure_9(first(6937).TextInput, {
+    closure_9(first(6939).TextInput, {
       label: "Survey Override",
       size: "md",
       placeholder: "Enter the ID of the Survey you want to test",
@@ -93,7 +93,7 @@ function SurveyOverrideActionSheet() {
   };
   items[1] = closure_9(first(5750).Button, obj2);
   obj.children = items;
-  return closure_10(first(7675).ActionSheet, obj);
+  return closure_10(first(7677).ActionSheet, obj);
 }
 function SurveyInfo() {
   items = [SurveyStore];
@@ -150,9 +150,9 @@ function ChangelogOverrideActionSheet() {
     2,
   );
   const first = tmp[0];
-  let obj = { header: closure_9(first(7619).BottomSheetTitleHeader, { title: "Changelog Override" }), children: null };
+  let obj = { header: closure_9(first(7621).BottomSheetTitleHeader, { title: "Changelog Override" }), children: null };
   items = [
-    closure_9(first(6937).TextInput, {
+    closure_9(first(6939).TextInput, {
       label: "Changelog Override",
       size: "md",
       placeholder: "Enter the ID of the changelog you want to test",
@@ -184,7 +184,7 @@ function ChangelogOverrideActionSheet() {
   };
   items[1] = closure_9(first(5750).Button, obj2);
   obj.children = items;
-  return closure_10(first(7675).ActionSheet, obj);
+  return closure_10(first(7677).ActionSheet, obj);
 }
 function ChangelogInfo() {
   const obj = { title: "Changelog", hasIcons: false, children: null };

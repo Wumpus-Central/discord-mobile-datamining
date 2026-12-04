@@ -127,8 +127,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(7826).approvesConjureProjectPermissions(approvable_bot_permissions);
-    const obj2 = id(7826);
+    usesPreviewAppResult = id(7828).approvesConjureProjectPermissions(approvable_bot_permissions);
+    const obj2 = id(7828);
   }
   items = [ConjureConnectionStore];
   const items1 = [id];

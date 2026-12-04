@@ -62,7 +62,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
     if (tmp7Result) {
       const obj5 = { style: tmp.buttonContainer, children: null };
       const obj6 = {
-        IconComponent: tmp2(11794).ThumbsUpIcon,
+        IconComponent: tmp2(11795).ThumbsUpIcon,
         onPress() {
           const obj = SmartSearchActionCreators;
           obj.setResultFeedback({
@@ -77,7 +77,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
       obj6.accessibilityLabel = intl2.string(_modDef4594["x/H32X"]);
       const items4 = [closure_6(IconActionButtonDefault, obj6)];
       const obj7 = { IconComponent: null, noMargin: true, onPress: null, accessibilityLabel: null };
-      obj7.IconComponent = tmp2(11796).ThumbsDownIcon;
+      obj7.IconComponent = tmp2(11797).ThumbsDownIcon;
       obj7.onPress = function onPress() {
         const obj = SmartSearchActionCreators;
         obj.setResultFeedback({

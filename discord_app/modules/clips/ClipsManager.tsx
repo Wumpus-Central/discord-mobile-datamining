@@ -147,7 +147,7 @@ let closure_26 = async function _probeHardware() {
   };
 };
 const getSystemAnalyticsInfo = fn(5445).getSystemAnalyticsInfo;
-const ClipsConstants = fn(6545);
+const ClipsConstants = fn(6546);
 ({
   CLIPS_HARDWARE_CLASSIFICATION_VERSION: closure_15,
   CLIPS_DEFAULT_SETTINGS_VERSION: closure_16,

@@ -1,7 +1,7 @@
 // discord_app/components_native/common/TabBar.tsx
 import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx";
-import LegacyBaseButton from "../../../_runtime/06991_LegacyBaseButton.js";
-import _mod7594 from "../../../discord_common/js/packages/flash-list/index.js";
+import LegacyBaseButton from "../../../_runtime/06993_LegacyBaseButton.js";
+import _mod7596 from "../../../discord_common/js/packages/flash-list/index.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -12,7 +12,7 @@ function Tab(index) {
   ({ children, tabKey, tabStyle, tabStyleActive, tabStyleSelected } = index);
   const tmp = closure_8();
   items = [tabKey];
-  [tmp3, tmp4] = _mod7594.useRecyclingState(false, items);
+  [tmp3, tmp4] = _mod7596.useRecyclingState(false, items);
   c2 = tmp4;
   const items1 = [tmp4];
   const items2 = [tmp4];

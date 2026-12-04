@@ -22,8 +22,8 @@ let obj2 = {
   inner: null,
 };
 let obj3 = { marginTop: 8, flexShrink: 0, borderRadius: nativeDefault.modules.button.BORDER_RADIUS_LG, gap: 4 };
-obj2.outer = { marginHorizontal: fn(7685).PROFILE_SIDE_PADDING - 1 };
-let obj4 = { marginHorizontal: fn(7685).PROFILE_SIDE_PADDING - 1 };
+obj2.outer = { marginHorizontal: fn(7687).PROFILE_SIDE_PADDING - 1 };
+let obj4 = { marginHorizontal: fn(7687).PROFILE_SIDE_PADDING - 1 };
 obj2.scroll = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.inner = { paddingVertical: 12, paddingHorizontal: 14 };
 let closure_8 = createStyles.createStyles(obj2);
@@ -54,7 +54,7 @@ export default function UserProfileUpsellCard(headerText) {
   if (null != headerText) {
     const obj3 = { style: tmp.titleContainer, children: null };
     const obj4 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, size: "xs" };
-    const items3 = [closure_6(tmp3(8715).NitroWheelIcon, obj4)];
+    const items3 = [closure_6(tmp3(8716).NitroWheelIcon, obj4)];
     const obj5 = { variant: "heading-xs/semibold", children: headerText };
     items3[1] = closure_6(tmp3(5736).Text, obj5);
     obj3.children = items3;

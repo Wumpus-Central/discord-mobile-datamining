@@ -20,7 +20,7 @@ const Easing2 = fn(1658).Easing;
 let closure_11 = Easing2.bezier(0.61, 0, 0.58, 1);
 const Easing3 = fn(1658).Easing;
 let closure_12 = Easing3.bezier(0.42, 0, 0.58, 1);
-let closure_13 = module_1658.createAnimatedComponent(fn(8070).Circle);
+let closure_13 = module_1658.createAnimatedComponent(fn(8071).Circle);
 const createStyles = fn(5218);
 let obj = {
   progress: null,

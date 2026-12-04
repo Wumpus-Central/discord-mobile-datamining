@@ -239,7 +239,7 @@ const ChannelRecord = fn(5071);
   isThread: closure_16,
   THREADED_CHANNEL_TYPES: closure_17,
 } = ChannelRecord);
-const ChannelListGuildActionRow = fn(9754).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9755).ChannelListGuildActionRow;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_30, GuildFeatures: closure_31 } = Constants);
 const ChannelFlags = fn(5074).ChannelFlags;

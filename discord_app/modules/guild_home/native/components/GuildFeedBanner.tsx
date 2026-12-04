@@ -79,7 +79,7 @@ function GuildFeedBanner(guild) {
     () => ({ discoverableGuild: GuildPopoutStore.getGuild(_undefined.id) }),
     items5,
   ).discoverableGuild;
-  const tmp14 = sharedValue(7293)();
+  const tmp14 = sharedValue(7295)();
   dependencyMap = tmp14;
   const size = tmp8(1499)();
   width = size.width;
@@ -119,8 +119,8 @@ function GuildFeedBanner(guild) {
     items10[1] = obj9;
     obj8.style = items10;
     const obj10 = { style: tmp.guildIconContainer, children: null };
-    const obj11 = { style: tmp.avatar, guild, size: tmp2(6675).GuildIconSizes.XLARGE, animate: true };
-    obj10.children = closure_10(tmp8(6675), obj11);
+    const obj11 = { style: tmp.avatar, guild, size: tmp2(6677).GuildIconSizes.XLARGE, animate: true };
+    obj10.children = closure_10(tmp8(6677), obj11);
     const items11 = [closure_10(tmp18, obj10), , ,];
     const obj12 = { style: null, children: null };
     class GuildFeedBannerTsx1 {
@@ -164,7 +164,7 @@ function GuildFeedBanner(guild) {
             const obj2 = { text: null, icon: null };
             const intl = _undefined(1113).intl;
             obj2.text = intl.string(_undefined(1113).t.O8lDI2);
-            obj2.icon = _undefined(11613).ExperimentalWebIcon;
+            obj2.icon = _undefined(11614).ExperimentalWebIcon;
             sharedValue(5925).open("DISCOVERABLE_GUILD_HEADER_PUBLIC_INFO", obj2);
           },
           children: null,
@@ -175,13 +175,13 @@ function GuildFeedBanner(guild) {
           secondaryColor: tmp8(575).colors.BADGE_INVERTED_TEXT,
           style: tmp.publicIcon,
         };
-        const items13 = [closure_10(tmp2(9345).ExperimentalWebBadgeIcon, obj18)];
+        const items13 = [closure_10(tmp2(9346).ExperimentalWebBadgeIcon, obj18)];
         const obj19 = { variant: "body-xs/medium", color: "text-default", children: null };
         let intl = tmp2(1113).intl;
         obj19.children = intl.string(tmp2(1113).t["B/vjCu"]);
         items13[1] = closure_10(tmp2(5736).Text, obj19);
         obj17.children = items13;
-        tmp17Result = closure_11(tmp2(6833).PressableOpacity, obj17);
+        tmp17Result = closure_11(tmp2(6835).PressableOpacity, obj17);
       }
       const items14 = [tmp17Result];
       let tmp17Result3 = null;
@@ -213,16 +213,16 @@ function GuildFeedBanner(guild) {
     return closure_11(tmp18, obj4);
   } else {
     if (tmp2Result6.isThemeDark(tmp10)) {
-      let tmp8Result2 = tmp8(19046);
+      let tmp8Result2 = tmp8(19049);
     } else {
-      tmp8Result2 = tmp8(19047);
+      tmp8Result2 = tmp8(19050);
     }
     tmp2Result6 = tmp2(5225);
   }
   const tmp2Result5 = require("useDrawerWidth");
 }
 const View = fn(17).View;
-const GuildFeedConstants = fn(19045);
+const GuildFeedConstants = fn(19048);
 const GUILD_FEED_CARD_MARGIN_HORIZONTAL = GuildFeedConstants.GUILD_FEED_CARD_MARGIN_HORIZONTAL;
 let closure_8 = GuildFeedConstants.GUILD_FEED_MIN_BANNER_HEIGHT;
 const GuildFeatures = fn(1071).GuildFeatures;

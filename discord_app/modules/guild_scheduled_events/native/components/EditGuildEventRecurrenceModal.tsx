@@ -106,13 +106,13 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
   const tmp2 = useSafeAreaInsetsDefault();
-  const baseScheduleForRecurrence = guildEvent(9096).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj = guildEvent(9096);
-  const scheduleForRecurrenceWithException = guildEvent(9096).getScheduleForRecurrenceWithException(
+  const baseScheduleForRecurrence = guildEvent(9097).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
+  let obj = guildEvent(9097);
+  const scheduleForRecurrenceWithException = guildEvent(9097).getScheduleForRecurrenceWithException(
     baseScheduleForRecurrence,
     tmp3,
   );
-  let obj2 = guildEvent(9096);
+  let obj2 = guildEvent(9097);
   [c5, c6] = noop.useState(scheduleForRecurrenceWithException);
   [first, closure_8] = noop.useState(null);
   const tmp9 = _slicedToArray(
@@ -152,7 +152,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const action = closure_8(guildEvent(5750).Button, obj3);
   let obj5 = {
     style: null,
-    children: closure_8(guildEvent(7336).Navigator, {
+    children: closure_8(guildEvent(7338).Navigator, {
       screens: {
         [closure_11.TIME]: {
           title: "",

@@ -53,13 +53,13 @@ export default function GuildDirectoryEmpty(guild) {
   const obj = guild(504);
   const obj3 = { contentContainerStyle: null, children: null };
   const items1 = [tmp.container];
-  const obj2 = guild(13077);
+  const obj2 = guild(13078);
   items1[1] = { paddingBottom: channel(1633)().bottom + 16 };
   obj3.contentContainerStyle = items1;
   const canCreateOrAddGuildInDirectory = obj2.useCanCreateOrAddGuildInDirectory(channel);
   const obj5 = { source: null, style: null };
   const obj4 = { paddingBottom: channel(1633)().bottom + 16 };
-  obj5.source = channel(13624);
+  obj5.source = channel(13625);
   obj5.style = tmp.header;
   const items2 = [closure_6(channel(5930), obj5), , , ,];
   const obj6 = { style: tmp.title, accessibilityRole: "header", children: null };
@@ -81,12 +81,12 @@ export default function GuildDirectoryEmpty(guild) {
           directoryChannelId: channel.id,
         });
       },
-      iconSource: tmp2(13625),
+      iconSource: tmp2(13626),
       title: null,
     };
     const intl3 = tmp4(1113).intl;
     obj9.title = intl3.string(tmp4(1113).t.hyK15i);
-    tmp8Result = closure_6(tmp4(8212).FormCTA, obj9);
+    tmp8Result = closure_6(tmp4(8213).FormCTA, obj9);
   }
   items2[3] = tmp8Result;
   const obj10 = {
@@ -99,12 +99,12 @@ export default function GuildDirectoryEmpty(guild) {
         constants.HUB_EMPTY_STATE,
       );
     },
-    iconSource: channel(13626),
+    iconSource: channel(13627),
     title: null,
   };
   const intl4 = tmp4(1113).intl;
   obj10.title = intl4.string(guild(1113).t.L4bwJ9);
-  items2[4] = closure_6(guild(8212).FormCTA, obj10);
+  items2[4] = closure_6(guild(8213).FormCTA, obj10);
   obj3.children = items2;
   return closure_7(ScrollView, obj3);
 }

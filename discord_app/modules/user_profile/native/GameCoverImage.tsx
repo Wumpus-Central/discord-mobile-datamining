@@ -11,23 +11,23 @@ const createStyles = fn(5218);
 let obj = { cover: null, coverArt: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj.cover = {
-  aspectRatio: fn(14759).GAME_COVER_ASPECT_RATIO,
-  borderRadius: fn(14759).GAME_COVER_BORDER_RADIUS,
+  aspectRatio: fn(14761).GAME_COVER_ASPECT_RATIO,
+  borderRadius: fn(14761).GAME_COVER_BORDER_RADIUS,
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED,
 };
 obj.coverArt = { width: "100%", height: "100%" };
 let closure_4 = createStyles.createStyles(obj);
 const obj3 = {
-  aspectRatio: fn(14759).GAME_COVER_ASPECT_RATIO,
-  borderRadius: fn(14759).GAME_COVER_BORDER_RADIUS,
+  aspectRatio: fn(14761).GAME_COVER_ASPECT_RATIO,
+  borderRadius: fn(14761).GAME_COVER_BORDER_RADIUS,
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/GameCoverImage.tsx");
 
 export default noop.memo(function GameCoverImage(ref) {
-  ({ gameName, isLoading, accessible } = ref);
-  ({ coverImageUrl, iconImageUrl, hasGameData, width } = ref);
+  ({ gameName, isLoading, width, accessible } = ref);
+  ({ coverImageUrl, iconImageUrl, hasGameData } = ref);
   if (accessible === undefined) {
     accessible = true;
   }
@@ -35,13 +35,19 @@ export default noop.memo(function GameCoverImage(ref) {
   const obj = {
     ref: ref.ref,
     style: null,
-    accessible,
-    accessibilityRole: "image",
+    accessible: null,
+    accessibilityRole: null,
     accessibilityLabel: null,
     children: null,
   };
-  items = [tmp.cover, { width }];
+  items = [tmp.cover];
+  if (width == null) {
+    width = "100%";
+  }
+  items[1] = { width };
   obj.style = items;
+  obj.accessible = accessible;
+  obj.accessibilityRole = "image";
   let stringResult = gameName;
   if (isLoading) {
     const intl = util.intl;
@@ -72,7 +78,7 @@ export default noop.memo(function GameCoverImage(ref) {
   }
   obj.children = tmp2Result;
   return (
-    <View ref={ref.ref} style={null} accessible={accessible} accessibilityRole="image" accessibilityLabel={null}>
+    <View ref={ref.ref} style={null} accessible={null} accessibilityRole={null} accessibilityLabel={null}>
       {null}
     </View>
   );

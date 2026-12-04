@@ -1,6 +1,6 @@
 // discord_app/design/components/Tabs/native/Tabs.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/06993_LegacyBaseButton.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import LocaleStore from "../../../../modules/user_settings/LocaleStore.tsx";
 import 01658__ from "../../../../../_runtime/metro/01658__.js";
@@ -410,7 +410,7 @@ export function Tabs(state) {
         const result = pressed.set(-1);
       };
       obj.variant = variant;
-      return _undefined7(state(13436).TabItem, obj, id);
+      return _undefined7(state(13437).TabItem, obj, id);
     })
   }), items19);
   const memo1 = obj2.useMemo(() => {
@@ -444,7 +444,7 @@ export function Tabs(state) {
   let tmp55Result = tmp53Result;
   if (null != memo1) {
     const obj8 = { gesture: memo1, children: tmp53Result };
-    tmp55Result = c6(tmp2(6991).GestureDetector, obj8);
+    tmp55Result = c6(tmp2(6993).GestureDetector, obj8);
   }
   return tmp55Result;
 }

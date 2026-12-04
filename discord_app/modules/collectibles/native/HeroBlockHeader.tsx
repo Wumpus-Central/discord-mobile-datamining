@@ -15,7 +15,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, UserSettingsSections: hasOwnProperty, VerticalGradient: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const result = 0.75 * fn(9485).COLLECTIBLES_SHOP_CARD_WIDTH;
+const result = 0.75 * fn(9486).COLLECTIBLES_SHOP_CARD_WIDTH;
 const createStyles = fn(5218);
 let obj2 = {
   heroBannerContainer: null,
@@ -82,8 +82,8 @@ export default function HeroBlockHeader(heroBlock) {
   const category = heroBlock.category;
   dependencyMap = heroBlock(1505).useNavigation();
   let obj = heroBlock(1505);
-  const analyticsContext = heroBlock(8701).useCollectiblesAnalyticsContext();
-  let obj2 = heroBlock(8701);
+  const analyticsContext = heroBlock(8702).useCollectiblesAnalyticsContext();
+  let obj2 = heroBlock(8702);
   const tmp5 = closure_10();
   const tmp4 = category(6022)();
   const token = heroBlock(5727).useToken(category(575).colors.BACKGROUND_BASE_LOW);
@@ -94,7 +94,7 @@ export default function HeroBlockHeader(heroBlock) {
   const isOrbsExclusive = category.isOrbsExclusive;
   const token1 = heroBlock(5727).useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
   const obj6 = heroBlock(5727);
-  let isEligibleForQuests = heroBlock(9678).getIsEligibleForQuests();
+  let isEligibleForQuests = heroBlock(9679).getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
     heroBannerUrl = heroBlock.heroBannerUrl;
@@ -231,12 +231,12 @@ export default function HeroBlockHeader(heroBlock) {
       const items5 = [tmp16Result6];
       const obj29 = {
         style: tmp5.heroViewAllIcon,
-        children: closure_7(tmp(7686).ChevronSmallRightIcon, { size: "sm", color: "white" }),
+        children: closure_7(tmp(7688).ChevronSmallRightIcon, { size: "sm", color: "white" }),
       };
       items5[1] = closure_7(tmp17, obj29);
       obj25.children = items5;
       obj22.children = closure_9(tmp17, obj25);
-      tmp14Result2 = closure_7(tmp(6833).PressableOpacity, obj22, category.storeListingId);
+      tmp14Result2 = closure_7(tmp(6835).PressableOpacity, obj22, category.storeListingId);
     }
     const obj50 = { children: null };
     obj16.children = tmp14Result2;
@@ -245,11 +245,11 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(17803);
+      let tmp3Result = tmp3(17805);
     } else {
-      tmp3Result = tmp3(17804);
+      tmp3Result = tmp3(17806);
     }
     tmpResult = tmp(5225);
   }
-  const obj7 = heroBlock(9678);
+  const obj7 = heroBlock(9679);
 }

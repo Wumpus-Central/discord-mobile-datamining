@@ -1,7 +1,7 @@
 // discord_app/modules/zoom_layout/ZoomLayoutPager.native.tsx
 import _modDef1658 from "../../../_runtime/metro/01658__.js";
 import _mod1711 from "../../../_runtime/metro/01711__.js";
-import LegacyBaseButton from "../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../_runtime/06993_LegacyBaseButton.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 

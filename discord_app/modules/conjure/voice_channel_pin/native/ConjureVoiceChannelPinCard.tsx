@@ -16,7 +16,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   channels = undefined;
   dependencyMap = undefined;
   const tmp = closure_10();
-  const conjureVoiceChannelPinForm = channels(19333).useConjureVoiceChannelPinForm(projectId.projectId);
+  const conjureVoiceChannelPinForm = channels(19334).useConjureVoiceChannelPinForm(projectId.projectId);
   ({ guildId, channels } = conjureVoiceChannelPinForm);
   const selected = conjureVoiceChannelPinForm.selected;
   ({ setPicked: c2, pinning } = conjureVoiceChannelPinForm);
@@ -27,8 +27,8 @@ function ConjureVoiceChannelPinForm(projectId) {
   }
   let channelIconWithGuild = null;
   if (null != selected) {
-    channelIconWithGuild = tmp2(6722).getChannelIconWithGuild(selected, guild);
-    const tmp2Result = tmp2(6722);
+    channelIconWithGuild = tmp2(6724).getChannelIconWithGuild(selected, guild);
+    const tmp2Result = tmp2(6724);
   }
   let obj2 = { variant: "body-sm/normal", color: "text-default", children: null };
   let intl = tmp2(1113).intl;
@@ -47,7 +47,7 @@ function ConjureVoiceChannelPinForm(projectId) {
     let tmp10Result;
     if (null != channelIconWithGuild) {
       const obj5 = { source: channelIconWithGuild };
-      tmp10Result = closure_7(tmp2(6836).TableRowIcon, obj5);
+      tmp10Result = closure_7(tmp2(6838).TableRowIcon, obj5);
     }
     obj4.icon = tmp10Result;
     obj4.disabled = pinning;
@@ -68,8 +68,8 @@ function ConjureVoiceChannelPinForm(projectId) {
       obj2.content = metroImportDefault(ChannelPickerActionSheetDefault, obj3);
       obj.showActionSheet(obj2);
     };
-    obj3.children = closure_7(tmp2(6824).TableRow, obj4);
-    let tmp10Result4 = closure_7(tmp2(6915).TableRowGroup, obj3);
+    obj3.children = closure_7(tmp2(6826).TableRow, obj4);
+    let tmp10Result4 = closure_7(tmp2(6917).TableRowGroup, obj3);
   } else {
     const obj6 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl2 = tmp2(1113).intl;

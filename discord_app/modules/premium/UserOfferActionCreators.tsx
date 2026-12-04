@@ -61,7 +61,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "fileBytes", paymentGatewayOverride: "AnalyticEvents" };
+            obj7 = { offerId: "getGuild", paymentGatewayOverride: "defineProperty" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;

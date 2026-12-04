@@ -6,7 +6,7 @@ import useColorThemeBackgroundDefault from "../../client_themes/native/useColorT
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import useIsScreenReaderEnabled from "../../a11y/native/useIsScreenReaderEnabled.native.tsx";
 import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
-import BottomSheetModal from "../../../../_runtime/06963_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/06965_BottomSheetModal.js";
 import native from "../../../design/components/experimental/native.tsx";
 import isChannelFocused from "../../panels/isChannelFocused.native.tsx";
 import useCustomKeyboardBottomSheetConfigDefault from "../../action_sheet/native/useCustomKeyboardBottomSheetConfig.tsx";
@@ -60,8 +60,8 @@ let size = {
   borderTopLeftRadius: nativeDefault.radii.none,
   borderTopRightRadius: nativeDefault.radii.none,
   width: "100%",
-  height: fn(9118).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
-  marginBottom: -fn(9118).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
+  height: fn(9119).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
+  marginBottom: -fn(9119).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
 };
 obj3.headerContainer = size;
 let obj4 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" };
@@ -452,7 +452,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   obj7.activeOffsetY = [-10, 10];
   let num = 0;
   if (rendersHandle) {
-    num = tmp6(9118).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
+    num = tmp6(9119).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
   }
   obj7.handleHeight = num;
   let merged = Object.assign(tmp5);
@@ -482,7 +482,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp50Result = tmp50(tmp3(10920), obj9);
+    tmp50Result = tmp50(tmp3(10921), obj9);
   }
   items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});

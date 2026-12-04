@@ -105,7 +105,7 @@ export default function ConnectAccountStep(clientId) {
     return currentUser;
   });
   const obj2 = clientId(504);
-  value = platformType(7445).get(platformType);
+  value = platformType(7447).get(platformType);
   if (null == value) {
     let applicationIconSource;
     if (null != stateFromStores) {
@@ -136,7 +136,7 @@ export default function ConnectAccountStep(clientId) {
     const obj9 = { source: applicationIconSource, size: tmp5(1188).AvatarSizes.XLARGE };
     const items4 = [closure_8(tmp5(1188).Avatar, obj9), ,];
     const obj10 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT, size: "md" };
-    items4[1] = closure_8(tmp5(7878).MoreHorizontalIcon, obj10);
+    items4[1] = closure_8(tmp5(7879).MoreHorizontalIcon, obj10);
     const obj11 = { source: userAvatarSource, size: tmp5(1188).AvatarSizes.XLARGE };
     items4[2] = closure_8(tmp5(1188).Avatar, obj11);
     obj8.children = items4;
@@ -194,7 +194,7 @@ export default function ConnectAccountStep(clientId) {
     const source = tmp5Result.makeSource(tmp5(5225).isThemeLight(tmp4) ? icon.lightPNG : icon.darkPNG);
     const tmp5Result2 = tmp5(5225);
   }
-  const obj3 = platformType(7445);
+  const obj3 = platformType(7447);
 }
 export function ConnectedAccountCard(arg0) {
   ({ platformName, connectedAccount } = arg0);

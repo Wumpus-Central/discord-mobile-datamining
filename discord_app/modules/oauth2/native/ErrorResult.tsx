@@ -6,7 +6,7 @@ import components_Button_Button from "../../../design/components/Button/native/B
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import common_SafeAreaView from "../../../components_native/common/SafeAreaView.tsx";
-import _modDef7876 from "../../../../_runtime/metro/07876__.js";
+import _modDef7877 from "../../../../_runtime/metro/07877__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -45,7 +45,7 @@ export default function ErrorResult(error) {
   const tmp = closure_6();
   const obj = { bottom: true, style: tmp.container, children: null };
   const obj2 = { style: tmp.inner, children: null };
-  const obj3 = { source: _modDef7876, style: tmp.image };
+  const obj3 = { source: _modDef7877, style: tmp.image };
   items = [React4(FastImageDefault, obj3)];
   const obj4 = { style: tmp.text, variant: "body-md/medium", children: null };
   if (error == null) {

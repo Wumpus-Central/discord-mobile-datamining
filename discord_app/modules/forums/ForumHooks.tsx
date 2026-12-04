@@ -29,7 +29,7 @@ import ForumSearchStore from "ForumSearchStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ForumTimestampFormats = fn(8253).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8254).ForumTimestampFormats;
 const Constants = fn(1071);
 ({
   AnalyticsObjectTypes: closure_20,
@@ -434,7 +434,7 @@ export function useForumPostMessageAuthor(message, thread) {
   items = [UserStore];
   const stateFromStores = id(504).useStateFromStores(items, () => UserStore.getUser(id));
   const obj = id(504);
-  const nullableMessageAuthor = id(6517).useNullableMessageAuthor(message);
+  const nullableMessageAuthor = id(6518).useNullableMessageAuthor(message);
   const items1 = [guildId, id];
   const effect = noop.useEffect(() => {
     let tmp2 = null != id;

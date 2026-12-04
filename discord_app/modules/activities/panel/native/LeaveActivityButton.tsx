@@ -2,7 +2,7 @@
 import util from "../../../../intl/index.native.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import leaveEmbeddedActivity from "../../leaveEmbeddedActivity.tsx";
-import _modDef13655 from "../../../../../_runtime/metro/13655__.js";
+import _modDef13656 from "../../../../../_runtime/metro/13656__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;

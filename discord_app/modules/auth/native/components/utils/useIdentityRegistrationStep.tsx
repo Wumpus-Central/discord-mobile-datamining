@@ -8,13 +8,13 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const RegistrationUIStore = fn(17958);
+const RegistrationUIStore = fn(17960);
 ({
   setRegistrationErrors: closure_6,
   updateRegistrationOptions: metroImportDefault,
   useRegistrationUIStore: closure_8,
 } = RegistrationUIStore);
-const RegistrationConstants = fn(17959);
+const RegistrationConstants = fn(17961);
 ({
   authStateToRegisterTransitionStep: closure_9,
   RegisterTransitionSteps: closure_10,
@@ -212,7 +212,12 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
     return applyArgumentsResult;
   }, items1);
   if (inputMode === require("PhoneOrEmailUtils").PhoneOrEmailSelectorForceMode.PHONE) {
-    let tmp13 = require("getError")("phone", tmp9);
+    let tmp15 = require("getError")("phone", tmp9);
+    if (tmp15 == null) {
+      tmp15 = tmp14(tmp[17])("phone_token", tmp9);
+    }
+    let tmp13 = tmp15;
+    tmp14 = importDefault;
   } else {
     tmp13 = require("getError")("email", tmp9);
   }

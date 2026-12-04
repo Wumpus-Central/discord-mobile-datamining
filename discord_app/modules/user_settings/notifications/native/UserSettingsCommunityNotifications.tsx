@@ -66,7 +66,7 @@ export default function UserSettingsCommunityNotifications() {
       }),
     };
     obj3.children = closure_4(tmp2(5735).Stack, obj4);
-    tmp5 = closure_4(tmp2(8212).Form, obj3);
+    tmp5 = closure_4(tmp2(8213).Form, obj3);
   }
   return tmp5;
 }

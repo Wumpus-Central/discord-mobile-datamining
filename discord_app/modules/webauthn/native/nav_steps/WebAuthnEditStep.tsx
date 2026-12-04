@@ -17,9 +17,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/webauthn/native/nav_steps/WebAuthnEditStep.tsx");
 
 export default function WebAuthnEditStep() {
-  credential = credential(7331).useSettingNavigationRoute().params.credential;
+  credential = credential(7333).useSettingNavigationRoute().params.credential;
   const tmp3 = closure_8();
-  let obj = credential(7331);
+  let obj = credential(7333);
   closure_1 = credential(1505).useNavigation();
   let obj2 = credential(1505);
   [tmp5, dependencyMap] = value(noop.useState(false), 2);
@@ -48,7 +48,7 @@ export default function WebAuthnEditStep() {
   obj4.placeholder = credential.name;
   obj4.disabled = tmp5;
   obj4.clearButtonVisibility = credential(1188).ClearButtonVisibility.WITH_CONTENT;
-  items = [closure_6(credential(8212).FormInput, obj4), closure_6(credential(8212).FormDivider, {})];
+  items = [closure_6(credential(8213).FormInput, obj4), closure_6(credential(8213).FormDivider, {})];
   const obj5 = {
     onPress() {
       dependencyMap(true);
@@ -92,5 +92,5 @@ export default function WebAuthnEditStep() {
   obj5.text = intl2.string(credential(1113).t["7asiR3"]);
   items[2] = closure_6(credential(5750).Button, obj5);
   obj3.children = items;
-  return closure_7(credential(8212).Form, obj3);
+  return closure_7(credential(8213).Form, obj3);
 }

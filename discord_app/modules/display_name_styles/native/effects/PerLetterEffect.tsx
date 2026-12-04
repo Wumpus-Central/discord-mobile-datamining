@@ -19,10 +19,10 @@ export default function PerLetterEffect(name) {
   const items1 = [closure_7().container, containerStyle];
   obj.style = items1;
   const memo = noop.useMemo(() => {
-    regex = colors(10313)();
+    regex = colors(10314)();
     closure_1 = 0;
-    let obj = name(10314);
-    return name(10314)
+    let obj = name(10315);
+    return name(10315)
       .splitGraphemes(regex)
       .map((children, index) => {
         regex.lastIndex = 0;

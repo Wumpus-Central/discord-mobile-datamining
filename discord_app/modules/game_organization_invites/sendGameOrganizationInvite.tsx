@@ -119,7 +119,7 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
     }
   })();
 };
-const setSendState = fn(10628).setSendState;
+const setSendState = fn(10629).setSendState;
 const InviteSendStates = fn(5847).InviteSendStates;
 const map = new Map();
 const size = fn(2);

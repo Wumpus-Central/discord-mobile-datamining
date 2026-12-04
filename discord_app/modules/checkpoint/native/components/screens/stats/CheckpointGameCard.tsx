@@ -66,7 +66,7 @@ export function CheckpointGameCard(game) {
     const items2 = [,];
     ({ coverImage: arr3[0], unknownCover: arr3[1] } = tmp);
     obj6.style = items2;
-    obj6.children = closure_5(id(8182).UnknownGameIcon, { size: "lg" });
+    obj6.children = closure_5(id(8183).UnknownGameIcon, { size: "lg" });
     tmp9 = closure_5(View, obj6);
   }
   const items3 = [tmp9, children];

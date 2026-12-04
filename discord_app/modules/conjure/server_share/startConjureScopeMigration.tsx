@@ -184,8 +184,8 @@ function sendConjureScopeMigration(id, removed) {
     stringResult1 = string(obj2[removed]);
     tmp9 = require;
   }
-  tmp9(10672).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
-  const tmp9Result = tmp9(10672);
+  tmp9(10673).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
+  const tmp9Result = tmp9(10673);
 }
 const logger = new fn(4).Logger("startConjureScopeMigration");
 let obj = { added: _modDef4370.YXmrDJ, removed: _modDef4370.OYaecm, moved: _modDef4370.EmQX8f };

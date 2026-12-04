@@ -57,7 +57,7 @@ function HideMutedChannelsOption(guild) {
   obj2.onValueChange = function onValueChange() {
     return ChannelCollapseActionCreatorsDefault.toggleCollapseGuild(guild.id);
   };
-  return closure_23(guild(7677).ActionSheetSwitchRow, obj2);
+  return closure_23(guild(7679).ActionSheetSwitchRow, obj2);
 }
 function BrowseChannelsOption(guild) {
   guild = guild.guild;
@@ -81,7 +81,7 @@ function BrowseChannelsOption(guild) {
   const callback = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(11744, dependencyMap.paths),
+      asyncRequireImpl(11745, dependencyMap.paths),
       { guildId: guild.id },
       closure_20,
     );
@@ -106,7 +106,7 @@ function BrowseChannelsOption(guild) {
       obj4.label = stringResult;
       closure_23(tmp9, obj4);
     }
-    tmp8Result2 = closure_23(tmp3(13061).NewBadge, {});
+    tmp8Result2 = closure_23(tmp3(13062).NewBadge, {});
   }
   const obj3 = guild(504);
 }
@@ -166,7 +166,7 @@ function GuildThemePreferenceOption(guild) {
     obj2.label = intl.string(tmp3(1113).t.CFzDOG);
     obj2.value = stateFromStores === tmp3(1197).GuildThemeSourcePreference.GUILD;
     obj2.onValueChange = tmp5;
-    tmp6 = closure_23(tmp3(7677).ActionSheetSwitchRow, obj2);
+    tmp6 = closure_23(tmp3(7679).ActionSheetSwitchRow, obj2);
   }
   return tmp6;
 }
@@ -174,14 +174,14 @@ function ServerTagOption(guild) {
   guild = guild.guild;
   const tmp = closure_25();
   [][0] = guild.id;
-  const result = guild(9204).canViewMobileServerTag(guild.id);
+  const result = guild(9205).canViewMobileServerTag(guild.id);
   if (result) {
     const profile = guild.profile;
     let badge;
     if (profile != null) {
       badge = profile.badge;
     }
-    const guildTagBadgeUrl = tmp2(8672).getGuildTagBadgeUrl(guild.id, badge, GuildTagBadgeSize.SIZE_16);
+    const guildTagBadgeUrl = tmp2(8673).getGuildTagBadgeUrl(guild.id, badge, GuildTagBadgeSize.SIZE_16);
     let obj2 = { style: tmp.serverTagLabel, children: null };
     const profile2 = guild.profile;
     let tag;
@@ -195,7 +195,7 @@ function ServerTagOption(guild) {
       children: null,
     };
     const obj5 = { guildTag: tag, guildBadge: guildTagBadgeUrl, badgeSize: GuildTagBadgeSize.SIZE_16 };
-    obj4.children = closure_23(tmp2(9332).BaseGuildTagChiplet, obj5);
+    obj4.children = closure_23(tmp2(9333).BaseGuildTagChiplet, obj5);
     items = [closure_23(View, obj4)];
     const obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = tmp2(1113).intl;
@@ -204,11 +204,11 @@ function ServerTagOption(guild) {
     obj2.children = items;
     obj3.label = closure_24(View, obj2);
     obj3.onPress = tmp5;
-    return closure_23(tmp2(7677).ActionSheetRow, obj3);
+    return closure_23(tmp2(7679).ActionSheetRow, obj3);
   } else {
     return null;
   }
-  let obj = guild(9204);
+  let obj = guild(9205);
 }
 class RestrictedGuildPrivacyOption {
   constructor(arg0) {
@@ -269,9 +269,9 @@ const Constants = fn(1071);
   AVATAR_MAX_SIZE: closure_18,
   Fonts,
 } = Constants);
-let closure_19 = fn(11400).GameOrganizationInviteSources;
-let closure_20 = fn(7433).CHANNELS_AND_ROLES_MODAL_KEY;
-const GuildTagBadgeSize = fn(8402).GuildTagBadgeSize;
+let closure_19 = fn(11401).GameOrganizationInviteSources;
+let closure_20 = fn(7435).CHANNELS_AND_ROLES_MODAL_KEY;
+const GuildTagBadgeSize = fn(8403).GuildTagBadgeSize;
 const ReadStateTypes = fn(6073).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_23, jsxs: closure_24 } = jsxProd);
@@ -312,7 +312,7 @@ export function GuildUnreadAction(guild) {
     markGuildsAsReadDefault(items, constants3.GUILD_POPOUT);
   };
   obj2.disabled = !stateFromStores;
-  const children = [closure_23(guild(7677).ActionSheetRow, obj2)];
+  const children = [closure_23(guild(7679).ActionSheetRow, obj2)];
   const features = guild.features;
   let tmp3Result = null;
   if (features.has(constants2.COMMUNITY)) {
@@ -320,11 +320,11 @@ export function GuildUnreadAction(guild) {
     tmp3Result = closure_23(BrowseChannelsOption, obj3);
   }
   children[1] = tmp3Result;
-  return closure_24(guild(7677).ActionSheetRow.Group, { hasIcons: false, children });
+  return closure_24(guild(7679).ActionSheetRow.Group, { hasIcons: false, children });
 }
 export function GuildActionSheetPrimaryActions(guild) {
   guild = guild.guild;
-  let obj = guild(15208);
+  let obj = guild(15209);
   const tmp3 = useCanCreateAnEventDefault(guild.id);
   items = [GuildRoleStore];
   const items1 = [];
@@ -339,7 +339,7 @@ export function GuildActionSheetPrimaryActions(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       CreateChannelModalActionCreatorsDefault.open(null, guild.id, null, null);
     };
-    items1.push(closure_23(tmp(7677).ActionSheetRow, obj3));
+    items1.push(closure_23(tmp(7679).ActionSheetRow, obj3));
     const obj4 = { label: null, onPress: null };
     const intl2 = tmp(1113).intl;
     obj4.label = intl2.string(tmp(1113).t["ISN+NM"]);
@@ -347,7 +347,7 @@ export function GuildActionSheetPrimaryActions(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       CreateChannelModalActionCreatorsDefault.open(constants.GUILD_CATEGORY, guild.id, null, null);
     };
-    items1.push(closure_23(tmp(7677).ActionSheetRow, obj4));
+    items1.push(closure_23(tmp(7679).ActionSheetRow, obj4));
   }
   if (tmp3) {
     const obj5 = { label: null, onPress: null };
@@ -357,7 +357,7 @@ export function GuildActionSheetPrimaryActions(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(guild, {});
     };
-    items1.push(closure_23(tmp(7677).ActionSheetRow, obj5));
+    items1.push(closure_23(tmp(7679).ActionSheetRow, obj5));
   }
   if (stateFromStores) {
     const obj6 = { label: null, onPress: null };
@@ -370,7 +370,7 @@ export function GuildActionSheetPrimaryActions(guild) {
         onClose() {},
       });
     };
-    items1.push(closure_23(tmp(7677).ActionSheetRow, obj6));
+    items1.push(closure_23(tmp(7679).ActionSheetRow, obj6));
   }
   let tmp12 = null;
   if (0 !== items1.length) {
@@ -378,7 +378,7 @@ export function GuildActionSheetPrimaryActions(guild) {
       hasIcons: false,
       children: items1.map((children, index) => closure_1_23(React.Fragment, { children }, index)),
     };
-    tmp12 = closure_23(tmp(7677).ActionSheetRow.Group, obj7);
+    tmp12 = closure_23(tmp(7679).ActionSheetRow.Group, obj7);
   }
   return tmp12;
 }
@@ -389,8 +389,8 @@ export function GuildActionSheetGameOrganizationActions(guild) {
   if (tmp3) {
     id = guild.id;
   }
-  const data = guild(15209).useLinkedGameOrganization(id).data;
-  let obj = guild(15209);
+  const data = guild(15210).useLinkedGameOrganization(id).data;
+  let obj = guild(15210);
   items = [GameOrganizationStore];
   const items1 = [guild.id];
   const stateFromStores = guild(504).useStateFromStores(
@@ -410,8 +410,8 @@ export function GuildActionSheetGameOrganizationActions(guild) {
     obj2.label = intl.formatToPlainString(_modDef2708.EnTIIr, obj3);
     let gameOrganizationFullSubLabel;
     if (tmp7) {
-      gameOrganizationFullSubLabel = tmp4(11968).getGameOrganizationFullSubLabel(data, stateFromStores);
-      const tmp4Result2 = tmp4(11968);
+      gameOrganizationFullSubLabel = tmp4(11969).getGameOrganizationFullSubLabel(data, stateFromStores);
+      const tmp4Result2 = tmp4(11969);
     }
     const obj4 = { hasIcons: false, children: null };
     obj2.subLabel = gameOrganizationFullSubLabel;
@@ -419,13 +419,13 @@ export function GuildActionSheetGameOrganizationActions(guild) {
     obj2.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       ActionSheetActionCreatorsDefault.openLazy(
-        asyncRequireImpl(15211, dependencyMap.paths),
+        asyncRequireImpl(15212, dependencyMap.paths),
         "GameOrganizationInviteActionSheet",
         { guildId: guild.id, source: constants.GUILD_ACTION_SHEET },
       );
     };
-    obj4.children = closure_23(tmp4(7677).ActionSheetRow, obj2);
-    return closure_23(tmp4(7677).ActionSheetRow.Group, obj4);
+    obj4.children = closure_23(tmp4(7679).ActionSheetRow, obj2);
+    return closure_23(tmp4(7679).ActionSheetRow.Group, obj4);
   } else {
     return null;
   }
@@ -445,7 +445,7 @@ export function GuildActionSheetDirectoryActions(guild) {
   items.push(closure_23(ChangeIdentityOption, { guild, user: currentUser }));
   items.push(closure_23(RestrictedGuildPrivacyOption, { guild }));
   const tmp4 = closure_8(guild, currentUser);
-  const messageRequestPrivacyOption = guild(15151).useMessageRequestPrivacyOption({ guild });
+  const messageRequestPrivacyOption = guild(15152).useMessageRequestPrivacyOption({ guild });
   if (null != messageRequestPrivacyOption) {
     items.push(messageRequestPrivacyOption);
   }
@@ -456,7 +456,7 @@ export function GuildActionSheetDirectoryActions(guild) {
         hasIcons: false,
         children: items.map((children, index) => closure_1_23(React.Fragment, { children }, index)),
       };
-      tmp5Result = closure_23(tmp9(7677).ActionSheetRow.Group, obj2);
+      tmp5Result = closure_23(tmp9(7679).ActionSheetRow.Group, obj2);
     }
     return tmp5Result;
   } else {
@@ -479,21 +479,21 @@ export function GuildActionSheetDirectoryActions(guild) {
         useAlertStore.openAlert("guild-action-sheet-leave-server", set(lazyResult, { guild }));
       },
     };
-    t = items.push(closure_23(tmp9(7677).ActionSheetRow, obj3));
+    t = items.push(closure_23(tmp9(7679).ActionSheetRow, obj3));
   }
-  let obj = guild(15151);
+  let obj = guild(15152);
 }
 export function GuildActionSheetSecondaryActions(guild) {
   guild = guild.guild;
   const currentUser = UserStore.getCurrentUser();
   const tmp2 = closure_8(guild, currentUser);
-  const canReportRaid = guild(10763).useCanReportRaid(guild);
-  let obj = guild(10763);
-  const guildIncidentsState = guild(10762).useGuildIncidentsState(guild.id);
+  const canReportRaid = guild(10764).useCanReportRaid(guild);
+  let obj = guild(10764);
+  const guildIncidentsState = guild(10763).useGuildIncidentsState(guild.id);
   items = [];
   ({ shouldShowIncidentActions, isUnderLockdown } = guildIncidentsState);
-  let obj2 = guild(10762);
-  const optInEnabledForGuild = guild(9048).useOptInEnabledForGuild(guild.id);
+  let obj2 = guild(10763);
+  const optInEnabledForGuild = guild(9049).useOptInEnabledForGuild(guild.id);
   items.push(closure_23(ChangeIdentityOption, { guild, user: currentUser }));
   items.push(closure_23(GuildThemePreferenceOption, { guild }));
   items.push(closure_23(ServerTagOption, { guild }));
@@ -506,12 +506,12 @@ export function GuildActionSheetSecondaryActions(guild) {
     obj4.onValueChange = function onValueChange() {
       return OptInOnboardingUtils.toggleShowAllChannels(guild.id);
     };
-    items.push(closure_23(tmp3(7677).ActionSheetSwitchRow, obj4));
+    items.push(closure_23(tmp3(7679).ActionSheetSwitchRow, obj4));
   }
   items.push(closure_23(HideMutedChannelsOption, { guild }));
   items.push(closure_23(RestrictedGuildPrivacyOption, { guild }));
-  const obj3 = guild(9048);
-  const messageRequestPrivacyOption = guild(15151).useMessageRequestPrivacyOption({ guild });
+  const obj3 = guild(9049);
+  const messageRequestPrivacyOption = guild(15152).useMessageRequestPrivacyOption({ guild });
   if (null != messageRequestPrivacyOption) {
     items.push(messageRequestPrivacyOption);
   }
@@ -523,7 +523,7 @@ export function GuildActionSheetSecondaryActions(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       GuildAntiRaidModalActionCreators.openReportRaidModal(guild.id);
     };
-    items.push(closure_23(tmp3(7677).ActionSheetRow, obj5));
+    items.push(closure_23(tmp3(7679).ActionSheetRow, obj5));
   }
   if (!tmp2) {
     const obj6 = { label: null, onPress: null };
@@ -533,7 +533,7 @@ export function GuildActionSheetSecondaryActions(guild) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       const result = ReportModals.showReportModalForGuild(guild);
     };
-    items.push(closure_23(tmp3(7677).ActionSheetRow, obj6));
+    items.push(closure_23(tmp3(7679).ActionSheetRow, obj6));
   }
   if (!shouldShowIncidentActions) {
     if (tmp2) {
@@ -543,7 +543,7 @@ export function GuildActionSheetSecondaryActions(guild) {
           hasIcons: false,
           children: items.map((children, index) => closure_1_23(React.Fragment, { children }, index)),
         };
-        tmp8Result = closure_23(tmp3(7677).ActionSheetRow.Group, obj7);
+        tmp8Result = closure_23(tmp3(7679).ActionSheetRow.Group, obj7);
       }
       return tmp8Result;
     } else {
@@ -566,7 +566,7 @@ export function GuildActionSheetSecondaryActions(guild) {
           useAlertStore.openAlert("guild-action-sheet-leave-server", set(lazyResult, { guild }));
         },
       };
-      t2 = items.push(closure_23(tmp3(7677).ActionSheetRow, obj8));
+      t2 = items.push(closure_23(tmp3(7679).ActionSheetRow, obj8));
     }
   } else {
     const intl4 = tmp3(1113).intl;
@@ -584,15 +584,15 @@ export function GuildActionSheetSecondaryActions(guild) {
         ActionSheetActionCreatorsDefault.hideActionSheet();
         const obj2 = { source: GuildAntiRaidTypes.GuildIncidentActionSources.GUILD_PROFILE };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(12295, dependencyMap.paths),
+          asyncRequireImpl(12296, dependencyMap.paths),
           "GuildIncidentActionsActionSheet",
           { guild, analyticsData: obj2 },
         );
       },
     };
-    t = items.push(closure_23(tmp3(7677).ActionSheetRow, obj9));
+    t = items.push(closure_23(tmp3(7679).ActionSheetRow, obj9));
   }
-  const tmp3Result = guild(15151);
+  const tmp3Result = guild(15152);
 }
 export function GuildDeveloperOptionAction(guild) {
   guild = guild.guild;
@@ -606,7 +606,7 @@ export function GuildDeveloperOptionAction(guild) {
       ClipboardUtils.copy(guild.id);
       ToastUtils.presentIdCopied();
     };
-    items.push(closure_23(tmp(7677).ActionSheetRow, obj));
+    items.push(closure_23(tmp(7679).ActionSheetRow, obj));
     if (null != guild.icon) {
       let obj2 = { label: null, onPress: null };
       const intl2 = tmp(1113).intl;
@@ -618,7 +618,7 @@ export function GuildDeveloperOptionAction(guild) {
           ToastUtils.presentLinkCopied();
         }
       };
-      items.push(closure_23(tmp(7677).ActionSheetRow, obj2));
+      items.push(closure_23(tmp(7679).ActionSheetRow, obj2));
     }
     if (null != guild.banner) {
       let obj3 = { label: null, onPress: null };
@@ -632,13 +632,13 @@ export function GuildDeveloperOptionAction(guild) {
         }
         const obj2 = { id: guild.id, banner: guild.banner };
       };
-      items.push(closure_23(tmp(7677).ActionSheetRow, obj3));
+      items.push(closure_23(tmp(7679).ActionSheetRow, obj3));
     }
     let obj4 = { hasIcons: false, title: null, children: null };
     const intl4 = tmp(1113).intl;
     obj4.title = intl4.string(tmp(1113).t.ObIb1Q);
     obj4.children = items.map((children, index) => closure_1_23(React.Fragment, { children }, index));
-    return closure_23(tmp(7677).ActionSheetRow.Group, obj4);
+    return closure_23(tmp(7679).ActionSheetRow.Group, obj4);
   } else {
     return null;
   }

@@ -16,17 +16,17 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_1 = arg1;
   let obj = {
     dragSpecs: "Boolean",
-    overSpecs: "error",
+    overSpecs: "fileBytes",
     dropSpecs: "AnalyticEvents",
     dragRegion: require("../../../../_runtime/metro/01658__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: "THREAD_MEMBER_UPDATE",
-    scrollPosition: null,
+    listInsets: 12,
+    scrollPosition: 12,
     windowSize: null,
     setStateShallow: null,
-    dropStart: null,
-    dropComplete: null,
+    dropStart: 0,
+    dropComplete: "No Output Devices",
   };
   let obj2 = require("../../../../_runtime/metro/01658__.js");
   obj.gestureState = require("../../../../_runtime/metro/01658__.js").makeMutable(obj);
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
+      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -124,7 +124,7 @@ export function useItemDragState(guildId, flag) {
       if (null == dropSpecs) {
         const obj2 = {
           isDragTarget: false,
-          dragState: "error",
+          dragState: "fileBytes",
           overState: "AnalyticEvents",
           itemSize: null,
           dragDropInProgress,

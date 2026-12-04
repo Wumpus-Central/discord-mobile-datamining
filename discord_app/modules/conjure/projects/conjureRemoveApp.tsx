@@ -33,8 +33,8 @@ function readConjureRemoveTarget(project) {
   if (null != guild) {
     const id = guild.id;
     if (id === project.guild_id) {
-      let tmp3 = "in_server" === found(7814).readConjureAppServerPresence(project);
-      const obj = found(7814);
+      let tmp3 = "in_server" === found(7816).readConjureAppServerPresence(project);
+      const obj = found(7816);
     } else {
       tmp3 = "guild" === project.install_scope;
       if (tmp3) {
@@ -47,7 +47,7 @@ function readConjureRemoveTarget(project) {
       }
     }
     if (tmp3) {
-      const result = found(7814).findConjureAppChannels(guild.id, project.application_id);
+      const result = found(7816).findConjureAppChannels(guild.id, project.application_id);
       found = result.filter((item) => PermissionStore.can(constants.MANAGE_CHANNELS, item));
       const obj5 = {
         projectName: project.name,
@@ -90,14 +90,14 @@ function readConjureRemoveTarget(project) {
       obj5.channelNames = found.map(channelName);
       const found1 = result.filter((item) => !found.includes(item));
       obj5.keptChannelNames = found1.map(channelName);
-      const obj2 = found(7814);
-      const tmp7Result = found(7814);
-      obj5.canRemoveBot = tmp7Result.canRemoveConjureBot(guild, found(7814).conjureProductionBotUserId(project));
+      const obj2 = found(7816);
+      const tmp7Result = found(7816);
+      obj5.canRemoveBot = tmp7Result.canRemoveConjureBot(guild, found(7816).conjureProductionBotUserId(project));
       let canRemoveConjureBotResult = null == project.preview_application_id;
       if (!canRemoveConjureBotResult) {
-        const tmp7Result5 = tmp7(7814);
-        canRemoveConjureBotResult = tmp7Result5.canRemoveConjureBot(guild, tmp7(7814).conjurePreviewBotUserId(project));
-        const tmp7Result6 = tmp7(7814);
+        const tmp7Result5 = tmp7(7816);
+        canRemoveConjureBotResult = tmp7Result5.canRemoveConjureBot(guild, tmp7(7816).conjurePreviewBotUserId(project));
+        const tmp7Result6 = tmp7(7816);
       }
       obj5.canRemovePreviewBot = canRemoveConjureBotResult;
       return obj5;

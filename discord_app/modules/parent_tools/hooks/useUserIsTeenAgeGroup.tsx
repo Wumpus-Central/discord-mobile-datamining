@@ -8,5 +8,10 @@ const result = size.fileFinishedImporting("modules/parent_tools/hooks/useUserIsT
 
 export default function useUserIsTeenAgeGroup() {
   items = [FamilyCenterStore];
-  return "teen" === initialize.useStateFromStores(items, () => ageGroup.getAgeGroup());
+  const stateFromStores = initialize.useStateFromStores(items, () => ageGroup.getAgeGroup());
+  let tmp2 = "teen" === stateFromStores;
+  if (!tmp2) {
+    tmp2 = "unconfirmed" === stateFromStores;
+  }
+  return tmp2;
 }

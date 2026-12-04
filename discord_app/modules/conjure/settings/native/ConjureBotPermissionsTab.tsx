@@ -74,7 +74,7 @@ export default function ConjureBotPermissionsTab(permissions) {
         stringResult = stringResult1;
       }),
     };
-    tmp3Result = closure_4(canChange(6915).TableRowGroup, obj4);
+    tmp3Result = closure_4(canChange(6917).TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
   let tmp3Result2 = null;

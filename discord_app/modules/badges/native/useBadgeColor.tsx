@@ -56,7 +56,7 @@ export function useBadgeColor(rasterUrl) {
                   uri,
                   asyncGeneratorStep(async () => {
                     closure_3 = tmp2;
-                    const tmp14 = value(13851);
+                    const tmp14 = value(13852);
                     const pickBadgeColor = tmp14.pickBadgeColor;
                     await pickBadgeColor(2028).getDominantColors({ uri });
                     const tmp8 = pickBadgeColor(value);

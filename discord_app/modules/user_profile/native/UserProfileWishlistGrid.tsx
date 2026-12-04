@@ -53,9 +53,9 @@ class WishlistEmptyState {
   }
 }
 const View = fn(17).View;
-let closure_10 = fn(8751).isCollectiblesWishlistItemRecord;
-const getWishlistProductLines = fn(8749).getWishlistProductLines;
-let Constants = fn(8741);
+let closure_10 = fn(8752).isCollectiblesWishlistItemRecord;
+const getWishlistProductLines = fn(8750).getWishlistProductLines;
+let Constants = fn(8742);
 ({ TrackUserProfileWishlistActions: closure_15, UserProfileSections: closure_16 } = Constants);
 Constants = fn(1071);
 ({ Routes: closure_17, SKUProductLines: closure_18 } = Constants);
@@ -714,7 +714,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
     obj.productLines = tmp4;
     trackUserProfileWishlistAction(obj);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15710, dependencyMap.paths),
+      asyncRequireImpl(15711, dependencyMap.paths),
       "EditWishlistActionSheet",
       { wishlistId, analyticsContext: context, analyticsLocations },
       "stack",

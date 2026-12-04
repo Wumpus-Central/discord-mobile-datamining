@@ -30,5 +30,5 @@ export default function useConjureGuildUnreadSummary(arg0) {
     }
   }, items1);
   let obj = stateFromStoresArray(504);
-  return stateFromStoresArray(7785).useConjureUnreadSummary(arg0);
+  return stateFromStoresArray(7787).useConjureUnreadSummary(arg0);
 }

@@ -1,36 +1,39 @@
 // discord_app/modules/guild_profile/native/components/GuildProfileCreateTagUpsell.tsx
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
+import GuildTagAnalytics from "../../../guild_tag/GuildTagAnalytics.tsx";
 import openGuildTagCreateFlowDefault from "../../../guild_tag/native/openGuildTagCreateFlow.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const require = fn;
+require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
 const createStyles = fn(5218);
 let closure_5 = createStyles.createStyles({
   upsell: { minHeight: 44, alignItems: "center", justifyContent: "center" },
 });
+const GuildProfileCreateTagUpsell = "GuildProfileCreateTagUpsell";
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/guild_profile/native/components/GuildProfileCreateTagUpsell.tsx");
+let result = size.fileFinishedImporting("modules/guild_profile/native/components/GuildProfileCreateTagUpsell.tsx");
 
 export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(14444).useGuildTagCreationUpsell(
-    "GuildProfileCreateTagUpsell",
-    creatableGuilds(14446),
+  const guildTagCreationUpsell = guildId(14445).useGuildTagCreationUpsell(
+    GuildProfileCreateTagUpsell,
+    creatableGuilds(14447),
   );
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {
-    const obj2 = {
+    let obj2 = {
       style: tmp.upsell,
       role: "button",
       onPress: function handlePress() {
+        const result = GuildTagAnalytics.trackServerTagCreateClicked(GuildProfileCreateTagUpsell, false);
         ActionSheetActionCreatorsDefault.hideActionSheet("GuildProfileActionSheet:" + guildId);
-        openGuildTagCreateFlowDefault(creatableGuilds, AnalyticsLocationDefault.GUILD_PROFILE);
+        openGuildTagCreateFlowDefault(creatableGuilds, AnalyticsLocationDefault.GUILD_PROFILE_GUILD_TAG_CREATE_UPSELL);
       },
       children: null,
     };
@@ -43,8 +46,12 @@ export default function GuildProfileCreateTagUpsell(guildId) {
         style={tmp.upsell}
         role="button"
         onPress={function handlePress() {
+          const result = GuildTagAnalytics.trackServerTagCreateClicked(GuildProfileCreateTagUpsell, false);
           ActionSheetActionCreatorsDefault.hideActionSheet("GuildProfileActionSheet:" + guildId);
-          openGuildTagCreateFlowDefault(creatableGuilds, AnalyticsLocationDefault.GUILD_PROFILE);
+          openGuildTagCreateFlowDefault(
+            creatableGuilds,
+            AnalyticsLocationDefault.GUILD_PROFILE_GUILD_TAG_CREATE_UPSELL,
+          );
         }}
       >
         {null}

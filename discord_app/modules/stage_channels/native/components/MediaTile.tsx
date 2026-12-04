@@ -22,11 +22,11 @@ export default noop.memo(function MediaTile(channel) {
   const participant = channel.participant;
   const size = channel.size;
   const tmp = closure_7();
-  const speakerTileStyles = channel(14336).useSpeakerTileStyles();
-  const obj = channel(14336);
+  const speakerTileStyles = channel(14337).useSpeakerTileStyles();
+  const obj = channel(14337);
   const tmp5 = participant;
-  const isScreenLandscape = channel(9918).useIsScreenLandscape();
-  const obj2 = channel(9918);
+  const isScreenLandscape = channel(9919).useIsScreenLandscape();
+  const obj2 = channel(9919);
   items = [ChannelRTCStore];
   const items1 = [channel.id, participant.id];
   const stateFromStores = channel(504).useStateFromStores(
@@ -39,9 +39,9 @@ export default noop.memo(function MediaTile(channel) {
     tmp8 = null;
     if (stateFromStores.type !== ParticipantTypes.ACTIVITY) {
       const obj4 = { style: null, children: null };
-      const items2 = [tmp.container, tmp2(14336).getSizeStyle(size, speakerTileStyles)];
-      const tmp2Result = tmp2(14336);
-      items2[2] = tmp2(14336).getTileWidthStyle(size, participant(1499)().width, isScreenLandscape);
+      const items2 = [tmp.container, tmp2(14337).getSizeStyle(size, speakerTileStyles)];
+      const tmp2Result = tmp2(14337);
+      items2[2] = tmp2(14337).getTileWidthStyle(size, participant(1499)().width, isScreenLandscape);
       obj4.style = items2;
       const obj5 = {
         hasBottomSafeArea: false,
@@ -54,11 +54,11 @@ export default noop.memo(function MediaTile(channel) {
         shrinkStreamEmptyState: false,
         contentStyle: null,
       };
-      const tmp2Result2 = tmp2(14336);
+      const tmp2Result2 = tmp2(14337);
       obj5.avatarSize = tmp2(1188).AvatarSizes.XLARGE;
       obj5.channel = channel;
       obj5.contentStyle = tmp.media;
-      obj4.children = jsx(tmp5(14346), {
+      obj4.children = jsx(tmp5(14347), {
         hasBottomSafeArea: false,
         hasLeftSafeArea: false,
         hasRightSafeArea: false,
@@ -70,7 +70,7 @@ export default noop.memo(function MediaTile(channel) {
         contentStyle: null,
       });
       tmp8 = <View style={null}>{null}</View>;
-      const tmp5Result = tmp5(14346);
+      const tmp5Result = tmp5(14347);
     }
   }
   return tmp8;

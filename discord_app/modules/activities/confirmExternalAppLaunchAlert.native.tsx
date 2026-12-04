@@ -5,14 +5,14 @@ import Text_Text from "../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../design/components/Button/native/Button.native.tsx";
 import LinkingDefault from "../../lib/native/Linking.tsx";
 import FastImageDefault from "../../components_native/common/FastImage.tsx";
-import _modDef12084 from "../../../_runtime/metro/12084__.js";
+import _modDef12085 from "../../../_runtime/metro/12085__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
 require = fn;
 function ConfirmActivityGateContent(activityName) {
   const tmp = closure_7();
   const obj = { style: tmp.alertContainer, children: null };
-  const obj2 = { source: _modDef12084, style: tmp.announcementBirb };
+  const obj2 = { source: _modDef12085, style: tmp.announcementBirb };
   items = [hasOwnProperty(FastImageDefault, obj2), , ,];
   const obj3 = { style: tmp.alertEyebrowText, variant: "body-sm/medium", children: null };
   const intl = util.intl;

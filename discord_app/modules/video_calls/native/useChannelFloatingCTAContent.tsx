@@ -20,14 +20,20 @@ export default function useChannelFloatingCTAContent(arg0) {
     }
     return tmp2;
   });
-  let tmp2 = require("useGameConsoleAccounts")();
-  importDefault = tmp2;
+  const tmp4 = require("useGameConsoleAccounts")();
+  importDefault = tmp4;
   const obj = require("useStateFromStores");
+  const tmp = _require;
+  let tmp2 = stateFromStores;
+  if (stateFromStores) {
+    stateFromStores = !obj2.useSoundboardMobileNUXConfig({ location: "useChannelFloatingCTAContent" }).enabled;
+  }
+  obj2 = require("SoundboardMobileNUXExperiment");
   const items1 = [MediaEngineStore];
-  const stateFromStores1 = require("useStateFromStores").useStateFromStores(items1, () =>
+  const stateFromStores1 = tmp(tmp2[3]).useStateFromStores(items1, () =>
     anyLocalVideoAutoDisabled.isAnyLocalVideoAutoDisabled(),
   );
-  const items2 = [stateFromStores1, tmp2, stateFromStores];
+  const items2 = [stateFromStores1, tmp4, stateFromStores];
   return stateFromStores1.useMemo(() => {
     items = [];
     if (stateFromStores1) {

@@ -102,11 +102,11 @@ export default noop.memo(function StageVoiceChannel(channel) {
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
   const tmp2Result = channel(6062);
-  const isConnectedToVoiceChannel = channel(9881).useIsConnectedToVoiceChannel(channel);
+  const isConnectedToVoiceChannel = channel(9882).useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     const topic = stageInstance.topic;
   }
-  const tmp2Result2 = channel(9881);
+  const tmp2Result2 = channel(9882);
   const intl = tmp2(1113).intl;
   const tmp5Result = ChannelItemDefault;
   if (null != channel.userLimit) {

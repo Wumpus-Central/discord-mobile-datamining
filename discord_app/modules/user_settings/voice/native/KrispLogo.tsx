@@ -6,8 +6,8 @@ import HelpdeskUtilsDefault from "../../../../utils/HelpdeskUtils.tsx";
 import shared from "../../../../design/shared.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import LinkingDefault from "../../../../lib/native/Linking.tsx";
-import _modDef14274 from "../../../../../_runtime/metro/14274__.js";
 import _modDef14275 from "../../../../../_runtime/metro/14275__.js";
+import _modDef14276 from "../../../../../_runtime/metro/14276__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../ThemeStore.tsx";
 
@@ -51,10 +51,10 @@ export default function KrispLogo() {
   items = [ThemeStore];
   const stateFromStores = initialize.useStateFromStores(items, () => theme.theme);
   if (obj2.isThemeLight(stateFromStores)) {
-    let tmp4Result = _modDef14274;
+    let tmp4Result = _modDef14275;
     let tmp6 = importDefault;
   } else {
-    tmp4Result = _modDef14275;
+    tmp4Result = _modDef14276;
     tmp6 = importDefault;
   }
   const obj3 = { style: closure_12.detailsView, children: null };

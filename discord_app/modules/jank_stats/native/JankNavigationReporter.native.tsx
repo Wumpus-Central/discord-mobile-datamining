@@ -12,7 +12,7 @@ class JankNavigationReporter {
   constructor() {
     return Object.assign({
       _isAttached: false,
-      _routeKeyAtDispatch: "error",
+      _routeKeyAtDispatch: "fileBytes",
       _screensBeforeDispatch: "AnalyticEvents",
     });
   }
@@ -112,6 +112,6 @@ let result = size.fileFinishedImporting("modules/jank_stats/native/JankNavigatio
 
 export default Object.assign({
   _isAttached: false,
-  _routeKeyAtDispatch: "error",
+  _routeKeyAtDispatch: "fileBytes",
   _screensBeforeDispatch: "AnalyticEvents",
 });

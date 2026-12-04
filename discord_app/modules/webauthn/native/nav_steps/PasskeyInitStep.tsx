@@ -21,7 +21,7 @@ function CredentialList(navigation) {
   [c2, c3] = noop.useState(false);
   if (0 === credentials.length) {
     let obj2 = { style: tmp3.upsellContainer, children: null };
-    const items1 = [closure_9(tmp(16575).PasskeysSpotIllustration, { scale: 0.6 })];
+    const items1 = [closure_9(tmp(16577).PasskeysSpotIllustration, { scale: 0.6 })];
     let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: null };
     let intl2 = tmp(1113).intl;
     obj3.children = intl2.string(tmp(1113).t.FSNwFW);
@@ -234,7 +234,7 @@ function CredentialList(navigation) {
       obj.subLabel = formatResult;
       return closure_1_9(navigation(_undefined[25]).TableRow, obj, label.id);
     });
-    return closure_9(tmp(6915).TableRowGroup, obj4);
+    return closure_9(tmp(6917).TableRowGroup, obj4);
   }
   const tmp4 = _slicedToArray(noop.useState(false), 2);
 }

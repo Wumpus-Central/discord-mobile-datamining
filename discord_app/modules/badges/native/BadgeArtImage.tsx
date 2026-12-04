@@ -2,7 +2,7 @@
 import DurationsDefault from "../../../utils/Durations.tsx";
 import TimeUtils from "../../../../discord_common/js/packages/time-utils/TimeUtils.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import inlineStyles from "../../../../_runtime/08070_inlineStyles.js";
+import inlineStyles from "../../../../_runtime/08071_inlineStyles.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -69,7 +69,7 @@ function SvgArt(url) {
                   closure_1 = tmp2;
                   closure_129_0 = undefined;
                   closure_129_1 = undefined;
-                  items = [closure_2_0(8070).fetchText(c0), closure_2_11()];
+                  items = [closure_2_0(8071).fetchText(c0), closure_2_11()];
                   c3 = 1;
                   c4 = 1;
                   const obj4 = { value: Promise.race(items), done: false };
@@ -88,7 +88,7 @@ function SvgArt(url) {
                 if (closure_129_0 == null) {
                   c0 = "";
                 }
-                closure_129_1 = closure_2_0(8070).parse(c0);
+                closure_129_1 = closure_2_0(8071).parse(c0);
                 if (null == closure_129_1) {
                   const _Error = Error;
                   const error = new Error("svg has no content");
@@ -98,7 +98,7 @@ function SvgArt(url) {
                   const obj = { value: closure_129_1, done: true };
                   return obj;
                 }
-                const obj6 = closure_2_0(8070);
+                const obj6 = closure_2_0(8071);
               }
             } catch (tmp15) {
               c4 = tmp;
@@ -164,7 +164,7 @@ function SvgArt(url) {
       let obj2 = { ast: tmp2, override: null };
       const size = { width, height };
       obj2.override = size;
-      tmp9 = jsx(url(8070).SvgAst, { ast: tmp2, override: null });
+      tmp9 = jsx(url(8071).SvgAst, { ast: tmp2, override: null });
     }
     fallback = tmp9;
   }

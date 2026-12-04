@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _mod9506 from "../../virtual_currency/hooks/index.tsx";
+import _mod9507 from "../../virtual_currency/hooks/index.tsx";
 import BalanceWidgetPill from "../../virtual_currency/native/index.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
@@ -25,7 +25,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   }, items2);
   if (stateFromStores) {
     const obj3 = { source: null, style: null };
-    const obj4 = { uri: onPressViewBadge(14397) };
+    const obj4 = { uri: onPressViewBadge(14398) };
     obj3.source = obj4;
     obj3.style = tmp.background;
     let tmp9Result = closure_6(onPressViewBadge(5930), obj3);
@@ -42,11 +42,11 @@ function OrbBadgeCollectedRootScreen(modalKey) {
       pauseWhileAppInactive: true,
       paused: false,
     };
-    const obj6 = { uri: onPressViewBadge(14398) };
+    const obj6 = { uri: onPressViewBadge(14399) };
     obj5.source = obj6;
-    obj5.poster = onPressViewBadge(14397);
+    obj5.poster = onPressViewBadge(14398);
     obj5.style = tmp.background;
-    tmp9Result = closure_6(tmp2(8904).VideoComponent, obj5);
+    tmp9Result = closure_6(tmp2(8905).VideoComponent, obj5);
     tmp12 = onPressViewBadge;
     tmp13 = closure_6;
   }
@@ -56,7 +56,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   const obj8 = { source: null, style: null };
   const obj9 = { uri: null };
   const obj = modalKey(504);
-  obj9.uri = tmp12(9491);
+  obj9.uri = tmp12(9492);
   obj8.source = obj9;
   obj8.style = tmp.orbBadge;
   const items4 = [tmp13(tmp12(5930), obj8)];
@@ -87,7 +87,7 @@ function OrbBadgeCollectedRootScreen(modalKey) {
   items4[1] = closure_7(closure_4, obj10);
   obj7.children = items4;
   rect.children = closure_7(closure_4, obj7);
-  items3[1] = tmp13(modalKey(7592).SafeAreaPaddingView, rect);
+  items3[1] = tmp13(modalKey(7594).SafeAreaPaddingView, rect);
   obj2.children = items3;
   return closure_7(closure_4, obj2);
 }
@@ -164,7 +164,7 @@ export default function OrbBadgeCollectedModal(arg0) {
         headerRight() {
           return timestampProducer(BalanceWidgetPill.BalanceWidgetPill, {
             initialRenderedBalance: orbBalancePriorToPurchase,
-            balance: _mod9506.useFetchVirtualCurrencyBalance().balance,
+            balance: _mod9507.useFetchVirtualCurrencyBalance().balance,
           });
         },
         title: "",

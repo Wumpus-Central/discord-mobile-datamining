@@ -285,7 +285,7 @@ prototype["render"] = function render() {
     }
   }
   obj5.errorMessage = first;
-  items1[1] = closure_11(webhookId(6937).TextInput, obj5);
+  items1[1] = closure_11(webhookId(6939).TextInput, obj5);
   const obj6 = { title: null, hasIcons: true, children: null };
   const intl4 = tmp3(1113).intl;
   obj6.title = intl4.string(webhookId(1113).t.GK18KJ);
@@ -299,11 +299,11 @@ prototype["render"] = function render() {
   obj7.onPress = self.handleChannelChange;
   const obj8 = { size: webhookId(1188).Icon.Sizes.CUSTOM, source: null, style: null };
   const tmp3Result = webhookId(5832);
-  obj8.source = webhookId(6722).getChannelIcon(channel);
+  obj8.source = webhookId(6724).getChannelIcon(channel);
   obj8.style = tmp.channelIcon;
   obj7.icon = closure_11(webhookId(1188).Icon, obj8);
-  obj6.children = closure_11(webhookId(6824).TableRow, obj7);
-  items1[2] = closure_11(webhookId(6915).TableRowGroup, obj6);
+  obj6.children = closure_11(webhookId(6826).TableRow, obj7);
+  items1[2] = closure_11(webhookId(6917).TableRowGroup, obj6);
   let tmp2Result4 = null;
   if (null != token) {
     const obj9 = { title: null, hasIcons: false, children: null };
@@ -315,8 +315,8 @@ prototype["render"] = function render() {
     obj10.label = "" + aPIBaseURL + closure_7.WEBHOOK_INTEGRATION(webhookId, token);
     obj10.onPress = self.handleCopyUrl;
     obj10.trailing = tmp2Result;
-    obj9.children = closure_11(tmp3(6824).TableRow, obj10);
-    tmp2Result4 = closure_11(tmp3(6915).TableRowGroup, obj9);
+    obj9.children = closure_11(tmp3(6826).TableRow, obj10);
+    tmp2Result4 = closure_11(tmp3(6917).TableRowGroup, obj9);
     const tmp3Result4 = tmp3(1287);
   }
   items1[3] = tmp2Result4;
@@ -324,11 +324,11 @@ prototype["render"] = function render() {
   const obj12 = { variant: "danger", onPress: self.handleDeleteWebhook, label: null };
   const intl6 = tmp3(1113).intl;
   obj12.label = intl6.string(webhookId(1113).t.oyYWHE);
-  obj11.children = closure_11(webhookId(6824).TableRow, obj12);
-  items1[4] = closure_11(webhookId(6915).TableRowGroup, obj11);
+  obj11.children = closure_11(webhookId(6826).TableRow, obj12);
+  items1[4] = closure_11(webhookId(6917).TableRowGroup, obj11);
   obj2.children = items1;
   obj.children = closure_12(webhookId(5735).Stack, obj2);
-  return closure_11(webhookId(8212).Form, obj);
+  return closure_11(webhookId(8213).Form, obj);
 };
 EditWebhook.contextType = fn(5279).ThemeContext;
 const size = fn(2);

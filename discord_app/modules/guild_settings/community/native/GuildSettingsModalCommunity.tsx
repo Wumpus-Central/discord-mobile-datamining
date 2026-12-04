@@ -15,7 +15,7 @@ import GuildSettingsStore from "../../GuildSettingsStore.tsx";
 
 require = fn;
 let closure_6 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
-const calculateLocaleOptions = fn(18961).calculateLocaleOptions;
+const calculateLocaleOptions = fn(18964).calculateLocaleOptions;
 const Constants = fn(1071);
 ({
   ChannelTypes: closure_12,
@@ -204,8 +204,8 @@ export default function GuildSettingsModalCommunity(guildId) {
     items = [obj3, ...callback1()];
     obj2.items = items;
     obj2.onItemSelect = function onItemSelect(rulesChannelId) {
-      onClose(9201).updateGuild({ rulesChannelId });
-      const obj = onClose(9201);
+      onClose(9202).updateGuild({ rulesChannelId });
+      const obj = onClose(9202);
       const obj2 = { rulesChannelId };
       onClose(5645).hideActionSheet();
     };
@@ -217,7 +217,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       id = null;
     }
     obj2.selectedItem = id;
-    obj.openLazy(asyncRequireImpl(9128, dependencyMap.paths), "SelectRulesChannel", obj2);
+    obj.openLazy(asyncRequireImpl(9129, dependencyMap.paths), "SelectRulesChannel", obj2);
   }, items7);
   const items9 = [callback1, safetyAlertsChannel];
   const callback3 = obj6.useCallback(() => {
@@ -231,8 +231,8 @@ export default function GuildSettingsModalCommunity(guildId) {
     items = [obj3, ...callback1()];
     obj2.items = items;
     obj2.onItemSelect = function onItemSelect(publicUpdatesChannelId) {
-      onClose(9201).updateGuild({ publicUpdatesChannelId });
-      const obj = onClose(9201);
+      onClose(9202).updateGuild({ publicUpdatesChannelId });
+      const obj = onClose(9202);
       const obj2 = { publicUpdatesChannelId };
       onClose(5645).hideActionSheet();
     };
@@ -244,7 +244,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       id = null;
     }
     obj2.selectedItem = id;
-    obj.openLazy(asyncRequireImpl(9128, dependencyMap.paths), "SelectUpdatesChannel", obj2);
+    obj.openLazy(asyncRequireImpl(9129, dependencyMap.paths), "SelectUpdatesChannel", obj2);
   }, items8);
   preferredLocale = undefined;
   const callback4 = obj6.useCallback(() => {
@@ -254,8 +254,8 @@ export default function GuildSettingsModalCommunity(guildId) {
     obj2.title = intl.string(util.t.wSD7jV);
     obj2.items = callback1();
     obj2.onItemSelect = function onItemSelect(safetyAlertsChannelId) {
-      onClose(9201).updateGuild({ safetyAlertsChannelId });
-      const obj = onClose(9201);
+      onClose(9202).updateGuild({ safetyAlertsChannelId });
+      const obj = onClose(9202);
       const obj2 = { safetyAlertsChannelId };
       onClose(5645).hideActionSheet();
     };
@@ -264,7 +264,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       id = safetyAlertsChannel.id;
     }
     obj2.selectedItem = id;
-    obj.openLazy(asyncRequireImpl(9128, dependencyMap.paths), "SelectSafetyAlertsChannel", obj2);
+    obj.openLazy(asyncRequireImpl(9129, dependencyMap.paths), "SelectSafetyAlertsChannel", obj2);
   }, items9);
   if (guild != null) {
     preferredLocale = guild.preferredLocale;

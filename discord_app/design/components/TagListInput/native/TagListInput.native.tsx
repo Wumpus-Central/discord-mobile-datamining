@@ -6,14 +6,14 @@ import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/d
 import Text_Text from "../../Text/native/Text.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05763_LinearGradient.js";
 import useInitialValueDefault from "../../../../hooks/useInitialValue.tsx";
-import _modDef6892 from "../../../../../_runtime/metro/06892__.js";
+import _modDef6894 from "../../../../../_runtime/metro/06894__.js";
 import useBottomSheetKeyboardHandlingDefault from "../../Sheet/native/useBottomSheetKeyboardHandling.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
-const TextInput_TextInputDefault = tmp18(9190);
+const TextInput_TextInputDefault = tmp18(9191);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet: metroImportDefault } = get_ActivityIndicator);
@@ -313,12 +313,12 @@ export default noop.memo(function TagListInput(accessibilityHint) {
     }
   }, items3);
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp2(6963).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp2(6965).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = onChangeText;
   }
   if (inActionSheet) {
-    let BottomSheetTextInput = tmp2(9189).BottomSheetTextInput;
+    let BottomSheetTextInput = tmp2(9190).BottomSheetTextInput;
   } else {
     BottomSheetTextInput = TextInput_TextInputDefault;
   }
@@ -400,7 +400,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
       obj2.children = items2;
       obj.maskElement = React6(hasOwnProperty, obj2);
       obj.children = children;
-      tmp = React5(_modDef6892, obj);
+      tmp = React5(_modDef6894, obj);
     }
     return tmp;
   }, items7);
@@ -638,7 +638,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
   const obj13 = { size: "sm", disabled, isFocused, children: null };
   if (null == icon) {
     const obj14 = { style: tmp.iconLeft, size: "xs", color: "interactive-text-default" };
-    icon = tmp46(tmp2(7389).MagnifyingGlassIcon, obj14);
+    icon = tmp46(tmp2(7391).MagnifyingGlassIcon, obj14);
   }
   const items14 = [icon, obj6.wrap(c8(BottomSheetScrollView, obj7))];
   if (null == footer) {

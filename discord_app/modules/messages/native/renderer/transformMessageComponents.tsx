@@ -11,9 +11,9 @@ import priv from "../../../../../_runtime/01458_priv.js";
 const util = tmp4(1113);
 const FlagUtils = tmp4(1407);
 const AgeVerificationUtils = tmp4(5862);
-const MediaTypes = tmp4(6151);
-const sanitizeMediaDimension = tmp4(8627);
-const ExplicitMediaUtils = tmp4(8648);
+const MediaTypes = tmp4(6152);
+const sanitizeMediaDimension = tmp4(8628);
+const ExplicitMediaUtils = tmp4(8649);
 require = fn;
 function transformToRowGeneratedComponent(message, accessory) {
   _require = message;
@@ -99,14 +99,14 @@ function transformToRowGeneratedComponent(message, accessory) {
         if (tmp(tmp2[6]).ComponentType.MENTIONABLE_SELECT !== type) {
           if (tmp(tmp2[6]).ComponentType.CHANNEL_SELECT !== type) {
             if (tmp(tmp2[6]).ComponentType.SECTION === type) {
-              let tmp65 = null;
+              let tmp63 = null;
               if (null != accessory.accessory) {
-                const tmp67 = transformToRowGeneratedComponent(message, accessory.accessory);
-                let tmp68 = null;
-                if (null != tmp67) {
-                  tmp68 = tmp67;
+                const tmp65 = transformToRowGeneratedComponent(message, accessory.accessory);
+                let tmp66 = null;
+                if (null != tmp65) {
+                  tmp66 = tmp65;
                 }
-                tmp65 = tmp68;
+                tmp63 = tmp66;
               }
               let obj6 = {};
               const merged3 = Object.assign(accessory);
@@ -120,7 +120,7 @@ function transformToRowGeneratedComponent(message, accessory) {
                 return tmp2;
               });
               obj6.components = mapped2.filter(tmp(tmp2[5]).isNotNullish);
-              obj6.accessory = tmp65;
+              obj6.accessory = tmp63;
               obj6.errorText = tmp(tmp2[7]).getLayoutComponentErrorText(interaction, message, accessory);
               return obj6;
             } else if (tmp(tmp2[6]).ComponentType.TEXT_DISPLAY === type) {
@@ -200,11 +200,11 @@ function transformToRowGeneratedComponent(message, accessory) {
                     obj10.isObscure = isObscured2;
                     obj10.isObscureAwaitingScan = obscureAwaitingScan2;
                     obj10.obscureDescription = obscureDescription2;
-                    let tmp50 = isObscured2;
+                    let tmp48 = isObscured2;
                     if (isObscured2) {
-                      tmp50 = shouldAgeVerify;
+                      tmp48 = shouldAgeVerify;
                     }
-                    obj10.verifyAge = tmp50;
+                    obj10.verifyAge = tmp48;
                     obj10.obscureHideControls = isVerifiedTeenResult;
                     obj10.obscureIsOpaque = isObscured2;
                     let intl4 = tmp(tmp2[8]).intl;
@@ -330,14 +330,14 @@ function transformToRowGeneratedComponent(message, accessory) {
                 VISUAL_PLACEHOLDER = RowGeneratorTypes.MediaGalleryItemType.VISUAL_PLACEHOLDER;
               });
               const found2 = mapped3.filter(tmp(tmp2[5]).isNotNullish);
-              let tmp39 = null;
+              let tmp37 = null;
               if (0 !== found2.length) {
                 const obj11 = {};
                 const merged7 = Object.assign(accessory);
                 obj11.items = found2;
-                tmp39 = obj11;
+                tmp37 = obj11;
               }
-              return tmp39;
+              return tmp37;
             } else if (tmp(tmp2[6]).ComponentType.FILE === type) {
               const obj12 = {
                 type: "file",
@@ -388,18 +388,16 @@ function transformToRowGeneratedComponent(message, accessory) {
               obj13.isObscure = isObscured;
               obj13.isObscureAwaitingScan = obscureAwaitingScan;
               obj13.obscureDescription = obscureDescription;
-              let tmp38 = isObscured;
+              let tmp36 = isObscured;
               if (isObscured) {
-                tmp38 = shouldAgeVerify;
+                tmp36 = shouldAgeVerify;
               }
-              obj13.verifyAge = tmp38;
+              obj13.verifyAge = tmp36;
               obj13.obscureHideControls = isVerifiedTeenResult1;
               obj13.obscureIsOpaque = isObscured;
               return obj13;
             } else if (tmp(tmp2[6]).ComponentType.SEPARATOR === type) {
               return accessory;
-            } else if (tmp(tmp2[6]).ComponentType.TEXT_INPUT === type) {
-              return null;
             } else if (tmp(tmp2[6]).ComponentType.CONTENT_INVENTORY_ENTRY === type) {
               const obj14 = { type: null, id: null, contentInventoryEntry: null };
               ({ type: obj15.type, id: obj15.id } = accessory);
@@ -419,12 +417,12 @@ function transformToRowGeneratedComponent(message, accessory) {
                 return tmp2;
               });
               obj17.components = mapped4.filter(tmp(tmp2[5]).isNotNullish);
-              let tmp25 = null;
+              let tmp24 = null;
               if (null != accessory.accentColor) {
-                tmp25 = processColor(tmp(tmp2[19]).int2hsl(accessory.accentColor));
+                tmp24 = processColor(tmp(tmp2[19]).int2hsl(accessory.accentColor));
                 const tmpResult45 = tmp(tmp2[19]);
               }
-              obj17.accentColor = tmp25;
+              obj17.accentColor = tmp24;
               obj17.isSpoiler = accessory.spoiler && shouldObscureSpoiler;
               let stringResult = null;
               if (accessory.spoiler && shouldObscureSpoiler) {
@@ -438,80 +436,64 @@ function transformToRowGeneratedComponent(message, accessory) {
               }
               obj17.themedBackgroundColor = embedBackgroundColor;
               return obj17;
-            } else {
-              if (tmp(tmp2[6]).ComponentType.LABEL !== type) {
-                if (tmp(tmp2[6]).ComponentType.FILE_UPLOAD !== type) {
-                  if (tmp(tmp2[6]).ComponentType.CHECKPOINT_CARD === type) {
-                    const checkpointData = accessory.checkpointData;
-                    const tmp7 = enabledContentHarmTypeFlags(accessory, shouldObscureSpoiler);
-                    const version = checkpointData.version;
-                    if (shouldAgeVerify.V2025 === version) {
-                      const obj18 = {};
-                      const merged10 = Object.assign(tmp7);
-                      obj18.checkpointData = tmp(tmp2[30]).transformCheckpoint2025CardToRowGeneratedComponent(
-                        checkpointData,
-                        message,
-                      );
-                      let obj23 = obj18;
-                      const tmpResult46 = tmp(tmp2[30]);
-                    } else {
-                      if (tmp8.V2026 === version) {
-                        if (tmpResult47.getIsCheckpointCardEnabled("transformCheckpointCardToRowGeneratedComponent")) {
-                          const cardColors = tmp(tmp2[32]).getCardColors(checkpointData.cardColorPalette);
-                          const tmpResult48 = tmp(tmp2[32]);
-                          const tmpResult49 = tmp(tmp2[33]);
-                          const processColorOrThrowResult = tmp(tmp2[33]).processColorOrThrow(
-                            cardColors.primaryBackgroundColor,
-                          );
-                          const tmpResult50 = tmp(tmp2[33]);
-                          const processColorOrThrowResult1 = tmp(tmp2[33]).processColorOrThrow(
-                            cardColors.secondaryBackgroundColor,
-                          );
-                          const obj20 = {};
-                          const tmpResult51 = tmp(tmp2[33]);
-                          const merged11 = Object.assign(tmp7);
-                          const processColorOrThrowResult2 = tmp(tmp2[33]).processColorOrThrow(
-                            cardColors.tertiaryBackgroundColor,
-                          );
-                          const obj21 = {
-                            checkpointData,
-                            message,
-                            primaryBackgroundColor: processColorOrThrowResult,
-                            secondaryBackgroundColor: processColorOrThrowResult1,
-                            tertiaryBackgroundColor: processColorOrThrowResult2,
-                          };
-                          obj20.checkpointData = tmp(tmp2[34]).transformCheckpoint2026CardToRowGeneratedComponent(
-                            obj21,
-                          );
-                          obj23 = obj20;
-                          const tmpResult52 = tmp(tmp2[34]);
-                        }
-                        tmpResult47 = tmp(tmp2[31]);
-                      }
-                      obj23 = { type: tmp(tmp2[6]).ComponentType.UNKNOWN, id: accessory.id };
-                    }
-                    return obj23;
-                  } else {
-                    if (tmp(tmp2[6]).ComponentType.RADIO_GROUP !== type) {
-                      if (tmp(tmp2[6]).ComponentType.CHECKBOX_GROUP !== type) {
-                        if (tmp(tmp2[6]).ComponentType.CHECKBOX !== type) {
-                          if (tmp(tmp2[6]).ComponentType.OVERFLOW_MENU === type) {
-                            let obj = { type: null, id: null, accessibilityLabel: null };
-                            ({ type: obj.type, id: obj.id } = accessory);
-                            let intl = tmp(tmp2[8]).intl;
-                            obj.accessibilityLabel = intl.string(tmp(tmp2[8]).t.asPo8x);
-                            return obj;
-                          } else {
-                            const MENU_ACTION_ITEM = tmp(tmp2[6]).ComponentType.MENU_ACTION_ITEM;
-                            return null;
-                          }
-                        }
-                      }
-                    }
-                    return null;
+            } else if (tmp(tmp2[6]).ComponentType.CHECKPOINT_CARD === type) {
+              const checkpointData = accessory.checkpointData;
+              const tmp7 = enabledContentHarmTypeFlags(accessory, shouldObscureSpoiler);
+              const version = checkpointData.version;
+              if (shouldAgeVerify.V2025 === version) {
+                const obj18 = {};
+                const merged10 = Object.assign(tmp7);
+                obj18.checkpointData = tmp(tmp2[30]).transformCheckpoint2025CardToRowGeneratedComponent(
+                  checkpointData,
+                  message,
+                );
+                let obj23 = obj18;
+                const tmpResult46 = tmp(tmp2[30]);
+              } else {
+                if (tmp8.V2026 === version) {
+                  if (tmpResult47.getIsCheckpointCardEnabled("transformCheckpointCardToRowGeneratedComponent")) {
+                    const cardColors = tmp(tmp2[32]).getCardColors(checkpointData.cardColorPalette);
+                    const tmpResult48 = tmp(tmp2[32]);
+                    const tmpResult49 = tmp(tmp2[33]);
+                    const processColorOrThrowResult = tmp(tmp2[33]).processColorOrThrow(
+                      cardColors.primaryBackgroundColor,
+                    );
+                    const tmpResult50 = tmp(tmp2[33]);
+                    const processColorOrThrowResult1 = tmp(tmp2[33]).processColorOrThrow(
+                      cardColors.secondaryBackgroundColor,
+                    );
+                    const obj20 = {};
+                    const tmpResult51 = tmp(tmp2[33]);
+                    const merged11 = Object.assign(tmp7);
+                    const processColorOrThrowResult2 = tmp(tmp2[33]).processColorOrThrow(
+                      cardColors.tertiaryBackgroundColor,
+                    );
+                    const obj21 = {
+                      checkpointData,
+                      message,
+                      primaryBackgroundColor: processColorOrThrowResult,
+                      secondaryBackgroundColor: processColorOrThrowResult1,
+                      tertiaryBackgroundColor: processColorOrThrowResult2,
+                    };
+                    obj20.checkpointData = tmp(tmp2[34]).transformCheckpoint2026CardToRowGeneratedComponent(obj21);
+                    obj23 = obj20;
+                    const tmpResult52 = tmp(tmp2[34]);
                   }
+                  tmpResult47 = tmp(tmp2[31]);
                 }
+                obj23 = { type: tmp(tmp2[6]).ComponentType.UNKNOWN, id: accessory.id };
               }
+              return obj23;
+            } else if (tmp(tmp2[6]).ComponentType.COLLAPSIBLE === type) {
+              return null;
+            } else if (tmp(tmp2[6]).ComponentType.OVERFLOW_MENU === type) {
+              let obj = { type: null, id: null, accessibilityLabel: null };
+              ({ type: obj.type, id: obj.id } = accessory);
+              let intl = tmp(tmp2[8]).intl;
+              obj.accessibilityLabel = intl.string(tmp(tmp2[8]).t.asPo8x);
+              return obj;
+            } else {
+              const type2 = accessory.type;
               return null;
             }
           }
@@ -611,7 +593,7 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
 let closure_3 = ["checkpointData"];
 const processColor = fn(17).processColor;
 const CheckpointVersions = fn(6145).CheckpointVersions;
-let closure_7 = fn(8634).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
+let closure_7 = fn(8635).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 let obj = { max: Infinity, maxAge: null, updateAgeOnGet: true };
 obj.maxAge = 15 * DurationsDefault.Millis.MINUTE;
 const importDefaultResult1 = new priv(obj);
@@ -621,7 +603,7 @@ let result = size.fileFinishedImporting("modules/messages/native/renderer/transf
 export default function transformMessageComponents(message, arr) {
   const obj = {
     type: "textDisplayComponent",
-    parserState: obj3(8545).getInitialParserStateFromMessage(message.message, closure_7),
+    parserState: obj3(8546).getInitialParserStateFromMessage(message.message, closure_7),
   };
   obj3 = {};
   const merged = Object.assign(message);

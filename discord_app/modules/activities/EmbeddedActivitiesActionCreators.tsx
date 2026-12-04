@@ -289,7 +289,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 application = application.getApplication(arg0);
                 const result = closure_1_0(2155).supportsEmbeddedSurface(application, closure_1_0(5415).EmbeddedSurfaceType.MAIN);
                 const obj = closure_1_0(2155);
-                const result1 = closure_1_0(12086).isActivityInTextSupportedForChannel(type);
+                const result1 = closure_1_0(12087).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -608,7 +608,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                     };
                   }
                 };
-                nonce(11080)(obj);
+                nonce(11081)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -1305,7 +1305,7 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(9923).getOrFetchApplicationCommandIndexForTarget;
+let closure_5 = fn(9924).getOrFetchApplicationCommandIndexForTarget;
 let closure_16 = fn(2149).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);

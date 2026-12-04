@@ -10,10 +10,10 @@ import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
 const util = EUNgko(1113);
 const Text_Text = EUNgko(5736);
-const TableRadioGroup = EUNgko(6913);
-const TableRadioRow = EUNgko(6916);
-const TableSwitchRow = EUNgko(7678);
-const UserSettingsVoice = EUNgko(14245);
+const TableRadioGroup = EUNgko(6915);
+const TableRadioRow = EUNgko(6918);
+const TableSwitchRow = EUNgko(7680);
+const UserSettingsVoice = EUNgko(14246);
 require = fn;
 class VoiceProcessingOptions {
   constructor() {

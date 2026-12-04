@@ -51,7 +51,7 @@ export default function useStableParticipant(id, channelId, guildId) {
               streamId: "String",
               ringing: null,
               hasVideo: true,
-              isSelf: "/assets/images/native/icons",
+              isSelf: "/assets/images/native/premium/illustrations",
             };
             id = AuthenticationStore.getId();
             obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);

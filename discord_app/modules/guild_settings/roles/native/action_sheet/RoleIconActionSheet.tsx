@@ -180,18 +180,18 @@ export default function RoleIconActionSheet(arg0) {
                   surrogates = closure_0.surrogates;
                 }
                 if (null != surrogates) {
-                  closure_0(20752).updateRoleIcon(surrogates, null, tmp26);
-                  const obj5 = closure_0(20752);
+                  closure_0(20759).updateRoleIcon(surrogates, null, tmp26);
+                  const obj5 = closure_0(20759);
                 }
               } else {
                 c6 = 1;
-                const tmp22 = closure_0(20752);
+                const tmp22 = closure_0(20759);
                 closure_4 = tmp22;
                 const updateRoleIcon = tmp22.updateRoleIcon;
                 closure_2 = surrogates;
                 c7 = 2;
                 c8 = 1;
-                const obj7 = { value: closure_0(20756).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
+                const obj7 = { value: closure_0(20763).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
                 return obj7;
               }
             }
@@ -234,7 +234,7 @@ export default function RoleIconActionSheet(arg0) {
       }
       return applyArgumentsResult;
     };
-    const result = guildId(11364).openEmojiPickerActionSheet(obj2, "stack");
+    const result = guildId(11365).openEmojiPickerActionSheet(obj2, "stack");
   };
   items3[1] = closure_7(TableRow.TableRow, obj5);
   let tmp5Result = null;

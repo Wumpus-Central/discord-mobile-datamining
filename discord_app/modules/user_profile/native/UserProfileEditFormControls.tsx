@@ -230,7 +230,7 @@ export function UserProfileEditFormSwitch(arg0) {
     closure_2(value);
   }, items);
   if (isAndroidResult) {
-    let PressableHighlight = tmp2(6833).PressableHighlight;
+    let PressableHighlight = tmp2(6835).PressableHighlight;
   } else {
     PressableHighlight = React4;
   }

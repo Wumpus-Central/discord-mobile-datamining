@@ -23,7 +23,7 @@ export default function MemberVerificationAlertPending(guildId) {
   }, items);
   const obj = {};
   const merged1 = Object.assign(merged);
-  obj.icon = guildId(6622).ClipboardListIcon;
+  obj.icon = guildId(6623).ClipboardListIcon;
   const intl = guildId(1113).intl;
   obj.header = intl.string(guildId(1113).t.zhfXbs);
   const intl2 = guildId(1113).intl;
@@ -41,5 +41,5 @@ export default function MemberVerificationAlertPending(guildId) {
   items1[1] = closure_4(guildId(5750).Button, obj4);
   obj2.children = items1;
   obj.buttons = closure_6(closure_5, obj2);
-  return closure_4(onClose(6621), obj);
+  return closure_4(onClose(6622), obj);
 }

@@ -62,6 +62,8 @@ function renderComponent(component, key) {
               const obj10 = {};
               const merged8 = Object.assign(component);
               return jsx(CheckboxActionComponentDefault, {}, key);
+            } else if (Server.ComponentType.COLLAPSIBLE === type) {
+              return null;
             } else if (Server.ComponentType.MENU_ACTION_ITEM === type) {
               const obj = {};
               const merged9 = Object.assign(component);

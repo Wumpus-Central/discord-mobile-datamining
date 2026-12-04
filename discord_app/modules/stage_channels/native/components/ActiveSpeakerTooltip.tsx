@@ -7,7 +7,7 @@ import ChannelRTCStore from "../../../calls/ChannelRTCStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const StageChannelListStore = fn(14335);
+const StageChannelListStore = fn(14336);
 ({ useActiveSpeakerPillScrollHandler: closure_6, useActiveSpeakerPillState: metroImportDefault } =
   StageChannelListStore);
 const jsxProd = fn(21);
@@ -108,7 +108,7 @@ export default noop.memo(function ActiveSpeakerTooltip(channel) {
       items2[1] = closure_8(View, obj6);
       obj3.children = items2;
       obj2.children = closure_9(View, obj3);
-      tmp5 = closure_8(tmp2(6833).PressableOpacity, obj2);
+      tmp5 = closure_8(tmp2(6835).PressableOpacity, obj2);
     }
   }
   return tmp5;

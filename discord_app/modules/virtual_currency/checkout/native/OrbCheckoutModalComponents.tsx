@@ -108,7 +108,7 @@ export function OrbCheckoutOrderSummary(skuId) {
   if (obj.useOrbCheckoutModalContext().isOrdersCheckout) {
     const tmp4 = orbPriceAmount;
   }
-  obj = skuId(14642);
+  obj = skuId(14644);
   items = [SKUStore];
   const items1 = [skuId];
   const stateFromStores = skuId(563).useStateFromStores(items, () => SKUStore.get(skuId), items1);
@@ -129,7 +129,7 @@ export function OrbCheckoutOrderSummary(skuId) {
     tmp8 = isFractionalPremiumSku(skuId);
   }
   const tmp2Result3 = skuId(563);
-  const mobileCheckoutFlow = skuId(14645).getMobileCheckoutFlow({
+  const mobileCheckoutFlow = skuId(14647).getMobileCheckoutFlow({
     sku: stateFromStores,
     product: stateFromStores1,
     usesCollectiblesDetails: tmp8,
@@ -203,7 +203,7 @@ export function OrbCheckoutPaymentSourceDetails(orbBalance) {
   return closure_1_11(React4, obj2);
 }
 export function OrbCheckoutLegalFinePrint() {
-  skuId = skuId(14642).useOrbCheckoutModalContext().skuId;
+  skuId = skuId(14644).useOrbCheckoutModalContext().skuId;
   items = [skuId];
   const children = noop.useMemo(() => OrbCheckoutUtils.getOrbCheckoutDisclaimerMessage(skuId), items);
   return closure_10(skuId(5736).Text, { variant: "footnote/normal", color: "text-muted", children });

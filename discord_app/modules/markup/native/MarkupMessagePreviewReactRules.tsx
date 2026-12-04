@@ -64,7 +64,7 @@ function createMessagePreviewReactRules(customEmojiSize) {
     react(node, output, key) {
       const obj = { children: null };
       const tmp = HighlightTextDefault;
-      obj.children = num(6817).smartOutput(node, output, key);
+      obj.children = num(6819).smartOutput(node, output, key);
       return closure_1_4(tmp, obj, key.key);
     },
   };
@@ -124,7 +124,7 @@ function createMessagePreviewReactRules(customEmojiSize) {
       const obj3 = {};
       const merged = Object.assign(muted);
       obj3.insideSpoiler = true;
-      obj.children = num(6817).smartOutput(node, output, obj3);
+      obj.children = num(6819).smartOutput(node, output, obj3);
       return closure_1_4(tmp, obj, muted.key);
     },
   };
@@ -132,8 +132,8 @@ function createMessagePreviewReactRules(customEmojiSize) {
     react(channelId, output, state) {
       let smartOutputResult = null;
       if (obj.isStaticRouteIconType(channelId.channelId)) {
-        smartOutputResult = num(6817).smartOutput(channelId, output, state);
-        const tmpResult = num(6817);
+        smartOutputResult = num(6819).smartOutput(channelId, output, state);
+        const tmpResult = num(6819);
       }
       return smartOutputResult;
     },
@@ -148,7 +148,7 @@ function createMessagePreviewReactRules(customEmojiSize) {
     const parsed = MarkupRulesDefault.RULES[num(undefined, 5770).AST_KEY.CODE_BLOCK].parse(arg0, arg1, arg2);
     if ("ansi" === str.toLowerCase()) {
       const content = parsed.content;
-      parsed.content = content.replaceAll(num(6817).ANSI_CONTROL_SEQUENCE_RE_GLOBAL, "");
+      parsed.content = content.replaceAll(num(6819).ANSI_CONTROL_SEQUENCE_RE_GLOBAL, "");
     }
     return parsed;
   };
@@ -160,13 +160,13 @@ function createMessagePreviewReactRules(customEmojiSize) {
   obj[num(5770).AST_KEY.MENTION] = obj15;
   const obj16 = {};
   const merged13 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5770).AST_KEY.CHANNEL_MENTION]);
-  obj16.react = num(10794).inlineChannelMentionReact;
+  obj16.react = num(10795).inlineChannelMentionReact;
   obj[num(5770).AST_KEY.CHANNEL_MENTION] = obj16;
   const obj17 = {};
   const merged14 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5770).AST_KEY.ATTACHMENT_LINK]);
   obj17.react = function react(node, output, key) {
     const obj = { children: null };
-    items = ["\u{1F4CE} ", num(6817).smartOutput(node, output, key)];
+    items = ["\u{1F4CE} ", num(6819).smartOutput(node, output, key)];
     obj.children = items;
     return closure_1_5(num(1188).LegacyText, obj, key.key);
   };
@@ -176,13 +176,13 @@ function createMessagePreviewReactRules(customEmojiSize) {
   obj18.react = defaultReactFn;
   obj[num(5770).AST_KEY.SOUNDBOARD] = obj18;
   obj[num(5770).AST_KEY.GUILD] = { react: defaultReactFn };
-  const obj19 = { react: num(10794).createInlineChannelReact("\u{1F4AC}") };
+  const obj19 = { react: num(10795).createInlineChannelReact("\u{1F4AC}") };
   obj[num(5770).AST_KEY.CHANNEL] = obj19;
   const obj21 = {};
   const merged16 = Object.assign(MarkupRulesDefault.RULES[num(undefined, 5770).AST_KEY.COMMAND_MENTION]);
   obj21.react = function react(node, output, key) {
     const obj = { children: null };
-    items = ["/", num(6817).smartOutput(node, output, key)];
+    items = ["/", num(6819).smartOutput(node, output, key)];
     obj.children = items;
     return closure_1_5(num(1188).LegacyText, obj, key.key);
   };
@@ -203,8 +203,8 @@ function createMessagePreviewReactRules(customEmojiSize) {
     }
     let smartOutputResult = null;
     if (null != first1) {
-      smartOutputResult = num(6817).smartOutput(first1, output, state);
-      const obj = num(6817);
+      smartOutputResult = num(6819).smartOutput(first1, output, state);
+      const obj = num(6819);
     }
     return smartOutputResult;
   };

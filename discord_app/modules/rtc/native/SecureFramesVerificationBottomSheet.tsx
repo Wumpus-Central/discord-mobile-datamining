@@ -5,7 +5,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const SecureFramesConstants = fn(9300);
+const SecureFramesConstants = fn(9301);
 ({
   EPOCH_AUTHENTICATOR_CHUNK_SIZE: hasOwnProperty,
   EPOCH_AUTHENTICATOR_COLUMNS: closure_6,
@@ -37,7 +37,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   onShareClick = onShareClick.onShareClick;
   ({ title, subtitle, footer, epochAuthenticator } = onShareClick);
   const tmp = closure_10();
-  const readableSecureFramesFingerprint = onShareClick(9307).useReadableSecureFramesFingerprint({
+  const readableSecureFramesFingerprint = onShareClick(9308).useReadableSecureFramesFingerprint({
     fingerprintBase64: epochAuthenticator,
     chunkSize,
     desiredLength,
@@ -56,7 +56,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   const obj3 = { startExpanded: true, header: null, children: null };
   const obj4 = {
     title: null,
-    leading: closure_8(onShareClick(7676).ActionSheetCloseButton, { onPress: callback1 }),
+    leading: closure_8(onShareClick(7678).ActionSheetCloseButton, { onPress: callback1 }),
     trailing: null,
   };
   const obj5 = {
@@ -74,15 +74,15 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   const intl2 = onShareClick(1113).intl;
   obj6.children = intl2.string(onShareClick(1113).t.RDE0Sc);
   obj5.children = closure_8(onShareClick(5736).Text, obj6);
-  obj4.trailing = closure_8(onShareClick(6833).PressableOpacity, obj5);
-  obj3.header = closure_8(onShareClick(7619).BottomSheetTitleHeader, obj4);
+  obj4.trailing = closure_8(onShareClick(6835).PressableOpacity, obj5);
+  obj3.header = closure_8(onShareClick(7621).BottomSheetTitleHeader, obj4);
   const obj7 = { style: tmp.content, children: null };
   const obj8 = { spacing: 8, justify: "center", align: "center", direction: "vertical", children: null };
   const obj9 = { style: tmp.iconContainer, children: null };
-  const obj = onShareClick(9307);
+  const obj = onShareClick(9308);
   let obj2 = { fingerprintBase64: epochAuthenticator, chunkSize, desiredLength };
   const tmp2 = onShareClick;
-  obj9.children = closure_8(onShareClick(6787).LockIcon, {
+  obj9.children = closure_8(onShareClick(6789).LockIcon, {
     style: tmp.icon,
     color: readableSecureFramesFingerprint(575).colors.TEXT_SUBTLE,
   });
@@ -111,12 +111,12 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   let tmp7Result = null != readableSecureFramesFingerprint;
   if (tmp7Result) {
     const obj13 = { chunks: readableSecureFramesFingerprint };
-    tmp7Result = closure_8(tmp10(9315), obj13);
+    tmp7Result = closure_8(tmp10(9316), obj13);
   }
   obj12.trailing = tmp7Result;
   obj12.chunks = readableSecureFramesFingerprint;
   obj12.columns = columns;
-  items2[1] = closure_8(readableSecureFramesFingerprint(9312), obj12);
+  items2[1] = closure_8(readableSecureFramesFingerprint(9313), obj12);
   items2[2] = closure_8(tmp2(5736).Text, {
     style: tmp.footer,
     variant: "body-xs/normal",
@@ -125,5 +125,5 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   });
   obj7.children = items2;
   obj3.children = closure_9(View, obj7);
-  return closure_8(onShareClick(7620).BottomSheet, obj3);
+  return closure_8(onShareClick(7622).BottomSheet, obj3);
 }

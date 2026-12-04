@@ -88,7 +88,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
                     c4 = 2;
                     c5 = 1;
                     const obj5 = {
-                      value: closure_0(closure_2_2[8]).fetchProfile(tmp16, { withMutualGuilds: true }),
+                      value: closure_0(closure_2_2[8]).fetchProfile(tmp25, { withMutualGuilds: true }),
                       done: false,
                     };
                     return obj5;
@@ -117,10 +117,10 @@ let closure_14 = async function _fetchConjureAppInGuild() {
                 const obj = { value: someResult, done: true };
                 return obj;
               }
-            } catch (tmp19) {
+            } catch (tmp18) {
               if (tmp4 === c3) {
                 c5 = tmp2;
-                throw tmp19;
+                throw tmp18;
               } else {
                 c4 = tmp;
               }

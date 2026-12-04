@@ -35,7 +35,7 @@ const rect = {
   paddingHorizontal: nativeDefault.space.PX_16,
   paddingVertical: PX_12,
   flexDirection: "row",
-  minHeight: fn(12829).APP_ICON_SIZE + 2 * PX_12 + 4,
+  minHeight: fn(12830).APP_ICON_SIZE + 2 * PX_12 + 4,
   bottom: nativeDefault.space.PX_16,
   left: nativeDefault.space.PX_16,
 };
@@ -155,11 +155,11 @@ export default function BannerBase(children) {
   let tmp16Result = null != image;
   if (tmp16Result) {
     const obj8 = { style: tmp.imageContainer, children: null };
-    const obj9 = { style: tmp.trinketsLottie, source: tmp4(12844), autoPlay: !stateFromStores };
-    const items7 = [closure_7(tmp7(6613), obj9), image];
+    const obj9 = { style: tmp.trinketsLottie, source: tmp4(12845), autoPlay: !stateFromStores };
+    const items7 = [closure_7(tmp7(6614), obj9), image];
     obj8.children = items7;
     tmp16Result = closure_8(View, obj8);
-    const tmp7Result = tmp7(6613);
+    const tmp7Result = tmp7(6614);
   }
   items6[1] = tmp16Result;
   const items8 = [tmp.bannerTextContainer];

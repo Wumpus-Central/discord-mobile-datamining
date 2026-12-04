@@ -26,7 +26,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/forwarding/ForwardDestinationUtils.tsx");
 
 export function useSelectedDestinationChannel(selectedDestinations) {
-  const mapped = selectedDestinations.map(found(8979).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(8980).getChannelIdFromDestinationId);
   found = mapped.find(found(1257).isNotNullish);
   items = [ChannelStore];
   const items1 = [found];
@@ -127,9 +127,9 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
                 obj5.label = intl3.string(tmp12(1113).t.Wr4RIX);
                 return obj5;
               }
-              tmp12Result12 = tmp12(6524);
+              tmp12Result12 = tmp12(6525);
             }
-            tmp12Result11 = tmp12(6524);
+            tmp12Result11 = tmp12(6525);
           } else {
             const messageSnapshots2 = components.messageSnapshots;
           }
@@ -140,14 +140,14 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
               obj6.label = intl4.string(tmp12(1113).t.Wr4RIX);
               return obj6;
             }
-            tmp12Result13 = tmp12(6524);
+            tmp12Result13 = tmp12(6525);
           }
           items = [];
           const messageSnapshots3 = components.messageSnapshots;
-          const tmp12Result14 = tmp12(6526);
+          const tmp12Result14 = tmp12(6527);
           HermesBuiltin.arraySpread(
             messageSnapshots3.flatMap((message) => type(dependencyMap[12]).getMessageStickers(message.message)),
-            HermesBuiltin.arraySpread(tmp12(6526).getMessageStickers(components), 0),
+            HermesBuiltin.arraySpread(tmp12(6527).getMessageStickers(components), 0),
           );
           if (items.length > 0) {
             if (!PermissionStore.can(constants2.USE_EXTERNAL_STICKERS, type)) {
@@ -182,7 +182,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           } else {
             const messageSnapshots4 = components.messageSnapshots;
           }
-          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6526).getMessageStickers(components), 0);
+          const arraySpreadResult = HermesBuiltin.arraySpread(tmp12(6527).getMessageStickers(components), 0);
         }
       }
       obj = require("AgeGateUtils");

@@ -53,9 +53,9 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
   sku = sku.sku;
   let getOrFetchApplication;
   const tmp = closure_8();
-  getOrFetchApplication = getOrFetchApplication(7640).useGetOrFetchApplication(sku.applicationId);
-  let obj = getOrFetchApplication(7640);
-  const userPrice = getOrFetchApplication(10396).useFormattedSKUPrice({
+  getOrFetchApplication = getOrFetchApplication(7642).useGetOrFetchApplication(sku.applicationId);
+  let obj = getOrFetchApplication(7642);
+  const userPrice = getOrFetchApplication(10397).useFormattedSKUPrice({
     sku,
     priceSetAssignmentPurchaseType: constants.GIFT,
   }).userPrice;

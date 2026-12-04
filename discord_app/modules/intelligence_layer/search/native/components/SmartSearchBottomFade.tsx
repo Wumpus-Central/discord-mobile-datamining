@@ -22,7 +22,7 @@ const result = size.fileFinishedImporting(
 export default noop.memo(function SmartSearchBottomFade(height) {
   let searchHostSurfaceColor;
   const tmp = closure_7(height.height);
-  searchHostSurfaceColor = searchHostSurfaceColor(19647).useSearchHostSurfaceColor();
+  searchHostSurfaceColor = searchHostSurfaceColor(19648).useSearchHostSurfaceColor();
   items = [searchHostSurfaceColor];
   const memo = noop.useMemo(() => {
     const obj = _modDef671(searchHostSurfaceColor);

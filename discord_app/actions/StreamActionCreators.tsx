@@ -392,7 +392,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(11846)(closure_1_1);
+          closure_1(11847)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

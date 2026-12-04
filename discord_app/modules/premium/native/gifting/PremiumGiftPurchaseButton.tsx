@@ -59,14 +59,14 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
   const tmp3 = closure_11(useSafeAreaInsetsKeyboardAwareDefault().insets.bottom);
   importDefault = defaultSelection(1505).useNavigation();
   let obj = defaultSelection(1505);
-  const nativeGiftContext = defaultSelection(10318).useNativeGiftContext();
+  const nativeGiftContext = defaultSelection(10319).useNativeGiftContext();
   ({ onPurchase: c2, isPurchasing, allRewards: c3, claimableRewards } = nativeGiftContext);
   const selectedGiftingPromotionReward = nativeGiftContext.selectedGiftingPromotionReward;
   const setSelectedGiftingPromotionReward = nativeGiftContext.setSelectedGiftingPromotionReward;
   ({ setCurrentAnalyticsStep: c7, productId } = nativeGiftContext);
-  let obj2 = defaultSelection(10318);
-  const canPurchaseIAP = defaultSelection(10105).useCanPurchaseIAP(productId);
-  const obj3 = defaultSelection(10105);
+  let obj2 = defaultSelection(10319);
+  const canPurchaseIAP = defaultSelection(10106).useCanPurchaseIAP(productId);
+  const obj3 = defaultSelection(10106);
   items = [c7];
   const stateFromStores = defaultSelection(504).useStateFromStores(items, () => {
     const marketingComponentBySurface = _undefined2.getMarketingComponentBySurface(
@@ -113,7 +113,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     }
   }, items2);
   const tmp4Result = defaultSelection(504);
-  const product = defaultSelection(11664).useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
+  const product = defaultSelection(11665).useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
   let tmp14 = null != product;
   if (tmp14) {
     tmp14 = product.items.length > 0;
@@ -130,7 +130,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
   if (tmp11) {
     str = "primary";
   }
-  defaultSelection(10347);
+  defaultSelection(10348);
   if (stateFromStores != null) {
     const asset = stateFromStores.asset;
   }
@@ -142,8 +142,8 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
       obj6.title = intl4.string(tmp(2968)["7yaXr8"]);
       const intl5 = tmp4(1113).intl;
       obj6.subtitle = intl5.string(tmp(2968).QojGXK);
-      let tmp21Result = closure_9(tmp(10349), obj6);
-      const tmpResult = tmp(10349);
+      let tmp21Result = closure_9(tmp(10350), obj6);
+      const tmpResult = tmp(10350);
     }
     const items3 = [tmp21Result, ,];
     let tmp30 = !tmp11;
@@ -188,14 +188,14 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
               obj2.claimableRewards = items1;
               obj2.onSelect = function onSelect(arg0) {
                 setSelectedGiftingPromotionReward(arg0);
-                navigation.navigate(defaultSelection(10316).PremiumGiftScreens.CUSTOMIZATION);
+                navigation.navigate(defaultSelection(10317).PremiumGiftScreens.CUSTOMIZATION);
               };
               navigation.navigate(PremiumGiftModal.PremiumGiftScreens.REWARD_SELECT, obj2);
             }
           }
         }
         _undefined(() => {
-          navigation.navigate(defaultSelection(10316).PremiumGiftScreens.SUCCESS);
+          navigation.navigate(defaultSelection(10317).PremiumGiftScreens.SUCCESS);
         });
       };
     }
@@ -238,7 +238,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
             obj.claimableRewards = items1;
             obj.onSelect = function onSelect(arg0) {
               setSelectedGiftingPromotionReward(arg0);
-              navigation.navigate(defaultSelection(10316).PremiumGiftScreens.CUSTOMIZATION);
+              navigation.navigate(defaultSelection(10317).PremiumGiftScreens.CUSTOMIZATION);
             };
             navigation.navigate(PremiumGiftModal.PremiumGiftScreens.REWARD_SELECT, obj);
           }
@@ -260,10 +260,10 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
           name = product.name;
         }
         obj12.subtitle = name;
-        const items5 = [closure_9(tmp4(10349).PremiumGiftPromotionCollectibleRewardDetails, obj12)];
+        const items5 = [closure_9(tmp4(10350).PremiumGiftPromotionCollectibleRewardDetails, obj12)];
         let tmp25Result = !tmp9;
         if (!tmp9) {
-          tmp25Result = tmp25(tmp4(9989).PencilIcon, { size: "sm" });
+          tmp25Result = tmp25(tmp4(9990).PencilIcon, { size: "sm" });
         }
         items5[1] = tmp25Result;
         obj10.children = items5;
@@ -285,10 +285,10 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     }
     obj13.nextTierName = str2;
     const tmp21 = closure_9;
-    const tmpResult4 = tmp(10351);
-    obj13.nextTierIcon = tmp4(10342).getGiftingBadgeTierIconUrl(nextTier);
-    obj13.analyticsLocation = tmp(7661).PREMIUM_GIFT_CUSTOMIZATION;
+    const tmpResult4 = tmp(10352);
+    obj13.nextTierIcon = tmp4(10343).getGiftingBadgeTierIconUrl(nextTier);
+    obj13.analyticsLocation = tmp(7663).PREMIUM_GIFT_CUSTOMIZATION;
     tmp21Result = tmp21(tmpResult4, obj13);
-    const tmp4Result6 = tmp4(10342);
+    const tmp4Result6 = tmp4(10343);
   }
 }

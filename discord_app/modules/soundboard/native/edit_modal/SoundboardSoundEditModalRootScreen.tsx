@@ -10,7 +10,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const SoundboardConstants = fn(6712);
+const SoundboardConstants = fn(6714);
 ({ MAX_LENGTH_SOUND_NAME: closure_8, MAX_SOUND_LENGTH_SECONDS: closure_9 } = SoundboardConstants);
 const EmojiConstants = fn(1392);
 ({ EMOJI_URL_BASE_SIZE: closure_10, EmojiIntention: closure_11 } = EmojiConstants);
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                   obj5.localSource = tmp77;
                   obj5.durationMs = first4;
                   obj5.trim = first5;
-                  ref.current = emojiId(20667).createSoundboardSound(obj5);
+                  ref.current = emojiId(20674).createSoundboardSound(obj5);
                   v4 = 3;
                   c7 = 1;
                   const obj8 = { value: ref.current, done: false };
@@ -299,7 +299,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                   obj9.emojiName = emojiName;
                   v4 = 4;
                   c7 = 1;
-                  const obj10 = { value: emojiId(11666).updateSound(obj9), done: false };
+                  const obj10 = { value: emojiId(11667).updateSound(obj9), done: false };
                   return obj10;
                 }
               }

@@ -12,7 +12,7 @@ export function closeVoicePanelSettingsActionSheet() {
 }
 export function openVoicePanelSettingsActionSheet(guildId, channelId) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(18842, dependencyMap.paths),
+    asyncRequireImpl(18844, dependencyMap.paths),
     VoicePanelSettingsActionSheet,
     { guildId, channelId },
   );

@@ -4,8 +4,8 @@ import util from "../../../../../intl/index.native.tsx";
 import native from "../../../../../design/void/native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import LinkingDefault from "../../../../../lib/native/Linking.tsx";
-import _mod7594 from "../../../../../../discord_common/js/packages/flash-list/index.js";
-import _modDef10943 from "../../../../../../_runtime/metro/10943__.js";
+import _mod7596 from "../../../../../../discord_common/js/packages/flash-list/index.js";
+import _modDef10944 from "../../../../../../_runtime/metro/10944__.js";
 import EmojiIconDefault from "../../components/EmojiIcon.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -29,7 +29,7 @@ function GuildServerSubscriberCount(arg0) {
       size: native.Icon.Sizes.SMALL,
       color: nativeDefault.unsafe_rawColors.WHITE,
       style: tmp.subscriberCountIcon,
-      source: _modDef10943,
+      source: _modDef10944,
     }),
   ];
   const obj4 = { variant: "body-sm/normal", color: "text-overlay-light", children: null };
@@ -46,12 +46,12 @@ function CreatorGuildCard(highlightedCreatorGuild) {
   const guild_id = highlightedCreatorGuild.guild_id;
   let quote_attribution_title = highlightedCreatorGuild.quote_attribution_title;
   ({ quote, quote_attribution } = highlightedCreatorGuild);
-  const tmp4 = guild_id(20886)(guild_id, 3, 60);
+  const tmp4 = guild_id(20893)(guild_id, 3, 60);
   dependencyMap = tmp4;
   const hasAllImperativeDetails = tmp4.hasAllImperativeDetails;
   items = [hasAllImperativeDetails, tmp4];
   if (tmp4.isLoading) {
-    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20835), {}) };
+    const obj2 = { style: tmp.cardContainer, children: closure_5(tmp2(20842), {}) };
     return closure_5(View, obj2);
   } else if (hasAllImperativeDetails) {
     const details = tmp4.details;
@@ -245,7 +245,7 @@ const result = size.fileFinishedImporting(
 );
 
 export default function CreatorHighlightSection(data) {
-  return hasOwnProperty(_mod7594.FlashList, {
+  return hasOwnProperty(_mod7596.FlashList, {
     data: data.highlightedCreators,
     horizontal: true,
     keyExtractor(guild_id) {

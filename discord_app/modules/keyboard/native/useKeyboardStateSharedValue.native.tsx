@@ -4,7 +4,7 @@ import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore.tsx";
 
 const module_1658 = fn(1658);
 const obj2 = { customKeyboardHeight: null, keyboardHeight: null, keyboardType: null };
-const useCustomKeyboardHeight = fn(6671);
+const useCustomKeyboardHeight = fn(6673);
 obj2.customKeyboardHeight = useCustomKeyboardHeight.getCustomKeyboardHeight();
 const useSystemKeyboardHeight = fn(2026);
 obj2.keyboardHeight = useSystemKeyboardHeight.getSystemKeyboardHeight();

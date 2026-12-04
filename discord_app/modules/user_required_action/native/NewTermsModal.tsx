@@ -82,7 +82,7 @@ export default function NewTermsModal() {
   const memo = noop.useMemo(() => action.getAction(), []);
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   importDefault = tmp5[1];
-  memo(6858).useNavigatorBackPressHandler(memo(5730).BackPressHandler.minimize);
+  memo(6860).useNavigatorBackPressHandler(memo(5730).BackPressHandler.minimize);
   dependencyMap = noop.useCallback(
     asyncGeneratorStep(async () => {
       if (c3 === 2) {
@@ -138,7 +138,7 @@ export default function NewTermsModal() {
     [],
   );
   const obj2 = { type: null, name: null, properties: null };
-  let obj = memo(6858);
+  let obj = memo(6860);
   obj2.type = memo(1266).ImpressionTypes.VIEW;
   obj2.name = memo(1266).ImpressionNames.USER_AGREEMENTS;
   obj2.properties = { required_action: memo };
@@ -214,15 +214,15 @@ export default function NewTermsModal() {
     const obj41 = { top };
     items3[1] = obj41;
     obj21.style = items3;
-    obj21.source = tmp2(9244);
+    obj21.source = tmp2(9245);
     obj21.color = tmp.navbarRight.tintColor;
     obj21.onPress = handleMoreActions;
     const intl9 = tmp6(1113).intl;
     obj21.accessibilityLabel = intl9.string(tmp6(1113).t["UKOtz+"]);
-    items2[2] = closure_12(tmp2(12355), obj21);
+    items2[2] = closure_12(tmp2(12356), obj21);
     obj3.children = items2;
     tmp10 = closure_13(closure_6, obj3);
-    const tmp2Result = tmp2(12355);
+    const tmp2Result = tmp2(12356);
   }
   return tmp10;
 }

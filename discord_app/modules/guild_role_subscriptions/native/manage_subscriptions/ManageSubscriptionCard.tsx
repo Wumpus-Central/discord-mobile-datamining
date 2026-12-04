@@ -445,7 +445,7 @@ export default function ManageSubscriptionCard(subscription) {
         }
         items[1] = expanded;
         obj2.children = items;
-        tmp6Result = closure_12(tmp4(6826).Card, obj2);
+        tmp6Result = closure_12(tmp4(6828).Card, obj2);
       }
     }
   }

@@ -16,8 +16,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const isMobileOverlaySupported = fn(14246).isMobileOverlaySupported;
-const guideURL = fn(14247).USER_SETTINGS_VOICE_GUILD_URL;
+const isMobileOverlaySupported = fn(14247).isMobileOverlaySupported;
+const guideURL = fn(14248).USER_SETTINGS_VOICE_GUILD_URL;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);

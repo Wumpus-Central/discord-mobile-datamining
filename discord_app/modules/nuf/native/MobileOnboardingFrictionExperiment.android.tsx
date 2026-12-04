@@ -11,8 +11,8 @@ const ApexExperiment = fn(1454);
 let obj2 = {
   name: "2026-10-android-mobile-onboarding-friction-negative-test",
   kind: "user",
-  defaultConfig: fn(18018).CONTROL,
-  variations: { 0: fn(18018).CONTROL, 1: fn(18018).LOW_FRICTION_V1 },
+  defaultConfig: fn(18020).CONTROL,
+  variations: { 0: fn(18020).CONTROL, 1: fn(18020).LOW_FRICTION_V1 },
 };
 let closure_6 = ApexExperiment.createApexExperiment(obj2);
 const size = fn(2);

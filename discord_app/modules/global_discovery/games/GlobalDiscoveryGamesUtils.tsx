@@ -2,7 +2,7 @@
 import util from "../../../intl/index.native.tsx";
 import _modDef2347 from "GlobalDiscoveryGames.messages.js";
 import CategoryId from "../../../../discord_common/js/shared/shared-constants/CategoryId.tsx";
-import _mod18370 from "../../../../_runtime/metro/18370__.js";
+import _mod18372 from "../../../../_runtime/metro/18372__.js";
 import GlobalDiscoveryGamesConstants from "GlobalDiscoveryGamesConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -50,9 +50,9 @@ export function getTrendingCategoryLabels(arr) {
 export function isNewReleaseTrendingGame(total_players_pct_change, firstReleaseDate, arg2) {
   if (0 === total_players_pct_change) {
     if (null != firstReleaseDate) {
-      const parseISOResult = _mod18370.parseISO(firstReleaseDate.slice(0, 10));
-      const parseISOResult1 = _mod18370.parseISO(arg2);
-      return parseISOResult > _mod18370.subDays(parseISOResult1, React3) && parseISOResult <= parseISOResult1;
+      const parseISOResult = _mod18372.parseISO(firstReleaseDate.slice(0, 10));
+      const parseISOResult1 = _mod18372.parseISO(arg2);
+      return parseISOResult > _mod18372.subDays(parseISOResult1, React3) && parseISOResult <= parseISOResult1;
     }
   }
   return false;

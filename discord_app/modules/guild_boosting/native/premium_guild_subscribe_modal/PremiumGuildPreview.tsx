@@ -6,7 +6,6 @@ import shared from "../../../../design/shared.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import GuildBoostingUtils from "../../../../utils/GuildBoostingUtils.tsx";
-import _modDef15033 from "../../../../../_runtime/metro/15033__.js";
 import _modDef15034 from "../../../../../_runtime/metro/15034__.js";
 import _modDef15035 from "../../../../../_runtime/metro/15035__.js";
 import _modDef15036 from "../../../../../_runtime/metro/15036__.js";
@@ -14,6 +13,7 @@ import _modDef15037 from "../../../../../_runtime/metro/15037__.js";
 import _modDef15038 from "../../../../../_runtime/metro/15038__.js";
 import _modDef15039 from "../../../../../_runtime/metro/15039__.js";
 import _modDef15040 from "../../../../../_runtime/metro/15040__.js";
+import _modDef15041 from "../../../../../_runtime/metro/15041__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ThemeStore from "../../../user_settings/ThemeStore.tsx";
 
@@ -26,32 +26,32 @@ function PremiumGuildTierPill(arg0) {
   const obj = { style: tmp.tierPill, children: null };
   const obj2 = { style: tmp.tierPillImage, source: null };
   if (BoostedGuildTiers.NONE === tier) {
-    let tmp5Result8 = _modDef15034;
-    const tmp5Result = _modDef15033;
+    let tmp5Result8 = _modDef15035;
+    const tmp5Result = _modDef15034;
     if (obj5.isThemeDark(theme)) {
       tmp5Result8 = tmp5Result;
     }
     let tmp9 = tmp5Result8;
     obj5 = shared;
   } else if (BoostedGuildTiers.TIER_1 === tier) {
-    let tmp5Result10 = _modDef15036;
-    const tmp5Result9 = _modDef15035;
+    let tmp5Result10 = _modDef15037;
+    const tmp5Result9 = _modDef15036;
     if (obj4.isThemeDark(theme)) {
       tmp5Result10 = tmp5Result9;
     }
     tmp9 = tmp5Result10;
     obj4 = shared;
   } else if (BoostedGuildTiers.TIER_2 === tier) {
-    let tmp5Result12 = _modDef15038;
-    const tmp5Result11 = _modDef15037;
+    let tmp5Result12 = _modDef15039;
+    const tmp5Result11 = _modDef15038;
     if (obj3.isThemeDark(theme)) {
       tmp5Result12 = tmp5Result11;
     }
     tmp9 = tmp5Result12;
     obj3 = shared;
   } else if (BoostedGuildTiers.TIER_3 === tier) {
-    let tmp5Result14 = _modDef15040;
-    const tmp5Result13 = _modDef15039;
+    let tmp5Result14 = _modDef15041;
+    const tmp5Result13 = _modDef15040;
     if (obj8.isThemeDark(theme)) {
       tmp5Result14 = tmp5Result13;
     }

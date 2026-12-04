@@ -3,7 +3,7 @@ import native from "../../../design/void/native.tsx";
 import _mod1658 from "../../../../_runtime/metro/01658__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06993_LegacyBaseButton.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let obj = { duration: 500, easing: native.STANDARD_EASING };

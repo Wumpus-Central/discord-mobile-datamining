@@ -98,8 +98,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const ClearFriendRequestFilters = fn(7986).ClearFriendRequestFilters;
-const SafetyToastType = fn(7975).SafetyToastType;
+const SafetyToastType = fn(7976).SafetyToastType;
+const items = [,];
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(7987).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -368,20 +369,16 @@ let obj2 = {
     const request = {
       url: React5.USER_RELATIONSHIPS(),
       query: null,
-      body: null,
+      body: { filters: items },
       rejectWithError: HTTPUtils.rejectWithMigratedError(),
     };
     const query = { relationship_type: constants2.PENDING_INCOMING };
     request.query = query;
-    obj2 = { filters: null };
-    items = [,];
-    ({ SPAM: arr[0], IGNORED: arr[1] } = ClearFriendRequestFilters);
-    obj2.filters = items;
-    request.body = obj2;
+    obj2 = { filters: items };
     const delResult = HTTP.del(request);
     return HTTP.del(request)
       .then(() => {
-        DispatcherDefault.dispatch({ type: "RELATIONSHIP_PENDING_INCOMING_REMOVED" });
+        DispatcherDefault.dispatch({ type: "RELATIONSHIP_PENDING_INCOMING_REMOVED", filters });
       })
       .catch(() => {
         const AccessibilityAnnouncer = require("shared").AccessibilityAnnouncer;
@@ -412,7 +409,7 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(7980).showFailedToast();
+        channelId(7981).showFailedToast();
         const AccessibilityAnnouncer = userId(5225).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
@@ -440,7 +437,7 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(7980).showFailedToast();
+        channelId(7981).showFailedToast();
         const AccessibilityAnnouncer = userId(5225).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));

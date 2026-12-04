@@ -37,9 +37,9 @@ let result = size.fileFinishedImporting("modules/premium/native/gifting/PremiumG
 export default function PremiumGiftSuccessBody(giftCodeRecord) {
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   const tmp = closure_11();
-  const nativeGiftContext = giftCodeRecord(10318).useNativeGiftContext();
+  const nativeGiftContext = giftCodeRecord(10319).useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
-  let obj = giftCodeRecord(10318);
+  let obj = giftCodeRecord(10319);
   const giftCodeURL = giftCodeRecord(5962).getGiftCodeURL(giftCodeRecord.code);
   if (null != giftCodeRecord.giftStyle) {
     giftStyle = giftCodeRecord.giftStyle;
@@ -64,7 +64,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
     ClipboardUtils.copy(giftCodeURL);
     const result = ToastUtils.presentCopiedToClipboard();
   }, items);
-  obj3.children = closure_8(giftCodeURL(10418), { giftStyle });
+  obj3.children = closure_8(giftCodeURL(10419), { giftStyle });
   const items1 = [closure_8(View, obj3), , , ,];
   const obj6 = { style: tmp.title, variant: "heading-lg/semibold", children: null };
   const intl = tmp2(1113).intl;
@@ -86,7 +86,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   obj10.children = intl3.string(giftCodeRecord(1113).t["qS+yMo"]);
   const items2 = [closure_8(giftCodeRecord(5736).Text, obj10)];
   obj5 = giftCodeURL(2178);
-  items2[1] = closure_8(giftCodeRecord(9118).InputButton, {
+  items2[1] = closure_8(giftCodeRecord(9119).InputButton, {
     text: giftCodeURL,
     icon: tmp6(5944),
     iconPosition: "end",

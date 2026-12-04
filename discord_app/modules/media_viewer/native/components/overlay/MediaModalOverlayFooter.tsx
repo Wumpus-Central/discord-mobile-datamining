@@ -4,7 +4,7 @@ import native from "../../../../../design/void/native.tsx";
 import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
 import _mod1711 from "../../../../../../_runtime/metro/01711__.js";
 import timing_timing from "../../../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../../../_runtime/06991_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/06993_LegacyBaseButton.js";
 import useMessagePreviewHeight from "../../useMessagePreviewHeight.tsx";
 import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground.android.tsx";
 import MediaMessagePreviewDefault from "../message_preview/MediaMessagePreview.tsx";
@@ -20,7 +20,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5218);
 let obj2 = {
-  drawerContainer: { overflow: "hidden", backgroundColor: "applicationId" },
+  drawerContainer: { overflow: "hidden", backgroundColor: "assign" },
   drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 },
   drawerHeader: { backgroundColor: "isArray" },
   messagePreviewContainer: { marginLeft: 6 },
@@ -854,7 +854,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items28 = [animatedStyle1, tmp.thumbnailsContainer];
     obj13.style = items28;
     const obj14 = { syncer };
-    obj13.children = tmp81(tmp53(14556), obj14);
+    obj13.children = tmp81(tmp53(14558), obj14);
     tmp81Result = tmp81(tmp53(1658).View, obj13);
   }
   const rect = { bottom: true, left: true, right: true, children: null };

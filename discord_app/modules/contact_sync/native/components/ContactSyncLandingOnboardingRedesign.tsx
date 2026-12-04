@@ -2,14 +2,14 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter.tsx";
-import _modDef13516 from "../../../../../_runtime/metro/13516__.js";
+import _modDef13517 from "../../../../../_runtime/metro/13517__.js";
 import ContactSyncErrorDefault from "ContactSyncError.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const NativePermissionTypes = fn(6552).NativePermissionTypes;
+const NativePermissionTypes = fn(6553).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5218);
@@ -19,7 +19,7 @@ let obj3 = {
   justifyContent: "center",
   alignItems: "center",
   textAlign: "center",
-  marginTop: -nativeDefault.space.PX_32 - fn(6910).NAV_BAR_HEIGHT,
+  marginTop: -nativeDefault.space.PX_32 - fn(6912).NAV_BAR_HEIGHT,
 };
 obj2.content = obj3;
 let size = { height: 135, width: 216, marginBottom: nativeDefault.space.PX_24 };
@@ -103,7 +103,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
     }),
     items,
   );
-  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13516 };
+  let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: _modDef13517 };
   const items1 = [closure_7(FastImageDefault, obj3), , , ,];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", children: null };
   const intl = onNext(1113).intl;

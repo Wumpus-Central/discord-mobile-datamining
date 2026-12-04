@@ -382,9 +382,9 @@ export default noop.memo(function ConjureAppChannelSheet(channelId) {
     const obj6 = { channel: stateFromStores };
     obj5.children = closure_10(ConjureAppChannelSheetContent, obj6);
     obj4.children = closure_10(tmp2(5735).Stack, obj5);
-    obj3.children = closure_10(tmp2(7592).SafeAreaPaddingView, obj4);
-    obj2.children = closure_10(tmp2(6963).BottomSheetScrollView, obj3);
-    tmp6 = closure_10(tmp2(7620).BottomSheet, obj2);
+    obj3.children = closure_10(tmp2(7594).SafeAreaPaddingView, obj4);
+    obj2.children = closure_10(tmp2(6965).BottomSheetScrollView, obj3);
+    tmp6 = closure_10(tmp2(7622).BottomSheet, obj2);
   }
   return tmp6;
 });

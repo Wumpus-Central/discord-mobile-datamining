@@ -52,8 +52,8 @@ function AccountStatusNotice(arg0) {
       const intl2 = tmp2(1113).intl;
       obj7.accessibilityLabel = intl2.string(tmp2(1113).t.WAI6xu);
       obj7.onPress = tmp7;
-      obj7.children = closure_8(tmp2(6908).XSmallIcon, { size: "sm", color: "icon-strong" });
-      items[2] = closure_8(tmp2(6833).PressableOpacity, obj7);
+      obj7.children = closure_8(tmp2(6910).XSmallIcon, { size: "sm", color: "icon-strong" });
+      items[2] = closure_8(tmp2(6835).PressableOpacity, obj7);
       obj3.children = items;
       tmp8 = closure_9(View, obj3);
     }
@@ -150,13 +150,13 @@ let closure_10 = createStyles.createStyles(obj2);
 let items = [fn(5051).DismissibleContent.TINY_BRONCO_NOTICE];
 let closure_12 = [];
 let obj6 = {};
-obj6[fn(11815).AgeGroupState.ADULT] = _modDef3626["8TWztV"];
-obj6[fn(11815).AgeGroupState.TEEN] = _modDef3626.qSkhZH;
-obj6[fn(11815).AgeGroupState.UNVERIFIED] = _modDef3626.vGxRDB;
+obj6[fn(11816).AgeGroupState.ADULT] = _modDef3626["8TWztV"];
+obj6[fn(11816).AgeGroupState.TEEN] = _modDef3626.qSkhZH;
+obj6[fn(11816).AgeGroupState.UNVERIFIED] = _modDef3626.vGxRDB;
 let obj7 = {};
-obj7[fn(11815).AgeGroupState.ADULT] = _modDef3626.t5QjmQ;
-obj7[fn(11815).AgeGroupState.TEEN] = _modDef3626["41MDhK"];
-obj7[fn(11815).AgeGroupState.UNVERIFIED] = _modDef3626.m95jW8;
+obj7[fn(11816).AgeGroupState.ADULT] = _modDef3626.t5QjmQ;
+obj7[fn(11816).AgeGroupState.TEEN] = _modDef3626["41MDhK"];
+obj7[fn(11816).AgeGroupState.UNVERIFIED] = _modDef3626.m95jW8;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeAgeGroupHeader.tsx");
 

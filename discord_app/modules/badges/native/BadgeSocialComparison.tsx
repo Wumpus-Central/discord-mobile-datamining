@@ -140,9 +140,9 @@ function EligibleBadgeSocialComparison(arg0) {
         }
       }
       tmp11 =
-        badge_id === tmp2(8742).BadgeId.GAME_VARIETY ||
-        badge_id === tmp2(8742).BadgeId.STREAMING ||
-        badge_id === tmp2(8742).BadgeId.GAME_TIME;
+        badge_id === tmp2(8743).BadgeId.GAME_VARIETY ||
+        badge_id === tmp2(8743).BadgeId.STREAMING ||
+        badge_id === tmp2(8743).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;

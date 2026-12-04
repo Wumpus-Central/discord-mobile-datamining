@@ -12,17 +12,17 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = {
-  bots: fn(11936).RobotIcon,
-  channels: fn(6798).AppsIcon,
-  test_app: fn(17511).BeakerIcon,
-  profile_widget: fn(8049).IdCardIcon,
-  overlay: fn(7889).GameControllerIcon,
-  automod: fn(10710).ShieldIcon,
-  collaboration: fn(6781).GroupIcon,
-  only_you: fn(12223).UserIcon,
-  location: fn(10712).MagicWandIcon,
-  server: fn(10636).ServerIcon,
-  settings: fn(10587).SettingsIcon,
+  bots: fn(11937).RobotIcon,
+  channels: fn(6800).AppsIcon,
+  test_app: fn(17513).BeakerIcon,
+  profile_widget: fn(8050).IdCardIcon,
+  overlay: fn(7890).GameControllerIcon,
+  automod: fn(10711).ShieldIcon,
+  collaboration: fn(6783).GroupIcon,
+  only_you: fn(12224).UserIcon,
+  location: fn(10713).MagicWandIcon,
+  server: fn(10637).ServerIcon,
+  settings: fn(10588).SettingsIcon,
 };
 const createStyles = fn(5218);
 let obj3 = {

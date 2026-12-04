@@ -252,9 +252,9 @@ export default function AppLauncherCommandOption(option) {
             onPress() {
               return onDismiss(name);
             },
-            children: tmp13(tmp2(6947).CircleXIcon, { size: "md" }),
+            children: tmp13(tmp2(6949).CircleXIcon, { size: "md" }),
           };
-          items[1] = tmp13(tmp2(6833).PressableOpacity, obj9);
+          items[1] = tmp13(tmp2(6835).PressableOpacity, obj9);
           obj7.children = items;
           tmp62 = closure_6(View, obj7);
         }

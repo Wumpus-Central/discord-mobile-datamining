@@ -8,7 +8,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const NsfwGateSource = fn(7696).NsfwGateSource;
+const NsfwGateSource = fn(7698).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -74,10 +74,10 @@ export default function NsfwGateGuild(guildId) {
     AnalyticsUtilsDefault.track(constants.GUILD_NSFW_GATE_VIEWED, obj2);
   }, items);
   let obj3 = { style: tmp.container, children: null };
-  const items1 = [closure_10(currentUser(6664), {}), , , , ,];
+  const items1 = [closure_10(currentUser(6666), {}), , , , ,];
   const obj4 = { source: null, style: null };
   const formatResult = intl3.format(guildId(1113).t.Z12LNW, obj);
-  obj4.source = currentUser(7699);
+  obj4.source = currentUser(7701);
   obj4.style = tmp.image;
   items1[1] = closure_10(currentUser(5930), obj4);
   items1[2] = closure_10(guildId(5736).Heading, {
