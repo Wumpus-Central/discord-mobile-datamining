@@ -2,7 +2,7 @@
 
 // Module 18602
 import module_18594_mod from "module_18594" /* 18594 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
 let module_18594 = module_18594_mod;
 if (!module_18594) {
@@ -21,8 +21,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisYear(arg0) {
+export default function isThisSecond(arg0) {
   requiredArgs.default(1, arguments);
-  return module_18594.default(arg0, Date.now());
+  return module_18594.default(Date.now(), arg0);
 };
 export default exports.default;

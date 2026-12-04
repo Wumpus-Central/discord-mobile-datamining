@@ -1,28 +1,31 @@
 // === Module 18491: ? ===
 
 // Module 18491
-import module_18487_mod from "module_18487" /* 18487 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
 
-let module_18487 = module_18487_mod;
-if (!module_18487) {
-  const obj = { default: module_18487 };
-  let tmp3 = obj;
-} else {
-  tmp3 = module_18487;
-}
-module_18487 = tmp3;
-let requiredArgs = requiredArgs_mod;
-if (!requiredArgs) {
-  const obj2 = { default: requiredArgs };
-  let tmp5 = obj2;
-} else {
-  tmp5 = requiredArgs;
-}
-requiredArgs = tmp5;
-
-export default function formatDistanceToNow(arg0, arg1) {
-  requiredArgs.default(1, arguments);
-  return module_18487.default(arg0, Date.now(), arg1);
+export default function assign(arg0, obj) {
+  if (null == arg0) {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("assign requires that input parameter not be null or undefined");
+    throw typeError;
+  } else {
+    for (const key10006 in arg1) {
+      let _Object = Object;
+      hasOwnProperty = Object.prototype.hasOwnProperty;
+      let call = hasOwnProperty.call;
+      if (typeof call === "unknown") {
+        let hasOwnPropertyResult = hasOwnProperty(key10006);
+      } else {
+        hasOwnPropertyResult = call(arg1, key10006);
+      }
+      if (!hasOwnPropertyResult) {
+        continue;
+      } else {
+        arg0[key10006] = arg1[key10006];
+        continue;
+      }
+      continue;
+    }
+    return arg0;
+  }
 };
 export default exports.default;

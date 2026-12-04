@@ -71,7 +71,7 @@ export function getActionFromState(index, initialRouteName) {
                                                           if (typeof closure_1_2 === "function") {
                                                             let _Object = Object;
                                                             let entries = Object.entries(tmp5);
-                                                            reduced = entries.reduce(/* F83998 */ function() { ... }, {});
+                                                            reduced = entries.reduce(/* F84005 */ function() { ... }, {});
                                                           } else {
                                                             throw new TypeError("Trying to call a non-function");
                                                           }
@@ -216,7 +216,7 @@ export function getActionFromState(index, initialRouteName) {
         }
         let tmp23 = substr1[substr1.length - 1];
         let _Object3 = Object;
-        let merged1 = Object.assign(obj5, { initial: "t", screen: "Symbol", params: "clearTimeout", state: "_desired" });
+        let merged1 = Object.assign(obj5, { initial: "t", screen: "Symbol", params: "code", state: "code" });
         if (1 === substr1.length) {
           if (undefined === substr1[0].key) {
             obj5.initial = true;

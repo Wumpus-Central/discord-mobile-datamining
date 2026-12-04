@@ -1,18 +1,18 @@
 // === Module 18657: ? ===
 
 // Module 18657
-import module_18373_mod from "module_18373" /* 18373 */;
-import _typeof_mod from "module_18374" /* 18374 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import module_18375_mod from "module_18375" /* 18375 */;
+import _typeof_mod from "module_18376" /* 18376 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
-let module_18373 = module_18373_mod;
-if (!module_18373) {
-  const obj = { default: module_18373 };
+let module_18375 = module_18375_mod;
+if (!module_18375) {
+  const obj = { default: module_18375 };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18373;
+  tmp3 = module_18375;
 }
-module_18373 = tmp3;
+module_18375 = tmp3;
 let _typeof = _typeof_mod;
 if (!_typeof) {
   const obj2 = { default: _typeof };
@@ -30,10 +30,11 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp7;
 
-export default function setHours(module_18373, uTCMinutes) {
+export default function setDayOfYear(arg0, arg1) {
   requiredArgs.default(2, arguments);
-  const defaultResult1 = _typeof.default(module_18373);
-  defaultResult1.setHours(module_18373.default(uTCMinutes));
+  const defaultResult1 = _typeof.default(arg0);
+  defaultResult1.setMonth(0);
+  defaultResult1.setDate(module_18375.default(arg1));
   return defaultResult1;
 };
 export default exports.default;

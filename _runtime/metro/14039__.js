@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/gifting", width: 80, height: 80, scales: [2, 3], hash: "900d6a1aeefc6f4c571ad9d81203dc5c", name: "img_premium_classic_icon_80px", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/gifting", width: 50, height: 50, scales: [2, 3], hash: "0e301977f4efaa448130147d6cf50520", name: "img_premium_basic_icon", type: "png" });

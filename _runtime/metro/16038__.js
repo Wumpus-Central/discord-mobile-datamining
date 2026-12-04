@@ -1,23 +1,18 @@
 // === Module 16038: ? ===
 
 // Module 16038
-import _mod16010 from "module_16010" /* 16010 */;
-import _mod16036 from "module_16036" /* 16036 */;
+import _mod16029 from "module_16029" /* 16029 */;
+import _mod16037 from "module_16037" /* 16037 */;
+import _mod16039 from "module_16039" /* 16039 */;
+import _mod16040 from "module_16040" /* 16040 */;
 
 
-export default (arg0, arg1) => {
-  if (arguments.length < 2) {
-    const tmp7 = _mod16010[arg0];
-    let tmp8;
-    if (_mod16036(tmp7)) {
-      tmp8 = tmp7;
-    }
-    let tmp3 = tmp8;
-  } else {
-    tmp3 = _mod16010[arg0];
-    if (tmp3) {
-      tmp3 = _mod16010[arg0][arg1];
-    }
+export default _mod16029 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
+  const tmp3 = _mod16039("Symbol");
+  let tmpResultResult = _mod16037(tmp3);
+  if (tmpResultResult) {
+    tmpResultResult = _mod16040(tmp3.prototype, Object(arg0));
+    const tmpResult = _mod16040;
   }
-  return tmp3;
-};
+  return tmpResultResult;
+});

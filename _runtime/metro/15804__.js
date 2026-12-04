@@ -1,7 +1,7 @@
 // === Module 15804: ? ===
 
 // Module 15804
-import _mod15797 from "module_15797" /* 15797 */;
+import _mod15798 from "module_15798" /* 15798 */;
 
 
-export default (arg0, arg1, arg2) => _mod15797(arg0, arg1, arg2) < 0;
+export default (arg0, arg1, arg2) => _mod15798(arg0, arg1, arg2) > 0;

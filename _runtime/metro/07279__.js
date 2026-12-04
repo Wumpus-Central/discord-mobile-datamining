@@ -1,7 +1,7 @@
 // === Module 7279: ? ===
 
 // Module 7279
-import BottomSheetBackdrop from "BottomSheetBackdrop" /* 7280 */;
+import _modDef7280 from "module_7280" /* 7280 */;
 
 
-export const BottomSheetBackdrop = BottomSheetBackdrop.BottomSheetBackdrop;
+export default _modDef7280;

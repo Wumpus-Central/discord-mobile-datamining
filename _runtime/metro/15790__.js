@@ -1,15 +1,14 @@
 // === Module 15790: ? ===
 
 // Module 15790
-import _mod15782 from "module_15782" /* 15782 */;
+import _mod15783 from "module_15783" /* 15783 */;
 
 
-export default (str, arg1) => {
-  str = str.trim();
-  const tmpResult = _mod15782(str.replace(/^[=v]+/, ""), arg1);
+export default (arg0, arg1) => {
+  const tmp = _mod15783(arg0, arg1);
   let version = null;
-  if (tmpResult) {
-    version = tmpResult.version;
+  if (tmp) {
+    version = tmp.version;
   }
   return version;
 };

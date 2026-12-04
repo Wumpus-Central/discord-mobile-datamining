@@ -1,17 +1,17 @@
 // === Module 18596: ? ===
 
 // Module 18596
-import module_18586_mod from "module_18586" /* 18586 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import _typeof_mod from "module_18376" /* 18376 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
-let module_18586 = module_18586_mod;
-if (!module_18586) {
-  const obj = { default: module_18586 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18586;
+  tmp3 = _typeof;
 }
-module_18586 = tmp3;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -21,8 +21,10 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisISOWeek(arg0) {
-  requiredArgs.default(1, arguments);
-  return module_18586.default(arg0, Date.now());
+export default function isSameYear(arg0, arg1) {
+  requiredArgs.default(2, arguments);
+  const defaultResult1 = _typeof.default(arg0);
+  const fullYear = defaultResult1.getFullYear();
+  return fullYear === _typeof.default(arg1).getFullYear();
 };
 export default exports.default;

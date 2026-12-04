@@ -1,17 +1,17 @@
 // === Module 18606: ? ===
 
 // Module 18606
-import _typeof_mod from "module_18374" /* 18374 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import module_18411_mod from "module_18411" /* 18411 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj = { default: _typeof };
+let module_18411 = module_18411_mod;
+if (!module_18411) {
+  const obj = { default: module_18411 };
   let tmp3 = obj;
 } else {
-  tmp3 = _typeof;
+  tmp3 = module_18411;
 }
-_typeof = tmp3;
+module_18411 = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -21,8 +21,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isTuesday(arg0) {
+export default function isToday(arg0) {
   requiredArgs.default(1, arguments);
-  return 2 === _typeof.default(arg0).getDay();
+  return module_18411.default(arg0, Date.now());
 };
 export default exports.default;

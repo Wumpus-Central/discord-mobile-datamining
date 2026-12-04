@@ -1,17 +1,27 @@
 // === Module 16018: ? ===
 
 // Module 16018
-import _mod16014 from "module_16014" /* 16014 */;
+import module_16019_mod from "module_16019" /* 16019 */;
 
-
-export default !_mod16014(() => {
-  const fn = () => {
-
+const call = prototype.call;
+let module_16019 = module_16019_mod;
+if (module_16019) {
+  const bind = prototype.bind;
+  module_16019 = bind.bind(call, call);
+}
+if (!module_16019) {
+  module_16019 = (arg0) => {
+    closure_0 = arg0;
+    return () => {
+      const apply = call.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
+      } else {
+        applyArgumentsResult = apply(closure_0, arguments);
+      }
+      return applyArgumentsResult;
+    };
   };
-  const bindResult = fn.bind();
-  let hasOwnPropertyResult = typeof bindResult !== "function";
-  if (typeof bindResult === "function") {
-    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
-  }
-  return hasOwnPropertyResult;
-});
+}
+
+export default module_16019;

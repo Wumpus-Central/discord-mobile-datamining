@@ -1,17 +1,17 @@
 // === Module 18597: ? ===
 
 // Module 18597
-import module_18589_mod from "module_18589" /* 18589 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import module_18586_mod from "module_18586" /* 18586 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
-let module_18589 = module_18589_mod;
-if (!module_18589) {
-  const obj = { default: module_18589 };
+let module_18586 = module_18586_mod;
+if (!module_18586) {
+  const obj = { default: module_18586 };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18589;
+  tmp3 = module_18586;
 }
-module_18589 = tmp3;
+module_18586 = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -21,8 +21,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisMinute(arg0) {
+export default function isThisHour(arg0) {
   requiredArgs.default(1, arguments);
-  return module_18589.default(Date.now(), arg0);
+  return module_18586.default(Date.now(), arg0);
 };
 export default exports.default;

@@ -2,7 +2,7 @@
 
 // Module 18599
 import module_18591_mod from "module_18591" /* 18591 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
 let module_18591 = module_18591_mod;
 if (!module_18591) {
@@ -21,7 +21,7 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisQuarter(arg0) {
+export default function isThisMinute(arg0) {
   requiredArgs.default(1, arguments);
   return module_18591.default(Date.now(), arg0);
 };

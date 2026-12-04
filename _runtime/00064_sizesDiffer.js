@@ -1,7 +1,7 @@
 // === Module 64: sizesDiffer ===
 
 // Module 64 (sizesDiffer)
-let closure_0 = { width: "fileBytes", height: "AnalyticEvents" };
+let closure_0 = { width: "getGuild", height: "defineProperty" };
 
 export default function sizesDiffer(arg0, arg1) {
   let size = arg0;

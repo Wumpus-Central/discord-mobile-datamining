@@ -1,8 +1,8 @@
 // === Module 18535: ? ===
 
 // Module 18535
-import _typeof_mod from "module_18374" /* 18374 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import _typeof_mod from "module_18376" /* 18376 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
 let _typeof = _typeof_mod;
 if (!_typeof) {
@@ -21,10 +21,10 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isEqual(arg0, arg1) {
+export default function isAfter(arg0, arg1) {
   requiredArgs.default(2, arguments);
   const defaultResult1 = _typeof.default(arg0);
   const time = defaultResult1.getTime();
-  return time === _typeof.default(arg1).getTime();
+  return time > _typeof.default(arg1).getTime();
 };
 export default exports.default;

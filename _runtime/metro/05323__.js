@@ -8,10 +8,10 @@ require = fn;
 const noop = fn(19);
 ({ useCallback: c3, useEffect: closure_4, useRef: hasOwnProperty, useState: closure_6 } = noop);
 
-export function useRiveProperty(instance, device, f34902) {
+export function useRiveProperty(instance, device, f34910) {
   closure_0 = instance;
   closure_1 = device;
-  closure_2 = f34902;
+  closure_2 = f34910;
   let tmp = hasOwnProperty(undefined);
   items = [instance, device];
   const disposableMemo = _mod5324.useDisposableMemo(() => {

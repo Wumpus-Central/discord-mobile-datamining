@@ -1,22 +1,26 @@
 // === Module 18399: ? ===
 
 // Module 18399
-import _typeof_mod from "module_18400" /* 18400 */;
-import _typeof_mod from "module_18401" /* 18401 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import module_18375_mod from "module_18375" /* 18375 */;
+import module_18378_mod from "module_18378" /* 18378 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj = { default: _typeof };
+let module_18375 = module_18375_mod;
+if (!module_18375) {
+  const obj = { default: module_18375 };
+  let tmp3 = obj;
+} else {
+  tmp3 = module_18375;
 }
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj2 = { default: _typeof };
+module_18375 = tmp3;
+let module_18378 = module_18378_mod;
+if (!module_18378) {
+  const obj2 = { default: module_18378 };
   let tmp5 = obj2;
 } else {
-  tmp5 = _typeof;
+  tmp5 = module_18378;
 }
-_typeof = tmp5;
+module_18378 = tmp5;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj3 = { default: requiredArgs };
@@ -26,11 +30,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp7;
 
-export default function clamp(arg0, arg1) {
-  ({ start, end } = arg1);
+export default function addYears(interval, arg1) {
   requiredArgs.default(2, arguments);
-  items = [arg0, start];
-  const items1 = [_typeof.default(items), end];
-  return _typeof.default(items1);
+  return module_18378.default(interval, 12 * module_18375.default(arg1));
 };
 export default exports.default;

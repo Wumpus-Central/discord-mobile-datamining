@@ -1,12 +1,12 @@
 // === Module 6986: ? ===
 
 // Module 6986
-const global = arg0;
+function print() {
 
-export function isFabricInstalled() {
-  let prop;
-  if (global != null) {
-    prop = global.nativeFabricUIManager;
-  }
-  return null != prop;
+}
+const frozen = Object.freeze(print);
+
+export { print };
+export (arg0) => {
+  console.warn("[BottomSheet] could not enable logging on production!");
 }

@@ -1,37 +1,28 @@
 // === Module 18605: ? ===
 
 // Module 18605
-import module_18372_mod from "module_18372" /* 18372 */;
-import module_18409_mod from "module_18409" /* 18409 */;
-import requiredArgs_mod from "requiredArgs" /* 18375 */;
+import _typeof_mod from "module_18376" /* 18376 */;
+import requiredArgs_mod from "requiredArgs" /* 18377 */;
 
-let module_18372 = module_18372_mod;
-if (!module_18372) {
-  const obj = { default: module_18372 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18372;
+  tmp3 = _typeof;
 }
-module_18372 = tmp3;
-let module_18409 = module_18409_mod;
-if (!module_18409) {
-  const obj2 = { default: module_18409 };
-  let tmp5 = obj2;
-} else {
-  tmp5 = module_18409;
-}
-module_18409 = tmp5;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
-  const obj3 = { default: requiredArgs };
-  let tmp7 = obj3;
+  const obj2 = { default: requiredArgs };
+  let tmp5 = obj2;
 } else {
-  tmp7 = requiredArgs;
+  tmp5 = requiredArgs;
 }
-requiredArgs = tmp7;
+requiredArgs = tmp5;
 
-export default function isTomorrow(arg0) {
+export default function isThursday(arg0) {
   requiredArgs.default(1, arguments);
-  return module_18409.default(arg0, module_18372.default(Date.now(), 1));
+  return 4 === _typeof.default(arg0).getDay();
 };
 export default exports.default;

@@ -1,24 +1,7 @@
 // === Module 8912: ? ===
 
 // Module 8912
+import _modDef8913 from "module_8913" /* 8913 */;
 
-export default (obj) => {
-  if (obj instanceof Object) {
-    const _Array = Array;
-    if (!Array.isArray(obj)) {
-      obj = {};
-      for (const key10010 in arg0) {
-        if (!arg0.hasOwnProperty(key10010)) {
-          continue;
-        } else {
-          obj[key10010] = key10010;
-          continue;
-        }
-        continue;
-      }
-      return obj;
-    }
-  }
-  const error = new Error("keyMirror(...): Argument must be an object.");
-  throw error;
-};
+
+export default _modDef8913({ contain: null, cover: null, stretch: null });
