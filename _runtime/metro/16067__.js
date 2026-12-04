@@ -1,45 +1,11 @@
 // _runtime/metro/16067__.js
-import _mod16011 from "16011__.js";
-import _mod16036 from "16036__.js";
-import _mod16064 from "16064__.js";
-import _mod16068 from "16068__.js";
+import _mod16014 from "16014__.js";
+import _mod16048 from "16048__.js";
+import _mod16065 from "16065__.js";
 
-export default (arg0, arg1, value, arg3) => {
-  let obj = arg3;
-  if (!arg3) {
-    obj = {};
-  }
-  let flag = obj.enumerable;
-  let name = arg1;
-  if (undefined !== obj.name) {
-    name = obj.name;
-  }
-  if (_mod16036(value)) {
-    _mod16068(value, name, obj);
-  }
-  if (obj.global) {
-    if (flag) {
-      arg0[arg1] = value;
-    } else {
-      _mod16011(arg1, value);
-    }
-  } else {
-    try {
-      if (obj.unsafe) {
-        if (arg0[arg1]) {
-          flag = true;
-        }
-      } else {
-        delete tmp[tmp2];
-      }
-      if (flag) {
-        arg0[arg1] = value;
-      } else {
-        const obj2 = { value, enumerable: false, configurable: !obj.nonConfigurable, writable: !obj.nonWritable };
-        _mod16064.f(arg0, arg1, obj2);
-        const tmp3Result = _mod16064;
-      }
-    } catch (err) {}
-  }
-  return arg0;
-};
+export default _mod16014
+  ? (arg0, arg1, arg2) => _mod16065.f(arg0, arg1, _mod16048(1, arg2))
+  : (arg0, arg1, arg2) => {
+      arg0[arg1] = arg2;
+      return arg0;
+    };

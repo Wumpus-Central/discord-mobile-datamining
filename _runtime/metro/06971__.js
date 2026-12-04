@@ -4,12 +4,11 @@ import _mod6972 from "06972__.js";
 
 const useContext = _mod19.useContext;
 
-export function useBottomSheetInternal(arg0) {
-  const tmp = useContext(_mod6972.BottomSheetInternalContext);
-  if (true !== arg0) {
-    if (null === tmp) {
-      throw "'useBottomSheetInternal' cannot be used out of the BottomSheet!";
-    }
+export () => {
+  const tmp = useContext(_mod6972.BottomSheetContext);
+  if (null === tmp) {
+    throw "'useBottomSheet' cannot be used out of the BottomSheet!";
+  } else {
+    return tmp;
   }
-  return tmp;
 }

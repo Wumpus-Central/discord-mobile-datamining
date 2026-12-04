@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/community",
-  width: 61.5,
+  width: 56,
   height: 65,
   scales: [2, 3],
-  hash: "5eb1ee6e505b8ea3a259c592c29f406d",
-  name: "pending-alert",
+  hash: "c2a0866cb5ae6ccaffdbd79214caa017",
+  name: "rejected-alert",
   type: "png",
 });

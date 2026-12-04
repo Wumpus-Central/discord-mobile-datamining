@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 80,
   height: 80,
   scales: [2, 3],
-  hash: "ff7c4c4488fa3cafa77c3ef0a4e777e8",
-  name: "conjure_activity_dark",
+  hash: "e82db9a39bc88a52f5ab33a0afa12446",
+  name: "conjure_activity_light",
   type: "png",
 });

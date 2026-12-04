@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "be0ebbe0444cf9ea073becdc22f65ec9",
-  name: "DenyIcon",
+  hash: "dc61f45d0cc4d873f94fb631a2db066a",
+  name: "CircleCheckIcon",
   type: "png",
 });

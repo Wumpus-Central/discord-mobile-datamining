@@ -1,11 +1,4 @@
 // _runtime/metro/16035__.js
-import _mod16036 from "16036__.js";
+import _mod16021 from "16021__.js";
 
-export default (obj) => {
-  if (typeof obj === "object") {
-    let tmp2 = null !== obj;
-  } else {
-    tmp2 = _mod16036(obj);
-  }
-  return tmp2;
-};
+export default (arg0) => Object(_mod16021(arg0));

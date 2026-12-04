@@ -1,16 +1,17 @@
 // _runtime/metro/18666__.js
-import module_18373_mod from "18373__.js";
-import _typeof_mod from "18374__.js";
-import requiredArgs_mod from "../18375_requiredArgs.js";
+import module_18522_mod from "18522__.js";
+import _typeof_mod from "18376__.js";
+import requiredArgs_mod from "../18377_requiredArgs.js";
+import module_18375_mod from "18375__.js";
 
-let module_18373 = module_18373_mod;
-if (!module_18373) {
-  const obj = { default: module_18373 };
+let module_18522 = module_18522_mod;
+if (!module_18522) {
+  const obj = { default: module_18522 };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18373;
+  tmp3 = module_18522;
 }
-module_18373 = tmp3;
+module_18522 = tmp3;
 let _typeof = _typeof_mod;
 if (!_typeof) {
   const obj2 = { default: _typeof };
@@ -27,18 +28,20 @@ if (!requiredArgs) {
   tmp7 = requiredArgs;
 }
 requiredArgs = tmp7;
+let module_18375 = module_18375_mod;
+if (!module_18375) {
+  const obj4 = { default: module_18375 };
+  let tmp9 = obj4;
+} else {
+  tmp9 = module_18375;
+}
+module_18375 = tmp9;
 
-export default function setYear(arg0, arg1) {
+export default function setWeek(arg0, arg1, arg2) {
   requiredArgs.default(2, arguments);
   const defaultResult1 = _typeof.default(arg0);
-  if (isNaN(defaultResult1.getTime())) {
-    const _Date = Date;
-    const date = new Date(NaN);
-    return date;
-  } else {
-    defaultResult1.setFullYear(defaultResult2);
-    return defaultResult1;
-  }
-  defaultResult2 = module_18373.default(arg1);
+  const diff = module_18522.default(defaultResult1, arg2) - module_18375.default(arg1);
+  defaultResult1.setDate(defaultResult1.getDate() - 7 * diff);
+  return defaultResult1;
 };
 export default exports.default;

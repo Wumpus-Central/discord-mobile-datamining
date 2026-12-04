@@ -1,26 +1,11 @@
 // _runtime/metro/16070__.js
-import _mod16033 from "16033__.js";
-import getOwnPropertyDescriptor_mod from "16013__.js";
+import _mod16018 from "16018__.js";
+import _mod16027 from "16027__.js";
+import all from "16037__.js";
 
-let getOwnPropertyDescriptor = getOwnPropertyDescriptor_mod;
-if (getOwnPropertyDescriptor) {
-  const _Object = Object;
-  getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
-}
-const tmp = _mod16033(prototype, "name");
-let tmp2 = tmp;
-if (tmp) {
-  tmp2 = "something" === function something() {}.name;
-}
-let tmp3 = tmp;
-if (tmp) {
-  const _module = getOwnPropertyDescriptor;
-  let tmp5 = !_module;
-  if (_module) {
-    tmp5 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-    const tmp6 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-  }
-  tmp3 = tmp5;
+let closure_0 = _mod16018(Function.toString);
+if (!all(_mod16027.inspectSource)) {
+  _mod16027.inspectSource = (arg0) => closure_0(arg0);
 }
 
-export default { EXISTS: tmp, PROPER: tmp2, CONFIGURABLE: tmp3 };
+export default _mod16027.inspectSource;

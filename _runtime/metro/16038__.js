@@ -1,20 +1,17 @@
 // _runtime/metro/16038__.js
-import _mod16010 from "16010__.js";
-import _mod16036 from "16036__.js";
+import _mod16029 from "16029__.js";
+import _mod16037 from "16037__.js";
+import _mod16039 from "16039__.js";
+import _mod16040 from "16040__.js";
 
-export default (arg0, arg1) => {
-  if (arguments.length < 2) {
-    const tmp7 = _mod16010[arg0];
-    let tmp8;
-    if (_mod16036(tmp7)) {
-      tmp8 = tmp7;
-    }
-    let tmp3 = tmp8;
-  } else {
-    tmp3 = _mod16010[arg0];
-    if (tmp3) {
-      tmp3 = _mod16010[arg0][arg1];
-    }
-  }
-  return tmp3;
-};
+export default _mod16029
+  ? (arg0) => typeof arg0 === "symbol"
+  : (arg0) => {
+      const tmp3 = _mod16039("Symbol");
+      let tmpResultResult = _mod16037(tmp3);
+      if (tmpResultResult) {
+        tmpResultResult = _mod16040(tmp3.prototype, Object(arg0));
+        const tmpResult = _mod16040;
+      }
+      return tmpResultResult;
+    };

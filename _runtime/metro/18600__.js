@@ -1,6 +1,6 @@
 // _runtime/metro/18600__.js
 import module_18592_mod from "18592__.js";
-import requiredArgs_mod from "../18375_requiredArgs.js";
+import requiredArgs_mod from "../18377_requiredArgs.js";
 
 let module_18592 = module_18592_mod;
 if (!module_18592) {
@@ -19,7 +19,7 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisSecond(arg0) {
+export default function isThisMonth(arg0) {
   requiredArgs.default(1, arguments);
   return module_18592.default(Date.now(), arg0);
 };

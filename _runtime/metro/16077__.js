@@ -1,7 +1,4 @@
 // _runtime/metro/16077__.js
-import _mod17 from "00017__.js";
-import setupURLPolyfill_mod from "../16078_setupURLPolyfill.js";
+import _mod16011 from "16011__.js";
 
-const Platform = _mod17.Platform;
-let setupURLPolyfill = setupURLPolyfill_mod;
-setupURLPolyfill = setupURLPolyfill.setupURLPolyfill();
+export default _mod16011;

@@ -301,8 +301,8 @@ let closure_8 = async function _instrumentStream(arg0) {
                 responseModel: "",
                 responseTimestamp: 0,
                 promptTokens: "isArray",
-                completionTokens: "applicationId",
-                totalTokens: "guildId",
+                completionTokens: "assign",
+                totalTokens: "JSON",
                 chatCompletionToolCalls: {},
                 responsesApiToolCalls: [],
               };

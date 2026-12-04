@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/gifting",
-  width: 270,
-  height: 134,
+  width: 131,
+  height: 144.5,
   scales: [2, 3],
-  hash: "415663ee17f9e1c2411c453e5e8ca806",
-  name: "img_premium_embed_background_light",
+  hash: "a3f6a48f9c782d30de63fcec0901f15b",
+  name: "wumpus_snowglobe_premium120",
   type: "png",
 });

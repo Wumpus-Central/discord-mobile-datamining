@@ -1,6 +1,6 @@
 // _runtime/metro/18515__.js
-import _typeof_mod from "18374__.js";
-import requiredArgs_mod from "../18375_requiredArgs.js";
+import _typeof_mod from "18376__.js";
+import requiredArgs_mod from "../18377_requiredArgs.js";
 
 let _typeof = _typeof_mod;
 if (!_typeof) {
@@ -19,8 +19,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function getMonth(arg0) {
+export default function getMilliseconds(arg0) {
   requiredArgs.default(1, arguments);
-  return _typeof.default(arg0).getMonth();
+  return _typeof.default(arg0).getMilliseconds();
 };
 export default exports.default;

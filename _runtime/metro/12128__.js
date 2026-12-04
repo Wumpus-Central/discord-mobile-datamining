@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/icons",
-  width: 14,
-  height: 14,
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "468afaea3284f67c99f12c7ee8e995eb",
-  name: "add_white",
+  hash: "b62bcdbe576aad312fb756c1125d76bb",
+  name: "ic_upload",
   type: "png",
 });

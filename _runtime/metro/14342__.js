@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/stage_channels/native/images",
-  width: 20,
-  height: 20,
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "6e334eadf0da1a4dc612244c2a7c90d4",
-  name: "ic_block",
+  hash: "f264aa1cb976cb371590708c58fff12b",
+  name: "ic_moderator",
   type: "png",
 });

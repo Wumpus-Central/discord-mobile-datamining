@@ -1,36 +1,26 @@
 // _runtime/metro/18381__.js
-import module_18373_mod from "18373__.js";
-import module_18382_mod from "18382__.js";
-import requiredArgs_mod from "../18375_requiredArgs.js";
+import _typeof_mod from "18376__.js";
+import requiredArgs_mod from "../18377_requiredArgs.js";
 
-let module_18373 = module_18373_mod;
-if (!module_18373) {
-  const obj = { default: module_18373 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18373;
+  tmp3 = _typeof;
 }
-module_18373 = tmp3;
-let module_18382 = module_18382_mod;
-if (!module_18382) {
-  const obj2 = { default: module_18382 };
-  let tmp5 = obj2;
-} else {
-  tmp5 = module_18382;
-}
-module_18382 = tmp5;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
-  const obj3 = { default: requiredArgs };
-  let tmp7 = obj3;
+  const obj2 = { default: requiredArgs };
+  let tmp5 = obj2;
 } else {
-  tmp7 = requiredArgs;
+  tmp5 = requiredArgs;
 }
-requiredArgs = tmp7;
-let c3 = 3600000;
+requiredArgs = tmp5;
 
-export default function addHours(interval, arg1) {
-  requiredArgs.default(2, arguments);
-  return module_18382.default(interval, module_18373.default(arg1) * c3);
+export default function isSunday(arg0) {
+  requiredArgs.default(1, arguments);
+  return 0 === _typeof.default(arg0).getDay();
 };
 export default exports.default;

@@ -1,17 +1,17 @@
 // _runtime/metro/18664__.js
-import module_18520_mod from "18520__.js";
-import _typeof_mod from "18374__.js";
-import requiredArgs_mod from "../18375_requiredArgs.js";
-import module_18373_mod from "18373__.js";
+import module_18375_mod from "18375__.js";
+import _typeof_mod from "18376__.js";
+import module_18654_mod from "18654__.js";
+import requiredArgs_mod from "../18377_requiredArgs.js";
 
-let module_18520 = module_18520_mod;
-if (!module_18520) {
-  const obj = { default: module_18520 };
+let module_18375 = module_18375_mod;
+if (!module_18375) {
+  const obj = { default: module_18375 };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18520;
+  tmp3 = module_18375;
 }
-module_18520 = tmp3;
+module_18375 = tmp3;
 let _typeof = _typeof_mod;
 if (!_typeof) {
   const obj2 = { default: _typeof };
@@ -20,28 +20,27 @@ if (!_typeof) {
   tmp5 = _typeof;
 }
 _typeof = tmp5;
-let requiredArgs = requiredArgs_mod;
-if (!requiredArgs) {
-  const obj3 = { default: requiredArgs };
+let module_18654 = module_18654_mod;
+if (!module_18654) {
+  const obj3 = { default: module_18654 };
   let tmp7 = obj3;
 } else {
-  tmp7 = requiredArgs;
+  tmp7 = module_18654;
 }
-requiredArgs = tmp7;
-let module_18373 = module_18373_mod;
-if (!module_18373) {
-  const obj4 = { default: module_18373 };
+module_18654 = tmp7;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj4 = { default: requiredArgs };
   let tmp9 = obj4;
 } else {
-  tmp9 = module_18373;
+  tmp9 = requiredArgs;
 }
-module_18373 = tmp9;
+requiredArgs = tmp9;
 
-export default function setWeek(arg0, arg1, arg2) {
+export default function setQuarter(arg0, arg1) {
   requiredArgs.default(2, arguments);
   const defaultResult1 = _typeof.default(arg0);
-  const diff = module_18520.default(defaultResult1, arg2) - module_18373.default(arg1);
-  defaultResult1.setDate(defaultResult1.getDate() - 7 * diff);
-  return defaultResult1;
+  const diff = module_18375.default(arg1) - (Math.floor(defaultResult1.getMonth() / 3) + 1);
+  return module_18654.default(defaultResult1, defaultResult1.getMonth() + 3 * diff);
 };
 export default exports.default;

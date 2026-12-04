@@ -1,15 +1,15 @@
 // _runtime/metro/18519__.js
-import module_18518_mod from "18518__.js";
-import requiredArgs_mod from "../18375_requiredArgs.js";
+import _typeof_mod from "18376__.js";
+import requiredArgs_mod from "../18377_requiredArgs.js";
 
-let module_18518 = module_18518_mod;
-if (!module_18518) {
-  const obj = { default: module_18518 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18518;
+  tmp3 = _typeof;
 }
-module_18518 = tmp3;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -19,8 +19,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function getUnixTime(arg0) {
+export default function getSeconds(arg0) {
   requiredArgs.default(1, arguments);
-  return Math.floor(module_18518.default(arg0) / 1000);
+  return _typeof.default(arg0).getSeconds();
 };
 export default exports.default;

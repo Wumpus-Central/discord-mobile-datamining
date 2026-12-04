@@ -1,42 +1,29 @@
 // _runtime/metro/07080__.js
-import reanimatedWrapper from "../07035_reanimatedWrapper.js";
-import resolveInternalConfigProps from "../07062_resolveInternalConfigProps.js";
+import ComposedGestureName from "../07055_ComposedGestureName.js";
+import resolveInternalConfigProps from "../07064_resolveInternalConfigProps.js";
 import _mod7081 from "07081__.js";
-import useReanimatedEventHandler from "../07083_useReanimatedEventHandler.js";
 
 require = arg1;
 const dependencyMap = arg6;
-let closure_2 = {};
+function transformTapProps(shouldCancelWhenOutside) {
+  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
+    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
+  }
+  return shouldCancelWhenOutside;
+}
+const items = [
+  ["maxDistance", "maxDist"],
+  ["maxDuration", "maxDurationMs"],
+  ["maxDelay", "maxDelayMs"],
+];
+const map = new Map(items);
+let closure_4 = {};
 
-export function useGestureCallbacks(arg0, disableReanimated) {
-  const memoizedGestureCallbacks = resolveInternalConfigProps.useMemoizedGestureCallbacks(disableReanimated);
-  let reanimatedEventHandler;
-  if (!disableReanimated.disableReanimated) {
-    let tmp6 = memoizedGestureCallbacks;
-    if (true === disableReanimated.runOnJS) {
-      tmp6 = closure_2;
-    }
-    const Reanimated = reanimatedWrapper.Reanimated;
-    let handler;
-    if (Reanimated != null) {
-      handler = Reanimated.useHandler(tmp6);
-    }
-    const tmpResult = useReanimatedEventHandler;
-    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(
-      arg0,
-      tmp6,
-      handler,
-      disableReanimated.changeEventCalculator,
-      disableReanimated.fillInDefaultValues,
-    );
+export function useTapGesture() {
+  let tmp = tmp82Result;
+  if (tmp82Result === undefined) {
+    tmp = closure_4;
   }
-  let animatedEventHandler;
-  if (disableReanimated.dispatchesAnimatedEvents) {
-    animatedEventHandler = disableReanimated.onUpdate;
-  }
-  return {
-    jsEventHandler: _mod7081.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated),
-    reanimatedEventHandler,
-    animatedEventHandler,
-  };
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp, map, transformTapProps);
+  return _mod7081.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
 }

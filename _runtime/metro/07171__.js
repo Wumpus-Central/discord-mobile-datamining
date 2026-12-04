@@ -1,8 +1,6 @@
 // _runtime/metro/07171__.js
-import _mod17 from "00017__.js";
+import BottomSheetFooter from "../07172_BottomSheetFooter.js";
+import BottomSheetFooterContainer from "../07174_BottomSheetFooterContainer.js";
 
-const StyleSheet = _mod17.StyleSheet;
-
-export const styles = StyleSheet.create({
-  container: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 9999, pointerEvents: "box-none" },
-});
+export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
+export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;

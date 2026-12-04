@@ -1,54 +1,59 @@
 // _runtime/metro/18658__.js
-import module_18373_mod from "18373__.js";
-import _typeof_mod from "18374__.js";
-import module_18372_mod from "18372__.js";
-import module_18510_mod from "18510__.js";
-import requiredArgs_mod from "../18375_requiredArgs.js";
+import _mod18389 from "18389__.js";
+import requiredArgs_mod from "../18377_requiredArgs.js";
 
-let module_18373 = module_18373_mod;
-if (!module_18373) {
-  const obj = { default: module_18373 };
-  let tmp3 = obj;
-} else {
-  tmp3 = module_18373;
-}
-module_18373 = tmp3;
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj2 = { default: _typeof };
-  let tmp5 = obj2;
-} else {
-  tmp5 = _typeof;
-}
-_typeof = tmp5;
-let module_18372 = module_18372_mod;
-if (!module_18372) {
-  const obj3 = { default: module_18372 };
-  let tmp7 = obj3;
-} else {
-  tmp7 = module_18372;
-}
-module_18372 = tmp7;
-let module_18510 = module_18510_mod;
-if (!module_18510) {
-  const obj4 = { default: module_18510 };
-  let tmp9 = obj4;
-} else {
-  tmp9 = module_18510;
-}
-module_18510 = tmp9;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
-  const obj5 = { default: requiredArgs };
-  let tmp11 = obj5;
+  let obj = { default: requiredArgs };
+  let tmp3 = obj;
 } else {
-  tmp11 = requiredArgs;
+  tmp3 = requiredArgs;
 }
-requiredArgs = tmp11;
+requiredArgs = tmp3;
 
-export default function setISODay(arg0, arg1) {
-  requiredArgs.default(2, arguments);
-  const defaultResult1 = _typeof.default(arg0);
-  return module_18372.default(defaultResult1, module_18373.default(arg1) - module_18510.default(defaultResult1));
+export default function setDefaultOptions(obj) {
+  requiredArgs.default(1, arguments);
+  obj = {};
+  const defaultOptions = _mod18389.getDefaultOptions();
+  for (const key10017 in defaultOptions) {
+    let _Object = Object;
+    hasOwnProperty = Object.prototype.hasOwnProperty;
+    let call = hasOwnProperty.call;
+    if (typeof call === "unknown") {
+      let hasOwnPropertyResult = hasOwnProperty(key10017);
+    } else {
+      hasOwnPropertyResult = call(defaultOptions, key10017);
+    }
+    if (!hasOwnPropertyResult) {
+      continue;
+    } else {
+      obj[key10017] = defaultOptions[key10017];
+      continue;
+    }
+    continue;
+  }
+  for (const key10023 in arg0) {
+    let _Object2 = Object;
+    let call2 = hasOwnProperty2.call;
+    if (typeof call2 === "unknown") {
+      let hasOwnProperty2Result = hasOwnProperty2(key10023);
+    } else {
+      hasOwnProperty2Result = call2(arg0, key10023);
+    }
+    if (!hasOwnProperty2Result) {
+      continue;
+    } else {
+      if (undefined === arg0[key10023]) {
+        delete tmp[tmp2];
+        continue;
+      } else {
+        obj[key10023] = arg0[key10023];
+        continue;
+      }
+      continue;
+    }
+    continue;
+  }
+  _mod18389.setDefaultOptions(obj);
 };
 export default exports.default;
