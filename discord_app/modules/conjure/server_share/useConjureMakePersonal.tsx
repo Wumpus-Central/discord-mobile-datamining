@@ -71,19 +71,19 @@ export default function useConjureMakePersonal(id) {
               dependencyMap(null);
               const obj5 = { target: conjureRemoveTarget };
               _slicedToArray(obj5);
-              const result = id(10605).startConjureMoveSettling(id.id);
+              const result = id(10672).startConjureMoveSettling(id.id);
               dependencyMap = 1;
-              const obj8 = id(10605);
+              const obj8 = id(10672);
               c3 = 2;
               c4 = 1;
-              const obj6 = { value: id(7718).makeConjureProjectPersonal(id.id), done: false };
+              const obj6 = { value: id(7783).makeConjureProjectPersonal(id.id), done: false };
               return obj6;
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;
-            const result1 = id(10605).cancelConjureMoveSettling(closure_129_0.id);
-            const intl2 = id(1112).intl;
-            closure_129_2(intl2.string(tmp3(4356)["d+wTRF"]));
+            const result1 = id(10672).cancelConjureMoveSettling(closure_129_0.id);
+            const intl2 = id(1113).intl;
+            closure_129_2(intl2.string(tmp3(4370)["d+wTRF"]));
             closure_129_4(null);
             closure_129_1(false);
             c4 = 3;
@@ -99,15 +99,15 @@ export default function useConjureMakePersonal(id) {
           } else {
             dependencyMap = 0;
             closure_129_1(false);
-            tmp3(10601)(closure_129_0, "removed");
+            tmp3(10668)(closure_129_0, "removed");
             integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
             let prop;
             if (integrationStatus != null) {
               prop = integrationStatus.owner_authorization_revoked;
             }
             closure_128_0 = true === prop;
-            const intl = id(1112).intl;
-            let obj = tmp3(4356);
+            const intl = id(1113).intl;
+            let obj = tmp3(4370);
             if (closure_128_0) {
               let TWYUzf = obj.tOu7uv;
             } else {
@@ -130,8 +130,8 @@ export default function useConjureMakePersonal(id) {
     items2,
   );
   if (null != target) {
-    result = tmp4(12257).conjureRemoveAppKeptChannels(target);
-    const tmp4Result = tmp4(12257);
+    result = tmp4(12324).conjureRemoveAppKeptChannels(target);
+    const tmp4Result = tmp4(12324);
   }
   obj3.keptChannels = result;
   obj3.error = tmp2[0];

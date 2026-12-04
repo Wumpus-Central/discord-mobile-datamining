@@ -1,7 +1,7 @@
 // discord_app/modules/emoji_picker/native/components/categories/EmojiPickerCategoriesUnicodeShortcutItem.tsx
 import util from "../../../../../intl/index.native.tsx";
-import _mod1657 from "../../../../../../_runtime/metro/01657__.js";
-import _mod1710 from "../../../../../../_runtime/metro/01710__.js";
+import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
+import _mod1711 from "../../../../../../_runtime/metro/01711__.js";
 import Pressables from "../../../../../design/void/Pressables/native/Pressables.tsx";
 import cheapWorkletShallowEqual from "../../../../reanimated/native/cheapWorkletShallowEqual.tsx";
 import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon.tsx";
@@ -13,7 +13,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ EXPRESSION_FOOTER_HEIGHT: closure_6, NODE_SIZE } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { itemInner: null, fadedItemOpacity: { opacity: 0.5 } };
 let size = {
   justifyContent: "center",
@@ -62,7 +62,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
     categoryIndex,
     timestampProducer,
     first,
-    _mod1710.scheduleOnRN,
+    _mod1711.scheduleOnRN,
     tmp[1],
   ];
   c0 = undefined;
@@ -97,7 +97,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   EmojiPickerCategoriesUnicodeShortcutItemTsx2.__closure = items3;
   EmojiPickerCategoriesUnicodeShortcutItemTsx2.__workletHash = 7076312301625;
   EmojiPickerCategoriesUnicodeShortcutItemTsx2.__initData = tmp7;
-  const animatedReaction = _mod1657.useAnimatedReaction(
+  const animatedReaction = _mod1658.useAnimatedReaction(
     EmojiPickerCategoriesUnicodeShortcutItemTsx1,
     EmojiPickerCategoriesUnicodeShortcutItemTsx2,
   );

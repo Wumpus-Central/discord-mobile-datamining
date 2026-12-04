@@ -12,7 +12,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "t", profileEffect: "code", profileFrame: "skuId" };
+    return { collectibles: "AnalyticEvents", profileEffect: "Symbol", profileFrame: "clearTimeout" };
   } else {
     items = [];
     collectibles = collectibles.collectibles;

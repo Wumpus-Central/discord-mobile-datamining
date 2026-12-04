@@ -5,7 +5,7 @@ import PermissionStore from "../../../stores/PermissionStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 let require = fn;
-const isProjectOwner = fn(5338).isProjectOwner;
+const isProjectOwner = fn(5402).isProjectOwner;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");
@@ -26,7 +26,7 @@ export default function useConjureChannelProject(guild_id) {
   stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
-      guild = null;
+      let guild = null;
       if (null != guild_id) {
         guild = GuildStore.getGuild(tmp);
       }

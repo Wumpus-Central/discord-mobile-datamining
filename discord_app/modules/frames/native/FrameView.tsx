@@ -11,7 +11,7 @@ import ConjureProjectStore from "../../conjure/projects/ConjureProjectStore.tsx"
 import FrameTraceGrantStore from "../timing/FrameTraceGrantStore.tsx";
 
 require = fn;
-const FrameLayoutModes = fn(5350).FrameLayoutModes;
+const FrameLayoutModes = fn(5414).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
@@ -89,6 +89,7 @@ export default function FrameView(frame) {
     activityUrl: frame.data.url,
     contextSource: null,
     queryParams: null,
+    onPageLoaded: null,
     onLoadError: null,
     onLoadEnd: null,
     allowPopups: null,
@@ -104,6 +105,9 @@ export default function FrameView(frame) {
   obj3.contextSource = obj4;
   const tmp14 = iframeId(layoutMode[13]);
   obj3.queryParams = iframeId(layoutMode[17])(frame, frame(layoutMode[18]).ActivityPlatform.MOBILE, undefined, memoOne);
+  obj3.onPageLoaded = function onPageLoaded() {
+    return DispatcherDefault.dispatch({ type: "FRAME_PAGE_LOADED", frameId: frame.id, iframeId });
+  };
   obj3.onLoadError = callback;
   obj3.onLoadEnd = function onLoadEnd() {
     return FramePoolManagerDefault.setWebViewLoaded(frame.id, iframeId);
@@ -136,6 +140,7 @@ export default function FrameView(frame) {
       activityUrl={frame.data.url}
       contextSource={null}
       queryParams={null}
+      onPageLoaded={null}
       onLoadError={null}
       onLoadEnd={null}
       allowPopups={null}

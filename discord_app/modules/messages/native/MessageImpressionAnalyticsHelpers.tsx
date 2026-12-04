@@ -29,7 +29,7 @@ function shouldTrackVoiceInviteEmbed(state) {
             if (guildInviteExtendedType !== InviteTypeUtils.GuildInviteExtendedType.VOICE_CHANNEL) {
               return false;
             } else {
-              guild = state.guild;
+              const guild = state.guild;
               let id;
               if (guild != null) {
                 id = guild.id;
@@ -52,9 +52,9 @@ const Constants = fn(1071);
   InviteStates: closure_11,
   MessageFlags: closure_12,
 } = Constants);
-const LinkType = fn(11336).LinkType;
-let closure_14 = fn(11333).GameOrganizationInviteStates;
-const InviteTypes = fn(5783).InviteTypes;
+const LinkType = fn(11403).LinkType;
+let closure_14 = fn(11400).GameOrganizationInviteStates;
+const InviteTypes = fn(5847).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
 
@@ -316,7 +316,7 @@ export function handleVoiceInviteEmbedViewTracking(arr, shouldTrackVoiceInviteEm
                   id = null;
                 }
                 let tmp11 = id;
-                guild = tmp34.guild;
+                let guild = tmp34.guild;
                 let id1;
                 if (guild != null) {
                   id1 = guild.id;
@@ -444,7 +444,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
     });
     const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(
       items,
-      tmp(11337).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
+      tmp(11404).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
     );
   }
   tmp = _require;

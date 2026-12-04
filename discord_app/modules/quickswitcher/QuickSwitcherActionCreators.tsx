@@ -396,8 +396,8 @@ let closure_28 = async function _openInviteFromQuickSwitcher(arg0) {
     }
   }
 };
-const InAppNavigationType = fn(6013).InAppNavigationType;
-const ChannelRecordBase = fn(5007).ChannelRecordBase;
+const InAppNavigationType = fn(6077).InAppNavigationType;
+const ChannelRecordBase = fn(5071).ChannelRecordBase;
 const Constants = fn(1071);
 ({
   Layers,
@@ -408,26 +408,26 @@ const Constants = fn(1071);
   AnalyticsPages: closure_17,
   Routes: closure_18,
 } = Constants);
-const isStaticChannelRoute = fn(5010).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5074).isStaticChannelRoute;
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let obj = {};
-obj[fn(8918).AutocompleterQuerySymbols.USER] = fn(8918).AutocompleterResultTypes.USER;
-obj[fn(8918).AutocompleterQuerySymbols.TEXT_CHANNEL] = fn(8918).AutocompleterResultTypes.TEXT_CHANNEL;
-obj[fn(8918).AutocompleterQuerySymbols.VOICE_CHANNEL] = fn(8918).AutocompleterResultTypes.VOICE_CHANNEL;
-obj[fn(8918).AutocompleterQuerySymbols.GUILD] = fn(8918).AutocompleterResultTypes.GUILD;
-obj[fn(8918).AutocompleterQuerySymbols.GAME_PROFILE] = fn(8918).AutocompleterResultTypes.GAME_PROFILE;
+obj[fn(8981).AutocompleterQuerySymbols.USER] = fn(8981).AutocompleterResultTypes.USER;
+obj[fn(8981).AutocompleterQuerySymbols.TEXT_CHANNEL] = fn(8981).AutocompleterResultTypes.TEXT_CHANNEL;
+obj[fn(8981).AutocompleterQuerySymbols.VOICE_CHANNEL] = fn(8981).AutocompleterResultTypes.VOICE_CHANNEL;
+obj[fn(8981).AutocompleterQuerySymbols.GUILD] = fn(8981).AutocompleterResultTypes.GUILD;
+obj[fn(8981).AutocompleterQuerySymbols.GAME_PROFILE] = fn(8981).AutocompleterResultTypes.GAME_PROFILE;
 let closure_21 = Object.freeze(obj);
 const regExp = new RegExp(
   "^" +
-    fn(8918).AutocompleterQuerySymbols.USER +
+    fn(8981).AutocompleterQuerySymbols.USER +
     "|" +
-    fn(8918).AutocompleterQuerySymbols.TEXT_CHANNEL +
+    fn(8981).AutocompleterQuerySymbols.TEXT_CHANNEL +
     "|" +
-    fn(8918).AutocompleterQuerySymbols.VOICE_CHANNEL +
+    fn(8981).AutocompleterQuerySymbols.VOICE_CHANNEL +
     "|\\" +
-    fn(8918).AutocompleterQuerySymbols.GUILD +
+    fn(8981).AutocompleterQuerySymbols.GUILD +
     "|\\" +
-    fn(8918).AutocompleterQuerySymbols.GAME_PROFILE,
+    fn(8981).AutocompleterQuerySymbols.GAME_PROFILE,
 );
 let items = [, ,];
 ({ SETTINGS: arr[0], PLAYGROUND: arr[1], SHOP_ORBS_TAB: arr[2] } = InAppNavigationType);
@@ -546,7 +546,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(7917).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(7982).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {
@@ -558,7 +558,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(13605);
+                      const obj = tmp5(13671);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;
@@ -601,7 +601,7 @@ export function switchToResultInNewTab(type) {
                         obj5.recipientIds = items;
                         dependencyMap = 1;
                         c3 = 1;
-                        const obj6 = { value: tmp2(7917).openPrivateChannel(obj5), done: false };
+                        const obj6 = { value: tmp2(7982).openPrivateChannel(obj5), done: false };
                         return obj6;
                       }
                     } else if (arg0 === 1) {
@@ -613,7 +613,7 @@ export function switchToResultInNewTab(type) {
                       return obj7;
                     } else {
                       closure_128_0 = value;
-                      const obj = tmp5(13605);
+                      const obj = tmp5(13671);
                       const obj8 = { sourceTabId: closure_129_3, newTabPickerSelection: closure_129_2 };
                       obj.openChannelTabActive(closure_128_0, null, closure_129_1, obj8);
                       c3 = 3;

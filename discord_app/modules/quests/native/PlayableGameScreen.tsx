@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/PlayableGameScreen.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import Link from "../../../../_runtime/01505_Link.js";
+import Link from "../../../../_runtime/01506_Link.js";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import useAlertStore from "../../../design/components/AlertModal/native/useAlertStore.native.tsx";
 import AlertModal from "../../../design/components/AlertModal/native/AlertModal.native.tsx";
@@ -221,16 +221,16 @@ function PlayableGameScreenBody(navigation) {
 }
 const View = fn(17).View;
 const ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5350);
+const FramesConstants = fn(5414);
 ({ isLaunched: closure_9, FrameLayoutModes } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "playable-leave-game-confirm";
 let closure_13 = {
   layoutMode: FrameLayoutModes.FOCUSED,
-  portraitSafeAreasConfig: fn(19818).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG,
+  portraitSafeAreasConfig: fn(19887).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG,
 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_14 = createStyles.createStyles((paddingTop) => {
   const obj = {
     container: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },

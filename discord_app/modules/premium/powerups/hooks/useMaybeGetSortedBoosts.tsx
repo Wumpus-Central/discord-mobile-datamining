@@ -81,7 +81,7 @@ export default function useMaybeGetSortedBoosts(arg0, arg1) {
   const obj2 = require("initialize");
   const items6 = [stateFromStores1];
   const stateFromStores = require("initialize").useStateFromStores(items6, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let prop;
     if (guild != null) {
       prop = guild.premiumSubscriberCount;

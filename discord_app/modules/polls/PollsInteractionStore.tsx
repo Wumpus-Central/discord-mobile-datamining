@@ -1,7 +1,8 @@
 // discord_app/modules/polls/PollsInteractionStore.tsx
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import discord_common_shallowEqualDefault from "../../../discord_common/js/packages/shallow-equal/shallowEqual.tsx";
-import identity from "../../../_runtime/metro/01259__.js";
+import ReactBatchUpdates from "../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
+import identity from "../../../_runtime/metro/01260__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
@@ -110,6 +111,11 @@ export function clearPollState(arg0, arg1) {
       obj4.pollsByMessageId = {};
       return obj4;
     });
+  });
+}
+export function clearAllPollState() {
+  ReactBatchUpdates.batchUpdates(() => {
+    state.setState({ pollsByChannelId: {}, pollsByMessageId: {} });
   });
 }
 export function updatePollState(arg0, arg1, arg2) {

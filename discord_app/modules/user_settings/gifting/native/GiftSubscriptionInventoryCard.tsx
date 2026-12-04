@@ -1,10 +1,10 @@
 // discord_app/modules/user_settings/gifting/native/GiftSubscriptionInventoryCard.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef2507 from "../../../checkout/messages/Checkout.messages.js";
-import _modDef2967 from "../../../premium/gifting/PremiumGifting.messages.js";
+import _modDef2508 from "../../../checkout/messages/Checkout.messages.js";
+import _modDef2968 from "../../../premium/gifting/PremiumGifting.messages.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import GiftCodeActionCreatorsDefault from "../../../../actions/GiftCodeActionCreators.tsx";
-import _modDef13961 from "../../../../../_runtime/metro/13961__.js";
+import _modDef14026 from "../../../../../_runtime/metro/14026__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GiftCodeStore from "../../../../stores/GiftCodeStore.tsx";
@@ -14,10 +14,10 @@ import SKUStore from "../../../../stores/game_store/SKUStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const SubscriptionIntervalTypes = fn(1390).SubscriptionIntervalTypes;
+const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   card: { marginBottom: nativeDefault.space.PX_16 },
   header: null,
@@ -71,12 +71,12 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
   let first1;
   closure_7 = undefined;
   const tmp = closure_13();
-  const giftedSubscriptionRowState = recipientUserId(13949).getGiftedSubscriptionRowState(subscription);
+  const giftedSubscriptionRowState = recipientUserId(14014).getGiftedSubscriptionRowState(subscription);
   recipientUserId = null;
   if ("pending" !== giftedSubscriptionRowState.kind) {
     recipientUserId = giftedSubscriptionRowState.recipientUserId;
   }
-  let obj = recipientUserId(13949);
+  let obj = recipientUserId(14014);
   items = [closure_7];
   const stateFromStores = recipientUserId(504).useStateFromStores(items, () => {
     let user = null;
@@ -87,8 +87,8 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
   });
   const tmp2Result = recipientUserId(504);
   ({ initialEntitlementId: c1, initialGiftCode: c2 } = subscription.giftSubscription);
-  const userTag = recipientUserId(5210).useUserTag(stateFromStores, { decoration: "auto" });
-  const tmp2Result6 = recipientUserId(5210);
+  const userTag = recipientUserId(5274).useUserTag(stateFromStores, { decoration: "auto" });
+  const tmp2Result6 = recipientUserId(5274);
   const items1 = [EntitlementStore];
   stateFromStores1 = recipientUserId(504).useStateFromStores(items1, () => {
     let found;
@@ -139,25 +139,25 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
   first1 = tmp12[0];
   closure_7 = tmp12[1];
   if ("pending" === giftedSubscriptionRowState.kind) {
-    const intl3 = tmp2(1112).intl;
+    const intl3 = tmp2(1113).intl;
     const obj2 = { hours: null };
     const _Math = Math;
     const _Math2 = Math;
     const expiresAt = giftedSubscriptionRowState.expiresAt;
     obj2.hours = Math.max(0, Math.floor((expiresAt.getTime() - first) / 3600000));
-    let formatToPlainStringResult = intl3.formatToPlainString(tmp2(1112).t.ltVZcJ, obj2);
+    let formatToPlainStringResult = intl3.formatToPlainString(tmp2(1113).t.ltVZcJ, obj2);
   } else {
     const kind = giftedSubscriptionRowState.kind;
     if ("active" === kind) {
-      const intl2 = tmp2(1112).intl;
+      const intl2 = tmp2(1113).intl;
       const obj3 = { renewalDate: giftedSubscriptionRowState.renewsAt };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2507.MR4VnX, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2508.MR4VnX, obj3);
     } else if ("canceled" === kind) {
-      const intl = tmp2(1112).intl;
-      formatToPlainStringResult = intl.string(_modDef2967.bWW0Gp);
+      const intl = tmp2(1113).intl;
+      formatToPlainStringResult = intl.string(_modDef2968.bWW0Gp);
     } else if ("payment_failed" === kind) {
-      const intl7 = tmp2(1112).intl;
-      formatToPlainStringResult = intl7.string(_modDef2967.nZIlOV);
+      const intl7 = tmp2(1113).intl;
+      formatToPlainStringResult = intl7.string(_modDef2968.nZIlOV);
     }
   }
   const obj4 = { style: tmp.card, children: null };
@@ -199,35 +199,35 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
   const obj7 = { style: tmp.header, children: null };
   const obj8 = { source: null, style: null, accessible: false };
   const tmp2Result9 = recipientUserId(504);
-  obj8.source = _modDef13961;
+  obj8.source = _modDef14026;
   obj8.style = tmp.icon;
   const items4 = [closure_11(FastImageDefault, obj8), ,];
   const obj9 = { style: tmp.details, children: null };
-  const intl4 = tmp2(1112).intl;
-  const stringResult = intl4.string(recipientUserId(1112).t.lG6a5x);
-  let intervalCount = recipientUserId(13949).getGiftSubscriptionInterval(subscription.planId);
+  const intl4 = tmp2(1113).intl;
+  const stringResult = intl4.string(recipientUserId(1113).t.lG6a5x);
+  let intervalCount = recipientUserId(14014).getGiftSubscriptionInterval(subscription.planId);
   if (null == intervalCount) {
     const obj10 = { variant: "body-md/semibold", children: stringResult };
-    const items5 = [closure_11(tmp2(5672).Text, obj10), ,];
+    const items5 = [closure_11(tmp2(5736).Text, obj10), ,];
     let tmp20Result = null;
     if ("pending" !== giftedSubscriptionRowState.kind) {
       tmp20Result = null;
       if (null != stateFromStores) {
         const obj11 = { variant: "body-sm/medium", color: "text-muted", children: null };
-        const intl6 = tmp2(1112).intl;
+        const intl6 = tmp2(1113).intl;
         const obj12 = { username: userTag };
-        obj11.children = intl6.formatToPlainString(tmp23(2967).kVUGot, obj12);
-        tmp20Result = closure_11(tmp2(5672).Text, obj11);
+        obj11.children = intl6.formatToPlainString(tmp23(2968).kVUGot, obj12);
+        tmp20Result = closure_11(tmp2(5736).Text, obj11);
       }
     }
     items5[1] = tmp20Result;
     const obj13 = { variant: "body-sm/medium", color: "text-muted", children: formatToPlainStringResult };
-    items5[2] = closure_11(tmp2(5672).Text, obj13);
+    items5[2] = closure_11(tmp2(5736).Text, obj13);
     obj9.children = items5;
     items4[1] = closure_12(tmp19, obj9);
     let tmp20Result4 = null;
     if (tmp14) {
-      const obj14 = { source: tmp23(7565), style: null, accessible: false };
+      const obj14 = { source: tmp23(7630), style: null, accessible: false };
       const items6 = [tmp.caret];
       let caretOpen = null;
       if (first1) {
@@ -235,13 +235,13 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
       }
       items6[1] = caretOpen;
       obj14.style = items6;
-      tmp20Result4 = closure_11(tmp23(5866), obj14);
-      const tmp23Result = tmp23(5866);
+      tmp20Result4 = closure_11(tmp23(5930), obj14);
+      const tmp23Result = tmp23(5930);
     }
     items4[2] = tmp20Result4;
     obj7.children = items4;
     obj5.children = closure_12(tmp19, obj7);
-    const items7 = [closure_11(tmp2(6761).Card, obj5)];
+    const items7 = [closure_11(tmp2(6826).Card, obj5)];
     let tmp18Result = null;
     if (tmp14) {
       tmp18Result = null;
@@ -249,7 +249,7 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
         const obj15 = { style: tmp.body, children: null };
         let tmp20Result5 = null;
         if (isFetching) {
-          tmp20Result5 = closure_11(tmp2(6605).ActivityIndicator, {});
+          tmp20Result5 = closure_11(tmp2(6669).ActivityIndicator, {});
         }
         const items8 = [tmp20Result5];
         let tmp20Result6 = null;
@@ -259,7 +259,7 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
             tmp20Result6 = null;
             if (null != stateFromStores2) {
               const obj16 = { giftCode, sku: stateFromStores2, isFirst: true, canRevoke: false, showCopy: true };
-              tmp20Result6 = closure_11(tmp23(13962), obj16);
+              tmp20Result6 = closure_11(tmp23(14027), obj16);
             }
           }
         }
@@ -272,16 +272,16 @@ export default noop.memo(function GiftSubscriptionInventoryCard(subscription) {
     obj4.children = items7;
     return closure_12(tmp19, obj4);
   } else {
-    const intl5 = tmp2(1112).intl;
+    const intl5 = tmp2(1113).intl;
     if (intervalCount.interval === SubscriptionIntervalTypes.MONTH) {
-      let Vd3Iu8 = tmp2(1112).t.rCJvqo;
+      let Vd3Iu8 = tmp2(1113).t.rCJvqo;
     } else {
-      Vd3Iu8 = tmp2(1112).t.Vd3Iu8;
+      Vd3Iu8 = tmp2(1113).t.Vd3Iu8;
     }
     const obj17 = { skuName: stringResult, intervalCount: null };
     intervalCount = intervalCount.intervalCount;
     obj17.intervalCount = intervalCount;
     intl5.formatToPlainString(Vd3Iu8, obj17);
   }
-  const tmp2Result10 = recipientUserId(13949);
+  const tmp2Result10 = recipientUserId(14014);
 });

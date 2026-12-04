@@ -3,7 +3,7 @@ import KeyboardManagerUtilsAll from "../../../../utils/native/KeyboardManagerUti
 import SelectedChannelActionCreatorsDefault from "../../../../actions/SelectedChannelActionCreators.tsx";
 import NUFChannelsManagerDefault from "../NUFChannelsManager.tsx";
 import NUFTemplateDefault from "NUFTemplate.tsx";
-import _modDef9028 from "../../../../../_runtime/metro/09028__.js";
+import _modDef9091 from "../../../../../_runtime/metro/09091__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
@@ -14,13 +14,13 @@ let result = size.fileFinishedImporting("modules/nuf_channels/native/components/
 export default function NUFVoiceChannelsTemplate(channel) {
   channel = channel.channel;
   let obj = { title: null, description: null, imageSrc: null, CTALabel: null, onCTAPress: null };
-  const intl = channel(1112).intl;
-  obj.title = intl.string(channel(1112).t.w5HAll);
-  const intl2 = channel(1112).intl;
-  obj.description = intl2.string(channel(1112).t.Ww4hhq);
-  obj.imageSrc = _modDef9028;
-  const intl3 = channel(1112).intl;
-  obj.CTALabel = intl3.string(channel(1112).t.eIi3Om);
+  const intl = channel(1113).intl;
+  obj.title = intl.string(channel(1113).t.w5HAll);
+  const intl2 = channel(1113).intl;
+  obj.description = intl2.string(channel(1113).t.Ww4hhq);
+  obj.imageSrc = _modDef9091;
+  const intl3 = channel(1113).intl;
+  obj.CTALabel = intl3.string(channel(1113).t.eIi3Om);
   obj.onCTAPress = function onCTAPress() {
     const result = NUFChannelsManagerDefault.handleVoiceChannelsOnboard();
     const result1 = KeyboardManagerUtilsAll.dismissGlobalKeyboard();

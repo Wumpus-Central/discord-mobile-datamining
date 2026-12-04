@@ -1,8 +1,8 @@
 // discord_app/modules/slayer_storefront/utils/SlayerStorefrontTimeUtils.tsx
 import DurationsDefault from "../../../utils/Durations.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2172 from "../../../../_runtime/metro/02172__.js";
-import _modDef4226 from "../intl/SlayerStorefront.messages.js";
+import _modDef2173 from "../../../../_runtime/metro/02173__.js";
+import _modDef4240 from "../intl/SlayerStorefront.messages.js";
 import useIntervalDefault from "../../../hooks/useInterval.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -12,7 +12,7 @@ function getLimitedOfferTimeLeft(stateFromStores) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const diffResult = _modDef2172(stateFromStores).diff(_modDef2172(), "seconds");
+    const diffResult = _modDef2173(stateFromStores).diff(_modDef2173(), "seconds");
     let tmp4 = null;
     if (diffResult > 0) {
       const time = { days: null, hours: null, minutes: null, seconds: null };
@@ -43,13 +43,13 @@ function formatLimitedOfferTimeLeft(stateFromStores) {
     } else if (hours > 0) {
       const intl2 = util.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4226.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4240.PPaJSw, obj3);
     } else {
       const intl = util.intl;
       const obj = { minutes: null };
       const _Math = Math;
       obj.minutes = Math.max(tmp12, 1);
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4226["7Z+aIf"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4240["7Z+aIf"], obj);
     }
     return formatToPlainStringResult;
   }

@@ -14,20 +14,20 @@ export default function UserProfileWidgetEditOptionsButton(widget) {
     ref,
     size: "sm",
     variant: "secondary",
-    icon: jsx(widget(7813).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }),
+    icon: jsx(widget(7878).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }),
     accessibilityLabel: null,
     onPress: null,
   };
-  const intl = widget(1112).intl;
-  obj.accessibilityLabel = intl.string(widget(1112).t.xpSHSk);
+  const intl = widget(1113).intl;
+  obj.accessibilityLabel = intl.string(widget(1113).t.xpSHSk);
   obj.onPress = function onPress() {
     return openUserProfileWidgetEditOptionsActionSheetDefault({ widget, returnFocusRef: ref });
   };
-  return jsx(widget(8003).IconButton, {
+  return jsx(widget(8068).IconButton, {
     ref,
     size: "sm",
     variant: "secondary",
-    icon: jsx(widget(7813).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }),
+    icon: jsx(widget(7878).MoreHorizontalIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT }),
     accessibilityLabel: null,
     onPress: null,
   });

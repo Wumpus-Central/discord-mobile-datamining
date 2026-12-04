@@ -36,7 +36,7 @@ let closure_12 = async function _isAccessibleChannelOrThreadPath(arg0) {
           closure_130_0 = undefined;
           closure_130_1 = undefined;
           ({ guildId: closure_130_0, channelId: closure_130_1 } = closure_0);
-          guild = undefined;
+          let guild;
           let unsafeMutableRoles;
           let channel2;
           c4 = 1;
@@ -274,7 +274,7 @@ let closure_12 = async function _isAccessibleChannelOrThreadPath(arg0) {
 };
 const Constants = fn(1071);
 ({ GuildFeatures: closure_8, ME: closure_9 } = Constants);
-const ChannelConstants = fn(5010);
+const ChannelConstants = fn(5074);
 ({ isStaticChannelRoute: closure_10, StaticChannelRoute: closure_11 } = ChannelConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/isAccessibleChannelOrThreadPath.tsx");

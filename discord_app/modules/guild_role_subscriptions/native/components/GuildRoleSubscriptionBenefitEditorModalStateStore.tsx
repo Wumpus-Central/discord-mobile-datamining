@@ -1,14 +1,14 @@
 // discord_app/modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitEditorModalStateStore.tsx
 import ReactBatchUpdates from "../../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod5069 from "../../../../../_runtime/metro/05069__.js";
-import identity from "../../../../../_runtime/metro/01259__.js";
+import _mod5133 from "../../../../../_runtime/metro/05133__.js";
+import identity from "../../../../../_runtime/metro/01260__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 let closure_2 = Object.freeze({
   name: "",
-  emojiId: "round",
-  emojiName: "intl",
-  description: "displayName",
+  emojiId: "assign",
+  emojiName: "loadJsonAsset",
+  description: "dispatch",
   refId: "t",
 });
 let closure_3 = identity.createWithEqualityFn((arg0) => {
@@ -17,21 +17,21 @@ let closure_3 = identity.createWithEqualityFn((arg0) => {
   const merged = Object.assign(closure_2);
   obj.setEmojiId = function setEmojiId(emoji_id) {
     const emojiId = emoji_id;
-    emojiId(1264).batchUpdates(() => emojiId({ emojiId }));
+    emojiId(1265).batchUpdates(() => emojiId({ emojiId }));
   };
   obj.setEmojiName = function setEmojiName(emoji_name) {
     const emojiName = emoji_name;
-    emojiName(1264).batchUpdates(() => emojiName({ emojiName }));
+    emojiName(1265).batchUpdates(() => emojiName({ emojiName }));
   };
   obj.setName = function setName(name) {
-    name(1264).batchUpdates(() => name({ name }));
+    name(1265).batchUpdates(() => name({ name }));
   };
   obj.setDescription = function setDescription(description) {
-    description(1264).batchUpdates(() => description({ description }));
+    description(1265).batchUpdates(() => description({ description }));
   };
   obj.setRefId = function setRefId(ref_id) {
     const refId = ref_id;
-    refId(1264).batchUpdates(() => refId({ refId }));
+    refId(1265).batchUpdates(() => refId({ refId }));
   };
   obj.reset = function reset() {
     ReactBatchUpdates.batchUpdates(() => closure_1_0(closure_2_2));
@@ -65,33 +65,33 @@ export function useDescriptionState() {
     items = [,];
     ({ description: arr[0], setDescription: arr[1] } = arg0);
     return items;
-  }, _mod5069.shallow);
+  }, _mod5133.shallow);
 }
 export function useEmojiIdState() {
   return closure_3((arg0) => {
     items = [,];
     ({ emojiId: arr[0], setEmojiId: arr[1] } = arg0);
     return items;
-  }, _mod5069.shallow);
+  }, _mod5133.shallow);
 }
 export function useEmojiNameState() {
   return closure_3((arg0) => {
     items = [,];
     ({ emojiName: arr[0], setEmojiName: arr[1] } = arg0);
     return items;
-  }, _mod5069.shallow);
+  }, _mod5133.shallow);
 }
 export function useNameState() {
   return closure_3((arg0) => {
     items = [,];
     ({ name: arr[0], setName: arr[1] } = arg0);
     return items;
-  }, _mod5069.shallow);
+  }, _mod5133.shallow);
 }
 export function useRefIdState() {
   return closure_3((arg0) => {
     items = [,];
     ({ refId: arr[0], setRefId: arr[1] } = arg0);
     return items;
-  }, _mod5069.shallow);
+  }, _mod5133.shallow);
 }

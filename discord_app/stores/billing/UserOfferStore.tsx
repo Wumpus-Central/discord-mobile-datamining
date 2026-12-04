@@ -68,7 +68,7 @@ function handleSubscriptionStoreUpdate() {
 function handleReferralTrialStoreUpdate() {
   return false;
 }
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({
   ANNUAL_DISCOUNT_IDS: closure_10,
   CHURN_DISCOUNT_IDS: closure_11,
@@ -83,9 +83,9 @@ let cooldownExpirationTimestamps = {
   userOffersLastFetchedAtDate: "isArray",
   userTrialOffers: {},
   userDiscountOffers: {},
-  userDiscounts: "\u{1F1F3}\u{1F1EA}",
+  userDiscounts: "\u{1F1F2}\u{1F1EA}",
   isFetching: 6,
-  lastFetchSuccessful: 1527,
+  lastFetchSuccessful: 1515,
   shouldTriggerOffer: "TRANSPARENT",
   cooldownExpirationTimestamps: {
     [OfferTriggerTypes.CHANNEL_OPENED]: 0,

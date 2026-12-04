@@ -14,7 +14,7 @@ function getGuildMemberAgeInRange(arg0, arg1, dependencyMap) {
   if (minDaysOld === undefined) {
     minDaysOld = 0;
   }
-  guild = GuildStore.getGuild(arg0);
+  const guild = GuildStore.getGuild(arg0);
   let joinedAt;
   if (guild != null) {
     joinedAt = guild.joinedAt;
@@ -101,7 +101,7 @@ function canBanMember(user, guild) {
   }
   return tmp4;
 }
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
 const Permissions = fn(1071).Permissions;
 let c9 = 86400000;
 const size = fn(2);
@@ -137,7 +137,7 @@ export function useNewMemberBadge(arg0, arg1) {
   let obj = require("initialize");
   const items1 = [GuildStore];
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let tmp2 = null != guild;
     if (tmp2) {
       const _Date = Date;

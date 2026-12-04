@@ -230,7 +230,7 @@ function computePermissions(excludeGuildPermissions) {
           permissionOverwrites = context.permissionOverwrites;
         }
         const guildId = context.getGuildId();
-        guild = null;
+        let guild = null;
         if (null != guildId) {
           guild = GuildStore.getGuild(guildId);
         }
@@ -368,11 +368,11 @@ function getSyncedPermissionOverwrites(guild_id, appChannelBotUserId) {
   }
   return obj;
 }
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ THREAD_CHANNEL_TYPES: metroImportDefault, ChannelRecordBase: closure_8 } = ChannelRecord);
-const GuildRecord = fn(5021);
+const GuildRecord = fn(5085);
 ({ getGuildEveryoneRoleId: closure_9, isGuildOwner: closure_10 } = GuildRecord);
-const hasPermission = fn(5061).hasPermission;
+const hasPermission = fn(5125).hasPermission;
 const Constants = fn(1071);
 const Permissions = Constants.Permissions;
 ({
@@ -444,7 +444,7 @@ let closure_29 = BigFlagUtils.combine(
   Permissions.READ_MESSAGE_HISTORY,
   Permissions.CHANGE_NICKNAME,
 );
-const items1 = [fn(5072).GuildMemberFlags.IS_GUEST, ...fn(5092).AUTOMOD_QUARANTINED_PROFILE_FLAGS];
+const items1 = [fn(5136).GuildMemberFlags.IS_GUEST, ...fn(5156).AUTOMOD_QUARANTINED_PROFILE_FLAGS];
 const reduced = items1.reduce((acc, item) => acc | item, 0);
 let BigFlagUtils = BigFlagUtils_mod;
 const size = fn(2);
@@ -481,7 +481,7 @@ function computePermissionsForRoles(excludeGuildPermissions) {
         permissionOverwrites = context.permissionOverwrites;
       }
       const guildId = context.getGuildId();
-      guild = null;
+      let guild = null;
       if (null != guildId) {
         guild = GuildStore.getGuild(guildId);
       }
@@ -566,7 +566,7 @@ export function areChannelsLocked(c18, c19, appChannelBotUserId) {
           if (null == obj2[guild_id]) {
             let obj = {
               id: guild_id,
-              type: obj2(2121).PermissionOverwriteType.ROLE,
+              type: obj2(2122).PermissionOverwriteType.ROLE,
               allow: deserializeResult,
               deny: deserializeResult,
             };
@@ -701,7 +701,7 @@ export function canEveryoneRole(VIEW_CHANNEL, channel) {
         }
       }
       const guildId = channel.getGuildId();
-      guild = null;
+      let guild = null;
       if (null != guildId) {
         guild = GuildStore.getGuild(guildId);
       }
@@ -736,7 +736,7 @@ export function canEveryone(VIEW_CHANNEL, channel) {
         }
       }
       const guildId = channel.getGuildId();
-      guild = null;
+      let guild = null;
       if (null != guildId) {
         guild = GuildStore.getGuild(guildId);
       }

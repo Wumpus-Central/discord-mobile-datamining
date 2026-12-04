@@ -44,7 +44,7 @@ let closure_22 = async function _startAudioRecording(arg0) {
           React6(constants.REQUESTED);
           React5(closure_0);
           const mediaEngine = MediaEngineStore.getMediaEngine();
-          mediaEngine.on(require("BaseConnectionEvent").MediaEngineEvent.VoiceActivity, guild);
+          mediaEngine.on(require("BaseConnectionEvent").MediaEngineEvent.VoiceActivity, nativeID2);
           c4 = 1;
           const _performance2 = performance;
           closure_129_1 = performance.now();
@@ -267,7 +267,7 @@ let closure_28 = async function _stopAndCacheAudioRecording() {
     }
   }
 };
-const VoiceMessagesUIStore = fn(12707);
+const VoiceMessagesUIStore = fn(12774);
 ({
   addVoiceMessageWave: hasOwnProperty,
   resetVoiceMessageState: closure_6,
@@ -278,7 +278,7 @@ const VoiceMessagesUIStore = fn(12707);
   useVoiceMessagesUIStore: closure_11,
   VoiceMessageRecordingStatus: closure_12,
 } = VoiceMessagesUIStore);
-const VoiceMessageConstants = fn(12708);
+const VoiceMessageConstants = fn(12775);
 ({
   WAVEFORM_WAVE_MAX_VALUE: map1,
   VOICE_RECORDING_MIN_DB: closure_14,

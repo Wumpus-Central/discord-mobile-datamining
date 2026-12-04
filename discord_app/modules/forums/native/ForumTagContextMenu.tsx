@@ -9,16 +9,16 @@ const result = size.fileFinishedImporting("modules/forums/native/ForumTagContext
 
 export default function ForumTagContextMenu(children) {
   const tagId = children.tagId;
-  const DeveloperMode = tagId(4979).DeveloperMode;
+  const DeveloperMode = tagId(5043).DeveloperMode;
   let obj = { label: null, IconComponent: null, action: null };
   const enabled = DeveloperMode.useSetting();
-  const intl = tagId(1112).intl;
-  obj.label = intl.string(tagId(1112).t["8VG6IY"]);
-  obj.IconComponent = tagId(11231).IdIcon;
+  const intl = tagId(1113).intl;
+  obj.label = intl.string(tagId(1113).t["8VG6IY"]);
+  obj.IconComponent = tagId(11298).IdIcon;
   obj.action = function action() {
     ClipboardUtils.copy(tagId);
     ToastUtils.presentIdCopied();
   };
   items = [obj];
-  return jsx(tagId(9927).ContextMenu, { triggerOnLongPress: true, items, enabled, children: children.children });
+  return jsx(tagId(9990).ContextMenu, { triggerOnLongPress: true, items, enabled, children: children.children });
 }

@@ -1,4 +1,5 @@
 // discord_app/modules/game_profile/native/components/GameProfileSummary.tsx
+import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import GameProfileAnalyticUtils from "../../GameProfileAnalyticUtils.tsx";
 import findTextStart from "../../../html_parser/index.tsx";
 import GameProfileSummaryUtils from "GameProfileSummaryUtils.tsx";
@@ -10,11 +11,16 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
-let closure_8 = createStyles.createStyles({
-  container: { flexDirection: "column", overflow: "hidden" },
-  measurement: { position: "absolute", top: 0, left: 0, right: 0, opacity: 0 },
-});
+const createStyles = fn(5218);
+let obj2 = { container: { flexDirection: "column", overflow: "hidden" }, descriptionText: null, measurement: null };
+const PlatformUtils = fn(1381);
+let num = 0;
+if (PlatformUtils.isIOS()) {
+  num = nativeDefault.space.PX_4;
+}
+obj2.descriptionText = { paddingTop: num };
+obj2.measurement = { position: "absolute", top: 0, left: 0, right: 0, opacity: 0 };
+let closure_8 = createStyles.createStyles(obj2);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileSummary.tsx");
 
@@ -31,7 +37,7 @@ export default function GameProfileSummary(arg0) {
   let first1;
   let candidate;
   let tmp = width();
-  const gameProfileSummaryExpansion = trackAction(showToggle[5]).useGameProfileSummaryExpansion(trackAction);
+  const gameProfileSummaryExpansion = trackAction(showToggle[7]).useGameProfileSummaryExpansion(trackAction);
   ({ isExpanded, showToggle } = gameProfileSummaryExpansion);
   let setHasOverflow = gameProfileSummaryExpansion.setHasOverflow;
   let description = game.summaryLocalized;
@@ -79,8 +85,8 @@ export default function GameProfileSummary(arg0) {
     }
     return num;
   }, items3);
-  let obj = trackAction(showToggle[5]);
-  fontScale = trackAction(showToggle[7]).useFontScale();
+  let obj = trackAction(showToggle[7]);
+  fontScale = trackAction(showToggle[9]).useFontScale();
   const tmp9 = setHasOverflow(description.useState(0), 2);
   width = tmp9[0];
   closure_9 = tmp9[1];
@@ -129,7 +135,7 @@ export default function GameProfileSummary(arg0) {
         let substr = lines.slice(0, 3);
         let mapped = substr.map((text) => text.text);
         const joined = mapped.join("");
-        let sum = joined.trimEnd() + tmp2(tmp3[8]).SUMMARY_ELLIPSIS;
+        let sum = joined.trimEnd() + tmp2(tmp3[10]).SUMMARY_ELLIPSIS;
         const trimEndResult = joined.trimEnd();
       }
     }
@@ -168,7 +174,7 @@ export default function GameProfileSummary(arg0) {
       closure_0 = tmp2;
       const substr = items.slice(0, 3);
       setHasOverflow(items.length > 3);
-      setHasOverflow = trackAction(showToggle[8]).getSummaryLineEnd(memo1, substr);
+      setHasOverflow = trackAction(showToggle[10]).getSummaryLineEnd(memo1, substr);
       closure_11((arg0) => {
         let tmp = arg0;
         lines = arg0;
@@ -195,14 +201,14 @@ export default function GameProfileSummary(arg0) {
         tmp = tmp5;
         tmp2 = lines;
       });
-      const obj = trackAction(showToggle[8]);
+      const obj = trackAction(showToggle[10]);
     }
   }, items7);
   if (0 === memo.length) {
     return null;
   } else {
-    const intl = tmp2(tmp3[10]).intl;
-    const t = tmp2(tmp3[10]).t;
+    const intl = tmp2(tmp3[12]).intl;
+    const t = tmp2(tmp3[12]).t;
     const stringResult = intl.string(isExpanded ? t["6MwJo/"] : t.lBeKY2);
     let obj3 = { style: tmp.container, onLayout: callback, children: null };
     let tmp28 = null;
@@ -225,8 +231,8 @@ export default function GameProfileSummary(arg0) {
             children: null,
           };
           const obj6 = { runs: memo, onLinkPress: callback1 };
-          obj5.children = memo2(tmp2(tmp3[12]).HTMLText, obj6);
-          obj4.children = memo2(tmp2(tmp3[11]).Text, obj5);
+          obj5.children = memo2(tmp2(tmp3[14]).HTMLText, obj6);
+          obj4.children = memo2(tmp2(tmp3[13]).Text, obj5);
           const items9 = [memo3, width, fontScale];
           tmp28 = memo2(tmp27, obj4, items9.join(":"));
         }
@@ -253,8 +259,8 @@ export default function GameProfileSummary(arg0) {
             children: null,
           };
           const obj9 = { runs: memo4 };
-          obj8.children = memo2(tmp2(tmp3[12]).HTMLText, obj9);
-          obj7.children = memo2(tmp2(tmp3[11]).Text, obj8);
+          obj8.children = memo2(tmp2(tmp3[14]).HTMLText, obj9);
+          obj7.children = memo2(tmp2(tmp3[13]).Text, obj8);
           tmp30 = memo2(tmp27, obj7);
         }
       }
@@ -268,6 +274,7 @@ export default function GameProfileSummary(arg0) {
     obj10.accessibilityRole = str3;
     obj10.accessibilityLabel = sum;
     const obj11 = {
+      style: tmp.descriptionText,
       variant: "body-md/normal",
       color: "interactive-text-active",
       lineClamp: 3,
@@ -283,8 +290,8 @@ export default function GameProfileSummary(arg0) {
     }
     obj11.importantForAccessibility = str4;
     const obj12 = { runs: tmp21, onLinkPress: callback1, linksAccessible: null == sum };
-    obj11.children = memo2(tmp2(tmp3[12]).HTMLText, obj12);
-    obj10.children = memo2(tmp2(tmp3[11]).Text, obj11);
+    obj11.children = memo2(tmp2(tmp3[14]).HTMLText, obj12);
+    obj10.children = memo2(tmp2(tmp3[13]).Text, obj11);
     items10[2] = memo2(memo, obj10);
     let tmp32Result = null;
     if (showToggle) {
@@ -298,12 +305,12 @@ export default function GameProfileSummary(arg0) {
       const obj14 = { expanded: isExpanded };
       obj13.accessibilityState = obj14;
       const obj15 = { variant: "body-md/medium", color: "text-brand", children: stringResult };
-      obj13.children = tmp32(tmp2(tmp3[11]).Text, obj15);
+      obj13.children = tmp32(tmp2(tmp3[13]).Text, obj15);
       tmp32Result = tmp32(memo1, obj13);
     }
     items10[3] = tmp32Result;
     obj3.children = items10;
     return fontScale(memo, obj3);
   }
-  const tmp2Result = trackAction(showToggle[7]);
+  const tmp2Result = trackAction(showToggle[9]);
 }

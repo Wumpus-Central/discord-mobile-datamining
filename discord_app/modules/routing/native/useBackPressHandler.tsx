@@ -3,15 +3,15 @@ import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import KeyCommands from "../../keyboard/native/KeyCommands.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const BackPressTracking = tmp(5669);
+const BackPressTracking = tmp(5733);
 require = fn;
 const NativeModules = fn(17).NativeModules;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/native/useBackPressHandler.tsx");
 
 export default function useBackPressHandler(current) {
-  let flag = arg1;
-  if (arg1 === undefined) {
+  let flag = isAndroidResult;
+  if (isAndroidResult === undefined) {
     flag = true;
   }
   noop = undefined;

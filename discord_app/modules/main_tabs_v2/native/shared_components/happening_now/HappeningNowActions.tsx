@@ -7,11 +7,11 @@ import CreateChannelModalActionCreatorsDefault from "../../../../../actions/nati
 import GuildSettingsActionCreatorsDefault from "../../../../guild_settings/GuildSettingsActionCreators.tsx";
 import instant_invite_InstantInviteUtils from "../../../../instant_invite/native/InstantInviteUtils.tsx";
 import GuildDirectoryAddModalActionCreatorsDefault from "../../../../directory_channels/native/components/GuildDirectoryAddModalActionCreators.tsx";
-import _modDef13576 from "../../../../../../_runtime/metro/13576__.js";
+import _modDef13642 from "../../../../../../_runtime/metro/13642__.js";
 import HappeningNowCardDefault from "HappeningNowCard.tsx";
-import _modDef18058 from "../../../../../../_runtime/metro/18058__.js";
-import _modDef18059 from "../../../../../../_runtime/metro/18059__.js";
-import _modDef18060 from "../../../../../../_runtime/metro/18060__.js";
+import _modDef18121 from "../../../../../../_runtime/metro/18121__.js";
+import _modDef18122 from "../../../../../../_runtime/metro/18122__.js";
+import _modDef18123 from "../../../../../../_runtime/metro/18123__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import GuildChannelStore from "../../../../../stores/GuildChannelStore.tsx";
 import GuildStore from "../../../../../stores/GuildStore.tsx";
@@ -19,13 +19,13 @@ import SelectedChannelStore from "../../../../../stores/SelectedChannelStore.tsx
 
 require = fn;
 const View = fn(17).View;
-const HappeningNowConstants = fn(17147);
+const HappeningNowConstants = fn(17210);
 ({ HappeningNowCardTrackingType: closure_8, HAPPENING_NOW_CARD_HEIGHT } = HappeningNowConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, InstantInviteSources: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   actionCard: {
     flex: 1,
@@ -91,10 +91,10 @@ export function HappeningNowCardCreateChannel(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CREATE_CHANNEL_CARD, order: 0, guild_id: guildId };
     CreateChannelModalActionCreatorsDefault.open(null, guildId, null, null);
   }, items);
-  obj.imageSource = _modDef18058;
+  obj.imageSource = _modDef18121;
   obj.onPress = callback;
-  const intl = guildId(1112).intl;
-  obj.text = intl.string(guildId(1112).t["fUYU+j"]);
+  const intl = guildId(1113).intl;
+  obj.text = intl.string(guildId(1113).t["fUYU+j"]);
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
 }
@@ -115,7 +115,7 @@ export function HappeningNowCardCustomizeGuild(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CUSTOMIZE_CARD, order: 0, guild_id: guildId };
     GuildSettingsActionCreatorsDefault.open(guildId);
   }, items);
-  obj.imageSource = _modDef18059;
+  obj.imageSource = _modDef18122;
   obj.onPress = callback;
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
@@ -129,7 +129,7 @@ export function HappeningNowCardInvite(guildId) {
   items = [guildId];
   let obj = { imageSource: null, onPress: null, text: null, panelVariant: null };
   const callback = noop.useCallback(() => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     const channels = GuildChannelStore.getChannels(guildId);
     const channelId = SelectedChannelStore.getChannelId(guildId);
     if (null != guild) {
@@ -139,10 +139,10 @@ export function HappeningNowCardInvite(guildId) {
       const result = obj3.handleOpenInviteActionsheet(guild, channelId, channels, constants3.SERVER_PROFILE);
     }
   }, items);
-  obj.imageSource = _modDef18060;
+  obj.imageSource = _modDef18123;
   obj.onPress = callback;
-  const intl = guildId(1112).intl;
-  obj.text = intl.string(guildId(1112).t.VINpSK);
+  const intl = guildId(1113).intl;
+  obj.text = intl.string(guildId(1113).t.VINpSK);
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
 }
@@ -155,7 +155,7 @@ export function HappeningNowStudentHubAddServer(guildId) {
   items = [guildId];
   let obj = { imageSource: null, onPress: null, text: null, panelVariant: null };
   const callback = noop.useCallback(() => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     const defaultChannel = GuildChannelStore.getDefaultChannel(guildId);
     if (tmp4) {
       const obj2 = { type: constants.GUILD_ACTION_STUDENT_HUB_ADD_SERVER, order: 0, guild_id: guildId };
@@ -167,10 +167,10 @@ export function HappeningNowStudentHubAddServer(guildId) {
     }
     tmp4 = null != guild && null != defaultChannel;
   }, items);
-  obj.imageSource = _modDef13576;
+  obj.imageSource = _modDef13642;
   obj.onPress = callback;
-  const intl = guildId(1112).intl;
-  obj.text = intl.string(guildId(1112).t.emRpdS);
+  const intl = guildId(1113).intl;
+  obj.text = intl.string(guildId(1113).t.emRpdS);
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
 }

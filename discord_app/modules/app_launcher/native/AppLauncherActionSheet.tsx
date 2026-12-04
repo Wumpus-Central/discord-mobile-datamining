@@ -1,5 +1,5 @@
 // discord_app/modules/app_launcher/native/AppLauncherActionSheet.tsx
-import _mod1657 from "../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../_runtime/metro/01658__.js";
 import Sheet_BottomSheet from "../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import ActionSheetContextDefault from "../../action_sheet/native/ActionSheetContext.tsx";
 import AppLauncherContext from "AppLauncherContext.tsx";
@@ -14,8 +14,8 @@ require = fn;
 function AppLauncherActionSheet(arg0) {
   ({ chatInputRef: require, channel } = arg0);
   const ref = noop.useRef(null);
-  const sharedValue = _mod1657.useSharedValue(-1);
-  const sharedValue1 = _mod1657.useSharedValue(0);
+  const sharedValue = _mod1658.useSharedValue(-1);
+  const sharedValue1 = _mod1658.useSharedValue(0);
   const ref1 = noop.useRef(undefined);
   const TEXT = AppLauncherTypes.AppLauncherEntrypoint.TEXT;
   const ref2 = noop.useRef(AppLauncherContext.AppLauncherKeyboardCloseReason.DISMISSED);
@@ -149,7 +149,7 @@ function AppLauncherActionSheet(arg0) {
     children: null,
   });
 }
-const AppLauncherRouteName = fn(1503).AppLauncherRouteName;
+const AppLauncherRouteName = fn(1504).AppLauncherRouteName;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_launcher/native/AppLauncherActionSheet.tsx");

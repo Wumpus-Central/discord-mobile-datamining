@@ -12,8 +12,8 @@ function getCreationDefaultFormatter() {
   time.month = intl.string(util.t["nBNJ/L"]);
   return time;
 }
-const ForumTimestampFormats = fn(8188).ForumTimestampFormats;
-const ChannelFlags = fn(5010).ChannelFlags;
+const ForumTimestampFormats = fn(8253).ForumTimestampFormats;
+const ChannelFlags = fn(5074).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/ForumUtils.tsx");
 
@@ -49,7 +49,7 @@ export function getForumPostReadStatesById(item) {
   if (null == channel) {
     return null;
   } else {
-    guild = obj2.getGuild(channel.guild_id);
+    const guild = obj2.getGuild(channel.guild_id);
     let tmp11 = null;
     if (null != guild) {
       const items1 = [tmp5];

@@ -13,34 +13,34 @@ const result = size.fileFinishedImporting(
 export default function AppDetailsOverflowMenu(application) {
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  dependencyMap = application(11991).getInstallAppProps(application);
-  let obj = application(11991);
-  const tmp3 = onAddAppMenuClick(12848);
-  let tmp3Result = tmp3(application(11991).getInstallableApplication(application));
+  dependencyMap = application(12058).getInstallAppProps(application);
+  let obj = application(12058);
+  const tmp3 = onAddAppMenuClick(12915);
+  let tmp3Result = tmp3(application(12058).getInstallableApplication(application));
   if (tmp3Result) {
     tmp3Result = null != onAddAppMenuClick;
   }
   items = [];
   if (tmp3Result) {
     const obj3 = { label: null, action: null, IconComponent: null };
-    let intl = tmp(1112).intl;
-    obj3.label = intl.string(tmp(1112).t.NgXl3C);
+    let intl = tmp(1113).intl;
+    obj3.label = intl.string(tmp(1113).t.NgXl3C);
     obj3.action = function action() {
       return onAddAppMenuClick({ installAppProps });
     };
-    obj3.IconComponent = tmp(12849).CirclePlusIcon;
+    obj3.IconComponent = tmp(12916).CirclePlusIcon;
     items.push(obj3);
   }
-  const DeveloperMode = tmp(4979).DeveloperMode;
+  const DeveloperMode = tmp(5043).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const obj4 = { label: null, action: null, IconComponent: null };
-    const intl2 = tmp(1112).intl;
-    obj4.label = intl2.string(tmp(1112).t["+NP/b2"]);
+    const intl2 = tmp(1113).intl;
+    obj4.label = intl2.string(tmp(1113).t["+NP/b2"]);
     obj4.action = function action() {
       ClipboardUtils.copy(application.id);
       ToastUtils.presentIdCopied();
     };
-    obj4.IconComponent = tmp(11231).IdIcon;
+    obj4.IconComponent = tmp(11298).IdIcon;
     items.push(obj4);
   }
   let tmp8 = null;
@@ -67,7 +67,7 @@ export default function AppDetailsOverflowMenu(application) {
         });
       },
     };
-    tmp8 = jsx(tmp(9927).ContextMenu, {
+    tmp8 = jsx(tmp(9990).ContextMenu, {
       items,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));

@@ -86,7 +86,7 @@ function markServerListStale(guildId) {
   const arraySpreadResult = HermesBuiltin.arraySpread(closure_9, 0);
 }
 const OverlayWidgets = fn(1071).OverlayWidgets;
-const OVERLAY_V3_LAYOUT_ID = fn(15339).OVERLAY_V3_LAYOUT_ID;
+const OVERLAY_V3_LAYOUT_ID = fn(15409).OVERLAY_V3_LAYOUT_ID;
 let items = [];
 let closure_7 = items;
 let closure_8 = items;
@@ -146,13 +146,29 @@ prototype["getServerFetchFailures"] = function getServerFetchFailures() {
 };
 ConjureOverlayWidgetsStore.displayName = "ConjureOverlayWidgetsStore";
 const conjureOverlayWidgetsStore = new ConjureOverlayWidgetsStore(DispatcherDefault, {
-  CONJURE_SERVER_OVERLAY_WIDGETS_FETCH_SUCCESS: function handleServerFetchSuccess(projects) {
-    projects = projects.projects;
-    let found = projects.filter(conjureOverlayApps.isConjureServerOverlayApp);
-    if (0 === found.length) {
-      found = items;
+  CONJURE_SERVER_OVERLAY_WIDGETS_FETCH_SUCCESS: function handleServerFetchSuccess(arg0) {
+    ({ projects, projectIds } = arg0);
+    set = null;
+    if (null != projectIds) {
+      const _Set = Set;
+      items = [];
+      HermesBuiltin.arraySpread(
+        projects.map((id) => id.id),
+        HermesBuiltin.arraySpread(projectIds, 0),
+      );
+      set = new Set(items);
+      const arraySpreadResult = HermesBuiltin.arraySpread(projectIds, 0);
     }
-    closure_9 = found;
+    if (null != set) {
+      let found = closure_9.filter((id) => !set.has(id.id));
+    } else {
+      found = [];
+    }
+    let items1 = [...found, ...projects.filter(conjureOverlayApps.isConjureServerOverlayApp)];
+    if (0 === items1.length) {
+      items1 = items;
+    }
+    closure_9 = items1;
     c10 = true;
     c11 = 0;
     syncProjects();

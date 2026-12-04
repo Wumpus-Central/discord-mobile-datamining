@@ -2,7 +2,7 @@
 import DurationsDefault from "../../utils/Durations.tsx";
 import util from "../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import v1 from "../../../_runtime/01270_v1.js";
+import v1 from "../../../_runtime/01271_v1.js";
 import UnicodeEmojisDefault from "../emojis/UnicodeEmojis.tsx";
 import EmojiUtilsDefault from "../../utils/EmojiUtils.tsx";
 import AppAnalyticsUtilsDefault from "../app_analytics/AppAnalyticsUtils.tsx";
@@ -16,7 +16,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const EmojiPickerConstants = fn(6029);
+const EmojiPickerConstants = fn(6093);
 ({ EmojiCategories: closure_8, EmojiCategoryTypes: closure_9, EmojiSubCategory: closure_10 } = EmojiPickerConstants);
 const Constants = fn(1071);
 ({
@@ -26,14 +26,14 @@ const Constants = fn(1071);
   AutoCompleteResultTypes: closure_14,
   SearchTypes: closure_15,
 } = Constants);
-const EmojiConstants = fn(1391);
+const EmojiConstants = fn(1392);
 ({
   isExternalEmojiAllowedForIntention: closure_16,
   EmojiDisabledReasons: closure_17,
   EmojiIntention: closure_18,
 } = EmojiConstants);
-const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
-const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
+const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
+const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const re21 = /-/g;
 const apply = fn(12);
 const size = fn(2);
@@ -128,7 +128,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
   let obj6 = require("initialize");
   const items5 = [closure_5];
   const stateFromStores1 = require("initialize").useStateFromStores(items5, () => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let name;
     if (guild != null) {
       name = guild.name;
@@ -172,7 +172,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
     (function addCustomEmojiCategory(flattenedGuildIds, GUILD) {
       const iter = flattenedGuildIds[Symbol.iterator]();
       while (iter !== undefined) {
-        guild = undefined;
+        let guild;
         if (GUILD === constants2.GUILD) {
           guild = GuildStore.getGuild(tmp2);
         }

@@ -6,7 +6,7 @@ import UserSettings from "../../user_settings/UserSettings.tsx";
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet.tsx";
 import TableRow from "../../../design/components/TableRow/native/TableRow.native.tsx";
 import UserActionCreators from "../../../actions/UserActionCreators.tsx";
-import _modDef11499 from "../../../../_runtime/metro/11499__.js";
+import _modDef11566 from "../../../../_runtime/metro/11566__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
@@ -16,21 +16,21 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 function InformationTable(speedBumpType) {
   items = undefined;
-  let obj = { icon: _modDef11499, text: null };
-  const intl = items(1112).intl;
-  obj.text = intl.string(items(1112).t.kcuWva);
+  let obj = { icon: _modDef11566, text: null };
+  const intl = items(1113).intl;
+  obj.text = intl.string(items(1113).t.kcuWva);
   items = [obj];
-  const obj2 = { icon: _modDef11499, text: null };
+  const obj2 = { icon: _modDef11566, text: null };
   if ("block" === speedBumpType.speedBumpType) {
-    const intl3 = tmp2(1112).intl;
-    let stringResult = intl3.string(tmp2(1112).t.QxrDY1);
+    const intl3 = tmp2(1113).intl;
+    let stringResult = intl3.string(tmp2(1113).t.QxrDY1);
   } else {
-    const intl2 = tmp2(1112).intl;
-    stringResult = intl2.string(tmp2(1112).t.W6fjkS);
+    const intl2 = tmp2(1113).intl;
+    stringResult = intl2.string(tmp2(1113).t.W6fjkS);
   }
   obj2.text = stringResult;
   items[1] = obj2;
-  return closure_12(items(6850).TableRowGroup, {
+  return closure_12(items(6915).TableRowGroup, {
     hasIcons: true,
     children: items.map((icon, index) => {
       const obj = {
@@ -44,12 +44,12 @@ function InformationTable(speedBumpType) {
   });
 }
 const View = fn(17).View;
-let UserProfileAnalyticsTypes = fn(8677).UserProfileAnalyticsTypes;
+let UserProfileAnalyticsTypes = fn(8741).UserProfileAnalyticsTypes;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, EMPTY_STRING_SNOWFLAKE_ID: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   button: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: 56 },
   tableContainer: null,

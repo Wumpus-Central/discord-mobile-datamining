@@ -1,20 +1,20 @@
 // discord_common/js/packages/media-engine/native/Connection.tsx
-import _modDef1411 from "../../../../../_runtime/metro/01411__.js";
+import _modDef1412 from "../../../../../_runtime/metro/01412__.js";
 import inject from "inject.tsx";
 import RosterUpdate from "RosterUpdate.tsx";
 import VideoQualityManager from "../VideoQualityManager.tsx";
 import discord_common_BaseConnectionEvent from "../BaseConnectionEvent.tsx";
-import _modDef5405 from "../../../../../_runtime/metro/05405__.js";
+import _modDef5469 from "../../../../../_runtime/metro/05469__.js";
 import VideoCodecUtils from "../utils/VideoCodecUtils.tsx";
 import discord_common_VoiceEngine from "VoiceEngine.tsx";
-import reduceDefault from "../../../../../_runtime/05453_reduce.js";
-import _modDef5456 from "../../../../../_runtime/metro/05456__.js";
+import reduceDefault from "../../../../../_runtime/05517_reduce.js";
+import _modDef5520 from "../../../../../_runtime/metro/05520__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import BaseConnection from "../BaseConnection.tsx";
 
 require = fn;
-let Constants = fn(5366);
+let Constants = fn(5430);
 ({
   StatsFilter: hasOwnProperty,
   ExperimentFlags: closure_6,
@@ -24,7 +24,7 @@ let Constants = fn(5366);
   MediaTypes: closure_10,
   SIMULCAST_HQ_QUALITY: closure_11,
 } = Constants);
-Constants = fn(5389);
+Constants = fn(5453);
 ({
   NATIVE_MODE_VALUES: closure_12,
   InputModes: map1,
@@ -252,7 +252,7 @@ class Connection extends tmp4 {
       closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.VideoCodecError, arg0);
     };
     tmp1.handleVideo = function handleVideo(arg0, ssrc, arg2, arr) {
-      const tmp2 = _modDef5405(closure_0.videoStreamParameters);
+      const tmp2 = _modDef5469(closure_0.videoStreamParameters);
       closure_0 = tmp2;
       if (arg0 === closure_0.userId) {
         if (null != arr) {
@@ -422,9 +422,9 @@ class Connection extends tmp4 {
               if (diff1 >= 0) {
                 closure_0.emit(
                   discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate,
-                  100 * _modDef5456(diff1 / (diff + diff1), 0, 1),
+                  100 * _modDef5520(diff1 / (diff + diff1), 0, 1),
                 );
-                const tmp6 = _modDef5456(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = _modDef5520(diff1 / (diff + diff1), 0, 1);
               }
             }
             const outbound = rtp.rtp.outbound;
@@ -612,7 +612,7 @@ prototype["initialize"] = function initialize(address) {
   ];
   address.streamParameters = items;
   address.context = this.context;
-  const voiceEngine = createVoiceConnection(2137).getVoiceEngine();
+  const voiceEngine = createVoiceConnection(2138).getVoiceEngine();
   if (null != voiceEngine.createOwnStreamConnectionWithOptions) {
     if (self.context !== constants5.STREAM) {
       const createVoiceConnectionWithOptions = voiceEngine.createVoiceConnectionWithOptions;
@@ -889,7 +889,7 @@ prototype["initialize"] = function initialize(address) {
     });
     self.conn = fnResult;
     dependencyMap = fnResult;
-    self.passSecureFramesExecuteCallback = tmp4(2137).supportsFeature(constants8.SECURE_FRAMES_EXECUTE_CALLBACK);
+    self.passSecureFramesExecuteCallback = tmp4(2138).supportsFeature(constants8.SECURE_FRAMES_EXECUTE_CALLBACK);
     if (fnResult.setOnConnectionFailedCallback != null) {
       let result1 = setOnConnectionFailedCallback(self.handleConnectionFailed);
     }
@@ -980,7 +980,7 @@ prototype["initialize"] = function initialize(address) {
       });
     }
     self.on("newListener", self.handleNewListenerNative);
-    const tmp4Result = tmp4(2137);
+    const tmp4Result = tmp4(2138);
   }
   let obj = {
     type: constants2.AUDIO,
@@ -989,7 +989,7 @@ prototype["initialize"] = function initialize(address) {
     maxBitrate: 64000,
     soundshare: this.context === constants5.STREAM,
   };
-  let obj2 = createVoiceConnection(2137);
+  let obj2 = createVoiceConnection(2138);
   tmp4 = createVoiceConnection;
 };
 prototype["setCodecs"] = function setCodecs(OPUS, H264, context) {
@@ -1136,7 +1136,7 @@ prototype["createUser"] = function createUser(id, ssrc, arg2) {
     HermesBuiltin.arraySpread(arg2, 0);
     sorted1 = items2.sort();
   }
-  _modDef1411(sorted, sorted1);
+  _modDef1412(sorted, sorted1);
   self.remoteAudioSSRCs[id] = ssrc;
   let items3 = sorted1;
   if (sorted1 == null) {
@@ -1339,9 +1339,9 @@ prototype["getLocalVolume"] = function getLocalVolume(arg0) {
   let tmp2 = this.localVolumes[arg0];
   if (null != tmp2) {
     if (null == tmp2) {
-      tmp2 = guild;
+      tmp2 = nativeID2;
     }
-    return tmp2 / guild;
+    return tmp2 / nativeID2;
   }
 };
 prototype["setLocalVolume"] = function setLocalVolume(arg0, arg1) {
@@ -2017,10 +2017,10 @@ prototype["setStreamParameters"] = function setStreamParameters(arg0) {
         const _Error = Error;
         const error = new Error("Invalid rid");
         iter(error);
-        return { v: "raw" };
+        return { v: "isArray" };
       } else {
         items = [];
-        if (!_modDef1411(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {
+        if (!_modDef1412(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {
           const obj = {};
           const merged = Object.assign(closure_1[findIndexResult]);
           self.videoStreamParameters[findIndexResult] = obj;

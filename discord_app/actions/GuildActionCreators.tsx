@@ -216,11 +216,11 @@ let closure_26 = async function _joinGuild(arg0) {
             if (code2 === closure_132_15.GUILD_AT_CAPACITY) {
               (function showGuildAtCapacityAlert() {
                 const obj2 = { title: null, body: null };
-                const intl = closure_1_0(1112).intl;
-                obj2.title = intl.string(closure_1_0(1112).t.ZZlox4);
-                const intl2 = closure_1_0(1112).intl;
-                obj2.body = intl2.string(closure_1_0(1112).t.ZUEGFn);
-                closure_1_1(5579).show(obj2);
+                const intl = closure_1_0(1113).intl;
+                obj2.title = intl.string(closure_1_0(1113).t.ZZlox4);
+                const intl2 = closure_1_0(1113).intl;
+                obj2.body = intl2.string(closure_1_0(1113).t.ZUEGFn);
+                closure_1_1(5643).show(obj2);
               })();
               const obj17 = { cause: closure_131_12 };
               const joinGuildRefusedError3 = new closure_132_0(closure_132_3[16]).JoinGuildRefusedError(obj17);
@@ -278,7 +278,7 @@ let closure_26 = async function _joinGuild(arg0) {
               closure_132_1(closure_132_3[14]).dispatch(obj22);
               const obj5 = closure_132_1(closure_132_3[14]);
             }
-            guild = closure_132_11.getGuild(closure_131_0);
+            const guild = closure_132_11.getGuild(closure_131_0);
             let joinedAt;
             if (guild != null) {
               joinedAt = guild.joinedAt;
@@ -371,7 +371,7 @@ function waitForGuild(guildId2) {
   return new Promise((arg0) => {
     closure_0 = arg0;
     return GuildStore.addConditionalChangeListener(() => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let flag = null == guild;
       if (!flag) {
         closure_0(guild);
@@ -776,8 +776,8 @@ export default {
               let body;
               let stringResult = closure_1;
               if (null == closure_1) {
-                const intl = color(1112).intl;
-                stringResult = intl.string(color(1112).t.QBMHvB);
+                const intl = color(1113).intl;
+                stringResult = intl.string(color(1113).t.QBMHvB);
               }
               const obj5 = { name: stringResult, color: null, colors: null, permissions: null };
               color = closure_2;
@@ -794,14 +794,14 @@ export default {
                 obj6 = { primary_color, secondary_color: null, tertiary_color: null };
               }
               obj5.colors = obj6;
-              obj5.permissions = primary_color(5091).NONE;
+              obj5.permissions = primary_color(5155).NONE;
               c6 = 1;
-              const HTTP = color(1286).HTTP;
+              const HTTP = color(1287).HTTP;
               const request = {
                 url: closure_1_16.GUILD_ROLES(closure_0),
                 oldFormErrors: true,
                 body: obj5,
-                rejectWithError: color(1286).rejectWithMigratedError(),
+                rejectWithError: color(1287).rejectWithMigratedError(),
               };
               c7 = 2;
               c8 = 1;
@@ -811,7 +811,7 @@ export default {
           } else if (1 === tmp7) {
             c6 = 0;
             closure_131_2 = closure_5;
-            const tmp30 = new obj6(4975)(closure_131_2);
+            const tmp30 = new obj6(5039)(closure_131_2);
             throw tmp30;
           } else if (arg0 === 1) {
             c8 = 3;
@@ -831,7 +831,7 @@ export default {
               obj6(572).dispatch(obj10);
               const obj = obj6(572);
             }
-            const result = obj6(7935).checkGuildTemplateDirty(closure_132_0);
+            const result = obj6(8000).checkGuildTemplateDirty(closure_132_0);
             c6 = 0;
             c8 = 3;
             const obj11 = { value: body, done: true };
@@ -860,7 +860,7 @@ export default {
       } else if (icon != null) {
         icon.startsWith("data:");
       }
-      const HTTP = tmp5(1286).HTTP;
+      const HTTP = tmp5(1287).HTTP;
       const request = {
         url: closure_1_16.GUILD_ROLE(tmp5, tmp2),
         body: null,
@@ -872,10 +872,10 @@ export default {
       obj4.icon = tmp13;
       obj4.unicode_emoji = closure_2.unicodeEmoji;
       request.body = obj4;
-      request.rejectWithError = tmp5(1286).rejectWithMigratedError();
+      request.rejectWithError = tmp5(1287).rejectWithMigratedError();
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = tmp2(7935).checkGuildTemplateDirty(closure_129_0);
+      const result = tmp2(8000).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -902,16 +902,16 @@ export default {
     closure_1 = arg1;
     return (async () => {
       const body = tmp2;
-      const HTTP = tmp5(1286).HTTP;
+      const HTTP = tmp5(1287).HTTP;
       const request = {
         url: closure_1_16.GUILD_CHANNELS(tmp5),
         body,
         oldFormErrors: true,
-        rejectWithError: tmp5(1286).rejectWithMigratedError(),
+        rejectWithError: tmp5(1287).rejectWithMigratedError(),
       };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(7935).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8000).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -920,16 +920,16 @@ export default {
     closure_1 = arg1;
     return (async () => {
       const body = tmp2;
-      const HTTP = tmp5(1286).HTTP;
+      const HTTP = tmp5(1287).HTTP;
       const request = {
         url: closure_1_16.GUILD_ROLES(tmp5),
         body,
         oldFormErrors: true,
-        rejectWithError: tmp5(1286).rejectWithMigratedError(),
+        rejectWithError: tmp5(1287).rejectWithMigratedError(),
       };
       await HTTP.patch(request);
       closure_128_0 = value;
-      const result = body(7935).checkGuildTemplateDirty(closure_129_0);
+      const result = body(8000).checkGuildTemplateDirty(closure_129_0);
       return closure_128_0;
     })();
   },
@@ -1048,16 +1048,16 @@ export default {
         if (null != defaultChannel) {
           if (!obj2.isChannelContentGated(defaultChannel)) {
             if (!tmp12Result.isChannelSpoilerGated(defaultChannel)) {
-              router_utils.transitionTo(guild.CHANNEL(guildId, defaultChannel.id));
+              router_utils.transitionTo(nativeID2.CHANNEL(guildId, defaultChannel.id));
               const tmp12Result2 = router_utils;
             }
             tmp12Result = SpoilerChannelUtils;
           }
           obj2 = AgeGateUtils;
         }
-        router_utils.transitionTo(guild.FRIENDS, { navigationReplace: false, openChannel: true });
+        router_utils.transitionTo(nativeID2.FRIENDS, { navigationReplace: false, openChannel: true });
       } else {
-        router_utils.transitionTo(guild.FRIENDS, { navigationReplace: false, openChannel: true });
+        router_utils.transitionTo(nativeID2.FRIENDS, { navigationReplace: false, openChannel: true });
       }
     } else {
       const transitionTo = router_utils.transitionTo;
@@ -1078,9 +1078,9 @@ export default {
   escapeToDefaultChannel(guildId) {
     const defaultChannel = GuildChannelStore.getDefaultChannel(guildId);
     if (null != defaultChannel) {
-      router_utils.transitionTo(guild.CHANNEL(guildId, defaultChannel.id));
+      router_utils.transitionTo(nativeID2.CHANNEL(guildId, defaultChannel.id));
     } else {
-      router_utils.transitionTo(guild.FRIENDS);
+      router_utils.transitionTo(nativeID2.FRIENDS);
     }
   },
   fetchApplications(arg0, arg1) {
@@ -1115,13 +1115,13 @@ export default {
               const obj4 = {
                 url: closure_1_16.GUILD_APPLICATIONS(tmp5),
                 oldFormErrors: true,
-                rejectWithError: tmp5(1286).rejectWithMigratedError(),
+                rejectWithError: tmp5(1287).rejectWithMigratedError(),
               };
               if (null != tmp2) {
                 const obj5 = { channel_id: tmp23 };
                 obj4.query = obj5;
               }
-              const HTTP = tmp5(1286).HTTP;
+              const HTTP = tmp5(1287).HTTP;
               c2 = 1;
               dependencyMap = 1;
               const obj6 = { value: HTTP.get(obj4), done: false };
@@ -1184,12 +1184,12 @@ export default {
               if (null != after) {
                 obj5.after = after;
               }
-              const HTTP = v3(1286).HTTP;
+              const HTTP = v3(1287).HTTP;
               const request = {
                 url: closure_1_16.GUILD_BANS(guildId),
                 oldFormErrors: true,
                 query: obj5,
-                rejectWithError: v3(1286).rejectWithMigratedError(),
+                rejectWithError: v3(1287).rejectWithMigratedError(),
               };
               value = HTTP.get(request);
               c1 = 1;
@@ -1264,12 +1264,12 @@ export default {
               if (tmp6) {
                 obj5.query = query;
               }
-              const HTTP = v3(1286).HTTP;
+              const HTTP = v3(1287).HTTP;
               const request = {
                 url: closure_1_16.GUILD_BANS_SEARCH(guildId),
                 oldFormErrors: true,
                 query: obj5,
-                rejectWithError: v3(1286).rejectWithMigratedError(),
+                rejectWithError: v3(1287).rejectWithMigratedError(),
               };
               value = HTTP.get(request);
               c1 = 1;
@@ -1327,11 +1327,11 @@ export default {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const HTTP = v3(1286).HTTP;
+              const HTTP = v3(1287).HTTP;
               const obj4 = {
                 url: closure_1_16.GUILD_BANS(closure_0),
                 oldFormErrors: true,
-                rejectWithError: v3(1286).rejectWithMigratedError(),
+                rejectWithError: v3(1287).rejectWithMigratedError(),
               };
               value = HTTP.get(obj4);
               c1 = 1;
@@ -1409,11 +1409,11 @@ export default {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const HTTP = v3(1286).HTTP;
+              const HTTP = v3(1287).HTTP;
               const obj4 = {
                 url: closure_1_16.GUILD_ROLE_CONNECTIONS_ASSIGN(closure_0, closure_1),
                 oldFormErrors: true,
-                rejectWithError: v3(1286).rejectWithMigratedError(),
+                rejectWithError: v3(1287).rejectWithMigratedError(),
               };
               c1 = 1;
               v3 = 1;
@@ -1466,11 +1466,11 @@ export default {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const HTTP = v3(1286).HTTP;
+              const HTTP = v3(1287).HTTP;
               const obj4 = {
                 url: closure_1_16.GUILD_ROLE_CONNECTIONS_UNASSIGN(closure_0, closure_1),
                 oldFormErrors: true,
-                rejectWithError: v3(1286).rejectWithMigratedError(),
+                rejectWithError: v3(1287).rejectWithMigratedError(),
               };
               c1 = 1;
               v3 = 1;
@@ -1498,11 +1498,11 @@ export default {
   getGuildRoleConnectionsConfigurations(guildId) {
     closure_0 = guildId;
     return (async () => {
-      const HTTP = v3(1286).HTTP;
+      const HTTP = v3(1287).HTTP;
       await HTTP.get({
         url: closure_1_16.GUILD_ROLE_CONNECTIONS_CONFIGURATIONS(closure_0),
         oldFormErrors: true,
-        rejectWithError: v3(1286).rejectWithMigratedError(),
+        rejectWithError: v3(1287).rejectWithMigratedError(),
       });
       return value.body;
     })();

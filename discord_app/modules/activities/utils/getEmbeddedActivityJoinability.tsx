@@ -73,7 +73,7 @@ function getEmbeddedActivityJoinability(arg0) {
               if (null == guildId) {
                 return obj.NO_GUILD;
               } else {
-                guild = GuildStore.getGuild(guildId);
+                const guild = GuildStore.getGuild(guildId);
                 let afkChannelId;
                 if (guild != null) {
                   afkChannelId = guild.afkChannelId;

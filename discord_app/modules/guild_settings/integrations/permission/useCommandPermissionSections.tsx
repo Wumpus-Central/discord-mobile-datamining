@@ -13,7 +13,7 @@ import IntegrationPermissionStore from "IntegrationPermissionStore.tsx";
 
 require = fn;
 const Permissions = fn(1071).Permissions;
-let closure_11 = fn(6633).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_11 = fn(6697).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx",
@@ -48,7 +48,7 @@ export default function useCommandPermissionSections(applicationId) {
   const hasAccessToMutatePermissions = applicationId(editedTargetPermissions[8]).useStateFromStores(
     items2,
     () => {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       const selfMember = GuildMemberStore.getSelfMember(guildId);
       let hasAccessResult = null != guild && null != selfMember;
       if (hasAccessResult) {
@@ -100,7 +100,7 @@ export default function useCommandPermissionSections(applicationId) {
     2,
   );
   callback = originalCommandPermissions.useCallback((arg0) => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let selfMember = GuildMemberStore.getSelfMember(guildId);
     let tmp3 = null;
     if (!(null != guild && tmp3 != selfMember)) {

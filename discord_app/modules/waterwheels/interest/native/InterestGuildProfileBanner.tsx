@@ -26,7 +26,7 @@ function InterestGuildProfileSolidBanner(profile) {
 const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ banner: { height: 140, width: "100%" }, image: { resizeMode: "cover" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGuildProfileBanner.tsx");
@@ -37,7 +37,7 @@ export default function InterestGuildProfileBanner(profile) {
   items = [GuildStore];
   if (
     obj.useStateFromStores(items, () => {
-      guild = GuildStore.getGuild(profile.id);
+      let guild = GuildStore.getGuild(profile.id);
       if (guild == null) {
         guild = GuildRecordUtils.fromGuildProfile(profile);
       }

@@ -126,8 +126,8 @@ const Constants = fn(1071);
 } = Constants);
 let obj2 = new LoggerDefault("VoiceEngineStreamingManager");
 obj2.enableNativeLogger(true);
-const timeout = new fn(4998).Timeout();
-const timeout1 = new fn(4998).Timeout();
+const timeout = new fn(5062).Timeout();
+const timeout1 = new fn(5062).Timeout();
 let closure_14 = [];
 const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
 class VoiceEngineStreamingManager extends tmp6 {
@@ -168,13 +168,13 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(11750).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(11817).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
-        const tmp2Result = closure_1(5715);
+        const tmp2Result = closure_1(5779);
         const participant = tmp2Result.selectParticipant(
           channel.id,
-          tmp8(5733).encodeStreamKey(currentUserActiveStream),
+          tmp8(5797).encodeStreamKey(currentUserActiveStream),
         );
         if ("android" === closure_17.platform) {
           closure_13.start(15000, () => {
@@ -192,9 +192,9 @@ prototype["_initialize"] = function _initialize() {
             );
           });
         }
-        const tmp8Result = tmp8(5733);
+        const tmp8Result = tmp8(5797);
       }
-      obj2 = currentUserActiveStream(11750);
+      obj2 = currentUserActiveStream(11817);
       tmp8 = currentUserActiveStream;
     } else {
       let result = closure_17.stopBroadcastWithError(-1, "Not currently in a voice channel");

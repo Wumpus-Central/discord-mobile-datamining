@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native2 from "../../../../design/void/native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import NavigatorConstants from "../../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
 import PrivateChannelCallUtils from "../../../../utils/native/PrivateChannelCallUtils.tsx";
@@ -18,25 +18,25 @@ import ChannelRTCStore from "../../../calls/ChannelRTCStore.tsx";
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, TouchableOpacity: metroImportDefault } = get_ActivityIndicator);
-let closure_10 = fn(9833).useBestActiveChatInputContainerHeight;
+let closure_10 = fn(9896).useBestActiveChatInputContainerHeight;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
-const ParticipantTypes = fn(5362).ParticipantTypes;
+const ParticipantTypes = fn(5426).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   container: { flex: 1, marginLeft: 12, marginRight: 12 },
   elevationShadow: null,
   pip: null,
   background: null,
 };
-const native = fn(1187);
-obj.elevationShadow = native.generateBoxShadowStyle(fn(1187).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
+const native = fn(1188);
+obj.elevationShadow = native.generateBoxShadowStyle(fn(1188).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
 obj.pip = { borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 let obj3 = { borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj.background = {
@@ -276,11 +276,11 @@ export default function PictureInPictureGlobal(channel) {
   PictureInPictureGlobalTsx1.__closure = items1;
   PictureInPictureGlobalTsx1.__workletHash = 16919925230637;
   PictureInPictureGlobalTsx1.__initData = tmp5;
-  const derivedValue = _mod1657.useDerivedValue(PictureInPictureGlobalTsx1);
-  const tmp2Result = _mod1657;
+  const derivedValue = _mod1658.useDerivedValue(PictureInPictureGlobalTsx1);
+  const tmp2Result = _mod1658;
   const items2 = [
     closure_21,
-    _mod1657.interpolate,
+    _mod1658.interpolate,
     derivedValue,
     NavigatorConstants.NAV_BAR_HEIGHT,
     12,
@@ -312,7 +312,7 @@ export default function PictureInPictureGlobal(channel) {
   PictureInPictureGlobalTsx2.__closure = items3;
   PictureInPictureGlobalTsx2.__workletHash = 6177116209527;
   PictureInPictureGlobalTsx2.__initData = tmp10;
-  const animatedStyle = _mod1657.useAnimatedStyle(PictureInPictureGlobalTsx2);
+  const animatedStyle = _mod1658.useAnimatedStyle(PictureInPictureGlobalTsx2);
   const rect = useSafeAreaInsetsDefault();
   const obj2 = { style: null, pointerEvents: "box-none", children: null };
   const items4 = [absoluteFill.absoluteFill, { paddingLeft: rect.left, paddingRight: rect.right }];
@@ -320,6 +320,6 @@ export default function PictureInPictureGlobal(channel) {
   const obj3 = { style: null, pointerEvents: "box-none", children: colors(closure_19, { channel: channel.channel }) };
   const items5 = [tmp.container, animatedStyle];
   obj3.style = items5;
-  obj2.children = colors(_modDef1657.View, obj3);
+  obj2.children = colors(_modDef1658.View, obj3);
   return colors(hasOwnProperty, obj2);
 }

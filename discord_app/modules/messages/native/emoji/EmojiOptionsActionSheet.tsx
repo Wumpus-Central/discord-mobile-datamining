@@ -19,11 +19,11 @@ export default function EmojiOptionsActionSheet(emojiSrc) {
   }, items);
   let obj = { children: null };
   let obj2 = { hasIcons: true, children: null };
-  const obj3 = { icon: jsx(emojiSrc(5875).LinkIcon, {}), label: null, onPress: null };
-  const intl = emojiSrc(1112).intl;
-  obj3.label = intl.string(emojiSrc(1112).t.cIoudn);
+  const obj3 = { icon: jsx(emojiSrc(5939).LinkIcon, {}), label: null, onPress: null };
+  const intl = emojiSrc(1113).intl;
+  obj3.label = intl.string(emojiSrc(1113).t.cIoudn);
   obj3.onPress = callback;
-  obj2.children = jsx(emojiSrc(6759).TableRow, { icon: jsx(emojiSrc(5875).LinkIcon, {}), label: null, onPress: null });
-  obj.children = jsx(emojiSrc(6850).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(emojiSrc(7610).ActionSheet, { children: null });
+  obj2.children = jsx(emojiSrc(6824).TableRow, { icon: jsx(emojiSrc(5939).LinkIcon, {}), label: null, onPress: null });
+  obj.children = jsx(emojiSrc(6915).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(emojiSrc(7675).ActionSheet, { children: null });
 }

@@ -115,9 +115,11 @@ const obj = {
   NativeOnDemandResourceManager: null,
   NewUserManager: null,
   RedesignNewUserManager: null,
+  NPSTriggerManager: null,
   NotificationsManager: null,
   NotifSettingsProtoManager: null,
   NUFChannelsManager: null,
+  PollsInteractionManager: null,
   ParentalConsentManager: null,
   ParentalConsentWarningManager: null,
   ParticipantFocusManager: null,
@@ -697,6 +699,13 @@ obj.RedesignNewUserManager = {
     return require("RedesignNewUserManager").default;
   },
 };
+obj.NPSTriggerManager = {
+  actions: ["POST_CONNECTION_OPEN", "LOGOUT"],
+  inlineRequire() {
+    return require("NPSTriggerManager").default;
+  },
+  neverLoadBeforeConnectionOpen: true,
+};
 obj.NotificationsManager = {
   actions: [
     "MESSAGE_CREATE",
@@ -735,6 +744,12 @@ obj.NUFChannelsManager = {
     return require("NUFChannelsManager").default;
   },
   loadAfterConnectionOpen: true,
+};
+obj.PollsInteractionManager = {
+  actions: ["LOGOUT"],
+  inlineRequire() {
+    return require("PollsInteractionManager").default;
+  },
 };
 obj.ParentalConsentManager = {
   actions: ["CONNECTION_OPEN_SUPPLEMENTAL", "POST_CONNECTION_OPEN", "APP_STATE_UPDATE", "LOGOUT"],

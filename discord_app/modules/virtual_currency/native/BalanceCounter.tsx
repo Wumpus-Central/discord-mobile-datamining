@@ -1,6 +1,6 @@
 // discord_app/modules/virtual_currency/native/BalanceCounter.tsx
-import _modDef1657 from "../../../../_runtime/metro/01657__.js";
-import _mod1710 from "../../../../_runtime/metro/01710__.js";
+import _modDef1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1711 from "../../../../_runtime/metro/01711__.js";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop_mod from "../../../../_runtime/metro/00019__.js";
@@ -73,7 +73,7 @@ class BalanceCounter {
     [tmp12, closure_8] = tmp11;
     tmp13 = closure_7((set, _undefined2, duration) => {
       _undefined7(true);
-      items = [closure_10, _mod1710.scheduleOnRN, _undefined7];
+      items = [closure_10, _mod1711.scheduleOnRN, _undefined7];
       c0 = undefined;
       c1 = undefined;
       [tmp2, tmp3, tmp4] = items;

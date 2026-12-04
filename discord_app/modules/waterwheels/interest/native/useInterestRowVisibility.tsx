@@ -72,7 +72,6 @@ export default function useInterestRowVisibility(onRowSeen, arg1) {
   }, items1);
   const obj = {
     onScroll: null,
-    onScrollTo: null,
     onViewportLayout: null,
     onContentLayout: null,
     onRowLayout: null,
@@ -84,9 +83,6 @@ export default function useInterestRowVisibility(onRowSeen, arg1) {
     closure_5.current = { offset, height };
     callback();
   }, items2);
-  obj.onScrollTo = noop.useCallback((offset) => {
-    ref2.current.offset = offset;
-  }, []);
   const items3 = [callback];
   obj.onViewportLayout = noop.useCallback((nativeEvent) => {
     ref2.current.height = nativeEvent.nativeEvent.layout.height;

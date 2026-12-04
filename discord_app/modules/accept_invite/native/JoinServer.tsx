@@ -3,7 +3,6 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import util from "../../../intl/index.native.tsx";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import FreeFormInputGroupDefault from "../../../design/void/Form/native/FreeFormInputGroup.tsx";
 import useSafeAreaInsetsKeyboardAwareDefault from "../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -27,16 +26,15 @@ class OrSeparator {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const CreateGuildConstants = fn(7254);
+const CreateGuildConstants = fn(7319);
 ({ CREATE_GUILD_SMALL_SCREEN_MAX_HEIGHT: closure_6, CreateGuildModalStates: metroImportDefault } =
   CreateGuildConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   growSpacing: { flexGrow: 2, minHeight: nativeDefault.space.PX_24 },
   container: null,
-  textInput: null,
   innerSeparator: null,
   separator: null,
   orText: null,
@@ -51,11 +49,9 @@ obj2.container = {
   paddingBottom: nativeDefault.space.PX_16,
 };
 let obj4 = { flexGrow: 2, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
-obj2.textInput = { borderRadius: nativeDefault.radii.lg };
-let obj5 = { borderRadius: nativeDefault.radii.lg };
 obj2.innerSeparator = { height: 1, flexGrow: 2, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.separator = { paddingVertical: 12, flexDirection: "row", justifyContent: "center", alignItems: "center" };
-let obj6 = { height: 1, flexGrow: 2, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
+let obj5 = { height: 1, flexGrow: 2, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.orText = { textAlign: "center", marginHorizontal: nativeDefault.space.PX_8 };
 obj2.header = { textAlign: "center" };
 obj2.description = { textAlign: "center", marginTop: 8, marginBottom: 32 };
@@ -71,7 +67,7 @@ export default function JoinServer(arg0) {
   let navigation;
   ({ error, inviteString, onInviteChange } = arg0);
   const tmp = closure_11();
-  navigation = navigation(1504).useNavigation();
+  navigation = navigation(1505).useNavigation();
   items = [navigation];
   const obj2 = { keyboardShouldPersistTaps: "handled", contentContainerStyle: null, children: null };
   const items1 = [tmp.container];
@@ -82,7 +78,7 @@ export default function JoinServer(arg0) {
   obj3.paddingBottom = useSafeAreaInsetsKeyboardAwareDefault().insets.bottom + nativeDefault.space.PX_16;
   items1[1] = obj3;
   obj2.contentContainerStyle = items1;
-  let tmp7Result = null;
+  let tmp6Result = null;
   if (useWindowDimensionsDefault().height > closure_6) {
     const obj4 = { children: null };
     const obj5 = {
@@ -92,47 +88,45 @@ export default function JoinServer(arg0) {
       color: "mobile-text-heading-primary",
       children: null,
     };
-    const intl = tmp4(1112).intl;
-    obj5.children = intl.string(tmp4(1112).t.jlfuFW);
-    const items2 = [closure_8(tmp4(5672).Text, obj5)];
+    const intl = tmp3(1113).intl;
+    obj5.children = intl.string(tmp3(1113).t.jlfuFW);
+    const items2 = [closure_8(tmp3(5736).Text, obj5)];
     const obj6 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: null };
-    const intl2 = tmp4(1112).intl;
-    obj6.children = intl2.string(tmp4(1112).t.lVvN3A);
-    items2[1] = closure_8(tmp4(5672).Text, obj6);
+    const intl2 = tmp3(1113).intl;
+    obj6.children = intl2.string(tmp3(1113).t.lVvN3A);
+    items2[1] = closure_8(tmp3(5736).Text, obj6);
     obj4.children = items2;
-    tmp7Result = closure_9(closure_10, obj4);
+    tmp6Result = closure_9(closure_10, obj4);
   }
   const obj7 = { children: null };
-  const items3 = [tmp7Result, ,];
+  const items3 = [tmp6Result, ,];
   const obj8 = {
     label: null,
-    error: null,
+    required: true,
+    errorMessage: null,
     value: null,
-    onChangeText: null,
+    onChange: null,
     placeholder: null,
     accessibilityLabel: null,
     autoFocus: true,
     autoCapitalize: "none",
     autoCorrect: false,
     returnKeyType: "join",
-    textStyle: null,
     onSubmitEditing: null,
   };
-  const obj = navigation(1504);
-  const intl3 = tmp4(1112).intl;
-  obj8.label = intl3.string(navigation(1112).t.qreV25);
-  obj8.error = error;
+  const intl3 = tmp3(1113).intl;
+  obj8.label = intl3.string(navigation(1113).t.qreV25);
+  obj8.errorMessage = error;
   obj8.value = inviteString;
-  obj8.onChangeText = onInviteChange;
+  obj8.onChange = onInviteChange;
   obj8.placeholder = placeholder;
-  const intl4 = tmp4(1112).intl;
-  obj8.accessibilityLabel = intl4.string(navigation(1112).t.qreV25);
-  obj8.textStyle = tmp.textInput;
+  const intl4 = tmp3(1113).intl;
+  obj8.accessibilityLabel = intl4.string(navigation(1113).t.qreV25);
   obj8.onSubmitEditing = onDone;
-  items3[1] = closure_8(FreeFormInputGroupDefault, obj8);
+  items3[1] = closure_8(navigation(6937).TextInput, obj8);
   const obj9 = { style: tmp.exampleText, variant: "body-sm/medium", color: "text-muted", children: null };
-  const intl5 = tmp4(1112).intl;
-  obj9.children = intl5.format(navigation(1112).t.vwWaTe, {
+  const intl5 = tmp3(1113).intl;
+  obj9.children = intl5.format(navigation(1113).t.vwWaTe, {
     example1: items[0],
     example2: items[1],
     example3: items[2],
@@ -144,28 +138,28 @@ export default function JoinServer(arg0) {
       );
     },
   });
-  items3[2] = closure_8(navigation(5672).Text, obj9);
+  items3[2] = closure_8(navigation(5736).Text, obj9);
   obj7.children = items3;
   const items4 = [closure_9(closure_4, obj7)];
   const obj11 = { children: null };
   const items5 = [closure_8(closure_4, { style: tmp.growSpacing }), , ,];
   const obj13 = { size: "lg", text: null, accessibilityLabel: null, loading: null, disabled: null, onPress: null };
-  const intl6 = tmp4(1112).intl;
-  obj13.text = intl6.string(navigation(1112).t["+H/coT"]);
-  const intl7 = tmp4(1112).intl;
-  obj13.accessibilityLabel = intl7.string(navigation(1112).t["+H/coT"]);
+  const intl6 = tmp3(1113).intl;
+  obj13.text = intl6.string(navigation(1113).t["+H/coT"]);
+  const intl7 = tmp3(1113).intl;
+  obj13.accessibilityLabel = intl7.string(navigation(1113).t["+H/coT"]);
   obj13.loading = submitting;
   obj13.disabled = submitting;
   obj13.onPress = onDone;
-  items5[1] = closure_8(navigation(5686).Button, obj13);
+  items5[1] = closure_8(navigation(5750).Button, obj13);
   items5[2] = closure_8(OrSeparator, {});
   const obj14 = { size: "lg", variant: "secondary", text: null, accessibilityLabel: null, onPress: null };
-  const intl8 = tmp4(1112).intl;
-  obj14.text = intl8.string(navigation(1112).t["MOqX/G"]);
-  const intl9 = tmp4(1112).intl;
-  obj14.accessibilityLabel = intl9.string(navigation(1112).t["MOqX/G"]);
+  const intl8 = tmp3(1113).intl;
+  obj14.text = intl8.string(navigation(1113).t["MOqX/G"]);
+  const intl9 = tmp3(1113).intl;
+  obj14.accessibilityLabel = intl9.string(navigation(1113).t["MOqX/G"]);
   obj14.onPress = callback;
-  items5[3] = closure_8(navigation(5686).Button, obj14);
+  items5[3] = closure_8(navigation(5750).Button, obj14);
   obj11.children = items5;
   items4[1] = closure_9(closure_10, obj11);
   obj2.children = items4;

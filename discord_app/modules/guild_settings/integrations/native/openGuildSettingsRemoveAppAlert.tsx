@@ -125,8 +125,8 @@ function RemoveAppAlert(guildId) {
           }
         } else if (1 === tmp7) {
           dependencyMap = 0;
-          const intl = guildId(1112).intl;
-          closure_128_0 = intl.string(guildId(1112).t.A4Mnst);
+          const intl = guildId(1113).intl;
+          closure_128_0 = intl.string(guildId(1113).t.A4Mnst);
           closure_129_5(closure_128_0);
           const _Error = Error;
           const error = new Error(closure_128_0);

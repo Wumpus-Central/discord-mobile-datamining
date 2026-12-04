@@ -18,7 +18,7 @@ export function useRoleIconProps(guildId) {
     num = 20;
   }
   let role = guildId.role;
-  guild = guildId.guild;
+  let guild = guildId.guild;
   items = [guild, role];
   const items1 = [guildId, roleId, role, guild];
   const stateFromStores = guildId(roleId[3]).useStateFromStores(
@@ -127,7 +127,7 @@ export function useRoleIconPropsForPreview(guildId, role) {
     if (null != stateFromStores) {
       const roleIconData = RoleIconUtils.getRoleIconData(stateFromStores, undefined);
       if (null != roleIconData) {
-        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "t", unicodeEmoji: 0 };
+        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "t", unicodeEmoji: 157924 };
         ({ name: obj2.name, id: obj2.roleId } = stateFromStores);
         obj3.unicodeEmoji = roleIconData.unicodeEmoji;
         tmp2 = obj3;

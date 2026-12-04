@@ -10,7 +10,7 @@ import GuildStore from "../../../stores/GuildStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let useStickerPickerStore = fn(10976).useStickerPickerStore;
+let useStickerPickerStore = fn(11043).useStickerPickerStore;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_8,
@@ -20,10 +20,10 @@ const Constants = fn(1071);
 } = Constants);
 const EXPRESSION_FOOTER_HEIGHT = Constants.EXPRESSION_FOOTER_HEIGHT;
 const NODE_SIZE = Constants.NODE_SIZE;
-const ExpressionPickerViewType = fn(1228).ExpressionPickerViewType;
+const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   list: { flex: 1, height: EXPRESSION_FOOTER_HEIGHT },
   item: {
@@ -74,7 +74,7 @@ let closure_17 = noop.memo(function StickerCategoryItem(category) {
   const AnimateStickers = category(index[10]).AnimateStickers;
   const setting = AnimateStickers.useSetting();
   let shouldAnimateStickerResult = category(index[11]).shouldAnimateSticker(setting, false);
-  guild = null;
+  let guild = null;
   if (category.type === category(index[12]).StickerCategoryTypes.GUILD) {
     guild = GuildStore.getGuild(category.id);
   }
@@ -272,9 +272,9 @@ export default function _default(categories) {
   );
   let obj = { portalHostName: "expression-footer", style: categories.style, children: null };
   const tmp17 = categoryIndex;
-  const tmp19 = categoryIndex(10942)();
+  const tmp19 = categoryIndex(11008)();
   const items9 = [
-    closure_14(categoryIndex(7328), {
+    closure_14(categoryIndex(7393), {
       estimatedListSize: "windowSize",
       horizontal: true,
       itemSize: EXPRESSION_FOOTER_HEIGHT,
@@ -294,18 +294,18 @@ export default function _default(categories) {
   let tmp22Result = null != first && first1;
   if (tmp22Result) {
     const obj3 = { onPress: callback3, accessibilityRole: "button", accessibilityLabel: null, children: null };
-    const intl = categories(1112).intl;
-    obj3.accessibilityLabel = intl.string(categories(1112).t.rzCcjK);
+    const intl = categories(1113).intl;
+    obj3.accessibilityLabel = intl.string(categories(1113).t.rzCcjK);
     const obj4 = { style: null, children: null };
     const items10 = [,];
     ({ item: arr11[0], fadedItem: arr11[1] } = tmp);
     obj4.style = items10;
-    const obj5 = { style: tmp.guildIcon, source: tmp17(11008) };
-    obj4.children = closure_14(categories(1187).Icon, obj5);
+    const obj5 = { style: tmp.guildIcon, source: tmp17(11075) };
+    obj4.children = closure_14(categories(1188).Icon, obj5);
     obj3.children = closure_14(closure_5, obj4);
-    tmp22Result = closure_14(categories(6768).PressableOpacity, obj3);
+    tmp22Result = closure_14(categories(6833).PressableOpacity, obj3);
   }
   items9[1] = tmp22Result;
   obj.children = items9;
-  return closure_15(categoryIndex(10943), obj);
+  return closure_15(categoryIndex(11009), obj);
 }

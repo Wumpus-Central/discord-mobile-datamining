@@ -17,7 +17,7 @@ function shouldShowMembershipVerificationGate(guildId) {
   if (null == guildId) {
     return false;
   } else {
-    guild = obj.getGuild(guildId);
+    const guild = obj.getGuild(guildId);
     const currentUser = obj2.getCurrentUser();
     let flag = false;
     if (null != currentUser) {

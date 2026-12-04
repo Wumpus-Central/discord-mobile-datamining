@@ -37,7 +37,7 @@ let closure_7 = {
 };
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/handleRegisterErrorRedirection.tsx");
 
-export default function handleRegisterErrorRedirection(navigate, fn, code, step) {
+export default function handleRegisterErrorRedirection(popTo, fn, code, step) {
   if (null == getErrorDefault("date_of_birth", code)) {
     const _Number = Number;
     if (Number(code.code) !== AbortCodes.UNDER_MINIMUM_AGE) {
@@ -62,7 +62,7 @@ export default function handleRegisterErrorRedirection(navigate, fn, code, step)
               items1[1] = obj3.getCommonErrorDetails(arg2.error_code);
               obj2.details = items1;
               let tmp25 = arg1(obj2);
-              let navigateResult = arg0.navigate(tmp18);
+              let popToResult = arg0.popTo(tmp18);
               obj.return();
               obj8.return();
             }
@@ -81,6 +81,6 @@ export default function handleRegisterErrorRedirection(navigate, fn, code, step)
     }
   }
   fn({ step: constants.AGE_GATE_UNDERAGE, actionType: constants2.VIEWED });
-  navigate.push(ConstantsIOS.AuthStates.AGE_GATE_UNDERAGE, { fromRegister: true, disableSwipe: true });
+  popTo.push(ConstantsIOS.AuthStates.AGE_GATE_UNDERAGE, { fromRegister: true, disableSwipe: true });
   const obj6 = { step: constants.AGE_GATE_UNDERAGE, actionType: constants2.VIEWED };
 }

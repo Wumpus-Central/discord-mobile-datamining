@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/app_build_request/ConjureAppBuildRequest.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4370 from "../intl/ConjureUntranslated.messages.js";
 import createNonce from "../../messages/createNonce.tsx";
 import conjureSendToProject from "../connection/conjureSendToProject.tsx";
 import conjureAttachmentDrafts from "../chat/conjureAttachmentDrafts.tsx";
@@ -20,7 +20,7 @@ export function appBuildRequestSentToast(arr) {
   const obj = { names: null };
   const mapped = arr.map((name) => name.name);
   obj.names = mapped.join(", ");
-  return intl.formatToPlainString(_modDef4356.RZO35O, obj);
+  return intl.formatToPlainString(_modDef4370.RZO35O, obj);
 }
 export function useConjureAppBuildRequestForm(projectId, request, canSend, onDismiss, onSent) {
   importDefault = request;
@@ -104,15 +104,15 @@ export function useConjureAppBuildRequestForm(projectId, request, canSend, onDis
               arr = Array.from(map, (arg0) => {
                 [tmp, arr] = arg0;
                 const mapped = arr.map((name) => {
-                  const intl = closure_1_0(1112).intl;
-                  return intl.formatToPlainString(closure_1_1(4356).tcDZw9, {
+                  const intl = closure_1_0(1113).intl;
+                  return intl.formatToPlainString(closure_1_1(4370).tcDZw9, {
                     name: name.name,
                     projectId: name.projectId,
                   });
                 });
                 const targets = mapped.join(", ");
-                let intl = closure_1_0(1112).intl;
-                return "" + intl.formatToPlainString(closure_1_1(4356).jZlNst, { targets }) + "\n\n" + tmp;
+                let intl = closure_1_0(1113).intl;
+                return "" + intl.formatToPlainString(closure_1_1(4370).jZlNst, { targets }) + "\n\n" + tmp;
               });
               return arr.join("\n\n");
             })(arr),

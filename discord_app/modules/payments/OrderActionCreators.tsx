@@ -2,21 +2,32 @@
 import LoggerDefault from "../debug/Logger.tsx";
 import util from "../../intl/index.native.tsx";
 import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef2507 from "../checkout/messages/Checkout.messages.js";
+import _modDef2508 from "../checkout/messages/Checkout.messages.js";
 import OrderSigningErrors from "OrderSigningErrors.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import BillingError_mod from "../../errors/BillingError.tsx";
 
 require = fn;
-function isOrderShape(obj) {
-  let tmp = null != obj && typeof obj === "object";
-  if (tmp) {
-    tmp = "id" in obj;
+function getConflictingOrder(status) {
+  let body1 = null;
+  if (status instanceof HTTPUtils.HTTPResponseError) {
+    body1 = null;
+    if (409 === status.status) {
+      const body = status.body;
+      let tmp2 = null != body && typeof body === "object";
+      if (tmp2) {
+        tmp2 = "id" in body;
+      }
+      if (tmp2) {
+        tmp2 = "status" in body;
+      }
+      body1 = null;
+      if (tmp2) {
+        body1 = status.body;
+      }
+    }
   }
-  if (tmp) {
-    tmp = "status" in obj;
-  }
-  return tmp;
+  return body1;
 }
 function getOrderSigningConstraintsError(status) {
   let tmp = null;
@@ -89,6 +100,7 @@ let closure_14 = async function _signOrder(arg0) {
           } = closure_0);
           closure_130_5 = undefined;
           closure_130_6 = undefined;
+          closure_130_7 = undefined;
           c6 = 1;
           c7 = 1;
           return { value: "formatToPlainString", done: true };
@@ -120,14 +132,14 @@ let closure_14 = async function _signOrder(arg0) {
             context: null,
             rejectWithError: true,
           };
-          let tmp62;
+          let tmp56;
           if (null != closure_130_2) {
             if ("" !== closure_130_2) {
               const obj5 = { load_id: closure_130_2 };
-              tmp62 = obj5;
+              tmp56 = obj5;
             }
           }
-          request.context = tmp62;
+          request.context = tmp56;
           c6 = 3;
           c7 = 1;
           const obj6 = { value: HTTP.post(request), done: false };
@@ -135,20 +147,18 @@ let closure_14 = async function _signOrder(arg0) {
         }
       } else if (2 === tmp7) {
         c5 = 0;
-        closure_130_7 = closure_4;
-        if (closure_130_7 instanceof closure_131_0(closure_131_2[8]).HTTPResponseError) {
-          if (409 === closure_130_7.status) {
-            if (closure_131_12(closure_130_7.body)) {
-              throw new closure_131_10(closure_130_7.body);
-            }
+        closure_130_8 = closure_4;
+        closure_130_7 = closure_131_12(closure_130_8);
+        if (null != closure_130_7) {
+          throw new closure_131_10(closure_130_7);
+        } else {
+          const tmp26 = closure_131_13(closure_130_8);
+          closure_1 = tmp26;
+          if (tmp26 == null) {
+            closure_1 = closure_130_8;
           }
+          throw closure_1;
         }
-        const tmp32 = closure_131_13(closure_130_7);
-        closure_1 = tmp32;
-        if (tmp32 == null) {
-          closure_1 = closure_130_7;
-        }
-        throw closure_1;
       } else if (arg0 === 1) {
         c7 = 3;
         throw value;
@@ -168,11 +178,11 @@ let closure_14 = async function _signOrder(arg0) {
           return obj;
         }
       }
-    } catch (tmp67) {
-      closure_4 = tmp67;
+    } catch (tmp60) {
+      closure_4 = tmp60;
       if (tmp4 === c5) {
         c7 = tmp2;
-        throw tmp67;
+        throw tmp60;
       } else {
         c6 = tmp;
       }
@@ -557,14 +567,14 @@ let closure_19 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(5941);
+const OrderConstants = fn(6005);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
 let obj = {
-  [SPENDING_LIMIT_REACHED]: fn(5827).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
-  [SPENDING_LIMIT_WILL_EXCEED]: fn(5827).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
+  [SPENDING_LIMIT_REACHED]: fn(5891).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
+  [SPENDING_LIMIT_WILL_EXCEED]: fn(5891).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
 };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
@@ -677,6 +687,7 @@ export { OrderSigningFailedWithConstraintsError };
 export { OrderSigningOrderChangedError };
 export const OrderProcessingPendingError = prototype;
 export const InvalidOrderResponseError = prototype2;
+export { getConflictingOrder };
 export { getOrderSigningConstraintsError };
 export function signOrder() {
   const self = this;

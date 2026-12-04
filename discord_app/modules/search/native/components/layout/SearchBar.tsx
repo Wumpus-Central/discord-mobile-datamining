@@ -16,12 +16,12 @@ const SearchPlatformUtilsDefault = SearchPlatformUtils;
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(8998);
+const SearchConstants = fn(9061);
 ({ SEARCH_BAR_HEIGHT: closure_10, SearchQueryTagTypes: closure_11 } = SearchConstants);
-const SearchFilterAddLocations = fn(8997).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9060).SearchFilterAddLocations;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_15 = createStyles.createStyles((minHeight) => {
   const obj = {
     searchBar: { minHeight: minHeight + 2 },
@@ -94,7 +94,7 @@ export default noop.memo(function SearchBarWithRef(searchContext) {
         }
       }
       if (0 === channelIds.size) {
-        guild = GuildStore.getGuild(searchContext.guildId);
+        const guild = GuildStore.getGuild(searchContext.guildId);
         let name;
         if (guild != null) {
           name = guild.name;

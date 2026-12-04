@@ -4,7 +4,7 @@ import GuildStore from "../../stores/GuildStore.tsx";
 import SelectedGuildStore from "../../stores/SelectedGuildStore.tsx";
 
 require = fn;
-const MidjourneyOnboardingConstants = fn(15024);
+const MidjourneyOnboardingConstants = fn(15094);
 ({ MIDJOURNEY_BOT_ID: closure_4, MIDJOURNEY_GUILD_ID: hasOwnProperty } = MidjourneyOnboardingConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/midjourney_onboarding/MidjourneyOnboardingUtils.tsx");
@@ -18,7 +18,7 @@ export function isMidjourneyOnboardingFlow() {
   if (guildStore == null) {
     guildStore = GuildStore;
   }
-  guild = guildStore.getGuild(hasOwnProperty);
+  const guild = guildStore.getGuild(hasOwnProperty);
   let joinedAt1;
   if (guild != null) {
     joinedAt1 = guild.joinedAt;
@@ -36,7 +36,7 @@ export function useIsMidjourneyOnboardingFlow() {
   items = [GuildStore];
   return initialize.useStateFromStores(items, () => {
     guildStore = { guildStore }.guildStore;
-    guild = guildStore.getGuild(closure_1_5);
+    const guild = guildStore.getGuild(closure_1_5);
     let joinedAt1;
     if (guild != null) {
       joinedAt1 = guild.joinedAt;
@@ -64,7 +64,7 @@ export function isEligibleForMidjourneyRedirect(channel) {
     if (guildStore == null) {
       guildStore = GuildStore;
     }
-    guild = guildStore.getGuild(hasOwnProperty);
+    const guild = guildStore.getGuild(hasOwnProperty);
     let joinedAt1;
     if (guild != null) {
       joinedAt1 = guild.joinedAt;

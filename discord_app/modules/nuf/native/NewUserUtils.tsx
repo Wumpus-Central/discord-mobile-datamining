@@ -2,7 +2,7 @@
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import router_utils from "../../routing/router_utils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import Link from "../../../../_runtime/01505_Link.js";
+import Link from "../../../../_runtime/01506_Link.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NativePermissionManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
 import WaterwheelsDiscoverExperiment from "../../waterwheels/WaterwheelsDiscoverExperiment.tsx";
@@ -10,8 +10,8 @@ import instant_invite_InstantInviteUtils from "../../instant_invite/native/Insta
 import NewUserAnalyticsUtils from "NewUserAnalyticsUtils.tsx";
 import nuf_NUFActionCreators from "../NUFActionCreators.tsx";
 import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment.android.tsx";
-import WaterwheelsDiscoverNavigation from "../../waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx";
 import InterestPickerExperiment from "../../waterwheels/interest/InterestPickerExperiment.tsx";
+import WaterwheelsDiscoverNavigation from "../../waterwheels/discover/native/WaterwheelsDiscoverNavigation.tsx";
 import NewUserModalTypes from "components/NewUserModalTypes.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import ParentalConsentStore from "../../parent_tools/ParentalConsentStore.tsx";
@@ -255,13 +255,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13462).NewUserTypes;
-const NotificationPermissionConstants = fn(13138);
+const NewUserTypes = fn(13528).NewUserTypes;
+const NotificationPermissionConstants = fn(13205);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13434).ContactPermissions;
-let closure_14 = fn(6488).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13500).ContactPermissions;
+let closure_14 = fn(6552).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -514,16 +514,21 @@ let items = [
     key: "interest-picker",
     shouldShowStep() {
       const shouldShowGuardianConnect = ParentalConsentStore.getShouldShowGuardianConnect();
-      let result = !shouldShowGuardianConnect;
+      let tmp2 = !shouldShowGuardianConnect;
       if (!shouldShowGuardianConnect) {
-        result = InterestPickerExperiment.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
+        let result = InterestPickerExperiment.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
+        if (!result) {
+          result = WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
+          const tmp3Result = WaterwheelsDiscoverExperiment;
+        }
+        tmp2 = result;
       }
-      return result;
+      return tmp2;
     },
   },
   {
     key: "accept-invite",
-    shouldShowStep: fn(10499).hasDeferredInvite,
+    shouldShowStep: fn(10565).hasDeferredInvite,
     transitionStep() {
       DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
     },

@@ -1,6 +1,6 @@
 // discord_app/modules/premium/gifting/native/views/post_purchase/GiftingPostPurchaseSection.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1657 from "../../../../../../../_runtime/metro/01657__.js";
+import _modDef1658 from "../../../../../../../_runtime/metro/01658__.js";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import ClockIcon from "../../../../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
 import GiftingBadgeIconDefault from "../GiftingBadgeIcon.tsx";
@@ -8,8 +8,8 @@ import ProgressCircleDefault from "../../../../native/components/ProgressCircle.
 import useEaseInEaseOutLayoutAnimationsDefault from "../../../../../animations/native/useEaseInEaseOutLayoutAnimations.tsx";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
-const ChevronSmallDownIcon2 = ICON_SUBTLE(12678);
-const ChevronSmallUpIcon = ICON_SUBTLE(13709);
+const ChevronSmallDownIcon2 = ICON_SUBTLE(12745);
+const ChevronSmallUpIcon = ICON_SUBTLE(13775);
 require = fn;
 function ProgressRing(iconUrl) {
   iconUrl = iconUrl.iconUrl;
@@ -61,7 +61,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 let c9 = 50;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   card: {
     backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
@@ -194,11 +194,11 @@ export default function GiftingPostPurchaseSection(id) {
     const items5 = [tmp14Result6];
     if (tmp14Result7) {
       const obj10 = { entering, exiting, children };
-      tmp14Result7 = timestampProducer(_modDef1657.View, obj10);
+      tmp14Result7 = timestampProducer(_modDef1658.View, obj10);
     }
     items5[1] = tmp14Result7;
     obj6.children = items5;
-    return metroImportDefault(_modDef1657.View, obj6);
+    return metroImportDefault(_modDef1658.View, obj6);
   } else {
     if (isExpanded) {
       let ChevronSmallDownIcon = ChevronSmallUpIcon.ChevronSmallUpIcon;

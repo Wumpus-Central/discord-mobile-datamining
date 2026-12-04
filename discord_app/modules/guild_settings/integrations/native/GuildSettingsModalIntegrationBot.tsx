@@ -14,7 +14,7 @@ require = fn;
 function BotDetails(arg0) {
   ({ guild, application } = arg0);
   const tmp = closure_6();
-  importDefault = application(1504).useNavigation();
+  importDefault = application(1505).useNavigation();
   const tmp5 = useIntegrationBotDefault(guild, application);
   if (null == tmp5) {
     return null;
@@ -24,10 +24,10 @@ function BotDetails(arg0) {
     const obj2 = { spacing: tmp4(575).space.PX_16, children: null };
     const obj3 = { direction: "horizontal", align: "center", spacing: tmp4(575).space.PX_8, children: null };
     const obj4 = { source: null, style: null };
-    const tmp4Result = tmp4(5866);
+    const tmp4Result = tmp4(5930);
     const obj5 = { id: application.id, guildMember: member, bot: null, icon: null, size: 24 };
     ({ bot: obj12.bot, icon: obj12.icon } = application);
-    obj4.source = tmp4(1415).getApplicationIconSource(obj5);
+    obj4.source = tmp4(1416).getApplicationIconSource(obj5);
     obj4.style = tmp.avatar;
     items = [closure_4(tmp4Result, obj4), ,];
     const obj6 = {
@@ -37,49 +37,49 @@ function BotDetails(arg0) {
       style: tmp.botName,
       children: null,
     };
-    const intl4 = application(1112).intl;
+    const intl4 = application(1113).intl;
     const obj7 = { user: bot.toString() };
-    obj6.children = intl4.formatToPlainString(application(1112).t.GyhzGw, obj7);
-    items[1] = closure_4(application(5672).Text, obj6);
+    obj6.children = intl4.formatToPlainString(application(1113).t.GyhzGw, obj7);
+    items[1] = closure_4(application(5736).Text, obj6);
     const obj8 = { verified: null };
-    const tmp4Result3 = tmp4(1415);
+    const tmp4Result3 = tmp4(1416);
     obj8.verified = bot.isVerifiedBot();
-    items[2] = closure_4(tmp4(9188), obj8);
+    items[2] = closure_4(tmp4(9251), obj8);
     obj3.children = items;
-    const items1 = [closure_5(application(5671).Stack, obj3), ,];
+    const items1 = [closure_5(application(5735).Stack, obj3), ,];
     let tmp7Result = null;
     if (roleIds.length > 0) {
       const obj9 = { spacing: tmp4(575).space.PX_8, children: null };
       const obj10 = { variant: "heading-xs/semibold", color: "text-strong", children: null };
-      const intl = application(1112).intl;
+      const intl = application(1113).intl;
       const obj11 = { numRoles: roleIds.length };
-      obj10.children = intl.formatToPlainString(application(1112).t.PCs0oo, obj11);
-      const items2 = [closure_4(application(5672).Text, obj10)];
+      obj10.children = intl.formatToPlainString(application(1113).t.PCs0oo, obj11);
+      const items2 = [closure_4(application(5736).Text, obj10)];
       const obj13 = { guildId: guild.id, guildMemberRoleIds: roleIds };
-      items2[1] = closure_4(application(7599).RolesList, obj13);
+      items2[1] = closure_4(application(7664).RolesList, obj13);
       obj9.children = items2;
-      tmp7Result = closure_5(application(5671).Stack, obj9);
+      tmp7Result = closure_5(application(5735).Stack, obj9);
     }
     items1[1] = tmp7Result;
     const obj14 = { label: null, subLabel: null, arrow: true, start: true, end: true, onPress: null };
-    const intl2 = application(1112).intl;
-    obj14.label = intl2.string(application(1112).t.xrmhRX);
-    const intl3 = application(1112).intl;
+    const intl2 = application(1113).intl;
+    obj14.label = intl2.string(application(1113).t.xrmhRX);
+    const intl3 = application(1113).intl;
     const obj15 = { count: grantedPermissions.length };
-    obj14.subLabel = intl3.formatToPlainString(application(1112).t.WABWEC, obj15);
+    obj14.subLabel = intl3.formatToPlainString(application(1113).t.WABWEC, obj15);
     obj14.onPress = function onPress() {
       return closure_1.push(GuildSettingsSections.INTEGRATION_BOT_PERMISSIONS, { applicationId: application.id });
     };
-    items1[2] = closure_4(application(6759).TableRow, obj14);
+    items1[2] = closure_4(application(6824).TableRow, obj14);
     obj2.children = items1;
-    return closure_5(application(5671).Stack, obj2);
+    return closure_5(application(5735).Stack, obj2);
   }
-  const obj = application(1504);
+  const obj = application(1505);
 }
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { avatar: null, botName: null };
 let size = { width: 24, height: 24, borderRadius: nativeDefault.radii.round };
 obj2.avatar = size;

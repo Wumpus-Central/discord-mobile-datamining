@@ -1,7 +1,7 @@
 // discord_app/modules/badges/native/BadgeSocialComparison.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef1657 from "../../../../_runtime/metro/01657__.js";
+import _modDef1658 from "../../../../_runtime/metro/01658__.js";
 import StringUtils from "../../../utils/StringUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
@@ -70,8 +70,8 @@ function EligibleBadgeSocialComparison(arg0) {
   BadgeSocialComparisonTsx1.__closure = items1;
   BadgeSocialComparisonTsx1.__workletHash = 17178513634755;
   BadgeSocialComparisonTsx1.__initData = tmp5;
-  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(BadgeSocialComparisonTsx1);
-  const obj2 = require("../../../../_runtime/metro/01657__.js");
+  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(BadgeSocialComparisonTsx1);
+  const obj2 = require("../../../../_runtime/metro/01658__.js");
   const items2 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items2, () => currentUser.getCurrentUser());
   const tmp2Result = require("initialize");
@@ -103,7 +103,7 @@ function EligibleBadgeSocialComparison(arg0) {
           avatarURL = stateFromStores.getAvatarURL(undefined, 32, false);
         }
         obj5.avatarUrl = avatarURL;
-        const string = tmp2(1112).intl.string;
+        const string = tmp2(1113).intl.string;
         class BadgeSocialComparisonTsx1 {
           constructor() {
             obj = { opacity: closure_0.get() };
@@ -125,14 +125,14 @@ function EligibleBadgeSocialComparison(arg0) {
           targetUsername = username;
         }
         if (targetUsername == null) {
-          const intl = tmp2(1112).intl;
-          targetUsername = intl.string(tmp2(1112).t.KD6OJJ);
+          const intl = tmp2(1113).intl;
+          targetUsername = intl.string(tmp2(1113).t.KD6OJJ);
         }
         obj6.username = targetUsername;
         items7[1] = closure_6(closure_10, obj6);
         obj4.children = items7;
         obj3.children = closure_7(View, obj4);
-        tmp13Result = closure_6(_modDef1657.View, obj3);
+        tmp13Result = closure_6(_modDef1658.View, obj3);
       } else {
         tmp13Result = null;
         if (null != getActivityStatCount(viewerBadge)) {
@@ -140,9 +140,9 @@ function EligibleBadgeSocialComparison(arg0) {
         }
       }
       tmp11 =
-        badge_id === tmp2(8678).BadgeId.GAME_VARIETY ||
-        badge_id === tmp2(8678).BadgeId.STREAMING ||
-        badge_id === tmp2(8678).BadgeId.GAME_TIME;
+        badge_id === tmp2(8742).BadgeId.GAME_VARIETY ||
+        badge_id === tmp2(8742).BadgeId.STREAMING ||
+        badge_id === tmp2(8742).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;
@@ -150,7 +150,7 @@ function EligibleBadgeSocialComparison(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   wrapper: { marginBottom: -nativeDefault.space.PX_12 },
   comparison: null,

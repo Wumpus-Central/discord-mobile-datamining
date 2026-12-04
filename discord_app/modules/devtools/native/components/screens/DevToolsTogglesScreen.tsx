@@ -1,7 +1,7 @@
 // discord_app/modules/devtools/native/components/screens/DevToolsTogglesScreen.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import ToastActionCreatorsDefault from "../../../../toast/native/ToastActionCreators.tsx";
-import fuzzysearchDefault from "../../../../../../_runtime/06538_fuzzysearch.js";
+import fuzzysearchDefault from "../../../../../../_runtime/06602_fuzzysearch.js";
 import useSafeAreaInsetsKeyboardAwareDefault from "../../../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -28,7 +28,7 @@ function ToggleTableRow(toggleName) {
   const description = toggleName.description;
   ({ value, onValueChange } = toggleName);
   return closure_9(
-    toggleName(6759).TableRow,
+    toggleName(6824).TableRow,
     {
       label: description,
       labelLineClamp: 1,
@@ -37,7 +37,7 @@ function ToggleTableRow(toggleName) {
       onPress() {
         ToastActionCreatorsDefault.open(toggleName, { text: description });
       },
-      trailing: closure_9(toggleName(7614).FormSwitch, { value, onValueChange }),
+      trailing: closure_9(toggleName(7679).FormSwitch, { value, onValueChange }),
     },
     toggleName,
   );
@@ -77,15 +77,15 @@ function DevTogglesForCategory(title) {
         );
       }),
     };
-    tmp3 = closure_9(category(6850).TableRowGroup, obj2);
+    tmp3 = closure_9(category(6915).TableRowGroup, obj2);
   }
   return tmp3;
 }
 const ScrollView = fn(17).ScrollView;
-const CATEGORY_LABELS = fn(5675).CATEGORY_LABELS;
+const CATEGORY_LABELS = fn(5739).CATEGORY_LABELS;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_16 },
   container: null,
@@ -100,8 +100,8 @@ export default function DevToolsTogglesScreen() {
   let tmp = closure_12();
   const tmp3 = _slicedToArray(noop.useState(""), 2);
   const query = tmp3[0];
-  const manaTextMigrationHighlightRestartNotice = query(15234).useManaTextMigrationHighlightRestartNotice();
-  let obj = query(15234);
+  const manaTextMigrationHighlightRestartNotice = query(15304).useManaTextMigrationHighlightRestartNotice();
+  let obj = query(15304);
   const tmp5 = query;
   items = [DesignTogglesStore];
   const items1 = [query];
@@ -136,13 +136,13 @@ export default function DevToolsTogglesScreen() {
   obj3.contentContainerStyle = items2;
   const obj5 = { title: "Actions", hasIcons: false, children: null };
   const items3 = [
-    closure_9(query(6759).TableRow, {
+    closure_9(query(6824).TableRow, {
       label: "Clear All",
       variant: "danger",
       onPress() {
-        first(17591).clearAll();
-        const obj = first(17591);
-        first(17566).clearAll();
+        first(17654).clearAll();
+        const obj = first(17654);
+        first(17629).clearAll();
       },
       arrow: true,
     }),
@@ -155,17 +155,17 @@ export default function DevToolsTogglesScreen() {
     label: "Clear All",
     variant: "danger",
     onPress() {
-      first(17591).clearAll();
-      const obj = first(17591);
-      first(17566).clearAll();
+      first(17654).clearAll();
+      const obj = first(17654);
+      first(17629).clearAll();
     },
     arrow: true,
   };
-  items3[1] = closure_9(query(6759).TableRow, {
-    label: closure_9(query(7323).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }),
+  items3[1] = closure_9(query(6824).TableRow, {
+    label: closure_9(query(7388).SearchBar, { size: "md", placeholder: "Search design toggles", onChange: tmp3[1] }),
   });
   obj5.children = items3;
-  const items4 = [closure_10(query(6850).TableRowGroup, obj5), ,];
+  const items4 = [closure_10(query(6915).TableRowGroup, obj5), ,];
   let tmp7Result = null;
   if (stateFromStores.length > 0) {
     const obj8 = {
@@ -180,14 +180,14 @@ export default function DevToolsTogglesScreen() {
             description: tmp3,
             value: tmp2,
             onValueChange(arg0) {
-              return first(17591).toggle(query, arg0);
+              return first(17654).toggle(query, arg0);
             },
           },
           tmp,
         );
       }),
     };
-    tmp7Result = closure_9(tmp5(6850).TableRowGroup, obj8);
+    tmp7Result = closure_9(tmp5(6915).TableRowGroup, obj8);
   }
   const obj9 = { spacing: 16, children: null };
   items4[1] = tmp7Result;
@@ -197,6 +197,6 @@ export default function DevToolsTogglesScreen() {
     return React6(DevTogglesForCategory, { category: parseInt(tmp), title: tmp2, query }, tmp);
   });
   obj9.children = items4;
-  obj3.children = closure_10(query(5671).Stack, obj9);
+  obj3.children = closure_10(query(5735).Stack, obj9);
   return closure_9(ScrollView, obj3);
 }

@@ -2,7 +2,7 @@
 import applyDefault from "../../../_runtime/00012_apply.js";
 import DurationsDefault from "../../utils/Durations.tsx";
 import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import UrlDefault from "../../../_runtime/01383_Url.js";
+import UrlDefault from "../../../_runtime/01384_Url.js";
 import getURLForApplicationDefault from "../activities/getURLForApplication.tsx";
 import NicknameUtilsDefault from "../../utils/NicknameUtils.tsx";
 import OAuth2Scopes from "../../../discord_common/js/shared/shared-constants/OAuth2Scopes.tsx";
@@ -245,8 +245,8 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
     }
   }
 };
-const GUILD_VOCAL_CHANNEL_TYPES = fn(5007).GUILD_VOCAL_CHANNEL_TYPES;
-let Constants = fn(5830);
+const GUILD_VOCAL_CHANNEL_TYPES = fn(5071).GUILD_VOCAL_CHANNEL_TYPES;
+let Constants = fn(5894);
 ({ RPC_LOCAL_SCOPE: map1, TransportTypes: closure_14 } = Constants);
 Constants = fn(1071);
 ({
@@ -489,7 +489,7 @@ export function transformChannel(channel, result, arg2) {
           throw error;
         } else {
           const obj = {
-            nick: closure_1(5767).getName(dependencyMap, id.id, user),
+            nick: closure_1(5831).getName(dependencyMap, id.id, user),
             mute: MediaEngineStore.isLocalMute(user.id),
             volume: MediaEngineStore.getLocalVolume(user.id),
             pan: MediaEngineStore.getLocalPan(user.id),
@@ -498,7 +498,7 @@ export function transformChannel(channel, result, arg2) {
           };
           const obj3 = { mute, deaf, self_mute: selfMute, self_deaf: selfDeaf, suppress };
           obj.voice_state = obj3;
-          obj.user = closure_1(7692)(user);
+          obj.user = closure_1(7757)(user);
           return obj;
         }
       });
@@ -573,7 +573,7 @@ export function isMatchingOrigin(str) {
   }
 }
 export function hasMessageReadPermission(channel, id, scopes) {
-  guild = GuildStore.getGuild(channel.getGuildId());
+  const guild = GuildStore.getGuild(channel.getGuildId());
   if (null != guild) {
     application_id = guild.application_id;
   } else {

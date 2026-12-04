@@ -227,7 +227,7 @@ function useForumPostEmbeds(embeds, hasSpoilerEmbeds) {
             }
             tmp = null == thumbnail && null != image.images;
           });
-          let found = mapped.filter(tmp(1256).isNotNullish);
+          let found = mapped.filter(tmp(1257).isNotNullish);
         }
         return found;
       }

@@ -81,7 +81,7 @@ let closure_15 = async function _handleReloadSettings() {
   }
   return value;
 };
-const transformUser = fn(1388).transformUser;
+const transformUser = fn(1389).transformUser;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, MAX_MESSAGES_PER_CHANNEL: closure_11 } = Constants);
 let closure_12 = new LoggerDefault("AgeVerificationManager");
@@ -129,7 +129,7 @@ const prototype = function AgeVerificationManager() {
           })();
         }
         obj3 = RegionalFeatureConfigUtils;
-        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6464).clear(channelId.channelId));
+        const item = ChannelMessagesDefault.forEach((channelId) => closure_1_1(6528).clear(channelId.channelId));
         const channelId = SelectedChannelStore.getChannelId();
         if (null != channelId) {
           handleLoadChannelMessages(tmp22);
@@ -148,8 +148,8 @@ const prototype = function AgeVerificationManager() {
               tmp4 = type1 !== tmp3.GUILD_MEDIA;
             }
             if (!tmp4) {
-              closure_1_0(11344).preloadForumThreads(channel);
-              const obj = closure_1_0(11344);
+              closure_1_0(11411).preloadForumThreads(channel);
+              const obj = closure_1_0(11411);
             }
           })(tmp22);
           const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp22);

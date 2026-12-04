@@ -277,7 +277,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "useEffect", channel_id: "color" });
+  const merged = Object.assign({ message_id: "fileBytes", channel_id: "AnalyticEvents" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, {
     report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE,
     location: "isArray",

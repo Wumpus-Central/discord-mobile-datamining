@@ -17,7 +17,7 @@ import Pressables from "../../../../../design/void/Pressables/native/Pressables.
 import useDesignToggleDefault from "../../../../devtools/design_toggles/useDesignToggle.tsx";
 import TableRadioGroup from "../../../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
 import TableRadioRow from "../../../../../design/components/TableRow/native/TableRadioRow.native.tsx";
-import _modDef7361 from "../../../../../../_runtime/metro/07361__.js";
+import _modDef7426 from "../../../../../../_runtime/metro/07426__.js";
 import EmojiDefault from "../../../../emojis/native/Emoji.tsx";
 import BottomSheetTitleHeader from "../../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import AnalyticsLocationDefault from "../../../../app_analytics/AnalyticsLocation.tsx";
@@ -48,9 +48,9 @@ import DeveloperExperimentStore from "../../../../../stores/DeveloperExperimentS
 import StreamerModeStore from "../../../../../stores/StreamerModeStore.tsx";
 import UserStore from "../../../../../stores/UserStore.tsx";
 
-const TableRowGroup = currentLocale(6850);
-const TableSwitchRow = currentLocale(7613);
-const BellSlashIcon = currentLocale(10662);
+const TableRowGroup = currentLocale(6915);
+const TableSwitchRow = currentLocale(7678);
+const BellSlashIcon = currentLocale(10729);
 require = fn;
 function AccountSectionHeading(children) {
   const tmp = closure_21();
@@ -65,38 +65,38 @@ function AccountSectionHeading(children) {
 function YouStatusRadioGroup() {
   const memo = noop.useMemo(() => {
     const obj = {
-      icon: closure_1_19(setting(6771).TableRowIcon, { source: closure_1(15810), variant: "text-status-online" }),
+      icon: closure_1_19(setting(6836).TableRowIcon, { source: closure_1(15878), variant: "text-status-online" }),
       value: constants.ONLINE,
     };
     items = [obj, , ,];
     const obj3 = { icon: null, value: null };
-    const obj2 = { source: closure_1(15810), variant: "text-status-online" };
-    obj3.icon = closure_1_19(setting(6771).TableRowIcon, { source: closure_1(15807), variant: "text-status-idle" });
+    const obj2 = { source: closure_1(15878), variant: "text-status-online" };
+    obj3.icon = closure_1_19(setting(6836).TableRowIcon, { source: closure_1(15875), variant: "text-status-idle" });
     obj3.value = constants.IDLE;
     items[1] = obj3;
     const obj5 = { icon: null, value: null };
-    const obj4 = { source: closure_1(15807), variant: "text-status-idle" };
-    obj5.icon = closure_1_19(setting(6771).TableRowIcon, { source: closure_1(15808), variant: "text-status-dnd" });
+    const obj4 = { source: closure_1(15875), variant: "text-status-idle" };
+    obj5.icon = closure_1_19(setting(6836).TableRowIcon, { source: closure_1(15876), variant: "text-status-dnd" });
     obj5.value = constants.DND;
     items[2] = obj5;
     const obj7 = { icon: null, value: null };
-    const obj6 = { source: closure_1(15808), variant: "text-status-dnd" };
-    obj7.icon = closure_1_19(setting(6771).TableRowIcon, { source: closure_1(15809), variant: "text-status-offline" });
+    const obj6 = { source: closure_1(15876), variant: "text-status-dnd" };
+    obj7.icon = closure_1_19(setting(6836).TableRowIcon, { source: closure_1(15877), variant: "text-status-offline" });
     obj7.value = constants.INVISIBLE;
     items[3] = obj7;
     return items;
   }, []);
-  const StatusSetting = setting(4979).StatusSetting;
+  const StatusSetting = setting(5043).StatusSetting;
   setting = StatusSetting.useSetting();
-  const StatusExpiresAtSetting = setting(4979).StatusExpiresAtSetting;
+  const StatusExpiresAtSetting = setting(5043).StatusExpiresAtSetting;
   closure_1 = StatusExpiresAtSetting.useSetting();
   items = [setting];
   const callback = noop.useCallback((nextStatus) => {
     setUserStatusDefault({ prevStatus: setting, nextStatus });
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items);
-  let intl = setting(1112).intl;
-  const stringResult = intl.string(setting(1112).t["0DPAZH"]);
+  let intl = setting(1113).intl;
+  const stringResult = intl.string(setting(1113).t["0DPAZH"]);
   let obj2 = { children: null };
   let obj = {
     accessibilityLabel: stringResult,
@@ -132,7 +132,7 @@ function YouStatusRadioGroup() {
   };
   const items1 = [
     closure_19(AccountSectionHeading, { children: stringResult }),
-    closure_19(setting(6848).TableRadioGroup, {
+    closure_19(setting(6913).TableRadioGroup, {
       accessibilityLabel: stringResult,
       onChange: callback,
       defaultValue: setting,
@@ -204,18 +204,18 @@ function ThemeRadioGroup() {
   obj10.value = constants3.ONYX;
   items2[3] = closure_1_19(TableRadioRow.TableRadioRow, obj10);
   obj3.children = items2;
-  items1[1] = dependencyMap(TableRadioGroup.TableRadioGroup, obj3);
+  items1[1] = nativeID(TableRadioGroup.TableRadioGroup, obj3);
   obj2.children = items1;
-  return dependencyMap(View, obj2);
+  return nativeID(View, obj2);
 }
 function YouAccountRadioGroup() {
   const tmp = closure_21();
   items = [UserStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let obj = stateFromStores(504);
-  const multiAccountUsers = stateFromStores(15068).useMultiAccountUsers().multiAccountUsers;
+  const multiAccountUsers = stateFromStores(15138).useMultiAccountUsers().multiAccountUsers;
   closure_129_0 = multiAccountUsers;
-  let obj2 = stateFromStores(15068);
+  let obj2 = stateFromStores(15138);
   const items1 = [StreamerModeStore];
   const stateFromStores1 = stateFromStores(504).useStateFromStores(
     items1,
@@ -240,13 +240,13 @@ function YouAccountRadioGroup() {
           str2 = "never";
         }
         const obj3 = {
-          label: multiAccountUsers(5210).getUserTag(obj, { mode: "username", identifiable: str2 }),
+          label: multiAccountUsers(5274).getUserTag(obj, { mode: "username", identifiable: str2 }),
           value: id.id,
           subLabel: combined,
           icon: null,
         };
-        const obj4 = { user: obj, guildId: "t", size: stateFromStores(1187).AvatarSizes.REFRESH_MEDIUM_32 };
-        obj3.icon = closure_2_19(stateFromStores(1187).Avatar, obj4);
+        const obj4 = { user: obj, guildId: "t", size: stateFromStores(1188).AvatarSizes.REFRESH_MEDIUM_32 };
+        obj3.icon = closure_2_19(stateFromStores(1188).Avatar, obj4);
         return obj3;
       }),
     items2,
@@ -260,21 +260,21 @@ function YouAccountRadioGroup() {
   if (null == stateFromStores) {
     return null;
   } else {
-    const intl = tmp2(1112).intl;
-    const stringResult = intl.string(tmp2(1112).t.oMNyYN);
+    const intl = tmp2(1113).intl;
+    const stringResult = intl.string(tmp2(1113).t.oMNyYN);
     let obj4 = { style: tmp.account, children: null };
     let obj5 = { style: tmp.manage, children: null };
     const obj6 = {
       onPress() {
-        return multiAccountUsers(18731)();
+        return multiAccountUsers(18797)();
       },
       children: null,
     };
     const obj7 = { variant: "body-sm/semibold", color: "text-brand", children: null };
-    const intl2 = tmp2(1112).intl;
-    obj7.children = intl2.string(tmp2(1112).t.HxrBOZ);
-    obj6.children = closure_19(tmp2(5672).Text, obj7);
-    obj5.children = closure_19(tmp2(6768).PressableOpacity, obj6);
+    const intl2 = tmp2(1113).intl;
+    obj7.children = intl2.string(tmp2(1113).t.HxrBOZ);
+    obj6.children = closure_19(tmp2(5736).Text, obj7);
+    obj5.children = closure_19(tmp2(6833).PressableOpacity, obj6);
     const items4 = [closure_19(View, obj5), ,];
     const obj8 = { children: stringResult };
     items4[1] = closure_19(AccountSectionHeading, obj8);
@@ -285,10 +285,10 @@ function YouAccountRadioGroup() {
       hasIcons: true,
       children: memo.map((value) => {
         const merged = Object.assign(value);
-        return closure_1_19(stateFromStores(6851).TableRadioRow, {}, value.value);
+        return closure_1_19(stateFromStores(6916).TableRadioRow, {}, value.value);
       }),
     };
-    items4[2] = closure_19(tmp2(6848).TableRadioGroup, obj9);
+    items4[2] = closure_19(tmp2(6913).TableRadioGroup, obj9);
     obj4.children = items4;
     return closure_20(View, obj4);
   }
@@ -323,11 +323,11 @@ function FocusModeSetting() {
       if (arg0) {
         const obj3 = {
           onSelect(quiet_mode_enabled, arg1) {
-            closure_1_0(10688).setFocusMode(quiet_mode_enabled, arg1);
-            const obj = closure_1_0(10688);
-            closure_1_1(5581).hideActionSheet();
-            const obj2 = closure_1_1(5581);
-            const result = closure_1_0(18726).showYouAccountActionSheet();
+            closure_1_0(10755).setFocusMode(quiet_mode_enabled, arg1);
+            const obj = closure_1_0(10755);
+            closure_1_1(5645).hideActionSheet();
+            const obj2 = closure_1_1(5645);
+            const result = closure_1_0(18792).showYouAccountActionSheet();
           },
         };
         require("ActionSheetActionCreators").openLazy(
@@ -482,7 +482,7 @@ function CustomStatus() {
   obj10.children = gameMentionsAsPlainText;
   items[1] = closure_1_19(Text_Text.Text, obj10);
   obj5.children = items;
-  const items1 = [dependencyMap(Pressables.PressableOpacity, obj5)];
+  const items1 = [nativeID(Pressables.PressableOpacity, obj5)];
   let tmp21Result2 = null;
   if (null != customStatusActivity) {
     const obj11 = {
@@ -498,7 +498,7 @@ function CustomStatus() {
     const intl4 = util.intl;
     obj11.accessibilityLabel = intl4.string(util.t.wfYTHe);
     obj11.style = tmp.customStatusRemoveButton;
-    const obj12 = { style: tmp.trailingIcon, source: _modDef7361 };
+    const obj12 = { style: tmp.trailingIcon, source: _modDef7426 };
     obj11.children = closure_1_19(FastImageDefault, obj12);
     tmp21Result2 = closure_1_19(Pressables.PressableOpacity, obj11);
     const tmp18Result = FastImageDefault;
@@ -506,17 +506,17 @@ function CustomStatus() {
   const tmp2Result4 = useToken;
   items1[1] = tmp21Result2;
   obj4.children = items1;
-  return closure_1_19(TableRowGroup.TableRowGroup, { hasIcons: false, children: dependencyMap(Card.Card, obj4) });
+  return closure_1_19(TableRowGroup.TableRowGroup, { hasIcons: false, children: nativeID(Card.Card, obj4) });
 }
 const View = fn(17).View;
-const MultiAccountTokenStatus = fn(13141).MultiAccountTokenStatus;
+const MultiAccountTokenStatus = fn(13208).MultiAccountTokenStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AuthStates: closure_14, StatusTypes: closure_15, ThemeTypes: closure_16 } = Constants);
-const EMOJI_URL_BASE_SIZE = fn(1391).EMOJI_URL_BASE_SIZE;
-let closure_18 = fn(13142).MultiAccountSwitchLocation;
+const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
+let closure_18 = fn(13209).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   account: { position: "relative" },
   manage: { position: "absolute", right: 0, zIndex: 100 },
@@ -643,9 +643,9 @@ export default noop.memo(function YouAccountActionSheet(statusOnly) {
       closure_1_19(DevToolsContentDefault, { embedded: true }),
     ];
     obj4.children = items3;
-    tmp9Result = dependencyMap(View, obj4);
+    tmp9Result = nativeID(View, obj4);
   }
   items2[6] = tmp9Result;
-  obj3.children = dependencyMap(Stack_Stack.Stack, { spacing: 24, children: items2 });
+  obj3.children = nativeID(Stack_Stack.Stack, { spacing: 24, children: items2 });
   return closure_1_19(ActionSheet.ActionSheet, obj3);
 });

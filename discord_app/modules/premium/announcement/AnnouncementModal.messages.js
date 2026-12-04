@@ -1,18 +1,113 @@
 // discord_app/modules/premium/announcement/AnnouncementModal.messages.js
 import AssetJsonUtils from "../../asset_json/native/AssetJsonUtils.tsx";
-import _mod4903 from "../../../../_runtime/metro/04903__.js";
-import module_1152_mod from "../../../../_runtime/metro/01152__.js";
+import _mod4947 from "../../../../_runtime/metro/04947__.js";
+import _mod4948 from "../../../../_runtime/metro/04948__.js";
+import _mod4949 from "../../../../_runtime/metro/04949__.js";
+import _mod4950 from "../../../../_runtime/metro/04950__.js";
+import _mod4951 from "../../../../_runtime/metro/04951__.js";
+import _mod4952 from "../../../../_runtime/metro/04952__.js";
+import _mod4953 from "../../../../_runtime/metro/04953__.js";
+import _mod4954 from "../../../../_runtime/metro/04954__.js";
+import _mod4955 from "../../../../_runtime/metro/04955__.js";
+import _mod4956 from "../../../../_runtime/metro/04956__.js";
+import _mod4957 from "../../../../_runtime/metro/04957__.js";
+import _mod4958 from "../../../../_runtime/metro/04958__.js";
+import _mod4959 from "../../../../_runtime/metro/04959__.js";
+import _mod4960 from "../../../../_runtime/metro/04960__.js";
+import _mod4961 from "../../../../_runtime/metro/04961__.js";
+import _mod4962 from "../../../../_runtime/metro/04962__.js";
+import _mod4963 from "../../../../_runtime/metro/04963__.js";
+import _mod4964 from "../../../../_runtime/metro/04964__.js";
+import _mod4965 from "../../../../_runtime/metro/04965__.js";
+import _mod4966 from "../../../../_runtime/metro/04966__.js";
+import module_1153_mod from "../../../../_runtime/metro/01153__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader({
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader({
+  da() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4947);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  de() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4948);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  el() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4949);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4903);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4950);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4951);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  fr() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4952);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  it() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4953);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  ja() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4954);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  ko() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4955);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  nl() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4956);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  pl() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4957);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4958);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  ru() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4959);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4960);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  th() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4961);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  tr() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4962);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  vi() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4963);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4964);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4965);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod4966);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/premium/announcement/AnnouncementModal.messages.js");
 
 export default messagesProxy;

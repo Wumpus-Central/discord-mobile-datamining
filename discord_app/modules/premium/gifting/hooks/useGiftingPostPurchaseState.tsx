@@ -1,5 +1,5 @@
 // discord_app/modules/premium/gifting/hooks/useGiftingPostPurchaseState.tsx
-import GiftingPromotionPlanEligibility from "../utils/promotions/GiftingPromotionPlanEligibility.tsx";
+import GiftingPostPurchaseModalExperiment2 from "../experiments/GiftingPostPurchaseModalExperiment.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -7,59 +7,63 @@ let closure_3 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/gifting/hooks/useGiftingPostPurchaseState.tsx");
 
-export function useGiftingPostPurchaseState(isRecurringGift) {
-  ({ location: _location, trackExposure } = isRecurringGift);
-  if (trackExposure === undefined) {
-    trackExposure = true;
+export function useGiftingPostPurchaseState(location) {
+  let flag = location.trackExposure;
+  if (flag === undefined) {
+    flag = true;
   }
-  ({ isDMGift, hasOrbsReward } = isRecurringGift);
+  ({ isDMGift, hasOrbsReward } = location);
   if (hasOrbsReward === undefined) {
     hasOrbsReward = false;
   }
-  let flag = isRecurringGift.isRecurringGift;
-  if (flag === undefined) {
-    flag = false;
+  let flag2 = location.isRecurringGift;
+  if (flag2 === undefined) {
+    flag2 = false;
   }
-  const planId = isRecurringGift.planId;
-  const selectedRewardSkuIds = isRecurringGift.selectedRewardSkuIds;
-  const prePurchaseGiftingBadgeProgress = isRecurringGift.prePurchaseGiftingBadgeProgress;
-  const quantity = isRecurringGift.quantity;
+  ({ selectedRewardSkuIds, prePurchaseGiftingBadgeProgress } = location);
+  const quantity = location.quantity;
+  selectedRewardSkuIds = undefined;
   isDMGift = undefined;
   let enabled;
+  if (!obj.isPlanEligibleForGiftingPromotion(location.planId)) {
+    selectedRewardSkuIds = closure_3;
+  }
   if (isDMGift) {
     isDMGift = !hasOrbsReward;
   }
   if (isDMGift) {
-    isDMGift = !flag;
+    isDMGift = !flag2;
   }
-  const GiftingPostPurchaseModalExperiment = planId(selectedRewardSkuIds[1]).GiftingPostPurchaseModalExperiment;
-  let combined = _location;
-  if (!isDMGift) {
-    const _HermesInternal = HermesInternal;
-    combined = "" + _location + "-DISABLED";
+  if (isDMGift) {
+    let tmp4 = null != prePurchaseGiftingBadgeProgress;
+    if (!tmp4) {
+      tmp4 = selectedRewardSkuIds.length > 0;
+    }
+    isDMGift = tmp4;
+  }
+  const GiftingPostPurchaseModalExperiment = GiftingPostPurchaseModalExperiment2.GiftingPostPurchaseModalExperiment;
+  if (flag) {
+    flag = isDMGift;
   }
   enabled = GiftingPostPurchaseModalExperiment.useConfig(
-    { location: combined },
-    { autoTrackExposure: trackExposure },
+    { location: location.location },
+    { autoTrackExposure: flag },
   ).enabled;
-  items = [enabled, isDMGift, planId, selectedRewardSkuIds, prePurchaseGiftingBadgeProgress, quantity];
-  return prePurchaseGiftingBadgeProgress.useMemo(() => {
+  items = [enabled, isDMGift, selectedRewardSkuIds, prePurchaseGiftingBadgeProgress, quantity];
+  return noop.useMemo(() => {
+    let tmp = null;
     if (enabled) {
+      tmp = null;
       if (isDMGift) {
+        let tmp4 = null;
         if (null != prePurchaseGiftingBadgeProgress) {
-          let tmp8 = null;
-          if (null != prePurchaseGiftingBadgeProgress) {
-            const obj2 = { prePurchaseProgress: prePurchaseGiftingBadgeProgress, quantity };
-            tmp8 = obj2;
-          }
-          const obj3 = { badgeProgress: tmp8, claimedRewardSkuIds: arr };
-          let tmp7 = obj3;
-        } else {
-          tmp7 = null;
+          const obj = { prePurchaseProgress: tmp3, quantity };
+          tmp4 = obj;
         }
-        return tmp7;
+        const obj2 = { badgeProgress: tmp4, claimedRewardSkuIds: selectedRewardSkuIds };
+        tmp = obj2;
       }
     }
-    return null;
+    return tmp;
   }, items);
 }

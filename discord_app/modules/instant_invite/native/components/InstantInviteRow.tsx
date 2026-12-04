@@ -13,11 +13,11 @@ const InviteQueueDefault = InviteQueue;
 
 require = fn;
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10562);
+const InstantInviteSendStateStore = fn(10628);
 ({ setSendState: closure_9, useInstantInviteSendStates: closure_10 } = InstantInviteSendStateStore);
-const InviteSendStates = fn(5783).InviteSendStates;
+const InviteSendStates = fn(5847).InviteSendStates;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { acronym: null };
 let size = {
   width: 32,
@@ -97,7 +97,7 @@ export default noop.memo(function InstantInviteRow(row) {
           if (stateFromStores2 != null) {
             guild_id = stateFromStores2.guild_id;
           }
-          guild = undefined;
+          let guild;
           if (null != guild_id) {
             guild = GuildStore.getGuild(stateFromStores2.guild_id);
           }

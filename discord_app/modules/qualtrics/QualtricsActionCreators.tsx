@@ -306,7 +306,7 @@ let closure_13 = async function _fireSurveyAction() {
     const HTTP = HTTPUtils.HTTP;
     const request = {
       url: constants.EMBEDDED_SURVEY_ACTION,
-      query: { force_survey_id, supports_native: false },
+      query: { force_survey_id, supports_native: false, supports_nps: true },
       body: obj4,
       rejectWithError: true,
     };
@@ -332,8 +332,8 @@ let closure_13 = async function _fireSurveyAction() {
     return value;
   })();
 };
-const useQualtricsResponseStore = fn(7928).useQualtricsResponseStore;
-const QualtricsConstants = fn(7930);
+const useQualtricsResponseStore = fn(7993).useQualtricsResponseStore;
+const QualtricsConstants = fn(7995);
 ({ QuestionSelectorEnum: closure_8, QuestionTypeEnum: closure_9 } = QualtricsConstants);
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);

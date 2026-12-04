@@ -4,7 +4,6 @@ import shared_PlatformUtils from "../../../../discord_common/js/shared/lib/Platf
 import GameServerExperiment2 from "../../game_server/GameServerExperiment.tsx";
 import actions_BoostingActionCreators from "../../../actions/BoostingActionCreators.tsx";
 import GuildPowerupsActionCreators from "GuildPowerupsActionCreators.tsx";
-import ServerThemeExperiment2 from "experiments/ServerThemeExperiment.tsx";
 import useHasAllocateBoostPermission from "hooks/useHasAllocateBoostPermission.tsx";
 import useIsCurrentUserEligibleForPowerupUpsells from "hooks/useIsCurrentUserEligibleForPowerupUpsells.tsx";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -39,14 +38,11 @@ prototype["handleSelectedGuildChange"] = function handleSelectedGuildChange() {
   const guildId = SelectedGuildStore.getGuildId();
   if (null != guildId) {
     if (!obj6.isFavoritesGuildId(guildId)) {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       if (null != guild) {
         const GameServerExperiment = GameServerExperiment2.GameServerExperiment;
         const obj = { guildId: guild.id, location: "GuildPowerupsManager" };
         GameServerExperiment.trackExposure(obj);
-        const ServerThemeExperiment = ServerThemeExperiment2.ServerThemeExperiment;
-        const obj2 = { guildId: guild.id, location: "GuildPowerupsManager" };
-        ServerThemeExperiment.trackExposure(obj2);
         if (!tmp7Result.getHasAllocateBoostPermission(PermissionStore, guild)) {
           let isCurrentUserEligibleForPowerupUpsells =
             useIsCurrentUserEligibleForPowerupUpsells.getIsCurrentUserEligibleForPowerupUpsells();

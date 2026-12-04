@@ -79,7 +79,7 @@ export default function getGuildsBarGuildMenuItems(arg0) {
   const intl3 = require("util").intl;
   obj3.label = intl3.string(require("util").t.PdRCRg);
   obj3.action = function action() {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     if (null != guild) {
       openGuildActionSheetDefault(guild);
     }

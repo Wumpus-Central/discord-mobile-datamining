@@ -28,7 +28,7 @@ function handleThemeChange() {
   }
   return flag;
 }
-const ThemeConstants = fn(1195);
+const ThemeConstants = fn(1196);
 ({ SystemTheme: closure_6, THEME_PREFERENCES_MOBILE, THEME_PREFERENCES_WEB_REFRESH } = ThemeConstants);
 const UserSettingsDelay = fn(1081).UserSettingsDelay;
 const ThemeTypes = fn(1071).ThemeTypes;

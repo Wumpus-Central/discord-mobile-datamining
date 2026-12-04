@@ -1,6 +1,6 @@
 // discord_app/modules/saved_messages/SavedMessageUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef2172 from "../../../_runtime/metro/02172__.js";
+import _modDef2173 from "../../../_runtime/metro/02173__.js";
 import ChannelActionCreatorsDefault from "../../actions/ChannelActionCreators.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../_runtime/metro/00019__.js";
@@ -130,7 +130,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
     }
   })();
 };
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ PrivateChannelRecord: hasOwnProperty, UnknownChannelRecord: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Routes: closure_10 } = Constants);
@@ -152,19 +152,19 @@ export function useDueInString(arg0) {
       H4gnX9 = util.t.H4gnX9;
     }
     if (type === tmp9.LONG) {
-      let haia16 = tmp(1112).t.haia16;
+      let haia16 = tmp(1113).t.haia16;
     } else {
-      haia16 = tmp(1112).t["Uq7Y+7"];
+      haia16 = tmp(1113).t["Uq7Y+7"];
     }
     if (now > dueAt) {
       H4gnX9 = haia16;
     }
     obj = { dueInText: null, isOverdue: null };
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const obj2 = { duration: null };
     const time = dueAt.getTime();
     tmp9 = obj;
-    obj2.duration = _modDef2172.duration(time - now.getTime(), "millisecond").humanize();
+    obj2.duration = _modDef2173.duration(time - now.getTime(), "millisecond").humanize();
     obj.dueInText = intl.formatToPlainString(H4gnX9, obj2);
     obj.isOverdue = now > dueAt;
     return obj;

@@ -69,7 +69,7 @@ export default function useConjureBotPermissionSettings(arg0) {
   const stateFromStoresObject1 = require("initialize").useStateFromStoresObject(
     items2,
     () => {
-      guild = null;
+      let guild = null;
       if (null != guildId) {
         guild = GuildStore.getGuild(tmp);
       }

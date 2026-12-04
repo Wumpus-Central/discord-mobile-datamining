@@ -20,7 +20,7 @@ function useCanManageGuildOfficialMessages(guild_id, channel, location) {
   const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
-      guild = null;
+      let guild = null;
       if (null != closure_0) {
         guild = GuildStore.getGuild(tmp);
       }
@@ -51,7 +51,7 @@ function useCanManageGuildOfficialMessages(guild_id, channel, location) {
   }
   return enabled;
 }
-let closure_5 = fn(5159).GUILD_OFFICIAL_HIGHLIGHT_ALPHA;
+let closure_5 = fn(5223).GUILD_OFFICIAL_HIGHLIGHT_ALPHA;
 const Constants = fn(1071);
 ({
   ChannelTypes: closure_6,
@@ -121,7 +121,7 @@ export function useIsGuildOfficialMessagesEnabled(id, useGuildActionRows) {
   const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
-      guild = null;
+      let guild = null;
       if (null != closure_0) {
         guild = GuildStore.getGuild(tmp);
       }

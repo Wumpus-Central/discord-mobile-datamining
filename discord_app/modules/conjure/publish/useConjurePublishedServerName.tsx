@@ -19,7 +19,7 @@ export default function useConjurePublishedServerName(arg0) {
       if ("guild" === project.install_scope) {
         tmp2 = null;
         if (null != project.guild_id) {
-          guild = GuildStore.getGuild(project.guild_id);
+          let guild = GuildStore.getGuild(project.guild_id);
           if (guild == null) {
             guild = null;
           }

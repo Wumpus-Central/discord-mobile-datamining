@@ -18,11 +18,11 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ ComponentActions: closure_8, ME: closure_9 } = Constants);
-const isStaticChannelRoute = fn(5010).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5074).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let closure_13 = new LoggerDefault("MainTabsNavigatorPanel");
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { container: { flex: 1 }, containerBackground: null, tabsContainer: null };
 const tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
 obj.containerBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -86,11 +86,11 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(17961);
+        obj = obj(18024);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
-        obj(5737).dismissKeyboard();
-        const objResult = obj(5737);
+        obj(5801).dismissKeyboard();
+        const objResult = obj(5801);
         const result1 = PanelsNavigationUtils.convertLandscapeToPortraitScreens();
       }
       closure_4.current = true;

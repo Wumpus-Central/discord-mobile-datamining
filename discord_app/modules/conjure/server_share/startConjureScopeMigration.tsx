@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/server_share/startConjureScopeMigration.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4370 from "../intl/ConjureUntranslated.messages.js";
 import createNonce from "../../messages/createNonce.tsx";
 import conjureUserMessageLimit from "../chat/conjureUserMessageLimit.tsx";
 import conjureSendToProject from "../connection/conjureSendToProject.tsx";
@@ -184,12 +184,12 @@ function sendConjureScopeMigration(id, removed) {
     stringResult1 = string(obj2[removed]);
     tmp9 = require;
   }
-  tmp9(10605).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
-  const tmp9Result = tmp9(10605);
+  tmp9(10672).watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
+  const tmp9Result = tmp9(10672);
 }
 const logger = new fn(4).Logger("startConjureScopeMigration");
-let obj = { added: _modDef4356.YXmrDJ, removed: _modDef4356.OYaecm, moved: _modDef4356.EmQX8f };
-let obj2 = { added: _modDef4356.QxOTur, removed: _modDef4356.vmlwZE, moved: _modDef4356.Ot15Gc };
+let obj = { added: _modDef4370.YXmrDJ, removed: _modDef4370.OYaecm, moved: _modDef4370.EmQX8f };
+let obj2 = { added: _modDef4370.QxOTur, removed: _modDef4370.vmlwZE, moved: _modDef4370.Ot15Gc };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 

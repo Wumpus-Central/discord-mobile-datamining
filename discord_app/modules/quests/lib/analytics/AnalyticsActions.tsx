@@ -46,12 +46,16 @@ function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExten
 }
 function trackQuestEvent(sourceQuestContent) {
   ({ event, properties, trackGuildAndChannelMetadata, shouldExtendSession } = sourceQuestContent);
+  ({ questId, quest } = sourceQuestContent);
   if (shouldExtendSession === undefined) {
     shouldExtendSession = false;
   }
   sourceQuestContent = sourceQuestContent.sourceQuestContent;
   const quests = QuestStore.quests;
-  value = quests.get(sourceQuestContent.questId);
+  value = quests.get(questId);
+  if (value == null) {
+    value = quest;
+  }
   if (null != value) {
     const obj2 = {
       quest_id: value.id,
@@ -861,19 +865,32 @@ export function trackQuestHomeSearchQuerySubmitted(arg0) {
   obj2.track(AnalyticEvents.QUEST_HOME_SEARCH_QUERY_SUBMITTED, obj3);
 }
 export function trackQuestContentQuestBarOrDockModeChange(arg0) {
-  ({ questContent, sourceQuestContent, questId, mode, prevMode } = arg0);
+  ({ sourceQuestContent, questId } = arg0);
+  ({ questContent, mode, prevMode } = arg0);
   const contentProperties = AnalyticsTypes.getContentProperties(questContent);
-  trackQuestEvent({
-    questId,
-    event: AnalyticEvents.QUEST_BAR_MODE_CHANGED,
-    properties: {
-      content_id: contentProperties.content_id,
-      content_name: contentProperties.content_name,
-      mode,
-      previous_mode: prevMode,
-    },
-    sourceQuestContent,
-  });
+  const obj2 = { questId, event: AnalyticEvents.QUEST_BAR_MODE_CHANGED, properties: null, sourceQuestContent: null };
+  const obj3 = {
+    content_id: contentProperties.content_id,
+    content_name: contentProperties.content_name,
+    mode,
+    previous_mode: prevMode,
+    metadata_sealed: null,
+    traffic_metadata_sealed: null,
+  };
+  let adMetadataSealed = QuestDataUtils.getAdMetadataSealed(sourceQuestContent, questId);
+  if (adMetadataSealed == null) {
+    adMetadataSealed = null;
+  }
+  obj3.metadata_sealed = adMetadataSealed;
+  let adTrafficMetadataSealed = QuestDataUtils.getAdTrafficMetadataSealed(sourceQuestContent, questId);
+  if (adTrafficMetadataSealed == null) {
+    adTrafficMetadataSealed = null;
+  }
+  obj3.traffic_metadata_sealed = adTrafficMetadataSealed;
+  obj2.properties = obj3;
+  obj2.sourceQuestContent = sourceQuestContent;
+  trackQuestEvent(obj2);
+  const tmpResult = QuestDataUtils;
 }
 export function trackAdContentQuestBarOrDockModeChange(arg0) {
   ({ adContentId, adCreativeType, questContent, sourceQuestContent, mode, prevMode } = arg0);

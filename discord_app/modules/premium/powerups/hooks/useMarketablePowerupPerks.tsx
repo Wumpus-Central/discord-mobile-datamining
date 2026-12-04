@@ -1,25 +1,25 @@
 // discord_app/modules/premium/powerups/hooks/useMarketablePowerupPerks.tsx
-import Powerups from "../../../../../discord_common/js/shared/shared-constants/Powerups.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildPowerupsStore from "../GuildPowerupsStore.tsx";
 
 const require = globalThis.__r;
 
-require = fn;
-const GuildPowerupsConstants = fn(8419);
+const require = fn;
+const GuildPowerupsConstants = fn(8484);
 const GuildPowerupType = GuildPowerupsConstants.GuildPowerupType;
 let items = [
   ...Array.from(tmp2.GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET),
   ...Array.from(tmp2.GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET),
-  fn(8338).VANITY_URL_POWERUP_SKU_ID,
+  fn(8403).VANITY_URL_POWERUP_SKU_ID,
+  fn(8403).GUILD_POWERUP_GUILD_THEME_SKU_ID,
 ];
-let set = new Set(items);
+const set = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useMarketablePowerupPerks.tsx");
 
-export default function useMarketablePowerupPerks(guildId) {
-  _require = guildId;
-  items = [memo];
+export default function useMarketablePowerupPerks(arg0) {
+  _require = arg0;
+  items = [GuildPowerupsStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
     const stateForGuild = GuildPowerupsStore.getStateForGuild(closure_0);
     let tmp2;
@@ -31,23 +31,10 @@ export default function useMarketablePowerupPerks(guildId) {
     }
     return tmp2;
   });
-  let tmp2 = stateFromStores(13323)(guildId);
+  let tmp2 = stateFromStores(13389)(arg0);
   dependencyMap = tmp2;
-  const obj = require("initialize");
-  const serverThemeRollbackEnabled = require("ServerThemeExperiment").useServerThemeRollbackEnabled(
-    guildId,
-    "useMarketablePowerupPerks",
-  );
-  let items1 = [serverThemeRollbackEnabled];
-  memo = serverThemeRollbackEnabled.useMemo(() => {
-    set = new Set(set);
-    if (serverThemeRollbackEnabled) {
-      set.add(Powerups.GUILD_POWERUP_GUILD_THEME_SKU_ID);
-    }
-    return set;
-  }, items1);
-  const items2 = [stateFromStores, tmp2, memo];
-  return serverThemeRollbackEnabled.useMemo(() => {
+  let items1 = [stateFromStores, tmp2];
+  return noop.useMemo(() => {
     items = stateFromStores;
     if (stateFromStores == null) {
       items = [];
@@ -57,5 +44,5 @@ export default function useMarketablePowerupPerks(guildId) {
       items1.push(tmp);
     }
     return items1.filter((skuId) => !set.has(skuId.skuId));
-  }, items2);
+  }, items1);
 }

@@ -59,7 +59,7 @@ function getRowId(type) {
   }
   return context;
 }
-const RowGeneratorConstants = fn(8309);
+const RowGeneratorConstants = fn(8374);
 ({ Changeset: closure_4, RowType: hasOwnProperty } = RowGeneratorConstants);
 const weakMap = new WeakMap();
 const weakMap1 = new WeakMap();
@@ -73,7 +73,7 @@ export default function useRelativeTimestampUpdates(isActive) {
   dependencyMap = noop.useRef({ first: -1, last: -1 });
   noop = noop.useRef(null);
   noop.useRef(undefined);
-  const tmp = chatManager(7247)(isActive.onRefresh);
+  const tmp = chatManager(7312)(isActive.onRefresh);
   closure_5 = tmp;
   function update() {
     clearTimeout(ref3.current);

@@ -1,13 +1,12 @@
 // discord_app/modules/keyboard/native/PortalKeyboardBottomSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1657 from "../../../../_runtime/metro/01657__.js";
+import _modDef1658 from "../../../../_runtime/metro/01658__.js";
 import useColorThemeBackgroundDefault from "../../client_themes/native/useColorThemeBackground.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import useIsScreenReaderEnabled from "../../a11y/native/useIsScreenReaderEnabled.native.tsx";
 import useMountEffectDefault from "../../../hooks/useMountEffect.tsx";
-import BottomSheetModal from "../../../../_runtime/06898_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/06963_BottomSheetModal.js";
 import native from "../../../design/components/experimental/native.tsx";
 import isChannelFocused from "../../panels/isChannelFocused.native.tsx";
 import useCustomKeyboardBottomSheetConfigDefault from "../../action_sheet/native/useCustomKeyboardBottomSheetConfig.tsx";
@@ -41,15 +40,15 @@ function PortalKeyboardBackground(arg0) {
   const obj = { pointerEvents, style: null };
   items = [style, closure_10().background, roundingStyle];
   obj.style = items;
-  return metroImportDefault(_modDef1657.View, obj);
+  return metroImportDefault(_modDef1658.View, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ Platform, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let closure_9 = PlatformUtils.isIOS();
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj3 = {
   container: { position: "absolute", top: 0, left: 0 },
   background: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" },
@@ -61,8 +60,8 @@ let size = {
   borderTopLeftRadius: nativeDefault.radii.none,
   borderTopRightRadius: nativeDefault.radii.none,
   width: "100%",
-  height: fn(9055).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
-  marginBottom: -fn(9055).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
+  height: fn(9118).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
+  marginBottom: -fn(9118).ACTION_SHEET_DRAG_HANDLE_HEIGHT,
 };
 obj3.headerContainer = size;
 let obj4 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, overflow: "hidden" };
@@ -122,9 +121,10 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     flag3 = false;
   }
   let isScreenReaderEnabled;
+  let height;
   let derivedValue;
   let animatedStyle;
-  let tmp = animatedStyle();
+  let tmp = derivedValue();
   const ref = noop.useRef(null);
   const tmp5 = useCustomKeyboardBottomSheetConfigDefault({ forceMaxHeight, enablePanDownToClose: flag2 });
   const tmp7 = transitionState === require("native").TransitionStates.YEETED;
@@ -166,42 +166,42 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   }
   const obj4 = require("initialize");
   isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
-  let items2 = [chatInputRef, tmp7, onAnimate, onClose, flag];
+  const size = tmp3(1499)({ ignoreKeyboard: true });
+  height = size.height;
+  let items2 = [chatInputRef, tmp7, onAnimate, onClose, flag, height];
   const callback = obj.useCallback((arg0, arg1, arg2, arg3, arg4) => {
-    if (closure_7) {
-      if (-1 !== arg1) {
-        if (c2 != null) {
-          tmp17();
-        }
+    const rounded = Math.round(arg3);
+    if (!closure_7) {
+      let tmp4 = arg0 !== arg1;
+      if (tmp4) {
+        tmp4 = -1 !== arg1;
       }
-    }
-    let tmp = arg0 !== arg1;
-    if (tmp) {
-      tmp = -1 !== arg1;
-    }
-    if (tmp) {
-      if (c4 != null) {
-        tmp3(arg0, arg1, arg4);
-      }
-      if (0 === arg0) {
-        if (arg4 !== BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_LIGHT);
+      if (tmp4) {
+        if (c4 != null) {
+          tmp6(arg0, arg1, arg4);
         }
-      } else {
-        let tmp6 = 1 === arg0 && 0 === arg1;
-        if (tmp6) {
-          tmp6 = !isChannelFocused.isChannelFocused();
-        }
-        if (tmp6) {
-          tmp6 = c1;
-        }
-        if (tmp6) {
-          const current = _undefined.current;
-          if (current != null) {
-            current.closeCustomKeyboard();
+        if (0 === arg0) {
+          if (arg4 !== BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
+            const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_LIGHT);
+          }
+        } else {
+          let tmp9 = 1 === arg0 && 0 === arg1;
+          if (tmp9) {
+            tmp9 = !isChannelFocused.isChannelFocused();
+          }
+          if (tmp9) {
+            tmp9 = c1;
+          }
+          if (tmp9) {
+            const current = _undefined.current;
+            if (current != null) {
+              current.closeCustomKeyboard();
+            }
           }
         }
       }
+    } else if (c2 != null) {
+      tmp20();
     }
   }, items2);
   const tmp6Result = require("useIsScreenReaderEnabled");
@@ -217,8 +217,8 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx1.__closure = items4;
   PortalKeyboardBottomSheetTsx1.__workletHash = 856294233955;
   PortalKeyboardBottomSheetTsx1.__initData = tmp14;
-  derivedValue = require("../../../../_runtime/metro/01657__.js").useDerivedValue(PortalKeyboardBottomSheetTsx1);
-  const tmp6Result7 = require("../../../../_runtime/metro/01657__.js");
+  derivedValue = require("../../../../_runtime/metro/01658__.js").useDerivedValue(PortalKeyboardBottomSheetTsx1);
+  const tmp6Result7 = require("../../../../_runtime/metro/01658__.js");
   const items5 = [closure_14, derivedValue];
   _require = undefined;
   [tmp17, tmp18] = items5;
@@ -234,7 +234,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   const items7 = [
     closure_15,
     forceMaxHeight,
-    require("../../../../_runtime/metro/01710__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01711__.js").scheduleOnRN,
     require("KeyboardManagerUtils").dismissGlobalKeyboard,
   ];
   _require = undefined;
@@ -261,7 +261,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx3.__closure = items8;
   PortalKeyboardBottomSheetTsx3.__workletHash = 2281542026606;
   PortalKeyboardBottomSheetTsx3.__initData = tmp19;
-  const animatedReaction = require("../../../../_runtime/metro/01657__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
     PortalKeyboardBottomSheetTsx2,
     PortalKeyboardBottomSheetTsx3,
   );
@@ -275,7 +275,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     const obj = {};
     const merged = Object.assign(arg0);
     obj.pressBehavior = "collapse";
-    return closure_7(_undefined(_undefined3[16]).BottomSheetBackdrop, obj);
+    return closure_7(_undefined(_undefined3[17]).BottomSheetBackdrop, obj);
   }, []);
   const callback2 = obj.useCallback(() => {
     let tmp = null;
@@ -300,12 +300,12 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     }
     return tmp;
   }, items9);
-  const tmp6Result8 = require("../../../../_runtime/metro/01657__.js");
+  const tmp6Result8 = require("../../../../_runtime/metro/01658__.js");
   const token = require("useToken").useToken(tmp3(575).modules.mobile.MOBILE_KEYBOARD_TOP_BORDER_RADIUS);
   const tmp6Result9 = require("useToken");
   const items10 = [
     closure_16,
-    require("../../../../_runtime/metro/01657__.js").interpolate,
+    require("../../../../_runtime/metro/01658__.js").interpolate,
     animatedIndex,
     -1,
     0,
@@ -339,7 +339,7 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   PortalKeyboardBottomSheetTsx4.__closure = items11;
   PortalKeyboardBottomSheetTsx4.__workletHash = 10458527292035;
   PortalKeyboardBottomSheetTsx4.__initData = tmp28;
-  animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(PortalKeyboardBottomSheetTsx4);
+  animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(PortalKeyboardBottomSheetTsx4);
   let tmp35;
   if (!disableHeaderRoundingAnimation) {
     tmp35 = animatedStyle;
@@ -352,35 +352,33 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     obj.roundingStyle = animatedStyle;
     return metroImportDefault(PortalKeyboardBackground, obj);
   }, items12);
-  const tmp6Result10 = require("../../../../_runtime/metro/01657__.js");
+  const tmp6Result10 = require("../../../../_runtime/metro/01658__.js");
   ({ left, right } = useSafeAreaInsetsDefault());
-  const tmp37 = useSafeAreaInsetsDefault();
-  ({ height, width: width2 } = useWindowDimensionsDefault({ ignoreKeyboard: true }));
   const callback4 = obj.useCallback((arg0) => {
     const obj = {};
     const merged = Object.assign(arg0);
     obj.children = closure_7(_undefined(_undefined3[25]).PortalHost, { name: "expression-footer" });
-    return closure_7(_undefined(_undefined3[16]).BottomSheetFooter, obj);
+    return closure_7(_undefined(_undefined3[17]).BottomSheetFooter, obj);
   }, []);
-  const tmp38 = useWindowDimensionsDefault({ ignoreKeyboard: true });
-  [tmp41, tmp42] = noop.useState(false);
-  const tmp40 = _slicedToArray(noop.useState(false), 2);
+  const tmp37 = useSafeAreaInsetsDefault();
+  [tmp40, tmp41] = noop.useState(false);
+  const tmp39 = _slicedToArray(noop.useState(false), 2);
   const items13 = [closure_17, animatedIndex];
   _require = undefined;
-  [tmp43, tmp44] = items13;
+  [tmp42, tmp43] = items13;
   class PortalKeyboardBottomSheetTsx5 {
     constructor() {
       return Math.max(closure_0.get(), 0) > 0;
     }
   }
-  const items14 = [tmp44];
+  const items14 = [tmp43];
   PortalKeyboardBottomSheetTsx5.__closure = items14;
   PortalKeyboardBottomSheetTsx5.__workletHash = 10562013634405;
-  PortalKeyboardBottomSheetTsx5.__initData = tmp43;
-  const items15 = [closure_18, require("../../../../_runtime/metro/01710__.js").scheduleOnRN, tmp42];
+  PortalKeyboardBottomSheetTsx5.__initData = tmp42;
+  const items15 = [closure_18, require("../../../../_runtime/metro/01711__.js").scheduleOnRN, tmp41];
   _require = undefined;
   importDefault = undefined;
-  [tmp45, tmp46, tmp47] = items15;
+  [tmp44, tmp45, tmp46] = items15;
   class PortalKeyboardBottomSheetTsx6 {
     constructor(arg0, arg1) {
       if (isAppsKeyboard !== arg1) {
@@ -391,19 +389,19 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
       return;
     }
   }
-  const items16 = [tmp46, tmp47];
+  const items16 = [tmp45, tmp46];
   PortalKeyboardBottomSheetTsx6.__closure = items16;
   PortalKeyboardBottomSheetTsx6.__workletHash = 8913266183594;
-  PortalKeyboardBottomSheetTsx6.__initData = tmp45;
-  const animatedReaction1 = require("../../../../_runtime/metro/01657__.js").useAnimatedReaction(
+  PortalKeyboardBottomSheetTsx6.__initData = tmp44;
+  const animatedReaction1 = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
     PortalKeyboardBottomSheetTsx5,
     PortalKeyboardBottomSheetTsx6,
   );
-  let tmp49 = isScreenReaderEnabled;
+  let tmp48 = isScreenReaderEnabled;
   if (!isScreenReaderEnabled) {
-    tmp49 = tmp7;
+    tmp48 = tmp7;
   }
-  const tmp6Result11 = require("../../../../_runtime/metro/01657__.js");
+  const tmp6Result11 = require("../../../../_runtime/metro/01658__.js");
   const obj5 = { gradient: useColorThemeBackgroundDefault(), children: null };
   let str;
   if (stateFromStores) {
@@ -415,8 +413,8 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     const _Number = Number;
     width = Number.MAX_SAFE_INTEGER;
   }
-  const size = { width: Math.min(width, width2 - left - right), height };
-  items17[2] = size;
+  const size1 = { width: Math.min(width, size.width - left - right), height };
+  items17[2] = size1;
   obj6.style = items17;
   const obj7 = {
     ref,
@@ -425,8 +423,8 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     animationConfigs,
     onClose,
     onAnimate: callback,
-    enableContentPanningGesture: !tmp49,
-    enableHandlePanningGesture: !tmp49,
+    enableContentPanningGesture: !tmp48,
+    enableHandlePanningGesture: !tmp48,
     handleComponent: callback2,
     renderFooter: null,
     backgroundComponent: null,
@@ -435,16 +433,16 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
     activeOffsetY: null,
     handleHeight: null,
   };
-  const tmp50 = useColorThemeBackgroundDefault();
-  const tmp52 = isScreenReaderEnabled;
+  const tmp49 = useColorThemeBackgroundDefault();
+  const tmp51 = isScreenReaderEnabled;
   const tmp3Result = BottomSheetModalDefault;
-  let tmp54;
+  let tmp53;
   if (tmp6Result12.isAndroid()) {
     if (flag3) {
-      tmp54 = callback4;
+      tmp53 = callback4;
     }
   }
-  obj7.renderFooter = tmp54;
+  obj7.renderFooter = tmp53;
   obj7.backgroundComponent = callback3;
   obj7.backgroundStyle = tmp.background;
   if (backdropComponent == null) {
@@ -454,16 +452,16 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
   obj7.activeOffsetY = [-10, 10];
   let num = 0;
   if (rendersHandle) {
-    num = tmp6(9055).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
+    num = tmp6(9118).ACTION_SHEET_DRAG_HANDLE_HEIGHT;
   }
   obj7.handleHeight = num;
   let merged = Object.assign(tmp5);
   const items18 = [tmp.roundingView, ,];
-  let tmp56 = !disableHeaderRoundingAnimation;
+  let tmp55 = !disableHeaderRoundingAnimation;
   if (!disableHeaderRoundingAnimation) {
-    tmp56 = animatedStyle;
+    tmp55 = animatedStyle;
   }
-  items18[1] = tmp56;
+  items18[1] = tmp55;
   items18[2] = roundingViewStyle;
   obj7.children = closure_7(require("AccessibilityView").AccessibilityViewAnimated, {
     nativeID: "portal-keyboard-sheet",
@@ -474,21 +472,21 @@ export default function PortalKeyboardBottomSheet(isAppsKeyboard) {
         current.collapse();
       }
     },
-    accessibilityViewIsModal: tmp41,
+    accessibilityViewIsModal: tmp40,
     children,
   });
   const items19 = [closure_7(tmp3Result, obj7), ,];
-  let tmp51Result = derivedValue;
-  if (derivedValue) {
-    tmp51Result = flag3;
+  let tmp50Result = height;
+  if (height) {
+    tmp50Result = flag3;
   }
-  if (tmp51Result) {
+  if (tmp50Result) {
     const obj9 = { animatedSheetIndex: animatedIndex };
-    tmp51Result = tmp51(tmp3(10854), obj9);
+    tmp50Result = tmp50(tmp3(10920), obj9);
   }
-  items19[1] = tmp51Result;
+  items19[1] = tmp50Result;
   items19[2] = closure_7(require("NavScrim").NavScrim, {});
   obj6.children = items19;
-  obj5.children = tmp52(_modDef1657.View, obj6);
+  obj5.children = tmp51(_modDef1658.View, obj6);
   return closure_7(require("native").ThemeContextProvider, obj5);
 }

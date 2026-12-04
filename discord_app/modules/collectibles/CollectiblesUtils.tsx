@@ -112,15 +112,11 @@ const isNameplateRecord = NameplateRecord.isNameplateRecord;
 const isProfileEffectRecord = ProfileEffectRecord.isProfileEffectRecord;
 const isProfileFrameRecord = ProfileFrameRecord.isProfileFrameRecord;
 const AssetDisplayConfigRecord = ShopAssetConfigRecord.AssetDisplayConfigRecord;
-({
-  EXTERNAL_PRODUCT_SKU_IDS: closure_8,
-  LIMITED_TIME_BADGE_DAYS_THRESHOLD: closure_9,
-  SHOP_CARD_PER_PRODUCT_NEW_BADGE_EXPIRY_SETTINGS: closure_10,
-} = CollectiblesShopConstants);
-({ COLLECTIBLES_APPLICATION_ID: closure_11, PriceSetAssignmentPurchaseTypes: closure_12 } = Constants);
+({ EXTERNAL_PRODUCT_SKU_IDS: closure_8, LIMITED_TIME_BADGE_DAYS_THRESHOLD: closure_9 } = CollectiblesShopConstants);
+({ COLLECTIBLES_APPLICATION_ID: closure_10, PriceSetAssignmentPurchaseTypes: closure_11 } = Constants);
 const CurrencyCodes = Constants2.CurrencyCodes;
 const ShopDiscountSource = { NITRO: "nitro", THIRDPARTY: "thirdparty" };
-let closure_15 = { [ShopDiscountSource.NITRO]: "nitro", [ShopDiscountSource.THIRDPARTY]: "xbox" };
+let closure_14 = { [ShopDiscountSource.NITRO]: "nitro", [ShopDiscountSource.THIRDPARTY]: "xbox" };
 let obj2 = { original: -1, discountPercentage: -1 };
 let items = [, ,];
 ({ KZT: arr[0], NGN: arr[1], EGP: arr[2] } = CurrencyCodes);
@@ -130,7 +126,7 @@ export { ShopDiscountSource };
 export function getAnalyticsShopDiscountSource(shopDiscountSource) {
   let tmp = null;
   if (null != shopDiscountSource) {
-    tmp = closure_15[shopDiscountSource];
+    tmp = closure_14[shopDiscountSource];
   }
   return tmp;
 }
@@ -181,15 +177,6 @@ export function isPremiumCollectiblesPurchase(purchase) {
     purchaseType = purchase.purchaseType;
   }
   return purchaseType === EntitlementTypes.EntitlementTypes.PREMIUM_PURCHASE;
-}
-export function getAssetForAvatarDecorationProduct(items) {
-  items = items.items;
-  const found = items.find(isAvatarDecorationRecord);
-  let asset;
-  if (found != null) {
-    asset = found.asset;
-  }
-  return asset;
 }
 export function getPriceForCollectiblesProduct(stateFromStores, c5, arg2) {
   if (!arg2) {
@@ -292,7 +279,7 @@ export function getBundleItemsPriceSum(bundledProducts, arg1) {
         return acc + num;
       }, 0);
     } else {
-      tmp(1380);
+      tmp(1381);
     }
     DEFAULT = constants2.DEFAULT;
     obj = require("PlatformUtils");
@@ -401,7 +388,7 @@ export function getProductDiscount(product, hasShopDiscount, DISCORD_ORB) {
           return acc + num;
         }, 0);
       } else {
-        tmp(1380);
+        tmp(1381);
       }
       DEFAULT = constants2.DEFAULT;
       obj = require("PlatformUtils");
@@ -652,7 +639,7 @@ export function getProfileFrames(stateFromStores, arr) {
   return apply.uniqBy(items, "skuId");
 }
 export function isCollectiblesGiftCode(giftCode) {
-  return giftCode.applicationId === closure_1_11;
+  return giftCode.applicationId === refs;
 }
 export const LOGO_ASPECT_RATIO = 3.8;
 export function getLogoSize(arg0) {
@@ -693,15 +680,6 @@ export function shouldShowLimitedTimeBadge(categoryWillUnpublishAt) {
     const UTCResult = Date.UTC(fullYear, month, date.getDate());
   }
   return tmp;
-}
-export function isProductNew(skuId) {
-  let tmp2 = null != tmp;
-  if (tmp2) {
-    const _Date = Date;
-    const date = new Date();
-    tmp2 = date.getTime() < tmp;
-  }
-  return tmp2;
 }
 export function isBundleProduct(type) {
   type = undefined;

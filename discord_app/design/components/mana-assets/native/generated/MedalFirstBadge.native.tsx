@@ -1,17 +1,17 @@
 // discord_app/design/components/mana-assets/native/generated/MedalFirstBadge.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef10438 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-1x.png.js";
-import _modDef10439 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-2x.png.js";
-import _modDef10440 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-3x.png.js";
+import _modDef10504 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-1x.png.js";
+import _modDef10505 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-2x.png.js";
+import _modDef10506 from "../../../../../../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10438 }, 3: null };
-let obj2 = { uri: _modDef10438 };
-obj[2] = { uri: _modDef10439 };
-const obj3 = { uri: _modDef10439 };
-obj[3] = { uri: _modDef10440 };
+let obj = { 1: null, 2: { uri: _modDef10504 }, 3: null };
+let obj2 = { uri: _modDef10504 };
+obj[2] = { uri: _modDef10505 };
+const obj3 = { uri: _modDef10505 };
+obj[3] = { uri: _modDef10506 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MedalFirstBadge.native.tsx");
 

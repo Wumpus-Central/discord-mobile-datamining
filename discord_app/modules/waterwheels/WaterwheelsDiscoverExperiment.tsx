@@ -6,7 +6,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const ApexExperiment = fn(1453);
+const ApexExperiment = fn(1454);
 const apexExperiment = ApexExperiment.createApexExperiment({
   name: "2026-11-waterwheels-discover",
   kind: "user",
@@ -17,8 +17,12 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/WaterwheelsDiscoverExperiment.tsx");
 
 export const WaterwheelsDiscoverExperiment = apexExperiment;
-export function getWaterwheelsDiscoverEnabled(fetchDehydrated) {
-  return apexExperiment.getConfig({ location: fetchDehydrated }).enabled;
+export function getWaterwheelsDiscoverEnabled(fetchDehydrated, arg1) {
+  let autoTrackExposure = arg1;
+  if (arg1 === undefined) {
+    autoTrackExposure = true;
+  }
+  return apexExperiment.getConfig({ location: fetchDehydrated }, { autoTrackExposure }).enabled;
 }
 export function useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel) {
   _require = WaterwheelsDiscoverPanel;
@@ -26,7 +30,7 @@ export function useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel) {
   const items1 = [WaterwheelsDiscoverPanel];
   return require("initialize").useStateFromStores(
     items,
-    () => apexExperiment.getConfig({ location: _location }).enabled,
+    () => apexExperiment.getConfig({ location: _location }, { autoTrackExposure: true }).enabled,
     items1,
   );
 }

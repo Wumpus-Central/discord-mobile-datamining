@@ -3,20 +3,20 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import InputFieldContainer from "../../Input/native/InputFieldContainer.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const util = prop(1112);
-const native = prop(5319);
-const useToken = prop(5663);
-const Text_Text = prop(5672);
-const useScaledTextLineHeight = prop(5710);
-const useTextField = prop(6880);
-const NativeTextInput = prop(6895);
-const propsForNativeTextInput = prop(7220);
-const useCharacterLimitAnnouncement = prop(7359);
+const util = prop(1113);
+const native = prop(5383);
+const useToken = prop(5727);
+const Text_Text = prop(5736);
+const useScaledTextLineHeight = prop(5774);
+const useTextField = prop(6945);
+const NativeTextInput = prop(6960);
+const propsForNativeTextInput = prop(7285);
+const useCharacterLimitAnnouncement = prop(7424);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {

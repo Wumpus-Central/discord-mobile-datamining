@@ -104,6 +104,7 @@ const items = [
   dismissible_content.DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
   dismissible_content.DismissibleContent.BADGES_USER_PROFILE_NEW_BADGE,
   dismissible_content.DismissibleContent.SOUNDBOARD_DESKTOP_NUX,
+  dismissible_content.DismissibleContent.STREAM_DRAWING_STREAMER_EDUCATION_POPOVER,
   dismissible_content.DismissibleContent.TINY_BRONCO,
   dismissible_content.DismissibleContent.TINY_BRONCO_SETTINGS,
   dismissible_content.DismissibleContent.TINY_BRONCO_NOTICE,

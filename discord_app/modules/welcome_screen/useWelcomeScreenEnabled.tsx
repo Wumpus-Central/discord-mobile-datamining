@@ -17,7 +17,7 @@ export default function useWelcomeScreenEnabled(arg0, arg1) {
   dependencyMap = arg1;
   items = [ChannelStore, GuildStore, SelectedChannelStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_1);
+    const guild = GuildStore.getGuild(closure_1);
     let hasItem;
     if (guild != null) {
       const features = guild.features;

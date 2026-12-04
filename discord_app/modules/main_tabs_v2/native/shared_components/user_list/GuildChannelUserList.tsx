@@ -20,7 +20,7 @@ const sortByMatchScoreDefault = sortByMatchScore;
 
 require = fn;
 const View = fn(17).View;
-let ChannelMemberStore = fn(7704);
+let ChannelMemberStore = fn(7769);
 ({ EVERYONE_CHANNEL_ID: metroImportDefault, MemberListRowTypes: closure_8 } = ChannelMemberStore);
 let ChannelMemberStore = ChannelMemberStore_mod;
 const Constants = fn(1071);
@@ -212,7 +212,7 @@ export default noop.memo(function GuildChannelUserList(searchable) {
   const tmp25 = guildId(onUserPress[18])();
   const items11 = [guildId];
   const memo2 = flag3.useMemo(() => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let guildVisualOwnerId;
     if (null != guild) {
       guildVisualOwnerId = PermissionUtilsAll.getGuildVisualOwnerId(guild);

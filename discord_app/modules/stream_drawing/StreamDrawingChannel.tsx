@@ -41,7 +41,7 @@ export { supportsStreamDrawing };
 export function isStreamDrawingChannelSupported(streamKey) {
   const decodeStreamKeyResult = StreamKeyUtils.decodeStreamKey(streamKey);
   const guildId = decodeStreamKeyResult.guildId;
-  guild = undefined;
+  let guild;
   if (null != guildId) {
     guild = GuildStore.getGuild(guildId);
   }
@@ -57,7 +57,7 @@ export function useIsStreamDrawingChannelSupported(streamKey) {
   return guildId(channelId[6]).useStateFromStores(
     items,
     () => {
-      guild = undefined;
+      let guild;
       const channel = ChannelStore.getChannel(channelId);
       if (null != guildId) {
         guild = GuildStore.getGuild(tmp3);

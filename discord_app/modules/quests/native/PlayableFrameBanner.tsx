@@ -17,7 +17,7 @@ const ComponentActions = fn(1071).ComponentActions;
 const jsx = fn(21).jsx;
 let closure_9 = new LoggerDefault("PlayableFrameBanner");
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = {
     banner: {

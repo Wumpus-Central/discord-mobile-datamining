@@ -94,15 +94,15 @@ let closure_7 = async function _applyHexagonCampaignPerks(arg0) {
   }
   const obj17 = {};
   obj17[closure_131_5.CLIENT_THEME] = () => {
-    dependencyMap(16844).handleSaveTheme(closure_2_6, closure_1_4, closure_1_3);
+    dependencyMap(16910).handleSaveTheme(closure_2_6, closure_1_4, closure_1_3);
     return Promise.resolve(true);
   };
   obj17[closure_131_5.APP_ICON] = () =>
-    dependencyMap(13822).setAppIcon(dependencyMap(5180).LimitedTimeAppIconIds.HEXAGON, closure_1_2, {
+    dependencyMap(13887).setAppIcon(dependencyMap(5244).LimitedTimeAppIconIds.HEXAGON, closure_1_2, {
       showErrorToast: false,
     });
   obj17[closure_131_5.DISPLAY_NAME_STYLE] = () =>
-    dependencyMap(16847).saveHexagonCampaignDisplayNameStyles(dependencyMap2);
+    dependencyMap(16913).saveHexagonCampaignDisplayNameStyles(dependencyMap2);
   closure_130_10 = obj17;
   closure_130_11 = {
     previousPerkValues,
@@ -160,8 +160,8 @@ let closure_7 = async function _applyHexagonCampaignPerks(arg0) {
   };
   return "formatToPlainString";
 };
-const HexagonCampaignPerk = fn(5179).HexagonCampaignPerk;
-const HEXAGON_GRADIENT_PRESET = fn(1241).HEXAGON_GRADIENT_PRESET;
+const HexagonCampaignPerk = fn(5243).HexagonCampaignPerk;
+const HEXAGON_GRADIENT_PRESET = fn(1242).HEXAGON_GRADIENT_PRESET;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/applyHexagonCampaignPerks.tsx");
 

@@ -15,7 +15,7 @@ const rect = {
   left: nativeDefault.space.PX_12,
   right: nativeDefault.space.PX_12,
 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   aboutSection: {
     borderRadius: nativeDefault.space.PX_16,

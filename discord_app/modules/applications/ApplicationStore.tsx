@@ -206,8 +206,8 @@ prototype["getApplicationLastUpdated"] = function getApplicationLastUpdated(arg0
 prototype["isFetchingApplication"] = function isFetchingApplication(application_id) {
   return true === map5.get(application_id);
 };
-prototype["isHydrated"] = function isHydrated(applicationId) {
-  return set.has(applicationId);
+prototype["isHydrated"] = function isHydrated(application_id) {
+  return set.has(application_id);
 };
 prototype["didFetchingApplicationFail"] = function didFetchingApplicationFail(applicationId) {
   return false === map5.get(applicationId);

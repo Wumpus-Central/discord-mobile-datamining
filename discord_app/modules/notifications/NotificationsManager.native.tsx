@@ -1,7 +1,7 @@
 // discord_app/modules/notifications/NotificationsManager.native.tsx
 import discord_common_AnalyticsUtils from "../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../_runtime/02123_asyncRequireImpl.js";
-import _modDef2172 from "../../../_runtime/metro/02172__.js";
+import asyncRequireImpl from "../../../_runtime/02124_asyncRequireImpl.js";
+import _modDef2173 from "../../../_runtime/metro/02173__.js";
 import ActionSheetActionCreatorsDefault from "../action_sheet/native/ActionSheetActionCreators.tsx";
 import NativePermissionManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
 import PushNotificationActionCreators from "../../actions/native/PushNotificationActionCreators.tsx";
@@ -20,8 +20,8 @@ function haveNotSeenPromptSince(arg0, arg1) {
   if (!tmp2) {
     let tmp4;
     if (items.includes(arg0)) {
-      tmp4 = _modDef2172().diff(tmp, "days") >= 1;
-      const obj = _modDef2172();
+      tmp4 = _modDef2173().diff(tmp, "days") >= 1;
+      const obj = _modDef2173();
     }
     tmp2 = tmp4;
   }
@@ -87,7 +87,7 @@ function showPrompt(arg0, arg1, arg2) {
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT;
     obj3.impressionProperties = { action_location: location };
     obj3.location = location;
-    obj2.openLazy(asyncRequireImpl(20403, dependencyMap.paths), gesture, obj3);
+    obj2.openLazy(asyncRequireImpl(20474, dependencyMap.paths), gesture, obj3);
   }, arg2);
 }
 function _logNotificationPermissionStatus() {
@@ -170,11 +170,11 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
     }
   }
 };
-const PermissionPromptType = fn(13133).PermissionPromptType;
+const PermissionPromptType = fn(13200).PermissionPromptType;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_10, GuildFeatures: closure_11, AnalyticEvents: closure_12 } = Constants);
-let closure_13 = fn(6488).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13138);
+let closure_13 = fn(6552).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13205);
 ({ NOTIFICATION_REACTIVATION_ACTIONSHEET_KEY: closure_14, EventActionLocation: closure_15 } =
   NotificationPermissionConstants);
 const items = [,];
@@ -421,7 +421,7 @@ class NotificationsManager extends tmp4 {
                   const obj5 = { value, done: true };
                   return obj5;
                 } else {
-                  guild = invite2.guild;
+                  const guild = invite2.guild;
                   let features;
                   if (guild != null) {
                     features = guild.features;
@@ -690,7 +690,7 @@ class NotificationsManager extends tmp4 {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(6502).getNotificationAuthorizationStatus(), done: false };
+              const obj5 = { value: tmp5(6566).getNotificationAuthorizationStatus(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -702,7 +702,7 @@ class NotificationsManager extends tmp4 {
             return obj6;
           } else {
             closure_128_0 = value;
-            const result = tmp2(13140).updateNotificationAuthorizationStatus(closure_128_0);
+            const result = tmp2(13207).updateNotificationAuthorizationStatus(closure_128_0);
             c3 = 3;
             return { value: "JSON", done: null };
           }

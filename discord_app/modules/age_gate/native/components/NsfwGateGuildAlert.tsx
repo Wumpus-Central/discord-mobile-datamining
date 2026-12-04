@@ -54,8 +54,8 @@ class NsfwGateGuildAlert {
     intl3 = guildId(closure_2[9]).intl;
     obj1.text = intl3.string(guildId(closure_2[9]).t.wi6hPV);
     obj1.onPress = function onPress() {
-      const obj = currentUser(5858);
-      return obj.openURL(currentUser(2191).getArticleURL(constants.NSFW_GUILD_GUIDELINES));
+      const obj = currentUser(5922);
+      return obj.openURL(currentUser(2192).getArticleURL(constants.NSFW_GUILD_GUIDELINES));
     };
     items1 = [,];
     items1[0] = jsx(guildId(closure_2[8]).AlertActionButton, obj1, "help-center");
@@ -67,7 +67,7 @@ class NsfwGateGuildAlert {
     return jsx(guildId(closure_2[8]).AlertModal, obj);
   }
 }
-const NsfwGateSource = fn(7631).NsfwGateSource;
+const NsfwGateSource = fn(7696).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, HelpdeskArticles: closure_8 } = Constants);
 const jsx = fn(21).jsx;

@@ -2,14 +2,15 @@
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import DurationsDefault from "../../../utils/Durations.tsx";
 import util from "../../../intl/index.native.tsx";
-import MurmurHashV3Default from "../../../../_runtime/01252_MurmurHashV3.js";
+import MurmurHashV3Default from "../../../../_runtime/01253_MurmurHashV3.js";
 import GlobalUtils from "../../../utils/GlobalUtils.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import PremiumUtils from "../../../utils/PremiumUtils.tsx";
 import HelpdeskUtilsDefault from "../../../utils/HelpdeskUtils.tsx";
 import shared from "../../../design/shared.tsx";
-import _mod5923 from "module_5923" /* 5923 */;
+import _mod5987 from "module_5987" /* 5987 */;
+import QuestTypes from "../QuestTypes.tsx";
 import FirstPartyQuestTaskTypes from "../../../../discord_common/js/shared/shared-constants/FirstPartyQuestTaskTypes.tsx";
 import useGetOrFetchApplicationsDefault from "../../applications/useGetOrFetchApplications.tsx";
 import QualtricsActionCreators from "../../qualtrics/QualtricsActionCreators.tsx";
@@ -30,6 +31,7 @@ import VideoQuestUtils from "../utils/VideoQuestUtils.tsx";
 import QuestMatchingUtils from "../utils/QuestMatchingUtils.tsx";
 import QuestConsoleStartError from "../../../../discord_common/js/shared/shared-constants/QuestConsoleStartError.tsx";
 import useRefocusOrLaunchActivityDefault from "../../activities/utils/useRefocusOrLaunchActivity.tsx";
+import QuestHomeBountiesSharedAdRefreshExperiment2 from "../experiments/QuestHomeBountiesSharedAdRefreshExperiment.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -76,7 +78,7 @@ function useQuests(arg0) {
   const isFetchingCurrentQuests = stateFromStoresObject.isFetchingCurrentQuests;
   lastFetchedCurrentQuests = stateFromStoresObject.lastFetchedCurrentQuests;
   const obj4 = obj(504);
-  isEligibleForQuests = obj(9615).getIsEligibleForQuests();
+  isEligibleForQuests = obj(9678).getIsEligibleForQuests();
   const items3 = [
     obj.fetchPolicy,
     isEligibleForQuests,
@@ -119,7 +121,7 @@ function useQuests(arg0) {
   return { quests, excludedQuests, isFetchingCurrentQuests, hasFetched };
 }
 function defaultSortFn(id, id2, questHomeHero, get) {
-  let tmp2 = id.id === guild;
+  let tmp2 = id.id === nativeID2;
   if (tmp2) {
     const userStatus = id.userStatus;
     let completedAt;
@@ -128,7 +130,7 @@ function defaultSortFn(id, id2, questHomeHero, get) {
     }
     tmp2 = null == completedAt;
   }
-  let tmp5 = id2.id === guild;
+  let tmp5 = id2.id === nativeID2;
   if (tmp5) {
     const userStatus2 = id2.userStatus;
     let completedAt1;
@@ -705,7 +707,7 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
   const items6 = [questTaskDetails];
   const memo1 = memo2.useMemo(() => QuestTaskUtils.isQuestProgressingOnConsole(closure_0), items5);
   memo2 = memo2.useMemo(() => {
-    const match = _mod5923.match(closure_1);
+    const match = _mod5987.match(closure_1);
     const withResult = match.with({ percentComplete: 0 }, () => null);
     const obj = { taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_DESKTOP };
     const withResult1 = withResult.with(
@@ -754,7 +756,10 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
     );
     const obj10 = { taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM };
     return withResult9
-      .with({ taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM }, () => null)
+      .with(
+        { taskType: FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.ACHIEVEMENT_IN_PLATFORM },
+        () => constants.DESKTOP,
+      )
       .exhaustive();
   }, items6);
   if (stateFromStores) {
@@ -768,7 +773,7 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
   const items7 = [hasItem1, hasItem, memo2, DESKTOP, selectedPlatform];
   const items8 = [
     obj2.useMemo(() => {
-      const match = _mod5923.match({
+      const match = _mod5987.match({
         lastPlatformProgress: memo2,
         currentProgressingPlatform: DESKTOP,
         selectedPlatform,
@@ -778,19 +783,19 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
       const obj3 = { currentProgressingPlatform: constants.DESKTOP };
       const withResult = match.with(
         { currentProgressingPlatform: constants.CONSOLE },
-        () => quest(6017).TaskPlatformScreen.CONSOLE,
+        () => quest(6081).TaskPlatformScreen.CONSOLE,
       );
       const obj4 = { currentProgressingPlatform: null, lastPlatformProgress: constants.CONSOLE };
       const withResult1 = match
-        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6017).TaskPlatformScreen.CONSOLE)
-        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6017).TaskPlatformScreen.DESKTOP);
+        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6081).TaskPlatformScreen.CONSOLE)
+        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6081).TaskPlatformScreen.DESKTOP);
       const obj5 = { currentProgressingPlatform: null, lastPlatformProgress: constants.DESKTOP };
       const withResult2 = match
-        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6017).TaskPlatformScreen.CONSOLE)
-        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6017).TaskPlatformScreen.DESKTOP)
+        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6081).TaskPlatformScreen.CONSOLE)
+        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6081).TaskPlatformScreen.DESKTOP)
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         );
       const obj6 = {
         currentProgressingPlatform: null,
@@ -798,15 +803,15 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
         selectedPlatform: constants.CONSOLE,
       };
       const withResult3 = match
-        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6017).TaskPlatformScreen.CONSOLE)
-        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6017).TaskPlatformScreen.DESKTOP)
+        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6081).TaskPlatformScreen.CONSOLE)
+        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6081).TaskPlatformScreen.DESKTOP)
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.DESKTOP },
-          () => quest(6017).TaskPlatformScreen.DESKTOP,
+          () => quest(6081).TaskPlatformScreen.DESKTOP,
         );
       const obj7 = {
         currentProgressingPlatform: null,
@@ -814,57 +819,57 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
         selectedPlatform: constants.DESKTOP,
       };
       const withResult4 = match
-        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6017).TaskPlatformScreen.CONSOLE)
-        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6017).TaskPlatformScreen.DESKTOP)
+        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6081).TaskPlatformScreen.CONSOLE)
+        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6081).TaskPlatformScreen.DESKTOP)
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.DESKTOP },
-          () => quest(6017).TaskPlatformScreen.DESKTOP,
+          () => quest(6081).TaskPlatformScreen.DESKTOP,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: null, selectedPlatform: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         );
       const withResult5 = match
-        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6017).TaskPlatformScreen.CONSOLE)
-        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6017).TaskPlatformScreen.DESKTOP)
+        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6081).TaskPlatformScreen.CONSOLE)
+        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6081).TaskPlatformScreen.DESKTOP)
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.DESKTOP },
-          () => quest(6017).TaskPlatformScreen.DESKTOP,
+          () => quest(6081).TaskPlatformScreen.DESKTOP,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: null, selectedPlatform: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: null, selectedPlatform: constants.DESKTOP },
-          () => quest(6017).TaskPlatformScreen.DESKTOP,
+          () => quest(6081).TaskPlatformScreen.DESKTOP,
         );
       return match
-        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6017).TaskPlatformScreen.CONSOLE)
-        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6017).TaskPlatformScreen.DESKTOP)
+        .with({ currentProgressingPlatform: constants.CONSOLE }, () => quest(6081).TaskPlatformScreen.CONSOLE)
+        .with({ currentProgressingPlatform: constants.DESKTOP }, () => quest(6081).TaskPlatformScreen.DESKTOP)
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: constants.DESKTOP },
-          () => quest(6017).TaskPlatformScreen.DESKTOP,
+          () => quest(6081).TaskPlatformScreen.DESKTOP,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: null, selectedPlatform: constants.CONSOLE },
-          () => quest(6017).TaskPlatformScreen.CONSOLE,
+          () => quest(6081).TaskPlatformScreen.CONSOLE,
         )
         .with(
           { currentProgressingPlatform: null, lastPlatformProgress: null, selectedPlatform: constants.DESKTOP },
-          () => quest(6017).TaskPlatformScreen.DESKTOP,
+          () => quest(6081).TaskPlatformScreen.DESKTOP,
         )
         .with({ currentProgressingPlatform: null, lastPlatformProgress: null, selectedPlatform: null }, () => {
           if (hasItem1) {
@@ -883,8 +888,63 @@ function useTaskPlatformScreen(quest, questTaskDetails) {
   ];
   return items8;
 }
-const useConsoleQuestUIStore = fn(9591).useConsoleQuestUIStore;
-const QuestConstants = fn(6014);
+function useQuestHomeBountiesData(enabled) {
+  _require = enabled;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let stateFromStores;
+  first = undefined;
+  _slicedToArray = undefined;
+  items = [AdDeliveryStore];
+  stateFromStores = require("initialize").useStateFromStores(items, () =>
+    adDecisionsForPlacement.getAdDecisionsForPlacement(enabled(stateFromStores[44]).AdPlacement.VIDEO_MODAL_MOBILE),
+  );
+  [first, _slicedToArray] = noop.useState(Date.now);
+  let items1 = [enabled, flag];
+  const effect = noop.useEffect(() => {
+    if (interval) {
+      if (!flag) {
+        const _setInterval = setInterval;
+        interval = setInterval(() => closure_1_4(Date.now()), 30000);
+        return () => clearInterval(closure_0);
+      }
+    }
+  }, items1);
+  const obj = require("initialize");
+  const items2 = [BountyStore, QuestStore];
+  const items3 = [enabled, flag, stateFromStores, first];
+  return require("initialize").useStateFromStoresArray(
+    items2,
+    () => {
+      if (closure_0) {
+        let flatMapResult = stateFromStores.flatMap((creative) => {
+          creative = creative.creative;
+          let type;
+          if (creative != null) {
+            type = creative.type;
+          }
+          if (type !== closure_0(stateFromStores[39]).AdCreativeType.BOUNTY) {
+            items = [];
+          } else {
+            if (!flag) {
+              closure_0(stateFromStores[60]);
+            }
+            const items1 = [creative.creative.bounty];
+            items = items1;
+          }
+          return items;
+        });
+      } else {
+        flatMapResult = BountyStore.questHomeBounties;
+      }
+      return flatMapResult.filter((id) => !adContentDismissed.isAdContentDismissed(id.id));
+    },
+    items3,
+  );
+}
+const useConsoleQuestUIStore = fn(9654).useConsoleQuestUIStore;
+const QuestConstants = fn(6078);
 ({
   QuestTaskPlatform: closure_14,
   QuestsExperimentLocations: closure_15,
@@ -904,7 +964,7 @@ const Constants = fn(1071);
   ThemeTypes: closure_26,
   AnalyticEvents: closure_27,
 } = Constants);
-const PremiumTypes = fn(1390).PremiumTypes;
+const PremiumTypes = fn(1391).PremiumTypes;
 let c29 = -1;
 let closure_37 = {};
 let closure_38 = {
@@ -1283,7 +1343,7 @@ export function useOnOpenGameClick(quest) {
   const getQuestImpressionId = quest(ctaContent[31]).useGetQuestImpressionId();
   items = [quest, content, ctaContent, getQuestImpressionId, sourceQuestContent];
   return noop.useCallback(() => {
-    if (quest.id !== closure_2_22) {
+    if (quest.id !== experimental_accessibilityOrder) {
       const obj3 = { content, ctaContent, impressionId: getQuestImpressionId(), sourceQuestContent };
       QuestPlatformUtils.openGameLinkDirectly(tmp, obj3);
     } else {
@@ -1343,7 +1403,7 @@ export function useConnectedConsoleLinkOnClick(quest) {
   let obj = quest(504);
   const tmp = quest;
   const tmp5 = useIsQuestProgressing(quest);
-  let isConsoleQuestResult = quest(9638).isConsoleQuest(quest);
+  let isConsoleQuestResult = quest(9701).isConsoleQuest(quest);
   if (isConsoleQuestResult) {
     isConsoleQuestResult = 0 === memo.xboxAndPlaystationAccounts.length;
   }
@@ -1351,8 +1411,8 @@ export function useConnectedConsoleLinkOnClick(quest) {
     isConsoleQuestResult = !tmp5;
   }
   c3 = isConsoleQuestResult;
-  obj2 = quest(9638);
-  closure_4 = tmp(9765).useGetQuestImpressionId();
+  obj2 = quest(9701);
+  closure_4 = tmp(9828).useGetQuestImpressionId();
   return () => {
     const obj = QuestPlatformUtils;
     if (c3) {
@@ -1412,7 +1472,7 @@ export function useQuestForMemberListSocialEntryPoint(arg0) {
     }
     return Array.from(set);
   }, items1);
-  const items2 = [arg0, stateFromStores, stateFromStores(7575)(memo)];
+  const items2 = [arg0, stateFromStores, stateFromStores(7640)(memo)];
   const memo1 = noop.useMemo(() => {
     const result = utils_QuestUtils.filterQuestsForSocialEntrypoints(stateFromStores, closure_2_16);
     return QuestMatchingUtils.getQuestsFromActivities(result, closure_0);
@@ -1445,23 +1505,23 @@ export function useQuestPreviewActions(id) {
   return noop.useMemo(
     () => ({
       handleComplete() {
-        return closure_0(9626).completeQuestPreview(id);
+        return closure_0(9689).completeQuestPreview(id);
       },
       handleProgress(random) {
-        return closure_0(9626).completeQuestPreview(id, random);
+        return closure_0(9689).completeQuestPreview(id, random);
       },
       handleResetStatusClick() {
-        return closure_0(9626).resetQuestPreviewStatus(id);
+        return closure_0(9689).resetQuestPreviewStatus(id);
       },
       handleResetDismissibilityClick() {
-        return closure_0(9626).resetQuestDismissibilityStatus(id);
+        return closure_0(9689).resetQuestDismissibilityStatus(id);
       },
       handleOverridePreviewClick(placement) {
-        return closure_0(9626).overrideQuestForPlacement(placement, id);
+        return closure_0(9689).overrideQuestForPlacement(placement, id);
       },
       handleResetHasBeenSeenClick() {
         items = [id];
-        return closure_0(9626).markAdContentUnseen(closure_0(6021).AdCreativeType.QUEST, items);
+        return closure_0(9689).markAdContentUnseen(closure_0(6085).AdCreativeType.QUEST, items);
       },
     }),
     items,
@@ -1617,7 +1677,7 @@ export function useWaitingForConsoleConnection(quest) {
   ({ xboxAccounts, playstationAccounts } = memo);
   const obj = accounts(504);
   const tmp3 = useIsQuestProgressing(quest);
-  let isConsoleQuestResult = accounts(9638).isConsoleQuest(quest);
+  let isConsoleQuestResult = accounts(9701).isConsoleQuest(quest);
   if (isConsoleQuestResult) {
     isConsoleQuestResult = 0 === memo.xboxAndPlaystationAccounts.length;
   }
@@ -1643,12 +1703,12 @@ export function useQuestHowToHelpArticle() {
   const obj = accounts(504);
   const articleURL = HelpdeskUtilsDefault.getArticleURL(constants7.QUEST_HOW_TO_PLAYSTATION);
   const articleURL1 = HelpdeskUtilsDefault.getArticleURL(constants7.QUEST_HOW_TO_XBOX);
-  const intl = accounts(1112).intl;
-  const formatResult = intl.format(accounts(1112).t.beN4DG, {
+  const intl = accounts(1113).intl;
+  const formatResult = intl.format(accounts(1113).t.beN4DG, {
     psHelpdeskArticle: articleURL,
     xboxHelpdeskArticle: articleURL1,
   });
-  const intl2 = accounts(1112).intl;
+  const intl2 = accounts(1113).intl;
   let tmp8 = articleURL1;
   if (memo.playstationAccounts.length > 0) {
     tmp8 = articleURL;
@@ -1661,7 +1721,7 @@ export function useQuestHowToHelpArticle() {
     const obj4 = { message: tmp10, xboxURL: articleURL1, playstationURL: articleURL };
     return obj4;
   }
-  tmp10 = intl2.format(accounts(1112).t.HVS7nh, { helpdeskArticle: tmp8 });
+  tmp10 = intl2.format(accounts(1113).t.HVS7nh, { helpdeskArticle: tmp8 });
 }
 export const QuestProgressState = obj2;
 export function useProgressState(quest) {
@@ -1821,8 +1881,8 @@ export function useQuestCompletionDetails(quest) {
       obj.completedRatioDisplay = combined;
       return obj;
     }
-    combined = tmp(2029).formatPercent(tmp4, percentComplete, { roundingMode: "floor" });
-    const tmpResult = tmp(2029);
+    combined = tmp(2030).formatPercent(tmp4, percentComplete, { roundingMode: "floor" });
+    const tmpResult = tmp(2030);
   } else {
     throw new TypeError("Trying to call a non-function");
   }
@@ -1912,7 +1972,7 @@ export function useQuestWarningTips(userStatus) {
     if (userStatus2 != null) {
       completedAt = userStatus2.completedAt;
     }
-    const DESKTOP = tmp11(6022).FirstPartyQuestTaskTypesSets.DESKTOP;
+    const DESKTOP = tmp11(6086).FirstPartyQuestTaskTypesSets.DESKTOP;
     let hasItem = DESKTOP.has(tmp5.taskType);
     if (hasItem) {
       hasItem = tmp5.percentComplete > 0;
@@ -1930,10 +1990,10 @@ export function useQuestWarningTips(userStatus) {
       if (!hasItem) {
         hasItem =
           0 === tmp5.percentComplete &&
-          _slicedToArray(useTaskPlatformScreen(userStatus, tmp5), 1)[0] === tmp11(6017).TaskPlatformScreen.DESKTOP;
+          _slicedToArray(useTaskPlatformScreen(userStatus, tmp5), 1)[0] === tmp11(6081).TaskPlatformScreen.DESKTOP;
         const tmp21 =
           0 === tmp5.percentComplete &&
-          _slicedToArray(useTaskPlatformScreen(userStatus, tmp5), 1)[0] === tmp11(6017).TaskPlatformScreen.DESKTOP;
+          _slicedToArray(useTaskPlatformScreen(userStatus, tmp5), 1)[0] === tmp11(6081).TaskPlatformScreen.DESKTOP;
       }
       tmp17 = hasItem;
     }
@@ -1941,25 +2001,25 @@ export function useQuestWarningTips(userStatus) {
     tmp19 = null != completedAt;
     let tmp22 = require("PlatformUtils").isWeb() && tmp17;
     if (tmp22) {
-      tmp22 = !tmp11(9767).isQuestSupportedOnWeb(userStatus);
-      const tmp11Result3 = tmp11(9767);
+      tmp22 = !tmp11(9830).isQuestSupportedOnWeb(userStatus);
+      const tmp11Result3 = tmp11(9830);
     }
     const tmp11Result = require("PlatformUtils");
     let isMacResult = require("PlatformUtils").isMac();
     if (isMacResult) {
-      isMacResult = tmp5.taskType === tmp11(6022).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP;
+      isMacResult = tmp5.taskType === tmp11(6086).FirstPartyQuestTaskTypes.STREAM_ON_DESKTOP;
     }
     if (isMacResult) {
       isMacResult = tmp17;
     }
     const items5 = [];
     if (isMacResult) {
-      const intl = tmp11(1112).intl;
-      items5.push(intl.string(tmp11(1112).t.MFGxFM));
+      const intl = tmp11(1113).intl;
+      items5.push(intl.string(tmp11(1113).t.MFGxFM));
     }
     if (tmp22) {
-      const intl2 = tmp11(1112).intl;
-      items5.push(intl2.string(tmp11(1112).t.BV6xDm));
+      const intl2 = tmp11(1113).intl;
+      items5.push(intl2.string(tmp11(1113).t.BV6xDm));
     }
     return items5;
   } else {
@@ -2454,36 +2514,73 @@ export function useFetchQuestHomeBounties(arg0) {
     obj = {};
   }
   const previewAdCreativeIds = obj.previewAdCreativeIds;
-  dependencyMap = undefined;
-  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(14312).QuestHomeBountiesFeatureGateExperiment;
+  let enabled2;
+  asyncGeneratorStep = undefined;
+  _slicedToArray = undefined;
+  let adDecisionsForPlacement;
+  AdDeliveryStore = undefined;
+  const QuestHomeBountiesFeatureGateExperiment = previewAdCreativeIds(
+    enabled2[56],
+  ).QuestHomeBountiesFeatureGateExperiment;
   const enabled = QuestHomeBountiesFeatureGateExperiment.useConfig({ location: constants2.QUEST_HOME_MOBILE }).enabled;
-  [tmp2, c2] = noop.useState(enabled);
+  let tmp4 = null != previewAdCreativeIds;
+  if (tmp4) {
+    tmp4 = previewAdCreativeIds.length > 0;
+  }
+  const QuestHomeBountiesSharedAdRefreshExperiment = tmp(tmp2[57]).QuestHomeBountiesSharedAdRefreshExperiment;
+  let tmp5 = enabled;
+  if (enabled) {
+    tmp5 = !tmp4;
+  }
+  enabled2 = QuestHomeBountiesSharedAdRefreshExperiment.useConfig(
+    { location: constants2.QUEST_HOME_MOBILE },
+    { autoTrackExposure: tmp5 },
+  ).enabled;
+  let tmp6 = enabled2;
+  if (enabled2) {
+    tmp6 = enabled;
+  }
+  if (tmp6) {
+    tmp6 = !tmp4;
+  }
+  asyncGeneratorStep = tmp6;
+  [tmp8, c4] = adDecisionsForPlacement.useState(enabled);
   obj2 = { location: constants2.QUEST_HOME_MOBILE };
-  const tmp = _slicedToArray(noop.useState(enabled), 2);
-  items = [BountyStore];
-  const stateFromStores = previewAdCreativeIds(504).useStateFromStores(
+  let obj3 = { location: constants2.QUEST_HOME_MOBILE };
+  let obj4 = adDecisionsForPlacement;
+  const tmp7 = _slicedToArray(adDecisionsForPlacement.useState(enabled), 2);
+  const tmp9 = useQuestHomeBountiesData(enabled2);
+  items = [BountyStore, AdDeliveryStore];
+  const items1 = [tmp6];
+  let stateFromStores = previewAdCreativeIds(enabled2[14]).useStateFromStores(
     items,
-    () => BountyStore.isFetchingQuestHomeBounties,
-  );
-  const obj3 = previewAdCreativeIds(504);
-  const items1 = [BountyStore, QuestStore];
-  const items2 = [enabled, previewAdCreativeIds];
-  const stateFromStoresArray = previewAdCreativeIds(504).useStateFromStoresArray(items1, () => {
-    const questHomeBounties = BountyStore.questHomeBounties;
-    return questHomeBounties.filter((id) => !adContentDismissed.isAdContentDismissed(id.id));
-  });
-  const effect = noop.useEffect(() => {
-    function loadBounties() {
-      const self = this;
-      const apply = closure_4.apply;
-      if (typeof apply === "unknown") {
-        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    () => {
+      if (closure_3) {
+        let isFetchingQuestHomeBounties = AdDeliveryStore.isFetchingAdToDeliverByPlacement(
+          QuestTypes.AdPlacement.VIDEO_MODAL_MOBILE,
+        );
       } else {
-        applyArgumentsResult = apply(self, arguments);
+        isFetchingQuestHomeBounties = BountyStore.isFetchingQuestHomeBounties;
       }
-      return applyArgumentsResult;
+      return isFetchingQuestHomeBounties;
+    },
+    items1,
+  );
+  adDecisionsForPlacement = AdDeliveryStore.getAdDecisionsForPlacement(tmp(tmp2[44]).AdPlacement.VIDEO_MODAL_MOBILE);
+  const tmp11 = _slicedToArray(adDecisionsForPlacement.useState(false), 2);
+  AdDeliveryStore = tmp11[1];
+  const items2 = [tmp6, adDecisionsForPlacement];
+  const effect = adDecisionsForPlacement.useEffect(() => {
+    let tmp = closure_3;
+    if (closure_3) {
+      tmp = 0 === adDecisionsForPlacement.length;
     }
-    closure_4 = async function _loadBounties() {
+    if (tmp) {
+      closure_6(false);
+    }
+  }, items2);
+  const callback = adDecisionsForPlacement.useCallback(
+    asyncGeneratorStep(async () => {
       if (c4 === 2) {
         c4 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -2491,8 +2588,8 @@ export function useFetchQuestHomeBounties(arg0) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          obj2 = { value, done: true };
-          return obj2;
+          const obj3 = { value, done: true };
+          return obj3;
         } else {
           return { value: "JSON", done: null };
         }
@@ -2508,29 +2605,120 @@ export function useFetchQuestHomeBounties(arg0) {
               const obj4 = { value, done: true };
               return obj4;
             } else {
+              c3 = 1;
+              c1 = 2;
+              c4 = 1;
+              const obj5 = {
+                value: tmp3(tmp21[58]).fetchQuestHomeBounties(tmp3(tmp21[44]).AdPlacement.VIDEO_MODAL_MOBILE, true),
+                done: false,
+              };
+              return obj5;
+            }
+          } else if (1 === tmp7) {
+            c3 = 0;
+            closure_128_6(true);
+            throw tmp21;
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            closure_128_6(true);
+            c4 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            c3 = 0;
+            closure_128_6(true);
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp21) {
+          if (tmp4 === c3) {
+            c4 = tmp2;
+            throw tmp21;
+          } else {
+            c1 = tmp;
+          }
+        }
+      }
+    }),
+    [],
+  );
+  const tmpResult = previewAdCreativeIds(enabled2[14]);
+  let VIDEO_MODAL_MOBILE = null;
+  if (tmp6) {
+    VIDEO_MODAL_MOBILE = tmp(tmp2[44]).AdPlacement.VIDEO_MODAL_MOBILE;
+  }
+  const adRefreshLoop = previewAdCreativeIds(enabled2[59]).useAdRefreshLoop(VIDEO_MODAL_MOBILE, {
+    fetch: callback,
+    callerSource: "questHomeBounties",
+    refetchOnFocus: true,
+  });
+  const items3 = [enabled, previewAdCreativeIds, enabled2, tmp6];
+  const effect1 = obj4.useEffect(() => {
+    function loadBounties() {
+      const self = this;
+      const apply = closure_4.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    }
+    closure_4 = async function _loadBounties() {
+      if (v3 === 2) {
+        v3 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp6 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          v3 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              v3 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              v3 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
               closure_0 = tmp3;
               const _Date = Date;
               closure_1 = Date.now();
               c3 = 1;
               if (null != closure_0) {
                 if (arr.length > 0) {
-                  c1 = 3;
-                  c4 = 1;
-                  const obj6 = {
-                    value: previewAdCreativeIds(14313).fetchBountyPreview(
-                      arr,
-                      previewAdCreativeIds(6017).AdPlacement.VIDEO_MODAL_MOBILE,
-                    ),
-                    done: false,
-                  };
-                  return obj6;
+                  const fetchBountyPreview = previewAdCreativeIds(14379).fetchBountyPreview;
+                  const VIDEO_MODAL_MOBILE = previewAdCreativeIds(6081).AdPlacement.VIDEO_MODAL_MOBILE;
+                  if (closure_2) {
+                    c1 = 4;
+                    v3 = 1;
+                    const obj5 = { value: fetchBountyPreview(arr, VIDEO_MODAL_MOBILE, true), done: false };
+                    return obj5;
+                  } else {
+                    c1 = 3;
+                    v3 = 1;
+                    const obj6 = { value: fetchBountyPreview(arr, VIDEO_MODAL_MOBILE), done: false };
+                    return obj6;
+                  }
+                  const tmp35 = previewAdCreativeIds(14379);
                 }
               }
               c1 = 2;
-              c4 = 1;
+              v3 = 1;
               const obj7 = {
-                value: previewAdCreativeIds(14313).fetchQuestHomeBounties(
-                  previewAdCreativeIds(6017).AdPlacement.VIDEO_MODAL_MOBILE,
+                value: previewAdCreativeIds(14379).fetchQuestHomeBounties(
+                  previewAdCreativeIds(6081).AdPlacement.VIDEO_MODAL_MOBILE,
                 ),
                 done: false,
               };
@@ -2539,46 +2727,60 @@ export function useFetchQuestHomeBounties(arg0) {
           } else if (1 === tmp7) {
             c3 = 0;
             if (!closure_128_0) {
-              tmp34(false);
+              v3(false);
             }
-            throw tmp34;
+            throw closure_2;
           } else {
             if (2 === tmp7) {
               if (arg0 === 1) {
-                c4 = 3;
+                v3 = 3;
                 throw value;
               } else if (arg0 === 2) {
                 c3 = 0;
                 if (!closure_128_0) {
-                  tmp34(false);
+                  v3(false);
                 }
-                c4 = 3;
+                v3 = 3;
                 const obj8 = { value, done: true };
                 return obj8;
               }
+            } else if (3 === tmp7) {
+              if (arg0 === 1) {
+                v3 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c3 = 0;
+                if (!closure_128_0) {
+                  v3(false);
+                }
+                v3 = 3;
+                const obj9 = { value, done: true };
+                return obj9;
+              }
             } else if (arg0 === 1) {
-              c4 = 3;
+              v3 = 3;
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
               if (!closure_128_0) {
-                tmp34(false);
+                v3(false);
               }
-              c4 = 3;
+              v3 = 3;
               const obj = { value, done: true };
               return obj;
             }
             c3 = 0;
             if (!closure_128_0) {
-              tmp34(false);
+              v3(false);
             }
-            c4 = 3;
+            v3 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp34) {
+        } catch (tmp38) {
+          closure_2 = tmp38;
           if (tmp4 === c3) {
-            c4 = tmp2;
-            throw tmp34;
+            v3 = tmp2;
+            throw tmp38;
           } else {
             c1 = tmp;
           }
@@ -2586,39 +2788,72 @@ export function useFetchQuestHomeBounties(arg0) {
       }
     };
     if (c1) {
-      c0 = false;
-      c1 = 0;
-      const bounties = loadBounties();
-      const _window = window;
-      const interval = window.setInterval(() => {
-        if (Date.now() - c1 > closure_49) {
-          loadBounties();
+      if (!loadBounties) {
+        c0 = false;
+        c1 = 0;
+        const bounties = loadBounties();
+        if (interval) {
+          return () => {
+            c0 = true;
+          };
+        } else {
+          const _window = window;
+          interval = window.setInterval(() => {
+            if (Date.now() - c1 > closure_49) {
+              loadBounties();
+            }
+          }, MINUTE);
+          return () => {
+            c0 = true;
+            window.clearInterval(closure_2);
+          };
         }
-      }, MINUTE);
-      return () => {
-        c0 = true;
-        window.clearInterval(closure_2);
-      };
+      }
     }
-  }, items2);
+  }, items3);
   if (enabled) {
-    const obj5 = { questHomeBounties: stateFromStoresArray, isLoading: tmp2 };
-    let obj6 = obj5;
+    let obj5 = { questHomeBounties: tmp9, isLoading: null };
+    if (tmp6) {
+      if (stateFromStores) {
+        adDecisionsForPlacement = adDecisionsForPlacement.length;
+        stateFromStores = 0 === adDecisionsForPlacement;
+      }
+      if (stateFromStores) {
+        stateFromStores = !tmp11[0];
+      }
+      tmp8 = stateFromStores;
+    } else if (!tmp8) {
+      tmp8 = stateFromStores;
+    }
+    obj5.isLoading = tmp8;
   } else {
-    obj6 = { questHomeBounties: [], isLoading: false };
+    let obj6 = { questHomeBounties: [], isLoading: false };
+    return obj6;
   }
-  return obj6;
+  const tmpResult2 = previewAdCreativeIds(enabled2[59]);
 }
-export function useQuestHomeBounties() {
-  const obj = { questHomeBounties: null, isFetching: null };
-  items = [BountyStore, QuestStore];
-  obj.questHomeBounties = initialize.useStateFromStoresArray(items, () => {
-    const questHomeBounties = BountyStore.questHomeBounties;
-    return questHomeBounties.filter((id) => !adContentDismissed.isAdContentDismissed(id.id));
-  });
-  const items1 = [BountyStore];
-  obj.isFetching = initialize.useStateFromStores(items1, () => BountyStore.isFetchingQuestHomeBounties);
-  return obj;
+export function useQuestHomeBounties(arg0) {
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.includeExpired;
+  if (flag === undefined) {
+    flag = false;
+  }
+  obj2 = { questHomeBounties: null, isFetching: null };
+  const QuestHomeBountiesSharedAdRefreshExperiment =
+    QuestHomeBountiesSharedAdRefreshExperiment2.QuestHomeBountiesSharedAdRefreshExperiment;
+  obj2.questHomeBounties = useQuestHomeBountiesData(
+    QuestHomeBountiesSharedAdRefreshExperiment.useConfig(
+      { location: constants2.QUEST_HOME_MOBILE },
+      { autoTrackExposure: false },
+    ).enabled,
+    flag,
+  );
+  items = [BountyStore];
+  obj2.isFetching = initialize.useStateFromStores(items, () => BountyStore.isFetchingQuestHomeBounties);
+  return obj2;
 }
 export function useQuestBarImpressionSurvey(quest) {
   _require = quest;

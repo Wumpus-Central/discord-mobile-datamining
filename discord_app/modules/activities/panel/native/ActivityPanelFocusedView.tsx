@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1657 from "../../../../../_runtime/metro/01657__.js";
+import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
 import EmbeddedActivityViewDefault from "../../native/EmbeddedActivityView.tsx";
 import useAnimatedKeyboardHeightDefault from "../../../keyboard/native/useAnimatedKeyboardHeight.tsx";
 import ActivityPanelStateContextDefault from "ActivityPanelStateContext.tsx";
@@ -24,9 +24,9 @@ class BaseActivityPanelFocusedView {
     ({ children, header, transitionCleanUp } = global);
     obj = closure_0(closure_2[14]);
     items = [];
-    items[0] = closure_4;
-    stateFromStores = obj.useStateFromStores(items, () => _undefined5.useReducedMotion);
-    tmp4 = closure_19();
+    items[0] = closure_5;
+    stateFromStores = obj.useStateFromStores(items, () => _undefined6.useReducedMotion);
+    tmp4 = closure_23();
     closure_1 = tmp4;
     tmp5 = closure_1;
     tmp6 = closure_1(closure_2[15])();
@@ -40,27 +40,27 @@ class BaseActivityPanelFocusedView {
     tmp10 = closure_1(closure_2[17])();
     obj4 = closure_0(closure_2[18]);
     items1 = [, , , , , , , , , , , , , , , , , , ,];
-    items1[0] = closure_21;
+    items1[0] = closure_25;
     items1[1] = wrapperDimensions;
     items1[2] = closure_1(closure_2[12]).radii.lg;
-    items1[3] = closure_14;
+    items1[3] = closure_15;
     items1[4] = tmp10;
     items1[5] = tmp6;
     items1[6] = tmp7;
     items1[7] = shown;
     items1[8] = wrapperOffset;
-    items1[9] = closure_20;
+    items1[9] = closure_24;
     items1[10] = transitionState;
-    tmp11 = closure_14;
+    tmp11 = closure_15;
     items1[11] = closure_0(closure_2[19]).TransitionStates;
     items1[12] = closure_0(closure_2[20]).scheduleOnRN;
     items1[13] = transitionCleanUp;
     items1[14] = stateFromStores;
     items1[15] = closure_0(closure_2[21]).withTiming;
-    items1[16] = closure_18;
+    items1[16] = closure_19;
     items1[17] = closure_0(closure_2[22]).withSpring;
-    items1[18] = closure_7;
-    items1[19] = closure_8;
+    items1[18] = closure_8;
+    items1[19] = closure_9;
     closure_0 = undefined;
     closure_1 = undefined;
     closure_2 = undefined;
@@ -252,12 +252,12 @@ class BaseActivityPanelFocusedView {
     ActivityPanelFocusedViewTsx2.__closure = items2;
     ActivityPanelFocusedViewTsx2.__workletHash = 7761703212669;
     ActivityPanelFocusedViewTsx2.__initData = tmp13;
-    tmp12 = closure_8;
+    tmp12 = closure_9;
     animatedStyle = obj4.useAnimatedStyle(ActivityPanelFocusedViewTsx2);
     closure_2 = animatedStyle;
     tmpResult = tmp(tmp2[18]);
     items3 = [, , , , ,];
-    items3[0] = closure_22;
+    items3[0] = closure_26;
     items3[1] = wrapperOffset;
     items3[2] = shown;
     items3[3] = tmp6;
@@ -306,7 +306,7 @@ class BaseActivityPanelFocusedView {
     }, items5);
     tmpResult1 = tmp(tmp2[18]);
     items6 = [, , ,];
-    items6[0] = closure_23;
+    items6[0] = closure_27;
     items6[1] = tmp11;
     items6[2] = tmp10;
     items6[3] = wrapperDimensions;
@@ -335,27 +335,28 @@ class BaseActivityPanelFocusedView {
     items8 = [];
     items8[0] = updateActivityPanelModeToPIP;
     animatedStyle2 = tmpResult1.useAnimatedStyle(ActivityPanelFocusedViewTsx4);
-    tmp48 = closure_17;
+    tmp48 = closure_18;
     callback = obj2.useCallback(() => {
       _undefined();
     }, items8);
-    obj1 = { theme: closure_13.DARK, children: null };
-    tmp49 = closure_16;
-    obj11 = { style: null, pointerEvents: "none" };
+    obj1 = { theme: closure_14.DARK, children: null };
+    tmp49 = closure_17;
+    obj12 = { style: null, pointerEvents: "none" };
     items9 = [,];
     items9[0] = tmp4.shade;
     items9[1] = animatedStyle1;
-    obj11.style = items9;
+    obj12.style = items9;
     items10 = [,];
-    items10[0] = closure_16(tmp5(tmp2[18]).View, obj11);
-    obj12 = {
+    items10[0] = closure_17(tmp5(tmp2[18]).View, obj12);
+    obj13 = {
       style: memo,
       nativeID: "activity-panel-focused-view",
       accessibilityViewIsModal: true,
       onAccessibilityEscape: callback,
+      experimental_accessibilityOrder: closure_22,
       children: null,
     };
-    obj13 = { style: animatedStyle2, children: null };
+    obj14 = { nativeID: c21, style: animatedStyle2, children: null };
     tmp50 = null;
     if (renderWebView) {
       tmp50 = null;
@@ -363,35 +364,41 @@ class BaseActivityPanelFocusedView {
         tmp50 = children;
       }
     }
-    obj13.children = tmp50;
+    obj14.children = tmp50;
     items11 = [,];
-    items11[0] = tmp49(tmp5(tmp2[18]).View, obj13);
-    items11[1] = header;
-    obj12.children = items11;
-    items10[1] = tmp48(tmp(tmp2[23]).AccessibilityViewAnimated, obj12);
+    items11[0] = tmp49(tmp5(tmp2[18]).View, obj14);
+    obj15 = { nativeID: c20, style: tmp4.headerLayer, pointerEvents: "box-none", children: header };
+    items11[1] = tmp49(closure_4, obj15);
+    obj13.children = items11;
+    items10[1] = tmp48(tmp(tmp2[23]).AccessibilityViewAnimated, obj13);
     obj1.children = items10;
     return tmp48(tmp(tmp2[19]).ThemeContextProvider, obj1);
   }
 }
-const ActivityPanelConstants = fn(5352);
+get_ActivityIndicator = fn(17);
+({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
+const ActivityPanelConstants = fn(5416);
 ({
-  ACTIVITY_LAYOUT_PHYSICS_GESTURE: metroImportDefault,
-  ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_8,
-  ActivityPanelModes: closure_9,
+  ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_8,
+  ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_9,
+  ActivityPanelModes: closure_10,
 } = ActivityPanelConstants);
-const ActivityPanelNativeConstants = fn(19818);
+const ActivityPanelNativeConstants = fn(19887);
 ({
-  DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_10,
-  DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_11,
-  DEFAULT_LANDSCAPE_PILLERBOX_CONFIG: closure_12,
+  DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_11,
+  DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_12,
+  DEFAULT_LANDSCAPE_PILLERBOX_CONFIG: map1,
 } = ActivityPanelNativeConstants);
 let ThemeTypes = fn(1071).ThemeTypes;
-const IS_IOS = fn(11428).IS_IOS;
-const ActivityLayoutMode = fn(12001).ActivityLayoutMode;
+const IS_IOS = fn(11495).IS_IOS;
+const ActivityLayoutMode = fn(12068).ActivityLayoutMode;
 const jsxProd = fn(21);
-({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-let closure_18 = { duration: 300 };
-const createStyles = fn(5154);
+({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
+let closure_19 = { duration: 300 };
+const nativeID = "activity-panel-focused-view-header";
+const nativeID2 = "activity-panel-focused-view-activity";
+let items = ["activity-panel-focused-view-header", "activity-panel-focused-view-activity"];
+const createStyles = fn(5218);
 let obj = {
   wrapper: {
     position: "absolute",
@@ -402,22 +409,25 @@ let obj = {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
   },
   shade: null,
+  headerLayer: null,
 };
 let obj4 = {};
-const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
+const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj4.backgroundColor = nativeDefault.colors.BLACK;
 obj.shade = obj4;
-let closure_19 = createStyles.createStyles(obj);
-let closure_20 = {
+const merged1 = Object.assign(StyleSheet.absoluteFillObject);
+obj.headerLayer = {};
+createStyles.createStyles(obj);
+let closure_24 = {
   code: "(function transitionComplete_ActivityPanelFocusedViewTsx1(finished=false){let[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]=this.__closure;if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(transitionCleanUp);}})",
 };
-let closure_21 = {
+let closure_25 = {
   code: "(function ActivityPanelFocusedViewTsx2(){let[wrapperDimensions,lg,IS_IOS,animatedKeyboardHeight,windowDimensions,safeArea,shown,wrapperOffset,_worklet_7132668688042_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp,reduceMotion,withTiming,REDUCED_MOTION_TIMING,withSpring,ACTIVITY_LAYOUT_PHYSICS_GESTURE,ACTIVITY_LAYOUT_PHYSICS_DEFAULT]=this.__closure;const topBorderRadius=!wrapperDimensions.isWindowLandscape?lg:0;const keyboardHeight=IS_IOS?animatedKeyboardHeight.get():0;const width=windowDimensions.width;const height=windowDimensions.height-keyboardHeight-(!wrapperDimensions.isWindowLandscape?safeArea.top:0);const y=shown.get()?wrapperOffset.get().y:windowDimensions.height;const transitionComplete=function transitionComplete_ActivityPanelFocusedViewTsx1Factory([_worklet_7132668688042_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]){const transitionComplete=function(finished=false){if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(transitionCleanUp);}};transitionComplete.__closure=[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp];transitionComplete.__workletHash=7132668688042;transitionComplete.__initData=_worklet_7132668688042_init_data;return transitionComplete;}([_worklet_7132668688042_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]);const targetOpacity=reduceMotion&&shown.get()?1-wrapperOffset.get().y/windowDimensions.height:0;return{opacity:reduceMotion?withTiming(targetOpacity,REDUCED_MOTION_TIMING,shown.get()&&wrapperOffset.get().gestureActive?'animate-never':'animate-always',transitionComplete):1,transform:[{translateY:!reduceMotion?withSpring(y,wrapperOffset.get().gestureActive&&transitionState!==TransitionStates.YEETED?ACTIVITY_LAYOUT_PHYSICS_GESTURE:ACTIVITY_LAYOUT_PHYSICS_DEFAULT,'animate-always',transitionComplete):0}],top:!wrapperDimensions.isWindowLandscape?safeArea.top:0,width:width,height:height,borderTopStartRadius:topBorderRadius,borderTopEndRadius:topBorderRadius};})",
 };
-let closure_22 = {
+let closure_26 = {
   code: "(function ActivityPanelFocusedViewTsx3(){let[wrapperOffset,shown,windowDimensions,withSpring,ACTIVITY_LAYOUT_PHYSICS_DEFAULT]=this.__closure;const opacity=function(){if(!wrapperOffset.get().gestureActive){return shown.get()?1:0;}return 1-wrapperOffset.get().y/windowDimensions.height;}();return{opacity:withSpring(opacity,ACTIVITY_LAYOUT_PHYSICS_DEFAULT)};})",
 };
-let closure_23 = {
+let closure_27 = {
   code: "(function ActivityPanelFocusedViewTsx4(){let[IS_IOS,animatedKeyboardHeight,wrapperDimensions]=this.__closure;const keyboardHeight=IS_IOS?animatedKeyboardHeight.get():0;return{width:wrapperDimensions.width,height:wrapperDimensions.height-keyboardHeight};})",
 };
 let obj3 = {
@@ -428,6 +438,7 @@ let obj3 = {
   overflow: "hidden",
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
+let obj5 = {};
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/panel/native/ActivityPanelFocusedView.tsx");
 
@@ -439,13 +450,13 @@ export default noop.memo(function ActivityPanelFocusedView(transitionState) {
   let memo;
   let memo1;
   let updateActivityPanelModeToPIP;
-  items = [memo1, memo];
+  items = [updateActivityPanelModeToPIP, memo1];
   const stateFromStoresObject = transitionState(channel[14]).useStateFromStoresObject(items, () => {
-    const connectedActivityLocation = memo1.getConnectedActivityLocation();
-    const selfEmbeddedActivityForLocation = memo1.getSelfEmbeddedActivityForLocation(connectedActivityLocation);
+    const connectedActivityLocation = callback.getConnectedActivityLocation();
+    const selfEmbeddedActivityForLocation = callback.getSelfEmbeddedActivityForLocation(connectedActivityLocation);
     const obj = transitionState(channel[24]);
     return {
-      channel: memo.getChannel(
+      channel: memo1.getChannel(
         transitionState(channel[24]).getEmbeddedActivityLocationChannelId(connectedActivityLocation),
       ),
       hasActivity: null != selfEmbeddedActivityForLocation,
@@ -464,11 +475,11 @@ export default noop.memo(function ActivityPanelFocusedView(transitionState) {
     isWindowLandscape = wrapperDimensions.isWindowLandscape;
   }
   closure_129_1 = isWindowLandscape;
-  const tmp5 = wrapperDimensions.isLandscape && !wrapperDimensions.isWindowLandscape ? closure_11 : closure_10;
+  const tmp5 = wrapperDimensions.isLandscape && !wrapperDimensions.isWindowLandscape ? closure_12 : closure_11;
   const items1 = [tmp3.right, isWindowLandscape];
   memo = obj2.useMemo(() => {
     if (transitionCleanUp) {
-      let obj = application_id;
+      let obj = state;
     } else {
       obj = { right: null };
       const obj2 = { disable: false, override: null };
@@ -479,7 +490,7 @@ export default noop.memo(function ActivityPanelFocusedView(transitionState) {
     return obj;
   }, items1);
   portraitSafeAreasConfig = tmp5;
-  memo1 = obj2.useMemo(() => closure_1_16(transitionCleanUp(channel[26]), {}), []);
+  memo1 = obj2.useMemo(() => closure_1_17(transitionCleanUp(channel[26]), {}), []);
   updateActivityPanelModeToPIP = obj2.useCallback(() => {
     const result = transitionState(channel[27]).updateActivityPanelMode(constants.PIP);
   }, []);
@@ -501,19 +512,19 @@ export default noop.memo(function ActivityPanelFocusedView(transitionState) {
       hasActivity,
       context: ActivityPanelStateContextDefault,
       header: memo1,
-      children: closure_2_16(EmbeddedActivityViewDefault, {
+      children: closure_2_17(EmbeddedActivityViewDefault, {
         channel,
         layoutMode: ActivityLayoutMode.FOCUSED,
         portraitSafeAreasConfig,
         landscapeSafeAreasConfig: memo,
       }),
     };
-    return closure_2_16(BaseActivityPanelFocusedView, obj);
+    return closure_2_17(BaseActivityPanelFocusedView, obj);
   }, items2);
 });
 export function useBaseActivityPanelFocusedView(context) {
   let isWindowLandscape;
-  const tmp = isWindowLandscape(1632)();
+  const tmp = isWindowLandscape(1633)();
   closure_0 = tmp;
   const wrapperDimensions = noop.useContext(context.context).wrapperDimensions;
   const isLandscape = wrapperDimensions.isLandscape;
@@ -523,13 +534,13 @@ export function useBaseActivityPanelFocusedView(context) {
   }
   const obj2 = {
     portraitSafeAreasConfig:
-      wrapperDimensions.isLandscape && !wrapperDimensions.isWindowLandscape ? closure_11 : closure_10,
+      wrapperDimensions.isLandscape && !wrapperDimensions.isWindowLandscape ? closure_12 : closure_11,
     landscapeSafeAreasConfig: null,
   };
   items = [tmp.right, isWindowLandscape];
   obj2.landscapeSafeAreasConfig = noop.useMemo(() => {
     if (transitionCleanUp) {
-      let obj = application_id;
+      let obj = state;
     } else {
       obj = { right: null };
       const obj2 = { disable: false, override: null };

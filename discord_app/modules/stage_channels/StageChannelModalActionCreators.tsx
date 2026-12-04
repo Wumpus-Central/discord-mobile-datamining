@@ -202,15 +202,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(7904).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(7969).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(7904);
+    const obj2 = flag2(7969);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(7904).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(7904);
+      flag2(7969).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(7969);
     }
   }
 }

@@ -2,9 +2,9 @@
 import DispatcherDefault from "../../Dispatcher.tsx";
 import AnalyticsUtils2 from "../../utils/AnalyticsUtils.tsx";
 import discord_common_AnalyticsUtils from "../../../discord_common/js/packages/analytics-utils/AnalyticsUtils.tsx";
-import _modDef1345 from "../../../_runtime/metro/01345__.js";
+import _modDef1346 from "../../../_runtime/metro/01346__.js";
 import AppAnalyticsUtils from "AppAnalyticsUtils.tsx";
-import uniqueIdDefault from "../../../_runtime/05680_uniqueId.js";
+import uniqueIdDefault from "../../../_runtime/05744_uniqueId.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
@@ -63,7 +63,7 @@ function trackImpression(type) {
   }
   const tmpResult5 = AppAnalyticsUtils;
 }
-const ImpressionStore = fn(1258);
+const ImpressionStore = fn(1259);
 ({
   setCurrentImpression: metroImportDefault,
   cleanupImpression: closure_8,
@@ -71,9 +71,9 @@ const ImpressionStore = fn(1258);
   getLocation: closure_10,
   getImpressionStack: closure_11,
 } = ImpressionStore);
-const AnalyticsUtils = fn(1265);
+const AnalyticsUtils = fn(1266);
 let closure_12 = AnalyticsUtils.trackMaker({
-  analyticEventConfigs: fn(1257).AnalyticEventConfigs,
+  analyticEventConfigs: fn(1258).AnalyticEventConfigs,
   dispatcher: DispatcherDefault,
   TRACK_ACTION_NAME: "TRACK",
 });
@@ -95,7 +95,7 @@ export default function useTrackImpression(current, arg1) {
     ref3.current = undefined;
   }
   function trackImpressionEffect() {
-    const tmp7 = _modDef1345(ref.current, current);
+    const tmp7 = _modDef1346(ref.current, current);
     if (!tmp7) {
       ref.current = current;
     }
@@ -118,12 +118,12 @@ export default function useTrackImpression(current, arg1) {
         throw tmp20;
       }
     }
-    tmp10 = _modDef1345(ref2.current, current2);
+    tmp10 = _modDef1346(ref2.current, current2);
   }
   noop = noop.useRef(undefined);
   noop.useRef(undefined);
   noop.useRef(undefined);
-  obj(5681)(() => {
+  obj(5745)(() => {
     if (obj.trackOnInitialLoad) {
       trackImpressionEffect();
     }

@@ -44,15 +44,9 @@ function EmbedAnnouncementCard(message) {
     posterUrl = proxyUrl;
   }
   const embedSource = message.embedSource;
-  if (null == embedSource) {
-    return null;
-  } else {
-    let tmp7;
-    if (null != embedSource.color) {
-      const obj2 = { borderLeftColor: embedSource.color };
-      tmp7 = obj2;
-    }
-    const obj3 = {
+  let tmp8Result12 = null;
+  if (null != embedSource) {
+    const obj2 = {
       style: tmp.card,
       onPress() {
         return importDefault(message.id);
@@ -61,122 +55,127 @@ function EmbedAnnouncementCard(message) {
       accessibilityLabel: message.title,
       children: null,
     };
-    const obj4 = { style: tmp.cardBody, children: null };
-    let tmp8Result = null != embedSource.url;
-    if (tmp8Result) {
-      const obj5 = { variant: "body-xs/medium", color: "text-link", lineClamp: 1, children: embedSource.url };
-      tmp8Result = metroImportDefault(Text_Text.Text, obj5);
-    }
-    items = [tmp8Result];
-    const obj6 = { style: null, children: null };
-    const items1 = [tmp.embedContentArea, tmp7];
-    obj6.style = items1;
+    const obj3 = { style: tmp.cardBody, children: null };
     let tmp10Result = null != embedSource.authorName;
     if (tmp10Result) {
-      const obj7 = { style: tmp.embedAuthorRow, children: null };
-      let tmp8Result6 = null != embedSource.authorIconUrl;
-      if (tmp8Result6) {
-        const obj8 = { source: null, style: null };
-        const obj9 = { uri: embedSource.authorIconUrl };
-        obj8.source = obj9;
-        obj8.style = tmp.embedAuthorIcon;
-        tmp8Result6 = metroImportDefault(FastImageDefault, obj8);
+      const obj4 = { style: tmp.embedAuthorRow, children: null };
+      let tmp8Result = null != embedSource.authorIconUrl;
+      if (tmp8Result) {
+        const obj5 = { source: null, style: null };
+        const obj6 = { uri: embedSource.authorIconUrl };
+        obj5.source = obj6;
+        obj5.style = tmp.embedAuthorIcon;
+        tmp8Result = metroImportDefault(FastImageDefault, obj5);
       }
-      const items2 = [tmp8Result6];
-      const obj10 = {
+      items = [tmp8Result];
+      const obj7 = {
         variant: "body-xs/semibold",
         color: "text-strong",
         lineClamp: 1,
         children: embedSource.authorName,
       };
-      items2[1] = metroImportDefault(Text_Text.Text, obj10);
-      obj7.children = items2;
-      tmp10Result = React5(React4, obj7);
+      items[1] = metroImportDefault(Text_Text.Text, obj7);
+      obj4.children = items;
+      tmp10Result = React5(React4, obj4);
     }
-    const items3 = [tmp10Result, , , ,];
+    const items1 = [tmp10Result, , , , ,];
     let tmp8Result7 = null != message.media && null != posterUrl;
     if (tmp8Result7) {
-      const obj11 = { style: tmp.embedMedia, children: null };
-      const obj12 = {
+      const obj8 = { style: tmp.embedMedia, children: null };
+      const obj9 = {
         uri: posterUrl,
         placeholder: message.media.placeholder,
         placeholderVersion: message.media.placeholderVersion,
         style: tmp.mediaImage,
       };
-      obj11.children = metroImportDefault(ImageWithPlaceholder.ImageWithPlaceholder, obj12);
-      tmp8Result7 = metroImportDefault(React4, obj11);
+      obj8.children = metroImportDefault(ImageWithPlaceholder.ImageWithPlaceholder, obj9);
+      tmp8Result7 = metroImportDefault(React4, obj8);
     }
-    items3[1] = tmp8Result7;
-    let tmp8Result8 = null != message.title;
-    if (tmp8Result8) {
-      const obj13 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 2, children: null };
-      const obj14 = { content: message.title, guildId, channelId };
-      obj13.children = metroImportDefault(AnnouncementMarkupDefault, obj14);
-      tmp8Result8 = metroImportDefault(Text_Text.Text, obj13);
+    items1[1] = tmp8Result7;
+    let tmp10Result3 = null != embedSource.providerIconUrl || null != embedSource.providerName;
+    if (tmp10Result3) {
+      const obj10 = { style: tmp.embedProviderRow, children: null };
+      let tmp8Result8 = null != embedSource.providerIconUrl;
+      if (tmp8Result8) {
+        const obj11 = { source: null, style: null };
+        const obj12 = { uri: embedSource.providerIconUrl };
+        obj11.source = obj12;
+        obj11.style = tmp.embedProviderIcon;
+        tmp8Result8 = metroImportDefault(FastImageDefault, obj11);
+      }
+      const items2 = [tmp8Result8];
+      let tmp8Result9 = null != embedSource.providerName;
+      if (tmp8Result9) {
+        const obj13 = {
+          variant: "body-xs/medium",
+          color: "text-muted",
+          lineClamp: 1,
+          style: tmp.metadataText,
+          children: embedSource.providerName,
+        };
+        tmp8Result9 = metroImportDefault(Text_Text.Text, obj13);
+      }
+      items2[1] = tmp8Result9;
+      obj10.children = items2;
+      tmp10Result3 = React5(React4, obj10);
     }
-    items3[2] = tmp8Result8;
-    let tmp8Result9 = message.body.length > 0;
-    if (tmp8Result9) {
-      const obj15 = { variant: "body-sm/medium", color: "text-default", lineClamp: 3, children: null };
-      obj16 = { content: message.body, guildId, channelId };
-      obj15.children = metroImportDefault(AnnouncementMarkupDefault, obj16);
-      tmp8Result9 = metroImportDefault(Text_Text.Text, obj15);
-    }
-    items3[3] = tmp8Result9;
-    const obj17 = { style: tmp.metadataRow, children: null };
-    let tmp8Result10 = null != embedSource.providerIconUrl;
+    items1[2] = tmp10Result3;
+    let tmp8Result10 = null != message.title;
     if (tmp8Result10) {
-      const obj18 = { source: null, style: null };
-      const obj19 = { uri: embedSource.providerIconUrl };
-      obj18.source = obj19;
-      obj18.style = tmp.embedProviderIcon;
-      tmp8Result10 = metroImportDefault(FastImageDefault, obj18);
+      const obj14 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 2, children: null };
+      const obj15 = { content: message.title, guildId, channelId };
+      obj14.children = metroImportDefault(AnnouncementMarkupDefault, obj15);
+      tmp8Result10 = metroImportDefault(Text_Text.Text, obj14);
     }
-    const items4 = [tmp8Result10, ,];
-    let str2 = "";
-    if (null != embedSource.providerName) {
-      const _HermesInternal = HermesInternal;
-      str2 = "" + embedSource.providerName + " \u00B7 ";
+    items1[3] = tmp8Result10;
+    let tmp8Result11 = message.body.length > 0;
+    if (tmp8Result11) {
+      const obj16 = { variant: "body-sm/medium", color: "text-default", lineClamp: 3, children: null };
+      obj17 = { content: message.body, guildId, channelId };
+      obj16.children = metroImportDefault(AnnouncementMarkupDefault, obj17);
+      tmp8Result11 = metroImportDefault(Text_Text.Text, obj16);
     }
-    const obj20 = { variant: "body-xs/medium", color: "text-muted", children: null };
-    const items5 = [str2];
+    items1[4] = tmp8Result11;
+    const obj18 = { style: null, children: null };
+    const items3 = [,];
+    ({ metadataRow: arr4[0], footerRow: arr4[1] } = tmp);
+    obj18.style = items3;
+    const obj19 = { variant: "body-xs/medium", color: "text-muted", children: null };
     const _Date = Date;
     const date = new Date(message.timestamp);
-    items5[1] = DateUtils.dateFormat(date, "LL");
-    obj20.children = items5;
-    items4[1] = React5(Text_Text.Text, obj20);
-    let tmp10Result2 = message.reactionCount > 0;
-    if (tmp10Result2) {
+    obj19.children = DateUtils.dateFormat(date, "L");
+    const items4 = [metroImportDefault(Text_Text.Text, obj19)];
+    let tmp10Result4 = message.reactionCount > 0;
+    if (tmp10Result4) {
       const obj21 = { style: tmp.reactionInfo, children: null };
       const obj22 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-      const items6 = [metroImportDefault(ReactionIcon.ReactionIcon, obj22)];
-      let tmp46 = null != obj16;
+      const items5 = [metroImportDefault(ReactionIcon.ReactionIcon, obj22)];
+      const obj23 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: null };
+      let tmp46 = null != obj17;
       if (tmp46) {
-        tmp46 = obj16.locale === util.intl.currentLocale;
+        tmp46 = obj17.locale === util.intl.currentLocale;
       }
       if (!tmp46) {
-        const obj23 = { locale: util.intl.currentLocale, format: null };
+        const obj24 = { locale: util.intl.currentLocale, format: null };
         const _Intl = Intl;
         const numberFormat = new Intl.NumberFormat(util.intl.currentLocale);
-        obj23.format = numberFormat;
-        obj16 = obj23;
+        obj24.format = numberFormat;
+        obj17 = obj24;
       }
-      const obj24 = { variant: "body-xs/medium", color: "text-muted", children: null };
-      const format = obj16.format;
-      obj24.children = format.format(message.reactionCount);
-      items6[1] = metroImportDefault(Text_Text.Text, obj24);
-      obj21.children = items6;
-      tmp10Result2 = React5(React4, obj21);
+      const format = obj17.format;
+      obj23.children = format.format(message.reactionCount);
+      items5[1] = metroImportDefault(Text_Text.Text, obj23);
+      obj21.children = items5;
+      tmp10Result4 = React5(React4, obj21);
     }
-    items4[2] = tmp10Result2;
-    obj17.children = items4;
-    items3[4] = React5(React4, obj17);
-    obj6.children = items3;
-    items[1] = React5(React4, obj6);
-    obj4.children = items;
-    obj3.children = React5(React4, obj4);
-    return metroImportDefault(hasOwnProperty, obj3);
+    items4[1] = tmp10Result4;
+    obj18.children = items4;
+    items1[5] = React5(React4, obj18);
+    obj3.children = items1;
+    obj2.children = React5(React4, obj3);
+    tmp8Result12 = metroImportDefault(hasOwnProperty, obj2);
   }
+  return tmp8Result12;
 }
 function MessageAnnouncementCard(message) {
   message = message.message;
@@ -252,35 +251,38 @@ function MessageAnnouncementCard(message) {
     tmp25 = metroImportDefault(Text_Text.Text, obj10);
   }
   items1[2] = tmp25;
-  const obj11 = { style: tmp.metadataRow, children: null };
+  const obj11 = { style: null, children: null };
+  const items2 = [,];
+  ({ metadataRow: arr3[0], footerRow: arr3[1] } = tmp);
+  obj11.style = items2;
   const obj12 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const obj13 = DateUtils;
-  obj12.children = obj13.dateFormat(new Date(message.timestamp), "LL");
-  const items2 = [metroImportDefault(Text_Text.Text, obj12)];
+  obj12.children = obj13.dateFormat(new Date(message.timestamp), "L");
+  const items3 = [metroImportDefault(Text_Text.Text, obj12)];
   let tmp7Result = message.reactionCount > 0;
   if (tmp7Result) {
     const obj14 = { style: tmp.reactionInfo, children: null };
     const obj15 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-    const items3 = [metroImportDefault(ReactionIcon.ReactionIcon, obj15)];
-    let tmp36 = null != obj16;
+    const items4 = [metroImportDefault(ReactionIcon.ReactionIcon, obj15)];
+    const obj16 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: null };
+    let tmp36 = null != obj17;
     if (tmp36) {
-      tmp36 = obj16.locale === util.intl.currentLocale;
+      tmp36 = obj17.locale === util.intl.currentLocale;
     }
     if (!tmp36) {
-      obj16 = { locale: util.intl.currentLocale, format: null };
+      obj17 = { locale: util.intl.currentLocale, format: null };
       const _Intl = Intl;
       const numberFormat = new Intl.NumberFormat(util.intl.currentLocale);
-      obj16.format = numberFormat;
+      obj17.format = numberFormat;
     }
-    const obj17 = { variant: "body-xs/medium", color: "text-muted", children: null };
-    const format = obj16.format;
-    obj17.children = format.format(message.reactionCount);
-    items3[1] = metroImportDefault(Text_Text.Text, obj17);
-    obj14.children = items3;
+    const format = obj17.format;
+    obj16.children = format.format(message.reactionCount);
+    items4[1] = metroImportDefault(Text_Text.Text, obj16);
+    obj14.children = items4;
     tmp7Result = React5(React4, obj14);
   }
-  items2[1] = tmp7Result;
-  obj11.children = items2;
+  items3[1] = tmp7Result;
+  obj11.children = items3;
   items1[3] = React5(React4, obj11);
   obj5.children = items1;
   items[1] = React5(React4, obj5);
@@ -310,7 +312,7 @@ function PollAnnouncementCard(message) {
     };
     const obj3 = { style: tmp.cardBody, children: null };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5672).Text, obj4), ,];
+    items = [closure_7(message(5736).Text, obj4), ,];
     const obj5 = { style: tmp.pollAnswers, children: null };
     const items1 = [
       substr.map((poll_media) => {
@@ -331,24 +333,24 @@ function PollAnnouncementCard(message) {
     let tmp9Result = diff > 0;
     if (tmp9Result) {
       let obj = { variant: "body-xs/medium", color: "text-muted", style: tmp.pollMoreOptions, children: null };
-      const intl = tmp13(1112).intl;
+      const intl = tmp13(1113).intl;
       const obj6 = { count: diff };
-      obj.children = intl.format(tmp13(1112).t["mv/nIa"], obj6);
-      tmp9Result = closure_7(tmp13(5672).Text, obj);
+      obj.children = intl.format(tmp13(1113).t["mv/nIa"], obj6);
+      tmp9Result = closure_7(tmp13(5736).Text, obj);
     }
     items1[1] = tmp9Result;
     obj5.children = items1;
     items[1] = closure_8(closure_4, obj5);
     const obj7 = { style: tmp.metadataRow, children: null };
     const obj8 = { variant: "body-xs/medium", color: "text-muted", children: null };
-    const intl2 = tmp13(1112).intl;
+    const intl2 = tmp13(1113).intl;
     const obj9 = { createdAt: null, expiryLabel: null };
     const _Date = Date;
     const date = new Date(message.timestamp);
     obj9.createdAt = date;
-    obj9.expiryLabel = message(9409).getPollExpiryLabel(poll);
-    obj8.children = intl2.format(message(1112).t.t0FTsH, obj9);
-    obj7.children = closure_7(message(5672).Text, obj8);
+    obj9.expiryLabel = message(9472).getPollExpiryLabel(poll);
+    obj8.children = intl2.format(message(1113).t.t0FTsH, obj9);
+    obj7.children = closure_7(message(5736).Text, obj8);
     items[2] = closure_7(closure_4, obj7);
     obj3.children = items;
     obj2.children = closure_8(closure_4, obj3);
@@ -357,10 +359,10 @@ function PollAnnouncementCard(message) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
-const MAX_VISIBLE_ANNOUNCEMENTS = fn(9330).MAX_VISIBLE_ANNOUNCEMENTS;
+const MAX_VISIBLE_ANNOUNCEMENTS = fn(9393).MAX_VISIBLE_ANNOUNCEMENTS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   smallCardsScroller: { marginHorizontal: -nativeDefault.space.PX_16, overflow: "visible" },
   skeletonCardsScroller: null,
@@ -371,10 +373,12 @@ let obj = {
   smallCardMedia: null,
   mediaImage: null,
   metadataRow: null,
+  footerRow: null,
   reactionInfo: null,
-  embedContentArea: null,
+  metadataText: null,
   embedAuthorRow: null,
   embedAuthorIcon: null,
+  embedProviderRow: null,
   embedProviderIcon: null,
   embedMedia: null,
   pollAnswers: null,
@@ -434,32 +438,29 @@ let obj8 = {
   padding: nativeDefault.space.PX_12,
 };
 obj.metadataRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginTop: "auto" };
+obj.footerRow = { flexWrap: "wrap" };
 let obj9 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginTop: "auto" };
-obj.reactionInfo = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
-let obj10 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
-obj.embedContentArea = {
-  flex: 1,
-  gap: nativeDefault.space.PX_4,
-  borderLeftWidth: 4,
-  borderLeftColor: nativeDefault.colors.BORDER_SUBTLE,
-  borderTopLeftRadius: nativeDefault.radii.xs,
-  borderBottomLeftRadius: nativeDefault.radii.xs,
-  paddingLeft: nativeDefault.space.PX_8,
-};
-let obj11 = {
-  flex: 1,
-  gap: nativeDefault.space.PX_4,
-  borderLeftWidth: 4,
-  borderLeftColor: nativeDefault.colors.BORDER_SUBTLE,
-  borderTopLeftRadius: nativeDefault.radii.xs,
-  borderBottomLeftRadius: nativeDefault.radii.xs,
-  paddingLeft: nativeDefault.space.PX_8,
-};
+obj.reactionInfo = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, marginStart: "auto" };
+obj.metadataText = { flexShrink: 1 };
+let obj10 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, marginStart: "auto" };
 obj.embedAuthorRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 let size = { width: 20, height: 20, borderRadius: nativeDefault.radii.round };
 obj.embedAuthorIcon = size;
-obj.embedProviderIcon = { width: 16, height: 16 };
-let obj12 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+let obj11 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+obj.embedProviderRow = {
+  flexDirection: "row",
+  alignItems: "center",
+  gap: nativeDefault.space.PX_8,
+  marginTop: nativeDefault.space.PX_4,
+};
+const size1 = { width: 16, height: 16, borderRadius: nativeDefault.radii.xs };
+obj.embedProviderIcon = size1;
+let obj12 = {
+  flexDirection: "row",
+  alignItems: "center",
+  gap: nativeDefault.space.PX_8,
+  marginTop: nativeDefault.space.PX_4,
+};
 obj.embedMedia = { overflow: "hidden", borderRadius: nativeDefault.radii.sm, aspectRatio: 1.7777777777777777 };
 let obj13 = { overflow: "hidden", borderRadius: nativeDefault.radii.sm, aspectRatio: 1.7777777777777777 };
 obj.pollAnswers = { flexDirection: "column", gap: nativeDefault.space.PX_4, flex: 1 };
@@ -470,28 +471,28 @@ obj.pollAnswerOption = {
   borderRadius: nativeDefault.radii.sm,
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
 };
-let obj16 = { paddingHorizontal: nativeDefault.space.PX_12 };
-obj.pollMoreOptions = obj16;
-obj.skeletonCard = { height: 282 };
-obj.skeletonCardLarge = { height: 264 };
-obj.skeletonAnimationRoot = { flex: 1 };
-obj.skeletonCardImage = { width: "100%" };
 let obj15 = {
   paddingVertical: nativeDefault.space.PX_8,
   paddingHorizontal: nativeDefault.space.PX_12,
   borderRadius: nativeDefault.radii.sm,
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
 };
-obj.skeletonCardBody = { gap: nativeDefault.space.PX_8 };
-const size1 = { height: nativeDefault.space.PX_48, borderRadius: nativeDefault.radii.xs, width: "88%" };
-obj.skeletonCardContent = size1;
-const size2 = {
+obj.pollMoreOptions = { paddingHorizontal: nativeDefault.space.PX_12 };
+obj.skeletonCard = { height: 282 };
+obj.skeletonCardLarge = { height: 264 };
+obj.skeletonAnimationRoot = { flex: 1 };
+obj.skeletonCardImage = { width: "100%" };
+let obj17 = { gap: nativeDefault.space.PX_8 };
+obj.skeletonCardBody = obj17;
+const size2 = { height: nativeDefault.space.PX_48, borderRadius: nativeDefault.radii.xs, width: "88%" };
+obj.skeletonCardContent = size2;
+const size3 = {
   width: "60%",
   height: nativeDefault.space.PX_12,
   borderRadius: nativeDefault.radii.xs,
   marginTop: "auto",
 };
-obj.skeletonCardMetadata = size2;
+obj.skeletonCardMetadata = size3;
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = noop.memo(function GameProfileAnnouncementCardSkeleton(arg0) {
   ({ index, isWindowLarge } = arg0);
@@ -573,7 +574,7 @@ export default function GameProfileAnnouncements(gameId) {
   const callback = trackAction.useCallback(() => {
     let id;
     if (invite != null) {
-      guild = invite.guild;
+      const guild = invite.guild;
       if (guild != null) {
         id = guild.id;
       }
@@ -597,7 +598,7 @@ export default function GameProfileAnnouncements(gameId) {
   const onPress = trackAction.useCallback((messageId) => {
     let id;
     if (invite != null) {
-      guild = invite.guild;
+      const guild = invite.guild;
       if (guild != null) {
         id = guild.id;
       }

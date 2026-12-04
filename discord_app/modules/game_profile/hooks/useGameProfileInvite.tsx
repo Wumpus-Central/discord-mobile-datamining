@@ -182,7 +182,7 @@ export default function useGameProfileInvite(websites, current) {
   const stateFromStores = require("initialize").useStateFromStores(items1, () => {
     let id;
     if (data != null) {
-      guild = data.guild;
+      const guild = data.guild;
       if (guild != null) {
         id = guild.id;
       }

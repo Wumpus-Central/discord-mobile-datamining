@@ -6,30 +6,30 @@ import shared from "../../../design/shared.tsx";
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
-import _modDef8520 from "../../../../_runtime/metro/08520__.js";
-import _modDef10023 from "../../../../_runtime/metro/10023__.js";
-import _modDef10072 from "../../../../_runtime/metro/10072__.js";
-import _modDef10073 from "../../../../_runtime/metro/10073__.js";
-import _modDef10074 from "../../../../_runtime/metro/10074__.js";
-import _modDef10075 from "../../../../_runtime/metro/10075__.js";
-import _modDef10076 from "../../../../_runtime/metro/10076__.js";
-import _modDef10077 from "../../../../_runtime/metro/10077__.js";
-import _modDef10078 from "../../../../_runtime/metro/10078__.js";
-import _modDef10079 from "../../../../_runtime/metro/10079__.js";
-import _modDef10080 from "../../../../_runtime/metro/10080__.js";
-import _modDef10081 from "../../../../_runtime/metro/10081__.js";
-import _modDef10082 from "../../../../_runtime/metro/10082__.js";
-import _modDef10083 from "../../../../_runtime/metro/10083__.js";
-import _modDef10084 from "../../../../_runtime/metro/10084__.js";
-import _modDef10085 from "../../../../_runtime/metro/10085__.js";
-import _modDef10086 from "../../../../_runtime/metro/10086__.js";
-import _modDef10087 from "../../../../_runtime/metro/10087__.js";
+import _modDef8585 from "../../../../_runtime/metro/08585__.js";
 import _modDef10088 from "../../../../_runtime/metro/10088__.js";
-import _modDef10089 from "../../../../_runtime/metro/10089__.js";
-import _modDef10090 from "../../../../_runtime/metro/10090__.js";
-import _modDef10091 from "../../../../_runtime/metro/10091__.js";
-import _modDef10092 from "../../../../_runtime/metro/10092__.js";
-import _modDef10093 from "../../../../_runtime/metro/10093__.js";
+import _modDef10137 from "../../../../_runtime/metro/10137__.js";
+import _modDef10138 from "../../../../_runtime/metro/10138__.js";
+import _modDef10139 from "../../../../_runtime/metro/10139__.js";
+import _modDef10140 from "../../../../_runtime/metro/10140__.js";
+import _modDef10141 from "../../../../_runtime/metro/10141__.js";
+import _modDef10142 from "../../../../_runtime/metro/10142__.js";
+import _modDef10143 from "../../../../_runtime/metro/10143__.js";
+import _modDef10144 from "../../../../_runtime/metro/10144__.js";
+import _modDef10145 from "../../../../_runtime/metro/10145__.js";
+import _modDef10146 from "../../../../_runtime/metro/10146__.js";
+import _modDef10147 from "../../../../_runtime/metro/10147__.js";
+import _modDef10148 from "../../../../_runtime/metro/10148__.js";
+import _modDef10149 from "../../../../_runtime/metro/10149__.js";
+import _modDef10150 from "../../../../_runtime/metro/10150__.js";
+import _modDef10151 from "../../../../_runtime/metro/10151__.js";
+import _modDef10152 from "../../../../_runtime/metro/10152__.js";
+import _modDef10153 from "../../../../_runtime/metro/10153__.js";
+import _modDef10154 from "../../../../_runtime/metro/10154__.js";
+import _modDef10155 from "../../../../_runtime/metro/10155__.js";
+import _modDef10156 from "../../../../_runtime/metro/10156__.js";
+import _modDef10157 from "../../../../_runtime/metro/10157__.js";
+import _modDef10158 from "../../../../_runtime/metro/10158__.js";
 import ShineAnimationDefault from "ShineAnimation.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -39,7 +39,7 @@ get_ActivityIndicator = fn(17);
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 let obj2 = {
   alert: { overflow: "hidden", paddingBottom: 24 },
   header: { alignSelf: "stretch", margin: -16, padding: 16, height: 100, position: "relative" },
@@ -62,10 +62,10 @@ obj2.description = {
   lineHeight: 16,
   textAlign: "center",
   marginTop: 20,
-  color: fn(6011).DARK_PRIMARY_300_LIGHT_PRIMARY_400,
+  color: fn(6075).DARK_PRIMARY_300_LIGHT_PRIMARY_400,
 };
 let closure_7 = createStyles.createStyles(obj2);
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_8 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.TIER_0 === arg0) {
     const obj2 = { headerImage: { marginLeft: -27, width: 88, top: 18 } };
@@ -84,7 +84,7 @@ let closure_8 = createStyles.createStyles((arg0) => {
     return obj;
   }
 });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_9 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.BUNDLE === arg0) {
     const obj2 = { animation: { borderRadius: 6 } };
@@ -153,37 +153,37 @@ export default function PremiumActivatedAlert(onClose) {
   const obj7 = { style: tmp.header, children: null };
   const tmp4Result = common_AlertDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result15 = _modDef10072;
+    let tmp4Result15 = _modDef10137;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result15 = _modDef10073;
+    tmp4Result15 = _modDef10138;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result15 = _modDef10074;
+    tmp4Result15 = _modDef10139;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result15 = _modDef10075;
+    tmp4Result15 = _modDef10140;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result15 = _modDef10076;
+    tmp4Result15 = _modDef10141;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp4Result15, style: tmp.headerBackground }), , ,];
   const obj8 = { source: tmp4Result15, style: tmp.headerBackground };
   const tmp4Result14 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result17 = _modDef10081;
+    let tmp4Result17 = _modDef10146;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result17 = _modDef10082;
+    tmp4Result17 = _modDef10147;
   } else {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tmp4Result17 = _modDef10083;
+          tmp4Result17 = _modDef10148;
         }
       }
     }
-    tmp4Result17 = _modDef8520;
+    tmp4Result17 = _modDef8585;
   }
   items[1] = hasOwnProperty(FastImageDefault, { source: tmp4Result17, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef10093, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10158, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result18 = FastImageDefault;
   }
@@ -191,15 +191,15 @@ export default function PremiumActivatedAlert(onClose) {
   const obj9 = { source: tmp4Result17, style: tmp9.logo };
   const tmp4Result16 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result20 = _modDef10023;
+    let tmp4Result20 = _modDef10088;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result20 = _modDef10077;
+    tmp4Result20 = _modDef10142;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result20 = _modDef10078;
+    tmp4Result20 = _modDef10143;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result20 = _modDef10079;
+    tmp4Result20 = _modDef10144;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result20 = _modDef10080;
+    tmp4Result20 = _modDef10145;
   }
   const obj11 = { source: tmp4Result20, style: null };
   const items1 = [tmp10.headerImage, tmp.headerImage];
@@ -211,38 +211,38 @@ export default function PremiumActivatedAlert(onClose) {
   const tmp4Result19 = FastImageDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
     if (tmp7Result.isThemeDark(tmp6)) {
-      let tmp4Result22 = _modDef10084;
+      let tmp4Result22 = _modDef10149;
     } else {
-      tmp4Result22 = _modDef10085;
+      tmp4Result22 = _modDef10150;
     }
     tmp7Result = shared;
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result23 = _modDef10086;
+        let tmp4Result23 = _modDef10151;
       } else {
-        tmp4Result23 = _modDef10087;
+        tmp4Result23 = _modDef10152;
       }
       let tmp4Result26 = tmp4Result23;
       tmp7Result5 = shared;
     } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
       if (tmp7Result6.isThemeDark(tmp6)) {
-        let tmp4Result24 = _modDef10088;
+        let tmp4Result24 = _modDef10153;
       } else {
-        tmp4Result24 = _modDef10089;
+        tmp4Result24 = _modDef10154;
       }
       tmp4Result26 = tmp4Result24;
       tmp7Result6 = shared;
     } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
       if (tmp7Result7.isThemeDark(tmp6)) {
-        let tmp4Result25 = _modDef10090;
+        let tmp4Result25 = _modDef10155;
       } else {
-        tmp4Result25 = _modDef10091;
+        tmp4Result25 = _modDef10156;
       }
       tmp4Result26 = tmp4Result25;
       tmp7Result7 = shared;
     } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-      tmp4Result26 = _modDef10092;
+      tmp4Result26 = _modDef10157;
     }
     const obj13 = { source: tmp4Result26, style: tmp11.animation };
     const items3 = [hasOwnProperty(tmp4Result21, obj13)];

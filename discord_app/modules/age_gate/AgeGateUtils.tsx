@@ -51,7 +51,7 @@ function isChannelContentGated(channel) {
         return true;
       }
     }
-    guild = GuildStore.getGuild(channel.guild_id);
+    const guild = GuildStore.getGuild(channel.guild_id);
     let tmp9 = null != guild;
     if (tmp9) {
       tmp9 = isGuildNSFW(guild) && tmp6;
@@ -478,7 +478,7 @@ export function shouldShowAgeGateForGuildContentLevel(arg0) {
   }
   if (flag) {
     if (null != arg0) {
-      guild = GuildStore.getGuild(arg0);
+      const guild = GuildStore.getGuild(arg0);
       let tmp8 = null != guild;
       if (tmp8) {
         tmp8 = isGuildNSFW(guild);
@@ -566,7 +566,7 @@ export function maybeShowAgeGate(guildId, channelId, JOIN_LARGE_GUILD_UNDERAGE) 
   if (flag) {
     flag3 = false;
     if (null != guildId) {
-      guild = GuildStore.getGuild(guildId);
+      const guild = GuildStore.getGuild(guildId);
       let tmp8 = null != guild;
       if (tmp8) {
         tmp8 = isGuildNSFW(guild);

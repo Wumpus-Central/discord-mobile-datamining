@@ -2,13 +2,13 @@
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02124_asyncRequireImpl.js";
 import ColorUtils from "../../../../../utils/ColorUtils.tsx";
 import ActivityTypes from "../../../../../../discord_common/js/shared/shared-constants/ActivityTypes.tsx";
 import useFetchStreamPreviewDefault from "../../../../go_live/useFetchStreamPreview.tsx";
 import useLiveStageData from "useLiveStageData.tsx";
-import _modDef18041 from "../../../../../../_runtime/metro/18041__.js";
-import _modDef18042 from "../../../../../../_runtime/metro/18042__.js";
+import _modDef18104 from "../../../../../../_runtime/metro/18104__.js";
+import _modDef18105 from "../../../../../../_runtime/metro/18105__.js";
 import HappeningNowAvatarStack from "HappeningNowAvatarStack.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import StageInstanceStore from "../../../../stage_channels/StageInstanceStore.tsx";
@@ -128,42 +128,42 @@ function IconOrPreview(arg0) {
       let obj3 = { style: memo, children: null };
       const obj8 = { stream, children: null, style: null, ctaText: null, disabled: true };
       ({ cardImageStreamLive: obj13.style, stageStreamLiveText: obj13.textStyle } = tmp);
-      obj8.children = closure_10(tmp28(1187).LiveTag, { style: null, textStyle: null, allowFontScaling: false });
+      obj8.children = closure_10(tmp28(1188).LiveTag, { style: null, textStyle: null, allowFontScaling: false });
       obj8.style = tmp.cardImageStreamPreview;
-      const intl5 = tmp28(1112).intl;
-      obj8.ctaText = intl5.string(tmp28(1112).t["7Xq/nV"]);
-      obj3.children = closure_10(tmp2(14283), obj8);
+      const intl5 = tmp28(1113).intl;
+      obj8.ctaText = intl5.string(tmp28(1113).t["7Xq/nV"]);
+      obj3.children = closure_10(tmp2(14348), obj8);
       return closure_10(closure_4, obj3);
     } else {
-      if (tmp2(10418)(activity)) {
-        const intl4 = tmp28(1112).intl;
-        let stringResult = intl4.string(tmp28(1112).t.rmnkz4);
+      if (tmp2(10484)(activity)) {
+        const intl4 = tmp28(1113).intl;
+        let stringResult = intl4.string(tmp28(1113).t.rmnkz4);
       } else {
         let type;
         if (activity != null) {
           type = activity.type;
         }
-        if (type === tmp28(5538).ActivityTypes.LISTENING) {
-          const intl3 = tmp28(1112).intl;
-          stringResult = intl3.string(tmp28(1112).t.kUEnxN);
-        } else if (tmp2(15413)(activity)) {
-          const intl2 = tmp28(1112).intl;
-          stringResult = intl2.string(tmp28(1112).t.T0uYK9);
+        if (type === tmp28(5602).ActivityTypes.LISTENING) {
+          const intl3 = tmp28(1113).intl;
+          stringResult = intl3.string(tmp28(1113).t.kUEnxN);
+        } else if (tmp2(15483)(activity)) {
+          const intl2 = tmp28(1113).intl;
+          stringResult = intl2.string(tmp28(1113).t.T0uYK9);
         } else {
           let type1;
           if (activity != null) {
             type1 = activity.type;
           }
-          if (type1 !== tmp28(5538).ActivityTypes.CUSTOM_STATUS) {
-            const intl = tmp28(1112).intl;
-            stringResult = intl.string(tmp28(1112).t["2TbM/G"]);
+          if (type1 !== tmp28(5602).ActivityTypes.CUSTOM_STATUS) {
+            const intl = tmp28(1113).intl;
+            stringResult = intl.string(tmp28(1113).t["2TbM/G"]);
           }
         }
       }
       const obj10 = { style: memo, accessibilityLabel: stringResult, children: null };
       const obj11 = { style: tmp35, children: null };
       const obj12 = { style: tmp.cardImageAsset, source: memoizedImageSourceResult };
-      obj11.children = closure_10(tmp2(5866), obj12);
+      obj11.children = closure_10(tmp2(5930), obj12);
       obj10.children = closure_10(closure_4, obj11);
       return closure_10(closure_4, obj10);
     }
@@ -178,7 +178,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18051);
+      tmp2Result4 = tmp2(18114);
     }
   }
 }
@@ -200,7 +200,7 @@ function StageStreamAvatars(stage) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, View: closure_4 } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17147);
+const HappeningNowConstants = fn(17210);
 ({
   HAPPENING_NOW_CONTENT_HEIGHT,
   HappeningNowCardTrackingType: metroImportDefault,
@@ -211,8 +211,8 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18041, _modDef18042];
-const createStyles = fn(5154);
+let items = [_modDef18104, _modDef18105];
+const createStyles = fn(5218);
 let obj = {
   content: { flexShrink: 1, gap: 2 },
   avatarStackContainer: {
@@ -372,13 +372,13 @@ export default noop.memo(function ActivityCard(userId) {
     obj2.destination_channel_id = channelId;
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     if (null != stream) {
-      asyncRequireImpl(12024, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
-      const promise2 = asyncRequireImpl(12024, dependencyMap.paths);
+      asyncRequireImpl(12091, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
+      const promise2 = asyncRequireImpl(12091, dependencyMap.paths);
     } else {
-      asyncRequireImpl(5723, dependencyMap.paths).then((result) =>
+      asyncRequireImpl(5787, dependencyMap.paths).then((result) =>
         result.default({ userId, localUser, sourceAnalyticsLocations }),
       );
-      const promise = asyncRequireImpl(5723, dependencyMap.paths);
+      const promise = asyncRequireImpl(5787, dependencyMap.paths);
     }
   }, items2);
   if (null == stateFromStores) {

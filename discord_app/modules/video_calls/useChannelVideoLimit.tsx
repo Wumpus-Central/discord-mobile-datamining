@@ -17,7 +17,7 @@ export default function useChannelVideoLimit(arg0) {
     items,
     () => {
       const result = SortedVoiceStateStore.countVoiceStatesForChannel(guildId.id);
-      guild = GuildStore.getGuild(guildId.getGuildId());
+      const guild = GuildStore.getGuild(guildId.getGuildId());
       if (null == guild) {
         let obj = { reachedLimit: false, limit: -1 };
       } else if (guildId.type === ChannelTypes.GUILD_STAGE_VOICE) {
@@ -37,7 +37,7 @@ export default function useChannelVideoLimit(arg0) {
 }
 export function getChannelVideoLimit(channel) {
   const result = SortedVoiceStateStore.countVoiceStatesForChannel(channel.id);
-  guild = GuildStore.getGuild(channel.getGuildId());
+  const guild = GuildStore.getGuild(channel.getGuildId());
   if (null == guild) {
     let obj = { reachedLimit: false, limit: -1 };
   } else if (channel.type === ChannelTypes.GUILD_STAGE_VOICE) {

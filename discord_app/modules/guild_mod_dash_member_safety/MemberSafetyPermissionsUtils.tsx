@@ -9,8 +9,8 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(5021).isGuildOwner;
-let closure_9 = fn(5090).MemberSafetyPagePermissions;
+const isGuildOwner = fn(5085).isGuildOwner;
+let closure_9 = fn(5154).MemberSafetyPagePermissions;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Permissions: closure_11 } = Constants);
 const size = fn(2);
@@ -23,7 +23,7 @@ export function getContextForPermission(arg0) {
     tmp = items;
   }
   [obj, obj2] = tmp;
-  guild = obj.getGuild(arg0);
+  const guild = obj.getGuild(arg0);
   const currentUser = obj2.getCurrentUser();
   const tmp4 = _slicedToArray(tmp, 2);
 }
@@ -38,7 +38,7 @@ export function canAccessMemberSafetyPage(arg0) {
     tmp = items1;
   }
   [obj, obj2] = tmp;
-  guild = obj.getGuild(arg0);
+  const guild = obj.getGuild(arg0);
   const currentUser = obj2.getCurrentUser();
   return false;
 }
@@ -53,7 +53,7 @@ export function hasBulkBanningPermissions(arg0) {
     tmp = items1;
   }
   [obj, obj2] = tmp;
-  guild = obj.getGuild(arg0);
+  const guild = obj.getGuild(arg0);
   const currentUser = obj2.getCurrentUser();
   return false;
 }
@@ -83,7 +83,7 @@ export function useCanAccessMemberSafetyPage(id) {
     () => {
       items = [GuildStore, UserStore];
       [obj, obj2] = items;
-      guild = obj.getGuild(closure_0);
+      const guild = obj.getGuild(closure_0);
       const currentUser = obj2.getCurrentUser();
       return false;
     },
@@ -100,7 +100,7 @@ export function useCanAccessBulkBanningFeature(arg0) {
     () => {
       items = [GuildStore, UserStore];
       [obj, obj2] = items;
-      guild = obj.getGuild(closure_0);
+      const guild = obj.getGuild(closure_0);
       const currentUser = obj2.getCurrentUser();
       return false;
     },
@@ -115,7 +115,7 @@ export function useCanAccessBulkBanningFeature(arg0) {
       () => {
         items = [GuildStore, UserStore];
         [obj, obj2] = items;
-        guild = obj.getGuild(closure_0);
+        const guild = obj.getGuild(closure_0);
         const currentUser = obj2.getCurrentUser();
         return false;
       },
@@ -131,7 +131,7 @@ export function useCanAccessInviteCodeFeature(arg0) {
   return require("initialize").useStateFromStores(
     items,
     () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let canResult = null != guild;
       if (canResult) {
         canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
@@ -142,7 +142,7 @@ export function useCanAccessInviteCodeFeature(arg0) {
   );
 }
 export function canBulkBanUser(arg0, user) {
-  guild = GuildStore.getGuild(arg0);
+  const guild = GuildStore.getGuild(arg0);
   let canManageUserResult = null != guild;
   if (canManageUserResult) {
     canManageUserResult = PermissionStore.canManageUser(constants2.BAN_MEMBERS, user, guild);
@@ -157,7 +157,7 @@ export function useCanBulkBanUser(arg0, arg1) {
   return require("initialize").useStateFromStores(
     items,
     () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let canManageUserResult = null != guild;
       if (canManageUserResult) {
         canManageUserResult = PermissionStore.canManageUser(constants2.BAN_MEMBERS, closure_1, guild);
@@ -177,7 +177,7 @@ export function useCanAccessBulkActions(guildId) {
     () => {
       items = [GuildStore, UserStore];
       [obj, obj2] = items;
-      guild = obj.getGuild(closure_0);
+      const guild = obj.getGuild(closure_0);
       const currentUser = obj2.getCurrentUser();
       return false;
     },
@@ -193,7 +193,7 @@ export function useCanAccessBulkActions(guildId) {
       () => {
         items = [GuildStore, UserStore];
         [obj, obj2] = items;
-        guild = obj.getGuild(closure_0);
+        const guild = obj.getGuild(closure_0);
         const currentUser = obj2.getCurrentUser();
         return false;
       },
@@ -215,7 +215,7 @@ export function useCanAccessBulkActions(guildId) {
     () => {
       items = [GuildStore, UserStore];
       [obj, obj2] = items;
-      guild = obj.getGuild(closure_0);
+      const guild = obj.getGuild(closure_0);
       const currentUser = obj2.getCurrentUser();
       return false;
     },
@@ -229,7 +229,7 @@ export function useCanAccessBulkActions(guildId) {
     () => {
       items = [GuildStore, UserStore];
       [obj, obj2] = items;
-      guild = obj.getGuild(closure_0);
+      const guild = obj.getGuild(closure_0);
       const currentUser = obj2.getCurrentUser();
       const obj3 = { role: PermissionStore.can(constants2.MANAGE_ROLES, undefined), kick: null, timeout: null };
       const tmp = _slicedToArray(items, 2);

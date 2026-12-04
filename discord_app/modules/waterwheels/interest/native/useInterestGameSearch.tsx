@@ -7,12 +7,12 @@ import GameAutocompleteStore from "../../../games/autocomplete/GameAutocompleteS
 
 require = fn;
 let closure_6 = [];
-const DEFAULT = fn(8927).GameSearchFilterGroup.DEFAULT;
+const DEFAULT = fn(8990).GameSearchFilterGroup.DEFAULT;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestGameSearch.tsx");
 
-export default function useInterestGameSearch(name) {
-  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
+export default function useInterestGameSearch(arr3) {
+  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3);
   require = result;
   [tmp4, tmp5] = first(noop.useState({ query: null, results: [], error: null }), 2);
   dependencyMap = tmp5;

@@ -3,7 +3,7 @@ import _modDef38 from "../../../../../_runtime/metro/00038__.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
 import PermissionUtilsAll from "../../../../utils/PermissionUtils.tsx";
 import AppAnalyticsUtils from "../../../app_analytics/AppAnalyticsUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
@@ -69,13 +69,13 @@ function RoleCreateScene() {
       if (first === closure_1_17) {
         num5 = 0;
       }
-      await tmp3(6541).createRole(stateFromStores.id, str, num5);
+      await tmp3(6605).createRole(stateFromStores.id, str, num5);
       if (1 === tmp7) {
         c2 = 0;
         closure_129_5(false);
-        const result = tmp3(5860).roleCreateFailedToast();
+        const result = tmp3(5924).roleCreateFailedToast();
         c4 = 3;
-        tmp3(5860);
+        tmp3(5924);
       } else if (arg0 === 1) {
         c4 = 3;
         throw value;
@@ -91,15 +91,15 @@ function RoleCreateScene() {
           if (null != selectedRoleId) {
             if (null != role) {
               if (null != guild) {
-                closure_0(5860).roleCreatedToast();
-                const obj5 = closure_0(5860);
-                closure_0(20662).setRoleJustCreated(true);
+                closure_0(5924).roleCreatedToast();
+                const obj5 = closure_0(5924);
+                closure_0(20734).setRoleJustCreated(true);
                 let STEP_MEMBERS = constants4.STEP_PERMISSIONS;
                 const guild2 = closure_2_12.getProps().guild;
                 closure_1(38)(null != guild2, "shouldSkipPermissions: Guild cannot be null");
                 currentUser = currentUser.getCurrentUser();
                 const tmp23 = closure_2_9(guild2, currentUser);
-                const obj6 = closure_0(20662);
+                const obj6 = closure_0(20734);
                 const obj2 = { permission: constants3.ADMINISTRATOR, user: currentUser, context: guild2 };
                 let tmp4 = !tmp23;
                 if (!tmp23) {
@@ -109,15 +109,15 @@ function RoleCreateScene() {
                   STEP_MEMBERS = constants4.STEP_MEMBERS;
                 }
                 closure_1_0.push(STEP_MEMBERS);
-                obj7 = c2(5091);
+                obj7 = c2(5155);
                 const obj3 = {
                   flow_type: constants2.GUILD_ROLE_CREATION_MODAL,
                   from_step: dependencyMap2[constants4.STEP_DISPLAY],
                   to_step: dependencyMap2[STEP_MEMBERS],
                   skip: false,
                 };
-                const tmp18Result = closure_1(1257);
-                const merged = Object.assign(closure_0(5535).collectGuildAnalyticsMetadata(guild.id));
+                const tmp18Result = closure_1(1258);
+                const merged = Object.assign(closure_0(5599).collectGuildAnalyticsMetadata(guild.id));
                 tmp18Result.track(constants.USER_FLOW_TRANSITION, obj3);
                 return false;
               }
@@ -134,7 +134,7 @@ function RoleCreateScene() {
   let obj3 = { title: null, subtitle: null, children: null };
   const callback2 = onSelect.useCallback(() => {
     React5.dismiss();
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18645, dependencyMap.paths), "RoleColorPicker", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18711, dependencyMap.paths), "RoleColorPicker", {
       color,
       onSelect,
     });
@@ -207,7 +207,7 @@ function RolePermissionTemplate() {
   let obj = navigation(onSelect[22]);
   items = [GuildSettingsStore];
   const stateFromStoresObject = navigation(onSelect[19]).useStateFromStoresObject(items, () => props.getProps());
-  guild = stateFromStoresObject.guild;
+  const guild = stateFromStoresObject.guild;
   closure_129_0 = guild;
   const selectedRoleId = stateFromStoresObject.selectedRoleId;
   stateFromStores(onSelect[20])(null != guild, "useGuildSettingsStoreGuildWithRole: Guild cannot be null");
@@ -291,7 +291,7 @@ function RoleMembers() {
   const stateFromStoresObject = navigation(pendingAdditions[19]).useStateFromStoresObject(items, () =>
     props.getProps(),
   );
-  guild = stateFromStoresObject.guild;
+  const guild = stateFromStoresObject.guild;
   closure_129_0 = guild;
   const selectedRoleId = stateFromStoresObject.selectedRoleId;
   stateFromStores(pendingAdditions[20])(null != guild, "useGuildSettingsStoreGuildWithRole: Guild cannot be null");
@@ -459,8 +459,8 @@ function ModalScene(hasSkipButton) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, Keyboard: closure_8 } = get_ActivityIndicator);
-const isGuildOwner = fn(5021).isGuildOwner;
-const GuildSettingsRoleConstants = fn(20665);
+const isGuildOwner = fn(5085).isGuildOwner;
+const GuildSettingsRoleConstants = fn(20737);
 ({
   PermissionTemplates: map1,
   DEFAULT_TEMPLATE_TYPE: closure_14,
@@ -480,9 +480,9 @@ let closure_23 = {
   titleContainer: { flexDirection: "row", justifyContent: "center", alignContent: "center", width: "100%" },
   title: { textAlign: "center", flex: 1 },
 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
-  container: { marginTop: fn(6845).NAV_BAR_HEIGHT, flexGrow: 1, paddingBottom: nativeDefault.space.PX_16 },
+  container: { marginTop: fn(6910).NAV_BAR_HEIGHT, flexGrow: 1, paddingBottom: nativeDefault.space.PX_16 },
   sceneHeader: { alignItems: "center", marginBottom: 8, marginHorizontal: 16 },
   sceneSubtitle: { textAlign: "center", paddingTop: 8, maxWidth: 400 },
   sceneContent: { flex: 1 },
@@ -493,7 +493,7 @@ let obj = {
   nextButton: null,
   nextButtonFloating: null,
 };
-let obj3 = { marginTop: fn(6845).NAV_BAR_HEIGHT, flexGrow: 1, paddingBottom: nativeDefault.space.PX_16 };
+let obj3 = { marginTop: fn(6910).NAV_BAR_HEIGHT, flexGrow: 1, paddingBottom: nativeDefault.space.PX_16 };
 obj.sceneInner = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.colorTrailing = { flexDirection: "row", alignItems: "center" };
 obj.colorBlock = { marginHorizontal: 0, marginVertical: 0, marginRight: 8, minWidth: 24, height: 24, borderRadius: 3 };
@@ -529,26 +529,26 @@ let closure_27 = noop.memo(function SceneTitle(step) {
   };
   const intl = util.intl;
   obj2.children = intl.format(util.t["8v/u0i"], { number: sum, total: keys.length });
-  obj.children = guild(Text_Text.Text, obj2);
-  return guild(metroImportDefault, obj);
+  obj.children = nativeID2(Text_Text.Text, obj2);
+  return nativeID2(metroImportDefault, obj);
 });
 const screens = {
   [obj7.STEP_DISPLAY]: {
     fullscreen: true,
     render() {
-      return guild(RoleCreateScene, {});
+      return nativeID2(RoleCreateScene, {});
     },
   },
   [obj7.STEP_PERMISSIONS]: {
     fullscreen: true,
     render() {
-      return guild(RolePermissionTemplate, {});
+      return nativeID2(RolePermissionTemplate, {});
     },
   },
   [obj7.STEP_MEMBERS]: {
     fullscreen: true,
     render() {
-      return guild(RoleMembers, {});
+      return nativeID2(RoleMembers, {});
     },
   },
 };
@@ -570,5 +570,5 @@ export default function GuildSettingsRoleCreateModal() {
     const merged = Object.assign(AppAnalyticsUtils.collectGuildAnalyticsMetadata(stateFromStores.id));
     obj.track(constants.USER_FLOW_TRANSITION, obj2);
   });
-  return closure_21(stateFromStores(7271).Navigator, { screens, initialRouteName: obj7.STEP_DISPLAY });
+  return closure_21(stateFromStores(7336).Navigator, { screens, initialRouteName: obj7.STEP_DISPLAY });
 }

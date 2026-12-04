@@ -1,12 +1,12 @@
 // discord_app/modules/activities/panel/native/MinimizeActivityButton.tsx
-import _modDef12679 from "../../../../../_runtime/metro/12679__.js";
+import _modDef12746 from "../../../../../_runtime/metro/12746__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const View = fn(17).View;
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ buttonParent: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/panel/native/MinimizeActivityButton.tsx");
@@ -21,7 +21,7 @@ export default noop.memo(function MinimizeActivityButton(arg0) {
     if ("" !== activityName) {
       const obj2 = { style: tmp2.buttonParent, children: null };
       const obj3 = {
-        icon: _modDef12679,
+        icon: _modDef12746,
         accessibilityLabel: null,
         onPress: null,
         text: null,
@@ -30,12 +30,12 @@ export default noop.memo(function MinimizeActivityButton(arg0) {
         maxFontSizeMultiplier: 1,
         shrink: true,
       };
-      const intl2 = setMode(1112).intl;
-      obj3.accessibilityLabel = intl2.string(setMode(1112).t.brPQ5U);
+      const intl2 = setMode(1113).intl;
+      obj3.accessibilityLabel = intl2.string(setMode(1113).t.brPQ5U);
       obj3.onPress = callback;
       obj3.text = activityName;
-      obj2.children = jsx(setMode(5686).Button, {
-        icon: _modDef12679,
+      obj2.children = jsx(setMode(5750).Button, {
+        icon: _modDef12746,
         accessibilityLabel: null,
         onPress: null,
         text: null,
@@ -49,18 +49,18 @@ export default noop.memo(function MinimizeActivityButton(arg0) {
     return tmp3;
   }
   const obj = {
-    icon: _modDef12679,
+    icon: _modDef12746,
     accessibilityLabel: null,
     onPress: null,
     size: "sm",
     variant: "secondary-overlay",
     maxFontSizeMultiplier: 1,
   };
-  const intl = setMode(1112).intl;
-  obj.accessibilityLabel = intl.string(setMode(1112).t.brPQ5U);
+  const intl = setMode(1113).intl;
+  obj.accessibilityLabel = intl.string(setMode(1113).t.brPQ5U);
   obj.onPress = callback;
-  tmp3 = jsx(setMode(8003).IconButton, {
-    icon: _modDef12679,
+  tmp3 = jsx(setMode(8068).IconButton, {
+    icon: _modDef12746,
     accessibilityLabel: null,
     onPress: null,
     size: "sm",

@@ -5,7 +5,7 @@ import HotspotStore from "../../modules/hotspot/HotspotStore.tsx";
 import GuildStore from "../GuildStore.tsx";
 
 function checkGuildIsHub(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let tmp2 = null != guild;
   if (tmp2) {
     const features = guild.features;

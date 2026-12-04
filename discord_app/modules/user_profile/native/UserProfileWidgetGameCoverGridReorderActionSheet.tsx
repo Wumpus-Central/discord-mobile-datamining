@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetGameCoverGridReorderActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/06926_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06991_LegacyBaseButton.js";
 import WidgetUtils from "../WidgetUtils.tsx";
 import useGameNameAndCoverImageDefault from "../../games/hooks/useGameNameAndCoverImage.tsx";
 import GameCoverImageDefault from "GameCoverImage.tsx";
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { dragHandle: { position: "absolute", top: nativeDefault.space.PX_8, start: 0 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = noop.memo(function ReorderableGameCover(arg0) {
@@ -106,5 +106,5 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
   }
   obj4.children = isMeasured;
   obj3.children = closure_6(View, obj4);
-  return closure_6(require("UserProfileGridReorderActionSheet"), obj3);
+  return closure_6(require("UserProfileCustomDragReorderActionSheet"), obj3);
 }

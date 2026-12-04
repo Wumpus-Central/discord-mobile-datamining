@@ -11,7 +11,7 @@ get_ActivityIndicator = fn(17);
 let GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles({
   container: { flex: 1, height: "100%" },
   modal: { height: "100%", flex: 1, justifyContent: "space-between" },
@@ -32,7 +32,7 @@ export function EnableCommunityModalScreen(arg0) {
   ({ disableNextStep, children } = arg0);
   const tmp = closure_10();
   items = [isScreenReaderEnabled];
-  guild = require("initialize").useStateFromStoresObject(items, () => isScreenReaderEnabled.getProps()).guild;
+  const guild = require("initialize").useStateFromStoresObject(items, () => isScreenReaderEnabled.getProps()).guild;
   let hasItem;
   if (guild != null) {
     const features = guild.features;

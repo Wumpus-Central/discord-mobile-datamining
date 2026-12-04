@@ -23,6 +23,9 @@ export function useICYMIEnabled(TabsNavigator) {
 export function getICYMIEnabled(ICYMIManager) {
   return WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled(ICYMIManager);
 }
+export function isLegacyICYMIAccessEnabled() {
+  return false;
+}
 export function icymiEnabled(customScores) {
   return WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled(customScores);
 }

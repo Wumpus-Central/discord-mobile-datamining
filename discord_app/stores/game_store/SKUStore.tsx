@@ -26,9 +26,13 @@ function addSku(sku) {
     if (tmp7) {
       fromServer.eligibleOffers = value.eligibleOffers;
     }
+    if (tmp8) {
+      fromServer.googleSkuIds = value.googleSkuIds;
+    }
     tmp3 = null == fromServer.price && null != value.price;
     tmp6 = null == fromServer.orbsReward && null != value.orbsReward;
     tmp7 = 0 === fromServer.eligibleOffers.length && value.eligibleOffers.length > 0;
+    tmp8 = null == fromServer.googleSkuIds && null != value.googleSkuIds;
   }
   let result = map1.set(sku.id, fromServer);
   set.delete(sku.id);

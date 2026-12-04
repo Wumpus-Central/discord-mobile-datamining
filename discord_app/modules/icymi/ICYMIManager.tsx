@@ -68,7 +68,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
               let _clearTimeout = clearTimeout;
               clearTimeout(timeout);
             }
-            timeout = setTimeout(/* F111648 */ function() { ... }, 15 * closure_1_1(closure_1_2[2]).Millis.MINUTE);
+            timeout = setTimeout(/* F111950 */ function() { ... }, 15 * closure_1_1(closure_1_2[2]).Millis.MINUTE);
             obj = closure_1_0(closure_1_2[0]);
           }, 15 * closure_1_1(closure_1_2[2]).Millis.MINUTE);
           obj = closure_1_0(closure_1_2[0]);
@@ -78,8 +78,13 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
       obj = closure_1_0(closure_1_2[0]);
     }, 15 * DurationsDefault.Millis.MINUTE);
     tmpResult = WaterwheelsDiscoverExperiment;
-    const guildChannelScores = ICYMIActionCreatorsDefault.getGuildChannelScores();
-    const recommendedGuilds = ICYMIActionCreatorsDefault.getRecommendedGuilds();
+    if (!tmpResult2.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
+      const guildChannelScores = ICYMIActionCreatorsDefault.getGuildChannelScores();
+      const tmp11Result = ICYMIActionCreatorsDefault;
+      const recommendedGuilds = ICYMIActionCreatorsDefault.getRecommendedGuilds();
+      const tmp11Result2 = ICYMIActionCreatorsDefault;
+    }
+    tmpResult2 = WaterwheelsDiscoverExperiment;
   }
   obj = ICYMIExperiment;
 };

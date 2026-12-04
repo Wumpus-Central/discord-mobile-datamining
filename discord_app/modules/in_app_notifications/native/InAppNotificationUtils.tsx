@@ -1,13 +1,13 @@
 // discord_app/modules/in_app_notifications/native/InAppNotificationUtils.tsx
 import apply from "../../../../_runtime/00012_apply.js";
 import DurationsDefault from "../../../utils/Durations.tsx";
-import v1 from "../../../../_runtime/01270_v1.js";
+import v1 from "../../../../_runtime/01271_v1.js";
 import AppAnalyticsUtilsDefault from "../../app_analytics/AppAnalyticsUtils.tsx";
 import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const REACTION_MILESTONE_COUNTS = fn(10693).REACTION_MILESTONE_COUNTS;
+const REACTION_MILESTONE_COUNTS = fn(10760).REACTION_MILESTONE_COUNTS;
 const Constants = fn(1071);
 ({
   AnalyticEvents: hasOwnProperty,
@@ -175,7 +175,7 @@ export function extractMetadataFromNotification(c0) {
           }
         }
       }
-      guild = _require.guild;
+      const guild = _require.guild;
       let id2;
       if (guild != null) {
         id2 = guild.id;

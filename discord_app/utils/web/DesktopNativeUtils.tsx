@@ -928,7 +928,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             closure_129_0 = undefined;
             closure_129_1 = undefined;
             closure_129_2 = undefined;
-            tmp2(38)(closure_0(1380).isPlatformEmbedded, "Copy image method called outside native app");
+            tmp2(38)(closure_0(1381).isPlatformEmbedded, "Copy image method called outside native app");
             tmp2(38)(typeof DiscordNative.clipboard.copyImage === "function", "Copy image not supported");
             c3 = 1;
             c4 = 1;
@@ -945,7 +945,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             return obj5;
           } else {
             closure_129_0 = value;
-            closure_129_1 = closure_0(6583).decideFileExtension(closure_130_0, closure_130_1);
+            closure_129_1 = closure_0(6647).decideFileExtension(closure_130_0, closure_130_1);
             if (null != closure_129_1) {
               if (set2.has(closure_129_1)) {
                 closure_0 = closure_130_1;
@@ -982,7 +982,7 @@ obj2.copyImage = function copyImage(arg0, arg1) {
             }
             const _HermesInternal = HermesInternal;
             combined = "image." + closure_129_1;
-            const obj11 = closure_0(6583);
+            const obj11 = closure_0(6647);
           }
         } else if (2 === tmp5) {
           if (arg0 === 1) {
@@ -1151,10 +1151,10 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
             closure_133_3 = undefined;
             closure_133_4 = undefined;
             closure_133_5 = undefined;
-            png(38)(unknown(1380).isPlatformEmbedded, "Save image method called outside native app");
+            png(38)(unknown(1381).isPlatformEmbedded, "Save image method called outside native app");
             const tmp84 = png(38);
             let tmp54 = closure_0;
-            const toURLSafeResult = png(1381).toURLSafe(closure_0);
+            const toURLSafeResult = png(1382).toURLSafe(closure_0);
             if (null == toURLSafeResult) {
               c10 = 3;
               const obj4 = { value: constants.ERRORED, done: true };
@@ -1179,7 +1179,7 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const str3 = str2.replace(closure_1_21, "");
               } else if (!str.includes(".")) {
-                const decideFileExtensionResult = unknown(6583).decideFileExtension(tmp54, closure_1);
+                const decideFileExtensionResult = unknown(6647).decideFileExtension(tmp54, closure_1);
                 dependencyMap = decideFileExtensionResult;
                 png = dependencyMap;
                 if (dependencyMap == null) {
@@ -1187,13 +1187,13 @@ obj2.saveImage = function saveImage(arg0, arg1, arg2) {
                 }
                 const _HermesInternal = HermesInternal;
                 closure_133_0 = "" + str + "." + png;
-                const obj9 = unknown(6583);
+                const obj9 = unknown(6647);
               }
               tmp54 = getImageData(tmp54);
               c9 = 1;
               c10 = 1;
             }
-            const obj13 = png(1381);
+            const obj13 = png(1382);
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -1403,8 +1403,8 @@ obj2.downloadMLModelFile = function downloadMLModelFile(arg0, arg1, arg2) {
   closure_1 = arg1;
   closure_2 = arg2;
   return (async () => {
-    v1(38)(v3(1380).isPlatformEmbedded, "Download ML model file method called outside native app");
-    v1(38)(null != v1(1381).toURLSafe(closure_0), "Could not download ML model, fileSrc was not a valid path");
+    v1(38)(v3(1381).isPlatformEmbedded, "Download ML model file method called outside native app");
+    v1(38)(null != v1(1382).toURLSafe(closure_0), "Could not download ML model, fileSrc was not a valid path");
     fileManager = fileManager.fileManager;
     await fileManager.maybeDownloadMLModelFile(closure_0, closure_1, closure_2);
     return value;
@@ -1438,8 +1438,8 @@ obj2.downloadClipsFile = function downloadClipsFile(arg0, arg1, arg2) {
   closure_1 = arg1;
   closure_2 = arg2;
   return (async () => {
-    v1(38)(v3(1380).isPlatformEmbedded, "Download clips file method called outside native app");
-    v1(38)(null != v1(1381).toURLSafe(closure_0), "Could not download clips file, fileSrc was not a valid path");
+    v1(38)(v3(1381).isPlatformEmbedded, "Download clips file method called outside native app");
+    v1(38)(null != v1(1382).toURLSafe(closure_0), "Could not download clips file, fileSrc was not a valid path");
     fileManager = fileManager.fileManager;
     await fileManager.maybeDownloadClipsFile(closure_0, closure_1, closure_2);
     return value;
@@ -1480,8 +1480,8 @@ obj2.downloadOpenH264 = function downloadOpenH264(arg0, arg1, arg2, arg3) {
   closure_2 = arg2;
   closure_3 = arg3;
   return (async () => {
-    v1(38)(v3(1380).isPlatformEmbedded, "Download OpenH264 file method called outside native app");
-    v1(38)(null != v1(1381).toURLSafe(closure_0), "Could not download OpenH264, fileSrc was not a valid path");
+    v1(38)(v3(1381).isPlatformEmbedded, "Download OpenH264 file method called outside native app");
+    v1(38)(null != v1(1382).toURLSafe(closure_0), "Could not download OpenH264, fileSrc was not a valid path");
     fileManager = fileManager.fileManager;
     await fileManager.maybeDownloadOpenH264(closure_0, closure_1, closure_2, closure_3);
     return value;
@@ -1910,6 +1910,144 @@ obj2.setOpenH264Enabled = function setOpenH264Enabled(arg0) {
 obj2.setChromiumSwitches = function setChromiumSwitches(arg0) {
   const gpuSettings = DiscordNative.gpuSettings;
   gpuSettings.setChromiumSwitches(arg0);
+};
+obj2.updatePhoenix = function updatePhoenix() {
+  let updatePhoenixResult;
+  if (DiscordNative != null) {
+    const app = DiscordNative.app;
+    const updatePhoenix = app.updatePhoenix;
+    if (updatePhoenix != null) {
+      updatePhoenixResult = updatePhoenix();
+    }
+  }
+  if (updatePhoenixResult == null) {
+    updatePhoenixResult = Promise.resolve(undefined);
+  }
+  return updatePhoenixResult;
+};
+obj2.canSwitchDistribution = function canSwitchDistribution() {
+  let prop;
+  if (DiscordNative != null) {
+    prop = DiscordNative.app.beginDistributionSwitch;
+  }
+  return typeof prop === "function";
+};
+obj2.beginDistributionSwitch = function beginDistributionSwitch(arg0) {
+  let result;
+  if (DiscordNative != null) {
+    const app = DiscordNative.app;
+    const beginDistributionSwitch = app.beginDistributionSwitch;
+    if (beginDistributionSwitch != null) {
+      result = beginDistributionSwitch(arg0);
+    }
+  }
+  if (result == null) {
+    result = Promise.resolve(undefined);
+  }
+  return result;
+};
+obj2.finishDistributionSwitch = function finishDistributionSwitch(arg0) {
+  let result;
+  if (DiscordNative != null) {
+    const app = DiscordNative.app;
+    const finishDistributionSwitch = app.finishDistributionSwitch;
+    if (finishDistributionSwitch != null) {
+      result = finishDistributionSwitch(arg0);
+    }
+  }
+  if (result == null) {
+    result = Promise.resolve();
+  }
+  return result;
+};
+obj2.isPhoenixInstalled = function isPhoenixInstalled() {
+  let isPhoenixInstalledResult;
+  if (DiscordNative != null) {
+    const app = DiscordNative.app;
+    const isPhoenixInstalled = app.isPhoenixInstalled;
+    if (isPhoenixInstalled != null) {
+      isPhoenixInstalledResult = isPhoenixInstalled();
+    }
+  }
+  if (isPhoenixInstalledResult == null) {
+    isPhoenixInstalledResult = Promise.resolve(undefined);
+  }
+  return isPhoenixInstalledResult;
+};
+obj2.selectLauncherDistribution = function selectLauncherDistribution(arg0) {
+  let launcherDistribution;
+  if (DiscordNative != null) {
+    const app = DiscordNative.app;
+    const selectLauncherDistribution = app.selectLauncherDistribution;
+    if (selectLauncherDistribution != null) {
+      launcherDistribution = selectLauncherDistribution(arg0);
+    }
+  }
+  if (launcherDistribution == null) {
+    launcherDistribution = Promise.resolve(undefined);
+  }
+  return launcherDistribution;
+};
+obj2.canInstallPhoenix = function canInstallPhoenix() {
+  return (async () => {
+    if (c0 === 2) {
+      c0 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c0 = 2;
+        if (0 === c1) {
+          if (arg0 === 1) {
+            c0 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c0 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            app = undefined;
+            if (app != null) {
+              app = app.app;
+            }
+            let updatePhoenix;
+            if (app != null) {
+              updatePhoenix = app.updatePhoenix;
+            }
+            let tmp8 = null != updatePhoenix;
+            if (tmp8) {
+              tmp8 = null != app.canInstallPhoenix;
+            }
+            if (tmp8) {
+              c1 = 1;
+              c0 = 1;
+              const obj4 = { value: app.canInstallPhoenix(), done: false };
+              return obj4;
+            } else {
+              c0 = 3;
+            }
+          }
+        } else if (arg0 === 1) {
+          c0 = 3;
+          throw value;
+        }
+        c0 = 3;
+        const obj = { value, done: true };
+        return obj;
+      } catch (tmp10) {
+        c0 = tmp;
+        throw tmp10;
+      }
+    }
+  })();
 };
 obj2.getOpenOnStart = function getOpenOnStart() {
   return (async (arg0) => {

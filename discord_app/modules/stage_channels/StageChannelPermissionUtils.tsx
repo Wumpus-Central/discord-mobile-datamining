@@ -12,7 +12,7 @@ import StageInstanceStore from "StageInstanceStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const isGuildOwner = fn(5021).isGuildOwner;
+const isGuildOwner = fn(5085).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Permissions: closure_11 } = Constants);
 const size = fn(2);
@@ -103,7 +103,7 @@ export function useCanCreateStageChannelByGuild(guildId) {
     items,
     () => {
       const id = AuthenticationStore.getId();
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let tmp3 = null != guild;
       if (tmp3) {
         const features = guild.features;

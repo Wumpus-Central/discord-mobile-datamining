@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: {
     flex: 1,
@@ -47,7 +47,7 @@ const obj5 = {
   paddingTop: null,
   paddingBottom: null,
 };
-const PlatformUtils = fn(1380);
+const PlatformUtils = fn(1381);
 let num = 2;
 if (PlatformUtils.isAndroid()) {
   num = 0;

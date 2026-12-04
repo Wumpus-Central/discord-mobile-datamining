@@ -50,21 +50,21 @@ export default function useActivityShelfItemsSorting(arg0) {
       const embeddedActivityConfig = tmp.application.embeddedActivityConfig;
       let label_type;
       if (embeddedActivityConfig != null) {
-        const obj = items(1380);
-        const tmp7 = embeddedActivityConfig.client_platform_config[closure_1(11993)(undefined, obj.getOS(obj))];
+        const obj = items(1381);
+        const tmp7 = embeddedActivityConfig.client_platform_config[closure_1(12060)(undefined, obj.getOS(obj))];
         if (tmp7 != null) {
           label_type = tmp7.label_type;
         }
-        const tmp5 = closure_1(11993);
+        const tmp5 = closure_1(12060);
       }
       let tmp8 = null != label_type;
       if (tmp8) {
         tmp8 =
-          label_type === items(2121).EmbeddedActivityLabelTypes.NEW ||
-          label_type === items(2121).EmbeddedActivityLabelTypes.UPDATED;
+          label_type === items(2122).EmbeddedActivityLabelTypes.NEW ||
+          label_type === items(2122).EmbeddedActivityLabelTypes.UPDATED;
         const tmp11 =
-          label_type === items(2121).EmbeddedActivityLabelTypes.NEW ||
-          label_type === items(2121).EmbeddedActivityLabelTypes.UPDATED;
+          label_type === items(2122).EmbeddedActivityLabelTypes.NEW ||
+          label_type === items(2122).EmbeddedActivityLabelTypes.UPDATED;
       }
       return tmp8;
     });

@@ -12,9 +12,9 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 require = fn;
 const jsx = fn(21).jsx;
 let obj = {
-  channel: fn(6088).SelectOptionType.CHANNEL,
-  role: fn(6088).SelectOptionType.ROLE,
-  user: fn(6088).SelectOptionType.USER,
+  channel: fn(6152).SelectOptionType.CHANNEL,
+  role: fn(6152).SelectOptionType.ROLE,
+  user: fn(6152).SelectOptionType.USER,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/guild_pickers/native/ConjureGuildPickerSheet.tsx");
@@ -27,7 +27,7 @@ export default function ConjureGuildPickerSheet(guildId) {
   const onSubmit = guildId.onSubmit;
   GuildStore = undefined;
   closure_9 = undefined;
-  guild = undefined;
+  let guild;
   closure_11 = undefined;
   closure_12 = undefined;
   set = undefined;

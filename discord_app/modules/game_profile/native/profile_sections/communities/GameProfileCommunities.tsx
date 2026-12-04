@@ -20,15 +20,15 @@ const GameProfileCommunitiesLocaleFilterActionSheetDefault = GameProfileCommunit
 require = fn;
 const View = fn(17).View;
 const JoinGuildSources = fn(1071).JoinGuildSources;
-const isStaticChannelRoute = fn(5010).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5074).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   container: {
     marginTop: nativeDefault.modules.mobile.SHEET_HANDLE_HEIGHT,
     padding: nativeDefault.space.PX_16,
-    maxWidth: fn(9330).MOBILE_GAME_PROFILE_MAX_WIDTH,
+    maxWidth: fn(9393).MOBILE_GAME_PROFILE_MAX_WIDTH,
     alignSelf: "center",
     width: "100%",
     gap: nativeDefault.space.PX_8,
@@ -40,7 +40,7 @@ let obj = {
 let obj3 = {
   marginTop: nativeDefault.modules.mobile.SHEET_HANDLE_HEIGHT,
   padding: nativeDefault.space.PX_16,
-  maxWidth: fn(9330).MOBILE_GAME_PROFILE_MAX_WIDTH,
+  maxWidth: fn(9393).MOBILE_GAME_PROFILE_MAX_WIDTH,
   alignSelf: "center",
   width: "100%",
   gap: nativeDefault.space.PX_8,
@@ -66,7 +66,7 @@ obj.list = { gap: nativeDefault.space.PX_12 };
 let closure_13 = createStyles.createStyles(obj);
 let closure_14 = noop.memo(function GameProfileCommunityCard(gameId) {
   gameId = gameId.gameId;
-  guild = gameId.guild;
+  let guild = gameId.guild;
   const viewId = gameId.viewId;
   const scrollY = gameId.scrollY;
   const trackAction = gameId.trackAction;
@@ -284,21 +284,21 @@ export default function GameProfileCommunities(game) {
     style: tmp.heading,
     children: null,
   };
-  const intl = game(1112).intl;
-  obj3.children = intl.string(game(1112).t.r6bvTh);
-  const items1 = [closure_11(game(5672).Heading, obj3)];
+  const intl = game(1113).intl;
+  obj3.children = intl.string(game(1113).t.r6bvTh);
+  const items1 = [closure_11(game(5736).Heading, obj3)];
   if (showLocaleFilter) {
     const obj4 = {
       size: "sm",
       variant: "secondary",
-      icon: closure_11(tmp12(9517).LanguageIcon, { size: "sm" }),
+      icon: closure_11(tmp12(9580).LanguageIcon, { size: "sm" }),
       accessibilityLabel: null,
       onPress: null,
     };
-    const intl2 = tmp12(1112).intl;
-    obj4.accessibilityLabel = intl2.string(tmp12(1112).t.OlOHDH);
+    const intl2 = tmp12(1113).intl;
+    obj4.accessibilityLabel = intl2.string(tmp12(1113).t.OlOHDH);
     obj4.onPress = callback;
-    showLocaleFilter = closure_11(tmp12(8003).IconButton, obj4);
+    showLocaleFilter = closure_11(tmp12(8068).IconButton, obj4);
   }
   items1[1] = showLocaleFilter;
   obj2.children = items1;

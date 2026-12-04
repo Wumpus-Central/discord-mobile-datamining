@@ -9,14 +9,22 @@ const result = size.fileFinishedImporting("modules/embedded_apps/native/componen
 export default function ComponentOwnedWebView(applicationId) {
   const iframeId = applicationId.iframeId;
   const onDisallowedNavigation = applicationId.onDisallowedNavigation;
+  const onPageLoaded = applicationId.onPageLoaded;
   const contextSource = applicationId.contextSource;
   const activityUrl = applicationId.activityUrl;
   const merged = Object.assign(
     applicationId,
-    Object.assign({ iframeId: 0, onDisallowedNavigation: 0, contextSource: 0, activityUrl: 0, applicationId: 0 }),
+    Object.assign({
+      iframeId: 0,
+      onDisallowedNavigation: 0,
+      onPageLoaded: 0,
+      contextSource: 0,
+      activityUrl: 0,
+      applicationId: 0,
+    }),
   );
   items = [activityUrl];
-  const memo = activityUrl.useMemo(() => {
+  const memo = contextSource.useMemo(() => {
     try {
       const _URL = URL;
       const uRL = new URL(activityUrl);
@@ -25,19 +33,21 @@ export default function ComponentOwnedWebView(applicationId) {
       return activityUrl;
     }
   }, items);
-  activityUrl.useRef(contextSource);
-  closure_6 = activityUrl.useRef(memo);
-  closure_7 = activityUrl.useRef(onDisallowedNavigation);
-  const effect = activityUrl.useEffect(() => {
-    closure_5.current = contextSource;
-    closure_6.current = memo;
-    closure_7.current = onDisallowedNavigation;
+  contextSource.useRef(contextSource);
+  closure_7 = contextSource.useRef(memo);
+  closure_8 = contextSource.useRef(onDisallowedNavigation);
+  closure_9 = contextSource.useRef(onPageLoaded);
+  const effect = contextSource.useEffect(() => {
+    closure_9.current = onPageLoaded;
+    closure_6.current = contextSource;
+    closure_7.current = memo;
+    closure_8.current = onDisallowedNavigation;
   });
   const items1 = [iframeId];
-  const memo1 = activityUrl.useMemo(() => onDisallowedNavigation(contextSource[2])(), items1);
+  const memo1 = contextSource.useMemo(() => onDisallowedNavigation(onPageLoaded[2])(), items1);
   const items2 = [iframeId, memo1];
-  const effect1 = activityUrl.useEffect(() => {
-    closure_0 = onDisallowedNavigation(contextSource[3])(closure_0, {
+  const effect1 = contextSource.useEffect(() => {
+    closure_0 = onDisallowedNavigation(onPageLoaded[3])(closure_0, {
       contextSource: ref.current,
       getOrigin() {
         return ref.current;
@@ -45,12 +55,20 @@ export default function ComponentOwnedWebView(applicationId) {
       onDisallowedNavigation() {
         return ref2.current();
       },
+      onPageLoaded() {
+        const current = ref3.current;
+        let currentResult;
+        if (current != null) {
+          currentResult = current();
+        }
+        return currentResult;
+      },
       shellBridgeSecret: memo1,
     });
     return () => closure_0.release();
   }, items2);
   const merged1 = Object.assign(merged);
-  return memo(iframeId(contextSource[4]).BaseEmbeddedAppWebView, {
+  return activityUrl(iframeId(onPageLoaded[4]).BaseEmbeddedAppWebView, {
     iframeId,
     shellBridgeSecret: memo1,
     activityUrl,

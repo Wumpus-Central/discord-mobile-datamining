@@ -6,14 +6,14 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const Constants = fn(1071);
 ({ NOOP_NULL: closure_4, UserSettingsSections } = Constants);
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.xZEzbu);
   },
-  parent: fn(8379).MobileUserSettings.ACCOUNT,
-  usePredicate: fn(16412).useIs2FAEnabled,
+  parent: fn(8444).MobileUserSettings.ACCOUNT,
+  usePredicate: fn(16479).useIs2FAEnabled,
   usePreNavigationAction: function useOnViewBackups() {
     return noop.useCallback((arg0) => {
       closure_0 = arg0;
@@ -35,17 +35,17 @@ const route = SettingBuilders.createRoute({
               confirmColor: null,
               useKeyboardAwareWrapper: true,
             };
-            const intl = onSuccess(1112).intl;
-            obj.title = intl.string(onSuccess(1112).t["mGppp/"]);
-            const intl2 = onSuccess(1112).intl;
-            obj.helpText = intl2.string(onSuccess(1112).t["37S9yU"]);
-            const intl3 = onSuccess(1112).intl;
-            obj.inputLabel = intl3.string(onSuccess(1112).t.TjGb4Q);
+            const intl = onSuccess(1113).intl;
+            obj.title = intl.string(onSuccess(1113).t["mGppp/"]);
+            const intl2 = onSuccess(1113).intl;
+            obj.helpText = intl2.string(onSuccess(1113).t["37S9yU"]);
+            const intl3 = onSuccess(1113).intl;
+            obj.inputLabel = intl3.string(onSuccess(1113).t.TjGb4Q);
             obj.onSuccess = onSuccess;
-            const intl4 = onSuccess(1112).intl;
-            obj.actionText = intl4.string(onSuccess(1112).t.geKm7t);
-            obj.confirmColor = onSuccess(1187).ButtonColors.BRAND;
-            closure_2_1(16502)(obj);
+            const intl4 = onSuccess(1113).intl;
+            obj.actionText = intl4.string(onSuccess(1113).t.geKm7t);
+            obj.confirmColor = onSuccess(1188).ButtonColors.BRAND;
+            closure_2_1(16569)(obj);
           });
         },
         onSuccess,
@@ -56,14 +56,14 @@ const route = SettingBuilders.createRoute({
         confirmColor: null,
         useKeyboardAwareWrapper: true,
       };
-      let intl = closure_0(1112).intl;
-      obj.title = intl.string(closure_0(1112).t.PsQmzU);
-      let intl2 = closure_0(1112).intl;
-      obj.inputLabel = intl2.string(closure_0(1112).t["CIGa+7"]);
-      let intl3 = closure_0(1112).intl;
-      obj.actionText = intl3.string(closure_0(1112).t.PDTjLN);
-      obj.confirmColor = closure_0(1187).ButtonColors.BRAND;
-      closure_1(16502)(obj);
+      let intl = closure_0(1113).intl;
+      obj.title = intl.string(closure_0(1113).t.PsQmzU);
+      let intl2 = closure_0(1113).intl;
+      obj.inputLabel = intl2.string(closure_0(1113).t["CIGa+7"]);
+      let intl3 = closure_0(1113).intl;
+      obj.actionText = intl3.string(closure_0(1113).t.PDTjLN);
+      obj.confirmColor = closure_0(1188).ButtonColors.BRAND;
+      closure_1(16569)(obj);
       return false;
     }, []);
   },

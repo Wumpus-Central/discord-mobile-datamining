@@ -33,8 +33,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 import GuildSettingsStore from "../GuildSettingsStore.tsx";
 
 require = fn;
-let closure_3 = fn(5021).isGuildOwnerWithRequiredMfaLevel;
-const GuildChannelStore = fn(5084);
+let closure_3 = fn(5085).isGuildOwnerWithRequiredMfaLevel;
+const GuildChannelStore = fn(5148);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: hasOwnProperty, GUILD_VOCAL_CHANNELS_KEY: closure_6 } = GuildChannelStore);
 const Constants = fn(1071);
 ({
@@ -49,7 +49,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_20, jsxs: closure_21, Fragment: closure_22 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   overview: { flex: 1 },
   overviewContent: { paddingTop: 16 },
@@ -135,7 +135,7 @@ class GuildSettingsModalOverview extends PureComponent {
     };
     applyArgumentsResult.handleSystemChannelChange = function handleSystemChannelChange() {
       const props = applyArgumentsResult.props;
-      guild = props.guild;
+      const guild = props.guild;
       let systemChannel = props.systemChannel;
       let obj = {
         guildId: guild.id,
@@ -156,12 +156,12 @@ class GuildSettingsModalOverview extends PureComponent {
         }
         GuildSettingsActionCreatorsDefault.updateGuild({ systemChannelId: id });
         if (((null != systemChannel) !== null) != id) {
-          const result = applyArgumentsResult(20488).trackServerHubToggleSetting(
+          const result = applyArgumentsResult(20560).trackServerHubToggleSetting(
             guild.id,
-            applyArgumentsResult(20488).ServerHubSettingType.ALL_SYSTEM_MESSAGES,
+            applyArgumentsResult(20560).ServerHubSettingType.ALL_SYSTEM_MESSAGES,
             tmp,
           );
-          const obj2 = applyArgumentsResult(20488);
+          const obj2 = applyArgumentsResult(20560);
         }
       };
       if (systemChannel == null) {
@@ -216,7 +216,7 @@ class GuildSettingsModalOverview extends PureComponent {
       navigation.push(constants4.GUILD_SPACE);
     };
     applyArgumentsResult.handleAFKTimeoutChange = function handleAFKTimeoutChange() {
-      const obj = applyArgumentsResult(7607);
+      const obj = applyArgumentsResult(7672);
       const result = obj.showSimpleActionSheet({
         key: "AFKTimeout",
         options: closure_1_24.map((label) => ({
@@ -328,8 +328,8 @@ prototype["updateNavigator"] = function updateNavigator(submitting) {
   ({ navigation, submitting, hasChanges } = this.props);
   if (!tmp) {
     let setOptionsResult = { title: null, headerLeft: null, headerRight: null };
-    let intl = self(1112).intl;
-    setOptionsResult.title = intl.string(self(1112).t["/dp6yY"]);
+    let intl = self(1113).intl;
+    setOptionsResult.title = intl.string(self(1113).t["/dp6yY"]);
     let fn;
     if (submitting) {
       fn = () => null;
@@ -342,7 +342,7 @@ prototype["updateNavigator"] = function updateNavigator(submitting) {
         const obj = { onPress: self.handleOverviewSaveChanges, text: null };
         const intl = util.intl;
         obj.text = intl.string(util.t["R3BPH+"]);
-        return dependencyMap(HeaderActionButton.HeaderActionButton, obj);
+        return nativeID(HeaderActionButton.HeaderActionButton, obj);
       };
     }
     setOptionsResult.headerRight = fn2;
@@ -386,12 +386,12 @@ prototype["renderGuildName"] = function renderGuildName() {
   obj.disabled = !canManage;
   obj.onChange = this.handleNameChange;
   obj.errorMessage = this.getError("name");
-  return dependencyMap(TextInput.TextInput, obj);
+  return nativeID(TextInput.TextInput, obj);
 };
 prototype["renderAFKSettings"] = function renderAFKSettings() {
   const self = this;
   const props = this.props;
-  guild = props.guild;
+  const guild = props.guild;
   ({ canManage, afkChannel } = props);
   if (null != afkChannel) {
     let channelName = useChannelName.computeChannelName(afkChannel, UserStore, RelationshipStore);
@@ -411,30 +411,30 @@ prototype["renderAFKSettings"] = function renderAFKSettings() {
     labelResult = closure_24[1].label();
   }
   const obj3 = { title: null, description: null, hasIcons: false, children: null };
-  const intl2 = tmp4(1112).intl;
-  obj3.title = intl2.string(tmp4(1112).t.qyGmGt);
-  const intl3 = tmp4(1112).intl;
-  obj3.description = intl3.string(tmp4(1112).t.ffEOKP);
+  const intl2 = tmp4(1113).intl;
+  obj3.title = intl2.string(tmp4(1113).t.qyGmGt);
+  const intl3 = tmp4(1113).intl;
+  obj3.description = intl3.string(tmp4(1113).t.ffEOKP);
   const obj4 = { label: null, disabled: null, trailing: null, arrow: true, onPress: null };
-  const intl4 = tmp4(1112).intl;
-  obj4.label = intl4.string(tmp4(1112).t.KuYcnU);
+  const intl4 = tmp4(1113).intl;
+  obj4.label = intl4.string(tmp4(1113).t.KuYcnU);
   obj4.disabled = !canManage;
-  obj4.trailing = dependencyMap(tmp4(6759).TableRow.TrailingText, { text: channelName });
+  obj4.trailing = nativeID(tmp4(6824).TableRow.TrailingText, { text: channelName });
   obj4.onPress = self.handleAfkChannelChange;
-  items = [dependencyMap(tmp4(6759).TableRow, obj4)];
+  items = [nativeID(tmp4(6824).TableRow, obj4)];
   const obj5 = { label: null, disabled: null, trailing: null, arrow: true, onPress: null };
-  const intl5 = tmp4(1112).intl;
-  obj5.label = intl5.string(tmp4(1112).t.brhYaR);
+  const intl5 = tmp4(1113).intl;
+  obj5.label = intl5.string(tmp4(1113).t.brhYaR);
   let tmp15 = !canManage;
   if (canManage) {
     tmp15 = null == guild.afkChannelId;
   }
   obj5.disabled = tmp15;
-  obj5.trailing = dependencyMap(tmp4(6759).TableRow.TrailingText, { text: labelResult });
+  obj5.trailing = nativeID(tmp4(6824).TableRow.TrailingText, { text: labelResult });
   obj5.onPress = self.handleAFKTimeoutChange;
-  items[1] = dependencyMap(tmp4(6759).TableRow, obj5);
+  items[1] = nativeID(tmp4(6824).TableRow, obj5);
   obj3.children = items;
-  return closure_1_21(tmp4(6850).TableRowGroup, obj3);
+  return nativeID2(tmp4(6915).TableRowGroup, obj3);
 };
 prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings() {
   const self = this;
@@ -447,124 +447,124 @@ prototype["renderSystemMessageSettings"] = function renderSystemMessageSettings(
     const intl = util.intl;
     channelName = intl.string(util.t.ibUhoa);
   }
-  const result = tmp(8394).isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
+  const result = tmp(8459).isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
   let hasFlagResult = result;
   if (!result) {
-    hasFlagResult = tmp(1406).hasFlag(
+    hasFlagResult = tmp(1407).hasFlag(
       guild.systemChannelFlags,
       constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATIONS,
     );
-    const tmpResult13 = tmp(1406);
+    const tmpResult13 = tmp(1407);
   }
   let hasFlagResult1 = result;
   if (!result) {
-    hasFlagResult1 = tmp(1406).hasFlag(
+    hasFlagResult1 = tmp(1407).hasFlag(
       guild.systemChannelFlags,
       constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES,
     );
-    const tmpResult14 = tmp(1406);
+    const tmpResult14 = tmp(1407);
   }
-  const tmpResult = tmp(8394);
-  let result1 = tmp(20254).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
+  const tmpResult = tmp(8459);
+  let result1 = tmp(20323).isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
   if (!result1) {
-    result1 = tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
-    const tmpResult16 = tmp(1406);
+    result1 = tmp(1407).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
+    const tmpResult16 = tmp(1407);
   }
-  const tmpResult15 = tmp(20254);
-  let guildSpaceExperimentEnabled = tmp(10433).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
+  const tmpResult15 = tmp(20323);
+  let guildSpaceExperimentEnabled = tmp(10499).getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
   const obj2 = { title: null, description: null, hasIcons: false, children: null };
-  const intl2 = tmp(1112).intl;
-  obj2.title = intl2.string(tmp(1112).t.DP39VH);
-  const intl3 = tmp(1112).intl;
-  obj2.description = intl3.string(tmp(1112).t.BT9zR3);
+  const intl2 = tmp(1113).intl;
+  obj2.title = intl2.string(tmp(1113).t.DP39VH);
+  const intl3 = tmp(1113).intl;
+  obj2.description = intl3.string(tmp(1113).t.BT9zR3);
   const obj3 = { label: null, disabled: null, trailing: null, arrow: true, onPress: null };
-  const intl4 = tmp(1112).intl;
-  obj3.label = intl4.string(tmp(1112).t.GK18KJ);
+  const intl4 = tmp(1113).intl;
+  obj3.label = intl4.string(tmp(1113).t.GK18KJ);
   obj3.disabled = !canManage;
-  obj3.trailing = dependencyMap(tmp(6759).TableRow.TrailingText, { text: channelName });
+  obj3.trailing = nativeID(tmp(6824).TableRow.TrailingText, { text: channelName });
   obj3.onPress = self.handleSystemChannelChange;
-  items = [dependencyMap(tmp(6759).TableRow, obj3), , , , , , , ,];
+  items = [nativeID(tmp(6824).TableRow, obj3), , , , , , , ,];
   const obj4 = { label: null, disabled: null, value: null, onValueChange: null };
-  const intl5 = tmp(1112).intl;
-  obj4.label = intl5.string(tmp(1112).t["+f0bXQ"]);
+  const intl5 = tmp(1113).intl;
+  obj4.label = intl5.string(tmp(1113).t["+f0bXQ"]);
   obj4.disabled = !canManage;
-  const tmpResult17 = tmp(10433);
-  obj4.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATIONS);
+  const tmpResult17 = tmp(10499);
+  obj4.value = !tmp(1407).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATIONS);
   obj4.onValueChange = self.handleSystemJoinMessages;
-  items[1] = dependencyMap(tmp(7613).TableSwitchRow, obj4);
+  items[1] = nativeID(tmp(7678).TableSwitchRow, obj4);
   const obj5 = { label: null, disabled: null, value: null, onValueChange: null };
-  const intl6 = tmp(1112).intl;
-  obj5.label = intl6.string(tmp(1112).t["72k7jf"]);
+  const intl6 = tmp(1113).intl;
+  obj5.label = intl6.string(tmp(1113).t["72k7jf"]);
   obj5.disabled = !canManage;
-  const tmpResult18 = tmp(1406);
-  obj5.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATION_REPLIES);
+  const tmpResult18 = tmp(1407);
+  obj5.value = !tmp(1407).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATION_REPLIES);
   obj5.onValueChange = self.handleSystemJoinMessageReplies;
-  items[2] = dependencyMap(tmp(7613).TableSwitchRow, obj5);
+  items[2] = nativeID(tmp(7678).TableSwitchRow, obj5);
   const obj6 = { label: null, disabled: null, value: null, onValueChange: null };
-  const intl7 = tmp(1112).intl;
-  obj6.label = intl7.string(tmp(1112).t["2L8NCN"]);
+  const intl7 = tmp(1113).intl;
+  obj6.label = intl7.string(tmp(1113).t["2L8NCN"]);
   obj6.disabled = !canManage;
-  const tmpResult19 = tmp(1406);
-  obj6.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_PREMIUM_SUBSCRIPTIONS);
+  const tmpResult19 = tmp(1407);
+  obj6.value = !tmp(1407).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_PREMIUM_SUBSCRIPTIONS);
   obj6.onValueChange = self.handleSystemPremiumSubscribe;
-  items[3] = dependencyMap(tmp(7613).TableSwitchRow, obj6);
+  items[3] = nativeID(tmp(7678).TableSwitchRow, obj6);
   const obj7 = { label: null, disabled: null, value: null, onValueChange: null };
-  const intl8 = tmp(1112).intl;
-  obj7.label = intl8.string(tmp(1112).t["NvnW+V"]);
+  const intl8 = tmp(1113).intl;
+  obj7.label = intl8.string(tmp(1113).t["NvnW+V"]);
   obj7.disabled = !canManage;
-  const tmpResult20 = tmp(1406);
-  obj7.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_GUILD_REMINDER_NOTIFICATIONS);
+  const tmpResult20 = tmp(1407);
+  obj7.value = !tmp(1407).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_GUILD_REMINDER_NOTIFICATIONS);
   obj7.onValueChange = self.handleSystemReminderNotifications;
-  items[4] = dependencyMap(tmp(7613).TableSwitchRow, obj7);
+  items[4] = nativeID(tmp(7678).TableSwitchRow, obj7);
   if (hasFlagResult) {
     const obj8 = { label: null, disabled: null, value: null, onValueChange: null };
-    const intl9 = tmp(1112).intl;
-    obj8.label = intl9.string(tmp(1112).t["54n19R"]);
+    const intl9 = tmp(1113).intl;
+    obj8.label = intl9.string(tmp(1113).t["54n19R"]);
     obj8.disabled = !canManage;
-    obj8.value = !tmp(1406).hasFlag(
+    obj8.value = !tmp(1407).hasFlag(
       guild.systemChannelFlags,
       constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATIONS,
     );
     obj8.onValueChange = self.handleSystemGuildRoleSubscriptionPurchaseMessages;
-    hasFlagResult = dependencyMap(tmp(7613).TableSwitchRow, obj8);
-    const tmpResult22 = tmp(1406);
+    hasFlagResult = nativeID(tmp(7678).TableSwitchRow, obj8);
+    const tmpResult22 = tmp(1407);
   }
   items[5] = hasFlagResult;
   if (hasFlagResult1) {
     const obj9 = { label: null, disabled: null, value: null, onValueChange: null };
-    const intl10 = tmp(1112).intl;
-    obj9.label = intl10.string(tmp(1112).t["IhF5d+"]);
+    const intl10 = tmp(1113).intl;
+    obj9.label = intl10.string(tmp(1113).t["IhF5d+"]);
     obj9.disabled = !canManage;
-    obj9.value = !tmp(1406).hasFlag(
+    obj9.value = !tmp(1407).hasFlag(
       guild.systemChannelFlags,
       constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES,
     );
     obj9.onValueChange = self.handleSystemGuildRoleSubscriptionPurchaseMessageReplies;
-    hasFlagResult1 = dependencyMap(tmp(7613).TableSwitchRow, obj9);
-    const tmpResult23 = tmp(1406);
+    hasFlagResult1 = nativeID(tmp(7678).TableSwitchRow, obj9);
+    const tmpResult23 = tmp(1407);
   }
   items[6] = hasFlagResult1;
   if (result1) {
     const obj10 = { label: null, disabled: null, value: null, onValueChange: null };
-    const intl11 = tmp(1112).intl;
-    obj10.label = intl11.string(tmp(1112).t.IMtHBW);
+    const intl11 = tmp(1113).intl;
+    obj10.label = intl11.string(tmp(1113).t.IMtHBW);
     obj10.disabled = !canManage;
-    obj10.value = !tmp(1406).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
+    obj10.value = !tmp(1407).hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     obj10.onValueChange = self.handleSystemVoiceSessionMessages;
-    result1 = dependencyMap(tmp(7613).TableSwitchRow, obj10);
-    const tmpResult24 = tmp(1406);
+    result1 = nativeID(tmp(7678).TableSwitchRow, obj10);
+    const tmpResult24 = tmp(1407);
   }
   items[7] = result1;
   if (guildSpaceExperimentEnabled) {
     const obj11 = { label: null, arrow: true, onPress: null };
-    const intl12 = tmp(1112).intl;
-    obj11.label = intl12.string(tmp(1112).t.OBskVU);
+    const intl12 = tmp(1113).intl;
+    obj11.label = intl12.string(tmp(1113).t.OBskVU);
     obj11.onPress = self.handleGuildSpaceSettingsPress;
-    guildSpaceExperimentEnabled = dependencyMap(tmp(6759).TableRow, obj11);
+    guildSpaceExperimentEnabled = nativeID(tmp(6824).TableRow, obj11);
   }
   items[8] = guildSpaceExperimentEnabled;
   obj2.children = items;
-  return closure_1_21(tmp(6850).TableRowGroup, obj2);
+  return nativeID2(tmp(6915).TableRowGroup, obj2);
 };
 prototype["renderDefaultNotificationSettings"] = function renderDefaultNotificationSettings() {
   const self = this;
@@ -591,14 +591,14 @@ prototype["renderDefaultNotificationSettings"] = function renderDefaultNotificat
   }
   obj2.subLabel = stringResult;
   obj2.disabled = !canManage;
-  items = [dependencyMap(TableRadioRow.TableRadioRow, obj2)];
+  items = [nativeID(TableRadioRow.TableRadioRow, obj2)];
   const obj3 = { value: constants.ONLY_MENTIONS, label: null, disabled: null };
   const intl5 = util.intl;
   obj3.label = intl5.format(util.t.L2hmYy, {});
   obj3.disabled = !canManage;
-  items[1] = dependencyMap(TableRadioRow.TableRadioRow, obj3);
+  items[1] = nativeID(TableRadioRow.TableRadioRow, obj3);
   obj.children = items;
-  return guild(TableRadioGroup.TableRadioGroup, obj);
+  return nativeID2(TableRadioGroup.TableRadioGroup, obj);
 };
 prototype["renderBoostProgressBar"] = function renderBoostProgressBar() {
   ({ guild, canManage } = this.props);
@@ -613,8 +613,8 @@ prototype["renderBoostProgressBar"] = function renderBoostProgressBar() {
   obj2.disabled = !canManage;
   obj2.value = guild.premiumProgressBarEnabled;
   obj2.onValueChange = this.handleBoostProgressBarToggle;
-  obj.children = dependencyMap(TableSwitchRow.TableSwitchRow, obj2);
-  return dependencyMap(TableRowGroup.TableRowGroup, obj);
+  obj.children = nativeID(TableSwitchRow.TableSwitchRow, obj2);
+  return nativeID(TableRowGroup.TableRowGroup, obj);
 };
 prototype["renderSplash"] = function renderSplash() {
   ({ guild, canManage } = this.props);
@@ -647,14 +647,14 @@ prototype["renderSplash"] = function renderSplash() {
       onChooseAsset: this.handleSplashChange,
       size: { width: 1920, height: 1080 },
     };
-    obj.children = dependencyMap(AssetChooserDefault, obj4);
-    tmp = dependencyMap(TableRowGroup.TableRowGroup, obj);
+    obj.children = nativeID(AssetChooserDefault, obj4);
+    tmp = nativeID(TableRowGroup.TableRowGroup, obj);
   }
   return tmp;
 };
 prototype["renderSummaries"] = function renderSummaries() {
   const props = this.props;
-  guild = props.guild;
+  const guild = props.guild;
   if (obj.canGuildUseConversationSummaries(guild, false)) {
     const intl = util.intl;
     const obj2 = { helpdeskArticle: HelpdeskUtilsDefault.getArticleURL(constants5.CONVERSATION_SUMMARIES) };
@@ -669,8 +669,8 @@ prototype["renderSummaries"] = function renderSummaries() {
     obj5.value = features.has(constants3.SUMMARIES_ENABLED_BY_USER);
     obj5.disabled = !props.canManage;
     obj5.onValueChange = this.handleSummariesToggle;
-    obj4.children = dependencyMap(TableSwitchRow.TableSwitchRow, obj5);
-    return dependencyMap(TableRowGroup.TableRowGroup, obj4);
+    obj4.children = nativeID(TableSwitchRow.TableSwitchRow, obj5);
+    return nativeID(TableRowGroup.TableRowGroup, obj4);
   } else {
     return null;
   }
@@ -701,7 +701,7 @@ prototype["renderDescription"] = function renderDescription() {
   obj.onChange = this.handleDescriptionChange;
   const intl3 = util.intl;
   obj.placeholder = intl3.string(util.t.Nvfowl);
-  return dependencyMap(TextArea.TextArea, obj);
+  return nativeID(TextArea.TextArea, obj);
 };
 prototype["renderBanner"] = function renderBanner() {
   ({ guild, canManage } = this.props);
@@ -735,8 +735,8 @@ prototype["renderBanner"] = function renderBanner() {
       onChooseAsset: this.handleBannerChange,
       size: { width: 960, height: 540 },
     };
-    obj.children = dependencyMap(AssetChooserDefault, obj4);
-    return dependencyMap(TableRowGroup.TableRowGroup, obj);
+    obj.children = nativeID(AssetChooserDefault, obj4);
+    return nativeID(TableRowGroup.TableRowGroup, obj);
   } else {
     return null;
   }
@@ -752,8 +752,8 @@ prototype["renderDeleteGuild"] = function renderDeleteGuild() {
       const intl = util.intl;
       obj2.label = intl.string(util.t.l3hWP6);
       obj2.onPress = this.handleDeleteServer;
-      obj.children = dependencyMap(TableRow.TableRow, obj2);
-      tmp2 = dependencyMap(TableRowGroup.TableRowGroup, obj);
+      obj.children = nativeID(TableRow.TableRow, obj2);
+      tmp2 = nativeID(TableRowGroup.TableRowGroup, obj);
     }
   }
   return tmp2;
@@ -778,19 +778,19 @@ prototype["render"] = function render() {
     this.renderDeleteGuild(),
   ];
   obj3.children = items1;
-  obj2.children = guild(Stack_Stack.Stack, obj3);
-  const items2 = [dependencyMap(Form.Form, obj2), dependencyMap(NavScrim.NavScrim, {})];
+  obj2.children = nativeID2(Stack_Stack.Stack, obj3);
+  const items2 = [nativeID(Form.Form, obj2), nativeID(NavScrim.NavScrim, {})];
   obj.children = items2;
-  return guild(closure_1_22, obj);
+  return nativeID2(experimental_accessibilityOrder, obj);
 };
-GuildSettingsModalOverview.contextType = fn(5215).ThemeContext;
+GuildSettingsModalOverview.contextType = fn(5279).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalOverview.tsx");
 
 export default function ConnectedGuildSettingsModalOverview(contentContainerStyle) {
-  guild = undefined;
-  const navigation = guild(1504).useNavigation();
-  const obj = guild(1504);
+  let guild;
+  const navigation = guild(1505).useNavigation();
+  const obj = guild(1505);
   items = [GuildSettingsStore];
   const stateFromStoresObject = guild(504).useStateFromStoresObject(
     items,

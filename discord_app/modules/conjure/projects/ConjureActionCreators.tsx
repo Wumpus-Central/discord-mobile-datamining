@@ -1622,7 +1622,7 @@ function refreshConjureInstallState(id) {
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6009).ReadStateTypes;
+const ReadStateTypes = fn(6073).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_24 = new BackoffDefault(30000, 300000);
 const set = new Set();
@@ -2005,7 +2005,7 @@ export function approveConjureBotPermissions(id, allow) {
   if (project != null) {
     guild_id = project.guild_id;
   }
-  guild = null;
+  let guild = null;
   if (null != guild_id) {
     guild = GuildStore.getGuild(project.guild_id);
   }

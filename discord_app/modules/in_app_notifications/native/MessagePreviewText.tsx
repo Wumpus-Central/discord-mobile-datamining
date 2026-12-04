@@ -148,14 +148,14 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10693);
+const InAppNotificationConstants = fn(10760);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } =
   InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5154);
-const PlatformUtils = fn(1360);
+let createStyles = fn(5218);
+const PlatformUtils = fn(1361);
 let obj3 = {
   italic: {
     fontStyle: "italic",
@@ -163,7 +163,7 @@ let obj3 = {
   },
 };
 const refs = createStyles.createStyles(obj3);
-createStyles = fn(5154);
+createStyles = fn(5218);
 let obj6 = {
   embedContainer: null,
   embedAccentBar: null,

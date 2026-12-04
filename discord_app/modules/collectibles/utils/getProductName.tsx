@@ -26,8 +26,8 @@ export function getCardProductName(product) {
     let obj = dependencyMap;
     const string = util.intl.string;
     if ("baseVariantName" in product) {
-      const intl = BZN5k2(1112).intl;
-      BZN5k2 = BZN5k2(1112).t.BZN5k2;
+      const intl = BZN5k2(1113).intl;
+      BZN5k2 = BZN5k2(1113).t.BZN5k2;
       obj = { baseVariantName: null, variantLabel: null };
       ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
       let name = intl.formatToPlainString(BZN5k2, obj);
@@ -35,23 +35,23 @@ export function getCardProductName(product) {
     name = product.name;
   }
 }
-export function getProductName(product) {
-  if (null == product) {
+export function getProductName(baseVariantName) {
+  if (null == baseVariantName) {
     return "";
   } else {
     const string = util.intl.string;
-    if ("baseVariantName" in product) {
-      if (null != product.baseVariantName) {
-        if (product.variantLabel !== tmp3) {
+    if ("baseVariantName" in baseVariantName) {
+      if (null != baseVariantName.baseVariantName) {
+        if (baseVariantName.variantLabel !== tmp3) {
           const intl = util.intl;
           const obj = { baseVariantName: null, variantLabel: null };
-          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
+          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = baseVariantName);
           let name = intl.formatToPlainString(util.t.BZN5k2, obj);
         }
         return name;
       }
     }
-    name = product.name;
+    name = baseVariantName.name;
   }
 }
 export function getPurchasedProductName(baseVariantName) {
@@ -98,8 +98,8 @@ export function getProductNameAndTypeLabel(product) {
     let obj = dependencyMap;
     const string = util.intl.string;
     if ("baseVariantName" in product) {
-      const intl = BZN5k2(1112).intl;
-      BZN5k2 = BZN5k2(1112).t.BZN5k2;
+      const intl = BZN5k2(1113).intl;
+      BZN5k2 = BZN5k2(1113).t.BZN5k2;
       obj = { baseVariantName: null, variantLabel: null };
       ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
       let name = intl.formatToPlainString(BZN5k2, obj);

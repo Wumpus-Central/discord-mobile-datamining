@@ -8,7 +8,7 @@ import GuildStore from "../../stores/GuildStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(10562).useInstantInviteSendStates;
+let closure_4 = fn(10628).useInstantInviteSendStates;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/game_organization_invites/useLinkedGameOrganizationInviteSender.tsx",
@@ -19,7 +19,7 @@ export default function useLinkedGameOrganizationInviteSender(linkedGuildId, sou
   importDefault = source;
   items = [GuildStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let prop;
     if (guild != null) {
       prop = guild.linkedGameOrganization;

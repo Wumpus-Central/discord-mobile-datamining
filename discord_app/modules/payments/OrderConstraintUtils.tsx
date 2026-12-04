@@ -1,7 +1,7 @@
 // discord_app/modules/payments/OrderConstraintUtils.tsx
 import util from "../../intl/index.native.tsx";
 import PremiumGroupConstants from "../premium/premium_group/PremiumGroupConstants.tsx";
-import _modDef3772 from "../premium/premium_group/PremiumGroup.messages.js";
+import _modDef3786 from "../premium/premium_group/PremiumGroup.messages.js";
 import PaymentConstants from "PaymentConstants.tsx";
 import OrderConstants from "OrderConstants.tsx";
 import size from "../../../_runtime/metro/00002__.js";
@@ -74,7 +74,7 @@ export function getOrderConstraintMessage(reason_code, intl) {
       } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_SUBSCRIPTION_GROUP_MEMBER === reason_code) {
         const intl2 = util.intl;
         const obj = { premiumGroupProductName: closure_4() };
-        return intl2.formatToPlainString(_modDef3772.Mssjzg, obj);
+        return intl2.formatToPlainString(_modDef3786.Mssjzg, obj);
       } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
         intl = util.intl;
         return intl.string(util.t["0LgOKH"]);

@@ -10,7 +10,7 @@ export default function useConjureAppProfileActions(arg0, ownerProject, arg2) {
     obj3.copyTicket = ticket;
     let obj = obj3;
   } else {
-    obj = { ownerProject, copyProject: null, copyTicket: "fileBytes" };
+    obj = { ownerProject, copyProject: null, copyTicket: "t" };
     let tmp3 = null;
     if (tmp) {
       tmp3 = arg0;

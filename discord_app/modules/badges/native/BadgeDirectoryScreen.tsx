@@ -8,9 +8,9 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 const jsx = fn(21).jsx;
 let c6 = "badge-directory";
-const createStyles = fn(5154);
-let obj2 = { sheetHeader: { height: fn(6845).NAV_BAR_HEIGHT }, view: null };
-let obj3 = { height: fn(6845).NAV_BAR_HEIGHT };
+const createStyles = fn(5218);
+let obj2 = { sheetHeader: { height: fn(6910).NAV_BAR_HEIGHT }, view: null };
+let obj3 = { height: fn(6910).NAV_BAR_HEIGHT };
 obj2.view = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -51,9 +51,9 @@ export default function BadgeDirectoryScreen(targetUserId) {
   if (null != targetUserId) {
     if (targetUserId !== stateFromStores) {
       if (null != stateFromStores1) {
-        const intl2 = tmp2(1112).intl;
+        const intl2 = tmp2(1113).intl;
         const obj3 = { username: stateFromStores1 };
-        let formatToPlainStringResult = intl2.formatToPlainString(tmp2(1112).t.EIcwoe, obj3);
+        let formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.EIcwoe, obj3);
       }
       dependencyMap = formatToPlainStringResult;
       const items2 = [formatToPlainStringResult, targetUserId, stateFromStores1];
@@ -72,7 +72,7 @@ export default function BadgeDirectoryScreen(targetUserId) {
       if (tmp2Result.isBadgeDirectoryIOSPageSheet()) {
         const obj4 = { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null };
         ({ sheetHeader: obj6.headerStyle, view: obj6.viewStyle } = tmp);
-        let tmp9Result = jsx(tmp2(7271).Navigator, {
+        let tmp9Result = jsx(tmp2(7336).Navigator, {
           screens: memo,
           initialRouteName,
           headerStatusBarHeight: 0,
@@ -81,12 +81,12 @@ export default function BadgeDirectoryScreen(targetUserId) {
         });
       } else {
         const obj5 = { screens: memo, initialRouteName, viewStyle: tmp.view };
-        tmp9Result = jsx(tmp2(11887).Modal, { screens: memo, initialRouteName, viewStyle: tmp.view });
+        tmp9Result = jsx(tmp2(11954).Modal, { screens: memo, initialRouteName, viewStyle: tmp.view });
       }
       return tmp9Result;
     }
   }
-  const intl = tmp2(1112).intl;
-  formatToPlainStringResult = intl.string(tmp2(1112).t.UqnlQF);
+  const intl = tmp2(1113).intl;
+  formatToPlainStringResult = intl.string(tmp2(1113).t.UqnlQF);
   let obj2 = targetUserId(504);
 }

@@ -11,9 +11,9 @@ import UserStore from "../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_9 = fn(9691).ChannelListChannelNoticeRow;
+let closure_9 = fn(9754).ChannelListChannelNoticeRow;
 const MFALevels = fn(1071).MFALevels;
-const DismissibleContentConstants = fn(5000);
+const DismissibleContentConstants = fn(5064);
 ({ ContentDismissActionType: closure_11, DismissibleContentGroupName: closure_12 } = DismissibleContentConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/native/useChannelNoticeRows.tsx");
@@ -73,7 +73,7 @@ export default function useChannelNoticeRows(id) {
   const tmp12 = id(stateFromStores[11])(
     require("ApplicationActionCreators").useApplication(
       tmpResult.useStateFromStoresArray(items5, () => {
-        guild = GuildStore.getGuild(closure_0);
+        const guild = GuildStore.getGuild(closure_0);
         let gameApplicationIds;
         if (guild != null) {
           gameApplicationIds = guild.gameApplicationIds;

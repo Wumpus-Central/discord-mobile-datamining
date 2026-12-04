@@ -10,8 +10,8 @@ require = fn;
 const QueryIds = fn(1071).QueryIds;
 const initialize = fn(504);
 const obj2 = {
-  getQueryId(name, arg1) {
-    return QueryIds.GAME_AUTOCOMPLETE(GameAutocompleteUtils.normalizeGameAutocompleteQuery(name), arg1);
+  getQueryId(arr3, arg1) {
+    return QueryIds.GAME_AUTOCOMPLETE(GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3), arg1);
   },
   get(arg0, arg1) {
     let results = GameAutocompleteStore.getResults(arg0, arg1);
@@ -26,7 +26,7 @@ const obj2 = {
   getIsLoading(arg0, arg1) {
     return GameAutocompleteStore.isFetching(arg0, arg1);
   },
-  retryConfig: { retryableErrors: fn(6737).isRetryableGameSearchError },
+  retryConfig: { retryableErrors: fn(6801).isRetryableGameSearchError },
   staleAfter: 3600,
   failureStaleAfter: 60,
 };
@@ -37,11 +37,11 @@ let result = size.fileFinishedImporting("modules/games/autocomplete/useGameAutoc
 export const GAME_AUTOCOMPLETE_DEBOUNCE_MS = 200;
 export const GAME_AUTOCOMPLETE_DEBOUNCE_MAX_WAIT_MS = 500;
 export const useGameAutocomplete = fetchStore;
-export function useDebouncedGameAutocomplete(name, arg1) {
+export function useDebouncedGameAutocomplete(arr3, arg1) {
   ({ surface: require, filterGroup } = arg1);
   let results1;
   let first;
-  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
+  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3);
   require = result;
   dependencyMap = undefined;
   _slicedToArray = undefined;

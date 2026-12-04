@@ -190,7 +190,7 @@ class ImagePickerIcon {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   imageSelectionRow: { flexDirection: "row", justifyContent: "space-between" },
   buttonColumn: { flex: 1, flexDirection: "column", marginEnd: nativeDefault.space.PX_16 },
@@ -243,24 +243,24 @@ export default function FormImagePicker(children) {
   );
   const tmp2 = closure_8();
   if (null == image) {
-    const intl2 = imageUploadSize(1112).intl;
-    let stringResult = intl2.string(imageUploadSize(1112).t.bGPfSp);
+    const intl2 = imageUploadSize(1113).intl;
+    let stringResult = intl2.string(imageUploadSize(1113).t.bGPfSp);
     let tmp6 = imageUploadSize;
   } else {
-    const intl = imageUploadSize(1112).intl;
-    stringResult = intl.string(imageUploadSize(1112).t["0KOido"]);
+    const intl = imageUploadSize(1113).intl;
+    stringResult = intl.string(imageUploadSize(1113).t["0KOido"]);
     tmp6 = imageUploadSize;
   }
   const obj = { style: tmp2.imageSelectionRow, children: null };
   const obj2 = { style: tmp2.buttonColumn, children: null };
   items = [
-    closure_6(tmp6(5672).Text, {
+    closure_6(tmp6(5736).Text, {
       style: tmp2.imageDescription,
       variant: "body-sm/medium",
       color: "text-default",
       children: children.description,
     }),
-    closure_6(tmp6(5686).Button, {
+    closure_6(tmp6(5750).Button, {
       text: stringResult,
       variant: "secondary",
       onPress: function handleSelectImage() {

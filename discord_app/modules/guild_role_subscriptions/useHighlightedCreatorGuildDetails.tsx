@@ -86,7 +86,7 @@ export default function useHighlightedCreatorGuildDetails(id, arg1, size) {
     const result = MarketingURLs.ROLE_SUBSCRIPTION_STORE_PAGE(slug);
   }
   if (store_page != null) {
-    guild = store_page.guild;
+    const guild = store_page.guild;
     if (guild != null) {
       const name = guild.name;
     }

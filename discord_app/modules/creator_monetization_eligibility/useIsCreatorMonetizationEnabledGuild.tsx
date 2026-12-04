@@ -14,7 +14,7 @@ export default function useIsCreatorMonetizationEnabledGuild(arg0) {
   _require = arg0;
   items = [GuildStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let tmp2 = null != guild;
     if (tmp2) {
       const features = guild.features;

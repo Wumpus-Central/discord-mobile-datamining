@@ -28,7 +28,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
   if (null == subscriptionPeriodStart) {
     return null;
   } else {
-    const tmp2Result = tmp2(2177);
+    const tmp2Result = tmp2(2178);
     const billingInformationString = tmp2Result.getBillingInformationString(
       subscription,
       subscriptionPeriodStart,
@@ -44,7 +44,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
         if (subscription.status === SubscriptionStatusTypes.ACTIVE) {
           formatResult = billingInformationString;
           if (!appleSubscriptionOwnership.isMismatch()) {
-            const intl = tmp2(1112).intl;
+            const intl = tmp2(1113).intl;
             let obj3 = {
               renewalDate: subscriptionPeriodStart.subscriptionPeriodStart,
               onSubscriptionManagementClick: null,
@@ -106,7 +106,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
               }
               return applyArgumentsResult;
             };
-            formatResult = intl.format(tmp2(1112).t.gknRR3, obj3);
+            formatResult = intl.format(tmp2(1113).t.gknRR3, obj3);
           }
         }
       }

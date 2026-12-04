@@ -22,7 +22,7 @@ function computeHasRoleSubscriptionsInGuild(id1, rolesSnapshot) {
     tmp5 = items;
   }
   [obj] = tmp5;
-  guild = obj.getGuild(id1);
+  const guild = obj.getGuild(id1);
   if (null != guild) {
     if (null != tmp) {
       const features = guild.features;

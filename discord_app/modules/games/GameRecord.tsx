@@ -7,7 +7,7 @@ import Record from "../../lib/Record.tsx";
 import ApplicationRecord from "../../records/ApplicationRecord.tsx";
 
 require = fn;
-const createExecutable = fn(2146).createExecutable;
+const createExecutable = fn(2147).createExecutable;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/games/GameRecord.tsx");
 class GameRecord extends tmp2 {
@@ -202,7 +202,7 @@ prototype["getBannerURL"] = function getBannerURL(size) {
   }
   return getGameMediaRefURLDefault(this.id, banner, { keepAspectRatio: true, size });
 };
-prototype["getCoverURL"] = function getCoverURL(imageSize) {
+prototype["getCoverURL"] = function getCoverURL(PX_24) {
   const media = this.media;
   let cover;
   if (media != null) {
@@ -212,7 +212,7 @@ prototype["getCoverURL"] = function getCoverURL(imageSize) {
   if (AvatarUtils.SUPPORTS_WEBP) {
     str = "webp";
   }
-  return getGameMediaRefURLDefault(this.id, cover, { keepAspectRatio: true, format: str, size: imageSize });
+  return getGameMediaRefURLDefault(this.id, cover, { keepAspectRatio: true, format: str, size: PX_24 });
 };
 prototype["getArtworkURLs"] = function getArtworkURLs(size) {
   const self = this;

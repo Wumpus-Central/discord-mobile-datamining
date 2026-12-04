@@ -40,7 +40,7 @@ export default function ChannelSelectComponentActionSheet(guildId) {
       if (null == channel) {
         return null;
       } else {
-        guild = GuildStore.getGuild(guildId);
+        const guild = GuildStore.getGuild(guildId);
         const channelIconData = NativeSearchableSelectActionComponentUtils.getChannelIconData(channel, guild);
         let tmp8 = null != channelIconData;
         if (tmp8) {

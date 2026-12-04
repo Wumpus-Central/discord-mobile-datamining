@@ -1,6 +1,6 @@
 // discord_app/modules/soundboard/native/creation/SoundboardCreationUtils.tsx
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -404,7 +404,7 @@ export function showAddSoundboardSoundOptions(guildId) {
   obj4.label = intl2.string(require("util").t["/VJ/Sp"]);
   obj4.onPress = function onPress() {
     return ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(20597, dependencyMap.paths),
+      asyncRequireImpl(20669, dependencyMap.paths),
       "SoundboardRecordSoundActionSheet",
       { guildId, analyticsSource: "guild_settings_record" },
     );

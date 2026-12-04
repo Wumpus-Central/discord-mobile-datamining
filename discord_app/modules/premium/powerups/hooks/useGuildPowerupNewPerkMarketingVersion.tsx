@@ -8,7 +8,7 @@ import PermissionStore from "../../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8419);
+const GuildPowerupsConstants = fn(8484);
 ({ GuildPowerupNewPerkMarketingVersion: hasOwnProperty, NEW_PERK_MARKETING_VERSION_TO_POWERUP_SKU_ID_SET: closure_6 } =
   GuildPowerupsConstants);
 const Constants = fn(1071);
@@ -26,7 +26,7 @@ export default function useGuildPowerupNewPerkMarketingVersion(guildId, stateFro
   let obj = require("GameServerExperiment");
   items = [stateFromStores];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem;
     if (guild != null) {
       const features = guild.features;

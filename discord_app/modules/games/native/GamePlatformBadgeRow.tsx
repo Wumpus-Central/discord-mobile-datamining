@@ -6,11 +6,11 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(13109).GamePlatformAvailability.DESKTOP] = fn(9479).ScreenIcon;
-obj[fn(13109).GamePlatformAvailability.MOBILE] = fn(7243).MobilePhoneIcon;
-obj[fn(13109).GamePlatformAvailability.CONSOLE] = fn(7824).GameControllerIcon;
-obj[fn(13109).GamePlatformAvailability.ROBLOX] = fn(9312).RobloxNeutralIcon;
-const createStyles = fn(5154);
+obj[fn(13176).GamePlatformAvailability.DESKTOP] = fn(9542).ScreenIcon;
+obj[fn(13176).GamePlatformAvailability.MOBILE] = fn(7308).MobilePhoneIcon;
+obj[fn(13176).GamePlatformAvailability.CONSOLE] = fn(7889).GameControllerIcon;
+obj[fn(13176).GamePlatformAvailability.ROBLOX] = fn(9375).RobloxNeutralIcon;
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({ row: { width: "auto" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/games/native/GamePlatformBadgeRow.tsx");
@@ -20,7 +20,7 @@ export default noop.memo(function GamePlatformBadgeRow(platforms) {
   items = [platforms];
   const memo = noop.useMemo(() => GamePlatformBadges.sortGamePlatformAvailability(platforms), items);
   const tmp = closure_6();
-  return jsx(platforms(5671).Stack, {
+  return jsx(platforms(5735).Stack, {
     direction: "horizontal",
     align: "center",
     spacing: nativeDefault.space.PX_4,

@@ -8,7 +8,7 @@ const require = fn;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER },
   formContent: null,
@@ -29,7 +29,7 @@ const result = size.fileFinishedImporting(
 export default function GuildSettingsModalIntegrationApplication(applicationId) {
   applicationId = applicationId.applicationId;
   let navigation;
-  guild = undefined;
+  let guild;
   let integration;
   let name;
   const tmp = closure_9();

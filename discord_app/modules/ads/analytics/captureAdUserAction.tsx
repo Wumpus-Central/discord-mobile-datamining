@@ -1,6 +1,6 @@
 // discord_app/modules/ads/analytics/captureAdUserAction.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import v1 from "../../../../_runtime/01270_v1.js";
+import v1 from "../../../../_runtime/01271_v1.js";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import AdCreativeType from "../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
 import getQuestLogger from "../../quests/lib/getQuestLogger.tsx";
@@ -121,6 +121,7 @@ let closure_7 = async function _emitClickEventWithCreative(arg0) {
           adCreativeId = closure_133_0.adCreativeId;
           const obj15 = {
             questId: adCreativeId,
+            quest: closure_133_0.quest,
             event: closure_134_5.QUEST_CONTENT_CLICKED,
             properties: null,
             trackGuildAndChannelMetadata: null,

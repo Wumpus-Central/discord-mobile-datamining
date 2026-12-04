@@ -24,21 +24,21 @@ function allowChannelAccess(id, channelType, ROLE) {
   const NONE = PermissionUtilsAll.NONE;
   let tmp3 = React4(channelType);
   if (!tmp3) {
-    tmp3 = channelType === closure_1_22;
+    tmp3 = channelType === experimental_accessibilityOrder;
   }
   let addResult = NONE;
   if (tmp3) {
     addResult = BigFlagUtilsAll.add(NONE, constants.VIEW_CHANNEL);
     const tmpResult = BigFlagUtilsAll;
   }
-  let tmp7 = channelType === guild;
+  let tmp7 = channelType === nativeID2;
   if (!tmp7) {
-    tmp7 = channelType === closure_1_22;
+    tmp7 = channelType === experimental_accessibilityOrder;
   }
   if (!tmp7) {
     let tmp10 = channelType === set;
     if (!tmp10) {
-      tmp10 = channelType === closure_1_22;
+      tmp10 = channelType === experimental_accessibilityOrder;
     }
     tmp7 = tmp10;
   }
@@ -141,7 +141,7 @@ export function permissionOverwritesForAnnouncement(id) {
 }
 export function isChannelFull(channel, VoiceStateStore, GuildStore) {
   const guildId = channel.getGuildId();
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let num;
   if (guild != null) {
     num = guild.maxVideoChannelUsers;

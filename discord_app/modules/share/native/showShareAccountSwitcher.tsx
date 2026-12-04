@@ -1,5 +1,5 @@
 // discord_app/modules/share/native/showShareAccountSwitcher.tsx
-import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import ShareScreenConstants from "ShareScreenConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -12,7 +12,7 @@ export function showShareAccountSwitcher(arg0) {
   if (arg0 === undefined) {
     str = "main";
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15075, dependencyMap.paths), closure_3, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15145, dependencyMap.paths), closure_3, {
     appEntryKey: str,
   });
 }

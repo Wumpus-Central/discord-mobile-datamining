@@ -4,9 +4,15 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const jsxProd = fn(21);
-({ jsx: closure_4, Fragment: hasOwnProperty } = jsxProd);
-function loaderMaker() {
+const jsx = fn(21).jsx;
+let size = fn(2);
+const result = size.fileFinishedImporting("../discord_common/js/packages/code-splitting/CodeSplittingUtils.tsx");
+for (const key10027 in require("importWithRetry")) {
+  arg5[key10027] = require("importWithRetry")[key10027];
+  continue;
+}
+
+export function loaderMaker() {
   if (arg0 === undefined) {
     const str = "transparent";
   }
@@ -14,17 +20,9 @@ function loaderMaker() {
     const obj = { style: null };
     const size = { position: "absolute", width: "100%", height: "100%", backgroundColor: str };
     obj.style = size;
-    return React4("div", obj);
+    return <div style={null} />;
   };
 }
-let size = fn(2);
-const result = size.fileFinishedImporting("../discord_common/js/packages/code-splitting/CodeSplittingUtils.tsx");
-for (const key10029 in require("importWithRetry")) {
-  arg5[key10029] = require("importWithRetry")[key10029];
-  continue;
-}
-
-export { loaderMaker };
 export function makeLazy(memo) {
   ({ createPromise: require, webpackId: dependencyMap, renderLoader: _slicedToArray, name } = memo);
   let flag = memo.memo;
@@ -38,20 +36,14 @@ export function makeLazy(memo) {
       if (null != renderLoader) {
         tmp2Result = tmp2();
       } else {
-        tmp3 = loaderMaker;
-        if (typeof loaderMaker === "function") {
-          str = "transparent";
-          transparent = "transparent";
-          obj = { style: null };
-          size = { position: "absolute", width: "100%", height: "100%", backgroundColor: null };
-          size.backgroundColor = "transparent";
-          obj.style = size;
-          str2 = "div";
-          tmp2Result = tmp("div", obj);
-        } else {
-          str3 = "Trying to call a non-function";
-          throw new TypeError("Trying to call a non-function");
-        }
+        str = "transparent";
+        transparent = "transparent";
+        obj = { style: null };
+        size = { position: "absolute", width: "100%", height: "100%", backgroundColor: null };
+        size.backgroundColor = "transparent";
+        obj.style = size;
+        str2 = "div";
+        tmp2Result = tmp("div", obj);
       }
       obj1 = { fallback: tmp2Result, children: null };
       obj5 = {};
@@ -96,43 +88,37 @@ export function makeLazyWithPreload(arg0) {
         1,
       )[0];
       if (null != first) {
-        tmp10 = jsx;
+        tmp9 = jsx;
         obj1 = {};
-        tmp11 = obj1;
-        tmp12 = arg0;
+        tmp10 = obj1;
+        tmp11 = arg0;
         merged = Object.assign(arg0);
-        tmp14Result1 = jsx(first, obj1);
+        tmp13Result1 = jsx(first, obj1);
       } else {
-        tmp14 = jsx;
+        tmp13 = jsx;
         if (null != renderLoader) {
-          tmp14Result = renderLoader();
+          tmp13Result = renderLoader();
         } else {
-          tmp3 = loaderMaker;
-          if (typeof loaderMaker === "function") {
-            str = "transparent";
-            transparent = "transparent";
-            obj = { style: null };
-            size = { position: "absolute", width: "100%", height: "100%", backgroundColor: null };
-            size.backgroundColor = "transparent";
-            obj.style = size;
-            str2 = "div";
-            tmp14Result = tmp14("div", obj);
-          } else {
-            str3 = "Trying to call a non-function";
-            throw new TypeError("Trying to call a non-function");
-          }
+          str = "transparent";
+          transparent = "transparent";
+          obj = { style: null };
+          size = { position: "absolute", width: "100%", height: "100%", backgroundColor: null };
+          size.backgroundColor = "transparent";
+          obj.style = size;
+          str2 = "div";
+          tmp13Result = tmp13("div", obj);
         }
         obj6 = { fallback: null, children: null };
-        obj6.fallback = tmp14Result;
-        tmp5 = closure_5;
+        obj6.fallback = tmp13Result;
+        tmp4 = closure_5;
         obj7 = {};
-        tmp6 = obj7;
-        tmp7 = arg0;
+        tmp5 = obj7;
+        tmp6 = arg0;
         merged1 = Object.assign(arg0);
-        obj6.children = tmp14(closure_5, obj7);
-        tmp14Result1 = tmp14(tmp.Suspense, obj6);
+        obj6.children = tmp13(closure_5, obj7);
+        tmp13Result1 = tmp13(tmp.Suspense, obj6);
       }
-      return tmp14Result1;
+      return tmp13Result1;
     }
   }
   let memoResult = Wrapper;
@@ -164,6 +150,5 @@ export function LazyLibrary(arg0) {
     const obj2 = { createPromise, webpackId };
     importWithRetry.importWithRetry({ createPromise, webpackId }).then((result) => closure_1_2(result.default));
   }, []);
-  const tmp = _slicedToArray(noop.useState(null), 2);
-  return closure_4(closure_5, { children: null == tmp2 ? renderFallback() : render(tmp2) });
+  return null == tmp2 ? renderFallback() : render(tmp2);
 }

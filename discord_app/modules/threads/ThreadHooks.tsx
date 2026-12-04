@@ -144,7 +144,7 @@ function canUnarchiveThread(stateFromStores) {
   }
   return tmp10;
 }
-const THREADED_CHANNEL_TYPES = fn(5007).THREADED_CHANNEL_TYPES;
+const THREADED_CHANNEL_TYPES = fn(5071).THREADED_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ Permissions: closure_12, MessageFlags: map1, ChannelTypes: closure_14 } = Constants);
 let obj = {
@@ -626,8 +626,8 @@ export function useCanJoinThreadVoice(channel) {
   const tmp3Result = require("GameInvitesChannelUtils");
   let shouldAgeVerifyForAgeGate = require("shouldAgeVerifyForAgeGate").useShouldAgeVerifyForAgeGate();
   if (shouldAgeVerifyForAgeGate) {
-    shouldAgeVerifyForAgeGate = tmp3(5814).shouldShowAgeGateForChannelId(channel.id);
-    const tmp3Result4 = tmp3(5814);
+    shouldAgeVerifyForAgeGate = tmp3(5878).shouldShowAgeGateForChannelId(channel.id);
+    const tmp3Result4 = tmp3(5878);
   }
   let isVocalThreadResult = !tmp2;
   if (!tmp2) {

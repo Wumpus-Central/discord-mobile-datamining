@@ -35,7 +35,7 @@ export default {
             } else {
               dependencyMap = 1;
               c2 = 1;
-              const obj5 = { value: tmp4(5852).canOpenUrlScheme("roblox"), done: false };
+              const obj5 = { value: tmp4(5916).canOpenUrlScheme("roblox"), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -46,7 +46,7 @@ export default {
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            const obj = tmp4(5850);
+            const obj = tmp4(5914);
             if (value) {
               obj.ROBLOX_PROTOCOL_URL(closure_128_0);
             } else {

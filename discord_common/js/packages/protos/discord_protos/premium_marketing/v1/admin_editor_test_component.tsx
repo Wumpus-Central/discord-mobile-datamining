@@ -1,5 +1,5 @@
 // discord_common/js/packages/protos/discord_protos/premium_marketing/v1/admin_editor_test_component.tsx
-import _mod1197 from "../../../../../../../_runtime/metro/01197__.js";
+import _mod1198 from "../../../../../../../_runtime/metro/01198__.js";
 import localized_string from "../../common/v1/localized_string.tsx";
 import help_article from "help_article.tsx";
 import cta_button from "cta_button.tsx";
@@ -17,7 +17,7 @@ const AdminEditorTestSelectOption = {
   SECOND: 2,
   [2]: "SECOND",
 };
-const MessageType = fn(1197).MessageType;
+const MessageType = fn(1198).MessageType;
 class AdminEditorTestComponent$Type extends MessageType {
   constructor() {
     items = [, , , , , , , , , , , , , , ,];
@@ -143,10 +143,10 @@ prototype["create"] = function create(partialSettings) {
     shownWhenCheckboxField: false,
   };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
@@ -165,111 +165,111 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, a
 prototype["internalBinaryWrite"] = function internalBinaryWrite(deprecatedField, tag, writeUnknownFields) {
   let length2;
   if ("" !== deprecatedField.deprecatedField) {
-    tag.tag(1, _mod1197.WireType.LengthDelimited).string(deprecatedField.deprecatedField);
-    const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    tag.tag(1, _mod1198.WireType.LengthDelimited).string(deprecatedField.deprecatedField);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
   }
   if (deprecatedField.localizedTextField) {
     const LocalizedString = localized_string.LocalizedString;
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     const joined = LocalizedString.internalBinaryWrite(
       deprecatedField.localizedTextField,
-      tag.tag(2, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(2, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult = LocalizedString.internalBinaryWrite(
       deprecatedField.localizedTextField,
-      tag.tag(2, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(2, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if ("" !== deprecatedField.plainTextField) {
-    tag.tag(3, _mod1197.WireType.LengthDelimited).string(deprecatedField.plainTextField);
-    const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
+    tag.tag(3, _mod1198.WireType.LengthDelimited).string(deprecatedField.plainTextField);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
   }
   if (deprecatedField.textareaField) {
     const LocalizedString2 = localized_string.LocalizedString;
-    const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
+    const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
     const joined1 = LocalizedString2.internalBinaryWrite(
       deprecatedField.textareaField,
-      tag.tag(4, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(4, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult1 = LocalizedString2.internalBinaryWrite(
       deprecatedField.textareaField,
-      tag.tag(4, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(4, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (false !== deprecatedField.checkboxField) {
-    tag.tag(5, _mod1197.WireType.Varint).bool(deprecatedField.checkboxField);
-    const tagResult4 = tag.tag(5, _mod1197.WireType.Varint);
+    tag.tag(5, _mod1198.WireType.Varint).bool(deprecatedField.checkboxField);
+    const tagResult4 = tag.tag(5, _mod1198.WireType.Varint);
   }
   if ("" !== deprecatedField.assetField) {
-    tag.tag(6, _mod1197.WireType.LengthDelimited).string(deprecatedField.assetField);
-    const tagResult5 = tag.tag(6, _mod1197.WireType.LengthDelimited);
+    tag.tag(6, _mod1198.WireType.LengthDelimited).string(deprecatedField.assetField);
+    const tagResult5 = tag.tag(6, _mod1198.WireType.LengthDelimited);
   }
   if (deprecatedField.themedAssetField) {
     const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
-    const tagResult6 = tag.tag(7, _mod1197.WireType.LengthDelimited);
+    const tagResult6 = tag.tag(7, _mod1198.WireType.LengthDelimited);
     const joined2 = ThemeAwareAsset.internalBinaryWrite(
       deprecatedField.themedAssetField,
-      tag.tag(7, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(7, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult2 = ThemeAwareAsset.internalBinaryWrite(
       deprecatedField.themedAssetField,
-      tag.tag(7, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(7, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (deprecatedField.helpArticleField) {
     const HelpArticle = help_article.HelpArticle;
-    const tagResult7 = tag.tag(8, _mod1197.WireType.LengthDelimited);
+    const tagResult7 = tag.tag(8, _mod1198.WireType.LengthDelimited);
     const joined3 = HelpArticle.internalBinaryWrite(
       deprecatedField.helpArticleField,
-      tag.tag(8, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(8, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult3 = HelpArticle.internalBinaryWrite(
       deprecatedField.helpArticleField,
-      tag.tag(8, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(8, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (deprecatedField.ctaField) {
     const CTAButton = cta_button.CTAButton;
-    const tagResult8 = tag.tag(9, _mod1197.WireType.LengthDelimited);
+    const tagResult8 = tag.tag(9, _mod1198.WireType.LengthDelimited);
     const joined4 = CTAButton.internalBinaryWrite(
       deprecatedField.ctaField,
-      tag.tag(9, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(9, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult4 = CTAButton.internalBinaryWrite(
       deprecatedField.ctaField,
-      tag.tag(9, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(9, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (deprecatedField.gradientField) {
     const Gradient = gradient.Gradient;
-    const tagResult9 = tag.tag(10, _mod1197.WireType.LengthDelimited);
+    const tagResult9 = tag.tag(10, _mod1198.WireType.LengthDelimited);
     const joined5 = Gradient.internalBinaryWrite(
       deprecatedField.gradientField,
-      tag.tag(10, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(10, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult5 = Gradient.internalBinaryWrite(
       deprecatedField.gradientField,
-      tag.tag(10, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(10, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (0 !== deprecatedField.selectField) {
-    tag.tag(11, _mod1197.WireType.Varint).int32(deprecatedField.selectField);
-    const tagResult10 = tag.tag(11, _mod1197.WireType.Varint);
+    tag.tag(11, _mod1198.WireType.Varint).int32(deprecatedField.selectField);
+    const tagResult10 = tag.tag(11, _mod1198.WireType.Varint);
   }
   if (deprecatedField.multiSelectField.length) {
-    tag.tag(12, _mod1197.WireType.LengthDelimited).fork();
+    tag.tag(12, _mod1198.WireType.LengthDelimited).fork();
     let num14 = 0;
     if (0 < deprecatedField.multiSelectField.length) {
       do {
@@ -279,12 +279,12 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(deprecatedField,
       } while (num14 < length);
     }
     const joined6 = tag.join();
-    const tagResult11 = tag.tag(12, _mod1197.WireType.LengthDelimited);
+    const tagResult11 = tag.tag(12, _mod1198.WireType.LengthDelimited);
   }
   let num15 = 0;
   if (0 < deprecatedField.listField.length) {
     do {
-      let tagResult12 = tag.tag(13, _mod1197.WireType.LengthDelimited);
+      let tagResult12 = tag.tag(13, _mod1198.WireType.LengthDelimited);
       let internalBinaryWriteResult6 = closure_4.internalBinaryWrite(
         deprecatedField.listField[num15],
         tagResult12.fork(),
@@ -297,40 +297,40 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(deprecatedField,
   }
   if (deprecatedField.tabGradientColorsField) {
     const TabGradientColors = tab_gradient_colors.TabGradientColors;
-    const tagResult13 = tag.tag(14, _mod1197.WireType.LengthDelimited);
+    const tagResult13 = tag.tag(14, _mod1198.WireType.LengthDelimited);
     const joined8 = TabGradientColors.internalBinaryWrite(
       deprecatedField.tabGradientColorsField,
-      tag.tag(14, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(14, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult7 = TabGradientColors.internalBinaryWrite(
       deprecatedField.tabGradientColorsField,
-      tag.tag(14, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(14, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (false !== deprecatedField.shownWhenCheckboxField) {
-    tag.tag(15, _mod1197.WireType.Varint).bool(deprecatedField.shownWhenCheckboxField);
-    const tagResult14 = tag.tag(15, _mod1197.WireType.Varint);
+    tag.tag(15, _mod1198.WireType.Varint).bool(deprecatedField.shownWhenCheckboxField);
+    const tagResult14 = tag.tag(15, _mod1198.WireType.Varint);
   }
   if (deprecatedField.shownWhenField) {
     const TabGradientColors2 = tab_gradient_colors.TabGradientColors;
-    const tagResult15 = tag.tag(16, _mod1197.WireType.LengthDelimited);
+    const tagResult15 = tag.tag(16, _mod1198.WireType.LengthDelimited);
     const joined9 = TabGradientColors2.internalBinaryWrite(
       deprecatedField.shownWhenField,
-      tag.tag(16, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(16, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult8 = TabGradientColors2.internalBinaryWrite(
       deprecatedField.shownWhenField,
-      tag.tag(16, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(16, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, deprecatedField, tag);
@@ -338,7 +338,7 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(deprecatedField,
   return tag;
 };
 const adminEditorTestComponentType = new AdminEditorTestComponent$Type();
-const MessageType2 = fn(1197).MessageType;
+const MessageType2 = fn(1198).MessageType;
 class AdminEditorTestListItem$Type extends MessageType2 {
   constructor() {
     obj = {
@@ -368,10 +368,10 @@ const prototype2 = AdminEditorTestListItem$Type.prototype;
 prototype2["create"] = function create(partialSettings) {
   const obj = { text: "" };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
@@ -411,7 +411,7 @@ prototype2["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -424,40 +424,40 @@ prototype2["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
 prototype2["internalBinaryWrite"] = function internalBinaryWrite(textLocalized, tag, writeUnknownFields) {
   if (textLocalized.textLocalized) {
     const LocalizedString = localized_string.LocalizedString;
-    const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     const joined = LocalizedString.internalBinaryWrite(
       textLocalized.textLocalized,
-      tag.tag(1, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(1, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult = LocalizedString.internalBinaryWrite(
       textLocalized.textLocalized,
-      tag.tag(1, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(1, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (textLocalized.asset) {
     const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     const joined1 = ThemeAwareAsset.internalBinaryWrite(
       textLocalized.asset,
-      tag.tag(2, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(2, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult1 = ThemeAwareAsset.internalBinaryWrite(
       textLocalized.asset,
-      tag.tag(2, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(2, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if ("" !== textLocalized.text) {
-    tag.tag(3, _mod1197.WireType.LengthDelimited).string(textLocalized.text);
-    const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
+    tag.tag(3, _mod1198.WireType.LengthDelimited).string(textLocalized.text);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, textLocalized, tag);

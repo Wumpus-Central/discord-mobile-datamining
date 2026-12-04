@@ -30,15 +30,15 @@ function getAttachmentsRestriction(type) {
   }
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(8914).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(8915).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(8977).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(8978).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -469,7 +469,7 @@ export default function ShareScreen(appEntryKey) {
       const obj3 = { embed, isLoadingEmbed: isLoading, isRevamp: true };
       items[1] = closure_2_19(ShareEmbedDefault, obj3);
       obj2.children = items;
-      let tmp4Result = guild(dependencyMap, obj2);
+      let tmp4Result = nativeID2(nativeID, obj2);
     } else {
       tmp4Result = null;
     }
@@ -510,7 +510,7 @@ export default function ShareScreen(appEntryKey) {
         obj.children = closure_2_19(native.Avatar, {
           user: stateFromStores,
           size: native.AvatarSizes.XSMALL,
-          guildId: "fileBytes",
+          guildId: "t",
         });
         return closure_2_19(Pressables.PressableOpacity, obj);
       };

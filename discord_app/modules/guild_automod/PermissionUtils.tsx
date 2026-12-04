@@ -5,7 +5,7 @@ import PermissionStore from "../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const AutomodTriggerType = fn(12271).AutomodTriggerType;
+const AutomodTriggerType = fn(12338).AutomodTriggerType;
 const Constants = fn(1071);
 ({ GuildFeatures: hasOwnProperty, Permissions: closure_6 } = Constants);
 const size = fn(2);
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/PermissionUtils
 export function canCurrentUserManageMessageFilters(guild_id) {
   let tmp = null != guild_id;
   if (tmp) {
-    guild = GuildStore.getGuild(guild_id);
+    const guild = GuildStore.getGuild(guild_id);
     let canResult = null != guild;
     if (canResult) {
       canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
@@ -24,7 +24,7 @@ export function canCurrentUserManageMessageFilters(guild_id) {
   return tmp;
 }
 export function canCurrentUserManageAutomod(arg0) {
-  guild = GuildStore.getGuild(arg0);
+  const guild = GuildStore.getGuild(arg0);
   let canResult = null != guild;
   if (canResult) {
     canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
@@ -40,7 +40,7 @@ export function useCanCurrentUserManageAutomod(arg0) {
     () => {
       if (GuildStore !== undefined) {
         if (PermissionStore !== undefined) {
-          guild = GuildStore.getGuild(tmp);
+          const guild = GuildStore.getGuild(tmp);
           let canResult = null != guild;
           if (canResult) {
             canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
@@ -57,7 +57,7 @@ export function hasMentionRaidLimitAccess(guildId) {
   if (arg1 === undefined) {
     obj = GuildStore;
   }
-  guild = obj.getGuild(guildId);
+  const guild = obj.getGuild(guildId);
   let flag;
   if (guild != null) {
     const features = guild.features;
@@ -76,7 +76,7 @@ export function useHasMentionRaidLimitAccess(guildId) {
     items,
     () => {
       if (GuildStore !== undefined) {
-        guild = GuildStore.getGuild(tmp);
+        const guild = GuildStore.getGuild(tmp);
         let flag;
         if (guild != null) {
           const features = guild.features;
@@ -102,7 +102,7 @@ export function useIsUndeletableMentionSpamRule(guildId, triggerType) {
       if (closure_1 !== AutomodTriggerType.MENTION_SPAM) {
         return false;
       } else {
-        guild = GuildStore.getGuild(closure_0);
+        const guild = GuildStore.getGuild(closure_0);
         let hasItem = null != guild;
         if (hasItem) {
           const features = guild.features;
@@ -121,7 +121,7 @@ export function useIsUserProfileRuleEnabled(guildId) {
   return require("initialize").useStateFromStores(
     items,
     () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let flag;
       if (guild != null) {
         const features = guild.features;

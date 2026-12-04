@@ -192,7 +192,7 @@ prototype["_connect"] = function _connect() {
     if (obj.getIsPaused()) {
       logger.info("Skipping _connect because socket is paused");
     } else {
-      self.connectionState = identify(15284).CONNECTING;
+      self.connectionState = identify(15354).CONNECTING;
       self.nextReconnectIsImmediate = false;
       const algorithm = self.compressionHandler.getAlgorithm();
       name = name.getName();
@@ -412,7 +412,7 @@ prototype["_connect"] = function _connect() {
         }
       }
       if (null == tmp32) {
-        const tmp48 = tmp5(15276)(str1);
+        const tmp48 = tmp5(15346)(str1);
         tmp48.binaryType = "arraybuffer";
         tmp32 = tmp48;
       }
@@ -660,7 +660,7 @@ prototype["_tryDetectInvalidIOSToken"] = function _tryDetectInvalidIOSToken(c13,
   if (isIOSResult) {
     self.iosGoingAwayEventCount = self.iosGoingAwayEventCount + 1;
     if (3 === self.iosGoingAwayEventCount) {
-      const HTTP = tmp(1286).HTTP;
+      const HTTP = tmp(1287).HTTP;
       const obj2 = { url: constants2.ME, headers: null, rejectWithError: false };
       const obj3 = { authorization: self.token };
       obj2.headers = obj3;
@@ -853,31 +853,31 @@ prototype["_doIdentify"] = function _doIdentify() {
             const handleIdentifyResult = self.handleIdentify();
             closure_128_0 = handleIdentifyResult;
             if (null !== handleIdentifyResult) {
-              self.connectionState = tmp2(15284).IDENTIFYING;
+              self.connectionState = tmp2(15354).IDENTIFYING;
               const _Date = Date;
               const timestamp = Date.now();
               closure_128_1 = timestamp;
               self.identifyStartTime = timestamp;
               if (obj8.isCacheEnabled()) {
-                let committedVersions = tmp2(9705).getCommittedVersions();
-                const obj10 = tmp2(9705);
+                let committedVersions = tmp2(9768).getCommittedVersions();
+                const obj10 = tmp2(9768);
               } else {
                 committedVersions = {};
               }
               items = [committedVersions, ,];
-              obj8 = tmp3(9701);
+              obj8 = tmp3(9764);
               if (obj11.isCacheEnabled()) {
-                let committedVersions1 = tmp2(9708).getCommittedVersions();
-                const obj13 = tmp2(9708);
+                let committedVersions1 = tmp2(9771).getCommittedVersions();
+                const obj13 = tmp2(9771);
               } else {
                 committedVersions1 = {};
               }
               items[1] = committedVersions1;
-              obj11 = tmp3(9701);
-              let canUseGuildVersionsResult = tmp3(9701).isCacheEnabled();
+              obj11 = tmp3(9764);
+              let canUseGuildVersionsResult = tmp3(9764).isCacheEnabled();
               if (canUseGuildVersionsResult) {
-                canUseGuildVersionsResult = tmp2(9706).canUseGuildVersions();
-                const obj15 = tmp2(9706);
+                canUseGuildVersionsResult = tmp2(9769).canUseGuildVersions();
+                const obj15 = tmp2(9769);
               }
               items[2] = canUseGuildVersionsResult;
               v1 = 1;
@@ -921,7 +921,7 @@ prototype["_doIdentify"] = function _doIdentify() {
               obj = { guild_versions: {} };
             }
             closure_128_8 = obj;
-            if (closure_129_0.connectionState !== tmp2(15284).IDENTIFYING) {
+            if (closure_129_0.connectionState !== tmp2(15354).IDENTIFYING) {
               closure_1_9.warn("Skipping identify because connectionState or identifyStartTime has changed");
             }
             token = closure_128_0.token;
@@ -945,7 +945,7 @@ prototype["_doIdentify"] = function _doIdentify() {
               qos_token: null,
             };
             const obj19 = tmp3(500);
-            obj16.capabilities = tmp3(15306).getClientCapabilities();
+            obj16.capabilities = tmp3(15376).getClientCapabilities();
             obj16.properties = closure_128_11;
             obj16.presence = presence;
             obj16.compress = closure_129_0.compressionHandler.usesLegacyCompression();
@@ -956,14 +956,14 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_128_14 = JSON.stringify(closure_128_13);
             closure_129_0.identifyUncompressedByteSize = closure_128_14.length;
             const compressionHandler = closure_129_0.compressionHandler;
-            const obj5 = tmp3(15306);
-            closure_129_0.identifyCompressedByteSize = v1(15289).deflate(closure_128_14).length;
+            const obj5 = tmp3(15376);
+            closure_129_0.identifyCompressedByteSize = v1(15359).deflate(closure_128_14).length;
             closure_129_0.identifyCount = closure_129_0.identifyCount + num3;
             num3 = closure_129_0;
-            closure_129_0.send(tmp3(15277).Opcode.IDENTIFY, closure_128_13, false);
-            tmp63 = tmp2(1257);
+            closure_129_0.send(tmp3(15347).Opcode.IDENTIFY, closure_128_13, false);
+            tmp63 = tmp2(1258);
             tmp63.track(constants.SESSION_START_CLIENT, {});
-            const obj6 = v1(15289);
+            const obj6 = v1(15359);
           }
         }
         dependencyMap = 3;

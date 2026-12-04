@@ -3,18 +3,18 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import PremiumUtilsDefault from "../../../utils/PremiumUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef9941 from "../../../../_runtime/metro/09941__.js";
+import _modDef10004 from "../../../../_runtime/metro/10004__.js";
 import AppIconUtils from "AppIconUtils.tsx";
-import _modDef19852 from "../../../../_runtime/metro/19852__.js";
+import _modDef19921 from "../../../../_runtime/metro/19921__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { padding: nativeDefault.space.PX_16, paddingBottom: 0 },
   info: { alignItems: "center" },
@@ -53,41 +53,41 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const obj4 = { style: tmp.info, children: null };
   const obj5 = { source: null, style: null };
   const isPremiumResult = PremiumUtilsDefault.isPremium(stateFromStores);
-  obj5.source = _modDef19852;
+  obj5.source = _modDef19921;
   obj5.style = tmp.image;
   const items2 = [closure_7(FastImageDefault, obj5), ,];
   const obj6 = { style: tmp.titleContainer, children: null };
   const items3 = [
-    closure_7(markAsDismissed(1187).Icon, {
-      source: _modDef9941,
-      size: markAsDismissed(1187).IconSizes.MEDIUM,
+    closure_7(markAsDismissed(1188).Icon, {
+      source: _modDef10004,
+      size: markAsDismissed(1188).IconSizes.MEDIUM,
       style: tmp.nitroWheel,
       disableColor: true,
     }),
   ];
   const obj8 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
-  const intl = markAsDismissed(1112).intl;
-  obj8.children = intl.string(markAsDismissed(1112).t.EfA4Cq);
-  items3[1] = closure_7(markAsDismissed(5672).Text, obj8);
+  const intl = markAsDismissed(1113).intl;
+  obj8.children = intl.string(markAsDismissed(1113).t.EfA4Cq);
+  items3[1] = closure_7(markAsDismissed(5736).Text, obj8);
   obj6.children = items3;
   items2[1] = closure_8(View, obj6);
   const obj9 = { variant: "body-md/normal", color: "text-default", style: tmp.subtitle, children: null };
-  const intl2 = markAsDismissed(1112).intl;
+  const intl2 = markAsDismissed(1113).intl;
   const string = intl2.string;
-  const t = markAsDismissed(1112).t;
+  const t = markAsDismissed(1113).t;
   if (isPremiumResult) {
     let stringResult = string(t.IgchKK);
   } else {
     stringResult = string(t.D0XzaS);
   }
   obj9.children = stringResult;
-  items2[2] = closure_7(markAsDismissed(5672).Text, obj9);
+  items2[2] = closure_7(markAsDismissed(5736).Text, obj9);
   obj4.children = items2;
   const items4 = [closure_8(View, obj4)];
   const obj10 = { style: tmp.footer, children: null };
   const obj11 = { text: null, onPress: null };
-  const intl3 = tmp2(1112).intl;
-  obj11.text = intl3.string(markAsDismissed(1112).t.Pt547C);
+  const intl3 = tmp2(1113).intl;
+  obj11.text = intl3.string(markAsDismissed(1113).t.Pt547C);
   obj11.onPress = function handleOnTryIt() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     if (markAsDismissed != null) {
@@ -95,14 +95,14 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
     }
     const result = AppIconUtils.navigateToAppIconSettings();
   };
-  const items5 = [closure_7(markAsDismissed(5686).Button, obj11)];
+  const items5 = [closure_7(markAsDismissed(5750).Button, obj11)];
   const obj12 = { variant: "secondary", text: null, onPress: null };
-  const intl4 = tmp2(1112).intl;
-  obj12.text = intl4.string(markAsDismissed(1112).t.iSrIIZ);
+  const intl4 = tmp2(1113).intl;
+  obj12.text = intl4.string(markAsDismissed(1113).t.iSrIIZ);
   obj12.onPress = callback;
-  items5[1] = closure_7(markAsDismissed(5686).Button, obj12);
+  items5[1] = closure_7(markAsDismissed(5750).Button, obj12);
   obj10.children = items5;
   items4[1] = closure_8(View, obj10);
   obj3.children = items4;
-  return closure_8(markAsDismissed(7555).BottomSheet, obj3);
+  return closure_8(markAsDismissed(7620).BottomSheet, obj3);
 }

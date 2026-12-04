@@ -1,7 +1,7 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationCharacterList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2707 from "../../GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2708 from "../../GameOrganizationInvitesUntranslated.messages.js";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
@@ -32,7 +32,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   card: {
     padding: 0,
@@ -107,7 +107,7 @@ let closure_9 = noop.memo(function CharacterCard(character) {
         displayNoun = "other";
       }
       const obj3 = { displayNoun };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2707.VNY3C1, obj3);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef2708.VNY3C1, obj3);
     }
   }
   const obj4 = {
@@ -196,14 +196,14 @@ export default function GameOrganizationCharacterList(characters) {
   let someResult = characters.some((eligible) => !eligible.eligible);
   const obj = { spacing: nativeDefault.space.PX_12, children: null };
   const obj2 = { style: tmp.title, title: null };
-  const intl = characters(1112).intl;
+  const intl = characters(1113).intl;
   let str = displayNoun;
   if (displayNoun == null) {
     str = "other";
   }
-  obj2.title = intl.formatToPlainString(_modDef2707["Xm+emB"], { displayNoun: str });
+  obj2.title = intl.formatToPlainString(_modDef2708["Xm+emB"], { displayNoun: str });
   const items1 = [
-    closure_5(characters(6850).TableRowGroupTitle, obj2),
+    closure_5(characters(6915).TableRowGroupTitle, obj2),
     closure_5(closure_4, {
       accessibilityRole: "radiogroup",
       style: tmp.cards,
@@ -217,16 +217,16 @@ export default function GameOrganizationCharacterList(characters) {
     }),
   ];
   if (someResult) {
-    const intl2 = tmp4(1112).intl;
+    const intl2 = tmp4(1113).intl;
     if (displayNoun == null) {
       displayNoun = "other";
     }
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
     const obj5 = { displayNoun };
-    obj4.children = intl2.formatToPlainString(_modDef2707.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5672).Text, obj4);
+    obj4.children = intl2.formatToPlainString(_modDef2708.ybJIQJ, obj5);
+    someResult = closure_5(tmp4(5736).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5671).Stack, obj);
+  return closure_6(characters(5735).Stack, obj);
 }

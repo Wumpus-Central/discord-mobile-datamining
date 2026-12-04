@@ -1,49 +1,81 @@
 // discord_app/modules/waterwheels/interest/native/InterestPickerStep.tsx
 import SentryUtilsDefault from "../../../../utils/SentryUtils.native.tsx";
+import InterestPickerActionCreators from "../InterestPickerActionCreators.tsx";
+import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const require = fn;
+require = fn;
 let jsx = fn(21).jsx;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickerStep.tsx");
+let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickerStep.tsx");
 
 export default function InterestPickerStep(navigation) {
   navigation = navigation.navigation;
+  _slicedToArray = undefined;
+  let setPicks;
   let onComplete = navigation.route.params.onComplete;
-  const interestPickerGameList = navigation(18281).useInterestPickerGameList("InterestPickerStep");
-  const tmp4 = onComplete(20388)("InterestPickerStep");
-  dependencyMap = tmp4;
-  let obj = navigation(18281);
-  const tmp3 = onComplete;
-  const setPicks = navigation(20385).useInterestPickerPicks().setPicks;
+  const discoverEnabled = _slicedToArray(
+    setPicks.useState(() => navigation(first[3]).getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false)),
+    1,
+  )[0];
+  const interestPickerGameList = navigation(discoverEnabled[4]).useInterestPickerGameList("InterestPickerStep");
+  const tmp5 = onComplete(discoverEnabled[5])("InterestPickerStep");
+  _slicedToArray = tmp5;
+  let obj = navigation(discoverEnabled[4]);
+  const tmp2 = discoverEnabled;
+  const tmp4 = onComplete;
+  setPicks = navigation(discoverEnabled[6]).useInterestPickerPicks().setPicks;
   jsx = setPicks.useRef(false);
   items = [navigation, onComplete, setPicks];
   onComplete = setPicks.useCallback((arg0, arg1) => {
     if (!ref.current) {
       tmp.current = true;
       setPicks(arg0);
+      const result = InterestPickerActionCreators.markInterestPickerSeen();
       if (null == onComplete) {
-        const obj2 = { tags: { reason: "missing_on_complete" } };
-        SentryUtilsDefault.captureMessage("waterwheels picker step missing completion callback", obj2);
+        const obj3 = { tags: { reason: "missing_on_complete" } };
+        SentryUtilsDefault.captureMessage("waterwheels picker step missing completion callback", obj3);
         navigation.goBack();
       } else {
-        tmp5(arg1);
+        tmp8(arg1);
       }
     }
   }, items);
-  const items1 = [tmp4, onComplete];
-  const effect = setPicks.useEffect(() => {
-    if (null == closure_2) {
+  const items1 = [discoverEnabled, navigation];
+  const effect = setPicks.useEffect(
+    () =>
+      navigation.addListener("beforeRemove", () => {
+        let waterwheelsDiscoverEnabled = discoverEnabled;
+        if (discoverEnabled) {
+          waterwheelsDiscoverEnabled = !ref.current;
+        }
+        if (waterwheelsDiscoverEnabled) {
+          waterwheelsDiscoverEnabled = navigation(first[3]).getWaterwheelsDiscoverEnabled(
+            "nuf_interest_picker_step",
+            false,
+          );
+          const obj = navigation(first[3]);
+        }
+        if (waterwheelsDiscoverEnabled) {
+          const result = navigation(first[7]).markInterestPickerSeen();
+          const obj2 = navigation(first[7]);
+        }
+      }),
+    items1,
+  );
+  const items2 = [tmp5, onComplete];
+  const effect1 = setPicks.useEffect(() => {
+    if (null == closure_3) {
       callback([], true);
     }
-  }, items1);
-  let tmp7 = null;
-  if (null != tmp4) {
-    tmp7 = null;
+  }, items2);
+  let tmp9 = null;
+  if (null != tmp5) {
+    tmp9 = null;
     if (null != interestPickerGameList) {
-      const obj3 = { arm: interestPickerGameList, catalog: tmp4, onComplete };
-      tmp7 = jsx(tmp3(20389), { arm: interestPickerGameList, catalog: tmp4, onComplete });
+      let obj3 = { arm: interestPickerGameList, catalog: tmp5, discoverEnabled, onComplete };
+      tmp9 = jsx(tmp4(tmp2[9]), { arm: interestPickerGameList, catalog: tmp5, discoverEnabled, onComplete });
     }
   }
-  return tmp7;
+  return tmp9;
 }

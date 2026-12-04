@@ -19,7 +19,7 @@ export default function useOpenProfileSettings() {
   if (arg0 === undefined) {
     obj = {};
   }
-  guild = obj.guild;
+  const guild = obj.guild;
   const scrollPosition = obj.scrollPosition;
   const initialTab = obj.initialTab;
   items = [

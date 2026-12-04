@@ -943,7 +943,15 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
     return fromEntriesResult;
   }
 };
-prototype["getUserFacingMessage"] = function getUserFacingMessage() {
+prototype["getUserFacingApiError"] = function getUserFacingApiError() {
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.returnFallbackBillingError;
+  if (flag === undefined) {
+    flag = false;
+  }
   const apiError = this.getApiError();
   let status;
   if (apiError != null) {
@@ -951,12 +959,29 @@ prototype["getUserFacingMessage"] = function getUserFacingMessage() {
   }
   if (null != status) {
     if (apiError.status < 500) {
-      let message = apiError.message;
+      let tmp3 = apiError;
+      if (apiError.code <= 0) {
+        tmp3 = apiError;
+      }
     }
-    return message;
+    return tmp3;
   }
-  const intl = util.intl;
-  message = intl.string(util.t["5mlOCW"]);
+  let tmp72 = null;
+  if (flag) {
+    const intl = util.intl;
+    tmp72 = new BillingErrorDefault(intl.string(util.t["5mlOCW"]));
+  }
+  tmp3 = tmp72;
+};
+prototype["getUserFacingMessage"] = function getUserFacingMessage() {
+  const userFacingApiError = this.getUserFacingApiError();
+  if (null != userFacingApiError) {
+    let message = userFacingApiError.message;
+  } else {
+    const intl = util.intl;
+    message = intl.string(util.t["5mlOCW"]);
+  }
+  return message;
 };
 prototype["getSentryOptions"] = function getSentryOptions(arg0) {
   const self = this;

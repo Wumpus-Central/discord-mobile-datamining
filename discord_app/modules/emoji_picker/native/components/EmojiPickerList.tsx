@@ -20,8 +20,8 @@ import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const EmojiCategoryTypes = fn(6029).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(10868).IMAGE_SIZE;
+const EmojiCategoryTypes = fn(6093).EmojiCategoryTypes;
+const IMAGE_SIZE = fn(10934).IMAGE_SIZE;
 const Constants = fn(1071);
 ({
   AnalyticsObjects: closure_6,
@@ -29,10 +29,10 @@ const Constants = fn(1071);
   AnalyticsSections: closure_8,
   UpsellTypes: closure_9,
 } = Constants);
-const EmojiConstants = fn(1391);
+const EmojiConstants = fn(1392);
 ({ EmojiDisabledReasons: closure_10, EmojiIntention: closure_11 } = EmojiConstants);
-const MIN_MARGIN = fn(1228).MIN_MARGIN;
-const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
+const MIN_MARGIN = fn(1229).MIN_MARGIN;
+const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
 const size = fn(2);

@@ -1,6 +1,6 @@
 // discord_app/modules/checkpoint/native/components/CheckpointRecapCard.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1657 from "../../../../../_runtime/metro/01657__.js";
+import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
 import CheckpointCharacterAccessibilityUtils from "../../CheckpointCharacterAccessibilityUtils.tsx";
 import CheckpointCardFrameDefault from "card/CheckpointCardFrame.tsx";
 import useCheckpointCharacterImagesDefault from "../../hooks/useCheckpointCharacterImages.tsx";
@@ -35,8 +35,8 @@ export default function CheckpointRecapCard(character) {
     bound = Math.min(Math.max(maxHeight / 268, 0.75), maxScale);
   }
   const tmp4 = useCheckpointCompositeRevealStyleDefault(tmp3);
-  const characterCardColorPalette = character(6105).getCharacterCardColorPalette(character);
-  const obj2 = character(6105);
+  const characterCardColorPalette = character(6169).getCharacterCardColorPalette(character);
+  const obj2 = character(6169);
   items = [character];
   const memo = noop.useMemo(() => {
     let checkpointCharacterAccessibilityLabel = null;
@@ -57,11 +57,11 @@ export default function CheckpointRecapCard(character) {
     characterLayout: rect,
     children: null,
   };
-  const obj3 = character(6105);
+  const obj3 = character(6169);
   const obj6 = { path: null, x: null, color: null };
   const tmpResult = CheckpointCardFrameDefault;
-  obj6.path = character(12384).YEAR_PATH;
-  obj6.x = 200 - character(12384).YEAR_WIDTH;
+  obj6.path = character(12451).YEAR_PATH;
+  obj6.x = 200 - character(12451).YEAR_WIDTH;
   obj6.color = obj3.getCardColors(characterCardColorPalette).primaryBackgroundColor;
   obj5.children = jsx(CheckpointShareCardYearDefault, { path: null, x: null, color: null });
   obj4.children = (
@@ -77,7 +77,7 @@ export default function CheckpointRecapCard(character) {
       {null}
     </tmpResult>
   );
-  const tmp13 = jsx(_modDef1657.View, { style: tmp4, children: null });
+  const tmp13 = jsx(_modDef1658.View, { style: tmp4, children: null });
   if (null == memo) {
     const obj7 = {
       accessibilityElementsHidden: true,

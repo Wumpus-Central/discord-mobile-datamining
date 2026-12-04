@@ -1,15 +1,15 @@
 // discord_app/modules/collectibles/native/CollectiblesShopPricePlaceholder.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1657 from "../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../_runtime/metro/01658__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = {
   skeletonContainer: {
     height: 16,
@@ -28,14 +28,14 @@ let result = size.fileFinishedImporting("modules/collectibles/native/Collectible
 export function CollectiblesShopPricePlaceholder(style) {
   _require = undefined;
   const tmp = closure_5();
-  const sharedValue = require("../../../../_runtime/metro/01657__.js").useSharedValue(0.3);
+  const sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(0.3);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
-    const obj = _mod1657;
+    const obj = _mod1658;
     const result = _undefined.set(obj.withRepeat(timing_timing.withTiming(1, { duration: 650 }), -1, true));
   }, items);
-  let obj = require("../../../../_runtime/metro/01657__.js");
+  let obj = require("../../../../_runtime/metro/01658__.js");
   const items1 = [closure_6, sharedValue];
   _require = undefined;
   [tmp5, tmp6] = items1;
@@ -49,11 +49,11 @@ export function CollectiblesShopPricePlaceholder(style) {
   CollectiblesShopPricePlaceholderTsx1.__closure = items2;
   CollectiblesShopPricePlaceholderTsx1.__workletHash = 9548968657761;
   CollectiblesShopPricePlaceholderTsx1.__initData = tmp5;
-  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
     CollectiblesShopPricePlaceholderTsx1,
   );
   const obj3 = { style: null };
   const items3 = [tmp.skeletonContainer, style.style, animatedStyle];
   obj3.style = items3;
-  return jsx(_modDef1657.View, { style: null });
+  return jsx(_modDef1658.View, { style: null });
 }

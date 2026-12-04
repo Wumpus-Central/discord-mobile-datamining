@@ -9,10 +9,10 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ContactPermissions = fn(13434).ContactPermissions;
+const ContactPermissions = fn(13500).ContactPermissions;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   headerText: { marginTop: 32, marginHorizontal: 16, textAlign: "center" },
   subheaderText: { marginVertical: 8, marginHorizontal: 16, textAlign: "center" },
@@ -32,10 +32,10 @@ export default function AddFriendScreen(navigation) {
   dependencyMap = undefined;
   let callback;
   const tmp = closure_13();
-  const contactSyncAccount = navigation(13436).useContactSyncAccount();
-  let obj = navigation(13436);
-  let obj2 = navigation(13436);
-  [tmp5, c2] = callback(noop.useState(!navigation(13436).isContactSyncEnabled(contactSyncAccount)), 2);
+  const contactSyncAccount = navigation(13502).useContactSyncAccount();
+  let obj = navigation(13502);
+  let obj2 = navigation(13502);
+  [tmp5, c2] = callback(noop.useState(!navigation(13502).isContactSyncEnabled(contactSyncAccount)), 2);
   callback = noop.useCallback(() => {
     currentUser = currentUser.getCurrentUser();
     let userTag;
@@ -61,9 +61,9 @@ export default function AddFriendScreen(navigation) {
   const layoutEffect = noop.useLayoutEffect(() => {
     navigation.setOptions({
       headerRight(arg0) {
-        const intl = navigation(1112).intl;
-        const renderHeaderTextButton = navigation(8976).getRenderHeaderTextButton(
-          intl.string(navigation(1112).t.RDE0Sc),
+        const intl = navigation(1113).intl;
+        const renderHeaderTextButton = navigation(9039).getRenderHeaderTextButton(
+          intl.string(navigation(1113).t.RDE0Sc),
           callback,
         );
         const merged = Object.assign(arg0);
@@ -72,18 +72,18 @@ export default function AddFriendScreen(navigation) {
     });
     const result = ContactSyncUtils.checkContactPermissions();
     result.then((result) => {
-      const obj = navigation(1380);
+      const obj = navigation(1381);
       let tmp5 =
-        result === constants2.NOT_DETERMINED || (navigation(1380).isAndroid() && result === constants2.UNAUTHORIZED);
+        result === constants2.NOT_DETERMINED || (navigation(1381).isAndroid() && result === constants2.UNAUTHORIZED);
       if (!tmp5) {
-        tmp5 = !navigation(13436).isContactSyncEnabled(contactSyncAccount);
-        const tmp2Result = navigation(13436);
+        tmp5 = !navigation(13502).isContactSyncEnabled(contactSyncAccount);
+        const tmp2Result = navigation(13502);
       }
       dependencyMap(tmp5);
-      const tmp4 = navigation(1380).isAndroid() && result === constants2.UNAUTHORIZED;
+      const tmp4 = navigation(1381).isAndroid() && result === constants2.UNAUTHORIZED;
     });
   }, items);
-  const items1 = [closure_10(contactSyncAccount(10392), { absolute: true })];
+  const items1 = [closure_10(contactSyncAccount(10458), { absolute: true })];
   let obj3 = { keyboardShouldPersistTaps: "handled", style: tmp.background, children: null };
   let obj4 = {
     style: tmp.headerText,
@@ -92,27 +92,27 @@ export default function AddFriendScreen(navigation) {
     color: "mobile-text-heading-primary",
     children: null,
   };
-  let intl = navigation(1112).intl;
-  obj4.children = intl.string(navigation(1112).t.GWMTSE);
-  const items2 = [closure_10(navigation(5672).Text, obj4), , ,];
+  let intl = navigation(1113).intl;
+  obj4.children = intl.string(navigation(1113).t.GWMTSE);
+  const items2 = [closure_10(navigation(5736).Text, obj4), , ,];
   const obj5 = { style: tmp.subheaderText, variant: "body-sm/medium", color: "text-default", children: null };
-  const intl2 = navigation(1112).intl;
-  obj5.children = intl2.string(navigation(1112).t["Rn/sLl"]);
-  items2[1] = closure_10(navigation(5672).Text, obj5);
-  items2[2] = closure_10(contactSyncAccount(15020), {
+  const intl2 = navigation(1113).intl;
+  obj5.children = intl2.string(navigation(1113).t["Rn/sLl"]);
+  items2[1] = closure_10(navigation(5736).Text, obj5);
+  items2[2] = closure_10(contactSyncAccount(15090), {
     style: tmp.input,
     autoFocusInput: false,
     sourcePage: navigation.route.params.sourcePage,
   });
   const obj7 = { style: tmp.otherOptionsContainer, children: null };
   const obj8 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: null };
-  const intl3 = navigation(1112).intl;
-  obj8.children = intl3.string(navigation(1112).t.dukg0Z);
-  const items3 = [closure_10(navigation(5672).Text, obj8)];
+  const intl3 = navigation(1113).intl;
+  obj8.children = intl3.string(navigation(1113).t.dukg0Z);
+  const items3 = [closure_10(navigation(5736).Text, obj8)];
   let tmp10Result = null;
   if (tmp5) {
     const obj9 = { style: tmp.rowContainer, location: "Add Friend Modal" };
-    tmp10Result = closure_10(contactSyncAccount(15021), obj9);
+    tmp10Result = closure_10(contactSyncAccount(15091), obj9);
   }
   const obj10 = { children: null };
   items3[1] = tmp10Result;

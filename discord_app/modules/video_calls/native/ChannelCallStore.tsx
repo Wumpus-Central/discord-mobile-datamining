@@ -13,10 +13,10 @@ import apply from "../../../../_runtime/00012_apply.js";
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(9815);
+const ChannelCallConstants = fn(9878);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5362).ParticipantTypes;
-const timeout = new fn(4998).Timeout();
+const ParticipantTypes = fn(5426).ParticipantTypes;
+const timeout = new fn(5062).Timeout();
 let obj = {
   focus: true,
   pipFocus: false,
@@ -28,23 +28,23 @@ let obj2 = {};
 let size = {
   x: "t",
   y: "Symbol",
-  width: "constructor",
-  height: "mode",
-  screenOrientation: fn(8871).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: null,
-  isInitialized: null,
-  isVisible: null,
+  width: "clearTimeout",
+  height: "_desired",
+  screenOrientation: fn(8934).OrientationType.PORTRAIT,
+  hasUserInteractedSinceOrientationChange: "#000000",
+  isInitialized: 0.24,
+  isVisible: 32,
 };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
   y: "Symbol",
-  width: "constructor",
-  height: "mode",
-  screenOrientation: fn(8871).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: null,
-  isInitialized: null,
-  isVisible: null,
+  width: "clearTimeout",
+  height: "_desired",
+  screenOrientation: fn(8934).OrientationType.PORTRAIT,
+  hasUserInteractedSinceOrientationChange: "#000000",
+  isInitialized: 0.24,
+  isVisible: 32,
 };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;
@@ -61,7 +61,7 @@ export function setFocus(focus) {
 }
 export function toggleFocus() {
   const focus = obj3.getState().focus;
-  focus(1264).batchUpdates(() => obj3.setState({ focus: !focus, pipFocus: false }));
+  focus(1265).batchUpdates(() => obj3.setState({ focus: !focus, pipFocus: false }));
 }
 export function resetFocusTimer() {
   timeout.stop();
@@ -96,7 +96,7 @@ export function setVoiceChatDrawerState(embeddedActivityLocationChannelId, CLOSE
 }
 export const togglePipFocus = apply.throttle(() => {
   const pipFocus = obj3.getState().pipFocus;
-  pipFocus(1264).batchUpdates(() => obj3.setState({ pipFocus: !pipFocus }));
+  pipFocus(1265).batchUpdates(() => obj3.setState({ pipFocus: !pipFocus }));
 }, 300);
 export function useIsVoiceChatFocused() {
   const voiceChatDrawerState = obj3().voiceChatDrawerState;

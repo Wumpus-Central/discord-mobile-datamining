@@ -4,7 +4,7 @@ import Record from "../../../lib/Record.tsx";
 
 require = fn;
 const Routes = fn(1071).Routes;
-const RewardFilterTypes = fn(6014).RewardFilterTypes;
+const RewardFilterTypes = fn(6078).RewardFilterTypes;
 const UserSettingsPath = fn(1081).UserSettingsPath;
 const InAppNavigationType = {
   SHOP: "SHOP",

@@ -1,7 +1,7 @@
 // discord_app/modules/safe_area/SafeAreaProvider.native.tsx
 import ReactBatchUpdates from "../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
 import SafeAreaConstants from "SafeAreaConstants.native.tsx";
-import _mod1635 from "../../../_runtime/metro/01635__.js";
+import _mod1636 from "../../../_runtime/metro/01636__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -12,9 +12,9 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/safe_area/SafeAreaProvider.native.tsx");
 
 export function SafeAreaReporter() {
-  safeAreaInsets = safeAreaInsets(1635).useSafeAreaInsets();
-  let obj = safeAreaInsets(1635);
-  const appEntryKey = safeAreaInsets(1501).useAppEntryKey();
+  safeAreaInsets = safeAreaInsets(1636).useSafeAreaInsets();
+  let obj = safeAreaInsets(1636);
+  const appEntryKey = safeAreaInsets(1502).useAppEntryKey();
   items = [safeAreaInsets, appEntryKey];
   const layoutEffect = noop.useLayoutEffect(() => {
     closure_0 = safeAreaInsets;
@@ -64,7 +64,7 @@ export function SafeAreaReporter() {
   }, items);
   dependencyMap = noop.useRef(false);
   const items1 = [safeAreaInsets, appEntryKey];
-  let obj2 = safeAreaInsets(1501);
+  let obj2 = safeAreaInsets(1502);
   return (
     <View
       style={style}
@@ -122,7 +122,7 @@ export function SafeAreaReporter() {
 }
 export function SafeAreaProvider(arg0) {
   ({ children, style } = arg0);
-  return jsx(_mod1635.SafeAreaProvider, {
+  return jsx(_mod1636.SafeAreaProvider, {
     initialMetrics: SafeAreaConstants.INITIAL_SAFE_AREA_METRICS,
     children,
     style,

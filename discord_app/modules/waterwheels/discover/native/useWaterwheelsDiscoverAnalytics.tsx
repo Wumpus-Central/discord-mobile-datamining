@@ -110,7 +110,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   const layoutEffect = noop.useLayoutEffect(() => {
     first.setFeed(closure_0, memo);
   }, items2);
-  let obj2 = { visible: tmp3[0], viewabilityConfigCallbackPairs: null, trackAction: null };
+  let obj2 = { visible: tmp3[0], viewabilityConfigCallbackPairs: null, trackAction: null, trackScroll: null };
   const items3 = [first];
   obj2.viewabilityConfigCallbackPairs = noop.useMemo(() => {
     items = [
@@ -121,7 +121,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
         },
       },
       {
-        viewabilityConfig: { waitForInteraction: false, viewAreaCoveragePercentThreshold: 50, minimumViewTime: 50 },
+        viewabilityConfig: { waitForInteraction: false, itemVisiblePercentThreshold: 50, minimumViewTime: 50 },
         onViewableItemsChanged(viewableItems) {
           return visible.updateDwellItems(toAnalyticsItems(viewableItems.viewableItems));
         },
@@ -133,11 +133,11 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
   obj2.trackAction = noop.useCallback((itemId, type, arg2) => {
     const result = WaterwheelsDiscoverFeedState.toDiscoverAnalyticsItem(itemId);
     const discoverActionParameters = WaterwheelsDiscoverAnalytics.getDiscoverActionParameters(type, arg2);
-    let tmp6 = type.type === WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD;
-    if (!tmp6) {
-      tmp6 = type.type === WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME;
-    }
-    const trackActionResult = first.trackAction(result, discoverActionParameters, tmp6);
+    const trackActionResult = first.trackAction(
+      result,
+      discoverActionParameters,
+      type.type === WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD,
+    );
     if (null != trackActionResult) {
       return WaterwheelsDiscoverJoinAttribution.captureDiscoverJoinAttribution(
         AuthenticationStore,
@@ -146,5 +146,7 @@ export default function useWaterwheelsDiscoverAnalytics(arg0, arg1) {
       );
     }
   }, items4);
+  const items5 = [first];
+  obj2.trackScroll = noop.useCallback(() => first.recordActivity(), items5);
   return obj2;
 }

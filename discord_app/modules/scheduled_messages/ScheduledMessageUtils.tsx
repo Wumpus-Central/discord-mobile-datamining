@@ -5,7 +5,7 @@ import util from "../../intl/index.native.tsx";
 import GlobalUtils from "../../utils/GlobalUtils.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
 import FlagUtils from "../../../discord_common/js/shared/utils/FlagUtils.tsx";
-import _modDef2172 from "../../../_runtime/metro/02172__.js";
+import _modDef2173 from "../../../_runtime/metro/02173__.js";
 import MessageRecordUtils from "../messages/MessageRecordUtils.tsx";
 import parseContentForSuppressNotifications from "../suppress_notifications/parseContentForSuppressNotifications.tsx";
 import ScheduledMessageTypes from "ScheduledMessageTypes.tsx";
@@ -19,8 +19,8 @@ const parseContentForSuppressNotificationsDefault = parseContentForSuppressNotif
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, MessageFlags: metroImportDefault, Permissions: closure_8 } = Constants);
-const PremiumTypes = fn(1390).PremiumTypes;
-const ScheduledMessagesConstants = fn(9894);
+const PremiumTypes = fn(1391).PremiumTypes;
+const ScheduledMessagesConstants = fn(9957);
 ({
   MAX_SCHEDULE_TIME_AFTER_CREATION_SECONDS: closure_10,
   MAX_SCHEDULE_TIME_INTO_FUTURE_SECONDS: closure_11,
@@ -97,15 +97,15 @@ export function canSendScheduledMessagesInChannel(isPrivate) {
   return canResult;
 }
 export function getPresetScheduledTimes() {
-  const addResult = _modDef2172().add(gesture, "seconds");
-  const obj = _modDef2172();
-  const obj2 = _modDef2172();
-  const result = _modDef2172().startOf("day").set("hours", 9);
-  const startOfResult = _modDef2172().startOf("day");
-  const obj5 = _modDef2172();
-  const result1 = _modDef2172().startOf("day").set("hours", 13);
+  const addResult = _modDef2173().add(gesture, "seconds");
+  const obj = _modDef2173();
+  const obj2 = _modDef2173();
+  const result = _modDef2173().startOf("day").set("hours", 9);
+  const startOfResult = _modDef2173().startOf("day");
+  const obj5 = _modDef2173();
+  const result1 = _modDef2173().startOf("day").set("hours", 13);
   const obj3 = { label: null, value: null };
-  const startOfResult1 = _modDef2172().startOf("day");
+  const startOfResult1 = _modDef2173().startOf("day");
   const intl = util.intl;
   const string = intl.string;
   const t = util.t;
@@ -123,9 +123,9 @@ export function getPresetScheduledTimes() {
   items = [tmp7, ,];
   const obj4 = { label: null, value: null };
   isAfterResult = result.isAfter(addResult);
-  const intl2 = tmp6(1112).intl;
+  const intl2 = tmp6(1113).intl;
   const string2 = intl2.string;
-  const t2 = tmp6(1112).t;
+  const t2 = tmp6(1113).t;
   if (isAfterResult1) {
     obj4.label = string2(t2.qT6LjY);
     obj4.value = result1;
@@ -137,19 +137,19 @@ export function getPresetScheduledTimes() {
   }
   items[1] = tmp9;
   const obj6 = { label: null, value: null };
-  const intl3 = tmp6(1112).intl;
-  obj6.label = intl3.string(tmp6(1112).t["+P5MmK"]);
+  const intl3 = tmp6(1113).intl;
+  obj6.label = intl3.string(tmp6(1113).t["+P5MmK"]);
   isAfterResult1 = result1.isAfter(addResult);
-  const obj11 = _modDef2172();
-  const startOfResult2 = _modDef2172().startOf("isoWeek");
-  obj6.value = _modDef2172().startOf("isoWeek").add(1, "week").set("hours", 9);
+  const obj11 = _modDef2173();
+  const startOfResult2 = _modDef2173().startOf("isoWeek");
+  obj6.value = _modDef2173().startOf("isoWeek").add(1, "week").set("hours", 9);
   items[2] = obj6;
   return items;
 }
 export function getDefaultScheduledTime() {
-  const obj = _modDef2172();
-  const addResult = _modDef2172().startOf("hour").add(1, "hour");
-  const startOfResult = _modDef2172().startOf("hour");
+  const obj = _modDef2173();
+  const addResult = _modDef2173().startOf("hour").add(1, "hour");
+  const startOfResult = _modDef2173().startOf("hour");
   let addResult1 = addResult;
   if (addResult.isBefore(obj4.add(gesture, "seconds"))) {
     addResult1 = addResult.add(1, "hour");
@@ -161,38 +161,38 @@ export function getScheduledTimeError(isBefore, dependencyMap) {
     const intl2 = util.intl;
     let stringResult = intl2.string(util.t["w/fgvh"]);
   } else {
-    const addResult = _modDef2172().add(closure_1_11, "seconds");
+    const addResult = _modDef2173().add(closure_1_11, "seconds");
     let minResult = addResult;
     if (null != dependencyMap) {
-      const tmpResult = _modDef2172;
+      const tmpResult = _modDef2173;
       const tmpResult3 = SnowflakeUtilsDefault;
       const tmpResultResult = tmpResult(SnowflakeUtilsDefault.extractTimestamp(dependencyMap));
-      minResult = _modDef2172.min(addResult, tmpResultResult.add(refs, "seconds"));
-      const tmpResult4 = _modDef2172;
+      minResult = _modDef2173.min(addResult, tmpResultResult.add(refs, "seconds"));
+      const tmpResult4 = _modDef2173;
     }
     stringResult = null;
     if (isBefore.isAfter(minResult)) {
       const intl = util.intl;
       stringResult = intl.string(util.t.Nt0tz7);
     }
-    const obj2 = _modDef2172();
+    const obj2 = _modDef2173();
   }
   return stringResult;
 }
 export function getEarliestScheduledTime() {
-  return _modDef2172().add(gesture, "seconds");
+  return _modDef2173().add(gesture, "seconds");
 }
 export function getLatestScheduledTime(arg0) {
-  const addResult = _modDef2172().add(closure_1_11, "seconds");
+  const addResult = _modDef2173().add(closure_1_11, "seconds");
   if (null == arg0) {
     return addResult;
   } else {
-    const tmpResult = _modDef2172;
+    const tmpResult = _modDef2173;
     const tmpResult3 = SnowflakeUtilsDefault;
     const tmpResultResult = tmpResult(SnowflakeUtilsDefault.extractTimestamp(arg0));
-    return _modDef2172.min(addResult, tmpResultResult.add(refs, "seconds"));
+    return _modDef2173.min(addResult, tmpResultResult.add(refs, "seconds"));
   }
-  const obj = _modDef2172();
+  const obj = _modDef2173();
 }
 export function getScheduledMessagesLimit() {
   if (obj.isPremium(UserStore.getCurrentUser(), PremiumTypes.TIER_2)) {

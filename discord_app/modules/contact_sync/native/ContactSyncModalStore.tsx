@@ -5,7 +5,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const ContactPermissions = fn(13434).ContactPermissions;
+const ContactPermissions = fn(13500).ContactPermissions;
 const PlatformTypes = fn(1071).PlatformTypes;
 const ContactSyncModes = {
   NORMAL: 0,

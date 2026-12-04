@@ -66,7 +66,7 @@ function canForwardMessage(state) {
       }
       let tmp8 = null == guild_id;
       if (!tmp8) {
-        guild = obj4.getGuild(guild_id);
+        const guild = obj4.getGuild(guild_id);
         let hasItem;
         if (guild != null) {
           const features = guild.features;

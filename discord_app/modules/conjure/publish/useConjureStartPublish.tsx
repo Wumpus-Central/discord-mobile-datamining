@@ -37,7 +37,7 @@ function startConjurePublish(projectId, entryPoint, context) {
         flag = false;
         if (!ConjurePublishStatusStore.isProjectPublishing(projectId)) {
           const publishStatus = ConjurePublishStatusStore.getPublishStatus(projectId);
-          guild = null;
+          let guild = null;
           if (null != project.guild_id) {
             guild = GuildStore.getGuild(project.guild_id);
           }

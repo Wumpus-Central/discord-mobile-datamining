@@ -8,12 +8,12 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_4, Routes: hasOwnProperty } = Constants);
-const StaticChannelRoute = fn(5010).StaticChannelRoute;
+const StaticChannelRoute = fn(5074).StaticChannelRoute;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: {
-    marginVertical: fn(5709).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(5773).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: 8,
     borderRadius: nativeDefault.radii.md,
   },
@@ -21,7 +21,7 @@ let obj2 = {
   badgeText: null,
 };
 let obj3 = {
-  marginVertical: fn(5709).CHANNEL_MARGIN_VERTICAL,
+  marginVertical: fn(5773).CHANNEL_MARGIN_VERTICAL,
   marginHorizontal: 8,
   borderRadius: nativeDefault.radii.md,
 };
@@ -39,7 +39,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   const tmp = closure_8();
   const id = guild.id;
-  let num = id(18174).useSubmittedGuildJoinRequestTotal({ guildId: id });
+  let num = id(18237).useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
   }
@@ -56,7 +56,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   const callback = noop.useCallback(() => {
     router_utils.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13097).ChannelModes;
+  const ChannelModes = tmp2(13164).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
   let obj2 = {
     onPress: callback,
@@ -69,24 +69,24 @@ export default function GuildMemberDashChannelRow(arg0) {
     icon: null,
     channelInfo: null,
   };
-  let obj = id(18174);
-  const intl = tmp2(1112).intl;
-  obj2.accessibilityLabel = intl.string(id(1112).t["9Oq93m"]);
+  let obj = id(18237);
+  const intl = tmp2(1113).intl;
+  obj2.accessibilityLabel = intl.string(id(1113).t["9Oq93m"]);
   obj2.accessibilityState = { selected };
   obj2.mode = tmp7;
   const obj3 = { name: null, mode: null };
-  const intl2 = tmp2(1112).intl;
-  obj3.name = intl2.string(id(1112).t["9Oq93m"]);
+  const intl2 = tmp2(1113).intl;
+  obj3.name = intl2.string(id(1113).t["9Oq93m"]);
   obj3.mode = tmp7;
-  obj2.name = jsx(id(13097).BaseChannelName, { name: null, mode: null });
-  const tmp9 = hasItem(13097);
-  obj2.icon = jsx(id(13097).BaseChannelIcon, { mode: tmp7, IconComponent: id(6717).GroupIcon });
+  obj2.name = jsx(id(13164).BaseChannelName, { name: null, mode: null });
+  const tmp9 = hasItem(13164);
+  obj2.icon = jsx(id(13164).BaseChannelIcon, { mode: tmp7, IconComponent: id(6781).GroupIcon });
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: null };
     ({ badge: obj5.style, badgeText: obj5.textStyle } = tmp);
     obj9.value = num;
-    tmp8Result = jsx(tmp2(1187).Badge, { style: null, textStyle: null, value: null });
+    tmp8Result = jsx(tmp2(1188).Badge, { style: null, textStyle: null, value: null });
   }
   obj2.channelInfo = tmp8Result;
   return (

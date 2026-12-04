@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildPrompts = fn(13413).GuildPrompts;
+const GuildPrompts = fn(13479).GuildPrompts;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hub/useIsHubRealNamePromptShowing.tsx");
 
@@ -18,7 +18,7 @@ export default function useIsHubRealNamePromptShowing(arg0) {
   _require = arg0;
   items = [GuildStore, GuildPromptsStore, UserStore, GuildMemberStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem;
     if (guild != null) {
       const features = guild.features;

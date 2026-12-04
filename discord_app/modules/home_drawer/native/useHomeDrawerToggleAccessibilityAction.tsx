@@ -25,18 +25,18 @@ export default function useHomeDrawerToggleAccessibilityAction(arg0, arg1) {
         name,
         label: stringResult,
         action() {
-          closure_0(5330).setHomeDrawerState(!dependencyMap);
-          const intl = closure_0(1112).intl;
+          closure_0(5394).setHomeDrawerState(!dependencyMap);
+          const intl = closure_0(1113).intl;
           const string = intl.string;
-          const t = closure_0(1112).t;
+          const t = closure_0(1113).t;
           if (dependencyMap) {
             let stringResult = string(t["0s/g+O"]);
           } else {
             stringResult = string(t.hfxfVb);
           }
-          const AccessibilityAnnouncer = closure_0(5163).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = closure_0(5227).AccessibilityAnnouncer;
           AccessibilityAnnouncer.announce(stringResult);
-          const obj = closure_0(5330);
+          const obj = closure_0(5394);
         },
       };
       return obj;

@@ -8,14 +8,14 @@ const require = globalThis.__r;
 
 require = fn;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-let ApexExperiment = fn(1453);
+let ApexExperiment = fn(1454);
 const apexExperiment = ApexExperiment.createApexExperiment({
   name: "2026-11-stream-drawing",
   kind: "user",
   defaultConfig: { enabled: false },
   variations: { 0: { enabled: false }, 1: { enabled: true } },
 });
-ApexExperiment = fn(1453);
+ApexExperiment = fn(1454);
 const apexExperiment1 = ApexExperiment.createApexExperiment({
   name: "2026-11-stream-drawing-guild",
   kind: "guild",
@@ -44,7 +44,7 @@ export function useIsStreamDrawingEnabled(arg0, location) {
       if (channel != null) {
         guild_id1 = channel.guild_id;
       }
-      guild = GuildStore.getGuild(guild_id1);
+      const guild = GuildStore.getGuild(guild_id1);
       obj.supported = StreamDrawingChannel.supportsStreamDrawing(channel, guild, RTCConnectionStore.getRTCConnection());
       return obj;
     },

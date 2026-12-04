@@ -152,7 +152,7 @@ export default {
               throw value;
             } else if (arg0 !== 2) {
               closure_128_0 = value;
-              guild = closure_128_0.body.guild;
+              const guild = closure_128_0.body.guild;
               let id;
               if (guild != null) {
                 id = guild.id;
@@ -247,7 +247,7 @@ export default {
             return obj10;
           } else {
             closure_128_0 = value;
-            guild = closure_128_0.body.guild;
+            const guild = closure_128_0.body.guild;
             let id;
             if (guild != null) {
               id = guild.id;

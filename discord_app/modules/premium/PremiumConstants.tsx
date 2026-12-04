@@ -1088,6 +1088,7 @@ export const PremiumUpsellTypes = {
 export const PurchasedFlags = obj40;
 export const SKU_ID_PURCHASED_FLAGS = frozen9;
 export const MAX_PREMIUM_TIER_0_ATTACHMENT_SIZE = 52428800;
+export const MAX_ECLAIR_SIZE = 104857600;
 export const MAX_PREMIUM_TIER_1_ATTACHMENT_SIZE = 52428800;
 export const MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE = 524288000;
 export const MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE_1GB = 1073741824;

@@ -2,7 +2,7 @@
 import initializeDefault from "../../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import DurationsDefault from "../../../utils/Durations.tsx";
-import privDefault from "../../../../_runtime/01457_priv.js";
+import privDefault from "../../../../_runtime/01458_priv.js";
 import GameAutocompleteUtils from "GameAutocompleteUtils.tsx";
 
 require = fn;
@@ -19,8 +19,8 @@ const navigation2 = new privDefault({ max: 500, maxAge: HOUR });
 const Store = initializeDefault.Store;
 class GameAutocompleteStore extends Store {}
 const prototype = GameAutocompleteStore.prototype;
-prototype["getResults"] = function getResults(name, arg1) {
-  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
+prototype["getResults"] = function getResults(arr3, arg1) {
+  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3);
   let peekResult;
   if (null != result) {
     const _HermesInternal = HermesInternal;
@@ -58,18 +58,18 @@ prototype["shouldSuppressFetch"] = function shouldSuppressFetch(result, filter_g
       result1 = !set.has(combined);
     }
     if (result1) {
-      result1 = tmp(6737).shouldSuppressAutocompleteFetch(result, (arg0) =>
+      result1 = tmp(6801).shouldSuppressAutocompleteFetch(result, (arg0) =>
         closure_3.peek("" + closure_0 + ":" + arg0),
       );
-      const tmpResult = tmp(6737);
+      const tmpResult = tmp(6801);
     }
     return result1;
   }
   const obj = require("GameAutocompleteUtils");
   tmp = _require;
 };
-prototype["isFetching"] = function isFetching(name, arg1) {
-  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(name);
+prototype["isFetching"] = function isFetching(arr3, arg1) {
+  const result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(arr3);
   let hasItem = null != result;
   if (hasItem) {
     const _HermesInternal = HermesInternal;

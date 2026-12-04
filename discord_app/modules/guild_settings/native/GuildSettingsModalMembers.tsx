@@ -25,8 +25,8 @@ const View = fn(17).View;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-let items = [fn(8918).AutocompleterResultTypes.USER];
-const createStyles = fn(5154);
+let items = [fn(8981).AutocompleterResultTypes.USER];
+const createStyles = fn(5218);
 let obj = {
   containerInner: { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 },
   searchFieldContainer: null,
@@ -42,7 +42,7 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
   const sortedGuildRoles = guild.sortedGuildRoles;
   ({ start, end } = guild);
   const tmp = closure_19();
-  dependencyMap = guild(1504).useNavigation();
+  dependencyMap = guild(1505).useNavigation();
   if (null == guild) {
     return null;
   } else {
@@ -58,10 +58,10 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
     let formatToPlainStringResult;
     if (found.length > 0) {
       const user = UserStore.getUser(guildMember.userId);
-      let str = guildMember(5767).getNickname(guild.id, undefined, user);
+      let str = guildMember(5831).getNickname(guild.id, undefined, user);
       if (str == null) {
-        str = tmp9(5210).getGlobalName(user);
-        const tmp9Result = tmp9(5210);
+        str = tmp9(5274).getGlobalName(user);
+        const tmp9Result = tmp9(5274);
       }
       if (str == null) {
         let username;
@@ -75,10 +75,10 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
       }
       const mapped1 = found.map((name) => name.name);
       const joined = mapped1.join(", ");
-      const intl = tmp2(1112).intl;
+      const intl = tmp2(1113).intl;
       const obj3 = { memberName: str, roleNames: joined };
-      formatToPlainStringResult = intl.formatToPlainString(tmp2(1112).t["6eGpWx"], obj3);
-      const obj2 = guildMember(5767);
+      formatToPlainStringResult = intl.formatToPlainString(tmp2(1113).t["6eGpWx"], obj3);
+      const obj2 = guildMember(5831);
       tmp9 = guildMember;
     }
     const obj4 = {
@@ -104,9 +104,9 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
     };
     obj4.start = start;
     obj4.end = end;
-    return closure_15(guildMember(10494), obj4);
+    return closure_15(guildMember(10560), obj4);
   }
-  const obj = guild(1504);
+  const obj = guild(1505);
 });
 let obj4 = { paddingVertical: nativeDefault.space.PX_12 };
 const size = fn(2);
@@ -114,7 +114,7 @@ const result = size.fileFinishedImporting("modules/guild_settings/native/GuildSe
 
 export default noop.memo(function GuildSettingsModalMembers(guildId) {
   guildId = guildId.guildId;
-  guild = undefined;
+  let guild;
   let stateFromStores2;
   let stateFromStoresArray;
   let first;
@@ -306,12 +306,12 @@ export default noop.memo(function GuildSettingsModalMembers(guildId) {
           items: membersManagementActions,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { source: closure_1_1(9181), accessibilityLabel: null, ref: null };
-            const intl = closure_1_0(1112).intl;
-            obj.accessibilityLabel = intl.string(closure_1_0(1112).t.ogxXGq);
+            const obj = { source: closure_1_1(9244), accessibilityLabel: null, ref: null };
+            const intl = closure_1_0(1113).intl;
+            obj.accessibilityLabel = intl.string(closure_1_0(1113).t.ogxXGq);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return closure_1_15(closure_1_0(7819).HeaderActionButton, obj);
+            return closure_1_15(closure_1_0(7884).HeaderActionButton, obj);
           },
         });
       },

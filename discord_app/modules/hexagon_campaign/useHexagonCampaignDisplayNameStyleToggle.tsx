@@ -10,7 +10,7 @@ import UserStore from "../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const HexagonCampaignConstants = fn(5179);
+const HexagonCampaignConstants = fn(5243);
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_STYLES: metroImportDefault, HexagonCampaignPerk: closure_8 } =
   HexagonCampaignConstants);
 const size = fn(2);
@@ -27,8 +27,8 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
   });
   let result = null != tmp3;
   if (result) {
-    result = tmp(5182).isHexagonCampaignDisplayNameStyle(tmp3);
-    const tmpResult = tmp(5182);
+    result = tmp(5246).isHexagonCampaignDisplayNameStyle(tmp3);
+    const tmpResult = tmp(5246);
   }
   let obj2 = {
     userId: user.id,

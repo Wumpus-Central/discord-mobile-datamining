@@ -24,11 +24,11 @@ export function useSubscribeGuildMembers(memo, AddMembersActionSheet) {
         const obj2 = { extra: null };
         const obj3 = { count: userIds.length, guildId, reason };
         obj2.extra = obj3;
-        reason(1243).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
-        const obj = reason(1243);
+        reason(1244).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
+        const obj = reason(1244);
       }
-      closure_0(11890).subscribeMembers(guildId, userIds);
-      const obj4 = closure_0(11890);
+      closure_0(11957).subscribeMembers(guildId, userIds);
+      const obj4 = closure_0(11957);
     });
     return () => {
       const item = reason(12).forEach(guild_id, (userIds, guildId) =>
@@ -68,11 +68,11 @@ export function useEnsureHydratedGuildUsers(guild_id, items1) {
         const obj2 = { extra: null };
         const obj3 = { count: userIds.length, guildId, reason };
         obj2.extra = obj3;
-        reason(1243).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
-        const obj = reason(1243);
+        reason(1244).captureMessage("SubscribeGuildMembers called with more than 50 userIds.", obj2);
+        const obj = reason(1244);
       }
-      closure_0(11890).subscribeMembers(guildId, userIds);
-      const obj4 = closure_0(11890);
+      closure_0(11957).subscribeMembers(guildId, userIds);
+      const obj4 = closure_0(11957);
     });
     return () => {
       const item = reason(12).forEach(guild_id, (userIds, guildId) =>

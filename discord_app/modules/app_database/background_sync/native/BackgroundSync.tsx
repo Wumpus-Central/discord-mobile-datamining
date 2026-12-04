@@ -1107,14 +1107,14 @@ function writeMessageChanges(transaction, arg1, arg2, arg3, arg4) {
     }
   }, "Background Sync");
 }
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ isPrivate: hasOwnProperty, isThread: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12, MAX_MESSAGES_PER_CHANNEL: map1 } = Constants);
-const StickersStore = fn(6067);
-const ChannelStore = fn(5003);
-const EmojiStore = fn(6026);
-const GuildStore = fn(5025);
+const StickersStore = fn(6131);
+const ChannelStore = fn(5067);
+const EmojiStore = fn(6090);
+const GuildStore = fn(5089);
 let closure_14 = new LoggerDefault("BackgroundSync");
 let closure_15 = 4 * DurationsDefault.Millis.HOUR;
 const lastSyncTime = "lastSyncTime";

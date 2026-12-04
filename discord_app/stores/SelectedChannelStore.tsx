@@ -222,7 +222,7 @@ function navigateAwayFromChannel(id, guild_id, id2) {
     tmp21 = tmp22;
   }
   if (tmp21) {
-    router_utils.replaceWith(dependencyMap2.CHANNEL(tmp4, tmp13));
+    router_utils.replaceWith(dependencyMap.CHANNEL(tmp4, tmp13));
   }
   if (flag3) {
     const Storage = Storage3.Storage;
@@ -338,11 +338,11 @@ function navigateAwayFromSelectedIfInaccessible(guildId) {
 function handleGuildRoleChange(guildId) {
   return navigateAwayFromSelectedIfInaccessible(guildId.guildId);
 }
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ isGuildTextChannelType: closure_12, THREAD_CHANNEL_TYPES: map1 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_21, ME: closure_22, Permissions: closure_23, Routes: closure_24 } = Constants);
-const isGuildHomeChannel = fn(5010).isGuildHomeChannel;
+const isGuildHomeChannel = fn(5074).isGuildHomeChannel;
 const SelectedChannelStore = "SelectedChannelStore";
 let selectedChannelIds = {};
 const dependencyMap = {};
@@ -406,7 +406,7 @@ prototype["getChannelId"] = function getChannelId(arg0) {
   }
   let guildId = arg0;
   let tmp2 = null;
-  if (arg0 !== closure_1_22) {
+  if (arg0 !== experimental_accessibilityOrder) {
     if (guildId == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
@@ -977,7 +977,7 @@ const selectedChannelStore = new SelectedChannelStore(DispatcherDefault, {
             const values = closure_1_1(12)(selectedChannelIds).values();
             const obj2 = closure_1_1(12)(selectedChannelIds);
             const combined = values.concat(closure_1_1(12).values(mostRecentSelectedTextChannelIds));
-            const found = combined.filter(closure_1_0(1256).isNotNullish);
+            const found = combined.filter(closure_1_0(1257).isNotNullish);
             const obj4 = closure_1_1(12);
             const uniqResult = found.uniq();
             obj.knownThreadIds = found

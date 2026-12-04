@@ -102,8 +102,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   }
   let usesPreviewAppResult = "guild" === install_scope && null != id.guild_id;
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(5339).usesPreviewApp(id);
-    const obj = id(5339);
+    usesPreviewAppResult = id(5403).usesPreviewApp(id);
+    const obj = id(5403);
   }
   if (usesPreviewAppResult) {
     let tmp7 = "bot" === arg2;
@@ -127,8 +127,8 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    usesPreviewAppResult = id(7761).approvesConjureProjectPermissions(approvable_bot_permissions);
-    const obj2 = id(7761);
+    usesPreviewAppResult = id(7826).approvesConjureProjectPermissions(approvable_bot_permissions);
+    const obj2 = id(7826);
   }
   items = [ConjureConnectionStore];
   const items1 = [id];

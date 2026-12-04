@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/defs/native/DisplayNameStylesAccessibilitySetting.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef3384 from "../../../display_name_styles/intl/DisplayNameStyles.messages.js";
+import _modDef3398 from "../../../display_name_styles/intl/DisplayNameStyles.messages.js";
 import AccessibilityActionCreators from "../../../a11y/AccessibilityActionCreators.tsx";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
@@ -13,13 +13,13 @@ function useValue() {
 function onValueChange(enabled) {
   const result = AccessibilityActionCreators.setDisplayNameStylesEnabled(enabled);
 }
-const SettingBuilders = fn(11619);
+const SettingBuilders = fn(11686);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3384["2gFUEw"]);
+    return intl.string(_modDef3398["2gFUEw"]);
   },
-  parent: fn(8379).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8444).MobileUserSettings.ACCESSIBILITY,
   useValue,
   onValueChange,
 });

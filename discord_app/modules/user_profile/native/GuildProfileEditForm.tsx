@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/GuildProfileEditForm.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
 import PremiumUtilsDefault from "../../../utils/PremiumUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
@@ -59,7 +59,7 @@ function EditGuildProfileBanner(user) {
         onGifBannerSelect: null,
       };
       const tmpResult = ActionSheetActionCreatorsDefault;
-      const tmp13 = asyncRequireImpl(16242, dependencyMap.paths);
+      const tmp13 = asyncRequireImpl(16310, dependencyMap.paths);
       banner = undefined;
       if (banner != null) {
         banner = banner.banner;
@@ -98,11 +98,11 @@ function EditGuildProfileBanner(user) {
       const tmpResult2 = PremiumUpsellUtilsDefault;
     }
   };
-  const intl = tmp5(1112).intl;
-  obj3.editButtonAccessibilityLabel = intl.string(user(1112).t["95hPAe"]);
+  const intl = tmp5(1113).intl;
+  obj3.editButtonAccessibilityLabel = intl.string(user(1113).t["95hPAe"]);
   obj3.editDisabled = disabled;
   obj2.children = closure_17(UserProfileEditBannerButtonDefault, obj3);
-  return closure_17(user(7569).AnalyticsLocationProvider, obj2);
+  return closure_17(user(7634).AnalyticsLocationProvider, obj2);
 }
 function GuildProfileTryItOutUpsellExperimentWrapper(onButtonPress) {
   onButtonPress = onButtonPress.onButtonPress;
@@ -152,7 +152,7 @@ const Constants = fn(1071);
   UpsellTypes: closure_15,
   AnalyticsPages,
 } = Constants);
-const PremiumUpsellTypes = fn(1390).PremiumUpsellTypes;
+const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = [1];
@@ -163,21 +163,18 @@ let result = size.fileFinishedImporting("modules/user_profile/native/GuildProfil
 export default function GuildProfileEditForm(currentUser) {
   currentUser = currentUser.currentUser;
   const header = currentUser.header;
-  guild = undefined;
-  let isBadgeManagementEnabled;
+  let guild;
   let analyticsLocations;
-  const tmp3 = guild(isBadgeManagementEnabled[29])();
-  const tmp4 = guild(isBadgeManagementEnabled[23])();
-  const bioMaxLength = currentUser(isBadgeManagementEnabled[30]).useBioMaxLength({
-    location: "guild_profile_edit_form",
-  });
-  let obj = currentUser(isBadgeManagementEnabled[30]);
+  const tmp3 = guild(analyticsLocations[29])();
+  const tmp4 = guild(analyticsLocations[23])();
+  const bioMaxLength = currentUser(analyticsLocations[30]).useBioMaxLength({ location: "guild_profile_edit_form" });
+  let obj = currentUser(analyticsLocations[30]);
   const ref = noop.useRef(null);
   const ref1 = noop.useRef(null);
   const ref2 = noop.useRef(null);
   const ref3 = noop.useRef(null);
-  const insets = guild(isBadgeManagementEnabled[24])({ includeKeyboardHeight: true }).insets;
-  const PX_16 = guild(isBadgeManagementEnabled[27]).space.PX_16;
+  const insets = guild(analyticsLocations[24])({ includeKeyboardHeight: true }).insets;
+  const PX_16 = guild(analyticsLocations[27]).space.PX_16;
   const obj3 = { insets, inputs: null, scrollViewRef: null };
   items = [
     { ref: ref1, offset: { type: "toRef", ref: ref2, extraOffset: PX_16 } },
@@ -187,14 +184,14 @@ export default function GuildProfileEditForm(currentUser) {
   const obj7 = { type: "toValue", value: null };
   const obj4 = { ref: ref1, offset: { type: "toRef", ref: ref2, extraOffset: PX_16 } };
   const obj5 = { ref: ref2, offset: { type: "toRef", ref: ref3, extraOffset: PX_16 } };
-  const tmp7 = guild(isBadgeManagementEnabled[31])();
-  obj7.value = guild(isBadgeManagementEnabled[27]).space.PX_64;
+  const tmp7 = guild(analyticsLocations[31])();
+  obj7.value = guild(analyticsLocations[27]).space.PX_64;
   obj6.offset = obj7;
   items[2] = obj6;
   obj3.inputs = items;
   obj3.scrollViewRef = ref;
-  const onFocus = guild(isBadgeManagementEnabled[32])(obj3).onFocus;
-  const tmp13 = guild(isBadgeManagementEnabled[33])();
+  const onFocus = guild(analyticsLocations[32])(obj3).onFocus;
+  const tmp13 = guild(analyticsLocations[33])();
   guild = tmp13.guild;
   ({
     errors,
@@ -211,18 +208,18 @@ export default function GuildProfileEditForm(currentUser) {
     pendingNameplate,
     pendingDisplayNameStyles,
   } = tmp13);
-  const tmp12 = guild(isBadgeManagementEnabled[32]);
+  const tmp12 = guild(analyticsLocations[32]);
   const items1 = [GuildMemberStore];
-  const stateFromStores = currentUser(isBadgeManagementEnabled[34]).useStateFromStores(items1, () => {
+  const stateFromStores = currentUser(analyticsLocations[34]).useStateFromStores(items1, () => {
     let member = null;
     if (null != guild) {
       member = GuildMemberStore.getMember(tmp.id, currentUser.id);
     }
     return member;
   });
-  const obj8 = currentUser(isBadgeManagementEnabled[34]);
+  const obj8 = currentUser(analyticsLocations[34]);
   const items2 = [UserProfileStore];
-  const stateFromStores1 = currentUser(isBadgeManagementEnabled[34]).useStateFromStores(items2, () => {
+  const stateFromStores1 = currentUser(analyticsLocations[34]).useStateFromStores(items2, () => {
     let guildMemberProfile = null;
     if (null != guild) {
       let id;
@@ -234,55 +231,46 @@ export default function GuildProfileEditForm(currentUser) {
     return guildMemberProfile;
   });
   let id;
-  const obj9 = currentUser(isBadgeManagementEnabled[34]);
+  const obj9 = currentUser(analyticsLocations[34]);
   if (guild != null) {
     id = guild.id;
   }
-  const tmp16Result = guild(isBadgeManagementEnabled[35])(currentUser.id, id);
-  const tmp16 = guild(isBadgeManagementEnabled[35]);
-  const customStatusActivity = currentUser(isBadgeManagementEnabled[36]).useCustomStatusActivity();
-  const tmp5Result = currentUser(isBadgeManagementEnabled[36]);
-  const tmp20 = guild(isBadgeManagementEnabled[37])(tmp16Result);
-  isBadgeManagementEnabled = currentUser(isBadgeManagementEnabled[38]).useIsBadgeManagementEnabled({
-    location: "GuildProfileEditForm",
-  });
-  const items3 = [currentUser.id, isBadgeManagementEnabled];
+  const tmp16Result = guild(analyticsLocations[35])(currentUser.id, id);
+  const tmp16 = guild(analyticsLocations[35]);
+  const customStatusActivity = currentUser(analyticsLocations[36]).useCustomStatusActivity();
+  const items3 = [currentUser.id];
+  const tmp5Result = currentUser(analyticsLocations[36]);
   const effect = noop.useEffect(() => {
-    if (isBadgeManagementEnabled) {
-      if (!tmp2) {
-        const badgeDirectory = BadgeDirectoryActionCreators.fetchBadgeDirectory(currentUser.id);
-      }
-      tmp2 =
-        BadgeDirectoryStore.hasCatalogFor(currentUser.id) && !BadgeDirectoryStore.isCatalogStaleFor(currentUser.id);
+    if (!tmp2) {
+      const badgeDirectory = BadgeDirectoryActionCreators.fetchBadgeDirectory(currentUser.id);
     }
+    tmp2 = BadgeDirectoryStore.hasCatalogFor(currentUser.id) && !BadgeDirectoryStore.isCatalogStaleFor(currentUser.id);
   }, items3);
-  const tmp5Result7 = currentUser(isBadgeManagementEnabled[38]);
-  const pendingAvatarSrc = currentUser(isBadgeManagementEnabled[40]).getPendingAvatarSrc({
+  const tmp20 = guild(analyticsLocations[37])(tmp16Result);
+  const pendingAvatarSrc = currentUser(analyticsLocations[39]).getPendingAvatarSrc({
     userId: currentUser.id,
     image: pendingAvatar,
   });
   const obj10 = { userId: currentUser.id, image: pendingAvatar };
-  const tmp5Result8 = currentUser(isBadgeManagementEnabled[40]);
-  const canEditNickname = currentUser(isBadgeManagementEnabled[41]).useGuildActionSheetPermissions(
-    guild,
-  ).canEditNickname;
-  const tmp5Result9 = currentUser(isBadgeManagementEnabled[41]);
-  const result = guild(isBadgeManagementEnabled[9]).canUsePremiumGuildMemberProfile(currentUser);
-  const tmpResult = guild(isBadgeManagementEnabled[9]);
+  const tmp5Result6 = currentUser(analyticsLocations[39]);
+  const canEditNickname = currentUser(analyticsLocations[40]).useGuildActionSheetPermissions(guild).canEditNickname;
+  const tmp5Result7 = currentUser(analyticsLocations[40]);
+  const result = guild(analyticsLocations[9]).canUsePremiumGuildMemberProfile(currentUser);
+  const tmpResult = guild(analyticsLocations[9]);
   let themeColors;
   if (stateFromStores1 != null) {
     themeColors = stateFromStores1.themeColors;
   }
-  let tmp63Result8 = !result;
-  const tmp5Result10 = currentUser(isBadgeManagementEnabled[42]);
+  let tmp62Result8 = !result;
+  const tmp5Result8 = currentUser(analyticsLocations[41]);
   if (!result) {
-    tmp63Result8 = !tmp7;
+    tmp62Result8 = !tmp7;
   }
-  const canResetThemeColorsResult = currentUser(isBadgeManagementEnabled[42]).canResetThemeColors(
+  const canResetThemeColorsResult = currentUser(analyticsLocations[41]).canResetThemeColors(
     pendingThemeColors,
     themeColors,
   );
-  const floatingUpsellHeight = currentUser(isBadgeManagementEnabled[25]).useFloatingUpsellHeight();
+  const floatingUpsellHeight = currentUser(analyticsLocations[25]).useFloatingUpsellHeight();
   let str;
   ({ height, onLayout } = floatingUpsellHeight);
   if (stateFromStores != null) {
@@ -322,21 +310,17 @@ export default function GuildProfileEditForm(currentUser) {
   if (str5 == null) {
     str5 = "";
   }
-  const tmp5Result11 = currentUser(isBadgeManagementEnabled[25]);
-  const items4 = [guild(isBadgeManagementEnabled[11]).USER_SETTINGS];
-  analyticsLocations = guild(isBadgeManagementEnabled[10])(items4).analyticsLocations;
-  const tmpResult9 = guild(isBadgeManagementEnabled[10]);
-  ({ theme, primaryColor, secondaryColor } = guild(isBadgeManagementEnabled[43])({
+  const tmp5Result9 = currentUser(analyticsLocations[25]);
+  const items4 = [guild(analyticsLocations[11]).USER_SETTINGS];
+  analyticsLocations = guild(analyticsLocations[10])(items4).analyticsLocations;
+  const tmpResult9 = guild(analyticsLocations[10]);
+  ({ theme, primaryColor, secondaryColor } = guild(analyticsLocations[42])({
     user: currentUser,
     displayProfile: tmp16Result,
     pendingThemeColors,
   }));
-  const tmp30 = guild(isBadgeManagementEnabled[43])({
-    user: currentUser,
-    displayProfile: tmp16Result,
-    pendingThemeColors,
-  });
-  const userProfileColors = currentUser(isBadgeManagementEnabled[44]).useUserProfileColors({
+  const tmp29 = guild(analyticsLocations[42])({ user: currentUser, displayProfile: tmp16Result, pendingThemeColors });
+  const userProfileColors = currentUser(analyticsLocations[43]).useUserProfileColors({
     theme,
     primaryColor,
     secondaryColor,
@@ -344,14 +328,14 @@ export default function GuildProfileEditForm(currentUser) {
   ({ gradientSecondaryBackground, containerBackground } = userProfileColors);
   let num = 0;
   ({ gradientFallbackBackground, avatarBackground } = userProfileColors);
-  if (tmp63Result8) {
+  if (tmp62Result8) {
     num = height;
   }
   const sum = insets.bottom + num;
   const obj11 = { backgroundColor: avatarBackground };
   ({ nick, bio, guild_tag } = errors);
   const sum1 = sum + tmp(tmp2[27]).space.PX_16;
-  const tmp5Result12 = currentUser(isBadgeManagementEnabled[44]);
+  const tmp5Result10 = currentUser(analyticsLocations[43]);
   if (nick != null) {
     const first = nick[0];
   }
@@ -381,11 +365,11 @@ export default function GuildProfileEditForm(currentUser) {
       keyboardShouldPersistTaps: null,
       children: null,
     };
-    let tmp39;
+    let tmp38;
     if (null != header) {
-      tmp39 = closure_19;
+      tmp38 = closure_19;
     }
-    obj15.stickyHeaderIndices = tmp39;
+    obj15.stickyHeaderIndices = tmp38;
     obj15.stickyHeaderHiddenOnScroll = null != header;
     let str6;
     if (null != header) {
@@ -409,7 +393,7 @@ export default function GuildProfileEditForm(currentUser) {
       disabled: isDisabled,
     };
     const items7 = [closure_17(EditGuildProfileBanner, obj19)];
-    let tmp63Result = null;
+    let tmp62Result = null;
     if (null != guild) {
       const obj20 = { style: null, children: null };
       const items8 = [, , ,];
@@ -418,22 +402,22 @@ export default function GuildProfileEditForm(currentUser) {
       items8[3] = obj11;
       obj20.style = items8;
       const obj21 = { userId: currentUser.id, disabled: null, disableStatus: false, guildId: null, statusStyle: null };
-      let tmp43 = isDisabled;
+      let tmp42 = isDisabled;
       if (!isDisabled) {
-        tmp43 = !result;
+        tmp42 = !result;
       }
-      obj21.disabled = tmp43;
+      obj21.disabled = tmp42;
       let id1;
       if (guild != null) {
         id1 = guild.id;
       }
       obj21.guildId = id1;
       obj21.statusStyle = obj11;
-      obj20.children = closure_17(tmp(tmp2[46]), obj21);
-      tmp63Result = closure_17(closure_7, obj20);
-      const tmpResult10 = tmp(tmp2[46]);
+      obj20.children = closure_17(tmp(tmp2[45]), obj21);
+      tmp62Result = closure_17(closure_7, obj20);
+      const tmpResult10 = tmp(tmp2[45]);
     }
-    const items9 = [tmp63Result];
+    const items9 = [tmp62Result];
     const obj22 = {
       fallbackBackground: gradientFallbackBackground,
       primaryColor,
@@ -453,8 +437,8 @@ export default function GuildProfileEditForm(currentUser) {
       emojiOnlyStyle: null,
       editEnabled: true,
     };
-    ({ customStatusBubble: obj28.style, emojiOnlyCustomStatusBubble: obj28.emojiOnlyStyle } = tmp3);
-    const items11 = [closure_17(tmp(tmp2[48]), obj24), ,];
+    ({ customStatusBubble: obj27.style, emojiOnlyCustomStatusBubble: obj27.emojiOnlyStyle } = tmp3);
+    const items11 = [closure_17(tmp(tmp2[47]), obj24), ,];
     const obj25 = {
       user: currentUser,
       displayName: null,
@@ -466,56 +450,56 @@ export default function GuildProfileEditForm(currentUser) {
       guildId: null,
       pendingDisplayNameStyles: null,
     };
-    let tmp47 = pendingNickname;
-    const tmpResult11 = tmp(tmp2[47]);
+    let tmp46 = pendingNickname;
+    const tmpResult11 = tmp(tmp2[46]);
     if (pendingNickname == null) {
-      tmp47 = str;
+      tmp46 = str;
     }
-    obj25.displayName = tmp47;
-    let tmp48 = str3;
+    obj25.displayName = tmp46;
+    let tmp47 = str3;
     if ("" !== pendingPronouns) {
-      tmp48 = pendingPronouns;
+      tmp47 = pendingPronouns;
     }
-    obj25.pronouns = tmp48;
+    obj25.pronouns = tmp47;
     obj25.badges = tmp20;
     obj25.badgeContainerBackground = containerBackground;
     obj25.guildId = guild.id;
     obj25.pendingDisplayNameStyles = pendingDisplayNameStyles;
-    items11[1] = closure_17(tmp(tmp2[49]), obj25);
-    let tmp64Result = null;
+    items11[1] = closure_17(tmp(tmp2[48]), obj25);
+    let tmp63Result = null;
     if (null != guild) {
       const obj26 = { style: null, children: null };
       const items12 = [tmp4.formContainer];
-      const obj27 = { backgroundColor: containerBackground, paddingBottom: 20 };
-      items12[1] = obj27;
+      const obj28 = { backgroundColor: containerBackground, paddingBottom: 20 };
+      items12[1] = obj28;
       obj26.style = items12;
-      let tmp50 = null;
+      let tmp49 = null;
       if (null == first2) {
-        tmp50 = null;
+        tmp49 = null;
         if (null == first) {
           if (null == first3) {
             const _Object = Object;
             let stringResult = null;
-            if (Object.keys(tmp34).length > 0) {
+            if (Object.keys(tmp33).length > 0) {
               const intl = tmp5(tmp2[21]).intl;
               stringResult = intl.string(tmp5(tmp2[21]).t.s35OuK);
             }
             first3 = stringResult;
           }
-          let tmp63Result5 = null;
+          let tmp62Result5 = null;
           if (null != first3) {
-            tmp63Result5 = null;
+            tmp62Result5 = null;
             if ("" !== first3) {
               const obj29 = { style: tmp4.errorContainer, children: null };
               const obj30 = { variant: "body-sm/semibold", color: "text-feedback-critical", children: first3 };
               obj29.children = closure_17(tmp5(tmp2[28]).Text, obj30);
-              tmp63Result5 = closure_17(closure_7, obj29);
+              tmp62Result5 = closure_17(closure_7, obj29);
             }
           }
-          tmp50 = tmp63Result5;
+          tmp49 = tmp62Result5;
         }
       }
-      const items13 = [tmp50, , , , , , , , ,];
+      const items13 = [tmp49, , , , , , , , ,];
       const obj31 = {
         inputRef: ref1,
         label: null,
@@ -538,21 +522,21 @@ export default function GuildProfileEditForm(currentUser) {
       obj31.onChange = function onChange(nickname) {
         return UserProfileSettingsActionCreators.setPendingChanges({ guildId: guild.id, nickname });
       };
-      const tmpResult13 = tmp(tmp2[50]);
-      obj31.placeholder = tmp(tmp2[51]).getName(currentUser);
+      const tmpResult13 = tmp(tmp2[49]);
+      obj31.placeholder = tmp(tmp2[50]).getName(currentUser);
       obj31.maxLength = maxLength;
-      let tmp56 = !canEditNickname;
+      let tmp55 = !canEditNickname;
       if (canEditNickname) {
-        tmp56 = isDisabled;
+        tmp55 = isDisabled;
       }
-      obj31.disabled = tmp56;
+      obj31.disabled = tmp55;
       items13[1] = closure_17(tmpResult13, obj31);
-      let tmp63Result6 = result;
+      let tmp62Result6 = result;
       if (result) {
         const obj32 = { user: currentUser, guildId: guild.id };
-        tmp63Result6 = closure_17(tmp(tmp2[52]), obj32);
+        tmp62Result6 = closure_17(tmp(tmp2[51]), obj32);
       }
-      items13[2] = tmp63Result6;
+      items13[2] = tmp62Result6;
       const obj33 = {
         inputRef: ref2,
         label: null,
@@ -567,7 +551,7 @@ export default function GuildProfileEditForm(currentUser) {
         autoCorrect: false,
         disabled: null,
       };
-      const tmpResult14 = tmp(tmp2[51]);
+      const tmpResult14 = tmp(tmp2[50]);
       const intl3 = tmp5(tmp2[21]).intl;
       obj33.label = intl3.string(tmp5(tmp2[21]).t["+T3RI/"]);
       obj33.errorMessage = first1;
@@ -581,8 +565,8 @@ export default function GuildProfileEditForm(currentUser) {
       obj33.placeholder = str3;
       obj33.maxLength = maxLength2;
       obj33.disabled = isDisabled;
-      items13[3] = closure_17(tmp(tmp2[50]), obj33);
-      let tmp63Result7 = null;
+      items13[3] = closure_17(tmp(tmp2[49]), obj33);
+      let tmp62Result7 = null;
       if (result) {
         const obj34 = {
           inputRef: ref3,
@@ -613,10 +597,10 @@ export default function GuildProfileEditForm(currentUser) {
         obj34.placeholder = str5;
         obj34.maxLength = bioMaxLength;
         obj34.disabled = isDisabled;
-        tmp63Result7 = closure_17(tmp(tmp2[50]), obj34);
-        const tmpResult16 = tmp(tmp2[50]);
+        tmp62Result7 = closure_17(tmp(tmp2[49]), obj34);
+        const tmpResult16 = tmp(tmp2[49]);
       }
-      items13[4] = tmp63Result7;
+      items13[4] = tmp62Result7;
       const obj35 = {
         pendingAvatarSrc,
         pendingThemeColors,
@@ -627,21 +611,21 @@ export default function GuildProfileEditForm(currentUser) {
         },
         showResetMenu: canResetThemeColorsResult,
       };
-      items13[5] = closure_17(tmp(tmp2[53]), obj35);
+      items13[5] = closure_17(tmp(tmp2[52]), obj35);
       const obj36 = { user: currentUser, guildId: guild.id, pendingAvatarDecoration };
-      items13[6] = closure_17(tmp(tmp2[54]), obj36);
+      items13[6] = closure_17(tmp(tmp2[53]), obj36);
       const obj37 = { user: currentUser, guildId: guild.id, pendingProfileEffect, displayProfile: tmp16Result };
-      items13[7] = closure_17(tmp(tmp2[55]), obj37);
+      items13[7] = closure_17(tmp(tmp2[54]), obj37);
       const obj38 = { user: currentUser, guildId: guild.id, pendingProfileFrame, displayProfile: tmp16Result };
-      items13[8] = closure_17(tmp(tmp2[56]), obj38);
+      items13[8] = closure_17(tmp(tmp2[55]), obj38);
       const obj39 = { user: currentUser, pendingNameplate, guildId: guild.id };
-      items13[9] = closure_17(tmp(tmp2[57]), obj39);
+      items13[9] = closure_17(tmp(tmp2[56]), obj39);
       obj26.children = items13;
-      tmp64Result = closure_18(closure_7, obj26);
-      const tmpResult15 = tmp(tmp2[50]);
+      tmp63Result = closure_18(closure_7, obj26);
+      const tmpResult15 = tmp(tmp2[49]);
     }
     const obj40 = { children: null };
-    items11[2] = tmp64Result;
+    items11[2] = tmp63Result;
     obj22.children = items11;
     items9[1] = closure_18(tmpResult11, obj22);
     obj40.children = items9;
@@ -650,7 +634,7 @@ export default function GuildProfileEditForm(currentUser) {
     items6[2] = closure_18(closure_7, obj17);
     obj15.children = items6;
     const items14 = [closure_18(closure_6, obj15)];
-    if (tmp63Result8) {
+    if (tmp62Result8) {
       const obj41 = {
         onButtonPress: function handleUpsellPress() {
           const obj = { analyticsLocation: null, analyticsLocations: null, premiumFeatureCardOrder: null };
@@ -664,12 +648,12 @@ export default function GuildProfileEditForm(currentUser) {
         },
         onLayout,
       };
-      tmp63Result8 = closure_17(GuildProfileTryItOutUpsellExperimentWrapper, obj41);
+      tmp62Result8 = closure_17(GuildProfileTryItOutUpsellExperimentWrapper, obj41);
     }
-    items14[1] = tmp63Result8;
+    items14[1] = tmp62Result8;
     obj13.children = items14;
     obj12.children = closure_18(closure_7, obj13);
-    return closure_17(tmp5(tmp2[45]).ThemeContextProvider, obj12);
+    return closure_17(tmp5(tmp2[44]).ThemeContextProvider, obj12);
   }
-  tmp34 = _objectWithoutProperties(errors, analyticsLocations);
+  tmp33 = _objectWithoutProperties(errors, closure_3);
 }

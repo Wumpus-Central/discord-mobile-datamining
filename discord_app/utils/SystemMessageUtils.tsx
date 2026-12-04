@@ -273,7 +273,7 @@ export default {
                   const channel = ChannelStore.getChannel(channel_id);
                   let astToStringResult7 = null;
                   if (null != channel) {
-                    guild = GuildStore.getGuild(channel.getGuildId());
+                    const guild = GuildStore.getGuild(channel.getGuildId());
                     astToStringResult7 = null;
                     if (null != guild) {
                       if (

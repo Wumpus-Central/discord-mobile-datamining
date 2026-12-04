@@ -1,6 +1,6 @@
 // discord_app/modules/guild_mod_dash_member_safety/GuildMemberSafetySearch.tsx
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
-import _modDef1411 from "../../../_runtime/metro/01411__.js";
+import _modDef1412 from "../../../_runtime/metro/01412__.js";
 import CommunicationDisabledUtils from "../guild_communication_disabled/CommunicationDisabledUtils.tsx";
 import AutomodPermissionUtils from "../guild_automod/AutomodPermissionUtils.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
@@ -23,9 +23,9 @@ let obj = {
   selectedRoleIds: new Set(),
   selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-  selectedJoinSourceType: "useMemo",
-  selectedSourceInviteCode: "PX_16",
-  selectedSort: "Button",
+  selectedJoinSourceType: "unicodeVersion",
+  selectedSourceInviteCode: "trim",
+  selectedSort: "replace",
 };
 let closure_4 = Object.freeze(obj);
 const size = fn(2);
@@ -43,9 +43,9 @@ class GuildMemberSafetySearch {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "useMemo",
-      selectedSourceInviteCode: "PX_16",
-      selectedSort: "Button",
+      selectedJoinSourceType: "unicodeVersion",
+      selectedSourceInviteCode: "trim",
+      selectedSort: "replace",
     };
     set = new Set();
     obj.selectedRoleIds = set;
@@ -73,9 +73,9 @@ prototype["reset"] = function reset() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "useMemo",
-    selectedSourceInviteCode: "PX_16",
-    selectedSort: "Button",
+    selectedJoinSourceType: "unicodeVersion",
+    selectedSourceInviteCode: "trim",
+    selectedSort: "replace",
   };
   this._searchState = obj;
   this.hasDefaultQuery = true;
@@ -84,7 +84,7 @@ prototype["updateSearchState"] = function updateSearchState(arg0) {
   const merged = Object.assign(this._searchState);
   const merged1 = Object.assign(arg0);
   this._searchState = {};
-  this.hasDefaultQuery = _modDef1411(this._searchState, closure_4);
+  this.hasDefaultQuery = _modDef1412(this._searchState, closure_4);
   return true;
 };
 prototype["resetSearchState"] = function resetSearchState() {
@@ -101,9 +101,9 @@ prototype["resetSearchState"] = function resetSearchState() {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "useMemo",
-      selectedSourceInviteCode: "PX_16",
-      selectedSort: "Button",
+      selectedJoinSourceType: "unicodeVersion",
+      selectedSourceInviteCode: "trim",
+      selectedSort: "replace",
     };
     const _Set = Set;
     set = new Set();
@@ -299,9 +299,9 @@ export function getDefaultSearchState() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "useMemo",
-    selectedSourceInviteCode: "PX_16",
-    selectedSort: "Button",
+    selectedJoinSourceType: "unicodeVersion",
+    selectedSourceInviteCode: "trim",
+    selectedSort: "replace",
   };
   return obj;
 }

@@ -78,11 +78,11 @@ function areStatesEqual(arg0, arg1) {
   }
   return tmp;
 }
-let closure_7 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
-const OnboardingConnectionType = fn(7372).OnboardingConnectionType;
+let closure_7 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
+const OnboardingConnectionType = fn(7437).OnboardingConnectionType;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, Permissions: closure_12 } = Constants);
-const GuildMemberFlags = fn(5072).GuildMemberFlags;
+const GuildMemberFlags = fn(5136).GuildMemberFlags;
 let date = new Date(1682488800000);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding/GuildOnboardingUtils.tsx");
@@ -92,7 +92,7 @@ export function useGuildOnboardingSettingsAvailable(arg0) {
   _require = arg0;
   items = [GuildStore, PermissionStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let hasItem;
     if (guild != null) {
       const features = guild.features;
@@ -110,7 +110,7 @@ export function useGuildOnboardingSettingsAvailable(arg0) {
   });
 }
 export function isGuildOnboardingSettingsAvailable(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let hasItem;
   if (guild != null) {
     const features = guild.features;

@@ -67,20 +67,7 @@ let closure_2 = ApexExperiment.createApexExperiment({
   variations: { 0: { enabled: false }, 1: { enabled: true } },
 });
 let ApexExperiment = ApexExperiment_mod;
-const apexExperiment5 = ApexExperiment.createApexExperiment({
-  name: "2026-05-quest-home-tile-redesign",
-  kind: "user",
-  defaultConfig: { useNewLayoutWithSearch: false, useNewTile: false, useNewFeaturedTiles: false, ctaOnHover: false },
-  variations: {
-    0: { useNewLayoutWithSearch: false, useNewTile: false, useNewFeaturedTiles: false, ctaOnHover: false },
-    1: { useNewLayoutWithSearch: true, useNewTile: false, useNewFeaturedTiles: false, ctaOnHover: false },
-    2: { useNewLayoutWithSearch: true, useNewTile: true, useNewFeaturedTiles: true, ctaOnHover: true },
-    3: { useNewLayoutWithSearch: true, useNewTile: true, useNewFeaturedTiles: false, ctaOnHover: true },
-    4: { useNewLayoutWithSearch: true, useNewTile: true, useNewFeaturedTiles: true, ctaOnHover: false },
-  },
-});
-let ApexExperiment = ApexExperiment_mod;
-const obj15 = {
+const obj14 = {
   CONTROL: 0,
   [0]: "CONTROL",
   NEW_LAYOUT_WITH_SEARCH: 1,
@@ -92,37 +79,37 @@ const obj15 = {
   REPLACE_QUEST_NAME_WITH_GAME_PUBLISHER: 4,
   [4]: "REPLACE_QUEST_NAME_WITH_GAME_PUBLISHER",
 };
-const apexExperiment6 = ApexExperiment.createApexExperiment({
+const apexExperiment5 = ApexExperiment.createApexExperiment({
   name: "2026-09-mobile-quest-home-sort-priority",
   kind: "user",
   defaultConfig: { enabled: false },
   variations: { 0: { enabled: false }, 1: { enabled: true } },
 });
 let ApexExperiment = ApexExperiment_mod;
-const obj16 = {
+const obj15 = {
   name: "2026-06-quest-home-layout-visual-tweaks",
   kind: "user",
-  defaultConfig: { enabled: false, variant: obj15.CONTROL },
+  defaultConfig: { enabled: false, variant: obj14.CONTROL },
   variations: {
-    0: { enabled: false, variant: obj15.CONTROL },
-    1: { enabled: true, variant: obj15.NEW_LAYOUT_WITH_SEARCH },
-    2: { enabled: true, variant: obj15.LARGE_MASK_MARGIN },
-    3: { enabled: true, variant: obj15.REMOVE_QUEST_TITLE_SUFFIX },
-    4: { enabled: true, variant: obj15.REPLACE_QUEST_NAME_WITH_GAME_PUBLISHER },
+    0: { enabled: false, variant: obj14.CONTROL },
+    1: { enabled: true, variant: obj14.NEW_LAYOUT_WITH_SEARCH },
+    2: { enabled: true, variant: obj14.LARGE_MASK_MARGIN },
+    3: { enabled: true, variant: obj14.REMOVE_QUEST_TITLE_SUFFIX },
+    4: { enabled: true, variant: obj14.REPLACE_QUEST_NAME_WITH_GAME_PUBLISHER },
   },
 };
-const apexExperiment7 = ApexExperiment.createApexExperiment(obj16);
+const apexExperiment6 = ApexExperiment.createApexExperiment(obj15);
 let ApexExperiment = ApexExperiment_mod;
-const obj18 = {
+const obj17 = {
   name: "2026-09-quest-mobile-bar-secondary-cta",
   kind: "user",
   defaultConfig: { enabled: false },
   variations: null,
 };
-const obj19 = { 1: null };
-obj19[1] = { enabled: true };
-obj18.variations = obj19;
-const obj20 = {
+const obj18 = { 1: null };
+obj18[1] = { enabled: true };
+obj17.variations = obj18;
+const obj19 = {
   DEFAULT: 0,
   [0]: "DEFAULT",
   ALL_TIERS: 1,
@@ -134,43 +121,43 @@ const obj20 = {
   TIER_3_VISUALS: 4,
   [4]: "TIER_3_VISUALS",
 };
-const apexExperiment8 = ApexExperiment.createApexExperiment(obj18);
+const apexExperiment7 = ApexExperiment.createApexExperiment(obj17);
 let ApexExperiment = ApexExperiment_mod;
-const obj21 = {
+const obj20 = {
   name: "2026-09-new-orb-reward-visuals",
   kind: "user",
-  defaultConfig: { variant: obj20.DEFAULT },
+  defaultConfig: { variant: obj19.DEFAULT },
   variations: {
-    0: { variant: obj20.DEFAULT },
-    1: { variant: obj20.ALL_TIERS },
-    2: { variant: obj20.TIER_2_VISUALS },
-    3: { variant: obj20.TIER_3_VISUALS },
-    4: { variant: obj20.TIER_1_VISUALS },
+    0: { variant: obj19.DEFAULT },
+    1: { variant: obj19.ALL_TIERS },
+    2: { variant: obj19.TIER_2_VISUALS },
+    3: { variant: obj19.TIER_3_VISUALS },
+    4: { variant: obj19.TIER_1_VISUALS },
   },
 };
-const apexExperiment9 = ApexExperiment.createApexExperiment(obj21);
+const apexExperiment8 = ApexExperiment.createApexExperiment(obj20);
 let ApexExperiment = ApexExperiment_mod;
-const obj23 = {
+const obj22 = {
   name: "2026-09-mobile-quest-reward-button-to-secondary-button",
   kind: "user",
   defaultConfig: { enabled: false },
   variations: null,
 };
-const obj24 = { 1: null };
-obj24[1] = { enabled: true };
-obj23.variations = obj24;
-const apexExperiment10 = ApexExperiment.createApexExperiment(obj23);
+const obj23 = { 1: null };
+obj23[1] = { enabled: true };
+obj22.variations = obj23;
+const apexExperiment9 = ApexExperiment.createApexExperiment(obj22);
 let ApexExperiment = ApexExperiment_mod;
-const obj25 = {
+const obj24 = {
   name: "2026-10-clickable-hero-banner",
   kind: "user",
   defaultConfig: { enabled: false },
   variations: null,
 };
-const obj26 = { 1: null };
-obj26[1] = { enabled: true };
-obj25.variations = obj26;
-const obj27 = {
+const obj25 = { 1: null };
+obj25[1] = { enabled: true };
+obj24.variations = obj25;
+const obj26 = {
   newLayoutWithSearch: false,
   iconOnlyCTA: false,
   badge: { duration: false, new: false, countdown: false },
@@ -181,99 +168,99 @@ const obj27 = {
   gameIconReward: false,
   underlinedMultiplier: false,
 };
-const apexExperiment11 = ApexExperiment.createApexExperiment(obj25);
+const apexExperiment10 = ApexExperiment.createApexExperiment(obj24);
 let ApexExperiment = ApexExperiment_mod;
-const obj28 = { name: "2026-11-quest-home-tile-single-elements", kind: "user", defaultConfig: obj27, variations: null };
-const obj29 = { 0: obj27, 1: null, 2: null, 3: null, 4: null, 5: null };
+const obj27 = { name: "2026-11-quest-home-tile-single-elements", kind: "user", defaultConfig: obj26, variations: null };
+const obj28 = { 0: obj26, 1: null, 2: null, 3: null, 4: null, 5: null };
+const obj29 = {};
+const merged = Object.assign(obj26);
+obj29.newLayoutWithSearch = true;
+obj28[1] = obj29;
 const obj30 = {};
-const merged = Object.assign(obj27);
+const merged1 = Object.assign(obj26);
 obj30.newLayoutWithSearch = true;
-obj29[1] = obj30;
+obj30.iconOnlyCTA = true;
+obj28[2] = obj30;
 const obj31 = {};
-const merged1 = Object.assign(obj27);
+const merged2 = Object.assign(obj26);
 obj31.newLayoutWithSearch = true;
-obj31.iconOnlyCTA = true;
-obj29[2] = obj31;
+obj31.badge = { duration: true, new: false, countdown: false };
+obj28[3] = obj31;
 const obj32 = {};
-const merged2 = Object.assign(obj27);
+const merged3 = Object.assign(obj26);
 obj32.newLayoutWithSearch = true;
-obj32.badge = { duration: true, new: false, countdown: false };
-obj29[3] = obj32;
+obj32.badge = { duration: false, new: true, countdown: false };
+obj28[4] = obj32;
 const obj33 = {};
-const merged3 = Object.assign(obj27);
+const merged4 = Object.assign(obj26);
 obj33.newLayoutWithSearch = true;
-obj33.badge = { duration: false, new: true, countdown: false };
-obj29[4] = obj33;
-const obj34 = {};
-const merged4 = Object.assign(obj27);
-obj34.newLayoutWithSearch = true;
-obj34.badge = { duration: false, new: false, countdown: true };
-obj29[5] = obj34;
-obj28.variations = obj29;
-const apexExperiment12 = ApexExperiment.createApexExperiment(obj28);
+obj33.badge = { duration: false, new: false, countdown: true };
+obj28[5] = obj33;
+obj27.variations = obj28;
+const apexExperiment11 = ApexExperiment.createApexExperiment(obj27);
 let ApexExperiment = ApexExperiment_mod;
-const obj35 = {
+const obj34 = {
   name: "2026-11-quest-home-tile-single-elements-pt-2",
   kind: "user",
-  defaultConfig: obj27,
+  defaultConfig: obj26,
   variations: null,
 };
-const obj36 = { 0: obj27, 1: null, 2: null, 3: null, 4: null, 5: null };
+const obj35 = { 0: obj26, 1: null, 2: null, 3: null, 4: null, 5: null };
+const obj36 = {};
+const merged5 = Object.assign(obj26);
+obj36.newLayoutWithSearch = true;
+obj35[1] = obj36;
 const obj37 = {};
-const merged5 = Object.assign(obj27);
+const merged6 = Object.assign(obj26);
 obj37.newLayoutWithSearch = true;
-obj36[1] = obj37;
+obj37.showGameLogo = false;
+obj35[2] = obj37;
 const obj38 = {};
-const merged6 = Object.assign(obj27);
+const merged7 = Object.assign(obj26);
 obj38.newLayoutWithSearch = true;
-obj38.showGameLogo = false;
-obj36[2] = obj38;
+obj38.showQuestTitle = false;
+obj35[3] = obj38;
 const obj39 = {};
-const merged7 = Object.assign(obj27);
+const merged8 = Object.assign(obj26);
 obj39.newLayoutWithSearch = true;
-obj39.showQuestTitle = false;
-obj36[3] = obj39;
+obj39.compactReward = true;
+obj35[4] = obj39;
 const obj40 = {};
-const merged8 = Object.assign(obj27);
+const merged9 = Object.assign(obj26);
 obj40.newLayoutWithSearch = true;
-obj40.compactReward = true;
-obj36[4] = obj40;
-const obj41 = {};
-const merged9 = Object.assign(obj27);
-obj41.newLayoutWithSearch = true;
-obj41.shorterHeight = true;
-obj36[5] = obj41;
-obj35.variations = obj36;
-const apexExperiment13 = ApexExperiment.createApexExperiment(obj35);
+obj40.shorterHeight = true;
+obj35[5] = obj40;
+obj34.variations = obj35;
+const apexExperiment12 = ApexExperiment.createApexExperiment(obj34);
 let ApexExperiment = ApexExperiment_mod;
-const obj42 = {
+const obj41 = {
   name: "2026-11-quest-home-tile-single-elements-pt-3",
   kind: "user",
-  defaultConfig: obj27,
+  defaultConfig: obj26,
   variations: null,
 };
-const obj43 = { 0: obj27, 1: null, 2: null, 3: null, 4: null };
+const obj42 = { 0: obj26, 1: null, 2: null, 3: null, 4: null };
+const obj43 = {};
+const merged10 = Object.assign(obj26);
+obj43.newLayoutWithSearch = true;
+obj42[1] = obj43;
 const obj44 = {};
-const merged10 = Object.assign(obj27);
+const merged11 = Object.assign(obj26);
 obj44.newLayoutWithSearch = true;
-obj43[1] = obj44;
+obj44.gameIconReward = true;
+obj42[2] = obj44;
 const obj45 = {};
-const merged11 = Object.assign(obj27);
+const merged12 = Object.assign(obj26);
 obj45.newLayoutWithSearch = true;
-obj45.gameIconReward = true;
-obj43[2] = obj45;
+obj45.badge = { duration: true, new: true, countdown: false };
+obj42[3] = obj45;
 const obj46 = {};
-const merged12 = Object.assign(obj27);
+const merged13 = Object.assign(obj26);
 obj46.newLayoutWithSearch = true;
-obj46.badge = { duration: true, new: true, countdown: false };
-obj43[3] = obj46;
-const obj47 = {};
-const merged13 = Object.assign(obj27);
-obj47.newLayoutWithSearch = true;
-obj47.underlinedMultiplier = true;
-obj43[4] = obj47;
-obj42.variations = obj43;
-const apexExperiment14 = ApexExperiment.createApexExperiment(obj42);
+obj46.underlinedMultiplier = true;
+obj42[4] = obj46;
+obj41.variations = obj42;
+const apexExperiment13 = ApexExperiment.createApexExperiment(obj41);
 const result = size.fileFinishedImporting("modules/quests/experiments/index.tsx");
 
 export const VideoEndCardV2Experiment = apexExperiment;
@@ -297,16 +284,15 @@ export function useQuestOrbsMultiplierMarketing(location) {
     multiplier: QuestOrbsMultiplier.QuestOrbsMultiplier.PREMIUM_TIER_2_MULTIPLIER_PERCENTAGE_POINTS / 100,
   };
 }
-export const QuestHomeTileRedesignExperiment = apexExperiment5;
-export const MobileQuestHomeSortPriorityExperiment = apexExperiment6;
-export const QuestHomeLayoutVisualTweakVariant = obj15;
-export const QuestHomeLayoutVisualTweaksExperiment = apexExperiment7;
-export const QuestMobileBarSecondaryCtaExperiment = apexExperiment8;
-export const QuestOrbTierVariant = obj20;
-export const QuestOrbTierExperiment = apexExperiment9;
-export const MobileQuestRewardButtonToSecondaryButtonExperiment = apexExperiment10;
-export const ClickableHeroBannerExperiment = apexExperiment11;
-export const QUEST_HOME_TILE_SINGLE_ELEMENTS_CONTROL = obj27;
-export const QuestHomeTileSingleElementsExperiment = apexExperiment12;
-export const QuestHomeTileSingleElementsPt2Experiment = apexExperiment13;
-export const QuestHomeTileSingleElementsPt3Experiment = apexExperiment14;
+export const MobileQuestHomeSortPriorityExperiment = apexExperiment5;
+export const QuestHomeLayoutVisualTweakVariant = obj14;
+export const QuestHomeLayoutVisualTweaksExperiment = apexExperiment6;
+export const QuestMobileBarSecondaryCtaExperiment = apexExperiment7;
+export const QuestOrbTierVariant = obj19;
+export const QuestOrbTierExperiment = apexExperiment8;
+export const MobileQuestRewardButtonToSecondaryButtonExperiment = apexExperiment9;
+export const ClickableHeroBannerExperiment = apexExperiment10;
+export const QUEST_HOME_TILE_SINGLE_ELEMENTS_CONTROL = obj26;
+export const QuestHomeTileSingleElementsExperiment = apexExperiment11;
+export const QuestHomeTileSingleElementsPt2Experiment = apexExperiment12;
+export const QuestHomeTileSingleElementsPt3Experiment = apexExperiment13;

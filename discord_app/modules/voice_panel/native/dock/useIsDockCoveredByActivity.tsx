@@ -3,8 +3,8 @@ import ActivityPanelUtils from "../../../activities/panel/native/utils/ActivityP
 import FramesStore from "../../../frames/FramesStore.tsx";
 
 require = fn;
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
-const isLaunched = fn(5350).isLaunched;
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
+const isLaunched = fn(5414).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useIsDockCoveredByActivity.tsx");
 

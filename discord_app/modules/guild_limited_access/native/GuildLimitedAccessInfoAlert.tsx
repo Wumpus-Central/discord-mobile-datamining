@@ -9,10 +9,10 @@ import GuildStore from "../../../stores/GuildStore.tsx";
 import TextStyles from "../../rebrand/native/TextStyles.tsx";
 
 require = fn;
-const helpdeskArticle = fn(5755).GUILD_LIMITED_ACCESS_HC_LINK;
+const helpdeskArticle = fn(5819).GUILD_LIMITED_ACCESS_HC_LINK;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { header: null, text: null };
 let obj3 = {};
 const merged = Object.assign(
@@ -30,7 +30,7 @@ export default function GuildLimitedAccessInfoAlert(arg0) {
   ({ guildId, onClose } = arg0);
   const tmp = closure_7();
   const intl = util.intl;
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let formatResult1 = intl.format(util.t.ZqkXsC, { helpdeskArticle });
   if (null != guild) {
     const intl2 = util.intl;

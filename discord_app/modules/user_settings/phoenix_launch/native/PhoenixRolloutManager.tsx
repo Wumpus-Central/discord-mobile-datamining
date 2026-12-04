@@ -1,8 +1,8 @@
 // discord_app/modules/user_settings/phoenix_launch/native/PhoenixRolloutManager.tsx
 import LoggerDefault from "../../../debug/Logger.tsx";
 import PhoenixLaunchState from "PhoenixLaunchState.tsx";
-import LaunchClient from "LaunchClient.tsx";
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment.tsx";
+import LaunchClient from "../LaunchClient.tsx";
+import PhoenixRolloutExperiment from "../PhoenixRolloutExperiment.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import MultiAccountStore from "../../../multi_account/MultiAccountStore.tsx";
 import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
@@ -419,7 +419,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(17622).LaunchClient.LEGACY;
+let LEGACY = fn(17685).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

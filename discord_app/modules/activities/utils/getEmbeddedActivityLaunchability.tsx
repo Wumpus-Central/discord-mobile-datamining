@@ -23,7 +23,7 @@ function getEmbeddedActivityLaunchability(arg0) {
           if (null == guildId) {
             return obj.NO_GUILD;
           } else {
-            guild = GuildStore.getGuild(guildId);
+            const guild = GuildStore.getGuild(guildId);
             let afkChannelId;
             if (guild != null) {
               afkChannelId = guild.afkChannelId;
@@ -59,7 +59,7 @@ function getEmbeddedActivityLaunchability(arg0) {
     return obj.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_CHANNEL;
   }
 }
-let closure_6 = fn(2148).SUPPORTED_ACTIVITIES_CHANNEL_TYPES;
+let closure_6 = fn(2149).SUPPORTED_ACTIVITIES_CHANNEL_TYPES;
 const Permissions = fn(1071).Permissions;
 const EmbeddedActivityLaunchability = {
   CAN_LAUNCH: 0,

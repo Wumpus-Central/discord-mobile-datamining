@@ -5,8 +5,8 @@ import AudioActionCreatorsDefault from "../../../../actions/AudioActionCreators.
 import ChannelRTCActionCreatorsDefault from "../../../../actions/ChannelRTCActionCreators.tsx";
 import useSelectedParticipantDefault from "../../useSelectedParticipant.tsx";
 import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon.tsx";
-import _modDef14262 from "../../../../../_runtime/metro/14262__.js";
-import _modDef14263 from "../../../../../_runtime/metro/14263__.js";
+import _modDef14327 from "../../../../../_runtime/metro/14327__.js";
+import _modDef14328 from "../../../../../_runtime/metro/14328__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 
@@ -28,7 +28,7 @@ export function CameraButton() {
     const obj2 = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
     const intl = util.intl;
     obj2.accessibilityLabel = intl.string(util.t["t9eQ/g"]);
-    obj2.source = _modDef14262;
+    obj2.source = _modDef14327;
     obj2.onPress = function handleCamera() {
       const keys = Object.keys(closure_1_1);
       const found = keys.find((item) => item !== closure_1_0);
@@ -52,9 +52,9 @@ export function GridButton(channel) {
     tmp4 = null;
     if (!tmp3) {
       const obj = { accessibilityLabel: null, source: null, onPress: null, disableBackground: true };
-      const intl = channel(1112).intl;
-      obj.accessibilityLabel = intl.string(channel(1112).t.HK4JIu);
-      obj.source = _modDef14263;
+      const intl = channel(1113).intl;
+      obj.accessibilityLabel = intl.string(channel(1113).t.HK4JIu);
+      obj.source = _modDef14328;
       obj.onPress = function onPress() {
         return ChannelRTCActionCreatorsDefault.selectParticipant(channel.id, null);
       };

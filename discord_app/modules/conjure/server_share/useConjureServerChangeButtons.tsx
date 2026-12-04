@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/server_share/useConjureServerChangeButtons.tsx
-import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4370 from "../intl/ConjureUntranslated.messages.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
 import ConjureChatStore from "../chat/ConjureChatStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
@@ -7,16 +7,16 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isProjectOwner = fn(5338).isProjectOwner;
+const isProjectOwner = fn(5402).isProjectOwner;
 let obj = {
-  add_to_server: _modDef4356["7SD3ul"],
-  remove_from_server: _modDef4356.ErhKil,
-  change_server: _modDef4356["1E5/ay"],
+  add_to_server: _modDef4370["7SD3ul"],
+  remove_from_server: _modDef4370.ErhKil,
+  change_server: _modDef4370["1E5/ay"],
 };
 let obj2 = {
-  add_to_server: _modDef4356["Wy+mGW"],
-  remove_from_server: _modDef4356.vUWHZe,
-  change_server: _modDef4356.MfnSEe,
+  add_to_server: _modDef4370["Wy+mGW"],
+  remove_from_server: _modDef4370.vUWHZe,
+  change_server: _modDef4370.MfnSEe,
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/useConjureServerChangeButtons.tsx");
@@ -45,7 +45,7 @@ export default function useConjureServerChangeButtons(arg0, action) {
   let stateFromStores1 = require("initialize").useStateFromStores(
     items2,
     () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let name;
       if (guild != null) {
         name = guild.name;
@@ -55,8 +55,8 @@ export default function useConjureServerChangeButtons(arg0, action) {
     items3,
   );
   if (stateFromStores1 == null) {
-    const intl = tmp(1112).intl;
-    stateFromStores1 = intl.string(_modDef4356["6bhivN"]);
+    const intl = tmp(1113).intl;
+    stateFromStores1 = intl.string(_modDef4370["6bhivN"]);
   }
   const tmpResult = require("initialize");
   const tmpResult3 = require("useConjureProjectServerChange");
@@ -155,7 +155,7 @@ export default function useConjureServerChangeButtons(arg0, action) {
     if (tmp15) {
       let tmp19 = "remove_from_server" !== tmp17;
       const obj3 = { kind: action.action, label: null, disabled: null };
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       obj3.label = intl2.string(obj[action.action]);
       if (tmp19) {
         tmp19 = !tmp8;
@@ -166,13 +166,13 @@ export default function useConjureServerChangeButtons(arg0, action) {
   }
   if (tmp13) {
     if (!tmp15) {
-      const intl3 = tmp(1112).intl;
-      let stringResult = intl3.string(_modDef4356.Kt9exT);
+      const intl3 = tmp(1113).intl;
+      let stringResult = intl3.string(_modDef4370.Kt9exT);
     }
     const obj4 = { project: stateFromStores, action: tmp18, done: null, note: null };
     let formatToPlainStringResult = null;
     if (tmp9) {
-      const intl5 = tmp(1112).intl;
+      const intl5 = tmp(1113).intl;
       const obj5 = { server: stateFromStores1 };
       formatToPlainStringResult = intl5.formatToPlainString(obj2[action.action], obj5);
     }
@@ -186,8 +186,8 @@ export default function useConjureServerChangeButtons(arg0, action) {
   }
   stringResult = null;
   if (true === disabled) {
-    const intl4 = tmp(1112).intl;
-    stringResult = intl4.string(_modDef4356.NXvmoQ);
+    const intl4 = tmp(1113).intl;
+    stringResult = intl4.string(_modDef4370.NXvmoQ);
   }
   tmp12 = "change_server" !== action.action || null == action.guild_id || result === action.guild_id;
   const tmpResult4 = require("initialize");

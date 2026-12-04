@@ -38,7 +38,7 @@ get_ActivityIndicator = fn(17);
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   placeholderHeader: null,
   placeholderLabel: null,
@@ -263,7 +263,7 @@ export default function InstantInviteActionSheet(channel) {
         let stringResult = intl5.string(tmp7(tmp3[28]).t.iI1gMg);
       } else {
         const intl4 = tmp7(tmp3[28]).intl;
-        guild = GuildStore.getGuild(channel.guild_id);
+        const guild = GuildStore.getGuild(channel.guild_id);
         let name1;
         if (guild != null) {
           name1 = guild.name;

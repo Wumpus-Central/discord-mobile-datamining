@@ -231,7 +231,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame.useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "useEffect", smallImage: "color" };
+    return { largeImage: "fileBytes", smallImage: "AnalyticEvents" };
   } else {
     let large_image;
     if (activity != null) {

@@ -74,7 +74,7 @@ function trackRegTransition(overrideRegistrationOptions) {
   obj2.invite_channel_type = type;
   let id1;
   if (invite != null) {
-    guild = invite.guild;
+    const guild = invite.guild;
     if (guild != null) {
       id1 = guild.id;
     }
@@ -92,9 +92,9 @@ function trackRegTransition(overrideRegistrationOptions) {
   obj2.to_step = toStep;
   AnalyticsUtilsDefault.track(AnalyticEvents.REGISTER_TRANSITION, obj2);
 }
-const RegistrationUIStore = fn(17895);
+const RegistrationUIStore = fn(17958);
 ({ clearRegistrationErrorMessage: closure_6, useRegistrationUIStore: metroImportDefault } = RegistrationUIStore);
-const RegistrationConstants = fn(17896);
+const RegistrationConstants = fn(17959);
 ({ RegisterTransitionSteps: closure_8, RegistrationTransitionActionTypes: closure_9 } = RegistrationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
@@ -165,7 +165,7 @@ export function BackButtonWithTracking(arg0) {
       tmp();
     }
   };
-  return jsx(require("../../../../_runtime/metro/06794__.js").HeaderBackButton, {});
+  return jsx(require("../../../../_runtime/metro/06859__.js").HeaderBackButton, {});
 }
 export function getCommonErrorDetails(error_code) {
   if (-1 === error_code) {

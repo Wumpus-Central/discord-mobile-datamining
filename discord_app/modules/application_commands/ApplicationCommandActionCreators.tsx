@@ -144,7 +144,7 @@ export function performAutocomplete(applicationId, autocomplete, data) {
         data: null,
         nonce: null,
       };
-      guild = autocomplete.guild;
+      const guild = autocomplete.guild;
       let id;
       if (guild != null) {
         id = guild.id;

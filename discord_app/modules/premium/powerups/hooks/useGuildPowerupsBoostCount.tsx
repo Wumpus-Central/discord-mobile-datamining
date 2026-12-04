@@ -15,7 +15,7 @@ export default function useGuildAppliedBoostCount(guildId) {
   _require = guildId;
   items = [stateFromStores1];
   num = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let prop;
     if (guild != null) {
       prop = guild.premiumSubscriberCount;
@@ -66,7 +66,7 @@ export default function useGuildAppliedBoostCount(guildId) {
   }, items3);
 }
 export function getGuildPowerupsBoostCount(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let total;
   if (guild != null) {
     total = guild.premiumSubscriberCount;

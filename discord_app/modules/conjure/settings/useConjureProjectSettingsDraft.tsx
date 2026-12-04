@@ -658,7 +658,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                       const obj2 = tmp4(tmp92[19]);
                     }
                     if (null != result) {
-                      closure_2_22(result);
+                      experimental_accessibilityOrder(result);
                       c4 = 3;
                       return { value: "project", done: true };
                     } else {
@@ -700,7 +700,7 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
                         obj6.guild_id = guild_id;
                       }
                       closure_21(true);
-                      dependencyMap2(null);
+                      dependencyMap(null);
                       closure_2_25(null);
                       c3 = 2;
                       if (changed) {

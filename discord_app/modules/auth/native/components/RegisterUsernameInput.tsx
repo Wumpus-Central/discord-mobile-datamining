@@ -65,21 +65,21 @@ function UsernameStatusMessage(arg0) {
   return tmp6;
 }
 let closure_3 = ["username"];
-const RegistrationUIStore = fn(17895);
+const RegistrationUIStore = fn(17958);
 ({ setRegistrationErrors: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_12 = createStyles.createStyles({ status: { width: "90%" }, inputHint: { width: "100%" } });
 let obj2 = { entering: null, exiting: null };
-const FadeIn = fn(1657).FadeIn;
+const FadeIn = fn(1658).FadeIn;
 obj2.entering = FadeIn.duration(300);
-const FadeOut = fn(1657).FadeOut;
+const FadeOut = fn(1658).FadeOut;
 obj2.exiting = FadeOut.duration(300);
 let obj3 = { layout: null };
-const LinearTransition = fn(1657).LinearTransition;
-const Easing = fn(1657).Easing;
-obj3.layout = LinearTransition.easing(Easing.inOut(fn(1657).Easing.quad)).duration(300);
+const LinearTransition = fn(1658).LinearTransition;
+const Easing = fn(1658).Easing;
+obj3.layout = LinearTransition.easing(Easing.inOut(fn(1658).Easing.quad)).duration(300);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/RegisterUsernameInput.tsx");
 
@@ -136,14 +136,14 @@ export function RegisterUsernameInput(setUsername) {
     status: null,
     submitBehavior: null,
   };
-  const intl = setUsername(1112).intl;
-  obj3.label = intl.string(setUsername(1112).t.IEpCBQ);
-  const intl2 = setUsername(1112).intl;
-  obj3.accessibilityHint = intl2.string(setUsername(1112).t["47dcUZ"]);
+  const intl = setUsername(1113).intl;
+  obj3.label = intl.string(setUsername(1113).t.IEpCBQ);
+  const intl2 = setUsername(1113).intl;
+  obj3.accessibilityHint = intl2.string(setUsername(1113).t["47dcUZ"]);
   obj3.onChange = callback;
   const tmp14 = setUsername;
-  obj3.secureTextEntry = setUsername(1380).isAndroid();
-  const obj4 = setUsername(1380);
+  obj3.secureTextEntry = setUsername(1381).isAndroid();
+  const obj4 = setUsername(1381);
   let str = "default";
   if (obj5.isAndroid()) {
     str = "visible-password";
@@ -158,14 +158,14 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   let str2;
-  if (type === tmp14(16435).NameValidationState.ERROR) {
+  if (type === tmp14(16502).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: null };
   obj3.status = str2;
   obj3.submitBehavior = submitBehavior;
   const items3 = [
-    closure_9(setUsername(6872).TextInput, obj3),
+    closure_9(setUsername(6937).TextInput, obj3),
     closure_9(UsernameStatusMessage, { usernameStatus, isUsernameFocused: tmp5[0] }),
   ];
   obj6.children = items3;

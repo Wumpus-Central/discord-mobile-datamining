@@ -22,7 +22,7 @@ export default function useConjureProjectGuild(arg0) {
       }
       let tmp3 = null;
       if (null != guild_id) {
-        guild = GuildStore.getGuild(guild_id);
+        let guild = GuildStore.getGuild(guild_id);
         if (guild == null) {
           guild = null;
         }

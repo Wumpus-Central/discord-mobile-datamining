@@ -7,8 +7,8 @@ import ApplicationStore from "../../../applications/ApplicationStore.tsx";
 import FramesStore from "../../FramesStore.tsx";
 
 require = fn;
-const asLaunched = fn(5350).asLaunched;
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
+const asLaunched = fn(5414).asLaunched;
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelController.tsx");
@@ -59,7 +59,7 @@ export default function FramePanelController(children) {
     }
   }, items1);
   let obj = mainFrameId(504);
-  return jsx(mainFrameId(19971).BaseActivityPanelController, {
+  return jsx(mainFrameId(20040).BaseActivityPanelController, {
     context: FramePanelStateContextDefault,
     orientationLockStateForApp,
     mode,

@@ -539,7 +539,7 @@ prototype["handleGuildDelete"] = function handleGuildDelete(guild) {
 };
 prototype["handleInviteResolveSuccess"] = function handleInviteResolveSuccess(invite) {
   invite = invite.invite;
-  guild = invite.guild;
+  const guild = invite.guild;
   let id;
   if (guild != null) {
     id = guild.id;

@@ -83,9 +83,10 @@ export function useGiftingPromotionState(claimedRewardSkuIds) {
   const items6 = [stateFromStoresArray1, claimedRewardSkuIds, purchases, equippedCollectibleSkuIds];
   obj9.rewards = memo.useMemo(() => {
     const mapped = stateFromStoresArray1.map((product) => {
-      let hasItem = claimedRewardSkuIds.includes(product.skuId);
-      if (!hasItem) {
-        hasItem = null != purchases.get(product.skuId);
+      let tmp = null != purchases.get(product.skuId);
+      let hasItem = tmp;
+      if (!tmp) {
+        hasItem = claimedRewardSkuIds.includes(product.skuId);
       }
       let hasItem1 = equippedCollectibleSkuIds.includes(product.skuId);
       if (!hasItem1) {
@@ -96,11 +97,15 @@ export function useGiftingPromotionState(claimedRewardSkuIds) {
         }
         hasItem1 = everyResult;
       }
-      const obj = { product, isUnlocked: hasItem, isEquipped: null };
+      const obj = { product, isUnlocked: hasItem, isPending: null, isEquipped: null };
       if (hasItem) {
-        hasItem = hasItem1;
+        hasItem = !tmp;
       }
-      obj.isEquipped = hasItem;
+      obj.isPending = hasItem;
+      if (tmp) {
+        tmp = hasItem1;
+      }
+      obj.isEquipped = tmp;
       return obj;
     });
     return mapped.sort((isUnlocked, isUnlocked2) => Number(isUnlocked2.isUnlocked) - Number(isUnlocked.isUnlocked));

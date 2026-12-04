@@ -1,5 +1,5 @@
 // discord_app/design/components/Button/native/BaseIconButton.native.tsx
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import IconDefault from "../../../void/Icon/native/Icon.tsx";
 import ButtonConstants from "ButtonConstants.native.tsx";
 import ButtonHooks from "ButtonHooks.native.tsx";
@@ -7,11 +7,11 @@ import Button_BaseButton from "BaseButton.native.tsx";
 import ButtonPill from "ButtonPill.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const module_1657 = _mod1657;
+const module_1658 = _mod1658;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_4 = createStyles.createStyles((arg0, arg1) => {
   if ("sm" === arg1) {
     const obj2 = {
@@ -40,7 +40,7 @@ let closure_4 = createStyles.createStyles((arg0, arg1) => {
   obj5.pill = {};
   return obj5;
 });
-const Icon = module_1657.createAnimatedComponent(IconDefault);
+const Icon = module_1658.createAnimatedComponent(IconDefault);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Button/native/BaseIconButton.native.tsx");
 
@@ -63,7 +63,7 @@ export function BaseIconButton(ref) {
     num = scaleAmountInPx;
   }
   const tmp4 = closure_4(str, DEFAULT_BUTTON_SIZE);
-  const sharedValue = _mod1657.useSharedValue(0);
+  const sharedValue = _mod1658.useSharedValue(0);
   const iconTintStyles = ButtonHooks.useIconTintStyles(str, sharedValue);
   const iconSizeStyles = ButtonHooks.useIconSizeStyles(DEFAULT_BUTTON_SIZE, true, maxFontSizeMultiplier);
   let MEDIUM_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;

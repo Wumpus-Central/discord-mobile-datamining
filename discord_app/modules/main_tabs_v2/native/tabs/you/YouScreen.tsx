@@ -18,7 +18,7 @@ import LocaleStore from "../../../../user_settings/LocaleStore.tsx";
 import UserSettingSearchStore from "../../../../user_settings/UserSettingSearchStore.tsx";
 import GuildReadStateStore from "../../../../../stores/GuildReadStateStore.tsx";
 import UserStore from "../../../../../stores/UserStore.tsx";
-import module_1657_mod from "../../../../../../_runtime/metro/01657__.js";
+import module_1658_mod from "../../../../../../_runtime/metro/01658__.js";
 
 require = fn;
 function handleBackButtonPress() {
@@ -48,11 +48,11 @@ function BackButton(paddingTop) {
     accessibilityRole: "button",
     accessibilityLabel: formatToPlainStringResult,
     onPress: handleBackButtonPress,
-    children: guild(BackIconWithBadge.CloseIconWithBadgeOnSide, { count: stateFromStores }),
+    children: nativeID2(BackIconWithBadge.CloseIconWithBadgeOnSide, { count: stateFromStores }),
   };
   const items1 = [tmp.backButton, { top: paddingTop.paddingTop }];
   obj3.style = items1;
-  return guild(Pressables.PressableOpacity, obj3);
+  return nativeID2(Pressables.PressableOpacity, obj3);
 }
 function OverflowMenuButton(user) {
   user = user.user;
@@ -66,8 +66,8 @@ function OverflowMenuButton(user) {
     items[1] = obj3;
     obj2.style = items;
     const obj4 = { user, currentUser: user, displayProfile };
-    obj2.children = guild(UserProfileOverflowMenuDefault, obj4);
-    tmp3 = guild(timestampProducer, obj2);
+    obj2.children = nativeID2(UserProfileOverflowMenuDefault, obj4);
+    tmp3 = nativeID2(timestampProducer, obj2);
   }
   return tmp3;
 }
@@ -115,8 +115,8 @@ function UnconnectedYouScreen(isCard) {
   ({ theme, primaryColor, secondaryColor } = navigateToShop(tmp2[33])({ user, displayProfile: obj2 }));
   const tmp11 = navigateToShop(tmp2[33])({ user, displayProfile: obj2 });
   const tmp12 = navigateToShop(tmp2[34])();
-  const sharedValue = require("../../../../../../_runtime/metro/01657__.js").useSharedValue(0);
-  const obj3 = require("../../../../../../_runtime/metro/01657__.js");
+  const sharedValue = require("../../../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  const obj3 = require("../../../../../../_runtime/metro/01658__.js");
   items = [closure_32, sharedValue];
   _require = undefined;
   [tmp14, tmp15] = items;
@@ -130,8 +130,8 @@ function UnconnectedYouScreen(isCard) {
   YouScreenTsx1.__closure = items1;
   YouScreenTsx1.__workletHash = 11467832296045;
   YouScreenTsx1.__initData = tmp14;
-  const obj4 = require("../../../../../../_runtime/metro/01657__.js");
-  const animatedScrollHandler = require("../../../../../../_runtime/metro/01657__.js").useAnimatedScrollHandler(
+  const obj4 = require("../../../../../../_runtime/metro/01658__.js");
+  const animatedScrollHandler = require("../../../../../../_runtime/metro/01658__.js").useAnimatedScrollHandler(
     YouScreenTsx1,
   );
   ({ bannerAnimatedStyle, bannerImageAnimatedStyle, contentAnimatedStyle, blurAnimatedProps, showBlur } =
@@ -648,7 +648,7 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(18727);
+const YouConstants = fn(18793);
 ({
   YOU_ACTION_SHEET_TOP_INSET: closure_12,
   YOU_AVATAR_SIZE: map1,
@@ -657,14 +657,14 @@ const YouConstants = fn(18727);
 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
-const Constants = fn(7620);
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const Constants = fn(7685);
 ({ BANNER_ASPECT_RATIO: closure_19, UserProfileThemeTypes: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
-let module_1657 = module_1657_mod;
-const VisualEffectViewThemed = module_1657.createAnimatedComponent(VisualEffectViewThemedDefault);
-let createStyles = fn(5154);
+let module_1658 = module_1658_mod;
+const VisualEffectViewThemed = module_1658.createAnimatedComponent(VisualEffectViewThemedDefault);
+let createStyles = fn(5218);
 let closure_25 = createStyles.createStyles(() => {
   let xl;
   if (obj.isIOS()) {
@@ -718,7 +718,7 @@ let closure_25 = createStyles.createStyles(() => {
   obj3.cardDecorations = obj10;
   return obj3;
 });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_26 = createStyles.createStyles(() => {
   const obj = {
     backButton: {
@@ -732,7 +732,7 @@ let closure_26 = createStyles.createStyles(() => {
   };
   return obj;
 });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let closure_27 = createStyles.createStyles(() => {
   const obj = {
     overflowMenuButton: {
@@ -744,8 +744,8 @@ let closure_27 = createStyles.createStyles(() => {
   };
   return obj;
 });
-let module_1657 = module_1657_mod;
-let closure_28 = module_1657.createAnimatedComponent(ScrollView);
+let module_1658 = module_1658_mod;
+let closure_28 = module_1658.createAnimatedComponent(ScrollView);
 let closure_32 = {
   code: "(function YouScreenTsx1(e){let[scrollPosition]=this.__closure;scrollPosition.set(e.contentOffset.y);})",
 };

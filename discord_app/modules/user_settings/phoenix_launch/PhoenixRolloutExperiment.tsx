@@ -1,6 +1,6 @@
-// discord_app/modules/user_settings/phoenix_launch/native/PhoenixRolloutExperiment.tsx
-import ApexExperiment2 from "../../../experiments/apex/index.tsx";
-import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
+// discord_app/modules/user_settings/phoenix_launch/PhoenixRolloutExperiment.tsx
+import ApexExperiment2 from "../../experiments/apex/index.tsx";
+import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
 require = fn;
 function parseRolloutVersion(config) {
@@ -31,15 +31,15 @@ function parseRolloutVersion(config) {
     }
   }
 }
-const ApexExperiment = fn(1453);
+const ApexExperiment = fn(1454);
 let obj2 = { name: "2026-11-phoenix-rollout", kind: "user", defaultConfig: { forcedClient: null }, variations: null };
-let obj3 = { 0: { forcedClient: null }, 1: { forcedClient: fn(17622).LaunchClient.PHOENIX }, 2: null };
-const obj4 = { forcedClient: fn(17622).LaunchClient.PHOENIX };
-obj3[2] = { forcedClient: fn(17622).LaunchClient.LEGACY };
+let obj3 = { 0: { forcedClient: null }, 1: { forcedClient: fn(17685).LaunchClient.PHOENIX }, 2: null };
+const obj4 = { forcedClient: fn(17685).LaunchClient.PHOENIX };
+obj3[2] = { forcedClient: fn(17685).LaunchClient.LEGACY };
 obj2.variations = obj3;
 const apexExperiment = ApexExperiment.createApexExperiment(obj2);
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixRolloutExperiment.tsx");
+const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/PhoenixRolloutExperiment.tsx");
 
 export default apexExperiment;
 export { parseRolloutVersion };

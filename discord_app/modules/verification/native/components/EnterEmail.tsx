@@ -8,7 +8,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const ChangeEmailStore = fn(6786);
+const ChangeEmailStore = fn(6851);
 ({
   useChangeEmailError: closure_10,
   useChangeEmailStore: closure_11,
@@ -17,7 +17,7 @@ const ChangeEmailStore = fn(6786);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   background: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   container: { paddingVertical: 12, paddingHorizontal: 16 },

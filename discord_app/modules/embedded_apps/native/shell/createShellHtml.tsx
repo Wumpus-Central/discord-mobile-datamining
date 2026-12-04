@@ -1,18 +1,18 @@
 // discord_app/modules/embedded_apps/native/shell/createShellHtml.tsx
 import bridgeProtocol from "../../../../../discord_common/js/packages/embedded-app-shims/src/native-shell/bridgeProtocol.tsx";
-import _modDef14094 from "../../../../../_runtime/metro/14094__.js";
+import _modDef14159 from "../../../../../_runtime/metro/14159__.js";
 import EmbeddedAppConstants from "../../EmbeddedAppConstants.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
-({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: c3, EMBEDDED_APP_FRAME_ELEMENT_ID: closure_4 } = EmbeddedAppConstants);
+({
+  EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: c3,
+  EMBEDDED_APP_FRAME_ELEMENT_ID: closure_4,
+  EMBEDDED_APP_PAGE_LOADED_MESSAGE: hasOwnProperty,
+} = EmbeddedAppConstants);
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/createShellHtml.tsx");
 
 export function createShellHtml(shimVersion) {
-  ({ iframeUrl, iframeSandboxAttributes, iframeCsp, referrerPolicy } = shimVersion);
-  let shellBridgeSecret = null;
-  if (2 === shimVersion.shimVersion) {
-    shellBridgeSecret = shimVersion.shellBridgeSecret;
-  }
+  ({ iframeUrl, iframeSandboxAttributes, iframeCsp, referrerPolicy, shellBridgeSecret } = shimVersion);
   let str = "";
   let str2 = "";
   if (null != iframeCsp) {
@@ -29,15 +29,15 @@ export function createShellHtml(shimVersion) {
       JSON.stringify(React3) +
       ");\n            }\n          });\n      </script>";
   }
-  if (null != shellBridgeSecret) {
-    const tmp9 = _modDef14094;
+  if (2 === shimVersion.shimVersion) {
+    const tmp8 = _modDef14159;
     const _JSON2 = JSON;
     const _JSON3 = JSON;
     const json = JSON.stringify(shellBridgeSecret);
     const _HermesInternal3 = HermesInternal;
     str =
       '<script type="text/javascript">' +
-      tmp9 +
+      tmp8 +
       '</script>\n      <script type="text/javascript">' +
       bridgeProtocol.SHELL_BRIDGE_GLOBAL +
       ".start(" +
@@ -46,6 +46,11 @@ export function createShellHtml(shimVersion) {
       JSON.stringify(React4) +
       ");</script>";
   }
+  const json1 = JSON.stringify(hasOwnProperty);
+  const json2 = JSON.stringify(React4);
+  const json3 = JSON.stringify(iframeUrl.origin);
+  const json4 = JSON.stringify(hasOwnProperty);
+  const json5 = JSON.stringify(bridgeProtocol.SHELL_BRIDGE_KEY);
   return (
     "\n  <html>\n  <head>\n      " +
     combined +
@@ -53,7 +58,19 @@ export function createShellHtml(shimVersion) {
     combined1 +
     "\n      " +
     str +
-    '\n      <script type="text/javascript">\n          window.addEventListener(\'message\', e => {\n            window.ReactNativeWebView.postMessage(JSON.stringify(e.data));\n          });\n      </script>\n      <iframe id="' +
+    "\n      <script type=\"text/javascript\">\n          window.addEventListener('message', e => {\n            if (e.data != null && e.data.type === " +
+    json1 +
+    ") {\n              const frame = document.getElementById(" +
+    json2 +
+    ");\n              if (frame == null || e.source !== frame.contentWindow || e.origin !== " +
+    json3 +
+    ") return;\n              window.ReactNativeWebView.postMessage(JSON.stringify({\n                type: " +
+    json4 +
+    ",\n                [" +
+    json5 +
+    "]: " +
+    JSON.stringify(shellBridgeSecret) +
+    '\n              }));\n              return;\n            }\n            window.ReactNativeWebView.postMessage(JSON.stringify(e.data));\n          });\n      </script>\n      <iframe id="' +
     React4 +
     '" width="100%" height="100%" src="' +
     iframeUrl.href +

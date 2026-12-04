@@ -9,11 +9,11 @@ const result = size.fileFinishedImporting("modules/mfa/native/components/BackBut
 
 export default function BackButton(props) {
   props = props.props;
-  importDefault = props(1504).useNavigation();
+  importDefault = props(1505).useNavigation();
   const obj2 = { variant: "secondary", text: null, onPress: null };
-  const obj = props(1504);
-  const intl = props(1112).intl;
-  obj2.text = intl.string(props(1112).t.Tot4EC);
+  const obj = props(1505);
+  const intl = props(1113).intl;
+  obj2.text = intl.string(props(1113).t.Tot4EC);
   obj2.onPress = function onPress() {
     closure_1.push(MfaStepsTypes.MfaScreens.SELECT, props);
   };

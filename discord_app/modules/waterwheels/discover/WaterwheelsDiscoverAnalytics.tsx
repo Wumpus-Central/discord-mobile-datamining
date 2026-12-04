@@ -5,12 +5,10 @@ import WaterwheelsCardTypes from "../cards/WaterwheelsCardTypes.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const AnalyticEvents = Constants.AnalyticEvents;
-const discover_item = "discover_item";
 const gravity = "gravity";
 const waterwheels_discover = "waterwheels_discover";
 const result = size.fileFinishedImporting("modules/waterwheels/discover/WaterwheelsDiscoverAnalytics.tsx");
 
-export const DISCOVER_FEED_ITEM_TYPE = "discover_item";
 export const DISCOVER_HOME_SESSION_ID = "gravity";
 export const DISCOVER_UX_VARIATION = "waterwheels_discover";
 export function getDiscoverActionParameters(type, arg1) {
@@ -19,8 +17,19 @@ export function getDiscoverActionParameters(type, arg1) {
     str = "item_header";
   }
   type = type.type;
-  if ("guild_profile" === type) {
+  if ("add_game" === type) {
     const obj2 = {
+      actionType: "add_game",
+      gestureType: "press",
+      targetElement: str,
+      intentType: "configure",
+      destinationType: "none",
+      guildId: null,
+      gameId: type.gameId,
+    };
+    return obj2;
+  } else if ("guild_profile" === type) {
+    const obj3 = {
       actionType: "press_guild_profile",
       gestureType: "press",
       targetElement: str,
@@ -28,10 +37,10 @@ export function getDiscoverActionParameters(type, arg1) {
       destinationType: "guild_profile",
       guildId: type.guildId,
     };
-    return obj2;
+    return obj3;
   } else if ("connection_settings" === type) {
-    const obj3 = {
-      actionType: "press",
+    const obj4 = {
+      actionType: "press_connect_account",
       gestureType: "press",
       targetElement: str,
       intentType: "navigate",
@@ -39,9 +48,9 @@ export function getDiscoverActionParameters(type, arg1) {
       guildId: null,
       connectionProvider: type.provider,
     };
-    return obj3;
+    return obj4;
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.JOIN_GUILD === type) {
-    const obj4 = {
+    const obj5 = {
       actionType: "press_join_guild",
       gestureType: "press",
       targetElement: str,
@@ -49,23 +58,23 @@ export function getDiscoverActionParameters(type, arg1) {
       destinationType: "guild",
       guildId: type.value.guild_id,
     };
-    return obj4;
+    return obj5;
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GUILD === type) {
-    let str2 = "press";
+    let str3 = "press";
     if (tmp) {
-      str2 = "press_header";
+      str3 = "press_header";
     }
-    const obj5 = {
-      actionType: str2,
+    const obj6 = {
+      actionType: str3,
       gestureType: "press",
       targetElement: str,
       intentType: "navigate",
       destinationType: "guild",
       guildId: type.value.guild_id,
     };
-    return obj5;
+    return obj6;
   } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_NUDGE === type) {
-    const obj6 = {
+    const obj7 = {
       actionType: "press",
       gestureType: "press",
       targetElement: str,
@@ -73,10 +82,14 @@ export function getDiscoverActionParameters(type, arg1) {
       destinationType: "none",
       guildId: null,
     };
-    return obj6;
+    return obj7;
   } else {
+    let str2 = "press";
+    if (type.type === WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME) {
+      str2 = "press_game_profile";
+    }
     const obj = {
-      actionType: "press",
+      actionType: str2,
       gestureType: "press",
       targetElement: str,
       intentType: "open",
@@ -110,33 +123,23 @@ export const discoverAnalyticsTracker = {
     });
   },
   sessionCompleted(loadId) {
-    const obj3 = {
+    return AnalyticsUtilsDefault.track(AnalyticEvents.FEED_SESSION_COMPLETED, {
       load_id: loadId.loadId,
       session_duration_ms: loadId.endMs - loadId.startMs,
       session_start_time_ms: loadId.startMs,
       session_end_time_ms: loadId.endMs,
       impression_count: loadId.impressionCount,
+      unique_impression_count: loadId.uniqueImpressionCount,
+      feed_reload_count: loadId.feedReloadCount,
       icymi_session_id: loadId.sessionId,
       feed_visible_items_changed_count: loadId.visibleItemsChangedCount,
-      impression_item_types: null,
-      latest_dwell_start_time_ms: null,
-      previous_icymi_session_count: null,
-      ux_variation: null,
-      interaction_count: null,
-      dwelled_count: null,
-    };
-    if (loadId.impressionCount > 0) {
-      items = [discover_item];
-      let items1 = items;
-    } else {
-      items1 = [];
-    }
-    obj3.impression_item_types = items1;
-    ({ latestDwellStartMs: obj2.latest_dwell_start_time_ms, previousSessionCount: obj2.previous_icymi_session_count } =
-      loadId);
-    obj3.ux_variation = waterwheels_discover;
-    ({ interactionCount: obj2.interaction_count, dwellCount: obj2.dwelled_count } = loadId);
-    return AnalyticsUtilsDefault.track(AnalyticEvents.FEED_SESSION_COMPLETED, obj3);
+      impression_item_types: loadId.impressionItemTypes,
+      latest_dwell_start_time_ms: loadId.latestDwellStartMs,
+      previous_icymi_session_count: loadId.previousSessionCount,
+      ux_variation: waterwheels_discover,
+      interaction_count: loadId.interactionCount,
+      dwelled_count: loadId.dwellCount,
+    });
   },
   seenBatch(items) {
     items = items.items;
@@ -153,8 +156,8 @@ export const discoverAnalyticsTracker = {
       load_id: loadId,
       home_session_id: gravity,
       feed_item_ids: items.map((itemId) => itemId.itemId),
-      feed_item_types: items.map(() => discover_item),
-      feed_item_indices: items.map((item) => item.index),
+      feed_item_types: items.map((cardType) => cardType.cardType),
+      feed_item_indices: items.map((brokerPosition) => brokerPosition.brokerPosition),
       num_items: items.length,
       version: 3,
     });
@@ -164,7 +167,7 @@ export const discoverAnalyticsTracker = {
       load_id: load_id.item.loadId,
       impression_id: load_id.impressionId,
       item_id: load_id.item.itemId,
-      item_type: discover_item,
+      item_type: load_id.item.cardType,
       dwell_start_time_ms: load_id.startMs,
       icymi_session_id: load_id.sessionId,
       trigger_type: load_id.triggerType,
@@ -186,7 +189,7 @@ export const discoverAnalyticsTracker = {
       impression_id: load_id.impressionId,
       dwell_time_ms: load_id.endMs - load_id.startMs,
       item_id: load_id.item.itemId,
-      item_type: discover_item,
+      item_type: load_id.item.cardType,
       dwell_start_time_ms: load_id.startMs,
       dwell_end_time_ms: load_id.endMs,
       icymi_session_id: load_id.sessionId,
@@ -207,11 +210,11 @@ export const discoverAnalyticsTracker = {
     ({ sessionId, impressionId, sessionInteractionIndex } = arg0);
     return AnalyticsUtilsDefault.track(AnalyticEvents.FEED_ITEM_INTERACTED, {
       load_id: item.loadId,
-      feed_item_type: discover_item,
+      feed_item_type: item.cardType,
       feed_item_id: item.itemId,
       home_session_id: gravity,
       action_type: parameters.actionType,
-      feed_item_index: item.index,
+      feed_item_index: item.brokerPosition,
       icymi_session_id: sessionId,
       impression_id: impressionId,
       ux_variation: waterwheels_discover,
@@ -230,7 +233,7 @@ export const discoverAnalyticsTracker = {
       ux_variation: waterwheels_discover,
       session_action_index: sessionActionIndex,
       item_id: item.itemId,
-      item_type: discover_item,
+      item_type: item.cardType,
       impression_id: impressionId,
       action_gesture_type: parameters.gestureType,
       action_target_element: parameters.targetElement,
@@ -246,21 +249,13 @@ export const discoverAnalyticsTracker = {
     if (outcome != null) {
       outcome1 = outcome.outcome;
     }
-    if ("succeeded" === outcome1) {
-      const outcome2 = outcome.outcome;
-    } else {
-      let outcome3;
-      if (outcome != null) {
-        outcome3 = outcome.outcome;
-      }
-    }
-    obj2.action_outcome = outcome2;
-    let outcome4;
+    obj2.action_outcome = outcome1;
+    let outcome2;
     if (outcome != null) {
-      outcome4 = outcome.outcome;
+      outcome2 = outcome.outcome;
     }
     let reason;
-    if ("failed" === outcome4) {
+    if ("failed" === outcome2) {
       reason = outcome.reason;
     }
     obj2.action_failure_reason = reason;

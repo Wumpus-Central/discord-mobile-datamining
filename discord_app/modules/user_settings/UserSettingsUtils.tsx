@@ -1,6 +1,7 @@
 // discord_app/modules/user_settings/UserSettingsUtils.tsx
 import applyDefault from "../../../_runtime/00012_apply.js";
 import preloaded_user_settings from "../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/preloaded_user_settings.tsx";
+import _mod1198 from "../../../_runtime/metro/01198__.js";
 import user_settings_shared from "../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/user_settings_shared.tsx";
 import frecency_user_settings from "../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/frecency_user_settings.tsx";
 import ProtoUtils from "../../utils/ProtoUtils.tsx";
@@ -23,8 +24,8 @@ function b64ToProto(arg0, arg1) {
 }
 const ZERO_STRING_GUILD_ID = fn(1071).ZERO_STRING_GUILD_ID;
 let obj = {
-  [PRELOADED_USER_SETTINGS]: fn(1196).PreloadedUserSettings,
-  [FRECENCY_AND_FAVORITES_SETTINGS]: fn(1233).FrecencyUserSettings,
+  [PRELOADED_USER_SETTINGS]: fn(1197).PreloadedUserSettings,
+  [FRECENCY_AND_FAVORITES_SETTINGS]: fn(1234).FrecencyUserSettings,
 };
 ({ PRELOADED_USER_SETTINGS, FRECENCY_AND_FAVORITES_SETTINGS } = fn(1081).UserSettingsTypes);
 const size = fn(2);
@@ -55,11 +56,28 @@ export function protoToB64(DeclarativeSettings, partialSettings) {
 export function mergeTopLevelFields(ProtoClass, proto, proto2) {
   obj = {};
   const merged = Object.assign(proto);
-  for (const key10007 in arg2) {
+  for (const key10011 in arg2) {
     delete tmp[tmp2];
     continue;
   }
   ProtoClass.mergePartial(obj, proto2);
+  const iter = ProtoClass.fields[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let obj2 = nextResult;
+    if ("message" === nextResult.kind) {
+      if (obj2.repeat === _mod1198.RepeatType.NO) {
+        let localName = obj2.localName;
+        let tmp8 = proto2[localName];
+        if (null != tmp8) {
+          let TResult = obj2.T();
+          let toBinaryResult = TResult.toBinary(tmp9);
+          obj[tmp7] = TResult.fromBinary(toBinaryResult, ProtoUtils.BINARY_READ_OPTIONS);
+        }
+      }
+    }
+    continue;
+  }
   return obj;
 }
 export function mutateUserGuildSettings(guilds, arg1, fn) {

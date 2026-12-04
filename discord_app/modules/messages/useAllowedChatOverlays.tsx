@@ -6,8 +6,8 @@ import EmbeddedActivitiesStore from "../activities/EmbeddedActivitiesStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 
 require = fn;
-const ChatOverlays = fn(11571).ChatOverlays;
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
+const ChatOverlays = fn(11638).ChatOverlays;
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
 const no_text_activity = "no_text_activity";
 let obj = { no_text_activity: null };
 let items = [, ,];

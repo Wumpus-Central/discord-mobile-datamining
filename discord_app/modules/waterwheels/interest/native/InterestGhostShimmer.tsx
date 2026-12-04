@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/interest/native/InterestGhostShimmer.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -11,12 +11,12 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const InterestGamePickerConstants = fn(18270);
+const InterestGamePickerConstants = fn(18335);
 ({ GRID_COLUMNS: closure_8, GRID_COVER_HAIRLINE_WIDTH } = InterestGamePickerConstants);
 const GRID_GAP = InterestGamePickerConstants.GRID_GAP;
 ({ TILE_ASPECT_RATIO: closure_11, SCREEN_HORIZONTAL_PADDING } = InterestGamePickerConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   overlay: { position: "absolute", top: 0, left: SCREEN_HORIZONTAL_PADDING },
   maskGrid: { gap: GRID_GAP },
@@ -54,7 +54,7 @@ export default function InterestGhostShimmer(count) {
   let obj2 = require("useToken");
   const token1 = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_SUBTLE);
   let obj3 = require("useToken");
-  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
   const tmp8 = radius(noop.useState(false), 2);
   first = tmp8[0];
   closure_8 = tmp8[1];
@@ -73,11 +73,11 @@ export default function InterestGhostShimmer(count) {
     if (first) {
       if (!stateFromStores) {
         const result = sharedValue.set(0);
-        const obj = _mod1657;
-        const obj2 = _mod1657;
-        const obj4 = { duration: 1400, easing: _mod1657.Easing.linear };
+        const obj = _mod1658;
+        const obj2 = _mod1658;
+        const obj4 = { duration: 1400, easing: _mod1658.Easing.linear };
         const withTimingResult = timing_timing.withTiming(1, obj4);
-        const obj5 = _mod1657;
+        const obj5 = _mod1658;
         const result1 = sharedValue.set(
           obj.withRepeat(
             obj2.withSequence(withTimingResult, obj5.withDelay(350, timing_timing.withTiming(0, { duration: 0 }))),
@@ -89,7 +89,7 @@ export default function InterestGhostShimmer(count) {
       }
     }
   }, items1);
-  require("../../../../../_runtime/metro/01657__.js");
+  require("../../../../../_runtime/metro/01658__.js");
   const items2 = [closure_14, sum, sharedValue];
   _require = undefined;
   importDefault = undefined;

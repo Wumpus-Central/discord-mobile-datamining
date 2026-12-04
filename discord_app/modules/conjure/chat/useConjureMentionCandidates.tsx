@@ -75,7 +75,7 @@ export default function useConjureMentionCandidates(arg0, str) {
       if (null == formatted) {
         return [];
       } else {
-        guild = null;
+        let guild = null;
         if (null != guild_id) {
           guild = formatted.getGuild(tmp26);
         }

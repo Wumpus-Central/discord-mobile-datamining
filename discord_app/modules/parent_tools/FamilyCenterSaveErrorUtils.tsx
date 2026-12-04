@@ -22,7 +22,7 @@ let closure_4 = async function _showToastIfSaveFails() {
     return value;
   })();
 };
-const SafetyToastType = fn(7910).SafetyToastType;
+const SafetyToastType = fn(7975).SafetyToastType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterSaveErrorUtils.tsx");
 

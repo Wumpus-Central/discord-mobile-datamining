@@ -25,25 +25,25 @@ export default function NotificationCenterActionSheet() {
     MentionActionCreatorsDefault.setGuildFilter({ roleFilter, everyoneFilter });
   }, items1);
   noop = noop.useCallback((BOOKMARK) => {
-    everyoneFilter(5581).hideActionSheet();
-    const obj = everyoneFilter(5581);
-    roleFilter(11352).showForLaterModal(BOOKMARK);
+    everyoneFilter(5645).hideActionSheet();
+    const obj = everyoneFilter(5645);
+    roleFilter(11419).showForLaterModal(BOOKMARK);
   }, []);
   const callback = noop.useCallback(() => {
-    everyoneFilter(5581).hideActionSheet();
-    const obj = everyoneFilter(5581);
-    const result = roleFilter(9906).showScheduledMessagesModal();
+    everyoneFilter(5645).hideActionSheet();
+    const obj = everyoneFilter(5645);
+    const result = roleFilter(9969).showScheduledMessagesModal();
   }, []);
   const callback1 = noop.useCallback(() => {
-    everyoneFilter(5581).hideActionSheet();
-    const obj = everyoneFilter(5581);
-    roleFilter(8168).openUserSettings({ screen: constants.NOTIFICATIONS });
+    everyoneFilter(5645).hideActionSheet();
+    const obj = everyoneFilter(5645);
+    roleFilter(8233).openUserSettings({ screen: constants.NOTIFICATIONS });
   }, []);
   const obj2 = { showGradient: true, header: null, children: null };
   const obj3 = { title: null };
-  const intl = roleFilter(1112).intl;
-  obj3.title = intl.string(roleFilter(1112).t.HcoRu0);
-  obj2.header = closure_6(roleFilter(7554).BottomSheetTitleHeader, obj3);
+  const intl = roleFilter(1113).intl;
+  obj3.title = intl.string(roleFilter(1113).t.HcoRu0);
+  obj2.header = closure_6(roleFilter(7619).BottomSheetTitleHeader, obj3);
   const obj4 = { hasIcons: true, children: null };
   const obj5 = {
     onValueChange() {
@@ -53,14 +53,14 @@ export default function NotificationCenterActionSheet() {
     label: null,
     icon: null,
   };
-  const intl2 = roleFilter(1112).intl;
-  obj5.label = intl2.string(roleFilter(1112).t.asInft);
+  const intl2 = roleFilter(1113).intl;
+  obj5.label = intl2.string(roleFilter(1113).t.asInft);
   let obj = roleFilter(504);
-  obj5.icon = closure_6(roleFilter(7612).ActionSheetRow.Icon, {
-    IconComponent: roleFilter(6718).AtIcon,
-    source: everyoneFilter(13150),
+  obj5.icon = closure_6(roleFilter(7677).ActionSheetRow.Icon, {
+    IconComponent: roleFilter(6782).AtIcon,
+    source: everyoneFilter(13217),
   });
-  const items2 = [closure_6(roleFilter(7612).ActionSheetSwitchRow, obj5)];
+  const items2 = [closure_6(roleFilter(7677).ActionSheetSwitchRow, obj5)];
   const obj7 = {
     onValueChange() {
       return dependencyMap({ everyoneFilter: !everyoneFilter });
@@ -70,53 +70,53 @@ export default function NotificationCenterActionSheet() {
     subLabel: null,
     icon: null,
   };
-  const intl3 = roleFilter(1112).intl;
-  obj7.label = intl3.string(roleFilter(1112).t.S9GLtt);
-  const intl4 = roleFilter(1112).intl;
-  obj7.subLabel = intl4.string(roleFilter(1112).t.jYgZa4);
-  const obj6 = { IconComponent: roleFilter(6718).AtIcon, source: everyoneFilter(13150) };
-  obj7.icon = closure_6(roleFilter(7612).ActionSheetRow.Icon, {
-    IconComponent: roleFilter(9156).BellIcon,
-    source: everyoneFilter(18823),
+  const intl3 = roleFilter(1113).intl;
+  obj7.label = intl3.string(roleFilter(1113).t.S9GLtt);
+  const intl4 = roleFilter(1113).intl;
+  obj7.subLabel = intl4.string(roleFilter(1113).t.jYgZa4);
+  const obj6 = { IconComponent: roleFilter(6782).AtIcon, source: everyoneFilter(13217) };
+  obj7.icon = closure_6(roleFilter(7677).ActionSheetRow.Icon, {
+    IconComponent: roleFilter(9219).BellIcon,
+    source: everyoneFilter(18891),
   });
-  items2[1] = closure_6(roleFilter(7612).ActionSheetSwitchRow, obj7);
+  items2[1] = closure_6(roleFilter(7677).ActionSheetSwitchRow, obj7);
   obj4.children = items2;
-  const items3 = [closure_7(roleFilter(7612).ActionSheetRow.Group, obj4)];
+  const items3 = [closure_7(roleFilter(7677).ActionSheetRow.Group, obj4)];
   const obj9 = { hasIcons: true, children: null };
   const obj10 = { icon: null, label: null, onPress: null, arrow: true };
-  const obj8 = { IconComponent: roleFilter(9156).BellIcon, source: everyoneFilter(18823) };
-  obj10.icon = closure_6(roleFilter(7612).ActionSheetRow.Icon, { IconComponent: roleFilter(11365).BookmarkIcon });
-  const intl5 = roleFilter(1112).intl;
-  obj10.label = intl5.string(roleFilter(1112).t["2pAkDA"]);
+  const obj8 = { IconComponent: roleFilter(9219).BellIcon, source: everyoneFilter(18891) };
+  obj10.icon = closure_6(roleFilter(7677).ActionSheetRow.Icon, { IconComponent: roleFilter(11432).BookmarkIcon });
+  const intl5 = roleFilter(1113).intl;
+  obj10.label = intl5.string(roleFilter(1113).t["2pAkDA"]);
   obj10.onPress = function onPress() {
     return closure_3(SavedMessagesTypes.SavedMessageSortTypes.BOOKMARK);
   };
-  const items4 = [closure_6(roleFilter(7612).ActionSheetRow, obj10, "bookmarks"), , ,];
+  const items4 = [closure_6(roleFilter(7677).ActionSheetRow, obj10, "bookmarks"), , ,];
   const obj12 = { icon: null, label: null, onPress: null, arrow: true };
-  const obj11 = { IconComponent: roleFilter(11365).BookmarkIcon };
-  obj12.icon = closure_6(roleFilter(7612).ActionSheetRow.Icon, { IconComponent: roleFilter(5888).ClockIcon });
-  const intl6 = roleFilter(1112).intl;
-  obj12.label = intl6.string(roleFilter(1112).t.aUXxzT);
+  const obj11 = { IconComponent: roleFilter(11432).BookmarkIcon };
+  obj12.icon = closure_6(roleFilter(7677).ActionSheetRow.Icon, { IconComponent: roleFilter(5952).ClockIcon });
+  const intl6 = roleFilter(1113).intl;
+  obj12.label = intl6.string(roleFilter(1113).t.aUXxzT);
   obj12.onPress = function onPress() {
     return closure_3(SavedMessagesTypes.SavedMessageSortTypes.REMINDER);
   };
-  items4[1] = closure_6(roleFilter(7612).ActionSheetRow, obj12, "reminders");
+  items4[1] = closure_6(roleFilter(7677).ActionSheetRow, obj12, "reminders");
   const obj14 = { icon: null, label: null, onPress: null, arrow: true };
-  const obj13 = { IconComponent: roleFilter(5888).ClockIcon };
-  obj14.icon = closure_6(roleFilter(7612).ActionSheetRow.Icon, { IconComponent: roleFilter(9923).CalendarPlusIcon });
-  const intl7 = roleFilter(1112).intl;
-  obj14.label = intl7.string(roleFilter(1112).t.SZVs3K);
+  const obj13 = { IconComponent: roleFilter(5952).ClockIcon };
+  obj14.icon = closure_6(roleFilter(7677).ActionSheetRow.Icon, { IconComponent: roleFilter(9986).CalendarPlusIcon });
+  const intl7 = roleFilter(1113).intl;
+  obj14.label = intl7.string(roleFilter(1113).t.SZVs3K);
   obj14.onPress = callback;
-  items4[2] = closure_6(roleFilter(7612).ActionSheetRow, obj14, "scheduled-messages");
+  items4[2] = closure_6(roleFilter(7677).ActionSheetRow, obj14, "scheduled-messages");
   const obj16 = { icon: null, label: null, onPress: null, arrow: true };
-  const obj15 = { IconComponent: roleFilter(9923).CalendarPlusIcon };
-  obj16.icon = closure_6(roleFilter(7612).ActionSheetRow.Icon, { IconComponent: roleFilter(10521).SettingsIcon });
-  const intl8 = roleFilter(1112).intl;
-  obj16.label = intl8.string(roleFilter(1112).t.h850Ss);
+  const obj15 = { IconComponent: roleFilter(9986).CalendarPlusIcon };
+  obj16.icon = closure_6(roleFilter(7677).ActionSheetRow.Icon, { IconComponent: roleFilter(10587).SettingsIcon });
+  const intl8 = roleFilter(1113).intl;
+  obj16.label = intl8.string(roleFilter(1113).t.h850Ss);
   obj16.onPress = callback1;
-  items4[3] = closure_6(roleFilter(7612).ActionSheetRow, obj16, "settings");
+  items4[3] = closure_6(roleFilter(7677).ActionSheetRow, obj16, "settings");
   obj9.children = items4;
-  items3[1] = closure_7(roleFilter(7612).ActionSheetRow.Group, obj9);
+  items3[1] = closure_7(roleFilter(7677).ActionSheetRow.Group, obj9);
   obj2.children = items3;
-  return closure_7(roleFilter(7610).ActionSheet, obj2);
+  return closure_7(roleFilter(7675).ActionSheet, obj2);
 }

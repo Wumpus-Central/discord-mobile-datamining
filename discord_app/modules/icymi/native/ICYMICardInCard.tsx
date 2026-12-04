@@ -45,7 +45,7 @@ const View = fn(17).View;
 const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createICYMIStyles = fn(18868);
+const createICYMIStyles = fn(18936);
 let closure_12 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = {
     container: { marginTop: marginHorizontal.margin },
@@ -153,7 +153,7 @@ export default function ICYMICardInCard(message) {
   stateFromStores1 = message(id[13]).useStateFromStores(
     items2,
     () => {
-      guild = null;
+      let guild = null;
       if (null != guild_id) {
         guild = GuildStore.getGuild(tmp);
       }

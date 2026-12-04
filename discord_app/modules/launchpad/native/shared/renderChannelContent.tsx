@@ -170,12 +170,12 @@ function ChannelContent(arg0) {
   return metroImportDefault(View, obj2);
 }
 const View = fn(17).View;
-const SUBTITLE_OPACITY_NORMAL = fn(5709).SUBTITLE_OPACITY_NORMAL;
-const UnreadSetting = fn(6009).UnreadSetting;
+const SUBTITLE_OPACITY_NORMAL = fn(5773).SUBTITLE_OPACITY_NORMAL;
+const UnreadSetting = fn(6073).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
-let PlatformUtils = fn(1380);
+const createStyles = fn(5218);
+let PlatformUtils = fn(1381);
 let num = -1;
 if (PlatformUtils.isIOS()) {
   num = 2;
@@ -190,7 +190,7 @@ let obj3 = {
   channelTraitIcon: null,
 };
 let obj4 = { opacity: SUBTITLE_OPACITY_NORMAL, marginRight: 4, marginTop: null };
-PlatformUtils = fn(1380);
+PlatformUtils = fn(1381);
 let num2 = 0;
 if (PlatformUtils.isAndroid()) {
   num2 = 2;

@@ -4,7 +4,7 @@ import NUFTemplateV2Default from "NUFTemplateV2.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const ContentDismissActionType = fn(5000).ContentDismissActionType;
+const ContentDismissActionType = fn(5064).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/nuf_channels/native/components/NUFChannelsActionSheet.tsx");
@@ -30,27 +30,27 @@ export default function NUFChannelsActionSheet(markAsDismissed) {
     children: null,
   };
   const obj2 = {
-    illustration: jsx(markAsDismissed(9022).ServerChannelsAbstractUI, {}),
+    illustration: jsx(markAsDismissed(9085).ServerChannelsAbstractUI, {}),
     title: null,
     description: null,
     CTALabel: null,
     onCTAPress: null,
   };
-  const intl = markAsDismissed(1112).intl;
-  obj2.title = intl.string(markAsDismissed(1112).t.Ay9424);
-  const intl2 = markAsDismissed(1112).intl;
-  obj2.description = intl2.string(markAsDismissed(1112).t.mufH2P);
-  const intl3 = markAsDismissed(1112).intl;
-  obj2.CTALabel = intl3.string(markAsDismissed(1112).t.BddRzS);
+  const intl = markAsDismissed(1113).intl;
+  obj2.title = intl.string(markAsDismissed(1113).t.Ay9424);
+  const intl2 = markAsDismissed(1113).intl;
+  obj2.description = intl2.string(markAsDismissed(1113).t.mufH2P);
+  const intl3 = markAsDismissed(1113).intl;
+  obj2.CTALabel = intl3.string(markAsDismissed(1113).t.BddRzS);
   obj2.onCTAPress = callback;
   obj.children = jsx(NUFTemplateV2Default, {
-    illustration: jsx(markAsDismissed(9022).ServerChannelsAbstractUI, {}),
+    illustration: jsx(markAsDismissed(9085).ServerChannelsAbstractUI, {}),
     title: null,
     description: null,
     CTALabel: null,
     onCTAPress: null,
   });
-  return jsx(markAsDismissed(7555).BottomSheet, {
+  return jsx(markAsDismissed(7620).BottomSheet, {
     onDismiss() {
       let tmpResult;
       if (markAsDismissed != null) {

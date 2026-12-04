@@ -1,6 +1,6 @@
 // discord_app/modules/premium/powerups/native/GuildPowerupsSinglePerkCard.tsx
-import useGuildPowerupRollbackEnabledDefault from "../hooks/useGuildPowerupRollbackEnabled.tsx";
 import usePowerupActiveStatusDefault from "../hooks/usePowerupActiveStatus.tsx";
+import useGuildPowerupRollbackEnabledDefault from "../hooks/useGuildPowerupRollbackEnabled.tsx";
 import useCalculatePowerupCardStatus from "../utils/useCalculatePowerupCardStatus.tsx";
 import useGetGuildPowerupBannerImageDefault from "../hooks/useGetGuildPowerupBannerImage.tsx";
 import useGuildPowerupOnShowMoreDefault from "hooks/useGuildPowerupOnShowMore.tsx";

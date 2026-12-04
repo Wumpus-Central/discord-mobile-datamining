@@ -1,17 +1,17 @@
 // discord_app/modules/user_settings/premium/native/PremiumFeaturesBoostingImage.tsx
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../../../../design/components/mana-assets/native/assetHelpers.native.tsx";
-import _modDef13863 from "../../../../../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_boosting-2x.png.js";
-import _modDef13864 from "../../../../../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_boosting-3x.png.js";
+import _modDef13928 from "../../../../../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_boosting-2x.png.js";
+import _modDef13929 from "../../../../../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_boosting-3x.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13863 }, 3: null };
-const obj2 = { uri: _modDef13863 };
-obj[2] = { uri: _modDef13863 };
-const obj3 = { uri: _modDef13863 };
-obj[3] = { uri: _modDef13864 };
+let obj = { 1: null, 2: { uri: _modDef13928 }, 3: null };
+const obj2 = { uri: _modDef13928 };
+obj[2] = { uri: _modDef13928 };
+const obj3 = { uri: _modDef13928 };
+obj[3] = { uri: _modDef13929 };
 let closure_5 = { width: 324, height: 187 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesBoostingImage.tsx");

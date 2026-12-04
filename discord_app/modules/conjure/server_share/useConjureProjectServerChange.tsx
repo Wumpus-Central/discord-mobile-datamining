@@ -43,7 +43,7 @@ export default function useConjureProjectServerChange(id) {
   const stateFromStores2 = require("initialize").useStateFromStores(
     items4,
     () => {
-      guild = null;
+      let guild = null;
       if (null != first) {
         guild = GuildStore.getGuild(tmp);
       }
@@ -291,7 +291,7 @@ export function useConjureProjectServerCandidates(arg0) {
   const stateFromStores1 = require("initialize").useStateFromStores(
     items2,
     () => {
-      guild = null;
+      let guild = null;
       if (null != first) {
         guild = GuildStore.getGuild(tmp);
       }

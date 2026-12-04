@@ -1,12 +1,12 @@
 // discord_app/modules/game_profile/GameProfileAnalyticUtils.tsx
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import v1 from "../../../_runtime/01270_v1.js";
+import v1 from "../../../_runtime/01271_v1.js";
 import ContentInventoryStore from "../content_inventory/ContentInventoryStore.tsx";
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, GuildFeatures: hasOwnProperty } = Constants);
-const ContentInventoryFeedKey = fn(8882).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(8945).ContentInventoryFeedKey;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileAnalyticUtils.tsx");
 
@@ -162,7 +162,7 @@ export const GameProfileTypes = { FullProfile: "full_profile", MiniProfile: "min
 export function getGuildIdAndVerifiedFromInvite(current) {
   let id;
   if (current != null) {
-    guild = current.guild;
+    const guild = current.guild;
     if (guild != null) {
       id = guild.id;
     }

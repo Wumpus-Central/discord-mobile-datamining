@@ -17,7 +17,7 @@ export const CardHeightMeasurer = noop.memo(function CardHeightMeasurer(children
         ICYMIActionCreatorsDefault.setCardHeight(itemId, nativeEvent.nativeEvent.layout.height);
       }, items)}
       pointerEvents="box-none"
-      style={{ width: noop.useContext(itemId(18869).ICYMIContext).width, alignSelf: "center" }}
+      style={{ width: noop.useContext(itemId(18937).ICYMIContext).width, alignSelf: "center" }}
     >
       {children.children}
     </View>

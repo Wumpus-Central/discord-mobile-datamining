@@ -15,7 +15,7 @@ export function isGuildEligibleForStageChannels(id) {
     tmp = items;
   }
   [obj] = tmp;
-  guild = obj.getGuild(id);
+  const guild = obj.getGuild(id);
   let hasItem;
   if (guild != null) {
     const features = guild.features;
@@ -32,7 +32,7 @@ export function useGuildEligibleForStageChannels(arg0) {
     () => {
       items = [GuildStore];
       [obj] = items;
-      guild = obj.getGuild(closure_0);
+      const guild = obj.getGuild(closure_0);
       let hasItem;
       if (guild != null) {
         const features = guild.features;

@@ -18,7 +18,7 @@ export function useGuildEligibleForGuildProducts(id) {
       if (null == closure_0) {
         return false;
       } else {
-        guild = GuildStore.getGuild(tmp);
+        const guild = GuildStore.getGuild(tmp);
         let tmp4 = null != guild;
         if (tmp4) {
           const features = guild.features;
@@ -39,7 +39,7 @@ export function isGuildEligibleForGuildProducts(id) {
   if (null == id) {
     return false;
   } else {
-    guild = GuildStore.getGuild(id);
+    const guild = GuildStore.getGuild(id);
     let tmp3 = null != guild;
     if (tmp3) {
       const features = guild.features;

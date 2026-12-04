@@ -56,6 +56,7 @@ prototype["canApply"] = function canApply(arg0, arg1) {
 const EMPTY_DISCOVER_SNAPSHOT = { status: "idle", items: [], hasSnapshot: false, loadId: null };
 const result = size.fileFinishedImporting("modules/icymi/DiscoverRequestState.tsx");
 
+export const DISCOVER_SNAPSHOT_MAX_AGE_MS = 1800000;
 export { DiscoverRequestGuard };
 export const discoverRequestGuard = Object.assign({ session: 0, commit: 0, gate: 0, gateEnabled: null });
 export { EMPTY_DISCOVER_SNAPSHOT };

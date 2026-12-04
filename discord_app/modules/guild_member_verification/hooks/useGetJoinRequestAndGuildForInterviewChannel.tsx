@@ -30,7 +30,7 @@ export default function useGetJoinRequestAndGuildForInterviewChannel(id) {
     if (null == request) {
       return { joinRequest: null, isModmin: false, guild: null };
     } else {
-      guild = GuildStore.getGuild(request.guildId);
+      let guild = GuildStore.getGuild(request.guildId);
       if (guild == null) {
         guild = UserGuildJoinRequestStore.getJoinRequestGuild(request.guildId);
       }

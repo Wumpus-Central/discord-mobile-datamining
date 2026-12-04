@@ -13,7 +13,7 @@ export default function useHasAllocateBoostPermission(arg0) {
   _require = arg0;
   items = [PermissionStore, GuildStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let canResult = null;
     if (null != guild) {
       canResult = null;

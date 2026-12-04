@@ -1,20 +1,20 @@
 // discord_app/modules/stage_channels/native/components/StageSectionHeader.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../design/void/native.tsx";
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import _modDef7565 from "../../../../../_runtime/metro/07565__.js";
+import _modDef7630 from "../../../../../_runtime/metro/07630__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsxs: hasOwnProperty, jsx: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   section: { height: 48, paddingHorizontal: 4 },
   children: { marginLeft: 12 },
@@ -69,7 +69,7 @@ export default function StageSectionHeader(children) {
   StageSectionHeaderTsx1.__initData = tmp4;
   const obj2 = { style: tmp.section, children: null };
   const obj3 = { style: tmp.audience, onPress: onToggleCollapse, children: null };
-  const animatedStyle = _mod1657.useAnimatedStyle(StageSectionHeaderTsx1);
+  const animatedStyle = _mod1658.useAnimatedStyle(StageSectionHeaderTsx1);
   const obj4 = {
     variant: "body-md/semibold",
     color: "text-overlay-light",
@@ -87,8 +87,8 @@ export default function StageSectionHeader(children) {
   items3[1] = tmp8Result;
   const obj6 = { style: tmp.collapseButton, children: null };
   const obj7 = { style: animatedStyle, children: null };
-  obj7.children = timestampProducer(native.Icon, { source: _modDef7565, style: tmp.collapseIcon });
-  obj6.children = timestampProducer(_modDef1657.View, obj7);
+  obj7.children = timestampProducer(native.Icon, { source: _modDef7630, style: tmp.collapseIcon });
+  obj6.children = timestampProducer(_modDef1658.View, obj7);
   items3[2] = timestampProducer(React4, obj6);
   obj3.children = items3;
   obj2.children = hasOwnProperty(React3, obj3);

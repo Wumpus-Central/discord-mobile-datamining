@@ -486,6 +486,7 @@ export const WebUserSettings = {
   DISABLE_APP_COLLECTIONS_CACHE: "disable_app_collections_cache",
   DISCORD_STATS_POPOUT: "discord_stats_popout",
   NATIVE_MARKDOWN: "native_markdown",
+  PHOENIX_CLIENT: "phoenix_client",
   LOGGING: "logging",
   GATEWAY_LOGS: "gateway_logs",
   OVERLAY_RPC_LOGS: "overlay_rpc_logs",

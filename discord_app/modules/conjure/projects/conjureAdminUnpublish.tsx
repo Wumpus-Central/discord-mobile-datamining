@@ -18,7 +18,7 @@ function readUnknownBotUserId(guild_id) {
   if (guild_id != null) {
     guild_id = guild_id.guild_id;
   }
-  guild = null;
+  let guild = null;
   if (null != guild_id) {
     guild = GuildStore.getGuild(guild_id.guild_id);
   }
@@ -130,7 +130,7 @@ let closure_15 = async function _loadBotServers(arg0) {
   }
   return value;
 };
-const isProjectOwner = fn(5338).isProjectOwner;
+const isProjectOwner = fn(5402).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAdminUnpublish.tsx");
 

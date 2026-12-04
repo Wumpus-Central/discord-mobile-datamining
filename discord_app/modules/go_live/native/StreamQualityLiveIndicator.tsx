@@ -10,12 +10,12 @@ const require = globalThis.__r;
 require = fn;
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_6, PremiumUpsellTypes: metroImportDefault } = PremiumConstants);
-const ResolutionTypes = fn(5366).ResolutionTypes;
+const ResolutionTypes = fn(5430).ResolutionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   liveIndicator: { flexDirection: "row", alignItems: "center", height: 18 },
   liveTag: {
@@ -84,7 +84,7 @@ export default function StreamQualityLiveIndicator(arg0) {
     analyticsLocations.useContext(require("RevealProvider").RevealContext).reveal,
     require("native").STANDARD_EASING,
   ];
-  const animatedStyle = require("../../../../_runtime/metro/01657__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
     (function StreamQualityLiveIndicatorTsx1Factory(items) {
       [tmp, tmp2, tmp3, tmp4] = items;
       class StreamQualityLiveIndicatorTsx1 {
@@ -107,7 +107,7 @@ export default function StreamQualityLiveIndicator(arg0) {
       return StreamQualityLiveIndicatorTsx1;
     })(items),
   );
-  const obj3 = require("../../../../_runtime/metro/01657__.js");
+  const obj3 = require("../../../../_runtime/metro/01658__.js");
   const maxQuality = require("StreamQualityUtils").useMaxQuality(participant);
   try {
     const isPremiumFPSResult = tmp3(tmp4[14]).isPremiumFPS(maxQuality);

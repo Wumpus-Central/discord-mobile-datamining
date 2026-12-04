@@ -77,10 +77,10 @@ const Constants = fn(1071);
   AnalyticEvents: map1,
   UpsellTypes: closure_14,
 } = Constants);
-const BOOLEAN_CHOICES = fn(6633).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(10842);
+const BOOLEAN_CHOICES = fn(6697).BOOLEAN_CHOICES;
+const ApplicationCommandsConstants = fn(10908);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(6634);
+const ChannelAutocompleteConstants = fn(6698);
 ({
   MENTION_SENTINEL: closure_18,
   CHANNEL_SENTINEL: closure_19,
@@ -89,16 +89,16 @@ const ChannelAutocompleteConstants = fn(6634);
   GAME_MENTION_INPUT_PREFIX: closure_22,
   TIMESTAMP_MENTION_INPUT_PREFIX: closure_23,
 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11012).AutocompleteTypes;
-const EmojiInteractionPoint = fn(1391).EmojiInteractionPoint;
+const AutocompleteTypes = fn(11079).AutocompleteTypes;
+const EmojiInteractionPoint = fn(1392).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
 let c29 = "body-sm/semibold";
 const hairlineWidth = StyleSheet.hairlineWidth;
 let c31 = 200;
 let closure_32 = { allowSpaces: true, maxQueryLength: 64 };
-let obj = { allowSpaces: true, maxQueryLength: fn(6737).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
-const createStyles = fn(5154);
+let obj = { allowSpaces: true, maxQueryLength: fn(6801).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
+const createStyles = fn(5218);
 let closure_34 = createStyles.createStyles(
   (borderRadius, borderWidth, borderTopWidth, marginHorizontal, marginBottom) => {
     obj = {
@@ -363,7 +363,7 @@ class ACWrapper {
                       const tmp32Result = autocompleter_AutocompleteUtils;
                       if (tmp32Result.isSpaceJustTypedAtCaret(text, selectionEnd, tmp, tmp2)) {
                         const current2 = chatInputRef.current;
-                        current2.insertText(closure_2_22, result.tokenStart, false, undefined, tmp2);
+                        current2.insertText(experimental_accessibilityOrder, result.tokenStart, false, undefined, tmp2);
                         beginSearch(result.tokenStart);
                       }
                     }
@@ -958,9 +958,9 @@ class ACWrapper {
       () =>
         autocompleteType === AutocompleteTypes.GAME_MENTIONS
           ? () => {
-              const gameSearchSession = analyticsLocations(8926).getGameSearchSession(
-                analyticsLocations(9508).GameSearchSurface.CHAT_MENTION,
-                analyticsLocations(8927).GameSearchFilterGroup.DEFAULT,
+              const gameSearchSession = analyticsLocations(8989).getGameSearchSession(
+                analyticsLocations(9571).GameSearchSurface.CHAT_MENTION,
+                analyticsLocations(8990).GameSearchFilterGroup.DEFAULT,
               );
               return gameSearchSession.end();
             }
@@ -1200,7 +1200,7 @@ class ACWrapper {
         if (type.type === constants.GLOBAL) {
           if ("gameMentionInput" === type.inlineAutocompleteType) {
             const current5 = chatInputRef.current;
-            current5.insertText(closure_2_22, tokenStart, false);
+            current5.insertText(experimental_accessibilityOrder, tokenStart, false);
             beginSearch(tokenStart);
           }
         }

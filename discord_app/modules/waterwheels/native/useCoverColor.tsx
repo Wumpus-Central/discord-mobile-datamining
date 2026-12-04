@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/native/useCoverColor.tsx
 import _modDef671 from "../../../../_runtime/metro/00671__.js";
-import privDefault from "../../../../_runtime/01457_priv.js";
+import privDefault from "../../../../_runtime/01458_priv.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -160,16 +160,16 @@ function fetchCoverColor(arg0, uri) {
     return obj2.pending;
   }
 }
-const sum = fn(5161).WCAGContrastRatios.Text + 0.3;
+const sum = fn(5225).WCAGContrastRatios.Text + 0.3;
 let closure_7 = new privDefault({ max: 256 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/native/useCoverColor.tsx");
 
-export default function useCoverColor(arg0, arg1) {
-  closure_0 = arg0;
-  closure_1 = arg1;
+export default function useCoverColor(gameId, sizedImageAssetURL) {
+  closure_0 = gameId;
+  closure_1 = sizedImageAssetURL;
   [tmp2, dependencyMap] = noop.useState(null);
-  items = [arg0, arg1];
+  items = [gameId, sizedImageAssetURL];
   const effect = noop.useEffect(() => {
     closure_2 = async function _resolveColor() {
       if (c3 === 2) {
@@ -197,7 +197,7 @@ export default function useCoverColor(arg0, arg1) {
               return obj3;
             } else {
               closure_1 = tmp5;
-              const gameId = tmp2;
+              gameId = tmp2;
               closure_128_0 = undefined;
               v1 = 1;
               c3 = 1;
@@ -244,25 +244,25 @@ export default function useCoverColor(arg0, arg1) {
       };
     }
   }, items);
-  if (null == arg1) {
+  if (null == sizedImageAssetURL) {
     return null;
   } else {
-    let gameId;
+    gameId = undefined;
     if (tmp2 != null) {
       gameId = tmp2.gameId;
     }
-    if (gameId === arg0) {
-      if (tmp2.uri === arg1) {
+    if (gameId === gameId) {
+      if (tmp2.uri === sizedImageAssetURL) {
         return tmp2.color;
       }
     }
-    value = closure_7.get(arg0);
+    value = closure_7.get(gameId);
     let uri;
     if (value != null) {
       uri = value.uri;
     }
     let color = null;
-    if (uri === arg1) {
+    if (uri === sizedImageAssetURL) {
       color = value.color;
     }
     return color;

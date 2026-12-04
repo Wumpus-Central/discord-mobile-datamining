@@ -1,15 +1,15 @@
 // discord_app/design/components/experimental/Button/native/PressableScale.native.tsx
-import _mod1657 from "../../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
 import ButtonHooks from "../../../Button/native/ButtonHooks.native.tsx";
 import _objectWithoutProperties from "../../../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
-const module_1657 = _mod1657;
+const module_1658 = _mod1658;
 
 require = fn;
 let closure_2 = ["style"];
 const jsx = fn(21).jsx;
-let closure_5 = module_1657.createAnimatedComponent(fn(17).Pressable);
+let closure_5 = module_1658.createAnimatedComponent(fn(17).Pressable);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/Button/native/PressableScale.native.tsx");
 
@@ -23,7 +23,7 @@ export function PressableScale(scaleAmountInPx) {
     scaleAmountInPx,
     Object.assign({ style: 0, scaleAmountInPx: 0, onLayout: 0, onPressIn: 0, onPressOut: 0, ref: 0 }),
   );
-  const sharedValue = _mod1657.useSharedValue(0);
+  const sharedValue = _mod1658.useSharedValue(0);
   const buttonPressAnimationProps = ButtonHooks.useButtonPressAnimationProps(
     sharedValue,
     num,

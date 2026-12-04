@@ -3,13 +3,13 @@ import Discord from "../../../../index.native.tsx";
 import logAppStart from "../../../debug/logAppStart.tsx";
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1657 from "../../../../../_runtime/metro/01657__.js";
+import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
 import ButtonConstants from "../../../../design/components/Button/native/ButtonConstants.native.tsx";
 import LottieAnimationViewDefault from "../../../../components_native/common/LottieAnimationView.tsx";
 import ClientThemesOverrides from "../../../client_themes/native/ClientThemesOverrides.tsx";
 import useAppLauncherOnboardingContentDefault from "hooks/useAppLauncherOnboardingContent.tsx";
-import _mod12777 from "../../../../../_runtime/metro/12777__.js";
-import _mod12951 from "../../../../../_runtime/metro/12951__.js";
+import _mod12844 from "../../../../../_runtime/metro/12844__.js";
+import _mod13018 from "../../../../../_runtime/metro/13018__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles(() => {
   const sum = ButtonConstants.SMALL_BUTTON_HEIGHT + ButtonConstants.SMALL_BUTTON_PADDING + 2;
   const obj = { fakeButton: null, glowMask: null, glowLottie: null, trinketsLottie: null, glowAnimation: null };
@@ -71,8 +71,8 @@ let items = [
   {
     code: "(function EnteringAnimation_AppLauncherOnboardingChatInputButtonAnimationTsx1(){let[withTiming,timingStandard]=this.__closure;const initialValues={opacity:0};const animations={opacity:withTiming(1,timingStandard)};return{initialValues:initialValues,animations:animations};})",
   },
-  fn(5698).withTiming,
-  fn(6599).timingStandard,
+  fn(5762).withTiming,
+  fn(6663).timingStandard,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -93,8 +93,8 @@ let items2 = [
   {
     code: "(function ExitingAnimation_AppLauncherOnboardingChatInputButtonAnimationTsx2(){let[withTiming,timingStandard]=this.__closure;const initialValues={opacity:1};const animations={opacity:withTiming(0,timingStandard)};return{initialValues:initialValues,animations:animations};})",
   },
-  fn(5698).withTiming,
-  fn(6599).timingStandard,
+  fn(5762).withTiming,
+  fn(6663).timingStandard,
 ];
 let closure_130_0;
 let closure_130_1;
@@ -134,7 +134,7 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   const items1 = [absoluteFill.absoluteFill, tmp.glowAnimation];
   obj4.style = items1;
   const obj5 = { collapsable: false, style: tmp.glowLottie, source: null, autoPlay: null };
-  obj5.source = _mod12951;
+  obj5.source = _mod13018;
   obj5.autoPlay = !stateFromStores;
   const items2 = [timestampProducer(LottieAnimationViewDefault, obj5), ,];
   const obj6 = { collapsable: false, style: null };
@@ -143,10 +143,10 @@ export function AppLauncherOnboardingChatInputButtonAnimation(channelId) {
   items2[1] = timestampProducer(React3, obj6);
   items2[2] = timestampProducer(React3, { collapsable: false, style: tmp.fakeButton });
   obj4.children = items2;
-  const items4 = [metroImportDefault(_modDef1657.View, obj4)];
+  const items4 = [metroImportDefault(_modDef1658.View, obj4)];
   const obj8 = { collapsable: false, style: tmp.trinketsLottie, source: null, autoPlay: null };
   const obj7 = { collapsable: false, style: tmp.fakeButton };
-  obj8.source = _mod12777;
+  obj8.source = _mod12844;
   obj8.autoPlay = !stateFromStores;
   items4[1] = timestampProducer(LottieAnimationViewDefault, obj8);
   obj3.children = items4;

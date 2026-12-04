@@ -176,6 +176,7 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
   },
   QUESTS_FETCH_QUEST_TO_DELIVER_SUCCESS: function handleFetchQuestToDeliverSuccess(arg0) {
     ({
+      adDecisions,
       creative,
       noFillAdContentId,
       placement,
@@ -229,8 +230,11 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
         const _Map = Map;
         const map2 = new Map(map1);
         map1 = map2;
-        items = [obj2];
-        const result2 = map2.set(placement, items);
+        if (adDecisions == null) {
+          items = [obj2];
+          adDecisions = items;
+        }
+        const result2 = map2.set(placement, adDecisions);
       }
     }
     map.delete(placement);

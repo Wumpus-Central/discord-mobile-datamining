@@ -1,5 +1,6 @@
 // discord_app/modules/waterwheels/interest/native/InterestPickedGames.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
+import _modDef2712 from "../../Waterwheels.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useGameRecordsDefault from "../../../games/hooks/useGameRecords.tsx";
@@ -8,11 +9,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-get_ActivityIndicator = fn(17);
-({ PixelRatio: c3, View: closure_4 } = get_ActivityIndicator);
+const View = fn(17).View;
 const jsx = fn(21).jsx;
 const PX_24 = nativeDefault.space.PX_24;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { alignItems: "center", paddingVertical: nativeDefault.space.PX_8 },
   icon: null,
@@ -29,41 +29,37 @@ const size1 = {
   justifyContent: "center",
 };
 obj2.fallback = size1;
-let closure_7 = createStyles.createStyles(obj2);
+let closure_6 = createStyles.createStyles(obj2);
 size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickedGames.tsx");
 
 export default function InterestPickedGames(gameIds) {
-  importDefault = undefined;
-  const tmp = closure_7();
+  const tmp = closure_6();
   _require = tmp;
   const arr = useGameRecordsDefault(gameIds.gameIds);
-  if (0 === arr.length) {
-    return null;
-  } else {
-    const _Math = Math;
-    importDefault = Math.ceil(PX_24 * closure_3.get());
+  let tmp4 = null;
+  if (0 !== arr.length) {
     let obj = { style: tmp.container, children: null };
     let obj2 = { "aria-label": null, shape: null, size: null, gap: null, depthX: 0.25, children: null };
     const intl = require("util").intl;
     let obj3 = { games: null };
     const mapped = arr.map((name) => name.name);
     obj3.games = mapped.join(", ");
-    obj2["aria-label"] = intl.formatToPlainString(tmp2(2711).z5uqej, obj3);
+    obj2["aria-label"] = intl.formatToPlainString(_modDef2712.z5uqej, obj3);
     obj2.shape = require("ClipView").CutoutShape.RoundedRect;
     obj2.size = PX_24;
-    obj2.gap = tmp2(575).space.PX_4 / 2;
+    obj2.gap = nativeDefault.space.PX_4 / 2;
     obj2.children = arr.map((getIconURL) => {
-      let iconURL = getIconURL.getIconURL(closure_1);
+      let iconURL = getIconURL.getIconURL(PX_24);
       if (iconURL == null) {
-        iconURL = getIconURL.getCoverURL(closure_1);
+        iconURL = getIconURL.getCoverURL(PX_24);
       }
       if (null != iconURL) {
         const obj2 = { accessible: false, source: null, style: null, resizeMode: "cover" };
         const obj3 = { uri: iconURL };
         obj2.source = obj3;
         obj2.style = closure_0.icon;
-        let tmp9 = jsx(
+        let tmp8 = jsx(
           FastImageDefault,
           { accessible: false, source: null, style: null, resizeMode: "cover" },
           getIconURL.id,
@@ -74,13 +70,13 @@ export default function InterestPickedGames(gameIds) {
         const name = getIconURL.name;
         obj4.children = name.slice(0, 1);
         obj.children = jsx(Text_Text.Text, { variant: "body-xs/semibold", lineClamp: 1, children: null });
-        tmp9 = (
-          <React4 key={getIconURL.id} accessible={false} style={closure_0.fallback}>
+        tmp8 = (
+          <View key={getIconURL.id} accessible={false} style={closure_0.fallback}>
             {null}
-          </React4>
+          </View>
         );
       }
-      return tmp9;
+      return tmp8;
     });
     obj.children = jsx(require("Pile").Pile, {
       "aria-label": null,
@@ -90,6 +86,7 @@ export default function InterestPickedGames(gameIds) {
       depthX: 0.25,
       children: null,
     });
-    return <closure_4 style={tmp.container}>{null}</closure_4>;
+    tmp4 = <View style={tmp.container}>{null}</View>;
   }
+  return tmp4;
 }

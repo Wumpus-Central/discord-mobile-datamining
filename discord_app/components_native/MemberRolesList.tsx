@@ -6,7 +6,7 @@ import GuildRoleStore from "../stores/GuildRoleStore.tsx";
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_6 = createStyles.createStyles({
   wrapper: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center" },
 });
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("components_native/MemberRolesList.tsx
 
 export default function MemberRolesList(userRoles) {
   userRoles = userRoles.userRoles;
-  guild = userRoles.guild;
+  const guild = userRoles.guild;
   const tmp = closure_6();
   items = [GuildRoleStore];
   const stateFromStores = userRoles(504).useStateFromStores(items, () => GuildRoleStore.getSortedRoles(guild.id));

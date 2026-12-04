@@ -27,7 +27,7 @@ function canSeeChannelSummaries(channel) {
       if (str == null) {
         str = "";
       }
-      guild = GuildStore.getGuild(str);
+      const guild = GuildStore.getGuild(str);
       const SUMMARIZEABLE = constants.SUMMARIZEABLE;
       const tmp4 = null != guild && guild.rulesChannelId === channel.id;
       const tmp6 = isGuildNSFW(guild);
@@ -156,7 +156,7 @@ export function useGuildEligibleForSummaries(arg0) {
       if (id1 == null) {
         id1 = metroImportDefault;
       }
-      guild = GuildStore.getGuild(id1);
+      const guild = GuildStore.getGuild(id1);
       let tmp4 = null != guild;
       if (tmp4) {
         id = guild.id;

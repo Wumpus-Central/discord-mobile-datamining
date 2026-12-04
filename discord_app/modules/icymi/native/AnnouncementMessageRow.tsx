@@ -14,10 +14,10 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const ITEM_PADDING = fn(18906).ITEM_PADDING;
+const ITEM_PADDING = fn(18974).ITEM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createICYMIStyles = fn(18868);
+const createICYMIStyles = fn(18936);
 let closure_13 = createICYMIStyles.createICYMIStyles((paddingLeft) => {
   const obj = {
     pressable: { flex: 1, paddingLeft: paddingLeft.inset },
@@ -32,7 +32,7 @@ let closure_13 = createICYMIStyles.createICYMIStyles((paddingLeft) => {
 });
 let closure_14 = noop.memo(function ChannelRow(message) {
   message = message.message;
-  guild = message.guild;
+  const guild = message.guild;
   const channel = message.channel;
   ({ unread, visible } = message);
   items = [UserGuildSettingsStore];

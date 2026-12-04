@@ -1,5 +1,5 @@
 // discord_app/design/components/experimental/Button/native/CollapsibleFloatingActionButtonState.native.tsx
-import _mod1657 from "../../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -12,7 +12,7 @@ let result = size.fileFinishedImporting(
 );
 
 export function useCollapsibleFloatingActionButtonState() {
-  const obj = { collapseText: _mod1657.useSharedValue(0) };
+  const obj = { collapseText: _mod1658.useSharedValue(0) };
   return obj;
 }
 export function useCollapsibleFloatingActionButtonScroll(collapsibleFloatingActionButtonState) {
@@ -21,7 +21,7 @@ export function useCollapsibleFloatingActionButtonScroll(collapsibleFloatingActi
   if (point === undefined) {
     num = 0;
   }
-  const sharedValue = _mod1657.useSharedValue(num);
+  const sharedValue = _mod1658.useSharedValue(num);
   items = [_undefined2, num, sharedValue, 10, collapseText, 10];
   c0 = undefined;
   c1 = undefined;

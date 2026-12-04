@@ -22,7 +22,7 @@ const result = size.fileFinishedImporting("modules/channel/getConnectionsRoles.t
 export default function getConnectionsRoles(type) {
   if (null != type) {
     if (items.includes(type.type)) {
-      guild = GuildStore.getGuild(type.guild_id);
+      const guild = GuildStore.getGuild(type.guild_id);
       if (null == guild) {
         items = [];
       } else {

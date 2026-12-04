@@ -5,8 +5,8 @@ import ThemeStore from "../user_settings/ThemeStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 
 require = fn;
-const HexagonCampaignPerk = fn(5179).HexagonCampaignPerk;
-const SystemTheme = fn(1195).SystemTheme;
+const HexagonCampaignPerk = fn(5243).HexagonCampaignPerk;
+const SystemTheme = fn(1196).SystemTheme;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/getAppliedHexagonCampaignPerks.tsx");
 

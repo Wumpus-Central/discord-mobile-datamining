@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/remix/native/ConjureRemixSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import AppsIcon from "../../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
@@ -21,7 +21,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureRemixSheet = "ConjureRemixSheet";
 const ConjureRemixServerSheet = "ConjureRemixServerSheet";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_12 = createStyles.createStyles((arg0) => {
   const obj = {
     list: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 },
@@ -99,8 +99,8 @@ export default function ConjureRemixSheet(project) {
   const tmp15 = setDestination(noop.useState("details"), 2);
   closure_11 = tmp15[1];
   let tmp14 = require("useConjureRemixPermissions")(project.id);
-  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
-  let obj2 = require("../../../../../_runtime/metro/01657__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  let obj2 = require("../../../../../_runtime/metro/01658__.js");
   items = [memo, sharedValue, 32];
   _require = undefined;
   importDefault = undefined;
@@ -119,7 +119,7 @@ export default function ConjureRemixSheet(project) {
   ConjureRemixSheetTsx1.__closure = items1;
   ConjureRemixSheetTsx1.__workletHash = 11450531526791;
   ConjureRemixSheetTsx1.__initData = tmp18;
-  const animatedStyle = require("../../../../../_runtime/metro/01657__.js").useAnimatedStyle(ConjureRemixSheetTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(ConjureRemixSheetTsx1);
   const tmp22 = require("useMeasuredLayout")();
   const height = tmp22.height;
   let num = 0;
@@ -146,7 +146,7 @@ export default function ConjureRemixSheet(project) {
   if (id == null) {
     id = null;
   }
-  let obj3 = require("../../../../../_runtime/metro/01657__.js");
+  let obj3 = require("../../../../../_runtime/metro/01658__.js");
   let result = require("conjureCopyPlan").conjureCopyKeepsUpdates(project, id, "copy" === tmp5);
   c17 = result;
   const tmp32 = 0 === require("useConjureAppSlotsLeft")() && !tmp8 && !tmp9[0];
@@ -177,7 +177,7 @@ export default function ConjureRemixSheet(project) {
     if ("permissions" === arg0) {
       num = 32;
     }
-    const obj = _mod1657;
+    const obj = _mod1658;
     const withTimingResult = timing_timing.withTiming(num, { duration: 0 });
     const result = sharedValue.set(obj.withSequence(withTimingResult, timing_timing.withTiming(0, { duration: 200 })));
   }, items4);

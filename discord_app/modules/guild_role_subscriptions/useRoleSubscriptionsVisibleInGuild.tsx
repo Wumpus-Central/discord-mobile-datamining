@@ -15,7 +15,7 @@ function computeCanEveryoneInGuildSeeRoleSubscriptions(id1) {
     tmp = items;
   }
   [obj, obj2] = tmp;
-  guild = obj.getGuild(id1);
+  const guild = obj.getGuild(id1);
   if (null == guild) {
     return false;
   } else {
@@ -100,7 +100,7 @@ export function useShowRoleSubscriptionsInChannelList(id) {
     tmp5 = stateFromStores;
   }
   const obj2 = require("CreatorMonetizationRestrictionsHooks");
-  const guildEligibleForGuildProducts = tmp3(7650).useGuildEligibleForGuildProducts(id);
+  const guildEligibleForGuildProducts = tmp3(7715).useGuildEligibleForGuildProducts(id);
   if (tmp5) {
     let flag = !guildEligibleForGuildProducts;
     if (guildEligibleForGuildProducts) {

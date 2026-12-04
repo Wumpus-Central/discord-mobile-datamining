@@ -1,20 +1,20 @@
 // discord_app/modules/stage_channels/native/StageChannelListStore.tsx
-import _mod5069 from "../../../../_runtime/metro/05069__.js";
+import _mod5133 from "../../../../_runtime/metro/05133__.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const identity = fn(1259);
+const identity = fn(1260);
 let closure_4 = identity.createWithEqualityFn((arg0) => {
   closure_0 = arg0;
   return {
     showActiveSpeakerPill: false,
     setShowActiveSpeakerPill(showActiveSpeakerPill) {
-      return showActiveSpeakerPill(1264).batchUpdates(() => showActiveSpeakerPill({ showActiveSpeakerPill }));
+      return showActiveSpeakerPill(1265).batchUpdates(() => showActiveSpeakerPill({ showActiveSpeakerPill }));
     },
     listRef: null,
     setListRef(listRef) {
-      return listRef(1264).batchUpdates(() => listRef({ listRef }));
+      return listRef(1265).batchUpdates(() => listRef({ listRef }));
     },
   };
 });
@@ -27,7 +27,7 @@ export function useActiveSpeakerPillScrollHandler() {
       items = [,];
       ({ listRef: arr[0], setListRef: arr[1] } = arg0);
       return items;
-    }, _mod5069.shallow),
+    }, _mod5133.shallow),
     2,
   );
   const first = tmp[0];
@@ -51,5 +51,5 @@ export function useActiveSpeakerPillState() {
     items = [,];
     ({ showActiveSpeakerPill: arr[0], setShowActiveSpeakerPill: arr[1] } = arg0);
     return items;
-  }, _mod5069.shallow);
+  }, _mod5133.shallow);
 }

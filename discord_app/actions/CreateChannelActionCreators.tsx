@@ -87,9 +87,9 @@ export default {
       trackedActionData: null,
       rejectWithError: null,
     };
-    const tmpResult = permissionOverwrites(5824);
+    const tmpResult = permissionOverwrites(5888);
     request.trackedActionData = {
-      event: guildId(1265).NetworkActionNames.CHANNEL_CREATE,
+      event: guildId(1266).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {
         const obj2 = { is_private: permissionOverwrites.length > 0, channel_id: null, channel_type: null };
         let id;
@@ -112,7 +112,7 @@ export default {
       },
     };
     let obj3 = {
-      event: guildId(1265).NetworkActionNames.CHANNEL_CREATE,
+      event: guildId(1266).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {
         const obj2 = { is_private: permissionOverwrites.length > 0, channel_id: null, channel_type: null };
         let id;
@@ -134,8 +134,8 @@ export default {
         return TypeUtils.exact(obj2);
       },
     };
-    request.rejectWithError = guildId(1286).rejectWithMigratedError();
-    const obj6 = guildId(1286);
+    request.rejectWithError = guildId(1287).rejectWithMigratedError();
+    const obj6 = guildId(1287);
     return tmpResult.post(request).then(
       (body) => {
         if (UserGuildSettingsStore.isOptInEnabled(guildId)) {

@@ -37,8 +37,8 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const isEveryoneRole = fn(5061).isEveryoneRole;
-let closure_15 = fn(20661).GuildSettingsRoleEditSections;
+const isEveryoneRole = fn(5125).isEveryoneRole;
+let closure_15 = fn(20733).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({
   GuildSettingsSections: closure_16,
@@ -49,7 +49,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_20, jsxs: closure_21, Fragment: closure_22 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { flex: 1 },
   scrollContainer: { paddingHorizontal: 12 },
@@ -98,7 +98,7 @@ let result = size.fileFinishedImporting("modules/guild_settings/roles/native/Gui
 
 export default function ConnectedGuildSettingsModalRoles(guildId) {
   guildId = guildId.guildId;
-  guild = undefined;
+  let guild;
   let memberCount;
   let rolesOrder;
   let currentUserId;
@@ -400,7 +400,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
     const obj2 = { title: null };
     const intl = util.intl;
     obj2.title = intl.formatToPlainString(util.t["38N3Vz"], { numRoles: "" + roleData.length });
-    const items1 = [dependencyMap(TableRowGroup.TableRowGroupTitle, obj2)];
+    const items1 = [nativeID(TableRowGroup.TableRowGroupTitle, obj2)];
     let tmpResult = null;
     if (!first) {
       tmpResult = null;
@@ -417,7 +417,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
         obj4.onPress = callback5;
         obj4.style = closure_1.reorderButton;
         const obj5 = { color: nativeDefault.colors.TEXT_LINK, size: "sm" };
-        const items2 = [dependencyMap(ArrowsUpDownIcon.ArrowsUpDownIcon, obj5)];
+        const items2 = [nativeID(ArrowsUpDownIcon.ArrowsUpDownIcon, obj5)];
         const obj6 = {
           style: closure_1.reorderButtonText,
           variant: "body-sm/medium",
@@ -426,14 +426,14 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
         };
         const intl3 = util.intl;
         obj6.children = intl3.string(util.t["0dOFq+"]);
-        items2[1] = dependencyMap(Text_Text.Text, obj6);
+        items2[1] = nativeID(Text_Text.Text, obj6);
         obj4.children = items2;
-        tmpResult = guild(Pressables.PressableOpacity, obj4);
+        tmpResult = nativeID2(Pressables.PressableOpacity, obj4);
       }
     }
     items1[1] = tmpResult;
     obj.children = items1;
-    const children = [guild(timestampProducer, obj)];
+    const children = [nativeID2(timestampProducer, obj)];
     let tmp6Result = null;
     if (first) {
       const obj7 = {
@@ -444,10 +444,10 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       };
       const intl4 = util.intl;
       obj7.children = intl4.string(util.t.nHcwVl);
-      tmp6Result = dependencyMap(Text_Text.Text, obj7);
+      tmp6Result = nativeID(Text_Text.Text, obj7);
     }
     children[1] = tmp6Result;
-    return guild(timestampProducer, { children });
+    return nativeID2(timestampProducer, { children });
   }, items15);
   const items16 = [tmp, callback2, hasRoles, tmp22];
   const items17 = [tmp, callback3, guild, currentUserId, highestRole, guildEveryoneRole];
@@ -471,19 +471,19 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       };
       const intl4 = util.intl;
       obj5.children = intl4.string(util.t["1ydhVp"]);
-      obj3.children = dependencyMap(Text_Text.Text, obj5);
-      const items1 = [dependencyMap(timestampProducer, obj3)];
+      obj3.children = nativeID(Text_Text.Text, obj5);
+      const items1 = [nativeID(timestampProducer, obj3)];
       const obj6 = { style: closure_1.divider };
-      items1[1] = dependencyMap(timestampProducer, obj6);
+      items1[1] = nativeID(timestampProducer, obj6);
       obj2.children = items1;
-      let tmpResult = guild(closure_2_22, obj2);
+      let tmpResult = nativeID2(experimental_accessibilityOrder, obj2);
     } else {
       const obj = { style: closure_1.emptySubheaderContainer, children: null };
       const obj7 = {
         style: closure_1.emptyIlloContainer,
-        children: dependencyMap(MemberRolesAbstractUI.MemberRolesAbstractUI, {}),
+        children: nativeID(MemberRolesAbstractUI.MemberRolesAbstractUI, {}),
       };
-      const items2 = [dependencyMap(timestampProducer, obj7), ,];
+      const items2 = [nativeID(timestampProducer, obj7), ,];
       const obj8 = { style: closure_1.emptySubheaderBody, children: null };
       const obj9 = {
         style: closure_1.subheader,
@@ -493,7 +493,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       };
       const intl = util.intl;
       obj9.children = intl.string(util.t.ALlnbi);
-      const items3 = [dependencyMap(Text_Text.Heading, obj9), ,];
+      const items3 = [nativeID(Text_Text.Heading, obj9), ,];
       const obj10 = {
         style: closure_1.subheaderBody,
         variant: "body-sm/medium",
@@ -502,20 +502,20 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       };
       const intl2 = util.intl;
       obj10.children = intl2.string(util.t["1ydhVp"]);
-      items3[1] = dependencyMap(Text_Text.Text, obj10);
+      items3[1] = nativeID(Text_Text.Text, obj10);
       const obj11 = { style: closure_1.subheaderButton, children: null };
       const obj12 = { text: null, onPress: null };
       const intl3 = util.intl;
       obj12.text = intl3.string(util.t.JZZjQK);
       obj12.onPress = callback2;
-      obj11.children = dependencyMap(components_Button_Button.Button, obj12);
-      items3[2] = dependencyMap(timestampProducer, obj11);
+      obj11.children = nativeID(components_Button_Button.Button, obj12);
+      items3[2] = nativeID(timestampProducer, obj11);
       obj8.children = items3;
-      items2[1] = guild(timestampProducer, obj8);
+      items2[1] = nativeID2(timestampProducer, obj8);
       const obj13 = { style: closure_1.divider };
-      items2[2] = dependencyMap(timestampProducer, obj13);
+      items2[2] = nativeID(timestampProducer, obj13);
       obj.children = items2;
-      tmpResult = guild(timestampProducer, obj);
+      tmpResult = nativeID2(timestampProducer, obj);
     }
     return tmpResult;
   }, items16);
@@ -538,8 +538,8 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
           isLastRole: true,
           isFirstRole: true,
         };
-        obj2.children = dependencyMap(GuildSettingsRoleItemDefault, obj3);
-        return dependencyMap(timestampProducer, obj2);
+        obj2.children = nativeID(GuildSettingsRoleItemDefault, obj3);
+        return nativeID(timestampProducer, obj2);
       }
     }
     return null;
@@ -684,7 +684,7 @@ export default function ConnectedGuildSettingsModalRoles(guildId) {
       let obj10 = {
         style: tmp.emptyRolesIcon,
         size: tmp3(tmp4[44]).Icon.Sizes.LARGE,
-        source: require("../../../../../_runtime/metro/09124__.js"),
+        source: require("../../../../../_runtime/metro/09187__.js"),
       };
       obj9.leading = tmp44(tmp3(tmp4[44]).Icon, obj10);
       let obj11 = { variant: "body-md/semibold", color: "interactive-text-default", children: null };

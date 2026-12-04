@@ -7,7 +7,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildSettingsModalChannelsStore from "../../../guild_settings/GuildSettingsModalChannelsStore.tsx";
 
 require = fn;
-const ALL_CHANNEL_TYPES = fn(5007).ALL_CHANNEL_TYPES;
+const ALL_CHANNEL_TYPES = fn(5071).ALL_CHANNEL_TYPES;
 const FAVORITES = fn(1071).FAVORITES;
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -15,13 +15,13 @@ const result = size.fileFinishedImporting("modules/favorites/native/modal/Favori
 
 export default function FavoritesGuildChannelSortModal() {
   const effect = noop.useEffect(() => {
-    guild = GuildSettingsModalChannelsStore.initGuild(guildId);
+    const guild = GuildSettingsModalChannelsStore.initGuild(guildId);
     items = [...closure_1_5];
     GuildSettingsModalChannelsActionCreatorsDefault.startReordering.apply(items);
     return () => {
-      closure_1_1(18108).stopReordering();
-      const obj = closure_1_1(18108);
-      closure_1_1(18108).terminate();
+      closure_1_1(18171).stopReordering();
+      const obj = closure_1_1(18171);
+      closure_1_1(18171).terminate();
     };
   }, []);
   const bottom = useSafeAreaInsetsDefault().bottom;
@@ -35,16 +35,16 @@ export default function FavoritesGuildChannelSortModal() {
       const obj = {
         guildId,
         contentContainerStyle: { paddingBottom: 16 + closure_1_0 },
-        onDone: bottom(18105).closeFavoritesGuildChannelSortModal,
+        onDone: bottom(18168).closeFavoritesGuildChannelSortModal,
       };
       return jsx(GuildSettingsModalChannelsDefault, {
         guildId,
         contentContainerStyle: { paddingBottom: 16 + closure_1_0 },
-        onDone: bottom(18105).closeFavoritesGuildChannelSortModal,
+        onDone: bottom(18168).closeFavoritesGuildChannelSortModal,
       });
     };
     obj.FAVORITES_GUILD_CHANNEL_SORT = obj2;
     return obj;
   }, items);
-  return jsx(bottom(7271).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
+  return jsx(bottom(7336).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
 }

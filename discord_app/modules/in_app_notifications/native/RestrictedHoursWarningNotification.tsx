@@ -7,11 +7,11 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const lineClamp = fn(10693).NOTIFICATION_PREVIEW_LINE_CLAMP;
+const lineClamp = fn(10760).NOTIFICATION_PREVIEW_LINE_CLAMP;
 const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_6, UserSettingsSections: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { iconContainer: null };
 let size = {
   width: 48,
@@ -31,7 +31,7 @@ export default noop.memo(function RestrictedHoursWarningNotification(notificatio
   const type = notification.type;
   let obj = {
     style: closure_9().iconContainer,
-    children: jsx(notification(11389).ThemeDarkIcon, { size: "sm", color: type(575).colors.WHITE }),
+    children: jsx(notification(11456).ThemeDarkIcon, { size: "sm", color: type(575).colors.WHITE }),
   };
   items = [notification.title];
   let obj2 = { size: "sm", color: type(575).colors.WHITE };
@@ -48,11 +48,11 @@ export default noop.memo(function RestrictedHoursWarningNotification(notificatio
   let obj3 = {
     icon: (
       <View style={closure_9().iconContainer}>
-        {jsx(notification(11389).ThemeDarkIcon, { size: "sm", color: type(575).colors.WHITE })}
+        {jsx(notification(11456).ThemeDarkIcon, { size: "sm", color: type(575).colors.WHITE })}
       </View>
     ),
     header: memo,
-    children: jsx(notification(5672).Text, {
+    children: jsx(notification(5736).Text, {
       variant: "heading-sm/medium",
       color: "text-subtle",
       lineClamp,
@@ -61,14 +61,14 @@ export default noop.memo(function RestrictedHoursWarningNotification(notificatio
     onPress: callback,
     notification,
   };
-  return jsx(notification(10749).NotificationPressable, {
+  return jsx(notification(10815).NotificationPressable, {
     icon: (
       <View style={closure_9().iconContainer}>
-        {jsx(notification(11389).ThemeDarkIcon, { size: "sm", color: type(575).colors.WHITE })}
+        {jsx(notification(11456).ThemeDarkIcon, { size: "sm", color: type(575).colors.WHITE })}
       </View>
     ),
     header: memo,
-    children: jsx(notification(5672).Text, {
+    children: jsx(notification(5736).Text, {
       variant: "heading-sm/medium",
       color: "text-subtle",
       lineClamp,

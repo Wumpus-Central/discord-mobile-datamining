@@ -2,7 +2,6 @@
 import size from "../../../../_runtime/metro/00002__.js";
 
 const obj = {
-  discordConnect: { regex: /(?:^discordconnect:\/\/)/i, protocol: "discordconnect://" },
   facebook: { regex: /(?:^https?:\/\/)(?:www\.)?(facebook\.com)(?:$|\/)/i, protocol: "fb://" },
   instagram: { regex: /(?:^https?:\/\/)(?:www\.)?(instagram\.com|instagr\.am)(?:$|\/)/i, protocol: "instagram://" },
   snapchat: { regex: /(?:^https?:\/\/)(?:www\.)?(snapchat\.com)(?:$|\/)/i, protocol: "snapchat://" },

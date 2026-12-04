@@ -24,19 +24,19 @@ export default function PlayableFrameImpressionTracker(frameId) {
   if (null != stateFromStores) {
     const obj2 = {
       adContentId: stateFromStores.id,
-      adCreativeType: tmp(6021).AdCreativeType.PLAYABLE,
-      questContent: tmp(6017).QuestContent.PLAYABLE_SHEET_MOBILE,
-      sourceQuestContent: tmp(6017).QuestContent.QUEST_BAR_MOBILE,
+      adCreativeType: tmp(6085).AdCreativeType.PLAYABLE,
+      questContent: tmp(6081).QuestContent.PLAYABLE_SHEET_MOBILE,
+      sourceQuestContent: tmp(6081).QuestContent.QUEST_BAR_MOBILE,
       overrideVisibility: visible,
       children() {
         return dependencyMap;
       },
     };
-    tmp4 = jsx(tmp(14321).QuestContentImpressionTrackerNative, {
+    tmp4 = jsx(tmp(14389).QuestContentImpressionTrackerNative, {
       adContentId: stateFromStores.id,
-      adCreativeType: tmp(6021).AdCreativeType.PLAYABLE,
-      questContent: tmp(6017).QuestContent.PLAYABLE_SHEET_MOBILE,
-      sourceQuestContent: tmp(6017).QuestContent.QUEST_BAR_MOBILE,
+      adCreativeType: tmp(6085).AdCreativeType.PLAYABLE,
+      questContent: tmp(6081).QuestContent.PLAYABLE_SHEET_MOBILE,
+      sourceQuestContent: tmp(6081).QuestContent.QUEST_BAR_MOBILE,
       overrideVisibility: visible,
       children() {
         return dependencyMap;

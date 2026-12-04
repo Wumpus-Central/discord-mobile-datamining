@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/home/native/ConjureHomeCarousel.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import AvatarUtils from "../../../../utils/AvatarUtils.tsx";
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useMeasuredLayoutDefault from "../../../screen/native/useMeasuredLayout.tsx";
@@ -14,9 +14,9 @@ import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 import AppStateStore from "../../../../stores/native/AppStateStore.tsx";
 
 const require = globalThis.__r;
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
-const _modDef4356 = tmp7(4356);
+const _modDef4370 = tmp7(4370);
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
@@ -27,14 +27,14 @@ const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
 let obj = {
-  games: fn(7824).GameControllerIcon,
-  apps: fn(6734).AppsIcon,
-  profile_widget: fn(19408).WidgetsIcon,
-  overlay_widget: fn(9479).ScreenIcon,
-  automod: fn(10643).ShieldIcon,
-  chat_bot: fn(11869).RobotIcon,
+  games: fn(7889).GameControllerIcon,
+  apps: fn(6798).AppsIcon,
+  profile_widget: fn(19477).WidgetsIcon,
+  overlay_widget: fn(9542).ScreenIcon,
+  automod: fn(10710).ShieldIcon,
+  chat_bot: fn(11936).RobotIcon,
 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" },
   item: null,
@@ -118,7 +118,7 @@ let closure_14 = noop.memo(function ConjureHomeCarouselItem(inspiration) {
   inspiration = inspiration.inspiration;
   ({ index, count, offset, viewportWidth } = inspiration);
   const tmp = closure_12();
-  obj = _mod1657;
+  obj = _mod1658;
   items = [
     closure_13,
     conjureHomeCarouselFan.wrapConjureHomeCarouselDistance,
@@ -214,7 +214,7 @@ let closure_14 = noop.memo(function ConjureHomeCarouselItem(inspiration) {
   obj7.children = items5;
   items4[1] = React6(View, obj7);
   obj2.children = items4;
-  return React6(_modDef1657.View, obj2);
+  return React6(_modDef1658.View, obj2);
 });
 let closure_15 = {
   code: "(function ConjureHomeCarouselTsx2(frame){let[offset,CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND,loop]=this.__closure;var _frame$timeSincePrevi;const elapsed=(_frame$timeSincePrevi=frame.timeSincePreviousFrame)!==null&&_frame$timeSincePrevi!==void 0?_frame$timeSincePrevi:0;offset.set((offset.get()+CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND*elapsed/1000)%loop);})",
@@ -256,9 +256,9 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
   }
   importDefault = num;
   const obj4 = require("Link");
-  const sharedValue = require("../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
   let result = closure_10 * memo.length;
-  const tmp2Result = require("../../../../../_runtime/metro/01657__.js");
+  const tmp2Result = require("../../../../../_runtime/metro/01658__.js");
   const items2 = [
     closure_15,
     sharedValue,
@@ -283,7 +283,7 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
   ConjureHomeCarouselTsx2.__closure = items3;
   ConjureHomeCarouselTsx2.__workletHash = 453717571992;
   ConjureHomeCarouselTsx2.__initData = tmp11;
-  frameCallback = require("../../../../../_runtime/metro/01657__.js").useFrameCallback(ConjureHomeCarouselTsx2, false);
+  frameCallback = require("../../../../../_runtime/metro/01658__.js").useFrameCallback(ConjureHomeCarouselTsx2, false);
   onScreen = !stateFromStores;
   if (!stateFromStores) {
     onScreen = stateFromStores1;
@@ -309,8 +309,8 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
     onLayout: null,
     children: null,
   };
-  const intl = tmp2(1112).intl;
-  obj5.accessibilityLabel = intl.string(_modDef4356.Qc4S39);
+  const intl = tmp2(1113).intl;
+  obj5.accessibilityLabel = intl.string(_modDef4370.Qc4S39);
   obj5.ref = ref;
   obj5.onLayout = onLayout;
   let mapped = null;

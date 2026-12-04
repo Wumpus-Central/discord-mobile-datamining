@@ -6,14 +6,14 @@ const require = globalThis.__r;
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-let ApexExperiment = fn(1453);
+let ApexExperiment = fn(1454);
 const apexExperiment = ApexExperiment.createApexExperiment({
   kind: "user",
   name: "2026-09-mobile-nlp-search-user-flag",
   defaultConfig: { enabled: false },
   variations: { 0: { enabled: false }, 1: { enabled: true } },
 });
-ApexExperiment = fn(1453);
+ApexExperiment = fn(1454);
 const apexExperiment1 = ApexExperiment.createApexExperiment({
   kind: "guild",
   name: "2026-09-mobile-nlp-search-guild-experiment",
@@ -30,7 +30,7 @@ export function guildIsDiscoverable(guildId) {
   if (arg1 === undefined) {
     obj = GuildStore;
   }
-  guild = obj.getGuild(guildId);
+  const guild = obj.getGuild(guildId);
   let flag;
   if (guild != null) {
     const features = guild.features;
@@ -42,7 +42,7 @@ export function guildIsDiscoverable(guildId) {
   return flag;
 }
 export function isNlpSearchEnabled(guildId, suggested_searches) {
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let flag;
   if (guild != null) {
     const features = guild.features;
@@ -78,7 +78,7 @@ export function useIsNlpSearchEnabled(guildId, fetch_answer) {
       let tmp2 = null != closure_0;
       if (tmp2) {
         if (GuildStore !== undefined) {
-          guild = GuildStore.getGuild(tmp);
+          const guild = GuildStore.getGuild(tmp);
           let flag;
           if (guild != null) {
             const features = guild.features;

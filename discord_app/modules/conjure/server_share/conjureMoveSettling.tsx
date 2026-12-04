@@ -200,8 +200,8 @@ function finish(arg0, finishing) {
     })(arg0, finishing);
   }
 }
-function arm(getPicks, timers) {
-  closure_0 = getPicks;
+function arm(arg0, timers) {
+  closure_0 = arg0;
   closure_1 = timers;
   timers = timers.timers;
   const item = timers.forEach(clearTimeout);
@@ -524,9 +524,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp28(7713).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp28(7778).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp28(7713).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp28(7778).TURN_ENTRY_PREFIX.length);
                   }
                 }
               }

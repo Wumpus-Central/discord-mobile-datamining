@@ -14,7 +14,7 @@ const fetchStore = initialize.createFetchStore(GameOrganizationStore, {
     return GameOrganizationStore.getGameOrganizationByGuildId(arg0);
   },
   load(arg0) {
-    guild = GuildStore.getGuild(arg0);
+    const guild = GuildStore.getGuild(arg0);
     if (null != guild) {
       if (null != guild.linkedGameOrganization) {
         let gameOrganization = GameOrganizationActionCreators.fetchGameOrganization(arg0);

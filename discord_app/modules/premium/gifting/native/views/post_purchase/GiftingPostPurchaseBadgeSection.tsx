@@ -1,11 +1,11 @@
 // discord_app/modules/premium/gifting/native/views/post_purchase/GiftingPostPurchaseBadgeSection.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
-import _modDef2999 from "../../../GiftingBadge.messages.js";
-import _modDef3005 from "../../../GiftingPostPurchase.messages.js";
+import _modDef3000 from "../../../GiftingBadge.messages.js";
+import _modDef3006 from "../../../GiftingPostPurchase.messages.js";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../../../design/components/Button/native/Button.native.tsx";
-import _modDef8541 from "../../../../../../../_runtime/metro/08541__.js";
+import _modDef8606 from "../../../../../../../_runtime/metro/08606__.js";
 import GiftingBadgeIconDefault from "../GiftingBadgeIcon.tsx";
 import GiftingPostPurchaseSection from "GiftingPostPurchaseSection.tsx";
 import useGiftingPostPurchaseBadge from "../../../hooks/useGiftingPostPurchaseBadge.tsx";
@@ -41,7 +41,7 @@ function GiftingBadgeTier(tier) {
   ({ a11yLabel, incomingFill, outgoingFill, isFirst, isLast } = tier);
   const tmp = closure_10();
   const intl = util.intl;
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef2999.QsbVMM, { count: closure_7(tier2) });
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef3000.QsbVMM, { count: closure_7(tier2) });
   const obj2 = {
     style: null,
     accessible: true,
@@ -120,7 +120,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(13715).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(13781).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {
@@ -152,18 +152,18 @@ function GiftingBadgeTierTrack(tiers) {
     onLayout: null,
     children: null,
   };
-  const intl = ref(1112).intl;
-  obj2.accessibilityLabel = intl.string(first(3005)["6iMo+4"]);
+  const intl = ref(1113).intl;
+  obj2.accessibilityLabel = intl.string(first(3006)["6iMo+4"]);
   obj2.onLayout = callback;
   obj2.children = tiers.map((tier) => React5(GiftingBadgeTier, { tier, width: num }, tier.tier.key));
   return closure_8(num, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(8794).getSingleRequirementThreshold;
+let closure_7 = fn(8857).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   tiers: { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 },
   tier: { alignItems: "center" },
@@ -269,9 +269,9 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     let tmp9Result = null != isExpanded;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: null };
-      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8541, text: null, onPress: null };
+      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8606, text: null, onPress: null };
       const intl = util.intl;
-      obj9.text = intl.string(_modDef3005.pDCIPB);
+      obj9.text = intl.string(_modDef3006.pDCIPB);
       obj9.onPress = onSendGift;
       obj5.children = React5(components_Button_Button.Button, obj9);
       tmp9Result = React5(timestampProducer, obj5);

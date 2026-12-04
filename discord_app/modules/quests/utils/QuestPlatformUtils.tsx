@@ -160,10 +160,10 @@ function openAppStoreOrUrl(link) {
                   closure_0(
                     constants.QUEST_APP_STORE_OVERLAY_CLOSED,
                     str,
-                    closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                    closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     arg0,
                   );
-                  const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                  const ComponentDispatch = closure_0(1108).ComponentDispatch;
                   ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                 },
                 result,
@@ -177,9 +177,9 @@ function openAppStoreOrUrl(link) {
                         return closure_1_0(
                           arg0,
                           str,
-                          closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                          closure_0(9693).AppStoreOverlayVariant.NATIVE,
                           arg1,
-                          closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                          closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                         );
                       },
                     };
@@ -187,16 +187,16 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     );
                   } else {
                     closure_1_1();
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                   }
                   return result;
@@ -206,9 +206,9 @@ function openAppStoreOrUrl(link) {
                   closure_0(
                     constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                     str,
-                    closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                    closure_0(9693).AppStoreOverlayVariant.NATIVE,
                   );
-                  const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                  const ComponentDispatch = closure_0(1108).ComponentDispatch;
                   ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                   return false;
                 });
@@ -232,10 +232,10 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_CLOSED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       arg0,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                   },
                   result,
@@ -249,9 +249,9 @@ function openAppStoreOrUrl(link) {
                           return closure_1_0(
                             arg0,
                             str,
-                            closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                            closure_0(9693).AppStoreOverlayVariant.NATIVE,
                             arg1,
-                            closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                            closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                           );
                         },
                       };
@@ -259,16 +259,16 @@ function openAppStoreOrUrl(link) {
                       closure_0(
                         constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       );
                     } else {
                       closure_1_1();
                       closure_0(
                         constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       );
-                      const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                      const ComponentDispatch = closure_0(1108).ComponentDispatch;
                       ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                     }
                     return result;
@@ -278,9 +278,9 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                     return false;
                   });
@@ -302,10 +302,10 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_CLOSED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       arg0,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                   },
                   undefined,
@@ -317,9 +317,9 @@ function openAppStoreOrUrl(link) {
                         return closure_1_0(
                           arg0,
                           str,
-                          closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                          closure_0(9693).AppStoreOverlayVariant.NATIVE,
                           arg1,
-                          closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                          closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                         );
                       },
                     };
@@ -327,16 +327,16 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     );
                   } else {
                     closure_1_1();
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                   }
                   return result;
@@ -349,9 +349,9 @@ function openAppStoreOrUrl(link) {
                           return closure_1_0(
                             arg0,
                             str,
-                            closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                            closure_0(9693).AppStoreOverlayVariant.NATIVE,
                             arg1,
-                            closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                            closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                           );
                         },
                       };
@@ -359,16 +359,16 @@ function openAppStoreOrUrl(link) {
                       closure_0(
                         constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       );
                     } else {
                       closure_1_1();
                       closure_0(
                         constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       );
-                      const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                      const ComponentDispatch = closure_0(1108).ComponentDispatch;
                       ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                     }
                     return result;
@@ -378,9 +378,9 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                     return false;
                   })
@@ -405,10 +405,10 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_CLOSED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       arg0,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                   },
                   result,
@@ -422,9 +422,9 @@ function openAppStoreOrUrl(link) {
                           return closure_1_0(
                             arg0,
                             str,
-                            closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                            closure_0(9693).AppStoreOverlayVariant.NATIVE,
                             arg1,
-                            closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                            closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                           );
                         },
                       };
@@ -432,16 +432,16 @@ function openAppStoreOrUrl(link) {
                       closure_0(
                         constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       );
                     } else {
                       closure_1_1();
                       closure_0(
                         constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       );
-                      const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                      const ComponentDispatch = closure_0(1108).ComponentDispatch;
                       ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                     }
                     return result;
@@ -451,9 +451,9 @@ function openAppStoreOrUrl(link) {
                     closure_0(
                       constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                     );
-                    const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                    const ComponentDispatch = closure_0(1108).ComponentDispatch;
                     ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                     return false;
                   });
@@ -477,10 +477,10 @@ function openAppStoreOrUrl(link) {
                 closure_0(
                   constants.QUEST_APP_STORE_OVERLAY_CLOSED,
                   str,
-                  closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                  closure_0(9693).AppStoreOverlayVariant.NATIVE,
                   arg0,
                 );
-                const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                const ComponentDispatch = closure_0(1108).ComponentDispatch;
                 ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
               },
               undefined,
@@ -493,9 +493,9 @@ function openAppStoreOrUrl(link) {
                     return closure_1_0(
                       arg0,
                       str,
-                      closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                      closure_0(9693).AppStoreOverlayVariant.NATIVE,
                       arg1,
-                      closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                      closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                     );
                   },
                 };
@@ -503,16 +503,16 @@ function openAppStoreOrUrl(link) {
                 closure_0(
                   constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                   str,
-                  closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                  closure_0(9693).AppStoreOverlayVariant.NATIVE,
                 );
               } else {
                 closure_1_1();
                 closure_0(
                   constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                   str,
-                  closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                  closure_0(9693).AppStoreOverlayVariant.NATIVE,
                 );
-                const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                const ComponentDispatch = closure_0(1108).ComponentDispatch;
                 ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
               }
               return result;
@@ -525,9 +525,9 @@ function openAppStoreOrUrl(link) {
                       return closure_1_0(
                         arg0,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                         arg1,
-                        closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                        closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                       );
                     },
                   };
@@ -535,16 +535,16 @@ function openAppStoreOrUrl(link) {
                   closure_0(
                     constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                     str,
-                    closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                    closure_0(9693).AppStoreOverlayVariant.NATIVE,
                   );
                 } else {
                   closure_1_1();
                   closure_0(
                     constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                     str,
-                    closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                    closure_0(9693).AppStoreOverlayVariant.NATIVE,
                   );
-                  const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                  const ComponentDispatch = closure_0(1108).ComponentDispatch;
                   ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                 }
                 return result;
@@ -554,9 +554,9 @@ function openAppStoreOrUrl(link) {
                 closure_0(
                   constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                   str,
-                  closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                  closure_0(9693).AppStoreOverlayVariant.NATIVE,
                 );
-                const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                const ComponentDispatch = closure_0(1108).ComponentDispatch;
                 ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                 return false;
               })
@@ -569,9 +569,9 @@ function openAppStoreOrUrl(link) {
                       return closure_1_0(
                         arg0,
                         str,
-                        closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                        closure_0(9693).AppStoreOverlayVariant.NATIVE,
                         arg1,
-                        closure_0(9630).AppStoreOverlaySurfaces.MAIN_CTA,
+                        closure_0(9693).AppStoreOverlaySurfaces.MAIN_CTA,
                       );
                     },
                   };
@@ -579,16 +579,16 @@ function openAppStoreOrUrl(link) {
                   closure_0(
                     constants.QUEST_APP_STORE_OVERLAY_OPEN_SUCCEEDED,
                     str,
-                    closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                    closure_0(9693).AppStoreOverlayVariant.NATIVE,
                   );
                 } else {
                   closure_1_1();
                   closure_0(
                     constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                     str,
-                    closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                    closure_0(9693).AppStoreOverlayVariant.NATIVE,
                   );
-                  const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                  const ComponentDispatch = closure_0(1108).ComponentDispatch;
                   ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                 }
                 return result;
@@ -598,9 +598,9 @@ function openAppStoreOrUrl(link) {
                 closure_0(
                   constants.QUEST_APP_STORE_OVERLAY_OPEN_FAILED,
                   str,
-                  closure_0(9630).AppStoreOverlayVariant.NATIVE,
+                  closure_0(9693).AppStoreOverlayVariant.NATIVE,
                 );
-                const ComponentDispatch = closure_0(1107).ComponentDispatch;
+                const ComponentDispatch = closure_0(1108).ComponentDispatch;
                 ComponentDispatch.dispatch(constants2.QUEST_APP_STORE_OVERLAY_FINISHED);
                 return false;
               });
@@ -677,8 +677,13 @@ export function supportedTaskPlatforms(quest) {
 export { supportedConsoles };
 export function isQuestSupportedOnWeb(userStatus) {
   let hasWatchVideoTasksResult = QuestTaskUtils.hasWatchVideoTasks(userStatus);
+  const hasPlayActivityTaskResult = QuestTaskUtils.hasPlayActivityTask(userStatus);
+  const result = QuestTaskUtils.hasAchievementInPlatformTask(userStatus);
   if (!hasWatchVideoTasksResult) {
-    hasWatchVideoTasksResult = obj2.hasPlayActivityTask(userStatus);
+    hasWatchVideoTasksResult = hasPlayActivityTaskResult;
+  }
+  if (!hasWatchVideoTasksResult) {
+    hasWatchVideoTasksResult = result;
   }
   return hasWatchVideoTasksResult;
 }
@@ -730,10 +735,10 @@ export function openGameLinkDirectly(quest, impressionId) {
   const ctaConfig = quest.config.ctaConfig;
   let tmp4 = null;
   if (null != ctaConfig) {
-    let obj3 = { url: tmp(9750).getCtaLink(quest.config), android: null, ios: null };
+    let obj3 = { url: tmp(9813).getCtaLink(quest.config), android: null, ios: null };
     ({ android: obj2.android, ios: obj2.ios } = ctaConfig);
     tmp4 = getDirectAppStoreLinkFromCta(obj3);
-    const tmpResult = tmp(9750);
+    const tmpResult = tmp(9813);
   }
   let tmp6 = ctaLink;
   let tmp7 = ctaLink;
@@ -753,7 +758,7 @@ export function openGameLinkDirectly(quest, impressionId) {
       }
     })(tmp7)
   ) {
-    const v4Result = tmp(1270).v4();
+    const v4Result = tmp(1271).v4();
     dependencyMap = v4Result;
     tmp6 = (function setClickIdOnUrl(directAppStoreLinkFromCta, v4Result) {
       try {
@@ -766,7 +771,7 @@ export function openGameLinkDirectly(quest, impressionId) {
         return tmp;
       }
     })(tmp7, v4Result);
-    const tmpResult4 = tmp(1270);
+    const tmpResult4 = tmp(1271);
   }
   impressionId = impressionId.impressionId;
   let iosAttributionClickFramework = null;
@@ -779,22 +784,22 @@ export function openGameLinkDirectly(quest, impressionId) {
         iosAppId = ios.iosAppId;
       }
     }
-    iosAttributionClickFramework = tmp(9788).getIosAttributionClickFramework(
+    iosAttributionClickFramework = tmp(9851).getIosAttributionClickFramework(
       null != iosAppId,
       impressionId.sourceQuestContent,
       quest.id,
     );
-    const tmpResult5 = tmp(9788);
+    const tmpResult5 = tmp(9851);
   }
-  const ComponentDispatch = tmp(1107).ComponentDispatch;
+  const ComponentDispatch = tmp(1108).ComponentDispatch;
   ComponentDispatch.dispatch(constants.QUEST_GAME_LINK_OPENED);
   const ctaConfig3 = quest.config.ctaConfig;
   let tmp12 = null;
   if (null != ctaConfig3) {
-    const obj4 = { url: tmp(9750).getCtaLink(quest.config), android: null, ios: null };
+    const obj4 = { url: tmp(9813).getCtaLink(quest.config), android: null, ios: null };
     ({ android: obj6.android, ios: obj6.ios } = ctaConfig3);
     tmp12 = getInlineStoreParamsFromCta(obj4);
-    const tmpResult6 = tmp(9750);
+    const tmpResult6 = tmp(9813);
   }
   const obj5 = {
     link: tmp6,
@@ -835,6 +840,7 @@ export function openGameLinkDirectly(quest, impressionId) {
         type: captureAdUserActionTypes.AdUserActionType.CLICK_EXTERNAL_ADVERTISER_CTA,
         adCreativeType: AdCreativeType.AdCreativeType.QUEST,
         adCreativeId: quest.id,
+        quest,
         questContentCTA: null,
         surfaceId: null,
         sourceQuestContent: null,
@@ -925,7 +931,7 @@ export function openAdGameLinkDirectly(adCreativeType, impressionId) {
   if (null != tmp) {
     url = tmp;
   }
-  const ComponentDispatch = adContentId(1107).ComponentDispatch;
+  const ComponentDispatch = adContentId(1108).ComponentDispatch;
   ComponentDispatch.dispatch(constants.QUEST_GAME_LINK_OPENED);
   impressionId = impressionId.impressionId;
   let iosAttributionClickFramework = null;
@@ -935,12 +941,12 @@ export function openAdGameLinkDirectly(adCreativeType, impressionId) {
     if (ios != null) {
       iosAppId = ios.iosAppId;
     }
-    iosAttributionClickFramework = tmp2(9788).getIosAttributionClickFramework(
+    iosAttributionClickFramework = tmp2(9851).getIosAttributionClickFramework(
       null != iosAppId,
       impressionId.sourceQuestContent,
       adContentId,
     );
-    const tmp2Result = tmp2(9788);
+    const tmp2Result = tmp2(9851);
   }
   let fn;
   if (null != iosAttributionClickFramework) {

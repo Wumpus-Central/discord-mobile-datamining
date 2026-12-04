@@ -29,7 +29,7 @@ const Constants = fn(1071);
   AnalyticsSections: map1,
   EMPTY_STRING_SNOWFLAKE_ID: closure_14,
 } = Constants);
-let closure_15 = fn(1111).OpenThreadAnalyticsLocations;
+let closure_15 = fn(1112).OpenThreadAnalyticsLocations;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/forums/native/posts/hooks/useNativeForumPostHandlers.tsx");
 
@@ -37,7 +37,7 @@ export default function useNativeForumPostHandlers(threadId) {
   threadId = threadId.threadId;
   let NORMAL = threadId.reactionType;
   if (NORMAL === undefined) {
-    NORMAL = threadId(8351).ReactionTypes.NORMAL;
+    NORMAL = threadId(8416).ReactionTypes.NORMAL;
   }
   items = [threadId];
   const items1 = [threadId];

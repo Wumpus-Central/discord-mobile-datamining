@@ -2,22 +2,22 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../design/void/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
-import _mod1710 from "../../../../../_runtime/metro/01710__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
+import _mod1711 from "../../../../../_runtime/metro/01711__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
-import LegacyBaseButton from "../../../../../_runtime/06926_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/06991_LegacyBaseButton.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 const View = fn(17).View;
-const useChannelCallStore = fn(9814).useChannelCallStore;
-const Constants = fn(9821);
+const useChannelCallStore = fn(9877).useChannelCallStore;
+const Constants = fn(9884);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { background: { flex: 1, backgroundColor: nativeDefault.colors.BLACK } };
 let closure_8 = createStyles.createStyles(obj2);
 let closure_9 = {
@@ -35,7 +35,7 @@ let result = size.fileFinishedImporting("modules/video_calls/native/components/G
 export default function GestureContainer(children) {
   const tmp = closure_8();
   const tmp2 = useChannelCallStore((isGestureEnabled) => isGestureEnabled.isGestureEnabled);
-  const sharedValue = _mod1657.useSharedValue(0);
+  const sharedValue = _mod1658.useSharedValue(0);
   const Gesture = LegacyBaseButton.Gesture;
   const PanResult = Gesture.Pan();
   items = [closure_9, 200, sharedValue];
@@ -57,7 +57,7 @@ export default function GestureContainer(children) {
     closure_10,
     sharedValue,
     500,
-    _mod1710.scheduleOnRN,
+    _mod1711.scheduleOnRN,
     ModalActionCreatorsDefault,
     timing_timing.withTiming,
     native.DECELERATED_EASING,
@@ -107,7 +107,7 @@ export default function GestureContainer(children) {
     .onEnd(GestureContainerTsx2)
     .activeOffsetY(items4)
     .failOffsetX(items5);
-  const items6 = [closure_11, _mod1657.interpolate, sharedValue, useWindowDimensionsDefault().height];
+  const items6 = [closure_11, _mod1658.interpolate, sharedValue, useWindowDimensionsDefault().height];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -132,11 +132,11 @@ export default function GestureContainer(children) {
   GestureContainerTsx3.__workletHash = 9579755515869;
   GestureContainerTsx3.__initData = tmp18;
   let obj2 = { style: tmp.background, children: null };
-  const animatedStyle = _mod1657.useAnimatedStyle(GestureContainerTsx3);
-  const tmp5Result = _mod1657;
+  const animatedStyle = _mod1658.useAnimatedStyle(GestureContainerTsx3);
+  const tmp5Result = _mod1658;
   obj2.children = jsx(LegacyBaseButton.GestureDetector, {
     gesture: failOffsetXResult,
-    children: jsx(_modDef1657.View, { style: animatedStyle, children: children.children }),
+    children: jsx(_modDef1658.View, { style: animatedStyle, children: children.children }),
   });
   return <View style={tmp.background}>{null}</View>;
 }

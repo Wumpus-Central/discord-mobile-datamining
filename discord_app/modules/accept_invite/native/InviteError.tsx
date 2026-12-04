@@ -11,7 +11,7 @@ import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
 import GuildIcon from "../../guild/native/GuildIcon.tsx";
 import InviteErrorUtils from "../../../utils/InviteErrorUtils.tsx";
-import _modDef13522 from "../../../../_runtime/metro/13522__.js";
+import _modDef13588 from "../../../../_runtime/metro/13588__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const GuildIconDefault = GuildIcon;
@@ -20,7 +20,7 @@ require = fn;
 function InviteErrorBase(invite) {
   ({ onPressClose: require, inviteError } = invite);
   const tmp = closure_10();
-  const tmp4Result = importDefault(shared.isThemeDark(useThemeDefault()) ? 13519 : 13520);
+  const tmp4Result = importDefault(shared.isThemeDark(useThemeDefault()) ? 13585 : 13586);
   let code;
   if (inviteError != null) {
     code = inviteError.code;
@@ -77,7 +77,7 @@ function InviteErrorBase(invite) {
 function InviteDisabledError(onPressClose) {
   onPressClose = onPressClose.onPressClose;
   const tmp = closure_10();
-  guild = onPressClose.invite.guild;
+  const guild = onPressClose.invite.guild;
   if (null == guild) {
     return null;
   } else {
@@ -88,7 +88,7 @@ function InviteDisabledError(onPressClose) {
     const obj4 = { children: null };
     const obj5 = { style: tmp.disabledView, children: null };
     const guildIconURL = AvatarUtilsDefault.getGuildIconURL({ id: null, icon: null, size: 64, canAnimate: false });
-    const obj6 = { style: tmp.disabledPauseIcon, source: _modDef13522 };
+    const obj6 = { style: tmp.disabledPauseIcon, source: _modDef13588 };
     items = [metroImportDefault(native.Icon, obj6)];
     const obj7 = { style: tmp.guildIcon, icon: guildIconURL, size: null };
     const obj3 = { id: null, icon: null, size: 64, canAnimate: false };
@@ -125,7 +125,7 @@ const Constants = fn(1071);
 ({ AbortCodes: closure_4, HelpdeskArticles: hasOwnProperty, InviteStates: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   expiredImage: { marginTop: 32, marginBottom: 32 },
   expiredTitle: { marginBottom: 8, backgroundColor: "transparent", textAlign: "center" },

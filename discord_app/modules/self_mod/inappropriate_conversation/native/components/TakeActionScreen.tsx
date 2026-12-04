@@ -13,7 +13,7 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 require = fn;
 let useState = fn(19).useState;
 const View = fn(17).View;
-const Constants = fn(11467);
+const Constants = fn(11534);
 ({
   MODAL_LOCATION_CONTEXT_MOBILE: closure_10,
   NOFILTR_URL: closure_11,
@@ -22,7 +22,7 @@ const Constants = fn(11467);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 },
   helplineGroup: null,
@@ -108,18 +108,18 @@ export default function TakeActionButtons(senderId) {
               v1 = 1;
               dependencyMap = 1;
               const obj5 = {
-                value: tmp4(8217).submitReportForInappropriateConversationSafetyAlert(
+                value: tmp4(8282).submitReportForInappropriateConversationSafetyAlert(
                   lastChannelMessage,
                   () => {
                     dependencyMap(true);
                     const obj2 = { text: null, variant: "success" };
-                    const intl = closure_0(1112).intl;
-                    obj2.text = intl.string(closure_0(1112).t.gn2c6X);
-                    c1(5861).open(closure_2_13, obj2);
+                    const intl = closure_0(1113).intl;
+                    obj2.text = intl.string(closure_0(1113).t.gn2c6X);
+                    c1(5925).open(closure_2_13, obj2);
                   },
                   () => {
-                    const intl = closure_1_0(1112).intl;
-                    closure_1_0(5860).presentFailedToast(intl.string(closure_1_0(1112).t["0YV04/"]));
+                    const intl = closure_1_0(1113).intl;
+                    closure_1_0(5924).presentFailedToast(intl.string(closure_1_0(1113).t["0YV04/"]));
                   },
                 ),
                 done: false,
@@ -133,9 +133,9 @@ export default function TakeActionButtons(senderId) {
             throw value;
           } else if (arg0 !== 2) {
             closure_128_5(false);
-            const result = v1(7915).showReportSuccessToast(closure_128_0, closure_128_1);
-            closure_128_3(tmp4(11480).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
-            const obj = v1(7915);
+            const result = v1(7980).showReportSuccessToast(closure_128_0, closure_128_1);
+            closure_128_3(tmp4(11547).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
+            const obj = v1(7980);
           }
           dependencyMap = 3;
           const obj6 = { value, done: true };

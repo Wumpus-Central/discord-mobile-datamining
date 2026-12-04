@@ -49,16 +49,16 @@ export default function DeleteMessageElement(message) {
     icon: null,
   };
   let obj = message(504);
-  const intl = message(1112).intl;
-  obj2.title = intl.string(message(1112).t.c9BHL9);
-  const intl2 = message(1112).intl;
-  obj2.disabledTitle = intl2.string(message(1112).t.AT2KSd);
-  const intl3 = message(1112).intl;
-  obj2.description = intl3.string(message(1112).t.dK8S0w);
+  const intl = message(1113).intl;
+  obj2.title = intl.string(message(1113).t.c9BHL9);
+  const intl2 = message(1113).intl;
+  obj2.disabledTitle = intl2.string(message(1113).t.AT2KSd);
+  const intl3 = message(1113).intl;
+  obj2.description = intl3.string(message(1113).t.dK8S0w);
   obj2.disabled = tmp[0];
   obj2.onPress = callback;
-  obj2.icon = jsx(message(5886).TrashIcon, { color: "text-feedback-critical" });
-  return jsx(reportId(14828), {
+  obj2.icon = jsx(message(5950).TrashIcon, { color: "text-feedback-critical" });
+  return jsx(reportId(14898), {
     title: null,
     disabledTitle: null,
     description: null,

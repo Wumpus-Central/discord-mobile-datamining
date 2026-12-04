@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/projects/native/ConjureProjectList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4356 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4370 from "../../intl/ConjureUntranslated.messages.js";
 import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -28,8 +28,8 @@ function ProjectRow(project) {
   project = project.project;
   const onMore = project.onMore;
   const tmp = closure_13(0);
-  const conjureProjectBadge = project(7720).useConjureProjectBadge(project.id);
-  const obj = project(7720);
+  const conjureProjectBadge = project(7785).useConjureProjectBadge(project.id);
+  const obj = project(7785);
   items = [ConjureProjectStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(
@@ -39,13 +39,13 @@ function ProjectRow(project) {
   );
   let formatToPlainStringResult;
   if (null != project.updated_at) {
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     const obj3 = { time: null };
     const _Date = Date;
     const date = new Date(project.updated_at);
-    obj3.time = tmp2(8984).getRelativeTimestamp(date.getTime());
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4356.AXydi3, obj3);
-    const tmp2Result = tmp2(8984);
+    obj3.time = tmp2(9047).getRelativeTimestamp(date.getTime());
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4370.AXydi3, obj3);
+    const tmp2Result = tmp2(9047);
   }
   const obj4 = {
     label: project.name,
@@ -58,14 +58,14 @@ function ProjectRow(project) {
     onLongPress: null,
   };
   if (stateFromStores) {
-    const intl2 = tmp2(1112).intl;
-    formatToPlainStringResult = intl2.string(_modDef4356.Yh5pAc);
+    const intl2 = tmp2(1113).intl;
+    formatToPlainStringResult = intl2.string(_modDef4370.Yh5pAc);
   }
   obj4.subLabel = formatToPlainStringResult;
   let stringResult;
   if (null != conjureProjectBadge && conjureProjectBadge > 0 && !stateFromStores) {
-    const intl3 = tmp2(1112).intl;
-    stringResult = intl3.string(_modDef4356.hfIuc7);
+    const intl3 = tmp2(1113).intl;
+    stringResult = intl3.string(_modDef4370.hfIuc7);
   }
   obj4.accessibilityHint = stringResult;
   obj4.disabled = stateFromStores;
@@ -80,9 +80,9 @@ function ProjectRow(project) {
       tmp15Result3 = closure_11(ConjureNumberBadgeDefault, obj6);
     }
     const items2 = [tmp15Result3];
-    const obj7 = { IconComponent: tmp2(7813).MoreHorizontalIcon, onPress: onMore, accessibilityLabel: null };
-    const intl4 = tmp2(1112).intl;
-    obj7.accessibilityLabel = intl4.string(tmp2(1112).t["UKOtz+"]);
+    const obj7 = { IconComponent: tmp2(7878).MoreHorizontalIcon, onPress: onMore, accessibilityLabel: null };
+    const intl4 = tmp2(1113).intl;
+    obj7.accessibilityLabel = intl4.string(tmp2(1113).t["UKOtz+"]);
     items2[1] = closure_11(ConjureHeaderIconButtonDefault, obj7);
     obj5.children = items2;
     tmp13Result = closure_12(closure_8, obj5);
@@ -91,7 +91,7 @@ function ProjectRow(project) {
   obj4.trailing = tmp13Result;
   obj4.onPress = project.onPress;
   obj4.onLongPress = onMore;
-  const children = [closure_11(project(6759).TableRow, obj4)];
+  const children = [closure_11(project(6824).TableRow, obj4)];
   let tmp15Result4 = null;
   if (null != conjureProjectBadge) {
     tmp15Result4 = null;
@@ -112,7 +112,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, ScrollView: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_13 = createStyles.createStyles((paddingBottom) => {
   const obj = {
     content: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingBottom },

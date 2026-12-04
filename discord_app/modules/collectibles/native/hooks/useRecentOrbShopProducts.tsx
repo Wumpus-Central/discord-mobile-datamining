@@ -1,4 +1,4 @@
-// discord_app/modules/collectibles/native/hooks/usePopularOrbShopProducts.tsx
+// discord_app/modules/collectibles/native/hooks/useRecentOrbShopProducts.tsx
 import DurationsDefault from "../../../../utils/Durations.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -9,16 +9,13 @@ let constants = fn(1073).CollectiblesMobileShopScreen;
 let closure_6 = 10 * DurationsDefault.Millis.SECOND;
 let closure_7 = 10 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/collectibles/native/hooks/usePopularOrbShopProducts.tsx");
+const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useRecentOrbShopProducts.tsx");
 
 export const MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL = 3;
-export function usePopularOrbShopProducts(enabled) {
+export function useRecentOrbShopProducts(enabled) {
   enabled = enabled.enabled;
   let first1;
   noop = undefined;
-  let POPULARITY;
-  let collectiblesShopProducts;
-  let filteredAndSortedProducts;
   let tmp = first1(noop.useState([]), 2);
   const first = tmp[0];
   closure_2 = tmp[1];
@@ -27,22 +24,13 @@ export function usePopularOrbShopProducts(enabled) {
   noop = tmp2[1];
   const tmp4 = first1(noop.useState(false), 2);
   constants = tmp4[1];
-  if ("recency" === enabled.sortType) {
-    POPULARITY = enabled(first[5]).CollectibleSearchSortType.RECENCY;
-    let tmp6 = first;
-    let tmp5 = enabled;
-  } else {
-    tmp5 = enabled;
-    tmp6 = first;
-    POPULARITY = enabled(first[5]).CollectibleSearchSortType.POPULARITY;
-  }
-  items = [enabled, POPULARITY];
-  const effect = obj.useEffect(() => {
+  items = [enabled];
+  const effect = noop.useEffect(() => {
     closure_1 = function _fetchSearchResults() {
       const self = this;
       const tmp = asyncGeneratorStep(async () => {
-        if (sort_type === 2) {
-          sort_type = 3;
+        if (c6 === 2) {
+          c6 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
         } else if (tmp7 === 3) {
           if (arg0 === 1) {
@@ -55,13 +43,13 @@ export function usePopularOrbShopProducts(enabled) {
           }
         } else {
           try {
-            sort_type = 2;
+            c6 = 2;
             if (0 === c5) {
               if (arg0 === 1) {
-                sort_type = 3;
+                c6 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                sort_type = 3;
+                c6 = 3;
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
@@ -73,16 +61,16 @@ export function usePopularOrbShopProducts(enabled) {
                   colors: [],
                   themes: [],
                   orbs_eligible: true,
-                  currency: _true(16824).CollectibleSearchCurrencyFilter.ORBS,
+                  currency: _true(16891).CollectibleSearchCurrencyFilter.ORBS,
                   offset: 0,
                   limit: 10,
-                  sort_type,
+                  sort_type: _true(1076).CollectibleSearchSortType.RECENCY,
                   sort_direction: _true(1077).CollectibleSearchSortDirection.DESC,
                 };
                 const obj6 = { timeout };
                 c5 = 3;
-                sort_type = 1;
-                const obj7 = { value: _true(16823).search(obj4, obj6), done: false };
+                c6 = 1;
+                const obj7 = { value: _true(16890).search(obj4, obj6), done: false };
                 return obj7;
               }
             } else if (1 === tmp8) {
@@ -98,14 +86,14 @@ export function usePopularOrbShopProducts(enabled) {
                   tmp4([]);
                 }
               } else if (arg0 === 1) {
-                sort_type = 3;
+                c6 = 3;
                 throw value;
               } else if (arg0 === 2) {
                 v0 = 0;
                 if (!closure_130_0) {
                   v0(true);
                 }
-                sort_type = 3;
+                c6 = 3;
                 const obj = { value, done: true };
                 return obj;
               } else {
@@ -124,13 +112,13 @@ export function usePopularOrbShopProducts(enabled) {
               if (!closure_130_0) {
                 v0(true);
               }
-              sort_type = 3;
+              c6 = 3;
               return { value: "JSON", done: null };
             }
           } catch (tmp34) {
             closure_3 = tmp34;
             if (tmp5 === v0) {
-              sort_type = tmp3;
+              c6 = tmp3;
               throw tmp34;
             } else if (tmp2 === tmp36) {
               c5 = tmp2;
@@ -171,23 +159,23 @@ export function usePopularOrbShopProducts(enabled) {
     }
   }, items);
   const items1 = [enabled, first1, first];
-  const effect1 = obj.useEffect(() => {
+  const effect1 = noop.useEffect(() => {
     if (timeout) {
       if (first1) {
         closure_5(false);
         const _setTimeout = setTimeout;
-        timeout = setTimeout(() => closure_1_5(true), collectiblesShopProducts);
+        timeout = setTimeout(() => closure_1_5(true), filteredAndSortedProducts);
         return () => clearTimeout(closure_0);
       }
     }
     closure_5(false);
   }, items1);
-  collectiblesShopProducts = tmp5(tmp6[9]).useCollectiblesShopProducts(first, {
+  const collectiblesShopProducts = enabled(first[9]).useCollectiblesShopProducts(first, {
     needsCategory: false,
     flattenVariants: true,
   });
   const items2 = [first, collectiblesShopProducts];
-  const memo = obj.useMemo(() => {
+  const memo = noop.useMemo(() => {
     const mapped = first.map((item) => {
       let product;
       if (collectiblesShopProducts[item] != null) {
@@ -204,30 +192,30 @@ export function usePopularOrbShopProducts(enabled) {
     }
     return "loading" === state;
   });
-  const tmp5Result = tmp5(tmp6[9]);
-  filteredAndSortedProducts = tmp5(tmp6[10]).useFilteredAndSortedProducts({
+  let obj = enabled(first[9]);
+  const filteredAndSortedProducts = enabled(first[10]).useFilteredAndSortedProducts({
     products: memo,
     screen: constants.ORBS,
     bypassAndroidUnsyncedFilter: true,
   });
   const items3 = [filteredAndSortedProducts];
-  const memo1 = obj.useMemo(() => filteredAndSortedProducts.slice(0, 10), items3);
-  let tmp15 = first1;
+  const memo1 = noop.useMemo(() => filteredAndSortedProducts.slice(0, 10), items3);
+  let tmp11 = first1;
   if (first1) {
-    tmp15 = first.length >= 3;
+    tmp11 = first.length >= 3;
   }
-  let obj3 = { products: memo1, isSearchingSkuIds: null, isLoadingProducts: null, showPlaceholderCarousel: null };
-  let tmp17 = enabled;
+  let obj4 = { products: memo1, isSearchingSkuIds: null, isLoadingProducts: null, showPlaceholderCarousel: null };
+  let tmp13 = enabled;
   if (enabled) {
-    tmp17 = !first1;
+    tmp13 = !first1;
   }
-  obj3.isSearchingSkuIds = tmp17;
-  obj3.isLoadingProducts = someResult;
+  obj4.isSearchingSkuIds = tmp13;
+  obj4.isLoadingProducts = someResult;
   if (enabled) {
-    enabled = tmp15;
+    enabled = tmp11;
   }
   if (enabled) {
-    enabled = !tmp16;
+    enabled = !tmp12;
   }
   if (enabled) {
     enabled = someResult;
@@ -235,6 +223,6 @@ export function usePopularOrbShopProducts(enabled) {
   if (enabled) {
     enabled = !tmp4[0];
   }
-  obj3.showPlaceholderCarousel = enabled;
-  return obj3;
+  obj4.showPlaceholderCarousel = enabled;
+  return obj4;
 }

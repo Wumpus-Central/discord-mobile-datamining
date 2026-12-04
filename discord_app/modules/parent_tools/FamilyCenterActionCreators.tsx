@@ -436,10 +436,10 @@ let closure_20 = async function _shareIarWithParents() {
     }
   }
 };
-const FamilyCenterAction = fn(8240).FamilyCenterAction;
+const FamilyCenterAction = fn(8305).FamilyCenterAction;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, Endpoints: metroImportDefault } = Constants);
-const SafetyToastType = fn(7910).SafetyToastType;
+const SafetyToastType = fn(7975).SafetyToastType;
 const map = new Map();
 const map1 = new Map();
 const size = fn(2);
@@ -773,11 +773,11 @@ export default {
     return (async () => {
       const code = tmp2;
       const recipient_id = tmp5;
-      const HTTP = recipient_id(1286).HTTP;
+      const HTTP = recipient_id(1287).HTTP;
       const request = {
         url: constants.FAMILY_CENTER_LINKED_USERS,
         body: { recipient_id, code },
-        rejectWithError: recipient_id(1286).rejectWithMigratedError(),
+        rejectWithError: recipient_id(1287).rejectWithMigratedError(),
       };
       await HTTP.post(request);
       const body = value.body;
@@ -1225,31 +1225,31 @@ export default {
               return obj3;
             } else {
               let settings2;
-              const protoFieldClass = tmp5(4985).getProtoFieldClass(tmp5(1196).PreloadedUserSettings, tmp2);
+              const protoFieldClass = tmp5(5049).getProtoFieldClass(tmp5(1197).PreloadedUserSettings, tmp2);
               settings = settings.getSettings(tmp5);
               let tmp13;
               if (settings != null) {
                 tmp13 = settings[tmp2];
               }
-              const tmp33Result = tmp5(4985);
+              const tmp33Result = tmp5(5049);
               const modifiedProto = tmp33Result.createModifiedProto(
                 tmp13,
                 closure_2,
                 protoFieldClass,
-                tmp5(1196).PreloadedUserSettings,
+                tmp5(1197).PreloadedUserSettings,
                 tmp2,
               );
               if (null != modifiedProto) {
-                const HTTP = tmp5(1286).HTTP;
+                const HTTP = tmp5(1287).HTTP;
                 const request = {
                   url: closure_1_7.FAMILY_CENTER_TEEN_SETTINGS(tmp5),
                   body: null,
                   rejectWithError: null,
                 };
-                const obj4 = { settings: tmp5(1234).protoToB64(tmp5(1196).PreloadedUserSettings, modifiedProto) };
+                const obj4 = { settings: tmp5(1235).protoToB64(tmp5(1197).PreloadedUserSettings, modifiedProto) };
                 request.body = obj4;
-                const tmp33Result3 = tmp5(1234);
-                request.rejectWithError = tmp5(1286).rejectWithMigratedError();
+                const tmp33Result3 = tmp5(1235);
+                request.rejectWithError = tmp5(1287).rejectWithMigratedError();
                 dependencyMap = 1;
                 c3 = 1;
                 const obj5 = { value: HTTP.patch(request), done: false };
@@ -1257,7 +1257,7 @@ export default {
               } else {
                 c3 = 3;
               }
-              const obj12 = tmp5(4985);
+              const obj12 = tmp5(5049);
             }
           } else if (arg0 === 1) {
             c3 = 3;

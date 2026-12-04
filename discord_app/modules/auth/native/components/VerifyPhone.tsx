@@ -7,8 +7,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_6 = fn(17895).doesRegistrationHaveIdentityType;
-const RegistrationConstants = fn(17896);
+let closure_6 = fn(17958).doesRegistrationHaveIdentityType;
+const RegistrationConstants = fn(17959);
 ({
   authStateToRegisterTransitionStep: metroImportDefault,
   RegisterTransitionSteps: closure_8,
@@ -35,7 +35,7 @@ export default function VerifyPhone(phone) {
   closure_7 = noop.useRef(false);
   const context = noop.useContext(require("Auth").TrackRegistrationContext);
   const tmp4 = _slicedToArray(noop.useState(false), 2);
-  onPhoneTokenReceived(17911)(closure_7(sourceState));
+  onPhoneTokenReceived(17974)(closure_7(sourceState));
   items = [context];
   const effect = noop.useEffect(() => {
     if (_undefined()) {
@@ -43,7 +43,7 @@ export default function VerifyPhone(phone) {
       context(obj);
     }
   }, items);
-  onPhoneTokenReceived(5681)(() => () => {
+  onPhoneTokenReceived(5745)(() => () => {
     let tmpResult;
     if (dependencyMap != null) {
       tmpResult = tmp(ref.current);
@@ -57,7 +57,7 @@ export default function VerifyPhone(phone) {
     if (v3()) {
       context({ step: context.PHONE_VERIFICATION, actionType: callback.SUBMITTED });
     }
-    yield onPhoneTokenReceived(7318).verifyPhone(closure_0, closure_0, false);
+    yield onPhoneTokenReceived(7383).verifyPhone(closure_0, closure_0, false);
     if (1 === tmp7) {
       v0 = 0;
       closure_129_1 = closure_3;
@@ -71,8 +71,8 @@ export default function VerifyPhone(phone) {
         message = body.message;
       }
       if (!message) {
-        const intl = closure_0(1112).intl;
-        message = intl.format(closure_0(1112).t.aTVNes, { statusPageURL: constants.STATUS });
+        const intl = closure_0(1113).intl;
+        message = intl.format(closure_0(1113).t.aTVNes, { statusPageURL: constants.STATUS });
       }
       _undefined(message);
       v3 = 3;
@@ -160,7 +160,7 @@ export default function VerifyPhone(phone) {
     }
     return applyArgumentsResult;
   }, items2);
-  onPhoneTokenReceived(7351)(callback1);
+  onPhoneTokenReceived(7416)(callback1);
   const items3 = [onBail];
   const memo = noop.useMemo(() => {
     let tmp2 = null;
@@ -181,11 +181,11 @@ export default function VerifyPhone(phone) {
     loading: null,
     disableKeyboardAvoidingView: true,
   };
-  const tmp7 = onPhoneTokenReceived(17911);
+  const tmp7 = onPhoneTokenReceived(17974);
   obj.codeType = require("CodeField").CodeType.NUMERIC;
   obj.footer = memo;
   obj.disabled = tmp5;
-  return jsx(onPhoneTokenReceived(7352), {
+  return jsx(onPhoneTokenReceived(7417), {
     title,
     description,
     error: tmp3,

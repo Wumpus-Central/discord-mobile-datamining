@@ -31,12 +31,12 @@ export function useTrackSearchItems(callback3, memo1, current) {
             ({ applicationId, commandId } = dependencyMap(isViewable.item));
             const tmp5 = dependencyMap(isViewable.item);
             const obj2 = {
-              type: closure_0(1265).ImpressionTypes.VIEW,
-              name: closure_0(1265).ImpressionNames.APP_LAUNCHER_SEARCH_RESULTS_ITEM,
+              type: closure_0(1266).ImpressionTypes.VIEW,
+              name: closure_0(1266).ImpressionNames.APP_LAUNCHER_SEARCH_RESULTS_ITEM,
               properties: null,
             };
             const obj3 = {
-              location: closure_0(8210).ApplicationCommandTriggerLocations.APP_LAUNCHER_HOME_SEARCH,
+              location: closure_0(8275).ApplicationCommandTriggerLocations.APP_LAUNCHER_HOME_SEARCH,
               application_id: applicationId,
               command_id: commandId,
               search_results_position: isViewable.index,
@@ -44,8 +44,8 @@ export function useTrackSearchItems(callback3, memo1, current) {
               source,
             };
             obj2.properties = obj3;
-            closure_0(5679).trackImpression(obj2, false);
-            const obj = closure_0(5679);
+            closure_0(5743).trackImpression(obj2, false);
+            const obj = closure_0(5743);
           }
         }
       }

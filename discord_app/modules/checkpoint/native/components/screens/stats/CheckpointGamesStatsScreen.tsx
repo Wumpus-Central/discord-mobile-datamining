@@ -2,12 +2,12 @@
 import initialize from "../../../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
-import _modDef3576 from "../../../../Checkpoint2026.messages.js";
+import _modDef3590 from "../../../../Checkpoint2026.messages.js";
 import CheckpointScreen from "../../CheckpointScreen.tsx";
 import CheckpointTextDefault from "../../CheckpointText.tsx";
 import CheckpointApngPlayerDefault from "../../CheckpointApngPlayer.tsx";
-import _modDef12600 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe.png.js";
-import _modDef12601 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe-static.png.js";
+import _modDef12667 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe.png.js";
+import _modDef12668 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe-static.png.js";
 import useIsCheckpointWide from "../../../useIsCheckpointWide.tsx";
 import CheckpointCountUpStatNumberDefault from "../../CheckpointCountUpStatNumber.tsx";
 import CheckpointNumberUtils from "../../../CheckpointNumberUtils.tsx";
@@ -49,20 +49,20 @@ function UserGames(gameStats) {
   if (games == null) {
     games = [];
   }
-  let intl = tmp5(1112).intl;
+  let intl = tmp5(1113).intl;
   let obj = require("CheckpointStatsUtils");
   let formatToPlainStringResult;
   if (null != checkpointTopPercent) {
-    const intl2 = tmp5(1112).intl;
+    const intl2 = tmp5(1113).intl;
     const obj2 = { percent: checkpointTopPercent };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3576).VjXwW9, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(3590).VjXwW9, obj2);
   }
   let obj3 = { containerStyle: tmp.container, header: null, children: null };
   const obj4 = { style: tmp.title, children: null };
   items = [closure_8(require("GameControllerIcon").GameControllerIcon, { size: "refresh_sm", color })];
   const obj6 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
   let obj5 = { size: "refresh_sm", color };
-  const stringResult = intl.string(_modDef3576.HM2fjf);
+  const stringResult = intl.string(_modDef3590.HM2fjf);
   obj6.children = stringResult.toLocaleUpperCase();
   items[1] = closure_8(CheckpointTextDefault, obj6);
   obj4.children = items;
@@ -76,18 +76,18 @@ function UserGames(gameStats) {
   const obj8 = { variant: "heading-lg/medium", accessibilityLabel: formatToPlainStringResult, children: null };
   const tmp5Result = require("CheckpointNumberUtils");
   if (null != checkpointTopPercent) {
-    const intl4 = tmp5(1112).intl;
+    const intl4 = tmp5(1113).intl;
     const obj9 = {
       percent: checkpointTopPercent,
       percentHook(children, arg1) {
         return closure_1_8(closure_1(dependencyMap[14]), { children }, arg1);
       },
     };
-    let formatResult = intl4.format(tmp2(3576)["hc0/yJ"], obj9);
+    let formatResult = intl4.format(tmp2(3590)["hc0/yJ"], obj9);
   } else {
-    const intl3 = tmp5(1112).intl;
+    const intl3 = tmp5(1113).intl;
     const obj10 = { numGames: rounded };
-    formatResult = intl3.format(tmp2(3576).aJMJ6b, obj10);
+    formatResult = intl3.format(tmp2(3590).aJMJ6b, obj10);
   }
   const obj11 = { children: null };
   obj8.children = formatResult;
@@ -100,7 +100,7 @@ function UserGames(gameStats) {
     const rounded = Math.round(game.numSessions);
     const obj = { accessible: true, accessibilityLabel: null, style: null, children: null };
     const intl = util.intl;
-    obj.accessibilityLabel = intl.formatToPlainString(_modDef3576.mqdLhl, {
+    obj.accessibilityLabel = intl.formatToPlainString(_modDef3590.mqdLhl, {
       gameName: game.name,
       rank: sum,
       numSessions: rounded,
@@ -144,19 +144,19 @@ function GlobalGames(gameStats) {
   obj.containerStyle = items;
   let obj2 = { style: tmp.header, children: null };
   let obj3 = { style: tmp.globalHeading, children: null };
-  let obj4 = { animatedUri: _modDef12600, staticUri: _modDef12601, style: tmp.globe };
+  let obj4 = { animatedUri: _modDef12667, staticUri: _modDef12668, style: tmp.globe };
   let items1 = [closure_8(CheckpointApngPlayerDefault, obj4)];
   const obj5 = { isStepHeading: true, children: null };
-  let intl = gameStats(1112).intl;
+  let intl = gameStats(1113).intl;
   const tmp3 = CheckpointDisplayTextDefault;
-  obj5.children = intl.string(_modDef3576.qbCgI7).toLocaleUpperCase();
+  obj5.children = intl.string(_modDef3590.qbCgI7).toLocaleUpperCase();
   items1[1] = closure_8(tmp3, obj5);
   obj3.children = items1;
   let items2 = [closure_9(closure_4, obj3)];
   const obj6 = { variant: "heading-lg/medium", children: null };
-  let stringResult = intl.string(_modDef3576.qbCgI7);
-  const intl2 = gameStats(1112).intl;
-  obj6.children = intl2.string(_modDef3576["0oDeiM"]);
+  let stringResult = intl.string(_modDef3590.qbCgI7);
+  const intl2 = gameStats(1113).intl;
+  obj6.children = intl2.string(_modDef3590["0oDeiM"]);
   items2[1] = closure_8(CheckpointTextDefault, obj6);
   obj2.children = items2;
   obj.header = closure_9(closure_4, obj2);

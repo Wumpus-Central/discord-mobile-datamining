@@ -1,5 +1,6 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetReorderActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
+import util from "../../../intl/index.native.tsx";
 import UserProfileCardTitleDefault from "UserProfileCardTitle.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
 import useGameCoverLayoutDefault from "useGameCoverLayout.tsx";
@@ -76,7 +77,7 @@ function CompactGameWidget(userId) {
 function CompactApplicationWidget(widget) {
   widget = widget.widget;
   let locale;
-  const getOrFetchApplication = locale(7575).useGetOrFetchApplication(widget.applicationId);
+  const getOrFetchApplication = locale(7640).useGetOrFetchApplication(widget.applicationId);
   const tmp5 = useApplicationWidgetLayoutRendererPropsDefault(widget.userId, widget.applicationId);
   locale = tmp5.locale;
   [][0] = locale;
@@ -88,7 +89,7 @@ function CompactApplicationWidget(widget) {
     const obj3 = { application: getOrFetchApplication };
     obj2.leadingIcon = closure_7(UserProfileApplicationWidgetIconDefault, obj3);
     const tmp11 = closure_7(UserProfileCardTitleDefault, obj2);
-    const tmp12 = surfaceConfigs[tmp(undefined, 14792).ApplicationWidgetConfigSurface.WIDGET_TOP];
+    const tmp12 = surfaceConfigs[tmp(undefined, 14862).ApplicationWidgetConfigSurface.WIDGET_TOP];
     const tmp4Result = UserProfileCardTitleDefault;
     let layout;
     if (tmp12 != null) {
@@ -103,8 +104,8 @@ function CompactApplicationWidget(widget) {
       compact: true,
       disableInteraction: true,
     };
-    const tmpResult = tmp(14750);
-    obj4.resolveFieldValue = tmp(14753).bindResolveFieldValue(resolutionContext);
+    const tmpResult = tmp(14820);
+    obj4.resolveFieldValue = tmp(14823).bindResolveFieldValue(resolutionContext);
     obj4.numberFormat = tmp6;
     let renderTopLayoutResult = tmpResult.renderTopLayout(obj4);
     if (renderTopLayoutResult == null) {
@@ -112,13 +113,115 @@ function CompactApplicationWidget(widget) {
     }
     return renderTopLayoutResult;
   }
-  const obj = locale(7575);
+  const obj = locale(7640);
+}
+function getWidgetMovedAnnouncement(from, to) {
+  const intl = util.intl;
+  return intl.formatToPlainString(util.t["FkWR/p"], { from, to });
+}
+function CustomDragAndDropWidgetReorderActionSheet(currentUserId) {
+  currentUserId = currentUserId.currentUserId;
+  const widgets = currentUserId.widgets;
+  let memo;
+  ({ widgetKeys, returnFocusRef } = currentUserId);
+  const animatedRef = currentUserId(memo[22]).useAnimatedRef();
+  items = [widgets];
+  memo = noop.useMemo(
+    () =>
+      new Map(
+        widgets.map((getUniqueKey) => {
+          items = [getUniqueKey.getUniqueKey(), getUniqueKey];
+          return items;
+        }),
+      ),
+    items,
+  );
+  const items1 = [memo, currentUserId];
+  const callback = noop.useCallback((arg0, handleGesture) => {
+    value = memo.get(arg0);
+    let tmp2 = null;
+    if (null != value) {
+      const obj = { handleGesture, children: null };
+      const obj2 = { userId: currentUserId, widget: value };
+      obj.children = metroImportDefault(closure_13, obj2);
+      tmp2 = metroImportDefault(UserProfileWidgetDraggableCard.UserProfileWidgetHandleDraggableCard, obj);
+    }
+    return tmp2;
+  }, items1);
+  let obj2 = { dismissAccessibilityLabel: null, returnFocusRef: null, scrollRef: null, children: null };
+  let obj = currentUserId(memo[22]);
+  const intl = currentUserId(memo[21]).intl;
+  obj2.dismissAccessibilityLabel = intl.string(currentUserId(memo[21]).t["+uBSeT"]);
+  obj2.returnFocusRef = returnFocusRef;
+  obj2.scrollRef = animatedRef;
+  const obj3 = {
+    ids: widgetKeys,
+    gap: null,
+    scrollRef: null,
+    onMove: null,
+    getMovedAnnouncement: null,
+    renderItem: null,
+  };
+  const tmp4 = widgets(memo[24]);
+  obj3.gap = widgets(memo[6]).space.PX_16;
+  obj3.scrollRef = animatedRef;
+  obj3.onMove = currentUserId(memo[26]).reorderBoardWidgets;
+  obj3.getMovedAnnouncement = getWidgetMovedAnnouncement;
+  obj3.renderItem = callback;
+  obj2.children = closure_7(widgets(memo[25]), obj3);
+  return closure_7(tmp4, obj2);
+}
+function ManaDragAndDropWidgetReorderActionSheet(currentUserId) {
+  currentUserId = currentUserId.currentUserId;
+  const widgets = currentUserId.widgets;
+  const widgetKeys = currentUserId.widgetKeys;
+  items = [widgets, currentUserId];
+  const items1 = [widgetKeys];
+  const callback = noop.useCallback((arg0) => {
+    closure_0 = arg0;
+    const found = widgets.find((getUniqueKey) => getUniqueKey.getUniqueKey() === closure_0);
+    let tmp2 = null;
+    if (null != found) {
+      const obj = { children: null };
+      const obj2 = { userId: currentUserId, widget: found };
+      obj.children = metroImportDefault(closure_13, obj2);
+      tmp2 = metroImportDefault(UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase, obj);
+    }
+    return tmp2;
+  }, items);
+  const callback1 = noop.useCallback((canceled) => {
+    const sortableReorderIndices = getSortableReorderIndices.getSortableReorderIndices(widgetKeys, canceled);
+    if (null != sortableReorderIndices) {
+      BoardWidgetUtils.reorderBoardWidgets(sortableReorderIndices.dragIndex, sortableReorderIndices.dropIndex);
+      const tmpResult = BoardWidgetUtils;
+    }
+  }, items1);
+  let obj = {
+    dismissAccessibilityLabel: null,
+    returnFocusRef: null,
+    renderDragPreview: null,
+    onDragEnd: null,
+    children: null,
+  };
+  const intl = currentUserId(widgetKeys[21]).intl;
+  obj.dismissAccessibilityLabel = intl.string(currentUserId(widgetKeys[21]).t["+uBSeT"]);
+  obj.returnFocusRef = currentUserId.returnFocusRef;
+  obj.renderDragPreview = callback;
+  obj.onDragEnd = callback1;
+  obj.children = widgets.map((getUniqueKey) => {
+    const obj = {
+      id: getUniqueKey.getUniqueKey(),
+      children: metroImportDefault(closure_13, { userId: currentUserId, widget: getUniqueKey }),
+    };
+    return metroImportDefault(UserProfileWidgetDraggableCardDefault, obj, getUniqueKey.getUniqueKey());
+  });
+  return closure_7(widgets(widgetKeys[28]), obj);
 }
 const View = fn(17).View;
-const widgetShowsGameDetails = fn(7753).widgetShowsGameDetails;
+const widgetShowsGameDetails = fn(7818).widgetShowsGameDetails;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { gameWidget: { gap: nativeDefault.space.PX_12 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_13 = noop.memo(function CompactWidgetRenderer(arg0) {
@@ -136,54 +239,18 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetReorderActionSheet.tsx");
 
 export default function UserProfileWidgetReorderActionSheet(returnFocusRef) {
-  let stateFromStores;
-  let memo;
+  let widgets;
   items = [AuthenticationStore];
-  stateFromStores = stateFromStores(memo[21]).useStateFromStores(items, () => id.getId());
-  let obj = stateFromStores(memo[21]);
-  const boardWidgets = stateFromStores(memo[22]).useBoardWidgets(stateFromStores);
-  const items1 = [boardWidgets];
-  memo = noop.useMemo(() => boardWidgets.map((getUniqueKey) => getUniqueKey.getUniqueKey()), items1);
-  const items2 = [boardWidgets, stateFromStores];
-  const items3 = [memo];
-  const callback = noop.useCallback((arg0) => {
-    closure_0 = arg0;
-    const found = boardWidgets.find((getUniqueKey) => getUniqueKey.getUniqueKey() === closure_0);
-    let tmp2 = null;
-    if (null != found) {
-      const obj = { children: null };
-      const obj2 = { userId: stateFromStores, widget: found };
-      obj.children = metroImportDefault(closure_13, obj2);
-      tmp2 = metroImportDefault(UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase, obj);
-    }
-    return tmp2;
-  }, items2);
-  const callback1 = noop.useCallback((canceled) => {
-    const sortableReorderIndices = getSortableReorderIndices.getSortableReorderIndices(memo, canceled);
-    if (null != sortableReorderIndices) {
-      BoardWidgetUtils.reorderBoardWidgets(sortableReorderIndices.dragIndex, sortableReorderIndices.dropIndex);
-      const tmpResult = BoardWidgetUtils;
-    }
-  }, items3);
-  const obj3 = {
-    dismissAccessibilityLabel: null,
-    returnFocusRef: null,
-    renderDragPreview: null,
-    onDragEnd: null,
-    children: null,
-  };
-  let obj2 = stateFromStores(memo[22]);
-  const intl = stateFromStores(memo[27]).intl;
-  obj3.dismissAccessibilityLabel = intl.string(stateFromStores(memo[27]).t["+uBSeT"]);
-  obj3.returnFocusRef = returnFocusRef.returnFocusRef;
-  obj3.renderDragPreview = callback;
-  obj3.onDragEnd = callback1;
-  obj3.children = boardWidgets.map((getUniqueKey) => {
-    const obj = {
-      id: getUniqueKey.getUniqueKey(),
-      children: metroImportDefault(closure_13, { userId: stateFromStores, widget: getUniqueKey }),
-    };
-    return metroImportDefault(UserProfileWidgetDraggableCardDefault, obj, getUniqueKey.getUniqueKey());
-  });
-  return closure_7(boardWidgets(memo[26]), obj3);
+  const currentUserId = widgets(504).useStateFromStores(items, () => id.getId());
+  const obj = widgets(504);
+  widgets = widgets(14889).useBoardWidgets(currentUserId);
+  const items1 = [widgets];
+  const widgetKeys = noop.useMemo(() => widgets.map((getUniqueKey) => getUniqueKey.getUniqueKey()), items1);
+  const obj2 = widgets(14889);
+  return closure_7(
+    widgets(14808).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet")
+      ? ManaDragAndDropWidgetReorderActionSheet
+      : CustomDragAndDropWidgetReorderActionSheet,
+    { currentUserId, widgets, widgetKeys, returnFocusRef: returnFocusRef.returnFocusRef },
+  );
 }

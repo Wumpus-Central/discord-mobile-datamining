@@ -3,7 +3,7 @@ import DispatcherDefault from "../Dispatcher.tsx";
 import util from "../intl/index.native.tsx";
 import frecency_user_settings from "../../discord_common/js/packages/protos/discord_protos/discord_users/v1/frecency_user_settings.tsx";
 import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
-import v1 from "../../_runtime/01270_v1.js";
+import v1 from "../../_runtime/01271_v1.js";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import URLUtilsDefault from "../utils/URLUtils.tsx";
 import AppAnalyticsUtilsDefault from "../modules/app_analytics/AppAnalyticsUtils.tsx";
@@ -11,6 +11,7 @@ import AlertActionCreatorsDefault from "AlertActionCreators.tsx";
 import AttachmentUrlUtilsAll from "../modules/messages/AttachmentUrlUtils.tsx";
 import GifProvider from "../modules/gif_picker/GifProvider.tsx";
 import GIFPickerUtils from "../utils/GIFPickerUtils.tsx";
+import FavoriteGIFCategoryUtils from "../modules/gif_picker/FavoriteGIFCategoryUtils.tsx";
 import LocaleStore from "../modules/user_settings/LocaleStore.tsx";
 import GIFPickerViewStore from "../stores/views/GIFPickerViewStore.tsx";
 import apply from "../../_runtime/00012_apply.js";
@@ -78,6 +79,133 @@ function doSearchRequest(q, arg1, limit) {
     },
     () => DispatcherDefault.dispatch({ type: "GIF_PICKER_QUERY_FAILURE", query }),
   );
+}
+function addFavoriteGIFToSettings(gifs, src, arg2) {
+  const values = Object.values(gifs.gifs);
+  let num = apply.max(values.map((order) => order.order));
+  if (num == null) {
+    num = 0;
+  }
+  if (obj2.test(src.src)) {
+    if (null != src.gifSrc) {
+      if ("" !== src.gifSrc) {
+        const toURLSafeResult = URLUtilsDefault.toURLSafe(src.src);
+        let tmp8 = null != toURLSafeResult;
+        if (tmp8) {
+          let result = AttachmentUrlUtilsAll.isExternalProxiedAttachmentUrl(toURLSafeResult);
+          if (!result) {
+            result = AttachmentUrlUtilsAll.isAttachmentPathUrl(toURLSafeResult);
+            const tmp9Result = AttachmentUrlUtilsAll;
+          }
+          tmp8 = result;
+        }
+        let obj9 = src;
+        if (tmp8) {
+          obj9 = src;
+          if (re15.test(src)) {
+            const str2 = URLUtilsDefault.toURLSafe(src);
+            let tmp12 = src;
+            if (null != str2) {
+              const formatted = str2.pathname.toLowerCase();
+              let endsWithResult1 = formatted.endsWith(".avif");
+              const endsWithResult = formatted.endsWith(".webp");
+              if (!endsWithResult) {
+                tmp12 = src;
+              }
+              if (!endsWithResult1) {
+                endsWithResult1 = endsWithResult2;
+              }
+              if (endsWithResult1) {
+                const searchParams = str2.searchParams;
+                const result1 = searchParams.set("format", "webp");
+              }
+              const searchParams2 = str2.searchParams;
+              const result2 = searchParams2.set("animated", "true");
+              src = str2.toString();
+              endsWithResult2 = formatted.endsWith(".gif");
+            }
+            obj9 = tmp12;
+            const tmpResult7 = URLUtilsDefault;
+          }
+        }
+        let combined = obj9;
+        if (obj9.startsWith("//")) {
+          const _HermesInternal = HermesInternal;
+          combined = "https:" + obj9;
+        }
+        if (re15.test(combined)) {
+          let format = frecency_user_settings.GIFType.IMAGE;
+        } else {
+          format = src.format;
+        }
+        let url = src.url;
+        const tmpResult = URLUtilsDefault;
+        const toURLSafeResult1 = URLUtilsDefault.toURLSafe(url);
+        let tmp22 = url;
+        if (null != toURLSafeResult1) {
+          if (obj12.isAttachmentPathUrl(toURLSafeResult1)) {
+            const tmp23Result = AttachmentUrlUtilsAll;
+            url = AttachmentUrlUtilsAll.removeSignedUrlParameters(toURLSafeResult1).toString();
+            const str9 = AttachmentUrlUtilsAll.removeSignedUrlParameters(toURLSafeResult1);
+          }
+          tmp22 = url;
+          obj12 = AttachmentUrlUtilsAll;
+        }
+        const obj3 = {};
+        const merged = Object.assign(src);
+        obj3.src = combined;
+        obj3.format = format;
+        obj3.order = num + 1;
+        let categoryIds;
+        if (gifs.gifs[tmp22] != null) {
+          categoryIds = tmp27.categoryIds;
+        }
+        if (categoryIds == null) {
+          categoryIds = [];
+        }
+        obj3.categoryIds = categoryIds;
+        gifs.gifs[tmp22] = obj3;
+        if (null != arg2) {
+          const obj15 = FavoriteGIFCategoryUtils;
+          const result3 = obj15.setFavoriteGIFInCategory(gifs, tmp22, arg2, true);
+        }
+        const FavoriteGIFs = frecency_user_settings.FavoriteGIFs;
+        if (FavoriteGIFs.toBinary(gifs).length > refs) {
+          const obj5 = { title: null, body: null };
+          const intl = util.intl;
+          obj5.title = intl.string(util.t["+XYXtZ"]);
+          const intl2 = util.intl;
+          obj5.body = intl2.string(util.t.YSDH9n);
+          AlertActionCreatorsDefault.show(obj5);
+          return false;
+        } else {
+          const sizeResult = apply.size(gifs.gifs);
+          if (sizeResult > 2) {
+            gifs.hideTooltip = true;
+          }
+          const tmpResult10 = apply;
+          const obj6 = { total_num_favorited: sizeResult };
+          AnalyticsUtilsDefault.track(constants.GIF_FAVORITED, obj6);
+          return true;
+        }
+        const tmpResult8 = URLUtilsDefault;
+      }
+      src = src.gifSrc;
+    }
+  }
+  obj2 = /\.(mp4|webm)(\?|$)/i;
+  const toURLSafeResult2 = URLUtilsDefault.toURLSafe(src.src);
+  let tmp4 = null != toURLSafeResult2;
+  if (tmp4) {
+    let result4 = AttachmentUrlUtilsAll.isExternalProxiedAttachmentUrl(toURLSafeResult2);
+    if (!result4) {
+      result4 = AttachmentUrlUtilsAll.isAttachmentPathUrl(toURLSafeResult2);
+      const tmp5Result = AttachmentUrlUtilsAll;
+    }
+    tmp4 = result4;
+  }
+  src = src.src;
+  const tmpResult12 = URLUtilsDefault;
 }
 const Constants = fn(1071);
 ({
@@ -303,130 +431,18 @@ export function gifUrlKey(uri) {
   }
   return tmp4;
 }
-export function addFavoriteGIF(size) {
+export function addFavoriteGIF(size, arg1) {
   _require = size;
+  closure_1 = arg1;
   const FrecencyUserSettingsActionCreators =
     require("UserSettingsProtoActionCreators").FrecencyUserSettingsActionCreators;
   FrecencyUserSettingsActionCreators.updateAsync(
     "favoriteGifs",
-    async (gifs) => {
-      const values = Object.values(gifs.gifs);
-      let num = apply.max(values.map((order) => order.order));
-      if (num == null) {
-        num = 0;
-      }
-      if (obj2.test(size.src)) {
-        if (null != size.gifSrc) {
-          if ("" !== size.gifSrc) {
-            const toURLSafeResult = URLUtilsDefault.toURLSafe(size.src);
-            let tmp9 = null != toURLSafeResult;
-            if (tmp9) {
-              let result = AttachmentUrlUtilsAll.isExternalProxiedAttachmentUrl(toURLSafeResult);
-              if (!result) {
-                result = AttachmentUrlUtilsAll.isAttachmentPathUrl(toURLSafeResult);
-                const tmp10Result = AttachmentUrlUtilsAll;
-              }
-              tmp9 = result;
-            }
-            let obj9 = src;
-            if (tmp9) {
-              obj9 = src;
-              if (re15.test(src)) {
-                const str2 = URLUtilsDefault.toURLSafe(src);
-                let tmp13 = src;
-                if (null != str2) {
-                  const formatted = str2.pathname.toLowerCase();
-                  let endsWithResult1 = formatted.endsWith(".avif");
-                  const endsWithResult = formatted.endsWith(".webp");
-                  if (!endsWithResult) {
-                    tmp13 = src;
-                  }
-                  if (!endsWithResult1) {
-                    endsWithResult1 = endsWithResult2;
-                  }
-                  if (endsWithResult1) {
-                    const searchParams = str2.searchParams;
-                    const result1 = searchParams.set("format", "webp");
-                  }
-                  const searchParams2 = str2.searchParams;
-                  const result2 = searchParams2.set("animated", "true");
-                  src = str2.toString();
-                  endsWithResult2 = formatted.endsWith(".gif");
-                }
-                obj9 = tmp13;
-                const tmpResult7 = URLUtilsDefault;
-              }
-            }
-            let combined = obj9;
-            if (obj9.startsWith("//")) {
-              const _HermesInternal = HermesInternal;
-              combined = "https:" + obj9;
-            }
-            if (re15.test(combined)) {
-              let format = frecency_user_settings.GIFType.IMAGE;
-            } else {
-              format = size.format;
-            }
-            let url = size.url;
-            const tmpResult = URLUtilsDefault;
-            const toURLSafeResult1 = URLUtilsDefault.toURLSafe(url);
-            let tmp23 = url;
-            if (null != toURLSafeResult1) {
-              if (obj12.isAttachmentPathUrl(toURLSafeResult1)) {
-                const tmp24Result = AttachmentUrlUtilsAll;
-                url = AttachmentUrlUtilsAll.removeSignedUrlParameters(toURLSafeResult1).toString();
-                const str9 = AttachmentUrlUtilsAll.removeSignedUrlParameters(toURLSafeResult1);
-              }
-              tmp23 = url;
-              obj12 = AttachmentUrlUtilsAll;
-            }
-            const obj3 = {};
-            const merged = Object.assign(size);
-            obj3.src = combined;
-            obj3.format = format;
-            obj3.order = num + 1;
-            gifs.gifs[tmp23] = obj3;
-            const FavoriteGIFs = frecency_user_settings.FavoriteGIFs;
-            if (FavoriteGIFs.toBinary(gifs).length > refs) {
-              const obj5 = { title: null, body: null };
-              const intl = util.intl;
-              obj5.title = intl.string(util.t["+XYXtZ"]);
-              const intl2 = util.intl;
-              obj5.body = intl2.string(util.t.YSDH9n);
-              AlertActionCreatorsDefault.show(obj5);
-              return false;
-            } else {
-              const sizeResult = apply.size(gifs.gifs);
-              if (sizeResult > 2) {
-                gifs.hideTooltip = true;
-              }
-              const tmpResult10 = apply;
-              const obj6 = { total_num_favorited: sizeResult };
-              AnalyticsUtilsDefault.track(constants.GIF_FAVORITED, obj6);
-              const tmpResult11 = AnalyticsUtilsDefault;
-            }
-            const tmpResult8 = URLUtilsDefault;
-          }
-          src = size.gifSrc;
-        }
-      }
-      obj2 = /\.(mp4|webm)(\?|$)/i;
-      const toURLSafeResult2 = URLUtilsDefault.toURLSafe(size.src);
-      let tmp5 = null != toURLSafeResult2;
-      if (tmp5) {
-        let result3 = AttachmentUrlUtilsAll.isExternalProxiedAttachmentUrl(toURLSafeResult2);
-        if (!result3) {
-          result3 = AttachmentUrlUtilsAll.isAttachmentPathUrl(toURLSafeResult2);
-          const tmp6Result = AttachmentUrlUtilsAll;
-        }
-        tmp5 = result3;
-      }
-      src = size.src;
-      const tmpResult12 = URLUtilsDefault;
-    },
+    async (gifs) => addFavoriteGIFToSettings(gifs, closure_0, closure_1),
     constants5.INFREQUENT_USER_ACTION,
   );
 }
+export { addFavoriteGIFToSettings };
 export function removeFavoriteGIF(uri) {
   _require = uri;
   const FrecencyUserSettingsActionCreators =

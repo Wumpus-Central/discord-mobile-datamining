@@ -18,20 +18,30 @@ function getUserMaxFileSize(currentUser) {
       PremiumTypeUtils;
     }
     if (currentUser.premiumType === TIER_2.TIER_2) {
-      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6479);
+      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6543);
       getNitroFileUploadLimitBytes = nitroFileUploadLimitBytes.getNitroFileUploadLimitBytes;
       obj = { location: "getUserMaxFileSize" };
       let fileSize = getNitroFileUploadLimitBytes(obj);
     } else {
-      fileSize = timestampProducer[currentUser.premiumType].fileSize;
+      if (currentUser.premiumType === tmp4.TIER_0) {
+        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10061);
+        if (nitroFileUploadLimitBytes1.getIsEclairEnabled("getUserMaxFileSize")) {
+          fileSize = hasOwnProperty;
+        }
+      }
+      fileSize = metroImportDefault[currentUser.premiumType].fileSize;
     }
   }
   return tmp3;
 }
 const Constants = fn(1071);
 ({ MAX_ATTACHMENT_SIZE: c3, MAX_STAFF_ATTACHMENT_SIZE: closure_4 } = Constants);
-const PremiumConstants = fn(1390);
-({ PremiumTypes: hasOwnProperty, PremiumUserLimits: closure_6 } = PremiumConstants);
+const PremiumConstants = fn(1391);
+({
+  MAX_ECLAIR_SIZE: hasOwnProperty,
+  PremiumTypes: closure_6,
+  PremiumUserLimits: metroImportDefault,
+} = PremiumConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/PremiumFeatureUtils.tsx");
 

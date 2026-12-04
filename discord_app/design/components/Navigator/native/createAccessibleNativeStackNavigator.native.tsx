@@ -1,7 +1,7 @@
 // discord_app/design/components/Navigator/native/createAccessibleNativeStackNavigator.native.tsx
-import Link from "../../../../../_runtime/01505_Link.js";
+import Link from "../../../../../_runtime/01506_Link.js";
 import Navigator from "Navigator.native.tsx";
-import NativeStackNavigator from "../../../../../_runtime/10465_NativeStackNavigator.js";
+import NativeStackNavigator from "../../../../../_runtime/10531_NativeStackNavigator.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;

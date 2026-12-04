@@ -10,18 +10,20 @@ const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickerFlow.tsx");
 
-export default function InterestPickerFlow(arm) {
-  arm = arm.arm;
-  const onComplete = arm.onComplete;
+export default function InterestPickerFlow(onComplete) {
+  ({ arm, discoverEnabled } = onComplete);
+  onComplete = onComplete.onComplete;
   let getPicks;
   let first;
-  const interestPickerPicks = arm(getPicks[4]).useInterestPickerPicks();
+  arm = undefined;
+  let memo;
+  const interestPickerPicks = discoverEnabled(getPicks[4]).useInterestPickerPicks();
   getPicks = interestPickerPicks.getPicks;
   const setPicks = interestPickerPicks.setPicks;
   let tmp4 = setPicks(first.useState("picker"), 2);
   first = tmp4[0];
   closure_5 = tmp4[1];
-  const first1 = setPicks(first.useState(arm(getPicks[5]).createInterestGuildsResource), 1)[0];
+  const first1 = setPicks(first.useState(discoverEnabled(getPicks[5]).createInterestGuildsResource), 1)[0];
   first.useRef(false);
   first.useRef(0);
   first.useRef(0);
@@ -33,13 +35,13 @@ export default function InterestPickerFlow(arm) {
   }, []);
   const callback2 = first.useCallback(() => ref3.current, []);
   first.useRef(0);
+  if (discoverEnabled) {
+    arm = tmp(tmp2[6]).DISCOVER_PICKER_ARM;
+  }
   items = [arm];
-  const memo = first.useMemo(
-    () => ({ arm, catalog_version: InterestPickerCatalogs.INTEREST_PICKER_CATALOG_VERSION }),
-    items,
-  );
-  const items1 = [first, memo];
-  const effect = first.useEffect(() => {
+  memo = obj2.useMemo(() => ({ arm, catalog_version: InterestPickerCatalogs.INTEREST_PICKER_CATALOG_VERSION }), items);
+  let items1 = [first, memo];
+  const effect = obj2.useEffect(() => {
     if ("picker" === first) {
       const _Date = Date;
       closure_10.current = Date.now();
@@ -47,9 +49,9 @@ export default function InterestPickerFlow(arm) {
     }
   }, items1);
   const items2 = [first1];
-  const effect1 = first.useEffect(() => () => first1.dispose(), items2);
+  const effect1 = obj2.useEffect(() => () => first1.dispose(), items2);
   if ("guilds" === first) {
-    let obj2 = {
+    const obj3 = {
       analyticsContext: memo,
       onRowSeen: callback1,
       getMaxRowSeen: callback2,
@@ -69,11 +71,11 @@ export default function InterestPickerFlow(arm) {
         }
       },
     };
-    let tmp16 = first1(onComplete(tmp2[8]), obj2);
-    const tmp15 = onComplete(tmp2[8]);
+    let tmp17Result = first1(onComplete(tmp2[9]), obj3);
+    const tmp16 = onComplete(tmp2[9]);
   } else {
-    const obj3 = {
-      catalog: arm.catalog,
+    const obj4 = {
+      catalog: onComplete.catalog,
       performanceContext: null,
       onRowSeen: null,
       title: null,
@@ -85,17 +87,18 @@ export default function InterestPickerFlow(arm) {
       onContinue: null,
       onSkip: null,
     };
-    const obj4 = {};
+    const obj5 = {};
     let merged = Object.assign(memo);
-    obj4.surface = "onboarding";
-    obj3.performanceContext = obj4;
-    obj3.onRowSeen = callback;
-    const intl = tmp(tmp2[10]).intl;
-    obj3.title = intl.string(onComplete(tmp2[11])["5MUKTF"]);
-    const intl2 = tmp(tmp2[10]).intl;
-    obj3.subtitle = intl2.string(onComplete(tmp2[11]).g99NWl);
-    obj3.initialSelection = getPicks();
-    obj3.onGameToggle = function onGameToggle(game_id, grid_position, selected) {
+    obj5.surface = "onboarding";
+    obj4.performanceContext = obj5;
+    obj4.onRowSeen = callback;
+    const intl = tmp(tmp2[11]).intl;
+    obj4.title = intl.string(onComplete(tmp2[12])["5MUKTF"]);
+    const intl2 = tmp(tmp2[11]).intl;
+    const tmp23 = onComplete(tmp2[12]);
+    obj4.subtitle = intl2.string(discoverEnabled ? tmp23.JHGKEA : tmp23.g99NWl);
+    obj4.initialSelection = getPicks();
+    obj4.onGameToggle = function onGameToggle(game_id, grid_position, selected) {
       const obj2 = {};
       const merged = Object.assign(memo);
       obj2.game_id = game_id;
@@ -103,7 +106,7 @@ export default function InterestPickerFlow(arm) {
       obj2.selected = selected;
       return AnalyticsUtilsDefault.track(AnalyticEvents.WATERWHEELS_INTEREST_PICKER_TILE_TOGGLE, obj2);
     };
-    obj3.onSearch = function onSearch(query_length, result_count) {
+    obj4.onSearch = function onSearch(query_length, result_count) {
       const obj2 = {};
       const merged = Object.assign(memo);
       obj2.query_length = query_length;
@@ -111,7 +114,7 @@ export default function InterestPickerFlow(arm) {
       obj2.no_results = 0 === result_count;
       return AnalyticsUtilsDefault.track(AnalyticEvents.WATERWHEELS_INTEREST_PICKER_SEARCH, obj2);
     };
-    obj3.onContinue = function onContinue(pick_ids) {
+    obj4.onContinue = function onContinue(pick_ids) {
       const obj2 = {};
       const merged = Object.assign(memo);
       obj2.max_row_seen = ref2.current;
@@ -119,11 +122,20 @@ export default function InterestPickerFlow(arm) {
       obj2.pick_ids = pick_ids;
       obj2.duration_ms = Math.max(0, Date.now() - ref4.current);
       AnalyticsUtilsDefault.track(AnalyticEvents.WATERWHEELS_INTEREST_PICKER_CONTINUE, obj2);
-      setPicks(pick_ids);
-      first1.setPicks(pick_ids);
-      closure_5("guilds");
+      if (discoverEnabled) {
+        if (!ref.current) {
+          tmp9.current = true;
+          setPicks(pick_ids);
+          first1.dispose();
+          onComplete(pick_ids, false);
+        }
+      } else {
+        setPicks(pick_ids);
+        first1.setPicks(pick_ids);
+        closure_5("guilds");
+      }
     };
-    obj3.onSkip = function onSkip() {
+    obj4.onSkip = function onSkip() {
       items = [];
       const obj2 = {};
       const merged = Object.assign(memo);
@@ -132,12 +144,22 @@ export default function InterestPickerFlow(arm) {
       obj2.pick_ids = items;
       obj2.duration_ms = Math.max(0, Date.now() - ref4.current);
       AnalyticsUtilsDefault.track(AnalyticEvents.WATERWHEELS_INTEREST_PICKER_SKIP, obj2);
-      setPicks([]);
-      const popular = first1.loadPopular();
-      closure_5("guilds");
+      const items1 = [];
+      if (discoverEnabled) {
+        if (!ref.current) {
+          tmp9.current = true;
+          setPicks(items1);
+          first1.dispose();
+          onComplete(items1, true);
+        }
+      } else {
+        setPicks(items1);
+        const popular = first1.loadPopular();
+        closure_5("guilds");
+      }
     };
-    tmp16 = first1(onComplete(tmp2[9]), obj3);
-    const tmp19 = onComplete(tmp2[9]);
+    tmp17Result = first1(onComplete(tmp2[10]), obj4);
+    const tmp19 = onComplete(tmp2[10]);
   }
-  return tmp16;
+  return tmp17Result;
 }

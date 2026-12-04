@@ -8,7 +8,7 @@ import collectibles_CollectiblesUtils from "CollectiblesUtils.tsx";
 import ImprovedMobileShopLoadingExperiment from "../experiments/ImprovedMobileShopLoadingExperiment.tsx";
 import CollectiblesShopManager2 from "../CollectiblesShopManager.tsx";
 import NativePaymentHooksDefault from "../../payments/native/hooks/NativePaymentHooks.android.tsx";
-import takeWhileDefault from "../../../../_runtime/17730_takeWhile.js";
+import takeWhileDefault from "../../../../_runtime/17793_takeWhile.js";
 import ShopCategory from "ShopCategory.tsx";
 import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -26,7 +26,7 @@ function ImprovedLoadingCollectiblesShopInternal(arg0) {
     ImprovedMobileShopLoadingExperiment.useIsImprovedMobileShopLoadingEnabled("collectibles_shop_v2");
   const merged = Object.assign(arg0);
   obj2.improvedLoading = isImprovedMobileShopLoadingEnabled;
-  return guild(CollectiblesShopInternal, obj2);
+  return nativeID2(CollectiblesShopInternal, obj2);
 }
 class CollectiblesShopV2 {
   constructor(arg0) {
@@ -120,7 +120,7 @@ class CollectiblesShopV2 {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const FeedBlockRecord = fn(8280).FeedBlockRecord;
+const FeedBlockRecord = fn(8345).FeedBlockRecord;
 const CollectiblesShopConstants = fn(1073);
 ({
   COLLECTIBLES_SHOP_CACHE_DURATION_MS: map1,
@@ -133,7 +133,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, COLLECTIBLES_APPLICATION_ID: closure_19, PaymentGateways: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 createStyles.createStyles({
   rootContainer: { height: "100%", width: "100%" },
   spinner: { position: "absolute", top: "50%", left: "50%", marginTop: -8, marginLeft: -8 },
@@ -490,7 +490,7 @@ function CollectiblesShopInternal(analyticsSource) {
   const callback = obj5.useCallback((item) => {
     item = item.item;
     if (item.kind === navigation.SKELETON) {
-      let tmp16 = guild(ShopCategory.ShopCategorySkeleton, {});
+      let tmp16 = nativeID2(ShopCategory.ShopCategorySkeleton, {});
     } else {
       let tmp3 = 0 !== item.categoryIndex;
       if (!tmp3) {
@@ -508,7 +508,7 @@ function CollectiblesShopInternal(analyticsSource) {
         CollectiblesPerfLogging.trackShopPerf(obj2);
       }
       const obj3 = { category: item.category, isDarkTheme: stateFromStores1, index: item.categoryIndex };
-      tmp16 = guild(ShopCategory.ShopCategory, obj3);
+      tmp16 = nativeID2(ShopCategory.ShopCategory, obj3);
     }
     return tmp16;
   }, items17);
@@ -623,7 +623,7 @@ function CollectiblesShopInternal(analyticsSource) {
       tmp16 = null;
     }
     obj3.fetchShopHomeError = tmp16;
-    return guild(CollectiblesShopFeaturedPageDefault, obj3);
+    return nativeID2(CollectiblesShopFeaturedPageDefault, obj3);
   }, items21);
   const callback5 = obj5.useCallback(() => {
     if (!closure_27.current[constants.ORBS]) {

@@ -100,7 +100,7 @@ export function useIsStageVideoEnabled(guild_id) {
   return tmp2;
 }
 export function isStageVideoEnabled(guild_id) {
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   let tmp2 = null != guild;
   if (tmp2) {
     let num;

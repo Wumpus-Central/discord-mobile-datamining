@@ -1,11 +1,11 @@
 // discord_common/js/packages/protos/discord_protos/discord_users/v1/frecency_user_settings.tsx
-import _mod1197 from "../../../../../../../_runtime/metro/01197__.js";
+import _mod1198 from "../../../../../../../_runtime/metro/01198__.js";
 import user_settings_shared from "user_settings_shared.tsx";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
 
 require = fn;
 const GIFType = { NONE: 0, [0]: "NONE", IMAGE: 1, [1]: "IMAGE", VIDEO: 2, [2]: "VIDEO" };
-const MessageType = fn(1197).MessageType;
+const MessageType = fn(1198).MessageType;
 class FrecencyUserSettings$Type extends MessageType {
   constructor() {
     obj = {
@@ -31,7 +31,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "favorite_stickers",
       kind: "message",
       T() {
-        return object12;
+        return object14;
       },
     };
     items[3] = {
@@ -39,7 +39,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "sticker_frecency",
       kind: "message",
       T() {
-        return object13;
+        return object15;
       },
     };
     items[4] = {
@@ -47,7 +47,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "favorite_emojis",
       kind: "message",
       T() {
-        return object14;
+        return object16;
       },
     };
     items[5] = {
@@ -55,7 +55,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "emoji_frecency",
       kind: "message",
       T() {
-        return object16;
+        return object18;
       },
     };
     items[6] = {
@@ -63,7 +63,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "application_command_frecency",
       kind: "message",
       T() {
-        return object17;
+        return object19;
       },
     };
     items[7] = {
@@ -71,7 +71,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "favorite_soundboard_sounds",
       kind: "message",
       T() {
-        return object19;
+        return object21;
       },
     };
     items[8] = {
@@ -87,7 +87,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "heard_sound_frecency",
       kind: "message",
       T() {
-        return object20;
+        return object22;
       },
     };
     items[10] = {
@@ -103,13 +103,13 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "guild_and_channel_frecency",
       kind: "message",
       T() {
-        return closure_1_17;
+        return closure_1_18;
       },
     };
     obj1 = { no: 13, name: "emoji_reaction_frecency", kind: "message", T: null };
     class T {
       constructor() {
-        return closure_1_10;
+        return closure_1_11;
       }
     }
     obj1.T = T;
@@ -119,7 +119,7 @@ class FrecencyUserSettings$Type extends MessageType {
       name: "pinned_emoji_packs",
       kind: "message",
       T() {
-        return object15;
+        return object17;
       },
     };
     tmp1 = new tmp("discord_protos.discord_users.v1.FrecencyUserSettings", items, T);
@@ -130,10 +130,10 @@ const prototype = FrecencyUserSettings$Type.prototype;
 prototype["create"] = function create(partialSettings) {
   const obj = {};
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
@@ -152,217 +152,217 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, a
 prototype["internalBinaryWrite"] = function internalBinaryWrite(versions, tag, writeUnknownFields) {
   if (versions.versions) {
     const Versions = user_settings_shared.Versions;
-    const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     const joined = Versions.internalBinaryWrite(
       versions.versions,
-      tag.tag(1, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(1, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     ).join();
     const internalBinaryWriteResult = Versions.internalBinaryWrite(
       versions.versions,
-      tag.tag(1, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(1, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.favoriteGifs) {
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     const joined1 = object
       .internalBinaryWrite(
         versions.favoriteGifs,
-        tag.tag(2, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(2, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
     const internalBinaryWriteResult1 = object.internalBinaryWrite(
       versions.favoriteGifs,
-      tag.tag(2, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(2, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.favoriteStickers) {
-    const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
-    const joined2 = object12
+    const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+    const joined2 = object14
       .internalBinaryWrite(
         versions.favoriteStickers,
-        tag.tag(3, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(3, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult2 = object12.internalBinaryWrite(
+    const internalBinaryWriteResult2 = object14.internalBinaryWrite(
       versions.favoriteStickers,
-      tag.tag(3, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(3, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.stickerFrecency) {
-    const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
-    const joined3 = object13
+    const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
+    const joined3 = object15
       .internalBinaryWrite(
         versions.stickerFrecency,
-        tag.tag(4, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(4, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult3 = object13.internalBinaryWrite(
+    const internalBinaryWriteResult3 = object15.internalBinaryWrite(
       versions.stickerFrecency,
-      tag.tag(4, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(4, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.favoriteEmojis) {
-    const tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
-    const joined4 = object14
+    const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
+    const joined4 = object16
       .internalBinaryWrite(
         versions.favoriteEmojis,
-        tag.tag(5, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(5, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult4 = object14.internalBinaryWrite(
+    const internalBinaryWriteResult4 = object16.internalBinaryWrite(
       versions.favoriteEmojis,
-      tag.tag(5, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(5, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.emojiFrecency) {
-    const tagResult5 = tag.tag(6, _mod1197.WireType.LengthDelimited);
-    const joined5 = object16
+    const tagResult5 = tag.tag(6, _mod1198.WireType.LengthDelimited);
+    const joined5 = object18
       .internalBinaryWrite(
         versions.emojiFrecency,
-        tag.tag(6, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(6, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult5 = object16.internalBinaryWrite(
+    const internalBinaryWriteResult5 = object18.internalBinaryWrite(
       versions.emojiFrecency,
-      tag.tag(6, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(6, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.applicationCommandFrecency) {
-    const tagResult6 = tag.tag(7, _mod1197.WireType.LengthDelimited);
-    const joined6 = object17
+    const tagResult6 = tag.tag(7, _mod1198.WireType.LengthDelimited);
+    const joined6 = object19
       .internalBinaryWrite(
         versions.applicationCommandFrecency,
-        tag.tag(7, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(7, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult6 = object17.internalBinaryWrite(
+    const internalBinaryWriteResult6 = object19.internalBinaryWrite(
       versions.applicationCommandFrecency,
-      tag.tag(7, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(7, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.favoriteSoundboardSounds) {
-    const tagResult7 = tag.tag(8, _mod1197.WireType.LengthDelimited);
-    const joined7 = object19
+    const tagResult7 = tag.tag(8, _mod1198.WireType.LengthDelimited);
+    const joined7 = object21
       .internalBinaryWrite(
         versions.favoriteSoundboardSounds,
-        tag.tag(8, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(8, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult7 = object19.internalBinaryWrite(
+    const internalBinaryWriteResult7 = object21.internalBinaryWrite(
       versions.favoriteSoundboardSounds,
-      tag.tag(8, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(8, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.applicationFrecency) {
-    const tagResult8 = tag.tag(9, _mod1197.WireType.LengthDelimited);
+    const tagResult8 = tag.tag(9, _mod1198.WireType.LengthDelimited);
     const joined8 = playedSoundFrecencyType
       .internalBinaryWrite(
         versions.applicationFrecency,
-        tag.tag(9, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(9, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
     const internalBinaryWriteResult8 = playedSoundFrecencyType.internalBinaryWrite(
       versions.applicationFrecency,
-      tag.tag(9, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(9, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.heardSoundFrecency) {
-    const tagResult9 = tag.tag(10, _mod1197.WireType.LengthDelimited);
-    const joined9 = object20
+    const tagResult9 = tag.tag(10, _mod1198.WireType.LengthDelimited);
+    const joined9 = object22
       .internalBinaryWrite(
         versions.heardSoundFrecency,
-        tag.tag(10, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(10, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult9 = object20.internalBinaryWrite(
+    const internalBinaryWriteResult9 = object22.internalBinaryWrite(
       versions.heardSoundFrecency,
-      tag.tag(10, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(10, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.playedSoundFrecency) {
-    const tagResult10 = tag.tag(11, _mod1197.WireType.LengthDelimited);
+    const tagResult10 = tag.tag(11, _mod1198.WireType.LengthDelimited);
     const joined10 = heardSoundFrecencyType
       .internalBinaryWrite(
         versions.playedSoundFrecency,
-        tag.tag(11, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(11, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
     const internalBinaryWriteResult10 = heardSoundFrecencyType.internalBinaryWrite(
       versions.playedSoundFrecency,
-      tag.tag(11, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(11, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.guildAndChannelFrecency) {
-    const tagResult11 = tag.tag(12, _mod1197.WireType.LengthDelimited);
-    const joined11 = closure_17
+    const tagResult11 = tag.tag(12, _mod1198.WireType.LengthDelimited);
+    const joined11 = closure_18
       .internalBinaryWrite(
         versions.guildAndChannelFrecency,
-        tag.tag(12, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(12, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult11 = closure_17.internalBinaryWrite(
+    const internalBinaryWriteResult11 = closure_18.internalBinaryWrite(
       versions.guildAndChannelFrecency,
-      tag.tag(12, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(12, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.emojiReactionFrecency) {
-    const tagResult12 = tag.tag(13, _mod1197.WireType.LengthDelimited);
-    const joined12 = object16
+    const tagResult12 = tag.tag(13, _mod1198.WireType.LengthDelimited);
+    const joined12 = object18
       .internalBinaryWrite(
         versions.emojiReactionFrecency,
-        tag.tag(13, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(13, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult12 = object16.internalBinaryWrite(
+    const internalBinaryWriteResult12 = object18.internalBinaryWrite(
       versions.emojiReactionFrecency,
-      tag.tag(13, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(13, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   if (versions.pinnedEmojiPacks) {
-    const tagResult13 = tag.tag(14, _mod1197.WireType.LengthDelimited);
-    const joined13 = object15
+    const tagResult13 = tag.tag(14, _mod1198.WireType.LengthDelimited);
+    const joined13 = object17
       .internalBinaryWrite(
         versions.pinnedEmojiPacks,
-        tag.tag(14, _mod1197.WireType.LengthDelimited).fork(),
+        tag.tag(14, _mod1198.WireType.LengthDelimited).fork(),
         writeUnknownFields,
       )
       .join();
-    const internalBinaryWriteResult13 = object15.internalBinaryWrite(
+    const internalBinaryWriteResult13 = object17.internalBinaryWrite(
       versions.pinnedEmojiPacks,
-      tag.tag(14, _mod1197.WireType.LengthDelimited).fork(),
+      tag.tag(14, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, versions, tag);
@@ -370,36 +370,42 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(versions, tag, w
   return tag;
 };
 const frecencyUserSettingsType = new FrecencyUserSettings$Type();
-const MessageType2 = fn(1197).MessageType;
+const MessageType2 = fn(1198).MessageType;
 class FavoriteGIFs$Type extends MessageType2 {
   constructor() {
-    obj = {
-      no: 1,
-      name: "gifs",
-      kind: "map",
-      K: 9,
-      V: {
-        kind: "message",
-        T() {
-          return object11;
-        },
-      },
-    };
-    items = [,];
+    obj = { no: 1, name: "gifs", kind: "map", K: 9, V: null };
+    obj1 = { kind: "message", T: null };
+    class T {
+      constructor() {
+        return closure_1_6;
+      }
+    }
+    obj1.T = T;
+    obj.V = obj1;
+    items = [, ,];
     items[0] = obj;
     items[1] = { no: 2, name: "hide_tooltip", kind: "scalar", T: 8 };
-    tmp1 = new tmp("discord_protos.discord_users.v1.FavoriteGIFs", items, new.target);
+    items[2] = {
+      no: 3,
+      name: "categories",
+      kind: "message",
+      repeat: 1,
+      T() {
+        return object12;
+      },
+    };
+    tmp1 = new tmp("discord_protos.discord_users.v1.FavoriteGIFs", items, T);
     return tmp1;
   }
 }
 const prototype2 = FavoriteGIFs$Type.prototype;
 prototype2["create"] = function create(partialSettings) {
-  const obj = { gifs: {}, hideTooltip: false };
+  const obj = { gifs: {}, hideTooltip: false, categories: [] };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
@@ -418,6 +424,9 @@ prototype2["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
         let binaryReadMap1Result = self.binaryReadMap1(obj.gifs, pos, readUnknownField);
       } else if (2 === tmp5) {
         obj.hideTooltip = pos.bool();
+      } else if (3 === tmp5) {
+        let categories = obj.categories;
+        let arr = categories.push(object12.internalBinaryRead(pos, pos.uint32(), readUnknownField));
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -435,7 +444,7 @@ prototype2["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -460,7 +469,7 @@ prototype2["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object11.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object13.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = stringResult;
@@ -475,7 +484,7 @@ prototype2["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "";
   }
   if (obj == null) {
-    obj = object11.create();
+    obj = object13.create();
   }
   arg0[str] = obj;
 };
@@ -484,25 +493,39 @@ prototype2["internalBinaryWrite"] = function internalBinaryWrite(gifs, tag, writ
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.LengthDelimited);
     let stringResult = tagResult1.string(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object11.internalBinaryWrite(gifs.gifs[nextResult], tag, writeUnknownFields);
+    let internalBinaryWriteResult = object13.internalBinaryWrite(gifs.gifs[nextResult], tag, writeUnknownFields);
     let joined = tag.join();
     let joined1 = joined.join();
     continue;
   }
   if (false !== gifs.hideTooltip) {
-    tag.tag(2, _mod1197.WireType.Varint).bool(gifs.hideTooltip);
-    const tagResult3 = tag.tag(2, _mod1197.WireType.Varint);
+    tag.tag(2, _mod1198.WireType.Varint).bool(gifs.hideTooltip);
+    const tagResult3 = tag.tag(2, _mod1198.WireType.Varint);
+  }
+  let num = 0;
+  if (0 < gifs.categories.length) {
+    do {
+      let tagResult4 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+      let internalBinaryWriteResult1 = object12.internalBinaryWrite(
+        gifs.categories[num],
+        tagResult4.fork(),
+        writeUnknownFields,
+      );
+      let joined2 = internalBinaryWriteResult1.join();
+      num = num + 1;
+      length = gifs.categories.length;
+    } while (num < length);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, gifs, tag);
@@ -518,11 +541,20 @@ let items = [
     V: {
       kind: "message",
       T() {
-        return object11;
+        return object13;
       },
     },
   },
   { no: 2, name: "hide_tooltip", kind: "scalar", T: 8 },
+  {
+    no: 3,
+    name: "categories",
+    kind: "message",
+    repeat: 1,
+    T() {
+      return object12;
+    },
+  },
 ];
 const object = new Object(
   "discord_protos.discord_users.v1.FavoriteGIFs",
@@ -532,8 +564,110 @@ const object = new Object(
   "create",
   "internalBinaryRead",
 );
-const MessageType3 = fn(1197).MessageType;
-class FavoriteGIF$Type extends MessageType3 {
+const MessageType3 = fn(1198).MessageType;
+class GIFCategory$Type extends MessageType3 {
+  constructor() {
+    items = [, ,];
+    items[0] = { no: 1, name: "id", kind: "scalar", T: 9 };
+    items[1] = { no: 2, name: "name", kind: "scalar", T: 9 };
+    items[2] = { no: 3, name: "order", kind: "scalar", T: 13 };
+    tmp1 = new tmp("discord_protos.discord_users.v1.GIFCategory", items, new.target);
+    return tmp1;
+  }
+}
+const prototype3 = GIFCategory$Type.prototype;
+prototype3["create"] = function create(partialSettings) {
+  const obj = { id: "", name: "", order: 0 };
+  const _Object = Object;
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
+  if (undefined !== partialSettings) {
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
+  }
+  return obj;
+};
+prototype3["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+  const self = this;
+  let obj = arg3;
+  if (arg3 == null) {
+    obj = self.create();
+  }
+  const sum = pos.pos + arg1;
+  if (pos.pos < sum) {
+    do {
+      let tmp4 = _slicedToArray(pos.tag(), 2);
+      [tmp5, tmp6] = tmp4;
+      if (1 === tmp5) {
+        obj.id = pos.string();
+      } else if (2 === tmp5) {
+        obj.name = pos.string();
+      } else if (3 === tmp5) {
+        obj.order = pos.uint32();
+      } else {
+        let onRead = readUnknownField.readUnknownField;
+        if ("throw" === onRead) {
+          let tmp15 = globalThis;
+          let _globalThis = globalThis;
+          let _HermesInternal = HermesInternal;
+          let str = ") for ";
+          let str2 = " (wire type ";
+          let str3 = "Unknown field ";
+          let tmp18 = new.target;
+          let tmp19 = new.target;
+          let error = new Error("Unknown field " + tmp5 + " (wire type " + tmp6 + ") for " + self.typeName);
+          throw error;
+        } else {
+          let skipResult = pos.skip(tmp6);
+          if (false !== onRead) {
+            if (true === onRead) {
+              onRead = _mod1198.UnknownFieldHandler.onRead;
+            }
+            let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
+          }
+        }
+      }
+    } while (pos.pos < sum);
+  }
+  return obj;
+};
+prototype3["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeUnknownFields) {
+  if ("" !== id.id) {
+    tag.tag(1, _mod1198.WireType.LengthDelimited).string(id.id);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+  }
+  if ("" !== id.name) {
+    tag.tag(2, _mod1198.WireType.LengthDelimited).string(id.name);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
+  }
+  if (0 !== id.order) {
+    tag.tag(3, _mod1198.WireType.Varint).uint32(id.order);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.Varint);
+  }
+  let onWrite = writeUnknownFields.writeUnknownFields;
+  if (false !== onWrite) {
+    if (1 == onWrite) {
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
+    }
+    const self = this;
+    onWrite(this.typeName, id, tag);
+  }
+  return tag;
+};
+const items1 = [
+  { no: 1, name: "id", kind: "scalar", T: 9 },
+  { no: 2, name: "name", kind: "scalar", T: 9 },
+  { no: 3, name: "order", kind: "scalar", T: 13 },
+];
+const object12 = new Object(
+  "discord_protos.discord_users.v1.GIFCategory",
+  items1,
+  tmp4,
+  tmp3,
+  "create",
+  "internalBinaryRead",
+);
+const MessageType4 = fn(1198).MessageType;
+class FavoriteGIF$Type extends MessageType4 {
   constructor() {
     obj = {
       no: 1,
@@ -544,28 +678,29 @@ class FavoriteGIF$Type extends MessageType3 {
         return items;
       },
     };
-    items = [, , , ,];
+    items = [, , , , ,];
     items[0] = obj;
     items[1] = { no: 2, name: "src", kind: "scalar", T: 9 };
     items[2] = { no: 3, name: "width", kind: "scalar", T: 13 };
     items[3] = { no: 4, name: "height", kind: "scalar", T: 13 };
     items[4] = { no: 5, name: "order", kind: "scalar", T: 13 };
+    items[5] = { no: 6, name: "category_ids", kind: "scalar", repeat: 2, T: 9 };
     tmp1 = new tmp("discord_protos.discord_users.v1.FavoriteGIF", items, new.target);
     return tmp1;
   }
 }
-const prototype3 = FavoriteGIF$Type.prototype;
-prototype3["create"] = function create(partialSettings) {
-  const size = { format: 0, src: "", width: 0, height: 0, order: 0 };
+const prototype4 = FavoriteGIF$Type.prototype;
+prototype4["create"] = function create(partialSettings) {
+  const size = { format: 0, src: "", width: 0, height: 0, order: 0, categoryIds: [] };
   const _Object = Object;
-  _Object.defineProperty(size, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(size, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, size, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, size, partialSettings);
+    const tmpResult = _mod1198;
   }
   return size;
 };
-prototype3["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -586,6 +721,9 @@ prototype3["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
         obj.height = pos.uint32();
       } else if (5 === tmp5) {
         obj.order = pos.uint32();
+      } else if (6 === tmp5) {
+        let categoryIds = obj.categoryIds;
+        let arr = categoryIds.push(pos.string());
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -603,7 +741,7 @@ prototype3["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -613,38 +751,47 @@ prototype3["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   }
   return obj;
 };
-prototype3["internalBinaryWrite"] = function internalBinaryWrite(format, tag, writeUnknownFields) {
+prototype4["internalBinaryWrite"] = function internalBinaryWrite(format, tag, writeUnknownFields) {
   if (0 !== format.format) {
-    tag.tag(1, _mod1197.WireType.Varint).int32(format.format);
-    const tagResult = tag.tag(1, _mod1197.WireType.Varint);
+    tag.tag(1, _mod1198.WireType.Varint).int32(format.format);
+    const tagResult = tag.tag(1, _mod1198.WireType.Varint);
   }
   if ("" !== format.src) {
-    tag.tag(2, _mod1197.WireType.LengthDelimited).string(format.src);
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    tag.tag(2, _mod1198.WireType.LengthDelimited).string(format.src);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
   }
   if (0 !== format.width) {
-    tag.tag(3, _mod1197.WireType.Varint).uint32(format.width);
-    const tagResult2 = tag.tag(3, _mod1197.WireType.Varint);
+    tag.tag(3, _mod1198.WireType.Varint).uint32(format.width);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.Varint);
   }
   if (0 !== format.height) {
-    tag.tag(4, _mod1197.WireType.Varint).uint32(format.height);
-    const tagResult3 = tag.tag(4, _mod1197.WireType.Varint);
+    tag.tag(4, _mod1198.WireType.Varint).uint32(format.height);
+    const tagResult3 = tag.tag(4, _mod1198.WireType.Varint);
   }
   if (0 !== format.order) {
-    tag.tag(5, _mod1197.WireType.Varint).uint32(format.order);
-    const tagResult4 = tag.tag(5, _mod1197.WireType.Varint);
+    tag.tag(5, _mod1198.WireType.Varint).uint32(format.order);
+    const tagResult4 = tag.tag(5, _mod1198.WireType.Varint);
+  }
+  let num6 = 0;
+  if (0 < format.categoryIds.length) {
+    do {
+      let tagResult5 = tag.tag(6, _mod1198.WireType.LengthDelimited);
+      let stringResult1 = tagResult5.string(format.categoryIds[num6]);
+      num6 = num6 + 1;
+      length = format.categoryIds.length;
+    } while (num6 < length);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, format, tag);
   }
   return tag;
 };
-const items1 = [
+const items2 = [
   {
     no: 1,
     name: "format",
@@ -658,17 +805,18 @@ const items1 = [
   { no: 3, name: "width", kind: "scalar", T: 13 },
   { no: 4, name: "height", kind: "scalar", T: 13 },
   { no: 5, name: "order", kind: "scalar", T: 13 },
+  { no: 6, name: "category_ids", kind: "scalar", repeat: 2, T: 9 },
 ];
-const object11 = new Object(
+const object13 = new Object(
   "discord_protos.discord_users.v1.FavoriteGIF",
-  items1,
+  items2,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType4 = fn(1197).MessageType;
-class FavoriteStickers$Type extends MessageType4 {
+const MessageType5 = fn(1198).MessageType;
+class FavoriteStickers$Type extends MessageType5 {
   constructor() {
     items = [];
     items[0] = { no: 1, name: "sticker_ids", kind: "scalar", repeat: 1, T: 6 };
@@ -676,18 +824,18 @@ class FavoriteStickers$Type extends MessageType4 {
     return tmp1;
   }
 }
-const prototype4 = FavoriteStickers$Type.prototype;
-prototype4["create"] = function create(partialSettings) {
+const prototype5 = FavoriteStickers$Type.prototype;
+prototype5["create"] = function create(partialSettings) {
   const obj = { stickerIds: [] };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -699,7 +847,7 @@ prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
       let tmp4 = _slicedToArray(pos.tag(), 2);
       [tmp5, tmp6] = tmp4;
       if (1 === tmp5) {
-        if (tmp6 === _mod1197.WireType.LengthDelimited) {
+        if (tmp6 === _mod1198.WireType.LengthDelimited) {
           let sum1 = pos.int32() + pos.pos;
           if (pos.pos < sum1) {
             do {
@@ -731,7 +879,7 @@ prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -741,9 +889,9 @@ prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   }
   return obj;
 };
-prototype4["internalBinaryWrite"] = function internalBinaryWrite(stickerIds, tag, writeUnknownFields) {
+prototype5["internalBinaryWrite"] = function internalBinaryWrite(stickerIds, tag, writeUnknownFields) {
   if (stickerIds.stickerIds.length) {
-    tag.tag(1, _mod1197.WireType.LengthDelimited).fork();
+    tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
     if (0 < stickerIds.stickerIds.length) {
       do {
@@ -753,29 +901,29 @@ prototype4["internalBinaryWrite"] = function internalBinaryWrite(stickerIds, tag
       } while (num2 < length);
     }
     const joined = tag.join();
-    const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, stickerIds, tag);
   }
   return tag;
 };
-const items2 = [{ no: 1, name: "sticker_ids", kind: "scalar", repeat: 1, T: 6 }];
-const object12 = new Object(
+const items3 = [{ no: 1, name: "sticker_ids", kind: "scalar", repeat: 1, T: 6 }];
+const object14 = new Object(
   "discord_protos.discord_users.v1.FavoriteStickers",
-  items2,
+  items3,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType5 = fn(1197).MessageType;
-class StickerFrecency$Type extends MessageType5 {
+const MessageType6 = fn(1198).MessageType;
+class StickerFrecency$Type extends MessageType6 {
   constructor() {
     obj = {
       no: 1,
@@ -785,7 +933,7 @@ class StickerFrecency$Type extends MessageType5 {
       V: {
         kind: "message",
         T() {
-          return object18;
+          return object20;
         },
       },
     };
@@ -795,18 +943,18 @@ class StickerFrecency$Type extends MessageType5 {
     return tmp1;
   }
 }
-const prototype5 = StickerFrecency$Type.prototype;
-prototype5["create"] = function create(partialSettings) {
+const prototype6 = StickerFrecency$Type.prototype;
+prototype6["create"] = function create(partialSettings) {
   const obj = { stickers: {} };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype6["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -836,7 +984,7 @@ prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -846,7 +994,7 @@ prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   }
   return obj;
 };
-prototype5["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
+prototype6["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   let obj;
   let str;
@@ -862,7 +1010,7 @@ prototype5["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object18.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object20.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = str1;
@@ -879,22 +1027,22 @@ prototype5["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "0";
   }
   if (obj == null) {
-    obj = object18.create();
+    obj = object20.create();
   }
   arg0[str] = obj;
 };
-prototype5["internalBinaryWrite"] = function internalBinaryWrite(stickers, tag, writeUnknownFields) {
+prototype6["internalBinaryWrite"] = function internalBinaryWrite(stickers, tag, writeUnknownFields) {
   const keys = Object.keys(stickers.stickers);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.Bit64);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.Bit64);
     let fixed64Result = tagResult1.fixed64(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object18.internalBinaryWrite(
+    let internalBinaryWriteResult = object20.internalBinaryWrite(
       stickers.stickers[nextResult],
       tag,
       writeUnknownFields,
@@ -906,14 +1054,14 @@ prototype5["internalBinaryWrite"] = function internalBinaryWrite(stickers, tag, 
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, stickers, tag);
   }
   return tag;
 };
-const items3 = [
+const items4 = [
   {
     no: 1,
     name: "stickers",
@@ -922,21 +1070,21 @@ const items3 = [
     V: {
       kind: "message",
       T() {
-        return object18;
+        return object20;
       },
     },
   },
 ];
-const object13 = new Object(
+const object15 = new Object(
   "discord_protos.discord_users.v1.StickerFrecency",
-  items3,
+  items4,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType6 = fn(1197).MessageType;
-class FavoriteEmojis$Type extends MessageType6 {
+const MessageType7 = fn(1198).MessageType;
+class FavoriteEmojis$Type extends MessageType7 {
   constructor() {
     items = [];
     items[0] = { no: 1, name: "emojis", kind: "scalar", repeat: 2, T: 9 };
@@ -944,18 +1092,18 @@ class FavoriteEmojis$Type extends MessageType6 {
     return tmp1;
   }
 }
-const prototype6 = FavoriteEmojis$Type.prototype;
-prototype6["create"] = function create(partialSettings) {
+const prototype7 = FavoriteEmojis$Type.prototype;
+prototype7["create"] = function create(partialSettings) {
   const obj = { emojis: [] };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype6["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype7["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -986,7 +1134,7 @@ prototype6["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -996,11 +1144,11 @@ prototype6["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   }
   return obj;
 };
-prototype6["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, writeUnknownFields) {
+prototype7["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, writeUnknownFields) {
   let num = 0;
   if (0 < emojis.emojis.length) {
     do {
-      let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+      let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
       let stringResult = tagResult.string(emojis.emojis[num]);
       num = num + 1;
       length = emojis.emojis.length;
@@ -1009,24 +1157,24 @@ prototype6["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, wr
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, emojis, tag);
   }
   return tag;
 };
-const items4 = [{ no: 1, name: "emojis", kind: "scalar", repeat: 2, T: 9 }];
-const object14 = new Object(
+const items5 = [{ no: 1, name: "emojis", kind: "scalar", repeat: 2, T: 9 }];
+const object16 = new Object(
   "discord_protos.discord_users.v1.FavoriteEmojis",
-  items4,
+  items5,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType7 = fn(1197).MessageType;
-class PinnedEmojiPacks$Type extends MessageType7 {
+const MessageType8 = fn(1198).MessageType;
+class PinnedEmojiPacks$Type extends MessageType8 {
   constructor() {
     items = [];
     items[0] = { no: 1, name: "pack_ids", kind: "scalar", repeat: 1, T: 6 };
@@ -1034,18 +1182,18 @@ class PinnedEmojiPacks$Type extends MessageType7 {
     return tmp1;
   }
 }
-const prototype7 = PinnedEmojiPacks$Type.prototype;
-prototype7["create"] = function create(partialSettings) {
+const prototype8 = PinnedEmojiPacks$Type.prototype;
+prototype8["create"] = function create(partialSettings) {
   const obj = { packIds: [] };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype7["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype8["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -1057,7 +1205,7 @@ prototype7["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
       let tmp4 = _slicedToArray(pos.tag(), 2);
       [tmp5, tmp6] = tmp4;
       if (1 === tmp5) {
-        if (tmp6 === _mod1197.WireType.LengthDelimited) {
+        if (tmp6 === _mod1198.WireType.LengthDelimited) {
           let sum1 = pos.int32() + pos.pos;
           if (pos.pos < sum1) {
             do {
@@ -1089,7 +1237,7 @@ prototype7["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -1099,9 +1247,9 @@ prototype7["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   }
   return obj;
 };
-prototype7["internalBinaryWrite"] = function internalBinaryWrite(packIds, tag, writeUnknownFields) {
+prototype8["internalBinaryWrite"] = function internalBinaryWrite(packIds, tag, writeUnknownFields) {
   if (packIds.packIds.length) {
-    tag.tag(1, _mod1197.WireType.LengthDelimited).fork();
+    tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
     if (0 < packIds.packIds.length) {
       do {
@@ -1111,29 +1259,29 @@ prototype7["internalBinaryWrite"] = function internalBinaryWrite(packIds, tag, w
       } while (num2 < length);
     }
     const joined = tag.join();
-    const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, packIds, tag);
   }
   return tag;
 };
-const items5 = [{ no: 1, name: "pack_ids", kind: "scalar", repeat: 1, T: 6 }];
-const object15 = new Object(
+const items6 = [{ no: 1, name: "pack_ids", kind: "scalar", repeat: 1, T: 6 }];
+const object17 = new Object(
   "discord_protos.discord_users.v1.PinnedEmojiPacks",
-  items5,
+  items6,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType8 = fn(1197).MessageType;
-class EmojiFrecency$Type extends MessageType8 {
+const MessageType9 = fn(1198).MessageType;
+class EmojiFrecency$Type extends MessageType9 {
   constructor() {
     obj = {
       no: 1,
@@ -1143,7 +1291,7 @@ class EmojiFrecency$Type extends MessageType8 {
       V: {
         kind: "message",
         T() {
-          return object18;
+          return object20;
         },
       },
     };
@@ -1153,18 +1301,18 @@ class EmojiFrecency$Type extends MessageType8 {
     return tmp1;
   }
 }
-const prototype8 = EmojiFrecency$Type.prototype;
-prototype8["create"] = function create(partialSettings) {
+const prototype9 = EmojiFrecency$Type.prototype;
+prototype9["create"] = function create(partialSettings) {
   const obj = { emojis: {} };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype8["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype9["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -1194,7 +1342,7 @@ prototype8["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -1204,7 +1352,7 @@ prototype8["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   }
   return obj;
 };
-prototype8["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
+prototype9["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   let obj;
   let str;
@@ -1219,7 +1367,7 @@ prototype8["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object18.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object20.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = stringResult;
@@ -1234,22 +1382,22 @@ prototype8["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "";
   }
   if (obj == null) {
-    obj = object18.create();
+    obj = object20.create();
   }
   arg0[str] = obj;
 };
-prototype8["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, writeUnknownFields) {
+prototype9["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, writeUnknownFields) {
   const keys = Object.keys(emojis.emojis);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.LengthDelimited);
     let stringResult = tagResult1.string(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object18.internalBinaryWrite(emojis.emojis[nextResult], tag, writeUnknownFields);
+    let internalBinaryWriteResult = object20.internalBinaryWrite(emojis.emojis[nextResult], tag, writeUnknownFields);
     let joined = tag.join();
     let joined1 = joined.join();
     continue;
@@ -1257,14 +1405,14 @@ prototype8["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, wr
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, emojis, tag);
   }
   return tag;
 };
-const items6 = [
+const items7 = [
   {
     no: 1,
     name: "emojis",
@@ -1273,21 +1421,21 @@ const items6 = [
     V: {
       kind: "message",
       T() {
-        return object18;
+        return object20;
       },
     },
   },
 ];
-const object16 = new Object(
+const object18 = new Object(
   "discord_protos.discord_users.v1.EmojiFrecency",
-  items6,
+  items7,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType9 = fn(1197).MessageType;
-class ApplicationCommandFrecency$Type extends MessageType9 {
+const MessageType10 = fn(1198).MessageType;
+class ApplicationCommandFrecency$Type extends MessageType10 {
   constructor() {
     obj = {
       no: 1,
@@ -1297,7 +1445,7 @@ class ApplicationCommandFrecency$Type extends MessageType9 {
       V: {
         kind: "message",
         T() {
-          return object18;
+          return object20;
         },
       },
     };
@@ -1307,18 +1455,18 @@ class ApplicationCommandFrecency$Type extends MessageType9 {
     return tmp1;
   }
 }
-const prototype9 = ApplicationCommandFrecency$Type.prototype;
-prototype9["create"] = function create(partialSettings) {
+const prototype10 = ApplicationCommandFrecency$Type.prototype;
+prototype10["create"] = function create(partialSettings) {
   const obj = { applicationCommands: {} };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype9["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype10["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -1348,7 +1496,7 @@ prototype9["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -1358,7 +1506,7 @@ prototype9["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   }
   return obj;
 };
-prototype9["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
+prototype10["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   let obj;
   let str;
@@ -1373,7 +1521,7 @@ prototype9["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object18.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object20.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = stringResult;
@@ -1390,22 +1538,22 @@ prototype9["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "";
   }
   if (obj == null) {
-    obj = object18.create();
+    obj = object20.create();
   }
   arg0[str] = obj;
 };
-prototype9["internalBinaryWrite"] = function internalBinaryWrite(applicationCommands, tag, writeUnknownFields) {
+prototype10["internalBinaryWrite"] = function internalBinaryWrite(applicationCommands, tag, writeUnknownFields) {
   const keys = Object.keys(applicationCommands.applicationCommands);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.LengthDelimited);
     let stringResult = tagResult1.string(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object18.internalBinaryWrite(
+    let internalBinaryWriteResult = object20.internalBinaryWrite(
       applicationCommands.applicationCommands[nextResult],
       tag,
       writeUnknownFields,
@@ -1417,14 +1565,14 @@ prototype9["internalBinaryWrite"] = function internalBinaryWrite(applicationComm
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, applicationCommands, tag);
   }
   return tag;
 };
-const items7 = [
+const items8 = [
   {
     no: 1,
     name: "application_commands",
@@ -1433,21 +1581,21 @@ const items7 = [
     V: {
       kind: "message",
       T() {
-        return object18;
+        return object20;
       },
     },
   },
 ];
-const object17 = new Object(
+const object19 = new Object(
   "discord_protos.discord_users.v1.ApplicationCommandFrecency",
-  items7,
+  items8,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType10 = fn(1197).MessageType;
-class FrecencyItem$Type extends MessageType10 {
+const MessageType11 = fn(1198).MessageType;
+class FrecencyItem$Type extends MessageType11 {
   constructor() {
     items = [, , ,];
     items[0] = { no: 1, name: "total_uses", kind: "scalar", T: 13 };
@@ -1458,18 +1606,18 @@ class FrecencyItem$Type extends MessageType10 {
     return tmp1;
   }
 }
-const prototype10 = FrecencyItem$Type.prototype;
-prototype10["create"] = function create(partialSettings) {
+const prototype11 = FrecencyItem$Type.prototype;
+prototype11["create"] = function create(partialSettings) {
   const obj = { totalUses: 0, recentUses: [], frecency: 0, score: 0 };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype10["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -1483,7 +1631,7 @@ prototype10["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
       if (1 === tmp5) {
         obj.totalUses = pos.uint32();
       } else if (2 === tmp5) {
-        if (tmp6 === _mod1197.WireType.LengthDelimited) {
+        if (tmp6 === _mod1198.WireType.LengthDelimited) {
           let sum1 = pos.int32() + pos.pos;
           if (pos.pos < sum1) {
             do {
@@ -1519,7 +1667,7 @@ prototype10["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -1529,13 +1677,13 @@ prototype10["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype10["internalBinaryWrite"] = function internalBinaryWrite(totalUses, tag, writeUnknownFields) {
+prototype11["internalBinaryWrite"] = function internalBinaryWrite(totalUses, tag, writeUnknownFields) {
   if (0 !== totalUses.totalUses) {
-    tag.tag(1, _mod1197.WireType.Varint).uint32(totalUses.totalUses);
-    const tagResult = tag.tag(1, _mod1197.WireType.Varint);
+    tag.tag(1, _mod1198.WireType.Varint).uint32(totalUses.totalUses);
+    const tagResult = tag.tag(1, _mod1198.WireType.Varint);
   }
   if (totalUses.recentUses.length) {
-    tag.tag(2, _mod1197.WireType.LengthDelimited).fork();
+    tag.tag(2, _mod1198.WireType.LengthDelimited).fork();
     let num4 = 0;
     if (0 < totalUses.recentUses.length) {
       do {
@@ -1545,42 +1693,42 @@ prototype10["internalBinaryWrite"] = function internalBinaryWrite(totalUses, tag
       } while (num4 < length);
     }
     const joined = tag.join();
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
   }
   if (0 !== totalUses.frecency) {
-    tag.tag(3, _mod1197.WireType.Varint).int32(totalUses.frecency);
-    const tagResult2 = tag.tag(3, _mod1197.WireType.Varint);
+    tag.tag(3, _mod1198.WireType.Varint).int32(totalUses.frecency);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.Varint);
   }
   if (0 !== totalUses.score) {
-    tag.tag(4, _mod1197.WireType.Varint).int32(totalUses.score);
-    const tagResult3 = tag.tag(4, _mod1197.WireType.Varint);
+    tag.tag(4, _mod1198.WireType.Varint).int32(totalUses.score);
+    const tagResult3 = tag.tag(4, _mod1198.WireType.Varint);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, totalUses, tag);
   }
   return tag;
 };
-const items8 = [
+const items9 = [
   { no: 1, name: "total_uses", kind: "scalar", T: 13 },
   { no: 2, name: "recent_uses", kind: "scalar", repeat: 1, T: 4 },
   { no: 3, name: "frecency", kind: "scalar", T: 5 },
   { no: 4, name: "score", kind: "scalar", T: 5 },
 ];
-const object18 = new Object(
+const object20 = new Object(
   "discord_protos.discord_users.v1.FrecencyItem",
-  items8,
+  items9,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType11 = fn(1197).MessageType;
-class FavoriteSoundboardSounds$Type extends MessageType11 {
+const MessageType12 = fn(1198).MessageType;
+class FavoriteSoundboardSounds$Type extends MessageType12 {
   constructor() {
     items = [,];
     items[0] = { no: 1, name: "sound_ids", kind: "scalar", repeat: 1, T: 6 };
@@ -1589,18 +1737,18 @@ class FavoriteSoundboardSounds$Type extends MessageType11 {
     return tmp1;
   }
 }
-const prototype11 = FavoriteSoundboardSounds$Type.prototype;
-prototype11["create"] = function create(partialSettings) {
+const prototype12 = FavoriteSoundboardSounds$Type.prototype;
+prototype12["create"] = function create(partialSettings) {
   const obj = { soundIds: [], orderedSoundIds: [] };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype12["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -1612,7 +1760,7 @@ prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
       let tmp4 = _slicedToArray(pos.tag(), 2);
       [tmp5, tmp6] = tmp4;
       if (1 === tmp5) {
-        if (tmp6 === _mod1197.WireType.LengthDelimited) {
+        if (tmp6 === _mod1198.WireType.LengthDelimited) {
           let sum1 = pos.int32() + pos.pos;
           if (pos.pos < sum1) {
             do {
@@ -1628,7 +1776,7 @@ prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           let arr2 = soundIds1.push(str6.toString());
         }
       } else if (2 === tmp5) {
-        if (tmp6 === _mod1197.WireType.LengthDelimited) {
+        if (tmp6 === _mod1198.WireType.LengthDelimited) {
           let sum2 = pos.int32() + pos.pos;
           if (pos.pos < sum2) {
             do {
@@ -1660,7 +1808,7 @@ prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -1670,10 +1818,10 @@ prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype11["internalBinaryWrite"] = function internalBinaryWrite(soundIds, tag, writeUnknownFields) {
+prototype12["internalBinaryWrite"] = function internalBinaryWrite(soundIds, tag, writeUnknownFields) {
   let length2;
   if (soundIds.soundIds.length) {
-    tag.tag(1, _mod1197.WireType.LengthDelimited).fork();
+    tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
     if (0 < soundIds.soundIds.length) {
       do {
@@ -1683,10 +1831,10 @@ prototype11["internalBinaryWrite"] = function internalBinaryWrite(soundIds, tag,
       } while (num2 < length);
     }
     const joined = tag.join();
-    const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
   }
   if (soundIds.orderedSoundIds.length) {
-    tag.tag(2, _mod1197.WireType.LengthDelimited).fork();
+    tag.tag(2, _mod1198.WireType.LengthDelimited).fork();
     let num4 = 0;
     if (0 < soundIds.orderedSoundIds.length) {
       do {
@@ -1696,32 +1844,32 @@ prototype11["internalBinaryWrite"] = function internalBinaryWrite(soundIds, tag,
       } while (num4 < length2);
     }
     const joined1 = tag.join();
-    const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, soundIds, tag);
   }
   return tag;
 };
-const items9 = [
+const items10 = [
   { no: 1, name: "sound_ids", kind: "scalar", repeat: 1, T: 6 },
   { no: 2, name: "ordered_sound_ids", kind: "scalar", repeat: 1, T: 6 },
 ];
-const object19 = new Object(
+const object21 = new Object(
   "discord_protos.discord_users.v1.FavoriteSoundboardSounds",
-  items9,
+  items10,
   tmp4,
   tmp3,
   "create",
   "internalBinaryRead",
 );
-const MessageType12 = fn(1197).MessageType;
-class HeardSoundFrecency$Type extends MessageType12 {
+const MessageType13 = fn(1198).MessageType;
+class HeardSoundFrecency$Type extends MessageType13 {
   constructor() {
     obj = {
       no: 1,
@@ -1731,7 +1879,7 @@ class HeardSoundFrecency$Type extends MessageType12 {
       V: {
         kind: "message",
         T() {
-          return object18;
+          return object20;
         },
       },
     };
@@ -1741,18 +1889,18 @@ class HeardSoundFrecency$Type extends MessageType12 {
     return tmp1;
   }
 }
-const prototype12 = HeardSoundFrecency$Type.prototype;
-prototype12["create"] = function create(partialSettings) {
+const prototype13 = HeardSoundFrecency$Type.prototype;
+prototype13["create"] = function create(partialSettings) {
   const obj = { heardSounds: {} };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype12["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype13["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -1782,7 +1930,7 @@ prototype12["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -1792,7 +1940,7 @@ prototype12["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype12["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
+prototype13["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   let obj;
   let str;
@@ -1807,7 +1955,7 @@ prototype12["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object18.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object20.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = stringResult;
@@ -1824,22 +1972,22 @@ prototype12["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "";
   }
   if (obj == null) {
-    obj = object18.create();
+    obj = object20.create();
   }
   arg0[str] = obj;
 };
-prototype12["internalBinaryWrite"] = function internalBinaryWrite(heardSounds, tag, writeUnknownFields) {
+prototype13["internalBinaryWrite"] = function internalBinaryWrite(heardSounds, tag, writeUnknownFields) {
   const keys = Object.keys(heardSounds.heardSounds);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.LengthDelimited);
     let stringResult = tagResult1.string(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object18.internalBinaryWrite(
+    let internalBinaryWriteResult = object20.internalBinaryWrite(
       heardSounds.heardSounds[nextResult],
       tag,
       writeUnknownFields,
@@ -1851,14 +1999,14 @@ prototype12["internalBinaryWrite"] = function internalBinaryWrite(heardSounds, t
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, heardSounds, tag);
   }
   return tag;
 };
-const items10 = [
+const items11 = [
   {
     no: 1,
     name: "heard_sounds",
@@ -1867,14 +2015,14 @@ const items10 = [
     V: {
       kind: "message",
       T() {
-        return object18;
+        return object20;
       },
     },
   },
 ];
-const object20 = new Object(
+const object22 = new Object(
   "discord_protos.discord_users.v1.HeardSoundFrecency",
-  items10,
+  items11,
   tmp4,
   tmp3,
   "create",
@@ -1890,14 +2038,15 @@ const object20 = new Object(
   GIFType,
   frecencyUserSettingsType,
   object,
-  object11,
   object12,
   object13,
   object14,
   object15,
+  object16,
+  object17,
 );
-const MessageType13 = fn(1197).MessageType;
-class PlayedSoundFrecency$Type extends MessageType13 {
+const MessageType14 = fn(1198).MessageType;
+class PlayedSoundFrecency$Type extends MessageType14 {
   constructor() {
     obj = {
       no: 1,
@@ -1907,7 +2056,7 @@ class PlayedSoundFrecency$Type extends MessageType13 {
       V: {
         kind: "message",
         T() {
-          return object18;
+          return object20;
         },
       },
     };
@@ -1917,18 +2066,18 @@ class PlayedSoundFrecency$Type extends MessageType13 {
     return tmp1;
   }
 }
-const prototype13 = PlayedSoundFrecency$Type.prototype;
-prototype13["create"] = function create(partialSettings) {
+const prototype14 = PlayedSoundFrecency$Type.prototype;
+prototype14["create"] = function create(partialSettings) {
   const obj = { playedSounds: {} };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype13["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype14["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -1958,7 +2107,7 @@ prototype13["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -1968,7 +2117,7 @@ prototype13["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype13["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
+prototype14["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   let obj;
   let str;
@@ -1983,7 +2132,7 @@ prototype13["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object18.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object20.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = stringResult;
@@ -2000,22 +2149,22 @@ prototype13["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "";
   }
   if (obj == null) {
-    obj = object18.create();
+    obj = object20.create();
   }
   arg0[str] = obj;
 };
-prototype13["internalBinaryWrite"] = function internalBinaryWrite(playedSounds, tag, writeUnknownFields) {
+prototype14["internalBinaryWrite"] = function internalBinaryWrite(playedSounds, tag, writeUnknownFields) {
   const keys = Object.keys(playedSounds.playedSounds);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.LengthDelimited);
     let stringResult = tagResult1.string(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object18.internalBinaryWrite(
+    let internalBinaryWriteResult = object20.internalBinaryWrite(
       playedSounds.playedSounds[nextResult],
       tag,
       writeUnknownFields,
@@ -2027,14 +2176,14 @@ prototype13["internalBinaryWrite"] = function internalBinaryWrite(playedSounds, 
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, playedSounds, tag);
   }
   return tag;
 };
-const items11 = [
+const items12 = [
   {
     no: 1,
     name: "played_sounds",
@@ -2043,14 +2192,14 @@ const items11 = [
     V: {
       kind: "message",
       T() {
-        return object18;
+        return object20;
       },
     },
   },
 ];
 const heardSoundFrecencyType = new HeardSoundFrecency$Type(
   "discord_protos.discord_users.v1.PlayedSoundFrecency",
-  items11,
+  items12,
   tmp4,
   tmp3,
   "create",
@@ -2066,7 +2215,6 @@ const heardSoundFrecencyType = new HeardSoundFrecency$Type(
   GIFType,
   frecencyUserSettingsType,
   object,
-  object11,
   object12,
   object13,
   object14,
@@ -2074,9 +2222,11 @@ const heardSoundFrecencyType = new HeardSoundFrecency$Type(
   object16,
   object17,
   object18,
+  object19,
+  object20,
 );
-const MessageType14 = fn(1197).MessageType;
-class ApplicationFrecency$Type extends MessageType14 {
+const MessageType15 = fn(1198).MessageType;
+class ApplicationFrecency$Type extends MessageType15 {
   constructor() {
     obj = {
       no: 1,
@@ -2086,7 +2236,7 @@ class ApplicationFrecency$Type extends MessageType14 {
       V: {
         kind: "message",
         T() {
-          return object18;
+          return object20;
         },
       },
     };
@@ -2096,18 +2246,18 @@ class ApplicationFrecency$Type extends MessageType14 {
     return tmp1;
   }
 }
-const prototype14 = ApplicationFrecency$Type.prototype;
-prototype14["create"] = function create(partialSettings) {
+const prototype15 = ApplicationFrecency$Type.prototype;
+prototype15["create"] = function create(partialSettings) {
   const obj = { applications: {} };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype14["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype15["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -2137,7 +2287,7 @@ prototype14["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -2147,7 +2297,7 @@ prototype14["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype14["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
+prototype15["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   let obj;
   let str;
@@ -2162,7 +2312,7 @@ prototype14["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object18.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object20.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = stringResult;
@@ -2179,22 +2329,22 @@ prototype14["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "";
   }
   if (obj == null) {
-    obj = object18.create();
+    obj = object20.create();
   }
   arg0[str] = obj;
 };
-prototype14["internalBinaryWrite"] = function internalBinaryWrite(applications, tag, writeUnknownFields) {
+prototype15["internalBinaryWrite"] = function internalBinaryWrite(applications, tag, writeUnknownFields) {
   const keys = Object.keys(applications.applications);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.LengthDelimited);
     let stringResult = tagResult1.string(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object18.internalBinaryWrite(
+    let internalBinaryWriteResult = object20.internalBinaryWrite(
       applications.applications[nextResult],
       tag,
       writeUnknownFields,
@@ -2206,14 +2356,14 @@ prototype14["internalBinaryWrite"] = function internalBinaryWrite(applications, 
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, applications, tag);
   }
   return tag;
 };
-const items12 = [
+const items13 = [
   {
     no: 1,
     name: "applications",
@@ -2222,14 +2372,14 @@ const items12 = [
     V: {
       kind: "message",
       T() {
-        return object18;
+        return object20;
       },
     },
   },
 ];
 const playedSoundFrecencyType = new PlayedSoundFrecency$Type(
   "discord_protos.discord_users.v1.ApplicationFrecency",
-  items12,
+  items13,
   tmp4,
   ApplicationFrecency$Type,
   "create",
@@ -2237,7 +2387,7 @@ const playedSoundFrecencyType = new PlayedSoundFrecency$Type(
   PlayedSoundFrecency$Type,
   "binaryReadMap1",
   "internalBinaryWrite",
-  items12,
+  items13,
   undefined,
   tmp,
   fn,
@@ -2245,7 +2395,6 @@ const playedSoundFrecencyType = new PlayedSoundFrecency$Type(
   GIFType,
   frecencyUserSettingsType,
   object,
-  object11,
   object12,
   object13,
   object14,
@@ -2255,10 +2404,12 @@ const playedSoundFrecencyType = new PlayedSoundFrecency$Type(
   object18,
   object19,
   object20,
+  object21,
+  object22,
   heardSoundFrecencyType,
 );
-const MessageType15 = fn(1197).MessageType;
-class GuildAndChannelFrecency$Type extends MessageType15 {
+const MessageType16 = fn(1198).MessageType;
+class GuildAndChannelFrecency$Type extends MessageType16 {
   constructor() {
     obj = {
       no: 1,
@@ -2268,7 +2419,7 @@ class GuildAndChannelFrecency$Type extends MessageType15 {
       V: {
         kind: "message",
         T() {
-          return object18;
+          return object20;
         },
       },
     };
@@ -2278,18 +2429,18 @@ class GuildAndChannelFrecency$Type extends MessageType15 {
     return tmp1;
   }
 }
-const prototype15 = GuildAndChannelFrecency$Type.prototype;
-prototype15["create"] = function create(partialSettings) {
+const prototype16 = GuildAndChannelFrecency$Type.prototype;
+prototype16["create"] = function create(partialSettings) {
   const obj = { guildAndChannels: {} };
   const _Object = Object;
-  _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, { enumerable: false, value: this });
+  _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
-    const result = _mod1197.reflectionMergePartial(this, obj, partialSettings);
-    const tmpResult = _mod1197;
+    const result = _mod1198.reflectionMergePartial(this, obj, partialSettings);
+    const tmpResult = _mod1198;
   }
   return obj;
 };
-prototype15["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
+prototype16["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnknownField, arg3) {
   const self = this;
   let obj = arg3;
   if (arg3 == null) {
@@ -2319,7 +2470,7 @@ prototype15["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           let skipResult = pos.skip(tmp6);
           if (false !== onRead) {
             if (true === onRead) {
-              onRead = _mod1197.UnknownFieldHandler.onRead;
+              onRead = _mod1198.UnknownFieldHandler.onRead;
             }
             let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
           }
@@ -2329,7 +2480,7 @@ prototype15["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   }
   return obj;
 };
-prototype15["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
+prototype16["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   const sum = pos.pos + pos.uint32();
   let obj;
   let str;
@@ -2345,7 +2496,7 @@ prototype15["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
       } else if (2 !== tmp7) {
         break;
       } else {
-        internalBinaryReadResult = object18.internalBinaryRead(pos, pos.uint32(), arg2);
+        internalBinaryReadResult = object20.internalBinaryRead(pos, pos.uint32(), arg2);
       }
       tmp2 = internalBinaryReadResult;
       tmp3 = str1;
@@ -2362,22 +2513,22 @@ prototype15["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
     str = "0";
   }
   if (obj == null) {
-    obj = object18.create();
+    obj = object20.create();
   }
   arg0[str] = obj;
 };
-prototype15["internalBinaryWrite"] = function internalBinaryWrite(guildAndChannels, tag, writeUnknownFields) {
+prototype16["internalBinaryWrite"] = function internalBinaryWrite(guildAndChannels, tag, writeUnknownFields) {
   const keys = Object.keys(guildAndChannels.guildAndChannels);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+    let tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
     let forkResult = tagResult.fork();
-    let tagResult1 = forkResult.tag(1, _mod1197.WireType.Bit64);
+    let tagResult1 = forkResult.tag(1, _mod1198.WireType.Bit64);
     let fixed64Result = tagResult1.fixed64(nextResult);
-    let tagResult2 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+    let tagResult2 = tag.tag(2, _mod1198.WireType.LengthDelimited);
     let forkResult1 = tagResult2.fork();
-    let internalBinaryWriteResult = object18.internalBinaryWrite(
+    let internalBinaryWriteResult = object20.internalBinaryWrite(
       guildAndChannels.guildAndChannels[nextResult],
       tag,
       writeUnknownFields,
@@ -2389,14 +2540,14 @@ prototype15["internalBinaryWrite"] = function internalBinaryWrite(guildAndChanne
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
-      onWrite = _mod1197.UnknownFieldHandler.onWrite;
+      onWrite = _mod1198.UnknownFieldHandler.onWrite;
     }
     const self = this;
     onWrite(this.typeName, guildAndChannels, tag);
   }
   return tag;
 };
-const items13 = [
+const items14 = [
   {
     no: 1,
     name: "guild_and_channels",
@@ -2405,21 +2556,21 @@ const items13 = [
     V: {
       kind: "message",
       T() {
-        return object18;
+        return object20;
       },
     },
   },
 ];
-const tmp20 = new "binaryReadMap1"(
+let tmp21 = new "binaryReadMap1"(
   "discord_protos.discord_users.v1.GuildAndChannelFrecency",
-  items13,
+  items14,
   tmp4,
   ApplicationFrecency$Type,
   "create",
   "internalBinaryRead",
   GuildAndChannelFrecency$Type,
   "binaryReadMap1",
-  items13,
+  items14,
   new.target,
   undefined,
   tmp,
@@ -2428,7 +2579,6 @@ const tmp20 = new "binaryReadMap1"(
   GIFType,
   frecencyUserSettingsType,
   object,
-  object11,
   object12,
   object13,
   object14,
@@ -2436,8 +2586,10 @@ const tmp20 = new "binaryReadMap1"(
   object16,
   object17,
   object18,
+  object19,
+  object20,
 );
-let closure_17 = tmp20;
+let closure_18 = tmp21;
 let size = fn(2);
 let result = size.fileFinishedImporting(
   "../discord_common/js/packages/protos/discord_protos/discord_users/v1/frecency_user_settings.tsx",
@@ -2446,16 +2598,17 @@ let result = size.fileFinishedImporting(
 export { GIFType };
 export const FrecencyUserSettings = frecencyUserSettingsType;
 export const FavoriteGIFs = object;
-export const FavoriteGIF = object11;
-export const FavoriteStickers = object12;
-export const StickerFrecency = object13;
-export const FavoriteEmojis = object14;
-export const PinnedEmojiPacks = object15;
-export const EmojiFrecency = object16;
-export const ApplicationCommandFrecency = object17;
-export const FrecencyItem = object18;
-export const FavoriteSoundboardSounds = object19;
-export const HeardSoundFrecency = object20;
+export const GIFCategory = object12;
+export const FavoriteGIF = object13;
+export const FavoriteStickers = object14;
+export const StickerFrecency = object15;
+export const FavoriteEmojis = object16;
+export const PinnedEmojiPacks = object17;
+export const EmojiFrecency = object18;
+export const ApplicationCommandFrecency = object19;
+export const FrecencyItem = object20;
+export const FavoriteSoundboardSounds = object21;
+export const HeardSoundFrecency = object22;
 export const PlayedSoundFrecency = heardSoundFrecencyType;
 export const ApplicationFrecency = playedSoundFrecencyType;
-export const GuildAndChannelFrecency = tmp20;
+export const GuildAndChannelFrecency = tmp21;

@@ -9,9 +9,9 @@ import TypingStore from "../../../../../../../stores/TypingStore.tsx";
 import UserStore from "../../../../../../../stores/UserStore.tsx";
 
 const require = fn;
-const MUTED_OPACITY_CONTENT = fn(5709).MUTED_OPACITY_CONTENT;
+const MUTED_OPACITY_CONTENT = fn(5773).MUTED_OPACITY_CONTENT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles((arg0) => {
   const avatar = {
     borderRadius: nativeDefault.radii.round,
@@ -48,7 +48,7 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
     muted = !channelSelected;
   }
   const tmpResult = closure_10(muted);
-  const REFRESH_MEDIUM_32 = channel(1187).AvatarSizes.REFRESH_MEDIUM_32;
+  const REFRESH_MEDIUM_32 = channel(1188).AvatarSizes.REFRESH_MEDIUM_32;
   dependencyMap = AuthenticationStore.getId();
   items = [TypingStore];
   stateFromStores = channel(504).useStateFromStores(items, () => {
@@ -124,8 +124,8 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
         isMobileOnline: stateFromStores3,
         isVROnline: stateFromStores4,
         status: null,
-        streaming: "2d0ce77f8f6cc65ea420222251d23e6b",
-        style: "en-GB.messages.2d0ce77f8f6cc65ea420222251d23e6b.compiled.messages",
+        streaming: "24a5231183ec0e9b5d2b7e037fbffe5f",
+        style: "es-419.messages.24a5231183ec0e9b5d2b7e037fbffe5f.compiled.messages",
         size: "jsona",
         animate: "VOICE_CATEGORY_EXPAND",
         typing: null,
@@ -141,15 +141,15 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
       obj7.size = REFRESH_MEDIUM_32;
       obj7.animate = stateFromStores1;
       obj7.typing = stateFromStores;
-      tmp11Result = jsx(tmp3(1187).Avatar, {
+      tmp11Result = jsx(tmp3(1188).Avatar, {
         user: stateFromStores2,
         avatarDecoration: stateFromStores2.avatarDecoration,
         guildId: "Date",
         isMobileOnline: stateFromStores3,
         isVROnline: stateFromStores4,
         status: null,
-        streaming: "2d0ce77f8f6cc65ea420222251d23e6b",
-        style: "en-GB.messages.2d0ce77f8f6cc65ea420222251d23e6b.compiled.messages",
+        streaming: "24a5231183ec0e9b5d2b7e037fbffe5f",
+        style: "es-419.messages.24a5231183ec0e9b5d2b7e037fbffe5f.compiled.messages",
         size: "jsona",
         animate: "VOICE_CATEGORY_EXPAND",
         typing: null,

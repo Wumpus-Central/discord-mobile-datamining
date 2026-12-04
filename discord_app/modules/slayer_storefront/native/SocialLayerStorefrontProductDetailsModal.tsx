@@ -264,11 +264,11 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
   c12 = undefined;
   const tmp = closure_18();
   dependencyMap = tmp;
-  const rect = analyticsLocations(1632)();
-  const isScreenLandscape = skuId(9855).useIsScreenLandscape();
-  let obj = skuId(9855);
-  const mobileStoreFront = analyticsLocations(10003).useMobileStoreFront();
-  let obj2 = analyticsLocations(10003);
+  const rect = analyticsLocations(1633)();
+  const isScreenLandscape = skuId(9918).useIsScreenLandscape();
+  let obj = skuId(9918);
+  const mobileStoreFront = analyticsLocations(10067).useMobileStoreFront();
+  let obj2 = analyticsLocations(10067);
   items = [trackPDPClick];
   const stateFromStores = skuId(504).useStateFromStores(items, () => SKUStore.get(skuId));
   let obj3 = skuId(504);
@@ -283,13 +283,13 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
   if (stateFromStores != null) {
     applicationId1 = stateFromStores.applicationId;
   }
-  const getOrFetchApplication = skuId(7575).useGetOrFetchApplication(applicationId1);
+  const getOrFetchApplication = skuId(7640).useGetOrFetchApplication(applicationId1);
   let tmp13 = getOrFetchApplication;
-  const obj5 = skuId(7575);
+  const obj5 = skuId(7640);
   if (getOrFetchApplication == null) {
     tmp13 = null;
   }
-  const tmp2Result = analyticsLocations(7572);
+  const tmp2Result = analyticsLocations(7637);
   const items2 = [skuAssets];
   stateFromStores2 = skuId(504).useStateFromStores(items2, () => skuAssets.getSkuAssets());
   const items3 = [stateFromStores];
@@ -305,7 +305,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     const items1 = [...items, AnalyticsLocationDefault.SLAYER_STOREFRONT_NATIVE_PDP];
     return items1;
   }, items4);
-  analyticsLocations(5681)(() => {
+  analyticsLocations(5745)(() => {
     const obj2 = {
       location_stack: memo1,
       type: SocialLayerStorefrontNativeActionCreators.SOCIAL_LAYER_STOREFRONT_PRODUCT_DETAILS_MODAL_KEY,
@@ -332,7 +332,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       sku_id: skuId,
       guild_id: true,
       application_id: true,
-      cta_type: "overshootClamping",
+      cta_type: "_installSetStateHooks",
       location_stack: null,
     };
     let applicationId;
@@ -542,19 +542,19 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     }
     obj = BillingPlatformUtils;
   }, items9);
-  const OTPACOMOrderExperiment = tmp4(8621).OTPACOMOrderExperiment;
+  const OTPACOMOrderExperiment = tmp4(8686).OTPACOMOrderExperiment;
   let enabled = OTPACOMOrderExperiment.useConfig({ location: "SocialLayerStorefrontProductDetailsModal" }).enabled;
   const tmp16Result6 = mobileStoreFront(stateFromStores.useState(0), 2);
-  let isAndroidSlayerOTPOrdersEnabled = skuId(10332).useIsAndroidSlayerOTPOrdersEnabled(
+  let isAndroidSlayerOTPOrdersEnabled = skuId(10398).useIsAndroidSlayerOTPOrdersEnabled(
     "SocialLayerStorefrontProductDetailsModal",
   );
-  const tmp42 = analyticsLocations(10333)(stateFromStores, false);
-  const tmp4Result9 = skuId(10332);
+  const tmp42 = analyticsLocations(10399)(stateFromStores, false);
+  const tmp4Result9 = skuId(10398);
   const items10 = [tmp7];
   const stateFromStores3 = skuId(504).useStateFromStores(items10, () => SKUStore.isFetchingGoogleSkuIds(skuId));
   const tmp4Result10 = skuId(504);
-  const tmp44 = skuId(2189).isGooglePlayBillingSupported() && null == tmp42 && stateFromStores3;
-  const tmp4Result11 = skuId(2189);
+  const tmp44 = skuId(2190).isGooglePlayBillingSupported() && null == tmp42 && stateFromStores3;
+  const tmp4Result11 = skuId(2190);
   if (tmp4Result12.isIOS()) {
     let GOOGLE = tmp45.APPLE_ADVANCED_COMMERCE;
     let tmp46 = tmp45;
@@ -585,7 +585,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     const items11 = [skuId];
     obj6.skuIds = items11;
     obj6.initialExternalGatewayFacet = tmp42;
-    obj6.onOrderRetryCancellation = tmp4(10325).closeSocialLayerStorefrontProductDetailsModal;
+    obj6.onOrderRetryCancellation = tmp4(10392).closeSocialLayerStorefrontProductDetailsModal;
     const obj8 = {
       is_gift: false,
       location_stack: memo1,
@@ -619,19 +619,19 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       onPurchaseComplete: callback2,
       onPurchaseError: callback1,
     };
-    obj6.children = closure_14(tmp4(10336).HeadlessSlayerStorefrontPurchaseRunner, obj9);
-    tmp48Result = closure_14(tmp2(10334), obj6, skuId);
-    const tmp2Result2 = tmp2(10334);
+    obj6.children = closure_14(tmp4(10402).HeadlessSlayerStorefrontPurchaseRunner, obj9);
+    tmp48Result = closure_14(tmp2(10400), obj6, skuId);
+    const tmp2Result2 = tmp2(10400);
   }
   const items12 = [skuId, memo1, trackPDPClick];
   if (null == stateFromStores) {
     return null;
   } else {
-    let result = tmp4(7659).isSlayerSkuAvailableOnThisPlatform(stateFromStores);
-    const intl4 = tmp4(1112).intl;
-    const stringResult = intl4.string(tmp4(1112).t.boqtTA);
-    const tmp4Result13 = tmp4(7659);
-    let result1 = tmp4(2189).isSocialLayerStorefrontGiftingSupported();
+    let result = tmp4(7724).isSlayerSkuAvailableOnThisPlatform(stateFromStores);
+    const intl4 = tmp4(1113).intl;
+    const stringResult = intl4.string(tmp4(1113).t.boqtTA);
+    const tmp4Result13 = tmp4(7724);
+    let result1 = tmp4(2190).isSocialLayerStorefrontGiftingSupported();
     if (null != tmp26) {
       const obj10 = { mediaItem: tmp26, landscape: isScreenLandscape };
       let tmp54 = closure_14(HeroMedia, obj10);
@@ -639,12 +639,12 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       tmp54 = null;
       if (null != memo) {
         const obj11 = { sku: stateFromStores };
-        tmp54 = closure_14(tmp2(8756), obj11);
+        tmp54 = closure_14(tmp2(8819), obj11);
       }
     }
     let tmp58 = null;
     if (stateFromStores.exclusive) {
-      const obj12 = { style: tmp.exclusiveBadgeContainer, children: closure_14(tmp4(10339).ExclusiveBadge, {}) };
+      const obj12 = { style: tmp.exclusiveBadgeContainer, children: closure_14(tmp4(10405).ExclusiveBadge, {}) };
       tmp58 = closure_14(memo1, obj12);
     }
     let tmp61 = null;
@@ -681,9 +681,9 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
         includeFontPadding: true,
         children: null,
       };
-      const intl = tmp4(1112).intl;
-      obj18.children = intl.string(tmp2(4226).gndWN7);
-      tmp70Result = closure_14(tmp4(5672).Text, obj18);
+      const intl = tmp4(1113).intl;
+      obj18.children = intl.string(tmp2(4240).gndWN7);
+      tmp70Result = closure_14(tmp4(5736).Text, obj18);
     }
     items14[1] = tmp70Result;
     const obj19 = { style: tmp.footerButtonRow, children: null };
@@ -703,21 +703,21 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     }
     obj21.disabled = tmp74;
     obj21.onPress = callback3;
-    obj20.children = closure_14(tmp4(5686).Button, obj21);
+    obj20.children = closure_14(tmp4(5750).Button, obj21);
     const items15 = [closure_14(memo1, obj20)];
     if (result1) {
       const obj22 = {
-        icon: tmp2(8541),
+        icon: tmp2(8606),
         variant: "primary",
         size: "lg",
         disabled: tmp29,
         accessibilityLabel: null,
         onPress: null,
       };
-      const intl2 = tmp4(1112).intl;
-      obj22.accessibilityLabel = intl2.string(tmp4(1112).t.QAZA5f);
+      const intl2 = tmp4(1113).intl;
+      obj22.accessibilityLabel = intl2.string(tmp4(1113).t.QAZA5f);
       obj22.onPress = tmp53;
-      result1 = closure_14(tmp4(8003).IconButton, obj22);
+      result1 = closure_14(tmp4(8068).IconButton, obj22);
     }
     items15[1] = result1;
     obj19.children = items15;
@@ -725,7 +725,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     if (result) {
       const obj23 = { style: tmp.legalCopy, children: null };
       const obj24 = { shouldAppendDisclaimer: false === tmp2Result(tmp13).hasAlreadyLinked };
-      const mobileFinePrintMessageForApplication = tmp4(10342).getMobileFinePrintMessageForApplication(
+      const mobileFinePrintMessageForApplication = tmp4(10408).getMobileFinePrintMessageForApplication(
         getOrFetchApplication,
         stringResult,
         obj24,
@@ -738,13 +738,13 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
         ),
       );
       result = closure_14(tmp69, obj23);
-      const tmp4Result15 = tmp4(10342);
+      const tmp4Result15 = tmp4(10408);
     }
     items14[3] = result;
     obj15.children = items14;
     const tmp68Result = closure_15(memo1, obj15);
     const items16 = [tmp.container];
-    const tmp4Result14 = tmp4(2189);
+    const tmp4Result14 = tmp4(2190);
     let num3 = 0;
     if (!tmp4Result16.isIOS()) {
       num3 = rect.top;
@@ -756,16 +756,16 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     const items17 = [tmp48Result, , ,];
     const obj27 = { style: tmp.header, children: null };
     const obj28 = {
-      onPress: tmp4(10325).closeSocialLayerStorefrontProductDetailsModal,
+      onPress: tmp4(10392).closeSocialLayerStorefrontProductDetailsModal,
       backImage() {
         return gesture(XSmallIcon.XSmallIcon, { size: "md", style: closeButtonIcon.closeButtonIcon });
       },
       accessibilityLabel: null,
       displayMode: "minimal",
     };
-    const intl3 = tmp4(1112).intl;
-    obj28.accessibilityLabel = intl3.string(tmp4(1112).t.cpT0Cq);
-    const items18 = [closure_14(tmp4(6794).HeaderBackButton, obj28)];
+    const intl3 = tmp4(1113).intl;
+    obj28.accessibilityLabel = intl3.string(tmp4(1113).t.cpT0Cq);
+    const items18 = [closure_14(tmp4(6859).HeaderBackButton, obj28)];
     const obj29 = {
       variant: "heading-lg/semibold",
       color: "mobile-text-heading-primary",
@@ -777,7 +777,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       name = getOrFetchApplication.name;
     }
     obj29.children = name;
-    items18[1] = closure_14(tmp4(5672).Heading, obj29);
+    items18[1] = closure_14(tmp4(5736).Heading, obj29);
     obj27.children = items18;
     items17[1] = closure_15(memo1, obj27);
     const obj30 = { style: tmp.scrollContainer, children: null };
@@ -786,7 +786,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       const obj31 = { style: stateFromStores2.absoluteFill, colors: null, pointerEvents: "none" };
       const items19 = [closure_16, closure_17];
       obj31.colors = items19;
-      exclusive = closure_14(tmp2(5699), obj31);
+      exclusive = closure_14(tmp2(5763), obj31);
     }
     const items20 = [exclusive];
     if (isScreenLandscape) {
@@ -838,11 +838,11 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     obj25.children = items17;
     return closure_15(memo1, obj25);
   }
-  tmp4Result12 = skuId(1380);
+  tmp4Result12 = skuId(1381);
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const SlayerShopPDPCTAType = fn(10328).SlayerShopPDPCTAType;
+const SlayerShopPDPCTAType = fn(10394).SlayerShopPDPCTAType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, PaymentGateways: closure_12, PriceSetAssignmentPurchaseTypes: map1 } = Constants);
 const jsxProd = fn(21);
@@ -854,7 +854,7 @@ let n = n_mod;
 const alphaResult = n(nativeDefault.unsafe_rawColors.BRAND_500).alpha(0.25);
 const importDefaultResult1Result = n(nativeDefault.unsafe_rawColors.BRAND_500);
 let closure_17 = n(nativeDefault.unsafe_rawColors.BRAND_500).alpha(0).hex();
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   container: { flex: 1 },
   header: null,
@@ -892,7 +892,7 @@ let obj = {
 };
 const alphaResult1 = n(nativeDefault.unsafe_rawColors.BRAND_500).alpha(0);
 obj.header = {
-  height: fn(6845).NAV_BAR_HEIGHT,
+  height: fn(6910).NAV_BAR_HEIGHT,
   flexDirection: "row",
   alignItems: "center",
   paddingHorizontal: nativeDefault.space.PX_8,
@@ -902,7 +902,7 @@ obj.header = {
 };
 obj.headerTitle = { flexShrink: 1 };
 let obj2 = {
-  height: fn(6845).NAV_BAR_HEIGHT,
+  height: fn(6910).NAV_BAR_HEIGHT,
   flexDirection: "row",
   alignItems: "center",
   paddingHorizontal: nativeDefault.space.PX_8,
@@ -985,15 +985,15 @@ obj.legalCopy = { display: "flex", flexDirection: "column", gap: nativeDefault.s
 let obj19 = { display: "flex", flexDirection: "column", gap: nativeDefault.space.PX_4 };
 obj.hero = {
   marginHorizontal: nativeDefault.space.PX_16,
-  height: fn(10329).MOBILE_HERO_HEIGHT_PX,
+  height: fn(10395).MOBILE_HERO_HEIGHT_PX,
   borderRadius: nativeDefault.radii.md,
   overflow: "hidden",
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
-obj.heroLandscape = { flex: 1, minHeight: 140, height: "d" };
+obj.heroLandscape = { flex: 1, minHeight: 140, height: "applicationId" };
 let obj20 = {
   marginHorizontal: nativeDefault.space.PX_16,
-  height: fn(10329).MOBILE_HERO_HEIGHT_PX,
+  height: fn(10395).MOBILE_HERO_HEIGHT_PX,
   borderRadius: nativeDefault.radii.md,
   overflow: "hidden",
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,

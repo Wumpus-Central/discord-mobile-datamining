@@ -16,7 +16,7 @@ function headerTitle() {
 function headerRight() {
   return null;
 }
-let closure_9 = fn(7368).GuildOnboardingModalStates;
+let closure_9 = fn(7433).GuildOnboardingModalStates;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Routes: closure_11 } = Constants);
 const jsx = fn(21).jsx;
@@ -34,7 +34,7 @@ export default function GuildOnboardingModal(guildId) {
   let callback;
   items = [stateFromStores];
   stateFromStores = guildId(onClose[16]).useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(guildId);
+    const guild = GuildStore.getGuild(guildId);
     let tmp2 = null != guild;
     if (tmp2) {
       const features = guild.features;

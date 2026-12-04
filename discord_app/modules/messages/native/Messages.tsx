@@ -878,7 +878,7 @@ class MessagesConnected {
           let obj4 = channel(id[93]);
           if (obj4.isVoiceChannelInvite(tmp3)) {
             id = tmp3.channel.id;
-            guild = tmp3.guild;
+            let guild = tmp3.guild;
             let id2;
             if (guild != null) {
               id2 = guild.id;
@@ -1138,7 +1138,7 @@ class MessagesConnected {
     return tmp127(tmp26Result, obj1);
   }
 }
-const PollsInteractionStore = fn(11581);
+const PollsInteractionStore = fn(11648);
 ({ useChannelPollInteractions: closure_28, useMessagePollInteractions: closure_29 } = PollsInteractionStore);
 const Constants = fn(1071);
 ({
@@ -1148,8 +1148,8 @@ const Constants = fn(1071);
   MessageTypes: closure_62,
   Permissions: closure_63,
 } = Constants);
-let closure_64 = fn(11333).GameOrganizationInviteStates;
-const PremiumConstants = fn(1390);
+let closure_64 = fn(11400).GameOrganizationInviteStates;
+const PremiumConstants = fn(1391);
 ({ PREMIUM_TIER_2_REFERRAL_TRIAL_ID: closure_65, PremiumTypes: closure_66 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_67, jsxs: closure_68 } = jsxProd);

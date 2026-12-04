@@ -5,7 +5,7 @@ import AnalyticsUtilsDefault from "../utils/AnalyticsUtils.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import FlagUtils from "../../discord_common/js/shared/utils/FlagUtils.tsx";
 import errors_V6OrEarlierAPIErrorDefault from "../errors/V6OrEarlierAPIError.tsx";
-import _modDef5470 from "../../_runtime/metro/05470__.js";
+import _modDef5534 from "../../_runtime/metro/05534__.js";
 import InviteCodeUtils from "../modules/instant_invite/InviteCodeUtils.tsx";
 import InviteTargetTypes from "../../discord_common/js/shared/shared-constants/InviteTargetTypes.tsx";
 import AgeGateModalActionCreators from "../modules/age_gate/AgeGateModalActionCreators.tsx";
@@ -52,7 +52,7 @@ function generateAcceptInviteOptions(target_type) {
   } else if (InviteTargetTypes.InviteTargetTypes.ROLE_SUBSCRIPTIONS_PURCHASE === target_type) {
     obj.targetType = target_type.target_type;
   }
-  guild = target_type.guild;
+  const guild = target_type.guild;
   let id2;
   if (guild != null) {
     id2 = guild.id;
@@ -494,16 +494,16 @@ function trackInviteServerClicked(id3, accept, items1) {
   obj2.location_stack = tmp;
   AnalyticsUtilsDefault.track(constants3.INVITE_SERVER_CLICKED, obj2);
 }
-fn(5724).addPostConnectionCallback;
-let closure_7 = fn(5782).isGuildScheduledEventActive;
-const ChannelRecord = fn(5007);
+fn(5788).addPostConnectionCallback;
+let closure_7 = fn(5846).isGuildScheduledEventActive;
+const ChannelRecord = fn(5071);
 ({ isGuildTextChannelType: closure_8, isGuildVocalChannelOrVocalThreadType: closure_9, createChannelRecord: closure_10, ChannelRecordBase: closure_11, getAccessPermissions: closure_12 } = ChannelRecord);
 const Constants = fn(1071);
 ({ Endpoints: closure_24, ChannelTypes: closure_25, Routes: closure_26, ME: closure_27, RPCCommands: closure_28, GuildFeatures: closure_29, AnalyticEvents: closure_30, UserFlags: closure_31, Permissions: closure_32, AbortCodes: items } = Constants);
 const AgeGateSource = fn(1096).AgeGateSource;
-const StaticChannelRoute = fn(5010).StaticChannelRoute;
-const StreamTypes = fn(5729).StreamTypes;
-const STAGE_INVITE_STATE_KEY = fn(5985).STAGE_INVITE_STATE_KEY;
+const StaticChannelRoute = fn(5074).StaticChannelRoute;
+const StreamTypes = fn(5793).StreamTypes;
+const STAGE_INVITE_STATE_KEY = fn(6049).STAGE_INVITE_STATE_KEY;
 let invite = "invite";
 let c39 = null;
 const size = fn(2);
@@ -540,12 +540,12 @@ export default {
                     closure_2 = closure_1_2;
                     if (obj.isDispatching()) {
                       let resolved = Promise.resolve();
-                      let nextPromise = resolved.then(/* F94084 */ function() { ... });
+                      let nextPromise = resolved.then(/* F94349 */ function() { ... });
                     } else {
                       let obj2 = { type: "INVITE_RESOLVE", code: closure_1_0 };
                       closure_2_1(closure_2_3[39]).dispatch(obj2);
                       let tmp4Result = closure_2_1(closure_2_3[39]);
-                      nextPromise = closure_2_1(closure_2_3[40])(closure_1_0, closure_1_1, closure_1_2).then(/* F94085 */ function() { ... });
+                      nextPromise = closure_2_1(closure_2_3[40])(closure_1_0, closure_1_1, closure_1_2).then(/* F94350 */ function() { ... });
                       let promise = closure_2_1(closure_2_3[40])(closure_1_0, closure_1_1, closure_1_2);
                     }
                     return nextPromise;
@@ -617,7 +617,7 @@ export default {
       const obj2 = { type: "INVITE_RESOLVE", code };
       tmp(572).dispatch(obj2);
       const tmpResult = tmp(572);
-      nextPromise = tmp(14845)(code, arg1, arg2).then((result) => {
+      nextPromise = tmp(14915)(code, arg1, arg2).then((result) => {
         ({ invite, code } = result);
         if (null != invite) {
           const obj2 = { type: "INVITE_RESOLVE_SUCCESS", invite, code };
@@ -630,7 +630,7 @@ export default {
         }
         return { invite, code };
       });
-      const promise = tmp(14845)(code, arg1, arg2);
+      const promise = tmp(14915)(code, arg1, arg2);
     }
     return nextPromise;
   },
@@ -709,7 +709,7 @@ export default {
               if (0 === length) {
                 delete tmp6[tmp4];
               }
-              const HTTP = closure_0(1286).HTTP;
+              const HTTP = closure_0(1287).HTTP;
               const request = { url: closure_1_24.INSTANT_INVITES(closure_0), body: obj4, context: null, rejectWithError: true };
               const obj6 = { location: _location };
               request.context = obj6;
@@ -723,7 +723,7 @@ export default {
             closure_128_1 = _location;
             const obj8 = { type: "INSTANT_INVITE_CREATE_FAILURE", channelId: closure_129_0 };
             tmp3(572).dispatch(obj8);
-            const tmp30 = new tmp3(5826)(closure_128_1);
+            const tmp30 = new tmp3(5890)(closure_128_1);
             throw tmp30;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -815,13 +815,13 @@ export default {
                 }
                 dependencyMap = 3;
               } else {
-                const HTTP = _location(1286).HTTP;
+                const HTTP = _location(1287).HTTP;
                 const obj4 = { url: constants.FRIEND_INVITES, context: null, rejectWithError: null };
                 const obj7 = { location: _location };
                 obj4.context = obj7;
-                obj4.rejectWithError = _location(1286).rejectWithMigratedError();
+                obj4.rejectWithError = _location(1287).rejectWithMigratedError();
                 value = HTTP.get(obj4);
-                const obj5 = _location(1286);
+                const obj5 = _location(1287);
                 const obj8 = { type: "FRIEND_INVITES_FETCH_REQUEST", requestedAt: null };
                 const _Date = Date;
                 const date = new Date();
@@ -864,7 +864,7 @@ export default {
     let obj = arg0;
     DispatcherDefault.dispatch({ type: "FRIEND_INVITE_CREATE_REQUEST" });
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: dependencyMap2.FRIEND_INVITES, body: null, context: null, rejectWithError: null };
+    const request = { url: dependencyMap.FRIEND_INVITES, body: null, context: null, rejectWithError: null };
     if (arg0 == null) {
       obj = {};
     }
@@ -884,7 +884,7 @@ export default {
   revokeFriendInvites() {
     DispatcherDefault.dispatch({ type: "FRIEND_INVITE_REVOKE_REQUEST" });
     const HTTP = HTTPUtils.HTTP;
-    const obj2 = { url: dependencyMap2.FRIEND_INVITES, context: { location: location }, rejectWithError: null };
+    const obj2 = { url: dependencyMap.FRIEND_INVITES, context: { location: location }, rejectWithError: null };
     const obj3 = { location: location };
     obj2.rejectWithError = HTTPUtils.rejectWithMigratedError();
     return HTTP.del(obj2).then((invites) => {
@@ -893,16 +893,16 @@ export default {
   },
   revokeFriendInvite(arg0) {
     const HTTP = HTTPUtils.HTTP;
-    const obj = { url: dependencyMap2.INVITE(arg0), rejectWithError: HTTPUtils.rejectWithMigratedError() };
+    const obj = { url: dependencyMap.INVITE(arg0), rejectWithError: HTTPUtils.rejectWithMigratedError() };
     return HTTP.del(obj);
   },
   fetchFriendMembers(arg0) {
     closure_0 = arg0;
     return (async () => {
-      await tmp3(5824).get({
+      await tmp3(5888).get({
         url: closure_1_24.INVITE_FRIEND_MEMBERS(code),
         trackedActionData: {
-          event: code(1265).NetworkActionNames.INVITE_FRIEND_MEMBERS_FETCH,
+          event: code(1266).NetworkActionNames.INVITE_FRIEND_MEMBERS_FETCH,
           properties(body) {
             const obj2 = { code, friend_count: null };
             let num;
@@ -948,11 +948,11 @@ export default {
     const code = invite.code;
     const channel = invite.channel;
     const obj2 = { url: closure_24.INVITE(code), oldFormErrors: true, trackedActionData: null, rejectWithError: null };
-    const obj = channel(5824);
-    obj2.trackedActionData = { event: code(1265).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
-    const obj3 = { event: code(1265).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
-    obj2.rejectWithError = code(1286).rejectWithMigratedError();
-    const obj4 = code(1286);
+    const obj = channel(5888);
+    obj2.trackedActionData = { event: code(1266).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
+    const obj3 = { event: code(1266).NetworkActionNames.INVITE_REVOKE, properties: { uses: invite.uses, max_uses: invite.maxUses, max_age: invite.maxAge, invite_type: invite.type } };
+    obj2.rejectWithError = code(1287).rejectWithMigratedError();
+    const obj4 = code(1287);
     return obj.delete(obj2).then(() => {
       DispatcherDefault.dispatch({ type: "INSTANT_INVITE_REVOKE_SUCCESS", code, channelId: channel.id });
     });
@@ -1071,7 +1071,7 @@ export default {
                   const guild_id = obj6.guild_id;
                   id = guild_id;
                   if (guild_id == null) {
-                    guild = obj6.guild;
+                    const guild = obj6.guild;
                     id = undefined;
                     if (guild != null) {
                       id = guild.id;
@@ -1164,7 +1164,7 @@ export default {
         if (code1 === constants5.USER_GUILD_JOIN_AGE_RESTRICTED_IOS_DISALLOWED) {
           let id;
           if (invite != null) {
-            guild = invite.guild;
+            const guild = invite.guild;
             if (guild != null) {
               id = guild.id;
             }
@@ -1848,27 +1848,27 @@ export default {
         hasItem = features.includes(constants2.HUB);
       }
       if (hasItem) {
-        obj(14848).onOpenHubInvite(flags);
-        const obj6 = obj(14848);
+        obj(14918).onOpenHubInvite(flags);
+        const obj6 = obj(14918);
       }
     }
     let num = flags.flags;
     if (num == null) {
       num = 0;
     }
-    let hasFlagResult = dMFromUserId(1406).hasFlag(num, dMFromUserId(7902).GuildInviteFlags.IS_GUEST_INVITE);
+    let hasFlagResult = dMFromUserId(1407).hasFlag(num, dMFromUserId(7967).GuildInviteFlags.IS_GUEST_INVITE);
     if (!hasFlagResult) {
-      hasFlagResult = tmp6(1406).hasFlag(num, tmp6(7902).GuildInviteFlags.IS_APPLICATION_BYPASS);
-      const tmp6Result = tmp6(1406);
+      hasFlagResult = tmp6(1407).hasFlag(num, tmp6(7967).GuildInviteFlags.IS_APPLICATION_BYPASS);
+      const tmp6Result = tmp6(1407);
     }
     if (null != guild) {
       if (!hasFlagResult) {
         if (flags.new_member) {
           if (tmp6Result3.inviteGuildHasPendingMemberDisabledVerification(guild)) {
-            const result1 = tmp6(14849).openVerificationModalOrTransitionToApplication(guild.id);
-            const tmp6Result4 = tmp6(14849);
+            const result1 = tmp6(14919).openVerificationModalOrTransitionToApplication(guild.id);
+            const tmp6Result4 = tmp6(14919);
           }
-          tmp6Result3 = tmp6(14849);
+          tmp6Result3 = tmp6(14919);
         }
       }
     }
@@ -2220,7 +2220,7 @@ export default {
         return true;
       });
     }
-    const obj2 = dMFromUserId(1406);
+    const obj2 = dMFromUserId(1407);
   },
   openNativeAppModal(inviteKey) {
     const result = InviteCodeUtils.parseExtraDataFromInviteKey(inviteKey);
@@ -2274,21 +2274,21 @@ export default {
       targetChannelId = result.targetChannelId;
     }
     DispatcherDefault.dispatch({ type: "INVITE_APP_OPENING", code });
-    if (null != _modDef5470.ua) {
-      const formatted = _modDef5470.ua.toLowerCase();
+    if (null != _modDef5534.ua) {
+      const formatted = _modDef5534.ua.toLowerCase();
       if (formatted.indexOf("googlebot") > -1) {
         const obj6 = { type: "INVITE_APP_NOT_OPENED", code };
         DispatcherDefault.dispatch(obj6);
         const tmp7Result = DispatcherDefault;
       }
     }
-    const os = _modDef5470.os;
+    const os = _modDef5534.os;
     let family;
     if (os != null) {
       family = os.family;
     }
     if ("Android" !== family) {
-      const os2 = _modDef5470.os;
+      const os2 = _modDef5534.os;
       let family1;
       if (os2 != null) {
         family1 = os2.family;
@@ -2332,9 +2332,9 @@ export default {
       const obj4 = require("DynamicLinkTemplates");
     }
     let obj3 = { type: "INVITE_APP_OPENING", code };
-    const attemptId = tmp18(14851).generateAttemptId();
+    const attemptId = tmp18(14921).generateAttemptId();
     inviteType = undefined;
-    const tmp18Result = tmp18(14851);
+    const tmp18Result = tmp18(14921);
     if (inviteType != null) {
       inviteType = inviteType.inviteType;
     }
@@ -2364,12 +2364,12 @@ export default {
     const tmp7Result5 = generateDynamicLinkDefault;
     const obj8 = { fingerprint: null, attempt_id: null, source: null, invite_code: null };
     const tmp7Result6 = AnalyticsUtilsDefault;
-    obj8.fingerprint = tmp18(1255).maybeExtractId(fingerprint);
+    obj8.fingerprint = tmp18(1256).maybeExtractId(fingerprint);
     obj8.attempt_id = attemptId;
     obj8.source = invite;
     obj8.invite_code = baseCode;
     tmp7Result6.track(constants3.DEEP_LINK_CLICKED, obj8);
-    const tmp18Result2 = tmp18(1255);
+    const tmp18Result2 = tmp18(1256);
   },
   setReceivedInstallationIdForInviteCode(inviteCode, receivedInstallationId) {
     DispatcherDefault.dispatch({ type: "INSTANT_INVITE_RECEIVED_INSTALLATION_ID_SET", inviteCode, receivedInstallationId });

@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/create/ConjureCreateErrors.tsx
 import Constants from "../../../Constants.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4370 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const AbortCodes = Constants.AbortCodes;
@@ -59,12 +59,12 @@ export function getConjureCreateErrorMessage(reason) {
   }
   if ("project_limit" === str) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4356["lh+h/p"]);
+    return intl3.string(_modDef4370["lh+h/p"]);
   } else if ("rate_limited" === str) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4356.zBENJU);
+    return intl2.string(_modDef4370.zBENJU);
   } else {
     const intl = util.intl;
-    return intl.string(_modDef4356["9m86fn"]);
+    return intl.string(_modDef4370["9m86fn"]);
   }
 }

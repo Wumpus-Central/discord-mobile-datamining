@@ -1,12 +1,12 @@
 // discord_app/modules/premium/powerups/hooks/useGuildPowerupCardFooterConfig.tsx
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled.tsx";
 import usePowerupActiveStatusDefault from "usePowerupActiveStatus.tsx";
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled.tsx";
 import GuildStore from "../../../../stores/GuildStore.tsx";
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8419);
+const GuildPowerupsConstants = fn(8484);
 ({
   GUILD_POWERUP_CONFIGURABLE_SKUS_DESKTOP,
   GUILD_POWERUP_CONFIGURABLE_SKUS_MOBILE: closure_4,
@@ -24,7 +24,7 @@ export default function useGuildPowerupCardFooterConfig(arg0, skuId) {
   const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let hasItem;
       if (guild != null) {
         const features = guild.features;

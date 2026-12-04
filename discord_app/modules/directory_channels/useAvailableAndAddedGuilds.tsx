@@ -32,7 +32,7 @@ export default function useAvailableAndAddedGuilds(arg0, arg1) {
       flattenedGuildIds = flattenedGuildIds.getFlattenedGuildIds();
       items = [];
       const item = flattenedGuildIds.forEach((item) => {
-        guild = GuildStore.getGuild(item);
+        const guild = GuildStore.getGuild(item);
         let canResult = null != guild;
         if (canResult) {
           canResult = PermissionStore.can(Permissions.ADMINISTRATOR, guild);

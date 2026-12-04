@@ -6,9 +6,9 @@ import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.nati
 import AppAnalyticsUtils from "../../../app_analytics/AppAnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useIsWindowLargeDefault from "../../../screen/native/useIsWindowLarge.tsx";
-import _modDef8820 from "../../../../../_runtime/metro/08820__.js";
-import PaginationDefault from "../../../../../_runtime/10285_Pagination.js";
-import _modDef11693 from "../../../../../_runtime/metro/11693__.js";
+import _modDef8883 from "../../../../../_runtime/metro/08883__.js";
+import PaginationDefault from "../../../../../_runtime/10352_Pagination.js";
+import _modDef11760 from "../../../../../_runtime/metro/11760__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -19,7 +19,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Dimensions, ScrollView: closure_6 } = get_ActivityIndicator);
-const GuildSettingsRoleConstants = fn(20665);
+const GuildSettingsRoleConstants = fn(20737);
 ({
   PermissionTemplateTypes: closure_9,
   PermissionTemplates: closure_10,
@@ -30,7 +30,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 let width = Dimensions.get("window").width;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 },
   carousel: { flex: 1 },
@@ -132,10 +132,10 @@ export default function GuildSettingsRoleTemplate(arg0) {
   }, items);
   let items1 = [
     closure_18,
-    require("../../../../../_runtime/metro/01657__.js").interpolate,
+    require("../../../../../_runtime/metro/01658__.js").interpolate,
     tmp10,
     bound,
-    require("../../../../../_runtime/metro/01657__.js").Extrapolation,
+    require("../../../../../_runtime/metro/01658__.js").Extrapolation,
     num,
   ];
   _require = undefined;
@@ -190,7 +190,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
     accessible: false,
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
-    children: closure_14(_modDef8820, {
+    children: closure_14(_modDef8883, {
       maximumValue: values.length - 1,
       minimumTrackTintColor: values[value].color,
       minimumValue: constants.COSMETIC,
@@ -301,7 +301,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
           const obj = { style: c3.templateContent, children: null };
           items = [
             gesture(native.Icon, {
-              source: _modDef11693,
+              source: _modDef11760,
               size: native.IconSizes.MEDIUM,
               color: nativeDefault.unsafe_rawColors.GREEN_360,
             }),
@@ -326,7 +326,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
           const obj2 = { location_page, template_name: key };
           const merged = Object.assign(AppAnalyticsUtils.collectGuildAnalyticsMetadata(c2));
           obj.track(constants2.ROLE_TEMPLATE_SELECTED, obj2);
-          guild = GuildStore.getGuild(c2);
+          const guild = GuildStore.getGuild(c2);
           if (null != guild) {
             const features = guild.features;
             if (features.has(constants3.COMMUNITY)) {

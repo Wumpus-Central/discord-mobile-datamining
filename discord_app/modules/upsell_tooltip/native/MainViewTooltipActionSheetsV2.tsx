@@ -1,9 +1,10 @@
 // discord_app/modules/upsell_tooltip/native/MainViewTooltipActionSheetsV2.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import DismissibleContentFatigueConfig from "../../dismissible_content/DismissibleContentFatigueConfig.tsx";
 import DismissibleContentTypes from "../../dismissible_content/DismissibleContentTypes.tsx";
+import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import "module_19";
 import ActionSheetStore from "../../action_sheet/native/ActionSheetStore.tsx";
@@ -12,17 +13,17 @@ import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.t
 require = fn;
 class GiftingPromotionCoachmarkImporter {
   constructor() {
-    return closure_0(closure_2[8])(closure_2[9], closure_2.paths);
+    return closure_0(closure_2[9])(closure_2[10], closure_2.paths);
   }
 }
 class PremiumMarketingMomentActionSheetImporter {
   constructor() {
-    return closure_0(closure_2[8])(closure_2[12], closure_2.paths);
+    return closure_0(closure_2[9])(closure_2[13], closure_2.paths);
   }
 }
 class CustomTypingIndicatorAnnounceActionSheetImporter {
   constructor() {
-    return closure_0(closure_2[8])(closure_2[20], closure_2.paths);
+    return closure_0(closure_2[9])(closure_2[21], closure_2.paths);
   }
 }
 function trackActionSheetImpression(actionSheetConfig) {
@@ -61,284 +62,288 @@ function TrackedDismissibleActionSheet(actionSheetConfig) {
   const hasTrackedRef = actionSheetConfig.hasTrackedRef;
   const merged = Object.assign(actionSheetConfig, Object.assign({ actionSheetConfig: 0, hasTrackedRef: 0 }));
   items = [actionSheetConfig, hasTrackedRef];
-  closure_5(() => {
+  closure_6(() => {
     if (!hasTrackedRef.current) {
       tmp.current = true;
       trackActionSheetImpression(actionSheetConfig);
     }
   }, items);
   const merged1 = Object.assign(merged);
-  return jsx(actionSheetConfig(11228).DismissibleActionSheet, {});
+  return jsx(actionSheetConfig(11295).DismissibleActionSheet, {});
 }
 let noop = fn(19);
-({ useEffect: hasOwnProperty, useMemo: closure_6, useRef: metroImportDefault } = noop);
+({ useEffect: closure_6, useMemo: metroImportDefault, useRef: closure_8 } = noop);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const constants = fn(5000).DismissibleContentGroupName;
+const constants = fn(5064).DismissibleContentGroupName;
 const jsx = fn(21).jsx;
 const MainViewTooltipActionSheets = "MainViewTooltipActionSheets";
 let items = [
   {
-    id: fn(4987).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
+    id: fn(5051).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
     importer: function HexagonCampaignExpiredPromoSheetImporter() {
-      return asyncRequireImpl(19894, dependencyMap.paths);
+      return asyncRequireImpl(19963, dependencyMap.paths);
     },
   },
   ,
   ,
 ];
 let obj = {
-  id: fn(4987).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
+  id: fn(5051).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
   importer: function HexagonCampaignExpiredPromoSheetImporter() {
-    return asyncRequireImpl(19894, dependencyMap.paths);
+    return asyncRequireImpl(19963, dependencyMap.paths);
   },
 };
 items[1] = {
-  id: fn(4987).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
   importer: function GooglePlayPriceChangeActionSheetImporter() {
-    return asyncRequireImpl(19855, dependencyMap.paths);
+    return asyncRequireImpl(19924, dependencyMap.paths);
   },
 };
 let obj2 = {
-  id: fn(4987).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
   importer: function GooglePlayPriceChangeActionSheetImporter() {
-    return asyncRequireImpl(19855, dependencyMap.paths);
+    return asyncRequireImpl(19924, dependencyMap.paths);
   },
 };
 items[2] = {
-  id: fn(4987).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
   importer: function PremiumDiscountOfferActionSheetImporter() {
-    return asyncRequireImpl(19857, dependencyMap.paths);
+    return asyncRequireImpl(19926, dependencyMap.paths);
   },
 };
 let obj3 = {
-  id: fn(4987).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
   importer: function PremiumDiscountOfferActionSheetImporter() {
-    return asyncRequireImpl(19857, dependencyMap.paths);
+    return asyncRequireImpl(19926, dependencyMap.paths);
   },
 };
 items[3] = {
-  id: fn(4987).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
   importer: function PremiumTrialOfferActionSheetImporter() {
-    return asyncRequireImpl(17559, dependencyMap.paths);
+    return asyncRequireImpl(17622, dependencyMap.paths);
   },
 };
 let items1 = [...items];
 let obj4 = {
-  id: fn(4987).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
   importer: function PremiumTrialOfferActionSheetImporter() {
-    return asyncRequireImpl(17559, dependencyMap.paths);
+    return asyncRequireImpl(17622, dependencyMap.paths);
   },
 };
 items1[tmp3] = {
-  id: fn(4987).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
+  id: fn(5051).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
   importer: function HexagonCampaignExpiringPromoSheetImporter() {
-    return asyncRequireImpl(19895, dependencyMap.paths);
+    return asyncRequireImpl(19964, dependencyMap.paths);
   },
 };
 const sum = tmp3 + 1;
 let obj5 = {
-  id: fn(4987).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
+  id: fn(5051).DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
   importer: function HexagonCampaignExpiringPromoSheetImporter() {
-    return asyncRequireImpl(19895, dependencyMap.paths);
+    return asyncRequireImpl(19964, dependencyMap.paths);
   },
 };
 items1[sum] = {
-  id: fn(4987).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL,
+  id: fn(5051).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL,
   importer: PremiumMarketingMomentActionSheetImporter,
 };
 const sum1 = sum + 1;
 let obj6 = {
-  id: fn(4987).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL,
+  id: fn(5051).DismissibleContent.PREMIUM_MARKETING_MOMENT_ANNOUNCEMENT_UPSELL,
   importer: PremiumMarketingMomentActionSheetImporter,
 };
 items1[sum1] = {
-  id: fn(4987).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL,
+  id: fn(5051).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL,
   importer: PremiumMarketingMomentActionSheetImporter,
 };
 const sum2 = sum1 + 1;
 let obj7 = {
-  id: fn(4987).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL,
+  id: fn(5051).DismissibleContent.PREMIUM_MARKETING_MOMENT_REMINDER_UPSELL,
   importer: PremiumMarketingMomentActionSheetImporter,
 };
 items1[sum2] = {
-  id: fn(4987).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
   importer: function LaunchAccountLinkingCampaignActionSheetImporter() {
-    return asyncRequireImpl(19880, dependencyMap.paths);
+    return asyncRequireImpl(19949, dependencyMap.paths);
   },
 };
 const sum3 = sum2 + 1;
 let obj8 = {
-  id: fn(4987).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
   importer: function LaunchAccountLinkingCampaignActionSheetImporter() {
-    return asyncRequireImpl(19880, dependencyMap.paths);
+    return asyncRequireImpl(19949, dependencyMap.paths);
   },
 };
 items1[sum3] = {
-  id: fn(4987).DismissibleContent.MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT,
+  id: fn(5051).DismissibleContent.MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT,
   importer: function ReferralProgramEntryPointActionSheetImporter() {
-    return asyncRequireImpl(19887, dependencyMap.paths);
+    return asyncRequireImpl(19956, dependencyMap.paths);
   },
 };
 const sum4 = sum3 + 1;
 let obj9 = {
-  id: fn(4987).DismissibleContent.MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT,
+  id: fn(5051).DismissibleContent.MOBILE_REFERRAL_PROGRAM_BOTTOM_SHEET_ENTRYPOINT,
   importer: function ReferralProgramEntryPointActionSheetImporter() {
-    return asyncRequireImpl(19887, dependencyMap.paths);
+    return asyncRequireImpl(19956, dependencyMap.paths);
   },
 };
 items1[sum4] = {
-  id: fn(4987).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET,
+  id: fn(5051).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET,
   importer: GiftingPromotionCoachmarkImporter,
 };
 const sum5 = sum4 + 1;
-const obj10 = {
-  id: fn(4987).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET,
+let obj10 = {
+  id: fn(5051).DismissibleContent.GIFTING_PROMOTION_MOBILE_FIRST_TIME_HALFSHEET,
   importer: GiftingPromotionCoachmarkImporter,
 };
 items1[sum5] = {
-  id: fn(4987).DismissibleContent.GIFTING_PROMOTION_REMINDER,
+  id: fn(5051).DismissibleContent.GIFTING_PROMOTION_REMINDER,
   importer: GiftingPromotionCoachmarkImporter,
 };
 const sum6 = sum5 + 1;
 const obj11 = {
-  id: fn(4987).DismissibleContent.GIFTING_PROMOTION_REMINDER,
+  id: fn(5051).DismissibleContent.GIFTING_PROMOTION_REMINDER,
   importer: GiftingPromotionCoachmarkImporter,
 };
 items1[sum6] = {
-  id: fn(4987).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
+  id: fn(5051).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
   importer: function GiftingBadgesCoachmarkImporter() {
-    return asyncRequireImpl(19865, dependencyMap.paths);
+    return asyncRequireImpl(19934, dependencyMap.paths);
   },
 };
 const sum7 = sum6 + 1;
 const obj12 = {
-  id: fn(4987).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
+  id: fn(5051).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
   importer: function GiftingBadgesCoachmarkImporter() {
-    return asyncRequireImpl(19865, dependencyMap.paths);
+    return asyncRequireImpl(19934, dependencyMap.paths);
   },
 };
 items1[sum7] = {
-  id: fn(4987).DismissibleContent.CUSTOM_APP_ICONS_COACHMARK,
+  id: fn(5051).DismissibleContent.CUSTOM_APP_ICONS_COACHMARK,
   importer: function AppIconsCoachMarkImporter() {
-    return asyncRequireImpl(19851, dependencyMap.paths);
+    return asyncRequireImpl(19920, dependencyMap.paths);
   },
 };
 const sum8 = sum7 + 1;
 const obj13 = {
-  id: fn(4987).DismissibleContent.CUSTOM_APP_ICONS_COACHMARK,
+  id: fn(5051).DismissibleContent.CUSTOM_APP_ICONS_COACHMARK,
   importer: function AppIconsCoachMarkImporter() {
-    return asyncRequireImpl(19851, dependencyMap.paths);
+    return asyncRequireImpl(19920, dependencyMap.paths);
   },
 };
 items1[sum8] = {
-  id: fn(4987).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
+  id: fn(5051).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
   importer: function RobloxConnectionCoachmarkImporter() {
-    return asyncRequireImpl(19854, dependencyMap.paths);
+    return asyncRequireImpl(19923, dependencyMap.paths);
   },
 };
 const sum9 = sum8 + 1;
 const obj14 = {
-  id: fn(4987).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
+  id: fn(5051).DismissibleContent.ROBLOX_CONNECTION_COACHMARK,
   importer: function RobloxConnectionCoachmarkImporter() {
-    return asyncRequireImpl(19854, dependencyMap.paths);
+    return asyncRequireImpl(19923, dependencyMap.paths);
   },
 };
 items1[sum9] = {
-  id: fn(4987).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
+  id: fn(5051).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
   importer: function DisplayNameStylesFlywheelMobileActionSheetImporter() {
-    return asyncRequireImpl(19859, dependencyMap.paths);
+    return asyncRequireImpl(19928, dependencyMap.paths);
   },
 };
 const sum10 = sum9 + 1;
 const obj15 = {
-  id: fn(4987).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
+  id: fn(5051).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_COACHMARK,
   importer: function DisplayNameStylesFlywheelMobileActionSheetImporter() {
-    return asyncRequireImpl(19859, dependencyMap.paths);
+    return asyncRequireImpl(19928, dependencyMap.paths);
   },
 };
 items1[sum10] = {
-  id: fn(4987).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
+  id: fn(5051).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
   importer: function CollectiblesMobileAnnouncementActionSheetImporter() {
-    return asyncRequireImpl(19867, dependencyMap.paths);
+    return asyncRequireImpl(19936, dependencyMap.paths);
   },
 };
 const sum11 = sum10 + 1;
 const obj16 = {
-  id: fn(4987).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
+  id: fn(5051).DismissibleContent.COLLECTIBLES_PROFILE_FRAMES_ANNOUNCEMENT,
   importer: function CollectiblesMobileAnnouncementActionSheetImporter() {
-    return asyncRequireImpl(19867, dependencyMap.paths);
+    return asyncRequireImpl(19936, dependencyMap.paths);
   },
 };
 items1[sum11] = {
-  id: fn(4987).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
+  id: fn(5051).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
   importer: function NitroFileUploadAnnouncementPromoSheetImporter() {
-    return asyncRequireImpl(19874, dependencyMap.paths);
+    return asyncRequireImpl(19943, dependencyMap.paths);
   },
 };
 const sum12 = sum11 + 1;
 const obj17 = {
-  id: fn(4987).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
+  id: fn(5051).DismissibleContent.NITRO_FILE_UPLOAD_1GB_ANNOUNCEMENT,
   importer: function NitroFileUploadAnnouncementPromoSheetImporter() {
-    return asyncRequireImpl(19874, dependencyMap.paths);
+    return asyncRequireImpl(19943, dependencyMap.paths);
   },
 };
 items1[sum12] = {
-  id: fn(4987).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
+  id: fn(5051).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
   importer: function NitroFileUploadUpsellPromoSheetImporter() {
-    return asyncRequireImpl(19879, dependencyMap.paths);
+    return asyncRequireImpl(19948, dependencyMap.paths);
   },
 };
 const sum13 = sum12 + 1;
 const obj18 = {
-  id: fn(4987).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
+  id: fn(5051).DismissibleContent.NITRO_FILE_UPLOAD_1GB_UPSELL,
   importer: function NitroFileUploadUpsellPromoSheetImporter() {
-    return asyncRequireImpl(19879, dependencyMap.paths);
+    return asyncRequireImpl(19948, dependencyMap.paths);
   },
 };
 items1[sum13] = {
-  id: fn(4987).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK,
+  id: fn(5051).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK,
   importer: CustomTypingIndicatorAnnounceActionSheetImporter,
 };
 const sum14 = sum13 + 1;
 const obj19 = {
-  id: fn(4987).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK,
+  id: fn(5051).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_COACHMARK,
   importer: CustomTypingIndicatorAnnounceActionSheetImporter,
 };
 items1[sum14] = {
-  id: fn(4987).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET,
   importer: CustomTypingIndicatorAnnounceActionSheetImporter,
 };
 const obj20 = {
-  id: fn(4987).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET,
+  id: fn(5051).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_ACTION_SHEET,
   importer: CustomTypingIndicatorAnnounceActionSheetImporter,
 };
 items1[sum14 + 1] = {
-  id: fn(4987).DismissibleContent.BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL,
+  id: fn(5051).DismissibleContent.BLOONS_TD_BATTLES_ACCOUNT_LINK_UPSELL,
   importer: function BloonsTDBattlesAccountLinkUpsellImporter() {
-    return asyncRequireImpl(19888, dependencyMap.paths);
+    return asyncRequireImpl(19957, dependencyMap.paths);
   },
 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/upsell_tooltip/native/MainViewTooltipActionSheetsV2.tsx");
 
 export default function MainViewTooltipActionSheetsV2() {
-  mainViewTooltipActionSheetMap = mainViewTooltipActionSheetMap(19896).useMainViewTooltipActionSheetMap();
-  [actionSheetConfig, dependencyMap] = noop.useState(null);
-  _slicedToArray = ref(false);
-  noop = ref(false);
+  mainViewTooltipActionSheetMap = mainViewTooltipActionSheetMap(
+    actionSheetConfig[34],
+  ).useMainViewTooltipActionSheetMap();
+  let obj = mainViewTooltipActionSheetMap(actionSheetConfig[34]);
+  const isModalOpen = mainViewTooltipActionSheetMap(actionSheetConfig[35]).useIsModalOpen();
+  [actionSheetConfig, closure_3] = noop.useState(null);
+  _slicedToArray = ref2(false);
+  noop = ref2(false);
   items = [actionSheetConfig];
   stateFromStores(() => {
-    closure_4.current = false;
+    closure_5.current = false;
   }, items);
-  let obj = mainViewTooltipActionSheetMap(19896);
-  items1 = [obj5];
-  stateFromStores = mainViewTooltipActionSheetMap(504).useStateFromStores(
+  let obj2 = mainViewTooltipActionSheetMap(actionSheetConfig[35]);
+  items1 = [obj6];
+  stateFromStores = mainViewTooltipActionSheetMap(actionSheetConfig[36]).useStateFromStores(
     items1,
-    () => obj5.getKey() === MainViewTooltipActionSheets,
+    () => obj6.getKey() === MainViewTooltipActionSheets,
   );
-  const obj2 = mainViewTooltipActionSheetMap(504);
+  let obj3 = mainViewTooltipActionSheetMap(actionSheetConfig[36]);
   const items2 = [UserSettingsProtoStore];
-  const stateFromStores1 = mainViewTooltipActionSheetMap(504).useStateFromStores(items2, () => {
+  const stateFromStores1 = mainViewTooltipActionSheetMap(actionSheetConfig[36]).useStateFromStores(items2, () => {
     const userContent = UserSettingsProtoStore.settings.userContent;
     let dismissedContents;
     if (userContent != null) {
@@ -346,12 +351,12 @@ export default function MainViewTooltipActionSheetsV2() {
     }
     return dismissedContents;
   });
-  const obj3 = mainViewTooltipActionSheetMap(504);
+  let obj4 = mainViewTooltipActionSheetMap(actionSheetConfig[36]);
   const items3 = [UserSettingsProtoStore];
   const items4 = [
     mainViewTooltipActionSheetMap,
     stateFromStores1,
-    mainViewTooltipActionSheetMap(504).useStateFromStores(items3, () => {
+    mainViewTooltipActionSheetMap(actionSheetConfig[36]).useStateFromStores(items3, () => {
       const userContent = UserSettingsProtoStore.settings.userContent;
       let prop;
       if (userContent != null) {
@@ -360,7 +365,7 @@ export default function MainViewTooltipActionSheetsV2() {
       return prop;
     }),
   ];
-  const tmp9 = closure_6(() => {
+  const tmp10 = closure_7(() => {
     let found = items1.find((id) => {
       let result = closure_1_0[id.id];
       let isEligible;
@@ -373,11 +378,11 @@ export default function MainViewTooltipActionSheetsV2() {
           isEligible = !tmp3;
         } else {
           let tmp4 = mainViewTooltipActionSheetMap;
-          let UNSAFE_isSnowflakeBoundDismissibleContentDismissed = closure_2;
+          let UNSAFE_isSnowflakeBoundDismissibleContentDismissed = first;
           if (obj.isSnowflakeBoundDismissibleContent(id)) {
             let isDismissed3 = null == result.newSnowflakeId;
             if (!isDismissed3) {
-              tmp4 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[31]);
+              tmp4 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[32]);
               UNSAFE_isSnowflakeBoundDismissibleContentDismissed =
                 tmp4.UNSAFE_isSnowflakeBoundDismissibleContentDismissed;
               result = UNSAFE_isSnowflakeBoundDismissibleContentDismissed(id, result.newSnowflakeId);
@@ -387,30 +392,30 @@ export default function MainViewTooltipActionSheetsV2() {
           } else {
             if (tmp4Result.isVersionedDismissibleContent(id)) {
               isDismissed = tmp4(
-                UNSAFE_isSnowflakeBoundDismissibleContentDismissed[32],
+                UNSAFE_isSnowflakeBoundDismissibleContentDismissed[33],
               ).isVersionedDismissibleContentDismissed(id, result.latestVersion).isDismissed;
-              const tmp4Result5 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[32]);
+              const tmp4Result5 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[33]);
             } else {
               if (tmp4Result6.isTimeRecurringDismissibleContent(id)) {
                 let isDismissed2 = null == result.cooldownConfig;
                 if (!isDismissed2) {
                   isDismissed2 = tmp4(
-                    UNSAFE_isSnowflakeBoundDismissibleContentDismissed[32],
+                    UNSAFE_isSnowflakeBoundDismissibleContentDismissed[33],
                   ).isTimeRecurringDismissibleContentDismissed(id, result.cooldownConfig).isDismissed;
-                  const tmp4Result7 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[32]);
+                  const tmp4Result7 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[33]);
                 }
                 isDismissed = isDismissed2;
               } else {
                 isDismissed = tmp4(
-                  UNSAFE_isSnowflakeBoundDismissibleContentDismissed[31],
+                  UNSAFE_isSnowflakeBoundDismissibleContentDismissed[32],
                 ).UNSAFE_isDismissibleContentDismissed(id);
-                const tmp4Result8 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[31]);
+                const tmp4Result8 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[32]);
               }
-              tmp4Result6 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[27]);
+              tmp4Result6 = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[28]);
             }
-            tmp4Result = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[27]);
+            tmp4Result = tmp4(UNSAFE_isSnowflakeBoundDismissibleContentDismissed[28]);
           }
-          obj = mainViewTooltipActionSheetMap(closure_2[27]);
+          obj = mainViewTooltipActionSheetMap(first[28]);
         }
       }
       return isEligible;
@@ -420,32 +425,100 @@ export default function MainViewTooltipActionSheetsV2() {
     }
     return found;
   }, items4);
-  closure_6 = tmp9;
-  ref = ref(null);
-  const items5 = [tmp9, stateFromStores];
+  closure_7 = tmp10;
+  ref2 = ref2(null);
+  const items5 = [tmp10, stateFromStores, isModalOpen];
   stateFromStores(() => {
-    if (null != ref.current) {
+    c0 = false;
+    if (null != ref2.current) {
       let _clearTimeout = clearTimeout;
-      clearTimeout(ref.current);
-      ref.current = null;
+      clearTimeout(ref2.current);
+      ref2.current = null;
     }
     if (stateFromStores) {
       ref.current = true;
-    } else {
+    } else if (!isModalOpen) {
       let num = 0;
       if (ref.current) {
         num = 350;
       }
-      if (null == closure_6) {
+      if (null == closure_7) {
         ref.current = false;
       }
       const _setTimeout = setTimeout;
-      ref.current = setTimeout(() => {
-        closure_1_2(closure_1_6);
-        ref.current = null;
-      }, num);
+      ref2.current = setTimeout(
+        closure_3(function* () {
+          if (v3 === 2) {
+            v3 = 3;
+            throw new TypeError("Generator functions may not be called on executing generators");
+          } else if (tmp4 === 3) {
+            if (arg0 === 1) {
+              throw value;
+            } else if (arg0 === 2) {
+              const obj2 = { value, done: true };
+              return obj2;
+            } else {
+              return { value: "JSON", done: null };
+            }
+          } else {
+            try {
+              v3 = 2;
+              if (0 === c2) {
+                if (arg0 === 1) {
+                  v3 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  v3 = 3;
+                  const obj3 = { value, done: true };
+                  return obj3;
+                } else {
+                  closure_1 = tmp5;
+                  closure_0 = tmp2;
+                  closure_128_0 = undefined;
+                  ref.current = null;
+                  if (null != closure_1_7) {
+                    c2 = 1;
+                    v3 = 1;
+                    const obj4 = { value: closure_1_7.importer(), done: false };
+                    return obj4;
+                  } else {
+                    v3(null);
+                    v3 = 3;
+                  }
+                }
+              } else if (arg0 === 1) {
+                v3 = 3;
+                throw value;
+              } else if (arg0 !== 2) {
+                closure_128_0 = value;
+                let isModalOpenResult = closure_129_0;
+                if (!closure_129_0) {
+                  isModalOpenResult = tmp2(first[35]).isModalOpen();
+                  const obj = tmp2(first[35]);
+                }
+                if (!isModalOpenResult) {
+                  const obj5 = {};
+                  const merged = Object.assign(closure_1_7);
+                  obj5.importer = function importer() {
+                    return Promise.resolve(closure_1_0);
+                  };
+                  v3(obj5);
+                }
+              }
+              v3 = 3;
+              obj6 = { value, done: true };
+              return obj6;
+            } catch (tmp24) {
+              v3 = tmp;
+              throw tmp24;
+            }
+          }
+        }),
+        num,
+      );
     }
     return () => {
+      c0 = true;
       if (null != ref.current) {
         const _clearTimeout = clearTimeout;
         clearTimeout(ref.current);
@@ -456,9 +529,9 @@ export default function MainViewTooltipActionSheetsV2() {
   if (null == actionSheetConfig) {
     return null;
   } else {
-    obj5 = mainViewTooltipActionSheetMap[actionSheetConfig.id];
-    if (obj5 == null) {
-      obj5 = {};
+    obj6 = mainViewTooltipActionSheetMap[actionSheetConfig.id];
+    if (obj6 == null) {
+      obj6 = {};
     }
     let id = actionSheetConfig.id;
     let str2 = "snowflake_bound";
@@ -470,20 +543,20 @@ export default function MainViewTooltipActionSheetsV2() {
           str4 = "time_recurring";
         }
         str3 = str4;
-        tmpResult4 = tmp(4994);
+        tmpResult4 = tmp(tmp2[28]);
       }
       str2 = str3;
-      tmpResult3 = tmp(4994);
+      tmpResult3 = tmp(tmp2[28]);
     }
     if ("snowflake_bound" === str2) {
-      const obj6 = { contentType: actionSheetConfig.id, newSnowflakeId: null, groupName: null, children: null };
-      let str6 = obj5.newSnowflakeId;
+      const obj7 = { contentType: actionSheetConfig.id, newSnowflakeId: null, groupName: null, children: null };
+      let str6 = obj6.newSnowflakeId;
       if (str6 == null) {
         str6 = "";
       }
-      obj6.newSnowflakeId = str6;
-      obj6.groupName = constants.MAIN_VIEW_TOOLTIPS;
-      obj6.children = function children(visibleContent) {
+      obj7.newSnowflakeId = str6;
+      obj7.groupName = constants.MAIN_VIEW_TOOLTIPS;
+      obj7.children = function children(visibleContent) {
         let tmp3 = null;
         if (visibleContent.visibleContent === actionSheetConfig.id) {
           const obj = {
@@ -493,7 +566,7 @@ export default function MainViewTooltipActionSheetsV2() {
             importer: actionSheetConfig.importer,
             markAsDismissed: tmp,
           };
-          const merged = Object.assign(obj5.actionSheetProperties);
+          const merged = Object.assign(obj6.actionSheetProperties);
           tmp3 = (
             <TrackedDismissibleActionSheet
               actionSheetConfig={actionSheetConfig}
@@ -506,18 +579,18 @@ export default function MainViewTooltipActionSheetsV2() {
         }
         return tmp3;
       };
-      return jsx(tmp(11227).SelectedSnowflakeBoundDismissibleContent, {
+      return jsx(tmp(tmp2[37]).SelectedSnowflakeBoundDismissibleContent, {
         contentType: actionSheetConfig.id,
         newSnowflakeId: null,
         groupName: null,
         children: null,
       });
     } else if ("versioned" === str2) {
-      let num = obj5.latestVersion;
+      let num = obj6.latestVersion;
       if (num == null) {
         num = 0;
       }
-      const obj7 = {
+      const obj8 = {
         latestVersion: num,
         contentType: actionSheetConfig.id,
         groupName: constants.MAIN_VIEW_TOOLTIPS,
@@ -532,7 +605,7 @@ export default function MainViewTooltipActionSheetsV2() {
               markAsDismissed: tmp,
               versionedDismissibleContentType: actionSheetConfig.id,
             };
-            const merged = Object.assign(obj5.actionSheetProperties);
+            const merged = Object.assign(obj6.actionSheetProperties);
             tmp3 = (
               <TrackedDismissibleActionSheet
                 actionSheetConfig={actionSheetConfig}
@@ -547,7 +620,7 @@ export default function MainViewTooltipActionSheetsV2() {
           return tmp3;
         },
       };
-      return jsx(tmp(11227).SelectedVersionedDismissibleContent, {
+      return jsx(tmp(tmp2[37]).SelectedVersionedDismissibleContent, {
         latestVersion: num,
         contentType: actionSheetConfig.id,
         groupName: constants.MAIN_VIEW_TOOLTIPS,
@@ -562,7 +635,7 @@ export default function MainViewTooltipActionSheetsV2() {
               markAsDismissed: tmp,
               versionedDismissibleContentType: actionSheetConfig.id,
             };
-            const merged = Object.assign(obj5.actionSheetProperties);
+            const merged = Object.assign(obj6.actionSheetProperties);
             tmp3 = (
               <TrackedDismissibleActionSheet
                 actionSheetConfig={actionSheetConfig}
@@ -578,12 +651,12 @@ export default function MainViewTooltipActionSheetsV2() {
         },
       });
     } else if ("time_recurring" === str2) {
-      const obj8 = {
+      const obj9 = {
         contentType: actionSheetConfig.id,
-        timeRecurringConfig: obj5.cooldownConfig,
+        timeRecurringConfig: obj6.cooldownConfig,
         groupName: constants.MAIN_VIEW_TOOLTIPS,
         bypassAutoDismiss:
-          actionSheetConfig.id === tmp(4987).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
+          actionSheetConfig.id === tmp(tmp2[27]).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
         children(visibleContent) {
           let tmp3 = null;
           if (visibleContent.visibleContent === actionSheetConfig.id) {
@@ -597,7 +670,7 @@ export default function MainViewTooltipActionSheetsV2() {
               importer: actionSheetConfig.importer,
               markAsDismissed: tmp,
             };
-            const merged = Object.assign(obj5.actionSheetProperties);
+            const merged = Object.assign(obj6.actionSheetProperties);
             tmp3 = (
               <TrackedDismissibleActionSheet
                 actionSheetConfig={actionSheetConfig}
@@ -615,12 +688,12 @@ export default function MainViewTooltipActionSheetsV2() {
           return tmp3;
         },
       };
-      return jsx(tmp(11227).SelectedTimeRecurringDismissibleContent, {
+      return jsx(tmp(tmp2[37]).SelectedTimeRecurringDismissibleContent, {
         contentType: actionSheetConfig.id,
-        timeRecurringConfig: obj5.cooldownConfig,
+        timeRecurringConfig: obj6.cooldownConfig,
         groupName: constants.MAIN_VIEW_TOOLTIPS,
         bypassAutoDismiss:
-          actionSheetConfig.id === tmp(4987).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
+          actionSheetConfig.id === tmp(tmp2[27]).DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
         children(visibleContent) {
           let tmp3 = null;
           if (visibleContent.visibleContent === actionSheetConfig.id) {
@@ -634,7 +707,7 @@ export default function MainViewTooltipActionSheetsV2() {
               importer: actionSheetConfig.importer,
               markAsDismissed: tmp,
             };
-            const merged = Object.assign(obj5.actionSheetProperties);
+            const merged = Object.assign(obj6.actionSheetProperties);
             tmp3 = (
               <TrackedDismissibleActionSheet
                 actionSheetConfig={actionSheetConfig}
@@ -653,11 +726,11 @@ export default function MainViewTooltipActionSheetsV2() {
         },
       });
     } else if ("single_use" === str2) {
-      const obj9 = { contentTypes: null, groupName: null, children: null };
+      const obj10 = { contentTypes: null, groupName: null, children: null };
       const items6 = [actionSheetConfig.id];
-      obj9.contentTypes = items6;
-      obj9.groupName = constants.MAIN_VIEW_TOOLTIPS;
-      obj9.children = function children(visibleContent) {
+      obj10.contentTypes = items6;
+      obj10.groupName = constants.MAIN_VIEW_TOOLTIPS;
+      obj10.children = function children(visibleContent) {
         let tmp3 = null;
         if (visibleContent.visibleContent === actionSheetConfig.id) {
           const obj = {
@@ -667,7 +740,7 @@ export default function MainViewTooltipActionSheetsV2() {
             importer: actionSheetConfig.importer,
             actionSheetKey: MainViewTooltipActionSheets,
           };
-          const merged = Object.assign(obj5.actionSheetProperties);
+          const merged = Object.assign(obj6.actionSheetProperties);
           tmp3 = (
             <TrackedDismissibleActionSheet
               actionSheetConfig={actionSheetConfig}
@@ -680,13 +753,13 @@ export default function MainViewTooltipActionSheetsV2() {
         }
         return tmp3;
       };
-      return jsx(actionSheetConfig(11227), { contentTypes: null, groupName: null, children: null });
+      return jsx(isModalOpen(tmp2[37]), { contentTypes: null, groupName: null, children: null });
     } else {
       return null;
     }
-    tmpResult = tmp(4994);
+    tmpResult = tmp(tmp2[28]);
   }
-  const obj4 = mainViewTooltipActionSheetMap(504);
+  let obj5 = mainViewTooltipActionSheetMap(actionSheetConfig[36]);
 }
 export const ACTION_SHEET_REGISTRY = items1;
 export { trackActionSheetImpression };

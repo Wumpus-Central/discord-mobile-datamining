@@ -21,7 +21,7 @@ export function useIsReportToModEnabled(arg0) {
     if (null == closure_0) {
       return false;
     } else {
-      guild = GuildStore.getGuild(tmp);
+      const guild = GuildStore.getGuild(tmp);
       let tmp4 = null != guild;
       if (tmp4) {
         tmp4 =
@@ -37,7 +37,7 @@ export function useReportToModChannelId(arg0) {
   _require = arg0;
   items = [GuildStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = null;
+    let guild = null;
     if (null != closure_0) {
       guild = GuildStore.getGuild(tmp);
     }

@@ -10,16 +10,16 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
-const FastestListDefault = tmp2(7328);
-const _modDef10568 = tmp2(10568);
-const _modDef10569 = tmp2(10569);
-const InstantInviteSelfMeasurerDefault = tmp2(19728);
+const FastestListDefault = tmp2(7393);
+const _modDef10634 = tmp2(10634);
+const _modDef10635 = tmp2(10635);
+const InstantInviteSelfMeasurerDefault = tmp2(19797);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   content: {
     paddingHorizontal: nativeDefault.space.PX_16,
@@ -117,12 +117,12 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }, items7);
   if (!loading) {
     if (0 === memo1.length) {
-      const obj5 = { lightSource: _modDef10568, darkSource: _modDef10569, title: null, body: null };
-      const intl = tmpResult(1112).intl;
-      obj5.title = intl.string(tmpResult(1112).t["+nLJkZ"]);
-      const intl2 = tmpResult(1112).intl;
-      obj5.body = intl2.string(tmpResult(1112).t.F53CAc);
-      return closure_9(tmpResult(1187).EmptyState, obj5);
+      const obj5 = { lightSource: _modDef10634, darkSource: _modDef10635, title: null, body: null };
+      const intl = tmpResult(1113).intl;
+      obj5.title = intl.string(tmpResult(1113).t["+nLJkZ"]);
+      const intl2 = tmpResult(1113).intl;
+      obj5.body = intl2.string(tmpResult(1113).t.F53CAc);
+      return closure_9(tmpResult(1188).EmptyState, obj5);
     }
   }
   if (!loading) {
@@ -142,7 +142,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }
   const obj8 = { style: tmp.content, children: null };
   tmp = closure_9;
-  const items8 = [closure_9(tmpResult(7311).SceneLoadingIndicator, {})];
+  const items8 = [closure_9(tmpResult(7376).SceneLoadingIndicator, {})];
   tmpResult = null;
   if (memo1.length > 0) {
     tmp2 = InstantInviteSelfMeasurerDefault;

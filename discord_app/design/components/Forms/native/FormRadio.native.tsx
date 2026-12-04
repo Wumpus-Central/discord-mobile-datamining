@@ -1,16 +1,16 @@
 // discord_app/design/components/Forms/native/FormRadio.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import AccessibilityPreferencesContext from "../../../../../discord_common/js/packages/design/components/AccessibilityPreferencesContext/AccessibilityPreferencesContext.tsx";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../animation/reanimated/spring/springPresets.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_5 = createStyles.createStyles(() => {
   const CONTROL_RADIO_ICON_SIZE_DEFAULT = nativeDefault.modules.mobile.CONTROL_RADIO_ICON_SIZE_DEFAULT;
   const CONTROL_RADIO_ICON_DOT_SIZE_DEFAULT = nativeDefault.modules.mobile.CONTROL_RADIO_ICON_DOT_SIZE_DEFAULT;
@@ -62,7 +62,7 @@ export function FormRadio(selected) {
   const tmp = closure_5();
   ({ selected: selected2, unselected } = closure_5());
   const tmp4 = closure_5();
-  const sharedValue = _mod1657.useSharedValue(selected);
+  const sharedValue = _mod1658.useSharedValue(selected);
   items = [selected, sharedValue];
   const effect = noop.useEffect(() => {
     const result = _undefined2.set(c0);
@@ -91,7 +91,7 @@ export function FormRadio(selected) {
   FormRadioNativeTsx1.__closure = items2;
   FormRadioNativeTsx1.__workletHash = 8234742107812;
   FormRadioNativeTsx1.__initData = tmp7;
-  const derivedValue = _mod1657.useDerivedValue(FormRadioNativeTsx1);
+  const derivedValue = _mod1658.useDerivedValue(FormRadioNativeTsx1);
   const items3 = [closure_7, spring_spring.withSpring, sharedValue, selected2, unselected, springPresets.SUBTLE_SPRING];
   c0 = undefined;
   c1 = undefined;
@@ -116,8 +116,8 @@ export function FormRadio(selected) {
   FormRadioNativeTsx2.__closure = items4;
   FormRadioNativeTsx2.__workletHash = 13712264253863;
   FormRadioNativeTsx2.__initData = tmp14;
-  const derivedValue1 = _mod1657.useDerivedValue(FormRadioNativeTsx2);
-  const tmp2Result = _mod1657;
+  const derivedValue1 = _mod1658.useDerivedValue(FormRadioNativeTsx2);
+  const tmp2Result = _mod1658;
   const items5 = [closure_8, derivedValue, derivedValue1];
   c0 = undefined;
   c1 = undefined;
@@ -132,8 +132,8 @@ export function FormRadio(selected) {
   FormRadioNativeTsx3.__closure = items6;
   FormRadioNativeTsx3.__workletHash = 12595254902040;
   FormRadioNativeTsx3.__initData = tmp21;
-  const animatedStyle = _mod1657.useAnimatedStyle(FormRadioNativeTsx3);
-  const tmp2Result3 = _mod1657;
+  const animatedStyle = _mod1658.useAnimatedStyle(FormRadioNativeTsx3);
+  const tmp2Result3 = _mod1658;
   const items7 = [
     closure_9,
     noop.useContext(AccessibilityPreferencesContext.AccessibilityPreferencesContext).reducedMotion.enabled,
@@ -175,13 +175,13 @@ export function FormRadio(selected) {
   FormRadioNativeTsx4.__closure = items8;
   FormRadioNativeTsx4.__workletHash = 9714979112288;
   FormRadioNativeTsx4.__initData = tmp25;
-  const animatedStyle1 = _mod1657.useAnimatedStyle(FormRadioNativeTsx4);
+  const animatedStyle1 = _mod1658.useAnimatedStyle(FormRadioNativeTsx4);
   const obj3 = { style: null, children: null };
   const items9 = [tmp.radio, animatedStyle];
   obj3.style = items9;
   const obj4 = { style: null };
   const items10 = [tmp.dot, animatedStyle1];
   obj4.style = items10;
-  obj3.children = jsx(_modDef1657.View, { style: null });
-  return jsx(_modDef1657.View, { style: null, children: null });
+  obj3.children = jsx(_modDef1658.View, { style: null });
+  return jsx(_modDef1658.View, { style: null, children: null });
 }

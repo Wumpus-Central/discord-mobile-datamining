@@ -16,7 +16,7 @@ function canToggleCommunicationDisableOnUser(id, id2) {
     tmp = items;
   }
   [obj, obj2, obj3] = tmp;
-  guild = obj2.getGuild(id);
+  const guild = obj2.getGuild(id);
   const user = obj.getUser(id2);
   let tmp6 = null != guild && null != user;
   if (tmp6) {

@@ -217,7 +217,7 @@ function PricingSubheadingCopy() {
 }
 const View = fn(17).View;
 const CurrencyCodes = fn(1071).CurrencyCodes;
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({
   SubscriptionPlans: closure_12,
   SubscriptionPlanInfo: map1,
@@ -228,7 +228,7 @@ const PremiumConstants = fn(1390);
 } = PremiumConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_21 = createStyles.createStyles({
   title: { marginTop: 16 },
   pricingSection: { alignItems: "center" },
@@ -258,5 +258,5 @@ export default function PremiumSubscriptionPricingUpsell() {
   }
   items[1] = tmp5Result;
   obj2.children = items;
-  return dependencyMap(View, obj2);
+  return nativeID(View, obj2);
 }

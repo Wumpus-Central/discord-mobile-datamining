@@ -1,8 +1,8 @@
 // discord_app/modules/checkpoint/native/components/share/CheckpointShareCardContext.tsx
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
-const CheckpointCardColors = fn(6105);
-const context = noop.createContext(CheckpointCardColors.getCardColors(fn(6103).CheckpointCardColorPalette.NONE));
+const CheckpointCardColors = fn(6169);
+const context = noop.createContext(CheckpointCardColors.getCardColors(fn(6167).CheckpointCardColorPalette.NONE));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/share/CheckpointShareCardContext.tsx");
 

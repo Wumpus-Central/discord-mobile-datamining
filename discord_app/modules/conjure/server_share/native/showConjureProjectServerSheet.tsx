@@ -50,11 +50,11 @@ function ConjureProjectServerSheet(projectId) {
         } else {
           closure_128_0 = value;
           if (null != closure_128_0) {
-            tmp5(5581).hideAllActionSheets();
-            const obj = tmp5(5581);
+            tmp5(5645).hideAllActionSheets();
+            const obj = tmp5(5645);
             const obj7 = { text: closure_128_0, variant: "success" };
-            tmp5(5861).open(ConjureProjectServerSheet, obj7);
-            const obj2 = tmp5(5861);
+            tmp5(5925).open(ConjureProjectServerSheet, obj7);
+            const obj2 = tmp5(5925);
           }
           c3 = 3;
           return { value: "JSON", done: null };
@@ -65,12 +65,12 @@ function ConjureProjectServerSheet(projectId) {
       }
     }
   };
-  const tmp4 = pending(19120)(projectId.projectId);
+  const tmp4 = pending(19188)(projectId.projectId);
   _require = tmp4;
   ({ moving, guilds, guild, rows, pending } = tmp4);
   const error = tmp4.error;
   const intl = require("util").intl;
-  const tmp7 = pending(4356);
+  const tmp7 = pending(4370);
   let obj = { header: null, children: null };
   const tmp = closure_8();
   obj.header = closure_5(require("BottomSheetTitleHeader").BottomSheetTitleHeader, {
@@ -80,20 +80,20 @@ function ConjureProjectServerSheet(projectId) {
   let tmp5Result = null;
   if (null != guild) {
     let obj4 = { title: null, hasIcons: false, value: null, onChange: null, children: null };
-    const intl2 = tmp6(1112).intl;
-    obj4.title = intl2.string(tmp2(4356).Uq5hU9);
+    const intl2 = tmp6(1113).intl;
+    obj4.title = intl2.string(tmp2(4370).Uq5hU9);
     obj4.value = guild.id;
     obj4.onChange = tmp4.pickGuild;
     obj4.children = guilds.map((id) =>
       hasOwnProperty(TableRadioRow.TableRadioRow, { value: id.id, label: id.name, disabled: pending }, id.id),
     );
-    tmp5Result = closure_5(tmp6(6848).TableRadioGroup, obj4);
+    tmp5Result = closure_5(tmp6(6913).TableRadioGroup, obj4);
   }
   items = [tmp5Result, , , ,];
   let tmp5Result3 = null;
   if (rows.length > 0) {
     let obj5 = { rows };
-    tmp5Result3 = closure_5(tmp2(19388), obj5);
+    tmp5Result3 = closure_5(tmp2(19457), obj5);
   }
   items[1] = tmp5Result3;
   let tmp5Result4 = null;
@@ -104,11 +104,11 @@ function ConjureProjectServerSheet(projectId) {
       accessibilityRole: "alert",
       children: error,
     };
-    tmp5Result4 = closure_5(tmp6(5672).Text, obj6);
+    tmp5Result4 = closure_5(tmp6(5736).Text, obj6);
   }
   items[2] = tmp5Result4;
-  const intl3 = tmp6(1112).intl;
-  const tmp2Result = pending(4356);
+  const intl3 = tmp6(1113).intl;
+  const tmp2Result = pending(4370);
   let obj2 = { title: intl.formatToPlainString(moving ? tmp7.M4jq44 : tmp7.PE4egI, { app: tmp4.appName }) };
   items[3] = closure_5(require("components/Button/Button").Button, {
     variant: "primary",
@@ -127,7 +127,7 @@ function ConjureProjectServerSheet(projectId) {
     },
   });
   const obj8 = { variant: "secondary", text: null, disabled: null, onPress: null };
-  const intl4 = tmp6(1112).intl;
+  const intl4 = tmp6(1113).intl;
   obj8.text = intl4.string(require("util").t["ETE/oC"]);
   obj8.disabled = pending;
   obj8.onPress = function onPress() {
@@ -142,7 +142,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 ConjureProjectServerSheet = "ConjureProjectServerSheet";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

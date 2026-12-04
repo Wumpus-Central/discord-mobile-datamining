@@ -1,7 +1,7 @@
 // discord_app/modules/slayer_storefront/SlayerStorefrontUtils.tsx
 import applyDefault from "../../../_runtime/00012_apply.js";
 import URLUtilsDefault from "../../utils/URLUtils.tsx";
-import keysSorter from "../../../_runtime/05789_keysSorter.js";
+import keysSorter from "../../../_runtime/05853_keysSorter.js";
 import StoreUtils from "../../utils/StoreUtils.tsx";
 import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes.tsx";
 import StorefrontUtils from "../storefront/StorefrontUtils.tsx";
@@ -181,8 +181,8 @@ function getSKUShareURL(guildId, applicationId) {
     window.GLOBAL_ENV.WEBAPP_ENDPOINT +
     gesture.COLLECTIBLES_SHOP_GAME_SHOP(applicationId.applicationId, undefined, applicationId.id, applicationId.slug);
 }
-let closure_4 = fn(7655).WishlistRecommendationReason;
-const SocialLayerStorefrontConstants = fn(7657);
+let closure_4 = fn(7720).WishlistRecommendationReason;
+const SocialLayerStorefrontConstants = fn(7722);
 ({
   BLOONS_TD6_SPLIT_TENDER_PROMOTION_ID: closure_9,
   getChannelsGameShopPrefix: closure_10,
@@ -193,7 +193,7 @@ const Constants = fn(1071);
 ({ GuildFeatures: map1, Routes: closure_14, SKUProductLines: closure_15 } = Constants);
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let str = "jpg";
-if (fn(5900).SUPPORTS_WEBP) {
+if (fn(5964).SUPPORTS_WEBP) {
   str = "webp";
 }
 function getRequiredSubscriptionPlanIds(arr) {
@@ -312,7 +312,7 @@ export function isGameItemSKU(stateFromStores2) {
   return tmp;
 }
 export function getMarketingGuildId() {
-  guild = GuildStore.getGuild(application_id);
+  const guild = GuildStore.getGuild(application_id);
   if (null != guild) {
     const features = guild.features;
     if (features.has(constants.SOCIAL_LAYER_STOREFRONT)) {
@@ -482,7 +482,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       if (0 !== tenantMetadata.tenantMetadata.socialLayer.carouselItems.length) {
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          let obj4 = { primaryIconAsset: "useEffect", primaryIconLabel: "color" };
+          let obj4 = { primaryIconAsset: "fileBytes", primaryIconLabel: "AnalyticEvents" };
         } else {
           const obj3 = StoreUtils;
           obj4 = {
@@ -495,7 +495,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "useEffect", primaryIconLabel: "color" };
+  return { primaryIconAsset: "fileBytes", primaryIconLabel: "AnalyticEvents" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;
@@ -615,7 +615,7 @@ export function getForwardedStorefrontEmbedShareURL(applicationId, join) {
   GAME_SHOPResult = gesture.COLLECTIBLES_SHOP_GAME_SHOP(applicationId);
 }
 export function canSeeGameShop(id) {
-  guild = GuildStore.getGuild(id);
+  const guild = GuildStore.getGuild(id);
   let tmp2 = null != guild;
   if (tmp2) {
     tmp2 = hasSocialLayerStorefront(guild);
@@ -736,7 +736,7 @@ export function useGetSocialLayerStorefrontGuildIdAndApplication(applicationId) 
 }
 export function getSocialLayerStorefrontApplicationId(guildId) {
   let applicationIdFromGuildId = SocialLayerStorefrontStore.getApplicationIdFromGuildId(guildId);
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   if (applicationIdFromGuildId == null) {
     length = undefined;
     if (guild != null) {

@@ -15,7 +15,7 @@ import PrivateChannelSortStore from "../../stores/views/PrivateChannelSortStore.
 require = fn;
 const Constants = fn(1071);
 ({ ME: closure_10, WATERWHEELS: closure_11 } = Constants);
-const StaticChannelRoute = fn(5010).StaticChannelRoute;
+const StaticChannelRoute = fn(5074).StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");
@@ -89,7 +89,7 @@ export function getGuildTransitionRoute(id) {
           items4 = items5;
         }
       }
-      guild = GuildStore.getGuild(id);
+      const guild = GuildStore.getGuild(id);
       let canAccessConjureResult = null != guild;
       if (canAccessConjureResult) {
         canAccessConjureResult = ConjureUtils.canAccessConjure(guild, "getChannelIdForGuildTransition");

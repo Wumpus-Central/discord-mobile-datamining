@@ -1,7 +1,7 @@
 // discord_app/modules/premium/PremiumSubscriptionOfferUtil.tsx
 import initialize from "../../../discord_common/js/packages/flux/index.tsx";
 import Server from "../../flow/Server.tsx";
-import _modDef2172 from "../../../_runtime/metro/02172__.js";
+import _modDef2173 from "../../../_runtime/metro/02173__.js";
 import usePremiumTrialOffer from "hooks/usePremiumTrialOffer.android.tsx";
 import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil.tsx";
 import usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer.android.tsx";
@@ -29,7 +29,7 @@ function getDiscountInfo(active_discount_id) {
           if (gesture !== active_discount_id) {
             if (colors !== active_discount_id) {
               if (state !== active_discount_id) {
-                if (dependencyMap !== active_discount_id) {
+                if (nativeID !== active_discount_id) {
                   if (timestampProducer === active_discount_id) {
                     const obj4 = { duration: 1, percentage: 20, discountId: active_discount_id };
                     return obj4;
@@ -63,7 +63,7 @@ function getDiscountInfo(active_discount_id) {
   }
   return { duration: 1, percentage: 30, discountId: active_discount_id };
 }
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({
   PREMIUM_TIER_2_ANNUAL_20_PERCENT_DISCOUNT_ID: closure_6,
   PREMIUM_TIER_2_ANNUAL_25_PERCENT_DISCOUNT_ID: metroImportDefault,
@@ -95,8 +95,8 @@ function useHasDiscountApplied() {
   let tmp4 = null != prop;
   if (tmp4) {
     const _Date = Date;
-    tmp4 = _modDef2172(Date.now()) <= _modDef2172(prop);
-    const tmp6Result = _modDef2172(Date.now());
+    tmp4 = _modDef2173(Date.now()) <= _modDef2173(prop);
+    const tmp6Result = _modDef2173(Date.now());
   }
   return tmp4;
 }
@@ -120,8 +120,8 @@ export function useIsInPremiumOfferExperience() {
     let tmp11 = null != prop;
     if (tmp11) {
       const _Date = Date;
-      tmp11 = _modDef2172(Date.now()) <= _modDef2172(prop);
-      const tmp13Result = _modDef2172(Date.now());
+      tmp11 = _modDef2173(Date.now()) <= _modDef2173(prop);
+      const tmp13Result = _modDef2173(Date.now());
     }
     return null != premiumTrialOffer || hasActiveTrial || null != tmp6 || tmp11;
   } else {
@@ -149,7 +149,7 @@ export function useFetchChurnUserDiscountOffer(arg0) {
   const tmp3 = useDiscountOfferDefault(collapsedCategories);
   const tmp4 = useDiscountOfferDefault(closure_1_19);
   const tmp5 = useDiscountOfferDefault(closure_1_11);
-  const tmp6 = useDiscountOfferDefault(dependencyMap);
+  const tmp6 = useDiscountOfferDefault(nativeID);
   [tmp8, require] = noop.useState(false);
   const tmp7 = _slicedToArray(noop.useState(false), 2);
   [tmp10, tmp11] = noop.useState(false);
@@ -224,8 +224,8 @@ export function useShouldFetchChurnOffer() {
     let tmp8 = null != prop;
     if (tmp8) {
       const _Date = Date;
-      tmp8 = _modDef2172(Date.now()) <= _modDef2172(prop);
-      const tmp10Result = _modDef2172(Date.now());
+      tmp8 = _modDef2173(Date.now()) <= _modDef2173(prop);
+      const tmp10Result = _modDef2173(Date.now());
     }
     let tmp13 = null !== stateFromStores && stateFromStores.hasPremiumNitroMonthly && !tmp8;
     if (tmp13) {
@@ -251,7 +251,7 @@ export function renewalInvoiceChurnDiscountInfo(arg0) {
       discount_id = found.discount_id;
     }
     if (null != discount_id) {
-      if (guild.includes(tmp2.discount_id)) {
+      if (nativeID2.includes(tmp2.discount_id)) {
         let tmp8 = getDiscountInfo(tmp2.discount_id);
         duration = undefined;
         if (tmp8 != null) {

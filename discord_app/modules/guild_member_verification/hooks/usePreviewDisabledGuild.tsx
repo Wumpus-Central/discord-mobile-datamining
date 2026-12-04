@@ -19,7 +19,7 @@ export default function usePreviewDisabledGuild(arg0) {
   const items1 = [MemberVerificationFormStore];
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => {
     value = MemberVerificationFormStore.get(closure_0);
-    guild = undefined;
+    let guild;
     if (value != null) {
       guild = value.guild;
     }
@@ -34,8 +34,8 @@ export default function usePreviewDisabledGuild(arg0) {
   if (stateFromStores == null) {
     let result = null;
     if (null != stateFromStores1) {
-      result = tmp(5017).fromVerificationGateGuild(stateFromStores1);
-      const tmpResult = tmp(5017);
+      result = tmp(5081).fromVerificationGateGuild(stateFromStores1);
+      const tmpResult = tmp(5081);
     }
     stateFromStores = result;
   }

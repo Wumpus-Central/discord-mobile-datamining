@@ -3,6 +3,7 @@ import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/gif_picker/GifPickerUtils.tsx");
 
+export const FAVORITE_GIFS_TILE_FALLBACK_SRC = "https://media.giphy.com/media/1TOSaJsWtnhe0/giphy.gif";
 export function filterFavoriteGIFsByQuery(favorites, first1) {
   if ("" === first1) {
     return favorites;

@@ -208,7 +208,7 @@ function getUserAuthor(user, channel) {
     guild_id = channel.guild_id;
   }
   let member = null;
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   if (null != guild_id) {
     member = null;
     if (null != id) {

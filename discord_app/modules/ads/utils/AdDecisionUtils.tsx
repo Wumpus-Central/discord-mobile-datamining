@@ -58,7 +58,7 @@ export function getDeliveredPlayable(creative2) {
   }
   return playable;
 }
-export function isAdDecisionValid(fetchedAt) {
+export function isAdDecisionValid(fetchedAt, arg1) {
   let timestamp = arg1;
   if (arg1 === undefined) {
     const _Date = Date;

@@ -37,11 +37,11 @@ export function isRetryableGameSearchError(status) {
   }
   return tmp;
 }
-export function normalizeGameAutocompleteQuery(name) {
-  if (null == name) {
+export function normalizeGameAutocompleteQuery(arr3) {
+  if (null == arr3) {
     return null;
   } else {
-    const formatted = name.trim().toLowerCase();
+    const formatted = arr3.trim().toLowerCase();
     const replaced = formatted.replaceAll("_", " ");
     const substr = replaced.slice(0, 100);
     let tmp = null;

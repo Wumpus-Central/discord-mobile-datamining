@@ -1,25 +1,15 @@
-// discord_app/modules/premium/useTrialOffer.tsx
-import _slicedToArray from "../../../_runtime/metro/00032__.js";
-import noop from "../../../_runtime/metro/00019__.js";
-import UserStore from "../../stores/UserStore.tsx";
-import UserOfferStore from "../../stores/billing/UserOfferStore.tsx";
+// discord_app/modules/premium/hooks/useTrialOffer.tsx
+import _slicedToArray from "../../../../_runtime/metro/00032__.js";
+import noop from "../../../../_runtime/metro/00019__.js";
+import UserStore from "../../../stores/UserStore.tsx";
+import UserOfferStore from "../../../stores/billing/UserOfferStore.tsx";
 
 const require = globalThis.__r;
 
 const require = fn;
 const size = fn(2);
-let result = size.fileFinishedImporting("modules/premium/useTrialOffer.tsx");
+let result = size.fileFinishedImporting("modules/premium/hooks/useTrialOffer.tsx");
 
-export function hasUserTrialOfferExpired(hasExpired) {
-  let flag;
-  if (hasExpired != null) {
-    flag = hasExpired.hasExpired;
-  }
-  if (flag == null) {
-    flag = false;
-  }
-  return flag;
-}
 export function useTrialOffer(React3) {
   _require = React3;
   items = [UserOfferStore];
@@ -100,7 +90,7 @@ export function useTrialOffer(React3) {
                             num = time - Date.now();
                           }
                           if (closure_1_0 != null) {
-                            closure_1_0.start(num, /* F140261 */ function() { ... });
+                            closure_1_0.start(num, /* F140670 */ function() { ... });
                           }
                         }
                       });

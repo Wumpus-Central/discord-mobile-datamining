@@ -38,13 +38,13 @@ function openIncodeAgeVerificationModal(arg0) {
   if (flag) {
     (async () => {
       closure_0 = tmp3;
-      await tmp3(6495).requestPermission(constants.CAMERA, { showAuthorizationError: true });
+      await tmp3(6559).requestPermission(constants.CAMERA, { showAuthorizationError: true });
       if (1 === tmp7) {
         dependencyMap = 0;
-        tmp3(7915).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
+        tmp3(7980).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
         closure_129_0();
         c4 = 3;
-        tmp3(7915);
+        tmp3(7980);
       } else if (2 === tmp7) {
         if (arg0 === 1) {
           c4 = 3;
@@ -57,7 +57,7 @@ function openIncodeAgeVerificationModal(arg0) {
           const v3 = 3;
           c4 = 1;
           return {
-            value: tmp3(5719).pushLazy(
+            value: tmp3(5783).pushLazy(
               v3(async () => {
                 await tmp2(paths[10])(paths[9], paths.paths);
                 closure_128_0 = value.default;
@@ -194,7 +194,7 @@ function showManualReviewFallbackModal(AUTOMATED_UNDERAGE_APPEALS, arg1) {
     const obj = require("useAlertStore");
   }
 }
-const AgeVerificationConstants = fn(5807);
+const AgeVerificationConstants = fn(5871);
 ({
   AGE_VERIFICATION_MODAL_KEY: hasOwnProperty,
   AGE_VERIFICATION_GET_STARTED_MODAL_KEY: closure_6,
@@ -204,9 +204,9 @@ const AgeVerificationConstants = fn(5807);
   MANUAL_REVIEW_PENDING_ALERT_KEY: closure_10,
   VerificationVendorName: closure_11,
 } = AgeVerificationConstants);
-let closure_12 = fn(7940).AGE_VERIFICATION_INCODE_PATH;
-const NativePermissionTypes = fn(6488).NativePermissionTypes;
-const SafetyToastType = fn(7910).SafetyToastType;
+let closure_12 = fn(8005).AGE_VERIFICATION_INCODE_PATH;
+const NativePermissionTypes = fn(6552).NativePermissionTypes;
+const SafetyToastType = fn(7975).SafetyToastType;
 const jsx = fn(21).jsx;
 let c18 = false;
 const size = fn(2);
@@ -279,7 +279,7 @@ export default {
                   entryPoint = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj5 = { value: entryPoint(7969).shouldShowManualReviewFallback(entryPoint), done: false };
+                  const obj5 = { value: entryPoint(8034).shouldShowManualReviewFallback(entryPoint), done: false };
                   return obj5;
                 }
               } else if (arg0 === 1) {
@@ -293,7 +293,7 @@ export default {
                 if (value) {
                   showManualReviewFallbackModal(closure_129_0, closure_129_1);
                 } else {
-                  onClose(5719).pushLazy(
+                  onClose(5783).pushLazy(
                     v3(async () => {
                       await tmp2(paths[10])(paths[23], paths.paths);
                       closure_128_0 = value.default;
@@ -312,7 +312,7 @@ export default {
                     {},
                     closure_1_6,
                   );
-                  const obj = onClose(5719);
+                  const obj = onClose(5783);
                 }
                 v3 = 3;
               }

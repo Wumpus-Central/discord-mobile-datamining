@@ -42,6 +42,17 @@ let muted = false;
 const Store = initializeDefault.Store;
 class FramesStoreClass extends Store {}
 const prototype = FramesStoreClass.prototype;
+prototype["isPageLoaded"] = function isPageLoaded(arg0, arg1) {
+  value = map.get(arg0);
+  let pageLoaded = metroImportDefault(value);
+  if (pageLoaded) {
+    pageLoaded = value.data.iframeId === arg1;
+  }
+  if (pageLoaded) {
+    pageLoaded = value.data.pageLoaded;
+  }
+  return pageLoaded;
+};
 prototype["getFrame"] = function getFrame(frameId) {
   if (null != frameId) {
     return map.get(frameId);
@@ -201,6 +212,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           obj4.muted = muted;
           const merged = Object.assign(closure_12);
           obj4.iframeId = null;
+          obj4.pageLoaded = false;
           if (hostWindowKey == null) {
             hostWindowKey = null;
           }
@@ -562,6 +574,32 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
     }
     return tmp2;
   },
+  FRAME_PAGE_LOADED: function handleFramePageLoaded(frameId) {
+    frameId = frameId.frameId;
+    let flag = false;
+    if (null != frameId) {
+      value = map.get(frameId);
+      let tmp4 = metroImportDefault(value);
+      if (tmp4) {
+        const data = value.data;
+        let flag2 = data.iframeId === tmp && !data.pageLoaded;
+        if (flag2) {
+          const obj2 = {};
+          const merged = Object.assign(value);
+          const obj3 = {};
+          const merged1 = Object.assign(value.data);
+          obj3.pageLoaded = true;
+          obj2.data = obj3;
+          const result = map.set(frameId, obj2);
+          flag2 = true;
+        }
+        tmp4 = flag2;
+        const tmp5 = data.iframeId === tmp && !data.pageLoaded;
+      }
+      flag = tmp4;
+    }
+    return flag;
+  },
   FRAME_IFRAME_MOUNT: function handleFrameIframeMount(arg0) {
     ({ frameId, iframeId } = arg0);
     let flag = false;
@@ -576,6 +614,7 @@ const framesStoreClass = new FramesStoreClass(DispatcherDefault, {
           const obj3 = {};
           const merged1 = Object.assign(value.data);
           obj3.iframeId = iframeId;
+          obj3.pageLoaded = false;
           obj3.pictureInPictureInteractive = false;
           const merged2 = Object.assign(closure_12);
           obj2.data = obj3;

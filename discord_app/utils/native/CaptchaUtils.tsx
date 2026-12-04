@@ -5,7 +5,7 @@ import ModalActionCreatorsDefault from "../../actions/ModalActionCreators.tsx";
 import SharedCaptchaUtils from "../../modules/captcha/SharedCaptchaUtils.tsx";
 import MonitoringAgentDefault from "../../modules/monitoring/MonitoringAgent.tsx";
 import MetricEvents from "../../../discord_common/js/shared/shared-constants/MetricEvents.tsx";
-import siteKeyDefault from "../../../_runtime/20203_siteKey.js";
+import siteKeyDefault from "../../../_runtime/20272_siteKey.js";
 import NativeCaptchaManagerModuleDefault from "../../../discord_common/js/packages/rtn-codegen/js/NativeCaptchaManagerModule.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 import LocaleStore from "../../modules/user_settings/LocaleStore.tsx";
@@ -120,10 +120,10 @@ export default {
     return new Promise((arg0, arg1) => {
       closure_0 = arg0;
       closure_1 = arg1;
-      const v4Result = self(1270).v4();
+      const v4Result = self(1271).v4();
       closure_2 = v4Result;
-      const HCAPTCHA = self(1339).CaptchaTypes.HCAPTCHA;
-      let obj = self(1270);
+      const HCAPTCHA = self(1340).CaptchaTypes.HCAPTCHA;
+      let obj = self(1271);
       AnalyticsUtilsDefault.track(constants.CAPTCHA_EVENT, {
         captcha_event_name: "initial-load",
         captcha_service: HCAPTCHA,
@@ -131,7 +131,7 @@ export default {
         captcha_flow_key: v4Result,
       });
       let obj3 = { captcha_event_name: "initial-load", captcha_service: HCAPTCHA, sitekey, captcha_flow_key: v4Result };
-      const obj5 = { name: self(5911).MetricEvents.CAPTCHA_EVENT, tags: null };
+      const obj5 = { name: self(5975).MetricEvents.CAPTCHA_EVENT, tags: null };
       items = ["event_name:" + "initial-load", "captcha_service:" + HCAPTCHA];
       obj5.tags = items;
       MonitoringAgentDefault.increment(obj5);
@@ -184,7 +184,7 @@ export function InlineHcaptcha(siteKey) {
   items = [LocaleStore];
   const stateFromStores = siteKey(504).useStateFromStores(items, () => locale.locale);
   let obj = siteKey(504);
-  const v4Result = siteKey(1270).v4();
+  const v4Result = siteKey(1271).v4();
   noop = v4Result;
   let items1 = [v4Result, siteKey];
   const effect = noop.useEffect(() => {
@@ -201,7 +201,7 @@ export function InlineHcaptcha(siteKey) {
     obj4.tags = items;
     MonitoringAgentDefault.increment(obj4);
   }, items1);
-  let obj2 = siteKey(1270);
+  let obj2 = siteKey(1271);
   let obj3 = {
     siteKey,
     onMessage(nativeEvent) {

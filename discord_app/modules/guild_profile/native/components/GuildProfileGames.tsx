@@ -1,6 +1,6 @@
 // discord_app/modules/guild_profile/native/components/GuildProfileGames.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useOpenGameProfileModalDefault from "../../../game_profile/hooks/useOpenGameProfileModal.tsx";
@@ -35,10 +35,16 @@ function ClickableGameIcon(game) {
 }
 function FavoriteGame(activityLevel) {
   const game = activityLevel.game;
-  const obj = { style: styles().favoriteGame, children: null };
+  const tmp = styles();
+  const obj = { style: tmp.favoriteGame, children: null };
   items = [
     hasOwnProperty(ClickableGameIcon, { game, activityLevel: activityLevel.activityLevel }),
-    hasOwnProperty(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", children: game.name }),
+    hasOwnProperty(Text_Text.Text, {
+      style: tmp.gameName,
+      variant: "body-sm/medium",
+      color: "text-subtle",
+      children: game.name,
+    }),
   ];
   obj.children = items;
   return timestampProducer(View, obj);
@@ -46,10 +52,11 @@ function FavoriteGame(activityLevel) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { display: "flex", flexDirection: "row", gap: 8 },
-  favoriteGame: { display: "flex", flexDirection: "row", alignItems: "center", gap: 8 },
+  favoriteGame: { display: "flex", flexDirection: "row", flex: 1, alignItems: "center", gap: 8 },
+  gameName: { flex: 1 },
   lastItem: { position: "relative", width: 32, height: 32 },
   lastItemOverlay: null,
   lastItemImage: null,

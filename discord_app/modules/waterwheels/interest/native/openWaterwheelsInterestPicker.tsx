@@ -4,7 +4,7 @@ import AuthenticationStore from "../../../../stores/AuthenticationStore.tsx";
 import InterestPickerSessionStore from "../InterestPickerSessionStore.tsx";
 
 const require = fn;
-let closure_7 = async function _openWaterwheelsInterestPicker() {
+let closure_8 = async function _openWaterwheelsInterestPicker() {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -40,9 +40,9 @@ let closure_7 = async function _openWaterwheelsInterestPicker() {
           closure_129_1 = undefined;
           closure_129_2 = undefined;
           closure_129_3 = function releaseOpenFlag() {
-            if (dependencyMap === c6) {
-              const result = closure_0(18271).setInterestPickerOpen(false);
-              const obj = closure_0(18271);
+            if (dependencyMap === closure_2_7) {
+              const result = closure_0(18337).setInterestPickerOpen(false);
+              const obj = closure_0(18337);
             }
           };
           closure_129_4 = function cleanup() {
@@ -51,9 +51,9 @@ let closure_7 = async function _openWaterwheelsInterestPicker() {
           };
           closure_129_5 = function handleAccountChange() {
             if (!assert.isValid()) {
-              if (dependencyMap === c6) {
-                const result = closure_0(18271).setInterestPickerOpen(false);
-                const obj = closure_0(18271);
+              if (dependencyMap === closure_2_7) {
+                const result = closure_0(18337).setInterestPickerOpen(false);
+                const obj = closure_0(18337);
               }
               c4.removeChangeListener(closure_1_5);
               assert.dispose();
@@ -74,31 +74,30 @@ let closure_7 = async function _openWaterwheelsInterestPicker() {
             return obj7;
           } else {
             if (!closure_130_5.isPickerOpen()) {
-              closure_129_1 = closure_130_0(closure_130_2[3]).captureDiscoverJoinAttribution(
+              closure_129_1 = closure_130_0(closure_130_2[4]).captureDiscoverJoinAttribution(
                 closure_130_4,
                 () => {},
-                closure_130_1(closure_130_2[4]),
+                closure_130_1(closure_130_2[5]),
               );
               if (closure_129_1.isValid()) {
-                const sum = closure_130_6 + 1;
-                closure_130_6 = sum;
+                const sum = closure_130_7 + 1;
+                closure_130_7 = sum;
                 closure_129_2 = sum;
                 closure_130_4.addChangeListener(closure_129_5);
-                let result = closure_130_0(closure_130_2[5]).setInterestPickerOpen(true);
+                let result = closure_130_0(closure_130_2[6]).setInterestPickerOpen(true);
                 c4 = 2;
-                const obj3 = closure_130_0(closure_130_2[5]);
+                const obj3 = closure_130_0(closure_130_2[6]);
                 const obj8 = { edit: closure_129_0 };
-                const obj4 = closure_130_1(closure_130_2[6]);
                 c5 = 4;
                 c6 = 1;
                 const obj9 = {
-                  value: obj4.pushLazy(
+                  value: closure_130_1(closure_130_2[7]).pushLazy(
                     closure_130_3(async () => {
-                      await v3(paths[8])(paths[7], paths.paths);
+                      await v3(paths[9])(paths[8], paths.paths);
                       return value.default;
                     }),
                     obj8,
-                    closure_130_0(closure_130_2[9]).WATERWHEELS_INTEREST_PICKER_MODAL_KEY,
+                    closure_130_6,
                   ),
                   done: false,
                 };
@@ -106,7 +105,7 @@ let closure_7 = async function _openWaterwheelsInterestPicker() {
               } else {
                 closure_129_1.dispose();
               }
-              const obj2 = closure_130_0(closure_130_2[3]);
+              const obj2 = closure_130_0(closure_130_2[4]);
             }
             c6 = 3;
           }
@@ -133,12 +132,12 @@ let closure_7 = async function _openWaterwheelsInterestPicker() {
         closure_129_4();
         throw closure_3;
       }
-    } catch (tmp53) {
-      closure_3 = tmp53;
+    } catch (tmp51) {
+      closure_3 = tmp51;
       if (tmp5 === c4) {
         c6 = tmp3;
-        throw tmp53;
-      } else if (tmp2 === tmp55) {
+        throw tmp51;
+      } else if (tmp2 === tmp53) {
         c5 = tmp;
       } else {
         c5 = tmp3;
@@ -146,13 +145,14 @@ let closure_7 = async function _openWaterwheelsInterestPicker() {
     }
   }
 };
-let c6 = 0;
+let closure_6 = fn(18343).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
+let c7 = 0;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/openWaterwheelsInterestPicker.tsx");
 
 export default function openWaterwheelsInterestPicker() {
   const self = this;
-  const apply = closure_7.apply;
+  const apply = closure_8.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

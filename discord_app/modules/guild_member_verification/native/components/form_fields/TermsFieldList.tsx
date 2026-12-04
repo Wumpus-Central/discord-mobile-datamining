@@ -3,6 +3,7 @@ import nativeDefault from "../../../../../../discord_common/js/packages/tokens/n
 import util from "../../../../../intl/index.native.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import MarkupUtilsDefault from "../../../../markup/MarkupUtils.tsx";
+import MentionPillOffset from "../../../../markup/native/MentionPillOffset.tsx";
 import TableRowDivider from "../../../../../design/components/TableRow/native/TableRowDivider.native.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -23,11 +24,12 @@ function TermsFieldListItem(rowNumber) {
   obj2.accessibilityLabel = intl.formatToPlainString(util.t.XpgzeO, { number: rowNumber, total: rowCount });
   obj2.children = "" + rowNumber + ".";
   items = [hasOwnProperty(Text_Text.Text, obj2)];
-  const obj3 = {
-    style: tmp.termsRowContent,
-    variant: "body-md/medium",
-    children: MarkupUtilsDefault.parseGuildVerificationFormRule(rule, true, { channelId: rulesChannelId }),
-  };
+  const obj3 = { style: tmp.termsRowContent, variant: "body-md/medium", children: null };
+  const obj4 = MarkupUtilsDefault;
+  obj3.children = obj4.parseGuildVerificationFormRule(rule, true, {
+    channelId: rulesChannelId,
+    mentionPillOffsetY: MentionPillOffset.MENTION_PILL_OFFSET_Y,
+  });
   items[1] = hasOwnProperty(Text_Text.Text, obj3);
   obj.children = items;
   return timestampProducer(View, obj);
@@ -35,7 +37,7 @@ function TermsFieldListItem(rowNumber) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   termsContainer: {
     padding: 16,
@@ -57,7 +59,7 @@ let obj3 = {
   backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT,
 };
 obj2.firstItem = { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };
-const obj4 = { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };
+let obj4 = { borderTopLeftRadius: nativeDefault.radii.sm, borderTopRightRadius: nativeDefault.radii.sm };
 obj2.lastItem = {
   borderBottomLeftRadius: nativeDefault.radii.sm,
   borderBottomRightRadius: nativeDefault.radii.sm,
@@ -86,10 +88,10 @@ export default function TermsFieldList(rules) {
     color: "mobile-text-heading-primary",
     children: null,
   };
-  const intl = rules(1112).intl;
-  obj2.children = intl.string(rules(1112).t.prJqwT);
+  const intl = rules(1113).intl;
+  obj2.children = intl.string(rules(1113).t.prJqwT);
   items = [
-    closure_5(rules(5672).Text, obj2),
+    closure_5(rules(5736).Text, obj2),
     closure_5(View, {
       accessibilityRole: "list",
       children: rules.map((rule, index) => {

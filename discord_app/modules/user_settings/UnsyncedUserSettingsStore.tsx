@@ -8,14 +8,14 @@ import _objectWithoutProperties from "../../../_runtime/metro/00109__objectWitho
 
 require = fn;
 let closure_3 = ["allowConjurePictureInPictureOnNavigateAway", "allowVibegrationsPictureInPictureOnNavigateAway"];
-const SystemThemeState = fn(1195).SystemThemeState;
+const SystemThemeState = fn(1196).SystemThemeState;
 const ListDensityMode = fn(1081).ListDensityMode;
 const Constants = fn(1071);
 ({ DEFAULT_CHAT_SIDEBAR_WIDTH: metroImportDefault, CHANNEL_SIDEBAR_WIDTH } = Constants);
 let closure_9 = Constants.DEFAULT_MESSAGE_REQUEST_SIDEBAR_WIDTH;
-const ExpressionPickerWidths = fn(1228).ExpressionPickerWidths;
-const ExpressionSortOrder = fn(1229).ExpressionSortOrder;
-let closure_12 = fn(1230).STAGE_AUDIENCE_SIDEBAR_DEFAULT_WIDTH;
+const ExpressionPickerWidths = fn(1229).ExpressionPickerWidths;
+const ExpressionSortOrder = fn(1230).ExpressionSortOrder;
+let closure_12 = fn(1231).STAGE_AUDIENCE_SIDEBAR_DEFAULT_WIDTH;
 let obj = { DATA_SAVER: "data_saver", STANDARD: "standard", BEST: "best" };
 let closure_13 = (window.innerWidth - CHANNEL_SIDEBAR_WIDTH) / 2;
 const STANDARD = obj.STANDARD;
@@ -99,6 +99,16 @@ Object.defineProperty(prototype, "expressionPickerWidth", {
 Object.defineProperty(prototype, "expressionPickerHeight", {
   get: function expressionPickerHeight() {
     return closure_16.expressionPickerHeight;
+  },
+  set: undefined,
+});
+Object.defineProperty(prototype, "expressionSearchCollapsedSections", {
+  get: function expressionSearchCollapsedSections() {
+    let expressionSearchCollapsedSections = closure_16.expressionSearchCollapsedSections;
+    if (!Array.isArray(expressionSearchCollapsedSections)) {
+      expressionSearchCollapsedSections = closure_17;
+    }
+    return expressionSearchCollapsedSections;
   },
   set: undefined,
 });

@@ -1,7 +1,7 @@
 // discord_app/modules/user_settings/phoenix_launch/native/switchToPhoenix.tsx
 import LoggerDefault from "../../../debug/Logger.tsx";
 import PhoenixLaunchState from "PhoenixLaunchState.tsx";
-import LaunchClient from "LaunchClient.tsx";
+import LaunchClient from "../LaunchClient.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;

@@ -5,11 +5,11 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = {
   button: {
-    aspectRatio: fn(14692).GAME_COVER_ASPECT_RATIO,
-    borderRadius: fn(14692).GAME_COVER_BORDER_RADIUS,
+    aspectRatio: fn(14759).GAME_COVER_ASPECT_RATIO,
+    borderRadius: fn(14759).GAME_COVER_BORDER_RADIUS,
     backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
     alignItems: "center",
     justifyContent: "center",
@@ -32,13 +32,13 @@ export default function UserProfileAddGameCoverButton(ref) {
     style: null,
     children: null,
   };
-  const intl = ref(1112).intl;
-  obj.accessibilityLabel = intl.string(ref(1112).t.E3l3Zx);
+  const intl = ref(1113).intl;
+  obj.accessibilityLabel = intl.string(ref(1113).t.E3l3Zx);
   items = [closure_4().button, { width: ref.coverWidth }];
   obj.style = items;
   const tmp = closure_4();
-  obj.children = jsx(ref(9937).PlusLargeIcon, { size: "md", color: widgetType(575).colors.ICON_MUTED });
-  return jsx(ref(6768).PressableOpacity, {
+  obj.children = jsx(ref(10000).PlusLargeIcon, { size: "md", color: widgetType(575).colors.ICON_MUTED });
+  return jsx(ref(6833).PressableOpacity, {
     ref,
     onPress() {
       return openUserProfileAddGameActionSheetDefault({ widgetType, returnFocusRef: ref });

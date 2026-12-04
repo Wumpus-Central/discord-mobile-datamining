@@ -1,10 +1,10 @@
 // discord_app/modules/game_detection/native/GameIcon.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef7580 from "../../../../_runtime/metro/07580__.js";
-import _modDef7581 from "../../../../_runtime/metro/07581__.js";
-import _modDef7582 from "../../../../_runtime/metro/07582__.js";
-import _modDef7583 from "../../../../_runtime/metro/07583__.js";
+import _modDef7645 from "../../../../_runtime/metro/07645__.js";
+import _modDef7646 from "../../../../_runtime/metro/07646__.js";
+import _modDef7647 from "../../../../_runtime/metro/07647__.js";
+import _modDef7648 from "../../../../_runtime/metro/07648__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 class GameIcon {
@@ -82,7 +82,7 @@ class GameIcon {
   }
 }
 const View = fn(17).View;
-const PremiumSubscriptionSKUs = fn(1390).PremiumSubscriptionSKUs;
+const PremiumSubscriptionSKUs = fn(1391).PremiumSubscriptionSKUs;
 const jsx = fn(21).jsx;
 const GameIconSizes = { SIZE_24: "size_24", SMALL: "small", NORMAL: "normal", LARGE: "large" };
 let obj2 = {
@@ -91,7 +91,7 @@ let obj2 = {
   [GameIconSizes.NORMAL]: 48,
   [GameIconSizes.LARGE]: 80,
 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj4 = {
   gameIcon: { justifyContent: "center", alignItems: "center" },
   size24: null,

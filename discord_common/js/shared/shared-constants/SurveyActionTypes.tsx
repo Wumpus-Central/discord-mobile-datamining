@@ -25,4 +25,5 @@ export const SurveyActionTypes = {
   USER_BLOCKED: "user_blocked",
   REPORT_SUBMITTED: "report_submitted",
   GROUP_DM_CREATED: "group_dm_created",
+  NPS_TRIGGER: "nps_trigger",
 };

@@ -13,12 +13,12 @@ function OrbsArcadePaidPlayLabel(count) {
   const size = count.size;
   const tmp = closure_9();
   closure_1 = tmp;
-  const intl = size(1112).intl;
-  const formatResult = intl.format(size(1112).t.oSWYca, {
+  const intl = size(1113).intl;
+  const formatResult = intl.format(size(1113).t.oSWYca, {
     count: count.orbCost,
     orbIconHook() {
       return jsx(
-        size(8655).OrbsIcon,
+        size(8719).OrbsIcon,
         { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT },
         "orbs-icon",
       );
@@ -60,9 +60,9 @@ function OrbsArcadePaidPlayLabel(count) {
   );
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9621).QuestHomeSection;
+const QuestHomeSection = fn(9684).QuestHomeSection;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles({
   paidPlayLabel: { flexDirection: "row", alignItems: "center" },
   paidPlayText: { flexShrink: 1 },
@@ -127,7 +127,7 @@ export default function OrbsArcadePlayButton(game) {
         variant: "primary",
         text: null,
         disabled: true,
-        onPress: "Array",
+        onPress: "t",
       };
       const intl3 = tmp5(tmp3[6]).intl;
       const obj4 = { count: tmp5(tmp3[18]).getOrbsArcadeClaimableRewards(game.rewards, stateFromStores).length };
@@ -138,7 +138,7 @@ export default function OrbsArcadePlayButton(game) {
         variant: "primary",
         text: null,
         disabled: true,
-        onPress: "Array",
+        onPress: "t",
       });
       const tmp5Result3 = tmp5(tmp3[18]);
     }
@@ -151,7 +151,7 @@ export default function OrbsArcadePlayButton(game) {
       variant: "primary",
       text: null,
       disabled: true,
-      onPress: "Array",
+      onPress: "t",
     };
     if (null != result.timeUntilNextRound) {
       const intl2 = tmp5(tmp3[6]).intl;
@@ -171,7 +171,7 @@ export default function OrbsArcadePlayButton(game) {
       variant: "primary",
       text: null,
       disabled: true,
-      onPress: "Array",
+      onPress: "t",
     });
   } else if (canAffordPlay) {
     const obj7 = {

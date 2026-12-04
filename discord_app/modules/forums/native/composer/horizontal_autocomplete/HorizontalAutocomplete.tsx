@@ -2,7 +2,7 @@
 import initialize from "../../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../../design/void/native.tsx";
-import _modDef1657 from "../../../../../../_runtime/metro/01657__.js";
+import _modDef1658 from "../../../../../../_runtime/metro/01658__.js";
 import UserUtilsDefault from "../../../../../utils/UserUtils.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
 import useMountEffectDefault from "../../../../../hooks/useMountEffect.tsx";
@@ -10,7 +10,7 @@ import timing_timing from "../../../../../design/animation/reanimated/timing/tim
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import RoleIconUtils from "../../../../guild_boosting/RoleIconUtils.tsx";
 import RoleIconDefault from "../../../../roles/native/RoleIcon.tsx";
-import _modDef8582 from "../../../../../../_runtime/metro/08582__.js";
+import _modDef8647 from "../../../../../../_runtime/metro/08647__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../../a11y/AccessibilityStore.tsx";
 import GuildRoleStore from "../../../../../stores/GuildRoleStore.tsx";
@@ -24,12 +24,12 @@ function HorizontalAutocompleteOption(arg0) {
   _require = undefined;
   ({ children, onPress } = arg0);
   const tmp = closure_13();
-  const sharedValue = require("../../../../../../_runtime/metro/01657__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../../_runtime/metro/01658__.js").useSharedValue(0);
   _require = sharedValue;
   useMountEffectDefault(() => {
     const result = _undefined.set(timing_timing.withTiming(1));
   });
-  const obj = require("../../../../../../_runtime/metro/01657__.js");
+  const obj = require("../../../../../../_runtime/metro/01658__.js");
   items = [closure_14, sharedValue];
   _require = undefined;
   [tmp6, tmp7] = items;
@@ -44,13 +44,13 @@ function HorizontalAutocompleteOption(arg0) {
   HorizontalAutocompleteTsx1.__workletHash = 16766132942652;
   HorizontalAutocompleteTsx1.__initData = tmp6;
   const obj3 = { onPress, children: null };
-  const animatedStyle = require("../../../../../../_runtime/metro/01657__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
     HorizontalAutocompleteTsx1,
   );
   const obj4 = { style: null, children };
   const items2 = [tmp.horizontalAutocompleteOption, animatedStyle];
   obj4.style = items2;
-  obj3.children = closure_11(_modDef1657.View, obj4);
+  obj3.children = closure_11(_modDef1658.View, obj4);
   return closure_11(closure_3, obj3);
 }
 get_ActivityIndicator = fn(17);
@@ -59,7 +59,7 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_10, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   emoji: { width: 32, height: 32 },
   emojiImage: { resizeMode: "contain" },
@@ -176,17 +176,17 @@ export default {
     channel(504);
     [][0] = channel;
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8582;
+      let channelIconWithGuild = _modDef8647;
     } else {
-      channelIconWithGuild = tmp2(6658).getChannelIconWithGuild(channel, tmp5);
-      const tmp2Result = tmp2(6658);
+      channelIconWithGuild = tmp2(6722).getChannelIconWithGuild(channel, tmp5);
+      const tmp2Result = tmp2(6722);
     }
     const tmp = closure_13();
-    const tmp8 = closure_11(channel(1187).Icon, { source: channelIconWithGuild });
+    const tmp8 = closure_11(channel(1188).Icon, { source: channelIconWithGuild });
     const obj = { onPress: channel.onPress, children: null };
     items = [tmp8];
-    const channelName = channel(5768).computeChannelName(channel, UserStore, RelationshipStore);
-    items[1] = closure_11(channel(5672).Text, {
+    const channelName = channel(5832).computeChannelName(channel, UserStore, RelationshipStore);
+    items[1] = closure_11(channel(5736).Text, {
       style: tmp.channelName,
       variant: "body-sm/semibold",
       children: channelName,

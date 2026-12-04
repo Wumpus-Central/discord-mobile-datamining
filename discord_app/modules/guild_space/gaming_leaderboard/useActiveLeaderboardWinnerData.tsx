@@ -165,7 +165,7 @@ export function useHasActiveLeaderboardBadge(arg0, arg1) {
       if (null == closure_0) {
         return false;
       } else {
-        guild = GuildStore.getGuild(closure_0);
+        const guild = GuildStore.getGuild(closure_0);
         if (null != guild) {
           const obj = canUseGuildSpace;
           if (obj.isGuildSpaceVisible(guild, obj2.isGuildSpaceAdmin(guild))) {

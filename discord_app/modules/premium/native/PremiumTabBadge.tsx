@@ -12,7 +12,7 @@ import shared from "../../../design/shared.tsx";
 import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import useTrackImpressionDefault from "../../app_analytics/useTrackImpression.tsx";
-import LinearGradientDefault from "../../../../_runtime/05699_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05763_LinearGradient.js";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
 import usePremiumTrialOffer from "../hooks/usePremiumTrialOffer.android.tsx";
 import ReferralProgramUtils from "../referral_program/ReferralProgramUtils.tsx";
@@ -21,7 +21,7 @@ import usePremiumDiscountOffer from "../hooks/usePremiumDiscountOffer.android.ts
 import MarketingSurfaceType from "../../../../discord_common/js/shared/shared-constants/MarketingSurfaceType.tsx";
 import useSelectedDismissibleContent from "../../dismissible_content/hooks/useSelectedDismissibleContent.tsx";
 import usePromotionMarketingSurface from "../hooks/usePromotionMarketingSurface.tsx";
-import _modDef16718 from "../../../../_runtime/metro/16718__.js";
+import _modDef16785 from "../../../../_runtime/metro/16785__.js";
 import PremiumTabBadgeCopy from "../promotions/PremiumTabBadgeCopy.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -57,7 +57,7 @@ function OfferBadge(componentId) {
   useTrackImpressionDefault(obj, { disableTrack: null == componentId });
   if (acked) {
     const obj3 = { style: tmp.acked, children: null };
-    const obj4 = { source: _modDef16718, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
+    const obj4 = { source: _modDef16785, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
     items = [React5(native.Icon, obj4)];
     const obj5 = { variant: "body-xs/semibold", color: "interactive-text-default", style: null, children: null };
     const items1 = [,];
@@ -74,11 +74,11 @@ function OfferBadge(componentId) {
   return tmp9;
 }
 const View = fn(17).View;
-let closure_6 = fn(1390).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
-const Gradients = fn(5951).Gradients;
+let closure_6 = fn(1391).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
+const Gradients = fn(6015).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   tag: { paddingVertical: 4, paddingHorizontal: 8, borderRadius: nativeDefault.radii.round },
   badge: null,
@@ -301,7 +301,7 @@ export default function PremiumTabBadge() {
           ({ premiumDiscountBadge: arr6[0], ackedBadge: arr6[1] } = tmp);
           obj10.style = items4;
           const obj11 = {
-            source: _modDef16718,
+            source: _modDef16785,
             size: native.Icon.Sizes.EXTRA_SMALL,
             color: tmp.icon.color,
             style: tmp.icon,

@@ -6,12 +6,12 @@ import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/Actio
 import useChannelNameDefault from "../../../channel/useChannelName.tsx";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import SelectedChannelActionCreatorsDefault from "../../../../actions/SelectedChannelActionCreators.tsx";
-import BottomSheetModal from "../../../../../_runtime/06898_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../_runtime/06963_BottomSheetModal.js";
 import Sheet_BottomSheet from "../../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import instant_invite_InstantInviteUtils from "../../../instant_invite/native/InstantInviteUtils.tsx";
 import UserSettingsVoiceDefault from "../../../user_settings/voice/native/UserSettingsVoice.tsx";
 import VoiceChatHeaderIconDefault from "../../../voice_chat/native/components/VoiceChatHeaderIcon.tsx";
-import _modDef14216 from "../../../../../_runtime/metro/14216__.js";
+import _modDef14281 from "../../../../../_runtime/metro/14281__.js";
 import ChannelCallMicButton from "ChannelCallMicButton.tsx";
 import coercePlatformTypeToConsoleType from "../../../game_console/coercePlatformTypeToConsoleType.tsx";
 import beginConsoleTransfer from "../../../game_console/native/beginConsoleTransfer.tsx";
@@ -130,12 +130,12 @@ function JoinVoiceButton(channel) {
   return closure_12(channel(stateFromStores1[34]).LabeledActionButton, obj3);
 }
 const View = fn(17).View;
-const resetFocus = fn(9814).resetFocus;
+const resetFocus = fn(9877).resetFocus;
 const InstantInviteSources = fn(1071).InstantInviteSources;
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   spacer: { width: 8 },
   actionBarContainer: {
@@ -144,7 +144,7 @@ let obj2 = {
     justifyContent: "center",
     alignItems: "flex-start",
     flexDirection: "row",
-    height: fn(9844).CALL_ACTION_BAR_HEIGHT,
+    height: fn(9907).CALL_ACTION_BAR_HEIGHT,
   },
 };
 let closure_15 = createStyles.createStyles(obj2);
@@ -160,7 +160,7 @@ export function ChannelCallConnectingHeader(channel) {
   channel = channel.channel;
   const tmp = closure_15();
   const tmp4 = useChannelNameDefault(channel);
-  const isVoiceChannelLocked = channel(14167).useIsVoiceChannelLocked(channel);
+  const isVoiceChannelLocked = channel(14232).useIsVoiceChannelLocked(channel);
   let fn = null;
   if (PermissionStore.can(Permissions.CREATE_INSTANT_INVITE, channel)) {
     fn = null;
@@ -174,10 +174,10 @@ export function ChannelCallConnectingHeader(channel) {
   items = [closure_12(View, { style: { width: 4 } }), , ,];
   let tmp9Result = null;
   if (null != fn) {
-    const obj2 = { source: _modDef14216, onPress: fn, accessibilityLabel: null };
-    const intl = tmp5(1112).intl;
+    const obj2 = { source: _modDef14281, onPress: fn, accessibilityLabel: null };
+    const intl = tmp5(1113).intl;
     const obj3 = { channelName: tmp4 };
-    obj2.accessibilityLabel = intl.formatToPlainString(tmp5(1112).t["dHHb/2"], obj3);
+    obj2.accessibilityLabel = intl.formatToPlainString(tmp5(1113).t["dHHb/2"], obj3);
     tmp9Result = closure_12(VoiceChatHeaderIconDefault, obj2);
     const tmp2Result = VoiceChatHeaderIconDefault;
   }

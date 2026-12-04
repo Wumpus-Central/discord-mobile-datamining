@@ -8,10 +8,10 @@ const shared_components_BadgeDefault = shared_components_Badge;
 
 require = fn;
 const View = fn(17).View;
-const MUTED_OPACITY_CONTENT = fn(5709).MUTED_OPACITY_CONTENT;
-const UnreadSetting = fn(6009).UnreadSetting;
+const MUTED_OPACITY_CONTENT = fn(5773).MUTED_OPACITY_CONTENT;
+const UnreadSetting = fn(6073).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_7 = createStyles.createStyles({ unreadBadge: { flexGrow: 0, flexShrink: 0, position: "absolute" } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/shared/UnreadBadge.tsx");

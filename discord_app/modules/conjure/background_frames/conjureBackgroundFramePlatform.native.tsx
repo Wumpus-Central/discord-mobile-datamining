@@ -8,8 +8,8 @@ import FramePoolManagerDefault from "../../frames/native/FramePoolManager.tsx";
 import FramesStore from "../../frames/FramesStore.tsx";
 
 require = fn;
-const ActivityPanelModes = fn(5352).ActivityPanelModes;
-const FramesConstants = fn(5350);
+const ActivityPanelModes = fn(5416).ActivityPanelModes;
+const FramesConstants = fn(5414);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/conjureBackgroundFramePlatform.native.tsx");

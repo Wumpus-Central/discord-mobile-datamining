@@ -1,7 +1,7 @@
 // discord_app/design/mana/components/InlineNotice/InlineNotice.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import utils_PlatformUtils from "../../../../../discord_common/js/shared/utils/PlatformUtils.tsx";
-import _modDef2227 from "../../../intl/Mana.messages.js";
+import _modDef2228 from "../../../intl/Mana.messages.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import Text_Text from "../../../components/Text/native/Text.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -14,7 +14,7 @@ function NoticeMessageList(children) {
   dependencyMap = tmp;
   obj = { style: tmp.stack, children: null };
   const items1 = [
-    closure_5(variant(5672).Text, { variant, color, children: children.intro }),
+    closure_5(variant(5736).Text, { variant, color, children: children.intro }),
     closure_5(View, {
       accessibilityRole: "list",
       style: tmp.stack,
@@ -43,65 +43,65 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let obj = {
   critical: {
-    Icon: fn(6876).CircleErrorIcon,
+    Icon: fn(6941).CircleErrorIcon,
     iconColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL,
     background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
     border: nativeDefault.colors.INLINENOTICE_BORDER_CRITICAL,
-    typeLabel: _modDef2227.uKMqrF,
+    typeLabel: _modDef2228.uKMqrF,
   },
   warning: null,
   info: null,
   success: null,
 };
 let obj2 = {
-  Icon: fn(6876).CircleErrorIcon,
+  Icon: fn(6941).CircleErrorIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
   border: nativeDefault.colors.INLINENOTICE_BORDER_CRITICAL,
-  typeLabel: _modDef2227.uKMqrF,
+  typeLabel: _modDef2228.uKMqrF,
 };
 obj.warning = {
-  Icon: fn(8001).WarningIcon,
+  Icon: fn(8066).WarningIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING,
   border: nativeDefault.colors.INLINENOTICE_BORDER_WARNING,
-  typeLabel: _modDef2227["7vL/d/"],
+  typeLabel: _modDef2228["7vL/d/"],
 };
 let obj3 = {
-  Icon: fn(8001).WarningIcon,
+  Icon: fn(8066).WarningIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_WARNING,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING,
   border: nativeDefault.colors.INLINENOTICE_BORDER_WARNING,
-  typeLabel: _modDef2227["7vL/d/"],
+  typeLabel: _modDef2228["7vL/d/"],
 };
 obj.info = {
-  Icon: fn(5883).CircleInformationIcon,
+  Icon: fn(5947).CircleInformationIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_INFO,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO,
   border: nativeDefault.colors.INLINENOTICE_BORDER_INFO,
-  typeLabel: _modDef2227.BReS7U,
+  typeLabel: _modDef2228.BReS7U,
 };
 let obj4 = {
-  Icon: fn(5883).CircleInformationIcon,
+  Icon: fn(5947).CircleInformationIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_INFO,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO,
   border: nativeDefault.colors.INLINENOTICE_BORDER_INFO,
-  typeLabel: _modDef2227.BReS7U,
+  typeLabel: _modDef2228.BReS7U,
 };
 obj.success = {
-  Icon: fn(7585).CircleCheckIcon,
+  Icon: fn(7650).CircleCheckIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_POSITIVE,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
   border: nativeDefault.colors.INLINENOTICE_BORDER_POSITIVE,
-  typeLabel: _modDef2227["1MXXPf"],
+  typeLabel: _modDef2228["1MXXPf"],
 };
-const TextVariantsFlat = fn(5673).TextVariantsFlat;
+const TextVariantsFlat = fn(5737).TextVariantsFlat;
 let found = TextVariantsFlat.find((name) => "body-sm/normal" === name.name);
 let lineHeight;
 if (found != null) {
   lineHeight = found.lineHeight;
 }
-let createStyles = fn(5154);
+let createStyles = fn(5218);
 let closure_9 = createStyles.createStyles((arg0, height) => {
   obj = {
     container: {
@@ -140,14 +140,14 @@ let closure_9 = createStyles.createStyles((arg0, height) => {
   obj.cta = { alignSelf: "flex-start" };
   return obj;
 });
-createStyles = fn(5154);
+createStyles = fn(5218);
 let obj8 = { stack: null, listItem: null, listItemText: null };
 let obj5 = {
-  Icon: fn(7585).CircleCheckIcon,
+  Icon: fn(7650).CircleCheckIcon,
   iconColor: nativeDefault.colors.ICON_FEEDBACK_POSITIVE,
   background: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE,
   border: nativeDefault.colors.INLINENOTICE_BORDER_POSITIVE,
-  typeLabel: _modDef2227["1MXXPf"],
+  typeLabel: _modDef2228["1MXXPf"],
 };
 obj8.stack = { gap: nativeDefault.space.PX_4 };
 let obj9 = { gap: nativeDefault.space.PX_4 };

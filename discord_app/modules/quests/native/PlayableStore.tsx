@@ -45,7 +45,7 @@ function pauseOrResumeTimer(startedAt) {
   flag = flag2;
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const FramesConstants = fn(5350);
+const FramesConstants = fn(5414);
 ({ asLaunched: closure_9, makeFrameId: closure_10, MAIN_SURFACE: closure_11 } = FramesConstants);
 let c12 = 30000;
 let c3 = null;

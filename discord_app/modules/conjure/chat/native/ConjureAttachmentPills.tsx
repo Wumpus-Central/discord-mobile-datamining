@@ -6,7 +6,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   attachmentPills: { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 },
   attachmentPill: null,
@@ -44,17 +44,17 @@ export default function ConjureAttachmentPills(projectId) {
             accessibilityLabel: null,
             children: null,
           };
-          const intl = projectId(1112).intl;
+          const intl = projectId(1113).intl;
           const obj2 = { name: id.name };
-          obj.accessibilityLabel = intl.formatToPlainString(closure_1(4356).GtNukg, obj2);
+          obj.accessibilityLabel = intl.formatToPlainString(closure_1(4370).GtNukg, obj2);
           const obj3 = { variant: "body-xs/medium", color: "text-default", children: id.name };
-          obj.children = jsx(projectId(5672).Text, {
+          obj.children = jsx(projectId(5736).Text, {
             variant: "body-xs/medium",
             color: "text-default",
             children: id.name,
           });
           let tmp12 = jsx(
-            projectId(6761).Card,
+            projectId(6826).Card,
             {
               style: closure_1.attachmentPill,
               onPress() {
@@ -68,10 +68,10 @@ export default function ConjureAttachmentPills(projectId) {
         } else {
           const obj4 = { style: closure_1.attachmentPill, children: null };
           const obj5 = { variant: "body-xs/medium", color: "text-muted", children: null };
-          const intl2 = projectId(1112).intl;
+          const intl2 = projectId(1113).intl;
           const obj6 = { name: id.name };
-          obj5.children = intl2.formatToPlainString(closure_1(4356).nd81jR, obj6);
-          obj4.children = jsx(projectId(5672).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
+          obj5.children = intl2.formatToPlainString(closure_1(4370).nd81jR, obj6);
+          obj4.children = jsx(projectId(5736).Text, { variant: "body-xs/medium", color: "text-muted", children: null });
           const _HermesInternal = HermesInternal;
           tmp12 = (
             <View key={"" + id.name + "-" + index} style={closure_1.attachmentPill}>

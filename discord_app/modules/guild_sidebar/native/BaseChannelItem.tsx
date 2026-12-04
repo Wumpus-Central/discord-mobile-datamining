@@ -46,13 +46,13 @@ class BaseChannelSubtitle {
   }
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5709);
+const RedesignChannelListConstants = fn(5773);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: hasOwnProperty, CHANNEL_TITLE_LINE_HEIGHT: closure_6 } =
   RedesignChannelListConstants);
-const UnreadSetting = fn(6009).UnreadSetting;
+const UnreadSetting = fn(6073).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = {
     rowPaddingNoIcon: { paddingHorizontal: 6 },
@@ -170,9 +170,9 @@ export default function BaseChannelItem(mode) {
     items1[3] = channelInfo;
     obj.children = items1;
     if (flag) {
-      let AnimatedPressableHighlight = hideIcon(13099);
+      let AnimatedPressableHighlight = hideIcon(13166);
     } else {
-      AnimatedPressableHighlight = mode(9055).AnimatedPressableHighlight;
+      AnimatedPressableHighlight = mode(9118).AnimatedPressableHighlight;
     }
     obj2 = {};
     const merged1 = Object.assign(merged);
@@ -187,8 +187,8 @@ export default function BaseChannelItem(mode) {
       ALL_MESSAGES = UnreadSetting.ALL_MESSAGES;
     }
     obj3.resolvedUnreadSetting = ALL_MESSAGES;
-    closure_8(hideIcon(13098), obj3);
-    const tmp9 = hideIcon(13098);
+    closure_8(hideIcon(13165), obj3);
+    const tmp9 = hideIcon(13165);
   }
 }
 export const ChannelModes = obj2;

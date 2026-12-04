@@ -17,7 +17,7 @@ export default function useIsGuestOrLurker(arg0, arg1) {
   return require("initialize").useStateFromStores(
     items,
     () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       let hasItem;
       if (guild != null) {
         const features = guild.features;
@@ -29,7 +29,7 @@ export default function useIsGuestOrLurker(arg0, arg1) {
   );
 }
 export function isGuestOrLurkerInGuild(guild_id, id) {
-  guild = GuildStore.getGuild(guild_id);
+  const guild = GuildStore.getGuild(guild_id);
   let hasItem;
   if (guild != null) {
     const features = guild.features;

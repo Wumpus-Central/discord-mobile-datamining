@@ -14,11 +14,11 @@ const ConjureTemplateWizardSheetDefault = ConjureTemplateWizardSheet;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7763).sendUserMessage;
+const sendUserMessage = fn(7828).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureCreateSheet = "ConjureCreateSheet";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, form: null, section: null, sectionHeading: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.form = { gap: nativeDefault.space.PX_8 };
@@ -415,19 +415,19 @@ export default function ConjureCreateSheet(guildId) {
               closure_128_0 = undefined;
               closure_128_1 = undefined;
               if (!first) {
-                tmp3(5581).hideActionSheet(callback1);
+                tmp3(5645).hideActionSheet(callback1);
                 dependencyMap = 1;
-                const obj7 = tmp3(5581);
+                const obj7 = tmp3(5645);
                 c3 = 2;
                 c4 = 1;
-                const obj6 = { value: guildId(19161).pickConjureArchive(), done: false };
+                const obj6 = { value: guildId(19229).pickConjureArchive(), done: false };
                 return obj6;
               }
             }
           } else if (1 === tmp7) {
             dependencyMap = 0;
-            const intl = guildId(1112).intl;
-            guildId(5860).presentError(intl.string(tmp3(4356)["Q+l4Hv"]));
+            const intl = guildId(1113).intl;
+            guildId(5924).presentError(intl.string(tmp3(4370)["Q+l4Hv"]));
             c4 = 3;
             const obj9 = { value: undefined, done: true };
             return obj9;
@@ -444,12 +444,12 @@ export default function ConjureCreateSheet(guildId) {
               closure_128_0 = value;
               dependencyMap = 0;
               if (null != closure_128_0) {
-                closure_128_1 = guildId(19161).describeConjureArchiveRejection(closure_128_0);
+                closure_128_1 = guildId(19229).describeConjureArchiveRejection(closure_128_0);
                 if (null != closure_128_1) {
-                  guildId(5860).presentError(closure_128_1);
-                  const obj2 = guildId(5860);
+                  guildId(5924).presentError(closure_128_1);
+                  const obj2 = guildId(5924);
                 }
-                const obj12 = guildId(19161);
+                const obj12 = guildId(19229);
               }
               c3 = 3;
               c4 = 1;

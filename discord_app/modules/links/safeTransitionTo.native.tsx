@@ -37,7 +37,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
           closure_131_0 = closure_0;
           closure_131_1 = closure_1;
           closure_131_2 = undefined;
-          guild = undefined;
+          let guild;
           let channelId2;
           const tryParseDiceRollLinkResult = LinkUtils.tryParseDiceRollLink(closure_0);
           if (null != tryParseDiceRollLinkResult) {
@@ -139,7 +139,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "raw" };
+        closure_2 = { guildId: "isArray" };
       }
       c5 = 2;
       c6 = 1;

@@ -12,6 +12,7 @@ import QuestStore from "../QuestStore.tsx";
 
 require = fn;
 function getQuestDeliveryDataForPlacement(QUEST_HOME_BANNER_DESKTOP, item) {
+  _require = item;
   let tmp = null;
   if (set1.has(QUEST_HOME_BANNER_DESKTOP)) {
     tmp = null;
@@ -20,10 +21,10 @@ function getQuestDeliveryDataForPlacement(QUEST_HOME_BANNER_DESKTOP, item) {
         QUEST_HOME_BANNER_DESKTOP,
         item,
       );
-      let tmp5 = null;
+      let tmp4 = null;
       if (null != adDecisionByPlacementAndAdCreativeId) {
-        obj = {
-          questId: AdDecisionUtils.getDeliveredQuestId(adDecisionByPlacementAndAdCreativeId.creative),
+        const obj9 = {
+          questId: require("AdDecisionUtils").getDeliveredQuestId(adDecisionByPlacementAndAdCreativeId.creative),
           adCreativeId: null,
           adDecisionData: null,
           adContext: null,
@@ -31,30 +32,47 @@ function getQuestDeliveryDataForPlacement(QUEST_HOME_BANNER_DESKTOP, item) {
           trafficMetadataSealed: null,
           provenanceMetadataSealed: null,
         };
-        obj.adCreativeId = AdDecisionUtils.getDeliveredAdCreativeId(adDecisionByPlacementAndAdCreativeId.creative);
+        const obj3 = require("AdDecisionUtils");
+        obj9.adCreativeId = require("AdDecisionUtils").getDeliveredAdCreativeId(
+          adDecisionByPlacementAndAdCreativeId.creative,
+        );
         ({
-          adDecisionData: obj.adDecisionData,
-          adContext: obj.adContext,
-          metadataSealed: obj.metadataSealed,
-          trafficMetadataSealed: obj.trafficMetadataSealed,
-          provenanceMetadataSealed: obj.provenanceMetadataSealed,
+          adDecisionData: obj2.adDecisionData,
+          adContext: obj2.adContext,
+          metadataSealed: obj2.metadataSealed,
+          trafficMetadataSealed: obj2.trafficMetadataSealed,
+          provenanceMetadataSealed: obj2.provenanceMetadataSealed,
         } = adDecisionByPlacementAndAdCreativeId);
-        tmp5 = obj;
+        tmp4 = obj9;
+        const obj4 = require("AdDecisionUtils");
       }
-      tmp = tmp5;
+      tmp = tmp4;
     }
   }
   if (null != tmp) {
     return tmp;
   } else {
-    let first = AdDeliveryStore.getAdDecisionsForPlacement(QUEST_HOME_BANNER_DESKTOP)[0];
-    if (first == null) {
-      first = null;
+    const adDecisionsForPlacement = AdDeliveryStore.getAdDecisionsForPlacement(QUEST_HOME_BANNER_DESKTOP);
+    if (set1.has(QUEST_HOME_BANNER_DESKTOP)) {
+      let found = adDecisionsForPlacement.find((creative) => {
+        creative = creative.creative;
+        let type;
+        if (creative != null) {
+          type = creative.type;
+        }
+        let tmp2 = type === AdCreativeType.AdCreativeType.BOUNTY;
+        if (tmp2) {
+          tmp2 = creative.creative.bounty.id === closure_0;
+        }
+        return tmp2;
+      });
+    } else {
+      found = adDecisionsForPlacement[0];
     }
-    let tmp9 = null;
-    if (null != first) {
-      const obj7 = {
-        questId: AdDecisionUtils.getDeliveredQuestId(first.creative),
+    let tmp8 = null;
+    if (null != found) {
+      const obj10 = {
+        questId: require("AdDecisionUtils").getDeliveredQuestId(found.creative),
         adCreativeId: null,
         adDecisionData: null,
         adContext: null,
@@ -62,20 +80,22 @@ function getQuestDeliveryDataForPlacement(QUEST_HOME_BANNER_DESKTOP, item) {
         trafficMetadataSealed: null,
         provenanceMetadataSealed: null,
       };
-      obj7.adCreativeId = AdDecisionUtils.getDeliveredAdCreativeId(first.creative);
+      const obj6 = require("AdDecisionUtils");
+      obj10.adCreativeId = require("AdDecisionUtils").getDeliveredAdCreativeId(found.creative);
       ({
-        adDecisionData: obj4.adDecisionData,
-        adContext: obj4.adContext,
-        metadataSealed: obj4.metadataSealed,
-        trafficMetadataSealed: obj4.trafficMetadataSealed,
-        provenanceMetadataSealed: obj4.provenanceMetadataSealed,
-      } = first);
-      tmp9 = obj7;
+        adDecisionData: obj5.adDecisionData,
+        adContext: obj5.adContext,
+        metadataSealed: obj5.metadataSealed,
+        trafficMetadataSealed: obj5.trafficMetadataSealed,
+        provenanceMetadataSealed: obj5.provenanceMetadataSealed,
+      } = found);
+      tmp8 = obj10;
+      const obj7 = require("AdDecisionUtils");
     }
-    return tmp9;
+    return tmp8;
   }
 }
-const QuestConstants = fn(6014);
+const QuestConstants = fn(6078);
 ({
   DismissibleQuestContentFlags: metroImportDefault,
   BILLABLE_PLACEMENTS: closure_8,
@@ -84,16 +104,16 @@ const QuestConstants = fn(6014);
 } = QuestConstants);
 let c11 = 2592000000;
 let obj = {};
-obj[fn(6017).QuestContent.QUEST_BAR] = fn(6017).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6017).QuestContent.QUEST_BAR_V2] = fn(6017).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
-obj[fn(6017).QuestContent.QUEST_BAR_MOBILE] = fn(6017).AdPlacement.MOBILE_HOME_DOCK_AREA;
-obj[fn(6017).QuestContent.QUEST_HOME_HERO] = fn(6017).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6017).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6017).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6017).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6017).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
-obj[fn(6017).QuestContent.VIDEO_MODAL_MOBILE] = fn(6017).AdPlacement.VIDEO_MODAL_MOBILE;
-let items = [fn(6017).QuestContent.QUEST_HOME_HERO_SHELF];
+obj[fn(6081).QuestContent.QUEST_BAR] = fn(6081).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6081).QuestContent.QUEST_BAR_V2] = fn(6081).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+obj[fn(6081).QuestContent.QUEST_BAR_MOBILE] = fn(6081).AdPlacement.MOBILE_HOME_DOCK_AREA;
+obj[fn(6081).QuestContent.QUEST_HOME_HERO] = fn(6081).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6081).QuestContent.QUEST_HOME_HERO_SHELF] = fn(6081).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6081).QuestContent.QUEST_HOME_HERO_BANNER] = fn(6081).AdPlacement.QUEST_HOME_BANNER_DESKTOP;
+obj[fn(6081).QuestContent.VIDEO_MODAL_MOBILE] = fn(6081).AdPlacement.VIDEO_MODAL_MOBILE;
+let items = [fn(6081).QuestContent.QUEST_HOME_HERO_SHELF];
 const set = new Set(items);
-const items1 = [fn(6017).AdPlacement.VIDEO_MODAL_MOBILE];
+const items1 = [fn(6081).AdPlacement.VIDEO_MODAL_MOBILE];
 const set1 = new Set(items1);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/utils/QuestDataUtils.tsx");

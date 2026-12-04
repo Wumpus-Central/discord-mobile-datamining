@@ -12,7 +12,7 @@ export default function useAccessibilityViewIsModalToggle(accessibilityViewIsMod
   if (flag === undefined) {
     flag = false;
   }
-  const nativeID = accessibilityViewIsModal.nativeID;
+  nativeID = accessibilityViewIsModal.nativeID;
   noop = undefined;
   noop = noop.useRef(undefined);
   items = [flag, nativeID];

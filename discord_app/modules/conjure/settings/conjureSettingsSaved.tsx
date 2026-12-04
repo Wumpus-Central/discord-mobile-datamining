@@ -1,11 +1,11 @@
 // discord_app/modules/conjure/settings/conjureSettingsSaved.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4370 from "../intl/ConjureUntranslated.messages.js";
 import conjureSettingsConnection from "conjureSettingsConnection.tsx";
 import ConjureChatStore from "../chat/ConjureChatStore.tsx";
 
 require = fn;
-const sendUserMessage = fn(7763).sendUserMessage;
+const sendUserMessage = fn(7828).sendUserMessage;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSaved.tsx");
 
@@ -24,6 +24,6 @@ export function settleProjectSettingsSave(arg0, incomplete) {
   }
   if (!flag) {
     const intl = util.intl;
-    sendUserMessage(arg0, intl.string(_modDef4356["08bsJL"]));
+    sendUserMessage(arg0, intl.string(_modDef4370["08bsJL"]));
   }
 }

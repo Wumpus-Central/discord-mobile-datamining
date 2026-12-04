@@ -15,7 +15,7 @@ function getHighestHoistedRole(arg0, arg1) {
   [obj, obj2] = tmp;
   if (null != arg0) {
     if (null != arg1) {
-      guild = obj.getGuild(arg0);
+      const guild = obj.getGuild(arg0);
       if (null == guild) {
         return null;
       } else {

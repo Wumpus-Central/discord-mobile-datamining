@@ -9,12 +9,12 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import GuildRoleRecordUtilsAll from "../../../utils/GuildRoleRecordUtils.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
 import FormDividerDefault from "../../../design/void/Form/native/FormDivider.tsx";
-import _modDef9068 from "../../../../_runtime/metro/09068__.js";
+import _modDef9131 from "../../../../_runtime/metro/09131__.js";
 import RolePillDefault from "../../../components_native/common/RolePill.tsx";
 import InvalidLink from "../../../design/components/Illustration/native/redesign/generated/InvalidLink.tsx";
 import GuildIconUploaderDefault from "../../guild/native/GuildIconUploader.tsx";
-import _modDef12062 from "../../../../_runtime/metro/12062__.js";
-import _modDef12063 from "../../../../_runtime/metro/12063__.js";
+import _modDef12129 from "../../../../_runtime/metro/12129__.js";
+import _modDef12130 from "../../../../_runtime/metro/12130__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import TextStyles_mod from "../../rebrand/native/TextStyles.tsx";
 
@@ -44,11 +44,11 @@ function GuildTemplateResolved(guildTemplate) {
     color: "mobile-text-heading-primary",
     children: null,
   };
-  const intl = guildTemplate(1112).intl;
-  obj2.children = intl.string(guildTemplate(1112).t.QzUORX);
+  const intl = guildTemplate(1113).intl;
+  obj2.children = intl.string(guildTemplate(1113).t.QzUORX);
   const items1 = [
-    closure_11(guildTemplate(5672).Text, obj2),
-    closure_11(guildTemplate(5672).Text, {
+    closure_11(guildTemplate(5736).Text, obj2),
+    closure_11(guildTemplate(5736).Text, {
       style: tmp.description,
       variant: "body-lg/medium",
       color: "text-default",
@@ -79,8 +79,8 @@ function GuildTemplateResolved(guildTemplate) {
     returnKeyType: "done",
     clearable: true,
   };
-  const intl2 = guildTemplate(1112).intl;
-  obj5.label = intl2.string(guildTemplate(1112).t.dBih7e);
+  const intl2 = guildTemplate(1113).intl;
+  obj5.label = intl2.string(guildTemplate(1113).t.dBih7e);
   let name1;
   if (errors != null) {
     name1 = errors.name;
@@ -88,19 +88,19 @@ function GuildTemplateResolved(guildTemplate) {
   obj5.errorMessage = name1;
   obj5.value = name;
   obj5.onChange = setName;
-  items1[3] = closure_11(guildTemplate(6872).TextInput, obj5);
+  items1[3] = closure_11(guildTemplate(6937).TextInput, obj5);
   const obj6 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
-  const intl3 = tmp10(1112).intl;
-  obj6.children = intl3.format(guildTemplate(1112).t["2bprXx"], { guidelinesURL: constants.GUIDELINES });
-  items1[4] = closure_11(guildTemplate(5672).Text, obj6);
+  const intl3 = tmp10(1113).intl;
+  obj6.children = intl3.format(guildTemplate(1113).t["2bprXx"], { guidelinesURL: constants.GUIDELINES });
+  items1[4] = closure_11(guildTemplate(5736).Text, obj6);
   const obj8 = { style: tmp.createButtonWrapper, children: null };
   const obj9 = { size: "md", text: null, onPress: null, loading: null, disabled: null, grow: true };
-  const intl4 = tmp10(1112).intl;
-  obj9.text = intl4.string(guildTemplate(1112).t["O0p/lS"]);
+  const intl4 = tmp10(1113).intl;
+  obj9.text = intl4.string(guildTemplate(1113).t["O0p/lS"]);
   obj9.onPress = createServer;
   obj9.loading = guildTemplate.state === GuildTemplateStates.ACCEPTING;
   obj9.disabled = guildTemplate.state === GuildTemplateStates.ACCEPTING;
-  obj8.children = closure_11(guildTemplate(5686).Button, obj9);
+  obj8.children = closure_11(guildTemplate(5750).Button, obj9);
   items1[5] = closure_11(closure_4, obj8);
   items1[6] = closure_11(FormDividerDefault, { style: tmp.divider, outer: true });
   const obj11 = {
@@ -109,24 +109,24 @@ function GuildTemplateResolved(guildTemplate) {
     color: "mobile-text-heading-primary",
     children: null,
   };
-  const intl5 = tmp10(1112).intl;
-  obj11.children = intl5.string(guildTemplate(1112).t.OGiMXJ);
-  items1[7] = closure_11(guildTemplate(5672).Text, obj11);
+  const intl5 = tmp10(1113).intl;
+  obj11.children = intl5.string(guildTemplate(1113).t.OGiMXJ);
+  items1[7] = closure_11(guildTemplate(5736).Text, obj11);
   const obj12 = { variant: "body-xs/medium", color: "text-default", children: null };
-  const intl6 = tmp10(1112).intl;
-  obj12.children = intl6.string(guildTemplate(1112).t.Ztwyoz);
-  items1[8] = closure_11(guildTemplate(5672).Text, obj12);
+  const intl6 = tmp10(1113).intl;
+  obj12.children = intl6.string(guildTemplate(1113).t.Ztwyoz);
+  items1[8] = closure_11(guildTemplate(5736).Text, obj12);
   items1[9] = closure_11(Channels, { channels: guildTemplate.serializedSourceGuild.channels });
   const obj14 = { style: tmp.sectionTip, variant: "body-xs/medium", color: "interactive-text-default", children: null };
   const obj15 = { style: tmp.protip, children: null };
-  const intl7 = tmp10(1112).intl;
-  const items2 = [intl7.string(guildTemplate(1112).t["8tvIiN"]), ": "];
+  const intl7 = tmp10(1113).intl;
+  const items2 = [intl7.string(guildTemplate(1113).t["8tvIiN"]), ": "];
   obj15.children = items2;
-  const items3 = [closure_12(guildTemplate(1187).LegacyText, obj15)];
-  const intl8 = tmp10(1112).intl;
-  items3[1] = intl8.string(guildTemplate(1112).t.de7DpI);
+  const items3 = [closure_12(guildTemplate(1188).LegacyText, obj15)];
+  const intl8 = tmp10(1113).intl;
+  items3[1] = intl8.string(guildTemplate(1113).t.de7DpI);
   obj14.children = items3;
-  items1[10] = closure_12(guildTemplate(5672).Text, obj14);
+  items1[10] = closure_12(guildTemplate(5736).Text, obj14);
   let tmp7Result = null;
   if (found.length > 0) {
     const obj16 = { children: null };
@@ -136,13 +136,13 @@ function GuildTemplateResolved(guildTemplate) {
       color: "mobile-text-heading-primary",
       children: null,
     };
-    const intl9 = tmp10(1112).intl;
-    obj17.children = intl9.string(tmp10(1112).t.mQ0H1p);
-    const items4 = [closure_11(tmp10(5672).Text, obj17), ,];
+    const intl9 = tmp10(1113).intl;
+    obj17.children = intl9.string(tmp10(1113).t.mQ0H1p);
+    const items4 = [closure_11(tmp10(5736).Text, obj17), ,];
     const obj18 = { variant: "body-xs/medium", color: "text-default", children: null };
-    const intl10 = tmp10(1112).intl;
-    obj18.children = intl10.string(tmp10(1112).t.jOPEYC);
-    items4[1] = closure_11(tmp10(5672).Text, obj18);
+    const intl10 = tmp10(1113).intl;
+    obj18.children = intl10.string(tmp10(1113).t.jOPEYC);
+    items4[1] = closure_11(tmp10(5736).Text, obj18);
     const obj19 = { roles: found };
     items4[2] = closure_11(Roles, obj19);
     obj16.children = items4;
@@ -195,11 +195,11 @@ function Channels(channels) {
         items[1] = channelCategoryIcon;
         const type = children.type;
         if (isGuildVocalChannelType(type)) {
-          let tmp10Result = _modDef9068;
+          let tmp10Result = _modDef9131;
         } else if (type === constants2.GUILD_CATEGORY) {
-          tmp10Result = _modDef12062;
+          tmp10Result = _modDef12129;
         } else {
-          tmp10Result = _modDef12063;
+          tmp10Result = _modDef12130;
         }
         obj2.source = tmp10Result;
         const items1 = [closure_2_11(native.Icon, obj2)];
@@ -243,14 +243,14 @@ function Roles(roles) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const isGuildVocalChannelType = fn(5007).isGuildVocalChannelType;
-const isEveryoneRole = fn(5061).isEveryoneRole;
+const isGuildVocalChannelType = fn(5071).isGuildVocalChannelType;
+const isEveryoneRole = fn(5125).isEveryoneRole;
 const Constants = fn(1071);
 ({ MarketingURLs: closure_8, Fonts, ChannelTypes: closure_9 } = Constants);
-const GuildTemplateStates = fn(5975).GuildTemplateStates;
+const GuildTemplateStates = fn(6039).GuildTemplateStates;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, padding: 16 },
   header: null,

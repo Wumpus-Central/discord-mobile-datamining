@@ -37,16 +37,16 @@ let closure_5 = async function _readFile(arg0) {
           const tmp41 = (function getBaseDirectory(arg0) {
             if ("shared" === arg0) {
               if (!obj.isAndroid()) {
-                return closure_1_1(1148).getConstants().SharedDirPath;
+                return closure_1_1(1149).getConstants().SharedDirPath;
               }
-              obj = closure_1_0(1380);
+              obj = closure_1_0(1381);
             }
             if ("cache" === arg0) {
-              let DocumentsDirPath = closure_1_1(1148).getConstants().CacheDirPath;
-              const obj4 = closure_1_1(1148);
+              let DocumentsDirPath = closure_1_1(1149).getConstants().CacheDirPath;
+              const obj4 = closure_1_1(1149);
             } else {
-              DocumentsDirPath = closure_1_1(1148).getConstants().DocumentsDirPath;
-              const obj3 = closure_1_1(1148);
+              DocumentsDirPath = closure_1_1(1149).getConstants().DocumentsDirPath;
+              const obj3 = closure_1_1(1149);
             }
           })(closure_0);
           closure_131_2 = tmp41;

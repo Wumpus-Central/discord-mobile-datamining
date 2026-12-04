@@ -4,7 +4,7 @@ import Storage2 from "../../discord_common/js/packages/storage/Storage.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import BigFlagUtilsAll from "../../discord_common/js/shared/utils/BigFlagUtils.tsx";
 import DurationsDefault from "../utils/Durations.tsx";
-import _modDef2172 from "../../_runtime/metro/02172__.js";
+import _modDef2173 from "../../_runtime/metro/02173__.js";
 import surveyFetch from "../actions/surveyFetch.tsx";
 import GuildMemberCountStore from "GuildMemberCountStore.tsx";
 import GuildStore from "GuildStore.tsx";
@@ -174,8 +174,8 @@ function setSurvey(survey) {
   value = Storage.get(closure_1_11);
   let tmp9 = null == value;
   if (!tmp9) {
-    tmp9 = _modDef2172().diff(value, "day") < 7;
-    obj = _modDef2172();
+    tmp9 = _modDef2173().diff(value, "day") < 7;
+    obj = _modDef2173();
   }
   let tmp11 = null;
   if (tmp4) {

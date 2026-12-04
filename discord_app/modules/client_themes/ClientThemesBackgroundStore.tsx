@@ -181,10 +181,10 @@ function handleUserSettingsProtoStoreUpdate() {
     user = undefined;
   }
 }
-const isGuildTextChannelType = fn(5007).isGuildTextChannelType;
-const dependencyMap = fn(1241).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5179).HexagonCampaignPerk;
-const SystemThemeState = fn(1195).SystemThemeState;
+const isGuildTextChannelType = fn(5071).isGuildTextChannelType;
+const dependencyMap = fn(1242).BACKGROUND_GRADIENT_PRESETS_MAP;
+const HexagonCampaignPerk = fn(5243).HexagonCampaignPerk;
+const SystemThemeState = fn(1196).SystemThemeState;
 let closure_15 = true;
 let c16 = false;
 let c17 = false;

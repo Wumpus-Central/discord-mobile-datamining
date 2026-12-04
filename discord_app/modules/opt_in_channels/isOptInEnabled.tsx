@@ -17,7 +17,7 @@ export function useOptInEnabledForGuild(id) {
   items = [UserGuildSettingsStore, GuildStore, UserStore];
   return require("initialize").useStateFromStores(items, () => {
     let isOptInEnabledResult = UserGuildSettingsStore.isOptInEnabled(closure_0);
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let flag;
     if (guild != null) {
       const features = guild.features;
@@ -44,7 +44,7 @@ export function useOptInEnabledForGuild(id) {
   });
 }
 export function isOptInEnabledForGuild(_guildId) {
-  guild = GuildStore.getGuild(_guildId);
+  const guild = GuildStore.getGuild(_guildId);
   const currentUser = UserStore.getCurrentUser();
   let tmp2 = null != _guildId && null != guild && null != currentUser;
   if (tmp2) {
@@ -61,7 +61,7 @@ export function useShouldShowOnboardingAdminUpsellForGuild(arg0) {
   _require = arg0;
   items = [GuildStore, PermissionStore];
   return require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let flag;
     const canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
     if (guild != null) {

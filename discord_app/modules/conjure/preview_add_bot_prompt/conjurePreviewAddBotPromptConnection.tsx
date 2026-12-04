@@ -19,7 +19,7 @@ function conjurePreviewBotAdded(arg0) {
     let obj = require;
     let result = dependencyMap;
     if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-      obj = obj(7761);
+      obj = obj(7826);
       result = obj.conjurePendingBotPermissions(integrationStatus);
       let tmp5 = null == result;
     } else {
@@ -162,7 +162,7 @@ export const previewAddBotPromptFrameHandlers = {
         let obj = require;
         let result1 = dependencyMap;
         if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-          obj = obj(7761);
+          obj = obj(7826);
           result1 = obj.conjurePendingBotPermissions(integrationStatus);
           let tmp9 = null == result1;
         } else {

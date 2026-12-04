@@ -3,7 +3,7 @@ import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02123_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
 import MuteTimers from "../../../lib/MuteTimers.tsx";
 import AppAnalyticsUtilsDefault from "../../app_analytics/AppAnalyticsUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
@@ -43,8 +43,8 @@ function ConnectedNotificationSettings(guildId) {
   guildId = guildId.guildId;
   let memo;
   let shouldUseNewNotificationSystem;
-  const navigation = guildId(1504).useNavigation();
-  let obj = guildId(1504);
+  const navigation = guildId(1505).useNavigation();
+  let obj = guildId(1505);
   items = [UserGuildSettingsStore, GuildStore, GuildCategoryStore, GuildMemberCountStore];
   const stateFromStoresObject = guildId(504).useStateFromStoresObject(items, () => ({
     guild: GuildStore.getGuild(guildId),
@@ -78,8 +78,8 @@ function ConnectedNotificationSettings(guildId) {
     items1,
   );
   const obj2 = guildId(504);
-  shouldUseNewNotificationSystem = guildId(10748).useShouldUseNewNotificationSystem("NotificationSettingsModalNative");
-  const obj3 = guildId(10748);
+  shouldUseNewNotificationSystem = guildId(10814).useShouldUseNewNotificationSystem("NotificationSettingsModalNative");
+  const obj3 = guildId(10814);
   const items2 = [UserGuildSettingsStore];
   const items3 = [shouldUseNewNotificationSystem, memo, tmp3.channelOverrides];
   const obj5 = { children: null };
@@ -116,14 +116,14 @@ function ConnectedNotificationSettings(guildId) {
       navigation,
       shouldUseNewNotificationSystem,
     }),
-    closure_29(guildId(7312).NavScrim, {}),
+    closure_29(guildId(7377).NavScrim, {}),
   ];
   obj5.children = items4;
   return closure_30(closure_31, obj5);
 }
 let closure_3 = ["categories"];
 const View = fn(17).View;
-const ChannelRecord = fn(5007);
+const ChannelRecord = fn(5071);
 ({ CHANNEL_ELIGIBLE_FOR_UNREAD_SETTING: metroImportDefault, isGuildReadableType: closure_8 } = ChannelRecord);
 const Constants = fn(1071);
 ({
@@ -138,12 +138,12 @@ const Constants = fn(1071);
   HelpdeskArticles: closure_25,
   EMPTY_STRING_SNOWFLAKE_ID: closure_26,
 } = Constants);
-const UnreadSetting = fn(6009).UnreadSetting;
+const UnreadSetting = fn(6073).UnreadSetting;
 let closure_28 = fn(1081).GuildNotificationSettingsFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_29, jsxs: closure_30, Fragment: closure_31 } = jsxProd);
 const hybrid = "hybrid";
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   highlightsLearnMore: { fontSize: 12, color: nativeDefault.unsafe_rawColors.BLUE_345, marginTop: 4 },
   formStack: null,
@@ -171,8 +171,8 @@ class NotificationSettings extends PureComponent {
         const _HermesInternal = HermesInternal;
         const tmpResult2 = ActionSheetActionCreatorsDefault;
         const obj2 = { guildId };
-        tmpResult2.openLazy(asyncRequireImpl(10743, dependencyMap.paths), "muteSettings" + guildId, obj2);
-        const tmp7 = asyncRequireImpl(10743, dependencyMap.paths);
+        tmpResult2.openLazy(asyncRequireImpl(10809, dependencyMap.paths), "muteSettings" + guildId, obj2);
+        const tmp7 = asyncRequireImpl(10809, dependencyMap.paths);
       }
     };
     applyArgumentsResult.handleToggleChange = function handleToggleChange(mobile_push, arg1, NotificationLabel) {
@@ -258,7 +258,7 @@ prototype["renderServerSettings"] = function renderServerSettings() {
   let stringResult = null;
   if (null != guildMemberCount) {
     stringResult = null;
-    if (guildMemberCount >= closure_1_22) {
+    if (guildMemberCount >= experimental_accessibilityOrder) {
       const intl3 = util.intl;
       stringResult = intl3.string(util.t.Dh5p5j);
     }
@@ -350,8 +350,8 @@ prototype["renderNotificationOptions"] = function renderNotificationOptions() {
     style: closure_33(this.context).highlightsLearnMore,
     accessibilityRole: "link",
     onPress() {
-      const obj = self(5858);
-      return obj.openURL(self(2191).getArticleURL(constants.HIGHLIGHTS));
+      const obj = self(5922);
+      return obj.openURL(self(2192).getArticleURL(constants.HIGHLIGHTS));
     },
     children: null,
   };
@@ -419,17 +419,17 @@ prototype["renderMuteSection"] = function renderMuteSection() {
     tmp6 = require;
   }
   const obj3 = { helperText: null, hasIcons: false, children: null };
-  const intl2 = tmp6(1112).intl;
-  obj3.helperText = intl2.string(tmp6(1112).t["8wbTQ6"]);
-  obj3.children = closure_1_29(tmp6(6759).TableRow, {
+  const intl2 = tmp6(1113).intl;
+  obj3.helperText = intl2.string(tmp6(1113).t["8wbTQ6"]);
+  obj3.children = closure_1_29(tmp6(6824).TableRow, {
     label: formatResult,
     onPress: this.handleMutePress,
     arrow: !muted,
   });
-  items = [closure_1_29(tmp6(6850).TableRowGroup, obj3, "mute")];
+  items = [closure_1_29(tmp6(6915).TableRowGroup, obj3, "mute")];
   let tmp10Result = null;
   if (muted) {
-    const obj5 = { muteConfig: props.muteConfig, type: tmp6(10747).MuteSettingType.SERVER };
+    const obj5 = { muteConfig: props.muteConfig, type: tmp6(10813).MuteSettingType.SERVER };
     tmp10Result = closure_1_29(MutedUntilTextDefault, obj5, "muted-until");
   }
   items[1] = tmp10Result;
@@ -513,7 +513,7 @@ prototype["renderChannel"] = function renderChannel(parent_id) {
 };
 prototype["render"] = function render() {
   const self = this;
-  guild = this.props.guild;
+  const guild = this.props.guild;
   const tmp = closure_33(this.context);
   let hasItem;
   if (guild != null) {
@@ -560,7 +560,7 @@ prototype["getOverriddenChannels"] = function getOverriddenChannels() {
   });
   return mapped.filter((item) => null != item);
 };
-NotificationSettings.contextType = fn(5215).ThemeContext;
+NotificationSettings.contextType = fn(5279).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notification_settings/native/NotificationSettingsModal.native.tsx");
 
@@ -585,7 +585,7 @@ export default function NotificationSettingsModal() {
     obj4.title = intl2.string(util.t.s7vIQT);
     obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj4.render = function render(guildId, navigation) {
-      return closure_1_29(closure_1_1(20897), { guildId: guildId.guildId, navigation });
+      return closure_1_29(closure_1_1(20969), { guildId: guildId.guildId, navigation });
     };
     obj[constants.ADD_OVERRIDE] = obj4;
     const obj6 = { headerLeft: null, title: null, render: null };
@@ -593,7 +593,7 @@ export default function NotificationSettingsModal() {
     const intl3 = util.intl;
     obj6.title = intl3.string(util.t.h850Ss);
     obj6.render = function render(channelId) {
-      return closure_1_29(closure_1_1(10741), { channelId: channelId.channelId });
+      return closure_1_29(closure_1_1(10807), { channelId: channelId.channelId });
     };
     obj[constants.CHANNEL_OVERRIDE] = obj6;
     return obj;

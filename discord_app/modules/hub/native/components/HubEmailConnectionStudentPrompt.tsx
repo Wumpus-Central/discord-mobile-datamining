@@ -6,12 +6,12 @@ import TextStyles from "../../../rebrand/native/TextStyles.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(13516).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13582).HubEmailConnectionSteps;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { display: "flex", alignItems: "center", justifyContent: "center", padding: 16 },
   header: null,
@@ -35,41 +35,41 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   onClose = onClose.onClose;
   const invite = onClose.invite;
   const tmp = closure_8();
-  dependencyMap = onClose(1504).useNavigation();
+  dependencyMap = onClose(1505).useNavigation();
   const obj2 = { children: null };
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { style: tmp.header, children: null };
-  const intl = onClose(1112).intl;
-  obj4.children = intl.string(onClose(1112).t["+/Pv0h"]);
-  items = [closure_6(onClose(1187).LegacyText, obj4), ,];
+  const intl = onClose(1113).intl;
+  obj4.children = intl.string(onClose(1113).t["+/Pv0h"]);
+  items = [closure_6(onClose(1188).LegacyText, obj4), ,];
   const obj5 = { DEPRECATED_style: tmp.row, leading: null, trailing: null, label: null, subLabel: null, onPress: null };
-  const obj = onClose(1504);
+  const obj = onClose(1505);
   const obj6 = { source: null };
-  const tmp2 = invite(7542);
-  obj6.source = invite(13528);
-  obj5.leading = closure_6(invite(5866), obj6);
-  obj5.trailing = invite(7542).Arrow;
-  const intl2 = onClose(1112).intl;
-  obj5.label = intl2.string(onClose(1112).t["a7a/D+"]);
-  const intl3 = onClose(1112).intl;
-  obj5.subLabel = intl3.string(onClose(1112).t.Gsegk8);
+  const tmp2 = invite(7607);
+  obj6.source = invite(13594);
+  obj5.leading = closure_6(invite(5930), obj6);
+  obj5.trailing = invite(7607).Arrow;
+  const intl2 = onClose(1113).intl;
+  obj5.label = intl2.string(onClose(1113).t["a7a/D+"]);
+  const intl3 = onClose(1113).intl;
+  obj5.subLabel = intl3.string(onClose(1113).t.Gsegk8);
   obj5.onPress = function onContinue() {
     AnalyticsUtilsDefault.track(constants.HUB_STUDENT_PROMPT_CLICKED);
     closure_2.push(HubEmailConnectionSteps.VERIFY_EMAIL, { onClose, invite });
   };
   items[1] = closure_6(tmp2, obj5);
   const obj7 = { DEPRECATED_style: tmp.row, leading: null, trailing: null, label: null, onPress: null };
-  const tmp3 = invite(5866);
+  const tmp3 = invite(5930);
   const obj8 = { source: null };
-  const tmp4 = invite(7542);
-  obj8.source = invite(13529);
-  obj7.leading = closure_6(invite(5866), obj8);
-  obj7.trailing = invite(7542).Arrow;
-  const intl4 = onClose(1112).intl;
-  obj7.label = intl4.string(onClose(1112).t.GLG9n4);
+  const tmp4 = invite(7607);
+  obj8.source = invite(13595);
+  obj7.leading = closure_6(invite(5930), obj8);
+  obj7.trailing = invite(7607).Arrow;
+  const intl4 = onClose(1113).intl;
+  obj7.label = intl4.string(onClose(1113).t.GLG9n4);
   obj7.onPress = onClose;
   items[2] = closure_6(tmp4, obj7);
   obj3.children = items;
   obj2.children = closure_7(View, obj3);
-  return closure_6(onClose(13526).HubEmailConnectionScreen, obj2);
+  return closure_6(onClose(13592).HubEmailConnectionScreen, obj2);
 }

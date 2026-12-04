@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/projects/useConjureProjectShareTarget.tsx
-import _modDef4356 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4370 from "../intl/ConjureUntranslated.messages.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
 
 const require = fn;
@@ -20,7 +20,7 @@ export function useConjureProjectShareTargetDetails(project) {
     () => {
       let tmp2 = null;
       if (null != guild_id) {
-        guild = GuildStore.getGuild(tmp);
+        let guild = GuildStore.getGuild(tmp);
         if (guild == null) {
           guild = null;
         }
@@ -34,8 +34,8 @@ export function useConjureProjectShareTargetDetails(project) {
     return null;
   } else if ("user" === project.install_scope) {
     const obj2 = { kind: "user", label: null };
-    intl = intl(1112).intl;
-    stringResult = intl.string(_modDef4356.KxFFKT);
+    intl = intl(1113).intl;
+    stringResult = intl.string(_modDef4370.KxFFKT);
     obj2.label = stringResult;
   } else if (null != stateFromStores) {
     const obj3 = { kind: "guild", label: stateFromStores.name, guild: stateFromStores };

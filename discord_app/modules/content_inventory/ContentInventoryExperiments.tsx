@@ -31,7 +31,7 @@ export const HotwheelsActivityFeedNvidiaExperiment = experiment;
 export function isEligibleForContentInventoryV1(ContentInventoryManager) {
   let enabled = apexExperiment.getConfig({ location: ContentInventoryManager }).enabled;
   if (!enabled) {
-    enabled = obj2.getICYMIEnabled(ContentInventoryManager);
+    enabled = obj2.isLegacyICYMIAccessEnabled();
   }
   return enabled;
 }

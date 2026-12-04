@@ -18,12 +18,12 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19044);
+const useConjureViewPlacementDefault = tmp(19112);
 require = fn;
-const isProjectOwner = fn(5338).isProjectOwner;
+const isProjectOwner = fn(5402).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
-let items = ["app_channel", fn(5339).ConjureSupportedSurface.ACTIVITY, fn(5339).ConjureSupportedSurface.VOICE_CHANNEL];
+let items = ["app_channel", fn(5403).ConjureSupportedSurface.ACTIVITY, fn(5403).ConjureSupportedSurface.VOICE_CHANNEL];
 const set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishReview.tsx");
@@ -151,8 +151,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19043).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19043);
+    result = tmp4(19111).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19111);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -172,7 +172,7 @@ export default function useConjurePublishReview(id, arg1) {
   stateFromStores2 = require("initialize").useStateFromStores(
     items4,
     () => {
-      guild = null;
+      let guild = null;
       if (closure_10) {
         guild = null;
         if (null != closure_1) {
@@ -228,8 +228,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19032).conjureViewPlacementCreatedChannels(tmp26.draft, appChannels);
-    const tmp4Result13 = tmp4(19032);
+    length = tmp4(19100).conjureViewPlacementCreatedChannels(tmp26.draft, appChannels);
+    const tmp4Result13 = tmp4(19100);
   }
   let tmp28 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp29 = null;
@@ -246,7 +246,7 @@ export default function useConjurePublishReview(id, arg1) {
   const stateFromStores3 = require("initialize").useStateFromStores(
     items8,
     () => {
-      guild = null;
+      let guild = null;
       if (null != closure_15) {
         guild = GuildStore.getGuild(tmp);
       }
@@ -273,7 +273,7 @@ export default function useConjurePublishReview(id, arg1) {
   const stateFromStores4 = require("initialize").useStateFromStores(
     items10,
     () => {
-      guild = null;
+      let guild = null;
       if (null != closure_1) {
         guild = GuildStore.getGuild(tmp);
       }

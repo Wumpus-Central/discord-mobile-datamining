@@ -9,9 +9,9 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const InviteSendStates = fn(5783).InviteSendStates;
+const InviteSendStates = fn(5847).InviteSendStates;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = { acronym: null };
 let size = {
   width: 32,
@@ -69,7 +69,7 @@ export default noop.memo(function ActivityInviteSheetRow(row) {
         if (stateFromStores != null) {
           guild_id = stateFromStores.guild_id;
         }
-        guild = undefined;
+        let guild;
         if (null != guild_id) {
           guild = GuildStore.getGuild(stateFromStores.guild_id);
         }

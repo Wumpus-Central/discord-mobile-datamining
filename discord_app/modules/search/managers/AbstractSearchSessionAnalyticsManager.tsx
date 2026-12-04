@@ -1,5 +1,5 @@
 // discord_app/modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx
-import v1 from "../../../../_runtime/01270_v1.js";
+import v1 from "../../../../_runtime/01271_v1.js";
 import isSupportedSearchContext from "../../intelligence_layer/search/isSupportedSearchContext.tsx";
 import SearchUtils from "../SearchUtils.tsx";
 import SmartSearchExperiments from "../../intelligence_layer/search/SmartSearchExperiments.tsx";

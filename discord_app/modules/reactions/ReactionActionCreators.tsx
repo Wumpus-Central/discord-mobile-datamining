@@ -867,11 +867,11 @@ let closure_23 = async function _removeReaction(arg0) {
                     if (burst != null) {
                       burst = burst.burst;
                     }
-                    const AccessibilityAnnouncer = channelId(5161).AccessibilityAnnouncer;
-                    intl = channelId(1112).intl;
+                    const AccessibilityAnnouncer = channelId(5225).AccessibilityAnnouncer;
+                    intl = channelId(1113).intl;
                     if (!burst) {
                       const obj6 = { name: tmp2.name };
-                      AccessibilityAnnouncer.announce(intl.formatToPlainString(channelId(1112).t["tD9+b+"], obj6));
+                      AccessibilityAnnouncer.announce(intl.formatToPlainString(channelId(1113).t["tD9+b+"], obj6));
                     }
                   }
                   const obj7 = { name: tmp2.name };

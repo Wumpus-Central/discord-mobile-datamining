@@ -26,7 +26,7 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
       items = [];
       const flattenedGuildIds = SortedGuildStore.getFlattenedGuildIds();
       while (tmp2 !== undefined) {
-        guild = GuildStore.getGuild(tmp3);
+        let guild = GuildStore.getGuild(tmp3);
         let tmp6 = guild;
         let result = null != guild;
         if (result) {

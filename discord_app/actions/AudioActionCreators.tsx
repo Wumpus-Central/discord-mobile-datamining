@@ -87,8 +87,8 @@ function trackDeviceChanged(inputDevices, inputDeviceId, found, Video) {
 }
 const Constants = fn(1071);
 ({ InputModes: closure_11, AnalyticEvents: closure_12 } = Constants);
-const SoundOutputChannel = fn(5522).SoundOutputChannel;
-const MediaEngineContextTypes = fn(5366).MediaEngineContextTypes;
+const SoundOutputChannel = fn(5586).SoundOutputChannel;
+const MediaEngineContextTypes = fn(5430).MediaEngineContextTypes;
 let obj = new LoggerDefault("AudioActionCreators");
 obj.enableNativeLogger(true);
 let closure_16 = debounceDefault((target_user_id, context, volume) => {
@@ -732,7 +732,7 @@ export default {
               v1 = 1;
               dependencyMap = 1;
               const obj4 = {
-                value: v1(5479)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()),
+                value: v1(5543)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()),
                 done: false,
               };
               return obj4;
@@ -824,7 +824,7 @@ export default {
               v1 = 1;
               dependencyMap = 1;
               const obj4 = {
-                value: v1(5479)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()),
+                value: v1(5543)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()),
                 done: false,
               };
               return obj4;

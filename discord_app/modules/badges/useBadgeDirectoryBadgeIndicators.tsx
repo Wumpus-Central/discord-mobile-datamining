@@ -8,14 +8,13 @@ require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/badges/useBadgeDirectoryBadgeIndicators.tsx");
 
-export const NEW_INDICATOR_BADGE_IDS = fn(13762).BETA_BADGE_IDS;
 export function isNewIndicatorBadgeId(badgeId) {
-  const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
-  return BETA_BADGE_IDS.has(badgeId);
+  const NEW_INDICATOR_BADGE_IDS = BadgeUtils.NEW_INDICATOR_BADGE_IDS;
+  return NEW_INDICATOR_BADGE_IDS.has(badgeId);
 }
 export function dismissBadgeDirectoryBadgeIndicator(badgeId) {
-  const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
-  if (BETA_BADGE_IDS.has(badgeId)) {
+  const NEW_INDICATOR_BADGE_IDS = BadgeUtils.NEW_INDICATOR_BADGE_IDS;
+  if (NEW_INDICATOR_BADGE_IDS.has(badgeId)) {
     const result = BadgeDirectoryActionCreators.markBadgeDirectoryBadgeIndicatorSeen(badgeId);
     const tmpResult = BadgeDirectoryActionCreators;
   }
@@ -34,8 +33,8 @@ export function useBadgeDirectoryBadgeIndicators(badges) {
     if (enabled) {
       const found = badges.filter((badge_id) => {
         badge_id = badge_id.badge_id;
-        const BETA_BADGE_IDS = badges(enabled[2]).BETA_BADGE_IDS;
-        let hasItem = BETA_BADGE_IDS.has(badge_id);
+        const NEW_INDICATOR_BADGE_IDS = badges(enabled[2]).NEW_INDICATOR_BADGE_IDS;
+        let hasItem = NEW_INDICATOR_BADGE_IDS.has(badge_id);
         if (hasItem) {
           hasItem = !set.has(badge_id);
         }
@@ -55,8 +54,8 @@ export function useDismissBadgeDirectoryBadgeIndicator(badgeId) {
   items = [badgeId, enabled];
   const effect = noop.useEffect(() => {
     if (tmp2) {
-      const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
-      if (BETA_BADGE_IDS.has(badgeId)) {
+      const NEW_INDICATOR_BADGE_IDS = BadgeUtils.NEW_INDICATOR_BADGE_IDS;
+      if (NEW_INDICATOR_BADGE_IDS.has(badgeId)) {
         const result = BadgeDirectoryActionCreators.markBadgeDirectoryBadgeIndicatorSeen(badgeId);
         const tmp3Result = BadgeDirectoryActionCreators;
       }

@@ -24,7 +24,7 @@ export default function MuteSettings(guildId) {
   const onOptionPress = guildId.onOptionPress;
   let channel;
   GuildStore = undefined;
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   channel = channel.getChannel(channelId);
   items = [channelId];
   const memo = guild.useMemo(() => MuteSettingsUtils.getMuteSettings(channelId), items);

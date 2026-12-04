@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/card/DominantColorUtils.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import privDefault from "../../../../../_runtime/01457_priv.js";
+import privDefault from "../../../../../_runtime/01458_priv.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -81,11 +81,11 @@ export function useDominantRGBFromImage(arg0) {
         let result = closure_1_7.set(str, value2);
         if (null != value2) {
           if (typeof value2 === "number") {
-            let dominantColorsLocalAsset = ref(2027).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
-            const obj3 = ref(2027);
+            let dominantColorsLocalAsset = ref(2028).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
+            const obj3 = ref(2028);
           } else {
-            dominantColorsLocalAsset = ref(2027).getDominantColors(Image.resolveAssetSource(value2));
-            const obj4 = ref(2027);
+            dominantColorsLocalAsset = ref(2028).getDominantColors(Image.resolveAssetSource(value2));
+            const obj4 = ref(2028);
           }
           dominantColorsLocalAsset
             .then((result) => {
@@ -165,11 +165,11 @@ export function useDominantColorFromImage(avatarURI) {
         let result = closure_1_7.set(str, value2);
         if (null != value2) {
           if (typeof value2 === "number") {
-            let dominantColorsLocalAsset = ref(2027).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
-            const obj3 = ref(2027);
+            let dominantColorsLocalAsset = ref(2028).getDominantColorsLocalAsset(Image.resolveAssetSource(value2));
+            const obj3 = ref(2028);
           } else {
-            dominantColorsLocalAsset = ref(2027).getDominantColors(Image.resolveAssetSource(value2));
-            const obj4 = ref(2027);
+            dominantColorsLocalAsset = ref(2028).getDominantColors(Image.resolveAssetSource(value2));
+            const obj4 = ref(2028);
           }
           dominantColorsLocalAsset
             .then((result) => {

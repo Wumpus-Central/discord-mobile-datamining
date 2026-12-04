@@ -74,7 +74,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
           } else {
             closure_129_5 = null;
             if (null != closure_129_1) {
-              guild = closure_129_1.guild;
+              const guild = closure_129_1.guild;
               let id;
               if (guild != null) {
                 id = guild.id;
@@ -192,7 +192,7 @@ export default function navigateToSocialLayerStorefront(arg0) {
 export function eagerNavigateToSocialLayerStorefront(forceFetch) {
   ({ guildId, invite } = forceFetch);
   if (null != invite) {
-    guild = invite.guild;
+    const guild = invite.guild;
     let id;
     if (guild != null) {
       id = guild.id;

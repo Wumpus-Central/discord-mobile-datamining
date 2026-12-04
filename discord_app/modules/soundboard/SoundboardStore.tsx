@@ -5,7 +5,7 @@ import BackoffDefault from "../../../discord_common/js/packages/backoff/Backoff.
 import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import _modDef2172 from "../../../_runtime/metro/02172__.js";
+import _modDef2173 from "../../../_runtime/metro/02173__.js";
 import UserSettings from "../user_settings/UserSettings.tsx";
 import FrecencyDefault from "../../lib/Frecency.tsx";
 import PerceptualVolumeUtils from "../../utils/PerceptualVolumeUtils.tsx";
@@ -73,7 +73,7 @@ function syncLocalSoundboardMutesFromUserSettings(proto) {
   }
   tmp2 = entries[Symbol.iterator]();
 }
-const SoundboardConstants = fn(6648);
+const SoundboardConstants = fn(6712);
 ({ DEFAULT_SOUND_GUILD_ID: closure_8, EMPTY_SOUND_ID_LIST: closure_9, EMPTY_SOUND_LIST } = SoundboardConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
@@ -119,7 +119,7 @@ let obj2 = {
       }
       return num2;
     }
-    obj = _modDef2172();
+    obj = _modDef2173();
   },
   lookupKey(arg0) {
     return arg0;
@@ -153,7 +153,7 @@ let closure_26 = new FrecencyDefault({
       }
       return num2;
     }
-    obj = _modDef2172();
+    obj = _modDef2173();
   },
   lookupKey(arg0) {
     return arg0;
@@ -529,8 +529,8 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
   TOP_SOUNDBOARD_SOUNDS_FETCH_SUCCESS: function handleTopSoundboardSoundsLoaded(topSoundsMetadata) {
     topSoundsMetadata = topSoundsMetadata.topSoundsMetadata;
     const obj = { soundIds: topSoundsMetadata.map((soundId) => soundId.soundId), topSoundsTTL: null };
-    const obj2 = _modDef2172();
-    obj.topSoundsTTL = _modDef2172().add(1, "days").valueOf();
+    const obj2 = _modDef2173();
+    obj.topSoundsTTL = _modDef2173().add(1, "days").valueOf();
     const result = map1.set(topSoundsMetadata.guildId, obj);
   },
 });

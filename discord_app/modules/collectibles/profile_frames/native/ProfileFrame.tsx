@@ -1,20 +1,19 @@
 // discord_app/modules/collectibles/profile_frames/native/ProfileFrame.tsx
-import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import FramePreviewOverrideFrameDefault from "tooling/FramePreviewOverrideFrame.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-require = fn;
+const require = fn;
 function ProfileFrameLayer(skuId) {
   const layer = skuId.layer;
   const overflowTop = skuId.overflowTop;
   const overflowBottom = skuId.overflowBottom;
   const overflowHorizontal = skuId.overflowHorizontal;
   ({ containerWidth, containerHeight } = skuId);
-  const tmp = closure_10();
+  const tmp = closure_9();
   const sum = containerWidth + 2 * overflowHorizontal;
   c4 = sum;
-  const tmp5 = overflowTop(overflowBottom[7])({ skuId: skuId.skuId, layer, width: sum });
+  const tmp5 = overflowTop(overflowBottom[6])({ skuId: skuId.skuId, layer, width: sum });
   const assetUrl = tmp5.assetUrl;
   const imageHeight = tmp5.imageHeight;
   items = [, , , , ,];
@@ -82,10 +81,12 @@ function ProfileFrameLayer(skuId) {
               const _Array = Array;
               let obj3 = { length: Math.ceil(containerHeight / imageHeight) };
               obj2.children = Array.from(obj3, (arg0, key) => {
-                const size = { source: null, resizeMode: "cover", width, height: imageHeight };
-                source = { uri: assetUrl };
-                size.source = source;
-                return jsx(FastImageDefault, { source: null, resizeMode: "cover", width, height: imageHeight }, key);
+                const size = { source: { uri: assetUrl }, resizeMode: "cover", width, height: imageHeight };
+                return jsx(
+                  FastImageDefault,
+                  { source: { uri: assetUrl }, resizeMode: "cover", width, height: imageHeight },
+                  key,
+                );
               });
               return <c4 style={null}>{null}</c4>;
             }
@@ -100,7 +101,7 @@ function ProfileFrameLayer(skuId) {
           size.source = obj4;
           size.width = sum;
           size.height = imageHeight;
-          obj.children = jsx(overflowTop(overflowBottom[8]), {
+          obj.children = jsx(overflowTop(overflowBottom[7]), {
             source: null,
             resizeMode: "cover",
             width: null,
@@ -119,53 +120,27 @@ function LiveProfileFrame(frame) {
   ({ containerHeight: dependencyMap, profileThemeType } = frame);
   const frameOrder = frame.frameOrder;
   const filterLayer = frame.filterLayer;
-  let sharedValue;
+  c6 = undefined;
+  c7 = undefined;
   jsx = undefined;
-  c9 = undefined;
-  c10 = undefined;
-  const tmp = c10();
-  const settled = frame(8751).usePreloadLayerImages({ frame, containerWidth, profileThemeType, filterLayer }).settled;
   items = [frame.layers, frameOrder, profileThemeType, filterLayer];
   const memo = profileThemeType.useMemo(() => {
     const layers = frame.layers;
     return layers.filter((order) => {
       let result = null == frameOrder || tmp === order.order;
       if (result) {
-        result = frame(containerHeight[7]).isProfileFrameLayerShown(order, profileThemeType, filterLayer);
-        const obj = frame(containerHeight[7]);
+        result = frame(containerHeight[6]).isProfileFrameLayerShown(order, profileThemeType, filterLayer);
+        const obj = frame(containerHeight[6]);
       }
       return result;
     });
   }, items);
-  let obj = frame(8751);
-  let num = 0;
-  if (settled) {
-    num = 1;
-  }
-  sharedValue = frame(1657).useSharedValue(num);
-  const items1 = [settled, sharedValue];
-  const effect = profileThemeType.useEffect(() => {
-    let num = 0;
-    if (settled) {
-      const obj = timing_timing;
-      num = obj.withTiming(1, obj);
-    }
-    const result = sharedValue.set(num);
-  }, items1);
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
-      if (settled) {
-        ({
-          overflowTop: c8,
-          overflowBottom: c9,
-          overflowHorizontal: c10,
-        } = containerWidth(8739)(frame, containerWidth));
-        const obj4 = { style: null, children: null };
-        const items2 = [tmp.container];
-        const obj5 = { opacity: sharedValue };
-        items2[1] = obj5;
-        obj4.style = items2;
-        obj4.children = memo.map((layer) => (
+      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(8803)(frame, containerWidth));
+      let obj = {
+        style: tmp.container,
+        children: memo.map((layer) => (
           <ProfileFrameLayer
             key={layer.id}
             skuId={frame.skuId}
@@ -176,35 +151,47 @@ function LiveProfileFrame(frame) {
             containerWidth={containerWidth}
             containerHeight={containerHeight}
           />
-        ));
-        return jsx(containerWidth(1657).View, { style: null, children: null });
-      }
+        )),
+      };
+      return (
+        <frameOrder style={tmp.container}>
+          {memo.map((layer) => (
+            <ProfileFrameLayer
+              key={layer.id}
+              skuId={frame.skuId}
+              layer={layer}
+              overflowTop={overflowTop}
+              overflowBottom={overflowBottom}
+              overflowHorizontal={overflowHorizontal}
+              containerWidth={containerWidth}
+              containerHeight={containerHeight}
+            />
+          ))}
+        </frameOrder>
+      );
     }
   }
   return null;
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_5 = fn(8741).useFramePreviewOverrideStore;
-const ProfileFrameConstants = fn(8750);
+let closure_5 = fn(8805).useFramePreviewOverrideStore;
+const ProfileFrameConstants = fn(8814);
 ({ PROFILE_FRAME_RESPONSIVE_RAIL_MIN_ASPECT_RATIO: closure_6, PROFILE_FRAME_Z_INDEX: metroImportDefault } =
   ProfileFrameConstants);
 let jsx = fn(21).jsx;
-let source = { duration: 150, easing: null };
-const Easing = fn(1657).Easing;
-source.easing = Easing.in(fn(1657).Easing.ease);
-const createStyles = fn(5154);
-let obj3 = { container: null, layer: null };
-let obj4 = {};
+const createStyles = fn(5218);
+let obj2 = { container: null, layer: null };
+let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
-obj4.pointerEvents = "none";
-obj3.container = obj4;
-let obj5 = {};
+obj3.pointerEvents = "none";
+obj2.container = obj3;
+let obj4 = {};
 let merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj5.alignItems = "center";
-obj5.overflow = "hidden";
-obj3.layer = obj5;
-let closure_10 = createStyles.createStyles(obj3);
+obj4.alignItems = "center";
+obj4.overflow = "hidden";
+obj2.layer = obj4;
+let closure_9 = createStyles.createStyles(obj2);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/ProfileFrame.tsx");
 

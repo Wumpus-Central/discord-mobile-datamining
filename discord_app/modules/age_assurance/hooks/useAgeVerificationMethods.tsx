@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import AgeVerificationStore from "../AgeVerificationStore.tsx";
 
 require = fn;
-const AgeVerificationConstants = fn(5807);
+const AgeVerificationConstants = fn(5871);
 ({ VERIFICATION_METHOD_TITLE_MAP: metroImportDefault, VerificationMethod: closure_8 } = AgeVerificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/hooks/useAgeVerificationMethods.tsx");
@@ -81,9 +81,9 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
           } else {
             let obj = { id, title: null, description: null, onClick: null };
             ({ title, description } = tmp);
-            const intl = onGoogleWalletSelect(1112).intl;
+            const intl = onGoogleWalletSelect(1113).intl;
             obj.title = intl.string(title);
-            const intl2 = onGoogleWalletSelect(1112).intl;
+            const intl2 = onGoogleWalletSelect(1113).intl;
             obj.description = intl2.string(description);
             closure_1 = first(function* (arg0) {
               if (c1 === 2) {
@@ -110,11 +110,11 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      const obj5 = id(5808);
+                      const obj5 = id(5872);
                       const result = obj5.trackAgeVerificationModalClicked(
                         id,
-                        id(5808).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
-                        id(5808).AgeVerificationModalCta.METHOD_SELECT,
+                        id(5872).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
+                        id(5872).AgeVerificationModalCta.METHOD_SELECT,
                         id,
                       );
                       v1 = 1;

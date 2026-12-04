@@ -266,11 +266,11 @@ class ICYMIShareModal {
 }
 const View = fn(17).View;
 const AbortCodes = fn(1071).AbortCodes;
-const UserRowModes = fn(8915).UserRowModes;
-const MessageSendLocation = fn(5159).MessageSendLocation;
+const UserRowModes = fn(8978).UserRowModes;
+const MessageSendLocation = fn(5223).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   footer: {
     display: "flex",
@@ -348,7 +348,7 @@ export function GameShareModal(content) {
             };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(18919).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(18987).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {
@@ -359,9 +359,9 @@ export function GameShareModal(content) {
             tmp12 = closure_129_1.body.code === constants.CONTENT_INVENTORY_ENTRY_INVALID_PERMISSION;
           }
           closure_129_0 = tmp12;
-          const intl = entry(1112).intl;
+          const intl = entry(1113).intl;
           const string = intl.string;
-          let t = entry(1112).t;
+          let t = entry(1113).t;
           if (closure_129_0) {
             let stringResult = string(t.BC5vfD);
           } else {

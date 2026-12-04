@@ -200,8 +200,6 @@ export const HorizontalGradient = frozen;
 export const VerticalGradient = frozen1;
 export const CompressionQuality = { HIGH: 0.6, [0.6]: "HIGH", LOW: 0.3, [0.3]: "LOW" };
 export const USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING = 16;
-export const DISCORD_CONNECT_EXAMPLE_APP_DEEPLINK_URI = "discordconnect://connect";
-export const DISCORD_CONNECT_EXAMPLE_APP_APPLICATION_ID = "628735568569696256";
 export const MediaType = { IMAGE: 0, [0]: "IMAGE", GIF: 1, [1]: "GIF", VIDEO: 2, [2]: "VIDEO" };
 export const TooltipNames = {
   GUILD_TOOLTIP: "guild_tooltip",

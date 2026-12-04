@@ -74,7 +74,7 @@ function ToastEntityContent(arg0) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   entity: { flexShrink: 0, width: 24, height: 24, alignItems: "center", justifyContent: "center", overflow: "hidden" },
   image: { width: 24, height: 24 },
@@ -95,7 +95,7 @@ export function ToastEntity(entity) {
   entity = entity.entity;
   const tmp = closure_5();
   if ("avatar" === entity.type) {
-    guild = tmp.avatar;
+    let guild = tmp.avatar;
   } else if ("guild" === entity.type) {
     guild = tmp.guild;
   }

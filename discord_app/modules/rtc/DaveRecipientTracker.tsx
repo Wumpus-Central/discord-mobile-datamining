@@ -34,7 +34,7 @@ class DaveRecipientTracker {
       lingerCount: 0,
       lingerTotalDuration: 0,
       lingerMaxDuration: 0,
-      lingerMaxCause: "assign",
+      lingerMaxCause: "applicationId",
     };
     set = new Set();
     merged[4] = set;

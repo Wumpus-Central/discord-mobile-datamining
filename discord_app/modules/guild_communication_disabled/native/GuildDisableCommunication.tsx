@@ -17,7 +17,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildDisableCommunicationConstants = fn(5068);
+const GuildDisableCommunicationConstants = fn(5132);
 ({
   DisableCommunicationDuration,
   GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8,
@@ -70,7 +70,7 @@ let items = [
     },
   },
 ];
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   reasonTextArea: null,
@@ -122,7 +122,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = tmp4(12244);
+            const obj4 = tmp4(12311);
             dependencyMap = 1;
             c3 = 1;
             const obj5 = {
@@ -144,16 +144,16 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           const obj6 = { value, done: true };
           return obj6;
         } else {
-          const intl = user(1112).intl;
-          const obj8 = tmp4(5861);
-          const name = tmp4(5767).getName(closure_129_1, null, closure_129_0);
+          const intl = user(1113).intl;
+          const obj8 = tmp4(5925);
+          const name = tmp4(5831).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";
           }
           const obj = { text: null, variant: "success" };
           const obj7 = { user };
-          obj.text = intl.formatToPlainString(user(1112).t.O9C3Nt, obj7);
+          obj.text = intl.formatToPlainString(user(1113).t.O9C3Nt, obj7);
           obj8.open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
           closure_129_2();
           c3 = 3;

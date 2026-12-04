@@ -20,7 +20,7 @@ export default function MentionableSelectComponentActionSheet(selectionActionCom
   GuildStore = undefined;
   let options;
   ({ labelComponent, containerId, onSubmit, allowEmpty } = selectionActionComponent);
-  guild = GuildStore.getGuild(guildId);
+  const guild = GuildStore.getGuild(guildId);
   let id;
   if (guild != null) {
     id = guild.id;

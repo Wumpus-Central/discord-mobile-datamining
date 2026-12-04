@@ -34,7 +34,7 @@ function getSelectedGuildChannel() {
   } else {
     const guildId = channel.getGuildId();
     obj = { channel, guild: null };
-    guild = undefined;
+    let guild;
     if (null != guildId) {
       guild = GuildStore.getGuild(guildId);
     }
@@ -70,7 +70,7 @@ function buildTestMessageData(arg0) {
   } else {
     const guildId = channel.getGuildId();
     obj = { channel, guild: null };
-    guild = undefined;
+    let guild;
     if (null != guildId) {
       guild = GuildStore.getGuild(guildId);
     }
@@ -223,12 +223,12 @@ function buildReactionNotification(arg0) {
   }
 }
 const ScrollView = fn(17).ScrollView;
-const createChannelRecord = fn(5007).createChannelRecord;
+const createChannelRecord = fn(5071).createChannelRecord;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, InAppNotificationTypes } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { padding: nativeDefault.space.PX_16 };
@@ -372,7 +372,7 @@ const items3 = [
       } else {
         const guildId = channel.getGuildId();
         obj = { channel, guild: null };
-        guild = undefined;
+        let guild;
         if (null != guildId) {
           guild = GuildStore.getGuild(guildId);
         }
@@ -602,15 +602,15 @@ export default function DevToolsInAppNotificationTestingScreen() {
       obj2.children = options.map((label) => {
         closure_0 = label;
         return closure_1_14(
-          closure_1_0(6759).TableRow,
+          closure_1_0(6824).TableRow,
           {
             label: label.label,
             subLabel: label.subLabel,
-            icon: closure_1_14(closure_1_0(17448).BeakerIcon, {}),
+            icon: closure_1_14(closure_1_0(17511).BeakerIcon, {}),
             onPress() {
               return closure_2_0(closure_0);
             },
-            trailing: closure_1_14(closure_1_0(6772).TableRowArrow, {}),
+            trailing: closure_1_14(closure_1_0(6837).TableRowArrow, {}),
           },
           label.label,
         );
@@ -626,15 +626,15 @@ export default function DevToolsInAppNotificationTestingScreen() {
     hasIcons: true,
     children: items3.map((label) =>
       closure_1_14(
-        label(6759).TableRow,
+        label(6824).TableRow,
         {
           label: label.label,
           subLabel: label.subLabel,
-          icon: closure_1_14(label(17448).BeakerIcon, {}),
+          icon: closure_1_14(label(17511).BeakerIcon, {}),
           onPress() {
             return label(label);
           },
-          trailing: closure_1_14(label(6772).TableRowArrow, {}),
+          trailing: closure_1_14(label(6837).TableRowArrow, {}),
         },
         label.label,
       ),

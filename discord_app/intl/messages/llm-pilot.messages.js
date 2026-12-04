@@ -1,7 +1,6 @@
 // discord_app/intl/messages/llm-pilot.messages.js
 import AssetJsonUtils from "../../modules/asset_json/native/AssetJsonUtils.tsx";
-import _mod1117 from "../../../_runtime/metro/01117__.js";
-import _mod1119 from "../../../_runtime/metro/01119__.js";
+import _mod1118 from "../../../_runtime/metro/01118__.js";
 import _mod1120 from "../../../_runtime/metro/01120__.js";
 import _mod1121 from "../../../_runtime/metro/01121__.js";
 import _mod1122 from "../../../_runtime/metro/01122__.js";
@@ -30,130 +29,127 @@ import _mod1144 from "../../../_runtime/metro/01144__.js";
 import _mod1145 from "../../../_runtime/metro/01145__.js";
 import _mod1146 from "../../../_runtime/metro/01146__.js";
 import _mod1147 from "../../../_runtime/metro/01147__.js";
-import _mod1150 from "../../../_runtime/metro/01150__.js";
-import _mod15829 from "../../../_runtime/metro/15829__.js";
-import module_1152_mod from "../../../_runtime/metro/01152__.js";
+import _mod1148 from "../../../_runtime/metro/01148__.js";
+import _mod1151 from "../../../_runtime/metro/01151__.js";
+import _mod15897 from "../../../_runtime/metro/15897__.js";
+import module_1153_mod from "../../../_runtime/metro/01153__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader({
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader({
   bg() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1117);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1118);
     return jsonAsset.then((result) => ({ default: result }));
   },
   cs() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1119);
-    return jsonAsset.then((result) => ({ default: result }));
-  },
-  da() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1120);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  de() {
+  da() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1121);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  el() {
+  de() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1122);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  () => {
+  el() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1123);
-    return jsonAsset.then((result) => ({ default: result }));
-  },
-  () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1125);
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1124);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  fi() {
+  () => {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1126);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  fr() {
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1125);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  fi() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1127);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  hi() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1147);
-    return jsonAsset.then((result) => ({ default: result }));
-  },
-  hr() {
+  fr() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1128);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  hu() {
+  hi() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1148);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  hr() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1129);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  id() {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1150);
-    return jsonAsset.then((result) => ({ default: result }));
-  },
-  it() {
+  hu() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1130);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  ja() {
+  id() {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1151);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  it() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1131);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  ko() {
+  ja() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1132);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  lt() {
+  ko() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1133);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  nl() {
+  lt() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1134);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  no() {
+  nl() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1135);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  pl() {
+  no() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1136);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  () => {
+  pl() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1137);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  ro() {
+  () => {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1138);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  ru() {
+  ro() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1139);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  () => {
+  ru() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1140);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  th() {
+  () => {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1141);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  tr() {
+  th() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1142);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  uk() {
+  tr() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1143);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  vi() {
+  uk() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1144);
     return jsonAsset.then((result) => ({ default: result }));
   },
-  () => {
+  vi() {
     const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1145);
     return jsonAsset.then((result) => ({ default: result }));
   },
@@ -162,12 +158,16 @@ const loader = module_1152.createLoader({
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod15829);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod1147);
+    return jsonAsset.then((result) => ({ default: result }));
+  },
+  () => {
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod15897);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");
-let module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("intl/messages/llm-pilot.messages.js");
 
 export default messagesProxy;

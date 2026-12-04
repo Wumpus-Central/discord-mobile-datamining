@@ -1,11 +1,11 @@
 // discord_app/modules/premium/hooks/useAndroidAndLegacyIOSPremiumTrialOfferCandidates.native.tsx
 import useStateFromStores from "../../../../discord_common/js/packages/flux/useStateFromStores.tsx";
-import useTrialOffer from "../useTrialOffer.tsx";
+import useTrialOffer from "useTrialOffer.tsx";
 import ProductIds from "../native/ProductIds.android.tsx";
 import IAPStore from "../../../stores/native/IAPStore.android.tsx";
 
 require = fn;
-const PremiumConstants = fn(1390);
+const PremiumConstants = fn(1391);
 ({
   PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID: c3,
   PREMIUM_TIER_2_REACTIVATION_TRIAL_ID: closure_4,

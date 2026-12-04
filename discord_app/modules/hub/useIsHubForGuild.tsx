@@ -18,7 +18,7 @@ export default function useIsHubForGuild(arg0) {
       if (null == closure_0) {
         return false;
       } else {
-        guild = GuildStore.getGuild(tmp);
+        const guild = GuildStore.getGuild(tmp);
         let flag;
         if (guild != null) {
           const features = guild.features;

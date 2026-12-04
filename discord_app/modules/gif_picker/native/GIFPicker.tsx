@@ -1,8 +1,8 @@
 // discord_app/modules/gif_picker/native/GIFPicker.tsx
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import GIFPickerActionCreatorsAll from "../../../actions/GIFPickerActionCreators.tsx";
-import gif_picker_GIFPickerUtils from "GIFPickerUtils.tsx";
 import GifPickerUtils from "../GifPickerUtils.tsx";
+import gif_picker_GIFPickerUtils from "GIFPickerUtils.tsx";
 import GIFPickerSearchSuggestionsDefault from "GIFPickerSearchSuggestions.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -20,7 +20,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_15 = createStyles.createStyles({ container: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/gif_picker/native/GIFPicker.tsx");

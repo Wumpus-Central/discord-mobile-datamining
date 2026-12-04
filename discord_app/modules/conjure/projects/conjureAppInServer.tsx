@@ -88,7 +88,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
                     c4 = 2;
                     c5 = 1;
                     const obj5 = {
-                      value: closure_0(closure_2_2[8]).fetchProfile(tmp25, { withMutualGuilds: true }),
+                      value: closure_0(closure_2_2[8]).fetchProfile(tmp16, { withMutualGuilds: true }),
                       done: false,
                     };
                     return obj5;
@@ -117,10 +117,10 @@ let closure_14 = async function _fetchConjureAppInGuild() {
                 const obj = { value: someResult, done: true };
                 return obj;
               }
-            } catch (tmp18) {
+            } catch (tmp19) {
               if (tmp4 === c3) {
                 c5 = tmp2;
-                throw tmp18;
+                throw tmp19;
               } else {
                 c4 = tmp;
               }
@@ -218,7 +218,7 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5084).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
@@ -357,7 +357,7 @@ export function readConjureAppServerPresence(install_scope) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5339);
+              obj2 = application_id(5403);
             }
             str2 = tmp7;
           }

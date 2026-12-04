@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/ShopIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod12857 from "../../../../../../../_runtime/metro/12857__.js";
+import _mod12924 from "../../../../../../../_runtime/metro/12924__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,5 +16,5 @@ export function ShopIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12857, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12924, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

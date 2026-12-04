@@ -1,5 +1,5 @@
 // discord_app/modules/search/native/tracking/Tracking.tsx
-import v1 from "../../../../../_runtime/01270_v1.js";
+import v1 from "../../../../../_runtime/01271_v1.js";
 import UserSettings from "../../../user_settings/UserSettings.tsx";
 import FavoritesUtils from "../../../favorites/FavoritesUtils.tsx";
 import AppAnalyticsUtilsDefault from "../../../app_analytics/AppAnalyticsUtils.tsx";
@@ -13,7 +13,7 @@ import SelectedGuildStore from "../../../../stores/SelectedGuildStore.tsx";
 import SearchQueryStore from "../stores/SearchQueryStore.tsx";
 
 require = fn;
-let closure_6 = fn(8997).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
+let closure_6 = fn(9060).SEARCH_HISTORY_TO_ANALYTICS_SEARCH_HISTORY;
 const Constants = fn(1071);
 ({ SearchTokenTypes: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
 const size = fn(2);

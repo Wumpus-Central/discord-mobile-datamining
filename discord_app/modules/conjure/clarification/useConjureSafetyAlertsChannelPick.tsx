@@ -78,7 +78,7 @@ export default function useConjureSafetyAlertsChannelPick(disabled) {
     () => {
       if (onChange) {
         if (null != value) {
-          guild = GuildStore.getGuild(value);
+          const guild = GuildStore.getGuild(value);
           let prop;
           if (guild != null) {
             prop = guild.safetyAlertsChannelId;

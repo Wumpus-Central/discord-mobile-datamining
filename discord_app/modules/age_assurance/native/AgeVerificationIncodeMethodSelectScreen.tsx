@@ -7,11 +7,11 @@ import ThemeStore from "../../user_settings/ThemeStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const VerificationMethod = fn(5807).VerificationMethod;
-let closure_8 = fn(7940).buildIncodeParamsInjection;
+const VerificationMethod = fn(5871).VerificationMethod;
+let closure_8 = fn(8005).buildIncodeParamsInjection;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_11 = createStyles.createStyles({
   container: { alignSelf: "stretch" },
   header: { textAlign: "center" },
@@ -142,15 +142,15 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
       justify: "center",
       spacing: 16,
       style: tmp5.loadingContainer,
-      children: closure_9(tmp7(6605).ActivityIndicator, { size: "large" }),
+      children: closure_9(tmp7(6669).ActivityIndicator, { size: "large" }),
     };
-    obj2.children = closure_9(tmp7(5671).Stack, obj3);
+    obj2.children = closure_9(tmp7(5735).Stack, obj3);
     obj.children = closure_9(ModalContent, obj2);
     let tmp11 = obj;
   } else {
     let obj4 = { align: "stretch", spacing: 24, style: tmp5.container, children: null };
     let obj5 = { align: "center", justify: "center", spacing: 16, children: null };
-    const items1 = [closure_9(tmp7(7950).ShieldSpotIllustration, { height: 100, width: 177 })];
+    const items1 = [closure_9(tmp7(8015).ShieldSpotIllustration, { height: 100, width: 177 })];
     let obj6 = { align: "center", justify: "center", spacing: 8, children: null };
     let obj7 = {
       accessibilityRole: "header",
@@ -159,47 +159,47 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
       style: tmp5.header,
       children: null,
     };
-    const intl = tmp7(1112).intl;
-    obj7.children = intl.string(trustedOrigin(3580).eZvwAe);
-    const items2 = [closure_9(tmp7(5672).Text, obj7)];
+    const intl = tmp7(1113).intl;
+    obj7.children = intl.string(trustedOrigin(3594).eZvwAe);
+    const items2 = [closure_9(tmp7(5736).Text, obj7)];
     const obj8 = { variant: "body-md/medium", color: "text-strong", style: tmp5.header, children: null };
-    const intl2 = tmp7(1112).intl;
-    obj8.children = intl2.string(trustedOrigin(3580)["5yWXmT"]);
-    items2[1] = closure_9(tmp7(5672).Text, obj8);
+    const intl2 = tmp7(1113).intl;
+    obj8.children = intl2.string(trustedOrigin(3594)["5yWXmT"]);
+    items2[1] = closure_9(tmp7(5736).Text, obj8);
     obj6.children = items2;
-    items1[1] = closure_10(tmp7(5671).Stack, obj6);
+    items1[1] = closure_10(tmp7(5735).Stack, obj6);
     obj5.children = items1;
-    const items3 = [closure_10(tmp7(5671).Stack, obj5), ,];
+    const items3 = [closure_10(tmp7(5735).Stack, obj5), ,];
     if (tmp6Result) {
       const obj9 = { variant: "body-sm/medium", color: "text-feedback-critical", style: tmp5.header, children: null };
-      const intl3 = tmp7(1112).intl;
-      obj9.children = intl3.string(tmp7(1112).t.c6kn6F);
-      tmp6Result = closure_9(tmp7(5672).Text, obj9);
+      const intl3 = tmp7(1113).intl;
+      obj9.children = intl3.string(tmp7(1113).t.c6kn6F);
+      tmp6Result = closure_9(tmp7(5736).Text, obj9);
     }
     items3[1] = tmp6Result;
     const obj10 = { hasIcons: false, children: null };
     const obj11 = { arrow: true, label: null, subLabel: null, onPress: null };
-    const intl4 = tmp7(1112).intl;
-    obj11.label = intl4.string(trustedOrigin(3580).rgXXcW);
-    const intl5 = tmp7(1112).intl;
-    obj11.subLabel = intl5.string(trustedOrigin(3580).fm7qBC);
+    const intl4 = tmp7(1113).intl;
+    obj11.label = intl4.string(trustedOrigin(3594).rgXXcW);
+    const intl5 = tmp7(1113).intl;
+    obj11.subLabel = intl5.string(trustedOrigin(3594).fm7qBC);
     obj11.onPress = function onPress() {
       closure_4(VerificationMethod.FACIAL_AGE_ESTIMATION);
     };
-    const items4 = [closure_9(tmp7(6759).TableRow, obj11)];
+    const items4 = [closure_9(tmp7(6824).TableRow, obj11)];
     const obj12 = { arrow: true, label: null, subLabel: null, onPress: null };
-    const intl6 = tmp7(1112).intl;
-    obj12.label = intl6.string(trustedOrigin(3580)["NeVlw/"]);
-    const intl7 = tmp7(1112).intl;
-    obj12.subLabel = intl7.string(trustedOrigin(3580).ARmJ0M);
+    const intl6 = tmp7(1113).intl;
+    obj12.label = intl6.string(trustedOrigin(3594)["NeVlw/"]);
+    const intl7 = tmp7(1113).intl;
+    obj12.subLabel = intl7.string(trustedOrigin(3594).ARmJ0M);
     obj12.onPress = function onPress() {
       closure_4(VerificationMethod.ID_VERIFICATION);
     };
-    items4[1] = closure_9(tmp7(6759).TableRow, obj12);
+    items4[1] = closure_9(tmp7(6824).TableRow, obj12);
     obj10.children = items4;
-    items3[2] = closure_10(tmp7(6850).TableRowGroup, obj10);
+    items3[2] = closure_10(tmp7(6915).TableRowGroup, obj10);
     obj4.children = items3;
-    obj2.children = closure_10(tmp7(5671).Stack, obj4);
+    obj2.children = closure_10(tmp7(5735).Stack, obj4);
     obj.children = closure_9(ModalContent, obj2);
     tmp11 = obj;
   }

@@ -19,7 +19,7 @@ let closure_3 = ["guildActivityIndicatorSource"];
 const Constants = fn(1071);
 ({ GuildFeatures: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_15 = createStyles.createStyles({
   topRightBadge: { position: "absolute", right: 9, backgroundColor: "transparent", borderColor: "transparent" },
 });
@@ -32,7 +32,7 @@ export default function useGuildsBarBadges(arg0, mentionCount, isMentionLowImpor
   importDefault = tmp;
   items = [GuildStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => {
-    guild = GuildStore.getGuild(closure_0);
+    const guild = GuildStore.getGuild(closure_0);
     let flag;
     if (guild != null) {
       const features = guild.features;
@@ -75,7 +75,7 @@ export default function useGuildsBarBadges(arg0, mentionCount, isMentionLowImpor
   const stateFromStores2 = require("initialize").useStateFromStores(
     items3,
     () => {
-      guild = GuildStore.getGuild(closure_0);
+      const guild = GuildStore.getGuild(closure_0);
       if (null != guild) {
         if (PermissionStore.can(constants2.MANAGE_GUILD, guild)) {
           const guildIncident = GuildIncidentsStore.getGuildIncident(closure_0);

@@ -1,14 +1,14 @@
 // discord_app/modules/quests/native/BountiesModal/BountiesModalEndCard.tsx
-import _mod1657 from "../../../../../_runtime/metro/01657__.js";
+import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05699_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05763_LinearGradient.js";
 import timingPresets from "../../../../design/animation/reanimated/timing/timingPresets.tsx";
 import get_ActivityIndicator from "../../../../../_runtime/metro/00017__.js";
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";
 import createStyles from "../../../../design/components/Styles/native/createStyles.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
-const _modDef1657 = _mod1657;
+const _modDef1658 = _mod1658;
 
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
@@ -43,7 +43,7 @@ export default function BountiesModalEndCard(visible) {
   visible = visible.visible;
   ({ bounty, sourceQuestContent } = visible);
   const tmp = closure_7();
-  _mod1657;
+  _mod1658;
   items = [closure_8, timing_timing.withTiming, visible, timingPresets.timingStandard];
   c0 = undefined;
   c1 = undefined;
@@ -89,7 +89,7 @@ export default function BountiesModalEndCard(visible) {
       }
     }
     obj.children = items3;
-    visible = timestampProducer(_modDef1657.View, obj);
+    visible = timestampProducer(_modDef1658.View, obj);
   }
   return visible;
 }

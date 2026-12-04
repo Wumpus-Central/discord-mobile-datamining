@@ -9,7 +9,7 @@ require = fn;
 function cacheBustParam() {
   return "x=" + Math.floor(new Date().getMinutes() / 5);
 }
-const ChangelogPlatforms = fn(5056).ChangelogPlatforms;
+const ChangelogPlatforms = fn(5120).ChangelogPlatforms;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/ChangeLogActionCreators.tsx");
 
@@ -67,7 +67,7 @@ export default {
         const _HermesInternal = HermesInternal;
         str = "?" + cacheBustParam();
       }
-      const HTTP = closure_0(1286).HTTP;
+      const HTTP = closure_0(1287).HTTP;
       const _HermesInternal2 = HermesInternal;
       yield HTTP.get({
         url: "https://cdn.discordapp.com/changelogs/" + MOBILE + "/" + closure_0 + "/" + tmp3 + ".json" + str,

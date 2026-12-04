@@ -9,14 +9,14 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 let size = {
-  shape: fn(8729).CutoutShape.RoundedRect,
-  x: fn(6611).ImageSizes[fn(undefined, 6611).GuildIconSizes.NORMAL] - -6 - 24,
+  shape: fn(8793).CutoutShape.RoundedRect,
+  x: fn(6675).ImageSizes[fn(undefined, 6675).GuildIconSizes.NORMAL] - -6 - 24,
   y: -6,
   width: 24,
   height: 24,
   cornerRadius: nativeDefault.radii.sm,
 };
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let closure_9 = createStyles.createStyles({
   warningBadge: {
     position: "absolute",
@@ -35,19 +35,19 @@ const result = size.fileFinishedImporting("modules/in_app_notifications/native/A
 export default function AlertNotification(notification) {
   notification = notification.notification;
   const channel = notification.channel;
-  guild = notification.guild;
+  const guild = notification.guild;
   const tmp = closure_9();
-  const incidentData = channel(10695).useGuildIncidentsState(notification.key).incidentData;
+  const incidentData = channel(10762).useGuildIncidentsState(notification.key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
     raidDetectedAt = incidentData.raidDetectedAt;
   }
   if (null != raidDetectedAt) {
-    const intl2 = tmp2(1112).intl;
-    let stringResult = intl2.string(tmp2(1112).t.Mn3elp);
+    const intl2 = tmp2(1113).intl;
+    let stringResult = intl2.string(tmp2(1113).t.Mn3elp);
   } else {
-    let intl = tmp2(1112).intl;
-    stringResult = intl.string(tmp2(1112).t.evRhwg);
+    let intl = tmp2(1113).intl;
+    stringResult = intl.string(tmp2(1113).t.evRhwg);
   }
   items = [guild];
   const items1 = [channel.id];
@@ -70,12 +70,12 @@ export default function AlertNotification(notification) {
   const obj4 = { cutouts: null, children: null };
   const items2 = [size];
   obj4.cutouts = items2;
-  let obj = channel(10695);
-  obj4.children = closure_5(guild(6611), { guild, selected: false });
-  const items3 = [closure_5(guild(8729), obj4)];
+  let obj = channel(10762);
+  obj4.children = closure_5(guild(6675), { guild, selected: false });
+  const items3 = [closure_5(guild(8793), obj4)];
   const obj5 = { style: tmp.warningBadge, children: null };
-  const tmp8 = guild(8729);
-  obj5.children = closure_5(channel(8001).WarningIcon, {
+  const tmp8 = guild(8793);
+  obj5.children = closure_5(channel(8066).WarningIcon, {
     style: tmp.warningIcon,
     color: guild(575).colors.ICON_FEEDBACK_WARNING,
   });
@@ -83,8 +83,8 @@ export default function AlertNotification(notification) {
   obj3.children = items3;
   obj2.icon = closure_7(closure_6, obj3);
   obj2.header = memo;
-  obj2.children = closure_5(channel(10710).SystemMessageText, { text: stringResult });
+  obj2.children = closure_5(channel(10777).SystemMessageText, { text: stringResult });
   obj2.onPress = callback;
   obj2.notification = notification;
-  return closure_5(channel(10749).NotificationPressable, obj2);
+  return closure_5(channel(10815).NotificationPressable, obj2);
 }

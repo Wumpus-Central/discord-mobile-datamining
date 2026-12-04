@@ -365,17 +365,17 @@ class GuildEventCardDescription {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-let GuildScheduledEventStore = fn(5782);
+let GuildScheduledEventStore = fn(5846);
 ({ isGuildEventEnded: closure_14, isGuildScheduledEventActive: closure_15 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-const constants = fn(5009).GuildScheduledEventEntityTypes;
+const constants = fn(5073).GuildScheduledEventEntityTypes;
 let Constants = fn(1071);
 ({ Permissions: closure_18, JoinGuildSources: closure_19 } = Constants);
 Constants = fn(1082);
 ({ Fonts, NOOP: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj = {
   imageHeaderContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },
   imageHeaderBanner: { width: "100%", aspectRatio: 2.5 },
@@ -476,10 +476,10 @@ export function GuildEventShareAction(event) {
   event = event.event;
   const tmp3 = useCanInviteForGuildEventDefault(event);
   importDefault = tmp3;
-  dependencyMap = event(9154).SHARE_EVENT_DETAILS_LINK({ guildId: event.guild_id, guildEventId: event.id });
+  dependencyMap = event(9217).SHARE_EVENT_DETAILS_LINK({ guildId: event.guild_id, guildEventId: event.id });
   const obj3 = { accessibilityLabel: null, onPress: null, icon: null, variant: "secondary" };
-  const intl = event(1112).intl;
-  obj3.accessibilityLabel = "" + intl.string(event(1112).t.RDE0Sc) + ", " + event.name;
+  const intl = event(1113).intl;
+  obj3.accessibilityLabel = "" + intl.string(event(1113).t.RDE0Sc) + ", " + event.name;
   obj3.onPress = function handlePress() {
     if (closure_1) {
       GuildScheduledEventModalActionCreators.openShareEvent(event);
@@ -490,8 +490,8 @@ export function GuildEventShareAction(event) {
       ToastUtils.presentLinkCopied();
     }
   };
-  obj3.icon = importDefault(tmp3 ? 9155 : 5876);
-  return closure_21(event(8003).IconButton, obj3);
+  obj3.icon = importDefault(tmp3 ? 9218 : 5940);
+  return closure_21(event(8068).IconButton, obj3);
 }
 export function GuildEventModeratorAction(event) {
   event = event.event;
@@ -560,9 +560,9 @@ export function GuildEventIndicateInterestAction(event) {
     str = "tertiary";
   }
   if (first) {
-    let BellIcon = tmp(6782).CheckmarkLargeIcon;
+    let BellIcon = tmp(6847).CheckmarkLargeIcon;
   } else {
-    BellIcon = tmp(9156).BellIcon;
+    BellIcon = tmp(9219).BellIcon;
   }
   const obj2 = {
     accessibilityRole: "togglebutton",
@@ -575,12 +575,12 @@ export function GuildEventIndicateInterestAction(event) {
     grow: true,
   };
   const obj = event(504);
-  const intl = tmp(1112).intl;
-  obj2.accessibilityLabel = "" + intl.string(event(1112).t.DlcqlU) + ", " + event.name;
+  const intl = tmp(1113).intl;
+  obj2.accessibilityLabel = "" + intl.string(event(1113).t.DlcqlU) + ", " + event.name;
   obj2.variant = str;
   obj2.icon = closure_21(BellIcon, { size: "sm" });
-  const intl2 = tmp(1112).intl;
-  obj2.text = intl2.string(event(1112).t.DlcqlU);
+  const intl2 = tmp(1113).intl;
+  obj2.text = intl2.string(event(1113).t.DlcqlU);
   return closure_21(ThrottledButtonDefault, obj2);
 }
 export const PrimaryActionType = obj15;
@@ -751,8 +751,8 @@ export function GuildEventCardImageHeader(event) {
     const obj2 = { style: tmp.imageHeaderContainer, onLayout: tmp6, children: null };
     const source = AvatarUtils.makeSource(getGuildEventImageDefault(event, width));
     const obj3 = { style: tmp.imageHeaderBanner, source, resizeMode: "cover" };
-    obj2.children = guild(FastImageDefault, obj3);
-    return guild(timestampProducer, obj2);
+    obj2.children = nativeID2(FastImageDefault, obj3);
+    return nativeID2(timestampProducer, obj2);
   }
   const tmp4 = _slicedToArray(noop.useState(0), 2);
 }
@@ -879,7 +879,7 @@ export function GuildEventCardHeader(event) {
           const obj = { color };
           tmp2 = obj;
         }
-        return guild(Text_Text.Text, { variant: "body-sm/semibold", color: "text-subtle", style: tmp2, children });
+        return nativeID2(Text_Text.Text, { variant: "body-sm/semibold", color: "text-subtle", style: tmp2, children });
       },
       end: endDateTimeString,
     };
@@ -944,14 +944,14 @@ export function GuildEventCardMetaInfo(textStyle) {
   const obj = { children: null };
   ({ descriptionStyle, descriptionContainerStyle } = textStyle);
   items = [
-    guild(GuildEventCardTitle, {
+    nativeID2(GuildEventCardTitle, {
       event,
       textStyle: textStyle.titleStyle,
       style: textStyle.titleContainerStyle,
       condensed,
       onPress: textStyle.onTitlePress,
     }),
-    guild(GuildEventCardDescription, {
+    nativeID2(GuildEventCardDescription, {
       event,
       textStyle: descriptionStyle,
       style: descriptionContainerStyle,
@@ -960,7 +960,7 @@ export function GuildEventCardMetaInfo(textStyle) {
     }),
   ];
   obj.children = items;
-  return closure_1_22(set, obj);
+  return experimental_accessibilityOrder(set, obj);
 }
 export function GuildEventSimpleLocation(event) {
   event = event.event;
@@ -984,17 +984,17 @@ export function GuildEventSimpleLocation(event) {
     },
     items3,
   );
-  let tmp7 = stateFromStores(5768)(stateFromStores);
+  let tmp7 = stateFromStores(5832)(stateFromStores);
   const obj2 = channel_id(504);
   const tmp6 = stateFromStores;
-  const locationFromEvent = channel_id(9047).getLocationFromEvent(event);
+  const locationFromEvent = channel_id(9110).getLocationFromEvent(event);
   if (null == stateFromStores) {
     if (null == locationFromEvent) {
       return null;
     }
   }
-  const obj3 = channel_id(9047);
-  const eventLocationIconComponent = channel_id(9148).getEventLocationIconComponent(
+  const obj3 = channel_id(9110);
+  const eventLocationIconComponent = channel_id(9211).getEventLocationIconComponent(
     event,
     stateFromStores,
     stateFromStores1,
@@ -1015,24 +1015,24 @@ export function GuildEventSimpleLocation(event) {
   };
   if (null != stateFromStores) {
     const obj7 = { channel: stateFromStores };
-    let combined = tmp6(9149)(obj7);
+    let combined = tmp6(9212)(obj7);
   } else if (null != locationFromEvent) {
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + intl.string(tmp2(1112).t.gwSn4I) + ", " + locationFromEvent;
+    combined = "" + intl.string(tmp2(1113).t.gwSn4I) + ", " + locationFromEvent;
   }
   obj6.accessibilityLabel = combined;
   if (tmp7 == null) {
     let result = null;
     if (null != locationFromEvent) {
       const obj8 = { guildId: event.guild_id };
-      result = tmp2(9150).guildEventLocationParser(locationFromEvent, true, obj8);
-      const tmp2Result2 = tmp2(9150);
+      result = tmp2(9213).guildEventLocationParser(locationFromEvent, true, obj8);
+      const tmp2Result2 = tmp2(9213);
     }
     tmp7 = result;
   }
   obj6.children = tmp7;
-  items4[1] = closure_21(channel_id(5672).Text, obj6);
+  items4[1] = closure_21(channel_id(5736).Text, obj6);
   obj4.children = items4;
   return closure_22(closure_6, obj4);
 }
@@ -1048,11 +1048,11 @@ export function GuildEventCardSimpleGuildInfo(arg0) {
     const obj2 = { style: null, children: null };
     const items2 = [tmp.guildInfoContainer, style];
     obj2.style = items2;
-    const obj3 = { guild: stateFromStores, size: tmp2(6611).GuildIconSizes.XSMALL_20, style: tmp.guildIcon };
+    const obj3 = { guild: stateFromStores, size: tmp2(6675).GuildIconSizes.XSMALL_20, style: tmp.guildIcon };
     const items3 = [closure_21(GuildIconDefault, obj3)];
     const obj4 = { style: tmp.guildInfo, children: null };
     const obj5 = { variant: "body-sm/semibold", style: textStyle, children: stateFromStores.name };
-    obj4.children = closure_21(tmp2(5672).Text, obj5);
+    obj4.children = closure_21(tmp2(5736).Text, obj5);
     items3[1] = closure_21(closure_6, obj4);
     obj2.children = items3;
     tmp5 = closure_22(closure_6, obj2);

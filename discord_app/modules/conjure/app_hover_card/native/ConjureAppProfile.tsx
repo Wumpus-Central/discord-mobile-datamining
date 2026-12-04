@@ -14,7 +14,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_4 = nativeDefault.space.PX_4;
 let size = nativeDefault.space.PX_48 - 2 * PX_4;
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = {
   coverFrame: { marginHorizontal: -nativeDefault.space.PX_16 },
   cover: {

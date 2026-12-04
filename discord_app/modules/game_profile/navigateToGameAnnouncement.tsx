@@ -66,7 +66,7 @@ let closure_8 = async function _navigateToGameAnnouncement(arg0) {
             closure_129_5 = closure_129_4[closure_129_4.length - 1];
             closure_129_6 = null;
             if (null != closure_129_0) {
-              guild = closure_129_0.guild;
+              const guild = closure_129_0.guild;
               let id;
               if (guild != null) {
                 id = guild.id;

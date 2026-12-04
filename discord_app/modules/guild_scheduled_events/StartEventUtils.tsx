@@ -107,7 +107,7 @@ let closure_11 = async function _createStageChannelForEvent(arg0) {
   }
 };
 function findOrCreateEventChannel(guild_id, arg1) {
-  guild = GuildStore.getGuild(guild_id.guild_id);
+  const guild = GuildStore.getGuild(guild_id.guild_id);
   if (null == guild) {
     return Promise.resolve(null);
   } else {
@@ -252,8 +252,8 @@ let closure_14 = async function _setEventAsActive(arg0) {
   closure_130_1 = flag;
   return "formatToPlainString";
 };
-let closure_4 = fn(5007).createChannelRecordFromServer;
-const GuildScheduledEventsConstants = fn(5009);
+let closure_4 = fn(5071).createChannelRecordFromServer;
+const GuildScheduledEventsConstants = fn(5073);
 ({ GuildScheduledEventEntityTypes: metroImportDefault, GuildScheduledEventPrivacyLevel: closure_8 } =
   GuildScheduledEventsConstants);
 const ChannelTypes = fn(1071).ChannelTypes;

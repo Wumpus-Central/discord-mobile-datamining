@@ -1,7 +1,7 @@
 // discord_app/utils/GuildDiscoveryUtils.tsx
 import AnalyticsUtilsDefault from "AnalyticsUtils.tsx";
 import HTTPUtils from "../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef1491 from "../../_runtime/metro/01491__.js";
+import _modDef1492 from "../../_runtime/metro/01492__.js";
 import asyncGeneratorStep from "../../_runtime/00005_asyncGeneratorStep.js";
 import LurkingStore from "../modules/lurker_mode/LurkingStore.tsx";
 import GuildMemberCountStore from "../stores/GuildMemberCountStore.tsx";
@@ -34,7 +34,7 @@ let closure_11 = async function _startLurking(arg0) {
       }
       closure_133_11 = tmp31;
       const history = closure_134_0(closure_134_2[5]).getHistory();
-      guild = closure_134_6.getGuild(closure_133_0);
+      const guild = closure_134_6.getGuild(closure_133_0);
       const obj8 = { sourceLocationStack: closure_133_3, state: null };
       obj8.state = { analyticsSource: closure_133_1 };
       closure_133_14 = obj8;
@@ -247,7 +247,7 @@ let closure_13 = async function _getDiscoverableGuild() {
             const HTTP = HTTPUtils.HTTP;
             const request = { url: constants.GUILD_DISCOVERY, query: null, oldFormErrors: true, rejectWithError: true };
             const obj4 = { guild_ids };
-            request.query = _modDef1491.stringify(obj4);
+            request.query = _modDef1492.stringify(obj4);
             c5 = 2;
             c6 = 1;
             const obj5 = { value: HTTP.get(request), done: false };
@@ -344,7 +344,7 @@ let closure_14 = async function _fetchPublicDiscoveryGuild(arg0) {
         return obj6;
       } else {
         body = value.body;
-        guild = undefined;
+        let guild;
         if (body != null) {
           const data = body.data;
           if (data != null) {

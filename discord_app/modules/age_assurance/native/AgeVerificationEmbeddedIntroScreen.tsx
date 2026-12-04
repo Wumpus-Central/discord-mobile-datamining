@@ -1,7 +1,7 @@
 // discord_app/modules/age_assurance/native/AgeVerificationEmbeddedIntroScreen.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import HelpdeskUtilsDefault from "../../../utils/HelpdeskUtils.tsx";
-import _modDef3580 from "../AgeAssurance.messages.js";
+import _modDef3594 from "../AgeAssurance.messages.js";
 import AgeVerificationActionCreatorsDefault from "../AgeVerificationActionCreators.native.tsx";
 import AgeVerificationGetStartedModal from "AgeVerificationGetStartedModal.tsx";
 import useAgeVerificationMethodsDefault from "../hooks/useAgeVerificationMethods.tsx";
@@ -11,7 +11,7 @@ require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 let obj2 = { header: { textAlign: "center" }, helpLink: { marginTop: nativeDefault.space.PX_16, textAlign: "center" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -22,7 +22,7 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   ({ onClose, modalSessionId, classificationId } = arg0);
   const tmp = closure_7();
   items = [navigation];
-  const isSuspendedUser = navigation(7944).useIsSuspendedUser();
+  const isSuspendedUser = navigation(8009).useIsSuspendedUser();
   const callback = noop.useCallback(() => {
     navigation.navigate(AgeVerificationGetStartedModal.AgeVerificationGetStartedModalScenes.GOOGLE_WALLET_VERIFICATION);
   }, items);
@@ -30,7 +30,7 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   const obj3 = { children: null };
   const obj4 = { align: "center", justify: "center", spacing: 24, children: null };
   const obj5 = { align: "center", justify: "center", spacing: 16, children: null };
-  const items1 = [closure_5(navigation(7950).ShieldSpotIllustration, { height: 100, width: 177 })];
+  const items1 = [closure_5(navigation(8015).ShieldSpotIllustration, { height: 100, width: 177 })];
   const obj6 = { align: "center", justify: "center", spacing: 8, children: null };
   const obj7 = {
     accessibilityRole: "header",
@@ -38,19 +38,19 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
     color: "mobile-text-heading-primary",
     children: null,
   };
-  let obj = navigation(7944);
-  obj7.children = navigation(5798).getAgeVerificationGetStartedTitle(entryPoint);
-  const items2 = [closure_5(navigation(5672).Text, obj7)];
+  let obj = navigation(8009);
+  obj7.children = navigation(5862).getAgeVerificationGetStartedTitle(entryPoint);
+  const items2 = [closure_5(navigation(5736).Text, obj7)];
   const obj9 = { variant: "body-md/medium", color: "text-strong", style: tmp.header, children: null };
-  const obj8 = navigation(5798);
-  obj9.children = navigation(5798).getAgeVerificationGetStartedSubtitle(entryPoint, undefined, isSuspendedUser);
-  items2[1] = closure_5(navigation(5672).Text, obj9);
+  const obj8 = navigation(5862);
+  obj9.children = navigation(5862).getAgeVerificationGetStartedSubtitle(entryPoint, undefined, isSuspendedUser);
+  items2[1] = closure_5(navigation(5736).Text, obj9);
   obj6.children = items2;
-  items1[1] = closure_6(navigation(5671).Stack, obj6);
+  items1[1] = closure_6(navigation(5735).Stack, obj6);
   obj5.children = items1;
   const items3 = [
-    closure_6(navigation(5671).Stack, obj5),
-    closure_5(navigation(12302).AgeVerificationMethodsContainer, {
+    closure_6(navigation(5735).Stack, obj5),
+    closure_5(navigation(12369).AgeVerificationMethodsContainer, {
       ageVerificationMethods: useAgeVerificationMethodsDefault({
         onClose,
         classificationId,
@@ -60,17 +60,17 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
     }),
   ];
   obj4.children = items3;
-  const items4 = [closure_6(navigation(5671).Stack, obj4)];
+  const items4 = [closure_6(navigation(5735).Stack, obj4)];
   const obj11 = { variant: "body-xs/medium", color: "text-muted", style: tmp.helpLink, children: null };
-  const intl = navigation(1112).intl;
-  obj11.children = intl.format(_modDef3580.lG69e1, {
+  const intl = navigation(1113).intl;
+  obj11.children = intl.format(_modDef3594.lG69e1, {
     handleOnHelpUrlHook() {
       const obj = AgeVerificationActionCreatorsDefault;
       obj.openUrl(HelpdeskUtilsDefault.getArticleURL(constants.AGE_VERIFICATION_LEARN_MORE));
     },
   });
-  items4[1] = closure_5(navigation(5672).Text, obj11);
+  items4[1] = closure_5(navigation(5736).Text, obj11);
   obj3.children = items4;
-  obj2.children = closure_6(navigation(7949).ModalContent, obj3);
-  return closure_5(navigation(7947).ModalScreen, obj2);
+  obj2.children = closure_6(navigation(8014).ModalContent, obj3);
+  return closure_5(navigation(8012).ModalScreen, obj2);
 }

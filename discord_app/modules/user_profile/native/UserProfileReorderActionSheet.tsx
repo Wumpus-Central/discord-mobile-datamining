@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import BottomSheetModal from "../../../../_runtime/06898_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/06963_BottomSheetModal.js";
 import ActionSheet from "../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import SortableGestureDetector from "../../../design/components/DragAndDrop/native/SortableGestureDetector.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5154);
+const createStyles = fn(5218);
 const obj2 = { content: { gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -22,7 +22,7 @@ export default function UserProfileReorderActionSheet(arg0) {
   ({ children: require, returnFocusRef } = arg0);
   ({ dismissAccessibilityLabel, renderDragPreview, onDragEnd } = arg0);
   dependencyMap = closure_6();
-  const bottom = returnFocusRef(1632)().bottom;
+  const bottom = returnFocusRef(1633)().bottom;
   items = [returnFocusRef];
   const effect = bottom.useEffect(
     () => () => require("setAccessibilityFocus").setAccessibilityFocus({ ref, delay: 100 }),

@@ -5,8 +5,8 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/games/hooks/useGameNameAndCoverImage.tsx");
 
-export default function useGameNameAndCoverImage(arg0, intl, imageSize) {
-  let num = imageSize;
+export default function useGameNameAndCoverImage(arg0, intl, PX_24) {
+  let num = PX_24;
   const game = useGame.useGame(arg0);
   const data = game.data;
   let coverURL;

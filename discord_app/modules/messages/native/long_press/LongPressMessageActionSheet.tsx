@@ -20,8 +20,8 @@ import PermissionStore from "../../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let isMessageComponentsV2 = fn(5097).isMessageComponentsV2;
-const FileUploadErrorTypes = fn(5159).FileUploadErrorTypes;
+let isMessageComponentsV2 = fn(5161).isMessageComponentsV2;
+const FileUploadErrorTypes = fn(5223).FileUploadErrorTypes;
 const Constants = fn(1071);
 ({
   AnalyticEvents: map1,
@@ -79,7 +79,7 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   const canReplyToMessage = require("canReplyToMessage").useCanReplyToMessage(channel, message);
   let obj2 = require("canReplyToMessage");
   const canForwardMessage = require("canForwardMessage").useCanForwardMessage(message);
-  guild = GuildStore.getGuild(channel.guild_id);
+  const guild = GuildStore.getGuild(channel.guild_id);
   let obj3 = require("canForwardMessage");
   const items2 = [actionSheetSource];
   const obj4 = require("initialize");

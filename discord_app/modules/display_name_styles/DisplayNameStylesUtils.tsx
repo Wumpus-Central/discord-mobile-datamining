@@ -19,7 +19,7 @@ function isValidDisplayNameColor(arg0) {
   }
   return isIntegerResult;
 }
-const DisplayNameStylesConstants = fn(1397);
+const DisplayNameStylesConstants = fn(1398);
 ({
   DISPLAY_NAME_STYLES_GUMMY_HUE_LIGHTNESS: closure_4,
   DISPLAY_NAME_STYLES_GUMMY_HUE_SATURATION: hasOwnProperty,
@@ -27,10 +27,10 @@ const DisplayNameStylesConstants = fn(1397);
   HEXAGON_CAMPAIGN_FONTS: metroImportDefault,
 } = DisplayNameStylesConstants);
 let items = [
-  fn(1399).DisplayNameEffect.NEON,
-  fn(1399).DisplayNameEffect.TOON,
-  fn(1399).DisplayNameEffect.POP,
-  fn(1399).DisplayNameEffect.GUMMY,
+  fn(1400).DisplayNameEffect.NEON,
+  fn(1400).DisplayNameEffect.TOON,
+  fn(1400).DisplayNameEffect.POP,
+  fn(1400).DisplayNameEffect.GUMMY,
 ];
 const set = new Set(items);
 const items1 = [
