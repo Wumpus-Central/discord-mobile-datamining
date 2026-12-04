@@ -1,13 +1,17 @@
 // _runtime/metro/07363__.js
-import registerAsset from "01118__.js";
+import _mod17 from "00017__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_member_verification/images",
-  width: 88,
-  height: 80,
-  scales: [2, 3],
-  hash: "09e26e901d7a526750ca45756111519a",
-  name: "updateAppIcon",
-  type: "png",
-});
+const constants = _mod17.Platform.constants;
+if (constants != null) {
+  const reactNativeVersion = constants.reactNativeVersion;
+}
+try {
+  let major;
+  if (reactNativeVersion != null) {
+    major = reactNativeVersion.major;
+  }
+  if (0 !== major) {
+    const InteractionManager = _mod17.InteractionManager;
+  }
+  exports.InteractionManager = InteractionManager;
+} catch (err) {}

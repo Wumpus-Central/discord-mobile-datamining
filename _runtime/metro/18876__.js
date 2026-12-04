@@ -1,13 +1,13 @@
 // _runtime/metro/18876__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/icymi/native/images",
-  width: 24.5,
+  httpServerLocation: "/assets/images/native/main_tabs",
+  width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "1c9607c514ba0cca490ff85ef6b52d0d",
-  name: "emoji-negative",
+  hash: "a6de40e8388b714e9153c727bc648e49",
+  name: "Discord",
   type: "png",
 });

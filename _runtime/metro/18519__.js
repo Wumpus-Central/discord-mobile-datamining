@@ -1,15 +1,15 @@
 // _runtime/metro/18519__.js
-import _typeof_mod from "18310__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import module_18518_mod from "18518__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj = { default: _typeof };
+let module_18518 = module_18518_mod;
+if (!module_18518) {
+  const obj = { default: module_18518 };
   let tmp3 = obj;
 } else {
-  tmp3 = _typeof;
+  tmp3 = module_18518;
 }
-_typeof = tmp3;
+module_18518 = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -19,9 +19,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isPast(arg0) {
+export default function getUnixTime(arg0) {
   requiredArgs.default(1, arguments);
-  const time = _typeof.default(arg0).getTime();
-  return time < Date.now();
+  return Math.floor(module_18518.default(arg0) / 1000);
 };
 export default exports.default;

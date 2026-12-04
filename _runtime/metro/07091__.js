@@ -1,50 +1,17 @@
 // _runtime/metro/07091__.js
-import _mod1657 from "01657__.js";
-import value2 from "../06899_value2.js";
-import _mod6903 from "06903__.js";
-import BottomSheetContext from "../06909_BottomSheetContext.js";
-import noop from "00019__.js";
+import ComposedGestureName from "../07053_ComposedGestureName.js";
+import resolveInternalConfigProps from "../07062_resolveInternalConfigProps.js";
+import _mod7079 from "07079__.js";
 
-require = fn;
-const useMemo = fn(19).useMemo;
-const jsx = fn(21).jsx;
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
 
-export default function _default(children) {
-  let useGestureEventsHandlersDefault = children.gestureEventsHandlersHook;
-  if (useGestureEventsHandlersDefault === undefined) {
-    useGestureEventsHandlersDefault = _mod6903.useGestureEventsHandlersDefault;
+export function useNativeGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
   }
-  const sharedValue = _mod1657.useSharedValue(value2.GESTURE_SOURCE.UNDETERMINED);
-  const bottomSheetInternal = _mod6903.useBottomSheetInternal();
-  ({ animatedHandleGestureState, animatedContentGestureState } = bottomSheetInternal);
-  ({ handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize } = useGestureEventsHandlersDefault());
-  const gestureEventsHandlersDefault = useGestureEventsHandlersDefault();
-  const gestureHandler = _mod6903.useGestureHandler(
-    value2.GESTURE_SOURCE.CONTENT,
-    animatedContentGestureState,
-    sharedValue,
-    handleOnStart,
-    handleOnChange,
-    handleOnEnd,
-    handleOnFinalize,
-  );
-  const gestureHandler1 = _mod6903.useGestureHandler(
-    value2.GESTURE_SOURCE.HANDLE,
-    animatedHandleGestureState,
-    sharedValue,
-    handleOnStart,
-    handleOnChange,
-    handleOnEnd,
-    handleOnFinalize,
-  );
-  items = [gestureHandler, gestureHandler1, sharedValue];
-  value = useMemo(
-    () => ({
-      contentPanGestureHandler: gestureHandler,
-      handlePanGestureHandler: gestureHandler1,
-      animatedGestureSource: sharedValue,
-    }),
-    items,
-  );
-  return jsx(BottomSheetContext.BottomSheetGestureHandlersContext.Provider, { value, children: children.children });
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7079.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
 }

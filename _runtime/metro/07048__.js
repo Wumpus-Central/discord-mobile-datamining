@@ -1,86 +1,160 @@
 // _runtime/metro/07048__.js
-import tagMessage from "../06930_tagMessage.js";
-import _mod6931 from "06931__.js";
+import _classCallCheck from "00041__classCallCheck.js";
+import _createClass from "00042__createClass.js";
+import c3 from "00093__possibleConstructorReturn.js";
+import _getPrototypeOf from "../00095__getPrototypeOf.js";
+import _inherits from "../00098__inherits.js";
+import noop from "00019__.js";
 
-const items = [
-  {
-    code: "(function pnpm_gestureStateManagerTs1(handlerTag,state){let[tagMessage]=this.__closure;if(globalThis._setGestureStateSync){globalThis._setGestureStateSync(handlerTag,state);}else if(globalThis._setGestureStateAsync){globalThis._setGestureStateAsync(handlerTag,state);}else{throw new Error(tagMessage('Failed to set gesture state'));}})",
-  },
-  tagMessage.tagMessage,
-];
-let c0;
-[tmp2, tmp3] = items;
-function pnpm_gestureStateManagerTs1(arg0, arg1) {
-  const _globalThis = globalThis;
-  if (globalThis._setGestureStateSync) {
-    _globalThis._setGestureStateSync(arg0, arg1);
-  } else if (_globalThis._setGestureStateAsync) {
-    const _globalThis2 = globalThis;
-    const result = globalThis._setGestureStateAsync(arg0, arg1);
-  } else {
-    const _Error = Error;
-    const error = new Error(_undefined("Failed to set gesture state"));
-    throw error;
+const Wrap = fn;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const call = valueOf.call;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    if (typeof call === "unknown") {
+      let callResult = valueOf();
+    } else {
+      callResult = call(constructResult);
+    }
+    closure_0 = !callResult;
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {}
+}
+class Wrap {
+  constructor() {
+    self = this;
+    items = [...arguments];
+    closure_0 = undefined;
+    tmp = c2(this, Wrap);
+    items1 = [...items];
+    tmp2 = closure_4;
+    obj = closure_4(Wrap);
+    tmp3 = closure_3;
+    if (closure_6()) {
+      tmp5 = globalThis;
+      _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items1);
+    }
+    tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.childInstance = null;
+    tmp3Result.hostInstance = null;
+    tmp3Result.childRef = undefined;
+    tmp3Result.attachedChildRef = undefined;
+    tmp3Result.childRefCleanup = undefined;
+    tmp3Result.handleChildRef = (childInstance) => {
+      closure_0.childInstance = childInstance;
+      const preferHostInstanceResult = Wrap(7039).preferHostInstance(childInstance);
+      const obj2 = Wrap(7039);
+      let tmp2 = null;
+      if (obj3.isHostInstance(preferHostInstanceResult)) {
+        tmp2 = preferHostInstanceResult;
+      }
+      closure_0.hostInstance = tmp2;
+      closure_0.detachChildRef();
+      if (null != childInstance) {
+        closure_0.attachChildRef(childInstance);
+      }
+      obj3 = Wrap(7039);
+    };
+    return tmp3Result;
   }
 }
-const items1 = [tmp3];
-pnpm_gestureStateManagerTs1.__closure = items1;
-pnpm_gestureStateManagerTs1.__workletHash = 7329582373210;
-pnpm_gestureStateManagerTs1.__initData = tmp2;
-const items2 = [
-  {
-    code: "(function activate_Pnpm_gestureStateManagerTs2(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.ACTIVE);})",
+_inherits(Wrap, noop.Component);
+const entry = {
+  key: "getHostInstance",
+  value: function getHostInstance() {
+    return this.hostInstance;
   },
-  pnpm_gestureStateManagerTs1,
-  _mod6931.State,
-];
-let closure_129_0;
-let closure_129_1;
-[tmp4, tmp5, tmp6] = items2;
-const obj = { activate: null, fail: null, deactivate: null };
-function activate(arg0) {
-  _undefined(arg0, constants.ACTIVE);
-}
-const items3 = [tmp5, tmp6];
-activate.__closure = items3;
-activate.__workletHash = 1857335023251;
-activate.__initData = tmp4;
-obj.activate = activate;
-const items4 = [
+};
+let items = [
+  entry,
   {
-    code: "(function fail_Pnpm_gestureStateManagerTs3(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.FAILED);})",
+    key: "getAnimatableRef",
+    value: function getAnimatableRef() {
+      let self = this;
+      if (obj.reanimatedRefreshesAnimatableRef()) {
+        self = Wrap(7039).resolveHostInstance(this);
+        const tmpResult = Wrap(7039);
+      }
+      return self;
+    },
   },
-  pnpm_gestureStateManagerTs1,
-  _mod6931.State,
-];
-let closure_130_0;
-let closure_130_1;
-[tmp7, tmp8, tmp9] = items4;
-function fail(arg0) {
-  _undefined(arg0, constants.FAILED);
-}
-const items5 = [tmp8, tmp9];
-fail.__closure = items5;
-fail.__workletHash = 2377190791686;
-fail.__initData = tmp7;
-obj.fail = fail;
-const items6 = [
   {
-    code: "(function deactivate_Pnpm_gestureStateManagerTs4(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.END);})",
+    key: "detachChildRef",
+    value: function detachChildRef() {
+      const self = this;
+      if (undefined !== this.childRefCleanup) {
+        self.childRefCleanup();
+      } else if (self.attachedChildRef) {
+        Wrap(7039).assignRef(self.attachedChildRef, null);
+        const obj = Wrap(7039);
+      }
+      self.childRefCleanup = undefined;
+      self.attachedChildRef = undefined;
+    },
   },
-  pnpm_gestureStateManagerTs1,
-  _mod6931.State,
+  {
+    key: "attachChildRef",
+    value: function attachChildRef(childInstance) {
+      this.attachedChildRef = this.childRef;
+      this.childRefCleanup = Wrap(7039).assignRef(this.attachedChildRef, childInstance);
+    },
+  },
+  {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate() {
+      const self = this;
+      let tmp = this.childRef !== this.attachedChildRef;
+      if (tmp) {
+        tmp = null !== self.childInstance;
+      }
+      if (tmp) {
+        self.detachChildRef();
+        self.attachChildRef(self.childInstance);
+      }
+    },
+  },
+  {
+    key: "render",
+    value: function render() {
+      try {
+        const self = this;
+        const Children = noop.Children;
+        const onlyResult = Children.only(this.props.children);
+        self.childRef = onlyResult.props.ref;
+        const obj2 = { collapsable: false, ref: self.handleChildRef };
+        return noop.cloneElement(onlyResult, obj2, onlyResult.props.children);
+      } catch (err) {
+        const _Error = Error;
+        const error = new Error(
+          Wrap(6995).tagMessage(
+            "GestureDetector got more than one view as a child. If you want the gesture to work on multiple views, wrap them with a common parent and attach the gesture to that view.",
+          ),
+        );
+        throw error;
+      }
+    },
+  },
 ];
-let closure_131_0;
-let closure_131_1;
-[tmp10, tmp11, tmp12] = items6;
-function deactivate(arg0) {
-  _undefined(arg0, constants.END);
+const importDefaultResultResult = _createClass(Wrap, items);
+const Reanimated = fn(7035).Reanimated;
+let animatedComponent;
+if (Reanimated != null) {
+  if (Reanimated.default != null) {
+    animatedComponent = _default.createAnimatedComponent(importDefaultResultResult);
+  }
 }
-const items7 = [tmp11, tmp12];
-deactivate.__closure = items7;
-deactivate.__workletHash = 3880091307703;
-deactivate.__initData = tmp10;
-obj.deactivate = deactivate;
+if (animatedComponent == null) {
+  animatedComponent = importDefaultResultResult;
+}
 
-export const GestureStateManager = obj;
+export const Wrap = importDefaultResultResult;
+export const AnimatedWrap = animatedComponent;

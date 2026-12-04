@@ -1,54 +1,28 @@
 // _runtime/metro/18594__.js
-import module_18309_mod from "18309__.js";
-import _typeof_mod from "18310__.js";
-import module_18308_mod from "18308__.js";
-import module_18446_mod from "18446__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import _typeof_mod from "18374__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-let module_18309 = module_18309_mod;
-if (!module_18309) {
-  const obj = { default: module_18309 };
-  let tmp3 = obj;
-} else {
-  tmp3 = module_18309;
-}
-module_18309 = tmp3;
 let _typeof = _typeof_mod;
 if (!_typeof) {
-  const obj2 = { default: _typeof };
-  let tmp5 = obj2;
+  const obj = { default: _typeof };
+  let tmp3 = obj;
 } else {
-  tmp5 = _typeof;
+  tmp3 = _typeof;
 }
-_typeof = tmp5;
-let module_18308 = module_18308_mod;
-if (!module_18308) {
-  const obj3 = { default: module_18308 };
-  let tmp7 = obj3;
-} else {
-  tmp7 = module_18308;
-}
-module_18308 = tmp7;
-let module_18446 = module_18446_mod;
-if (!module_18446) {
-  const obj4 = { default: module_18446 };
-  let tmp9 = obj4;
-} else {
-  tmp9 = module_18446;
-}
-module_18446 = tmp9;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
-  const obj5 = { default: requiredArgs };
-  let tmp11 = obj5;
+  const obj2 = { default: requiredArgs };
+  let tmp5 = obj2;
 } else {
-  tmp11 = requiredArgs;
+  tmp5 = requiredArgs;
 }
-requiredArgs = tmp11;
+requiredArgs = tmp5;
 
-export default function setISODay(arg0, arg1) {
+export default function isSameYear(arg0, arg1) {
   requiredArgs.default(2, arguments);
   const defaultResult1 = _typeof.default(arg0);
-  return module_18308.default(defaultResult1, module_18309.default(arg1) - module_18446.default(defaultResult1));
+  const fullYear = defaultResult1.getFullYear();
+  return fullYear === _typeof.default(arg1).getFullYear();
 };
 export default exports.default;

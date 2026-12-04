@@ -1,13 +1,13 @@
 // _runtime/metro/11551__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/main_tabs_v2/native/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3, 4],
-  hash: "61996c8880b718aa494df1b2d4a258fb",
-  name: "arrow-right",
+  httpServerLocation: "/assets/modules/explicit_media_redaction/assets",
+  width: 85.5,
+  height: 100,
+  scales: [2, 3],
+  hash: "bef1a57bb12fa4d23e13bdc5f8864638",
+  name: "safety_shield",
   type: "png",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/14479__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons/user_profile",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "e2f35893f933ba61ccefbd78592b084f",
-  name: "ExperimentalCheckpointIcon",
+  hash: "48bef4d1edd4b10e6493d22c68a2543a",
+  name: "ic_video_disabled_dark",
   type: "png",
 });

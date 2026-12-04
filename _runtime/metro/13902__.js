@@ -1,13 +1,13 @@
 // _runtime/metro/13902__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/colored",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/premium/native/images",
+  width: 375,
+  height: 199.5,
   scales: [2, 3],
-  hash: "8f9077e5b37bff7706de677d0f3debbe",
-  name: "tier_2_32px",
+  hash: "84a21c838928df371966fa4ffd9053d1",
+  name: "nitro_home_banner",
   type: "png",
 });

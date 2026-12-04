@@ -1,11 +1,11 @@
 // _runtime/metro/02324__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hZHM=",
   scales: [1],
-  hash: "4ad03035c95c0b954ad32174c50faa5f",
-  name: "fr.messages.4ad03035c95c0b954ad32174c50faa5f.compiled.messages",
+  hash: "81442622c866cb9d3af7fc7f6bb868c9",
+  name: "fi.messages.81442622c866cb9d3af7fc7f6bb868c9.compiled.messages",
   type: "jsona",
 });

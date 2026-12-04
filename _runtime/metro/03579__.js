@@ -1,11 +1,11 @@
 // _runtime/metro/03579__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/checkpoint/testing",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jaGVja3BvaW50",
   scales: [1],
-  hash: "d7387c0ba0ce4784aa9a08d9e2298c9b",
-  name: "CheckpointTesting.compiled.messages",
+  hash: "61370940344dca787f642a86605c61d2",
+  name: "pt-BR.messages.61370940344dca787f642a86605c61d2.compiled.messages",
   type: "jsona",
 });

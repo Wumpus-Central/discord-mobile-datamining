@@ -1,11 +1,11 @@
 // _runtime/metro/03038__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/file_upload",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk",
   scales: [1],
-  hash: "b21c62c69f9c9a32bba1f84b5cff136f",
-  name: "NitroFileUpload.compiled.messages",
+  hash: "319a14493e0b014164951414a1104ac1",
+  name: "zh-TW.messages.319a14493e0b014164951414a1104ac1.compiled.messages",
   type: "jsona",
 });

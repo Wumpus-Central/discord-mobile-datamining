@@ -1,7 +1,4 @@
 // _runtime/metro/07005__.js
-import noop from "00019__.js";
+import _modDef7006 from "07006__.js";
 
-({ useEffect, useRef } = noop);
-new Map();
-
-export function useDetectorAttachmentGuard(tmp8Result5) {}
+export default _modDef7006;

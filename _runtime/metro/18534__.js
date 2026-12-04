@@ -1,15 +1,15 @@
 // _runtime/metro/18534__.js
-import module_18526_mod from "18526__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import _typeof_mod from "18374__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-let module_18526 = module_18526_mod;
-if (!module_18526) {
-  const obj = { default: module_18526 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18526;
+  tmp3 = _typeof;
 }
-module_18526 = tmp3;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -19,8 +19,10 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisMonth(arg0) {
-  requiredArgs.default(1, arguments);
-  return module_18526.default(Date.now(), arg0);
+export default function isBefore(arg0, arg1) {
+  requiredArgs.default(2, arguments);
+  const defaultResult1 = _typeof.default(arg0);
+  const time = defaultResult1.getTime();
+  return time < _typeof.default(arg1).getTime();
 };
 export default exports.default;

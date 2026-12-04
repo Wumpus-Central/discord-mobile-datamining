@@ -1,15 +1,15 @@
 // _runtime/metro/18538__.js
-import module_18530_mod from "18530__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import _typeof_mod from "18374__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-let module_18530 = module_18530_mod;
-if (!module_18530) {
-  const obj = { default: module_18530 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18530;
+  tmp3 = _typeof;
 }
-module_18530 = tmp3;
+_typeof = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
   const obj2 = { default: requiredArgs };
@@ -19,8 +19,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isThisYear(arg0) {
+export default function isFriday(arg0) {
   requiredArgs.default(1, arguments);
-  return module_18530.default(arg0, Date.now());
+  return 5 === _typeof.default(arg0).getDay();
 };
 export default exports.default;

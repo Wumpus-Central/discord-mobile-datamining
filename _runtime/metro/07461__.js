@@ -1,5 +1,5 @@
 // _runtime/metro/07461__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [1],
-  hash: "153924e2c4b62b4b147186cc6eff6db0",
-  name: "img_account_sync_riot_white",
+  hash: "2d01fd6a79903d212a518ef988c2dc7f",
+  name: "img_account_sync_bluesky_white",
   type: "svg",
 });

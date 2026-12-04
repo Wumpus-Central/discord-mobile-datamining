@@ -1,13 +1,13 @@
 // _runtime/metro/16688__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/consoles",
-  width: 85,
-  height: 70,
+  httpServerLocation: "/assets/modules/parent_tools/images",
+  width: 185,
+  height: 125,
   scales: [2, 3],
-  hash: "f2b2ae790fb60abfa40be44fab4eb6fc",
-  name: "ps_relink_upsell",
+  hash: "376b7a68d0db960c9564cbf8aea0d827",
+  name: "family_center_activity_banner_image_parent",
   type: "png",
 });

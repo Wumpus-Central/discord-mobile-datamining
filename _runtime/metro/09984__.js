@@ -1,13 +1,13 @@
 // _runtime/metro/09984__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/BlushIcon",
-  width: 60,
-  height: 60,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "def0b6d35103453cf4894471df6b84ad",
-  name: "BlushIcon",
+  hash: "c5c262e40462204afd9dba1d0529e9ea",
+  name: "AttachmentIcon",
   type: "png",
 });

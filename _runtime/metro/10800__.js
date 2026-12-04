@@ -1,13 +1,13 @@
 // _runtime/metro/10800__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
-  height: 32,
+  height: 24,
   scales: [2, 3],
-  hash: "fd39dff26107c3d0c3bca7791b98ee2f",
-  name: "ic_file_small_webcode",
+  hash: "07392a850e043822a5c8062588fbfbb4",
+  name: "WaveformIcon",
   type: "png",
 });

@@ -1,282 +1,131 @@
 // _runtime/metro/18494__.js
-import _mod18481 from "18481__.js";
-import module_18495_mod from "18495__.js";
-import startOfUTCISOWeek_mod from "../18401_startOfUTCISOWeek.js";
+import _typeof_mod from "18374__.js";
+import module_18472_mod from "18472__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-let _createSuperInternal = require;
-function _typeof(arg0) {
-  if (typeof Symbol === "function") {
-    let _Symbol = Symbol;
-    if (typeof Symbol.iterator === "symbol") {
-      _typeof = function _typeof(arg0) {
-        return typeof arg0;
-      };
-    }
-    return _typeof(arg0);
-  }
-  _typeof = function _typeof(arg0) {
-    if (arg0) {
-      const _Symbol = Symbol;
-      if (typeof Symbol === "function") {
-        const _Symbol3 = Symbol;
-        if (arg0.constructor === Symbol) {
-          const _Symbol2 = Symbol;
-          let str = "symbol";
-        }
-        return str;
-      }
-    }
-    str = typeof arg0;
-  };
-}
-function _setPrototypeOf(ISOWeekParser, Parser) {
-  _setPrototypeOf = Object.setPrototypeOf;
-  if (!_setPrototypeOf) {
-    _setPrototypeOf = function _setPrototypeOf(ISOWeekParser, Parser) {
-      ISOWeekParser.__proto__ = Parser;
-      return ISOWeekParser;
-    };
-  }
-  return _setPrototypeOf(ISOWeekParser, Parser);
-}
-function _getPrototypeOf(arg0) {
-  if (Object.setPrototypeOf) {
-    let _Object = Object;
-    _getPrototypeOf = Object.getPrototypeOf;
-  } else {
-    _getPrototypeOf = function _getPrototypeOf(arg0) {
-      let __proto__ = arg0.__proto__;
-      if (!__proto__) {
-        const _Object = Object;
-        __proto__ = Object.getPrototypeOf(arg0);
-      }
-      return __proto__;
-    };
-  }
-  return _getPrototypeOf(arg0);
-}
-let module_18495 = module_18495_mod;
-if (!module_18495) {
-  let obj = { default: module_18495 };
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj = { default: _typeof };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18495;
+  tmp3 = _typeof;
 }
-module_18495 = tmp3;
-let startOfUTCISOWeek = startOfUTCISOWeek_mod;
-if (!startOfUTCISOWeek) {
-  const obj2 = { default: startOfUTCISOWeek };
+_typeof = tmp3;
+let module_18472 = module_18472_mod;
+if (!module_18472) {
+  const obj2 = { default: module_18472 };
   let tmp5 = obj2;
 } else {
-  tmp5 = startOfUTCISOWeek;
+  tmp5 = module_18472;
 }
-startOfUTCISOWeek = tmp5;
-const Parser = _mod18481.Parser;
-_createSuperInternal = undefined;
-class ISOWeekParser {
-  constructor() {
-    if (this instanceof closure_1) {
-      length = arguments.length;
-      _Array = Array;
-      tmp6 = new.target;
-      tmp7 = new.target;
-      tmp8 = length;
-      array = new Array(length);
-      tmp10 = array;
-      num = 0;
-      num2 = 1;
-      if (0 < length) {
-        do {
-          array[num] = arguments[num];
-          num = num + 1;
-        } while (num < length);
-      }
-      tmp11 = _createSuperInternal;
-      call = _createSuperInternal.call;
-      items = [];
-      items[0] = tmp;
-      applyResult = call.apply(_createSuperInternal, items.concat(array));
-      tmp13 = undefined === applyResult;
-      if (tmp13) {
-        _ReferenceError2 = ReferenceError;
-        tmp20 = new.target;
-        str5 = "this hasn't been initialised - super() hasn't been called";
-        tmp21 = new.target;
-        referenceError = new ReferenceError("this hasn't been initialised - super() hasn't been called");
-        tmp23 = referenceError;
-        throw referenceError;
-      } else {
-        str2 = "priority";
-        if ("priority" in applyResult) {
-          _Object = Object;
-          definePropertyResult = Object.defineProperty(applyResult, "priority", {
-            value: 100,
-            enumerable: true,
-            configurable: true,
-            writable: true,
-          });
-        } else {
-          num3 = 100;
-          applyResult.priority = 100;
-        }
-        if (tmp13) {
-          _ReferenceError = ReferenceError;
-          tmp16 = new.target;
-          str4 = "this hasn't been initialised - super() hasn't been called";
-          tmp17 = new.target;
-          referenceError1 = new ReferenceError("this hasn't been initialised - super() hasn't been called");
-          tmp19 = referenceError1;
-          throw referenceError1;
-        } else {
-          items1 = ["y", "Y", "u", "q", "Q", "M", "L", "w", "d", "D", "e", "c", "t", "T"];
-          str3 = "incompatibleTokens";
-          if ("incompatibleTokens" in applyResult) {
-            _Object2 = Object;
-            obj = { value: null, enumerable: true, configurable: true, writable: true };
-            obj.value = items1;
-            definePropertyResult1 = Object.defineProperty(applyResult, "incompatibleTokens", obj);
-          } else {
-            applyResult.incompatibleTokens = items1;
-          }
-          return applyResult;
-        }
-      }
-    } else {
-      _TypeError = TypeError;
-      tmp2 = new.target;
-      str = "Cannot call a class as a function";
-      tmp3 = new.target;
-      typeError = new TypeError("Cannot call a class as a function");
-      tmp5 = typeError;
-      throw typeError;
-    }
-  }
+module_18472 = tmp5;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj3 = { default: requiredArgs };
+  let tmp7 = obj3;
+} else {
+  tmp7 = requiredArgs;
 }
-let dependencyMap = ISOWeekParser;
-if (typeof Parser !== "function") {
-  if (null !== Parser) {
-    let _TypeError = TypeError;
-    let typeError = new TypeError("Super expression must either be null or a function");
-    throw typeError;
-  }
-}
-let prototype = Parser;
-if (Parser) {
-  prototype = Parser.prototype;
-}
-ISOWeekParser.prototype = Object.create(prototype, {
-  constructor: { value: ISOWeekParser, writable: true, configurable: true },
-});
-if (Parser) {
-  _setPrototypeOf(ISOWeekParser, Parser);
-}
-let num = 0;
-dependencyMap = (function _isNativeReflectConstruct() {
-  if (typeof Reflect !== "undefined") {
-    const _Reflect3 = Reflect;
-    if (Reflect.construct) {
-      const _Reflect = Reflect;
-      if (Reflect.construct.sham) {
-        return false;
-      } else {
-        const _Proxy = Proxy;
-        if (typeof Proxy === "function") {
-          return true;
-        } else {
-          try {
-            const _Boolean = Boolean;
-            const call = valueOf.call;
-            const _Reflect2 = Reflect;
-            const _Boolean2 = Boolean;
-            if (typeof call === "unknown") {
-              valueOf();
-            } else {
-              call(constructResult);
-            }
-            return true;
-          } catch (err) {
-            return false;
-          }
-        }
-      }
-    }
-  }
-  return false;
-})();
-_createSuperInternal = function _createSuperInternal() {
-  const self = this;
-  const obj = _getPrototypeOf(_createSuperInternal);
-  if (closure_1) {
-    const _Reflect = Reflect;
-    let constructResult = Reflect.construct(obj, arguments, _getPrototypeOf(self).constructor);
-  } else {
-    constructResult = obj(...arguments);
-  }
-  if (!constructResult) {
-    let tmp8 = self;
-    if (undefined === self) {
-      const _ReferenceError = ReferenceError;
-      const referenceError = new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      throw referenceError;
-    }
-  } else {
-    tmp8 = constructResult;
-    if ("object" !== _typeof(constructResult)) {
-      tmp8 = constructResult;
-    }
-  }
-  return tmp8;
-};
-const entry = {
-  key: "parse",
-  value: function parse(defaultResult, arg1, ordinalNumber) {
-    if ("I" === arg1) {
-      return _createSuperInternal(18483).parseNumericPattern(
-        _createSuperInternal(18484).numericPatterns.week,
-        defaultResult,
-      );
-    } else if ("Io" === arg1) {
-      return ordinalNumber.ordinalNumber(defaultResult, { unit: "week" });
-    } else {
-      return _createSuperInternal(18483).parseNDigits(arg1.length, defaultResult);
-    }
-  },
-};
-let items = [
-  entry,
-  {
-    key: "validate",
-    value: function validate(arg0, arg1) {
-      let tmp = arg1 >= 1;
-      if (tmp) {
-        tmp = arg1 <= 53;
-      }
-      return tmp;
-    },
-  },
-  {
-    key: "set",
-    value: function set(arg0, arg1, arg2) {
-      return startOfUTCISOWeek.default(module_18495.default(arg0, arg2));
-    },
-  },
-];
-if (0 < items.length) {
-  do {
-    let tmp9 = items[num];
-    let flag = tmp9.enumerable;
-    if (!flag) {
-      flag = false;
-    }
-    tmp9.enumerable = flag;
-    tmp9.configurable = true;
-    if ("value" in tmp9) {
-      tmp9.writable = true;
-    }
-    let _Object = Object;
-    let definePropertyResult1 = Object.defineProperty(tmp8, tmp9.key, tmp9);
-    num = num + 1;
-  } while (num < items.length);
-}
+requiredArgs = tmp7;
 
-export { ISOWeekParser };
+export default function formatISO(arg0, format) {
+  requiredArgs.default(1, arguments);
+  const defaultResult1 = _typeof.default(arg0);
+  if (isNaN(defaultResult1.getTime())) {
+    const _RangeError3 = RangeError;
+    const rangeError = new RangeError("Invalid time value");
+    throw rangeError;
+  } else {
+    format = undefined;
+    if (null != format) {
+      format = format.format;
+    }
+    let str2 = "extended";
+    if (null !== format) {
+      str2 = "extended";
+      if (undefined !== format) {
+        str2 = format;
+      }
+    }
+    const StringResult = String(str2);
+    let representation;
+    if (null != format) {
+      representation = format.representation;
+    }
+    let str4 = "complete";
+    if (null !== representation) {
+      str4 = "complete";
+      if (undefined !== representation) {
+        str4 = representation;
+      }
+    }
+    const StringResult1 = String(str4);
+    if ("extended" !== StringResult) {
+      if ("basic" !== StringResult) {
+        const _RangeError2 = RangeError;
+        const rangeError1 = new RangeError("format must be 'extended' or 'basic'");
+        throw rangeError1;
+      }
+    }
+    if ("date" !== StringResult1) {
+      if ("time" !== StringResult1) {
+        if ("complete" !== StringResult1) {
+          const _RangeError = RangeError;
+          const rangeError2 = new RangeError("representation must be 'date', 'time', or 'complete'");
+          throw rangeError2;
+        }
+      }
+    }
+    let str9 = "";
+    if ("extended" === StringResult) {
+      str9 = "-";
+    }
+    let str10 = "";
+    if ("extended" === StringResult) {
+      str10 = ":";
+    }
+    let str12 = "";
+    if ("time" !== StringResult1) {
+      const defaultResult2 = module_18472.default(defaultResult1.getDate(), 2);
+      const concat2 = "".concat;
+      const combined = "".concat(module_18472.default(defaultResult1.getFullYear(), 4));
+      const combined1 = combined.concat(str9);
+      const combined2 = combined1.concat(module_18472.default(defaultResult1.getMonth() + 1, 2));
+      const combined3 = combined2.concat(str9);
+      str12 = combined3.concat(defaultResult2);
+      const defaultResult3 = module_18472.default(defaultResult1.getMonth() + 1, 2);
+    }
+    let combined9 = str12;
+    if ("date" !== StringResult1) {
+      const timezoneOffset = defaultResult1.getTimezoneOffset();
+      let str13 = "Z";
+      if (0 !== timezoneOffset) {
+        const _Math = Math;
+        const absolute = Math.abs(timezoneOffset);
+        const _Math2 = Math;
+        let str14 = "-";
+        const defaultResult4 = module_18472.default(Math.floor(absolute / 60), 2);
+        if (timezoneOffset < 0) {
+          str14 = "+";
+        }
+        const combined4 = "".concat(str14);
+        const combined5 = combined4.concat(defaultResult4, ":");
+        str13 = combined5.concat(module_18472.default(absolute % 60, 2));
+        const defaultResult5 = module_18472.default(absolute % 60, 2);
+      }
+      let str16 = "T";
+      if ("" === str12) {
+        str16 = "";
+      }
+      items = [module_18472.default(defaultResult1.getHours(), 2), module_18472.default(defaultResult1.getMinutes(), 2), module_18472.default(defaultResult1.getSeconds(), 2)];
+      const concat = "".concat;
+      const joined = items.join(str10);
+      const combined6 = "".concat(str12);
+      const combined7 = combined6.concat(str16);
+      const combined8 = combined7.concat(joined);
+      combined9 = combined8.concat(str13);
+    }
+    return combined9;
+  }
+};
+export default exports.default;

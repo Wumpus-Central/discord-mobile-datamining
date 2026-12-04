@@ -1,11 +1,11 @@
 // _runtime/metro/03319__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/notifications",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ub3RpZmljYXRpb25z",
   scales: [1],
-  hash: "591f62ed2890937886143c066c591171",
-  name: "NotificationSettings.compiled.messages",
+  hash: "e479e481717e7b6e7acc728e745ab125",
+  name: "lt.messages.e479e481717e7b6e7acc728e745ab125.compiled.messages",
   type: "jsona",
 });

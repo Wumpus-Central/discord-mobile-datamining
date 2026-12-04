@@ -1,11 +1,11 @@
 // _runtime/metro/04721__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHkvdm9pY2Vtb2Q=",
+  httpServerLocation: "/assets/modules/premium/promotions/third_party/code_blurple/blueprint",
   scales: [1],
-  hash: "dbf80ea71fdf3e46380f1c053c0963ce",
-  name: "hu.messages.dbf80ea71fdf3e46380f1c053c0963ce.compiled.messages",
+  hash: "b30d263a10214586bf2e02e4f99fd007",
+  name: "CodeBlurpleBlueprints.compiled.messages",
   type: "jsona",
 });

@@ -1,38 +1,28 @@
 // _runtime/metro/18591__.js
-import module_18309_mod from "18309__.js";
-import _typeof_mod from "18310__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import startOfQuarter_mod from "../18440_startOfQuarter.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-let module_18309 = module_18309_mod;
-if (!module_18309) {
-  const obj = { default: module_18309 };
+let startOfQuarter = startOfQuarter_mod;
+if (!startOfQuarter) {
+  const obj = { default: startOfQuarter };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18309;
+  tmp3 = startOfQuarter;
 }
-module_18309 = tmp3;
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj2 = { default: _typeof };
-  let tmp5 = obj2;
-} else {
-  tmp5 = _typeof;
-}
-_typeof = tmp5;
+startOfQuarter = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
-  const obj3 = { default: requiredArgs };
-  let tmp7 = obj3;
+  const obj2 = { default: requiredArgs };
+  let tmp5 = obj2;
 } else {
-  tmp7 = requiredArgs;
+  tmp5 = requiredArgs;
 }
-requiredArgs = tmp7;
+requiredArgs = tmp5;
 
-export default function setDayOfYear(arg0, arg1) {
+export default function isSameQuarter(arg0, arg1) {
   requiredArgs.default(2, arguments);
-  const defaultResult1 = _typeof.default(arg0);
-  defaultResult1.setMonth(0);
-  defaultResult1.setDate(module_18309.default(arg1));
-  return defaultResult1;
+  const defaultResult1 = startOfQuarter.default(arg0);
+  const time = defaultResult1.getTime();
+  return time === startOfQuarter.default(arg1).getTime();
 };
 export default exports.default;

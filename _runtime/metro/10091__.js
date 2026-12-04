@@ -1,13 +1,13 @@
 // _runtime/metro/10091__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/activated",
-  width: 302,
-  height: 42,
+  httpServerLocation: "/assets/images/native/premium/illustrations",
+  width: 271,
+  height: 163,
   scales: [2, 3],
-  hash: "2192040384b5c0bcacd48b43d2555bec",
-  name: "img_plan_activated_light",
+  hash: "37b687db1cd86ac8059d1a0342f2319c",
+  name: "img_tier_2_clouds_bigger",
   type: "png",
 });

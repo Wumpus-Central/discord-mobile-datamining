@@ -1,11 +1,11 @@
 // _runtime/metro/04753__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9oZXhhZ29uX2NhbXBhaWdu",
+  httpServerLocation: "/assets/modules/premium/promotions/third_party/voicemod",
   scales: [1],
-  hash: "3838a6605e3753b360f3bd4f22186855",
-  name: "hu.messages.3838a6605e3753b360f3bd4f22186855.compiled.messages",
+  hash: "0847665ebb4c7a8ea57a089e5a9dcec8",
+  name: "Voicemod.compiled.messages",
   type: "jsona",
 });

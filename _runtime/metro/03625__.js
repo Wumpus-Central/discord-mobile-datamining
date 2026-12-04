@@ -1,11 +1,11 @@
 // _runtime/metro/03625__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hZ2VfYXNzdXJhbmNlL2FnZV9ub3RpY2U=",
+  httpServerLocation: "/assets/modules/age_assurance",
   scales: [1],
-  hash: "16da1be7b7b76061fd6f9b74d5d3d4fd",
-  name: "hu.messages.16da1be7b7b76061fd6f9b74d5d3d4fd.compiled.messages",
+  hash: "f8d8279c5e67a7e4894442313f6ba66e",
+  name: "AgeAssurance.compiled.messages",
   type: "jsona",
 });

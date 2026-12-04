@@ -1,35 +1,42 @@
 // _runtime/metro/18476__.js
-import _typeof_mod from "18477__.js";
-import module_18346_mod from "18346__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import 18477__ from "18477__.js";
+import 18478__ from "18478__.js";
+import 18480__ from "18480__.js";
+import date_mod from "../18481_date.js";
+import date_mod from "18483__.js";
 
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj = { default: _typeof };
+if (!module_18477) {
+  const obj = { default: module_18477 };
   let tmp3 = obj;
 } else {
-  tmp3 = _typeof;
+  tmp3 = module_18477;
 }
-_typeof = tmp3;
-let module_18346 = module_18346_mod;
-if (!module_18346) {
-  const obj2 = { default: module_18346 };
+if (!module_18478) {
+  const obj2 = { default: module_18478 };
   let tmp5 = obj2;
 } else {
-  tmp5 = module_18346;
+  tmp5 = module_18478;
 }
-module_18346 = tmp5;
-let requiredArgs = requiredArgs_mod;
-if (!requiredArgs) {
-  const obj3 = { default: requiredArgs };
+if (!module_18480) {
+  const obj3 = { default: module_18480 };
   let tmp7 = obj3;
 } else {
-  tmp7 = requiredArgs;
+  tmp7 = module_18480;
 }
-requiredArgs = tmp7;
+let date = date_mod;
+if (!date) {
+  const obj4 = { default: date };
+  let tmp9 = obj4;
+} else {
+  tmp9 = date;
+}
+let date = date_mod;
+if (!date) {
+  const obj5 = { default: date };
+  let tmp11 = obj5;
+} else {
+  tmp11 = date;
+}
 
-export default function isMatch(arg0, arg1, arg2) {
-  requiredArgs.default(2, arguments);
-  return module_18346.default(_typeof.default(arg0, arg1, new Date(), arg2));
-};
+export default { code: "en-US", formatDistance: tmp3.default, formatLong: tmp5.default, formatRelative: tmp7.default, localize: tmp9.default, match: tmp11.default, options: { weekStartsOn: 0, firstWeekContainsDate: 1 } };
 export default exports.default;

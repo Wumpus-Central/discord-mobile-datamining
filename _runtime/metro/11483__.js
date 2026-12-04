@@ -1,13 +1,13 @@
 // _runtime/metro/11483__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/channel_following/dark",
+  width: 280,
+  height: 120,
   scales: [2, 3],
-  hash: "dd65d7e499998d0d8096b10bdc086bb5",
-  name: "ic_close",
+  hash: "902d26debf9cf5ba93edffb3d1cb9422",
+  name: "channel_following_success_3",
   type: "png",
 });

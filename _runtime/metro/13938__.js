@@ -1,13 +1,13 @@
 // _runtime/metro/13938__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/plan_selection",
-  width: 80,
-  height: 80,
-  scales: [1],
-  hash: "e64e51684091ac2de27992b084fed7fd",
-  name: "img_wumpus_nitro_tier_0",
+  httpServerLocation: "/assets/images/native/premium/logos",
+  width: 51,
+  height: 12,
+  scales: [2, 3],
+  hash: "762c9356acc18a559214b01d8cc7bf33",
+  name: "img_logo_nitro_small_light",
   type: "png",
 });

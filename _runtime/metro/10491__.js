@@ -1,13 +1,13 @@
 // _runtime/metro/10491__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/instant_invite/native/images",
-  width: 32,
-  height: 32,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "6745f221b3e662876db35721a519454b",
-  name: "copy",
+  hash: "4588b9ce3776c8bf8c8aad48652638ac",
+  name: "XLargeIcon",
   type: "png",
 });

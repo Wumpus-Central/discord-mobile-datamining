@@ -1,13 +1,13 @@
 // _runtime/metro/06667__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "38e1b93a52067f9cce24c90cbb1af007",
-  name: "StageIcon",
-  type: "png",
+  httpServerLocation: "/assets/modules/auth/native/images",
+  width: 330,
+  height: 717,
+  scales: [1],
+  hash: "b1362f1f417418db6366da6b57e07d77",
+  name: "login-bg-tall",
+  type: "webp",
 });

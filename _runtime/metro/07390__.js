@@ -1,13 +1,13 @@
 // _runtime/metro/07390__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/platforms",
-  width: 255,
-  height: 255,
-  scales: [1],
-  hash: "74748dfcc94ad61e313c4e70aacf64f7",
-  name: "img_account_sync_battlenet_white",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "45c8ad8f30ca8563a8afaab90a692e66",
+  name: "MagnifyingGlassIcon",
   type: "png",
 });

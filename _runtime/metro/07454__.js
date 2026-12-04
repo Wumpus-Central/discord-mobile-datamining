@@ -1,5 +1,5 @@
 // _runtime/metro/07454__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "083817c43b3689d5baeb4ee0ef9714bc",
-  name: "img_account_sync_epic_light",
+  hash: "72952773756d8776abb1f02e0c8ab235",
+  name: "img_account_sync_battlenet_light_and_dark",
   type: "png",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/13818__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/referral_program/native/images",
-  width: 180,
-  height: 180,
-  scales: [1],
-  hash: "7d7d766e7ebb30cec66584e69b89634d",
-  name: "Glow",
-  type: "png",
+  httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images",
+  width: 93.33333333333333,
+  height: 65,
+  scales: [3],
+  hash: "6dbe6eeedfd977b395e157703b8acb70",
+  name: "asset_ruby_badge_small",
+  type: "webp",
 });

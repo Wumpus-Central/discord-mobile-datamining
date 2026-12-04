@@ -1,5 +1,5 @@
 // _runtime/00078_pointsDiffer.js
-let closure_0 = { x: "useEffect", y: "color" };
+let closure_0 = { x: "fileBytes", y: "AnalyticEvents" };
 
 export default function pointsDiffer(arg0, arg1) {
   let point = arg0;

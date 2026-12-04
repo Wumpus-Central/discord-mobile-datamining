@@ -1,105 +1,25 @@
 // _runtime/metro/16000__.js
-import _mod15945 from "15945__.js";
-import _mod15946 from "15946__.js";
-import _mod15949 from "15949__.js";
-import _mod15965 from "15965__.js";
-import _mod15968 from "15968__.js";
-import _mod16002 from "16002__.js";
-import state from "../16003_state.js";
-import prop from "16001__.js";
+const require = globalThis.__r;
 
-let closure_5 = _mod15949("".slice);
-let closure_6 = _mod15949("".replace);
-let closure_7 = _mod15949([].join);
-let closure_8 = _mod15945 && !_mod15946(() => 8 !== defineProperty(() => {}, "length", { value: 8 }).length);
-const tmp = _mod15945 && !_mod15946(() => 8 !== defineProperty(() => {}, "length", { value: 8 }).length);
-let closure_9 = String(String).split("String");
-const fn = (toString, toString2, arg2) => {
-  let text = toString2;
-  if ("Symbol(" === closure_5(String(toString2), 0, 7)) {
-    text = `${"[" + closure_6(tmp(toString2), /^Symbol\(([^)]*)\).*$/, "$1")}]`;
-  }
-  let getter = arg2;
-  if (arg2) {
-    getter = arg2.getter;
-  }
-  let text1 = text;
-  if (getter) {
-    text1 = `get ${tmp2}`;
-  }
-  let setter = arg2;
-  if (arg2) {
-    setter = arg2.setter;
-  }
-  let text2 = text1;
-  if (setter) {
-    text2 = `set ${tmp4}`;
-  }
-  const tmp8 = _mod15965(toString, "name");
-  let tmp9 = !tmp8;
-  if (tmp8) {
-    tmp9 = _mod16002.CONFIGURABLE && toString.name !== text2;
-    const tmp10 = _mod16002.CONFIGURABLE && toString.name !== text2;
-  }
-  if (tmp9) {
-    if (_mod15945) {
-      const obj = { value: text2, configurable: true };
-      defineProperty(toString, "name", obj);
-    } else {
-      toString.name = text2;
-    }
-  }
-  let tmp13 = closure_8;
-  if (closure_8) {
-    tmp13 = arg2;
-  }
-  if (tmp13) {
-    tmp13 = _mod15965(arg2, "arity");
-  }
-  if (tmp13) {
-    tmp13 = toString.length !== arg2.arity;
-  }
-  if (tmp13) {
-    const obj2 = { value: arg2.arity };
-    defineProperty(toString, "length", obj2);
-  }
-  try {
-    if (arg2) {
-      if (_mod15965(arg2, "constructor")) {
-        if (arg2.constructor) {
-          if (_mod15945) {
-            defineProperty(toString, "prototype", { writable: false });
-          }
-        }
-        const enforceResult = state.enforce(toString);
-        if (!_mod15965(enforceResult, "source")) {
-          let str11 = "";
-          if (typeof text2 === "string") {
-            str11 = text2;
-          }
-          enforceResult.source = closure_7(closure_9, str11);
-        }
-        return toString;
+const require = arg1;
+const dependencyMap = arg6;
+
+export function getSupportedTimeZones(locale) {
+  _require = locale;
+  const timezones = require("16001__.js").timezones;
+  return timezones.filter((item) =>
+    (function isSupported(timeZone, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
       }
-    }
-    if (toString.prototype) {
-      toString.prototype = undefined;
-    }
-  } catch (err) {}
-};
-function toString() {
-  const self = this;
-  let source = _mod15968(this);
-  if (source) {
-    source = state.get(self).source;
-    const tmpResult = state;
-  }
-  if (!source) {
-    source = prop(self);
-  }
-  return source;
+      try {
+        const obj = { timeZone };
+        const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(str, obj);
+        return memoizedDateTimeFormat.resolvedOptions().timeZone === timeZone;
+      } catch (err) {
+        return false;
+      }
+    })(item, closure_0),
+  );
 }
-fn(toString, "toString");
-Function.prototype.toString = toString;
-
-export default fn;

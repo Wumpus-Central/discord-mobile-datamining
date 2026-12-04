@@ -1,37 +1,26 @@
 // _runtime/metro/18596__.js
-import module_18309_mod from "18309__.js";
-import _typeof_mod from "18310__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import module_18586_mod from "18586__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-let module_18309 = module_18309_mod;
-if (!module_18309) {
-  const obj = { default: module_18309 };
+let module_18586 = module_18586_mod;
+if (!module_18586) {
+  const obj = { default: module_18586 };
   let tmp3 = obj;
 } else {
-  tmp3 = module_18309;
+  tmp3 = module_18586;
 }
-module_18309 = tmp3;
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj2 = { default: _typeof };
-  let tmp5 = obj2;
-} else {
-  tmp5 = _typeof;
-}
-_typeof = tmp5;
+module_18586 = tmp3;
 let requiredArgs = requiredArgs_mod;
 if (!requiredArgs) {
-  const obj3 = { default: requiredArgs };
-  let tmp7 = obj3;
+  const obj2 = { default: requiredArgs };
+  let tmp5 = obj2;
 } else {
-  tmp7 = requiredArgs;
+  tmp5 = requiredArgs;
 }
-requiredArgs = tmp7;
+requiredArgs = tmp5;
 
-export default function setMilliseconds(module_18309, arg1) {
-  requiredArgs.default(2, arguments);
-  const defaultResult1 = _typeof.default(module_18309);
-  defaultResult1.setMilliseconds(module_18309.default(arg1));
-  return defaultResult1;
+export default function isThisISOWeek(arg0) {
+  requiredArgs.default(1, arguments);
+  return module_18586.default(arg0, Date.now());
 };
 export default exports.default;

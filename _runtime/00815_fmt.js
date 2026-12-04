@@ -11,7 +11,7 @@ export function debug(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "debug", message, attributes, severityNumber: "assign" },
+    { level: "debug", message, attributes, severityNumber: "applicationId" },
     obj.scope,
   );
 }
@@ -41,7 +41,7 @@ export function info(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "info", message, attributes, severityNumber: "assign" },
+    { level: "info", message, attributes, severityNumber: "applicationId" },
     obj.scope,
   );
 }
@@ -51,7 +51,7 @@ export function trace(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "trace", message, attributes, severityNumber: "assign" },
+    { level: "trace", message, attributes, severityNumber: "applicationId" },
     obj.scope,
   );
 }
@@ -61,7 +61,7 @@ export function warn(message, attributes) {
     obj = {};
   }
   _INTERNAL_captureSerializedLog._INTERNAL_captureLog(
-    { level: "warn", message, attributes, severityNumber: "construct" },
+    { level: "warn", message, attributes, severityNumber: "colors" },
     obj.scope,
   );
 }

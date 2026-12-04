@@ -1,13 +1,13 @@
 // _runtime/metro/10961__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native",
+  width: 80,
+  height: 64,
   scales: [2, 3],
-  hash: "a31dcad33e17aebec69c2bc953578b8c",
-  name: "ChevronLargeLeftIcon",
+  hash: "5f09a79d208de30c6568041c7b77048f",
+  name: "img_search_empty_dark",
   type: "png",
 });

@@ -1,13 +1,11 @@
 // _runtime/metro/10428__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "f55d97ba12842f12a33d545b3d0fbaea",
-  name: "CrownIcon",
-  type: "png",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest",
+  scales: [1],
+  hash: "ec79445fc4a41b39ff5b1d4e3c15991a",
+  name: "chest-action",
+  type: "lottiejson",
 });

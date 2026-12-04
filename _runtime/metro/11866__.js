@@ -1,13 +1,13 @@
 // _runtime/metro/11866__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/stream_feedback",
+  width: 72,
+  height: 72,
   scales: [2, 3],
-  hash: "77e220fd6c1c82f2ff76cc9449534740",
-  name: "StampXIcon",
+  hash: "6cde27a3e61ad277fd73a061fcbbf120",
+  name: "feedback-modal-neutral",
   type: "png",
 });

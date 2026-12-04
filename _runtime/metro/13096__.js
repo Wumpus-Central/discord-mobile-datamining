@@ -1,13 +1,13 @@
 // _runtime/metro/13096__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/create_guild/native/images",
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "fd49fb07fb819ce61e9240fd55fe1f4f",
-  name: "ic_mute_channel_24px",
+  hash: "ddab91eeff97f71a819bf48cb718a6b3",
+  name: "img_create_my_own",
   type: "png",
 });

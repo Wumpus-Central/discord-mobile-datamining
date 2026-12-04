@@ -1,7 +1,7 @@
 // _runtime/metro/02011__.js
-import _mod1976 from "01976__.js";
-import disabledDefault from "../02003_disabled.js";
-import _modDef2004 from "02004__.js";
+import _mod1977 from "01977__.js";
+import disabledDefault from "../02004_disabled.js";
+import _modDef2005 from "02005__.js";
 import noop from "00019__.js";
 
 require = fn;
@@ -17,17 +17,17 @@ export default function _default(icon) {
   }
   icon = icon.icon;
   if (icon === undefined) {
-    icon = _modDef2004;
+    icon = _modDef2005;
   }
-  const toolbarContext = onPress(2009).useToolbarContext();
+  const toolbarContext = onPress(2010).useToolbarContext();
   const theme = toolbarContext.theme;
   if (disabled == null) {
-    disabled = toolbarContext.isPrevDisabled;
+    disabled = toolbarContext.isNextDisabled;
   }
   items = [onPress];
   const obj2 = {
-    accessibilityHint: "Moves focus to the previous field",
-    accessibilityLabel: "Previous",
+    accessibilityHint: "Moves focus to the next field",
+    accessibilityLabel: "Next",
     disabled,
     rippleRadius,
     style,
@@ -36,27 +36,27 @@ export default function _default(icon) {
     onPress: null,
     children: null,
   };
-  const obj = onPress(2009);
-  obj2.testID = onPress(2002).TEST_ID_KEYBOARD_TOOLBAR_PREVIOUS;
+  const obj = onPress(2010);
+  obj2.testID = onPress(2003).TEST_ID_KEYBOARD_TOOLBAR_NEXT;
   obj2.theme = theme;
   obj2.onPress = useCallback((isDefaultPrevented) => {
     if (onPress != null) {
       tmp(isDefaultPrevented);
     }
     if (!isDefaultPrevented.isDefaultPrevented()) {
-      const KeyboardController = _mod1976.KeyboardController;
-      KeyboardController.setFocusTo("prev");
+      const KeyboardController = _mod1977.KeyboardController;
+      KeyboardController.setFocusTo("next");
     }
   }, items);
   if (children == null) {
-    const obj3 = { disabled, theme, type: "prev" };
-    children = <icon disabled={disabled} theme={theme} type="prev" />;
+    const obj3 = { disabled, theme, type: "next" };
+    children = <icon disabled={disabled} theme={theme} type="next" />;
   }
   obj2.children = children;
   return (
     <button
-      accessibilityHint="Moves focus to the previous field"
-      accessibilityLabel="Previous"
+      accessibilityHint="Moves focus to the next field"
+      accessibilityLabel="Next"
       disabled={disabled}
       rippleRadius={rippleRadius}
       style={style}

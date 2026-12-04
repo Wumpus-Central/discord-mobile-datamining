@@ -1,7 +1,13 @@
 // _runtime/metro/08056__.js
-import 00065__ from "00065__.js";
+import registerAsset from "01119__.js";
 
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeGaussianBlur", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, stdDeviationX: true, stdDeviationY: true, edgeMode: true } };
-
-export default module_65.get("RNSVGFeGaussianBlur", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "a568e12daf3f479ad26c9db6582fe1a2",
+  name: "CreditCardIcon",
+  type: "png",
+});

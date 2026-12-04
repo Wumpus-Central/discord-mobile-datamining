@@ -1,19 +1,13 @@
 // _runtime/metro/10059__.js
-const require = globalThis.__r;
+import registerAsset from "01119__.js";
 
-for (const key10013 in require("RNIapAmazonModule")) {
-  arg5[key10013] = require("RNIapAmazonModule")[key10013];
-  continue;
-}
-for (const key10017 in require("10052__.js")) {
-  arg5[key10017] = require("10052__.js")[key10017];
-  continue;
-}
-for (const key10021 in require("10053__.js")) {
-  arg5[key10021] = require("10053__.js")[key10021];
-  continue;
-}
-for (const key10025 in require("10060__.js")) {
-  arg5[key10025] = require("10060__.js")[key10025];
-  continue;
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/native/premium/upsell",
+  width: 240,
+  height: 152,
+  scales: [2, 3],
+  hash: "1c56c6a8d7541177ea8c3d88699db89c",
+  name: "img_guild_cap_upsell_light",
+  type: "png",
+});

@@ -1,6 +1,5 @@
 // _runtime/metro/16015__.js
 import _mod16016 from "16016__.js";
-import _mod16023 from "16023__.js";
+import _mod16020 from "16020__.js";
 
-export const URL = _mod16016;
-export const URLSearchParams = _mod16023;
+export default (arg0) => _mod16016(_mod16020(arg0));

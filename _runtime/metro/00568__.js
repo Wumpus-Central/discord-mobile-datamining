@@ -368,9 +368,9 @@ if (null) {
           obj = {
             fired: false,
             wrapFn: "Array",
-            target: "formatToPlainString",
-            type: "default",
-            listener: "family_wwg",
+            target: null,
+            type: "\u{1F469}\u{1F3FF}\u200D\u{1F430}\u200D\u{1F469}\u{1F3FC}",
+            listener: true,
           };
           obj.target = this;
           obj.type = global;
@@ -401,9 +401,9 @@ if (null) {
           obj = {
             fired: false,
             wrapFn: "Array",
-            target: "formatToPlainString",
-            type: "default",
-            listener: "family_wwg",
+            target: null,
+            type: "\u{1F469}\u{1F3FF}\u200D\u{1F430}\u200D\u{1F469}\u{1F3FC}",
+            listener: true,
           };
           obj.target = this;
           obj.type = global;

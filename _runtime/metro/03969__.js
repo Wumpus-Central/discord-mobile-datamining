@@ -1,11 +1,11 @@
 // _runtime/metro/03969__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/favorites/intl",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9mYXZvcml0ZXMvaW50bA==",
   scales: [1],
-  hash: "2d70b49c75da590a085d1f2eb4e3258b",
-  name: "FavoritesGuild.compiled.messages",
+  hash: "0bd9c35e3a2a40c941b9c4c98d72821b",
+  name: "lt.messages.0bd9c35e3a2a40c941b9c4c98d72821b.compiled.messages",
   type: "jsona",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/11870__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/stream_feedback/light-theme-desaturated",
+  width: 64,
+  height: 64,
   scales: [2, 3],
-  hash: "21db92a27b93246affffebffc643fa50",
-  name: "RobotIcon",
+  hash: "69e9e79e44fff2fca6c7a210e9bf5b9f",
+  name: "feedback-modal-neutral-desaturated",
   type: "png",
 });

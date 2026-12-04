@@ -1,48 +1,145 @@
 // _runtime/metro/07133__.js
+import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
+import _modDef7134 from "07134__.js";
 import _objectWithoutProperties from "00109__objectWithoutProperties.js";
-import noop_mod from "00019__.js";
+import _classCallCheck from "00041__classCallCheck.js";
+import _createClass from "00042__createClass.js";
+import _getPrototypeOf from "../00095__getPrototypeOf.js";
+import _inherits from "../00098__inherits.js";
+import noop from "00019__.js";
 
-let closure_2 = ["focusHook", "scrollEventsHandlersHook", "enableFooterMarginAdjustment"];
-let noop = fn(19);
-const forwardRef = noop.forwardRef;
-({ useMemo: closure_6, memo } = noop);
-let noop = noop_mod;
+const TouchableHighlight = fn;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const call = valueOf.call;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    if (typeof call === "unknown") {
+      let callResult = valueOf();
+    } else {
+      callResult = call(constructResult);
+    }
+    closure_0 = !callResult;
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {}
+}
+let closure_3 = ["style"];
+_possibleConstructorReturnDefault;
+const View = fn(17).View;
 const jsx = fn(21).jsx;
-try {
-  const FlashList = fn(7134);
-  const memoResult = memo(
-    forwardRef((focusHook, ref) => {
-      focusHook = focusHook.focusHook;
-      const scrollEventsHandlersHook = focusHook.scrollEventsHandlersHook;
-      const enableFooterMarginAdjustment = focusHook.enableFooterMarginAdjustment;
-      closure_6(() => {
-        if (!FlashList) {
-          throw "You need to install FlashList first, `yarn install @shopify/flash-list`";
+class TouchableHighlight {
+  constructor(arg0) {
+    self = this;
+    tmp = hasOwnProperty(this, TouchableHighlight);
+    items = [];
+    items[0] = global;
+    tmp2 = metroImportDefault;
+    obj = metroImportDefault(TouchableHighlight);
+    tmp3 = closure_6;
+    if (closure_11()) {
+      tmp5 = globalThis;
+      _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items);
+    }
+    tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.showUnderlay = () => {
+      if (closure_0.hasPressHandler()) {
+        const obj2 = { extraChildStyle: null, extraUnderlayStyle: null };
+        const obj3 = { opacity: closure_0.props.activeOpacity };
+        obj2.extraChildStyle = obj3;
+        const obj4 = { backgroundColor: closure_0.props.underlayColor };
+        obj2.extraUnderlayStyle = obj4;
+        closure_0.setState(obj2);
+        const props = closure_0.props;
+        const onShowUnderlay = props.onShowUnderlay;
+        if (onShowUnderlay != null) {
+          onShowUnderlay();
         }
-      }, []);
-      items = [focusHook, scrollEventsHandlersHook, enableFooterMarginAdjustment];
-      const tmp = _objectWithoutProperties(focusHook, enableFooterMarginAdjustment);
-      let merged = Object.assign(tmp);
-      return (
-        <FlashList.FlashList
-          ref={ref}
-          renderScrollComponent={closure_6(
-            () =>
-              forwardRef((arg0, ref) => {
-                const merged = Object.assign(arg0, Object.assign({ data: 0 }));
-                const obj = { ref };
-                const merged1 = Object.assign(merged);
-                obj.focusHook = focusHook;
-                obj.scrollEventsHandlersHook = scrollEventsHandlersHook;
-                obj.enableFooterMarginAdjustment = enableFooterMarginAdjustment;
-                return jsx(focusHook(scrollEventsHandlersHook[4]), { ref });
-              }),
-            items,
-          )}
-        />
-      );
-    }),
-  );
-  exports.default = memoResult;
-  exports.BottomSheetFlashList = memoResult;
-} catch (err) {}
+      }
+    };
+    tmp3Result.hasPressHandler = () =>
+      closure_0.props.onPress || closure_0.props.onPressIn || closure_0.props.onPressOut || closure_0.props.onLongPress;
+    tmp3Result.hideUnderlay = () => {
+      closure_0.setState({ extraChildStyle: null, extraUnderlayStyle: null });
+      const props = closure_0.props;
+      const onHideUnderlay = props.onHideUnderlay;
+      if (onHideUnderlay != null) {
+        onHideUnderlay();
+      }
+    };
+    tmp3Result.onStateChange = (arg0, arg1) => {
+      if (arg1 === TouchableHighlight(7134).TOUCHABLE_STATE.BEGAN) {
+        closure_0.showUnderlay();
+      } else {
+        if (!tmp3) {
+          closure_0.hideUnderlay();
+        }
+        tmp3 =
+          arg1 !== TouchableHighlight(7134).TOUCHABLE_STATE.UNDETERMINED &&
+          arg1 !== TouchableHighlight(7134).TOUCHABLE_STATE.MOVED_OUTSIDE;
+      }
+    };
+    tmp3Result.state = { extraChildStyle: null, extraUnderlayStyle: null };
+    return tmp3Result;
+  }
+}
+_inherits(TouchableHighlight, fn(19).Component);
+const entry = {
+  key: "renderChildren",
+  value: function renderChildren() {
+    const self = this;
+    if (this.props.children) {
+      const Children = noop.Children;
+      const onlyResult = Children.only(self.props.children);
+      const style = onlyResult.props.style;
+      if (self.state.extraChildStyle) {
+        items = [style, self.state.extraChildStyle];
+        let tmp5 = items;
+      } else {
+        tmp5 = style;
+      }
+      const obj = { style: tmp5 };
+      return noop.cloneElement(onlyResult, obj);
+    } else {
+      return <View />;
+    }
+  },
+};
+let items = [
+  entry,
+  {
+    key: "render",
+    value: function render() {
+      const self = this;
+      const props = this.props;
+      let style = props.style;
+      if (undefined === style) {
+        style = {};
+      }
+      const obj = {};
+      const tmp = _objectWithoutProperties(props, closure_3);
+      const merged = Object.assign(tmp);
+      items = [style, self.state.extraUnderlayStyle];
+      obj.style = items;
+      obj.onStateChange = self.onStateChange;
+      obj.children = self.renderChildren();
+      return jsx(_modDef7134, {});
+    },
+  },
+];
+const importDefaultResultResult = _createClass(TouchableHighlight, items);
+let obj = {};
+let merged = Object.assign(_modDef7134.defaultProps);
+obj.activeOpacity = 0.85;
+obj.delayPressOut = 100;
+obj.underlayColor = "black";
+importDefaultResultResult.defaultProps = obj;
+
+export default importDefaultResultResult;

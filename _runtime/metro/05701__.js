@@ -1,12 +1,9 @@
 // _runtime/metro/05701__.js
-import _modDef5702 from "05702__.js";
+import noop from "00019__.js";
 
-const require = globalThis.__r;
+const jsxProd = fn(21);
+({ Fragment: closure_0, jsx: closure_1 } = jsxProd);
+const context = noop.createContext((children) => duration(React, { children: children.children }));
 
-for (const key10016 in require("05702__.js")) {
-  arg5[key10016] = require("05702__.js")[key10016];
-  continue;
-}
-
-export default _modDef5702;
-export const LinearGradient = _modDef5702;
+export const GHContext = context;
+export const RNSScreensRefContext = noop.createContext(null);

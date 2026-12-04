@@ -1,13 +1,13 @@
 // _runtime/metro/15022__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/contact_sync/native/images",
-  width: 40,
-  height: 40,
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/perks",
+  width: 26,
+  height: 23,
   scales: [2, 3],
-  hash: "1d68443a64aaff8d1d20c2355b47322a",
-  name: "cta",
+  hash: "003a42f0642dbbdd7138be5c1629ced9",
+  name: "support",
   type: "png",
 });

@@ -1,10 +1,11 @@
 // _runtime/metro/05201__.js
-let fn = Array.isArray;
-if (!fn) {
-  fn = (arg0) => {
-    const call = toString.call;
-    return "[object Array]" == (typeof call === "unknown" ? toString() : call(arg0));
-  };
-}
+import registerAsset from "01119__.js";
 
-export default fn;
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/burst_reactions/mobile",
+  scales: [1],
+  hash: "34c7fc264851f4c80ac13e4a1fb0ab75",
+  name: "SuperReactions_Mobile_Fusion_v1",
+  type: "lottiejson",
+});

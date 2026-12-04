@@ -1,13 +1,13 @@
 // _runtime/metro/08435__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24.5,
   height: 24,
   scales: [2, 3],
-  hash: "421762234dc1c14955fde3d3dd6a6217",
-  name: "ChatWarningIcon",
+  hash: "bbaa1714f228607ce548d318f0e28f01",
+  name: "ic_swipe_reply_24px",
   type: "png",
 });

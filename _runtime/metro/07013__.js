@@ -1,29 +1,7 @@
 // _runtime/metro/07013__.js
-import ComposedGestureName from "../06988_ComposedGestureName.js";
-import resolveInternalConfigProps from "../06997_resolveInternalConfigProps.js";
-import _mod7014 from "07014__.js";
+let closure_0 = 1;
 
-require = arg1;
-const dependencyMap = arg6;
-function transformTapProps(shouldCancelWhenOutside) {
-  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
-    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
-  }
-  return shouldCancelWhenOutside;
-}
-const items = [
-  ["maxDistance", "maxDist"],
-  ["maxDuration", "maxDurationMs"],
-  ["maxDelay", "maxDelayMs"],
-];
-const map = new Map(items);
-let closure_4 = {};
-
-export function useTapGesture() {
-  let tmp = tmp82Result;
-  if (tmp82Result === undefined) {
-    tmp = closure_4;
-  }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp, map, transformTapProps);
-  return _mod7014.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
+export function getNextHandlerTag() {
+  closure_0 = tmp + 1;
+  return +closure_0;
 }

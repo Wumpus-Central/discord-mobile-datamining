@@ -1,13 +1,13 @@
 // _runtime/metro/07547__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "edefaa7b105418ac79e91df5e7252965",
-  name: "ic_arrow_right",
+  httpServerLocation: "/assets/images/platforms",
+  width: 255,
+  height: 255,
+  scales: [1],
+  hash: "e219f41761a656e709d88fce70516612",
+  name: "img_account_sync_instagram_white",
   type: "png",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/13744__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images",
-  width: 61,
-  height: 61,
-  scales: [3],
-  hash: "3a3116b60fa5fc30eead27358e20c1e0",
-  name: "asset_platinum_badge_small",
-  type: "webp",
+  httpServerLocation: "/assets/modules/premium/native/images",
+  width: 216,
+  height: 115,
+  scales: [1],
+  hash: "fe842af4f5691380d31cd9c08c20f016",
+  name: "gift_coffee",
+  type: "png",
 });

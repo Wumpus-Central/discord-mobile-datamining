@@ -1,13 +1,15 @@
 // _runtime/metro/10110__.js
-import registerAsset from "01118__.js";
+const require = globalThis.__r;
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/backgrounds",
-  width: 411,
-  height: 134,
-  scales: [2, 3],
-  hash: "9bb60b01d276e09f678fc61b96446517",
-  name: "img_boost_subheader_error_mobile",
-  type: "png",
-});
+for (const key10013 in require("enhancedFetch")) {
+  arg5[key10013] = require("enhancedFetch")[key10013];
+  continue;
+}
+for (const key10017 in require("fillProductsWithAdditionalData")) {
+  arg5[key10017] = require("fillProductsWithAdditionalData")[key10017];
+  continue;
+}
+for (const key10021 in require("RNIapIos")) {
+  arg5[key10021] = require("RNIapIos")[key10021];
+  continue;
+}

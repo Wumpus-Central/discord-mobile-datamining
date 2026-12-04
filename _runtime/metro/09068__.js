@@ -1,13 +1,13 @@
 // _runtime/metro/09068__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 16,
-  height: 16,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "446a4ab02defc70651eca2ecc999b6b2",
-  name: "ic_voice_channel_16px",
+  hash: "b5ac530e11705d268a2dd9d0cf020b0a",
+  name: "PhoneHangUpIcon",
   type: "png",
 });

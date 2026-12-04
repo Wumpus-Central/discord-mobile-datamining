@@ -1,5 +1,5 @@
 // _runtime/metro/07472__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "6cc805e0c42759b2e2dd9cbde8874a15",
-  name: "img_account_sync_paypal_white",
-  type: "svg",
+  hash: "6dfdeab813b7b4024164980d2fd4bf7a",
+  name: "img_account_sync_league_of_legends_light_and_dark",
+  type: "png",
 });

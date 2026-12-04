@@ -1,13 +1,13 @@
 // _runtime/metro/08521__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/backgrounds",
-  width: 195,
-  height: 95,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "6767aee50457385555e7e15b59dff5c6",
-  name: "img_nitro_ticket_bg",
+  hash: "8c25e3fdbbd4c786c9f829ee2eef7330",
+  name: "ic_verified_icon_white_16px",
   type: "png",
 });

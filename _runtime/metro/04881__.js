@@ -1,11 +1,11 @@
 // _runtime/metro/04881__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
+  httpServerLocation: "/assets/modules/user_settings/phoenix_launch",
   scales: [1],
-  hash: "c9bcfd00b10c34e7699f19c5ddd5994f",
-  name: "hi.messages.c9bcfd00b10c34e7699f19c5ddd5994f.compiled.messages",
+  hash: "30c5c9d19295802d066b8475953fa87e",
+  name: "PhoenixSettings.compiled.messages",
   type: "jsona",
 });

@@ -1,8 +1,12 @@
 // _runtime/metro/07106__.js
-import _mod17 from "00017__.js";
+import ComposedGestureName from "../07053_ComposedGestureName.js";
+import _mod7107 from "07107__.js";
 
-const StyleSheet = _mod17.StyleSheet;
+require = arg1;
+const dependencyMap = arg6;
 
-export const styles = StyleSheet.create({
-  container: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 9999, pointerEvents: "box-none" },
-});
+export function useCompetingGestures() {
+  items = [...arguments];
+  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
+  return _mod7107.useComposedGesture.apply(items1);
+}

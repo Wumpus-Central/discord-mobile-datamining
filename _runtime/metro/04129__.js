@@ -1,11 +1,11 @@
 // _runtime/metro/04129__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/partner_perks/xbox/partner_pass",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wYXJ0bmVyX3BlcmtzL3hib3gvcGFydG5lcl9wYXNz",
   scales: [1],
-  hash: "af399233cf0437cbc649d89eb97e72fd",
-  name: "XboxPartnerPass.compiled.messages",
+  hash: "3d03acca487d6afa5f1dd2adc01d54ac",
+  name: "lt.messages.3d03acca487d6afa5f1dd2adc01d54ac.compiled.messages",
   type: "jsona",
 });

@@ -1,11 +1,13 @@
 // _runtime/metro/14031__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/vc_effects/min/premium",
+  httpServerLocation: "/assets/images/native/gifting/standard",
+  width: 144,
+  height: 150,
   scales: [1],
-  hash: "d296bb47ded3d98f0f0fde4924bccee1",
-  name: "FrameEffect07_1",
-  type: "lottiejson",
+  hash: "8d849400b440a33fbe389f999a0310ea",
+  name: "cake_idle",
+  type: "png",
 });

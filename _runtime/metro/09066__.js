@@ -1,13 +1,13 @@
 // _runtime/metro/09066__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "c0b223914028d0f8ec0bb5d35bcf3053",
-  name: "ic_expand_more_24px",
+  hash: "f046981b02f540ff191ca29308781e07",
+  name: "PhoneCallIcon",
   type: "png",
 });

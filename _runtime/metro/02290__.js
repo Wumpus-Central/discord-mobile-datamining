@@ -1,11 +1,11 @@
 // _runtime/metro/02290__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/download_apps",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9kb3dubG9hZF9hcHBz",
   scales: [1],
-  hash: "be9275894c73751881c1dcb597f10f76",
-  name: "MetaQuestAppUpsell.compiled.messages",
+  hash: "1fd0127a92beb02ee279eec10d50bb37",
+  name: "zh-TW.messages.1fd0127a92beb02ee279eec10d50bb37.compiled.messages",
   type: "jsona",
 });

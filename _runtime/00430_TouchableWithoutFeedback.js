@@ -184,7 +184,7 @@ export default function TouchableWithoutFeedback(disabled) {
     str2 = accessibilityLiveRegion;
   }
   obj2.accessibilityLiveRegion = str2;
-  let nativeID = disabled.id;
+  nativeID = disabled.id;
   if (nativeID == null) {
     nativeID = disabled.nativeID;
   }

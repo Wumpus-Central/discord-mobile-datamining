@@ -1,15 +1,27 @@
 // _runtime/metro/05438__.js
-import identity from "../00549_identity.js";
-import _mod668 from "00668__.js";
-import constant from "../05439_constant.js";
+import baseIteratee from "../00583_baseIteratee.js";
+import _mod5439 from "05439__.js";
+import baseFindIndex from "../05441_baseFindIndex.js";
 
-if (_mod668) {
-  let fn = (arg0, arg1) => {
-    const obj = { configurable: true, enumerable: false, value: constant(arg1), writable: true };
-    return _mod668(arg0, "toString", obj);
-  };
-} else {
-  fn = identity;
+export default function findLastIndex(arg0, arg1, arg2) {
+  let num = 0;
+  if (null != arg0) {
+    num = arg0.length;
+  }
+  if (num) {
+    const diff = num - 1;
+    if (undefined === arg2) {
+      return baseFindIndex(arg0, baseIteratee(arg1, 3), diff, true);
+    } else {
+      let sum = _mod5439(arg2);
+      if (arg2 < 0) {
+        sum = num + sum;
+        let tmp7 = max(sum, 0);
+      } else {
+        tmp7 = min(sum, num - 1);
+      }
+    }
+  } else {
+    return -1;
+  }
 }
-
-export default fn;

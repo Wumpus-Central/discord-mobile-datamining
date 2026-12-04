@@ -1,40 +1,13 @@
 // _runtime/metro/15238__.js
-import _mod518 from "00518__.js";
-import baseKeys from "../00544_baseKeys.js";
-import _mod545 from "00545__.js";
-import _mod633 from "00633__.js";
+import registerAsset from "01119__.js";
 
-export default function isEmpty(size) {
-  if (null == size) {
-    return true;
-  } else {
-    if (_mod518(size)) {
-      return !size.length;
-    }
-    const tmp = _mod633(size);
-    if ("[object Map]" != tmp) {
-      if ("[object Set]" != tmp) {
-        if (_mod545(size)) {
-          return !baseKeys(size).length;
-        } else {
-          for (const key10021 in arg0) {
-            let call = hasOwnProperty.call;
-            if (typeof call === "unknown") {
-              let callResult = hasOwnProperty(key10021);
-            } else {
-              callResult = call(arg0, key10021);
-            }
-            if (!callResult) {
-              continue;
-            } else {
-              let flag = false;
-              return false;
-            }
-          }
-          return true;
-        }
-      }
-    }
-    return !size.size;
-  }
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/native/premium/nitro_icons",
+  width: 16,
+  height: 16,
+  scales: [2, 3],
+  hash: "e31ee2ef368806b54cff2e8c81e8cd97",
+  name: "img_nitro_icon_filled",
+  type: "png",
+});

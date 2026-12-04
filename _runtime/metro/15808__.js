@@ -1,13 +1,4 @@
 // _runtime/metro/15808__.js
-import registerAsset from "01118__.js";
+import _mod15797 from "15797__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/status",
-  width: 16,
-  height: 16,
-  scales: [2, 3],
-  hash: "89ef758cad16b0f89bf10bf57ab078db",
-  name: "StatusDND",
-  type: "png",
-});
+export default (arg0, arg1, arg2) => _mod15797(arg0, arg1, arg2) <= 0;

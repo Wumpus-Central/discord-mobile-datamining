@@ -1,13 +1,13 @@
 // _runtime/metro/07490__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 500,
-  height: 500,
+  width: 24,
+  height: 24,
   scales: [1],
-  hash: "616273d32c59119d9bbc8a05ccfb9362",
-  name: "img_account_sync_letterboxd_white",
+  hash: "51c56027f271f175240f0fff23cdb627",
+  name: "img_account_sync_twitter_light_and_dark",
   type: "svg",
 });

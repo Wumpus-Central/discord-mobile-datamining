@@ -1,13 +1,13 @@
 // _runtime/metro/09196__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls",
-  width: 24,
-  height: 24,
-  scales: [2],
-  hash: "8a55e707d10b75645d502c0d52325729",
-  name: "voice_bar_phone",
+  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
+  width: 160,
+  height: 160,
+  scales: [2, 3],
+  hash: "85840ade8b69557ffa30f1445cbffe12",
+  name: "img_no_results_alt_darker",
   type: "png",
 });

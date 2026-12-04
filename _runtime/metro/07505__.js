@@ -1,13 +1,13 @@
 // _runtime/metro/07505__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 128,
-  height: 128,
+  width: 24,
+  height: 24,
   scales: [1],
-  hash: "1301559e28a24a2331fbb1cb62dbbbc5",
-  name: "img_meta_quest_dark",
-  type: "png",
+  hash: "5d0fc8ffcdec42d0b7247a83095dc9f2",
+  name: "img_account_sync_xbox_white",
+  type: "svg",
 });

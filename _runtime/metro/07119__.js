@@ -1,3 +1,4 @@
 // _runtime/metro/07119__.js
+import PressableDefault from "../07120_Pressable.js";
 
-export (arg0) => arg0
+export default PressableDefault;

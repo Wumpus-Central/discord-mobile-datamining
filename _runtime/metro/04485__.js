@@ -1,11 +1,11 @@
 // _runtime/metro/04485__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/voice_channel_apps",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
-  hash: "ca7c02c6161e21c214b1c1c8fec19b73",
-  name: "VoiceChannelApps.compiled.messages",
+  hash: "18e87a468718a51514ac8a01ecd6907b",
+  name: "lt.messages.18e87a468718a51514ac8a01ecd6907b.compiled.messages",
   type: "jsona",
 });

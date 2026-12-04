@@ -1,5 +1,5 @@
 // _runtime/metro/11927__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "d9605a1498a06ca21ac974010c8a0307",
-  name: "ExperimentalBannerPlusIcon",
+  hash: "4efa5140d546996fe7cb2ba013410d48",
+  name: "ArrowAngleLeftUpIcon",
   type: "png",
 });

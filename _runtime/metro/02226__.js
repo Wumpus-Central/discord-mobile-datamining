@@ -1,11 +1,11 @@
 // _runtime/metro/02226__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stream_drawing/web",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=",
   scales: [1],
-  hash: "16eab52720ce912cf912515c66e56cba",
-  name: "StreamDrawing.compiled.messages",
+  hash: "ce38c20614638527264851f20b0ac805",
+  name: "zh-TW.messages.ce38c20614638527264851f20b0ac805.compiled.messages",
   type: "jsona",
 });

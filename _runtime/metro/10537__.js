@@ -1,3 +1,16 @@
 // _runtime/metro/10537__.js
+import noop from "00019__.js";
 
-export default { L: 1, M: 0, Q: 3, H: 2 };
+let context = noop.createContext(undefined);
+
+export const AnimatedHeaderHeightContext = context;
+export function useAnimatedHeaderHeight() {
+  context = noop.useContext(context);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find the header height. Are you inside a screen in a native stack navigator?");
+    throw error;
+  } else {
+    return context;
+  }
+}

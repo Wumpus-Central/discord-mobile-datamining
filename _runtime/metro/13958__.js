@@ -1,13 +1,13 @@
 // _runtime/metro/13958__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 250,
-  height: 125,
+  httpServerLocation: "/assets/images/native/premium/guild_boosting",
+  width: 420,
+  height: 112,
   scales: [2, 3],
-  hash: "055ef15e97264c0633986165b3aae3ac",
-  name: "img_outbound_promotion_redemption",
+  hash: "ef257a9f16374b5c4d64943258d6be61",
+  name: "subscription_placeholder_pattern_dark",
   type: "png",
 });

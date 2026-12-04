@@ -1,11 +1,11 @@
 // _runtime/metro/04193__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_player",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
-  hash: "464dcf0f450d33faf13d82b8f2efc31e",
-  name: "VideoPlayer.compiled.messages",
+  hash: "6eb2502408d73a9637bdfc1f4858f2c5",
+  name: "lt.messages.6eb2502408d73a9637bdfc1f4858f2c5.compiled.messages",
   type: "jsona",
 });

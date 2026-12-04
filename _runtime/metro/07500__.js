@@ -1,5 +1,5 @@
 // _runtime/metro/07500__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [1],
-  hash: "e3f87032d39c6463934b80bdbb1aa83c",
-  name: "img_domain_light",
+  hash: "9531281533f8a11dbbdded76baff0291",
+  name: "img_account_sync_spotify_light_and_dark",
   type: "svg",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/05953__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 343,
-  height: 112,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "a236f8cc27bca615087c819a6d4db4e6",
-  name: "img_clouds_header_tier_2",
+  hash: "d43523873b246ea97ff723dd8970498f",
+  name: "ClockIcon",
   type: "png",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/09186__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/stage_channels/native/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 16,
   height: 16,
   scales: [2, 3],
-  hash: "995cf1ae24b7152a7bf7c7b06c00fa19",
-  name: "ic_group",
+  hash: "04a2168426a5392d149f48315e795b77",
+  name: "ic_crown_16px",
   type: "png",
 });

@@ -1,13 +1,13 @@
 // _runtime/metro/13967__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting/standard",
-  width: 144,
-  height: 150,
-  scales: [1],
-  hash: "8ea6c899915dc4dfb91fde69307aaf42",
-  name: "chest_idle",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/colored",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "8f9077e5b37bff7706de677d0f3debbe",
+  name: "tier_2_32px",
   type: "png",
 });

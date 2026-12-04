@@ -1,5 +1,5 @@
 // _runtime/metro/09319__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "eaee56f86ca7905c61b8b9a3d1c990d4",
-  name: "MinecraftNeutralIcon-primary",
+  hash: "89f7dd41fa8b5bbc58e4a48619a1a1a9",
+  name: "XLargeBoldIcon",
   type: "png",
 });

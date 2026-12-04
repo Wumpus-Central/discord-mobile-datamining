@@ -1,13 +1,13 @@
 // _runtime/metro/10556__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/instant_invite/native/images",
-  width: 60,
-  height: 60,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "bc9640d059e4504fae6e197e103e15f0",
-  name: "whatsapp",
+  hash: "c6de0a8018201efe397c6bc1961474a0",
+  name: "ic_minus_circle_24px",
   type: "png",
 });

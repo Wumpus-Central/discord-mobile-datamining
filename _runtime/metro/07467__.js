@@ -1,13 +1,13 @@
 // _runtime/metro/07467__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 267,
-  height: 267,
+  width: 256,
+  height: 256,
   scales: [1],
-  hash: "898dc79e0285b8e9855531eeca36bf84",
-  name: "img_roblox_dark",
+  hash: "a9a658fd475f7a20d9e2c83953494ec4",
+  name: "img_bungie_white",
   type: "svg",
 });

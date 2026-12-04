@@ -1,6 +1,6 @@
 // _runtime/metro/18518__.js
-import _typeof_mod from "18310__.js";
-import requiredArgs_mod from "../18311_requiredArgs.js";
+import _typeof_mod from "18374__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
 let _typeof = _typeof_mod;
 if (!_typeof) {
@@ -19,8 +19,8 @@ if (!requiredArgs) {
 }
 requiredArgs = tmp5;
 
-export default function isMonday(arg0) {
+export default function getTime(arg0) {
   requiredArgs.default(1, arguments);
-  return 1 === _typeof.default(arg0).getDay();
+  return _typeof.default(arg0).getTime();
 };
 export default exports.default;

@@ -1,11 +1,13 @@
 // _runtime/metro/17518__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs",
-  scales: [1],
-  hash: "69729bb923b51734340337d311da1203",
-  name: "zh-TW.messages.69729bb923b51734340337d311da1203.compiled.messages",
-  type: "jsona",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "3e998a340948f95ab4885c3644b255dc",
+  name: "AchievementsIcon",
+  type: "png",
 });

@@ -1,21 +1,33 @@
 // _runtime/metro/05437__.js
+import _mod518 from "00518__.js";
+import _mod531 from "00531__.js";
+import baseIteratee from "../00583_baseIteratee.js";
 
-export default function shortOut(arg0) {
+export default function createFind(arg0) {
   closure_0 = arg0;
-  c1 = 0;
-  closure_2 = 0;
-  return () => {
-    const tmp = now();
-    closure_2 = tmp;
-    if (0 < 16 - (tmp - closure_2)) {
-      const sum = c1 + 1;
-      c1 = sum;
-      if (800 <= sum) {
-        return arguments[0];
-      }
-    } else {
-      c1 = 0;
+  return (arg0, arg1, arg2) => {
+    const ObjectResult = Object(arg0);
+    closure_0 = ObjectResult;
+    let fn = arg1;
+    let tmp5 = arg0;
+    if (!_mod518(arg0)) {
+      const tmp6 = baseIteratee(arg1, 3);
+      closure_1 = tmp6;
+      tmp5 = _mod531(arg0);
+      fn = function u(arg0) {
+        return closure_1(ObjectResult[arg0], arg0, ObjectResult);
+      };
+      const tmp4 = tmp6;
     }
-    return closure_0(...arguments);
+    const tmp7 = closure_0(tmp5, fn, arg2);
+    let tmp8;
+    if (tmp7 > -1) {
+      let tmp9 = tmp7;
+      if (tmp4) {
+        tmp9 = tmp5[tmp7];
+      }
+      tmp8 = ObjectResult[tmp9];
+    }
+    return tmp8;
   };
 }

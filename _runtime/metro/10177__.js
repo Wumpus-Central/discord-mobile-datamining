@@ -1,13 +1,13 @@
 // _runtime/metro/10177__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/perks",
-  width: 300,
-  height: 175,
+  httpServerLocation: "/assets/images/native/premium/backgrounds",
+  width: 411,
+  height: 134,
   scales: [2, 3],
-  hash: "fe4737c3dd5ab570ff8c05c7dd4152ca",
-  name: "custom_icons",
+  hash: "a7a629f03005b09b581ccdee10e4a92d",
+  name: "img_boost_subheader_resub_mobile",
   type: "png",
 });

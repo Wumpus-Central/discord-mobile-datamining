@@ -1,4 +1,8 @@
 // _runtime/metro/15989__.js
-import _mod15990 from "15990__.js";
+const require = globalThis.__r;
 
-export default (arg0) => _mod15990(arg0.length);
+const require = arg1;
+const dependencyMap = arg6;
+
+export const shouldPolyfill = require("15990__.js").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

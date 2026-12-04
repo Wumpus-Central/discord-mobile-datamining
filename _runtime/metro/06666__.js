@@ -1,13 +1,13 @@
 // _runtime/metro/06666__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/auth/native/images",
+  width: 375,
+  height: 413,
   scales: [2, 3],
-  hash: "36842ff43e56d815a37333dfec1ce713",
-  name: "AnnouncementsIcon",
+  hash: "9dd921dedb90562e62ae59d45a63666c",
+  name: "register-background-light",
   type: "png",
 });

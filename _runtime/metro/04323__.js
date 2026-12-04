@@ -1,11 +1,11 @@
 // _runtime/metro/04323__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/game_invite_channels",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nYW1lX2ludml0ZV9jaGFubmVscw==",
   scales: [1],
-  hash: "1f9ab1ee6385662cdd6891a4feb70a40",
-  name: "GameInviteChannels.compiled.messages",
+  hash: "f3f0d9ee9e6d294f2ba25f82220ac0a8",
+  name: "lt.messages.f3f0d9ee9e6d294f2ba25f82220ac0a8.compiled.messages",
   type: "jsona",
 });

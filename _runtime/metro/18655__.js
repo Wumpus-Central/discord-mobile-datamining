@@ -1,13 +1,38 @@
 // _runtime/metro/18655__.js
-import registerAsset from "01118__.js";
+import module_18373_mod from "18373__.js";
+import _typeof_mod from "18374__.js";
+import requiredArgs_mod from "../18375_requiredArgs.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/community",
-  width: 16,
-  height: 16,
-  scales: [2, 3],
-  hash: "1b8edc8065c81ab43718944942f5c774",
-  name: "ic-application-submitted",
-  type: "png",
-});
+let module_18373 = module_18373_mod;
+if (!module_18373) {
+  const obj = { default: module_18373 };
+  let tmp3 = obj;
+} else {
+  tmp3 = module_18373;
+}
+module_18373 = tmp3;
+let _typeof = _typeof_mod;
+if (!_typeof) {
+  const obj2 = { default: _typeof };
+  let tmp5 = obj2;
+} else {
+  tmp5 = _typeof;
+}
+_typeof = tmp5;
+let requiredArgs = requiredArgs_mod;
+if (!requiredArgs) {
+  const obj3 = { default: requiredArgs };
+  let tmp7 = obj3;
+} else {
+  tmp7 = requiredArgs;
+}
+requiredArgs = tmp7;
+
+export default function setDayOfYear(arg0, arg1) {
+  requiredArgs.default(2, arguments);
+  const defaultResult1 = _typeof.default(arg0);
+  defaultResult1.setMonth(0);
+  defaultResult1.setDate(module_18373.default(arg1));
+  return defaultResult1;
+};
+export default exports.default;

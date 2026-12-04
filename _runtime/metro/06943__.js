@@ -1,11 +1,13 @@
 // _runtime/metro/06943__.js
-import _mod17 from "00017__.js";
-import _mod19 from "00019__.js";
-import _modDef6944 from "06944__.js";
+import registerAsset from "01119__.js";
 
-const use = _mod19.use;
-const Platform = _mod17.Platform;
-
-export function useEnsureGestureHandlerRootView() {
-  use(_modDef6944);
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "db11ea9da81d79144310eac53428fbe9",
+  name: "CircleErrorIcon-primary",
+  type: "png",
+});

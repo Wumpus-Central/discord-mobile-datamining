@@ -1,13 +1,13 @@
 // _runtime/metro/07462__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 24,
-  height: 24,
+  width: 256,
+  height: 256,
   scales: [1],
-  hash: "21e0409db9760997b50efbaba2c83c02",
-  name: "img_account_sync_riot_black",
-  type: "svg",
+  hash: "08e89c7c23b84c36ce6ed8da12dbbbbb",
+  name: "img_bungie_light",
+  type: "png",
 });

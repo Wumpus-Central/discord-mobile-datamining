@@ -1,13 +1,13 @@
 // _runtime/metro/07457__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 255,
-  height: 255,
+  width: 24,
+  height: 24,
   scales: [1],
-  hash: "604528a3bb006839cd94a191736eec62",
-  name: "img_account_sync_epic_dark_and_white",
+  hash: "f2fc96c4a753dd0c5dd02646aa2a518c",
+  name: "img_account_sync_battlenet_white",
   type: "svg",
 });

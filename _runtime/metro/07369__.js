@@ -1,11 +1,12 @@
 // _runtime/metro/07369__.js
-import registerAsset from "01118__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
-  scales: [1],
-  hash: "a2c13af4842f96250b032b9ee6a721c3",
-  name: "landing",
-  type: "lottiejson",
-});
+export function findLastIndex(arg0, fn) {
+  let diff = arg0.length - 1;
+  if (0 <= diff) {
+    while (!fn(arg0[diff])) {
+      diff = diff - 1;
+    }
+    return diff;
+  }
+  return -1;
+}

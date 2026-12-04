@@ -1,28 +1,3 @@
 // _runtime/metro/05261__.js
-import c from "../05246_c.js";
-import _mod5259 from "05259__.js";
-import _slicedToArray from "00032__.js";
 
-require = arg1;
-function getStringProperty(stringProperty, arg1) {
-  return stringProperty.stringProperty(arg1);
-}
-
-export function useRiveString(LVL, instance) {
-  const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5259.useRiveProperty(instance, LVL, getStringProperty);
-  if (cResult[0] === tmp5) {
-    if (cResult[1] === tmp4) {
-      if (cResult[2] === tmp3) {
-        let tmp6 = cResult[3];
-      }
-      return tmp6;
-    }
-  }
-  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
-  cResult[0] = tmp5;
-  cResult[1] = tmp4;
-  cResult[2] = tmp3;
-  cResult[3] = obj3;
-  tmp6 = obj3;
-}
+export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";

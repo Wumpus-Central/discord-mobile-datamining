@@ -1,13 +1,13 @@
 // _runtime/metro/10027__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 189,
-  height: 163,
+  httpServerLocation: "/assets/images/native/custom_app_icons/AppIcon",
+  width: 60,
+  height: 60,
   scales: [2, 3],
-  hash: "b5d60c4f52c2e5640ed435ba1b0b3fc3",
-  name: "img_tier_2_clouds",
+  hash: "2a589a040df4c6bcca56de9fa304d36a",
+  name: "AppIcon",
   type: "png",
 });

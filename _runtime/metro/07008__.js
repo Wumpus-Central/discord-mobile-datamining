@@ -1,18 +1,11 @@
 // _runtime/metro/07008__.js
-import noop from "00019__.js";
+import _mod17 from "00017__.js";
+import _mod19 from "00019__.js";
+import _modDef7009 from "07009__.js";
 
-const use = noop.use;
-const context = noop.createContext(null);
+const use = _mod19.use;
+const Platform = _mod17.Platform;
 
-export const InterceptingDetectorMode = {
-  DEFAULT: 0,
-  [0]: "DEFAULT",
-  ANIMATED: 1,
-  [1]: "ANIMATED",
-  REANIMATED: 2,
-  [2]: "REANIMATED",
-};
-export const InterceptingDetectorContext = context;
-export function useInterceptingDetectorContext() {
-  return use(context);
+export function useEnsureGestureHandlerRootView() {
+  use(_modDef7009);
 }

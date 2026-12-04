@@ -1,11 +1,11 @@
 // _runtime/metro/04785__.js
-import registerAsset from "01118__.js";
+import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Nvbm5lY3RlZF9hcHBz",
+  httpServerLocation: "/assets/modules/hexagon_campaign",
   scales: [1],
-  hash: "c40cb3ef970659a83c0176c38ab5ec69",
-  name: "hu.messages.c40cb3ef970659a83c0176c38ab5ec69.compiled.messages",
+  hash: "29581e1de7d4a922ab5eac13e54b4dda",
+  name: "HexagonCampaign.compiled.messages",
   type: "jsona",
 });

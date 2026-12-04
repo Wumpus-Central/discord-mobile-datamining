@@ -1,38 +1,49 @@
 // _runtime/metro/11153__.js
-import includeCommonConfiguration from "../11067_includeCommonConfiguration.js";
-import _mod11069 from "11069__.js";
-import _mod11144 from "11144__.js";
-import _mod11145 from "11145__.js";
-import _mod11147 from "11147__.js";
-import _mod11148 from "11148__.js";
-import _mod11149 from "11149__.js";
-import _mod11150 from "11150__.js";
-import _mod11151 from "11151__.js";
-import _mod11152 from "11152__.js";
+import _mod11127 from "11127__.js";
+import includeCommonConfiguration from "../11134_includeCommonConfiguration.js";
+import _mod11154 from "11154__.js";
+import _mod11155 from "11155__.js";
+import _mod11156 from "11156__.js";
+import _mod11157 from "11157__.js";
+import _mod11158 from "11158__.js";
+import _mod11159 from "11159__.js";
+import _mod11161 from "11161__.js";
+import _mod11162 from "11162__.js";
+import _mod11163 from "11163__.js";
+import _mod11164 from "11164__.js";
+import _mod11165 from "11165__.js";
 
 const require = globalThis.__r;
 
 function createConfiguration() {
+  if (flag === undefined) {
+    flag = true;
+  }
+  let flag2 = arg1;
+  if (arg1 === undefined) {
+    flag2 = true;
+  }
   const obj = { parsers: null, refiners: null };
-  items = [new _isNativeReflectConstruct.default(), , , ,];
-  const _default = new _isNativeReflectConstruct.default();
+  items = [new regExp.default(flag2), , , , , ,];
+  const _default = new regExp.default(flag2);
   items[1] = new _isNativeReflectConstruct.default();
   const _default1 = new _isNativeReflectConstruct.default();
   items[2] = new _isNativeReflectConstruct.default();
   const _default2 = new _isNativeReflectConstruct.default();
-  items[3] = new _isNativeReflectConstruct.default();
-  const _default3 = new _isNativeReflectConstruct.default();
+  items[3] = new regExp.default();
+  const _default3 = new regExp.default();
   items[4] = new _isNativeReflectConstruct.default();
-  obj.parsers = items;
   const _default4 = new _isNativeReflectConstruct.default();
-  const items1 = [new _isNativeReflectConstruct.default()];
+  items[5] = new _isNativeReflectConstruct.default();
   const _default5 = new _isNativeReflectConstruct.default();
+  items[6] = new _isNativeReflectConstruct.default();
+  obj.parsers = items;
+  const _default6 = new _isNativeReflectConstruct.default();
+  const items1 = [new _isNativeReflectConstruct.default()];
+  const _default7 = new _isNativeReflectConstruct.default();
   items1[1] = new _isNativeReflectConstruct.default();
   obj.refiners = items1;
-  const result = includeCommonConfiguration.includeCommonConfiguration(obj);
-  const refiners = result.refiners;
-  result.refiners = refiners.filter((item) => !(item instanceof regExp.default));
-  return result;
+  return includeCommonConfiguration.includeCommonConfiguration(obj, flag);
 }
 let fn = this;
 if (this) {
@@ -50,31 +61,42 @@ if (!fn) {
   };
 }
 function createCasualConfiguration() {
-  const tmp = createConfiguration();
+  let flag = arg0;
+  if (arg0 === undefined) {
+    flag = true;
+  }
+  const tmp = createConfiguration(false, flag);
   const parsers = tmp.parsers;
   parsers.unshift(new _isNativeReflectConstruct.default());
+  const parsers1 = tmp.parsers;
+  const _default = new _isNativeReflectConstruct.default();
+  parsers1.unshift(new _isNativeReflectConstruct.default());
+  const parsers2 = tmp.parsers;
+  const _default1 = new _isNativeReflectConstruct.default();
+  parsers2.unshift(new _isNativeReflectConstruct.default());
   return tmp;
 }
-const regExp = fn(_mod11069);
-fn(_mod11144);
-fn(_mod11145);
-fn(_mod11147);
-fn(_mod11148);
-fn(_mod11149);
-fn(_mod11150);
-fn(_mod11151);
-const _isNativeReflectConstruct = fn(_mod11152);
-const configuration = createConfiguration();
+fn(_mod11154);
+fn(_mod11155);
+fn(_mod11127);
+fn(_mod11156);
+fn(_mod11157);
+fn(_mod11158);
+fn(_mod11159);
+const regExp = fn(_mod11161);
+fn(_mod11162);
+fn(_mod11163);
+fn(_mod11164);
+const _isNativeReflectConstruct = fn(_mod11165);
+const configuration = createConfiguration(false, true);
 let parsers = configuration.parsers;
 parsers.unshift(new _isNativeReflectConstruct.default());
-const chrono = new require("11027__.js").Chrono(configuration);
-const configuration1 = createConfiguration();
-const parsers1 = configuration1.parsers;
+let parsers1 = configuration.parsers;
 let _default = new _isNativeReflectConstruct.default();
 let obj = {
   enumerable: true,
   get() {
-    return require("11027__.js").Chrono;
+    return require("11094__.js").Chrono;
   },
 };
 const obj2 = {
@@ -108,8 +130,11 @@ const obj6 = {
   },
 };
 parsers1.unshift(new _isNativeReflectConstruct.default());
-const chrono1 = new require("11027__.js").Chrono(configuration1);
-const chrono2 = new require("11027__.js").Chrono(createConfiguration());
+let parsers2 = configuration.parsers;
+let _default1 = new _isNativeReflectConstruct.default();
+parsers2.unshift(new _isNativeReflectConstruct.default());
+const chrono = new require("11094__.js").Chrono(configuration);
+const chrono1 = new require("11094__.js").Chrono(createConfiguration(true));
 
 export function parse(arg0, arg1, arg2) {
   const casual = exports.casual;
@@ -121,12 +146,11 @@ export function parseDate(arg0, arg1, arg2) {
 }
 export { createCasualConfiguration };
 export { createConfiguration };
-export const Chrono = require("11027__.js").Chrono;
+export const Chrono = require("11094__.js").Chrono;
 export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
 export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
 export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
 export const Meridiem = require("Meridiem").Meridiem;
 export const Weekday = require("Meridiem").Weekday;
-export const hant = chrono;
-export const casual = chrono1;
-export const strict = chrono2;
+export const casual = chrono;
+export const strict = chrono1;
