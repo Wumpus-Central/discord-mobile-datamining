@@ -63,15 +63,15 @@ class OrbsArcadeFetchManager extends tmp2 {
         }
         let result = !tmp4;
         if (!tmp4) {
-          const obj = applyArgumentsResult(16935);
+          const obj = applyArgumentsResult(17015);
           result = obj.isOrbsArcadeEnrollmentOver(
-            applyArgumentsResult(16936).orbsArcadeGameStateFromServer(game_state),
+            applyArgumentsResult(17016).orbsArcadeGameStateFromServer(game_state),
           );
-          const obj2 = applyArgumentsResult(16936);
+          const obj2 = applyArgumentsResult(17016);
         }
         if (tmp8) {
-          const orbsArcadeGames = applyArgumentsResult(16941).fetchOrbsArcadeGames();
-          const obj3 = applyArgumentsResult(16941);
+          const orbsArcadeGames = applyArgumentsResult(17020).fetchOrbsArcadeGames();
+          const obj3 = applyArgumentsResult(17020);
         }
         tmp8 = game.versionId !== game_state.game_version_id || result;
       }
@@ -130,7 +130,7 @@ class OrbsArcadeFetchManager extends tmp2 {
             () => {
               closure_0.boundaryRefetchTimerId = null;
               closure_0.scheduledBoundaryAt = null;
-              const orbsArcadeGames = applyArgumentsResult(16941).fetchOrbsArcadeGames();
+              const orbsArcadeGames = applyArgumentsResult(17020).fetchOrbsArcadeGames();
             },
             Math.min(diff + Math.floor(Math.random() * closure_5), DAY),
           );

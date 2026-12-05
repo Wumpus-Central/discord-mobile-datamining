@@ -5,9 +5,9 @@ import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
-import _mod10300 from "../../../../discord_assets/assets/virtual_currency/images/native/balancePromotion_bg_animated.mp4.js";
-import _mod10301 from "../../../../discord_assets/assets/virtual_currency/images/native/balancePromotion_bg_static.png.js";
-import _mod10302 from "../../../../discord_assets/assets/virtual_currency/images/native/balancePromotion_rewards.png.js";
+import _mod10350 from "../../../../discord_assets/assets/virtual_currency/images/native/balancePromotion_bg_animated.mp4.js";
+import _mod10351 from "../../../../discord_assets/assets/virtual_currency/images/native/balancePromotion_bg_static.png.js";
+import _mod10352 from "../../../../discord_assets/assets/virtual_currency/images/native/balancePromotion_rewards.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -22,10 +22,10 @@ const Constants = fn(1071);
   HelpdeskArticles: closure_8,
   ThemeTypes: closure_9,
 } = Constants);
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_13 = createStyles.createStyles((color) => {
   const obj = {
     actions: {
@@ -138,9 +138,9 @@ export default function _default(balance) {
     let tmp = null;
     if (num > 4100) {
       const obj = {
-        backgroundVideo: _mod10300.default,
-        backgroundImage: _mod10301.default,
-        bannerImage: _mod10302.default,
+        backgroundVideo: _mod10350.default,
+        backgroundImage: _mod10351.default,
+        bannerImage: _mod10352.default,
         bannerText: null,
       };
       const intl = util.intl;

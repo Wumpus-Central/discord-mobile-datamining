@@ -129,12 +129,12 @@ prototype2["setGames"] = function setGames(mapped, sum1) {
     self.checkReady();
   }
 };
-prototype2["setViewport"] = function setViewport(current) {
-  this.viewportHeight = current;
+prototype2["setViewport"] = function setViewport(height) {
+  this.viewportHeight = height;
   this.checkReady();
 };
-prototype2["setContentTop"] = function setContentTop(current) {
-  this.contentTop = current;
+prototype2["setContentTop"] = function setContentTop(contentTop) {
+  this.contentTop = contentTop;
   this.checkReady();
 };
 prototype2["setRow"] = function setRow(arg0, layout) {

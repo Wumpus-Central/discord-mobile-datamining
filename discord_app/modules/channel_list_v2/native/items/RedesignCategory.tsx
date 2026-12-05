@@ -51,7 +51,7 @@ function renderCategoryItem(muted) {
       style: styles.categoryText,
       children: name,
     };
-    tmp35Result = closure_12(trailingAction(5736).Text, obj2);
+    tmp35Result = closure_12(trailingAction(5707).Text, obj2);
   }
   let tmp5 = null;
   if (null != icon) {
@@ -63,7 +63,7 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(13623).PlusMediumIcon;
+    Icon = trailingAction(13682).PlusMediumIcon;
   }
   if (null == trailingAction) {
     const items1 = [tmp35Result, ,];
@@ -146,7 +146,7 @@ function renderCategoryItem(muted) {
       }
       obj11.style = items;
       obj11.children = tmp16Result;
-      tmp30Result = closure_12(trailingAction(6835).PressableHighlight, obj11);
+      tmp30Result = closure_12(trailingAction(6808).PressableHighlight, obj11);
     } else {
       const obj12 = { style: "end" === noteAlignment ? styles.endAlignedWrapper : styles.noteWrapper, children: note };
       closure_12(View, obj12);
@@ -168,14 +168,14 @@ function renderCategoryItem(muted) {
     const obj27 = { accessible: false, size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
     colors = closure_12(Icon, obj27);
     obj14.children = colors;
-    obj14 = closure_12(trailingAction(6835).PressableOpacity, obj14);
+    obj14 = closure_12(trailingAction(6808).PressableOpacity, obj14);
     obj13.children = obj14;
     closure_12(View, obj13);
   }
   tmp = longPressAction;
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5773);
+const RedesignChannelListConstants = fn(5744);
 ({
   CATEGORY_MARGIN_BOTTOM: closure_8,
   CATEGORY_MARGIN_TOP: closure_9,
@@ -184,7 +184,7 @@ const RedesignChannelListConstants = fn(5773);
 } = RedesignChannelListConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 const styles = createStyles.createStyles(() => {
   const obj = {
     categoryWrapper: {
@@ -323,7 +323,7 @@ export function CategoryChannel(channel) {
   if (null != tmp10) {
     obj4 = { variant: "body-xs/medium", color: "text-muted", accessibilityLabel: null, children: null };
     ({ tooltip: obj3.accessibilityLabel, label: obj3.children } = tmp10);
-    tmp13 = closure_12(tmp2(5736).Text, obj4);
+    tmp13 = closure_12(tmp2(5707).Text, obj4);
   }
   obj2.note = tmp13;
   obj2.trailingAction = useFavoritesGuildCategoryAddActionDefault(channel);
@@ -333,7 +333,7 @@ export function CategoryChannel(channel) {
   colors = nativeDefault.colors;
   const obj7 = {};
   const merged1 = Object.assign(merged);
-  obj7.icon = closure_12(channel(12746).ChevronSmallDownIcon, {
+  obj7.icon = closure_12(channel(12798).ChevronSmallDownIcon, {
     size: "xxs",
     color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE,
     style: collapsed2 ? obj3 : obj4,
@@ -366,7 +366,7 @@ export function RecentlyActiveCategory(guildId) {
   colors = stateFromStores(575).colors;
   obj3 = {};
   const merged1 = Object.assign(merged);
-  obj3.icon = closure_12(tmp2(12746).ChevronSmallDownIcon, {
+  obj3.icon = closure_12(tmp2(12798).ChevronSmallDownIcon, {
     size: "xxs",
     color: merged.muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE,
     style: collapsed ? obj3 : obj4,

@@ -1,8 +1,8 @@
 // discord_app/design/components/Icon/native/redesign/generated/CircleErrorIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod6944 from "../../../../../../../_runtime/metro/06944__.js";
-import _mod6945 from "../../../../../../../_runtime/metro/06945__.js";
+import _mod6917 from "../../../../../../../_runtime/metro/06917__.js";
+import _mod6918 from "../../../../../../../_runtime/metro/06918__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -24,8 +24,8 @@ export function CircleErrorIcon(color) {
   const merged = Object.assign(color, Object.assign({ style: 0, secondaryColor: 0, color: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod6944, color: secondaryColor, style })];
-  const obj3 = { source: _mod6945, color: INTERACTIVE_ICON_DEFAULT, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod6917, color: secondaryColor, style })];
+  const obj3 = { source: _mod6918, color: INTERACTIVE_ICON_DEFAULT, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

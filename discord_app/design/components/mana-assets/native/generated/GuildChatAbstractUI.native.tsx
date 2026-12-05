@@ -1,17 +1,17 @@
 // discord_app/design/components/mana-assets/native/generated/GuildChatAbstractUI.native.tsx
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef12176 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-1x.png.js";
-import _modDef12177 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-2x.png.js";
-import _modDef12178 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-3x.png.js";
+import _modDef12228 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-1x.png.js";
+import _modDef12229 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-2x.png.js";
+import _modDef12230 from "../../../../../../discord_assets/assets/mana/asset-library/generated/GuildChatAbstractUI-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12176 }, 3: null };
-let obj2 = { uri: _modDef12176 };
-obj[2] = { uri: _modDef12177 };
-const obj3 = { uri: _modDef12177 };
-obj[3] = { uri: _modDef12178 };
+let obj = { 1: null, 2: { uri: _modDef12228 }, 3: null };
+let obj2 = { uri: _modDef12228 };
+obj[2] = { uri: _modDef12229 };
+const obj3 = { uri: _modDef12229 };
+obj[3] = { uri: _modDef12230 };
 let size = fn(2);
 const result = size.fileFinishedImporting(
   "design/components/mana-assets/native/generated/GuildChatAbstractUI.native.tsx",

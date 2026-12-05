@@ -51,7 +51,7 @@ export function useAgeVerificationMethodsV2() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -124,7 +124,7 @@ export function useAgeVerificationMethodsV2() {
             tmp62(false);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp62) {
         if (tmp5 === v0) {

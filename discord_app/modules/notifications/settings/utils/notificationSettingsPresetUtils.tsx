@@ -1,6 +1,6 @@
 // discord_app/modules/notifications/settings/utils/notificationSettingsPresetUtils.tsx
 import Constants from "../../../../Constants.tsx";
-import _mod5987 from "module_5987" /* 5987 */;
+import _mod5960 from "module_5960" /* 5960 */;
 import ReadStateConstants from "../../../read_states/ReadStateConstants.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/notifications/settings/utils/
 export { Presets };
 export function presetFromSettings(guildUnreadSetting, UserGuildSettingsStore) {
   items = [UserGuildSettingsStore, guildUnreadSetting];
-  const match = _mod5987.match(items);
+  const match = _mod5960.match(items);
   const items1 = [UserNotificationSettings.ALL_MESSAGES, UnreadSetting.ALL_MESSAGES];
   const items2 = [UserNotificationSettings.ONLY_MENTIONS, UnreadSetting.UNSET];
   const withResult = match.with(items1, () => constants.ALL_MESSAGES);

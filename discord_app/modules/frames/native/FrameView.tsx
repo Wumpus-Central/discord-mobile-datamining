@@ -11,7 +11,7 @@ import ConjureProjectStore from "../../conjure/projects/ConjureProjectStore.tsx"
 import FrameTraceGrantStore from "../timing/FrameTraceGrantStore.tsx";
 
 require = fn;
-const FrameLayoutModes = fn(5414).FrameLayoutModes;
+const FrameLayoutModes = fn(5382).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");

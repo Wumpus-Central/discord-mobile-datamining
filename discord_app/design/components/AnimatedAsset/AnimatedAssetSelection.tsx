@@ -135,21 +135,21 @@ export function selectFormats(asset, arg1) {
     return tmp2;
   }
 }
-export function pickWebpSize(arr, arg1) {
+export function pickWebpSize(webpSizes, arg1) {
   closure_0 = arg1;
-  let found = arr.find((width) => width.width >= closure_0);
+  let found = webpSizes.find((width) => width.width >= closure_0);
   if (found == null) {
-    found = arr.at(-1);
+    found = webpSizes.at(-1);
   }
   return found;
 }
-export function getVideoFormatUrl(webmUrl, arg1) {
+export function getVideoFormatUrl(asset, arg1) {
   if ("webm" === arg1) {
-    return webmUrl.webmUrl;
+    return asset.webmUrl;
   } else if ("mp4" === arg1) {
-    return webmUrl.mp4Url;
+    return asset.mp4Url;
   } else {
-    return "hevc" === arg1 ? webmUrl.hevcUrl : undefined;
+    return "hevc" === arg1 ? asset.hevcUrl : undefined;
   }
 }
 export function getVideoFormatMimeType(arg0) {

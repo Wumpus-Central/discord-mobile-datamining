@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 const UPLOAD_MEDIUM_SIZE = fn(1071).UPLOAD_MEDIUM_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
   contentContainer: { flexGrow: 2, alignItems: "center" },
@@ -53,7 +53,7 @@ export default function RedesignAddAvatarModal(route) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -74,7 +74,7 @@ export default function RedesignAddAvatarModal(route) {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6552).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6525).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (arg0 === 1) {
@@ -90,23 +90,23 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16313);
-              obj11.description = tmp2(8677).generateAvatarDescription();
+              const obj = tmp2(16384);
+              obj11.description = tmp2(8648).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8677);
+              const obj3 = tmp2(8648);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8672).setPendingChanges(obj12);
-            const obj4 = tmp2(8672);
+            tmp2(8643).setPendingChanges(obj12);
+            const obj4 = tmp2(8643);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8674).announcePendingAvatarChange(str);
+            const result = tmp2(8645).announcePendingAvatarChange(str);
             closure_129_3(undefined);
             c3 = 3;
-            const obj6 = tmp2(8674);
+            const obj6 = tmp2(8645);
           }
           closure_129_1(true);
         }

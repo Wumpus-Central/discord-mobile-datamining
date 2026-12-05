@@ -37,7 +37,7 @@ export default function useNativeForumPostHandlers(threadId) {
   threadId = threadId.threadId;
   let NORMAL = threadId.reactionType;
   if (NORMAL === undefined) {
-    NORMAL = threadId(8417).ReactionTypes.NORMAL;
+    NORMAL = threadId(8388).ReactionTypes.NORMAL;
   }
   items = [threadId];
   const items1 = [threadId];

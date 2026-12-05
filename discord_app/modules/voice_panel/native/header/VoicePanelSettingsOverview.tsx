@@ -15,7 +15,7 @@ import TableRowIcon from "../../../../design/components/TableRow/native/TableRow
 import TableRowArrow from "../../../../design/components/TableRow/native/TableRowArrow.native.tsx";
 import TableSwitchRow from "../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import ChannelSettingsActionCreatorsDefault from "../../../../actions/ChannelSettingsActionCreators.tsx";
-import _modDef8281 from "../../../../../_runtime/metro/08281__.js";
+import _modDef8250 from "../../../../../_runtime/metro/08250__.js";
 import showShareActionSheet from "../../../action_sheet/native/showShareActionSheet.tsx";
 import FormComponents from "../shared/FormComponents.tsx";
 import useIsSecureFramesVerified from "../../../rtc/hooks/useIsSecureFramesVerified.tsx";
@@ -138,7 +138,7 @@ function ShareActivityLogsButton() {
   }, []);
   let obj = {
     onPress: callback,
-    icon: collapsedCategories(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8281 }),
+    icon: collapsedCategories(TableRowIcon.TableRowIcon, { IconComponent: WrenchIcon.WrenchIcon, source: _modDef8250 }),
     label: null,
     trailing: null,
   };
@@ -158,7 +158,7 @@ function ActivityDebugToggle() {
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null };
   obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, {
     IconComponent: WrenchIcon.WrenchIcon,
-    source: _modDef8281,
+    source: _modDef8250,
   });
   const intl = util.intl;
   obj2.accessibilityHint = intl.string(util.t["qv5/SP"]);
@@ -170,11 +170,11 @@ function ActivityDebugToggle() {
 }
 const Constants = fn(1071);
 ({ AnalyticsSections: map1, Permissions: closure_14, RPC_APPLICATION_LOGGING_CATEGORY: closure_15 } = Constants);
-const isStreamParticipant = fn(5426).isStreamParticipant;
-let closure_17 = fn(9301).SECURE_FRAMES_CALL_VERIFICATION_BOTTOM_SHEET_KEY;
+const isStreamParticipant = fn(5394).isStreamParticipant;
+let closure_17 = fn(9273).SECURE_FRAMES_CALL_VERIFICATION_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = {
   headerContainer: { alignItems: "center" },
   channelTitleWrapper: {
@@ -309,7 +309,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }, items9);
   const items11 = [channelId, stateFromStores4];
   const callback4 = stateFromStores1.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18847, dependencyMap.paths), closure_17, { channelId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18614, dependencyMap.paths), closure_17, { channelId });
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {
@@ -343,21 +343,22 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   const inviteMembersCallback = guildId(stateFromStores[51]).useInviteMembersCallback(channelId);
   const tmp22 = channelId(stateFromStores[52])(stateFromStores);
   let isSecureFramesUIEnabled = guildId(stateFromStores[21]).useIsSecureFramesUIEnabled({ channelId });
-  const children = [closure_18(VoicePanelSettingsOverviewHeader, { guildId, channelId }), , , , ,];
-  let tmp26Result = null;
+  const tmp24 = channelId(stateFromStores[53])(stateFromStores, "VoicePanelSettingsOverview");
+  const children = [closure_18(VoicePanelSettingsOverviewHeader, { guildId, channelId }), , , , , ,];
+  let tmp27Result = null;
   if (tmp22) {
     const obj14 = { hasIcons: false, children: null };
     const obj15 = { channel: stateFromStores, analyticsSection: constants.CHANNEL_ACTION_SHEET };
-    obj14.children = closure_18(tmp17(tmp2[54]), obj15);
-    tmp26Result = closure_18(tmp(tmp2[53]).VoicePanelFormSection, obj14);
+    obj14.children = closure_18(tmp17(tmp2[55]), obj15);
+    tmp27Result = closure_18(tmp(tmp2[54]).VoicePanelFormSection, obj14);
   }
-  children[1] = tmp26Result;
-  let tmp26Result7 = stateFromStores6;
+  children[1] = tmp27Result;
+  let tmp27Result8 = stateFromStores6;
   if (!stateFromStores6) {
-    tmp26Result7 = tmp18;
+    tmp27Result8 = tmp18;
   }
-  if (tmp26Result7) {
-    let tmp26Result6 = stateFromStores6;
+  if (tmp27Result8) {
+    let tmp27Result7 = stateFromStores6;
     if (stateFromStores6) {
       const obj16 = { onPress: callback2, label: null, subLabel: null, trailing: null };
       const intl = tmp(tmp2[26]).intl;
@@ -365,17 +366,17 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
       const intl2 = tmp(tmp2[26]).intl;
       obj16.subLabel = intl2.string(tmp(tmp2[26]).t.w7ZEot);
       obj16.trailing = closure_18(tmp(tmp2[36]).TableRowArrow, {});
-      tmp26Result6 = closure_18(tmp(tmp2[32]).TableRow, obj16);
+      tmp27Result7 = closure_18(tmp(tmp2[32]).TableRow, obj16);
     }
-    const obj17 = { hasIcons: false, children: tmp26Result6 };
-    tmp26Result7 = closure_18(tmp(tmp2[53]).VoicePanelFormSection, obj17);
+    const obj17 = { hasIcons: false, children: tmp27Result7 };
+    tmp27Result8 = closure_18(tmp(tmp2[54]).VoicePanelFormSection, obj17);
   }
-  children[2] = tmp26Result7;
+  children[2] = tmp27Result8;
   const obj18 = { onPress: callback3, icon: null, label: null, subLabel: null, trailing: null };
   const obj13 = guildId(stateFromStores[21]);
   obj18.icon = closure_18(tmp(tmp2[33]).TableRowIcon, {
-    IconComponent: tmp(tmp2[55]).SettingsIcon,
-    source: channelId(tmp2[56]),
+    IconComponent: tmp(tmp2[56]).SettingsIcon,
+    source: channelId(tmp2[57]),
   });
   const intl3 = tmp(tmp2[26]).intl;
   obj18.label = intl3.string(tmp(tmp2[26]).t.dsXapM);
@@ -384,10 +385,10 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   obj18.trailing = closure_18(tmp(tmp2[36]).TableRowArrow, {});
   const items16 = [closure_18(tmp(tmp2[32]).TableRow, obj18), , , ,];
   const obj20 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null, subLabel: null };
-  const obj19 = { IconComponent: tmp(tmp2[55]).SettingsIcon, source: channelId(tmp2[56]) };
+  const obj19 = { IconComponent: tmp(tmp2[56]).SettingsIcon, source: channelId(tmp2[57]) };
   obj20.icon = closure_18(tmp(tmp2[33]).TableRowIcon, {
-    IconComponent: tmp(tmp2[57]).HeadphonesSlashIcon,
-    source: channelId(tmp2[58]),
+    IconComponent: tmp(tmp2[58]).HeadphonesSlashIcon,
+    source: channelId(tmp2[59]),
   });
   const intl5 = tmp(tmp2[26]).intl;
   obj20.accessibilityHint = intl5.string(tmp(tmp2[26]).t.wjcRFX);
@@ -399,10 +400,10 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   obj20.subLabel = intl7.string(tmp(tmp2[26]).t.M3VN2U);
   items16[1] = closure_18(tmp(tmp2[38]).TableSwitchRow, obj20);
   const obj22 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null, subLabel: null };
-  const obj21 = { IconComponent: tmp(tmp2[57]).HeadphonesSlashIcon, source: channelId(tmp2[58]) };
+  const obj21 = { IconComponent: tmp(tmp2[58]).HeadphonesSlashIcon, source: channelId(tmp2[59]) };
   obj22.icon = closure_18(tmp(tmp2[33]).TableRowIcon, {
-    IconComponent: tmp(tmp2[59]).VideoIcon,
-    source: channelId(tmp2[60]),
+    IconComponent: tmp(tmp2[60]).VideoIcon,
+    source: channelId(tmp2[61]),
   });
   const intl8 = tmp(tmp2[26]).intl;
   obj22.accessibilityHint = intl8.string(tmp(tmp2[26]).t.ZMTRyc);
@@ -413,25 +414,25 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   const intl10 = tmp(tmp2[26]).intl;
   obj22.subLabel = intl10.string(tmp(tmp2[26]).t.MlpCFS);
   items16[2] = closure_18(tmp(tmp2[38]).TableSwitchRow, obj22);
-  let tmp26Result8 = isSecureFramesUIEnabled;
+  let tmp27Result9 = isSecureFramesUIEnabled;
   if (isSecureFramesUIEnabled) {
-    tmp26Result8 = null == stateFromStores4;
+    tmp27Result9 = null == stateFromStores4;
   }
-  if (tmp26Result8) {
-    tmp26Result8 = !isCallRTCConnectionEmpty;
+  if (tmp27Result9) {
+    tmp27Result9 = !isCallRTCConnectionEmpty;
   }
-  if (tmp26Result8) {
+  if (tmp27Result9) {
     const obj24 = { onPress: callback4, icon: null, label: null, subLabel: null, trailing: null };
-    const obj25 = { IconComponent: tmp(tmp2[27]).LockIcon, source: tmp17(tmp2[56]) };
+    const obj25 = { IconComponent: tmp(tmp2[27]).LockIcon, source: tmp17(tmp2[57]) };
     obj24.icon = closure_18(tmp(tmp2[33]).TableRowIcon, obj25);
     const intl11 = tmp(tmp2[26]).intl;
     obj24.label = intl11.string(tmp(tmp2[26]).t.cTQI5t);
     const intl12 = tmp(tmp2[26]).intl;
     obj24.subLabel = intl12.string(tmp(tmp2[26]).t.Etxti2);
     obj24.trailing = closure_18(tmp(tmp2[36]).TableRowArrow, {});
-    tmp26Result8 = closure_18(tmp(tmp2[32]).TableRow, obj24);
+    tmp27Result9 = closure_18(tmp(tmp2[32]).TableRow, obj24);
   }
-  items16[3] = tmp26Result8;
+  items16[3] = tmp27Result9;
   if (isSecureFramesUIEnabled) {
     isSecureFramesUIEnabled = null != stateFromStores4;
   }
@@ -440,7 +441,7 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
   }
   if (isSecureFramesUIEnabled) {
     const obj26 = { onPress: callback5, icon: null, label: null, subLabel: null, trailing: null };
-    const obj27 = { IconComponent: tmp(tmp2[27]).LockIcon, source: tmp17(tmp2[56]) };
+    const obj27 = { IconComponent: tmp(tmp2[27]).LockIcon, source: tmp17(tmp2[57]) };
     obj26.icon = closure_18(tmp(tmp2[33]).TableRowIcon, obj27);
     const intl13 = tmp(tmp2[26]).intl;
     obj26.label = intl13.string(tmp(tmp2[26]).t.QogHld);
@@ -450,9 +451,9 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
     isSecureFramesUIEnabled = closure_18(tmp(tmp2[32]).TableRow, obj26);
   }
   items16[4] = isSecureFramesUIEnabled;
-  children[3] = closure_19(tmp(tmp2[53]).VoicePanelFormSection, { hasIcons: true, children: items16 });
-  let tmp24Result = stateFromStores1.length > 0 || canInviteMembers;
-  if (tmp24Result) {
+  children[3] = closure_19(tmp(tmp2[54]).VoicePanelFormSection, { hasIcons: true, children: items16 });
+  let tmp25Result = stateFromStores1.length > 0 || canInviteMembers;
+  if (tmp25Result) {
     const obj28 = { title: null, hasIcons: true, children: null };
     const intl15 = tmp(tmp2[26]).intl;
     const obj29 = { count: null };
@@ -460,18 +461,18 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
     obj29.count = "" + stateFromStores1.length;
     const _HermesInternal2 = HermesInternal;
     obj28.title = "" + intl15.formatToPlainString(tmp(tmp2[26]).t.AWmdd9, obj29);
-    let tmp26Result9 = null;
+    let tmp27Result10 = null;
     if (canInviteMembers) {
       const obj30 = { onPress: inviteMembersCallback, icon: null, label: null, trailing: null };
-      const obj31 = { IconComponent: tmp(tmp2[61]).GroupPlusIcon, source: tmp17(tmp2[62]) };
+      const obj31 = { IconComponent: tmp(tmp2[62]).GroupPlusIcon, source: tmp17(tmp2[63]) };
       obj30.icon = closure_18(tmp(tmp2[33]).TableRowIcon, obj31);
       const intl16 = tmp(tmp2[26]).intl;
       obj30.label = intl16.string(tmp(tmp2[26]).t["f1+QIK"]);
       obj30.trailing = closure_18(tmp(tmp2[36]).TableRowArrow, {});
-      tmp26Result9 = closure_18(tmp(tmp2[32]).TableRow, obj30);
+      tmp27Result10 = closure_18(tmp(tmp2[32]).TableRow, obj30);
     }
     const items17 = [
-      tmp26Result9,
+      tmp27Result10,
       stateFromStores1.map((user) => {
         const obj = {
           user: user.user,
@@ -495,23 +496,32 @@ export default noop.memo(function VoicePanelSettingsOverview(guildId) {
       ),
     ];
     obj28.children = items17;
-    tmp24Result = closure_19(tmp(tmp2[53]).VoicePanelFormSection, obj28);
+    tmp25Result = closure_19(tmp(tmp2[54]).VoicePanelFormSection, obj28);
   }
-  children[4] = tmp24Result;
-  let tmp24Result2 = null;
+  children[4] = tmp25Result;
+  let tmp25Result2 = null;
   if (setting) {
     const obj32 = { title: null, hasIcons: true, children: null };
     const intl17 = tmp(tmp2[26]).intl;
     obj32.title = intl17.string(tmp(tmp2[26]).t.J6rqB7);
-    let tmp26Result10 = null;
+    let tmp27Result11 = null;
     if (stateFromStores5) {
-      tmp26Result10 = closure_18(ShareActivityLogsButton, {});
+      tmp27Result11 = closure_18(ShareActivityLogsButton, {});
     }
-    const items18 = [tmp26Result10, closure_18(ActivityDebugToggle, {})];
+    const items18 = [tmp27Result11, closure_18(ActivityDebugToggle, {})];
     obj32.children = items18;
-    tmp24Result2 = closure_19(tmp(tmp2[53]).VoicePanelFormSection, obj32);
+    tmp25Result2 = closure_19(tmp(tmp2[54]).VoicePanelFormSection, obj32);
   }
-  children[5] = tmp24Result2;
+  children[5] = tmp25Result2;
+  let tmp27Result12 = null;
+  if (null != tmp24) {
+    const obj33 = { hasIcons: true, children: null };
+    const obj34 = { item: tmp24, onBeforeOpen: tmp(tmp2[30]).closeVoicePanelSettingsActionSheet };
+    obj33.children = closure_18(tmp17(tmp2[64]), obj34);
+    tmp27Result12 = closure_18(tmp(tmp2[54]).VoicePanelFormSection, obj33);
+    const tmp17Result = tmp17(tmp2[64]);
+  }
+  children[6] = tmp27Result12;
   return closure_19(closure_20, { children });
 });
 export { VoicePanelSettingsOverviewHeader };

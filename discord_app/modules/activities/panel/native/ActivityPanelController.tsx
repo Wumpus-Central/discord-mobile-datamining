@@ -268,10 +268,10 @@ class BaseActivityPanelController {
   }
 }
 let closure_11 = fn(2149).ACTIVITY_LOCKED_ASPECT_RATIO;
-const ActivityPanelModes = fn(5416).ActivityPanelModes;
+const ActivityPanelModes = fn(5384).ActivityPanelModes;
 const jsx = fn(21).jsx;
 let closure_14 = { x: 0, y: 0, gestureActive: false };
-const FunctionUtils = fn(2165);
+const FunctionUtils = fn(2166);
 const colors = FunctionUtils.cachedFunction((arg0, arg1, arg2, arg3) => {
   ({ width, height } = arg0);
   if (EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.LANDSCAPE === arg2) {
@@ -384,7 +384,7 @@ export default function ActivityPanelController(children) {
   let obj = mode(504);
   return (
     <BaseActivityPanelController
-      context={connectedActivityInTextChannelId(20045)}
+      context={connectedActivityInTextChannelId(19813)}
       orientationLockStateForApp={orientationLockStateForApp}
       mode={mode}
       hasConnectedActivity={hasConnectedActivity}

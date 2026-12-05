@@ -15,10 +15,10 @@ export function useMaybeFetchReferralsRemaining() {
   items = [UserStore];
   const stateFromStores = flag(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   const obj = flag(504);
-  const hasDiscountApplied = flag(8578).useHasDiscountApplied();
-  const obj3 = flag(8578);
+  const hasDiscountApplied = flag(8549).useHasDiscountApplied();
+  const obj3 = flag(8549);
   let verified;
-  const hasActiveTrial = flag(8579).useHasActiveTrial();
+  const hasActiveTrial = flag(8550).useHasActiveTrial();
   if (stateFromStores != null) {
     verified = stateFromStores.verified;
   }

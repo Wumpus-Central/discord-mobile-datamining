@@ -1,11 +1,11 @@
 // discord_app/modules/hub/native/components/HubEmailConnectionContent.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import native from "../../../../design/void/native.tsx";
 import useNavigation from "../../../../design/components/Navigator/native/useNavigation.native.tsx";
 import AccessibilityPreferencesContext from "../../../../../discord_common/js/packages/design/components/AccessibilityPreferencesContext/AccessibilityPreferencesContext.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
+import TextInput from "../../../../design/components/TextInput/native/TextInput.native.tsx";
 import HubEmailConnectionModal from "HubEmailConnectionModal.tsx";
 import InkQuillSpotIllustration from "../../../../design/components/mana-assets/native/generated/InkQuillSpotIllustration.native.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -18,12 +18,12 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(13583);
+const HubConstants = fn(13642);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = {
     container: { paddingHorizontal: 16 },
@@ -34,8 +34,6 @@ let closure_14 = createStyles.createStyles((arg0) => {
     descriptionText: { textAlign: "center" },
     learnMore: null,
     input: null,
-    textInput: null,
-    placeholder: null,
     growSpacing: null,
     buttonContainer: null,
   };
@@ -45,12 +43,8 @@ let closure_14 = createStyles.createStyles((arg0) => {
   }
   obj.learnMore = { alignSelf: "center", textDecorationLine: str };
   obj.input = { marginBottom: 32 };
-  obj.textInput = { borderRadius: nativeDefault.radii.lg };
-  const obj2 = { borderRadius: nativeDefault.radii.lg };
-  obj.placeholder = { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT };
-  const obj3 = { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT };
   obj.growSpacing = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
-  const obj4 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
+  const obj2 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
   obj.buttonContainer = { paddingHorizontal: nativeDefault.space.PX_16 };
   return obj;
 });
@@ -80,7 +74,7 @@ export default function HubEmailConnectionContent(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -314,10 +308,10 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore,
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(7322)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(7295)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(7322)().insets.bottom + invite(575).space.PX_16 };
+  let obj7 = { paddingBottom: invite(7295)().insets.bottom + invite(575).space.PX_16 };
   const tmp19 = ref;
   const items2 = [
     closure_12(c6, {
@@ -362,45 +356,30 @@ export default function HubEmailConnectionContent(arg0) {
   items2[2] = closure_12(c6, obj11);
   const obj14 = {
     label: null,
+    required: true,
     placeholder: null,
-    placeholderTextColor: null,
     value: null,
     textContentType: "emailAddress",
     autoCapitalize: "none",
     keyboardType: "email-address",
-    hint: null,
-    textStyle: null,
-    onChangeText: null,
-    style: null,
-    clearButtonVisibility: null,
-    error: null,
+    description: null,
+    onChange: null,
+    containerStyle: null,
+    clearable: true,
+    errorMessage: null,
     onFocus: null,
     onBlur: null,
-  };
-  const obj10 = {
-    variant: "heading-xl/semibold",
-    color: "mobile-text-heading-primary",
-    style: tmp3.title,
-    accessibilityRole: "header",
-    children: formatToPlainStringResult,
-  };
-  let obj9 = {
-    style: tmp3.header,
-    children: closure_12(InkQuillSpotIllustration.InkQuillSpotIllustration, { scale: 0.75 }),
   };
   const intl5 = util.intl;
   obj14.label = intl5.string(util.t["K/7rLI"]);
   const intl6 = util.intl;
   obj14.placeholder = intl6.string(util.t.ImAOh5);
-  obj14.placeholderTextColor = tmp3.placeholder.color;
   obj14.value = value;
   const intl7 = util.intl;
-  obj14.hint = intl7.format(util.t.RPT0vj, { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY });
-  obj14.textStyle = tmp3.textInput;
-  obj14.onChangeText = tmp4[1];
-  obj14.style = tmp3.input;
-  obj14.clearButtonVisibility = native.ClearButtonVisibility.WITH_CONTENT;
-  obj14.error = stringResult1;
+  obj14.description = intl7.format(util.t.RPT0vj, { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY });
+  obj14.onChange = tmp4[1];
+  obj14.containerStyle = tmp3.input;
+  obj14.errorMessage = stringResult1;
   obj14.onFocus = function onFocus() {
     const timerId = setTimeout(() => {
       const current = ref.current;
@@ -417,7 +396,7 @@ export default function HubEmailConnectionContent(arg0) {
       }
     }, 100);
   };
-  items2[3] = closure_12(invite(6938), obj14);
+  items2[3] = closure_12(TextInput.TextInput, obj14);
   obj8.children = items2;
   const items3 = [closure_13(c6, obj8), closure_12(c6, { style: tmp3.growSpacing })];
   const obj17 = { style: tmp3.buttonContainer, children: null };

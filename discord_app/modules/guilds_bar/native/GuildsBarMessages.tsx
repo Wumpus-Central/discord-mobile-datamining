@@ -48,9 +48,9 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: "guild",
-    externalChildren: "2026-04_voice_call_trigger_point",
-    expandedChildren: "Voice Call Trigger Point Experiment",
+    label: 184,
+    externalChildren: 38,
+    expandedChildren: "M9 1H7v4h2V1ZM11 7V6h-1V5H6v1H5v1H1v2h4v1h1v1h1v4h2v-4h1v-1h1V9h4V7h-4Z",
     children: null,
   };
   const tmp6 = useGuildsBarBottomRightBadgeDefault({ mentionCount: 0 });
@@ -68,9 +68,9 @@ export default noop.memo(function GuildsBarMessages() {
     cutouts,
     config,
     overState: "y",
-    label: "guild",
-    externalChildren: "2026-04_voice_call_trigger_point",
-    expandedChildren: "Voice Call Trigger Point Experiment",
+    label: 184,
+    externalChildren: 38,
+    expandedChildren: "M9 1H7v4h2V1ZM11 7V6h-1V5H6v1H5v1H1v2h4v1h1v1h1v4h2v-4h1v-1h1V9h4V7h-4Z",
     children: null,
   });
 });

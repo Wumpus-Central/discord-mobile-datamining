@@ -2,7 +2,7 @@
 import applyDefault from "../../../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
-import _modDef3006 from "../../../GiftingPostPurchase.messages.js";
+import _modDef2976 from "../../../GiftingPostPurchase.messages.js";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../../../design/components/Button/native/Button.native.tsx";
 import CheckmarkSmallIcon from "../../../../../../design/components/Icon/native/redesign/generated/CheckmarkSmallIcon.tsx";
@@ -13,34 +13,39 @@ import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection.tsx";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-function UnlockedRewardAction(arg0) {
-  ({ product, isPending, isEquipped } = arg0);
+function UnlockedRewardAction(isPending) {
+  isPending = isPending.isPending;
+  ({ product, isEquipped } = isPending);
   const tmp = closure_6();
   const obj = useHandleUseNow;
   const handleUseNow = obj.useHandleUseNow({ product, onSuccess: applyDefault.noop });
+  let isApplying = handleUseNow.isApplying;
   if (isEquipped) {
     const obj3 = { style: tmp.equipped, children: null };
     const obj4 = { size: "refresh_sm", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
     items = [React4(CheckmarkSmallIcon.CheckmarkSmallIcon, obj4)];
     const obj5 = { variant: "body-md/medium", color: "text-feedback-positive", children: null };
     const intl2 = util.intl;
-    obj5.children = intl2.string(_modDef3006.tWnL3X);
+    obj5.children = intl2.string(_modDef2976.tWnL3X);
     items[1] = React4(Text_Text.Text, obj5);
     obj3.children = items;
-    let tmp9 = hasOwnProperty(View, obj3);
+    let tmp9Result = hasOwnProperty(View, obj3);
   } else {
-    tmp9 = null;
-    if (tmp8) {
+    tmp9Result = null;
+    if (tmp7) {
       const obj6 = { variant: "primary", text: null, loading: null, disabled: null, onPress: null };
       const intl = util.intl;
       obj6.text = intl.string(util.t.MAS7uK);
-      obj6.loading = tmp7;
+      if (!isApplying) {
+        isApplying = isPending;
+      }
+      obj6.loading = isApplying;
       obj6.disabled = isPending;
       obj6.onPress = tmp6;
-      tmp9 = React4(components_Button_Button.Button, obj6);
+      tmp9Result = React4(components_Button_Button.Button, obj6);
     }
   }
-  return tmp9;
+  return tmp9Result;
 }
 function GiftingPromoRewardRow(arg0) {
   ({ product, isUnlocked, onUnlock } = arg0);
@@ -80,7 +85,7 @@ function GiftingPromoRewardRow(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   rewards: { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 },
   reward: null,
@@ -111,16 +116,16 @@ export default function GiftingPostPurchasePromoSection(onUnlock) {
   importDefault = undefined;
   ({ claimedRewardSkuIds, currentUserId, isExpanded, onToggle } = onUnlock);
   const tmp = closure_6();
-  const giftingPromotionState = onUnlock(13784).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
+  const giftingPromotionState = onUnlock(13847).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
   ({ rewards, isPromotionActive: c1 } = giftingPromotionState);
   ({ earnedCount, totalCount, timeRemaining } = giftingPromotionState);
   const obj2 = { id: null, isExpanded: null, onToggle: null, title: null, timeRemaining: null, children: null };
-  let obj = onUnlock(13784);
-  obj2.id = onUnlock(13775).GiftingPostPurchaseSectionKey.PROMO;
+  let obj = onUnlock(13847);
+  obj2.id = onUnlock(13838).GiftingPostPurchaseSectionKey.PROMO;
   obj2.isExpanded = isExpanded;
   obj2.onToggle = onToggle;
   const intl = onUnlock(1113).intl;
-  obj2.title = intl.formatToPlainString(_modDef3006.J8HTtz, { earnedCount, totalCount });
+  obj2.title = intl.formatToPlainString(_modDef2976.J8HTtz, { earnedCount, totalCount });
   obj2.timeRemaining = timeRemaining;
   let tmp3 = GiftingPostPurchaseSectionDefault;
   obj2.children = closure_4(View, {

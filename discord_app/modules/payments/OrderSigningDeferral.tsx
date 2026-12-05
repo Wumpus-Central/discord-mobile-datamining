@@ -30,7 +30,7 @@ let closure_8 = async function _performSigningDeferralAction(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -97,14 +97,14 @@ let closure_8 = async function _performSigningDeferralAction(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp15) {
       c1 = tmp;
       throw tmp15;
     }
   }
 };
-const OrderStatus = fn(5960).OrderStatus;
+const OrderStatus = fn(5933).OrderStatus;
 const prototype = function PaymentRedirectUrlMissingError() {
   const tmp2 = new tmp("Payment redirect context has no redirect url", new.target);
   tmp2.name = "PaymentRedirectUrlMissing";

@@ -4,7 +4,7 @@ import util from "../../../../intl/index.native.tsx";
 import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
-import Suspender from "../../../../../_runtime/05687_Suspender.js";
+import Suspender from "../../../../../_runtime/05658_Suspender.js";
 import VoicePanelCardDefault from "VoicePanelCard.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -390,17 +390,17 @@ function CardContentFreezer(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11496);
+const VoicePanelConstants = fn(11548);
 ({
   LAYOUT_PHYSICS: closure_9,
   VoicePanelModes: closure_10,
   UI_SHOW_HIDE_PHYSICS,
   VOICE_PANEL_CHUNK_DIVISOR,
 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11494).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(20029).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11499).EDGE_GUTTER;
-const isUserParticipant = fn(5426).isUserParticipant;
+const VoicePanelControlsModes = fn(11546).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(19797).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(11551).EDGE_GUTTER;
+const isUserParticipant = fn(5394).isUserParticipant;
 const jsx = fn(21).jsx;
 let obj = {};
 const merged = Object.assign(UI_SHOW_HIDE_PHYSICS);

@@ -30,7 +30,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -59,7 +59,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -173,7 +173,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
             closure_2 = dependencyMap[Symbol.iterator]();
             if (closure_2 === undefined) {
               c12 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               c9 = 1;
               closure_136_3 = tmp33;
@@ -369,7 +369,7 @@ export default function useConjureServerWidgetOffers() {
   );
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp10Result];
   return noop.useMemo(() => {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(7821).ApplicationWidget);
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(7790).ApplicationWidget);
     const map = new Map();
     const iter = stateFromStores2[Symbol.iterator]();
     const nextResult = iter.next();
@@ -381,7 +381,7 @@ export default function useConjureServerWidgetOffers() {
       let found1;
       if (arr2 != null) {
         found1 = arr2.find(
-          (status) => status.status === stateFromStores2(15644).ApplicationWidgetConfigStatus.PUBLISHED,
+          (status) => status.status === stateFromStores2(15714).ApplicationWidgetConfigStatus.PUBLISHED,
         );
       }
       let tmp6 = found1;

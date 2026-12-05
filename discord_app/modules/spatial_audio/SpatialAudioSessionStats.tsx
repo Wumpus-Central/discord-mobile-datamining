@@ -38,7 +38,7 @@ let closure_20 = async function _readNativeStats() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -150,8 +150,8 @@ function takeSnapshot(isSpatial, arg1) {
     OFF_UNSUPPORTED = obj.OFF_UNSUPPORTED;
   }
 }
-const React6 = fn(5582).SpatialAudioOverrideSource;
-const Constants = fn(5430);
+const React6 = fn(5550).SpatialAudioOverrideSource;
+const Constants = fn(5398);
 ({ DEFAULT_DEVICE_ID: closure_10, Features: closure_11, SpatialAudioStatus: closure_12 } = Constants);
 let obj = {
   OFF_UNSUPPORTED: "off_unsupported",
@@ -177,7 +177,7 @@ let closure_14 = {
   [obj.FAILED_HRTF]: "duration_failed_hrtf_ms",
   [obj.FAILED_MIX_TIMEOUT]: "duration_failed_mix_timeout_ms",
 };
-const dependencyMap = Object.values(fn(5621).OutputDeviceClass);
+const dependencyMap = Object.values(fn(5592).OutputDeviceClass);
 let closure_16 = {
   mixUs: "mix_us",
   positioningUs: "positioning_us",

@@ -10,8 +10,8 @@ const result = size.fileFinishedImporting(
 );
 
 export function useTrackAppLauncherItemImpressionOnFirstView() {
-  entrypoint = entrypoint(12029).useAppLauncherContext().entrypoint;
-  let obj = entrypoint(12029);
+  entrypoint = entrypoint(12081).useAppLauncherContext().entrypoint;
+  let obj = entrypoint(12081);
   dependencyMap = noop.useRef(new Set());
   set = new Set();
   const focusEffect = entrypoint(1506).useFocusEffect(

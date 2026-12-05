@@ -84,6 +84,11 @@ export default function useConjureProjectLinkEmbeds(channelId) {
   const items5 = [stateFromStores1, channelId];
   memo2 = channelId.useMemo(() => ({ guildId: stateFromStores1, channelId }), items5);
   let obj2 = require("initialize");
+  const hasConjureGuild = require("ConjureGuildExperiment").useHasConjureGuild("useConjureProjectLinkEmbeds", {
+    autoTrackExposure: memo1.length > 0,
+  });
+  const obj3 = require("ConjureGuildExperiment");
+  const obj4 = { autoTrackExposure: memo1.length > 0 };
   const items6 = [
     ConjureSharedProjectStore,
     stateFromStores1,
@@ -91,63 +96,69 @@ export default function useConjureProjectLinkEmbeds(channelId) {
     UserStore,
     require("ApexExperiment").ApexExperimentStore,
     memo2,
+    hasConjureGuild,
     stateFromStoresObject,
     conjureProjectLinkExpansionStore,
-    PermissionStore,
   ];
-  const items7 = [memo1, memo2];
+  const items7 = [memo1, memo2, hasConjureGuild];
   stateFromStoresObject = require("initialize").useStateFromStoresObject(
     items6,
     () => {
       const obj = {};
-      const iter = memo1[Symbol.iterator]();
-      const nextResult = iter.next();
-      while (iter !== undefined) {
-        let applicationId = nextResult.applicationId;
-        let obj2 = conjureProjectLinkCard2;
-        let result = obj2.conjureProjectLinkCardKey(applicationId, nextResult.ticket, memo2);
-        let tmp7 = obj[applicationId];
-        if (null == tmp7) {
-          let combined = result;
-        } else {
-          let _HermesInternal = HermesInternal;
-          combined = "" + tmp8 + "\u0001" + result;
+      if (hasConjureGuild) {
+        const iter = memo1[Symbol.iterator]();
+        const nextResult = iter.next();
+        while (iter !== undefined) {
+          let applicationId = nextResult.applicationId;
+          let obj2 = conjureProjectLinkCard2;
+          let result = obj2.conjureProjectLinkCardKey(applicationId, nextResult.ticket, memo2);
+          let tmp12 = obj[applicationId];
+          if (null == tmp12) {
+            let combined = result;
+          } else {
+            let _HermesInternal = HermesInternal;
+            combined = "" + tmp13 + "\u0001" + result;
+          }
+          obj[applicationId] = combined;
+          continue;
         }
-        obj[applicationId] = combined;
-        continue;
+        return obj;
+      } else {
+        return obj;
       }
-      return obj;
     },
     items7,
   );
-  const items8 = [memo1, stateFromStoresObject, memo2, stateFromStores];
+  const items8 = [memo1, stateFromStoresObject, memo2, stateFromStores, hasConjureGuild];
   const effect = channelId.useEffect(() => {
     if (null != stateFromStores) {
-      const iter = memo1[Symbol.iterator]();
-      while (iter !== undefined) {
-        ({ applicationId, ticket } = nextResult);
-        let tmp6 = loadConjureSharedProjectDefault(applicationId, ticket);
-        let obj = conjureProjectLinkCard2;
-        let conjureProjectLinkCard = obj.readConjureProjectLinkCard(applicationId, ticket, memo2);
-        let tmp10 = conjureProjectLinkCard;
-        let type;
-        if (conjureProjectLinkCard != null) {
-          type = conjureProjectLinkCard.type;
+      if (hasConjureGuild) {
+        const iter = memo1[Symbol.iterator]();
+        while (iter !== undefined) {
+          ({ applicationId, ticket } = nextResult);
+          let tmp8 = loadConjureSharedProjectDefault(applicationId, ticket);
+          let obj = conjureProjectLinkCard2;
+          let conjureProjectLinkCard = obj.readConjureProjectLinkCard(applicationId, ticket, memo2);
+          let tmp12 = conjureProjectLinkCard;
+          let type;
+          if (conjureProjectLinkCard != null) {
+            type = conjureProjectLinkCard.type;
+          }
+          let tmp14 = "ready" === type;
+          if (tmp14) {
+            tmp14 = null == tmp12.creatorName;
+          }
+          if (tmp14) {
+            let tmp9Result = conjureMessageAuthors;
+            let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
+          }
+          continue;
         }
-        let tmp12 = "ready" === type;
-        if (tmp12) {
-          tmp12 = null == tmp10.creatorName;
-        }
-        if (tmp12) {
-          let tmp7Result = conjureMessageAuthors;
-          let messageAuthor = tmp7Result.requestMessageAuthor(tmp10.ownerId);
-        }
-        continue;
+        nextResult = iter.next();
       }
-      nextResult = iter.next();
     }
   }, items8);
-  const obj3 = require("initialize");
+  const obj5 = require("initialize");
   conjureProjectLinkExpansionStore = require("conjureProjectLinkExpansion").useConjureProjectLinkExpansionStore(
     (expanded) => expanded.expanded,
   );

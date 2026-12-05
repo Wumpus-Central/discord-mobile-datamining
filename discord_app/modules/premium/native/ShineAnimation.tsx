@@ -3,7 +3,6 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import _modDef671 from "../../../../_runtime/metro/00671__.js";
 import _mod1658 from "../../../../_runtime/metro/01658__.js";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -15,7 +14,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = Object.freeze({ FLASH_TIME_PERCENT: 0.72, FLASH_DURATION_PERCENT: 0.08 });
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { container: { overflow: "hidden" }, shineContainer: null, shine: null, shineInner: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj.shineContainer = {};
@@ -38,7 +37,7 @@ let result = size.fileFinishedImporting("modules/premium/native/ShineAnimation.t
 
 export default noop.memo(function ShineAnimation(arg0) {
   _require = undefined;
-  ({ source, style } = arg0);
+  ({ image, style } = arg0);
   const tmp = closure_8();
   const sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(0);
   _require = sharedValue;
@@ -119,7 +118,7 @@ export default noop.memo(function ShineAnimation(arg0) {
   const obj5 = { style: tmp.shine, children: closure_5(c4, { style: tmp.shineInner }) };
   items6[1] = closure_5(c4, obj5);
   obj4.children = items6;
-  const items7 = [closure_6(c4, obj4), closure_5(FastImageDefault, { source })];
+  const items7 = [closure_6(c4, obj4), closure_5(require("PremiumImage").PremiumImage, { image })];
   obj3.children = items7;
   return closure_6(_modDef1658.View, obj3);
 });

@@ -53,6 +53,9 @@ prototype["getApplicationLastFetchTime"] = function getApplicationLastFetchTime(
 };
 ApplicationDirectoryApplicationsStore.displayName = "ApplicationDirectoryApplicationsStore";
 const applicationDirectoryApplicationsStore = new ApplicationDirectoryApplicationsStore(DispatcherDefault, {
+  LOGOUT: function handleLogout() {
+    set = new Set();
+  },
   APPLICATION_DIRECTORY_FETCH_APPLICATION: function handleFetchAppDirectoryApplication(applicationId) {
     obj = {};
     const merged = Object.assign(obj);

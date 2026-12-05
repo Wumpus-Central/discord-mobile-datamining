@@ -25,7 +25,7 @@ export function openUserProfile(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -43,7 +43,7 @@ export function openUserProfile(arg0) {
             if (null == authStore.getUser(require)) {
               v2 = 3;
               c3 = 1;
-              const obj4 = { value: tmp3(7827).getUser(require), done: false };
+              const obj4 = { value: tmp3(7796).getUser(require), done: false };
               return obj4;
             }
           }
@@ -84,7 +84,7 @@ export function openUserProfile(arg0) {
           const obj8 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_3 };
           v2 = 2;
           c3 = 1;
-          const obj9 = { value: v2(5787)(obj8), done: false };
+          const obj9 = { value: v2(5758)(obj8), done: false };
           return obj9;
         }
       } catch (tmp29) {

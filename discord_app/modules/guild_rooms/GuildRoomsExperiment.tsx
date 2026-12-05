@@ -4,7 +4,7 @@ import GuildMemberStore from "../../stores/GuildMemberStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const createExperiment = fn(5632);
+const createExperiment = fn(5603);
 let obj2 = {
   kind: "guild",
   id: "2026-06_guild_rooms",

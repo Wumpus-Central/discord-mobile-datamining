@@ -7,7 +7,7 @@ import SafetyHubStore from "../SafetyHubStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const AgeCheckStatus = fn(8011).AgeCheckStatus;
+const AgeCheckStatus = fn(7980).AgeCheckStatus;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useShouldShowInitialGoogleWalletBanner.tsx");
 
@@ -50,7 +50,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -71,7 +71,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
                 c2 = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj6 = { value: _true(8042).getAgeVerificationMethodsV2(), done: false };
+                const obj6 = { value: _true(8011).getAgeVerificationMethodsV2(), done: false };
                 return obj6;
               }
             } else {
@@ -121,7 +121,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
               }
               c3 = 3;
               c4 = 1;
-              const obj8 = { value: _true(8045).checkGoogleWalletAvailable(), done: false };
+              const obj8 = { value: _true(8014).checkGoogleWalletAvailable(), done: false };
               return obj8;
             }
           } catch (tmp27) {

@@ -75,7 +75,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -131,7 +131,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === tmp7) {
             c3 = 0;

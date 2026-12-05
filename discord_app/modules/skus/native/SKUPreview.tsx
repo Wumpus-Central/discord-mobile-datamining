@@ -139,7 +139,7 @@ function CollectiblesSKUPreview(sku) {
   sku = sku.sku;
   let DEFAULT_ITEM_SIZE = sku.size;
   if (DEFAULT_ITEM_SIZE === undefined) {
-    DEFAULT_ITEM_SIZE = sku(8745).DEFAULT_ITEM_SIZE;
+    DEFAULT_ITEM_SIZE = sku(8716).DEFAULT_ITEM_SIZE;
   }
   items = [sku];
   const memo = noop.useMemo(() => closure_5(sku), items);
@@ -195,10 +195,10 @@ class PremiumSKUPreview {
   }
 }
 const View = fn(17).View;
-let closure_5 = fn(8314).transformSKUToCollectiblesItem;
+let closure_5 = fn(8285).transformSKUToCollectiblesItem;
 const SKUProductLines = fn(1071).SKUProductLines;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 const React5 = createStyles.createStyles((width, height) => {
   const obj = {
     container: { width: "100%", height: "100%", display: "flex", justifyContent: "center", alignItems: "center" },
@@ -227,7 +227,7 @@ const React5 = createStyles.createStyles((width, height) => {
   obj.premiumRiveContainer = { width, height };
   return obj;
 });
-let size = { width: fn(8745).DEFAULT_ITEM_SIZE, height: fn(8745).DEFAULT_ITEM_SIZE };
+let size = { width: fn(8716).DEFAULT_ITEM_SIZE, height: fn(8716).DEFAULT_ITEM_SIZE };
 size = fn(2);
 const result = size.fileFinishedImporting("modules/skus/native/SKUPreview.tsx");
 

@@ -29,7 +29,7 @@ function roleTerms(id) {
   obj.names = items;
   return obj;
 }
-const GuildRoleRecord = fn(5125);
+const GuildRoleRecord = fn(5093);
 ({ hasPermission: closure_6, isEveryoneRole: metroImportDefault } = GuildRoleRecord);
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

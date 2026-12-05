@@ -1,6 +1,7 @@
 // discord_app/design/components/Card/native/Card.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
+import useToken from "../../../tokens/native/useToken.tsx";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../animation/reanimated/spring/springPresets.tsx";
 import ButtonConstants from "../../Button/native/ButtonConstants.native.tsx";
@@ -95,36 +96,35 @@ class Card {
       obj1.children = items1;
       tmp6 = jsxs(Fragment, obj1);
     }
-    if ("onPress" in merged) {
-      if (null != merged.onPress) {
-        str5 = merged.accessibilityRole;
-        tmp15 = closure_4;
-        tmp16 = closure_3;
-        tmp17 = closure_4(merged, closure_3);
-        tmp18 = jsx;
-        tmp19 = PressableCard;
-        if (str5 == null) {
-          str5 = "button";
-        }
-        obj9 = { accessibilityRole: null };
-        obj9.accessibilityRole = str5;
-        tmp20 = obj9;
-        tmp21 = tmp17;
-        merged2 = Object.assign(tmp17);
-        obj9.start = flag;
-        obj9.end = flag2;
-        obj9.style = items;
-        obj9.variant = str3;
-        obj9.radius = radius;
-        obj9.children = tmp6;
-        return tmp18(tmp19, obj9);
+    if (!("onPress" in merged)) {
+      if (flag3) {
       }
+      tmp14 = jsx;
+      tmp15 = View;
+      obj9 = {};
+      tmp16 = obj9;
+      tmp17 = merged;
+      merged2 = Object.assign(merged);
+      obj9.style = items;
+      obj9.children = tmp6;
+      return jsx(View, obj9);
     }
-    obj10 = {};
-    merged3 = Object.assign(merged);
+    str5 = merged.accessibilityRole;
+    tmp19 = closure_4(merged, closure_3);
+    tmp20 = jsx;
+    tmp21 = PressableCard;
+    if (str5 == null) {
+      str5 = "button";
+    }
+    obj10 = { accessibilityRole: str5 };
+    merged3 = Object.assign(tmp19);
+    obj10.start = flag;
+    obj10.end = flag2;
     obj10.style = items;
+    obj10.variant = str3;
+    obj10.radius = radius;
     obj10.children = tmp6;
-    return jsx(View, obj10);
+    return tmp20(tmp21, obj10);
   }
 }
 function PressableCard(start) {
@@ -226,7 +226,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = module_1658.createAnimatedComponent(Pressable);
-let createStyles = fn(5218);
+let createStyles = fn(5186);
 let closure_11 = createStyles.createStyleProperties((arg0) => {
   if ("primary" === arg0) {
     let backgroundColor = nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT;
@@ -240,6 +240,8 @@ let closure_11 = createStyles.createStyleProperties((arg0) => {
     backgroundColor = nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT;
   } else if ("surface-high" === arg0) {
     backgroundColor = nativeDefault.colors.BACKGROUND_SURFACE_HIGH;
+  } else if ("surface-highest" === arg0) {
+    backgroundColor = nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST;
   }
   if ("primary" === arg0) {
     let backgroundColorPressed = nativeDefault.colors.TABLEROW_BACKGROUND_PRESSED;
@@ -256,20 +258,22 @@ let closure_11 = createStyles.createStyleProperties((arg0) => {
   }
   return { backgroundColor, backgroundColorPressed };
 });
-createStyles = fn(5218);
+createStyles = fn(5186);
 const application_id = createStyles.createStyles((arg0, arg1, arg2, arg3, arg4, arg5, arg6) => {
   if ("primary" === arg2) {
-    let BACKGROUND_SURFACE_HIGH = nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT;
+    let BACKGROUND_SURFACE_HIGHEST = nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT;
   } else if ("secondary" === arg2) {
-    BACKGROUND_SURFACE_HIGH = nativeDefault.colors.CARD_SECONDARY_BACKGROUND_DEFAULT;
+    BACKGROUND_SURFACE_HIGHEST = nativeDefault.colors.CARD_SECONDARY_BACKGROUND_DEFAULT;
   } else if ("muted" === arg2) {
-    BACKGROUND_SURFACE_HIGH = nativeDefault.colors.CARD_MUTED_BG;
+    BACKGROUND_SURFACE_HIGHEST = nativeDefault.colors.CARD_MUTED_BG;
   } else if ("transparent" === arg2) {
-    BACKGROUND_SURFACE_HIGH = nativeDefault.unsafe_rawColors.TRANSPARENT;
+    BACKGROUND_SURFACE_HIGHEST = nativeDefault.unsafe_rawColors.TRANSPARENT;
   } else if ("control-secondary" === arg2) {
-    BACKGROUND_SURFACE_HIGH = nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT;
+    BACKGROUND_SURFACE_HIGHEST = nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT;
   } else if ("surface-high" === arg2) {
-    BACKGROUND_SURFACE_HIGH = nativeDefault.colors.BACKGROUND_SURFACE_HIGH;
+    BACKGROUND_SURFACE_HIGHEST = nativeDefault.colors.BACKGROUND_SURFACE_HIGH;
+  } else if ("surface-highest" === arg2) {
+    BACKGROUND_SURFACE_HIGHEST = nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST;
   }
   let BORDER_SUBTLE = null;
   if ("none" !== arg4) {
@@ -284,37 +288,37 @@ const application_id = createStyles.createStyles((arg0, arg1, arg2, arg3, arg4, 
     }
   }
   if (BORDER_SUBTLE == null) {
-    BORDER_SUBTLE = BACKGROUND_SURFACE_HIGH;
+    BORDER_SUBTLE = BACKGROUND_SURFACE_HIGHEST;
   }
   const obj = {};
   const merged = Object.assign(CardTokens.createCardShadowToken(arg3));
-  let tmp23;
-  if (arg0) {
-    tmp23 = arg6;
-  }
-  obj.borderTopStartRadius = tmp23;
-  let tmp24;
-  if (arg0) {
-    tmp24 = arg6;
-  }
-  obj.borderTopEndRadius = tmp24;
   let tmp25;
-  if (arg1) {
+  if (arg0) {
     tmp25 = arg6;
   }
-  obj.borderBottomStartRadius = tmp25;
+  obj.borderTopStartRadius = tmp25;
   let tmp26;
-  if (arg1) {
+  if (arg0) {
     tmp26 = arg6;
   }
-  obj.borderBottomEndRadius = tmp26;
+  obj.borderTopEndRadius = tmp26;
+  let tmp27;
+  if (arg1) {
+    tmp27 = arg6;
+  }
+  obj.borderBottomStartRadius = tmp27;
+  let tmp28;
+  if (arg1) {
+    tmp28 = arg6;
+  }
+  obj.borderBottomEndRadius = tmp28;
   obj.borderColor = BORDER_SUBTLE;
   let num = 0;
   if ("none" !== arg4) {
     num = 1;
   }
   obj.borderWidth = num;
-  obj.backgroundColor = BACKGROUND_SURFACE_HIGH;
+  obj.backgroundColor = BACKGROUND_SURFACE_HIGHEST;
   let num2 = 0;
   if ("default" === arg5) {
     num2 = 16;

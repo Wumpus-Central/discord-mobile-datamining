@@ -27,9 +27,9 @@ import ApplicationAssetsStore from "../../ApplicationAssetsStore.tsx";
 import ApplicationStore from "../../ApplicationStore.tsx";
 
 require = fn;
-const FetchState = fn(7770).FetchState;
+const FetchState = fn(7741).FetchState;
 const AppLauncherRouteName = fn(1504).AppLauncherRouteName;
-const CodedLinkExtendedType = fn(12752).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12804).CodedLinkExtendedType;
 let closure_10 = ["embedded_cover"];
 let c11 = 512;
 const size = fn(2);
@@ -40,9 +40,7 @@ export function getAppLinkGateResult(arg0) {
   ({ channel, theme } = arg0);
   const application = ApplicationStore.getApplication(appId);
   if (null == application) {
-    if (false === ApplicationStore.isFetchingApplication(appId)) {
-      const application1 = ApplicationActionCreators.fetchApplication(appId);
-    }
+    const application1 = ApplicationActionCreators.fetchApplication(appId, { opportunistic: true });
     return { state: "unavailable" };
   } else {
     const currentUser = UserStore.getCurrentUser();
@@ -68,32 +66,32 @@ export function getAppLinkGateResult(arg0) {
         const intl2 = util.intl;
         stringResult = intl2.string(util.t.NIZyKq);
       }
-      const obj3 = { state: "blocked", model: null };
-      const obj4 = {};
+      const obj2 = { state: "blocked", model: null };
+      const obj3 = {};
       const merged = Object.assign(intl);
-      obj4.displayType = CodedLinksTypes.AppMessageEmbedDisplayType.BLOCKED;
-      obj4.appId = "";
-      obj4.messageId = message.id;
-      obj4.title = null;
+      obj3.displayType = CodedLinksTypes.AppMessageEmbedDisplayType.BLOCKED;
+      obj3.appId = "";
+      obj3.messageId = message.id;
+      obj3.title = null;
       intl = util.intl;
       message = intl.string;
       messageResult = message(util.t.bZBN64);
-      obj4.header = messageResult;
-      obj4.info = stringResult;
-      obj4.tagline = null;
-      obj4.iconSrc = null;
-      obj4.staticBannerSrc = null;
-      obj4.bannerRatio = "bot";
-      obj4.actions = [];
-      obj4.embedUrl = null;
-      obj4.extendedType = CodedLinkExtendedType.APP_MESSAGE_EMBED;
-      obj4.gradientColors = [];
-      obj4.type = null;
-      obj4.headerText = null;
-      obj3.model = obj4;
+      obj3.header = messageResult;
+      obj3.info = stringResult;
+      obj3.tagline = null;
+      obj3.iconSrc = null;
+      obj3.staticBannerSrc = null;
+      obj3.bannerRatio = "bot";
+      obj3.actions = [];
+      obj3.embedUrl = null;
+      obj3.extendedType = CodedLinkExtendedType.APP_MESSAGE_EMBED;
+      obj3.gradientColors = [];
+      obj3.type = null;
+      obj3.headerText = null;
+      obj2.model = obj3;
     } else {
-      const obj5 = { state: "display", app: application };
-      return obj5;
+      const obj4 = { state: "display", app: application };
+      return obj4;
     }
   }
 }

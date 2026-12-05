@@ -47,7 +47,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let c8 = "#000000";
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 },
   suggestedColor: null,
@@ -130,12 +130,12 @@ export default function CustomColorPickerActionSheet(arg0) {
   const intl2 = onSelect(1113).intl;
   obj9.text = intl2.string(onSelect(1113).t.XqMe3N);
   obj9.onPress = callback1;
-  obj7.trailing = sharedValue2(onSelect(5750).Button, obj9);
-  obj5.header = sharedValue2(onSelect(7621).BottomSheetTitleHeader, obj7);
+  obj7.trailing = sharedValue2(onSelect(5721).Button, obj9);
+  obj5.header = sharedValue2(onSelect(7594).BottomSheetTitleHeader, obj7);
   const obj10 = { style: tmp.container, children: null };
   const obj11 = { accessibilityLabel: null, value: null, onChange: null, maxLength: 7 };
   const intl3 = onSelect(1113).intl;
-  obj11.accessibilityLabel = intl3.string(onSelect(1113).t["ozfa/h"]);
+  obj11.accessibilityLabel = intl3.string(onSelect(1113).t["5J59hU"]);
   obj11.value = value;
   obj11.onChange = function onTextInputChange(first4) {
     let tmp = first4.length > 0;
@@ -154,7 +154,7 @@ export default function CustomColorPickerActionSheet(arg0) {
       const result2 = sharedValue2.set(hex2rgb2hsvResult.v / 100);
     }
   };
-  const items3 = [sharedValue2(onSelect(6939).TextInput, obj11), ,];
+  const items3 = [sharedValue2(onSelect(6912).TextInput, obj11), ,];
   const obj12 = { suggestedColors: null, onSelect: null, color: null };
   const obj8 = onSelect(1658);
   const tmp13 = updateInputHexValueFromHsv;
@@ -177,7 +177,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   }
   obj12.color = memo;
   items3[1] = sharedValue2(SuggestedColors, obj12);
-  items3[2] = sharedValue2(tmp16(16321), {
+  items3[2] = sharedValue2(tmp16(16392), {
     hue: sharedValue,
     saturation: sharedValue1,
     value: sharedValue2,
@@ -192,5 +192,5 @@ export default function CustomColorPickerActionSheet(arg0) {
   });
   obj10.children = items3;
   obj5.children = tmp13(tmp14, obj10);
-  return sharedValue2(onSelect(7622).BottomSheet, obj5);
+  return sharedValue2(onSelect(7595).BottomSheet, obj5);
 }

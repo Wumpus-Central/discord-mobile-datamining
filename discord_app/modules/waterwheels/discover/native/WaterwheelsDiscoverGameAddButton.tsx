@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/discover/native/WaterwheelsDiscoverGameAddButton.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef2712 from "../../Waterwheels.messages.js";
+import _modDef2682 from "../../Waterwheels.messages.js";
 import AccessibilityAnnouncer3 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
@@ -11,7 +11,7 @@ import GameStore from "../../../games/GameStore.tsx";
 import InterestPickerSessionStore from "../../interest/InterestPickerSessionStore.tsx";
 
 require = fn;
-const MAX_SELECTIONS = fn(18337).MAX_SELECTIONS;
+const MAX_SELECTIONS = fn(18419).MAX_SELECTIONS;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverGameAddButton.tsx");
@@ -83,7 +83,7 @@ export default function WaterwheelsDiscoverGameAddButton(gameId) {
       if (picks.length >= MAX_SELECTIONS) {
         const intl = util.intl;
         const obj = { max: tmp2 };
-        const formatToPlainStringResult = intl.formatToPlainString(_modDef2712.EKVE9x, obj);
+        const formatToPlainStringResult = intl.formatToPlainString(_modDef2682.EKVE9x, obj);
         const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
         const obj4 = { text: formatToPlainStringResult };
         ToastActionCreatorsDefault.open("WATERWHEELS_DISCOVER_GAME_LIMIT", obj4);
@@ -97,7 +97,7 @@ export default function WaterwheelsDiscoverGameAddButton(gameId) {
         const AccessibilityAnnouncer2 = AccessibilityAnnouncer3.AccessibilityAnnouncer;
         const intl2 = util.intl;
         const obj6 = { game: gameName };
-        AccessibilityAnnouncer2.announce(intl2.formatToPlainString(_modDef2712["4N+QTM"], obj6));
+        AccessibilityAnnouncer2.announce(intl2.formatToPlainString(_modDef2682["4N+QTM"], obj6));
       }
     }
   }

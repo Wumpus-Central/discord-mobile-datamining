@@ -2,10 +2,10 @@
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";
 import Constants from "../../../../Constants.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4850 from "../../phoenix_launch/PhoenixSettings.messages.js";
+import _modDef4818 from "../../phoenix_launch/PhoenixSettings.messages.js";
 import Badge from "../../../../design/components/Badge/native/Badge.native.tsx";
 import NitroWheelIcon from "../../../../design/components/Icon/native/redesign/generated/NitroWheelIcon.tsx";
-import BeakerIcon from "../../../../design/components/Icon/native/redesign/generated/BeakerIcon.tsx";
+import FireIcon from "../../../../design/components/Icon/native/redesign/generated/FireIcon.tsx";
 import PhoenixEntrypoint from "../../phoenix_launch/native/PhoenixEntrypoint.tsx";
 import SettingBuilders from "../../../settings/native/renderer/SettingBuilders.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
@@ -16,7 +16,7 @@ const jsx = jsxProd.jsx;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4850["3uRAgZ"]);
+    return intl.string(_modDef4818["3uRAgZ"]);
   },
   useSearchTerms() {
     const intl = util.intl;
@@ -24,7 +24,7 @@ const route = SettingBuilders.createRoute({
     return items;
   },
   parent: null,
-  IconComponent: BeakerIcon.BeakerIcon,
+  IconComponent: FireIcon.FireIcon,
   useTrailing: function usePhoenixSettingTrailing() {
     let tmp2 = null;
     if (obj.useConfig({ location: "PhoenixSetting" }, { autoTrackExposure: false }).requiresNitro) {

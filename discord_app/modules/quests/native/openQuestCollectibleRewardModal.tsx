@@ -22,7 +22,7 @@ function QuestCollectibleRewardModalMessages(quest) {
   const intl = util.intl;
   obj5.children = intl.format(util.t.YNaxMp, { itemName: defaultRewardNameWithArticle });
   const items1 = [
-    hasOwnProperty(Text_Text.Text, obj5),
+    hasOwnProperty(Text_Text.Heading, obj5),
     hasOwnProperty(Text_Text.Text, {
       variant: "body-md/medium",
       style: tmp.title,
@@ -32,10 +32,10 @@ function QuestCollectibleRewardModalMessages(quest) {
   obj4.children = items1;
   return metroImportDefault(timestampProducer, obj4);
 }
-const QuestsExperimentLocations = fn(6078).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6051).QuestsExperimentLocations;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { title: { textAlign: "center", marginHorizontal: nativeDefault.space.PX_32 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -6,7 +6,7 @@ import _mod1711 from "../../../../../_runtime/metro/01711__.js";
 import ExternalPipDefault from "../../../external_pip/ExternalPip.android.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../../_runtime/06993_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/06966_LegacyBaseButton.js";
 import ContextMenu from "../../../../design/components/ContextMenu/native/ContextMenu.native.tsx";
 import ContextMenuConstants from "../../../../design/components/ContextMenu/native/ContextMenuConstants.native.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -99,8 +99,8 @@ function DockPressTargetGuard(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelModes = fn(11496).VoicePanelModes;
-const VoicePanelDockConstants = fn(11520);
+const VoicePanelModes = fn(11548).VoicePanelModes;
+const VoicePanelDockConstants = fn(11572);
 ({
   DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: closure_8,
   DOCK_PULL_SNAP_DISTANCE: closure_9,
@@ -113,7 +113,7 @@ const VoicePanelDockConstants = fn(11520);
   DOCK_PADDING_TOP,
   DOCK_ROW_HEIGHT,
 } = VoicePanelDockConstants);
-const GestureConstants = fn(11521);
+const GestureConstants = fn(11573);
 ({
   FLING_MIN_DISTANCE: map1,
   FLING_MIN_VELOCITY: closure_14,
@@ -124,7 +124,7 @@ const GestureConstants = fn(11521);
 } = GestureConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = {
   dock: { position: "absolute", top: 0, left: 0, paddingTop: DOCK_PADDING_TOP, zIndex: 10 },
   pressTarget: { position: "absolute", top: 0, left: 0, right: 0 },

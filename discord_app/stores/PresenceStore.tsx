@@ -5,7 +5,9 @@ import initializeDefault from "../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../Dispatcher.tsx";
 import _modDef1346 from "../../_runtime/metro/01346__.js";
 import ActivityTypes from "../../discord_common/js/shared/shared-constants/ActivityTypes.tsx";
+import conjurePresenceActivity from "../modules/conjure/presence/conjurePresenceActivity.tsx";
 import hasRichActivityDefault from "../modules/activities/utils/hasRichActivity.tsx";
+import ConjureGuildExperiment from "../modules/conjure/experiments/ConjureGuildExperiment.tsx";
 import AuthenticationStore from "AuthenticationStore.tsx";
 import UserStore from "UserStore.tsx";
 
@@ -21,7 +23,12 @@ function sortActivity(type, type2) {
       if (ActivityTypes.ActivityTypes.STREAMING !== type) {
         num2 = 0;
         if (ActivityTypes.ActivityTypes.PLAYING === type) {
-          num2 = 1;
+          let num3 = 1;
+          if (tmpResult.isConjurePresenceActivity(type2)) {
+            num3 = 0.5;
+          }
+          num2 = num3;
+          tmpResult = conjurePresenceActivity;
         }
       }
     }
@@ -34,33 +41,38 @@ function sortActivity(type, type2) {
       if (ActivityTypes.ActivityTypes.STREAMING !== type2) {
         num = 0;
         if (ActivityTypes.ActivityTypes.PLAYING === type2) {
-          num = 1;
+          let num4 = 1;
+          if (tmpResult2.isConjurePresenceActivity(type)) {
+            num4 = 0.5;
+          }
+          num = num4;
+          tmpResult2 = conjurePresenceActivity;
         }
       }
     }
   }
   let diff = num2 - num;
   if (!diff) {
-    let num3 = 0;
+    let num5 = 0;
     if (hasRichActivityDefault(type2)) {
-      num3 = 1;
+      num5 = 1;
     }
-    let num4 = 0;
+    let num6 = 0;
     if (hasRichActivityDefault(type)) {
-      num4 = 1;
-    }
-    diff = num3 - num4;
-  }
-  if (!diff) {
-    let num5 = type2.created_at;
-    if (num5 == null) {
-      num5 = 0;
-    }
-    let num6 = type.created_at;
-    if (num6 == null) {
-      num6 = 0;
+      num6 = 1;
     }
     diff = num5 - num6;
+  }
+  if (!diff) {
+    let num7 = type2.created_at;
+    if (num7 == null) {
+      num7 = 0;
+    }
+    let num8 = type.created_at;
+    if (num8 == null) {
+      num8 = 0;
+    }
+    diff = num7 - num8;
   }
   return diff;
 }
@@ -75,11 +87,13 @@ function filterPlayingActivities(arg0) {
     while (iter !== undefined) {
       let tmp4 = nextResult;
       if (nextResult.type === ActivityTypes.ActivityTypes.PLAYING) {
-        let arr = items1.push(tmp4);
-      } else {
-        let arr2 = items.push(tmp4);
+        let tmp5Result = conjurePresenceActivity;
+        if (!tmp5Result.isConjurePresenceActivity(tmp4)) {
+          let arr = items1.push(tmp4);
+        }
+        continue;
       }
-      continue;
+      let arr2 = items.push(tmp4);
     }
     if (items1.length <= 1) {
       return arg0;
@@ -406,6 +420,7 @@ const filteredActivities = {};
 let hiddenActivities = {};
 const clientStatuses = {};
 const activityMetadata = {};
+const weakMap = new WeakMap();
 const Store = initializeDefault.Store;
 class PresenceStore extends Store {}
 const prototype = PresenceStore.prototype;
@@ -464,23 +479,51 @@ prototype["getActivities"] = function getActivities(arg0) {
     tmp = null;
   }
   if (null == tmp) {
-    let tmp8 = filteredActivities[arg0];
-    if (tmp8 == null) {
-      tmp8 = closure_9;
+    let arr = filteredActivities[arg0];
+    if (arr == null) {
+      arr = closure_9;
     }
-    return tmp8;
-  } else {
-    let tmp4 = null;
-    if (null != presencesForGuilds[arg0]) {
-      tmp4 = tmp3[tmp];
-    }
-    if (null != tmp4) {
-      if (null != tmp4.activities) {
-        let tmp6 = filterPlayingActivities(tmp4.activities);
+    let tmp11 = arr;
+    if (arr.some(conjurePresenceActivity.isConjurePresenceActivity)) {
+      tmp11 = arr;
+      if (!tmp8Result.hasConjureGuildWithoutExposure("PresenceStore")) {
+        value = weakMap.get(arr);
+        if (null == value) {
+          const found = arr.filter((item) => !conjurePresenceActivity.isConjurePresenceActivity(item));
+          const result = weakMap.set(arr, found);
+          value = found;
+        }
+        tmp11 = value;
       }
-      return tmp6;
+      tmp8Result = ConjureGuildExperiment;
     }
-    tmp6 = closure_9;
+    return tmp11;
+  } else {
+    let tmp2 = null;
+    if (null != presencesForGuilds[arg0]) {
+      tmp2 = tmp16[tmp];
+    }
+    if (null != tmp2) {
+      if (null != tmp2.activities) {
+        const arr2 = filterPlayingActivities(tmp2.activities);
+        let tmp3 = arr2;
+        if (arr2.some(conjurePresenceActivity.isConjurePresenceActivity)) {
+          tmp3 = arr2;
+          if (!tmp18Result.hasConjureGuildWithoutExposure("PresenceStore")) {
+            let value2 = weakMap.get(arr2);
+            if (null == value2) {
+              const found1 = arr2.filter((item) => !conjurePresenceActivity.isConjurePresenceActivity(item));
+              const result1 = weakMap.set(arr2, found1);
+              value2 = found1;
+            }
+            tmp3 = value2;
+          }
+          tmp18Result = ConjureGuildExperiment;
+        }
+      }
+      return tmp3;
+    }
+    tmp3 = closure_9;
   }
 };
 prototype["getUnfilteredActivities"] = function getUnfilteredActivities(arg0) {
@@ -822,7 +865,7 @@ const presenceStore = new PresenceStore(DispatcherDefault, {
   },
 });
 const size = fn(2);
-const result = size.fileFinishedImporting("stores/PresenceStore.tsx");
+let result = size.fileFinishedImporting("stores/PresenceStore.tsx");
 
 export default presenceStore;
 export { sortActivity };

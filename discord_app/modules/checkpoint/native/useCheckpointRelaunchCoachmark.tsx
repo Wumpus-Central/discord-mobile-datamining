@@ -3,11 +3,11 @@ import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/useCheckpointRelaunchCoachmark.tsx");
 
-export const useIsCheckpointRelaunchCoachmarkEligible = fn(18786).useIsCheckpointRelaunchCoachmarkEligible;
+export const useIsCheckpointRelaunchCoachmarkEligible = fn(18553).useIsCheckpointRelaunchCoachmarkEligible;
 export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
   visibleContent = visibleContent.visibleContent;
   const markAsDismissed = visibleContent.markAsDismissed;
@@ -24,15 +24,15 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
       onButtonPress: null,
     };
     const intl = visibleContent(1113).intl;
-    obj.title = intl.string(markAsDismissed(3590).gY1STb);
+    obj.title = intl.string(markAsDismissed(3558).gY1STb);
     const intl2 = visibleContent(1113).intl;
-    obj.description = intl2.string(markAsDismissed(3590)["Vlu+rH"]);
-    obj.visible = closure_0 === visibleContent(5051).DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK;
+    obj.description = intl2.string(markAsDismissed(3558)["Vlu+rH"]);
+    obj.visible = closure_0 === visibleContent(5019).DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK;
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.USER_DISMISS);
     };
     const intl3 = visibleContent(1113).intl;
-    obj.buttonLabel = intl3.string(markAsDismissed(3590).e3fPDg);
+    obj.buttonLabel = intl3.string(markAsDismissed(3558).e3fPDg);
     closure_0 = asyncGeneratorStep(async () => {
       if (c2 === 2) {
         c2 = 3;
@@ -44,7 +44,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -61,7 +61,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
               v1 = 1;
               c2 = 1;
               const obj5 = {
-                value: tmp4(12435).openCheckpoint(tmp4(18786).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE),
+                value: tmp4(12487).openCheckpoint(tmp4(18553).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE),
                 done: false,
               };
               return obj5;
@@ -78,7 +78,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
               v1(constants.TAKE_ACTION);
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c2 = tmp;

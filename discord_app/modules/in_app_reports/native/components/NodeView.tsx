@@ -113,7 +113,7 @@ function ChildItem(child) {
   }
   if (stateFromStores) {
     const obj3 = { style: tmp.debugText, variant: "body-xs/normal", color: "text-muted", children: report_type };
-    stateFromStores = closure_16(tmp5(5736).Text, obj3);
+    stateFromStores = closure_16(tmp5(5707).Text, obj3);
   }
   obj2.children = stateFromStores;
   return closure_16(InAppReportsOptionRowDefault, obj2);
@@ -142,14 +142,14 @@ function NullComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const REMEDIATION_ELEMENT_TYPES = fn(8291).REMEDIATION_ELEMENT_TYPES;
-const IN_APP_REPORTS_NODE = fn(8289).IN_APP_REPORTS_NODE;
+const REMEDIATION_ELEMENT_TYPES = fn(8262).REMEDIATION_ELEMENT_TYPES;
+const IN_APP_REPORTS_NODE = fn(8260).IN_APP_REPORTS_NODE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, ChannelTypes: closure_14 } = Constants);
 const Permissions = fn(1082).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: {
     flex: 1,
@@ -285,7 +285,7 @@ export default function NodeView(node) {
   [tmp14, closure_13] = node.useState(false);
   [first, closure_15] = node.useState(false);
   [first1, closure_17] = node.useState(() => ({}));
-  [obj27.hasError, closure_18] = node.useState(false);
+  [obj30.hasError, closure_18] = node.useState(false);
   const items2 = [node, found, first1];
   const callback = node.useCallback((destination) => {
     const obj = { nodeRef: node.id, destination, multiSelect: null };
@@ -481,6 +481,9 @@ export default function NodeView(node) {
     ,
     ,
     ,
+    ,
+    ,
+    ,
   ];
   let tmp33Result = null;
   if (null != found1) {
@@ -488,190 +491,226 @@ export default function NodeView(node) {
     tmp33Result = tmp33(tmp34(tmp3[32]), obj6);
   }
   items8[3] = tmp33Result;
-  let tmp33Result15 = null != found2;
-  if (tmp33Result15) {
+  let tmp33Result18 = null != found2;
+  if (tmp33Result18) {
     const obj7 = { element: found2 };
-    tmp33Result15 = tmp33(tmp34(tmp3[33]), obj7);
+    tmp33Result18 = tmp33(tmp34(tmp3[33]), obj7);
   }
-  items8[4] = tmp33Result15;
+  items8[4] = tmp33Result18;
   const elements7 = node.elements;
   external_link = "message_preview";
-  let tmp33Result16 = null;
+  let tmp33Result19 = null;
   if (null != elements7.find((type) => type.type === skip)) {
     if ("message" !== reportType.name) {
       if ("first_dm" !== reportType.name) {
-        tmp33Result16 = null;
+        tmp33Result19 = null;
       }
     }
     const obj8 = { message: reportType.record };
-    tmp33Result16 = tmp33(tmp34(tmp3[34]), obj8);
+    tmp33Result19 = tmp33(tmp34(tmp3[34]), obj8);
   }
-  items8[5] = tmp33Result16;
+  items8[5] = tmp33Result19;
   const elements8 = node.elements;
   external_link = "user_preview";
-  let tmp33Result17 = null;
+  let tmp33Result20 = null;
   if (null != elements8.find((type) => type.type === skip)) {
-    tmp33Result17 = null;
+    tmp33Result20 = null;
     if ("user" === reportType.name) {
       const obj9 = { user: reportType.record };
-      tmp33Result17 = tmp33(tmp34(tmp3[35]), obj9);
+      tmp33Result20 = tmp33(tmp34(tmp3[35]), obj9);
     }
   }
-  items8[6] = tmp33Result17;
+  items8[6] = tmp33Result20;
   const elements9 = node.elements;
   external_link = "widget_preview";
-  let tmp33Result18 = null;
+  let tmp33Result21 = null;
   if (null != elements9.find((type) => type.type === skip)) {
-    tmp33Result18 = null;
+    tmp33Result21 = null;
     if ("widget" === reportType.name) {
       ({ widget: obj13.widget, user_id: obj13.userId } = reportType);
-      tmp33Result18 = tmp33(tmp34(tmp3[36]), { widget: null, userId: null });
+      tmp33Result21 = tmp33(tmp34(tmp3[36]), { widget: null, userId: null });
       const obj10 = { widget: null, userId: null };
     }
   }
-  items8[7] = tmp33Result18;
+  items8[7] = tmp33Result21;
   const elements10 = node.elements;
   external_link = "channel_preview";
-  let tmp33Result19 = null;
-  if (null != elements10.find((type) => type.type === skip)) {
-    tmp33Result19 = null;
-    if ("stage_channel" === reportType.name) {
-      const obj11 = { stageInstance: reportType.record };
-      tmp33Result19 = tmp33(tmp34(tmp3[37]), obj11);
-    }
-  }
-  items8[8] = tmp33Result19;
-  const elements11 = node.elements;
-  external_link = "guild_preview";
-  let tmp33Result20 = null;
-  if (null != elements11.find((type) => type.type === skip)) {
-    tmp33Result20 = null;
-    if ("guild" === reportType.name) {
-      const obj12 = { guild: reportType.record };
-      tmp33Result20 = tmp33(tmp34(tmp3[38]), obj12);
-    }
-  }
-  items8[9] = tmp33Result20;
-  const elements12 = node.elements;
-  external_link = "guild_scheduled_event_preview";
-  let tmp33Result21 = null;
-  if (null != elements12.find((type) => type.type === skip)) {
-    tmp33Result21 = null;
-    if ("guild_scheduled_event" === reportType.name) {
-      const obj14 = { event: reportType.record };
-      tmp33Result21 = tmp33(tmp34(tmp3[39]), obj14);
-    }
-  }
-  items8[10] = tmp33Result21;
-  const elements13 = node.elements;
-  external_link = "guild_discovery_preview";
   let tmp33Result22 = null;
-  if (null != elements13.find((type) => type.type === skip)) {
+  if (null != elements10.find((type) => type.type === skip)) {
     tmp33Result22 = null;
-    if ("guild_discovery" === reportType.name) {
-      const obj15 = { guild: reportType.record };
-      tmp33Result22 = tmp33(tmp34(tmp3[40]), obj15);
+    if ("voice_call" === reportType.name) {
+      const obj11 = { channel: reportType.record };
+      tmp33Result22 = tmp33(tmp34(tmp3[37]), obj11);
     }
   }
-  items8[11] = tmp33Result22;
-  const obj16 = { element: null, menuName: null, history: null };
+  items8[8] = tmp33Result22;
+  const elements11 = node.elements;
+  external_link = "channel_preview";
+  let tmp33Result23 = null;
+  if (null != elements11.find((type) => type.type === skip)) {
+    tmp33Result23 = null;
+    if ("stage_channel" === reportType.name) {
+      const obj12 = { stageInstance: reportType.record };
+      tmp33Result23 = tmp33(tmp34(tmp3[37]), obj12);
+    }
+  }
+  items8[9] = tmp33Result23;
+  const elements12 = node.elements;
+  external_link = "guild_preview";
+  let tmp33Result24 = null;
+  if (null != elements12.find((type) => type.type === skip)) {
+    tmp33Result24 = null;
+    if ("guild" === reportType.name) {
+      const obj14 = { guild: reportType.record };
+      tmp33Result24 = tmp33(tmp34(tmp3[38]), obj14);
+    }
+  }
+  items8[10] = tmp33Result24;
+  const elements13 = node.elements;
+  external_link = "guild_scheduled_event_preview";
+  let tmp33Result25 = null;
+  if (null != elements13.find((type) => type.type === skip)) {
+    tmp33Result25 = null;
+    if ("guild_scheduled_event" === reportType.name) {
+      const obj15 = { event: reportType.record };
+      tmp33Result25 = tmp33(tmp34(tmp3[39]), obj15);
+    }
+  }
+  items8[11] = tmp33Result25;
   const elements14 = node.elements;
+  external_link = "guild_discovery_preview";
+  let tmp33Result26 = null;
+  if (null != elements14.find((type) => type.type === skip)) {
+    tmp33Result26 = null;
+    if ("guild_discovery" === reportType.name) {
+      const obj16 = { guild: reportType.record };
+      tmp33Result26 = tmp33(tmp34(tmp3[40]), obj16);
+    }
+  }
+  items8[12] = tmp33Result26;
+  const elements15 = node.elements;
+  external_link = "info_rows";
+  let tmp33Result27 = null;
+  if (null != elements15.find((type) => type.type === skip)) {
+    const obj17 = { element: null };
+    const elements16 = node.elements;
+    external_link = "info_rows";
+    obj17.element = elements16.find((type) => type.type === skip);
+    tmp33Result27 = tmp33(tmp34(tmp3[41]), obj17);
+    const tmp34Result = tmp34(tmp3[41]);
+  }
+  items8[13] = tmp33Result27;
+  const obj18 = { element: null, menuName: null, history: null };
+  const elements17 = node.elements;
   external_link = "breadcrumbs";
   const tmp35 = navigation(ref[31]);
-  obj16.element = elements14.find((type) => type.type === skip);
-  obj16.menuName = reportType.name;
-  obj16.history = history;
-  items8[12] = first1(navigation(ref[41]), obj16);
+  obj18.element = elements17.find((type) => type.type === skip);
+  obj18.menuName = reportType.name;
+  obj18.history = history;
+  items8[14] = first1(navigation(ref[42]), obj18);
+  let tmp33Result28 = "voice_call" === reportType.name;
+  if (tmp33Result28) {
+    const obj19 = { channel: reportType.record, reportId, leaveCall: null, leaveGuild: null };
+    const elements18 = node.elements;
+    external_link = "leave_voice_call";
+    obj19.leaveCall = null != elements18.find((type) => type.type === skip);
+    const elements19 = node.elements;
+    external_link = "leave_guild";
+    obj19.leaveGuild = null != elements19.find((type) => type.type === skip);
+    tmp33Result28 = tmp33(tmp34(tmp3[43]), obj19);
+    const tmp34Result9 = tmp34(tmp3[43]);
+  }
+  items8[15] = tmp33Result28;
   let elements = node.elements;
-  let someResult = elements.some((type) => onNavigate.includes(type.type));
-  if (someResult) {
+  let tmp31Result = elements.some((type) => onNavigate.includes(type.type)) && "voice_call" !== reportType.name;
+  if (tmp31Result) {
     if (!tmp28) {
       const items9 = [tmp28, , , , ,];
       if (userIsTeen) {
-        const obj17 = { parents: activeLinkUsers };
-        userIsTeen = tmp33(tmp34(tmp3[44]), obj17);
+        const obj20 = { parents: activeLinkUsers };
+        userIsTeen = tmp33(tmp34(tmp3[46]), obj20);
       }
       items9[1] = userIsTeen;
-      const elements15 = node.elements;
+      const elements20 = node.elements;
       external_link = "block_users";
-      let tmp51 = null != elements15.find((type) => type.type === skip);
-      if (tmp51) {
-        let tmp52 = "message" === reportType.name;
-        if (!tmp52) {
-          tmp52 = "first_dm" === reportType.name;
+      let tmp56 = null != elements20.find((type) => type.type === skip);
+      if (tmp56) {
+        let tmp57 = "message" === reportType.name;
+        if (!tmp57) {
+          tmp57 = "first_dm" === reportType.name;
         }
-        if (!tmp52) {
-          tmp52 = "user" === reportType.name;
+        if (!tmp57) {
+          tmp57 = "user" === reportType.name;
         }
-        if (!tmp52) {
-          tmp52 = "report_to_mod_message" === reportType.name;
+        if (!tmp57) {
+          tmp57 = "report_to_mod_message" === reportType.name;
         }
-        tmp51 = tmp52;
+        tmp56 = tmp57;
       }
-      if (!tmp51) {
-        items9[2] = tmp51;
-        let tmp55 = !tmp28;
+      if (!tmp56) {
+        items9[2] = tmp56;
+        let tmp60 = !tmp28;
         if (!tmp28) {
-          const elements16 = node.elements;
+          const elements21 = node.elements;
           external_link = "mute_users";
-          tmp55 = null != elements16.find((type) => type.type === skip);
+          tmp60 = null != elements21.find((type) => type.type === skip);
         }
-        if (tmp55) {
-          let tmp56 = "message" === reportType.name;
-          if (!tmp56) {
-            tmp56 = "first_dm" === reportType.name;
+        if (tmp60) {
+          let tmp61 = "message" === reportType.name;
+          if (!tmp61) {
+            tmp61 = "first_dm" === reportType.name;
           }
-          if (!tmp56) {
-            tmp56 = "user" === reportType.name;
+          if (!tmp61) {
+            tmp61 = "user" === reportType.name;
           }
-          if (!tmp56) {
-            tmp56 = "report_to_mod_message" === reportType.name;
+          if (!tmp61) {
+            tmp61 = "report_to_mod_message" === reportType.name;
           }
-          tmp55 = tmp56;
+          tmp60 = tmp61;
         }
-        if (!tmp55) {
-          items9[3] = tmp55;
-          const elements17 = node.elements;
+        if (!tmp60) {
+          items9[3] = tmp60;
+          const elements22 = node.elements;
           external_link = "delete_message";
-          let callback2Result = null != elements17.find((type) => type.type === skip);
+          let callback2Result = null != elements22.find((type) => type.type === skip);
           if (callback2Result) {
-            let tmp60 = "message" === reportType.name;
-            if (!tmp60) {
-              tmp60 = "report_to_mod_message" === reportType.name;
+            let tmp65 = "message" === reportType.name;
+            if (!tmp65) {
+              tmp65 = "report_to_mod_message" === reportType.name;
             }
-            callback2Result = tmp60;
+            callback2Result = tmp65;
           }
           if (callback2Result) {
             callback2Result = callback2(reportType.record);
           }
           if (callback2Result) {
-            const obj18 = { message: reportType.record, reportId };
-            callback2Result = tmp33(tmp34(tmp3[47]), obj18);
+            const obj21 = { message: reportType.record, reportId };
+            callback2Result = tmp33(tmp34(tmp3[49]), obj21);
           }
           items9[4] = callback2Result;
-          const elements18 = node.elements;
+          const elements23 = node.elements;
           external_link = "leave_guild";
-          let tmp33Result23 = null != elements18.find((type) => type.type === skip);
-          if (tmp33Result23) {
-            tmp33Result23 = "guild" === reportType.name;
+          let tmp33Result29 = null != elements23.find((type) => type.type === skip);
+          if (tmp33Result29) {
+            tmp33Result29 = "guild" === reportType.name;
           }
-          if (tmp33Result23) {
-            const obj19 = { guild: reportType.record, reportId, addCallback: node.addOnCloseCallback };
-            tmp33Result23 = tmp33(tmp34(tmp3[48]), obj19);
+          if (tmp33Result29) {
+            const obj22 = { guild: reportType.record, reportId, addCallback: node.addOnCloseCallback };
+            tmp33Result29 = tmp33(tmp34(tmp3[50]), obj22);
           }
-          const obj20 = { children: null };
-          items9[5] = tmp33Result23;
-          obj20.children = items9;
-          someResult = tmp31(tmp47, obj20);
+          const obj23 = { children: null };
+          items9[5] = tmp33Result29;
+          obj23.children = items9;
+          tmp31Result = tmp31(tmp52, obj23);
         } else {
           if ("user" === reportType.name) {
             let author3 = reportType.record;
           } else {
             author3 = reportType.record.author;
           }
-          const obj21 = { user: author3, channelId: memo, reportId };
-          tmp33(tmp34(tmp3[46]), obj21);
-          const tmp34Result6 = tmp34(tmp3[46]);
+          const obj24 = { user: author3, channelId: memo, reportId };
+          tmp33(tmp34(tmp3[48]), obj24);
+          const tmp34Result10 = tmp34(tmp3[48]);
         }
       } else {
         if ("user" === reportType.name) {
@@ -679,9 +718,9 @@ export default function NodeView(node) {
         } else {
           author2 = reportType.record.author;
         }
-        const obj22 = { user: author2, channelId: memo, reportId };
-        tmp33(tmp34(tmp3[45]), obj22);
-        const tmp34Result7 = tmp34(tmp3[45]);
+        const obj25 = { user: author2, channelId: memo, reportId };
+        tmp33(tmp34(tmp3[47]), obj25);
+        const tmp34Result11 = tmp34(tmp3[47]);
       }
     } else {
       if ("user" === reportType.name) {
@@ -689,37 +728,37 @@ export default function NodeView(node) {
       } else {
         author = reportType.record.author;
       }
-      const obj23 = { user: author, channelId: memo, reportId };
-      tmp33(tmp34(tmp3[43]), obj23);
-      const tmp34Result8 = tmp34(tmp3[43]);
+      const obj26 = { user: author, channelId: memo, reportId };
+      tmp33(tmp34(tmp3[45]), obj26);
+      const tmp34Result12 = tmp34(tmp3[45]);
     }
   }
-  items8[13] = someResult;
-  const elements19 = node.elements;
+  items8[16] = tmp31Result;
+  const elements24 = node.elements;
   external_link = "settings_upsells";
-  let tmp33Result27 = null != elements19.find((type) => type.type === skip);
-  if (tmp33Result27) {
-    let tmp63 = "message" === reportType.name;
-    if (!tmp63) {
-      tmp63 = "report_to_mod_message" === reportType.name;
+  let tmp33Result33 = null != elements24.find((type) => type.type === skip);
+  if (tmp33Result33) {
+    let tmp68 = "message" === reportType.name;
+    if (!tmp68) {
+      tmp68 = "report_to_mod_message" === reportType.name;
     }
-    tmp33Result27 = tmp63;
+    tmp33Result33 = tmp68;
   }
-  if (tmp33Result27) {
-    tmp33Result27 = null != iarReportSettingsUpsells;
+  if (tmp33Result33) {
+    tmp33Result33 = null != iarReportSettingsUpsells;
   }
-  if (tmp33Result27) {
-    const obj24 = {
+  if (tmp33Result33) {
+    const obj27 = {
       settingsUpsells: iarReportSettingsUpsells,
       channelId: reportType.record.channel_id,
       reportId,
       reportType,
       reportSubType,
     };
-    tmp33Result27 = tmp33(tmp34(tmp3[49]), obj24);
+    tmp33Result33 = tmp33(tmp34(tmp3[51]), obj27);
   }
-  items8[14] = tmp33Result27;
-  items8[15] = first1(navigation(ref[50]), {
+  items8[17] = tmp33Result33;
+  items8[18] = first1(navigation(ref[52]), {
     element: found,
     state: first1,
     onPress(arg0, arg1) {
@@ -733,23 +772,23 @@ export default function NodeView(node) {
       closure_17(obj);
     },
   });
-  items8[16] = first1(ChildrenView, { node, onSelectChild: callback1, nodeMap });
-  const elements20 = node.elements;
+  items8[19] = first1(ChildrenView, { node, onSelectChild: callback1, nodeMap });
+  const elements25 = node.elements;
   external_link = "external_link";
-  let tmp33Result28 = null;
-  if (null != elements20.find((type) => type.type === skip)) {
-    const obj26 = { elements: null };
-    const elements21 = node.elements;
+  let tmp33Result34 = null;
+  if (null != elements25.find((type) => type.type === skip)) {
+    const obj29 = { elements: null };
+    const elements26 = node.elements;
     external_link = "external_link";
-    obj26.elements = elements21.filter((type) => type.type === external_link);
-    tmp33Result28 = tmp33(tmp34(tmp3[51]), obj26);
-    const tmp34Result9 = tmp34(tmp3[51]);
+    obj29.elements = elements26.filter((type) => type.type === external_link);
+    tmp33Result34 = tmp33(tmp34(tmp3[53]), obj29);
+    const tmp34Result13 = tmp34(tmp3[53]);
   }
-  items8[17] = tmp33Result28;
+  items8[20] = tmp33Result34;
   obj4.children = items8;
   const items10 = [closure_17(tmp32, obj4)];
-  const obj27 = { isModeratorReport: hasItem, disabled: null, button: null, hasError: null, onPress: null };
-  const obj25 = {
+  const obj30 = { isModeratorReport: hasItem, disabled: null, button: null, hasError: null, onPress: null };
+  const obj28 = {
     element: found,
     state: first1,
     onPress(arg0, arg1) {
@@ -763,21 +802,21 @@ export default function NodeView(node) {
       closure_17(obj);
     },
   };
-  const tmp34Result = navigation(ref[41]);
+  const tmp34Result8 = navigation(ref[42]);
   if (!tmp14) {
     let should_submit_data;
     if (found != null) {
       should_submit_data = found.should_submit_data;
     }
-    let tmp68 = true === should_submit_data;
-    if (tmp68) {
+    let tmp73 = true === should_submit_data;
+    if (tmp73) {
       const _Object = Object;
-      tmp68 = 0 === Object.keys(first1).length;
+      tmp73 = 0 === Object.keys(first1).length;
     }
   }
-  obj27.disabled = tmp14;
-  obj27.button = node.button;
-  obj27.onPress = function onPress(type) {
+  obj30.disabled = tmp14;
+  obj30.button = node.button;
+  obj30.onPress = function onPress(type) {
     type = type.type;
     if ("done" !== type) {
       if ("cancel" !== type) {
@@ -817,7 +856,7 @@ export default function NodeView(node) {
     }
     callback1(["", -1]);
   };
-  items10[1] = first1(navigation(ref[52]), obj27);
+  items10[1] = first1(navigation(ref[54]), obj30);
   rect.children = items10;
   return closure_17(external_link(ref[30]).SafeAreaPaddingView, rect);
 }

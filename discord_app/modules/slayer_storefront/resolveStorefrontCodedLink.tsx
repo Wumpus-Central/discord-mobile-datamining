@@ -9,9 +9,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/slayer_storefront/resolveStorefrontCodedLink.tsx");
 
 export default function resolveStorefrontCodedLink(arg0, code) {
-  const result = obj3(5857).parseStorefrontCodedLink(code);
+  const result = obj3(5828).parseStorefrontCodedLink(code);
   if (null != result) {
-    if (arg0 === tmp(5837).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
+    if (arg0 === tmp(5808).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
       let obj2 = { type: "application", applicationId: result.scopeId };
       obj3 = obj2;
     } else {
@@ -38,7 +38,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -55,12 +55,12 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     c1 = 2;
                     v3 = 1;
                     const obj6 = {
-                      value: v3(10266).fetchSocialLayerStorefrontForApplication(tmp14.applicationId, { eager: false }),
+                      value: v3(10316).fetchSocialLayerStorefrontForApplication(tmp14.applicationId, { eager: false }),
                       done: false,
                     };
                     return obj6;
                   } else {
-                    obj3 = v3(10266);
+                    obj3 = v3(10316);
                     c1 = 1;
                     v3 = 1;
                     const obj7 = {
@@ -88,7 +88,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     return obj;
                   }
                   v3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp9) {
                 v3 = tmp;
@@ -98,7 +98,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
           });
           if (!set.has(combined)) {
             set.add(combined);
-            const result1 = tmp(20419).queueMessageLinkFetch(
+            const result1 = tmp(12910).queueMessageLinkFetch(
               asyncGeneratorStep(async () => {
                 if (c4 === 2) {
                   c4 = 3;
@@ -110,7 +110,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -148,7 +148,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                       c3 = 0;
                       set.delete(closure_128_0);
                       c4 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp23) {
                     closure_2 = tmp23;
@@ -162,20 +162,20 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 }
               }),
             );
-            const tmpResult6 = tmp(20419);
+            const tmpResult6 = tmp(12910);
           }
         }
-        tmpResult5 = tmp(11717);
+        tmpResult5 = tmp(11769);
       }
-      tmpResult = tmp(11716);
+      tmpResult = tmp(11768);
     } else {
       const skuId = _slicedToArray(result.skuIds, 1)[0];
       if (!tmp4) {
-        const obj5 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10267)().withGoogleSkuIds };
+        const obj5 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10317)().withGoogleSkuIds };
         skuId(572).dispatch(obj5);
         let obj4 = skuId(572);
         items = [skuId];
-        const storefrontCodedLink = tmp(5857).makeStorefrontCodedLink(items, result.scopeId);
+        const storefrontCodedLink = tmp(5828).makeStorefrontCodedLink(items, result.scopeId);
         closure_129_0 = storefrontCodedLink;
         closure_129_1 = asyncGeneratorStep(async () => {
           if (v3 === 2) {
@@ -188,7 +188,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -245,7 +245,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   return obj;
                 }
                 v3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp9) {
               v3 = tmp;
@@ -255,7 +255,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
         });
         if (!set.has(storefrontCodedLink)) {
           set.add(storefrontCodedLink);
-          const result2 = tmp(20419).queueMessageLinkFetch(
+          const result2 = tmp(12910).queueMessageLinkFetch(
             asyncGeneratorStep(async () => {
               if (c4 === 2) {
                 c4 = 3;
@@ -267,7 +267,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -305,7 +305,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     c3 = 0;
                     set.delete(closure_128_0);
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp23) {
                   closure_2 = tmp23;
@@ -319,12 +319,12 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               }
             }),
           );
-          const tmpResult8 = tmp(20419);
+          const tmpResult8 = tmp(12910);
         }
-        const tmpResult7 = tmp(5857);
+        const tmpResult7 = tmp(5828);
       }
       tmp4 = null != SKUStore.get(skuId) || SKUStore.isFetching(skuId) || SKUStore.didFetchingSkuFail(skuId);
     }
   }
-  let obj = obj3(5857);
+  let obj = obj3(5828);
 }

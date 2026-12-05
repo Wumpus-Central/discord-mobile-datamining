@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/server_share/native/openConjureMakePersonalAlert.tsx
-import _modDef4370 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4338 from "../../intl/ConjureUntranslated.messages.js";
 import useAlertStore from "../../../../design/components/AlertModal/native/useAlertStore.native.tsx";
 import useConjureMakePersonalDefault from "../useConjureMakePersonal.tsx";
 import ConjureChangeListDefault from "ConjureChangeList.tsx";
@@ -19,7 +19,7 @@ function ConjureMakePersonalAlert(project) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -54,12 +54,12 @@ function ConjureMakePersonalAlert(project) {
             const error = new Error("make personal failed");
             throw error;
           } else {
-            tmp5(5645).hideAllActionSheets();
-            const obj = tmp5(5645);
+            tmp5(5616).hideAllActionSheets();
+            const obj = tmp5(5616);
             const obj7 = { text: closure_128_0, variant: "success" };
-            tmp5(5925).open("CONJURE_MADE_PERSONAL", obj7);
+            tmp5(5898).open("CONJURE_MADE_PERSONAL", obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp19) {
@@ -74,12 +74,12 @@ function ConjureMakePersonalAlert(project) {
   ({ appName, rows } = tmp3);
   let obj = { title: null, extraContent: null, actions: null };
   const intl = require("util").intl;
-  obj.title = intl.formatToPlainString(_modDef4370.cAxBIL, { app: appName });
+  obj.title = intl.formatToPlainString(_modDef4338.cAxBIL, { app: appName });
   items = [closure_4(ConjureChangeListDefault, { rows }), ,];
   let tmp4Result = null;
   if (null != keptChannels) {
     const obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = closure_4(tmp5(5736).Text, obj2);
+    tmp4Result = closure_4(tmp5(5707).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
@@ -90,14 +90,14 @@ function ConjureMakePersonalAlert(project) {
       accessibilityRole: "alert",
       children: error,
     };
-    tmp4Result2 = closure_4(tmp5(5736).Text, obj3);
+    tmp4Result2 = closure_4(tmp5(5707).Text, obj3);
   }
   items[2] = tmp4Result2;
   obj.extraContent = closure_5(require("Stack/Stack").Stack, { spacing: 12, children: items });
   let obj4 = { children: null };
   let obj5 = { variant: "destructive", text: null, onPress: null };
   const intl2 = tmp5(1113).intl;
-  obj5.text = intl2.string(_modDef4370.ErhKil);
+  obj5.text = intl2.string(_modDef4338.ErhKil);
   obj5.onPress = function submit() {
     const self = this;
     const apply = closure_1.apply;

@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/glow/native/ConjureDither.android.tsx
 import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
-import inlineStyles from "../../../../../_runtime/08071_inlineStyles.js";
-import _mod19291 from "../../../../../_runtime/metro/19291__.js";
+import inlineStyles from "../../../../../_runtime/08040_inlineStyles.js";
+import _mod19059 from "../../../../../_runtime/metro/19059__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -31,9 +31,9 @@ function BandPicture(width) {
     const size = {
       x: item.x,
       y: item.y,
-      width: _mod19291.CELL,
-      height: _mod19291.CELL,
-      rx: _mod19291.CORNER,
+      width: _mod19059.CELL,
+      height: _mod19059.CELL,
+      rx: _mod19059.CORNER,
       fill,
       fillOpacity,
     };
@@ -55,10 +55,10 @@ function BandPicture(width) {
   items[2] = BLOBS.map((peak, index) => {
     const obj = { id: "blob-" + combined + "-" + index, children: null };
     const obj2 = { offset: null, stopColor: "#fff", stopOpacity: 1 };
-    const obj3 = _mod19291;
+    const obj3 = _mod19059;
     ({ peak, radius } = peak);
-    const blobReachResult = _mod19291.blobReach(peak, radius, closure_5 + _mod19291.FADE_HALF);
-    obj2.offset = obj3.isoStop(blobReachResult, _mod19291.blobReach(peak.peak, peak.radius, bound));
+    const blobReachResult = _mod19059.blobReach(peak, radius, closure_5 + _mod19059.FADE_HALF);
+    obj2.offset = obj3.isoStop(blobReachResult, _mod19059.blobReach(peak.peak, peak.radius, bound));
     items = [
       timestampProducer(inlineStyles.Stop, obj2),
       timestampProducer(inlineStyles.Stop, { offset: 1, stopColor: "#fff", stopOpacity: 0 }),
@@ -84,7 +84,7 @@ function BandPicture(width) {
   const items2 = [tmp9Result];
   const BLOBS1 = tmp(tmp2[3]).BLOBS;
   items2[1] = BLOBS1.map((peak, index) => {
-    const blobReachResult = _mod19291.blobReach(peak.peak, peak.radius, bound);
+    const blobReachResult = _mod19059.blobReach(peak.peak, peak.radius, bound);
     if (blobReachResult <= 0) {
       return null;
     } else {
@@ -225,7 +225,7 @@ export default function ConjureDither(width) {
   let tmp18 = null;
   if (width > 0) {
     const obj3 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: null };
-    const LEVELS = tmp(19291).LEVELS;
+    const LEVELS = tmp(19059).LEVELS;
     obj3.children = LEVELS.map((item, index) =>
       items.map((item, state) => {
         items = [React4.absoluteFill];

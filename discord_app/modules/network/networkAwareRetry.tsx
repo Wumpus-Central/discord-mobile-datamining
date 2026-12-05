@@ -15,7 +15,7 @@ let closure_4 = async function _waitUntilOnline(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -172,7 +172,7 @@ export default function networkAwareRetry(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -236,7 +236,7 @@ export default function networkAwareRetry(arg0) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp22) {
         c4 = tmp;

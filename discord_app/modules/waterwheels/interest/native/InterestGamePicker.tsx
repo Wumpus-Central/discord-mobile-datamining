@@ -1,71 +1,61 @@
 // discord_app/modules/waterwheels/interest/native/InterestGamePicker.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import _modDef2712 from "../../Waterwheels.messages.js";
+import _mod1711 from "../../../../../_runtime/metro/01711__.js";
+import _modDef2682 from "../../Waterwheels.messages.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import useBackPressHandlerDefault from "../../../routing/native/useBackPressHandler.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import ToastActionCreatorsDefault from "../../../toast/native/ToastActionCreators.tsx";
-import timingPresets from "../../../../design/animation/reanimated/timing/timingPresets.tsx";
 import GameAutocompleteUtils from "../../../games/autocomplete/GameAutocompleteUtils.tsx";
 import useKeyboardIsOpen from "../../../keyboard/native/useKeyboardIsOpen.tsx";
 import useGame2 from "../../../games/hooks/useGame.tsx";
 import useGameRecordsDefault from "../../../games/hooks/useGameRecords.tsx";
 import InterestPickerPerformance from "InterestPickerPerformance.tsx";
-import InterestTileEdgeDefault from "InterestTileEdge.tsx";
-import GameCoverDefault from "../../native/GameCover.tsx";
 import useInterestGameSearchDefault from "useInterestGameSearch.tsx";
 import InterestReviewGamesSheetDefault from "InterestReviewGamesSheet.tsx";
+import InterestGameTileDefault from "InterestGameTile.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 import GameStore from "../../../games/GameStore.tsx";
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
 const useKeyboardIsOpenDefault = useKeyboardIsOpen;
 
 require = fn;
 get_ActivityIndicator = fn(17);
+({ Keyboard: hasOwnProperty, PixelRatio: closure_6, View: metroImportDefault } = get_ActivityIndicator);
+const InterestGamePickerConstants = fn(18419);
 ({
-  Keyboard: hasOwnProperty,
-  PixelRatio: closure_6,
-  Pressable: metroImportDefault,
-  View: closure_8,
-} = get_ActivityIndicator);
-const InterestGamePickerConstants = fn(18337);
-({
-  FIRST_RUN_TRAY_ENTER: closure_11,
-  FIRST_RUN_TRAY_EXIT: closure_12,
-  FOOTER_BORDER_WIDTH: map1,
-  GRID_COLUMNS: closure_14,
-  GRID_GAP: closure_15,
-  MAX_SELECTIONS: closure_16,
-  MIN_SELECTIONS: closure_17,
-  SCREEN_HORIZONTAL_PADDING: closure_18,
-  GRID_SELECTED_BORDER_WIDTH: closure_19,
-  GRID_SELECTED_GAP_WIDTH: closure_20,
-  TILE_ASPECT_RATIO: closure_21,
-  TRAY_ENTER_MS: closure_22,
-  TRAY_EXIT_MS: closure_23,
+  FIRST_RUN_TRAY_ENTER: closure_10,
+  FIRST_RUN_TRAY_EXIT: closure_11,
+  FOOTER_BORDER_WIDTH: closure_12,
+  GRID_COLUMNS: map1,
+  GRID_GAP: closure_14,
+  MAX_SELECTIONS: closure_15,
+  MIN_SELECTIONS: closure_16,
+  SCREEN_HORIZONTAL_PADDING: closure_17,
+  INTEREST_GAME_TRAY_HEIGHT: closure_18,
+  TILE_ASPECT_RATIO: closure_19,
 } = InterestGamePickerConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
-({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
-let c28 = "waterwheels-interest-review-games";
-const createStyles = fn(5218);
-let closure_29 = createStyles.createStyles((borderRadius, minWidth) => {
+({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
+let c23 = "waterwheels-interest-review-games";
+const createStyles = fn(5186);
+let closure_24 = createStyles.createStyles((borderRadius, minWidth) => {
   const obj = {
     screen: { flex: 1 },
     body: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },
     header: null,
     skip: null,
+    cancel: null,
     content: null,
     empty: null,
     intro: null,
@@ -78,21 +68,20 @@ let closure_29 = createStyles.createStyles((borderRadius, minWidth) => {
     grid: null,
     gridRow: null,
     tileWrapper: null,
-    tile: null,
-    selected: null,
-    selectedInner: null,
     status: null,
     footerPosition: null,
     footer: null,
     footerContent: null,
+    fade: null,
     fan: null,
+    centeredFan: null,
     footerActions: null,
     nextButton: null,
   };
   const obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
   obj.header = {
     height: nativeDefault.space.PX_64,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     paddingVertical: nativeDefault.space.PX_4,
     flexDirection: "row",
     alignItems: "center",
@@ -100,115 +89,78 @@ let closure_29 = createStyles.createStyles((borderRadius, minWidth) => {
   };
   const obj3 = {
     height: nativeDefault.space.PX_64,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     paddingVertical: nativeDefault.space.PX_4,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
   };
   obj.skip = { color: nativeDefault.colors.TEXT_BRAND };
-  obj.content = { flexGrow: 1 };
   const obj4 = { color: nativeDefault.colors.TEXT_BRAND };
+  obj.cancel = { color: nativeDefault.colors.TEXT_MUTED };
+  obj.content = { flexGrow: 1 };
+  const obj5 = { color: nativeDefault.colors.TEXT_MUTED };
   obj.empty = {
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     gap: nativeDefault.space.PX_4,
   };
-  const obj5 = {
+  const obj6 = {
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     gap: nativeDefault.space.PX_4,
   };
   obj.intro = {
     flexShrink: 0,
     alignItems: "center",
     gap: nativeDefault.space.PX_4,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     paddingTop: nativeDefault.space.PX_12,
     paddingBottom: nativeDefault.space.PX_16,
   };
   obj.subtitle = { textAlign: "center" };
-  const obj6 = {
+  const obj7 = {
     flexShrink: 0,
     alignItems: "center",
     gap: nativeDefault.space.PX_4,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     paddingTop: nativeDefault.space.PX_12,
     paddingBottom: nativeDefault.space.PX_16,
   };
-  obj.search = { flexShrink: 0, paddingHorizontal: left, paddingTop: 0, paddingBottom: nativeDefault.space.PX_16 };
-  const obj7 = { flexShrink: 0, paddingHorizontal: left, paddingTop: 0, paddingBottom: nativeDefault.space.PX_16 };
+  obj.search = { flexShrink: 0, paddingHorizontal: right, paddingTop: 0, paddingBottom: nativeDefault.space.PX_16 };
+  const obj8 = { flexShrink: 0, paddingHorizontal: right, paddingTop: 0, paddingBottom: nativeDefault.space.PX_16 };
   obj.searchField = {
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
     borderRadius: nativeDefault.radii.md,
   };
-  obj.navLeading = { minWidth, flexShrink: 0 };
+  obj.navLeading = { minWidth, flexShrink: 0, alignItems: "flex-start" };
   obj.navTitle = { flex: 1, alignSelf: "stretch", justifyContent: "center", minWidth: 0 };
   obj.navActions = { minWidth, flexShrink: 0, alignItems: "flex-end" };
-  obj.grid = { gap, paddingHorizontal: left, paddingTop: 0 };
+  obj.grid = { gap, paddingHorizontal: right, paddingTop: 0 };
   obj.gridRow = { flexDirection: "row" };
   obj.tileWrapper = { borderRadius };
-  const obj8 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.md };
-  const obj9 = { gap, paddingHorizontal: left, paddingTop: 0 };
-  obj.tile = {
-    flex: 1,
-    overflow: "hidden",
-    borderRadius,
-    backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
-  };
-  const obj10 = {
-    flex: 1,
-    overflow: "hidden",
-    borderRadius,
-    backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
-  };
-  obj.selected = {
-    position: "absolute",
-    inset: 0,
-    borderWidth: inset,
-    borderRadius,
-    borderColor: nativeDefault.colors.BACKGROUND_BRAND,
-  };
-  const obj11 = {
-    position: "absolute",
-    inset: 0,
-    borderWidth: inset,
-    borderRadius,
-    borderColor: nativeDefault.colors.BACKGROUND_BRAND,
-  };
-  obj.selectedInner = {
-    position: "absolute",
-    inset,
-    borderWidth,
-    borderRadius: Math.max(0, borderRadius - inset),
-    borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
-  };
-  const obj12 = {
-    position: "absolute",
-    inset,
-    borderWidth,
-    borderRadius: Math.max(0, borderRadius - inset),
-    borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
-  };
+  const obj10 = { gap, paddingHorizontal: right, paddingTop: 0 };
+  const obj11 = { borderRadius };
+  const obj9 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.md };
   obj.status = {
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
     gap: nativeDefault.space.PX_8,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
   };
   obj.footerPosition = { position: "absolute", bottom: 0, left: 0, right: 0 };
   obj.footer = { paddingTop: 64 };
-  const obj13 = {
+  const obj12 = {
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
     gap: nativeDefault.space.PX_8,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
   };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_TOP_HIGH);
   obj.footerContent = {
@@ -217,223 +169,36 @@ let closure_29 = createStyles.createStyles((borderRadius, minWidth) => {
     justifyContent: "flex-end",
     borderTopWidth,
     borderTopColor: nativeDefault.colors.BORDER_SUBTLE,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     paddingTop: nativeDefault.space.PX_12,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
   };
-  obj.fan = { position: "absolute", left, width: "50%", maxWidth: 200 };
-  const obj14 = {
+  obj.fade = { position: "absolute", bottom: 0, left: 0, right: 0 };
+  obj.fan = { position: "absolute", left: right, width: "50%", maxWidth: 200 };
+  obj.centeredFan = { position: "absolute", left: right, right };
+  const obj13 = {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "flex-end",
     borderTopWidth,
     borderTopColor: nativeDefault.colors.BORDER_SUBTLE,
-    paddingHorizontal: left,
+    paddingHorizontal: right,
     paddingTop: nativeDefault.space.PX_12,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST,
   };
   obj.footerActions = { flexShrink: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_16 };
-  const obj15 = { flexShrink: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_16 };
+  const obj14 = { flexShrink: 0, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_16 };
   obj.nextButton = { minWidth: nativeDefault.space.PX_96 + nativeDefault.space.PX_16 };
   return obj;
 });
-let closure_30 = {
-  code: "(function InterestGamePickerTsx1(){let[selected,depth]=this.__closure;return{opacity:selected?0:1-Math.min(1,Math.max(0,depth.get())/0.2)};})",
+let closure_25 = {
+  code: "(function InterestGamePickerTsx1(generation){let[catalogScrollGeneration,scrollTo,scrollRef,scrollY]=this.__closure;catalogScrollGeneration.set(generation);scrollTo(scrollRef,0,0,false);scrollY.set(0);})",
 };
-let closure_31 = {
-  code: "(function InterestGamePickerTsx2(){let[reduceMotion,TILE_PRESSED_SCALE,depth,selectionScale]=this.__closure;return{transform:[{scale:reduceMotion?1:(1-(1-TILE_PRESSED_SCALE)*depth.get())*selectionScale.get()}]};})",
+let closure_26 = {
+  code: "(function InterestGamePickerTsx2(){let[reduceMotion,allowEmptySelection,trayProgress,footerHeight,footerInset,tokens]=this.__closure;return{opacity:reduceMotion||allowEmptySelection?trayProgress.get():1,transform:[{translateY:reduceMotion||allowEmptySelection?0:(1-trayProgress.get())*(footerHeight>0?footerInset:tokens.space.PX_128)}]};})",
 };
-let closure_32 = {
-  code: "(function InterestGamePickerTsx3(){let[unavailable,reduceMotion,withTiming,timingFast]=this.__closure;const opacity=unavailable?0.4:1;return{opacity:reduceMotion?opacity:withTiming(opacity,timingFast)};})",
-};
-let closure_33 = noop.memo(function StaticInterestGameTile(game) {
-  game = game.game;
-  _require = game;
-  ({ width, selected } = game);
-  const unavailable = game.unavailable;
-  dependencyMap = unavailable;
-  const reduceMotion = game.reduceMotion;
-  c3 = reduceMotion;
-  ({ styles, onPress: noop } = game);
-  ({ performanceTracker, gridPosition, radius } = game);
-  const context = noop.useContext(require("InterestGridReveal").InterestGridReadyContext);
-  items = [game.id, context];
-  const callback = noop.useCallback(() => context(_undefined.id), items);
-  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
-  let obj = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(1);
-  const ref = noop.useRef(selected);
-  const items1 = [reduceMotion, selected, sharedValue1];
-  const effect = noop.useEffect(() => {
-    current = !current;
-    if (current) {
-      current = ref.current;
-    }
-    if (!current) {
-      current = c3;
-    }
-    if (!current) {
-      const obj = _mod1658;
-      const withTimingResult = timing_timing.withTiming(1.02, timingPresets.timingFast);
-      const result = sharedValue1.set(
-        obj.withSequence(withTimingResult, timing_timing.withTiming(1, timingPresets.timingFast)),
-      );
-    }
-    ref.current = current;
-  }, items1);
-  let obj2 = require("../../../../../_runtime/metro/01658__.js");
-  const items2 = [closure_30, selected, sharedValue];
-  _require = undefined;
-  importDefault = undefined;
-  [tmp8, tmp9, tmp10] = items2;
-  class InterestGamePickerTsx1 {
-    constructor() {
-      opacity = 0;
-      if (!closure_0) {
-        tmp = globalThis;
-        _Math = Math;
-        _Math2 = Math;
-        tmp2 = closure_1;
-        num2 = 0.2;
-        num3 = 1;
-        opacity = 1 - Math.min(1, Math.max(0, closure_1.get()) / 0.2);
-      }
-      return { opacity };
-    }
-  }
-  const items3 = [tmp9, tmp10];
-  InterestGamePickerTsx1.__closure = items3;
-  InterestGamePickerTsx1.__workletHash = 14342270959027;
-  InterestGamePickerTsx1.__initData = tmp8;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(InterestGamePickerTsx1);
-  let obj3 = require("../../../../../_runtime/metro/01658__.js");
-  const items4 = [closure_31, reduceMotion, 0.98, sharedValue, sharedValue1];
-  _require = undefined;
-  importDefault = undefined;
-  dependencyMap = undefined;
-  c3 = undefined;
-  [tmp12, tmp13, tmp14, tmp15, tmp16] = items4;
-  class InterestGamePickerTsx2 {
-    constructor() {
-      num = 1;
-      if (!closure_0) {
-        tmp = closure_1;
-        tmp3 = closure_2;
-        diff = 1 - closure_1;
-        tmp5 = closure_3;
-        result = diff * closure_2.get();
-        num = (1 - result) * closure_3.get();
-      }
-      obj = { transform: null };
-      items = [];
-      items[0] = { scale: num };
-      obj.transform = items;
-      return obj;
-    }
-  }
-  const items5 = [tmp13, tmp14, tmp15, tmp16];
-  InterestGamePickerTsx2.__closure = items5;
-  InterestGamePickerTsx2.__workletHash = 6196820908735;
-  InterestGamePickerTsx2.__initData = tmp12;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(InterestGamePickerTsx2);
-  const tmpResult = require("../../../../../_runtime/metro/01658__.js");
-  const items6 = [
-    closure_32,
-    unavailable,
-    reduceMotion,
-    require("timing/timing").withTiming,
-    require("timingPresets").timingFast,
-  ];
-  _require = undefined;
-  importDefault = undefined;
-  dependencyMap = undefined;
-  c3 = undefined;
-  [tmp18, tmp19, tmp20, tmp21, tmp22] = items6;
-  class InterestGamePickerTsx3 {
-    constructor() {
-      num = 1;
-      if (closure_0) {
-        num = 0.4;
-      }
-      opacity = num;
-      if (!closure_1) {
-        tmp2 = closure_2;
-        tmp3 = closure_3;
-        opacity = closure_2(num, closure_3);
-      }
-      return { opacity };
-    }
-  }
-  const items7 = [tmp19, tmp20, tmp21, tmp22];
-  InterestGamePickerTsx3.__closure = items7;
-  InterestGamePickerTsx3.__workletHash = 3898940419441;
-  InterestGamePickerTsx3.__initData = tmp18;
-  const obj4 = {
-    accessibilityLabel: game.name,
-    accessibilityRole: "button",
-    accessibilityState: { disabled: unavailable, selected },
-    accessibilityHint: null,
-    onPress: null,
-    onPressIn: null,
-    onPressOut: null,
-    style: null,
-    children: null,
-  };
-  let formatToPlainStringResult;
-  const animatedStyle2 = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(InterestGamePickerTsx3);
-  if (unavailable) {
-    const intl = tmp(1113).intl;
-    const obj5 = { count: max, max };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef2712.v9v0uY, obj5);
-  }
-  obj4.accessibilityHint = formatToPlainStringResult;
-  obj4.onPress = function onPress() {
-    return noop(_undefined.id);
-  };
-  obj4.onPressIn = function onPressIn() {
-    if (!c2) {
-      const result = sharedValue.set(timing_timing.withTiming(1, timingPresets.timingFast));
-    }
-  };
-  obj4.onPressOut = function onPressOut() {
-    return sharedValue.set(timing_timing.withTiming(0, timingPresets.timingFast));
-  };
-  const items8 = [styles.tileWrapper];
-  const size = { width, height: sharedValue.roundToNearestPixel(width / closure_21) };
-  items8[1] = size;
-  obj4.style = items8;
-  const obj6 = { style: null, children: null };
-  const items9 = [styles.screen, animatedStyle1];
-  obj6.style = items9;
-  const obj7 = { style: styles.tile, children: null };
-  const obj8 = {
-    style: null,
-    children: closure_25(GameCoverDefault, { game, width, performanceTracker, gridPosition, onReady: callback }),
-  };
-  const items10 = [styles.screen, animatedStyle2];
-  obj8.style = items10;
-  const items11 = [
-    closure_25(_modDef1658.View, obj8),
-    closure_25(InterestTileEdgeDefault, { radius, style: animatedStyle }),
-  ];
-  obj7.children = items11;
-  const items12 = [closure_26(ref, obj7)];
-  if (selected) {
-    const obj9 = { children: null };
-    const obj10 = { pointerEvents: "none", style: styles.selected };
-    const items13 = [closure_25(tmp30, obj10)];
-    const obj11 = { pointerEvents: "none", style: styles.selectedInner };
-    items13[1] = closure_25(tmp30, obj11);
-    obj9.children = items13;
-    selected = closure_26(closure_27, obj9);
-  }
-  items12[1] = selected;
-  obj6.children = items12;
-  obj4.children = closure_26(_modDef1658.View, obj6);
-  return closure_25(sharedValue1, obj4);
-});
-let closure_34 = {
-  code: "(function InterestGamePickerTsx4(){let[reduceMotion,trayProgress,footerHeight,footerInset,tokens]=this.__closure;return{opacity:reduceMotion?trayProgress.get():1,transform:[{translateY:reduceMotion?0:(1-trayProgress.get())*(footerHeight>0?footerInset:tokens.space.PX_128)}]};})",
+let closure_27 = {
+  code: "(function InterestGamePickerTsx3(){let[trayProgress]=this.__closure;return{opacity:trayProgress.get()};})",
 };
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGamePicker.tsx");
@@ -444,7 +209,7 @@ export default function InterestGamePicker(catalog) {
   ({ performanceContext: c1, title, minSelection } = catalog);
   ({ onRowSeen, subtitle } = catalog);
   if (minSelection === undefined) {
-    minSelection = ref;
+    minSelection = closure_16;
   }
   const onContinue = catalog.onContinue;
   dependencyMap = onContinue;
@@ -459,80 +224,53 @@ export default function InterestGamePicker(catalog) {
   if (flag === undefined) {
     flag = false;
   }
+  c5 = flag;
   const onGameToggle = catalog.onGameToggle;
   const onSearch = catalog.onSearch;
+  c10 = undefined;
   first1 = undefined;
-  closure_13 = undefined;
+  closure_14 = undefined;
   first2 = undefined;
-  closure_15 = undefined;
-  c16 = undefined;
+  closure_16 = undefined;
+  c17 = undefined;
   first3 = undefined;
-  closure_20 = undefined;
-  c22 = undefined;
+  closure_21 = undefined;
   c23 = undefined;
-  let ref6;
+  let ref1;
   let stateFromStores;
   let roundToNearestPixelResult1;
-  c39 = undefined;
-  closure_40 = undefined;
+  c36 = undefined;
+  closure_37 = undefined;
   let results;
   let error;
   let onSelect;
-  closure_45 = undefined;
-  closure_46 = undefined;
-  closure_47 = undefined;
-  closure_48 = undefined;
+  closure_42 = undefined;
+  closure_43 = undefined;
+  closure_44 = undefined;
   let memo;
   let stateFromStores2;
   let memo2;
   let memo4;
-  let arr19;
+  let memo3;
   let memo5;
   let stateFromStores1;
-  closure_57 = undefined;
+  closure_53 = undefined;
   let stateFromStoresArray;
   let memo6;
   let memo7;
-  closure_61 = undefined;
-  closure_62 = undefined;
+  closure_57 = undefined;
+  closure_58 = undefined;
   let sum1;
   let first4;
-  c65 = undefined;
-  let sum2;
-  closure_67 = undefined;
+  closure_61 = undefined;
+  closure_62 = undefined;
   let scrollY;
-  let sharedValue;
+  let sharedValue1;
   let result1;
-  closure_74 = undefined;
-  closure_75 = undefined;
-  closure_76 = undefined;
+  closure_68 = undefined;
+  closure_69 = undefined;
+  closure_70 = undefined;
   let onRemove;
-  function restoreTrendingScroll() {
-    const current = ref4.current;
-    if (closure_46) {
-      if (null != current) {
-        if (null != ref5.current) {
-          if (null != key.current) {
-            if (ref6.current > 0) {
-              if (null != ref2.current) {
-                const _Math = Math;
-                const _Math2 = Math;
-                const bound = Math.min(current, Math.max(0, tmp4.current + tmp3.current + sum2 - ref6.current));
-                const current2 = tmp6.current;
-                const obj = { y: bound, animated: false };
-                current2.scrollTo(obj);
-                const result = scrollY.set(bound);
-                closure_67.onScroll(bound, ref6.current);
-                if (bound === current) {
-                  tmp.current = null;
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  }
   const performanceTracker = _slicedToArray(
     noop.useState(() => {
       const random = Math.random();
@@ -541,13 +279,13 @@ export default function InterestGamePicker(catalog) {
           const obj2 = {};
           const merged = Object.assign(_undefined2);
           const merged1 = Object.assign(arg0);
-          obj2.sample_rate = c0(18351).COVER_LOAD_SAMPLE_RATE;
-          return c1(1258).track(ref1.WATERWHEELS_INTEREST_COVER_LOADED, obj2);
+          obj2.sample_rate = c0(18433).COVER_LOAD_SAMPLE_RATE;
+          return c1(1258).track(first3.WATERWHEELS_INTEREST_COVER_LOADED, obj2);
         },
         (arg0) => {
           const merged = Object.assign(_undefined2);
           const merged1 = Object.assign(arg0);
-          return c1(1258).track(ref1.WATERWHEELS_INTEREST_PICKER_READY, {});
+          return c1(1258).track(first3.WATERWHEELS_INTEREST_PICKER_READY, {});
         },
         random < InterestPickerPerformance.COVER_LOAD_SAMPLE_RATE,
       );
@@ -559,7 +297,7 @@ export default function InterestGamePicker(catalog) {
   const effect = noop.useEffect(() => {
     const timeout = setTimeout(
       () => performanceTracker.finish("timeout"),
-      _undefined(_undefined3[19]).PICKER_READY_TIMEOUT_MS,
+      _undefined(_undefined3[11]).PICKER_READY_TIMEOUT_MS,
     );
     return () => {
       clearTimeout(closure_0);
@@ -570,107 +308,92 @@ export default function InterestGamePicker(catalog) {
     require("useToken").useToken(nativeDefault.modules.mobile.INPUT_FIELD_RADIUS_LG),
   );
   c9 = roundToNearestPixelResult;
-  const tmp8 = _slicedToArray(noop.useState(0), 2);
-  closure_10 = tmp8[1];
-  const tmp9 = ref6(roundToNearestPixelResult, Math.max(nativeDefault.space.PX_64, tmp8[0]));
-  const gridRow = tmp9;
-  const bottom = useSafeAreaInsetsDefault().bottom;
-  [first1, closure_13] = noop.useState(0);
-  [first2, closure_15] = noop.useState(() => {
-    set = new Set(c4);
-    return Array.from(new Set(c4)).slice(0, closure_2_16);
-  });
   let obj3 = require("useToken");
   let tmp = _slicedToArray;
-  [arr3, c16] = noop.useState("");
+  [tmp9, c10] = noop.useState(0);
+  const tmp10 = _slicedToArray(noop.useState(0), 2);
+  closure_11 = tmp10[1];
+  const tmp11 = ref1(roundToNearestPixelResult, Math.max(nativeDefault.space.PX_64, tmp9, tmp10[0]));
+  closure_12 = tmp11;
+  const bottom = useSafeAreaInsetsDefault().bottom;
+  [first1, closure_14] = noop.useState(0);
+  [first2, closure_16] = noop.useState(() => {
+    set = new Set(c4);
+    return Array.from(new Set(c4)).slice(0, max);
+  });
+  const tmp8 = _slicedToArray(noop.useState(0), 2);
+  [arr3, c17] = noop.useState("");
   ref = noop.useRef(arr3);
-  noop.useRef(false);
-  [first3, closure_20] = noop.useState(false);
+  const ref2 = noop.useRef(false);
+  [first3, closure_21] = noop.useState(false);
   const ref3 = noop.useRef(false);
-  const tmp14 = _slicedToArray(noop.useState(""), 2);
-  [tmp18, c22] = noop.useState(false);
-  const tmp17 = _slicedToArray(noop.useState(false), 2);
+  const tmp16 = _slicedToArray(noop.useState(""), 2);
   [tmp20, c23] = noop.useState(0);
-  const ref1 = noop.useRef(null);
-  const ref2 = noop.useRef(null);
-  const ref4 = noop.useRef(null);
-  noop.useRef(null);
-  noop.useRef(null);
-  ref6 = noop.useRef(0);
-  noop.useRef(false);
-  noop.useRef(false);
-  noop.useRef(false);
-  const tmp23 = useKeyboardIsOpenDefault();
+  ref1 = noop.useRef(null);
   const tmp19 = _slicedToArray(noop.useState(0), 2);
+  const animatedRef = require("../../../../../_runtime/metro/01658__.js").useAnimatedRef();
+  const ref4 = noop.useRef(0);
+  let obj4 = require("../../../../../_runtime/metro/01658__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  noop.useRef(false);
+  noop.useRef(false);
+  const tmp24 = useKeyboardIsOpenDefault();
+  let obj5 = require("../../../../../_runtime/metro/01658__.js");
   const appEntryKey = require("AppEntryKeyContext").useAppEntryKey();
   const callback = noop.useCallback(() => {
-    closure_26.current = null;
-    closure_31.current = false;
-    closure_32.current = false;
-    _undefined8(false);
-    closure_21.current = false;
+    closure_29.current = false;
+    closure_22.current = false;
     const current = ref1.current;
     if (current != null) {
       current.blur();
     }
-    closure_20(false);
+    closure_21(false);
   }, []);
   let items1 = [callback];
   const callback1 = noop.useCallback(() => {
-    if (!ref9.current) {
-      if (ref7.current) {
-        closure_31.current = true;
-      } else {
-        callback();
-      }
+    if (ref5.current) {
+      closure_29.current = true;
+    } else {
+      callback();
     }
   }, items1);
   const items2 = [callback];
   const callback2 = noop.useCallback(() => {
-    closure_30.current = false;
-    if (ref8.current) {
+    closure_28.current = false;
+    if (ref6.current) {
       callback();
     }
   }, items2);
   const items3 = [appEntryKey, callback1];
   const effect1 = noop.useEffect(() => {
-    const keyboardIsOpen = _undefined(_undefined3[23]).getKeyboardIsOpen({ appEntryKey });
-    let obj = _undefined(_undefined3[23]);
+    const keyboardIsOpen = _undefined(_undefined3[16]).getKeyboardIsOpen({ appEntryKey });
+    const obj = _undefined(_undefined3[16]);
     const obj2 = { appEntryKey };
-    return _undefined(_undefined3[23]).subscribeToKeyboardIsOpen(
+    return _undefined(_undefined3[16]).subscribeToKeyboardIsOpen(
       (arg0) => {
-        let current = closure_0;
+        let tmp = closure_0;
         if (closure_0) {
-          current = !arg0;
+          tmp = !arg0;
         }
         closure_0 = arg0;
-        if (!current) {
-          if (current) {
-            current = ref2.current;
-          }
-          if (current) {
-            closure_32.current = true;
-            c22(true);
-            closure_31.current = false;
-          }
-        } else {
+        if (tmp) {
           callback1();
         }
       },
       { appEntryKey },
     );
   }, items3);
-  let obj4 = require("AppEntryKeyContext");
-  const tmp29 = useBackPressHandlerDefault;
+  const obj6 = require("AppEntryKeyContext");
+  const tmp30 = useBackPressHandlerDefault;
   let isAndroidResult = require("PlatformUtils").isAndroid();
   if (isAndroidResult) {
-    let tmp31 = first3;
+    let tmp32 = first3;
     if (!first3) {
-      tmp31 = arr3.length > 0;
+      tmp32 = arr3.length > 0;
     }
-    isAndroidResult = tmp31;
+    isAndroidResult = tmp32;
   }
-  tmp29(() => {
+  tmp30(() => {
     if (obj.getKeyboardIsOpen(obj2)) {
       hasOwnProperty.dismiss();
       return true;
@@ -684,7 +407,7 @@ export default function InterestGamePicker(catalog) {
         }
         tmp4 = isFocusedResult;
       }
-      flag = tmp4;
+      let flag = tmp4;
       if (flag) {
         if (tmp2) {
           const current2 = ref1.current;
@@ -700,7 +423,7 @@ export default function InterestGamePicker(catalog) {
     obj = useKeyboardIsOpen;
     obj2 = { appEntryKey };
   }, isAndroidResult);
-  let size = tmp6(8829)();
+  let size = tmp6(8800)();
   const width = size.width;
   let num = 0;
   ({ ref, onLayout } = size);
@@ -713,36 +436,36 @@ export default function InterestGamePicker(catalog) {
     num2 = height;
   }
   noop.useRef(null);
-  let obj5 = require("PlatformUtils");
-  const items4 = [c9];
-  stateFromStores = require("initialize").useStateFromStores(items4, () => _undefined6.useReducedMotion);
-  let result = (num - 2 * ref2 - closure_15 * (first2 - 1)) / first2;
+  const obj7 = require("PlatformUtils");
+  const items4 = [performanceTracker];
+  stateFromStores = require("initialize").useStateFromStores(items4, () => first.useReducedMotion);
+  let result = (num - 2 * c17 - closure_14 * (first1 - 1)) / first1;
   const rounded = Math.floor(result * obj2.get());
   roundToNearestPixelResult1 = obj2.roundToNearestPixel(rounded / obj2.get());
-  const sum = closure_15 + ((result - roundToNearestPixelResult1) * first2) / (first2 - 1);
-  c39 = sum;
+  const sum = closure_14 + ((result - roundToNearestPixelResult1) * first1) / (first1 - 1);
+  c36 = sum;
   let num3 = 4;
   if (roundToNearestPixelResult1 > 0) {
-    let _Math = Math;
-    let _Math2 = Math;
-    num3 = Math.max(4, Math.ceil(num2 / (roundToNearestPixelResult1 / ref3 + tmp34)) + 1);
+    const _Math = Math;
+    const _Math2 = Math;
+    num3 = Math.max(4, Math.ceil(num2 / (roundToNearestPixelResult1 / ref2 + tmp35)) + 1);
   }
-  closure_40 = obj.useRef(false);
+  closure_37 = obj.useRef(false);
   if (Number.isFinite(minSelection)) {
     let num4 = 0;
     if (!flag) {
-      num4 = ref;
+      num4 = closure_16;
     }
-    let bound = Math.min(Math.max(minSelection, num4), c16);
+    let bound = Math.min(Math.max(minSelection, num4), first2);
   } else {
-    bound = ref;
+    bound = closure_16;
   }
-  const tmp43 = useInterestGameSearchDefault(arr3);
-  results = tmp43.results;
-  error = tmp43.error;
-  onSelect = tmp43.onSelect;
+  const tmp44 = useInterestGameSearchDefault(arr3);
+  results = tmp44.results;
+  error = tmp44.error;
+  onSelect = tmp44.onSelect;
   const items5 = [results];
-  ({ isLoading, retry } = tmp43);
+  ({ isLoading, retry } = tmp44);
   memo = obj.useMemo(() => {
     items = results;
     if (results == null) {
@@ -751,43 +474,38 @@ export default function InterestGamePicker(catalog) {
     const found = items.filter(GameAutocompleteUtils.isGameAutocompleteResultAllowedInGameWidgets);
     return found.map((id) => id.id);
   }, items5);
-  const tmp45 = arr3.trim().length > 0;
-  closure_45 = tmp45;
-  let tmp46 = first3;
-  if (first3) {
-    tmp46 = !tmp45;
-  }
-  closure_46 = tmp46;
+  const tmp46 = arr3.trim().length > 0;
+  closure_42 = tmp46;
   const items6 = [memo, catalog, first2];
   const memo1 = obj.useMemo(() => {
     items = [...first2];
     return Array.from(new Set(items));
   }, items6);
   const tmp48 = useGameRecordsDefault(memo1);
-  closure_47 = tmp48;
-  closure_48 = tmp45;
+  closure_43 = tmp48;
+  closure_44 = tmp46;
   let tmp49 = catalog;
-  if (tmp45) {
+  if (tmp46) {
     tmp49 = memo;
   }
   memo = tmp49;
-  tmp34 = closure_15;
-  const tmp35 = first2;
+  tmp35 = closure_14;
+  const tmp36 = first1;
   const tmp4Result = require("initialize");
-  const items7 = [closure_10];
+  const items7 = [c9];
   const items8 = [tmp49];
   stateFromStores1 = require("initialize").useStateFromStores(
     items7,
     () => memo.some((item) => null == game.getGame(item) && !game.hasNoData(item) && !game.didFetchingFail(item)),
     items8,
   );
-  const tmp4Result8 = require("initialize");
-  const tmp50 = closure_10;
-  const items9 = [closure_10];
+  const tmp4Result9 = require("initialize");
+  const tmp50 = c9;
+  const items9 = [c9];
   const items10 = [catalog];
   stateFromStores2 = require("initialize").useStateFromStores(
     items9,
-    () => _undefined.some((item) => closure_1_10.didFetchingFail(item)),
+    () => _undefined.some((item) => closure_1_9.didFetchingFail(item)),
     items10,
   );
   noop.useRef(stateFromStores2);
@@ -795,18 +513,18 @@ export default function InterestGamePicker(catalog) {
   const effect2 = obj.useEffect(() => {
     let tmp2 = stateFromStores2;
     if (stateFromStores2) {
-      tmp2 = !ref11.current;
+      tmp2 = !ref8.current;
     }
     if (tmp2) {
       const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_ERROR);
     }
-    ref11.current = stateFromStores2;
+    ref8.current = stateFromStores2;
   }, items11);
   const items12 = [tmp48];
   memo2 = obj.useMemo(
     () =>
       new Map(
-        closure_47.map((id) => {
+        closure_43.map((id) => {
           items = [id.id, id];
           return items;
         }),
@@ -814,8 +532,7 @@ export default function InterestGamePicker(catalog) {
     items12,
   );
   const items13 = [catalog, memo2];
-  const items14 = [memo, memo2];
-  const memo3 = obj.useMemo(() => {
+  memo3 = obj.useMemo(() => {
     closure_0 = memo2;
     return _undefined.flatMap((item) => {
       value = closure_0.get(item);
@@ -828,6 +545,7 @@ export default function InterestGamePicker(catalog) {
       return items1;
     });
   }, items13);
+  const items14 = [memo, memo2];
   memo4 = obj.useMemo(() => {
     closure_0 = memo2;
     return memo.flatMap((item) => {
@@ -841,62 +559,62 @@ export default function InterestGamePicker(catalog) {
       return items1;
     });
   }, items14);
-  arr19 = memo3;
-  if (tmp45) {
-    arr19 = memo4;
+  if (tmp46) {
+    memo3 = memo4;
   }
-  const items15 = [arr19];
+  const items15 = [memo3];
   memo5 = obj.useMemo(
     () =>
-      Array.from({ length: Math.ceil(arr19.length / gesture) }, (arg0, arg1) =>
-        arr19.slice(arg1 * first2, (arg1 + 1) * first2),
+      Array.from({ length: Math.ceil(memo3.length / state) }, (arg0, arg1) =>
+        memo3.slice(arg1 * first1, (arg1 + 1) * first1),
       ),
     items15,
   );
-  let tmp56 = tmp45;
-  if (tmp45) {
-    tmp56 = isLoading;
+  let tmp55 = tmp46;
+  if (tmp46) {
+    tmp55 = isLoading;
   }
-  if (!tmp56) {
-    tmp56 = stateFromStores1;
+  if (!tmp55) {
+    tmp55 = stateFromStores1;
   }
-  stateFromStores1 = tmp56;
-  let tmp102Result3 = tmp45;
-  if (tmp45) {
-    tmp102Result3 = !tmp56;
+  stateFromStores1 = tmp55;
+  let tmp106Result3 = tmp46;
+  if (tmp46) {
+    tmp106Result3 = !tmp55;
   }
-  if (tmp102Result3) {
-    tmp102Result3 = null == error;
+  if (tmp106Result3) {
+    tmp106Result3 = null == error;
   }
-  if (tmp102Result3) {
-    tmp102Result3 = 0 === arr19.length;
+  if (tmp106Result3) {
+    tmp106Result3 = 0 === memo3.length;
   }
-  let tmp59 = tmp58;
-  if (!tmp45) {
-    tmp59 = !tmp56;
+  let tmp57 = !tmp46;
+  let tmp58 = tmp57;
+  if (!tmp46) {
+    tmp58 = !tmp55;
   }
-  closure_57 = tmp59;
-  let tmp60 = tmp59;
-  if (tmp59) {
-    tmp60 = 0 === arr19.length;
+  closure_53 = tmp58;
+  let tmp106Result4 = tmp58;
+  if (tmp58) {
+    tmp106Result4 = 0 === memo3.length;
   }
-  let tmp61 = tmp45;
-  if (tmp45) {
-    tmp61 = !tmp56;
+  let tmp60 = tmp46;
+  if (tmp46) {
+    tmp60 = !tmp55;
   }
-  if (tmp61) {
-    tmp61 = null != error;
+  if (tmp60) {
+    tmp60 = null != error;
   }
   if (!stateFromStores2) {
-    if (!tmp61) {
-      let OYUipC = tmp6(2712).OYUipC;
+    if (!tmp60) {
+      let OYUipC = tmp6(2682).OYUipC;
     }
     const items16 = [tmp50];
     const items17 = [flag, first2];
     stateFromStoresArray = tmp4(504).useStateFromStoresArray(
       items16,
       () => {
-        if (flag) {
+        if (c5) {
           let found = first2.filter((item) => {
             game = game.getGame(item);
             if (null != game) {
@@ -930,17 +648,12 @@ export default function InterestGamePicker(catalog) {
     }, items18);
     const items19 = [memo6];
     memo7 = obj.useMemo(() => memo6.map((id) => id.id), items19);
-    closure_61 = tmp63;
-    const tmp64 = flag ? stateFromStoresArray.length : memo7.length;
-    closure_62 = tmp64;
-    let num6 = 64;
-    if (flag) {
-      num6 = 64;
-      if (0 === memo6.length) {
-        num6 = 0;
-      }
-    }
-    sum1 = first1 + num6;
+    closure_57 = tmp62;
+    const tmp63 = flag ? stateFromStoresArray.length : memo7.length;
+    closure_58 = tmp63;
+    sum1 = first1 + 64;
+    const _Math3 = Math;
+    const bound1 = Math.max(bottom, tmp6(575).space.PX_16);
     const tmpResult = tmp(obj.useState(memo6), 2);
     first4 = tmpResult[0];
     let tmp67 = memo6.length > 0;
@@ -951,31 +664,24 @@ export default function InterestGamePicker(catalog) {
     if (tmp67) {
       tmpResult[1](memo6);
     }
-    let tmp70 = first4;
-    if (flag) {
-      tmp70 = first4;
-      if (0 === memo6.length) {
-        tmp70 = memo6;
-      }
-    }
-    let tmp71 = (memo6.length > 0 || flag) && !tmp23;
-    if (tmp71) {
-      let tmp72 = !first3;
-      if (first3) {
-        tmp72 = tmp18;
-      }
-      tmp71 = tmp72;
-    }
-    c65 = tmp71;
-    const items20 = [tmp59, roundToNearestPixelResult1, memo5, performanceTracker, first1, sum1, tmp71];
+    closure_61 = tmp70;
+    const items20 = [
+      tmp58,
+      roundToNearestPixelResult1,
+      memo5,
+      performanceTracker,
+      first1,
+      sum1,
+      memo6.length > 0 && !tmp24 && !first3,
+    ];
     const effect3 = obj.useEffect(() => {
-      let tmp = closure_57;
-      if (closure_57) {
+      let tmp = closure_53;
+      if (closure_53) {
         tmp = roundToNearestPixelResult1 > 0;
       }
       if (tmp) {
-        let tmp4 = !c65;
-        if (c65) {
+        let tmp4 = !closure_61;
+        if (closure_61) {
           tmp4 = first1 > 0;
         }
         tmp = tmp4;
@@ -983,129 +689,164 @@ export default function InterestGamePicker(catalog) {
       if (tmp) {
         let num3 = 0;
         const mapped = memo5.map((arr) => arr.map((id) => id.id));
-        if (c65) {
+        if (closure_61) {
           num3 = sum1;
         }
         first.setGames(mapped, num3);
       }
     }, items20);
-    let tmp75 = !tmp46;
-    const tmp4Result10 = tmp4(504);
+    if (!first3) {
+      first3 = tmp24;
+    }
+    let tmp72 = null;
+    if (!first3) {
+      let num6 = 0;
+      if (tmp70) {
+        let tmp73 = null;
+        if (first1 > 0) {
+          tmp73 = sum1;
+        }
+        num6 = tmp73;
+      }
+      tmp72 = num6;
+    }
+    const tmp4Result11 = tmp4(504);
     if (!tmp46) {
-      tmp75 = tmp58;
+      tmp57 = !tmp55;
     }
-    if (tmp75) {
-      tmp75 = !tmp56;
-    }
-    let num7 = 0;
-    if (tmp71) {
-      let tmp76 = null;
-      if (first1 > 0) {
-        tmp76 = sum1;
+    const tmp6ResultResult = tmp6(18437)(onRowSeen, tmp57, tmp72);
+    closure_62 = tmp6ResultResult;
+    const tmp6Result = tmp6(18437);
+    const tmp76 = tmp6(7287)((arg0, arg1, arg2) => {
+      let tmp = closure_42;
+      if (!closure_42) {
+        tmp = ref.current.trim().length > 0;
       }
-      num7 = tmp76;
-    }
-    const tmp6ResultResult = tmp6(18361)(onRowSeen, tmp75, num7);
-    closure_67 = tmp6ResultResult;
-    const tmp6Result = tmp6(18361);
-    const interestScrollHeader = tmp4(18362).useInterestScrollHeader(tmp6ResultResult.onScroll);
+      if (!tmp) {
+        tmp = arg2 !== ref4.current;
+      }
+      if (!tmp) {
+        closure_62.onScroll(arg0, arg1);
+      }
+    });
+    const interestScrollHeader = tmp4(18438).useInterestScrollHeader(tmp76, sharedValue);
     scrollY = interestScrollHeader.scrollY;
-    if (tmp23) {
-      let num9 = 0;
-      if (!tmp102Result3) {
-        num9 = tmp6(575).space.PX_16;
+    if (tmp24) {
+      let num8 = 0;
+      if (!tmp106Result3) {
+        num8 = tmp6(575).space.PX_16;
       }
-      sum2 = num9;
+      let sum2 = num8;
     } else {
       sum2 = bottom;
-      if (tmp71) {
-        let num8 = 0;
-        if (!tmp102Result3) {
-          num8 = tmp6(575).space.PX_32;
+      if (tmp70) {
+        let num7 = 0;
+        if (!tmp106Result3) {
+          num7 = tmp6(575).space.PX_32;
         }
-        sum2 = sum1 + num8;
+        sum2 = sum1 + num7;
       }
     }
-    const tmp4Result11 = tmp4(18362);
-    sharedValue = tmp4(1658).useSharedValue(0);
-    const tmp4Result12 = tmp4(1658);
-    const items21 = [callback, stateFromStores, sharedValue, first1, sum1, tmp6(575)];
+    const tmp4Result12 = tmp4(18438);
+    sharedValue1 = tmp4(1658).useSharedValue(0);
+    const tmp4Result13 = tmp4(1658);
+    const items21 = [ref4, stateFromStores, flag, sharedValue1, first1, sum1, tmp6(575)];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
     _slicedToArray = undefined;
     noop = undefined;
-    [tmp83, tmp84, tmp85, tmp86, tmp87, tmp88] = items21;
-    class InterestGamePickerTsx4 {
+    c5 = undefined;
+    [tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88] = items21;
+    class InterestGamePickerTsx2 {
       constructor() {
-        num = 1;
         tmp = closure_0;
         if (closure_0) {
+          tmp3 = closure_2;
+          num = closure_2.get();
+        } else {
           tmp2 = closure_1;
-          num = closure_1.get();
+          num = 1;
         }
         obj = { opacity: num, transform: null };
-        if (tmp) {
-          obj1 = { translateY: null };
-          obj1.translateY = 0;
-          items = [];
-          items[0] = obj1;
-          obj.transform = items;
-          return obj;
-        } else {
-          tmp3 = closure_1;
-          tmp5 = closure_2;
-          diff = 1 - closure_1.get();
-          if (closure_2 > 0) {
-            PX_128 = closure_3;
-          } else {
-            tmp6 = closure_4;
-            PX_128 = closure_4.space.PX_128;
+        num2 = 0;
+        if (!tmp) {
+          tmp4 = closure_1;
+          num2 = 0;
+          if (!closure_1) {
+            tmp5 = closure_2;
+            num3 = 1;
+            tmp7 = closure_3;
+            diff = 1 - closure_2.get();
+            if (closure_3 > 0) {
+              PX_128 = closure_4;
+            } else {
+              tmp8 = closure_5;
+              PX_128 = closure_5.space.PX_128;
+            }
+            result = diff * PX_128;
           }
-          result = diff * PX_128;
         }
-        return;
+        items = [];
+        items[0] = { translateY: num2 };
+        obj.transform = items;
+        return obj;
       }
     }
-    const items22 = [tmp84, tmp85, tmp86, tmp87, tmp88];
-    InterestGamePickerTsx4.__closure = items22;
-    InterestGamePickerTsx4.__workletHash = 8778050255616;
-    InterestGamePickerTsx4.__initData = tmp83;
-    const items23 = [sharedValue, tmp71, stateFromStores, flag];
-    const animatedStyle = tmp4(1658).useAnimatedStyle(InterestGamePickerTsx4);
+    const items22 = [tmp83, tmp84, tmp85, tmp86, tmp87, tmp88];
+    InterestGamePickerTsx2.__closure = items22;
+    InterestGamePickerTsx2.__workletHash = 9249123634342;
+    InterestGamePickerTsx2.__initData = tmp82;
+    const animatedStyle = tmp4(1658).useAnimatedStyle(InterestGamePickerTsx2);
+    const tmp4Result14 = tmp4(1658);
+    const items23 = [sharedValue, sharedValue1];
+    _require = undefined;
+    [tmp92, tmp93] = items23;
+    class InterestGamePickerTsx3 {
+      constructor() {
+        obj = { opacity: closure_0.get() };
+        return obj;
+      }
+    }
+    const items24 = [tmp93];
+    InterestGamePickerTsx3.__closure = items24;
+    InterestGamePickerTsx3.__workletHash = 9597945551336;
+    InterestGamePickerTsx3.__initData = tmp92;
+    const items25 = [sharedValue1, memo6.length > 0 && !tmp24 && !first3, stateFromStores, flag];
+    const animatedStyle1 = tmp4(1658).useAnimatedStyle(InterestGamePickerTsx3);
     const effect4 = obj.useEffect(() => {
       if (stateFromStores) {
         let obj = { duration: 100 };
-      } else if (flag) {
-        const obj2 = { duration: c65 ? experimental_accessibilityOrder : set };
+      } else if (c5) {
+        obj = { duration: 160 };
       } else {
-        obj = c65 ? closure_2_11 : application_id;
+        obj = closure_61 ? refs : closure_2_11;
       }
       let num = 0;
-      if (c65) {
+      if (closure_61) {
         num = 1;
       }
       let str = "respect-motion-settings";
       if (stateFromStores) {
         str = "animate-always";
       }
-      const result = sharedValue.set(timing_timing.withTiming(num, obj, str));
-    }, items23);
-    obj.useRef(tmp64);
-    const items24 = [tmp64];
+      const result = sharedValue1.set(timing_timing.withTiming(num, obj, str));
+    }, items25);
+    obj.useRef(tmp63);
+    const items26 = [tmp63];
     const effect5 = obj.useEffect(() => {
-      if (ref12.current !== count) {
-        ref12.current = count;
+      if (ref9.current !== count) {
+        ref9.current = count;
         const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
         const intl = util.intl;
         const obj = { count, max };
-        AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef2712.v9v0uY, obj));
+        AccessibilityAnnouncer.announce(intl.formatToPlainString(_modDef2682.v9v0uY, obj));
       }
-    }, items24);
-    const tmp4Result13 = tmp4(1658);
-    result1 = tmp4(6803).normalizeGameAutocompleteQuery(arr3);
+    }, items26);
+    const tmp4Result15 = tmp4(1658);
+    result1 = tmp4(6776).normalizeGameAutocompleteQuery(arr3);
     obj.useRef(null);
-    const items25 = [result1, tmp56, error, results, memo4.length, onSearch];
+    const items27 = [result1, tmp55, error, results, memo4.length, onSearch];
     const effect6 = obj.useEffect(() => {
       if (null != result1) {
         let tmp2 = stateFromStores1;
@@ -1116,28 +857,28 @@ export default function InterestGamePicker(catalog) {
           tmp2 = null == results;
         }
         if (!tmp2) {
-          tmp2 = ref13.current === result1;
+          tmp2 = ref10.current === result1;
         }
         if (!tmp2) {
-          ref13.current = result1;
+          ref10.current = result1;
           if (onSearch != null) {
             tmp7(result1.length, memo4.length);
           }
         }
       } else {
-        ref13.current = null;
+        ref10.current = null;
       }
-    }, items25);
-    closure_74 = obj.useRef(stateFromStoresArray);
-    const items26 = [stateFromStoresArray];
+    }, items27);
+    closure_68 = obj.useRef(stateFromStoresArray);
+    const items28 = [stateFromStoresArray];
     const layoutEffect = obj.useLayoutEffect(() => {
-      closure_74.current = stateFromStoresArray;
-    }, items26);
-    const items27 = [onGameToggle, tmp46, arr19];
-    closure_75 = obj.useCallback((arg0) => {
+      closure_68.current = stateFromStoresArray;
+    }, items28);
+    const items29 = [onGameToggle, memo3];
+    closure_69 = obj.useCallback((arg0) => {
       closure_0 = arg0;
-      if (!closure_40.current) {
-        const current = closure_74.current;
+      if (!closure_37.current) {
+        const current = closure_68.current;
         const hasItem = current.includes(arg0);
         if (hasItem) {
           if (hasItem) {
@@ -1146,37 +887,32 @@ export default function InterestGamePicker(catalog) {
             found = [];
             found[HermesBuiltin.arraySpread(current, 0)] = arg0;
           }
-          closure_74.current = found;
-          closure_15(found);
-          let num3 = -1;
-          if (!closure_46) {
-            num3 = arr19.findIndex((id) => id.id === closure_0);
-          }
+          closure_68.current = found;
+          closure_16(found);
+          const findIndexResult = memo3.findIndex((id) => id.id === closure_0);
           if (onGameToggle != null) {
             let tmp13 = null;
-            if (-1 !== num3) {
-              tmp13 = num3;
+            if (-1 !== findIndexResult) {
+              tmp13 = findIndexResult;
             }
             tmp11(arg0, tmp13, tmp3);
           }
         }
       }
-    }, items27);
-    const tmp95 = tmp6(7314)((arg0) => {
-      if (!closure_40.current) {
-        if (!closure_46) {
-          callback();
-          hasOwnProperty.dismiss();
-        }
-        const current = closure_74.current;
+    }, items29);
+    closure_70 = tmp6(7287)((arg0) => {
+      if (!closure_37.current) {
+        callback();
+        hasOwnProperty.dismiss();
+        const current = closure_68.current;
         if (current.length >= max) {
           if (!current.includes(arg0)) {
             const _Date = Date;
             const timestamp = Date.now();
-            ref10.current = timestamp;
+            ref7.current = timestamp;
             const intl = util.intl;
             const obj = { count: max, max };
-            const formatToPlainStringResult = intl.formatToPlainString(_modDef2712.v9v0uY, obj);
+            const formatToPlainStringResult = intl.formatToPlainString(_modDef2682.v9v0uY, obj);
             const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
             const obj4 = { text: formatToPlainStringResult };
             ToastActionCreatorsDefault.open("INTEREST_GAME_PICKER_LIMIT", obj4);
@@ -1184,7 +920,7 @@ export default function InterestGamePicker(catalog) {
             AccessibilityAnnouncer.announce(formatToPlainStringResult);
           }
         }
-        if (closure_48) {
+        if (closure_44) {
           onSelect(arg0);
         }
         const hasItem = current.includes(arg0);
@@ -1192,28 +928,27 @@ export default function InterestGamePicker(catalog) {
         result1 = HapticUtils.triggerHapticFeedback(
           hasItem ? HapticFeedbackTypes.SELECTION : HapticFeedbackTypes.RIGID,
         );
-        closure_75(arg0);
+        closure_69(arg0);
       }
     });
-    closure_76 = tmp95;
-    const items28 = [flag, memo7.length >= bound, onContinue, stateFromStoresArray, memo7];
+    const items30 = [flag, memo7.length >= bound, onContinue, stateFromStoresArray, memo7];
     const callback3 = obj.useCallback(() => {
-      const current = closure_40.current;
+      const current = closure_37.current;
       let tmp2 = !current;
       if (!current) {
-        tmp2 = closure_61;
+        tmp2 = closure_57;
       }
       if (tmp2) {
-        closure_40.current = true;
-        _undefined3(true ? stateFromStoresArray : memo7);
+        closure_37.current = true;
+        _undefined3(c5 ? stateFromStoresArray : memo7);
       }
-    }, items28);
-    onRemove = tmp6(7314)((arg0) => {
-      const current = closure_74.current;
+    }, items30);
+    onRemove = tmp6(7287)((arg0) => {
+      const current = closure_68.current;
       if (current.includes(arg0)) {
         const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.SELECTION);
-        closure_75(arg0);
-        const current2 = closure_74.current;
+        closure_69(arg0);
+        const current2 = closure_68.current;
         closure_0 = memo2;
         let current3 =
           0 ===
@@ -1232,33 +967,33 @@ export default function InterestGamePicker(catalog) {
         }
         if (current3) {
           ref2.current = false;
-          ActionSheetActionCreatorsDefault.hideActionSheet(c28);
+          ActionSheetActionCreatorsDefault.hideActionSheet(c23);
         }
       }
     });
-    const tmp4Result14 = tmp4(6803);
+    const tmp4Result16 = tmp4(6776);
     const effect7 = obj.useEffect(
       () => () => {
         if (ref.current) {
-          c1(dependencyMap[38]).hideActionSheet(closure_28);
-          const obj = c1(dependencyMap[38]);
+          c1(dependencyMap[34]).hideActionSheet(c23);
+          const obj = c1(dependencyMap[34]);
         }
       },
       [],
     );
-    const items29 = [onSkip, memo7];
-    const items30 = [callback];
+    const items31 = [onSkip, memo7];
     const callback4 = obj.useCallback(() => {
-      if (!closure_40.current) {
+      if (!closure_37.current) {
         tmp.current = true;
         _undefined4(memo7);
       }
-    }, items29);
-    const items31 = [catalog];
+    }, items31);
+    const items32 = [callback];
+    const items33 = [catalog];
     const callback5 = obj.useCallback(() => {
       callback();
       hasOwnProperty.dismiss();
-    }, items30);
+    }, items32);
     let callback6 = obj.useCallback(() => {
       const useGame = useGame2.useGame;
       items = [
@@ -1268,102 +1003,115 @@ export default function InterestGamePicker(catalog) {
         }),
       ];
       useGame.refetchMany.apply(items);
-    }, items31);
-    const obj6 = { style: tmp9.screen, children: null };
-    const obj7 = { ref, onLayout, style: tmp9.body, children: null };
-    const obj8 = { style: tmp9.header, children: null };
-    const obj9 = { style: tmp9.navLeading };
-    const items32 = [ref2(performanceTracker, obj9), ,];
-    const obj10 = { style: tmp9.navTitle, collapsable: false, children: null };
-    const obj11 = { title, scrollY, collapseOffset: tmp20 };
-    obj10.children = ref2(tmp4(18362).InterestCompactTitle, obj11);
-    items32[1] = ref2(performanceTracker, obj10);
-    const obj12 = {
-      style: tmp9.navActions,
+    }, items33);
+    const obj8 = { style: tmp11.screen, children: null };
+    const obj9 = { ref, onLayout, style: tmp11.body, children: null };
+    const obj10 = { style: tmp11.header, children: null };
+    const obj11 = {
+      style: tmp11.navLeading,
       onLayout(nativeEvent) {
-        return closure_10(nativeEvent.nativeEvent.layout.width);
+        return closure_11(nativeEvent.nativeEvent.layout.width);
       },
       children: null,
     };
-    let intl = tmp4(1113).intl;
-    const t = tmp4(1113).t;
-    const obj13 = { top: true, children: null };
-    const obj14 = { label: intl.string(flag ? t["ETE/oC"] : t["5Wxrcd"]), labelStyle: tmp9.skip, onPress: callback4 };
-    obj12.children = ref2(tmp4(9040).HeaderTextButton, obj14);
-    items32[2] = ref2(performanceTracker, obj12);
-    obj8.children = items32;
-    obj13.children = ref4(performanceTracker, obj8);
-    const items33 = [ref2(tmp4(7594).SafeAreaPaddingView, obj13)];
+    let tmp108Result = flag;
+    if (flag) {
+      const obj12 = { label: null, labelStyle: null, onPress: null };
+      let intl = tmp4(1113).intl;
+      obj12.label = intl.string(tmp4(1113).t["ETE/oC"]);
+      obj12.labelStyle = tmp11.cancel;
+      obj12.onPress = callback4;
+      tmp108Result = tmp108(tmp4(9012).HeaderTextButton, obj12);
+    }
+    obj11.children = tmp108Result;
+    const items34 = [closure_21(onSearch, obj11), ,];
+    const obj13 = { style: tmp11.navTitle, collapsable: false, children: null };
+    const obj14 = { title, scrollY, collapseOffset: tmp20 };
+    obj13.children = closure_21(tmp4(18438).InterestCompactTitle, obj14);
+    items34[1] = closure_21(onSearch, obj13);
     const obj15 = {
-      ref: ref2,
+      style: tmp11.navActions,
+      onLayout(nativeEvent) {
+        return _undefined6(nativeEvent.nativeEvent.layout.width);
+      },
+      children: null,
+    };
+    if (flag) {
+      const obj16 = { label: null, disabled: null, onPress: null };
+      const intl3 = tmp4(1113).intl;
+      obj16.label = intl3.string(tmp4(1113).t.i4jeWR);
+      obj16.disabled = !tmp62;
+      obj16.onPress = callback3;
+      let obj17 = obj16;
+    } else {
+      obj17 = { label: null, labelStyle: null, onPress: null };
+      const intl2 = tmp4(1113).intl;
+      obj17.label = intl2.string(tmp4(1113).t["5Wxrcd"]);
+      obj17.labelStyle = tmp11.skip;
+      obj17.onPress = callback4;
+    }
+    const obj18 = { top: true, children: null };
+    obj15.children = closure_21(tmp4(9012).HeaderTextButton, obj17);
+    items34[2] = closure_21(onSearch, obj15);
+    obj10.children = items34;
+    obj18.children = ref3(onSearch, obj10);
+    const items35 = [closure_21(tmp4(7567).SafeAreaPaddingView, obj18)];
+    const obj19 = {
+      ref: animatedRef,
       stickyHeaderIndices: [1],
       onScroll: interestScrollHeader.onScroll,
       onLayout(nativeEvent) {
-        ref6.current = nativeEvent.nativeEvent.layout.height;
-        closure_67.onViewportLayout(nativeEvent);
-        first.setViewport(ref6.current);
-        restoreTrendingScroll();
+        closure_62.onViewportLayout(nativeEvent);
+        first.setViewport(nativeEvent.nativeEvent.layout.height);
       },
       scrollEventThrottle: 16,
       contentInsetAdjustmentBehavior: "never",
-      style: tmp9.screen,
+      style: tmp11.screen,
       contentContainerStyle: null,
       onScrollBeginDrag: null,
       onScrollEndDrag: null,
       onMomentumScrollEnd: null,
-      keyboardDismissMode: null,
+      keyboardDismissMode: "on-drag",
       keyboardShouldPersistTaps: "handled",
       automaticallyAdjustKeyboardInsets: false,
       children: null,
     };
-    const items34 = [tmp9.content];
-    const obj16 = { paddingBottom: sum2 };
-    items34[1] = obj16;
-    obj15.contentContainerStyle = items34;
-    obj15.onScrollBeginDrag = function onScrollBeginDrag() {
-      closure_30.current = first3;
-      if (closure_46) {
-        closure_26.current = null;
-        closure_32.current = true;
-        _undefined8(true);
-        closure_31.current = false;
-        hasOwnProperty.dismiss();
-      }
+    const items36 = [tmp11.content];
+    const obj20 = { paddingBottom: sum2 };
+    items36[1] = obj20;
+    obj19.contentContainerStyle = items36;
+    obj19.onScrollBeginDrag = function onScrollBeginDrag() {
+      closure_28.current = first3;
     };
-    obj15.onScrollEndDrag = callback2;
-    obj15.onMomentumScrollEnd = callback2;
-    let str = "on-drag";
-    if (tmp46) {
-      str = "none";
-    }
-    obj15.keyboardDismissMode = str;
-    const obj17 = {
-      style: tmp9.intro,
+    obj19.onScrollEndDrag = callback2;
+    obj19.onMomentumScrollEnd = callback2;
+    const obj21 = {
+      style: tmp11.intro,
       collapsable: false,
       onLayout(nativeEvent) {
-        return _undefined9(nativeEvent.nativeEvent.layout.height);
+        return key(nativeEvent.nativeEvent.layout.height);
       },
       children: null,
     };
-    const obj18 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp9.subtitle, children: title };
-    const items35 = [ref2(tmp4(5736).Heading, obj18)];
-    const obj19 = {
-      style: tmp9.subtitle,
+    const obj22 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp11.subtitle, children: title };
+    const items37 = [closure_21(tmp4(5707).Heading, obj22)];
+    const obj23 = {
+      style: tmp11.subtitle,
       variant: "body-sm/normal",
       color: "text-default",
       lineBreakStrategyIOS: "push-out",
       textBreakStrategy: "balanced",
       children: subtitle,
     };
-    items35[1] = ref2(tmp4(5736).Text, obj19);
-    obj17.children = items35;
-    const items36 = [ref4(performanceTracker, obj17), ,];
-    const obj20 = { children: null };
-    const obj21 = { style: tmp9.search, children: null };
-    const obj22 = { scrollY, collapseOffset: tmp20 };
-    const items37 = [ref2(tmp6(18364), obj22)];
-    const obj23 = { style: tmp9.searchField, children: null };
-    const obj24 = {
+    items37[1] = closure_21(tmp4(5707).Text, obj23);
+    obj21.children = items37;
+    const items38 = [ref3(onSearch, obj21), ,];
+    const obj24 = { children: null };
+    const obj25 = { style: tmp11.search, children: null };
+    const obj26 = { scrollY, collapseOffset: tmp20 };
+    const items39 = [closure_21(tmp6(18442), obj26)];
+    const obj27 = { style: tmp11.searchField, children: null };
+    const obj28 = {
       ref: ref1,
       grow: false,
       spellCheck: false,
@@ -1377,254 +1125,215 @@ export default function InterestGamePicker(catalog) {
       onSubmitEditing: null,
       placeholder: null,
     };
-    const intl2 = tmp4(1113).intl;
-    obj24.accessibilityLabel = intl2.string(tmp6(2712)["8Xenq+"]);
-    obj24.onChange = function onChange(current) {
-      if (closure_46) {
-        if (current.trim().length > 0) {
-          current = ref4.current;
-          if (current == null) {
-            current = scrollY.get();
+    const intl4 = tmp4(1113).intl;
+    obj28.accessibilityLabel = intl4.string(tmp6(2682)["8Xenq+"]);
+    obj28.onChange = function handleSearchChange(current) {
+      const trimmed = ref.current.trim();
+      const trimmed1 = current.trim();
+      ref.current = current;
+      if (trimmed !== trimmed1) {
+        if (0 === trimmed1.length) {
+          ref4.current = ref4.current + 1;
+          closure_62.resetScrollOffset();
+        }
+        items = [closure_25, sharedValue, _mod1658.scrollTo, animatedRef, scrollY];
+        c0 = undefined;
+        c1 = undefined;
+        c2 = undefined;
+        c3 = undefined;
+        [tmp12, tmp13, tmp14, tmp15, tmp16] = items;
+        class InterestGamePickerTsx1 {
+          constructor(arg0) {
+            result = closure_0.set(current);
+            tmp2 = closure_1(closure_2, 0, 0, false);
+            result1 = closure_3.set(0);
+            return;
           }
-          ref4.current = current;
-          closure_27.current = null;
         }
-        closure_32.current = false;
-        _undefined8(false);
-        closure_17.current = current;
-        _undefined7(current);
+        const items1 = [tmp13, tmp14, tmp15, tmp16];
+        InterestGamePickerTsx1.__closure = items1;
+        InterestGamePickerTsx1.__workletHash = 16713136699696;
+        InterestGamePickerTsx1.__initData = tmp12;
+        _mod1711.scheduleOnUI(InterestGamePickerTsx1, ref4.current);
       }
-      let tmp = first3;
-      if (first3) {
-        tmp = closure_45;
-      }
-      if (tmp) {
-        tmp = 0 === current.trim().length;
-      }
-      if (tmp) {
-        let num3 = ref4.current;
-        if (num3 == null) {
-          num3 = 0;
-        }
-        ref4.current = num3;
-      }
+      _undefined7(current);
     };
-    obj24.onFocus = function onFocus() {
-      let tmp = first3;
-      if (!first3) {
-        tmp = closure_45;
-      }
-      if (!tmp) {
-        closure_26.current = 0;
-        closure_27.current = null;
-        const current = ref2.current;
-        if (current != null) {
-          current.scrollTo({ y: 0, animated: false });
-        }
-        const result = scrollY.set(0);
-        closure_67.onScroll(0, ref6.current);
-      }
-      closure_32.current = false;
-      _undefined8(false);
-      closure_21.current = true;
-      closure_20(true);
-      closure_30.current = false;
-      closure_31.current = false;
+    obj28.onFocus = function onFocus() {
+      closure_22.current = true;
+      closure_21(true);
+      closure_28.current = false;
+      closure_29.current = false;
     };
-    obj24.onBlur = callback1;
-    obj24.onSubmitEditing = callback5;
-    const intl3 = tmp4(1113).intl;
-    obj24.placeholder = intl3.string(tmp6(2712)["8Xenq+"]);
-    obj23.children = ref2(tmp4(7390).SearchBar, obj24);
-    items37[1] = ref2(performanceTracker, obj23);
-    obj21.children = items37;
-    obj20.children = ref4(performanceTracker, obj21);
-    items36[1] = ref2(performanceTracker, obj20);
-    const obj25 = {
-      style: tmp9.content,
+    obj28.onBlur = callback1;
+    obj28.onSubmitEditing = callback5;
+    const intl5 = tmp4(1113).intl;
+    obj28.placeholder = intl5.string(tmp6(2682)["8Xenq+"]);
+    obj27.children = closure_21(tmp4(7363).SearchBar, obj28);
+    items39[1] = closure_21(onSearch, obj27);
+    obj25.children = items39;
+    obj24.children = ref3(onSearch, obj25);
+    items38[1] = closure_21(onSearch, obj24);
+    const obj29 = {
+      style: tmp11.content,
       onLayout(nativeEvent) {
-        key.current = nativeEvent.nativeEvent.layout.y;
-        closure_67.onContentLayout(nativeEvent);
-        first.setContentTop(key.current);
-        restoreTrendingScroll();
+        if (!closure_42) {
+          closure_62.onContentLayout(nativeEvent);
+        }
+        first.setContentTop(nativeEvent.nativeEvent.layout.y);
       },
       children: null,
     };
-    let tmp104Result = tmp46;
-    if (tmp46) {
-      const obj26 = {
-        onLayout(nativeEvent) {
-          closure_27.current = nativeEvent.nativeEvent.layout.height;
-          restoreTrendingScroll();
-        },
-        children: null,
-      };
-      const obj27 = { selection: stateFromStoresArray, onGamePress: tmp95 };
-      obj26.children = tmp104(tmp6(18365), obj27);
-      tmp104Result = tmp104(tmp103, obj26);
-    }
-    const items38 = [tmp104Result, , , ,];
-    let tmp102Result = !tmp46;
-    if (!tmp46) {
-      tmp102Result = tmp56;
-    }
-    if (tmp102Result) {
-      const obj28 = {
-        style: tmp9.grid,
+    let tmp106Result = tmp55;
+    if (tmp55) {
+      const obj30 = {
+        style: tmp11.grid,
         accessible: true,
         accessibilityLabel: null,
         accessibilityState: null,
         children: null,
       };
-      const intl4 = tmp4(1113).intl;
-      obj28.accessibilityLabel = intl4.string(tmp4(1113).t.ZTNur7);
-      obj28.accessibilityState = { busy: true };
+      const intl6 = tmp4(1113).intl;
+      obj30.accessibilityLabel = intl6.string(tmp4(1113).t.ZTNur7);
+      obj30.accessibilityState = { busy: true };
       let arr = roundToNearestPixelResult1 > 0;
       if (arr) {
         const _Array = Array;
-        const obj29 = { length: num3 };
-        arr = Array.from(obj29, (arg0, arg1) => {
+        const obj31 = { length: num3 };
+        arr = Array.from(obj31, (arg0, arg1) => {
           let obj = {
             style: null,
-            children: Array.from({ length: gesture }, (arg0, arg1) => {
+            children: Array.from({ length: state }, (arg0, arg1) => {
               const obj = { style: null, children: null };
-              const size = { width, height: onGameToggle.roundToNearestPixel(width / closure_21) };
+              const size = { width, height: onGameToggle.roundToNearestPixel(width / closure_19) };
               obj.style = size;
               const obj2 = { style: null };
               items = [,];
-              ({ screen: arr[0], tileWrapper: arr[1] } = gridRow);
+              ({ screen: arr[0], tileWrapper: arr[1] } = closure_1_12);
               obj2.style = items;
-              const items1 = [ref2(c1(18355), obj2), ref2(c1(18356), { radius })];
+              const items1 = [closure_21(c1(18443), obj2), closure_21(c1(18444), { radius })];
               obj.children = items1;
-              return closure_26(first, obj, arg1);
+              return closure_22(onSearch, obj, arg1);
             }),
           };
-          items = [gridRow.gridRow, { columnGap }];
+          items = [closure_12.gridRow, { columnGap }];
           obj.style = items;
-          return closure_2_25(React5, obj, arg1);
+          return nativeID2(metroImportDefault, obj, arg1);
         });
       }
-      const items39 = [arr];
-      const obj30 = {
-        count: num3 * tmp35,
+      const items40 = [arr];
+      const obj32 = {
+        count: num3 * tmp36,
         tileWidth: roundToNearestPixelResult1,
         columnGap: sum,
         radius: roundToNearestPixelResult,
       };
-      items39[1] = tmp104(tmp6(18357), obj30);
-      obj28.children = items39;
-      tmp102Result = tmp102(tmp103, obj28);
+      items40[1] = tmp108(tmp6(18445), obj32);
+      obj30.children = items40;
+      tmp106Result = tmp106(tmp107, obj30);
     }
-    items38[1] = tmp102Result;
-    if (tmp102Result3) {
-      const obj31 = { style: tmp9.empty, children: null };
-      const obj32 = { variant: "body-sm/semibold", color: "text-muted", style: tmp9.subtitle, children: null };
-      const intl5 = tmp4(1113).intl;
-      obj32.children = intl5.string(tmp6(2712).w5cRz0);
-      const items40 = [tmp104(tmp4(5736).Heading, obj32)];
-      const obj33 = { variant: "body-sm/semibold", color: "text-muted", style: tmp9.subtitle, children: null };
-      const intl6 = tmp4(1113).intl;
-      obj33.children = intl6.string(tmp6(2712).Khsqzs);
-      items40[1] = tmp104(tmp4(5736).Text, obj33);
-      obj31.children = items40;
-      tmp102Result3 = tmp102(tmp103, obj31);
+    const items41 = [tmp106Result, , ,];
+    if (tmp106Result3) {
+      const obj33 = { style: tmp11.empty, children: null };
+      const obj34 = { variant: "body-sm/semibold", color: "text-muted", style: tmp11.subtitle, children: null };
+      const intl7 = tmp4(1113).intl;
+      obj34.children = intl7.string(tmp6(2682).w5cRz0);
+      const items42 = [tmp108(tmp4(5707).Heading, obj34)];
+      const obj35 = { variant: "body-sm/semibold", color: "text-muted", style: tmp11.subtitle, children: null };
+      const intl8 = tmp4(1113).intl;
+      obj35.children = intl8.string(tmp6(2682).Khsqzs);
+      items42[1] = tmp108(tmp4(5707).Text, obj35);
+      obj33.children = items42;
+      tmp106Result3 = tmp106(tmp107, obj33);
     }
-    items38[2] = tmp102Result3;
-    let tmp102Result4 = !tmp46;
-    if (!tmp46) {
-      if (!tmp60) {
-        tmp60 = tmp61;
-      }
-      tmp102Result4 = tmp60;
+    items41[1] = tmp106Result3;
+    if (!tmp106Result4) {
+      tmp106Result4 = tmp60;
     }
-    if (tmp102Result4) {
-      const obj34 = { style: tmp9.status, children: null };
-      const obj35 = { variant: "body-md/semibold", color: "text-strong", style: tmp9.subtitle, children: null };
+    if (tmp106Result4) {
+      const obj36 = { style: tmp11.status, children: null };
+      const obj37 = { variant: "body-md/semibold", color: "text-strong", style: tmp11.subtitle, children: null };
       if (!stateFromStores2) {
-        if (!tmp61) {
-          let V7UsE0 = tmp6(2712).V7UsE0;
+        if (!tmp60) {
+          let V7UsE0 = tmp6(2682).V7UsE0;
         }
-        obj35.children = tmp109(V7UsE0);
-        const items41 = [tmp104(tmp4(5736).Heading, obj35), ,];
-        let tmp111 = flag;
+        obj37.children = tmp112(V7UsE0);
+        const items43 = [tmp108(tmp4(5707).Heading, obj37), ,];
+        let tmp114 = flag;
         if (flag) {
-          let tmp112 = stateFromStores2;
+          let tmp115 = stateFromStores2;
           if (!stateFromStores2) {
-            tmp112 = tmp61;
+            tmp115 = tmp60;
           }
-          tmp111 = tmp112;
+          tmp114 = tmp115;
         }
-        if (tmp111) {
-          items41[1] = !tmp111;
+        if (tmp114) {
+          items43[1] = !tmp114;
           if (!stateFromStores2) {
-            stateFromStores2 = tmp61;
+            stateFromStores2 = tmp60;
           }
           if (stateFromStores2) {
-            if (tmp61) {
+            if (tmp60) {
               callback6 = retry;
             }
-            const obj36 = { onPress: callback6, size: "sm", text: null, variant: "primary" };
-            const intl8 = tmp4(1113).intl;
-            obj36.text = intl8.string(tmp4(1113).t["5911Lb"]);
-            stateFromStores2 = tmp104(tmp4(5750).Button, obj36);
+            const obj38 = { onPress: callback6, size: "sm", text: null, variant: "primary" };
+            const intl10 = tmp4(1113).intl;
+            obj38.text = intl10.string(tmp4(1113).t["5911Lb"]);
+            stateFromStores2 = tmp108(tmp4(5721).Button, obj38);
           }
-          items41[2] = stateFromStores2;
-          obj34.children = items41;
-          tmp102Result4 = tmp102(tmp103, obj34);
+          items43[2] = stateFromStores2;
+          obj36.children = items43;
+          tmp106Result4 = tmp106(tmp107, obj36);
         } else {
-          const obj37 = { variant: "body-sm/normal", color: "text-muted", style: tmp9.subtitle, children: null };
-          const intl7 = tmp4(1113).intl;
-          const string = intl7.string;
+          const obj39 = { variant: "body-sm/normal", color: "text-muted", style: tmp11.subtitle, children: null };
+          const intl9 = tmp4(1113).intl;
+          const string = intl9.string;
           if (flag) {
             let stringResult = string(tmp4(1113).t.ZUEGFn);
           } else {
             stringResult = string(OYUipC);
           }
-          obj37.children = stringResult;
-          tmp104(tmp4(5736).Text, obj37);
+          obj39.children = stringResult;
+          tmp108(tmp4(5707).Text, obj39);
         }
       }
-      V7UsE0 = tmp6(2712)["+np3yH"];
+      V7UsE0 = tmp6(2682)["+np3yH"];
     }
-    items38[3] = tmp102Result4;
-    let tmp104Result4 = !tmp46;
-    if (!tmp46) {
-      tmp104Result4 = !tmp56;
+    items41[2] = tmp106Result4;
+    let tmp108Result6 = !tmp55;
+    if (!tmp55) {
+      tmp108Result6 = !tmp60;
     }
-    if (tmp104Result4) {
-      tmp104Result4 = !tmp61;
+    if (tmp108Result6) {
+      tmp108Result6 = memo3.length > 0;
     }
-    if (tmp104Result4) {
-      tmp104Result4 = arr19.length > 0;
+    if (tmp108Result6) {
+      tmp108Result6 = roundToNearestPixelResult1 > 0;
     }
-    if (tmp104Result4) {
-      tmp104Result4 = roundToNearestPixelResult1 > 0;
-    }
-    if (tmp104Result4) {
-      const obj38 = {
-        games: arr19,
+    if (tmp108Result6) {
+      const obj40 = {
+        games: memo3,
         tileWidth: roundToNearestPixelResult1,
         columnGap: sum,
         radius: roundToNearestPixelResult,
-        gridStyle: tmp9.grid,
+        gridStyle: tmp11.grid,
         onRevealedChange: null,
         children: null,
       };
       let setGridRevealed;
-      if (!tmp45) {
+      if (!tmp46) {
         setGridRevealed = tmp6ResultResult.setGridRevealed;
       }
-      obj38.onRevealedChange = setGridRevealed;
-      const tmp6Result2 = tmp6(18354);
-      obj38.children =
+      obj40.onRevealedChange = setGridRevealed;
+      const tmp6Result2 = tmp6(18446);
+      obj40.children =
         roundToNearestPixelResult1 > 0 &&
         memo5.map((arr, index) => {
           closure_0 = index;
           let obj = {
             style: null,
             onLayout(nativeEvent) {
-              closure_67.onRowLayout(closure_0 + 1, nativeEvent);
-              if (!closure_45) {
+              closure_62.onRowLayout(closure_0 + 1, nativeEvent);
+              if (!closure_42) {
                 first.setRow(closure_0, nativeEvent.nativeEvent.layout);
               }
             },
@@ -1635,44 +1344,43 @@ export default function InterestGamePicker(catalog) {
                 const obj = {
                   game: id,
                   performanceTracker,
-                  gridPosition: closure_0 * gesture + index,
+                  gridPosition: closure_0 * state + index,
                   width: roundToNearestPixelResult1,
                   selected: hasItem,
                   unavailable: tmp2,
                   reduceMotion: stateFromStores,
-                  styles,
                   radius,
                   onPress,
                 };
-                return closure_3_25(closure_33, obj, id.id);
+                return nativeID2(InterestGameTileDefault, obj, id.id);
               } else {
-                if (flag) {
+                if (c5) {
                   length = arr.length;
                 } else {
                   length = memo7.length;
                 }
-                arr = closure_3_16;
+                arr = max;
               }
             }),
           };
-          items = [styles.gridRow, { columnGap }];
+          items = [closure_12.gridRow, { columnGap }];
           obj.style = items;
-          return ref2(first, obj, index);
+          return closure_21(onSearch, obj, index);
         });
-      let str2 = "browse";
-      if (tmp45) {
-        str2 = "search";
+      let str = "browse";
+      if (tmp46) {
+        str = "search";
       }
-      tmp104Result4 = tmp104(tmp6Result2, obj38, str2);
-      const tmp118 =
+      tmp108Result6 = tmp108(tmp6Result2, obj40, str);
+      const tmp121 =
         roundToNearestPixelResult1 > 0 &&
         memo5.map((arr, index) => {
           closure_0 = index;
           let obj = {
             style: null,
             onLayout(nativeEvent) {
-              closure_67.onRowLayout(closure_0 + 1, nativeEvent);
-              if (!closure_45) {
+              closure_62.onRowLayout(closure_0 + 1, nativeEvent);
+              if (!closure_42) {
                 first.setRow(closure_0, nativeEvent.nativeEvent.layout);
               }
             },
@@ -1683,102 +1391,125 @@ export default function InterestGamePicker(catalog) {
                 const obj = {
                   game: id,
                   performanceTracker,
-                  gridPosition: closure_0 * gesture + index,
+                  gridPosition: closure_0 * state + index,
                   width: roundToNearestPixelResult1,
                   selected: hasItem,
                   unavailable: tmp2,
                   reduceMotion: stateFromStores,
-                  styles,
                   radius,
                   onPress,
                 };
-                return closure_3_25(closure_33, obj, id.id);
+                return nativeID2(InterestGameTileDefault, obj, id.id);
               } else {
-                if (flag) {
+                if (c5) {
                   length = arr.length;
                 } else {
                   length = memo7.length;
                 }
-                arr = closure_3_16;
+                arr = max;
               }
             }),
           };
-          items = [styles.gridRow, { columnGap }];
+          items = [closure_12.gridRow, { columnGap }];
           obj.style = items;
-          return ref2(first, obj, index);
+          return closure_21(onSearch, obj, index);
         });
     }
-    items38[4] = tmp104Result4;
-    obj25.children = items38;
-    items36[2] = ref4(performanceTracker, obj25);
-    obj15.children = items36;
-    items33[1] = ref4(tmp6(1658).ScrollView, obj15);
-    obj7.children = items33;
-    const items42 = [ref4(performanceTracker, obj7)];
-    const obj39 = {
-      accessibilityElementsHidden: !tmp71,
+    items41[3] = tmp108Result6;
+    obj29.children = items41;
+    let str2 = "search";
+    if (!tmp46) {
+      let str3 = "catalog";
+      if (tmp55) {
+        str3 = "loading";
+      }
+      str2 = str3;
+    }
+    items38[2] = ref3(onSearch, obj29, str2);
+    obj19.children = items38;
+    items35[1] = ref3(tmp6(1658).ScrollView, obj19);
+    obj9.children = items35;
+    const items44 = [ref3(onSearch, obj9), ,];
+    let tmp108Result7 = flag;
+    if (flag) {
+      const obj41 = { pointerEvents: "none", style: null, children: null };
+      const items45 = [tmp11.fade, animatedStyle1];
+      obj41.style = items45;
+      obj41.children = tmp108(tmp6(18449), {});
+      tmp108Result7 = tmp108(tmp6(1658).View, obj41);
+    }
+    items44[1] = tmp108Result7;
+    const obj42 = {
+      accessibilityElementsHidden: !(memo6.length > 0 && !tmp24 && !first3),
       importantForAccessibility: null,
       pointerEvents: null,
       style: null,
       children: null,
     };
-    let str3 = "no-hide-descendants";
-    if (tmp71) {
-      str3 = "auto";
+    let str4 = "no-hide-descendants";
+    if (memo6.length > 0 && !tmp24 && !first3) {
+      str4 = "auto";
     }
-    obj39.importantForAccessibility = str3;
-    let str4 = "none";
-    if (tmp71) {
-      str4 = "box-none";
+    obj42.importantForAccessibility = str4;
+    let str5 = "none";
+    if (memo6.length > 0 && !tmp24 && !first3) {
+      str5 = "box-none";
     }
-    obj39.pointerEvents = str4;
-    const items43 = [tmp9.footerPosition, animatedStyle];
-    obj39.style = items43;
-    const obj40 = { pointerEvents: "box-none", style: tmp9.footer, children: null };
-    const obj41 = {
+    obj42.pointerEvents = str5;
+    const items46 = [tmp11.footerPosition, animatedStyle];
+    obj42.style = items46;
+    const obj43 = { pointerEvents: "box-none", style: tmp11.footer, children: null };
+    let str6 = "auto";
+    if (flag) {
+      str6 = "box-none";
+    }
+    const obj44 = {
+      pointerEvents: str6,
       onLayout(nativeEvent) {
-        return closure_13(nativeEvent.nativeEvent.layout.height);
+        return closure_14(nativeEvent.nativeEvent.layout.height);
       },
       style: null,
       children: null,
     };
-    const items44 = [tmp9.footerContent];
-    const obj42 = { paddingBottom: null };
-    const _Math3 = Math;
-    obj42.paddingBottom = Math.max(bottom, tmp6(575).space.PX_16);
-    items44[1] = obj42;
-    obj41.style = items44;
-    const obj43 = { style: tmp9.footerActions, children: null };
-    const obj44 = { style: tmp9.nextButton, children: null };
-    const intl9 = tmp4(1113).intl;
-    const t2 = tmp4(1113).t;
-    const obj45 = {
-      text: intl9.string(flag ? t2.i4jeWR : t2.PDTjLN),
-      disabled: memo7.length < bound,
-      onPress: callback3,
-      size: "lg",
-      variant: "primary",
-    };
-    obj44.children = ref2(tmp4(5750).Button, obj45);
-    obj43.children = ref2(performanceTracker, obj44);
-    obj41.children = ref2(performanceTracker, obj43);
-    const items45 = [ref2(performanceTracker, obj41)];
-    const obj46 = { pointerEvents: "box-none", style: null, children: null };
-    const items46 = [tmp9.fan];
-    const obj47 = { bottom: null };
-    const _Math4 = Math;
-    obj47.bottom = Math.max(bottom, tmp6(575).space.PX_16);
-    items46[1] = obj47;
-    obj46.style = items46;
-    const obj48 = {
-      games: tmp70,
-      selectionCount: tmp64,
+    if (flag) {
+      const obj45 = { height: ref - 64 + bound1 };
+      let items47 = obj45;
+    } else {
+      items47 = [tmp11.footerContent];
+      const obj46 = { paddingBottom: bound1 };
+      items47[1] = obj46;
+    }
+    obj44.style = items47;
+    let tmp108Result8 = !flag;
+    if (!flag) {
+      const obj47 = { style: tmp11.footerActions, children: null };
+      const obj48 = { style: tmp11.nextButton, children: null };
+      const obj49 = { text: null, disabled: null, onPress: null, size: "lg", variant: "primary" };
+      const intl11 = tmp4(1113).intl;
+      obj49.text = intl11.string(tmp4(1113).t.PDTjLN);
+      obj49.disabled = !tmp62;
+      obj49.onPress = callback3;
+      obj48.children = tmp108(tmp4(5721).Button, obj49);
+      obj47.children = tmp108(tmp107, obj48);
+      tmp108Result8 = tmp108(tmp107, obj47);
+    }
+    obj44.children = tmp108Result8;
+    const items48 = [closure_21(onSearch, obj44)];
+    const obj50 = { pointerEvents: "box-none", style: null, children: null };
+    const items49 = [flag ? tmp11.centeredFan : tmp11.fan];
+    const obj51 = { bottom: bound1 };
+    items49[1] = obj51;
+    obj50.style = items49;
+    const obj52 = {
+      games: first4,
+      selectionCount: tmp63,
       reduceMotion: stateFromStores,
       firstRun: !flag,
-      onOpenSheet: tmp6(7314)(() => {
-        let current = 0 === closure_74.current.length;
+      centered: flag,
+      onOpenSheet: tmp6(7287)(() => {
+        let current = 0 === closure_68.current.length;
         if (!current) {
-          current = closure_40.current;
+          current = closure_37.current;
         }
         if (!current) {
           current = ref2.current;
@@ -1793,18 +1524,18 @@ export default function InterestGamePicker(catalog) {
               ref2.current = false;
             },
           };
-          obj2.content = closure_2_25(InterestReviewGamesSheetDefault, obj3);
+          obj2.content = nativeID2(InterestReviewGamesSheetDefault, obj3);
           ActionSheetActionCreators.showActionSheet(obj2);
         }
       }),
     };
-    obj46.children = ref2(tmp6(18685), obj48);
-    items45[1] = ref2(performanceTracker, obj46);
-    obj40.children = items45;
-    obj39.children = ref4(performanceTracker, obj40);
-    items42[1] = ref2(tmp6(1658).View, obj39);
-    obj6.children = items42;
-    return ref4(performanceTracker, obj6);
+    obj50.children = closure_21(tmp6(18450), obj52);
+    items48[1] = closure_21(onSearch, obj50);
+    obj43.children = items48;
+    obj42.children = ref3(onSearch, obj43);
+    items44[2] = closure_21(tmp6(1658).View, obj42);
+    obj8.children = items44;
+    return ref3(onSearch, obj8);
   }
-  OYUipC = tmp6(2712)["+z/i45"];
+  OYUipC = tmp6(2682)["+z/i45"];
 }

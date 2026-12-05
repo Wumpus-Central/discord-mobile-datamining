@@ -1,9 +1,4 @@
 // discord_app/modules/global_discovery_apps/ApplicationDirectoryActionCreators.tsx
-import BackoffDefault from "../../../discord_common/js/packages/backoff/Backoff.tsx";
-import DispatcherDefault from "../../Dispatcher.tsx";
-import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import ApplicationCollectionSurface from "../../../discord_common/js/shared/shared-constants/ApplicationCollectionSurface.tsx";
-import ApplicationCollectionActiveState from "../../../discord_common/js/shared/shared-constants/ApplicationCollectionActiveState.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import DevSettingsStore from "../devtools/dev_settings/DevSettingsStore.tsx";
 import LocaleStore from "../user_settings/LocaleStore.tsx";
@@ -14,131 +9,12 @@ import ApplicationDirectoryCollectionsStore from "stores/ApplicationDirectoryCol
 import ApplicationDirectorySearchStore from "stores/ApplicationDirectorySearchStore.tsx";
 import ApplicationDirectorySimilarApplicationsStore from "stores/ApplicationDirectorySimilarApplicationsStore.tsx";
 import MyGuildApplicationsStore from "stores/MyGuildApplicationsStore.tsx";
+import Dispatcher from "../../Dispatcher.tsx";
 
-require = fn;
-let closure_20 = async function _getEmbedApplication() {
-  c6 = 0;
-  c7 = 0;
-  c5 = 0;
-  return (async (arg0) => {
-    if (c7 === 2) {
-      c7 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c7 = 2;
-        if (0 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            closure_3 = tmp3;
-            closure_2 = tmp7;
-            closure_130_0 = applicationId;
-            closure_130_1 = undefined;
-            closure_130_2 = undefined;
-            let body;
-            const _Date = Date;
-            const timestamp = Date.now();
-            value = map.get(applicationId);
-            c1 = value;
-            if (value == null) {
-              c1 = 0;
-            }
-            if (applicationFetchState.getApplicationFetchState(applicationId) !== constants.FETCHING) {
-              if (!applicationFetchState.isInvalidApplication(applicationId)) {
-                if (timestamp >= tmp21 + closure_2_18) {
-                  const result = map.set(applicationId, timestamp);
-                  const obj5 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION", applicationId };
-                  DispatcherDefault.dispatch(obj5);
-                  const tmp44 = new BackoffDefault(1000, 5000);
-                  closure_130_1 = tmp44;
-                  function interceptResponse(status, arg1) {
-                    closure_0 = arg1;
-                    let flag = 429 === status.status;
-                    if (flag) {
-                      flag = closure_1.fails < 10;
-                    }
-                    if (flag) {
-                      closure_1.fail(() => {
-                        closure_0(undefined, closure_2_2);
-                      });
-                      flag = true;
-                    }
-                    return flag;
-                  }
-                  closure_130_2 = interceptResponse;
-                  c5 = 1;
-                  const HTTP = HTTPUtils.HTTP;
-                  const obj7 = {
-                    url: Endpoints.APPLICATION_DIRECTORY_EMBED_APPLICATION(applicationId),
-                    backoff: tmp44,
-                    retries: 10,
-                    interceptResponse,
-                    rejectWithError: null,
-                  };
-                  obj7.rejectWithError = HTTPUtils.rejectWithMigratedError();
-                  c6 = 2;
-                  c7 = 1;
-                  const obj8 = { value: HTTP.get(obj7), done: false };
-                  return obj8;
-                }
-              }
-            }
-            tmp21 = c1;
-          }
-        } else {
-          if (1 === tmp7) {
-            c5 = 0;
-            const obj9 = {
-              type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_FAILURE",
-              applicationId: closure_130_0,
-              isInvalidApplication: true,
-            };
-            closure_131_1(closure_131_2[11]).dispatch(obj9);
-            const obj4 = closure_131_1(closure_131_2[11]);
-          } else if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 !== 2) {
-            body = value.body;
-            const obj12 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_SUCCESS", application: body };
-            closure_131_1(closure_131_2[11]).dispatch(obj12);
-            c5 = 0;
-            const obj = closure_131_1(closure_131_2[11]);
-          }
-          c5 = 0;
-          c7 = 3;
-          const obj13 = { value, done: true };
-          return obj13;
-        }
-        c7 = 3;
-      } catch (tmp24) {
-        closure_4 = tmp24;
-        if (tmp4 === c5) {
-          c7 = tmp2;
-          throw tmp24;
-        } else {
-          c6 = tmp;
-        }
-      }
-    }
-  })();
-};
-let closure_21 = async function _getApplication(arg0) {
+const require = globalThis.__r;
+
+const require = fn;
+let closure_22 = async function _getApplication(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -149,7 +25,7 @@ let closure_21 = async function _getApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -209,11 +85,7 @@ let closure_21 = async function _getApplication(arg0) {
               closure_132_1(closure_132_2[11]).dispatch(obj8);
               c6 = 1;
               const HTTP = closure_132_0(closure_132_2[13]).HTTP;
-              const request = {
-                url: closure_132_17.APPLICATION_DIRECTORY_APPLICATION(closure_131_0),
-                query: null,
-                rejectWithError: true,
-              };
+              const request = { url: closure_132_17.APPLICATION_DIRECTORY_APPLICATION(closure_131_0), query: null, rejectWithError: true };
               const obj9 = { locale: closure_132_5.locale, nocache: noCache };
               request.query = obj9;
               c7 = 3;
@@ -225,11 +97,7 @@ let closure_21 = async function _getApplication(arg0) {
         } else {
           if (2 === tmp7) {
             c6 = 0;
-            const obj11 = {
-              type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_FAILURE",
-              applicationId: closure_131_0,
-              isInvalidApplication: true,
-            };
+            const obj11 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_FAILURE", applicationId: closure_131_0, isInvalidApplication: true };
             closure_132_1(closure_132_2[11]).dispatch(obj11);
             const obj4 = closure_132_1(closure_132_2[11]);
           } else if (arg0 === 1) {
@@ -260,7 +128,7 @@ let closure_21 = async function _getApplication(arg0) {
     }
   }
 };
-let closure_22 = async function _getCategories() {
+let closure_23 = async function _getCategories() {
   if (c3 === 2) {
     c3 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -271,7 +139,7 @@ let closure_22 = async function _getCategories() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -296,11 +164,11 @@ let closure_22 = async function _getCategories() {
               c3 = 3;
             }
           }
-          const HTTP = HTTPUtils.HTTP;
+          const HTTP = require("HTTPUtils").HTTP;
           const request = { url: constants.APPLICATION_DIRECTORY_CATEGORIES, query: null, rejectWithError: null };
           const obj4 = { locale: locale.locale };
           request.query = obj4;
-          request.rejectWithError = HTTPUtils.rejectWithMigratedError();
+          request.rejectWithError = require("HTTPUtils").rejectWithMigratedError();
           c2 = 1;
           c3 = 1;
           const obj5 = { value: HTTP.get(request), done: false };
@@ -324,7 +192,7 @@ let closure_22 = async function _getCategories() {
     }
   }
 };
-let closure_23 = async function _getSimilarApplications(arg0) {
+let closure_24 = async function _getSimilarApplications(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -335,7 +203,7 @@ let closure_23 = async function _getSimilarApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -391,20 +259,11 @@ let closure_23 = async function _getSimilarApplications(arg0) {
             }
             lastFetchTimeMs2 = lastFetchTimeMs.lastFetchTimeMs;
             if (fetchState !== closure_132_14.FETCHING) {
-              const obj9 = {
-                type: "APPLICATION_DIRECTORY_FETCH_SIMILAR_APPLICATIONS",
-                applicationId: closure_131_0,
-                guildId: closure_131_1,
-                page: page2,
-              };
+              const obj9 = { type: "APPLICATION_DIRECTORY_FETCH_SIMILAR_APPLICATIONS", applicationId: closure_131_0, guildId: closure_131_1, page: page2 };
               closure_132_1(closure_132_2[11]).dispatch(obj9);
               c6 = 1;
               const HTTP = closure_132_0(closure_132_2[13]).HTTP;
-              const request = {
-                url: closure_132_17.APPLICATION_DIRECTORY_SIMILAR(closure_131_0),
-                query: null,
-                rejectWithError: true,
-              };
+              const request = { url: closure_132_17.APPLICATION_DIRECTORY_SIMILAR(closure_131_0), query: null, rejectWithError: true };
               const obj10 = { guild_id: closure_131_1, page: page2, locale: closure_132_5.locale };
               request.query = obj10;
               c7 = 3;
@@ -416,12 +275,7 @@ let closure_23 = async function _getSimilarApplications(arg0) {
         } else {
           if (2 === tmp7) {
             c6 = 0;
-            const obj12 = {
-              type: "APPLICATION_DIRECTORY_FETCH_SIMILAR_APPLICATIONS_FAILURE",
-              applicationId: closure_131_0,
-              guildId: closure_131_1,
-              page: page2,
-            };
+            const obj12 = { type: "APPLICATION_DIRECTORY_FETCH_SIMILAR_APPLICATIONS_FAILURE", applicationId: closure_131_0, guildId: closure_131_1, page: page2 };
             closure_132_1(closure_132_2[11]).dispatch(obj12);
             const obj2 = closure_132_1(closure_132_2[11]);
           } else if (arg0 === 1) {
@@ -429,15 +283,7 @@ let closure_23 = async function _getSimilarApplications(arg0) {
             throw value;
           } else if (arg0 !== 2) {
             closure_131_7 = value;
-            const obj13 = {
-              type: "APPLICATION_DIRECTORY_FETCH_SIMILAR_APPLICATIONS_SUCCESS",
-              applicationId: closure_131_0,
-              guildId: closure_131_1,
-              similarApplications: closure_131_7.body.applications,
-              loadId: closure_131_7.body.load_id,
-              page: page2,
-              totalPages: closure_131_7.body.num_pages,
-            };
+            const obj13 = { type: "APPLICATION_DIRECTORY_FETCH_SIMILAR_APPLICATIONS_SUCCESS", applicationId: closure_131_0, guildId: closure_131_1, similarApplications: closure_131_7.body.applications, loadId: closure_131_7.body.load_id, page: page2, totalPages: closure_131_7.body.num_pages };
             closure_132_1(closure_132_2[11]).dispatch(obj13);
             c6 = 0;
             const obj14 = closure_132_1(closure_132_2[11]);
@@ -460,7 +306,7 @@ let closure_23 = async function _getSimilarApplications(arg0) {
     }
   }
 };
-let closure_24 = async function _search(arg0) {
+let closure_25 = async function _search(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -471,7 +317,7 @@ let closure_24 = async function _search(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -491,12 +337,7 @@ let closure_24 = async function _search(arg0) {
           closure_131_1 = undefined;
           closure_131_2 = undefined;
           closure_131_3 = undefined;
-          ({
-            query: closure_131_0,
-            guildId: closure_131_1,
-            options: closure_131_2,
-            onSuccessCallback: closure_131_3,
-          } = closure_0);
+          ({ query: closure_131_0, guildId: closure_131_1, options: closure_131_2, onSuccessCallback: closure_131_3 } = closure_0);
           closure_131_4 = undefined;
           let page;
           let pageSize;
@@ -558,38 +399,12 @@ let closure_24 = async function _search(arg0) {
             }
             lastFetchTimeMs2 = lastFetchTimeMs.lastFetchTimeMs;
             if (fetchState !== closure_132_12.FETCHING) {
-              const obj9 = {
-                type: "APPLICATION_DIRECTORY_FETCH_SEARCH",
-                query: closure_131_0,
-                guildId: closure_131_1,
-                page,
-                pageSize,
-                categoryId,
-                integrationType,
-                minUserInstallCommandCount: closure_131_9,
-                excludeAppsWithCustomInstallUrl: closure_131_10,
-                excludeNonEmbeddedApps: closure_131_11,
-                excludeEmbeddedAppsWithoutPrimaryEntryPointAppCommand: closure_131_12,
-                source: closure_131_14,
-              };
+              const obj9 = { type: "APPLICATION_DIRECTORY_FETCH_SEARCH", query: closure_131_0, guildId: closure_131_1, page, pageSize, categoryId, integrationType, minUserInstallCommandCount: closure_131_9, excludeAppsWithCustomInstallUrl: closure_131_10, excludeNonEmbeddedApps: closure_131_11, excludeEmbeddedAppsWithoutPrimaryEntryPointAppCommand: closure_131_12, source: closure_131_14 };
               closure_132_1(closure_132_2[11]).dispatch(obj9);
               c6 = 1;
               const HTTP = closure_132_0(closure_132_2[13]).HTTP;
               const request = { url: closure_132_17.APPLICATION_DIRECTORY_SEARCH, query: null, rejectWithError: true };
-              const obj10 = {
-                query: closure_131_0,
-                guild_id: closure_131_1,
-                page,
-                page_size: pageSize,
-                category_id: categoryId,
-                locale: closure_132_5.locale,
-                integration_type: integrationType,
-                min_user_install_command_count: closure_131_9,
-                exclude_apps_with_custom_install_url: closure_131_10,
-                exclude_non_embedded_apps: closure_131_11,
-                exclude_embedded_apps_without_primary_entry_point_app_command: closure_131_12,
-                source: closure_131_14,
-              };
+              const obj10 = { query: closure_131_0, guild_id: closure_131_1, page, page_size: pageSize, category_id: categoryId, locale: closure_132_5.locale, integration_type: integrationType, min_user_install_command_count: closure_131_9, exclude_apps_with_custom_install_url: closure_131_10, exclude_non_embedded_apps: closure_131_11, exclude_embedded_apps_without_primary_entry_point_app_command: closure_131_12, source: closure_131_14 };
               request.query = obj10;
               c7 = 3;
               c8 = 1;
@@ -600,20 +415,7 @@ let closure_24 = async function _search(arg0) {
         } else {
           if (2 === tmp7) {
             c6 = 0;
-            const obj12 = {
-              type: "APPLICATION_DIRECTORY_FETCH_SEARCH_FAILURE",
-              query: closure_131_0,
-              guildId: closure_131_1,
-              page,
-              pageSize,
-              categoryId,
-              integrationType,
-              minUserInstallCommandCount: closure_131_9,
-              excludeAppsWithCustomInstallUrl: closure_131_10,
-              excludeNonEmbeddedApps: closure_131_11,
-              excludeEmbeddedAppsWithoutPrimaryEntryPointAppCommand: closure_131_12,
-              source: closure_131_14,
-            };
+            const obj12 = { type: "APPLICATION_DIRECTORY_FETCH_SEARCH_FAILURE", query: closure_131_0, guildId: closure_131_1, page, pageSize, categoryId, integrationType, minUserInstallCommandCount: closure_131_9, excludeAppsWithCustomInstallUrl: closure_131_10, excludeNonEmbeddedApps: closure_131_11, excludeEmbeddedAppsWithoutPrimaryEntryPointAppCommand: closure_131_12, source: closure_131_14 };
             closure_132_1(closure_132_2[11]).dispatch(obj12);
             const obj2 = closure_132_1(closure_132_2[11]);
           } else if (arg0 === 1) {
@@ -621,29 +423,8 @@ let closure_24 = async function _search(arg0) {
             throw value;
           } else if (arg0 !== 2) {
             closure_131_18 = value;
-            const obj13 = {
-              type: "APPLICATION_DIRECTORY_FETCH_SEARCH_SUCCESS",
-              query: closure_131_0,
-              guildId: closure_131_1,
-              page,
-              pageSize,
-              categoryId,
-              integrationType,
-              result: null,
-              minUserInstallCommandCount: null,
-              excludeAppsWithCustomInstallUrl: null,
-              excludeNonEmbeddedApps: null,
-              excludeEmbeddedAppsWithoutPrimaryEntryPointAppCommand: null,
-              source: null,
-            };
-            const obj15 = {
-              results: closure_131_18.body.results,
-              countsByCategory: closure_131_18.body.counts_by_category,
-              totalCount: closure_131_18.body.result_count,
-              totalPages: closure_131_18.body.num_pages,
-              type: closure_131_18.body.type,
-              loadId: closure_131_18.body.load_id,
-            };
+            const obj13 = { type: "APPLICATION_DIRECTORY_FETCH_SEARCH_SUCCESS", query: closure_131_0, guildId: closure_131_1, page, pageSize, categoryId, integrationType, result: null, minUserInstallCommandCount: null, excludeAppsWithCustomInstallUrl: null, excludeNonEmbeddedApps: null, excludeEmbeddedAppsWithoutPrimaryEntryPointAppCommand: null, source: null };
+            const obj15 = { results: closure_131_18.body.results, countsByCategory: closure_131_18.body.counts_by_category, totalCount: closure_131_18.body.result_count, totalPages: closure_131_18.body.num_pages, type: closure_131_18.body.type, loadId: closure_131_18.body.load_id };
             obj13.result = obj15;
             obj13.minUserInstallCommandCount = closure_131_9;
             obj13.excludeAppsWithCustomInstallUrl = closure_131_10;
@@ -675,7 +456,7 @@ let closure_24 = async function _search(arg0) {
     }
   }
 };
-let closure_25 = async function _fetchCollections() {
+let closure_26 = async function _fetchCollections() {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -686,7 +467,7 @@ let closure_25 = async function _fetchCollections() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -710,12 +491,12 @@ let closure_25 = async function _fetchCollections() {
           }
           let APPLICATION_DIRECTORY = obj5.surface;
           if (APPLICATION_DIRECTORY === undefined) {
-            APPLICATION_DIRECTORY = ApplicationCollectionSurface.ApplicationCollectionSurface.APPLICATION_DIRECTORY;
+            APPLICATION_DIRECTORY = require("ApplicationCollectionSurface").ApplicationCollectionSurface.APPLICATION_DIRECTORY;
           }
           closure_129_0 = APPLICATION_DIRECTORY;
           let ACTIVE = obj5.activeState;
           if (ACTIVE === undefined) {
-            ACTIVE = ApplicationCollectionActiveState.ApplicationCollectionActiveState.ACTIVE;
+            ACTIVE = require("ApplicationCollectionActiveState").ApplicationCollectionActiveState.ACTIVE;
           }
           closure_129_1 = ACTIVE;
           closure_129_2 = undefined;
@@ -751,27 +532,13 @@ let closure_25 = async function _fetchCollections() {
                 tmp29 = closure_129_1 === closure_130_0(closure_130_2[18]).ApplicationCollectionActiveState.ACTIVE;
               }
               closure_129_6 = tmp29;
-              const obj11 = {
-                type: "APPLICATION_DIRECTORY_FETCH_COLLECTIONS",
-                surface: closure_129_0,
-                activeState: closure_129_1,
-              };
+              const obj11 = { type: "APPLICATION_DIRECTORY_FETCH_COLLECTIONS", surface: closure_129_0, activeState: closure_129_1 };
               closure_130_1(closure_130_2[11]).dispatch(obj11);
               c4 = 1;
               const HTTP = closure_130_0(closure_130_2[13]).HTTP;
               let get = HTTP.get;
-              const request = {
-                url: closure_130_17.APPLICATION_DIRECTORY_COLLECTIONS,
-                query: null,
-                rejectWithError: true,
-              };
-              const obj12 = {
-                surface: closure_129_0,
-                active_state: closure_129_1,
-                platform: null,
-                locale: null,
-                cache: null,
-              };
+              const request = { url: closure_130_17.APPLICATION_DIRECTORY_COLLECTIONS, query: null, rejectWithError: true };
+              const obj12 = { surface: closure_129_0, active_state: closure_129_1, platform: null, locale: null, cache: null };
               const obj6 = closure_130_1(closure_130_2[11]);
               let locale = closure_130_0;
               let tmp55 = closure_130_2;
@@ -802,11 +569,7 @@ let closure_25 = async function _fetchCollections() {
         } else {
           if (2 === tmp7) {
             c4 = 0;
-            const obj13 = {
-              type: "APPLICATION_DIRECTORY_FETCH_COLLECTIONS_FAILURE",
-              surface: closure_129_0,
-              activeState: closure_129_1,
-            };
+            const obj13 = { type: "APPLICATION_DIRECTORY_FETCH_COLLECTIONS_FAILURE", surface: closure_129_0, activeState: closure_129_1 };
             closure_130_1(closure_130_2[11]).dispatch(obj13);
             const obj4 = closure_130_1(closure_130_2[11]);
           } else if (arg0 === 1) {
@@ -814,12 +577,7 @@ let closure_25 = async function _fetchCollections() {
             throw value;
           } else if (arg0 !== 2) {
             closure_129_7 = value;
-            const obj14 = {
-              type: "APPLICATION_DIRECTORY_FETCH_COLLECTIONS_SUCCESS",
-              collections: closure_129_7.body,
-              surface: closure_129_0,
-              activeState: closure_129_1,
-            };
+            const obj14 = { type: "APPLICATION_DIRECTORY_FETCH_COLLECTIONS_SUCCESS", collections: closure_129_7.body, surface: closure_129_0, activeState: closure_129_1 };
             closure_130_1(closure_130_2[11]).dispatch(obj14);
             c4 = 0;
             const obj = closure_130_1(closure_130_2[11]);
@@ -842,7 +600,7 @@ let closure_25 = async function _fetchCollections() {
     }
   }
 };
-let closure_26 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
+let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -853,7 +611,7 @@ let closure_26 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -878,11 +636,11 @@ let closure_26 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
           const nextFetchRetryTimeMs = MyGuildApplicationsStore.getNextFetchRetryTimeMs();
           if (fetchState !== constants.FETCHING) {
             if (null == lastFetchTimeMs) {
-              DispatcherDefault.dispatch({ type: "FETCH_INTEGRATION_APPLICATION_IDS_FOR_MY_GUILDS" });
+              Dispatcher.dispatch({ type: "FETCH_INTEGRATION_APPLICATION_IDS_FOR_MY_GUILDS" });
               c3 = 1;
-              const HTTP = HTTPUtils.HTTP;
+              const HTTP = require("HTTPUtils").HTTP;
               const obj5 = { url: constants2.INTEGRATION_APPLICATION_IDS_FOR_MY_GUILDS, rejectWithError: null };
-              obj5.rejectWithError = HTTPUtils.rejectWithMigratedError();
+              obj5.rejectWithError = require("HTTPUtils").rejectWithMigratedError();
               c4 = 2;
               c5 = 1;
               const obj7 = { value: HTTP.get(obj5), done: false };
@@ -918,10 +676,7 @@ let closure_26 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
         throw value;
       } else if (arg0 !== 2) {
         closure_128_0 = value;
-        const obj10 = {
-          type: "FETCH_INTEGRATION_APPLICATION_IDS_FOR_MY_GUILDS_SUCCESS",
-          guildIdToApplicationIds: closure_128_0.body,
-        };
+        const obj10 = { type: "FETCH_INTEGRATION_APPLICATION_IDS_FOR_MY_GUILDS_SUCCESS", guildIdToApplicationIds: closure_128_0.body };
         closure_129_1(closure_129_2[11]).dispatch(obj10);
         c3 = 0;
         const obj = closure_129_1(closure_129_2[11]);
@@ -941,38 +696,275 @@ let closure_26 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
     }
   }
 };
-fn(7638).FetchState;
-fn(12855).FetchState;
-fn(12850).FetchState;
-fn(12856).FetchState;
-const FetchState = fn(12857).FetchState;
+fn(7611).FetchState;
+fn(12907).FetchState;
+fn(12902).FetchState;
+fn(12908).FetchState;
+const FetchState = fn(12909).FetchState;
 const Endpoints = fn(1071).Endpoints;
 let c18 = 600000;
 const map = new Map();
+let closure_20 = 0;
+const map1 = new Map();
+const subscription = Dispatcher.subscribe("LOGOUT", () => {
+  closure_20 = closure_20 + 1;
+  map.clear();
+  const item = map1.forEach((item) => clearTimeout(item));
+  map1.clear();
+});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/global_discovery_apps/ApplicationDirectoryActionCreators.tsx");
 
-export function getEmbedApplication() {
-  const self = this;
-  const apply = closure_20.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
+export function getEmbedApplication(applicationId) {
+  _require = applicationId;
+  importDefault = false;
+  const timestamp = Date.now();
+  let num = map.get(applicationId);
+  if (num == null) {
+    num = 0;
   }
-  return applyArgumentsResult;
+  if (ApplicationDirectoryApplicationsStore.getApplicationFetchState(applicationId) !== FetchState.FETCHING) {
+    if (!ApplicationDirectoryApplicationsStore.isInvalidApplication(applicationId)) {
+      if (timestamp >= num + c18) {
+        const result = map.set(applicationId, timestamp);
+        const obj4 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION", applicationId };
+        require("Dispatcher").dispatch(obj4);
+        asyncGeneratorStep = closure_20;
+        const obj3 = require("Dispatcher");
+        const result1 = require("codedLinkQueue").queueMessageLinkFetch(asyncGeneratorStep(async () => {
+          if (c5 === 2) {
+            c5 = 3;
+            throw new TypeError("Generator functions may not be called on executing generators");
+          } else if (tmp6 === 3) {
+            if (arg0 === 1) {
+              throw value;
+            } else if (arg0 === 2) {
+              let obj2 = { value, done: true };
+              return obj2;
+            } else {
+              return { value: "JSON", done: "JSON" };
+            }
+          } else {
+            try {
+              c5 = 2;
+              if (0 === c4) {
+                if (arg0 === 1) {
+                  c5 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c5 = 3;
+                  let obj3 = { value, done: true };
+                  return obj3;
+                } else {
+                  closure_0 = tmp7;
+                  closure_128_0 = undefined;
+                  closure_128_1 = undefined;
+                  closure_128_2 = undefined;
+                  if (closure_3 === closure_1_20) {
+                    c3 = 1;
+                    let HTTP = closure_0(tmp45[13]).HTTP;
+                    let obj5 = { url: closure_1_17.APPLICATION_DIRECTORY_EMBED_APPLICATION(closure_0), timeout: 30000, rejectWithError: closure_0(tmp45[13]).rejectWithMigratedError() };
+                    c4 = 2;
+                    c5 = 1;
+                    let obj6 = { value: HTTP.get(obj5), done: false };
+                    return obj6;
+                  } else {
+                    c5 = 3;
+                  }
+                }
+              } else if (1 === tmp7) {
+                c3 = 0;
+                closure_128_3 = tmp45;
+                if (closure_129_3 !== closure_1_20) {
+                  c5 = 3;
+                  return { value: "JSON", done: "JSON" };
+                } else {
+                  let status;
+                  if (tmp45 != null) {
+                    status = tmp45.status;
+                  }
+                  closure_128_1 = status;
+                  let tmp25 = 400 === closure_128_1;
+                  if (!tmp25) {
+                    tmp25 = 404 === closure_128_1;
+                  }
+                  closure_128_2 = tmp25;
+                  let obj8 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_FAILURE", applicationId: closure_129_0, isInvalidApplication: closure_128_2 };
+                  tmp3(tmp45[11]).dispatch(obj8);
+                  let tmp33 = closure_128_2;
+                  if (!closure_128_2) {
+                    tmp33 = closure_129_1;
+                  }
+                  if (!tmp33) {
+                    (function scheduleEmbedApplicationRetry(arg0, arg1) {
+                      closure_0 = arg0;
+                      if (!set.has(arg0)) {
+                        let _setTimeout = setTimeout;
+                        let _Math = Math;
+                        let _Date = Date;
+                        let sum = arg1 + closure_18;
+                        let _Math2 = Math;
+                        let bound = Math.max(0, sum - Date.now());
+                        let result = set.set(arg0, setTimeout(() => {
+                          set.delete(closure_0);
+                          if (null == application.getApplication(closure_0)) {
+                            closure_0 = tmp;
+                            c1 = true;
+                            let _Date = Date;
+                            let timestamp = Date.now();
+                            closure_2_19.get(tmp) == null;
+                            if (application.getApplicationFetchState(tmp) !== constants.FETCHING) {
+                              if (!application.isInvalidApplication(tmp)) {
+                                let result = closure_2_19.set(tmp, timestamp);
+                                let obj3 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION", applicationId: tmp };
+                                closure_2_1(dependencyMap[11]).dispatch(obj3);
+                                closure_3 = closure_2_20;
+                                let obj2 = closure_2_1(dependencyMap[11]);
+                                let result1 = closure_2_0(dependencyMap[12]).queueMessageLinkFetch(closure_2_3(async () => {
+                                  if (c5 === 2) {
+                                    c5 = 3;
+                                    throw new TypeError("Generator functions may not be called on executing generators");
+                                  } else if (tmp6 === 3) {
+                                    if (arg0 === 1) {
+                                      throw value;
+                                    } else if (arg0 === 2) {
+                                      let obj2 = { value, done: true };
+                                      return obj2;
+                                    } else {
+                                      return { value: "JSON", done: "JSON" };
+                                    }
+                                  } else {
+                                    try {
+                                      c5 = 2;
+                                      if (0 === c4) {
+                                        if (arg0 === 1) {
+                                          c5 = 3;
+                                          throw value;
+                                        } else if (arg0 === 2) {
+                                          c5 = 3;
+                                          let obj3 = { value, done: true };
+                                          return obj3;
+                                        } else {
+                                          closure_0 = tmp7;
+                                          closure_128_0 = undefined;
+                                          closure_128_1 = undefined;
+                                          closure_128_2 = undefined;
+                                          if (closure_3 === closure_1_20) {
+                                            c3 = 1;
+                                            let HTTP = closure_0(tmp45[13]).HTTP;
+                                            let obj5 = { url: closure_1_17.APPLICATION_DIRECTORY_EMBED_APPLICATION(closure_0), timeout: 30000, rejectWithError: closure_0(tmp45[13]).rejectWithMigratedError() };
+                                            c4 = 2;
+                                            c5 = 1;
+                                            let obj6 = { value: HTTP.get(obj5), done: false };
+                                            return obj6;
+                                          } else {
+                                            c5 = 3;
+                                          }
+                                        }
+                                      } else if (1 === tmp7) {
+                                        c3 = 0;
+                                        closure_128_3 = tmp45;
+                                        if (closure_129_3 !== closure_1_20) {
+                                          c5 = 3;
+                                          return { value: "JSON", done: "JSON" };
+                                        } else {
+                                          let status;
+                                          if (tmp45 != null) {
+                                            status = tmp45.status;
+                                          }
+                                          closure_128_1 = status;
+                                          let tmp25 = 400 === closure_128_1;
+                                          if (!tmp25) {
+                                            tmp25 = 404 === closure_128_1;
+                                          }
+                                          closure_128_2 = tmp25;
+                                          let obj8 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_FAILURE", applicationId: closure_129_0, isInvalidApplication: closure_128_2 };
+                                          tmp3(tmp45[11]).dispatch(obj8);
+                                          let tmp33 = closure_128_2;
+                                          if (!closure_128_2) {
+                                            tmp33 = closure_129_1;
+                                          }
+                                          if (!tmp33) {
+                                            (function scheduleEmbedApplicationRetry() { ... })(closure_129_0, closure_129_2);
+                                          }
+                                          let obj4 = tmp3(tmp45[11]);
+                                        }
+                                      } else if (arg0 === 1) {
+                                        c5 = 3;
+                                        throw value;
+                                      } else if (arg0 === 2) {
+                                        c3 = 0;
+                                        c5 = 3;
+                                        let obj9 = { value, done: true };
+                                        return obj9;
+                                      } else {
+                                        closure_128_0 = value;
+                                        if (closure_129_3 === closure_1_20) {
+                                          let obj10 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_SUCCESS", application: closure_128_0.body };
+                                          tmp3(tmp45[11]).dispatch(obj10);
+                                          c3 = 0;
+                                          let obj = tmp3(tmp45[11]);
+                                        }
+                                      }
+                                      c3 = 0;
+                                      c5 = 3;
+                                      return { value: "JSON", done: "JSON" };
+                                    } catch (tmp45) {
+                                      if (tmp4 === c3) {
+                                        c5 = tmp2;
+                                        throw tmp45;
+                                      } else {
+                                        c4 = tmp;
+                                      }
+                                    }
+                                  }
+                                }));
+                                let obj4 = closure_2_0(dependencyMap[12]);
+                              }
+                            }
+                          }
+                        }, bound + 300000 * Math.random()));
+                      }
+                    })(closure_129_0, closure_129_2);
+                  }
+                  let obj4 = tmp3(tmp45[11]);
+                }
+              } else if (arg0 === 1) {
+                c5 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c3 = 0;
+                c5 = 3;
+                let obj9 = { value, done: true };
+                return obj9;
+              } else {
+                closure_128_0 = value;
+                if (closure_129_3 === closure_1_20) {
+                  let obj10 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_SUCCESS", application: closure_128_0.body };
+                  tmp3(tmp45[11]).dispatch(obj10);
+                  c3 = 0;
+                  let obj = tmp3(tmp45[11]);
+                }
+              }
+              c3 = 0;
+              c5 = 3;
+              return { value: "JSON", done: "JSON" };
+            } catch (tmp45) {
+              if (tmp4 === c3) {
+                c5 = tmp2;
+                throw tmp45;
+              } else {
+                c4 = tmp;
+              }
+            }
+          }
+        }));
+        const obj5 = require("codedLinkQueue");
+      }
+    }
+  }
 }
 export function getApplication() {
-  const self = this;
-  const apply = closure_21.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
-}
-export function getCategories() {
   const self = this;
   const apply = closure_22.apply;
   if (typeof apply === "unknown") {
@@ -982,7 +974,7 @@ export function getCategories() {
   }
   return applyArgumentsResult;
 }
-export function getSimilarApplications() {
+export function getCategories() {
   const self = this;
   const apply = closure_23.apply;
   if (typeof apply === "unknown") {
@@ -992,7 +984,7 @@ export function getSimilarApplications() {
   }
   return applyArgumentsResult;
 }
-export function search() {
+export function getSimilarApplications() {
   const self = this;
   const apply = closure_24.apply;
   if (typeof apply === "unknown") {
@@ -1002,7 +994,7 @@ export function search() {
   }
   return applyArgumentsResult;
 }
-export function fetchCollections() {
+export function search() {
   const self = this;
   const apply = closure_25.apply;
   if (typeof apply === "unknown") {
@@ -1012,9 +1004,19 @@ export function fetchCollections() {
   }
   return applyArgumentsResult;
 }
-export function fetchIntegrationApplicationIdsForMyGuilds() {
+export function fetchCollections() {
   const self = this;
   const apply = closure_26.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+export function fetchIntegrationApplicationIdsForMyGuilds() {
+  const self = this;
+  const apply = closure_27.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

@@ -1,4 +1,5 @@
 // discord_app/modules/application_commands/ApplicationCommandStore.tsx
+import apply from "../../../_runtime/00012_apply.js";
 import initializeDefault from "../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../Dispatcher.tsx";
 import ApplicationCommandUtils from "ApplicationCommandUtils.tsx";
@@ -183,6 +184,7 @@ function handleUpdateOptionStates(channelId) {
   return true;
 }
 const dependencyMap = {};
+let closure_9 = [];
 const Store = initializeDefault.Store;
 class ApplicationCommandStore extends Store {}
 const prototype = ApplicationCommandStore.prototype;
@@ -382,6 +384,25 @@ prototype["getOption"] = function getOption(arg0, arg1) {
   }
   return found;
 };
+prototype["getMentionInputErrorLocations"] = function getMentionInputErrorLocations(id) {
+  if (!(id in dependencyMap)) {
+    const obj = {
+      activeCommand: null,
+      activeCommandSection: null,
+      activeOptionName: null,
+      preferredCommandId: null,
+      optionStates: {},
+      initialValues: {},
+      commandOrigin: null,
+    };
+    dependencyMap[id] = obj;
+  }
+  let mentionInputErrorLocations = dependencyMap[id].mentionInputErrorLocations;
+  if (mentionInputErrorLocations == null) {
+    mentionInputErrorLocations = closure_9;
+  }
+  return mentionInputErrorLocations;
+};
 prototype["getState"] = function getState(arg0) {
   if (!(arg0 in dependencyMap)) {
     const obj = {
@@ -497,6 +518,32 @@ const applicationCommandStore = new ApplicationCommandStore(DispatcherDefault, {
       flag = flag2;
     }
     if (!flag) {
+      flag = true;
+    }
+    return flag;
+  },
+  APPLICATION_COMMAND_SET_MENTION_INPUT_ERROR: function handleSetMentionInputError(arg0) {
+    ({ channelId, locations } = arg0);
+    if (!(channelId in dependencyMap)) {
+      const obj = {
+        activeCommand: null,
+        activeCommandSection: null,
+        activeOptionName: null,
+        preferredCommandId: null,
+        optionStates: {},
+        initialValues: {},
+        commandOrigin: null,
+      };
+      dependencyMap[channelId] = obj;
+    }
+    let mentionInputErrorLocations = tmp2.mentionInputErrorLocations;
+    if (mentionInputErrorLocations == null) {
+      mentionInputErrorLocations = closure_9;
+    }
+    const isEqualResult = apply.isEqual(mentionInputErrorLocations, locations);
+    let flag = !isEqualResult;
+    if (!isEqualResult) {
+      tmp2.mentionInputErrorLocations = locations;
       flag = true;
     }
     return flag;

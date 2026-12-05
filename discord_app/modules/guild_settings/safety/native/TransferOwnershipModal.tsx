@@ -10,7 +10,7 @@ require = fn;
 function closeModal() {
   TransferOwnershipModalActionCreatorsDefault.close();
 }
-const TransferOwnershipConstants = fn(12316);
+const TransferOwnershipConstants = fn(12368);
 ({ TransferOwnershipModalScenes: hasOwnProperty, TransferOwnershipVerificationTypes: closure_6 } =
   TransferOwnershipConstants);
 const jsx = fn(21).jsx;
@@ -47,7 +47,7 @@ export default function TransferOwnershipModal(guild) {
         c2 = 0;
         c1 = 0;
         return (function* (arg0) {
-          yield toUser(9202).transferOwnership(id.id, id2.id, constants.EMAIL, id);
+          yield toUser(9174).transferOwnership(id.id, id2.id, constants.EMAIL, id);
           return value;
         })();
       });
@@ -62,11 +62,11 @@ export default function TransferOwnershipModal(guild) {
         return applyArgumentsResult;
       };
       obj.onSuccess = function onSuccess() {
-        toUser(12314).close();
-        const obj = toUser(12314);
-        toUser(9202).close();
-        const obj2 = toUser(9202);
-        const result = closure_0(5924).showTransferOwnershipSuccess();
+        toUser(12366).close();
+        const obj = toUser(12366);
+        toUser(9174).close();
+        const obj2 = toUser(9174);
+        const result = closure_0(5897).showTransferOwnershipSuccess();
       };
       obj.onResend = closure_1_3(function* () {
         if (c0 === 2) {
@@ -79,7 +79,7 @@ export default function TransferOwnershipModal(guild) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -107,7 +107,7 @@ export default function TransferOwnershipModal(guild) {
               return obj;
             } else {
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp8) {
             c0 = tmp;
@@ -119,7 +119,7 @@ export default function TransferOwnershipModal(guild) {
       obj.headerText = intl.string(guild(1113).t.Z5s7PM);
       const intl2 = guild(1113).intl;
       obj.confirmButtonText = intl2.string(guild(1113).t.Z5s7PM);
-      return closure_1_7(toUser(6937), obj);
+      return closure_1_7(toUser(6910), obj);
     };
     obj2[constants.CONFIRM_EMAIL_CODE] = obj5;
     return obj2;
@@ -127,7 +127,7 @@ export default function TransferOwnershipModal(guild) {
   let obj = { screens: memo, initialRouteName: constants.TRANFSER_OWNERSHIP, headerBackTitle: null };
   let intl = guild(1113).intl;
   obj.headerBackTitle = intl.string(guild(1113).t["13/7kX"]);
-  return jsx(guild(7338).Navigator, {
+  return jsx(guild(7311).Navigator, {
     screens: memo,
     initialRouteName: constants.TRANFSER_OWNERSHIP,
     headerBackTitle: null,

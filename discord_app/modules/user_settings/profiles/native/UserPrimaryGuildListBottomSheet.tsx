@@ -14,10 +14,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8403).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8374).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = {
   titleContainer: { paddingHorizontal: 16, flexDirection: "row", alignItems: "center", justifyContent: "center" },
   guildIcon: { marginLeft: 4 },
@@ -59,10 +59,10 @@ let closure_11 = noop.memo(function Item(item) {
     if (profile != null) {
       badge = profile.badge;
     }
-    guildTagBadgeUrl = item(8673).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
-    let obj = item(8673);
+    guildTagBadgeUrl = item(8644).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
+    let obj = item(8644);
   }
-  const radioA11yNative = item(5280).useRadioA11yNative({ selected });
+  const radioA11yNative = item(5248).useRadioA11yNative({ selected });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const obj3 = {
     start,
@@ -92,13 +92,13 @@ let closure_11 = noop.memo(function Item(item) {
   }
   obj3.label = name;
   if (null != item) {
-    const obj4 = { style: tmp.guildIcon, guild: item, size: tmp7(6677).GuildIconSizes.SMALL_32 };
+    const obj4 = { style: tmp.guildIcon, guild: item, size: tmp7(6650).GuildIconSizes.SMALL_32 };
     let tmp10Result = closure_7(GuildIconDefault, obj4);
   } else {
     tmp10Result = null;
     if (showNoneIcon) {
-      const obj5 = { IconComponent: tmp7(11571).DenyIcon };
-      tmp10Result = closure_7(tmp7(6826).TableRow.Icon, obj5);
+      const obj5 = { IconComponent: tmp7(11623).DenyIcon };
+      tmp10Result = closure_7(tmp7(6799).TableRow.Icon, obj5);
     }
   }
   obj3.icon = tmp10Result;
@@ -124,12 +124,12 @@ let closure_11 = noop.memo(function Item(item) {
     obj12.guildTag = tag;
     obj12.guildBadge = guildTagBadgeUrl;
     obj12.badgeSize = GuildTagBadgeSize.SIZE_16;
-    tmp10Result2 = closure_7(tmp7(9333).BaseGuildTagChiplet, obj12);
+    tmp10Result2 = closure_7(tmp7(9305).BaseGuildTagChiplet, obj12);
   }
-  items = [tmp10Result2, closure_7(item(6919).FormRadio, { selected })];
+  items = [tmp10Result2, closure_7(item(6892).FormRadio, { selected })];
   obj6.children = items;
   obj3.trailing = closure_8(View, obj6);
-  return closure_7(item(6826).TableRow, obj3);
+  return closure_7(item(6799).TableRow, obj3);
 });
 const UserPrimaryGuildListBottomSheet = "UserPrimaryGuildListBottomSheet";
 const size = fn(2);
@@ -167,7 +167,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const tmp7 = isUserProfileEditingRefresh(noop.useState(""), 2);
   first = tmp7[0];
   ref = noop.useRef(null);
-  const guildTagCreationUpsell = tmp6(14445).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
+  const guildTagCreationUpsell = tmp6(14509).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   items = [availableGuilds];
   memo = noop.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
@@ -224,16 +224,16 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
         let obj2 = { title: stringResult, subtitle: null };
         const intl7 = tmp6(1113).intl;
         obj2.subtitle = intl7.string(tmp6(1113).t["NV+MBV"]);
-        const items4 = [c7(tmp6(7621).BottomSheetTitleHeader, obj2)];
+        const items4 = [c7(tmp6(7594).BottomSheetTitleHeader, obj2)];
         const obj3 = { style: tmp.emptyState, children: null };
         const obj4 = { text: null, onPress: null };
         const intl8 = tmp6(1113).intl;
         obj4.text = intl8.string(tmp6(1113).t["65zBhE"]);
         obj4.onPress = handleCreateGuildTag;
-        obj3.children = c7(tmp6(5750).Button, obj4);
+        obj3.children = c7(tmp6(5721).Button, obj4);
         items4[1] = c7(first, obj3);
         obj.children = items4;
-        return memo(tmp6(7677).ActionSheet, obj);
+        return memo(tmp6(7650).ActionSheet, obj);
       }
     }
   }
@@ -243,13 +243,13 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const intl3 = tmp6(1113).intl;
   obj5.accessibilityLabel = intl3.string(tmp6(1113).t.uohsSv);
   obj5.onChange = tmp7[1];
-  const tmp16 = c7(tmp6(7390).SearchBar, obj5);
+  const tmp16 = c7(tmp6(7363).SearchBar, obj5);
   const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: null, children: null };
-  const tmp6Result = tmp6(14445);
+  const tmp6Result = tmp6(14509);
   const items5 = [
     c7(first, {
       style: tmp.titleContainer,
-      children: c7(tmp6(5736).Text, {
+      children: c7(tmp6(5707).Text, {
         variant: "heading-lg/semibold",
         color: "mobile-text-heading-primary",
         accessibilityRole: "header",
@@ -269,7 +269,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     const intl5 = tmp6(1113).intl;
     obj11.accessibilityLabel = intl5.string(tmp6(1113).t.xO5QzM);
     obj11.onPress = handleCreateGuildTag;
-    items6[1] = tmp15(tmp6(5750).Button, obj11);
+    items6[1] = tmp15(tmp6(5721).Button, obj11);
     obj9.children = items6;
     tmp17Result = tmp17(tmp19, obj9);
   }
@@ -294,7 +294,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const obj14 = { variant: "body-md/normal", color: "text-muted", style: tmp.noResults, children: null };
   const intl6 = tmp6(1113).intl;
   obj14.children = intl6.formatToPlainString(tmp6(1113).t.ZGVL3g, { count: 0 });
-  obj13.ListEmptyComponent = c7(tmp6(5736).Text, obj14);
+  obj13.ListEmptyComponent = c7(tmp6(5707).Text, obj14);
   obj13.ItemSeparatorComponent = function ItemSeparatorComponent() {
     return metroImportDefault(Form.FormDivider, { iconPush: true, style: divider.divider });
   };
@@ -333,6 +333,6 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     obj.showNoneIcon = isUserProfileEditingRefresh;
     return metroImportDefault(closure_11, obj);
   };
-  obj6.children = c7(tmp6(7596).BottomSheetFlashList, obj13);
-  return c7(tmp6(7622).BottomSheet, obj6);
+  obj6.children = c7(tmp6(7569).BottomSheetFlashList, obj13);
+  return c7(tmp6(7595).BottomSheet, obj6);
 }

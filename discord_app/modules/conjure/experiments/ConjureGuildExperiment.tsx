@@ -54,7 +54,7 @@ function isConjureGuildEnabledWithoutExposure(id, ConjureServerApplicationIds) {
   }
   return enabled;
 }
-function hasConjureGuildWithoutExposure(ConjureProjectReconnectManager) {
+function hasConjureGuildWithoutExposure(PresenceStore) {
   const values = Object.values(GuildStore.getGuilds());
   for (const item10012 of values) {
     if (isConjureGuildEnabledWithoutExposure(item10012.id, arg0)) {

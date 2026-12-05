@@ -1,7 +1,7 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDnDStore.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod5133 from "../../../../_runtime/metro/05133__.js";
+import _mod5101 from "../../../../_runtime/metro/05101__.js";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 import identity from "../../../../_runtime/metro/01260__.js";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -16,7 +16,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_1 = arg1;
   let obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileBytes",
+    overSpecs: "fileFinishedImporting",
     dropSpecs: "AnalyticEvents",
     dragRegion: require("../../../../_runtime/metro/01658__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" }));
+      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "state" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -124,7 +124,7 @@ export function useItemDragState(guildId, flag) {
       if (null == dropSpecs) {
         const obj2 = {
           isDragTarget: false,
-          dragState: "fileBytes",
+          dragState: "fileFinishedImporting",
           overState: "AnalyticEvents",
           itemSize: null,
           dragDropInProgress,
@@ -217,7 +217,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5133.shallow);
+  }, _mod5101.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

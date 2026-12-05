@@ -3,6 +3,7 @@ import Constants from "../../Constants.tsx";
 import Server from "../../flow/Server.tsx";
 import EmbeddedActivityOrientationLockState from "../../../discord_common/js/shared/shared-constants/EmbeddedActivityOrientationLockState.tsx";
 import EmbeddedActivitySupportedPlatforms from "../../../discord_common/js/shared/shared-constants/EmbeddedActivitySupportedPlatforms.tsx";
+import EmbeddedActivityFocusedLayout from "../../../discord_common/js/shared/shared-constants/EmbeddedActivityFocusedLayout.tsx";
 import ActivityApplications from "../../../discord_common/js/shared/shared-constants/ActivityApplications.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -42,6 +43,7 @@ const obj2 = {
   displays_advertisements: false,
   blocked_locales: null,
   supported_locales: null,
+  default_focused_layout: null,
 };
 const items3 = [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.WEB];
 obj2.supported_platforms = items3;
@@ -52,6 +54,7 @@ obj2.client_platform_config = {
 };
 obj2.blocked_locales = [];
 obj2.supported_locales = [];
+obj2.default_focused_layout = EmbeddedActivityFocusedLayout.EmbeddedActivityFocusedLayout.RESIZABLE;
 const items4 = [, , ,];
 ({ GUILD_TEXT: arr5[0], DM: arr5[1], GROUP_DM: arr5[2], GUILD_SPACE: arr5[3] } = ChannelTypes);
 const items5 = [];

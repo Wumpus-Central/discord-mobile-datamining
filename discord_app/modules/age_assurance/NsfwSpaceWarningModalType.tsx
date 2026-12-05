@@ -12,4 +12,5 @@ export const NsfwSpaceWarningModalType = {
   NSFW_EMBEDDED_ACTIVITY: "nsfw_embedded_activity",
   NSFW_APP_LISTING: "nsfw_app_listing",
   SPOILER_CHANNEL: "spoiler_channel",
+  GUILD_ADMIN_AGE_RESTRICTED: "guild_admin_age_restricted",
 };

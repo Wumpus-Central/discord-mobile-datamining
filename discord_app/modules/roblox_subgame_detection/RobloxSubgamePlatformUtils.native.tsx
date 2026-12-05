@@ -19,7 +19,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -35,7 +35,7 @@ export default {
             } else {
               dependencyMap = 1;
               c2 = 1;
-              const obj5 = { value: tmp4(5916).canOpenUrlScheme("roblox"), done: false };
+              const obj5 = { value: tmp4(5889).canOpenUrlScheme("roblox"), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -46,7 +46,7 @@ export default {
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            const obj = tmp4(5914);
+            const obj = tmp4(5887);
             if (value) {
               obj.ROBLOX_PROTOCOL_URL(closure_128_0);
             } else {

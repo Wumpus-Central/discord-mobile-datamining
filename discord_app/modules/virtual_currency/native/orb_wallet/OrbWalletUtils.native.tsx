@@ -1,11 +1,14 @@
 // discord_app/modules/virtual_currency/native/orb_wallet/OrbWalletUtils.native.tsx
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import openPremiumPlanSelectionActionSheetDefault from "../../../premium/native/openPremiumPlanSelectionActionSheet.tsx";
+import QuestContent from "../../../../../discord_common/js/shared/shared-constants/QuestContent.tsx";
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
 import CollectiblesActionCreators from "../../../collectibles/CollectiblesActionCreators.tsx";
+import QuestUtils from "../../../quests/native/QuestUtils.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
+const QuestHomeSection = fn(9656).QuestHomeSection;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const PremiumTypes = fn(1391).PremiumTypes;
 const context = noop.createContext({ analyticsPage: AnalyticsLocationDefault.ORB_WALLET });
@@ -19,7 +22,7 @@ export function useOrbWalletAnalyticsPage() {
 export function useOpenNitroCheckoutFromOrbWallet(ORB_CHALLENGE_DISCOVERY_CLICK) {
   const objectType = ORB_CHALLENGE_DISCOVERY_CLICK;
   const analyticsPage = noop.useContext(context).analyticsPage;
-  analyticsLocations = analyticsPage(analyticsLocations[4])(ORB_CHALLENGE_DISCOVERY_CLICK).analyticsLocations;
+  analyticsLocations = analyticsPage(analyticsLocations[5])(ORB_CHALLENGE_DISCOVERY_CLICK).analyticsLocations;
   items = [analyticsPage, analyticsLocations, ORB_CHALLENGE_DISCOVERY_CLICK];
   return noop.useCallback(() => {
     const obj = { analyticsLocation: null, analyticsLocations: null, premiumType: null };
@@ -43,6 +46,11 @@ export function navigateToShopFromOrbWallet(analyticsLocations) {
   const obj2 = CollectiblesActionCreators;
   const result = obj2.openCollectiblesShopMobile({ analyticsLocations, analyticsSource: AnalyticsLocationDefault.ORBS_BALANCE_MENU, screen: ORBS, onNavigateAway: analyticsLocations.onNavigateAway });
   const obj3 = { analyticsLocations, analyticsSource: AnalyticsLocationDefault.ORBS_BALANCE_MENU, screen: ORBS, onNavigateAway: analyticsLocations.onNavigateAway };
+}
+export function navigateToOrbsArcadeFromOrbWallet() {
+  ActionSheetActionCreatorsDefault.hideActionSheet();
+  const obj2 = QuestUtils;
+  obj2.openQuestHome({ mergeExistingRoutes: true, fromContent: QuestContent.QuestContent.ORBS_BALANCE_MENU, scrollToSection: QuestHomeSection.ORBS_ARCADE });
 }
 export const ORB_CHALLENGE_DISCOVERY_CLICKS = {
   (analyticsLocations) => {

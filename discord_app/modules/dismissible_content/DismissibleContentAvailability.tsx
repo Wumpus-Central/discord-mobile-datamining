@@ -6,7 +6,7 @@ import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry
 import DismissibleContentScope from "DismissibleContentScope.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
-function canShowTimeRecurringDismissibleContent(lastDismissedAtMs, numTimesDismissed, cooldownDurationMs, arg3) {
+function canShowTimeRecurringDismissibleContent(lastDismissedAtMs, numTimesDismissed, cooldownDurationMs, settings) {
   let tmp;
   if (null != lastDismissedAtMs) {
     const _Number = Number;
@@ -42,8 +42,8 @@ function canShowTimeRecurringDismissibleContent(lastDismissedAtMs, numTimesDismi
   if (!tmp7) {
     tmp7 = numTimesDismissed < cooldownDurationMs.numTimesToRecur;
   }
-  let tmp8 = arg3;
-  if (!arg3) {
+  let tmp8 = settings;
+  if (!settings) {
     tmp8 = null != tmp && null != numTimesDismissed;
     const tmp9 = null != tmp && null != numTimesDismissed;
   }
@@ -61,7 +61,7 @@ function canShowTimeRecurringDismissibleContent(lastDismissedAtMs, numTimesDismi
 }
 let result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentAvailability.tsx");
 
-export function canShowScopedDismissibleContent(scope, arg1, arg2) {
+export function canShowScopedDismissibleContent(scope, arg1, settings) {
   ({ dismissedContents, recurringStates, guildStates } = arg1);
   if (obj.isGuildScopedDismissibleContent(scope)) {
     value = undefined;
@@ -70,7 +70,7 @@ export function canShowScopedDismissibleContent(scope, arg1, arg2) {
     }
   }
   const kind = scope.kind;
-  let tmp6 = arg2;
+  let tmp6 = settings;
   if ("single_use" === kind) {
     if (null != dismissedContents) {
       tmp6 = !Uint8ArrayUtils.hasBit(dismissedContents, tmp43);

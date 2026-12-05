@@ -13,11 +13,11 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import OrbsArcadeStore from "../OrbsArcadeStore.tsx";
 
 require = fn;
-const OrbsArcadeNativeConstants = fn(16938);
+const OrbsArcadeNativeConstants = fn(17018);
 ({ ORBS_ARCADE_GAME_TILE_MAX_WIDTH, ORBS_ARCADE_GAME_TILE_MIN_HEIGHT } = OrbsArcadeNativeConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   section: { marginBottom: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_16 },
   sectionHeader: null,
@@ -57,7 +57,7 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
   }
   const obj3 = { spacing: nativeDefault.space.PX_8, style: tmp.section, onLayout, children: null };
   const obj4 = { style: tmp.sectionHeader, children: null };
-  const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, children: null };
+  const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, align: "center", children: null };
   const items2 = [React4(GameControllerIcon.GameControllerIcon, { size: "custom", style: tmp.sectionIcon })];
   const obj7 = { variant: "body-lg/semibold", color: "text-strong", children: null };
   const intl = util.intl;

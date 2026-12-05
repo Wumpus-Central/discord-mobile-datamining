@@ -96,6 +96,12 @@ export function getDeviceBrand() {
 export function getDeviceProduct() {
   return closure_3.deviceProduct;
 }
+export function getDeviceName() {
+  return closure_3.deviceName;
+}
+export function getDeviceType() {
+  return closure_3.deviceType;
+}
 export function getDeviceManufacturer() {
   return closure_3.deviceManufacturer;
 }

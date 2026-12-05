@@ -23,7 +23,7 @@ let closure_6 = [
   "https://cdn.discordapp.com/bad-domains/hashes.json",
 ];
 _createForOfIteratorHelperDefault.parse[""] = JSON.parse;
-const idGenerator = new fn(20263).IdGenerator();
+const idGenerator = new fn(20031).IdGenerator();
 const re8 = /\/api(\/v\d+)?\/science/;
 const ApexExperiment = fn(1454);
 let obj2 = {
@@ -72,7 +72,7 @@ HTTPUtils.setRequestPatch({
         const result = promise.set("Authorization", _default.getToken());
       }
       const tmpResult = tmp(1287);
-      const result1 = tmp(20264).updateDynamicSuperProperties();
+      const result1 = tmp(20032).updateDynamicSuperProperties();
       const superPropertiesBase64 = _default4.getSuperPropertiesBase64();
       if (null != superPropertiesBase64) {
         const result2 = promise.set("X-Super-Properties", superPropertiesBase64);
@@ -121,7 +121,7 @@ HTTPUtils.setRequestPatch({
           })(items),
         );
       }
-      const result6 = promise.set("X-Discord-Locale", promise(2193).default.locale);
+      const result6 = promise.set("X-Discord-Locale", promise(2195).default.locale);
       const tmp18 = getTimeZoneDefault();
       if (null != tmp18) {
         const result7 = promise.set("X-Discord-Timezone", tmp18);
@@ -142,14 +142,14 @@ HTTPUtils.setRequestPatch({
       if (tmp24) {
         const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
       }
-      const tmpResult3 = tmp(20264);
-      const trafficContextHeaderValue = tmp(20266).getTrafficContextHeaderValue();
+      const tmpResult3 = tmp(20032);
+      const trafficContextHeaderValue = tmp(20034).getTrafficContextHeaderValue();
       let tmp27 = null != trafficContextHeaderValue;
       if (tmp27) {
         tmp27 = "" !== trafficContextHeaderValue;
       }
       if (tmp27) {
-        const result10 = promise.set(tmp(20266).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+        const result10 = promise.set(tmp(20034).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
       }
       if (_default2.isTracingRequests) {
         const currentUser = _default3.getCurrentUser();
@@ -183,7 +183,7 @@ HTTPUtils.setRequestPatch({
           }
         } catch (err) {}
       }
-      const tmpResult4 = tmp(20266);
+      const tmpResult4 = tmp(20034);
     }
     importAll = (function shouldTrackHttpRequest(url) {
       return !isAnalyticsEndpoint(url);
@@ -279,9 +279,8 @@ HTTPUtils.setRequestPatch({
       }
     });
   },
-  interceptResponse(statusCode, arg1, arg2) {
-    closure_1 = arg1;
-    closure_2 = arg2;
+  interceptResponse(statusCode, interceptRetry, interceptCancel) {
+    closure_2 = interceptCancel;
     if (400 === statusCode.statusCode) {
       let body = statusCode.body;
       let captcha_key;
@@ -289,7 +288,7 @@ HTTPUtils.setRequestPatch({
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        items = [statusCode(2124)(20271, dependencyMap.paths), statusCode(2124)(5968, dependencyMap.paths)];
+        items = [statusCode(2124)(20039, dependencyMap.paths), statusCode(2124)(5941, dependencyMap.paths)];
         const allPromises = Promise.all(items);
         const nextPromise = Promise.all(items).then((result) => {
           const iter = result[Symbol.iterator]();
@@ -341,9 +340,9 @@ HTTPUtils.setRequestPatch({
             if (null != captcha_session_id) {
               obj["X-Captcha-Session-Id"] = captcha_session_id;
             }
-            closure_1(obj);
+            interceptRetry(obj);
           })
-          .catch(arg2);
+          .catch(interceptCancel);
         let flag = true;
         const nextPromise1 = Promise.all(items)
           .then((result) => {
@@ -375,7 +374,7 @@ HTTPUtils.setRequestPatch({
             if (null != captcha_session_id) {
               obj["X-Captcha-Session-Id"] = captcha_session_id;
             }
-            closure_1(obj);
+            interceptRetry(obj);
           });
       }
       return flag;
@@ -393,14 +392,14 @@ HTTPUtils.setRequestPatch({
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = statusCode(2124)(17597, dependencyMap.paths);
-          statusCode(2124)(17597, dependencyMap.paths)
+          const promise4 = statusCode(2124)(17675, dependencyMap.paths);
+          statusCode(2124)(17675, dependencyMap.paths)
             .then((openMFAModal) => {
               openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
             })
-            .catch(arg2);
+            .catch(interceptCancel);
           flag = true;
-          const nextPromise2 = statusCode(2124)(17597, dependencyMap.paths).then((openMFAModal) => {
+          const nextPromise2 = statusCode(2124)(17675, dependencyMap.paths).then((openMFAModal) => {
             openMFAModal.openMFAModal(statusCode.body.mfa, closure_1, closure_2);
           });
         }
@@ -412,11 +411,11 @@ HTTPUtils.setRequestPatch({
       code1 = body4.code;
     }
     if (obj.isLimitedAccessErrorCode(statusCode.statusCode, code1)) {
-      tmp7(2124)(6608, dependencyMap.paths).then((result) => {
+      tmp7(2124)(6581, dependencyMap.paths).then((result) => {
         result.default();
       });
       flag = false;
-      const promise3 = tmp7(2124)(6608, dependencyMap.paths);
+      const promise3 = tmp7(2124)(6581, dependencyMap.paths);
     } else {
       const body5 = statusCode.body;
       let code2;
@@ -424,7 +423,7 @@ HTTPUtils.setRequestPatch({
         code2 = body5.code;
       }
       if (tmp7Result.isLimitedAccessErrorCode(statusCode.statusCode, code2)) {
-        tmp7(2124)(5800, dependencyMap.paths).then((result) => {
+        tmp7(2124)(5771, dependencyMap.paths).then((result) => {
           const body = statusCode.body;
           let guild_id;
           if (body != null) {
@@ -433,7 +432,7 @@ HTTPUtils.setRequestPatch({
           result.default(guild_id);
         });
         flag = false;
-        const promise2 = tmp7(2124)(5800, dependencyMap.paths);
+        const promise2 = tmp7(2124)(5771, dependencyMap.paths);
       } else {
         if (403 === statusCode.statusCode) {
           const body6 = statusCode.body;
@@ -442,11 +441,11 @@ HTTPUtils.setRequestPatch({
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            tmp7(2124)(20283, dependencyMap.paths).then((openRestrictedHoursModal) => {
+            tmp7(2124)(20051, dependencyMap.paths).then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
             flag = false;
-            const promise = tmp7(2124)(20283, dependencyMap.paths);
+            const promise = tmp7(2124)(20051, dependencyMap.paths);
           }
         }
         flag = 400 === statusCode.statusCode;
@@ -463,9 +462,9 @@ HTTPUtils.setRequestPatch({
           flag = false;
         }
       }
-      tmp7Result = tmp7(20282);
+      tmp7Result = tmp7(20050);
     }
-    obj = statusCode(7989);
+    obj = statusCode(7958);
   },
 });
 HTTPUtils = fn(1287);
@@ -480,7 +479,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

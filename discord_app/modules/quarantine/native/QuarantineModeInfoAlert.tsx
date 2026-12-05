@@ -10,7 +10,7 @@ import TextStyles from "../../rebrand/native/TextStyles.tsx";
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { header: null, text: null };
 let obj3 = {};
 const merged = Object.assign(

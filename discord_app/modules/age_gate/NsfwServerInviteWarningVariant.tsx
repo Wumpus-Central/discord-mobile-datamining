@@ -3,7 +3,7 @@ import Constants from "../../Constants.tsx";
 import util from "../../intl/index.native.tsx";
 import AgeVerificationUtils from "../age_assurance/AgeVerificationUtils.tsx";
 import getAgeNoticeWarningDescriptions from "../age_assurance/age_notice/getAgeNoticeWarningDescriptions.tsx";
-import useAgeGroupPresentation from "../age_assurance/useAgeGroupPresentation.tsx";
+import AgeGroup2 from "../age_assurance/AgeGroup.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 const AbortCodes = Constants.AbortCodes;
@@ -14,17 +14,17 @@ export function getNsfwServerInviteWarningVariant(arg0) {
   const obj2 = { text: null, joins: false };
   const intl = util.intl;
   obj2.text = intl.string(util.t.FDSSia);
-  if (useAgeGroupPresentation.AgeGroupState.ADULT === arg0) {
+  if (AgeGroup2.AgeGroup.ADULT === arg0) {
     const obj3 = { description: tmp3, confirm: null, goBackIsPrimary: false };
     const obj4 = { text: null, joins: true };
     const intl2 = util.intl;
     obj4.text = intl2.string(util.t.wVq7uo);
     obj3.confirm = obj4;
     return obj3;
-  } else if (useAgeGroupPresentation.AgeGroupState.TEEN === arg0) {
+  } else if (AgeGroup2.AgeGroup.TEEN === arg0) {
     const obj5 = { description: tmp3, confirm: obj2, goBackIsPrimary: true };
     return obj5;
-  } else if (useAgeGroupPresentation.AgeGroupState.UNVERIFIED === arg0) {
+  } else if (AgeGroup2.AgeGroup.UNVERIFIED === arg0) {
     const obj6 = { description: tmp3, confirm: obj2, goBackIsPrimary: false };
     return obj6;
   }
@@ -32,19 +32,19 @@ export function getNsfwServerInviteWarningVariant(arg0) {
 export function useGatedAgeGroup() {
   const isVerifiedTeen = AgeVerificationUtils.useIsVerifiedTeen();
   const isVerifiedAdult = AgeVerificationUtils.useIsVerifiedAdult();
-  const AgeGroupState = useAgeGroupPresentation.AgeGroupState;
+  const AgeGroup = AgeGroup2.AgeGroup;
   if (isVerifiedTeen) {
-    let TEEN = AgeGroupState.TEEN;
+    let TEEN = AgeGroup.TEEN;
   } else {
-    TEEN = isVerifiedAdult ? AgeGroupState.ADULT : AgeGroupState.UNVERIFIED;
+    TEEN = isVerifiedAdult ? AgeGroup.ADULT : AgeGroup.UNVERIFIED;
   }
   return TEEN;
 }
 export function getNsfwServerInviteWarningAgeGroupForError(arg0) {
   if (AbortCodes.UNDER_MINIMUM_AGE === arg0) {
-    let UNVERIFIED = useAgeGroupPresentation.AgeGroupState.TEEN;
+    let UNVERIFIED = AgeGroup2.AgeGroup.TEEN;
   } else if (tmp.AGE_GROUP_UNVERIFIED === arg0) {
-    UNVERIFIED = useAgeGroupPresentation.AgeGroupState.UNVERIFIED;
+    UNVERIFIED = AgeGroup2.AgeGroup.UNVERIFIED;
   } else {
     return null;
   }

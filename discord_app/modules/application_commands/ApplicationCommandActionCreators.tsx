@@ -84,6 +84,9 @@ export function updateChannelState(arg0) {
     changedOptionStates,
   });
 }
+export function setMentionInputErrorLocations(id, locations) {
+  DispatcherDefault.dispatch({ type: "APPLICATION_COMMAND_SET_MENTION_INPUT_ERROR", channelId: id, locations });
+}
 export function updateApplicationGuildCommandPermissions(arg0, arg1, arg2, permissions) {
   const HTTP = HTTPUtils.HTTP;
   const request = {

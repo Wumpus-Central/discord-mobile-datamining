@@ -32,7 +32,7 @@ let closure_10 = async function _withTimeout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -161,7 +161,7 @@ let closure_15 = async function _applyReevaluation(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -286,7 +286,7 @@ let closure_16 = async function _applyPhoenixRollout(arg0) {
         if (closure_129_4.ownerId === closure_129_0) {
           if (closure_129_4.client === closure_129_1) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (null != closure_129_4.ownerId) {
           if (
@@ -303,7 +303,7 @@ let closure_16 = async function _applyPhoenixRollout(arg0) {
             })(closure_129_4.ownerId, closure_129_0)
           ) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         }
         let tmp25 = null;
@@ -419,7 +419,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(17687).LaunchClient.LEGACY;
+let LEGACY = fn(17765).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

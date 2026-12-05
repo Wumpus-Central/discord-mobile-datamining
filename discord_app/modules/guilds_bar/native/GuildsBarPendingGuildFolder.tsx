@@ -14,9 +14,9 @@ let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPend
 export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18716);
+  let obj = id(18482);
   importDefault = usePendingFolderGuildIdsDefault();
-  const guildsBarAnimatedWrapperStyles = id(18716).useGuildsBarAnimatedWrapperStyles({
+  const guildsBarAnimatedWrapperStyles = id(18482).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
     disableBGColor: false,
   });
@@ -52,9 +52,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   const memo1 = noop.useMemo(
     () => ({
       onPress() {
-        const result = id(5647).triggerHapticFeedback(id(5647).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj = id(5647);
-        const result1 = closure_1(6606).toggleGuildFolderExpand(closure_1_0);
+        const result = id(5618).triggerHapticFeedback(id(5618).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj = id(5618);
+        const result1 = closure_1(6579).toggleGuildFolderExpand(closure_1_0);
       },
     }),
     items2,
@@ -71,10 +71,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping: "latn",
-    config: "tamldec",
-    externalChildren: "taml",
-    children: null,
+    preventClipping: "Take Screenshot",
+    config: "",
+    externalChildren: "CIColorInvert",
+    children: "CIColorMonochrome",
   };
   const obj3 = id(1658);
   obj4.id = "" + id;
@@ -89,10 +89,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   let tmp8Result = null;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = jsx(tmp(18715).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
+    tmp8Result = jsx(tmp(18481).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
   }
   obj4.externalChildren = tmp8Result;
-  obj4.children = jsx(id(14888).HourglassIcon, {});
+  obj4.children = jsx(id(14952).HourglassIcon, {});
   return jsx(GuildsBarAnimatedItemWrapperDefault, {
     id: null,
     accessibilityActions: null,
@@ -105,9 +105,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping: "latn",
-    config: "tamldec",
-    externalChildren: "taml",
-    children: null,
+    preventClipping: "Take Screenshot",
+    config: "",
+    externalChildren: "CIColorInvert",
+    children: "CIColorMonochrome",
   });
 });

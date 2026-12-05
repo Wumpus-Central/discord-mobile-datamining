@@ -77,17 +77,17 @@ function createAndAppendChannel(item10022, set, items) {
   }
 }
 const View = fn(17).View;
-let NavigationHistoryStore = fn(10752);
+let NavigationHistoryStore = fn(10802);
 ({ CHANNEL_PREFIX: closure_8, getIdFromHistoryItem: closure_9, GUILD_PREFIX: closure_10 } = NavigationHistoryStore);
 let NavigationHistoryStore = NavigationHistoryStore_mod;
-const ChannelRecord = fn(5071);
+const ChannelRecord = fn(5039);
 ({ isGuildSelectableChannelType: map1, isGuildVocalChannelType: closure_14 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_25, GuildFeatures: closure_26 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_27, jsxs: closure_28 } = jsxProd);
 const md = nativeDefault.radii.md;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = {
   wrapper: {
     flexGrow: 0,
@@ -307,7 +307,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
       spellCheck: false,
       autoFocus: false,
     };
-    let tmp24 = closure_27(tmp2(7390).SearchBar, obj6);
+    let tmp24 = closure_27(tmp2(7363).SearchBar, obj6);
     let tmp23 = closure_27;
   } else if (tab === constants3.MEMBERS) {
     const obj7 = { text: null };
@@ -398,11 +398,11 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
 });
 const results = [];
 let items = [
-  fn(8982).AutocompleterResultTypes.GUILD,
-  fn(8982).AutocompleterResultTypes.TEXT_CHANNEL,
-  fn(8982).AutocompleterResultTypes.GROUP_DM,
-  fn(8982).AutocompleterResultTypes.VOICE_CHANNEL,
-  fn(8982).AutocompleterResultTypes.USER,
+  fn(8954).AutocompleterResultTypes.GUILD,
+  fn(8954).AutocompleterResultTypes.TEXT_CHANNEL,
+  fn(8954).AutocompleterResultTypes.GROUP_DM,
+  fn(8954).AutocompleterResultTypes.VOICE_CHANNEL,
+  fn(8954).AutocompleterResultTypes.USER,
 ];
 let closure_39 = { code: "(function LaunchPadTsx3(){let[sharedState]=this.__closure;return sharedState.get()===0;})" };
 let closure_40 = {
@@ -892,14 +892,14 @@ export default noop.memo(function LaunchPad(arg0) {
       guildHistory: memo,
       visible,
     };
-    tmp59Result = closure_27(tmp43(19986), obj9);
+    tmp59Result = closure_27(tmp43(19754), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(19993).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(19761).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -932,13 +932,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(19993).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(19761).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(17700), {});
+    tmp59Result2 = closure_27(tmp43(17778), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(20006), {});
+    tmp59Result2 = closure_27(tmp43(19774), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(20007), {});
+    tmp59Result2 = closure_27(tmp43(19775), {});
   }
   tmp56 = str.trim().length > 0;
 });

@@ -8,16 +8,26 @@ import ApplicationStore from "../../applications/ApplicationStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 const require = fn;
-const ActivityIndicator = fn(17).ActivityIndicator;
-const GameOrganizationInviteConstants = fn(11401);
-({ GameOrganizationInviteJoinImpressionSteps: metroImportDefault, GAME_ORGANIZATION_JOIN_ACTION_SHEET_KEY: closure_8 } =
+get_ActivityIndicator = fn(17);
+({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
+const GameOrganizationInviteConstants = fn(11451);
+({ GameOrganizationInviteJoinImpressionSteps: closure_8, GAME_ORGANIZATION_JOIN_ACTION_SHEET_KEY: closure_9 } =
   GameOrganizationInviteConstants);
 const jsxProd = fn(21);
-({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5218);
-let obj2 = { loading: { paddingVertical: nativeDefault.space.PX_32 } };
-let closure_11 = createStyles.createStyles(obj2);
-const size = fn(2);
+({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
+const createStyles = fn(5186);
+let obj2 = { loading: { paddingVertical: nativeDefault.space.PX_32 }, linkDots: null, linkDot: null };
+let obj3 = { paddingVertical: nativeDefault.space.PX_32 };
+obj2.linkDots = { flexDirection: "row", gap: nativeDefault.space.PX_8 };
+let size = {
+  width: 7,
+  height: 7,
+  borderRadius: nativeDefault.radii.round,
+  backgroundColor: nativeDefault.colors.ICON_MUTED,
+};
+obj2.linkDot = size;
+let closure_12 = createStyles.createStyles(obj2);
+size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/game_organization_invites/native/GameOrganizationJoinActionSheet.tsx",
 );
@@ -28,12 +38,12 @@ export default function GameOrganizationJoinActionSheet(code) {
   let id;
   let gameOrganizationAccountLinkStatus;
   let startAuthorization;
+  const tmp = closure_12();
   const tmp4 = analyticsLocations(id[8])(code);
   id = undefined;
   if (tmp4 != null) {
     id = tmp4.application.id;
   }
-  const tmp = closure_11();
   items = [ApplicationStore];
   const stateFromStores = code(id[9]).useStateFromStores(items, () => ApplicationStore.getApplication(id));
   let obj = code(id[9]);
@@ -49,13 +59,13 @@ export default function GameOrganizationJoinActionSheet(code) {
   const items3 = [gameOrganizationAccountLinkStatus, code];
   const effect1 = gameOrganizationAccountLinkStatus.useEffect(() => {
     if ("linked" === gameOrganizationAccountLinkStatus) {
-      ActionSheetActionCreatorsDefault.hideActionSheet(React5);
+      ActionSheetActionCreatorsDefault.hideActionSheet(React6);
       openGameOrganizationJoinModalDefault(code);
     }
   }, items3);
   const items4 = [analyticsLocations, startAuthorization, code];
   const callback = gameOrganizationAccountLinkStatus.useCallback(() => {
-    ActionSheetActionCreatorsDefault.hideActionSheet(React5);
+    ActionSheetActionCreatorsDefault.hideActionSheet(React6);
     startAuthorization({
       analyticsLocations,
       onSuccess() {
@@ -92,7 +102,7 @@ export default function GameOrganizationJoinActionSheet(code) {
                 str3 = "other";
               }
               const obj5 = {
-                header: closure_9(tmp6(tmp3[18]).BottomSheetTitleHeader, { title: null }),
+                header: closure_10(tmp6(tmp3[18]).BottomSheetTitleHeader, { title: null }),
                 illustration: null,
                 title: null,
                 description: null,
@@ -102,13 +112,20 @@ export default function GameOrganizationJoinActionSheet(code) {
                 direction: "horizontal",
                 justify: "center",
                 align: "center",
-                spacing: tmp2(tmp3[7]).space.PX_16,
+                spacing: tmp2(tmp3[7]).space.PX_10,
                 children: null,
               };
               const obj7 = { game: stateFromStores, size: tmp6(tmp3[23]).GameIconSizes.LARGE };
-              const items5 = [closure_9(tmp2(tmp3[23]), obj7), ,];
-              const obj8 = { size: "md", color: tmp2(tmp3[7]).colors.INTERACTIVE_TEXT_DEFAULT };
-              items5[1] = closure_9(tmp6(tmp3[24]).MoreHorizontalIcon, obj8);
+              const items5 = [closure_10(tmp2(tmp3[23]), obj7), ,];
+              const obj8 = { style: tmp.linkDots, children: null };
+              const obj9 = { style: tmp.linkDot };
+              const items6 = [closure_10(closure_5, obj9), ,];
+              const obj10 = { style: tmp.linkDot };
+              items6[1] = closure_10(closure_5, obj10);
+              const obj11 = { style: tmp.linkDot };
+              items6[2] = closure_10(closure_5, obj11);
+              obj8.children = items6;
+              items5[1] = closure_11(closure_5, obj8);
               let avatarSource;
               if (stateFromStores1 != null) {
                 avatarSource = stateFromStores1.getAvatarSource(undefined);
@@ -116,52 +133,52 @@ export default function GameOrganizationJoinActionSheet(code) {
               if (avatarSource == null) {
                 avatarSource = null;
               }
-              const obj9 = { source: avatarSource, size: tmp6(tmp3[25]).AvatarSizes.XXLARGE };
-              items5[2] = closure_9(tmp6(tmp3[25]).Avatar, obj9);
+              const obj12 = { source: avatarSource, size: tmp6(tmp3[24]).AvatarSizes.XXLARGE };
+              items5[2] = closure_10(tmp6(tmp3[24]).Avatar, obj12);
               obj6.children = items5;
-              obj5.illustration = closure_10(tmp6(tmp3[22]).Stack, obj6);
+              obj5.illustration = closure_11(tmp6(tmp3[22]).Stack, obj6);
               const intl = tmp6(tmp3[20]).intl;
-              const obj10 = { gameName: tmp4.application.name, displayNoun: str3 };
-              obj5.title = intl.formatToPlainString(tmp2(tmp3[21]).a1DdcF, obj10);
+              const obj13 = { gameName: tmp4.application.name, displayNoun: str3 };
+              obj5.title = intl.formatToPlainString(tmp2(tmp3[21]).a1DdcF, obj13);
               const intl2 = tmp6(tmp3[20]).intl;
-              const obj11 = { displayNoun: str3 };
-              obj5.description = intl2.formatToPlainString(tmp2(tmp3[21])["xd+PSv"], obj11);
-              const obj12 = { text: null, icon: null, iconPosition: "start", size: "lg", onPress: null };
+              const obj14 = { displayNoun: str3 };
+              obj5.description = intl2.formatToPlainString(tmp2(tmp3[21])["xd+PSv"], obj14);
+              const obj15 = { text: null, icon: null, iconPosition: "start", size: "lg", onPress: null };
               const intl3 = tmp6(tmp3[20]).intl;
-              obj12.text = intl3.string(tmp2(tmp3[21]).qD9GKX);
-              const obj13 = { size: "sm", color: tmp2(tmp3[7]).colors.WHITE };
-              obj12.icon = closure_9(tmp6(tmp3[27]).ExperimentalGameControllerLinkIcon, obj13);
-              obj12.onPress = callback;
-              obj5.actions = closure_9(tmp6(tmp3[26]).Button, obj12);
-              return closure_9(tmp6(tmp3[19]).PromoSheet, obj5);
+              obj15.text = intl3.string(tmp2(tmp3[21]).qD9GKX);
+              const obj16 = { size: "sm", color: tmp2(tmp3[7]).colors.WHITE };
+              obj15.icon = closure_10(tmp6(tmp3[26]).ExperimentalGameControllerLinkIcon, obj16);
+              obj15.onPress = callback;
+              obj5.actions = closure_10(tmp6(tmp3[25]).Button, obj15);
+              return closure_10(tmp6(tmp3[19]).PromoSheet, obj5);
             }
           }
         }
-        const obj14 = {
-          header: closure_9(tmp6(tmp3[18]).BottomSheetTitleHeader, { title: null }),
+        const obj17 = {
+          header: closure_10(tmp6(tmp3[18]).BottomSheetTitleHeader, { title: null }),
           title: null,
           description: null,
         };
         const intl4 = tmp6(tmp3[20]).intl;
-        obj14.title = intl4.string(tmp6(tmp3[20]).t.R0RpRX);
+        obj17.title = intl4.string(tmp6(tmp3[20]).t.R0RpRX);
         let formatToPlainStringResult;
         if ("link_unavailable" === gameOrganizationAccountLinkStatus) {
           const intl5 = tmp6(tmp3[20]).intl;
-          const obj15 = { gameName: tmp4.application.name };
-          formatToPlainStringResult = intl5.formatToPlainString(tmp2(tmp3[21]).yoPvEj, obj15);
+          const obj18 = { gameName: tmp4.application.name };
+          formatToPlainStringResult = intl5.formatToPlainString(tmp2(tmp3[21]).yoPvEj, obj18);
         }
-        obj14.description = formatToPlainStringResult;
-        return closure_9(tmp6(tmp3[19]).PromoSheet, obj14);
+        obj17.description = formatToPlainStringResult;
+        return closure_10(tmp6(tmp3[19]).PromoSheet, obj17);
       }
     }
-    const obj16 = {
+    const obj19 = {
       startExpanded: true,
-      header: closure_9(tmp6(tmp3[18]).BottomSheetTitleHeader, { title: null }),
+      header: closure_10(tmp6(tmp3[18]).BottomSheetTitleHeader, { title: null }),
       children: null,
     };
-    const obj17 = { style: tmp.loading };
-    obj16.children = closure_9(startAuthorization, obj17);
-    return closure_9(tmp6(tmp3[17]).BottomSheet, obj16);
+    const obj20 = { style: tmp.loading };
+    obj19.children = closure_10(startAuthorization, obj20);
+    return closure_10(tmp6(tmp3[17]).BottomSheet, obj19);
   }
   const tmp2Result = analyticsLocations(id[15]);
 }

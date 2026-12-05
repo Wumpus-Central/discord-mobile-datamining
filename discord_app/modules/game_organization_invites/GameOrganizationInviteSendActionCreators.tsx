@@ -3,7 +3,7 @@ import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 const require = fn;
 const Endpoints = fn(1071).Endpoints;
-const MessageSendLocation = fn(5223).MessageSendLocation;
+const MessageSendLocation = fn(5191).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/game_organization_invites/GameOrganizationInviteSendActionCreators.tsx",
@@ -26,7 +26,7 @@ export default {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -134,7 +134,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -153,7 +153,7 @@ export default {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: closure_1(7983).getOrEnsurePrivateChannel(closure_0), done: false };
+              const obj5 = { value: closure_1(7952).getOrEnsurePrivateChannel(closure_0), done: false };
               return obj5;
             }
           } else if (1 === tmp5) {
@@ -166,9 +166,9 @@ export default {
               return obj6;
             } else {
               closure_128_0 = value;
-              const obj8 = closure_1(6035);
+              const obj8 = closure_1(6008);
               const obj7 = {
-                content: closure_1(12013)(closure_129_1),
+                content: closure_1(12065)(closure_129_1),
                 tts: false,
                 invalidEmojis: [],
                 validNonShortcutEmojis: [],
@@ -188,7 +188,7 @@ export default {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c3 = tmp;

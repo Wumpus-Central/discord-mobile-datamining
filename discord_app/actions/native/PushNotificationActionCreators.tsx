@@ -38,7 +38,7 @@ let closure_17 = async function _getOrRefreshPushSyncToken(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -114,8 +114,8 @@ let closure_17 = async function _getOrRefreshPushSyncToken(arg0) {
 };
 const Constants = fn(1071);
 ({ DEVICE_TOKEN: metroImportDefault, DEVICE_VOIP_TOKEN: closure_8, Endpoints: closure_9 } = Constants);
-const MAX_PUSH_SYNC_ACCOUNTS = fn(13210).MAX_PUSH_SYNC_ACCOUNTS;
-const PushNotificationConstants = fn(5887);
+const MAX_PUSH_SYNC_ACCOUNTS = fn(13269).MAX_PUSH_SYNC_ACCOUNTS;
+const PushNotificationConstants = fn(5858);
 ({
   BUNDLE_ID: closure_11,
   DEVICE_PUSH_VOIP_PROVIDER: closure_12,
@@ -240,8 +240,8 @@ export default {
       } else if (arg0 !== 2) {
         closure_128_2 = value;
         if (closure_128_2.body.invalid_push_sync_tokens.length > 0) {
-          const result = v2(13213).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
-          v2(13213);
+          const result = v2(13272).invalidatePushSyncTokens(closure_128_2.body.invalid_push_sync_tokens);
+          v2(13272);
         }
       }
       return value;

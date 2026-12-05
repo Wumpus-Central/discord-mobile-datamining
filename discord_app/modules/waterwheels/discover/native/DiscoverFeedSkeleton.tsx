@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: {
     flex: 1,
@@ -233,6 +233,6 @@ export default function DiscoverFeedSkeleton() {
   }
   obj9.children = tmp19Result;
   obj8.children = closure_7(sharedValue, obj9);
-  obj7.children = closure_7(require("../../../../../_runtime/metro/06894__.js"), obj8);
+  obj7.children = closure_7(require("../../../../../_runtime/metro/06867__.js"), obj8);
   return closure_7(sharedValue, obj7);
 }

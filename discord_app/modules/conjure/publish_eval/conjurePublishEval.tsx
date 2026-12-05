@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish_eval/conjurePublishEval.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4370 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4338 from "../intl/ConjureUntranslated.messages.js";
 import ConjurePublishEvalTypes from "ConjurePublishEvalTypes.tsx";
 import conjurePublishEvalVisit2 from "conjurePublishEvalVisit.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -52,8 +52,8 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   );
   let result = null;
   if (null != stateFromStores) {
-    result = tmp(10702).conjurePublishEvalShowAt(stateFromStores, arg1);
-    const tmpResult = tmp(10702);
+    result = tmp(10752).conjurePublishEvalShowAt(stateFromStores, arg1);
+    const tmpResult = tmp(10752);
   }
   importDefault = result;
   const items2 = [stateFromStores, result];
@@ -75,7 +75,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   if (createdAt == null) {
     createdAt = null;
   }
-  const conjureTipClock = stateFromStores(10703).useConjureTipClock(createdAt, memo);
+  const conjureTipClock = stateFromStores(10753).useConjureTipClock(createdAt, memo);
   if (null != stateFromStores) {
     if (null != result) {
       if (!tmpResult4.isConjurePublishEvalExpired(stateFromStores, conjureTipClock)) {
@@ -85,7 +85,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
     }
   }
   obj2 = { active: null, soaked: false };
-  const tmpResult3 = stateFromStores(10703);
+  const tmpResult3 = stateFromStores(10753);
 }
 let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
   let projectId = arg0;
@@ -104,7 +104,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -181,7 +181,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
           };
           closure_133_1(closure_133_2[13]).dispatch(obj14);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp32) {
         c7 = tmp;
@@ -192,7 +192,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
 };
 let closure_12 = [];
 let closure_14 = { quality: null, metExpectations: null, speed: null };
-let obj = { quality: _modDef4370["N94/JU"], metExpectations: _modDef4370["7mnit0"], speed: _modDef4370["J/xftE"] };
+let obj = { quality: _modDef4338["N94/JU"], metExpectations: _modDef4338["7mnit0"], speed: _modDef4338["J/xftE"] };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish_eval/conjurePublishEval.tsx");
 
@@ -382,7 +382,7 @@ export function conjurePublishEvalScoreLabel(dimension, score) {
   obj = { score, dimension: null };
   const intl2 = util.intl;
   obj.dimension = intl2.string(obj[dimension]);
-  return intl.formatToPlainString(_modDef4370.fML8aJ, obj);
+  return intl.formatToPlainString(_modDef4338.fML8aJ, obj);
 }
 export function useConjurePublishEvalForm(pending) {
   _require = pending;
@@ -431,7 +431,7 @@ export function useConjurePublishEvalForm(pending) {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

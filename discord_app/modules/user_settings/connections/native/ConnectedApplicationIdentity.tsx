@@ -163,11 +163,11 @@ export default function ConnectedApplicationIdentity(identity) {
       disableColor: true,
     };
     const items3 = [,];
-    ({ connectedApplicationIdentityIcon: arr4[0], platformIcon: arr4[1] } = legacyClassComponentStyles);
+    ({ connectedApplicationIdentityIcon: arr5[0], platformIcon: arr5[1] } = legacyClassComponentStyles);
     obj3.style = items3;
     obj3.size = token(tmp3[15]).Sizes.LARGE;
     obj3.source = memo;
-    const tmp15 = token(tmp3[15]);
+    const tmp17 = token(tmp3[15]);
     let obj4 = {
       size: "sm",
       variant: "icon-only",
@@ -175,25 +175,40 @@ export default function ConnectedApplicationIdentity(identity) {
       accessibilityLabel: null,
       onPress: null,
     };
-    let intl2 = tmp2(tmp3[7]).intl;
-    obj4.accessibilityLabel = intl2.string(tmp2(tmp3[7]).t["DT39A+"]);
+    let intl3 = tmp2(tmp3[7]).intl;
+    obj4.accessibilityLabel = intl3.string(tmp2(tmp3[7]).t["DT39A+"]);
     obj4.onPress = callback;
     let obj5 = { style: legacyClassComponentStyles.container, children: null };
     const obj6 = { style: legacyClassComponentStyles.connectedAccountItem, children: null };
-    const tmp16 = closure_7(token(tmp3[15]), obj3);
-    let obj7 = { value: true, children: null };
-    const obj8 = { style: legacyClassComponentStyles.connectedAccountHeader, children: null };
-    const obj9 = { label: application.name, icon: tmp16, trailing: closure_7(tmp2(tmp3[17]).IconButton, obj4) };
-    obj8.children = closure_7(tmp2(tmp3[20]).TableRow, obj9);
-    const items4 = [closure_7(View, obj8)];
-    const obj10 = { label: null, value: null, onValueChange: null };
-    let intl3 = tmp2(tmp3[7]).intl;
-    obj10.label = intl3.string(tmp2(tmp3[7]).t.f7yOAX);
-    obj10.value = tmp6;
-    obj10.onValueChange = tmp12;
-    items4[1] = closure_7(tmp2(tmp3[21]).TableSwitchRow, obj10);
-    obj7.children = items4;
-    obj6.children = closure_8(tmp2(tmp3[19]).TableRowGroupContext, obj7);
+    const tmp18 = closure_7(token(tmp3[15]), obj3);
+    let obj7 = { style: legacyClassComponentStyles.connectedAccountHeader, children: null };
+    const obj8 = { label: null, subLabel: null, icon: null, trailing: null };
+    const obj9 = { variant: "heading-sm/semibold", color: "text-strong", children: application.name };
+    obj8.label = closure_7(tmp2(tmp3[9]).Heading, obj9);
+    const profile3 = identity.profile;
+    let username;
+    if (profile3 != null) {
+      username = profile3.username;
+    }
+    let tmp15Result;
+    if (null != username) {
+      const obj10 = { variant: "body-sm/normal", color: "text-subtle", children: identity.profile.username };
+      tmp15Result = closure_7(tmp2(tmp3[9]).Text, obj10);
+    }
+    const obj11 = { value: true, children: null };
+    obj8.subLabel = tmp15Result;
+    obj8.icon = tmp18;
+    obj8.trailing = closure_7(tmp2(tmp3[17]).IconButton, obj4);
+    obj7.children = closure_7(tmp2(tmp3[20]).TableRow, obj8);
+    const items4 = [closure_7(View, obj7)];
+    const obj12 = { label: null, value: null, onValueChange: null };
+    let intl2 = tmp2(tmp3[7]).intl;
+    obj12.label = intl2.string(tmp2(tmp3[7]).t.f7yOAX);
+    obj12.value = tmp6;
+    obj12.onValueChange = tmp12;
+    items4[1] = closure_7(tmp2(tmp3[21]).TableSwitchRow, obj12);
+    obj11.children = items4;
+    obj6.children = closure_8(tmp2(tmp3[19]).TableRowGroupContext, obj11);
     obj5.children = closure_7(View, obj6);
     return closure_7(View, obj5);
   }

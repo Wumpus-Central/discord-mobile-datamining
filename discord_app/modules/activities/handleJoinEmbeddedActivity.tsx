@@ -20,7 +20,7 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -231,6 +231,7 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
           inviterUserId: closure_129_7,
           customId: closure_129_8,
           referrerId: closure_129_9,
+          launchApplication: closure_129_15,
         };
         c3 = 5;
         c4 = 1;
@@ -240,9 +241,9 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
         };
         return obj22;
       }
-    } catch (tmp118) {
+    } catch (tmp119) {
       c4 = tmp;
-      throw tmp118;
+      throw tmp119;
     }
   }
 };

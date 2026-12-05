@@ -25,11 +25,11 @@ function MainPage() {
   });
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8742).UserProfileSections;
-const PROFILE_SIDE_PADDING = fn(7687).PROFILE_SIDE_PADDING;
+const UserProfileSections = fn(8713).UserProfileSections;
+const PROFILE_SIDE_PADDING = fn(7660).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = {
   tabbedContainer: { marginHorizontal: -PROFILE_SIDE_PADDING },
   page: {
@@ -80,7 +80,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(14769)(userId);
+  arr = tmp2(14833)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);

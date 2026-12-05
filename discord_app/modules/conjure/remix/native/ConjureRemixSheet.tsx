@@ -21,7 +21,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureRemixSheet = "ConjureRemixSheet";
 const ConjureRemixServerSheet = "ConjureRemixServerSheet";
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_12 = createStyles.createStyles((arg0) => {
   const obj = {
     list: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 },
@@ -219,7 +219,7 @@ export default function ConjureRemixSheet(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -303,7 +303,7 @@ export default function ConjureRemixSheet(project) {
                   if (tmp99 != closure_129_0) {
                     if (closure_129_1.ok) {
                       c4 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     } else {
                       _var(tmp2[24]).presentError(closure_129_1.message);
                       if (!closure_129_1.kept) {

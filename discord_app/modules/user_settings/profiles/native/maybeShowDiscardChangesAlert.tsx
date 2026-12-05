@@ -38,8 +38,8 @@ export default function maybeShowDiscardChangesAlert(onHasEdits) {
     obj2.onCancel = function onCancel() {
       onConfirm(dependencyMap[0]).close();
     };
-    let showResult = onConfirm(5644).show(obj2);
-    const obj = onConfirm(5644);
+    let showResult = onConfirm(5615).show(obj2);
+    const obj = onConfirm(5615);
   } else {
     showResult = onConfirm();
   }

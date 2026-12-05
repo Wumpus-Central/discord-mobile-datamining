@@ -1,7 +1,7 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationCharacterList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2708 from "../../GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2678 from "../../GameOrganizationInvitesUntranslated.messages.js";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
@@ -12,27 +12,20 @@ import GameOrganizationIconDefault from "../GameOrganizationIcon.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-function CharacterSubLabel(text) {
-  text = text.text;
-  if (text.eligible) {
-    const obj2 = { variant: "body-sm/medium", color: "text-subtle", children: text };
-    let tmp6 = hasOwnProperty(Text_Text.Text, obj2);
-  } else {
-    const obj = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: null };
-    const obj3 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    items = [hasOwnProperty(CircleErrorIcon.CircleErrorIcon, obj3)];
-    const obj4 = { variant: "body-sm/medium", color: "text-muted", children: text };
-    items[1] = hasOwnProperty(Text_Text.Text, obj4);
-    obj.children = items;
-    tmp6 = timestampProducer(Stack_Stack.Stack, obj);
-  }
-  return tmp6;
+function CharacterSubLabel(children) {
+  const obj = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: null };
+  items = [
+    hasOwnProperty(CircleErrorIcon.CircleErrorIcon, { size: "xs", color: nativeDefault.colors.ICON_MUTED }),
+    hasOwnProperty(Text_Text.Text, { variant: "body-sm/medium", color: "text-muted", children: children.text }),
+  ];
+  obj.children = items;
+  return timestampProducer(Stack_Stack.Stack, obj);
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = {
   card: {
     padding: 0,
@@ -95,20 +88,15 @@ let closure_9 = noop.memo(function CharacterCard(character) {
   const eligible = character.eligible;
   const token = useToken.useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
   const radioA11yNative = useA11yRolesNative.useRadioA11yNative({ selected, disabled: tmp6 });
-  const description = character.description;
+  let formatToPlainStringResult = null;
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
-  if (character.eligible) {
-    let formatToPlainStringResult = description;
-  } else {
-    formatToPlainStringResult = description;
-    if (description == null) {
-      const intl = util.intl;
-      if (displayNoun == null) {
-        displayNoun = "other";
-      }
-      const obj3 = { displayNoun };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef2708.VNY3C1, obj3);
+  if (!eligible) {
+    const intl = util.intl;
+    if (displayNoun == null) {
+      displayNoun = "other";
     }
+    const obj3 = { displayNoun };
+    formatToPlainStringResult = intl.formatToPlainString(_modDef2678.VNY3C1, obj3);
   }
   const obj4 = {
     onPress() {
@@ -143,12 +131,12 @@ let closure_9 = noop.memo(function CharacterCard(character) {
   }
   items[1] = selectedCardContent;
   obj5.style = items;
-  let tmp10Result = selected;
+  let tmp9Result = selected;
   if (selected) {
     const obj6 = { pointerEvents: "none", style: tmp.selectedCardTint };
-    tmp10Result = hasOwnProperty(React4, obj6);
+    tmp9Result = hasOwnProperty(React4, obj6);
   }
-  const items1 = [tmp10Result, , ,];
+  const items1 = [tmp9Result, , ,];
   const obj7 = { iconUrl: character.iconUrl, size: 48, borderRadius: null, fallback: "character" };
   obj7.borderRadius = nativeDefault.radii.md;
   items1[1] = hasOwnProperty(GameOrganizationIconDefault, obj7);
@@ -161,12 +149,12 @@ let closure_9 = noop.memo(function CharacterCard(character) {
   obj9.color = str3;
   obj9.children = character.name;
   const items2 = [hasOwnProperty(Text_Text.Text, obj9)];
-  let tmp10Result2 = null != formatToPlainStringResult;
-  if (tmp10Result2) {
-    const obj10 = { text: formatToPlainStringResult, eligible: character.eligible };
-    tmp10Result2 = hasOwnProperty(CharacterSubLabel, obj10);
+  let tmp9Result2 = null != formatToPlainStringResult;
+  if (tmp9Result2) {
+    const obj10 = { text: formatToPlainStringResult };
+    tmp9Result2 = hasOwnProperty(CharacterSubLabel, obj10);
   }
-  items2[1] = tmp10Result2;
+  items2[1] = tmp9Result2;
   obj8.children = items2;
   items1[2] = timestampProducer(Stack_Stack.Stack, obj8);
   const items3 = [tmp.cardBorder];
@@ -201,9 +189,9 @@ export default function GameOrganizationCharacterList(characters) {
   if (displayNoun == null) {
     str = "other";
   }
-  obj2.title = intl.formatToPlainString(_modDef2708["Xm+emB"], { displayNoun: str });
+  obj2.title = intl.formatToPlainString(_modDef2678["Xm+emB"], { displayNoun: str });
   const items1 = [
-    closure_5(characters(6917).TableRowGroupTitle, obj2),
+    closure_5(characters(6890).TableRowGroupTitle, obj2),
     closure_5(closure_4, {
       accessibilityRole: "radiogroup",
       style: tmp.cards,
@@ -223,10 +211,10 @@ export default function GameOrganizationCharacterList(characters) {
     }
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
     const obj5 = { displayNoun };
-    obj4.children = intl2.formatToPlainString(_modDef2708.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5736).Text, obj4);
+    obj4.children = intl2.formatToPlainString(_modDef2678.ybJIQJ, obj5);
+    someResult = closure_5(tmp4(5707).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5735).Stack, obj);
+  return closure_6(characters(5706).Stack, obj);
 }

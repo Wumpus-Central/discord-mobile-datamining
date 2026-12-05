@@ -13,7 +13,7 @@ function AppInThisServer(onAppSelected) {
   onAppSelected = onAppSelected.onAppSelected;
   const tmp = closure_7();
   const application = onAppSelected.appItem.application;
-  const appLauncherIconSource = onAppSelected(12831).getAppLauncherIconSource(application);
+  const appLauncherIconSource = onAppSelected(12883).getAppLauncherIconSource(application);
   const obj2 = {
     accessible: true,
     accessibilityLabel: application.name,
@@ -34,11 +34,11 @@ function AppInThisServer(onAppSelected) {
   let tmp6 = null;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(12836), obj3);
+    tmp6 = closure_5(application(12888), obj3);
   }
   items = [
     tmp6,
-    closure_5(onAppSelected(5736).Text, {
+    closure_5(onAppSelected(5707).Text, {
       variant: "body-md/semibold",
       color: "mobile-text-heading-primary",
       lineClamp: 1,
@@ -46,13 +46,13 @@ function AppInThisServer(onAppSelected) {
     }),
   ];
   obj2.children = items;
-  return closure_6(onAppSelected(9119).PressableScale, obj2, application.id);
+  return closure_6(onAppSelected(9091).PressableScale, obj2, application.id);
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: { marginBottom: 16 },
   headerContainer: { justifyContent: "center" },
@@ -107,7 +107,7 @@ export default function InThisServerSection(arg0) {
     const obj3 = { variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = util.intl;
     obj3.children = intl.string(util.t.oJyzCu);
-    const items2 = [closure_5(Text_Text.Text, obj3)];
+    const items2 = [closure_5(Text_Text.Heading, obj3)];
     let tmp5Result = null != dependencyMap;
     if (tmp5Result) {
       const obj4 = {

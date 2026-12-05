@@ -17,7 +17,7 @@ let closure_10 = async function _checkGameOrganizationJoinEligibility(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -92,7 +92,7 @@ let closure_10 = async function _checkGameOrganizationJoinEligibility(arg0) {
     }
   }
 };
-const GameOrganizationInviteConstants = fn(11401);
+const GameOrganizationInviteConstants = fn(11451);
 ({
   GameOrganizationCharacterMode: metroImportDefault,
   GameOrganizationCantJoinReasons: closure_8,

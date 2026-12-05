@@ -26,7 +26,7 @@ export default function GameProfileGameClaimCta(trackAction) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -40,13 +40,13 @@ export default function GameProfileGameClaimCta(trackAction) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              trackAction(v3(9364).GameProfileTrackActionActions.ClaimGame);
+              trackAction(v3(9336).GameProfileTrackActionActions.ClaimGame);
               v1 = 1;
               v3 = 1;
               const obj4 = {
-                value: v1(9565).redirectDeveloperPortalWithHandoffToken(
+                value: v1(9536).redirectDeveloperPortalWithHandoffToken(
                   constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY,
-                  v3(9569).LoginHandoffSource.GAME_CLAIM,
+                  v3(9540).LoginHandoffSource.GAME_CLAIM,
                 ),
                 done: false,
               };
@@ -61,7 +61,7 @@ export default function GameProfileGameClaimCta(trackAction) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp5) {
           v3 = tmp;
@@ -85,7 +85,7 @@ export default function GameProfileGameClaimCta(trackAction) {
       const intl = trackAction(1113).intl;
       obj.text = intl.string(trackAction(1113).t["mqg+to"]);
       obj.onPress = callback;
-      tmp2 = jsx(trackAction(5750).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+      tmp2 = jsx(trackAction(5721).Button, { variant: "secondary", size: "md", text: null, onPress: null });
     }
   }
   return tmp2;

@@ -14,11 +14,11 @@ require = fn;
 let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
-  wishlistId: "default",
-  wishlist: "nl-SR",
-  updatedAt: "nl",
-  storedUpdatedAt: false,
-  fetching: null,
+  wishlistId: "defineProperty",
+  wishlist: "onFinishTransitioning",
+  updatedAt: "M10 10h2v1H8v-2h1v-1h1v2ZM13 10h-1v-1h1v1Z",
+  storedUpdatedAt: null,
+  fetching: "secondary",
   error: null,
 };
 const size = fn(2);

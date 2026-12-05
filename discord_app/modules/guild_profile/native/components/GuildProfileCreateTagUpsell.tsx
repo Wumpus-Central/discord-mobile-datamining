@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_5 = createStyles.createStyles({
   upsell: { minHeight: 44, alignItems: "center", justifyContent: "center" },
 });
@@ -20,9 +20,9 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(14445).useGuildTagCreationUpsell(
+  const guildTagCreationUpsell = guildId(14509).useGuildTagCreationUpsell(
     GuildProfileCreateTagUpsell,
-    creatableGuilds(14447),
+    creatableGuilds(14511),
   );
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
@@ -40,7 +40,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t.J0YWRq);
-    obj2.children = jsx(tmp2(5736).Text, { variant: "body-md/medium", color: "text-muted", children: null });
+    obj2.children = jsx(tmp2(5707).Text, { variant: "body-md/medium", color: "text-muted", children: null });
     tmp5 = (
       <Pressable
         style={tmp.upsell}

@@ -10,6 +10,7 @@ export const ReportNames = {
   GUILD_DIRECTORY_ENTRY: "guild_directory_entry",
   MESSAGE: "message",
   STAGE_CHANNEL: "stage_channel",
+  VOICE_CALL: "voice_call",
   GUILD_SCHEDULED_EVENT: "guild_scheduled_event",
   FIRST_DM: "first_dm",
   USER: "user",

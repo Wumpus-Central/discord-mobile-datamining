@@ -5,7 +5,7 @@ import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord.t
 import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord.tsx";
 
 const require = fn;
-const CollectiblesItemRecord = fn(8314);
+const CollectiblesItemRecord = fn(8285);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } =
   CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
@@ -260,18 +260,18 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
                 summary: null,
                 styles: "Error",
                 type: "t",
-                premiumType: "fileBytes",
-                items: "shop_coachmark",
-                categorySkuId: "message",
-                categoryWillUnpublishAt: "properties",
-                isCategoryReward: null,
-                prices: "\u{1F939}\u{1F3FC}",
+                premiumType: "backgroundColor",
+                items: true,
+                categorySkuId: true,
+                categoryWillUnpublishAt: true,
+                isCategoryReward: true,
+                prices: true,
                 previewAssets: true,
-                googleSkuIds: null,
-                eligibleOffers: 9,
-                variants: "person_juggling_tone2",
-                bundledProducts: "juggling_tone2",
-                isFirstParty: "juggler_tone2",
+                googleSkuIds: false,
+                eligibleOffers: "GA",
+                variants: "+241",
+                bundledProducts: null,
+                isFirstParty: "\u{1F1FA}",
               };
               let str;
               if (first != null) {

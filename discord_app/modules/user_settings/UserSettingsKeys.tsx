@@ -375,6 +375,7 @@ export const WebUserSettings = {
   CUSTOM_KEYBINDS_SETTING: "custom_keybinds_setting",
   SYSTEM_DEFAULT_KEYBINDS_CATEGORY: "system_default_keybinds_category",
   DEFAULT_KEYBINDS_SETTING: "default_keybinds_setting",
+  SYSTEM_PHOENIX_CATEGORY: "system_phoenix_category",
   SYSTEM_HELPER_CATEGORY: "system_helper_category",
   SYSTEM_GAME_MODE_CATEGORY: "system_game_mode_category",
   SYSTEM_ADVANCED_CATEGORY: "system_advanced_category",

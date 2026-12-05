@@ -5,7 +5,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const isGuildOwner = fn(5085).isGuildOwner;
+const isGuildOwner = fn(5053).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_6, HelpdeskArticles: metroImportDefault, MarketingURLs: closure_8 } = Constants);
 const size = fn(2);
@@ -39,18 +39,18 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   if (features != null) {
     id = features.id;
   }
-  const tmp10 = refresh(20896);
-  ({ submittedRequest, error, loading, createEnableRequest } = refresh(20896)(id));
+  const tmp10 = refresh(20658);
+  ({ submittedRequest, error, loading, createEnableRequest } = refresh(20658)(id));
   let id1;
-  const tmp10Result = refresh(20896)(id);
+  const tmp10Result = refresh(20658)(id);
   if (features != null) {
     id1 = features.id;
   }
-  const tmp9ResultResult = refresh(20897)(id1);
+  const tmp9ResultResult = refresh(20659)(id1);
   refresh = tmp9ResultResult.refresh;
   ({ eligibility, loading: loading2, error: error2 } = tmp9ResultResult);
-  const tmp9Result = refresh(20897);
-  ({ isApplicationRejected, requestCooldownDuration } = refresh(20898)(eligibility));
+  const tmp9Result = refresh(20659);
+  ({ isApplicationRejected, requestCooldownDuration } = refresh(20660)(eligibility));
   let hasItem2;
   if (features != null) {
     const features3 = features.features;
@@ -65,7 +65,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     }
     tmp19 = true === hasItem3;
   }
-  const tmp16 = refresh(20898)(eligibility);
+  const tmp16 = refresh(20660)(eligibility);
   let id2;
   if (features != null) {
     id2 = features.id;
@@ -85,8 +85,8 @@ export default function useOnboardingMonetizationEnableFlow(features) {
   const intl = tmp(1113).intl;
   const obj2 = { faqUrl: null };
   const tmpResult3 = require("CreatorMonetizationRestrictionsHooks");
-  obj2.faqUrl = refresh(2192).getArticleURL(constants2.CREATOR_FAQ);
-  const tmp9Result3 = refresh(2192);
+  obj2.faqUrl = refresh(2194).getArticleURL(constants2.CREATOR_FAQ);
+  const tmp9Result3 = refresh(2194);
   if (isApplicationRejected) {
     if (tmpResult3.useIsMonetizationReapplicationDisabled(id2).isMonetizationReapplicationDisabled) {
       if (true === hasItem) {
@@ -109,10 +109,10 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     const intl2 = tmp(1113).intl;
     const obj5 = {
       requestCooldownDuration,
-      creatorRevenuePolicyUrl: tmp9(2192).getArticleURL(constants2.CREATOR_POLICY),
+      creatorRevenuePolicyUrl: tmp9(2194).getArticleURL(constants2.CREATOR_POLICY),
     };
     formatResult2 = intl2.format(tmp(1113).t.TvX207, obj5);
-    const tmp9Result4 = tmp9(2192);
+    const tmp9Result4 = tmp9(2194);
   }
   let tmp34 = isExpeditedOnboardingGuild;
   if (isExpeditedOnboardingGuild) {

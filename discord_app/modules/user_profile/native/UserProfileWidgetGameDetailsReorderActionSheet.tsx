@@ -95,10 +95,13 @@ function ManaDragAndDropGameDetailsReorderActionSheet(widgetType) {
     const found = games.find((gameId) => gameId.gameId === closure_0);
     let tmp2 = null;
     if (null != found) {
-      const obj = { children: null };
+      const obj = { isPreview: true, children: null };
       const obj2 = { userId: currentUserId, game: found };
       obj.children = <closure_8 userId={currentUserId} game={found} />;
-      tmp2 = jsx(UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase, { children: null });
+      tmp2 = jsx(UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase, {
+        isPreview: true,
+        children: null,
+      });
     }
     return tmp2;
   }, items);

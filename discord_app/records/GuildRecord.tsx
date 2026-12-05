@@ -61,7 +61,7 @@ let obj = {
   linkedGameOrganization: null,
 };
 const frozen = Object.freeze(obj);
-const result = size.fileFinishedImporting("records/GuildRecord.tsx");
+let result = size.fileFinishedImporting("records/GuildRecord.tsx");
 
 export const GuildRecordTypeTag = "Guild";
 export const RESTRICTED_CONTENT_LEVELS = set;
@@ -124,8 +124,8 @@ export function isGuildOwnerWithRequiredMfaLevel(mfaLevel, mfaEnabled) {
 export function isGuildLurker(guild) {
   return null == guild.joinedAt;
 }
-export function getGuildEveryoneRoleId(id) {
-  return SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(id.id);
+export function getGuildEveryoneRoleId(guild) {
+  return SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guild.id);
 }
 export function updateJoinedAt(guild, joinedAt) {
   let date = joinedAt;
@@ -156,4 +156,17 @@ export function isGuildNSFW(guild) {
     }
     obj = ServerNSFWLevelExperiment;
   }
+}
+export function isGuildAgeRestrictedByDiscord(nsfwLevel) {
+  let tmp = null != nsfwLevel;
+  if (tmp) {
+    let result =
+      nsfwLevel.nsfwLevel === GuildNSFWContentLevel.AGE_RESTRICTED &&
+      nsfwLevel.ownerConfiguredContentLevel !== tmp2.AGE_RESTRICTED;
+    if (result) {
+      result = ServerNSFWLevelExperiment.isServerNSFWLevelEnabled("guild_record");
+    }
+    tmp = result;
+  }
+  return tmp;
 }

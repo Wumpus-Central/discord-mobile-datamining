@@ -8,10 +8,10 @@ const shared_components_BadgeDefault = shared_components_Badge;
 
 require = fn;
 const View = fn(17).View;
-const MUTED_OPACITY_CONTENT = fn(5773).MUTED_OPACITY_CONTENT;
-const UnreadSetting = fn(6073).UnreadSetting;
+const MUTED_OPACITY_CONTENT = fn(5744).MUTED_OPACITY_CONTENT;
+const UnreadSetting = fn(6046).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({
   unreadBadge: { flexGrow: 0, flexShrink: 0, position: "absolute" },
   unreadBadgePanel: { marginLeft: -16 },

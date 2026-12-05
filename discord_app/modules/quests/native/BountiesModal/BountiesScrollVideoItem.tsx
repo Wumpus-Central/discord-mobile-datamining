@@ -129,7 +129,7 @@ function BountiesScrollVideoItemInner(bounty) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ function BountiesScrollVideoItemInner(bounty) {
               });
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp27) {
           if (tmp4 === c3) {
@@ -392,7 +392,7 @@ function BountiesScrollVideoItemInner(bounty) {
   return handleVideoProgressAnalytics(closure_6, obj6);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6078).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6051).BOUNTY_ORB_AMOUNT;
 const jsx = fn(21).jsx;
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountiesScrollVideoItem.tsx");
@@ -424,10 +424,10 @@ export function BountiesScrollVideoItem(bounty) {
   if (flag4 === undefined) {
     flag4 = false;
   }
-  return flag3(bounty(14390).BillableAdPlacementImpressionTrackerNative, {
+  return flag3(bounty(14454).BillableAdPlacementImpressionTrackerNative, {
     adContentId: bounty.id,
-    adCreativeType: bounty(6085).AdCreativeType.BOUNTY,
-    questContent: bounty(6083).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6058).AdCreativeType.BOUNTY,
+    questContent: bounty(6056).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {

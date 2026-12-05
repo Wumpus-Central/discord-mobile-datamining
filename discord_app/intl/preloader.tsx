@@ -14,7 +14,7 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -119,9 +119,9 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
           asyncRequireImpl(dependencyMap[90], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[91], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[92], dependencyMap.paths),
+          asyncRequireImpl(dependencyMap[56], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[93], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[94], dependencyMap.paths),
-          asyncRequireImpl(dependencyMap[58], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[95], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[96], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[97], dependencyMap.paths),
@@ -135,8 +135,6 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
           asyncRequireImpl(dependencyMap[105], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[106], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[107], dependencyMap.paths),
-          asyncRequireImpl(dependencyMap[108], dependencyMap.paths),
-          asyncRequireImpl(dependencyMap[109], dependencyMap.paths),
         ];
         c0 = 3;
         const obj = { value: Promise.all(items), done: true };

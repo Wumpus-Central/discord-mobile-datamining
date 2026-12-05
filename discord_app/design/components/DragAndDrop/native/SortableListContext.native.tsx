@@ -3,13 +3,13 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const NOOP = fn(1082).NOOP;
 const obj = {
+  gap: 0,
   gestureState: "Array",
-  dragRegion: "code",
-  dragSource: "PX_8",
-  dropTarget: "query",
-  dropPosition: "TypeError",
-  isScrolling: "assign",
-  scrollPosition: "index",
+  dragRegion: "backgroundColor",
+  dragSource: "__packager_asset",
+  dropTarget: "applicationId",
+  isScrolling: "t",
+  scrollPosition: "AnalyticEvents",
   handleGestureEndCleanup: NOOP,
   registerItem: NOOP,
   unregisterItem: NOOP,

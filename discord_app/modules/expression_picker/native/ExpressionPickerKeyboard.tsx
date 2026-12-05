@@ -13,7 +13,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const KEYBOARD_ANIMATION_CONFIG = fn(12816).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(12868).KEYBOARD_ANIMATION_CONFIG;
 let jsx = fn(21).jsx;
 let closure_7 = {
   code: "(function ExpressionPickerKeyboardTsx1(){let[bottomSheetIndex]=this.__closure;return Math.max(bottomSheetIndex.get(),0)>0;})",
@@ -65,11 +65,13 @@ export default noop.memo(function ExpressionPickerKeyboard(channel) {
   const items3 = [chatInputRef];
   const callback2 = isScreenReaderEnabled.useCallback((sticker) => {
     const current = _undefined.current;
-    current.handleSelectSticker(sticker);
     const current2 = _undefined.current;
     current2.openSystemKeyboard();
-    const current3 = _undefined.current;
-    current3.setText("");
+    if (handleSelectStickerResult) {
+      const current3 = _undefined.current;
+      current3.setText("");
+    }
+    handleSelectStickerResult = current.handleSelectSticker(sticker);
   }, items2);
   const callback3 = isScreenReaderEnabled.useCallback(() => {
     const current = _undefined.current;

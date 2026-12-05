@@ -4,10 +4,10 @@ import util from "../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
 import AvatarUtilsDefault from "../../utils/AvatarUtils.tsx";
 import Constants2 from "../activities/Constants.tsx";
+import conjurePresenceActivity from "../conjure/presence/conjurePresenceActivity.tsx";
 import PlatformsDefault from "../../lib/Platforms.tsx";
 import useGetOrFetchApplications from "../applications/useGetOrFetchApplications.tsx";
 import ApplicationAssetUtils from "../../utils/ApplicationAssetUtils.tsx";
-import conjurePresenceActivity from "../conjure/presence/conjurePresenceActivity.tsx";
 import ContentInventoryTypes from "ContentInventoryTypes.tsx";
 import isCrunchyrollActivityDefault from "../activities/utils/isCrunchyrollActivity.tsx";
 import useGame from "../games/hooks/useGame.tsx";
@@ -47,11 +47,11 @@ function useComputedImagesForActivity(activity, activityApplication) {
         const obj3 = { src: guildIconURL };
         tmp16 = obj3;
       }
-      const obj4 = { largeImage: tmp16, smallImage: "t" };
+      const obj4 = { largeImage: tmp16, smallImage: "isArray" };
       obj12 = obj4;
       const tmp17Result = StageChannelRichPresenceUtils;
     } else if (isOnXboxDefault(activity)) {
-      const obj5 = { largeImage: null, smallImage: "t" };
+      const obj5 = { largeImage: null, smallImage: "isArray" };
       const obj6 = { src: PlatformsDefault.get(constants2.XBOX).icon.customPNG, alt: null };
       const intl4 = util.intl;
       obj6.alt = intl4.string(util.t.Nfvo72);
@@ -61,7 +61,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
     } else {
       if (null == smallImage) {
         if (isOnPlayStationDefault(activity)) {
-          const obj7 = { largeImage: null, smallImage: "t" };
+          const obj7 = { largeImage: null, smallImage: "isArray" };
           const obj8 = { src: PlatformsDefault.get(constants2.PLAYSTATION).icon.lightPNG, alt: null };
           const intl3 = util.intl;
           obj8.alt = intl3.string(util.t.fFl4jo);
@@ -76,7 +76,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
         if (activity != null) {
           name1 = activity.name;
         }
-        const obj10 = { largeImage: null, smallImage: "t" };
+        const obj10 = { largeImage: null, smallImage: "isArray" };
         obj9.alt = name1;
         obj10.largeImage = obj9;
         obj12 = obj10;
@@ -93,7 +93,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
             const obj11 = { largeImage: undefined, smallImage };
             obj12 = obj11;
           } else {
-            obj12 = { largeImage: smallImage, smallImage: "t" };
+            obj12 = { largeImage: smallImage, smallImage: "isArray" };
           }
         } else {
           const obj13 = { src: iconURL, alt: null };
@@ -231,7 +231,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame.useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "getGuild", smallImage: "defineProperty" };
+    return { largeImage: "JSON", smallImage: "String" };
   } else {
     let large_image;
     if (activity != null) {
@@ -397,18 +397,18 @@ export function useImageForContentEntry(trackingSource) {
       const obj4 = { largeImage, smallImage: tmp3.smallImage };
       let obj8 = obj4;
     } else if (null != tmp7) {
-      const obj5 = { largeImage: tmp7, smallImage: "t" };
+      const obj5 = { largeImage: tmp7, smallImage: "isArray" };
       obj8 = obj5;
     } else {
       if (null != coverURL) {
         if (showCoverImage) {
-          const obj6 = { largeImage: null, smallImage: "t" };
+          const obj6 = { largeImage: null, smallImage: "isArray" };
           const obj7 = { src: coverURL };
           obj6.largeImage = obj7;
           obj8 = obj6;
         }
       }
-      obj8 = { largeImage: useComputedImagesForActivity(activity, obj).largeImage, smallImage: "t" };
+      obj8 = { largeImage: useComputedImagesForActivity(activity, obj).largeImage, smallImage: "isArray" };
     }
     const obj9 = { activity, application: null, largeImageSrc: null, trackingSource: null };
     if (fallbackApplication == null) {

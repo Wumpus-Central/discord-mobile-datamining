@@ -11,6 +11,7 @@ import AgeGatedFeature from "../../../discord_common/js/shared/shared-constants/
 import RegionalFeatureConfigUtils from "../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import getAgeNoticeWarningDescriptions from "../age_assurance/age_notice/getAgeNoticeWarningDescriptions.tsx";
 import AgeGateModalActionCreators from "AgeGateModalActionCreators.tsx";
+import shouldShowAdminRestrictedServerGate from "../age_assurance/age_notice/shouldShowAdminRestrictedServerGate.tsx";
 import NSFWContentGate from "NSFWContentGate.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import GuildNSFWAgreeStore from "../../stores/GuildNSFWAgreeStore.tsx";
@@ -567,40 +568,51 @@ export function maybeShowAgeGate(guildId, channelId, JOIN_LARGE_GUILD_UNDERAGE) 
     flag3 = false;
     if (null != guildId) {
       const guild = GuildStore.getGuild(guildId);
-      let tmp8 = null != guild;
-      if (tmp8) {
-        tmp8 = isGuildNSFW(guild);
+      let tmp7 = null != guild;
+      if (tmp7) {
+        tmp7 = isGuildNSFW(guild);
       }
-      flag3 = tmp8;
+      flag3 = tmp7;
     }
   }
   let NSFW_SERVER = JOIN_LARGE_GUILD_UNDERAGE;
   if (flag3) {
+    let currentlySelectedChannelId = channelId;
+    if (channelId == null) {
+      currentlySelectedChannelId = SelectedChannelStore.getCurrentlySelectedChannelId();
+    }
+    let channel = null;
+    if (null != currentlySelectedChannelId) {
+      channel = ChannelStore.getChannel(currentlySelectedChannelId);
+    }
+    if (isChannelContentGated(channel)) {
+      shouldShowAdminRestrictedServerGate;
+    }
     if (null == NSFW_SERVER) {
       NSFW_SERVER = AgeGateSource.NSFW_SERVER;
     }
     AgeGateModalActionCreators.openAgeGateModal(NSFW_SERVER);
   } else {
     const currentUser1 = UserStore.getCurrentUser();
-    let tmp11 = null != currentUser1 && null == currentUser1.nsfwAllowed;
-    if (tmp11) {
+    let tmp10 = null != currentUser1 && null == currentUser1.nsfwAllowed;
+    if (tmp10) {
       const currentUser2 = UserStore.getCurrentUser();
       let flag4 = false;
       if (null != currentUser2) {
         flag4 = true !== currentUser2.nsfwAllowed || shouldAgeVerifyForAgeGate2.shouldAgeVerifyForAgeGate();
-        const tmp15 = true !== currentUser2.nsfwAllowed || shouldAgeVerifyForAgeGate2.shouldAgeVerifyForAgeGate();
+        const tmp14 = true !== currentUser2.nsfwAllowed || shouldAgeVerifyForAgeGate2.shouldAgeVerifyForAgeGate();
       }
-      let tmp17 = !flag4;
+      let tmp15 = !flag4;
       if (flag4) {
-        tmp17 = null == channelId;
+        tmp15 = null == channelId;
       }
-      let tmp18 = !tmp17;
-      if (!tmp17) {
-        tmp18 = isChannelContentGated(ChannelStore.getChannel(channelId));
+      let tmp16 = !tmp15;
+      if (!tmp15) {
+        tmp16 = isChannelContentGated(ChannelStore.getChannel(channelId));
       }
-      tmp11 = tmp18;
+      tmp10 = tmp16;
     }
-    if (tmp11) {
+    if (tmp10) {
       let NSFW_CHANNEL = NSFW_SERVER;
       if (NSFW_SERVER == null) {
         NSFW_CHANNEL = AgeGateSource.NSFW_CHANNEL;

@@ -19,10 +19,10 @@ import VoicePanelStore from "../../../VoicePanelStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11496).VoicePanelModes;
+const VoicePanelModes = fn(11548).VoicePanelModes;
 const jsx = fn(21).jsx;
 const constants = { USER: 0, [0]: "USER", STREAM: 1, [1]: "STREAM", ACTIVITY: 2, [2]: "ACTIVITY" };
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   disconnectCancelBG: { backgroundColor: nativeDefault.colors.CONTROL_CRITICAL_PRIMARY_BACKGROUND_DEFAULT },
   icon: null,
@@ -161,11 +161,11 @@ export default function DisconnectCancelButton(props) {
     }
   }, items4);
   if (first === constants.ACTIVITY) {
-    PhoneHangUpIcon = tmp8(13655).DoorExitIcon;
+    PhoneHangUpIcon = tmp8(13714).DoorExitIcon;
   } else if (first === constants.STREAM) {
-    PhoneHangUpIcon = tmp8(20214).ScreenXIcon;
+    PhoneHangUpIcon = tmp8(19982).ScreenXIcon;
   } else {
-    PhoneHangUpIcon = tmp8(9068).PhoneHangUpIcon;
+    PhoneHangUpIcon = tmp8(9040).PhoneHangUpIcon;
   }
   const element = {
     onPress: callback1,

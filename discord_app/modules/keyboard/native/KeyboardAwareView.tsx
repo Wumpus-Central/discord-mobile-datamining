@@ -29,14 +29,14 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
   _require = num;
   let systemKeyboardHeight = require("useSystemKeyboardHeight").getSystemKeyboardHeight();
   if (0 === systemKeyboardHeight) {
-    let keyboardType = tmp(5803).getKeyboardType();
+    let keyboardType = tmp(5774).getKeyboardType();
     let num2 = 0;
     if (keyboardType !== tmp(1631).KeyboardTypes.SYSTEM) {
-      num2 = tmp(6673).getCustomKeyboardHeight();
-      const tmpResult3 = tmp(6673);
+      num2 = tmp(6646).getCustomKeyboardHeight();
+      const tmpResult3 = tmp(6646);
     }
     systemKeyboardHeight = num2;
-    const tmpResult = tmp(5803);
+    const tmpResult = tmp(5774);
   }
   const ref = noop.useRef(Math.max(0, systemKeyboardHeight + num));
   importDefault = ref;
@@ -48,14 +48,14 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
       subscribeToKeyboardUIStore(function keyboardHeightUpdater() {
         let systemKeyboardHeight = c0(2026).getSystemKeyboardHeight();
         if (0 === systemKeyboardHeight) {
-          const keyboardType = c0(5803).getKeyboardType();
+          const keyboardType = c0(5774).getKeyboardType();
           let num = 0;
           if (keyboardType !== c0(1631).KeyboardTypes.SYSTEM) {
-            num = c0(6673).getCustomKeyboardHeight();
-            const tmp2Result2 = c0(6673);
+            num = c0(6646).getCustomKeyboardHeight();
+            const tmp2Result2 = c0(6646);
           }
           systemKeyboardHeight = num;
-          const tmp2Result = c0(5803);
+          const tmp2Result = c0(5774);
         }
         const bound = Math.max(0, systemKeyboardHeight + closure_1_0);
         if (ref.current !== bound) {

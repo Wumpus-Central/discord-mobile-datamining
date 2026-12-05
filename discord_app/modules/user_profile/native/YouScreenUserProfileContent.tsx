@@ -313,11 +313,11 @@ function YouScreenPrimaryInfoSection(arg0) {
   return colors(View, obj3);
 }
 const View = fn(17).View;
-const useIsContentShown = fn(5059).useIsContentShown;
-const UserProfileSections = fn(8742).UserProfileSections;
-let UserProfileThemeTypes = fn(7687).UserProfileThemeTypes;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
-let closure_12 = fn(16420).UserProfileEditAutoFocusElement;
+const useIsContentShown = fn(5027).useIsContentShown;
+const UserProfileSections = fn(8713).UserProfileSections;
+let UserProfileThemeTypes = fn(7660).UserProfileThemeTypes;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
+let closure_12 = fn(16491).UserProfileEditAutoFocusElement;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 const size = fn(2);
@@ -492,7 +492,7 @@ export default function YouScreenUserProfileContent(user) {
     const items2 = [state(YouExpiringTrialOfferCardDefault, { navigateToPremium, style: items }), , , , , , , , ,];
     let tmp3Result = !shouldShowExpiringTrialOfferCard;
     if (!shouldShowExpiringTrialOfferCard) {
-      const obj4 = { navigateToPremium, navigateToShop, hasCustomProfileTheme };
+      const obj4 = { navigateToPremium, navigateToShop, hasCustomProfileTheme, dismissOnBlur: true };
       tmp3Result = state(UserProfileDismissibleUpsellsDefault, obj4);
     }
     items2[1] = tmp3Result;

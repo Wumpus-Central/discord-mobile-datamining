@@ -4,7 +4,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 const PlatformUtils = fn(1361);
 let obj3 = null;
 if (PlatformUtils.isIOS()) {

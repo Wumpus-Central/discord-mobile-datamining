@@ -30,7 +30,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const rowGenerator = new RowGeneratorDefault();
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { chat: null, menu: null };
 let tmp3 = new RowGeneratorDefault();
 obj2.chat = {
@@ -51,8 +51,8 @@ const obj3 = {
 };
 obj2.menu = {
   paddingTop: nativeDefault.space.PX_4,
-  paddingLeft: fn(19307).MESSAGE_CONTENT_INSET,
-  paddingRight: fn(19307).MESSAGE_EDGE_INSET,
+  paddingLeft: fn(19075).MESSAGE_CONTENT_INSET,
+  paddingRight: fn(19075).MESSAGE_EDGE_INSET,
 };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

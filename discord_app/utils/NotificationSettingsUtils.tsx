@@ -10,8 +10,8 @@ import UserGuildSettingsStore from "../stores/UserGuildSettingsStore.tsx";
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserNotificationSettings } = Constants);
-const constants2 = fn(5163).NotificationSettingsUpdateType;
-const UnreadSetting = fn(6073).UnreadSetting;
+const constants2 = fn(5131).NotificationSettingsUpdateType;
+const UnreadSetting = fn(6046).UnreadSetting;
 const UserSettingsConstants = fn(1081);
 ({ ChannelNotificationSettingsFlags: closure_11, GuildNotificationSettingsFlags: closure_12 } = UserSettingsConstants);
 const NotificationLabels = {
@@ -90,12 +90,12 @@ export const NotificationLabel = {
     }
     return UnreadsDefault;
   },
-  notifications(ONLY_MENTIONS) {
-    if (ONLY_MENTIONS === UserNotificationSettings.ALL_MESSAGES) {
+  notifications(arg0) {
+    if (arg0 === UserNotificationSettings.ALL_MESSAGES) {
       let NotificationsDefault = obj.NotificationsAll;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.ONLY_MENTIONS) {
+    } else if (arg0 === UserNotificationSettings.ONLY_MENTIONS) {
       NotificationsDefault = obj.NotificationsMentions;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.NO_MESSAGES) {
+    } else if (arg0 === UserNotificationSettings.NO_MESSAGES) {
       NotificationsDefault = obj.NotificationsNothing;
     } else {
       NotificationsDefault = obj.NotificationsDefault;

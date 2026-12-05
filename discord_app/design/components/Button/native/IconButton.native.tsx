@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_5 = createStyles.createStyles((arg0) => {
   const labelPressable = {
     paddingBottom: nativeDefault.space.PX_4,
@@ -44,6 +44,7 @@ export function IconButton(grow) {
     const merged2 = Object.assign(merged);
     obj3.accessibilityRole = "none";
     obj3.accessibilityLabel = "";
+    obj3.importantForAccessibility = "no-hide-descendants";
     obj3.size = "lg";
     obj3.maxFontSizeMultiplier = maxFontSizeMultiplier;
     items = [React3(BaseIconButton.BaseIconButton, obj3)];

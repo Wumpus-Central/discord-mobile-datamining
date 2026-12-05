@@ -452,6 +452,7 @@ export default {
   ORB_CHALLENGES_CARD: "orb challenges card",
   ORB_WALLET_FOOTER: "orb wallet footer",
   ORB_WALLET_SHOP_CTA: "orb wallet shop cta",
+  ORB_WALLET_ORBS_ARCADE_CTA: "orb wallet orbs arcade cta",
   ORB_WALLET_QUEST_HOME_CTA: "orb wallet quest home cta",
   ORB_WALLET_OPEN_FROM_BALANCE_PILL: "orb wallet open from balance pill",
   ORB_WALLET_OPEN_FROM_PROFILE: "orb wallet open from profile",

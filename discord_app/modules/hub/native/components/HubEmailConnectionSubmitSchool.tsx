@@ -5,7 +5,7 @@ import native from "../../../../design/void/native.tsx";
 import useNavigation from "../../../../design/components/Navigator/native/useNavigation.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import FreeFormInputGroupDefault from "../../../../design/void/Form/native/FreeFormInputGroup.tsx";
+import TextInput from "../../../../design/components/TextInput/native/TextInput.native.tsx";
 import useSafeAreaInsetsKeyboardAwareDefault from "../../../safe_area/useSafeAreaInsetsKeyboardAware.native.tsx";
 import HubEmailConnectionModal from "HubEmailConnectionModal.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -15,10 +15,10 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubEmailConnectionSteps = fn(13583).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13642).HubEmailConnectionSteps;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: { paddingHorizontal: 16 },
   title: {
@@ -31,7 +31,6 @@ let obj2 = {
   description: { textAlign: "center", marginBottom: 24 },
   scrollViewContainer: { flexGrow: 2 },
   input: { marginBottom: 8 },
-  redesignTextInput: null,
   redesignGrowSpacing: null,
   redesignSubmit: null,
 };
@@ -42,10 +41,8 @@ let obj3 = {
   textAlign: "center",
   marginBottom: 8,
 };
-obj2.redesignTextInput = { borderRadius: nativeDefault.radii.lg };
-let obj4 = { borderRadius: nativeDefault.radii.lg };
 obj2.redesignGrowSpacing = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
-let obj5 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
+let obj4 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
 obj2.redesignSubmit = { paddingHorizontal: nativeDefault.space.PX_16 };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -67,7 +64,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -135,7 +132,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
   closure_3 = tmp4[1];
   [obj2, c4] = ref.useState(null);
   ref = ref.useRef(null);
-  [value, obj9.onChangeText] = ref.useState("");
+  [value, obj8.onChange] = ref.useState("");
   const obj3 = { ref, contentContainerStyle: null, children: null };
   items = [tmp.scrollViewContainer];
   const tmp5 = _slicedToArray(ref.useState(null), 2);
@@ -150,34 +147,31 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
   const intl2 = util.intl;
   obj7.children = intl2.string(util.t["/4y6ox"]);
   items1[1] = closure_9(Text_Text.Text, obj7);
-  const obj9 = {
+  const obj8 = {
     label: null,
+    required: true,
     placeholder: null,
     value: null,
-    onChangeText: null,
-    style: null,
-    textStyle: null,
-    clearButtonVisibility: null,
-    error: null,
+    onChange: null,
+    containerStyle: null,
+    clearable: true,
+    errorMessage: null,
     onFocus: null,
     onBlur: null,
   };
-  let obj4 = { paddingBottom: useSafeAreaInsetsKeyboardAwareDefault().insets.bottom + nativeDefault.space.PX_16 };
-  const tmp11 = closure_7;
   const intl3 = util.intl;
-  obj9.label = intl3.string(util.t["L+AfJr"]);
+  obj8.label = intl3.string(util.t["L+AfJr"]);
   const intl4 = util.intl;
-  obj9.placeholder = intl4.string(util.t.Y1btJd);
-  obj9.value = value;
-  ({ input: obj8.style, redesignTextInput: obj8.textStyle } = tmp);
-  obj9.clearButtonVisibility = native.ClearButtonVisibility.WITH_CONTENT;
+  obj8.placeholder = intl4.string(util.t.Y1btJd);
+  obj8.value = value;
+  obj8.containerStyle = tmp.input;
   let anyErrorMessage;
   if (obj2 != null) {
     anyErrorMessage = obj2.getAnyErrorMessage();
   }
-  const obj10 = { children: null };
-  obj9.error = anyErrorMessage;
-  obj9.onFocus = function onFocus() {
+  const obj9 = { children: null };
+  obj8.errorMessage = anyErrorMessage;
+  obj8.onFocus = function onFocus() {
     const timerId = setTimeout(() => {
       const current = ref.current;
       if (current != null) {
@@ -185,7 +179,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       }
     }, 100);
   };
-  obj9.onBlur = function onBlur() {
+  obj8.onBlur = function onBlur() {
     const timerId = setTimeout(() => {
       const current = ref.current;
       if (current != null) {
@@ -193,14 +187,14 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       }
     }, 100);
   };
-  items1[2] = closure_9(FreeFormInputGroupDefault, obj9);
+  items1[2] = closure_9(TextInput.TextInput, obj8);
   obj5.children = items1;
   const items2 = [closure_10(value, obj5), closure_9(value, { style: tmp.redesignGrowSpacing })];
-  const obj12 = { style: tmp.redesignSubmit, children: null };
-  const obj22 = { size: "lg", loading: tmp4[0], text: null, onPress: null };
+  const obj11 = { style: tmp.redesignSubmit, children: null };
+  const obj12 = { size: "lg", loading: tmp4[0], text: null, onPress: null };
   const intl5 = util.intl;
-  obj22.text = intl5.string(util.t.PDsYAo);
-  obj22.onPress = function submitWaitlist() {
+  obj12.text = intl5.string(util.t.PDsYAo);
+  obj12.onPress = function submitWaitlist() {
     const self = this;
     const apply = closure_7.apply;
     if (typeof apply === "unknown") {
@@ -210,9 +204,9 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
     }
     return applyArgumentsResult;
   };
-  obj12.children = closure_9(components_Button_Button.Button, obj22);
-  items2[2] = closure_9(value, obj12);
+  obj11.children = closure_9(components_Button_Button.Button, obj12);
+  items2[2] = closure_9(value, obj11);
   obj3.children = items2;
-  obj10.children = closure_10(tmp11, obj3);
-  return closure_9(HubEmailConnectionModal.HubEmailConnectionScreen, obj10);
+  obj9.children = closure_10(closure_7, obj3);
+  return closure_9(HubEmailConnectionModal.HubEmailConnectionScreen, obj9);
 }

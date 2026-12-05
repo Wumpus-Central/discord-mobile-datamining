@@ -7,12 +7,12 @@ import GuildIconDefault from "../../guild/native/GuildIcon.tsx";
 import SoundboardTypes from "../SoundboardTypes.tsx";
 import LockIcon from "../../../design/components/Icon/native/redesign/generated/LockIcon.tsx";
 import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
-import LegacyBaseButton from "../../../../_runtime/06993_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06966_LegacyBaseButton.js";
 import IndicatorDot from "../../../design/components/IndicatorDot/native/IndicatorDot.native.tsx";
 import TrophyIcon from "../../../design/components/Icon/native/redesign/generated/TrophyIcon.tsx";
 import PremiumFeatureUpsellUtils from "../../premium/roadblocks/native/utils/PremiumFeatureUpsellUtils.tsx";
-import _modDef11046 from "../../../../_runtime/metro/11046__.js";
-import _modDef18879 from "../../../../_runtime/metro/18879__.js";
+import _modDef11096 from "../../../../_runtime/metro/11096__.js";
+import _modDef18647 from "../../../../_runtime/metro/18647__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
@@ -38,7 +38,7 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
     name = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11046;
+    tmp5 = _modDef11096;
     tmp6 = null;
     tmp16Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
@@ -51,13 +51,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     name = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef18879;
+    tmp5 = _modDef18647;
     tmp6 = null;
     tmp16Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     name = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef18879;
+    tmp5 = _modDef18647;
     tmp6 = null;
     tmp16Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
@@ -137,7 +137,7 @@ const Constants = fn(1071);
 ({ NODE_SIZE, NODE_MARGIN } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = {
   container: {
     borderTopWidth: StyleSheet.hairlineWidth,

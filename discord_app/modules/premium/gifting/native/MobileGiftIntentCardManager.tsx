@@ -29,9 +29,9 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
           if (
             self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)
           ) {
-            const result = tmp(10339).logMessageGiftIntentShown(found);
+            const result = tmp(10389).logMessageGiftIntentShown(found);
             const userAffinity = self.getUserAffinity(found);
-            const tmpResult = tmp(10339);
+            const tmpResult = tmp(10389);
             const obj = {
               name: tmp(1266).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION,
               type: tmp(1266).ImpressionTypes.VIEW,
@@ -45,8 +45,8 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
             obj2.dm_affinity = dmProbability;
             obj2.channel_id = id;
             obj.properties = obj2;
-            tmp(5743).trackImpression(obj);
-            const tmpResult2 = tmp(5743);
+            tmp(5714).trackImpression(obj);
+            const tmpResult2 = tmp(5714);
           }
         } else {
           MessageStore.whenReady(id, () => {

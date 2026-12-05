@@ -14,7 +14,14 @@ function _handlePresenceUpdate(user) {
   if (null == user) {
     return false;
   } else {
-    const found = activities.filter((type) => type.type !== user(dependencyMap[3]).ActivityTypes.CUSTOM_STATUS);
+    const found = activities.filter((type) => {
+      let tmp3 = type.type !== user(dependencyMap[3]).ActivityTypes.CUSTOM_STATUS;
+      if (tmp3) {
+        tmp3 = !user(dependencyMap[4]).isConjurePresenceActivity(type);
+        const tmpResult = user(dependencyMap[4]);
+      }
+      return tmp3;
+    });
     if (0 === found.length) {
       let flag2 = false;
       if (null != obj2[user.id]) {

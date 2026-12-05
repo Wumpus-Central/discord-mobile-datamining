@@ -31,10 +31,10 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
-      let obj2 = { value, done: true };
-      return obj2;
+      const obj3 = { value, done: true };
+      return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -45,8 +45,8 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj4 = { value, done: true };
+          return obj4;
         } else {
           const fetchedAt = tmp3;
           dependencyMap = tmp7;
@@ -65,6 +65,7 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
           closure_130_6 = undefined;
           closure_130_7 = undefined;
           closure_130_8 = undefined;
+          closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
           return { value: "formatToPlainString", done: true };
@@ -95,20 +96,20 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
       } else {
         if (2 === tmp7) {
           c5 = 0;
-          closure_130_9 = request_id;
-          const tmp31 = new closure_131_1(closure_131_2[13])(closure_130_9);
-          closure_130_8 = tmp31;
+          closure_130_10 = request_id;
+          const tmp32 = new closure_131_1(closure_131_2[13])(closure_130_10);
+          closure_130_9 = tmp32;
           const obj11 = {
             type: "BOUNTIES_FETCH_QUEST_HOME_BOUNTIES_FAILURE",
             placement: closure_130_0,
-            error: closure_130_8,
+            error: closure_130_9,
           };
           closure_131_1(closure_131_2[9]).dispatch(obj11);
           if (closure_130_1) {
             const obj12 = {
               type: "QUESTS_FETCH_QUEST_TO_DELIVER_FAILURE",
               placement: closure_130_0,
-              error: closure_130_8,
+              error: closure_130_9,
             };
             closure_131_1(closure_131_2[9]).dispatch(obj12);
             const obj8 = closure_131_1(closure_131_2[9]);
@@ -158,28 +159,30 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
           if (!closure_130_1) {
             c5 = 0;
           } else {
+            closure_130_7 = closure_131_0(closure_131_2[12]).resolveResponseTtl(closure_130_4.batch_ttl_seconds);
             const _Array = Array;
-            closure_130_7 = Array.from(closure_130_5.values());
+            closure_130_8 = Array.from(closure_130_5.values(), (ttlMillis) => {
+              const obj = {};
+              const merged = Object.assign(ttlMillis);
+              obj.ttlMillis = Math.min(ttlMillis.ttlMillis, closure_1_7);
+              return obj;
+            });
+            let obj = closure_131_0(closure_131_2[12]);
             let obj14 = {
               type: "QUESTS_FETCH_QUEST_TO_DELIVER_SUCCESS",
               placement: closure_130_0,
               fetchedAt: closure_130_3,
               adDecisions: null,
             };
-            if (closure_130_7.length > 0) {
-              items = closure_130_7;
+            if (closure_130_8.length > 0) {
+              items = closure_130_8;
             } else {
-              const obj15 = {
-                creative: null,
-                fetchedAt: closure_130_3,
-                ttlMillis: closure_131_0(closure_131_2[12]).resolveResponseTtl(undefined),
-              };
+              const obj15 = { creative: null, fetchedAt: closure_130_3, ttlMillis: closure_130_7 };
               items = [obj15];
-              const obj4 = closure_131_0(closure_131_2[12]);
             }
             obj14.adDecisions = items;
             obj14 = closure_131_1(closure_131_2[9]).dispatch(obj14);
-            let obj = closure_131_1(closure_131_2[9]);
+            let obj2 = closure_131_1(closure_131_2[9]);
           }
           const obj16 = closure_131_1(closure_131_2[9]);
         }
@@ -188,11 +191,11 @@ let closure_14 = async function _fetchBountiesAndDispatch(arg0) {
         const obj17 = { value, done: true };
         return obj17;
       }
-    } catch (tmp56) {
-      request_id = tmp56;
+    } catch (tmp57) {
+      request_id = tmp57;
       if (tmp4 === c5) {
         c7 = tmp2;
-        throw tmp56;
+        throw tmp57;
       } else {
         c6 = tmp;
       }
@@ -220,9 +223,9 @@ let closure_15 = async function _fetchQuestHomeBounties(arg0) {
           value: closure_131_13(
             { placement: closure_130_0, sharedAdRefresh: closure_130_1 },
             closure_131_3(async () => {
-              await tmp2(6044).getSession();
+              await tmp2(6017).getSession();
               closure_128_0 = value;
-              const orRefreshAdSession = tmp2(9697).getOrRefreshAdSession();
+              const orRefreshAdSession = tmp2(9668).getOrRefreshAdSession();
               const HTTP = tmp2(1287).HTTP;
               const request = {
                 url: constants.QUESTS_GET_DECISIONS,
@@ -337,7 +340,7 @@ let closure_17 = async function _fetchQuestBarCreativePreview(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -632,7 +635,7 @@ let closure_18 = async function _claimBountyReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -764,7 +767,7 @@ let closure_19 = async function _dismissAdContent(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -933,7 +936,7 @@ let closure_20 = async function _resetCreativePreviewDeliveryState(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -978,7 +981,7 @@ let closure_20 = async function _resetCreativePreviewDeliveryState(arg0) {
           const obj7 = { type: "ADS_CREATIVE_PREVIEW_DELIVERY_STATE_RESET", adCreativeId: closure_130_0 };
           closure_131_1(closure_131_2[9]).dispatch(obj7);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c5 = tmp;
@@ -1001,7 +1004,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1039,7 +1042,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
         } else {
           closure_129_1(closure_129_2[9]).dispatch({ type: "ADS_PREVIEW_DELIVERY_STATE_LOOKBACK_RESET" });
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp14) {
         c3 = tmp;
@@ -1048,7 +1051,7 @@ let closure_21 = async function _resetPreviewDeliveryStateLookback() {
     }
   })();
 };
-const QuestConstants = fn(6078);
+const QuestConstants = fn(6051);
 ({ EMPTY_AD_DECISION_DATA: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
 const Endpoints = fn(1071).Endpoints;
 let closure_11 = 15 * DurationsDefault.Millis.SECOND;

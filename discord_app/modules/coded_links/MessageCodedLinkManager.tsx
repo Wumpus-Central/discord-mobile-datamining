@@ -2,6 +2,7 @@
 import findCodedLinksDefault from "findCodedLinks.tsx";
 import resolveUserProfileCodedLinkDefault from "../user_profile/resolveUserProfileCodedLink.tsx";
 import resolveStorefrontCodedLinkDefault from "../slayer_storefront/resolveStorefrontCodedLink.tsx";
+import resolveAppDirectoryProfileCodedLinkDefault from "../global_discovery_apps/resolveAppDirectoryProfileCodedLink.tsx";
 import setupLoadFromMessageManagerHandlersDefault from "../messages/setupLoadFromMessageManagerHandlers.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import GuildTemplateStore from "../guild_templates/GuildTemplateStore.tsx";
@@ -37,7 +38,7 @@ function resolveMessageCodedLinks(content) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -65,7 +66,7 @@ function resolveMessageCodedLinks(content) {
                   return obj;
                 }
                 c0 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp10) {
                 c0 = tmp;
                 throw tmp10;
@@ -87,7 +88,7 @@ function resolveMessageCodedLinks(content) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -115,7 +116,7 @@ function resolveMessageCodedLinks(content) {
                   return obj;
                 }
                 c0 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp10) {
                 c0 = tmp;
                 throw tmp10;
@@ -123,7 +124,7 @@ function resolveMessageCodedLinks(content) {
             }
           }),
         );
-        const tmpResult5 = channel_id(dependencyMap[6]);
+        const tmpResult4 = channel_id(dependencyMap[6]);
       } else if (channel_id(dependencyMap[5]).CodedLinkType.BUILD_OVERRIDE !== type) {
         if (channel_id(dependencyMap[5]).CodedLinkType.MANUAL_BUILD_OVERRIDE !== type) {
           if (channel_id(dependencyMap[5]).CodedLinkType.EVENT !== type) {
@@ -147,7 +148,7 @@ function resolveMessageCodedLinks(content) {
                                           } else if (
                                             channel_id(dependencyMap[5]).CodedLinkType.GAME_ORGANIZATION_INVITE === type
                                           ) {
-                                            if (tmpResult6.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
+                                            if (tmpResult5.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
                                               const result2 = channel_id(dependencyMap[6]).queueMessageLinkFetch(
                                                 asyncGeneratorStep(async () => {
                                                   if (dependencyMap === 2) {
@@ -162,7 +163,7 @@ function resolveMessageCodedLinks(content) {
                                                       const obj2 = { value, done: true };
                                                       return obj2;
                                                     } else {
-                                                      return { value: "JSON", done: null };
+                                                      return { value: "JSON", done: "JSON" };
                                                     }
                                                   } else {
                                                     try {
@@ -177,7 +178,7 @@ function resolveMessageCodedLinks(content) {
                                                           return obj3;
                                                         } else {
                                                           const useGameOrganizationInviteFetch =
-                                                            tmp4(20428).useGameOrganizationInviteFetch;
+                                                            tmp4(20189).useGameOrganizationInviteFetch;
                                                           items = [code];
                                                           v1 = 1;
                                                           dependencyMap = 1;
@@ -195,9 +196,9 @@ function resolveMessageCodedLinks(content) {
                                                         const obj = { value, done: true };
                                                         return obj;
                                                       } else {
-                                                        v1(12186)(closure_128_0).catch(closure_1_6);
+                                                        v1(12238)(closure_128_0).catch(closure_1_6);
                                                         dependencyMap = 3;
-                                                        return { value: "JSON", done: null };
+                                                        return { value: "JSON", done: "JSON" };
                                                       }
                                                     } catch (tmp14) {
                                                       dependencyMap = tmp;
@@ -206,9 +207,9 @@ function resolveMessageCodedLinks(content) {
                                                   }
                                                 }),
                                               );
-                                              const tmpResult7 = channel_id(dependencyMap[6]);
+                                              const tmpResult6 = channel_id(dependencyMap[6]);
                                             }
-                                            tmpResult6 = channel_id(dependencyMap[10]);
+                                            tmpResult5 = channel_id(dependencyMap[10]);
                                           } else {
                                             if (
                                               channel_id(dependencyMap[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT !==
@@ -222,10 +223,7 @@ function resolveMessageCodedLinks(content) {
                                                   channel_id(dependencyMap[5]).CodedLinkType.APP_DIRECTORY_PROFILE ===
                                                   type
                                                 ) {
-                                                  const embedApplication = channel_id(
-                                                    dependencyMap[14],
-                                                  ).getEmbedApplication(code);
-                                                  const tmpResult8 = channel_id(dependencyMap[14]);
+                                                  resolveAppDirectoryProfileCodedLinkDefault(code);
                                                 } else {
                                                   const _Error = Error;
                                                   const _HermesInternal = HermesInternal;
@@ -280,7 +278,7 @@ function resolveMessageCodedLinks(content) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -308,7 +306,7 @@ function resolveMessageCodedLinks(content) {
                       return obj;
                     }
                     c0 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } catch (tmp10) {
                     c0 = tmp;
                     throw tmp10;
@@ -330,7 +328,7 @@ function resolveMessageCodedLinks(content) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -358,7 +356,7 @@ function resolveMessageCodedLinks(content) {
                       return obj;
                     }
                     c0 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   } catch (tmp10) {
                     c0 = tmp;
                     throw tmp10;
@@ -366,7 +364,7 @@ function resolveMessageCodedLinks(content) {
                 }
               }),
             );
-            const tmpResult5 = channel_id(dependencyMap[6]);
+            const tmpResult4 = channel_id(dependencyMap[6]);
           } else if (channel_id(dependencyMap[5]).CodedLinkType.BUILD_OVERRIDE !== type) {
             if (channel_id(dependencyMap[5]).CodedLinkType.MANUAL_BUILD_OVERRIDE !== type) {
               if (channel_id(dependencyMap[5]).CodedLinkType.EVENT !== type) {
@@ -392,7 +390,7 @@ function resolveMessageCodedLinks(content) {
                                                 type
                                               ) {
                                                 if (
-                                                  tmpResult6.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")
+                                                  tmpResult5.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")
                                                 ) {
                                                   const result2 = channel_id(dependencyMap[6]).queueMessageLinkFetch(
                                                     asyncGeneratorStep(async () => {
@@ -408,7 +406,7 @@ function resolveMessageCodedLinks(content) {
                                                           const obj2 = { value, done: true };
                                                           return obj2;
                                                         } else {
-                                                          return { value: "JSON", done: null };
+                                                          return { value: "JSON", done: "JSON" };
                                                         }
                                                       } else {
                                                         try {
@@ -423,7 +421,7 @@ function resolveMessageCodedLinks(content) {
                                                               return obj3;
                                                             } else {
                                                               const useGameOrganizationInviteFetch =
-                                                                tmp4(20428).useGameOrganizationInviteFetch;
+                                                                tmp4(20189).useGameOrganizationInviteFetch;
                                                               items = [code];
                                                               v1 = 1;
                                                               dependencyMap = 1;
@@ -441,9 +439,9 @@ function resolveMessageCodedLinks(content) {
                                                             const obj = { value, done: true };
                                                             return obj;
                                                           } else {
-                                                            v1(12186)(closure_128_0).catch(closure_1_6);
+                                                            v1(12238)(closure_128_0).catch(closure_1_6);
                                                             dependencyMap = 3;
-                                                            return { value: "JSON", done: null };
+                                                            return { value: "JSON", done: "JSON" };
                                                           }
                                                         } catch (tmp14) {
                                                           dependencyMap = tmp;
@@ -452,9 +450,9 @@ function resolveMessageCodedLinks(content) {
                                                       }
                                                     }),
                                                   );
-                                                  const tmpResult7 = channel_id(dependencyMap[6]);
+                                                  const tmpResult6 = channel_id(dependencyMap[6]);
                                                 }
-                                                tmpResult6 = channel_id(dependencyMap[10]);
+                                                tmpResult5 = channel_id(dependencyMap[10]);
                                               } else {
                                                 if (
                                                   channel_id(dependencyMap[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT !==
@@ -468,10 +466,7 @@ function resolveMessageCodedLinks(content) {
                                                       channel_id(dependencyMap[5]).CodedLinkType
                                                         .APP_DIRECTORY_PROFILE === type
                                                     ) {
-                                                      const embedApplication = channel_id(
-                                                        dependencyMap[14],
-                                                      ).getEmbedApplication(code);
-                                                      const tmpResult8 = channel_id(dependencyMap[14]);
+                                                      resolveAppDirectoryProfileCodedLinkDefault(code);
                                                     } else {
                                                       const _Error = Error;
                                                       const _HermesInternal = HermesInternal;

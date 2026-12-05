@@ -54,13 +54,6 @@ prototype["getPicks"] = function getPicks() {
   items = [...closure_0];
   return items;
 };
-prototype["hasSeenPicker"] = function hasSeenPicker() {
-  let tmp = c1;
-  if (!c1) {
-    tmp = picks.length > 0;
-  }
-  return tmp;
-};
 prototype["isPickerOpen"] = function isPickerOpen() {
   return c2;
 };

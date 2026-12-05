@@ -5,7 +5,7 @@ import notificationSettingsFlagUtils from "notificationSettingsFlagUtils.tsx";
 import UserGuildSettingsStore from "../../../../stores/UserGuildSettingsStore.tsx";
 
 require = fn;
-const UnreadSetting = fn(6073).UnreadSetting;
+const UnreadSetting = fn(6046).UnreadSetting;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notifications/settings/utils/notficationSettingsChannelFlagUtils.tsx");

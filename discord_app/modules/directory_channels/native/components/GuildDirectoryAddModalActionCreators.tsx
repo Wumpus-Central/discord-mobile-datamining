@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting(
 export default {
   open(merged) {
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(13080, dependencyMap.paths),
+      asyncRequireImpl(13139, dependencyMap.paths),
       merged,
       GUILD_DIRECTORY_ADD_MODAL_KEY,
     );

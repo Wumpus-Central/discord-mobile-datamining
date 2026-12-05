@@ -6,10 +6,10 @@ import Link from "../../../../../_runtime/01506_Link.js";
 import BackPressTracking from "../../../../modules/routing/native/BackPressTracking.android.tsx";
 import Text_Text from "../../Text/native/Text.tsx";
 import NavigatorHeader from "NavigatorHeader.native.tsx";
-import _mod6861 from "../../../../../_runtime/metro/06861__.js";
+import _mod6834 from "../../../../../_runtime/metro/06834__.js";
 import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade.native.tsx";
 import NavigatorBackgroundContext from "NavigatorBackgroundContext.native.tsx";
-import StackNavigator from "../../../../../_runtime/07341_StackNavigator.js";
+import StackNavigator from "../../../../../_runtime/07314_StackNavigator.js";
 import NavigatorScreen from "NavigatorScreen.native.tsx";
 import useNavigationTheme from "useNavigationTheme.native.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -303,7 +303,7 @@ function WrappedNavigationStack(arg0) {
     }),
     1,
   )[0];
-  const tmp5 = navigationContainerRef(6022)();
+  const tmp5 = navigationContainerRef(5995)();
   let navigationTheme1 = useNavigationTheme.useNavigationTheme(tmp5);
   const obj4 = {
     ref: navigationContainerRef,
@@ -342,13 +342,13 @@ function WrappedNavigationStack(arg0) {
     onStateChange: null,
     children: null,
   });
-  obj5.children = jsx(_mod6861.HeaderBackContext.Provider, { value: "t", children: 0 });
+  obj5.children = jsx(_mod6834.HeaderBackContext.Provider, { value: "t", children: 0 });
   return jsx(Link.NavigationIndependentTree, { children: null });
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: null,
   navbar: null,

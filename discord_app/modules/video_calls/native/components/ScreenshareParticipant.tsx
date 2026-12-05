@@ -8,7 +8,7 @@ const View = fn(17).View;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: {
     alignItems: "center",

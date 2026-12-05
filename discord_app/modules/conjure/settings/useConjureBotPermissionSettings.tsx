@@ -12,6 +12,7 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
+const getGuildEveryoneRoleId = fn(5053).getGuildEveryoneRoleId;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureBotPermissionSettings.tsx");
@@ -64,7 +65,7 @@ export default function useConjureBotPermissionSettings(arg0) {
   const approved = stateFromStoresObject.approved;
   const unread = stateFromStoresObject.unread;
   let obj = require("initialize");
-  const items2 = [ConjureProjectStore, closure_7, closure_6, PermissionStore];
+  const items2 = [ConjureProjectStore, closure_8, closure_7, PermissionStore];
   const items3 = [guildId, arg0];
   const stateFromStoresObject1 = require("initialize").useStateFromStoresObject(
     items2,
@@ -81,7 +82,7 @@ export default function useConjureBotPermissionSettings(arg0) {
       if (str == null) {
         str = "";
       }
-      const obj = { serverName: str, canChange: null, heldFlags: null };
+      const obj = { serverName: str, canChange: null, heldFlags: null, everyoneFlags: null };
       let canResult = null != guild && null != project;
       if (canResult) {
         canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
@@ -95,16 +96,30 @@ export default function useConjureBotPermissionSettings(arg0) {
         guildPermissions = PermissionStore.getGuildPermissions(guild);
       }
       obj.heldFlags = guildPermissions;
+      let tmp12 = null;
+      if (null != guild) {
+        const role = GuildRoleStore.getRole(guild.id, getGuildEveryoneRoleId(guild));
+        let permissions;
+        if (role != null) {
+          permissions = role.permissions;
+        }
+        if (permissions == null) {
+          permissions = null;
+        }
+        tmp12 = permissions;
+      }
+      obj.everyoneFlags = tmp12;
       return obj;
     },
     items3,
   );
   const heldFlags = stateFromStoresObject1.heldFlags;
+  const everyoneFlags = stateFromStoresObject1.everyoneFlags;
   const items4 = [arg0, unread];
   ({ serverName, canChange } = stateFromStoresObject1);
   const effect = heldFlags.useEffect(() => {
     closure_0 = async function _read() {
-      await closure_2_0(closure_2_2[10]).getProject(c0);
+      await closure_2_0(closure_2_2[11]).getProject(c0);
       if (1 === tmp6) {
         c2 = 0;
         c0 = 3;
@@ -129,19 +144,19 @@ export default function useConjureBotPermissionSettings(arg0) {
       })();
     }
   }, items4);
-  const items5 = [requested, approved, heldFlags];
+  const items5 = [requested, approved, heldFlags, everyoneFlags];
   const memo = heldFlags.useMemo(() => {
     if (null != requested) {
       if (null != approved) {
-        let deserializer = guildId(requested[11]);
+        let deserializer = guildId(requested[12]);
         let deserializeResult = deserializer.deserialize(tmp);
         closure_0 = deserializeResult;
-        const deserializer2 = guildId(requested[11]);
+        const deserializer2 = guildId(requested[12]);
         const deserializeResult1 = deserializer2.deserialize(tmp2);
-        let obj = guildId(requested[11]);
-        const str = guildId(requested[11]).combine(deserializeResult, deserializeResult1);
-        const str1 = guildId(requested[11]).combine(deserializeResult, deserializeResult1).toString();
-        const result = closure_0(requested[12]).conjureBotPermissionEntries(str1);
+        let obj = guildId(requested[12]);
+        const str = guildId(requested[12]).combine(deserializeResult, deserializeResult1);
+        const str1 = guildId(requested[12]).combine(deserializeResult, deserializeResult1).toString();
+        const result = closure_0(requested[13]).conjureBotPermissionEntries(str1);
         return result.map((name) => {
           const permission = name.permission;
           const deserializer = BigFlagUtilsAll;
@@ -152,6 +167,7 @@ export default function useConjureBotPermissionSettings(arg0) {
             allowed: BigFlagUtilsAll.has(deserializeResult1, deserializeResult),
             requested: null,
             held: null,
+            everyoneHas: null,
           };
           obj.requested = BigFlagUtilsAll.has(deserializeResult, deserializeResult);
           let hasItem = null != heldFlags;
@@ -160,6 +176,17 @@ export default function useConjureBotPermissionSettings(arg0) {
             const tmpResult = BigFlagUtilsAll;
           }
           obj.held = hasItem;
+          let tmp7 = null != everyoneFlags;
+          if (tmp7) {
+            let hasItem1 = BigFlagUtilsAll.has(everyoneFlags, deserializeResult);
+            if (!hasItem1) {
+              hasItem1 = BigFlagUtilsAll.has(everyoneFlags, Permissions.ADMINISTRATOR);
+              const tmpResult4 = BigFlagUtilsAll;
+            }
+            tmp7 = hasItem1;
+            const tmpResult3 = BigFlagUtilsAll;
+          }
+          obj.everyoneHas = tmp7;
           return obj;
         });
       }
@@ -167,12 +194,12 @@ export default function useConjureBotPermissionSettings(arg0) {
     return null;
   }, items5);
   const tmp5 = approved(heldFlags.useState(null), 2);
-  closure_6 = tmp5[1];
+  closure_7 = tmp5[1];
   const tmp6 = approved(heldFlags.useState(false), 2);
-  closure_7 = tmp6[1];
+  closure_8 = tmp6[1];
   _require = unread(function* (arg0, arg1) {
-    if (v3 === 2) {
-      v3 = 3;
+    if (c6 === 2) {
+      c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp7 === 3) {
       if (arg0 === 1) {
@@ -181,23 +208,23 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
-        v3 = 2;
+        c6 = 2;
         if (0 === c3) {
           if (arg0 === 1) {
-            v3 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            v3 = 3;
+            c6 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
             closure_2 = tmp4;
-            v3(deny);
-            closure_1_7(false);
+            closure_1_7(deny);
+            closure_1_8(false);
             c5 = 2;
             let result = deny;
             if (closure_1) {
@@ -206,38 +233,38 @@ export default function useConjureBotPermissionSettings(arg0) {
             } else {
               obj5 = { deny };
             }
-            result = deny(requested[10]).updateConjureBotPermissions(result, obj5);
+            result = deny(requested[11]).updateConjureBotPermissions(result, obj5);
             c3 = 3;
-            v3 = 1;
-            const obj6 = deny(requested[10]);
+            c6 = 1;
+            const obj6 = deny(requested[11]);
           }
         } else if (1 === tmp8) {
           c5 = 0;
-          v3(null);
+          closure_1_7(null);
           throw closure_4;
         } else {
           if (2 === tmp8) {
             c5 = 1;
-            closure_1_7(true);
+            closure_1_8(true);
             c5 = 0;
-            v3(null);
-            v3 = 3;
+            closure_1_7(null);
+            c6 = 3;
           } else if (arg0 === 1) {
-            v3 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 !== 2) {
             c5 = 1;
           }
           c5 = 0;
-          v3(null);
-          v3 = 3;
+          closure_1_7(null);
+          c6 = 3;
           const obj = { value, done: true };
           return obj;
         }
       } catch (tmp24) {
         closure_4 = tmp24;
         if (tmp5 === c5) {
-          v3 = tmp3;
+          c6 = tmp3;
           throw tmp24;
         } else if (tmp2 === tmp26) {
           c3 = tmp2;

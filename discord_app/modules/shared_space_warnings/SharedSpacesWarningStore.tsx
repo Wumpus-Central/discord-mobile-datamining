@@ -7,12 +7,12 @@ let closure_2 = 3 * DurationsDefault.Millis.DAY;
 let closure_3 = 2 * DurationsDefault.Millis.DAY;
 const HOUR = DurationsDefault.Millis.HOUR;
 const module_560 = fn(560);
-fn(5806);
+fn(5777);
 const obj3 = { name: "shared-spaces-warning-storage", storage: null };
-const module_5806 = fn(5806);
-obj3.storage = module_5806.createJSONStorage(() => require("LocalStorageWrapper"));
+const module_5777 = fn(5777);
+obj3.storage = module_5777.createJSONStorage(() => require("LocalStorageWrapper"));
 const obj7 = module_560.create(
-  module_5806.persist(
+  module_5777.persist(
     () => ({
       channelDismissTimestamps: {},
       userDismissTimestamps: {},

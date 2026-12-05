@@ -7,7 +7,7 @@ import n from "../../../../../../_runtime/metro/00671__.js";
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: null, captionBox: null, captionText: null };
 const rect = {
   position: "absolute",

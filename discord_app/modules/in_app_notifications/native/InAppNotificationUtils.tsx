@@ -7,7 +7,7 @@ import isForwardMessageDefault from "../../forwarding/isForwardMessage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const REACTION_MILESTONE_COUNTS = fn(10761).REACTION_MILESTONE_COUNTS;
+const REACTION_MILESTONE_COUNTS = fn(10811).REACTION_MILESTONE_COUNTS;
 const Constants = fn(1071);
 ({
   AnalyticEvents: hasOwnProperty,

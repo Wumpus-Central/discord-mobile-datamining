@@ -21,7 +21,7 @@ let closure_7 = async function _handleUsePrimaryEntryPointAppCommand(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ let closure_8 = async function _handleUsePrimaryEntryPointAppCommandInternal(arg
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -206,6 +206,7 @@ let closure_8 = async function _handleUsePrimaryEntryPointAppCommandInternal(arg
                     customId: closure_129_10,
                     inviterUserId: closure_129_11,
                     onConfirmActivityLaunchChecksAlertOpen: closure_129_12,
+                    launchApplication: closure_129_0,
                   };
                   c3 = 2;
                   c4 = 1;
@@ -235,9 +236,9 @@ let closure_8 = async function _handleUsePrimaryEntryPointAppCommandInternal(arg
         }
         tmp11 = tmp6;
       }
-    } catch (tmp38) {
+    } catch (tmp39) {
       c4 = tmp;
-      throw tmp38;
+      throw tmp39;
     }
   }
 };

@@ -5,6 +5,7 @@ import DispatcherDefault from "../Dispatcher.tsx";
 import _modDef1346 from "../../_runtime/metro/01346__.js";
 import UserSettings from "../modules/user_settings/UserSettings.tsx";
 import ActivityTypes from "../../discord_common/js/shared/shared-constants/ActivityTypes.tsx";
+import conjurePresenceActivity from "../modules/conjure/presence/conjurePresenceActivity.tsx";
 import LibraryApplicationUtils from "../utils/LibraryApplicationUtils.tsx";
 import isListeningOnSpotifyDefault from "../modules/activities/utils/isListeningOnSpotify.tsx";
 import isGuildSpaceEmbeddedActivityDefault from "../modules/activities/utils/isGuildSpaceEmbeddedActivity.tsx";
@@ -31,11 +32,13 @@ function filterPlayingActivities(arg0) {
     while (iter !== undefined) {
       let tmp4 = nextResult;
       if (nextResult.type === ActivityTypes.ActivityTypes.PLAYING) {
-        let arr = items1.push(tmp4);
-      } else {
-        let arr2 = items.push(tmp4);
+        let tmp5Result = conjurePresenceActivity;
+        if (!tmp5Result.isConjurePresenceActivity(tmp4)) {
+          let arr = items1.push(tmp4);
+        }
+        continue;
       }
-      continue;
+      let arr2 = items.push(tmp4);
     }
     if (0 === items1.length) {
       return arg0;
@@ -176,7 +179,7 @@ function handleConnectionOpen() {
   handleUpdate();
   const result = PresenceStore.setCurrentUserOnConnectionOpen(IDLE, valueResult);
 }
-const sortActivity = fn(5601).sortActivity;
+const sortActivity = fn(5569).sortActivity;
 const Constants = fn(1071);
 const StatusTypes = Constants.StatusTypes;
 const AppStates = Constants.AppStates;

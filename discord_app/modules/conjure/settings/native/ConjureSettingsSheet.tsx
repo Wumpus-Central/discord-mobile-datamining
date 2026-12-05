@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/settings/native/ConjureSettingsSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4370 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4338 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -236,7 +236,7 @@ class ConjureSettingsSheet {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -606,22 +606,22 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(5402);
+let ConjureProjectStore = fn(5370);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const ConjureSettingsSheet = "ConjureSettingsSheet";
 let obj = {
-  project: _modDef4370.W0eQfN,
-  app: _modDef4370.lFaJYF,
-  secrets: _modDef4370.vDpCPU,
-  permissions: _modDef4370.mfJiDj,
-  model: _modDef4370.Rs3qc9,
-  linked: _modDef4370.fBEHdq,
-  experimental: _modDef4370["0Pe9uw"],
+  project: _modDef4338.W0eQfN,
+  app: _modDef4338.lFaJYF,
+  secrets: _modDef4338.vDpCPU,
+  permissions: _modDef4338.mfJiDj,
+  model: _modDef4338.Rs3qc9,
+  linked: _modDef4338.fBEHdq,
+  experimental: _modDef4338["0Pe9uw"],
 };
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

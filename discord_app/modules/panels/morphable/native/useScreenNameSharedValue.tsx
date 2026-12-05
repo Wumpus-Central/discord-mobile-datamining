@@ -7,8 +7,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/morphable/native/useScreenNameSharedValue.tsx");
 
 export default function useScreenNameSharedValue() {
-  let rootNavigationRef = sharedValue(5395).getRootNavigationRef();
-  let obj = sharedValue(5395);
+  let rootNavigationRef = sharedValue(5363).getRootNavigationRef();
+  let obj = sharedValue(5363);
   let isReadyResult;
   if (rootNavigationRef != null) {
     isReadyResult = rootNavigationRef.isReady();

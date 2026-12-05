@@ -1,5 +1,6 @@
 // discord_app/modules/virtual_currency/checkout/OrbCheckoutModalContext.tsx
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
+import OrderConstraintUtils from "../../payments/OrderConstraintUtils.tsx";
 import OrbCheckoutUtils from "OrbCheckoutUtils.tsx";
 import OrbCheckoutHooks from "OrbCheckoutHooks.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -24,7 +25,7 @@ let obj = {
   orbProductContext: "extend",
   orbChargeAmount: null,
   isOrdersCheckout: null,
-  onRedeemVirtualCurrency: "2026-11-mobile-orb-redemption-thru-orders",
+  onRedeemVirtualCurrency: 1,
 };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
@@ -172,7 +173,7 @@ export function OrbCheckoutModalContextProvider(children) {
       }
       if (null == tmp2) {
         if (null != closure_18) {
-          let orbConstraintMessage = OrbCheckoutUtils.getOrbConstraintMessage(tmp4);
+          let orbConstraintMessage = OrderConstraintUtils.getOrbConstraintMessage(tmp4);
         }
         return orbConstraintMessage;
       }

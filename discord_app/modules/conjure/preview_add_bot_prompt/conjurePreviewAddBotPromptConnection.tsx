@@ -19,7 +19,7 @@ function conjurePreviewBotAdded(arg0) {
     let obj = require;
     let result = dependencyMap;
     if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-      obj = obj(7828);
+      obj = obj(7797);
       result = obj.conjurePendingBotPermissions(integrationStatus);
       let tmp5 = null == result;
     } else {
@@ -39,7 +39,7 @@ let closure_7 = async function _answerIfBotReady(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -162,7 +162,7 @@ export const previewAddBotPromptFrameHandlers = {
         let obj = require;
         let result1 = dependencyMap;
         if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-          obj = obj(7828);
+          obj = obj(7797);
           result1 = obj.conjurePendingBotPermissions(integrationStatus);
           let tmp9 = null == result1;
         } else {

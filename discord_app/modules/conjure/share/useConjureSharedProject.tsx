@@ -9,7 +9,7 @@ import ConjureSharedProjectStore from "ConjureSharedProjectStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const canRemixProject = fn(5402).canRemixProject;
+const canRemixProject = fn(5370).canRemixProject;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharedProject.tsx");
 
@@ -85,13 +85,21 @@ export default function useConjureSharedProject(arg0) {
     }
     return id;
   });
-  let tmp10 = null == stateFromStores;
-  if (!tmp10) {
-    tmp10 = null != projectId && null == stateFromStores2;
-    const tmp11 = null != projectId && null == stateFromStores2;
+  const tmp2Result3 = require("initialize");
+  let tmp11 = null == stateFromStores;
+  const hasConjureGuild = require("ConjureGuildExperiment").useHasConjureGuild("useConjureSharedProject", {
+    autoTrackExposure: false,
+  });
+  if (!tmp11) {
+    tmp11 = null != projectId && null == stateFromStores2;
+    const tmp12 = null != projectId && null == stateFromStores2;
   }
-  closure_7 = tmp10;
-  const items7 = [arg0, tmp, tmp10, stateFromStores3];
+  if (!tmp11) {
+    tmp11 = "info_only" === stateFromStores.type && hasConjureGuild;
+    const tmp13 = "info_only" === stateFromStores.type && hasConjureGuild;
+  }
+  closure_7 = tmp11;
+  const items7 = [arg0, tmp, tmp11, stateFromStores3];
   const effect = stateFromStores1.useEffect(() => {
     let tmp = closure_7;
     if (closure_7) {

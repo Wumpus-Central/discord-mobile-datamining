@@ -6,8 +6,8 @@ import components_Button_Button from "../../../design/components/Button/native/B
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import common_SafeAreaView from "../../../components_native/common/SafeAreaView.tsx";
 import GameConsoleActionCreators from "../GameConsoleActionCreators.tsx";
-import _modDef14300 from "../../../../_runtime/metro/14300__.js";
-import _modDef14301 from "../../../../_runtime/metro/14301__.js";
+import _modDef14364 from "../../../../_runtime/metro/14364__.js";
+import _modDef14365 from "../../../../_runtime/metro/14365__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -33,7 +33,7 @@ function TransferFooter(arg0) {
 function DeviceOption(children) {
   const tmp = closure_14();
   const obj = { style: tmp.deviceOption, children: null };
-  const obj2 = { style: tmp.deviceIcon, source: _modDef14300 };
+  const obj2 = { style: tmp.deviceIcon, source: _modDef14364 };
   items = [
     closure_1_11(FastImageDefault, obj2),
     closure_1_11(Text_Text.Text, {
@@ -49,7 +49,7 @@ function DeviceOption(children) {
 function EmptyState() {
   const tmp = closure_14();
   const obj = { style: tmp.emptyContainer, children: null };
-  const obj2 = { source: _modDef14301, style: tmp.emptyArt };
+  const obj2 = { source: _modDef14365, style: tmp.emptyArt };
   items = [closure_1_11(FastImageDefault, obj2), ,];
   const obj3 = {
     style: tmp.emptyHeader,
@@ -72,7 +72,7 @@ get_ActivityIndicator = fn(17);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   container: { padding: 16, justifyContent: "center", paddingBottom: 90 },
   loading: { minHeight: 56 },
@@ -123,7 +123,7 @@ export default function GameConsoleListActionSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ export default function GameConsoleListActionSheet(arg0) {
             v1 = 1;
             dependencyMap = 1;
             const obj4 = {
-              value: tmp4(14292).transferToPlaystationWithAlert(
+              value: tmp4(14356).transferToPlaystationWithAlert(
                 require,
                 stateFromStores[_slicedToArray],
                 importDefault,
@@ -159,11 +159,11 @@ export default function GameConsoleListActionSheet(arg0) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          v1(5645).hideActionSheet();
+          v1(5616).hideActionSheet();
           const ComponentDispatch = tmp4(1108).ComponentDispatch;
           ComponentDispatch.dispatch(constants.TOGGLE_CALL_CONTROL_DRAWER);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         dependencyMap = tmp;

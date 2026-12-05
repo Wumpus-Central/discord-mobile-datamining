@@ -98,9 +98,9 @@ function fireFriendRequestSurveyAction(arg0) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_8, AbortCodes: closure_9, RelationshipTypes: closure_10 } = Constants);
-const SafetyToastType = fn(7976).SafetyToastType;
+const SafetyToastType = fn(7945).SafetyToastType;
 const items = [,];
-({ SPAM: arr[0], IGNORED: arr[1] } = fn(7987).ClearFriendRequestFilters);
+({ SPAM: arr[0], IGNORED: arr[1] } = fn(7956).ClearFriendRequestFilters);
 const RelationshipErrorUXConfig = {
   SHOW_ALWAYS: 0,
   [0]: "SHOW_ALWAYS",
@@ -130,7 +130,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -320,7 +320,7 @@ let obj2 = {
         }
       })
       .catch(() => {
-        const AccessibilityAnnouncer = closure_0(5225).AccessibilityAnnouncer;
+        const AccessibilityAnnouncer = closure_0(5193).AccessibilityAnnouncer;
         const intl = closure_0(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(closure_0(1113).t.n6Jo3E));
       });
@@ -409,8 +409,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(7981).showFailedToast();
-        const AccessibilityAnnouncer = userId(5225).AccessibilityAnnouncer;
+        channelId(7950).showFailedToast();
+        const AccessibilityAnnouncer = userId(5193).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
       });
@@ -437,8 +437,8 @@ let obj2 = {
         );
       })
       .catch(() => {
-        channelId(7981).showFailedToast();
-        const AccessibilityAnnouncer = userId(5225).AccessibilityAnnouncer;
+        channelId(7950).showFailedToast();
+        const AccessibilityAnnouncer = userId(5193).AccessibilityAnnouncer;
         const intl = userId(1113).intl;
         AccessibilityAnnouncer.announce(intl.string(userId(1113).t.n6Jo3E));
       });

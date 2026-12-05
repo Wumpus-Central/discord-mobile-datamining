@@ -7,11 +7,11 @@ import ThemeStore from "../../user_settings/ThemeStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const VerificationMethod = fn(5871).VerificationMethod;
-let closure_8 = fn(8006).buildIncodeParamsInjection;
+const VerificationMethod = fn(5842).VerificationMethod;
+let closure_8 = fn(7975).buildIncodeParamsInjection;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_11 = createStyles.createStyles({
   container: { alignSelf: "stretch" },
   header: { textAlign: "center" },
@@ -41,7 +41,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -142,15 +142,15 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
       justify: "center",
       spacing: 16,
       style: tmp5.loadingContainer,
-      children: closure_9(tmp7(6671).ActivityIndicator, { size: "large" }),
+      children: closure_9(tmp7(6644).ActivityIndicator, { size: "large" }),
     };
-    obj2.children = closure_9(tmp7(5735).Stack, obj3);
+    obj2.children = closure_9(tmp7(5706).Stack, obj3);
     obj.children = closure_9(ModalContent, obj2);
     let tmp11 = obj;
   } else {
     let obj4 = { align: "stretch", spacing: 24, style: tmp5.container, children: null };
     let obj5 = { align: "center", justify: "center", spacing: 16, children: null };
-    const items1 = [closure_9(tmp7(8016).ShieldSpotIllustration, { height: 100, width: 177 })];
+    const items1 = [closure_9(tmp7(7985).ShieldSpotIllustration, { height: 100, width: 177 })];
     let obj6 = { align: "center", justify: "center", spacing: 8, children: null };
     let obj7 = {
       accessibilityRole: "header",
@@ -160,46 +160,46 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
       children: null,
     };
     const intl = tmp7(1113).intl;
-    obj7.children = intl.string(trustedOrigin(3594).eZvwAe);
-    const items2 = [closure_9(tmp7(5736).Text, obj7)];
+    obj7.children = intl.string(trustedOrigin(3562).eZvwAe);
+    const items2 = [closure_9(tmp7(5707).Text, obj7)];
     const obj8 = { variant: "body-md/medium", color: "text-strong", style: tmp5.header, children: null };
     const intl2 = tmp7(1113).intl;
-    obj8.children = intl2.string(trustedOrigin(3594)["5yWXmT"]);
-    items2[1] = closure_9(tmp7(5736).Text, obj8);
+    obj8.children = intl2.string(trustedOrigin(3562)["5yWXmT"]);
+    items2[1] = closure_9(tmp7(5707).Text, obj8);
     obj6.children = items2;
-    items1[1] = closure_10(tmp7(5735).Stack, obj6);
+    items1[1] = closure_10(tmp7(5706).Stack, obj6);
     obj5.children = items1;
-    const items3 = [closure_10(tmp7(5735).Stack, obj5), ,];
+    const items3 = [closure_10(tmp7(5706).Stack, obj5), ,];
     if (tmp6Result) {
       const obj9 = { variant: "body-sm/medium", color: "text-feedback-critical", style: tmp5.header, children: null };
       const intl3 = tmp7(1113).intl;
       obj9.children = intl3.string(tmp7(1113).t.c6kn6F);
-      tmp6Result = closure_9(tmp7(5736).Text, obj9);
+      tmp6Result = closure_9(tmp7(5707).Text, obj9);
     }
     items3[1] = tmp6Result;
     const obj10 = { hasIcons: false, children: null };
     const obj11 = { arrow: true, label: null, subLabel: null, onPress: null };
     const intl4 = tmp7(1113).intl;
-    obj11.label = intl4.string(trustedOrigin(3594).rgXXcW);
+    obj11.label = intl4.string(trustedOrigin(3562).rgXXcW);
     const intl5 = tmp7(1113).intl;
-    obj11.subLabel = intl5.string(trustedOrigin(3594).fm7qBC);
+    obj11.subLabel = intl5.string(trustedOrigin(3562).fm7qBC);
     obj11.onPress = function onPress() {
       closure_4(VerificationMethod.FACIAL_AGE_ESTIMATION);
     };
-    const items4 = [closure_9(tmp7(6826).TableRow, obj11)];
+    const items4 = [closure_9(tmp7(6799).TableRow, obj11)];
     const obj12 = { arrow: true, label: null, subLabel: null, onPress: null };
     const intl6 = tmp7(1113).intl;
-    obj12.label = intl6.string(trustedOrigin(3594)["NeVlw/"]);
+    obj12.label = intl6.string(trustedOrigin(3562)["NeVlw/"]);
     const intl7 = tmp7(1113).intl;
-    obj12.subLabel = intl7.string(trustedOrigin(3594).ARmJ0M);
+    obj12.subLabel = intl7.string(trustedOrigin(3562).ARmJ0M);
     obj12.onPress = function onPress() {
       closure_4(VerificationMethod.ID_VERIFICATION);
     };
-    items4[1] = closure_9(tmp7(6826).TableRow, obj12);
+    items4[1] = closure_9(tmp7(6799).TableRow, obj12);
     obj10.children = items4;
-    items3[2] = closure_10(tmp7(6917).TableRowGroup, obj10);
+    items3[2] = closure_10(tmp7(6890).TableRowGroup, obj10);
     obj4.children = items3;
-    obj2.children = closure_10(tmp7(5735).Stack, obj4);
+    obj2.children = closure_10(tmp7(5706).Stack, obj4);
     obj.children = closure_9(ModalContent, obj2);
     tmp11 = obj;
   }

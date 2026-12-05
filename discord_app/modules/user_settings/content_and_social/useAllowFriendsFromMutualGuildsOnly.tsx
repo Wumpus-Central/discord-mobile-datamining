@@ -9,7 +9,7 @@ const result = size.fileFinishedImporting(
 );
 
 export function useAllowFriendsFromMutualGuildsOnly() {
-  const FriendSourceFlagsSetting = setting(5043).FriendSourceFlagsSetting;
+  const FriendSourceFlagsSetting = setting(5011).FriendSourceFlagsSetting;
   setting = FriendSourceFlagsSetting.useSetting();
   items = [setting];
   const memo = noop.useMemo(() => UserSettingsUtils.computeFlags(setting), items);

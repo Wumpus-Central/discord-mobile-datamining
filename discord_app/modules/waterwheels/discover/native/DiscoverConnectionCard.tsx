@@ -3,31 +3,32 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import util from "../../../../intl/index.native.tsx";
 import AvatarUtils from "../../../../utils/AvatarUtils.tsx";
-import _modDef2712 from "../../Waterwheels.messages.js";
+import _modDef2682 from "../../Waterwheels.messages.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05763_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import LinkIcon from "../../../../design/components/Icon/native/redesign/generated/LinkIcon.tsx";
 import PlatformsDefault from "../../../../lib/Platforms.tsx";
 import ExperimentalGameControllerLinkIcon from "../../../../design/components/Icon/native/redesign/generated/ExperimentalGameControllerLinkIcon.tsx";
 import WaterwheelsSectionLabelDefault from "../../cards/native/WaterwheelsSectionLabel.tsx";
-import _mod18341 from "../../../../../_runtime/metro/18341__.js";
+import _mod18423 from "../../../../../_runtime/metro/18423__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 get_ActivityIndicator = fn(17);
-({ View: c3, StyleSheet } = get_ActivityIndicator);
+({ PixelRatio, Platform, StyleSheet, View: c3 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   shadow: null,
   section: null,
   card: null,
   art: null,
   gradient: null,
+  gradientBackground: null,
   platforms: null,
   platform: null,
   playstation: null,
@@ -49,6 +50,11 @@ obj2.card = {
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   overflow: "hidden",
 };
+const PlatformUtils = fn(1381);
+let num = 108;
+if (PlatformUtils.isAndroid()) {
+  num = PixelRatio.roundToNearestPixel(108);
+}
 let obj5 = {
   borderRadius: nativeDefault.radii.lg,
   borderWidth: 1,
@@ -57,7 +63,7 @@ let obj5 = {
   overflow: "hidden",
 };
 obj2.art = {
-  height: 108,
+  height: num,
   alignItems: "center",
   justifyContent: "center",
   paddingTop: nativeDefault.space.PX_24,
@@ -65,10 +71,14 @@ obj2.art = {
 };
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj2.gradient = {};
+let obj9 = {};
+const merged2 = Object.assign(StyleSheet.absoluteFillObject);
+obj9.bottom = 1 / PixelRatio.get();
+obj2.gradientBackground = obj9;
 let size = { width: 121, height: nativeDefault.space.PX_80 };
 obj2.platforms = size;
 const size1 = { position: "absolute", width: 62, height: 62, alignItems: "center", justifyContent: "center" };
-const merged2 = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
+const merged3 = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj2.platform = size1;
 const rect = {
   left: nativeDefault.space.PX_4,
@@ -91,16 +101,16 @@ rect1.transform = items1;
 obj2.steam = rect1;
 obj2.platformIcon = { width: 36, height: 36 };
 obj2.steamIcon = { width: 62, height: 62 };
-let obj6 = {
-  height: 108,
+let obj7 = {
+  height: num,
   alignItems: "center",
   justifyContent: "center",
   paddingTop: nativeDefault.space.PX_24,
   paddingBottom: nativeDefault.space.PX_4,
 };
-let obj7 = {};
+let obj8 = {};
 obj2.content = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12 };
-let obj8 = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12 };
+let obj10 = { padding: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12 };
 obj2.copy = { gap: nativeDefault.space.PX_4 };
 let closure_6 = createStyles.createStyles(obj2);
 size = fn(2);
@@ -118,7 +128,7 @@ export default function DiscoverConnectionCard(onPress) {
   const tmp13 = WaterwheelsSectionLabelDefault;
   obj7.icon = React4(LinkIcon.LinkIcon, { size: "sm", color: nativeDefault.colors.ICON_MUTED, accessible: false });
   const intl = util.intl;
-  obj7.text = intl.string(_modDef2712["0JwYUQ"]);
+  obj7.text = intl.string(_modDef2682["0JwYUQ"]);
   items = [React4(tmp13, obj7)];
   const obj9 = { style: tmp.shadow, children: null };
   const obj10 = { style: tmp.card, children: null };
@@ -134,7 +144,7 @@ export default function DiscoverConnectionCard(onPress) {
     colors: null,
     start: { x: 0, y: 0 },
     end: { x: 1, y: 0 },
-    style: tmp.gradient,
+    style: tmp.gradientBackground,
   };
   const items1 = [token, token1];
   obj12.colors = items1;
@@ -180,7 +190,7 @@ export default function DiscoverConnectionCard(onPress) {
   items6[2] = { backgroundColor: color };
   const obj20 = { accessible: false, source: null, style: null };
   const alphaResult = _modDef671(token2).alpha(0);
-  obj20.source = _mod18341;
+  obj20.source = _mod18423;
   obj20.style = tmp.steamIcon;
   obj19.children = React4(FastImageDefault, obj20);
   items5[1] = React4(React3, obj19);
@@ -192,17 +202,17 @@ export default function DiscoverConnectionCard(onPress) {
   const obj22 = { style: tmp.copy, children: null };
   const obj23 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj23.children = intl2.string(_modDef2712["8mRFUA"]);
+  obj23.children = intl2.string(_modDef2682["8mRFUA"]);
   const items8 = [React4(Text_Text.Text, obj23)];
   const obj24 = { variant: "body-sm/normal", color: "text-subtle", children: null };
   const intl3 = util.intl;
-  obj24.children = intl3.string(_modDef2712["Y3JHC/"]);
+  obj24.children = intl3.string(_modDef2682["Y3JHC/"]);
   items8[1] = React4(Text_Text.Text, obj24);
   obj22.children = items8;
   const items9 = [hasOwnProperty(React3, obj22)];
   const obj25 = { size: "sm", variant: "secondary", grow: true, text: null, icon: null, onPress: null };
   const intl4 = util.intl;
-  obj25.text = intl4.string(_modDef2712.sbvN6F);
+  obj25.text = intl4.string(_modDef2682.sbvN6F);
   const tmp2Result2 = FastImageDefault;
   obj25.icon = React4(ExperimentalGameControllerLinkIcon.ExperimentalGameControllerLinkIcon, {
     size: "sm",

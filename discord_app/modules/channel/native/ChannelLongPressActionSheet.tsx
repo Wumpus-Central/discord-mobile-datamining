@@ -83,7 +83,7 @@ let closure_35 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -329,12 +329,13 @@ function ChannelLongPressActionSheetConnected(channel) {
     tmp49 = null != tmp48.remixProject;
   }
   const isConjureMobileEnabled = tmp5(tmp2[113]).useIsConjureMobileEnabled(tmp49, "ChannelLongPressActionSheet");
+  const tmp51 = onClose(tmp2[114])(channel, "ChannelLongPressActionSheet");
   if (stateFromStores7 != null) {
     const isStaffResult = stateFromStores7.isStaff();
   }
-  let tmp52 = null;
+  let tmp53 = null;
   if (isConjureMobileEnabled) {
-    tmp52 = null;
+    tmp53 = null;
     if (!tmp48.hasEditButton) {
       let id;
       if (tmpResult2Result != null) {
@@ -343,7 +344,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       if (id == null) {
         id = null;
       }
-      tmp52 = id;
+      tmp53 = id;
     }
   }
   let remixProject = null;
@@ -364,7 +365,7 @@ function ChannelLongPressActionSheetConnected(channel) {
   closure_129_4 = stateFromStores8;
   closure_129_5 = analyticsLocations;
   closure_129_6 = tmp41;
-  closure_129_7 = tmp52;
+  closure_129_7 = tmp53;
   closure_129_8 = frameId;
   closure_129_9 = remixProject;
   const guildId1 = channel.getGuildId();
@@ -460,7 +461,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       obj14.label = intl5.string(tmp5(tmp2[23]).t.OQ9MKu);
       obj14.IconComponent = tmp5(tmp2[32]).LinkIcon;
       obj14.onPress = function onPress() {
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10548, dependencyMap.paths), { channelId: channel.id });
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10598, dependencyMap.paths), { channelId: channel.id });
       };
       buttons4.push(obj14);
     }
@@ -469,14 +470,14 @@ function ChannelLongPressActionSheetConnected(channel) {
   if (obj7.buttons.length > 0) {
     items14.push(obj7);
   }
-  let tmp63 = isFavoritesGuildSelected;
+  let tmp64 = isFavoritesGuildSelected;
   if (isFavoritesGuildSelected) {
-    tmp63 = null != channel.guild_id;
+    tmp64 = null != channel.guild_id;
   }
-  if (tmp63) {
-    tmp63 = !channel.isCategory();
+  if (tmp64) {
+    tmp64 = !channel.isCategory();
   }
-  if (tmp63) {
+  if (tmp64) {
     const obj15 = { sectionKey: "go-to-server", buttons: null };
     const obj16 = { label: null, IconComponent: null, onPress: null };
     let intl6 = tmp5(tmp2[23]).intl;
@@ -507,16 +508,16 @@ function ChannelLongPressActionSheetConnected(channel) {
     };
     items17.push(obj19);
   }
-  const tmp67 = onClose(tmp2[41])(tmp37);
-  if (null != tmp67) {
-    items17.push(tmp67);
+  const tmp68 = onClose(tmp2[41])(tmp37);
+  if (null != tmp68) {
+    items17.push(tmp68);
   }
   if (items17.length > 0) {
     const obj20 = { sectionKey: "favorites", buttons: items17 };
     items14.push(obj20);
   }
   const obj21 = { sectionKey: "conjure", buttons: [] };
-  if (tmp70) {
+  if (tmp71) {
     const buttons5 = obj21.buttons;
     const obj22 = { label: null, IconComponent: null, onPress: null };
     const intl7 = tmp5(tmp2[23]).intl;
@@ -537,7 +538,7 @@ function ChannelLongPressActionSheetConnected(channel) {
     };
     buttons5.push(obj22);
   }
-  if (tmp72) {
+  if (tmp73) {
     const buttons6 = obj21.buttons;
     const obj23 = { label: null, IconComponent: null, onPress: null };
     const intl8 = tmp5(tmp2[23]).intl;
@@ -755,7 +756,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       items14.push(obj24);
     }
     const obj35 = { sectionKey: "notifications", buttons: [] };
-    if (tmp96) {
+    if (tmp97) {
       const MarkChannelUnreadExperiment = tmp5(tmp2[59]).MarkChannelUnreadExperiment;
       if (MarkChannelUnreadExperiment.getConfig({ location: "channel_action_sheet" }).enabled) {
         if (!stateFromStores2) {
@@ -787,7 +788,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       buttons16.push(obj37);
     }
     if (!closure_12(channel.type)) {
-      if (tmp106) {
+      if (tmp107) {
         const buttons17 = obj35.buttons;
         const obj38 = { label: null, IconComponent: null, disableColor: true, onPress: null };
         const intl27 = tmp5(tmp2[23]).intl;
@@ -803,9 +804,9 @@ function ChannelLongPressActionSheetConnected(channel) {
         items14.push(obj35);
       }
       const obj39 = { sectionKey: "threads", buttons: [] };
-      tmp106 =
+      tmp107 =
         project(channel.type) || channel.isCategory() || channel.isGuildStageVoice() || channel.isForumLikeChannel();
-      if (!tmp109) {
+      if (!tmp110) {
         const buttons18 = obj39.buttons;
         const obj40 = { label: null, IconComponent: null, onPress: null };
         const intl28 = tmp5(tmp2[23]).intl;
@@ -820,8 +821,8 @@ function ChannelLongPressActionSheetConnected(channel) {
         items14.push(obj39);
       }
       const obj41 = { sectionKey: "voice", buttons: [] };
-      tmp109 = channel.isThread() || channel.isForumLikeChannel() || !stateFromStores3 || tmp21;
-      if (!tmp113) {
+      tmp110 = channel.isThread() || channel.isForumLikeChannel() || !stateFromStores3 || tmp21;
+      if (!tmp114) {
         if (channel.isGuildVocal()) {
           const buttons19 = obj41.buttons;
           const push2 = buttons19.push;
@@ -843,7 +844,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj43.IconComponent = tmp5(tmp2[74]).ChatIcon;
             obj43.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10736, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10786, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj43);
@@ -859,7 +860,7 @@ function ChannelLongPressActionSheetConnected(channel) {
           }
           isGuildStageVoiceResult = channel.isGuildStageVoice();
         }
-        if (tmp119) {
+        if (tmp120) {
           const buttons21 = obj41.buttons;
           const obj44 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
           const intl32 = tmp5(tmp2[23]).intl;
@@ -877,7 +878,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -906,7 +907,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                   } else {
                     value.openEndStageModal(closure_128_0);
                     paths = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp10) {
                   paths = tmp;
@@ -917,8 +918,8 @@ function ChannelLongPressActionSheetConnected(channel) {
           };
           buttons21.push(obj44);
         }
-        tmp119 = channel.isGuildStageVoice() && stateFromStores6 && canModerateStage;
-        if (tmp121) {
+        tmp120 = channel.isGuildStageVoice() && stateFromStores6 && canModerateStage;
+        if (tmp122) {
           const buttons22 = obj41.buttons;
           const obj45 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
           const intl33 = tmp5(tmp2[23]).intl;
@@ -945,7 +946,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             };
             const items18 = [obj47];
             obj46.buttons = items18;
-            if (tmp125) {
+            if (tmp126) {
               const buttons23 = obj46.buttons;
               buttons23.push(tmp(tmp2[82])(frameId, userMuted));
             }
@@ -961,7 +962,7 @@ function ChannelLongPressActionSheetConnected(channel) {
               buttons24.push(obj48);
             }
             items14.push(obj46);
-            tmp125 = null != frameId && null != userMuted;
+            tmp126 = null != frameId && null != userMuted;
           }
         }
         if (channel.isSpoilerChannel()) {
@@ -1000,7 +1001,7 @@ function ChannelLongPressActionSheetConnected(channel) {
           };
           buttons26.push(obj52);
           isCategoryResult = channel.isCategory();
-          if (tmp134) {
+          if (tmp135) {
             const buttons27 = obj51.buttons;
             const intl37 = tmp5(tmp2[23]).intl;
             const string8 = intl37.string;
@@ -1034,7 +1035,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj53 = buttons27.push(obj53);
             isCategoryResult1 = channel.isCategory();
           }
-          tmp134 =
+          tmp135 =
             project(channel.type) || channel.isForumLikeChannel() || channel.isGuildVoice() || channel.isCategory();
         }
         if (setting) {
@@ -1058,29 +1059,35 @@ function ChannelLongPressActionSheetConnected(channel) {
         if (obj11.buttons.length > 0) {
           items14.push(obj11);
         }
+        if (null != tmp51) {
+          const obj55 = { sectionKey: "report-call", buttons: null };
+          const items19 = [tmp51];
+          obj55.buttons = items19;
+          items14.push(obj55);
+        }
         if (channel.isGroupDM()) {
           const intl39 = tmp5(tmp2[23]).intl;
-          const obj55 = { members: channel.recipients.length + 1 };
-          let formatToPlainStringResult = intl39.formatToPlainString(tmp5(tmp2[23]).t.ABMKx3, obj55);
+          const obj56 = { members: channel.recipients.length + 1 };
+          let formatToPlainStringResult = intl39.formatToPlainString(tmp5(tmp2[23]).t.ABMKx3, obj56);
         }
-        const items19 = [items14.length, setting, onClose];
+        const items20 = [items14.length, setting, onClose];
         const effect = isConjureChannelCandidate.useEffect(() => {
           if (!tmp) {
             onClose();
           }
           tmp = 0 !== items14.length || setting;
-        }, items19);
-        const obj56 = { value: analyticsLocations, children: null };
-        const obj57 = { showGradient: true, startExpanded: null, handleDisabled: null, header: null, children: null };
-        tmp121 = channel.isGuildStageVoice() && stateFromStores6 && canConnect;
-        obj57.startExpanded = tmp5(tmp2[115]).isMetaQuest();
-        ({ hasCover: obj75.handleDisabled, header } = tmp48);
+        }, items20);
+        const obj57 = { value: analyticsLocations, children: null };
+        const obj58 = { showGradient: true, startExpanded: null, handleDisabled: null, header: null, children: null };
+        tmp122 = channel.isGuildStageVoice() && stateFromStores6 && canConnect;
+        obj58.startExpanded = tmp5(tmp2[116]).isMetaQuest();
+        ({ hasCover: obj76.handleDisabled, header } = tmp48);
         if (header == null) {
-          const obj58 = { icon: tmp24, title: tmpResultResult, subtitle: formatToPlainStringResult };
-          header = tmp23(tmp5(tmp2[116]).ActionSheetIconHeader, obj58);
+          const obj59 = { icon: tmp24, title: tmpResultResult, subtitle: formatToPlainStringResult };
+          header = tmp23(tmp5(tmp2[117]).ActionSheetIconHeader, obj59);
         }
-        obj57.header = header;
-        obj57.children = items14.map((buttons) => {
+        obj58.header = header;
+        obj58.children = items14.map((buttons) => {
           const obj = { hasIcons: true, children: null };
           buttons = buttons.buttons;
           obj.children = buttons.map((onPress, index) => {
@@ -1091,11 +1098,11 @@ function ChannelLongPressActionSheetConnected(channel) {
               str = "danger";
             }
             return closure_1_33(
-              channel(7679).ActionSheetRow,
+              channel(7652).ActionSheetRow,
               {
                 variant: str,
                 label,
-                icon: closure_1_33(channel(7679).ActionSheetRow.Icon, {
+                icon: closure_1_33(channel(7652).ActionSheetRow.Icon, {
                   IconComponent,
                   style: iconStyle,
                   disableColor,
@@ -1113,8 +1120,8 @@ function ChannelLongPressActionSheetConnected(channel) {
           });
           return jsx(ActionSheetRow.ActionSheetRow.Group, { hasIcons: true, children: null }, buttons.sectionKey);
         });
-        obj56.children = tmp23(tmp5(tmp2[114]).ActionSheet, obj57);
-        return tmp23(tmp5(tmp2[93]).AnalyticsLocationProvider, obj56);
+        obj57.children = tmp23(tmp5(tmp2[115]).ActionSheet, obj58);
+        return tmp23(tmp5(tmp2[93]).AnalyticsLocationProvider, obj57);
       } else {
         const buttons29 = obj41.buttons;
         const intl29 = tmp5(tmp2[23]).intl;
@@ -1125,16 +1132,16 @@ function ChannelLongPressActionSheetConnected(channel) {
         } else {
           string5Result = string5(t5.LxzNiu);
         }
-        const obj59 = {
+        const obj60 = {
           label: string5Result,
           IconComponent: tmp5(tmp2[24]).UserCircleIcon,
           onPress() {
             ChannelCollapseActionCreatorsDefault.update(channel.id);
           },
         };
-        t5 = buttons29.push(obj59);
+        t5 = buttons29.push(obj60);
       }
-      tmp113 = currentGuildId(channel.type) && !stateFromStores4;
+      tmp114 = currentGuildId(channel.type) && !stateFromStores4;
     }
     const intl20 = tmp5(tmp2[23]).intl;
     const string4 = intl20.string;
@@ -1144,7 +1151,7 @@ function ChannelLongPressActionSheetConnected(channel) {
         const intl26 = tmp5(tmp2[23]).intl;
         let stringResult1 = intl26.string(tmp5(tmp2[23]).t.olaBeG);
         const buttons30 = obj35.buttons;
-        const obj60 = {
+        const obj61 = {
           label: stringResult1,
           IconComponent: tmp5(tmp2[65]).BellIcon,
           onPress() {
@@ -1159,7 +1166,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             const result = NotificationSettingsModalActionCreatorsDefault.updateChannelOverrideSettings(obj2);
           },
         };
-        buttons30.push(obj60);
+        buttons30.push(obj61);
       } else if (!channel.isDM()) {
         if (!channel.isGroupDM()) {
           stringResult1 = string4Result;
@@ -1190,7 +1197,7 @@ function ChannelLongPressActionSheetConnected(channel) {
         stringResult2 = intl22.string(tmp5(tmp2[23]).t.LO3kaK);
       }
       const buttons31 = obj35.buttons;
-      const obj61 = {
+      const obj62 = {
         label: stringResult2,
         IconComponent: tmp5(tmp2[64]).BellSlashIcon,
         onPress() {
@@ -1206,10 +1213,10 @@ function ChannelLongPressActionSheetConnected(channel) {
           tmp = null != rootNavigationRef && rootNavigationRef.isReady();
         },
       };
-      buttons31.push(obj61);
+      buttons31.push(obj62);
       string4Result1 = string4(t4.tbeRRJ);
     }
-    tmp96 = closure_11(channel.type) || channel.isCategory() || channel.isForumLikeChannel();
+    tmp97 = closure_11(channel.type) || channel.isCategory() || channel.isForumLikeChannel();
   } else {
     const buttons32 = obj24.buttons;
     const intl13 = tmp5(tmp2[23]).intl;
@@ -1220,21 +1227,21 @@ function ChannelLongPressActionSheetConnected(channel) {
     } else {
       string3Result = string3(t3["uKw3A+"]);
     }
-    const obj62 = {
+    const obj63 = {
       label: string3Result,
       IconComponent: tmp5(tmp2[50]).PinIcon,
       onPress() {
         OptInChannelsActionCreators.setMessagesFavorite(channel.id, !isConjureChannelCandidate);
       },
     };
-    t3 = buttons32.push(obj62);
+    t3 = buttons32.push(obj63);
   }
   const tmp5Result29 = tmp5(tmp2[113]);
-  tmp70 = null != remixProject && null != guildId1;
-  tmp72 = null != tmp52 && null != guildId1;
+  tmp71 = null != remixProject && null != guildId1;
+  tmp73 = null != tmp53 && null != guildId1;
 }
-const SafetyWarningTypes = fn(10522).SafetyWarningTypes;
-const ChannelRecord = fn(5071);
+const SafetyWarningTypes = fn(10572).SafetyWarningTypes;
+const ChannelRecord = fn(5039);
 ({
   isGuildTextChannelType: closure_9,
   isGuildVocalChannelType: closure_10,
@@ -1253,7 +1260,7 @@ const Constants = fn(1071);
   Permissions: closure_30,
   ZERO_STRING_GUILD_ID: closure_31,
 } = Constants);
-let closure_32 = fn(10523).ChannelDetailsNavigatorScreens;
+let closure_32 = fn(10573).ChannelDetailsNavigatorScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel/native/ChannelLongPressActionSheet.tsx");

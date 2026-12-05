@@ -284,10 +284,9 @@ const obj = {
   899: null,
   900: { is_server_arbitrated: false },
   901: null,
-  902: null,
-  903: { is_server_arbitrated: true },
-  904: { is_server_arbitrated: false },
-  905: null,
+  903: null,
+  904: { is_server_arbitrated: true },
+  905: { is_server_arbitrated: false },
   907: null,
   910: null,
   911: null,
@@ -297,10 +296,11 @@ const obj = {
   915: null,
   916: null,
   917: null,
-  918: { is_server_arbitrated: true },
-  919: null,
+  918: null,
+  919: { is_server_arbitrated: true },
   920: null,
   921: null,
+  922: null,
 };
 obj[316] = { is_server_arbitrated: false };
 obj[317] = { is_server_arbitrated: false };
@@ -532,7 +532,6 @@ obj[897] = { is_server_arbitrated: false };
 obj[899] = { is_server_arbitrated: false };
 obj[900] = { is_server_arbitrated: false };
 obj[901] = { is_server_arbitrated: false };
-obj[902] = { is_server_arbitrated: true };
 obj[903] = { is_server_arbitrated: false };
 obj[904] = { is_server_arbitrated: false };
 obj[905] = { is_server_arbitrated: false };
@@ -549,6 +548,7 @@ obj[918] = { is_server_arbitrated: true };
 obj[919] = { is_server_arbitrated: false };
 obj[920] = { is_server_arbitrated: false };
 obj[921] = { is_server_arbitrated: false };
+obj[922] = { is_server_arbitrated: false };
 const result = size.fileFinishedImporting(
   "../discord_common/js/shared/shared-constants/DismissibleContentSettings.tsx",
 );

@@ -6,7 +6,7 @@ import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/desi
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/06993_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06966_LegacyBaseButton.js";
 import useGameNameAndCoverImageDefault from "../../games/hooks/useGameNameAndCoverImage.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -15,7 +15,7 @@ const _modDef1658 = tmp2(1658);
 require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({
   grid: { position: "relative", width: "100%" },
   tile: { position: "absolute" },
@@ -178,7 +178,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx2.__closure = items1;
     UserProfileWidgetGameReorderGridTsx2.__workletHash = 9447519573608;
     UserProfileWidgetGameReorderGridTsx2.__initData = tmp18;
-    let items2 = [c9, sharedValue, sharedValue4, sharedValue5, tmp5(5762).withTiming, tmp5(6665).timingStandard];
+    let items2 = [c9, sharedValue, sharedValue4, sharedValue5, tmp5(5733).withTiming, tmp5(6638).timingStandard];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -235,11 +235,11 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
       columns,
       sharedValue5,
       itemHeight,
-      tmp5(14802).moveItem,
+      tmp5(14866).moveItem,
       gameId,
       tmp5(1711).scheduleOnRN,
-      tmp5(5647).triggerHapticFeedback,
-      tmp5(5647).HapticFeedbackTypes,
+      tmp5(5618).triggerHapticFeedback,
+      tmp5(5618).HapticFeedbackTypes,
     ];
     _require = undefined;
     importDefault = undefined;
@@ -852,7 +852,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     const obj12 = { "aria-hidden": true, children: renderGame(gameId, handleGesture) };
     obj9.children = jsx(c4, obj12);
     obj8.children = jsx(_modDef1658.View, obj9);
-    return jsx(tmp5(6993).GestureDetector, obj8);
+    return jsx(tmp5(6966).GestureDetector, obj8);
   } else {
     throw new TypeError("Trying to call a non-function");
   }
@@ -874,7 +874,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   const sharedValue = gameIds(1658).useSharedValue(gameIds);
   const obj = gameIds(1658);
   const sharedValue1 = gameIds(1658).useSharedValue(false);
-  const onCommitOrder = columns(7314)(gameIds.onCommitOrder);
+  const onCommitOrder = columns(7287)(gameIds.onCommitOrder);
   items = [gameIds, sharedValue1, sharedValue];
   const effect = itemHeight.useEffect(() => {
     if (!sharedValue1.get()) {
@@ -882,7 +882,7 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
     }
   }, items);
   const obj2 = gameIds(1658);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(14802)(scrollRef));
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(14866)(scrollRef));
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

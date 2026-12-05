@@ -4,7 +4,7 @@ import asyncRequireImpl from "../../../_runtime/02124_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../action_sheet/native/ActionSheetActionCreators.tsx";
 import ModalActionCreatorsDefault from "../../actions/ModalActionCreators.tsx";
 import CheckpointModalConstants from "CheckpointModalConstants.tsx";
-import _modDef12437 from "../../../discord_assets/assets/checkpoint/mobile_background_texture.png.js";
+import _modDef12489 from "../../../discord_assets/assets/checkpoint/mobile_background_texture.png.js";
 import CheckpointActionCreators from "CheckpointActionCreators.tsx";
 import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint.tsx";
 import size from "../../../_runtime/metro/00002__.js";
@@ -20,7 +20,7 @@ export function openCheckpoint(devtools) {
   if (obj2.isModalOpen(CHECKPOINT_MODAL_KEY)) {
     let resolved = Promise.resolve(false);
   } else {
-    const obj4 = { uri: _modDef12437 };
+    const obj4 = { uri: _modDef12489 };
     NativeImageManagerModuleDefault.preload(obj4);
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
     const checkpointData = CheckpointActionCreators.fetchCheckpointData(obj);
@@ -28,7 +28,7 @@ export function openCheckpoint(devtools) {
     const result = useCheckpointGuildsBarEntrypoint.dismissCheckpointIntro(devtools);
     const tmpResult2 = useCheckpointGuildsBarEntrypoint;
     const obj6 = { source: devtools };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12440, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12492, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
     resolved = Promise.resolve(true);
   }
   return resolved;

@@ -4,11 +4,11 @@ import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore.tsx";
 
 const module_1658 = fn(1658);
 const obj2 = { customKeyboardHeight: null, keyboardHeight: null, keyboardType: null };
-const useCustomKeyboardHeight = fn(6673);
+const useCustomKeyboardHeight = fn(6646);
 obj2.customKeyboardHeight = useCustomKeyboardHeight.getCustomKeyboardHeight();
 const useSystemKeyboardHeight = fn(2026);
 obj2.keyboardHeight = useSystemKeyboardHeight.getSystemKeyboardHeight();
-const useKeyboardType = fn(5803);
+const useKeyboardType = fn(5774);
 obj2.keyboardType = useKeyboardType.getKeyboardType();
 const mutable = module_1658.makeMutable(obj2);
 subscribeToKeyboardUIStore((arg0) => {

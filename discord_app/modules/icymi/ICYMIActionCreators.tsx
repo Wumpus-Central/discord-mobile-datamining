@@ -20,16 +20,19 @@ function notifyDiscoverRequestListeners() {
 }
 function setDiscoverUser(arg0) {
   if (id !== arg0) {
-    c17 = null;
-    closure_16 = {};
+    c20 = null;
+    closure_19 = {};
     c11 = 0;
     c12 = 0;
-    c13 = 0;
-    closure_14.succeed();
+    closure_13 = 0;
+    c14 = 0;
+    c15 = 0;
+    c16 = 0;
+    closure_17.succeed();
     if (_null != null) {
       _null.abort();
     }
-    closure_20 = {};
+    closure_23 = {};
     const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
     discoverRequestGuard.resetSession();
     id = arg0;
@@ -43,23 +46,26 @@ function setDiscoverAuthSessionIdHash(arg0) {
       tmp2 = authSessionIdHash !== arg0;
     }
     if (tmp2) {
-      c17 = null;
-      closure_16 = {};
+      c20 = null;
+      closure_19 = {};
       c11 = 0;
       c12 = 0;
-      c13 = 0;
-      closure_14.succeed();
+      closure_13 = 0;
+      c14 = 0;
+      c15 = 0;
+      c16 = 0;
+      closure_17.succeed();
       if (_null != null) {
         _null.abort();
       }
-      closure_20 = {};
+      closure_23 = {};
       const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
       discoverRequestGuard.resetSession();
     }
     authSessionIdHash = arg0;
   }
 }
-let closure_24 = async function _dispatchDiscoverPickerCommit() {
+let closure_27 = async function _dispatchDiscoverPickerCommit() {
   c6 = 0;
   c7 = 0;
   c5 = 0;
@@ -87,13 +93,15 @@ function fetchDiscoverDehydrated(arg0) {
   UserStore = undefined;
   closure_7 = undefined;
   closure_8 = undefined;
+  c9 = undefined;
   authSessionIdHash = undefined;
-  closure_10 = undefined;
   c11 = undefined;
   c12 = undefined;
-  closure_16 = undefined;
+  c13 = undefined;
+  c14 = undefined;
+  closure_18 = undefined;
   function isSameUser() {
-    let isAuthenticatedResult = closure_8 === closure_20;
+    let isAuthenticatedResult = closure_8 === closure_23;
     if (isAuthenticatedResult) {
       isAuthenticatedResult = null != id;
     }
@@ -124,7 +132,7 @@ function fetchDiscoverDehydrated(arg0) {
     let canRunResult = isSameUser();
     if (canRunResult) {
       const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
-      canRunResult = discoverRequestGuard.canRun(closure_9, WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+      canRunResult = discoverRequestGuard.canRun(closure_10, WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("fetchDehydrated"));
     }
     return canRunResult;
   }
@@ -132,29 +140,29 @@ function fetchDiscoverDehydrated(arg0) {
     let canRunResult = isSameUser();
     if (canRunResult) {
       const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
-      canRunResult = discoverRequestGuard.canRun(closure_9, WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+      canRunResult = discoverRequestGuard.canRun(closure_10, WaterwheelsDiscoverExperiment.getWaterwheelsDiscoverEnabled("fetchDehydrated"));
     }
     if (canRunResult) {
-      canRunResult = closure_7 === closure_16;
+      canRunResult = closure_7 === closure_19;
     }
     if (canRunResult) {
       const discoverRequestGuard2 = DiscoverRequestState.discoverRequestGuard;
-      canRunResult = discoverRequestGuard2.matches(closure_9);
+      canRunResult = discoverRequestGuard2.matches(closure_10);
     }
     return canRunResult;
   }
-  closure_17 = async function _runRequest() {
+  closure_19 = async function _runRequest() {
     if (c11 === 2) {
       c11 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp9 === 3) {
+    } else if (tmp11 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -169,22 +177,25 @@ function fetchDiscoverDehydrated(arg0) {
             return obj6;
           } else {
             constants = tmp4;
-            const signal = tmp10;
+            closure_6 = tmp12;
             closure_134_0 = undefined;
             closure_134_1 = undefined;
             closure_134_2 = undefined;
             closure_134_3 = undefined;
             closure_134_4 = undefined;
             closure_134_5 = undefined;
-            let signal2;
+            closure_134_6 = undefined;
             closure_134_7 = undefined;
+            closure_134_8 = undefined;
+            let signal;
+            closure_134_10 = undefined;
             c10 = 1;
             c11 = 1;
             const obj7 = { value, done: false };
             return obj7;
           }
         } else {
-          if (1 === tmp10) {
+          if (1 === tmp12) {
             if (arg0 === 1) {
               c11 = 3;
               throw value;
@@ -193,197 +204,236 @@ function fetchDiscoverDehydrated(arg0) {
               const obj9 = { value, done: true };
               return obj9;
             } else {
-              if (closure_135_14()) {
+              if (closure_135_16()) {
                 if (closure_135_2) {
                   if (!closure_135_4) {
                     closure_0 = closure_135_6;
                     if (closure_135_6 == null) {
-                      closure_0 = c17;
+                      closure_0 = c20;
                     }
                     closure_134_0 = closure_0;
-                    if (closure_135_15()) {
-                      const obj11 = { type: "DISCOVER_REQUEST_STARTED", identity: closure_135_9 };
+                    closure_134_1 = closure_1_13;
+                    if (closure_135_17()) {
+                      const obj12 = { type: "DISCOVER_REQUEST_STARTED", identity: closure_135_10 };
                       c10 = 2;
                       c11 = 1;
-                      const obj14 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj11), done: false };
-                      return obj14;
+                      const obj15 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj12), done: false };
+                      return obj15;
                     }
                   }
                 }
               }
               c11 = 3;
-              closure_9 = 0;
-              if (closure_9 === closure_135_12) {
-                closure_9 = null;
+              c9 = 0;
+              if (c9 === closure_135_13) {
+                c9 = null;
               }
-              let tmp44 = closure_135_1;
+              let tmp48 = closure_135_1;
               if (closure_135_1) {
-                tmp44 = closure_135_13();
+                tmp48 = closure_135_15();
               }
-              if (tmp44) {
+              if (tmp48) {
                 closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
                 const obj2 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
               }
               c11 = 3;
-              const obj16 = { value, done: true };
-              return obj16;
-            }
-          } else if (2 === tmp10) {
-            if (arg0 === 1) {
-              c11 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c11 = 3;
               const obj17 = { value, done: true };
               return obj17;
-            } else {
-              closure_135_10 = true;
             }
-          } else if (3 === tmp10) {
-            closure_9 = 0;
-            if (closure_9 === closure_135_12) {
-              closure_9 = null;
-            }
-            let tmp104 = closure_135_1;
-            if (closure_135_1) {
-              tmp104 = closure_135_13();
-            }
-            if (tmp104) {
-              closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
-              const obj10 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
-            }
-            throw closure_8;
-          } else if (4 === tmp10) {
-            closure_9 = 1;
-            closure_1.return();
-            throw closure_8;
-          } else if (5 === tmp10) {
-            closure_9 = 1;
-            closure_4.return();
-            throw closure_8;
-          } else if (6 === tmp10) {
+          } else if (2 === tmp12) {
             if (arg0 === 1) {
               c11 = 3;
               throw value;
             } else if (arg0 === 2) {
-              closure_9 = 0;
-              if (closure_9 === closure_135_12) {
-                closure_9 = null;
-              }
-              let tmp87 = closure_135_1;
-              if (closure_135_1) {
-                tmp87 = closure_135_13();
-              }
-              if (tmp87) {
-                closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
-                const obj8 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
-              }
               c11 = 3;
               const obj18 = { value, done: true };
               return obj18;
             } else {
+              closure_135_11 = true;
+            }
+          } else if (3 === tmp12) {
+            c9 = 0;
+            if (c9 === closure_135_13) {
+              c9 = null;
+            }
+            let tmp128 = closure_135_1;
+            if (closure_135_1) {
+              tmp128 = closure_135_15();
+            }
+            if (tmp128) {
+              closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
+              const obj11 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
+            }
+            throw closure_8;
+          } else if (4 === tmp12) {
+            c9 = 1;
+            closure_1.return();
+            throw closure_8;
+          } else if (5 === tmp12) {
+            c9 = 1;
+            closure_4.return();
+            throw closure_8;
+          } else if (6 === tmp12) {
+            c9 = 1;
+            closure_134_11 = closure_8;
+            closure_135_9 = closure_134_11;
+            closure_135_14 = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[13]).classifyDiscoverHttpFailure(closure_134_11, closure_134_10);
+            let aborted = signal.aborted;
+            if (aborted) {
+              aborted = "deadline" !== closure_135_14;
+            }
+            if (aborted) {
+              closure_135_14 = null;
+            }
+            throw closure_134_11;
+          } else if (7 === tmp12) {
+            if (arg0 === 1) {
+              c11 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c9 = 0;
+              if (c9 === closure_135_13) {
+                c9 = null;
+              }
+              let tmp96 = closure_135_1;
+              if (closure_135_1) {
+                tmp96 = closure_135_15();
+              }
+              if (tmp96) {
+                closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
+                const obj8 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
+              }
+              c11 = 3;
+              const obj19 = { value, done: true };
+              return obj19;
+            } else {
               closure_134_7 = value;
-              if (closure_135_15()) {
-                if ("broker_error" !== closure_134_7.body.error_code) {
-                  const obj19 = { type: "LOAD_ICYMI_DEHYDRATED", items: closure_134_7.body.items, loadId: closure_134_7.body.load_id, startTime: closure_134_5, isReloading: closure_135_1, isInitialLoad: null, discoverRequest: null };
-                  let tmp76 = null != closure_134_0;
-                  if (!tmp76) {
-                    tmp76 = closure_135_0;
-                  }
-                  obj19.isInitialLoad = tmp76;
-                  obj19.discoverRequest = closure_135_9;
-                  c10 = 7;
-                  c11 = 1;
-                  const obj20 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj19), done: false };
-                  return obj20;
+              c9 = 1;
+              if (closure_135_17()) {
+                c9 = 5;
+                let tmp68 = "broker_error" === closure_134_7.body.error_code;
+                if (!tmp68) {
+                  tmp68 = "broker_timeout" === closure_134_7.body.error_code;
                 }
-                if (0 === closure_134_7.body.items.length) {
+                if (!tmp68) {
+                  tmp68 = "persist_error" === closure_134_7.body.error_code;
+                }
+                if (tmp68) {
+                  tmp68 = 0 === closure_134_7.body.items.length;
+                }
+                closure_134_8 = tmp68;
+                c9 = 1;
+                if (closure_134_8) {
+                  closure_135_14 = "empty";
                   const _Error = Error;
                   const error = new Error("Discover feed failed");
+                  closure_135_9 = error;
                   throw error;
+                } else {
+                  const obj20 = { type: "LOAD_ICYMI_DEHYDRATED", items: closure_134_7.body.items, loadId: closure_134_7.body.load_id, startTime: closure_134_6, isReloading: closure_135_1, isInitialLoad: null, discoverRequest: null };
+                  let tmp85 = null != closure_134_0;
+                  if (!tmp85) {
+                    tmp85 = closure_135_0;
+                  }
+                  obj20.isInitialLoad = tmp85;
+                  obj20.discoverRequest = closure_135_10;
+                  c10 = 9;
+                  c11 = 1;
+                  const obj21 = { value: closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch(obj20), done: false };
+                  return obj21;
                 }
               } else {
-                closure_9 = 0;
-                if (closure_9 === closure_135_12) {
-                  closure_9 = null;
+                c9 = 0;
+                if (c9 === closure_135_13) {
+                  c9 = null;
                 }
-                let tmp53 = closure_135_1;
+                let tmp60 = closure_135_1;
                 if (closure_135_1) {
-                  tmp53 = closure_135_13();
+                  tmp60 = closure_135_15();
                 }
-                if (tmp53) {
+                if (tmp60) {
                   closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
                   const obj4 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
                 }
                 c11 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
+          } else if (8 === tmp12) {
+            c9 = 1;
+            closure_135_9 = closure_8;
+            closure_135_14 = "parse";
+            throw closure_8;
           } else if (arg0 === 1) {
             c11 = 3;
             throw value;
           } else if (arg0 !== 2) {
-            if (closure_135_15()) {
-              canRun.succeed();
-              c13 = 0;
+            if (closure_135_17()) {
+              canApply.succeed();
+              c16 = 0;
+              const _Date = Date;
+              closure_12 = Date.now();
+              closure_14 = closure_134_1;
             }
-            let tmp16 = closure_135_15();
-            if (tmp16) {
-              let tmp19 = null == closure_134_7.body.error_code;
-              if (!tmp19) {
-                tmp19 = "empty_feed" === closure_134_7.body.error_code;
+            let tmp20 = closure_135_17();
+            if (tmp20) {
+              let tmp23 = null == closure_134_7.body.error_code;
+              if (!tmp23) {
+                tmp23 = "empty_feed" === closure_134_7.body.error_code;
               }
-              if (!tmp19) {
-                let tmp24 = "persist_error" === closure_134_7.body.error_code;
-                if (tmp24) {
-                  tmp24 = closure_134_7.body.items.length > 0;
+              if (!tmp23) {
+                let tmp28 = "persist_error" === closure_134_7.body.error_code;
+                if (tmp28) {
+                  tmp28 = closure_134_7.body.items.length > 0;
                 }
-                tmp19 = tmp24;
+                tmp23 = tmp28;
               }
-              tmp16 = tmp19;
+              tmp20 = tmp23;
             }
-            if (tmp16) {
-              tmp16 = c17 === closure_134_0;
+            if (tmp20) {
+              tmp20 = c20 === closure_134_0;
             }
-            if (tmp16) {
-              c17 = null;
+            if (tmp20) {
+              c20 = null;
             }
-            closure_9 = 0;
-            if (closure_9 === closure_135_12) {
-              closure_9 = null;
+            c9 = 0;
+            if (c9 === closure_135_13) {
+              c9 = null;
             }
-            let tmp35 = closure_135_1;
+            let tmp39 = closure_135_1;
             if (closure_135_1) {
-              tmp35 = closure_135_13();
+              tmp39 = closure_135_15();
             }
-            if (tmp35) {
+            if (tmp39) {
               closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
               const obj = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
             }
           }
-          if (closure_135_14()) {
+          if (closure_135_16()) {
             if (closure_135_1) {
               closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]).dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: true });
-              const obj12 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
+              const obj13 = closure_1(DISCOVER_SUPPORTED_ITEM_TYPES[7]);
             }
-            closure_9 = 1;
-            const _Date = Date;
-            if (Date.now() < closure_1_12) {
-              closure_135_11 = closure_1_12;
+            c9 = 1;
+            const _Date2 = Date;
+            if (Date.now() < isSameUser) {
+              closure_135_12 = isSameUser;
+              closure_135_14 = "rate_limited_local";
               const _Error2 = Error;
               const error1 = new Error("Discover is rate limited");
+              closure_135_9 = error1;
               throw error1;
             } else {
               const _URLSearchParams = URLSearchParams;
               const uRLSearchParams = new URLSearchParams();
-              closure_134_1 = uRLSearchParams;
+              closure_134_2 = uRLSearchParams;
               DISCOVER_SUPPORTED_ITEM_TYPES = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[10]).DISCOVER_SUPPORTED_ITEM_TYPES;
               closure_1 = DISCOVER_SUPPORTED_ITEM_TYPES[Symbol.iterator]();
               while (closure_1 !== undefined) {
-                closure_9 = 2;
-                closure_134_2 = tmp139;
-                let appendResult = closure_134_1.append("supported_item_types", closure_134_2);
-                closure_9 = 1;
+                c9 = 2;
+                closure_134_3 = tmp164;
+                let appendResult = closure_134_2.append("supported_item_types", closure_134_3);
+                c9 = 1;
                 continue;
               }
               let picks;
@@ -394,50 +444,74 @@ function fetchDiscoverDehydrated(arg0) {
               if (picks == null) {
                 picks2 = closure_4.getPicks();
               }
-              closure_134_3 = picks2;
-              closure_5 = closure_134_3;
-              closure_5 = closure_134_3;
-              closure_4 = closure_134_3[Symbol.iterator]();
+              closure_134_4 = picks2;
+              closure_5 = closure_134_4;
+              closure_5 = closure_134_4;
+              closure_4 = closure_134_4[Symbol.iterator]();
               while (closure_4 !== undefined) {
-                closure_9 = 3;
-                closure_134_4 = tmp154;
-                let appendResult1 = closure_134_1.append("game_ids", closure_134_4);
-                closure_9 = 1;
+                c9 = 3;
+                closure_134_5 = tmp179;
+                let appendResult1 = closure_134_2.append("game_ids", closure_134_5);
+                c9 = 1;
                 continue;
               }
-              if (closure_135_3) {
-                closure_134_1.append("refresh", "true");
+              let tmp185 = closure_135_3;
+              if (!closure_135_3) {
+                let tmp186 = closure_135_4;
+                if (closure_135_4) {
+                  tmp186 = closure_134_1 !== closure_14;
+                }
+                tmp185 = tmp186;
               }
-              const _Date2 = Date;
-              closure_134_5 = Date.now();
-              c11 = closure_134_5;
+              if (tmp185) {
+                closure_134_2.append("refresh", "true");
+              }
+              const _Date3 = Date;
+              closure_134_6 = Date.now();
+              c11 = closure_134_6;
               const _AbortController = AbortController;
               const abortController = new AbortController();
-              closure_135_12 = abortController;
-              closure_9 = closure_135_12;
-              signal2 = closure_135_12.signal;
-              c10 = 6;
+              closure_135_13 = abortController;
+              c9 = closure_135_13;
+              signal = closure_135_13.signal;
+              closure_134_10 = false;
+              c9 = 4;
+              c10 = 7;
               c11 = 1;
-              const obj21 = {
-                value: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[11]).withDiscoverRequestDeadline(closure_135_12, () => {
+              const obj22 = {
+                value: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[11]).withDiscoverRequestDeadline(closure_135_13, () => {
                             const HTTP = closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[12]).HTTP;
-                            const request = { url: constants.GRAVITY_ITEMS_DEHYDRATED, query: closure_1_1.toString(), rejectWithError: false, failImmediatelyWhenRateLimited: true, signal, timeout: { deadline: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[11]).DISCOVER_REQUEST_DEADLINE_MS } };
+                            const request = {
+                              url: constants.GRAVITY_ITEMS_DEHYDRATED,
+                              query: closure_1_2.toString(),
+                              rejectWithError: false,
+                              failImmediatelyWhenRateLimited: true,
+                              onRequestCreated() {
+                                c10 = true;
+                              },
+                              signal,
+                              timeout: { deadline: closure_0(DISCOVER_SUPPORTED_ITEM_TYPES[11]).DISCOVER_REQUEST_DEADLINE_MS }
+                            };
                             return HTTP.get(request);
                           }),
                 done: false
               };
-              return obj21;
+              return obj22;
             }
           }
         }
-      } catch (tmp186) {
-        closure_8 = tmp186;
-        if (tmp5 === closure_9) {
+      } catch (tmp217) {
+        closure_8 = tmp217;
+        if (tmp5 === c9) {
           c11 = tmp3;
-          throw tmp186;
-        } else if (tmp2 === tmp188) {
+          throw tmp217;
+        } else if (tmp2 === tmp219) {
           c10 = tmp3;
-        } else if (tmp === tmp188) {
+        } else if (tmp === tmp219) {
+          c10 = tmp9;
+        } else if (tmp3 === tmp219) {
+          c10 = tmp8;
+        } else if (tmp9 === tmp219) {
           c10 = tmp7;
         } else {
           c10 = tmp6;
@@ -445,18 +519,18 @@ function fetchDiscoverDehydrated(arg0) {
       }
     }
   };
-  closure_18 = async function _captureRequestErrors() {
+  closure_20 = async function _captureRequestErrors() {
     if (c6 === 2) {
       c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp8 === 3) {
+    } else if (tmp9 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -470,7 +544,7 @@ function fetchDiscoverDehydrated(arg0) {
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            closure_1 = tmp9;
+            closure_1 = tmp10;
             closure_129_0 = undefined;
             closure_129_1 = undefined;
             closure_129_2 = undefined;
@@ -478,10 +552,10 @@ function fetchDiscoverDehydrated(arg0) {
             c4 = 2;
             c5 = 3;
             c6 = 1;
-            const obj6 = {
+            const obj7 = {
               value: (function runRequest() {
                         const self = this;
-                        const apply = closure_1_17.apply;
+                        const apply = closure_1_19.apply;
                         if (typeof apply === "unknown") {
                           let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                         } else {
@@ -491,71 +565,44 @@ function fetchDiscoverDehydrated(arg0) {
                       })(),
               done: false
             };
-            return obj6;
+            return obj7;
           }
-        } else if (1 === tmp9) {
+        } else if (1 === tmp10) {
           c4 = 0;
           closure_10 = closure_10 - 1;
           notifyDiscoverRequestListeners();
           throw closure_3;
         } else {
-          if (2 === tmp9) {
+          if (2 === tmp10) {
             c4 = 1;
             closure_129_4 = closure_3;
-            if (closure_130_10) {
-              if (closure_130_15()) {
-                if (null == closure_130_11) {
-                  closure_129_0 = canRun.fail();
-                  const _Date = Date;
-                  let num7 = 0;
-                  const sum = Date.now() + closure_129_0;
-                  if (closure_129_0 === canRun.max) {
-                    const _Math = Math;
-                    num7 = Math.random() * closure_129_0;
-                  }
-                  closure_13 = sum + num7;
-                }
-                if (null != closure_129_4) {
-                  if (typeof closure_129_4 === "object") {
-                    if ("status" in closure_129_4) {
-                      if (429 === closure_129_4.status) {
-                        closure_129_1 = closure_129_4;
-                        const retryAfter = closure_129_1.retryAfter;
-                        let retry_after = retryAfter;
-                        if (retryAfter == null) {
-                          const body = closure_129_1.body;
-                          retry_after = undefined;
-                          if (body != null) {
-                            retry_after = body.retry_after;
-                          }
-                        }
-                        closure_129_2 = retry_after;
-                        if (typeof closure_129_2 === "number") {
-                          const _Number = Number;
-                          if (Number.isFinite(closure_129_2)) {
-                            closure_129_3 = DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
-                            const _Math3 = Math;
-                            const _Date2 = Date;
-                            bound = Math.max(bound, Date.now() + 1000 * closure_129_3);
-                            closure_130_11 = bound;
-                          }
-                          const _Math2 = Math;
-                          DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = Math.max(1, closure_129_2);
-                        }
-                        DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = retry_after(tmp4[12]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
-                      }
-                    }
+            if (closure_130_11) {
+              if (closure_130_17()) {
+                if (null != closure_130_14) {
+                  if (closure_129_4 === closure_130_9) {
+                    c4 = 3;
+                    const obj8 = { name: retry_after(tmp4[15]).MetricEvents.DISCOVER_FETCH_FAILED, tags: null };
+                    const _HermesInternal = HermesInternal;
+                    items = ["reason:" + closure_130_14];
+                    obj8.tags = items;
+                    closure_1(tmp4[14]).increment(obj8);
+                    c4 = 1;
+                    const obj4 = closure_1(tmp4[14]);
                   }
                 }
-                c4 = 3;
-                const obj7 = { type: "DISCOVER_REQUEST_FAILED", identity: closure_130_9, retryAfterAt: closure_130_11 };
-                c5 = 5;
-                c6 = 1;
-                const obj8 = { value: closure_1(tmp4[7]).dispatch(obj7), done: false };
-                return obj8;
               }
             }
-          } else if (3 === tmp9) {
+            c4 = 0;
+            closure_10 = closure_10 - 1;
+            notifyDiscoverRequestListeners();
+            c6 = 3;
+            c4 = 0;
+            closure_10 = closure_10 - 1;
+            notifyDiscoverRequestListeners();
+            c6 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else if (3 === tmp10) {
             if (arg0 === 1) {
               c6 = 3;
               throw value;
@@ -569,39 +616,80 @@ function fetchDiscoverDehydrated(arg0) {
             } else {
               c4 = 1;
             }
-          } else {
-            if (4 === tmp9) {
-              c4 = 1;
-              closure_129_5 = closure_3;
-              closure_1(tmp4[8]).captureException(closure_129_5);
-              const obj2 = closure_1(tmp4[8]);
-            } else if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 !== 2) {
-              c4 = 1;
-            }
-            c4 = 0;
-            closure_10 = closure_10 - 1;
-            notifyDiscoverRequestListeners();
+          } else if (4 === tmp10) {
+            c4 = 1;
+          } else if (5 === tmp10) {
+            c4 = 1;
+            closure_129_5 = closure_3;
+            closure_1(tmp4[8]).captureException(closure_129_5);
+            const obj2 = closure_1(tmp4[8]);
+          } else if (arg0 === 1) {
             c6 = 3;
-            const obj = { value, done: true };
-            return obj;
+            throw value;
+          } else if (arg0 !== 2) {
+            c4 = 1;
           }
-          c4 = 0;
-          closure_10 = closure_10 - 1;
-          notifyDiscoverRequestListeners();
-          c6 = 3;
+          if (null == closure_130_12) {
+            closure_129_0 = canApply.fail();
+            const _Date = Date;
+            let num7 = 0;
+            const sum = Date.now() + closure_129_0;
+            if (closure_129_0 === canApply.max) {
+              const _Math = Math;
+              num7 = Math.random() * closure_129_0;
+            }
+            closure_16 = sum + num7;
+          }
+          if (null != closure_129_4) {
+            if (typeof closure_129_4 === "object") {
+              if ("status" in closure_129_4) {
+                if (429 === closure_129_4.status) {
+                  closure_129_1 = closure_129_4;
+                  const retryAfter = closure_129_1.retryAfter;
+                  retry_after = retryAfter;
+                  if (retryAfter == null) {
+                    const body = closure_129_1.body;
+                    retry_after = undefined;
+                    if (body != null) {
+                      retry_after = body.retry_after;
+                    }
+                  }
+                  closure_129_2 = retry_after;
+                  if (typeof closure_129_2 === "number") {
+                    const _Number = Number;
+                    if (Number.isFinite(closure_129_2)) {
+                      closure_129_3 = DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
+                      const _Math3 = Math;
+                      const _Date2 = Date;
+                      bound = Math.max(bound, Date.now() + 1000 * closure_129_3);
+                      closure_130_12 = bound;
+                    }
+                    const _Math2 = Math;
+                    DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = Math.max(1, closure_129_2);
+                  }
+                  DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS = retry_after(tmp4[12]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
+                }
+              }
+            }
+          }
+          c4 = 4;
+          const obj10 = { type: "DISCOVER_REQUEST_FAILED", identity: closure_130_10, retryAfterAt: closure_130_12 };
+          c5 = 6;
+          c6 = 1;
+          const obj11 = { value: closure_1(tmp4[7]).dispatch(obj10), done: false };
+          return obj11;
         }
-      } catch (tmp80) {
-        closure_3 = tmp80;
+      } catch (tmp89) {
+        closure_3 = tmp89;
         if (tmp5 === c4) {
           c6 = tmp3;
-          throw tmp80;
-        } else if (tmp2 === tmp82) {
+          throw tmp89;
+        } else if (tmp2 === tmp91) {
           c5 = tmp2;
-        } else if (tmp === tmp82) {
+        } else if (tmp === tmp91) {
           c5 = tmp;
+        } else if (tmp3 === tmp91) {
+          c5 = tmp7;
         } else {
           c5 = tmp6;
         }
@@ -615,11 +703,11 @@ function fetchDiscoverDehydrated(arg0) {
   }
   let tmp3 = null;
   if (isDiscoverPickerCommit) {
-    tmp3 = closure_17;
+    tmp3 = closure_20;
   }
   UserStore = tmp3;
-  closure_7 = closure_16;
-  closure_8 = closure_20;
+  closure_7 = closure_19;
+  closure_8 = closure_23;
   let discoverRequestGuard = require("DiscoverRequestState").discoverRequestGuard;
   discoverRequestGuard.observeGate(require("WaterwheelsDiscoverExperiment").getWaterwheelsDiscoverEnabled("fetchDehydrated"));
   let discoverRequestGuard2 = require("DiscoverRequestState").discoverRequestGuard;
@@ -631,14 +719,15 @@ function fetchDiscoverDehydrated(arg0) {
     authSessionIdHash = null;
   }
   authSessionIdHash = discoverRequestGuard2.capture(id, authSessionIdHash);
-  closure_10 = false;
-  c11 = null;
+  c11 = false;
   c12 = null;
-  closure_16 = closure_8;
-  closure_10 = closure_10 + 1;
+  c13 = null;
+  c14 = null;
+  closure_18 = closure_8;
+  authSessionIdHash = authSessionIdHash + 1;
   const tmp6 = (function captureRequestErrors() {
     const self = this;
-    const apply = closure_18.apply;
+    const apply = closure_20.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
@@ -656,11 +745,14 @@ let c9 = null;
 let c10 = 0;
 let c11 = 0;
 let c12 = 0;
-let c13 = 0;
-let closure_14 = new BackoffDefault(1000, 60000);
+let closure_13 = 0;
+let c14 = 0;
+let c15 = 0;
+let c16 = 0;
+let closure_17 = new BackoffDefault(1000, 60000);
 const set = new Set();
-let closure_16 = {};
-let c17 = null;
+let closure_19 = {};
+let c20 = null;
 let tmp4 = null;
 if (AuthenticationStore.isAuthenticated()) {
   let id = AuthenticationStore.getId();
@@ -679,23 +771,26 @@ if (null != tmp4) {
   tmp6 = authSessionIdHash;
 }
 function resetDiscoverAccount() {
-  c17 = null;
-  closure_16 = {};
+  c20 = null;
+  closure_19 = {};
   c11 = 0;
   c12 = 0;
-  c13 = 0;
-  closure_14.succeed();
+  closure_13 = 0;
+  c14 = 0;
+  c15 = 0;
+  c16 = 0;
+  closure_17.succeed();
   if (_null != null) {
     _null.abort();
   }
-  closure_20 = {};
+  closure_23 = {};
   const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
   discoverRequestGuard.resetSession();
   id = null;
   authSessionIdHash = null;
 }
 authSessionIdHash = tmp6;
-let closure_20 = {};
+let closure_23 = {};
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("LOGOUT", resetDiscoverAccount);
 let Dispatcher = Dispatcher_mod;
@@ -703,16 +798,19 @@ const subscription1 = Dispatcher.subscribe("LOGIN_SUCCESS", resetDiscoverAccount
 let Dispatcher = Dispatcher_mod;
 const subscription2 = Dispatcher.subscribe("LOGIN_RESET", (isMultiAccount) => {
   if (!isMultiAccount.isMultiAccount) {
-    c17 = null;
-    closure_16 = {};
+    c20 = null;
+    closure_19 = {};
     c11 = 0;
     c12 = 0;
-    c13 = 0;
-    closure_14.succeed();
+    closure_13 = 0;
+    c14 = 0;
+    c15 = 0;
+    c16 = 0;
+    closure_17.succeed();
     if (_null != null) {
       _null.abort();
     }
-    closure_20 = {};
+    closure_23 = {};
     const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
     discoverRequestGuard.resetSession();
     id = null;
@@ -726,16 +824,19 @@ const subscription4 = Dispatcher.subscribe("CLOSE_SUSPENDED_USER", resetDiscover
 let Dispatcher = Dispatcher_mod;
 const subscription5 = Dispatcher.subscribe("CONNECTION_CLOSED", (code) => {
   if (4004 === code.code) {
-    c17 = null;
-    closure_16 = {};
+    c20 = null;
+    closure_19 = {};
     c11 = 0;
     c12 = 0;
-    c13 = 0;
-    closure_14.succeed();
+    closure_13 = 0;
+    c14 = 0;
+    c15 = 0;
+    c16 = 0;
+    closure_17.succeed();
     if (_null != null) {
       _null.abort();
     }
-    closure_20 = {};
+    closure_23 = {};
     const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
     discoverRequestGuard.resetSession();
     id = null;
@@ -747,16 +848,19 @@ const subscription6 = Dispatcher.subscribe("CONNECTION_OPEN", (authSessionIdHash
   authSessionIdHash = authSessionIdHash.authSessionIdHash;
   id = authSessionIdHash.user.id;
   if (id !== id) {
-    c17 = null;
-    closure_16 = {};
+    c20 = null;
+    closure_19 = {};
     c11 = 0;
     c12 = 0;
-    c13 = 0;
-    closure_14.succeed();
+    closure_13 = 0;
+    c14 = 0;
+    c15 = 0;
+    c16 = 0;
+    closure_17.succeed();
     if (_null != null) {
       _null.abort();
     }
-    closure_20 = {};
+    closure_23 = {};
     const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
     discoverRequestGuard.resetSession();
     authSessionIdHash = null;
@@ -767,16 +871,19 @@ const subscription6 = Dispatcher.subscribe("CONNECTION_OPEN", (authSessionIdHash
       tmp9 = authSessionIdHash !== authSessionIdHash;
     }
     if (tmp9) {
-      c17 = null;
-      closure_16 = {};
+      c20 = null;
+      closure_19 = {};
       c11 = 0;
       c12 = 0;
-      c13 = 0;
-      closure_14.succeed();
+      closure_13 = 0;
+      c14 = 0;
+      c15 = 0;
+      c16 = 0;
+      closure_17.succeed();
       if (_null != null) {
         _null.abort();
       }
-      closure_20 = {};
+      closure_23 = {};
       const discoverRequestGuard2 = DiscoverRequestState.discoverRequestGuard;
       discoverRequestGuard2.resetSession();
     }
@@ -791,16 +898,19 @@ const subscription7 = Dispatcher.subscribe("AUTH_SESSION_CHANGE", (authSessionId
       tmp2 = authSessionIdHash !== authSessionIdHash;
     }
     if (tmp2) {
-      c17 = null;
-      closure_16 = {};
+      c20 = null;
+      closure_19 = {};
       c11 = 0;
       c12 = 0;
-      c13 = 0;
-      closure_14.succeed();
+      closure_13 = 0;
+      c14 = 0;
+      c15 = 0;
+      c16 = 0;
+      closure_17.succeed();
       if (_null != null) {
         _null.abort();
       }
-      closure_20 = {};
+      closure_23 = {};
       const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
       discoverRequestGuard.resetSession();
     }
@@ -824,7 +934,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -895,7 +1005,24 @@ export default {
     return c10 > 0;
   },
   canAutoRetryDiscover() {
-    return Date.now() >= c13;
+    return Date.now() >= c16;
+  },
+  recordDiscoverJoin() {
+    closure_13 = closure_13 + 1;
+  },
+  hasDiscoverJoinSinceLoad() {
+    return closure_13 !== c14;
+  },
+  shouldSkipDiscoverPullRefresh() {
+    let tmp = c12 > 0;
+    if (tmp) {
+      tmp = closure_13 === c14;
+    }
+    if (tmp) {
+      const _Date = Date;
+      tmp = Date.now() - c12 < 60000;
+    }
+    return tmp;
   },
   fetchDehydrated(arg0) {
     if (arg0 === undefined) {
@@ -912,7 +1039,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -946,19 +1073,19 @@ export default {
               setDiscoverAuthSessionIdHash(tmp48.getAuthSessionIdHash());
               let isDiscoverPickerCommit = tmp66.isDiscoverPickerCommit;
               if (isDiscoverPickerCommit) {
-                isDiscoverPickerCommit = null != closure_1_18;
+                isDiscoverPickerCommit = null != closure_1_21;
               }
               if (isDiscoverPickerCommit) {
                 if (closure_1_9 != null) {
                   closure_1_9.abort();
                 }
-                closure_16 = {};
+                closure_19 = {};
                 { picks: null }.picks = tmp3.getPicks();
-                const discoverRequestGuard = _null(8947).discoverRequestGuard;
-                discoverRequestGuard.observeGate(_null(8948).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
-                const discoverRequestGuard2 = _null(8947).discoverRequestGuard;
+                const discoverRequestGuard = _null(8918).discoverRequestGuard;
+                discoverRequestGuard.observeGate(_null(8919).getWaterwheelsDiscoverEnabled("fetchDehydrated"));
+                const discoverRequestGuard2 = _null(8918).discoverRequestGuard;
                 discoverRequestGuard2.commitPicker();
-                const discoverRequestGuard3 = _null(8947).discoverRequestGuard;
+                const discoverRequestGuard3 = _null(8918).discoverRequestGuard;
                 authSessionIdHash = tmp48.getAuthSessionIdHash();
                 let _null2 = authSessionIdHash;
                 if (authSessionIdHash == null) {
@@ -967,27 +1094,27 @@ export default {
                 const clearDiscoverSnapshot = tmp66.clearDiscoverSnapshot;
                 dependencyMap = clearDiscoverSnapshot;
                 const obj7 = { picks: null };
-                const obj8 = _null(8948);
+                const obj8 = _null(8919);
                 if (clearDiscoverSnapshot == null) {
                   dependencyMap = false;
                 }
                 (function dispatchDiscoverPickerCommit() {
                   const self = this;
-                  const apply = closure_1_24.apply;
+                  const apply = closure_1_27.apply;
                   if (typeof apply === "unknown") {
                     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                   } else {
                     applyArgumentsResult = apply(self, arguments);
                   }
                   return applyArgumentsResult;
-                })(discoverRequestGuard3.capture(closure_1_18, _null2), dependencyMap);
-                const captureResult = discoverRequestGuard3.capture(closure_1_18, _null2);
+                })(discoverRequestGuard3.capture(closure_1_21, _null2), dependencyMap);
+                const captureResult = discoverRequestGuard3.capture(closure_1_21, _null2);
               }
               if (obj9.icymiEnabled("fetchDehydrated")) {
                 if (tmp38Result.getWaterwheelsDiscoverEnabled("fetchDehydrated")) {
                   if (tmp66.isDiscoverBackground) {
                     c8 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                   c8 = 3;
                   const obj10 = { value: fetchDiscoverDehydrated(tmp66), done: true };
@@ -1009,9 +1136,9 @@ export default {
                   const obj13 = { value: HTTP.get(request), done: false };
                   return obj13;
                 }
-                tmp38Result = tmp38(8948);
+                tmp38Result = tmp38(8919);
               }
-              obj9 = _null(8955);
+              obj9 = _null(8927);
             }
           } else {
             if (1 === tmp8) {
@@ -1072,7 +1199,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1102,7 +1229,7 @@ export default {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (1 === tmp7) {
             c3 = 0;
@@ -1148,7 +1275,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1180,7 +1307,7 @@ export default {
                 const obj7 = { value: HTTP.post(request), done: false };
                 return obj7;
               }
-              obj11 = channel_id(tmp26[13]);
+              obj11 = channel_id(tmp26[16]);
               tmp35 = channel_id;
             }
           } else {
@@ -1208,7 +1335,7 @@ export default {
             }
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           c5 = 3;
         } catch (tmp26) {
@@ -1244,7 +1371,7 @@ export default {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1286,7 +1413,7 @@ export default {
                 const obj10 = { value: HTTP.post(request), done: false };
                 return obj10;
               }
-              obj15 = startingIndex(tmp33[13]);
+              obj15 = startingIndex(tmp33[16]);
             }
           } else {
             if (1 === tmp7) {
@@ -1294,8 +1421,8 @@ export default {
               closure_128_4 = tmp33;
               endingIndex(tmp33[8]).captureException(closure_128_4);
               const obj2 = endingIndex(tmp33[8]);
-              closure_128_3 = startingIndex(tmp33[14]).generateHydrationId(closure_129_0, closure_129_1);
-              const obj3 = startingIndex(tmp33[14]);
+              closure_128_3 = startingIndex(tmp33[17]).generateHydrationId(closure_129_0, closure_129_1);
+              const obj3 = startingIndex(tmp33[17]);
               const obj11 = { type: "LOAD_ICYMI_HYDRATED_FAILED", hydrationId: closure_128_3 };
               endingIndex(tmp33[7]).dispatch(obj11);
               const obj4 = endingIndex(tmp33[7]);
@@ -1338,7 +1465,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1412,7 +1539,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -1486,7 +1613,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

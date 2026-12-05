@@ -1,8 +1,8 @@
 // discord_app/design/components/AnimatedAsset/AnimatedAssetLayout.tsx
 import size from "../../../../_runtime/metro/00002__.js";
 
-function getAnimatedAssetBox(padColor) {
-  ({ asset, width, height, aspectRatio, measured } = padColor);
+function getAnimatedAssetBox(usePlainPoster) {
+  ({ asset, width, height, aspectRatio, measured } = usePlainPoster);
   let tmp;
   if (null != measured) {
     if (measured.width > 0) {
@@ -313,9 +313,9 @@ export function getAnimatedAssetLayout(padColor) {
   const obj3 = { objectFit: str11, objectPosition: "" + 100 * point2.x + "% " + 100 * point2.y + "%" };
 }
 export { getAnimatedAssetBox };
-export function getMediaWidthScale(arg0, width, arg2) {
-  const result = width.width / width.height / arg0;
-  if ("crop" === arg2) {
+export function getMediaWidthScale(ratio, asset, fit) {
+  const result = asset.width / asset.height / ratio;
+  if ("crop" === fit) {
     let tmp2 = result < 1;
   } else {
     tmp2 = result >= 1;

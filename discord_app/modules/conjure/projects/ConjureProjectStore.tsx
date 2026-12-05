@@ -51,7 +51,6 @@ let closure_17 = 0;
 let c18 = false;
 let maxProjects = null;
 let c20 = false;
-let failureCode = null;
 let obj = null;
 const set4 = new Set();
 const map4 = new Map();
@@ -105,9 +104,6 @@ prototype["getMaxProjects"] = function getMaxProjects() {
 };
 prototype["hasFetchedProjectLimit"] = function hasFetchedProjectLimit() {
   return c20;
-};
-prototype["getProjectLimitFailureCode"] = function getProjectLimitFailureCode() {
-  return failureCode;
 };
 prototype["getProject"] = function getProject(arg0) {
   value = map.get(arg0);
@@ -267,7 +263,6 @@ obj = {
     error = "unattempted";
     maxProjects = null;
     c20 = false;
-    failureCode = null;
   },
   CONJURE_PROJECTS_FETCH_START: function handleProjectsFetchStart(guildId) {
     guildId = guildId.guildId;
@@ -436,7 +431,6 @@ obj = {
   CONJURE_PROJECT_LIMIT_FETCH_SETTLE: function handleProjectLimitFetchSettle(maxProjects) {
     maxProjects = maxProjects.maxProjects;
     c20 = true;
-    failureCode = maxProjects.failureCode;
   },
   CONJURE_PROJECT_CREATE_SUCCESS: function handleProjectCreateSuccess(project) {
     project = project.project;

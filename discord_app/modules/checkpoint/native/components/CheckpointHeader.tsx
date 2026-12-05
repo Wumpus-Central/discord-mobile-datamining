@@ -6,8 +6,8 @@ import util from "../../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
-import _modDef6175 from "../../../../../discord_assets/assets/checkpoint/2026/clyde_small.png.js";
-import _modDef6176 from "../../../../../discord_assets/assets/checkpoint/2026/clyde_small_static.png.js";
+import _modDef6148 from "../../../../../discord_assets/assets/checkpoint/2026/clyde_small.png.js";
+import _modDef6149 from "../../../../../discord_assets/assets/checkpoint/2026/clyde_small_static.png.js";
 import VoiceNormalIcon2 from "../../../../design/components/Icon/native/redesign/generated/VoiceNormalIcon.tsx";
 import XSmallIcon from "../../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
 import CheckpointActionCreators from "../../CheckpointActionCreators.tsx";
@@ -49,11 +49,11 @@ let result = size.fileFinishedImporting("modules/checkpoint/native/components/Ch
 export default function CheckpointHeader(logoAnimatedUri) {
   logoAnimatedUri = logoAnimatedUri.logoAnimatedUri;
   if (logoAnimatedUri === undefined) {
-    logoAnimatedUri = _modDef6175;
+    logoAnimatedUri = _modDef6148;
   }
   let logoStaticUri = logoAnimatedUri.logoStaticUri;
   if (logoStaticUri === undefined) {
-    logoStaticUri = _modDef6176;
+    logoStaticUri = _modDef6149;
   }
   let color = logoAnimatedUri.color;
   if (color === undefined) {

@@ -4,7 +4,7 @@ import JoinedThreadsStore from "../../threads/JoinedThreadsStore.tsx";
 import UserGuildSettingsStore from "../../../stores/UserGuildSettingsStore.tsx";
 
 require = fn;
-const isThread = fn(5071).isThread;
+const isThread = fn(5039).isThread;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/home_drawer/native/isHomeDrawerChannelMuted.tsx");
 

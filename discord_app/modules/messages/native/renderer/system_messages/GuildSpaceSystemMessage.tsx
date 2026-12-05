@@ -1,6 +1,6 @@
 // discord_app/modules/messages/native/renderer/system_messages/GuildSpaceSystemMessage.tsx
 import GlobalUtils from "../../../../../utils/GlobalUtils.tsx";
-import _modDef2776 from "../../../../guild_space/GuildSpace.messages.js";
+import _modDef2746 from "../../../../guild_space/GuildSpace.messages.js";
 import formatUsernameOnClickDefault from "formatUsernameOnClick.tsx";
 import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage.tsx";
 import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage.tsx";
@@ -34,9 +34,9 @@ export function createGuildSpaceSystemMessage(message) {
         const channel = ChannelStore.getChannel(message.channel_id);
         [tmp21, tmp22] = substr;
         const tmp20 = _slicedToArray(substr, 2);
-        const userAuthorWithProcessedColor = string(8431).getUserAuthorWithProcessedColor(tmp21, channel);
-        const stringResult = string(8431);
-        const userAuthorWithProcessedColor1 = string(8431).getUserAuthorWithProcessedColor(tmp22, channel);
+        const userAuthorWithProcessedColor = string(8402).getUserAuthorWithProcessedColor(tmp21, channel);
+        const stringResult = string(8402);
+        const userAuthorWithProcessedColor1 = string(8402).getUserAuthorWithProcessedColor(tmp22, channel);
         const intl2 = string(1113).intl;
         let tmp14 = importDefault;
         const obj3 = {
@@ -53,19 +53,19 @@ export function createGuildSpaceSystemMessage(message) {
         let tmp11;
         if (null != tmp22) {
           const obj5 = { userId: tmp22.id, message, author: userAuthorWithProcessedColor1, roleStyle };
-          tmp11 = tmp14(8433)(obj5);
+          tmp11 = tmp14(8404)(obj5);
         }
         obj3.username2OnClick = tmp11;
         obj3.additionalCount = diff;
-        let formatToPartsResult = intl2.formatToParts(_modDef2776.zUiZPF, obj3);
-        const stringResult1 = string(8431);
+        let formatToPartsResult = intl2.formatToParts(_modDef2746.zUiZPF, obj3);
+        const stringResult1 = string(8402);
       }
       const obj6 = { content: formatToPartsResult };
-      merged = Object.assign(tmp14(8435)(message));
+      merged = Object.assign(tmp14(8406)(message));
     }
     const intl = string(1113).intl;
     string = intl.string;
-    formatToPartsResult = string(_modDef2776.Sxxqdx);
+    formatToPartsResult = string(_modDef2746.Sxxqdx);
     tmp14 = importDefault;
   } else {
     const guildSpaceData3 = message.message.guildSpaceData;

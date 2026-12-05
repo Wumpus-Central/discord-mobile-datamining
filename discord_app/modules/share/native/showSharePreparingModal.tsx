@@ -17,23 +17,23 @@ export function showSharePreparingModal(onCancel) {
           _true = true;
           const _clearTimeout = clearTimeout;
           clearTimeout(dependencyMap);
-          _true(5783).popWithKey(SHARE_PREPARING_MODAL_KEY);
+          _true(5754).popWithKey(SHARE_PREPARING_MODAL_KEY);
           onCancel();
-          const obj = _true(5783);
+          const obj = _true(5754);
         }
       },
     };
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(8971, dependencyMap.paths),
+      asyncRequireImpl(8943, dependencyMap.paths),
       {
         onCancel() {
           if (!_true) {
             _true = true;
             const _clearTimeout = clearTimeout;
             clearTimeout(dependencyMap);
-            _true(5783).popWithKey(SHARE_PREPARING_MODAL_KEY);
+            _true(5754).popWithKey(SHARE_PREPARING_MODAL_KEY);
             onCancel();
-            const obj = _true(5783);
+            const obj = _true(5754);
           }
         },
       },
@@ -41,8 +41,8 @@ export function showSharePreparingModal(onCancel) {
       { animation: "fade", presentation: "transparentModal" },
     ).then(() => {
       if (_true) {
-        _true(5783).popWithKey(SHARE_PREPARING_MODAL_KEY);
-        const obj = _true(5783);
+        _true(5754).popWithKey(SHARE_PREPARING_MODAL_KEY);
+        const obj = _true(5754);
       }
     });
   }, 1000);

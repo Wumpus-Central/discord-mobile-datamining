@@ -11,7 +11,7 @@ import ConjureSettingsStore from "../settings/ConjureSettingsStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureRemixSettingsRequestDefault = tmp(19301);
+const useConjureRemixSettingsRequestDefault = tmp(19069);
 require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
@@ -32,8 +32,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const atResult = arr.at(-1);
   let entryActivityAtResult = null;
   if (null != atResult) {
-    entryActivityAtResult = tmp4(19300).entryActivityAt(atResult);
-    const tmp4Result = tmp4(19300);
+    entryActivityAtResult = tmp4(19068).entryActivityAt(atResult);
+    const tmp4Result = tmp4(19068);
   }
   let obj = require("initialize");
   const conjureChatVisitOpenedAt = require("conjurePublishEvalVisit").useConjureChatVisitOpenedAt(projectId);
@@ -102,7 +102,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
     if (!tmp4Result23.hasOpenAsk(newestSettledTurnResult)) {
       tmp18 = newestSettledTurnResult;
     }
-    tmp4Result23 = tmp4(19300);
+    tmp4Result23 = tmp4(19068);
   }
   let type;
   if (atResult != null) {
@@ -152,14 +152,14 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   if (!hasRunningTurnResult) {
     let hasOpenAskResult = null != newestSettledTurnResult;
     if (hasOpenAskResult) {
-      hasOpenAskResult = tmp4(19300).hasOpenAsk(newestSettledTurnResult);
-      const tmp4Result27 = tmp4(19300);
+      hasOpenAskResult = tmp4(19068).hasOpenAsk(newestSettledTurnResult);
+      const tmp4Result27 = tmp4(19068);
     }
     hasRunningTurnResult = hasOpenAskResult;
   }
   if (!hasRunningTurnResult) {
-    hasRunningTurnResult = null != tmp4(19276).pendingPlanRenderId(arr);
-    const tmp4Result28 = tmp4(19276);
+    hasRunningTurnResult = null != tmp4(19044).pendingPlanRenderId(arr);
+    const tmp4Result28 = tmp4(19044);
   }
   if (!hasRunningTurnResult) {
     let open;

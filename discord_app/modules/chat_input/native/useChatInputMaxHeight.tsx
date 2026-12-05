@@ -27,14 +27,14 @@ function getChatInputMaxHeight() {
     ),
   );
 }
-const CHAT_INPUT_PILL_CONTENT_SIZE = fn(12777).CHAT_INPUT_PILL_CONTENT_SIZE;
+const CHAT_INPUT_PILL_CONTENT_SIZE = fn(12829).CHAT_INPUT_PILL_CONTENT_SIZE;
 let items = [
   {
     code: "(function getChatInputMaxHeightWorklet_useChatInputMaxHeightTsx1(){let[getKeyboardStateWorklet,KeyboardTypes,getWindowDimensionsWorklet,MAX_HEIGHT,MIN_HEIGHT]=this.__closure;const{keyboardHeight:keyboardHeightSystem,customKeyboardHeight:customKeyboardHeight,keyboardType:keyboardType}=getKeyboardStateWorklet();const keyboardHeight=keyboardType!==KeyboardTypes.SYSTEM?customKeyboardHeight:keyboardHeightSystem;const window=getWindowDimensionsWorklet({ignoreKeyboard:true});const windowHeightNoKeyboard=window.height-keyboardHeight;return Math.min(MAX_HEIGHT,Math.max(MIN_HEIGHT*2,windowHeightNoKeyboard-MAX_HEIGHT));})",
   },
-  fn(12812).getKeyboardStateWorklet,
+  fn(12864).getKeyboardStateWorklet,
   fn(1631).KeyboardTypes,
-  fn(12813).getWindowDimensionsWorklet,
+  fn(12865).getWindowDimensionsWorklet,
   200,
   CHAT_INPUT_PILL_CONTENT_SIZE,
 ];
@@ -64,8 +64,8 @@ const items2 = [
     code: "(function getChatInputHeightAnimationTimingWorklet_useChatInputMaxHeightTsx2(contentSize,minHeight){let[getChatInputMaxHeightWorklet,withTiming,timingFastDuration,Easing]=this.__closure;const value=Math.min(Math.max(contentSize,minHeight),getChatInputMaxHeightWorklet());return withTiming(value,{duration:timingFastDuration,easing:Easing.linear});})",
   },
   getChatInputMaxHeightWorklet,
-  fn(5762).withTiming,
-  fn(6665).timingFastDuration,
+  fn(5733).withTiming,
+  fn(6638).timingFastDuration,
   fn(1658).Easing,
 ];
 let closure_130_0;
@@ -94,14 +94,14 @@ export default function useChatInputMaxHeight(arg0) {
       closure_1((arg0) => {
         let systemKeyboardHeight = closure_0(2026).getSystemKeyboardHeight();
         const obj = closure_0(2026);
-        const customKeyboardHeight = closure_0(6673).getCustomKeyboardHeight();
-        const obj2 = closure_0(6673);
-        const keyboardType = closure_0(5803).getKeyboardType();
+        const customKeyboardHeight = closure_0(6646).getCustomKeyboardHeight();
+        const obj2 = closure_0(6646);
+        const keyboardType = closure_0(5774).getKeyboardType();
         if (keyboardType !== closure_0(1631).KeyboardTypes.SYSTEM) {
           systemKeyboardHeight = customKeyboardHeight;
         }
         let tmp6 = arg0;
-        const obj3 = closure_0(5803);
+        const obj3 = closure_0(5774);
         const bound = Math.min(
           200,
           Math.max(

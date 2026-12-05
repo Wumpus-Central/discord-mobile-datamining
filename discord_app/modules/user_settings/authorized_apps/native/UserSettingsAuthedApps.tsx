@@ -5,6 +5,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import CircleInformationIcon from "../../../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
 import UserSettingsModalActionCreatorsDefault from "../../../../actions/UserSettingsModalActionCreators.tsx";
 import UserSettingsUtils from "../../../../utils/UserSettingsUtils.tsx";
+import AuthorizedAppsActionCreatorsDefault from "../../../oauth2/AuthorizedAppsActionCreators.tsx";
 import applications from "../../../../../discord_common/js/packages/protos/discord_protos/discord_kkv_store_value_models/v1/applications.tsx";
 import TableRowApplicationIconDefault from "../../../applications/native/TableRowApplicationIcon.tsx";
 import GlobeEarthIcon from "../../../../design/components/Icon/native/redesign/generated/GlobeEarthIcon.tsx";
@@ -15,12 +16,12 @@ import AuthorizedAppsStore from "../../../oauth2/AuthorizedAppsStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
-const FetchState = fn(7578).FetchState;
+const FetchState = fn(7551).FetchState;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = {
   spinner: { padding: nativeDefault.space.PX_16 },
   emptyText: null,
@@ -29,7 +30,7 @@ let obj2 = {
 };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.emptyText = { marginTop: nativeDefault.space.PX_16 };
-const obj4 = { marginTop: nativeDefault.space.PX_16 };
+let obj4 = { marginTop: nativeDefault.space.PX_16 };
 obj2.headerDescription = { marginTop: nativeDefault.space.PX_8 };
 const obj5 = { marginTop: nativeDefault.space.PX_8 };
 obj2.appListHeader = { marginBottom: nativeDefault.space.PX_16 };
@@ -63,24 +64,19 @@ export function useAuthorizedApps() {
   appAuthTokens = stateFromStoresObject.appAuthTokens;
   const obj = appAuthTokens(504);
   const focusEffect = appAuthTokens(1506).useFocusEffect(
-    noop.useCallback(() => closure_1(dependencyMap[13]).fetch(), []),
+    noop.useCallback(() => AuthorizedAppsActionCreatorsDefault.fetch(), []),
   );
-  closure_1 = tmp3;
-  const items1 = [appAuthTokens, stateFromStoresObject.fetchState !== FetchState.FETCHED];
-  const obj2 = appAuthTokens(1506);
-  return {
-    loading: stateFromStoresObject.fetchState !== FetchState.FETCHED,
-    apps: noop.useMemo(() => {
-      items = [];
-      if (closure_1) {
-        let sorted = items;
-      } else {
-        HermesBuiltin.arraySpread(appAuthTokens, 0);
-        sorted = items.sort((id, id2) => Number(id2.id) - Number(id.id));
-      }
-      return sorted;
-    }, items1),
-  };
+  let tmp3 = 0 === appAuthTokens.length;
+  if (tmp3) {
+    tmp3 = stateFromStoresObject.fetchState !== FetchState.FETCHED;
+  }
+  const obj4 = { loading: tmp3, apps: null };
+  const items1 = [appAuthTokens];
+  obj4.apps = noop.useMemo(() => {
+    items = [...appAuthTokens];
+    return items.sort((id, id2) => Number(id2.id) - Number(id.id));
+  }, items1);
+  return obj4;
 }
 export function AuthorizedAppsHeader() {
   const tmp = closure_12();
@@ -130,5 +126,5 @@ export function AuthorizedAppRow(app) {
     start,
     end,
   };
-  return closure_10(app(6826).TableRow, obj2);
+  return closure_10(app(6799).TableRow, obj2);
 }

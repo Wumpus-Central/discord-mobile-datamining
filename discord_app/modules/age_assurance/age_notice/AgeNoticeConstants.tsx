@@ -17,3 +17,7 @@ export const AGE_NOTICE_SETTINGS_LOCATION = "AccountStatusSettings";
 export const AGE_NOTICE_CHANNEL_LOCATION = "ChannelWarning";
 export const AGE_NOTICE_SERVER_LOCATION = "ServerWarning";
 export const AGE_NOTICE_NSFW_SERVER_LOCATION = "NsfwServerWarning";
+export const AGE_NOTICE_ADMIN_RESTRICTED_SERVER_LOCATION = "AdminRestrictedServer";
+export const AGE_NOTICE_RESTRICTED_SERVER_SETTING_LOCATION = "RestrictedServerSetting";
+export const AGE_NOTICE_RESTRICTED_SERVER_TICKET_URL =
+  "https://support.discord.com/hc/requests/new?ticket_form_id=1500000547262";

@@ -23,9 +23,9 @@ let obj = {
   selectedRoleIds: new Set(),
   selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
   selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-  selectedJoinSourceType: "assign",
-  selectedSourceInviteCode: "enumerable",
-  selectedSort: "children",
+  selectedJoinSourceType: "colors",
+  selectedSourceInviteCode: "channelId",
+  selectedSort: "t",
 };
 let closure_4 = Object.freeze(obj);
 const size = fn(2);
@@ -43,9 +43,9 @@ class GuildMemberSafetySearch {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "assign",
-      selectedSourceInviteCode: "enumerable",
-      selectedSort: "children",
+      selectedJoinSourceType: "colors",
+      selectedSourceInviteCode: "channelId",
+      selectedSort: "t",
     };
     set = new Set();
     obj.selectedRoleIds = set;
@@ -73,9 +73,9 @@ prototype["reset"] = function reset() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "assign",
-    selectedSourceInviteCode: "enumerable",
-    selectedSort: "children",
+    selectedJoinSourceType: "colors",
+    selectedSourceInviteCode: "channelId",
+    selectedSort: "t",
   };
   this._searchState = obj;
   this.hasDefaultQuery = true;
@@ -101,9 +101,9 @@ prototype["resetSearchState"] = function resetSearchState() {
       selectedRoleIds: null,
       selectedJoinDateOption: null,
       selectedAccountAgeOption: null,
-      selectedJoinSourceType: "assign",
-      selectedSourceInviteCode: "enumerable",
-      selectedSort: "children",
+      selectedJoinSourceType: "colors",
+      selectedSourceInviteCode: "channelId",
+      selectedSort: "t",
     };
     const _Set = Set;
     set = new Set();
@@ -299,9 +299,9 @@ export function getDefaultSearchState() {
     selectedRoleIds: new Set(),
     selectedJoinDateOption: { optionId: 0, afterDate: null, beforeDate: null },
     selectedAccountAgeOption: { optionId: 0, afterDate: null, beforeDate: null },
-    selectedJoinSourceType: "assign",
-    selectedSourceInviteCode: "enumerable",
-    selectedSort: "children",
+    selectedJoinSourceType: "colors",
+    selectedSourceInviteCode: "channelId",
+    selectedSort: "t",
   };
   return obj;
 }
