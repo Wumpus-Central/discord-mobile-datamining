@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "0a2944e427275918c323a5aa7d658085",
-  name: "BattlenetNeutralIcon",
+  hash: "80a1b67e775ddb8de80fde27e63a5302",
+  name: "CirclePlayIcon-secondary",
   type: "png",
 });

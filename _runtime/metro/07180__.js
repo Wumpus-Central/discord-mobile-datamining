@@ -1,4 +1,7 @@
 // _runtime/metro/07180__.js
-import _modDef7181 from "07181__.js";
 
-export default _modDef7181;
+export default function _arrayWithHoles(arg0) {
+  if (Array.isArray(arg0)) {
+    return arg0;
+  }
+}

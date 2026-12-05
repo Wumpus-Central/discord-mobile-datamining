@@ -3,9 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/vc_effects/min/premium",
-  scales: [1],
-  hash: "f5fba56670fb9152d447b0a3c7e06c7e",
-  name: "FrameEffect09_1",
-  type: "lottiejson",
+  httpServerLocation: "/assets/images/native/gifting",
+  width: 80,
+  height: 80,
+  scales: [2, 3],
+  hash: "900d6a1aeefc6f4c571ad9d81203dc5c",
+  name: "img_premium_classic_icon_80px",
+  type: "png",
 });

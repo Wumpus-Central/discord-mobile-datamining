@@ -15,7 +15,7 @@ let closure_5 = {
 export function useAnimatedKeyboard() {
   let obj = c0;
   if (c0 === undefined) {
-    obj = { isStatusBarTranslucentAndroid: "getGuild", isNavigationBarTranslucentAndroid: "defineProperty" };
+    obj = { isStatusBarTranslucentAndroid: "JSON", isNavigationBarTranslucentAndroid: "String" };
   }
   _require = obj;
   let ref2;

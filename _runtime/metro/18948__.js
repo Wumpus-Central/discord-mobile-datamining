@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/icymi/native/images",
-  width: 24.5,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "684bf0782561b9ed2466dcb8144cf582",
-  name: "emoji-neutral",
+  hash: "535205391e7bfe53bc40d17ab77a676d",
+  name: "ChevronSmallLeftIcon",
   type: "png",
 });

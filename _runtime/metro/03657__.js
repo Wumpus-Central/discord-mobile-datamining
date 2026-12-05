@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/age_assurance/age_notice/intl",
+  httpServerLocation: "/assets/modules/pinot",
   scales: [1],
-  hash: "b5698b0213c773b4664b55200e081219",
-  name: "AgeNotice.compiled.messages",
+  hash: "364c75e0f639bba06c466572843c5113",
+  name: "Pinot.compiled.messages",
   type: "jsona",
 });

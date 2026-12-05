@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "de398aa4b5d51823872a90561f246715",
-  name: "EmojiSkullIcon",
+  hash: "80a1b67e775ddb8de80fde27e63a5302",
+  name: "CircleMinusIcon-secondary",
   type: "png",
 });

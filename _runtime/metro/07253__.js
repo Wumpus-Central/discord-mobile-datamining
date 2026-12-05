@@ -1,66 +1,54 @@
 // _runtime/metro/07253__.js
-import _mod7251 from "07251__.js";
-import _slicedToArray from "07206__.js";
+import jsxProd from "../react/00021_jsxProd.js";
+import _mod6943 from "06943__.js";
+import LegacyBaseButton from "../06966_LegacyBaseButton.js";
+import noop_mod from "00019__.js";
 
-require = fn;
-const noop = fn(19);
-({ useEffect: c3, useMemo: closure_4, useRef: hasOwnProperty, useState: closure_6 } = noop);
-function useOnLoad(arg0, arg1) {
-  closure_0 = arg0;
-  closure_1 = arg1;
-  closure_2 = hasOwnProperty(false);
-  React3(() => {
-    isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete();
-    if (isFirstLayoutComplete) {
-      isFirstLayoutComplete = !ref.current;
-    }
-    if (isFirstLayoutComplete) {
-      ref.current = true;
-      f93058();
-    }
-  });
-}
-
-export (recyclerViewManager, onLoad) => {
-  let isFirstLayoutComplete = recyclerViewManager;
-  let f93058 = onLoad;
-  hasOwnProperty(Date.now());
-  [tmp3, closure_3] = timestampProducer(false);
-  const dataLength = recyclerViewManager.getDataLength();
-  const tmp2 = _slicedToArray(timestampProducer(false), 2);
-  const requestAnimationFrame = _mod7251.useUnmountAwareAnimationFrame().requestAnimationFrame;
-  items = [dataLength];
-  React4(() => {
-    closure_2.current = Date.now();
-  }, items);
-  if (typeof useOnLoad === "function") {
-    isFirstLayoutComplete = recyclerViewManager;
-    f93058 = () => {
-      const elapsedTimeInMs = Date.now() - ref.current;
-      requestAnimationFrame(() => {
-        elapsedTimeInMs.isFirstPaintOnUiComplete = true;
-        if (f93058 != null) {
-          const obj = { elapsedTimeInMs };
-          tmp(obj);
+let noop = noop_mod;
+({ useCallback: c2, useEffect: c3 } = noop);
+({ memo, forwardRef } = noop);
+let noop = noop_mod;
+const jsx = jsxProd.jsx;
+const memoResult = memo(
+  forwardRef((onFocus, ref) => {
+    onFocus = onFocus.onFocus;
+    const onBlur = onFocus.onBlur;
+    const merged = Object.assign(onFocus, Object.assign({ onFocus: 0, onBlur: 0 }));
+    const shouldHandleKeyboardEvents = _mod6943.useBottomSheetInternal().shouldHandleKeyboardEvents;
+    items = [onFocus, shouldHandleKeyboardEvents];
+    const items1 = [onBlur, shouldHandleKeyboardEvents];
+    const items2 = [shouldHandleKeyboardEvents];
+    const tmp2 = React2((arg0) => {
+      shouldHandleKeyboardEvents.value = true;
+      if (onFocus) {
+        tmp(arg0);
+      }
+    }, items);
+    React3(
+      () => () => {
+        shouldHandleKeyboardEvents.value = false;
+      },
+      items2,
+    );
+    const tmp3 = React2((arg0) => {
+      shouldHandleKeyboardEvents.value = false;
+      if (onBlur) {
+        tmp(arg0);
+      }
+    }, items1);
+    const merged1 = Object.assign(merged);
+    return jsx(LegacyBaseButton.TextInput, {
+      ref,
+      onFocus: tmp2,
+      onBlur: React2((arg0) => {
+        shouldHandleKeyboardEvents.value = false;
+        if (onBlur) {
+          tmp(arg0);
         }
-        closure_2_3(true);
-      });
-    };
-    hasOwnProperty(false);
-    React3(() => {
-      isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete();
-      if (isFirstLayoutComplete) {
-        isFirstLayoutComplete = !ref.current;
-      }
-      if (isFirstLayoutComplete) {
-        ref.current = true;
-        f93058();
-      }
+      }, items1),
     });
-    const obj2 = { isLoaded: tmp3 };
-    return obj2;
-  } else {
-    throw new TypeError("Trying to call a non-function");
-  }
-}
-export { useOnLoad };
+  }),
+);
+memoResult.displayName = "BottomSheetTextInput";
+
+export default memoResult;

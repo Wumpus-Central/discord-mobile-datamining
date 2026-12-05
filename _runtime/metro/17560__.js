@@ -1,11 +1,7 @@
 // _runtime/metro/17560__.js
-import registerAsset from "01119__.js";
+const require = globalThis.__r;
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs",
-  scales: [1],
-  hash: "15e2770ff873ff5fbea525f59a114fa0",
-  name: "es-419.messages.15e2770ff873ff5fbea525f59a114fa0.compiled.messages",
-  type: "jsona",
-});
+const require = arg1;
+const dependencyMap = arg6;
+
+export const WebView = require("WebView").WebView;

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [1],
-  hash: "51c56027f271f175240f0fff23cdb627",
-  name: "img_account_sync_twitter_light_and_dark",
+  hash: "a7079fa45817ad0281dfe779b5383d9a",
+  name: "img_account_sync_playstation_light",
   type: "svg",
 });

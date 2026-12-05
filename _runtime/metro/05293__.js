@@ -1,53 +1,28 @@
 // _runtime/metro/05293__.js
-import _mod17 from "00017__.js";
-import _mod5294 from "05294__.js";
-import _mod5295 from "05295__.js";
+import c from "../05278_c.js";
+import _mod5291 from "05291__.js";
+import _slicedToArray from "00032__.js";
 
-function getInstalledNitro() {
-  return global.NitroModulesProxy;
+require = arg1;
+function getStringProperty(stringProperty, arg1) {
+  return stringProperty.stringProperty(arg1);
 }
-const TurboModuleRegistry = _mod17.TurboModuleRegistry;
-const installedNitro = getInstalledNitro();
-if (null != installedNitro) {
-  let installedNitro1 = installedNitro;
-  if (installedNitro.version !== _mod5294.version) {
-    const _Error2 = Error;
-    const version = installedNitro.version;
-    const _HermesInternal2 = HermesInternal;
-    const error = new Error(
-      "Nitro was installed twice: once with native version " +
-        version +
-        " and once with JS version " +
-        _mod5294.version +
-        ". This usually means react-native-nitro-modules exists multiple times in node_modules (e.g. in monorepos or double-linked setups).",
-    );
-    throw error;
-  }
-} else {
-  try {
-    const enforcing = TurboModuleRegistry.getEnforcing("NitroModules");
-    const installResult = enforcing.install();
-    if (null != installResult) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const error1 = new Error("Failed to install Nitro: " + installResult);
-      throw error1;
-    } else {
-      installedNitro1 = getInstalledNitro();
-      if (null == installedNitro1) {
-        const _Error3 = Error;
-        const error2 = new Error("NitroModules was installed, but `global.NitroModulesProxy` was null!");
-        const moduleNotFoundError = new _mod5295.ModuleNotFoundError(error2);
-        throw moduleNotFoundError;
+
+export function useRiveString(LVL, instance) {
+  const cResult = c.c(4);
+  [tmp3, tmp4, tmp5] = _mod5291.useRiveProperty(instance, LVL, getStringProperty);
+  if (cResult[0] === tmp5) {
+    if (cResult[1] === tmp4) {
+      if (cResult[2] === tmp3) {
+        let tmp6 = cResult[3];
       }
+      return tmp6;
     }
-  } catch (tmp13) {
-    const moduleNotFoundError1 = new tmp3(tmp[2]).ModuleNotFoundError(tmp13);
-    throw moduleNotFoundError1;
   }
-}
-
-export const NitroModules = installedNitro1;
-export function isRuntimeAlive() {
-  return null != globalThis.__nitroJsiCache && null != globalThis.__nitroDispatcher;
+  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
+  cResult[0] = tmp5;
+  cResult[1] = tmp4;
+  cResult[2] = tmp3;
+  cResult[3] = obj3;
+  tmp6 = obj3;
 }

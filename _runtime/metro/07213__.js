@@ -1,31 +1,17 @@
 // _runtime/metro/07213__.js
-
-export default function _objectWithoutPropertiesLoose(obj, arr) {
-  if (null == obj) {
-    return {};
+function _setPrototypeOf(arg0, arg1) {
+  if (Object.setPrototypeOf) {
+    const _Object = Object;
+    exports = setPrototypeOf.bind();
   } else {
-    obj = {};
-    for (const key10007 in arg0) {
-      hasOwnProperty = {}.hasOwnProperty;
-      let call = hasOwnProperty.call;
-      if (typeof call === "unknown") {
-        let hasOwnPropertyResult = hasOwnProperty(key10007);
-      } else {
-        hasOwnPropertyResult = call(arg0, key10007);
-      }
-      if (!hasOwnPropertyResult) {
-        continue;
-      } else {
-        if (-1 !== arg1.indexOf(key10007)) {
-          continue;
-        } else {
-          obj[key10007] = arg0[key10007];
-          continue;
-        }
-        continue;
-      }
-      continue;
-    }
-    return obj;
+    exports = (arg0, arg1) => {
+      arg0.__proto__ = arg1;
+      return arg0;
+    };
   }
+  module.exports = exports;
+  return exports(arg0, arg1);
 }
+let exports = _setPrototypeOf;
+
+export default _setPrototypeOf;

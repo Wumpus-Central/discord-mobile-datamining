@@ -1,83 +1,147 @@
 // _runtime/metro/07152__.js
-import _mod19 from "00019__.js";
-import _modDef38 from "00038__.js";
+import jsxProd from "../react/00021_jsxProd.js";
+import LegacyBaseButton from "../06966_LegacyBaseButton.js";
+import noop_mod from "00019__.js";
 
-const useMemo = _mod19.useMemo;
-
-export (index) => {
-  index = index.index;
-  const snapPoints = index.snapPoints;
-  const enableDynamicSizing = index.enableDynamicSizing;
-  const topInset = index.topInset;
-  const bottomInset = index.bottomInset;
-  items = [index, snapPoints, topInset, bottomInset, enableDynamicSizing];
-  topInset(() => {
-    if (snapPoints) {
-      value = snapPoints;
-      if ("get" in snapPoints) {
-        value = snapPoints.get();
+let noop = noop_mod;
+({ useCallback: c3, useMemo: closure_4, useRef: hasOwnProperty, memo } = noop);
+let noop = noop_mod;
+const jsx = jsxProd.jsx;
+const memoResult = memo(function BottomSheetHandleContainerComponent(simultaneousHandlers) {
+  simultaneousHandlers = simultaneousHandlers.simultaneousHandlers;
+  let DEFAULT_ENABLE_HANDLE_PANNING_GESTURE = simultaneousHandlers.enableHandlePanningGesture;
+  ({ animatedIndex, animatedPosition } = simultaneousHandlers);
+  if (DEFAULT_ENABLE_HANDLE_PANNING_GESTURE === undefined) {
+    DEFAULT_ENABLE_HANDLE_PANNING_GESTURE = simultaneousHandlers(handleHeight[2]).DEFAULT_ENABLE_HANDLE_PANNING_GESTURE;
+  }
+  handleHeight = simultaneousHandlers.handleHeight;
+  let handleComponent = simultaneousHandlers.handleComponent;
+  let failOffsetX;
+  ({ handleStyle, handleIndicatorStyle } = simultaneousHandlers);
+  const tmp3 = failOffsetX(null);
+  const bottomSheetInternal = simultaneousHandlers(handleHeight[3]).useBottomSheetInternal();
+  const activeOffsetX = bottomSheetInternal.activeOffsetX;
+  const activeOffsetY = bottomSheetInternal.activeOffsetY;
+  failOffsetX = bottomSheetInternal.failOffsetX;
+  const failOffsetY = bottomSheetInternal.failOffsetY;
+  const waitFor = bottomSheetInternal.waitFor;
+  const simultaneousHandlers2 = bottomSheetInternal.simultaneousHandlers;
+  const obj = simultaneousHandlers(handleHeight[3]);
+  const tmp4 = simultaneousHandlers;
+  const handlePanGestureHandler = simultaneousHandlers(handleHeight[3]).useBottomSheetGestureHandlers()
+    .handlePanGestureHandler;
+  items = [simultaneousHandlers2, simultaneousHandlers];
+  const tmp7 = activeOffsetY(() => {
+    items = [];
+    if (simultaneousHandlers) {
+      items.push(tmp);
+    }
+    if (simultaneousHandlers2) {
+      const _Array = Array;
+      const push = items.push;
+      if (Array.isArray(simultaneousHandlers2)) {
+        const items1 = [];
+        HermesBuiltin.arraySpread(simultaneousHandlers2, 0);
+        HermesBuiltin.apply(items1, items);
+      } else {
+        push(simultaneousHandlers2);
       }
-      items = value;
-    } else {
-      items = [];
     }
-    let tmp5 = items;
-    if (!items) {
-      tmp5 = enableDynamicSizing;
-    }
-    _modDef38(tmp5, "'snapPoints' was not provided! please provide at least one snap point.");
-    const mapped = items.map((item) => {
-      let parsed = item;
-      if (typeof item !== "number") {
-        const _Number = Number;
-        parsed = Number.parseInt(item.replace("%", ""), 10);
-      }
-      let tmp4 = parsed > 0;
-      if (!tmp4) {
-        tmp4 = parsed === index(enableDynamicSizing[2]).INITIAL_SNAP_POINT;
-      }
-      snapPoints(enableDynamicSizing[1])(tmp4, "Snap point '" + item + "' is invalid. if you want to allow user to close the sheet, Please use 'enablePanDownToClose' prop.");
-      const tmp3 = snapPoints(enableDynamicSizing[1]);
-    });
-    let tmp9 = "value" in items;
-    if (!tmp9) {
-      tmp9 = items.length > 0;
-    }
-    if (!tmp9) {
-      tmp9 = enableDynamicSizing;
-    }
-    _modDef38(tmp9, "'snapPoints' was provided with no points! please provide at least one snap point.");
-    let tmp13 = typeof index === "number";
-    const tmp2Result = _modDef38;
-    if (typeof index !== "number") {
-      tmp13 = undefined === index;
-    }
-    _modDef38(tmp13, "'index' was provided but with wrong type ! expected type is a number.");
-    let tmp16 = enableDynamicSizing;
-    const tmp2Result5 = _modDef38;
-    if (!enableDynamicSizing) {
-      tmp16 = typeof index !== "number";
-    }
-    if (!tmp16) {
-      let tmp17 = index >= -1;
-      if (tmp17) {
-        tmp17 = index <= items.length - 1;
-      }
-      tmp16 = tmp17;
-    }
-    _modDef38(tmp16, `'index' was provided but out of the provided snap points range! expected value to be between -1, ${arr.length - 1}`);
-    let tmp20 = typeof topInset === "number";
-    const tmp2Result6 = _modDef38;
-    if (typeof topInset !== "number") {
-      tmp20 = undefined === topInset;
-    }
-    _modDef38(tmp20, "'topInset' was provided but with wrong type ! expected type is a number.");
-    let tmp23 = typeof bottomInset === "number";
-    const tmp2Result7 = _modDef38;
-    if (typeof bottomInset !== "number") {
-      tmp23 = undefined === bottomInset;
-    }
-    _modDef38(tmp23, "'bottomInset' was provided but with wrong type ! expected type is a number.");
-    const tmp2Result8 = _modDef38;
+    return items;
   }, items);
-}
+  closure_10 = tmp7;
+  let items1 = [
+    activeOffsetX,
+    activeOffsetY,
+    DEFAULT_ENABLE_HANDLE_PANNING_GESTURE,
+    failOffsetX,
+    failOffsetY,
+    tmp7,
+    waitFor,
+    ,
+    ,
+    ,
+  ];
+  ({
+    handleOnChange: arr2[7],
+    handleOnEnd: arr2[8],
+    handleOnFinalize: arr2[9],
+    handleOnStart: arr2[10],
+  } = handlePanGestureHandler);
+  const items2 = [handleHeight];
+  const obj2 = simultaneousHandlers(handleHeight[3]);
+  const items3 = [handleHeight];
+  const tmp8 = activeOffsetY(() => {
+    const Gesture = LegacyBaseButton.Gesture;
+    const PanResult = Gesture.Pan();
+    const result = Gesture.Pan().enabled(DEFAULT_ENABLE_HANDLE_PANNING_GESTURE).shouldCancelWhenOutside(false);
+    const enabledResult = Gesture.Pan().enabled(DEFAULT_ENABLE_HANDLE_PANNING_GESTURE);
+    const runOnJSResult = result.runOnJS(false);
+    const onStartResult = result.runOnJS(false).onStart(handlePanGestureHandler.handleOnStart);
+    const onChangeResult = result
+      .runOnJS(false)
+      .onStart(handlePanGestureHandler.handleOnStart)
+      .onChange(handlePanGestureHandler.handleOnChange);
+    const onFinalizeResult = result
+      .runOnJS(false)
+      .onStart(handlePanGestureHandler.handleOnStart)
+      .onChange(handlePanGestureHandler.handleOnChange)
+      .onEnd(handlePanGestureHandler.handleOnEnd)
+      .onFinalize(handlePanGestureHandler.handleOnFinalize);
+    let result1 = onFinalizeResult;
+    if (waitFor) {
+      result1 = onFinalizeResult.requireExternalGestureToFail(tmp);
+    }
+    let result2 = result1;
+    if (closure_10) {
+      result2 = result1.simultaneousWithExternalGesture(tmp2);
+    }
+    let activeOffsetXResult = result2;
+    if (activeOffsetX) {
+      activeOffsetXResult = result2.activeOffsetX(tmp3);
+    }
+    let activeOffsetYResult = activeOffsetXResult;
+    if (activeOffsetY) {
+      activeOffsetYResult = activeOffsetXResult.activeOffsetY(tmp4);
+    }
+    let failOffsetXResult = activeOffsetYResult;
+    if (failOffsetX) {
+      failOffsetXResult = activeOffsetYResult.failOffsetX(tmp5);
+    }
+    let failOffsetYResult = failOffsetXResult;
+    if (failOffsetY) {
+      failOffsetYResult = failOffsetXResult.failOffsetY(tmp6);
+    }
+    return failOffsetYResult;
+  }, items1);
+  const tmp9 = activeOffsetX(function handleContainerLayout(nativeEvent) {
+    handleHeight.value = nativeEvent.nativeEvent.layout.height;
+  }, items2);
+  const tmp10 = activeOffsetX((height) => {
+    handleHeight.value = height.height;
+  }, items3);
+  const boundingClientRect = simultaneousHandlers(handleHeight[3]).useBoundingClientRect(tmp3, tmp10);
+  if (handleComponent == null) {
+    handleComponent = DEFAULT_ENABLE_HANDLE_PANNING_GESTURE(tmp5[5]);
+  }
+  const obj4 = { gesture: tmp8, children: null };
+  const obj3 = simultaneousHandlers(handleHeight[3]);
+  obj4.children = failOffsetY(
+    DEFAULT_ENABLE_HANDLE_PANNING_GESTURE(handleHeight[6]).View,
+    {
+      ref: tmp3,
+      onLayout: tmp9,
+      children: failOffsetY(handleComponent, {
+        animatedIndex,
+        animatedPosition,
+        style: handleStyle,
+        indicatorStyle: handleIndicatorStyle,
+      }),
+    },
+    "BottomSheetHandleContainer",
+  );
+  return failOffsetY(tmp4(handleHeight[4]).GestureDetector, obj4);
+});
+memoResult.displayName = "BottomSheetHandleContainer";
+
+export default memoResult;

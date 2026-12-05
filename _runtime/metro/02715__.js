@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy93YXRlcndoZWVscw==",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9yb29tcw==",
   scales: [1],
-  hash: "bf3dae3e7018d9744538590b9bcfddaf",
-  name: "da.messages.bf3dae3e7018d9744538590b9bcfddaf.compiled.messages",
+  hash: "e770f1ce4644c4c69498a06b8bbbda2b",
+  name: "bg.messages.e770f1ce4644c4c69498a06b8bbbda2b.compiled.messages",
   type: "jsona",
 });

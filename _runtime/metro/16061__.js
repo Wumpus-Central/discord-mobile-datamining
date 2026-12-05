@@ -1,6 +1,8 @@
 // _runtime/metro/16061__.js
+const require = globalThis.__r;
 
-export default Math.trunc ||
-  function trunc(arg0) {
-    return 0 < +arg0 ? floor : ceil(+arg0);
-  };
+const require = arg1;
+const dependencyMap = arg6;
+
+export const shouldPolyfill = require("16062__.js").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

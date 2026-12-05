@@ -1,12 +1,12 @@
 // _runtime/metro/08103__.js
+import _modDef8079 from "08079__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
-import noop from "00019__.js";
 
-const Defs = importDefault;
+const FeSpecularLighting = arg1;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -25,15 +25,14 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-const jsx = fn(21).jsx;
-class Defs {
+class FeSpecularLighting {
   constructor() {
     self = this;
-    tmp = c2(this, Defs);
+    tmp = c2(this, FeSpecularLighting);
     tmp2 = closure_4;
-    obj = closure_4(Defs);
+    obj = closure_4(FeSpecularLighting);
     tmp3 = closure_3;
-    if (closure_6()) {
+    if (hasOwnProperty()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -46,15 +45,18 @@ class Defs {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Defs, fn(19).Component);
+_inherits(FeSpecularLighting, _modDef8079);
 const entry = {
   key: "render",
   value: function render() {
-    return jsx(Defs(8104), { children: this.props.children });
+    const result = FeSpecularLighting(8056).warnUnimplementedFilter();
+    return null;
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Defs, items);
-importDefaultResultResult.displayName = "Defs";
+const importDefaultResultResult = _createClass(FeSpecularLighting, items);
+importDefaultResultResult.displayName = "FeSpecularLighting";
+const merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
+importDefaultResultResult.defaultProps = {};
 
 export default importDefaultResultResult;

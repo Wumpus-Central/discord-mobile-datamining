@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [1],
-  hash: "98be8451aca35f74c79e6384bee97580",
-  name: "img_account_sync_steam_light",
+  hash: "5d0fc8ffcdec42d0b7247a83095dc9f2",
+  name: "img_account_sync_xbox_white",
   type: "svg",
 });

@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 255,
-  height: 255,
+  width: 256,
+  height: 256,
   scales: [1],
-  hash: "0351fb913e7f70cdcd36a98d12d92c64",
-  name: "img_account_sync_xbox_white",
+  hash: "8fce658b14b12e381e1ecc554a57f171",
+  name: "img_roblox_white",
   type: "png",
 });

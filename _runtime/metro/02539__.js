@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/checkout/messages",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9naWZ0X2NhcmRzL21lc3NhZ2Vz",
   scales: [1],
-  hash: "a83fb904e779a60c2ec914dce0aadece",
-  name: "Checkout.compiled.messages",
+  hash: "a521d7802423fae8efaefb2bcce6316e",
+  name: "th.messages.a521d7802423fae8efaefb2bcce6316e.compiled.messages",
   type: "jsona",
 });

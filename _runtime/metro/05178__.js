@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/burst_reactions",
+  httpServerLocation: "/assets/images/burst_reactions/mobile",
   scales: [1],
-  hash: "38bce15b1dcb829452963c78c1d37389",
-  name: "BurstReaction_BlastOff_v04",
+  hash: "f40a3313e91a5c2db08dc31bc8a58922",
+  name: "SuperReactions_Mobile_Spotlight_v1",
   type: "lottiejson",
 });

@@ -1,13 +1,5 @@
 // _runtime/metro/10613__.js
-import registerAsset from "01119__.js";
+import baseRest from "../07930_baseRest.js";
+import baseDelay from "../10614_baseDelay.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/auth",
-  width: 100,
-  height: 100,
-  scales: [1],
-  hash: "2466a8cae3eebcc6d13072f6ff1957c4",
-  name: "img-auth-qrcode-overlay",
-  type: "png",
-});
+export default baseRest((arg0, arg1) => baseDelay(arg0, 1, arg1));

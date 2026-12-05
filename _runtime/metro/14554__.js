@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "6745fd4fca483fd68a467a63f7379a27",
-  name: "ic_volume_mute",
+  hash: "76ffb1082b31aab78c81ab7517722ab5",
+  name: "ic_volume_locked",
   type: "png",
 });

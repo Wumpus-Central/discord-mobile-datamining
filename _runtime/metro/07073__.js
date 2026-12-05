@@ -1,12 +1,18 @@
 // _runtime/metro/07073__.js
-import RNGestureHandlerModuleDefault from "../07022_RNGestureHandlerModule.js";
+import noop from "00019__.js";
 
-importDefault = arg2;
-const dependencyMap = arg6;
+const jsx = fn(21).jsx;
 
-export function getModuleId() {
-  if (moduleId == null) {
-    moduleId = RNGestureHandlerModuleDefault.getModuleId();
-  }
-  return moduleId;
+export default function _default(simultaneousWith) {
+  const merged = Object.assign(simultaneousWith);
+  return jsx(
+    importDefault(
+      null != simultaneousWith.simultaneousWith ||
+        null != simultaneousWith.requireToFail ||
+        null != simultaneousWith.block
+        ? 7074
+        : 7085,
+    ),
+    {},
+  );
 }

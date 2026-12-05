@@ -235,7 +235,7 @@ let closure_6 = async function _instrumentAsyncIterableStream(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -264,9 +264,9 @@ let closure_6 = async function _instrumentAsyncIterableStream(arg0) {
                 responseId: "",
                 responseModel: "",
                 promptTokens: "isArray",
-                completionTokens: "assign",
-                cacheCreationInputTokens: "String",
-                cacheReadInputTokens: "getGuild",
+                completionTokens: "backgroundColor",
+                cacheCreationInputTokens: "source",
+                cacheReadInputTokens: "Math",
                 toolCalls: [],
                 activeToolBlocks: {},
               };
@@ -481,7 +481,7 @@ let closure_6 = async function _instrumentAsyncIterableStream(arg0) {
                 }
                 closure_136_0.end();
                 c12 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             break;
@@ -1173,9 +1173,9 @@ export function instrumentMessageStream(applyResult, arg1, flag) {
     responseId: "",
     responseModel: "",
     promptTokens: "isArray",
-    completionTokens: "assign",
-    cacheCreationInputTokens: "String",
-    cacheReadInputTokens: "getGuild",
+    completionTokens: "backgroundColor",
+    cacheCreationInputTokens: "source",
+    cacheReadInputTokens: "Math",
     toolCalls: [],
     activeToolBlocks: {},
   };

@@ -1,24 +1,18 @@
 // _runtime/metro/07048__.js
 import noop from "00019__.js";
 
-let tmp3 = typeof window === "undefined";
-if (typeof window !== "undefined") {
-  const _window2 = window;
-  tmp3 = undefined === window.document;
+const use = noop.use;
+const context = noop.createContext(null);
+
+export const InterceptingDetectorMode = {
+  DEFAULT: 0,
+  [0]: "DEFAULT",
+  ANIMATED: 1,
+  [1]: "ANIMATED",
+  REANIMATED: 2,
+  [2]: "REANIMATED",
+};
+export const InterceptingDetectorContext = context;
+export function useInterceptingDetectorContext() {
+  return use(context);
 }
-if (!tmp3) {
-  const _window = window;
-  tmp3 = undefined === window.document.createElement;
-}
-let tmp4 = typeof navigator !== "undefined";
-if (typeof navigator !== "undefined") {
-  const _navigator = navigator;
-  tmp4 = "ReactNative" === navigator.product;
-}
-if (tmp3) {
-  if (!tmp4) {
-    let useLayoutEffect = noop.useEffect;
-  }
-  exports.useIsomorphicLayoutEffect = useLayoutEffect;
-}
-useLayoutEffect = noop.useLayoutEffect;

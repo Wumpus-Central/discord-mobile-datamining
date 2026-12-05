@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk",
+  httpServerLocation: "/assets/modules/premium/file_upload",
   scales: [1],
-  hash: "4aa88b11f4e385beeb0a8f908b807819",
-  name: "bg.messages.4aa88b11f4e385beeb0a8f908b807819.compiled.messages",
+  hash: "b21c62c69f9c9a32bba1f84b5cff136f",
+  name: "NitroFileUpload.compiled.messages",
   type: "jsona",
 });

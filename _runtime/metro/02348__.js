@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/global_discovery/games",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=",
   scales: [1],
-  hash: "536e3eff472bfd62e04d8cb79d16886c",
-  name: "GlobalDiscoveryGames.compiled.messages",
+  hash: "1203ab6c672af7997b97b806accfccfd",
+  name: "zh-CN.messages.1203ab6c672af7997b97b806accfccfd.compiled.messages",
   type: "jsona",
 });

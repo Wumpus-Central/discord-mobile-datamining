@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "38e1b93a52067f9cce24c90cbb1af007",
-  name: "StageIcon",
+  hash: "4f2842b39c98933e8b7bea806132028f",
+  name: "ForumLockIcon",
   type: "png",
 });

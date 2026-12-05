@@ -1,2 +1,3 @@
 // _runtime/metro/05229__.js
-export * from "module_5230";
+
+export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";

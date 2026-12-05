@@ -1,37 +1,13 @@
 // _runtime/metro/18662__.js
-import module_18375_mod from "18375__.js";
-import _typeof_mod from "18376__.js";
-import requiredArgs_mod from "../18377_requiredArgs.js";
+import registerAsset from "01119__.js";
 
-let module_18375 = module_18375_mod;
-if (!module_18375) {
-  const obj = { default: module_18375 };
-  let tmp3 = obj;
-} else {
-  tmp3 = module_18375;
-}
-module_18375 = tmp3;
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj2 = { default: _typeof };
-  let tmp5 = obj2;
-} else {
-  tmp5 = _typeof;
-}
-_typeof = tmp5;
-let requiredArgs = requiredArgs_mod;
-if (!requiredArgs) {
-  const obj3 = { default: requiredArgs };
-  let tmp7 = obj3;
-} else {
-  tmp7 = requiredArgs;
-}
-requiredArgs = tmp7;
-
-export default function setMilliseconds(module_18375, arg1) {
-  requiredArgs.default(2, arguments);
-  const defaultResult1 = _typeof.default(module_18375);
-  defaultResult1.setMilliseconds(module_18375.default(arg1));
-  return defaultResult1;
-};
-export default exports.default;
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/notifications/images",
+  width: 24,
+  height: 24,
+  scales: [1],
+  hash: "0ca8431ba26e114a3e93aa8dc5cdf521",
+  name: "ic_bell_on",
+  type: "png",
+});

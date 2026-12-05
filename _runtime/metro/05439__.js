@@ -1,16 +1,22 @@
 // _runtime/metro/05439__.js
-import _mod5440 from "05440__.js";
 
-export default function toInteger(arg0) {
-  const tmp = _mod5440(arg0);
-  const result = tmp % 1;
-  let num = 0;
-  if (tmp == tmp) {
-    let diff = tmp;
-    if (result) {
-      diff = tmp - result;
-    }
-    num = diff;
+export default function initCloneArray(arg0) {
+  length = arg0.length;
+  const constructor = new arg0.constructor(length);
+  if (length) {
+    length = typeof arg0[0] === "string";
   }
-  return num;
+  if (!length) {
+    if (length) {
+      ({ index: tmp.index, input: tmp.input } = arg0);
+    }
+    return constructor;
+  } else {
+    const call = hasOwnProperty.call;
+    if (typeof call === "unknown") {
+      let callResult = hasOwnProperty("index");
+    } else {
+      callResult = call(arg0, "index");
+    }
+  }
 }

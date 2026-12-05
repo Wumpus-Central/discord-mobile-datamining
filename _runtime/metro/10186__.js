@@ -1,13 +1,31 @@
 // _runtime/metro/10186__.js
-import registerAsset from "01119__.js";
+const require = globalThis.__r;
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 51,
-  height: 36,
-  scales: [2, 3],
-  hash: "d8a20104f4217083a13e0ca284c4bad2",
-  name: "img_premium_resubscribe_mobile",
-  type: "png",
-});
+for (const key10013 in require("10187__.js")) {
+  arg5[key10013] = require("10187__.js")[key10013];
+  continue;
+}
+for (const key10017 in require("ReplacementModesAndroid")) {
+  arg5[key10017] = require("ReplacementModesAndroid")[key10017];
+  continue;
+}
+for (const key10021 in require("purchaseUpdatedListener")) {
+  arg5[key10021] = require("purchaseUpdatedListener")[key10021];
+  continue;
+}
+for (const key10025 in require("10201__.js")) {
+  arg5[key10025] = require("10201__.js")[key10025];
+  continue;
+}
+for (const key10029 in require("10202__.js")) {
+  arg5[key10029] = require("10202__.js")[key10029];
+  continue;
+}
+for (const key10033 in require("PurchaseError")) {
+  arg5[key10033] = require("PurchaseError")[key10033];
+  continue;
+}
+for (const key10037 in require("10203__.js")) {
+  arg5[key10037] = require("10203__.js")[key10037];
+  continue;
+}

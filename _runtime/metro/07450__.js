@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [1],
-  hash: "a5aa4e98136aaaae712a29ded608e4e5",
-  name: "img_account_sync_twitch_light_and_dark",
+  hash: "1fb128da69fdf1c55ef0fbbe555babd7",
+  name: "img_account_sync_league_of_legends_white",
   type: "svg",
 });

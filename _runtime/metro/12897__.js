@@ -3,11 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/empties",
-  width: 128,
-  height: 128,
-  scales: [2, 3],
-  hash: "9ff456ebf382686451302de41b55fa97",
-  name: "app_dock_no_permissions_dark",
-  type: "png",
+  httpServerLocation: "/assets/modules/app_launcher/native/images",
+  scales: [1],
+  hash: "5b7d7f2a4c24592fc279d18960c89be3",
+  name: "onboarding_trinkets",
+  type: "lottiejson",
 });

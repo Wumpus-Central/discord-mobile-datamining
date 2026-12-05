@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/timestamp_autocomplete",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hZHM=",
   scales: [1],
-  hash: "f6764f9143f26dbf4c1d107fd40d88f9",
-  name: "TimestampEditor.compiled.messages",
+  hash: "638fd41af24dd3ae1f4dbd0fbf524184",
+  name: "zh-CN.messages.638fd41af24dd3ae1f4dbd0fbf524184.compiled.messages",
   type: "jsona",
 });

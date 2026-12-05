@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/premium/native/images/perks",
+  width: 300,
+  height: 175,
   scales: [2, 3],
-  hash: "367021fc812df044b1b4d5405a1e12c2",
-  name: "CircleQuestionIcon-primary",
+  hash: "69d07b73ba14be901804955fa84a0ead",
+  name: "grey_badge",
   type: "png",
 });

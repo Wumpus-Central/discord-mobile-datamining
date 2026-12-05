@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "c5c262e40462204afd9dba1d0529e9ea",
-  name: "AttachmentIcon",
+  hash: "937f702558598af89216deffe77af9d7",
+  name: "CalendarPlusIcon",
   type: "png",
 });

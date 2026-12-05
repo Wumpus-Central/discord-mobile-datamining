@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/perks",
+  width: 34,
+  height: 34,
   scales: [2, 3],
-  hash: "928ec3b0cfa6ddcb7b852c71960488c7",
-  name: "Share",
+  hash: "36d299b9a20b89def78675ec02a95049",
+  name: "badge_2",
   type: "png",
 });

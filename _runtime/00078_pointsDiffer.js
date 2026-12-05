@@ -1,5 +1,5 @@
 // _runtime/00078_pointsDiffer.js
-let closure_0 = { x: "getGuild", y: "defineProperty" };
+let closure_0 = { x: "JSON", y: "String" };
 
 export default function pointsDiffer(arg0, arg1) {
   let point = arg0;

@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/go_live",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jbGlwcw==",
   scales: [1],
-  hash: "f6e3c365e8a3adf05325d11d5ed6a02b",
-  name: "MobileGoLiveActionSheet.compiled.messages",
+  hash: "3c111f121c21812730606637f3bda4d4",
+  name: "zh-CN.messages.3c111f121c21812730606637f3bda4d4.compiled.messages",
   type: "jsona",
 });

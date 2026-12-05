@@ -1,14 +1,13 @@
 // _runtime/metro/08107__.js
-import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import _modDef8108 from "08108__.js";
-import _modDef8110 from "08110__.js";
+import _modDef8064 from "08064__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
+import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const FeBlend = fn;
+const Filter = importDefault;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -27,16 +26,15 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-_possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeBlend {
+class Filter {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeBlend);
-    tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeBlend);
-    tmp3 = closure_4;
-    if (metroImportDefault()) {
+    tmp = c2(this, Filter);
+    tmp2 = closure_4;
+    obj = closure_4(Filter);
+    tmp3 = closure_3;
+    if (closure_6()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -49,36 +47,45 @@ class FeBlend {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeBlend, _modDef8110);
+_inherits(Filter, _modDef8064);
 const entry = {
   key: "render",
   value: function render() {
     const self = this;
+    const props = this.props;
+    const size = {
+      name: props.id,
+      x: props.x,
+      y: props.y,
+      width: props.width,
+      height: props.height,
+      filterUnits: props.filterUnits,
+      primitiveUnits: props.primitiveUnits,
+    };
     const obj = {
       ref(arg0) {
         return self.refMethod(arg0);
       },
     };
-    const merged = Object.assign(FeBlend(8109).extractFilter(this.props));
-    const obj2 = FeBlend(8109);
-    const merged1 = Object.assign(FeBlend(8109).extractIn(this.props));
-    const obj3 = FeBlend(8109);
-    const merged2 = Object.assign(FeBlend(8109).extractFeBlend(this.props));
-    return (
-      <tmp
-        ref={function ref(arg0) {
-          return self.refMethod(arg0);
-        }}
-      />
-    );
+    const merged = Object.assign(size);
+    obj.children = this.props.children;
+    return jsx(Filter(8108), {
+      ref(arg0) {
+        return self.refMethod(arg0);
+      },
+    });
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeBlend, items);
-importDefaultResultResult.displayName = "FeBlend";
-let obj = {};
-let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-obj.mode = "normal";
-importDefaultResultResult.defaultProps = obj;
+const importDefaultResultResult = _createClass(Filter, items);
+importDefaultResultResult.displayName = "Filter";
+importDefaultResultResult.defaultProps = {
+  x: "-10%",
+  y: "-10%",
+  width: "120%",
+  height: "120%",
+  filterUnits: "objectBoundingBox",
+  primitiveUnits: "userSpaceOnUse",
+};
 
 export default importDefaultResultResult;

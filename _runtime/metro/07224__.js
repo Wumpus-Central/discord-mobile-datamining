@@ -1,31 +1,54 @@
 // _runtime/metro/07224__.js
-import _mod7225 from "07225__.js";
-import _slicedToArray from "07206__.js";
+import _slicedToArray from "07179__.js";
 
-require = fn;
 const noop = fn(19);
-({ useState: c3, useCallback: closure_4 } = noop);
+({ useCallback: c2, useEffect: c3, useState: closure_4 } = noop);
 
-export function useLayoutState(arg0) {
-  const tmp = _slicedToArray(React3(arg0), 2);
-  closure_0 = tmp[1];
-  const recyclerViewContext = _mod7225.useRecyclerViewContext();
-  items = [tmp[0]];
-  const items1 = [recyclerViewContext];
-  items[1] = React4((arg0, arg1) => {
-    closure_0 = arg0;
-    closure_0((arg0) => {
-      let tmpResult = closure_0;
-      if (typeof closure_0 === "function") {
-        tmpResult = tmp(arg0);
-      }
-      return tmpResult;
-    });
-    if (!arg1) {
-      if (recyclerViewContext != null) {
-        recyclerViewContext.layout();
-      }
-    }
+export function useUnmountAwareTimeout() {
+  const first = _slicedToArray(
+    closure_4(() => new Set()),
+    1,
+  )[0];
+  items = [first];
+  closure_3(
+    () => () => {
+      const item = set.forEach((item) => closure_1_0.clearTimeout(item));
+      set.clear();
+    },
+    items,
+  );
+  const obj = { setTimeout: null };
+  const items1 = [first];
+  obj.setTimeout = closure_2((arg0, arg1) => {
+    const timerId = first.setTimeout(() => {
+      first.delete(timerId);
+      closure_0();
+    }, arg1);
+    arg0.add(timerId);
   }, items1);
-  return items;
+  return obj;
+}
+export function useUnmountAwareAnimationFrame() {
+  const first = _slicedToArray(
+    closure_4(() => new Set()),
+    1,
+  )[0];
+  items = [first];
+  closure_3(
+    () => () => {
+      const item = set.forEach((item) => cancelAnimationFrame(item));
+      set.clear();
+    },
+    items,
+  );
+  const obj = { requestAnimationFrame: null };
+  const items1 = [first];
+  obj.requestAnimationFrame = closure_2((arg0) => {
+    const animationFrame = first.requestAnimationFrame((arg0) => {
+      first.delete(animationFrame);
+      closure_0(arg0);
+    });
+    arg0.add(animationFrame);
+  }, items1);
+  return obj;
 }

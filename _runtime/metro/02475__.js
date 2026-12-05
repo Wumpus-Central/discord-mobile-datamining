@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/virtual_currency/messages",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vcmJfdm9pZA==",
   scales: [1],
-  hash: "233b91ffe447b762981f264184f6c260",
-  name: "OrbWallet.compiled.messages",
+  hash: "cb1374e1515ed8bf42111192bea43896",
+  name: "zh-CN.messages.cb1374e1515ed8bf42111192bea43896.compiled.messages",
   type: "jsona",
 });

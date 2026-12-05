@@ -1,9 +1,4 @@
 // _runtime/metro/07166__.js
-import _mod17 from "00017__.js";
+import BottomSheetRefreshControlAndroidDefault from "../07167_BottomSheetRefreshControlAndroid.js";
 
-const StyleSheet = _mod17.StyleSheet;
-
-export const styles = StyleSheet.create({
-  container: StyleSheet.absoluteFillObject,
-  background: { backgroundColor: "white", borderRadius: 15 },
-});
+export default BottomSheetRefreshControlAndroidDefault;

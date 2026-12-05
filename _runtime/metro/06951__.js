@@ -1,13 +1,7 @@
 // _runtime/metro/06951__.js
-import registerAsset from "01119__.js";
+import _mod19 from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "737159bf8222c1bab03c6bbf25897f2f",
-  name: "CircleXIcon-primary",
-  type: "png",
-});
+const context = _mod19.createContext(null);
+
+export const BottomSheetModalContext = context;
+export const BottomSheetModalProvider = context.Provider;

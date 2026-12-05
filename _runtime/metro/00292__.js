@@ -305,7 +305,7 @@ const items = [
         },
       };
       if (obj3.shouldPressibilityUseW3CPointerEventsForHover()) {
-        const obj4 = { onPointerEnter: "getGuild", onPointerLeave: "defineProperty" };
+        const obj4 = { onPointerEnter: "JSON", onPointerLeave: "String" };
         const _config = this._config;
         const onHoverIn = _config.onHoverIn;
         const onHoverOut = _config.onHoverOut;

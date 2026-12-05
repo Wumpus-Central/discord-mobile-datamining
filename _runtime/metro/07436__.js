@@ -3,9 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_onboarding/native/animations",
+  httpServerLocation: "/assets/images/platforms",
+  width: 24,
+  height: 24,
   scales: [1],
-  hash: "a2c13af4842f96250b032b9ee6a721c3",
-  name: "landing",
-  type: "lottiejson",
+  hash: "2d01fd6a79903d212a518ef988c2dc7f",
+  name: "img_account_sync_bluesky_white",
+  type: "svg",
 });

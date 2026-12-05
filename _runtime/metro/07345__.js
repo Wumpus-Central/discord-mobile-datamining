@@ -1,19 +1,16 @@
 // _runtime/metro/07345__.js
-import LegacyBaseButton from "../06993_LegacyBaseButton.js";
-import GestureHandlerRefContext from "../07346_GestureHandlerRefContext.js";
+import CardAnimationContext from "../07339_CardAnimationContext.js";
 import noop from "00019__.js";
 
-require = fn;
-const jsx = fn(21).jsx;
+require = arg1;
 
-export function PanGestureHandler(arg0) {
-  const ref = noop.useRef(null);
-  const obj = { value: ref, children: null };
-  const obj2 = {};
-  const merged = Object.assign(arg0);
-  obj2.ref = ref;
-  obj.children = jsx(LegacyBaseButton.PanGestureHandler, {});
-  return jsx(GestureHandlerRefContext.GestureHandlerRefContext.Provider, { value: ref, children: null });
+export function useCardAnimation() {
+  const context = noop.useContext(CardAnimationContext.CardAnimationContext);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find values for card animation. Are you inside a screen in Stack?");
+    throw error;
+  } else {
+    return context;
+  }
 }
-export const GestureHandlerRootView = fn(6993).GestureHandlerRootView;
-export const GestureState = fn(6993).State;

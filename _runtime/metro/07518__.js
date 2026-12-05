@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "269225999db4429a7f3e74da6725c7b9",
-  name: "img_account_sync_playstation_white",
+  hash: "c79a547370020e3c89b0c02086f0c3fe",
+  name: "img_account_sync_tiktok_dark",
   type: "png",
 });

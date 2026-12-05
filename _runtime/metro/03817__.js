@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/premium_group",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
-  hash: "464f3028b6ac32042b9c35554b78d2f1",
-  name: "PremiumGroup.compiled.messages",
+  hash: "b01c572215a57a27af5c036ab3ebdfcd",
+  name: "zh-CN.messages.b01c572215a57a27af5c036ab3ebdfcd.compiled.messages",
   type: "jsona",
 });

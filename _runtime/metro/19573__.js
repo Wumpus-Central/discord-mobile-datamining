@@ -1,13 +1,16 @@
 // _runtime/metro/19573__.js
-import registerAsset from "01119__.js";
+import _mod8008 from "08008__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "1785b591bc534f1d0463ddef745bdb5c",
-  name: "CalendarMinusIcon",
-  type: "png",
-});
+export default _mod8008(
+  (arg0, arg1, arg2) => {
+    let num = 1;
+    if (arg2) {
+      num = 0;
+    }
+    arg0[num].push(arg1);
+  },
+  () => {
+    items = [[], []];
+    return items;
+  },
+);

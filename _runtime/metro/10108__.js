@@ -1,31 +1,13 @@
 // _runtime/metro/10108__.js
-const require = globalThis.__r;
+import registerAsset from "01119__.js";
 
-for (const key10013 in require("10109__.js")) {
-  arg5[key10013] = require("10109__.js")[key10013];
-  continue;
-}
-for (const key10017 in require("ReplacementModesAndroid")) {
-  arg5[key10017] = require("ReplacementModesAndroid")[key10017];
-  continue;
-}
-for (const key10021 in require("purchaseUpdatedListener")) {
-  arg5[key10021] = require("purchaseUpdatedListener")[key10021];
-  continue;
-}
-for (const key10025 in require("10123__.js")) {
-  arg5[key10025] = require("10123__.js")[key10025];
-  continue;
-}
-for (const key10029 in require("10124__.js")) {
-  arg5[key10029] = require("10124__.js")[key10029];
-  continue;
-}
-for (const key10033 in require("PurchaseError")) {
-  arg5[key10033] = require("PurchaseError")[key10033];
-  continue;
-}
-for (const key10037 in require("10125__.js")) {
-  arg5[key10037] = require("10125__.js")[key10037];
-  continue;
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
+  width: 58,
+  height: 10,
+  scales: [1],
+  hash: "1533a367e393d67870a037175a9f83d1",
+  name: "img_logo_bundle_horizontal",
+  type: "png",
+});

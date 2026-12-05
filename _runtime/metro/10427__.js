@@ -1,11 +1,15 @@
 // _runtime/metro/10427__.js
-import registerAsset from "01119__.js";
+import _mod19 from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest",
-  scales: [1],
-  hash: "1544f0c7c52bc2fc38b95f623748782c",
-  name: "chest-idle",
-  type: "lottiejson",
-});
+const useEffect = _mod19.useEffect;
+
+export (arg0, options) => {
+  closure_0 = arg0;
+  const enabled = options.enabled;
+  items = [enabled, arg0];
+  useEffect(() => {
+    if (undefined !== enabled) {
+      closure_0.enabled(tmp);
+    }
+  }, items);
+}

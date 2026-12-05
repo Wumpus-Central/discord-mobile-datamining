@@ -1,13 +1,7 @@
 // _runtime/metro/15874__.js
-import registerAsset from "01119__.js";
+import _mod15872 from "15872__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/status",
-  width: 36,
-  height: 24,
-  scales: [2, 3],
-  hash: "48a492306912f6e40271e3f606596ed0",
-  name: "StatusVROnline",
-  type: "png",
-});
+export default (arr, arg1) => {
+  closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod15872(arg1, arg0, closure_0));
+};

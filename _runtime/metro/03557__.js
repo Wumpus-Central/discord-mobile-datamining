@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/voice_panel/native/dock",
+  httpServerLocation: "/assets/modules/checkpoint",
   scales: [1],
-  hash: "d24bba461b937c817a1f5469143e0980",
-  name: "VoicePanelDock.compiled.messages",
+  hash: "3c3fa8df0626d171296666f2bba2b57f",
+  name: "Checkpoint.compiled.messages",
   type: "jsona",
 });

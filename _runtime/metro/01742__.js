@@ -469,7 +469,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "getGuild", contentType: "defineProperty" };
+              obj2 = { data: "JSON", contentType: "String" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

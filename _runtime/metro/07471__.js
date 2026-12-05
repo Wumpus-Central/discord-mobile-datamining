@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "353a91a70e129c6496d346cd0dd42f3d",
-  name: "img_account_sync_skype_white",
-  type: "png",
+  hash: "11d22afa82357c17306bb835b9fe7074",
+  name: "img_account_sync_x_dark",
+  type: "svg",
 });

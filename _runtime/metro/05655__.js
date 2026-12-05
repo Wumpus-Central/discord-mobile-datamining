@@ -1,18 +1,13 @@
 // _runtime/metro/05655__.js
-import PATTERN_CHARS_mod from "../05656_PATTERN_CHARS.js";
+import noop from "00019__.js";
 
-const obj = { success: null, error: null, warning: null, heartbeat: null, tripleClick: null, notification: null };
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.success = PATTERN_CHARS.pattern("oO.O");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.error = PATTERN_CHARS.pattern("OO.OO");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.warning = PATTERN_CHARS.pattern("O.O");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.heartbeat = PATTERN_CHARS.pattern("oO--oO");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.tripleClick = PATTERN_CHARS.pattern("o.o.o");
-let PATTERN_CHARS = PATTERN_CHARS_mod;
-obj.notification = PATTERN_CHARS.pattern("o-O=o");
+({ useEffect: closure_0, useRef: closure_1 } = noop);
 
-export const Patterns = obj;
+export function usePrevious(current) {
+  const tmp = duration(undefined);
+  closure_1 = tmp;
+  React(() => {
+    closure_1.current = current;
+  });
+  return tmp.current;
+}

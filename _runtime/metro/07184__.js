@@ -1,4 +1,8 @@
 // _runtime/metro/07184__.js
-import _modDef7185 from "07185__.js";
 
-export default _modDef7185;
+export default function _nonIterableRest() {
+  const typeError = new TypeError(
+    "Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.",
+  );
+  throw typeError;
+}

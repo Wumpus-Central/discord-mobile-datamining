@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "ec58bf96c6588d5215316bd58185df8c",
-  name: "HashmarkIcon",
-  type: "png",
+  httpServerLocation: "/assets/modules/mfa/native/images",
+  width: 762,
+  height: 525,
+  scales: [1],
+  hash: "b69fc6a5d63e56edc7ec5a1e4af96c20",
+  name: "img_register_header",
+  type: "webp",
 });

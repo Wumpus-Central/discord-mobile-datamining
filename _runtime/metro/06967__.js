@@ -1,4 +1,9 @@
 // _runtime/metro/06967__.js
-import BottomSheetDefault from "../06968_BottomSheet.js";
+import _mod6968 from "06968__.js";
 
-export default BottomSheetDefault;
+require = arg1;
+const dependencyMap = arg6;
+
+export function initialize() {
+  _mod6968.startListening();
+}
