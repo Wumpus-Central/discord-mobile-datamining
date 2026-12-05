@@ -1,14 +1,21 @@
 // === Module 16036: ? ===
 
 // Module 16036
-import _mod16037 from "module_16037" /* 16037 */;
+import _mod16026 from "module_16026" /* 16026 */;
+import BestAvailableLocale from "BestAvailableLocale" /* 16029 */;
 
+require = arg1;
+const dependencyMap = arg6;
 
-export default (obj) => {
-  if (typeof obj === "object") {
-    let tmp2 = null !== obj;
-  } else {
-    tmp2 = _mod16037(obj);
+export function LookupSupportedLocales(arg0, arg1) {
+  items = [];
+  for (let num = 0; num < arg1.length; num = num + 1) {
+    let str = arg1[num];
+    let replaced = str.replace(_mod16026.UNICODE_EXTENSION_SEQUENCE_REGEX, "");
+    let BestAvailableLocaleResult = BestAvailableLocale.BestAvailableLocale(arg0, replaced);
+    if (BestAvailableLocaleResult) {
+      let arr = items.push(BestAvailableLocaleResult);
+    }
   }
-  return tmp2;
-};
+  return items;
+}

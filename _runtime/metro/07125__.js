@@ -1,206 +1,85 @@
 // === Module 7125: ? ===
 
 // Module 7125
-import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _classCallCheck_mod from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _get from "_get" /* 96 */;
-import _inherits from "_inherits" /* 98 */;
+import _mod19 from "module_19" /* 19 */;
+import _modDef38 from "module_38" /* 38 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
-}
-let _classCallCheck = _classCallCheck_mod;
-_possibleConstructorReturnDefault;
-let items = [{ code: "(function changeEventCalculator_Pnpm_panGestureTs1(current,previous){let changePayload;if(previous===undefined){changePayload={changeX:current.translationX,changeY:current.translationY};}else{changePayload={changeX:current.translationX-previous.translationX,changeY:current.translationY-previous.translationY};}return{...current,...changePayload};})" }];
-[tmp4] = items;
-function changeEventCalculator(translationX, translationX2) {
-  if (undefined === translationX2) {
-    ({ translationX: obj2.changeX, translationY: obj2.changeY } = translationX);
-    let obj = { changeX: null, changeY: null };
-    const obj3 = { changeX: null, changeY: null };
-  } else {
-    obj = { changeX: translationX.translationX - translationX2.translationX, changeY: translationX.translationY - translationX2.translationY };
-  }
-  const merged = Object.assign(translationX);
-  const merged1 = Object.assign(obj);
-  return {};
-}
-changeEventCalculator.__workletHash = 9504511538526;
-changeEventCalculator.__initData = tmp4;
-class PanGesture {
-  constructor() {
-    self = this;
-    tmp = closure_0(this, PanGesture);
-    tmp2 = c2;
-    obj = c2(PanGesture);
-    tmp3 = closure_1;
-    if (closure_4()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, undefined);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    tmp3Result.config = {};
-    tmp3Result.handlerName = "PanGestureHandler";
-    return tmp3Result;
-  }
-}
-_classCallCheck = PanGesture;
-_inherits(PanGesture, fn(7013).ContinousBaseGesture);
-const entry = {
-  key: "activeOffsetY",
-  value: function activeOffsetY(items23) {
-    const self = this;
-    if (Array.isArray(items23)) {
-      [self.config.activeOffsetYStart, self.config.activeOffsetYEnd] = items23;
-    } else if (items23 < 0) {
-      self.config.activeOffsetYStart = items23;
-    } else {
-      self.config.activeOffsetYEnd = items23;
-    }
-    return self;
-  }
-};
-const items1 = [
-  entry,
-  {
-    key: "activeOffsetX",
-    value: function activeOffsetX(items18) {
-      const self = this;
-      if (Array.isArray(items18)) {
-        [self.config.activeOffsetXStart, self.config.activeOffsetXEnd] = items18;
-      } else if (items18 < 0) {
-        self.config.activeOffsetXStart = items18;
-      } else {
-        self.config.activeOffsetXEnd = items18;
-      }
-      return self;
-    }
-  },
-  {
-    key: "failOffsetY",
-    value: function failOffsetY(GestureDetector) {
-      const self = this;
-      if (Array.isArray(GestureDetector)) {
-        [self.config.failOffsetYStart, self.config.failOffsetYEnd] = GestureDetector;
-      } else if (GestureDetector < 0) {
-        self.config.failOffsetYStart = GestureDetector;
-      } else {
-        self.config.failOffsetYEnd = GestureDetector;
-      }
-      return self;
-    }
-  },
-  {
-    key: "failOffsetX",
-    value: function failOffsetX(items) {
-      const self = this;
-      if (Array.isArray(items)) {
-        [self.config.failOffsetXStart, self.config.failOffsetXEnd] = items;
-      } else if (items < 0) {
-        self.config.failOffsetXStart = items;
-      } else {
-        self.config.failOffsetXEnd = items;
-      }
-      return self;
-    }
-  },
-  {
-    key: "minPointers",
-    value: function minPointers(minPointers) {
-      this.config.minPointers = minPointers;
-      return this;
-    }
-  },
-  {
-    key: "maxPointers",
-    value: function maxPointers(maxPointers) {
-      this.config.maxPointers = maxPointers;
-      return this;
-    }
-  },
-  {
-    key: "minDistance",
-    value: function minDistance(MIN_PAN_GESTURE_MOVE) {
-      this.config.minDist = MIN_PAN_GESTURE_MOVE;
-      return this;
-    }
-  },
-  {
-    key: "minVelocity",
-    value: function minVelocity(minVelocity) {
-      this.config.minVelocity = minVelocity;
-      return this;
-    }
-  },
-  {
-    key: "minVelocityX",
-    value: function minVelocityX(minVelocityX) {
-      this.config.minVelocityX = minVelocityX;
-      return this;
-    }
-  },
-  {
-    key: "minVelocityY",
-    value: function minVelocityY(minVelocityY) {
-      this.config.minVelocityY = minVelocityY;
-      return this;
-    }
-  },
-  {
-    key: "averageTouches",
-    value: function averageTouches(avgTouches) {
-      this.config.avgTouches = avgTouches;
-      return this;
-    }
-  },
-  {
-    key: "enableTrackpadTwoFingerGesture",
-    value: function enableTrackpadTwoFingerGesture(enableTrackpadTwoFingerGesture) {
-      this.config.enableTrackpadTwoFingerGesture = enableTrackpadTwoFingerGesture;
-      return this;
-    }
-  },
-  {
-    key: "activateAfterLongPress",
-    value: function activateAfterLongPress(activateAfterLongPress) {
-      this.config.activateAfterLongPress = activateAfterLongPress;
-      return this;
-    }
-  },
-  {
-    key: "onChange",
-    value: function onChange(arg0) {
-      this.handlers.changeEventCalculator = hasOwnProperty;
-      const self = this;
-      let fn = _get(_getPrototypeOf(_classCallCheck.prototype), "onChange", this);
-      if (typeof fn === "function") {
-        fn = (items) => fn.apply(self, items);
-      }
-      items = [arg0];
-      return fn(items);
-    }
-  }
-];
+const useMemo = _mod19.useMemo;
 
-export const PanGesture = _createClass(PanGesture, items1);
+export (index) => {
+  index = index.index;
+  const snapPoints = index.snapPoints;
+  const enableDynamicSizing = index.enableDynamicSizing;
+  const topInset = index.topInset;
+  const bottomInset = index.bottomInset;
+  items = [index, snapPoints, topInset, bottomInset, enableDynamicSizing];
+  topInset(() => {
+    if (snapPoints) {
+      value = snapPoints;
+      if ("get" in snapPoints) {
+        value = snapPoints.get();
+      }
+      items = value;
+    } else {
+      items = [];
+    }
+    let tmp5 = items;
+    if (!items) {
+      tmp5 = enableDynamicSizing;
+    }
+    _modDef38(tmp5, "'snapPoints' was not provided! please provide at least one snap point.");
+    const mapped = items.map((item) => {
+      let parsed = item;
+      if (typeof item !== "number") {
+        const _Number = Number;
+        parsed = Number.parseInt(item.replace("%", ""), 10);
+      }
+      let tmp4 = parsed > 0;
+      if (!tmp4) {
+        tmp4 = parsed === index(enableDynamicSizing[2]).INITIAL_SNAP_POINT;
+      }
+      snapPoints(enableDynamicSizing[1])(tmp4, "Snap point '" + item + "' is invalid. if you want to allow user to close the sheet, Please use 'enablePanDownToClose' prop.");
+      const tmp3 = snapPoints(enableDynamicSizing[1]);
+    });
+    let tmp9 = "value" in items;
+    if (!tmp9) {
+      tmp9 = items.length > 0;
+    }
+    if (!tmp9) {
+      tmp9 = enableDynamicSizing;
+    }
+    _modDef38(tmp9, "'snapPoints' was provided with no points! please provide at least one snap point.");
+    let tmp13 = typeof index === "number";
+    const tmp2Result = _modDef38;
+    if (typeof index !== "number") {
+      tmp13 = undefined === index;
+    }
+    _modDef38(tmp13, "'index' was provided but with wrong type ! expected type is a number.");
+    let tmp16 = enableDynamicSizing;
+    const tmp2Result5 = _modDef38;
+    if (!enableDynamicSizing) {
+      tmp16 = typeof index !== "number";
+    }
+    if (!tmp16) {
+      let tmp17 = index >= -1;
+      if (tmp17) {
+        tmp17 = index <= items.length - 1;
+      }
+      tmp16 = tmp17;
+    }
+    _modDef38(tmp16, `'index' was provided but out of the provided snap points range! expected value to be between -1, ${arr.length - 1}`);
+    let tmp20 = typeof topInset === "number";
+    const tmp2Result6 = _modDef38;
+    if (typeof topInset !== "number") {
+      tmp20 = undefined === topInset;
+    }
+    _modDef38(tmp20, "'topInset' was provided but with wrong type ! expected type is a number.");
+    let tmp23 = typeof bottomInset === "number";
+    const tmp2Result7 = _modDef38;
+    if (typeof bottomInset !== "number") {
+      tmp23 = undefined === bottomInset;
+    }
+    _modDef38(tmp23, "'bottomInset' was provided but with wrong type ! expected type is a number.");
+    const tmp2Result8 = _modDef38;
+  }, items);
+}

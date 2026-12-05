@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/gifting", scales: [1], hash: "23567740f6d29ae9ede6481866d4e5f2", name: "GiftingBadge.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk", scales: [1], hash: "6a657f51aed7ea19acbe5bac85ccebfe", name: "ru.messages.6a657f51aed7ea19acbe5bac85ccebfe.compiled.messages", type: "jsona" });

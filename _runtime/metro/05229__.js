@@ -1,4 +1,5 @@
 // === Module 5229: ? ===
 
 // Module 5229
-export * from "module_5230";
+
+export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";

@@ -1,7 +1,8 @@
 // === Module 10613: ? ===
 
 // Module 10613
-import registerAsset from "module_1119" /* 1119 */;
+import baseRest from "baseRest" /* 7930 */;
+import baseDelay from "baseDelay" /* 10614 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/auth", width: 100, height: 100, scales: [1], hash: "2466a8cae3eebcc6d13072f6ff1957c4", name: "img-auth-qrcode-overlay", type: "png" });
+export default baseRest((arg0, arg1) => baseDelay(arg0, 1, arg1));

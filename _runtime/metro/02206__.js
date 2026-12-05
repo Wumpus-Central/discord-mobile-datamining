@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", scales: [1], hash: "47aa9724746a70962d8a5e39e3386b3d", name: "fr.messages.47aa9724746a70962d8a5e39e3386b3d.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", scales: [1], hash: "7dc6dea2e5440c522671e56c22f78bc2", name: "es-ES.messages.7dc6dea2e5440c522671e56c22f78bc2.compiled.messages", type: "jsona" });

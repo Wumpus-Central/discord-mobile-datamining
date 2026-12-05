@@ -1,7 +1,10 @@
 // === Module 16061: ? ===
 
 // Module 16061
+const require = globalThis.__r;
 
-export default Math.trunc || (function trunc(arg0) {
-  return 0 < +arg0 ? floor : ceil(+arg0);
-});
+const require = arg1;
+const dependencyMap = arg6;
+
+export const shouldPolyfill = require("module_16062").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

@@ -1,7 +1,9 @@
 // === Module 6945: ? ===
 
 // Module 6945
-import registerAsset from "module_1119" /* 1119 */;
+import _mod19 from "module_19" /* 19 */;
 
+const context = _mod19.createContext(null);
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "db11ea9da81d79144310eac53428fbe9", name: "CircleErrorIcon-primary", type: "png" });
+export const BottomSheetContext = context;
+export const BottomSheetProvider = context.Provider;

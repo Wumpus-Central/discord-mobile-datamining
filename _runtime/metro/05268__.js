@@ -1,61 +1,51 @@
 // === Module 5268: ? ===
 
 // Module 5268
-import AsyncMode from "AsyncMode" /* 5266 */;
+import _mod5260 from "module_5260" /* 5260 */;
 
-function getStatics(arg0) {
-  obj = AsyncMode;
-  if (obj.isMemo(arg0)) {
-    let tmp2 = obj;
+require = arg1;
+const dependencyMap = arg6;
+const map = new Map();
+
+export function getHybridObjectConstructor(arg0) {
+  closure_0 = arg0;
+  if (map.has(arg0)) {
+    return map.get(arg0);
   } else {
-    tmp2 = obj2[arg0.$$typeof] || closure_2;
-  }
-  return tmp2;
-}
-let closure_2 = { childContextTypes: true, contextType: true, contextTypes: true, defaultProps: true, displayName: true, getDefaultProps: true, getDerivedStateFromError: true, getDerivedStateFromProps: true, mixins: true, propTypes: true, type: true };
-let closure_3 = { name: true, length: true, prototype: true, caller: true, callee: true, arguments: true, arity: true };
-let obj = { $$typeof: true, compare: true, defaultProps: true, displayName: true, propTypes: true, type: true };
-const obj2 = {};
-obj2[AsyncMode.ForwardRef] = { $$typeof: true, render: true, defaultProps: true, displayName: true, propTypes: true };
-obj2[AsyncMode.Memo] = obj;
-let closure_12 = Object.prototype;
-function hoistNonReactStatics(arg0, exports, arg2) {
-  if (typeof exports !== "string") {
-    if (closure_12) {
-      const tmp2 = getPrototypeOf(exports);
-      let tmp3 = tmp2;
-      if (tmp2) {
-        tmp3 = tmp2 !== tmp19;
+    function constructorFunc() {
+      const NitroModules = _mod5260.NitroModules;
+      const hybridObject = NitroModules.createHybridObject(closure_0);
+      const prototypeOf = Object.getPrototypeOf(hybridObject);
+      if (constructorFunc.prototype !== prototypeOf) {
+        constructorFunc.prototype = prototypeOf;
+        constructorFunc.prototypeInitialized = true;
       }
-      if (tmp3) {
-        hoistNonReactStatics(arg0, tmp2, arg2);
-      }
+      return hybridObject;
     }
-    obj = getOwnPropertyNames(exports);
-    let combined = obj;
-    if (getOwnPropertySymbols) {
-      combined = obj.concat(tmp7(exports));
-    }
-    let num = 0;
-    const tmp9 = getStatics(arg0);
-    if (0 < combined.length) {
-      if (!closure_3[combined[num]]) {
-        if (!arg2) {
-          if (!tmp10) {
-            if (!tmp9) {
-              try {
-                defineProperty(arg0, tmp11, tmp15);
-              } catch (err) {
-              }
-            }
+    constructorFunc.prototypeInitialized = false;
+    let _Object = Object;
+    const _Symbol = Symbol;
+    const obj2 = {
+      value(arg0) {
+          if (!constructorFunc.prototypeInitialized) {
+            const NitroModules = _mod5260.NitroModules;
+            const _Object = Object;
+            constructorFunc.prototype = Object.getPrototypeOf(NitroModules.createHybridObject(closure_0));
+            constructorFunc.prototypeInitialized = true;
           }
+          let prototypeOf = Object.getPrototypeOf(arg0);
+          if (null != prototypeOf) {
+            while (prototypeOf !== constructorFunc.prototype) {
+              let _Object2 = Object;
+              prototypeOf = Object.getPrototypeOf(prototypeOf);
+            }
+            return true;
+          }
+          return false;
         }
-      }
-      num = num + 1;
-    }
-    tmp10 = getStatics(exports);
+    };
+    Object.defineProperty(constructorFunc, Symbol.hasInstance, obj2);
+    const result = map.set(arg0, constructorFunc);
+    return constructorFunc;
   }
-  return arg0;
 }
-
-export default hoistNonReactStatics;

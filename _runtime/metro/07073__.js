@@ -1,14 +1,11 @@
 // === Module 7073: ? ===
 
 // Module 7073
-import RNGestureHandlerModuleDefault from "RNGestureHandlerModule" /* 7022 */;
+import noop from "module_19" /* 19 */;
 
-importDefault = arg2;
-const dependencyMap = arg6;
+const jsx = fn(21).jsx;
 
-export function getModuleId() {
-  if (moduleId == null) {
-    moduleId = RNGestureHandlerModuleDefault.getModuleId();
-  }
-  return moduleId;
-}
+export default function _default(simultaneousWith) {
+  const merged = Object.assign(simultaneousWith);
+  return jsx(importDefault(null != simultaneousWith.simultaneousWith || null != simultaneousWith.requireToFail || null != simultaneousWith.block ? 7074 : 7085), {});
+};

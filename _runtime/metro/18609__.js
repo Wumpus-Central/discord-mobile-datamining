@@ -1,28 +1,7 @@
 // === Module 18609: ? ===
 
 // Module 18609
-import _typeof_mod from "module_18376" /* 18376 */;
-import requiredArgs_mod from "requiredArgs" /* 18377 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-let _typeof = _typeof_mod;
-if (!_typeof) {
-  const obj = { default: _typeof };
-  let tmp3 = obj;
-} else {
-  tmp3 = _typeof;
-}
-_typeof = tmp3;
-let requiredArgs = requiredArgs_mod;
-if (!requiredArgs) {
-  const obj2 = { default: requiredArgs };
-  let tmp5 = obj2;
-} else {
-  tmp5 = requiredArgs;
-}
-requiredArgs = tmp5;
 
-export default function isWednesday(arg0) {
-  requiredArgs.default(1, arguments);
-  return 3 === _typeof.default(arg0).getDay();
-};
-export default exports.default;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "04284dcfb33cab4ac93ceefb6696c6d5", name: "ActivitiesIcon", type: "png" });

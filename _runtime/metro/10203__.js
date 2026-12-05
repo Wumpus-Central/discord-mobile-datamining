@@ -1,7 +1,21 @@
 // === Module 10203: ? ===
 
 // Module 10203
-import registerAsset from "module_1119" /* 1119 */;
+const require = globalThis.__r;
 
-
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/illustrations", width: 180, height: 108, scales: [2, 3], hash: "fdbdffcc03357c67352ab2f9dff83bf6", name: "img_what_you_lose_profile_tier1_light", type: "png" });
+for (const key10013 in require("RNIapAmazonModule")) {
+  arg5[key10013] = require("RNIapAmazonModule")[key10013];
+  continue;
+}
+for (const key10017 in require("module_10196")) {
+  arg5[key10017] = require("module_10196")[key10017];
+  continue;
+}
+for (const key10021 in require("module_10197")) {
+  arg5[key10021] = require("module_10197")[key10021];
+  continue;
+}
+for (const key10025 in require("module_10204")) {
+  arg5[key10025] = require("module_10204")[key10025];
+  continue;
+}

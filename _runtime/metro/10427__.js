@@ -1,7 +1,17 @@
 // === Module 10427: ? ===
 
 // Module 10427
-import registerAsset from "module_1119" /* 1119 */;
+import _mod19 from "module_19" /* 19 */;
 
+const useEffect = _mod19.useEffect;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest", scales: [1], hash: "1544f0c7c52bc2fc38b95f623748782c", name: "chest-idle", type: "lottiejson" });
+export (arg0, options) => {
+  closure_0 = arg0;
+  const enabled = options.enabled;
+  items = [enabled, arg0];
+  useEffect(() => {
+    if (undefined !== enabled) {
+      closure_0.enabled(tmp);
+    }
+  }, items);
+}

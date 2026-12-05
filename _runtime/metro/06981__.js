@@ -1,80 +1,14 @@
 // === Module 6981: ? ===
 
 // Module 6981
-import _mod6982 from "module_6982" /* 6982 */;
-import noop from "module_19" /* 19 */;
+import _mod17 from "module_17" /* 17 */;
+import weakSet from "weakSet" /* 106 */;
+import module_65 from "module_65" /* 65 */;
 
-const require = globalThis.__r;
+const codegenNativeComponent = _mod17.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerDetector", directEventTypes: { topGestureHandlerEvent: { registrationName: "onGestureHandlerEvent" }, topGestureHandlerStateChange: { registrationName: "onGestureHandlerStateChange" }, topGestureHandlerTouchEvent: { registrationName: "onGestureHandlerTouchEvent" }, topGestureHandlerReanimatedEvent: { registrationName: "onGestureHandlerReanimatedEvent" }, topGestureHandlerReanimatedStateChange: { registrationName: "onGestureHandlerReanimatedStateChange" }, topGestureHandlerReanimatedTouchEvent: { registrationName: "onGestureHandlerReanimatedTouchEvent" }, topGestureHandlerAnimatedEvent: { registrationName: "onGestureHandlerAnimatedEvent" } }, validAttributes: null };
+const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onGestureHandlerEvent: true, onGestureHandlerStateChange: true, onGestureHandlerTouchEvent: true, onGestureHandlerReanimatedEvent: true, onGestureHandlerReanimatedStateChange: true, onGestureHandlerReanimatedTouchEvent: true, onGestureHandlerAnimatedEvent: true }));
+__INTERNAL_VIEW_CONFIG.validAttributes = { handlerTags: true, moduleId: true, virtualChildren: true, pointerEvents: true };
 
-({ useCallback: c2, useRef: c3 } = noop);
-
-export () => {
-  const tmp = closure_3(null);
-  _require = tmp;
-  dependencyMap = closure_3(null);
-  const sharedValue = require("module_1658").useSharedValue(require("value2").SCROLLABLE_TYPE.UNDETERMINED);
-  let obj = require("module_1658");
-  const sharedValue1 = require("module_1658").useSharedValue(0);
-  const obj2 = require("module_1658");
-  const sharedValue2 = require("module_1658").useSharedValue(require("value2").SCROLLABLE_STATE.UNDETERMINED);
-  const obj3 = require("module_1658");
-  const sharedValue3 = require("module_1658").useSharedValue(false);
-  const obj4 = require("module_1658");
-  const tmp6 = closure_2((id) => {
-    const current = ref.current;
-    id = undefined;
-    if (current != null) {
-      id = current.id;
-    }
-    if (id == null) {
-      id = null;
-    }
-    if (id !== id.id) {
-      if (ref.current) {
-        closure_1.current = ref.current;
-      }
-      ref.current = id;
-    }
-  }, []);
-  return {
-    scrollableRef: tmp,
-    animatedScrollableType: sharedValue,
-    animatedScrollableContentOffsetY: sharedValue1,
-    animatedScrollableOverrideState: sharedValue2,
-    isScrollableRefreshable: sharedValue3,
-    setScrollableRef: closure_2((id) => {
-      const current = ref.current;
-      id = undefined;
-      if (current != null) {
-        id = current.id;
-      }
-      if (id == null) {
-        id = null;
-      }
-      if (id !== id.id) {
-        if (ref.current) {
-          closure_1.current = ref.current;
-        }
-        ref.current = id;
-      }
-    }, []),
-    removeScrollableRef: closure_2((current) => {
-      try {
-        const findNodeHandleResult = _mod6982.findNodeHandle(current.current);
-        current = ref.current;
-        let id;
-        if (current != null) {
-          id = current.id;
-        }
-        if (id == null) {
-          id = null;
-        }
-        if (findNodeHandleResult === id) {
-          ref.current = ref2.current;
-        }
-      } catch (err) {
-        return tmp;
-      }
-    }, [])
-  };
-}
+export default module_65.get("RNGestureHandlerDetector", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

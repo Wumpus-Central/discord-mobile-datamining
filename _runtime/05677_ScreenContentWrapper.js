@@ -1,0 +1,12 @@
+// === Module 5677: ScreenContentWrapper ===
+
+// Module 5677 (ScreenContentWrapper)
+import _modDef5678 from "module_5678" /* 5678 */;
+import noop from "module_19" /* 19 */;
+
+const jsx = fn(21).jsx;
+
+export default function ScreenContentWrapper(arg0) {
+  const merged = Object.assign(arg0);
+  return jsx(_modDef5678, { collapsable: false });
+};

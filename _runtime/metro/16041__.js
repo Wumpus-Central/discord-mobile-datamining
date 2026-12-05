@@ -1,14 +1,27 @@
 // === Module 16041: ? ===
 
 // Module 16041
-import _mod16022 from "module_16022" /* 16022 */;
-import _mod16042 from "module_16042" /* 16042 */;
+import e from "e" /* 1160 */;
 
-
-export default (arg0, arg1) => {
-  let tmp4;
-  if (!_mod16022(arg0[arg1])) {
-    tmp4 = _mod16042(tmp);
+e.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let tmp2 = null !== Error;
+  if (!tmp2) {
+    if (!tmp2) {
+      tmp2 = self;
+    }
+    tmp2.type = "MISSING_LOCALE_DATA";
+    return tmp2;
+  } else {
+    const apply = Error.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    } else {
+      applyArgumentsResult = apply(self, arguments);
+    }
   }
-  return tmp4;
-};
+}, Error);
+
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

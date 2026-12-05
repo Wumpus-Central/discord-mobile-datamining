@@ -1,7 +1,7 @@
 // === Module 8883: ? ===
 
 // Module 8883
-import registerAsset from "module_1119" /* 1119 */;
+import _modDef8884 from "module_8884" /* 8884 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "50acfdf084b8dccbfa3fd235ea0ab8ff", name: "PauseIcon", type: "png" });
+export default _modDef8884({ contain: null, cover: null, stretch: null });

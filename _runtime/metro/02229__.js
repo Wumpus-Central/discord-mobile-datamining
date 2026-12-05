@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/ZGVzaWdu", scales: [1], hash: "74460e53fda0fa63a10784864e6e8cb1", name: "bg.messages.74460e53fda0fa63a10784864e6e8cb1.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stream_drawing/web", scales: [1], hash: "5261fbbba74bde87beea5f0155c89f0b", name: "StreamDrawing.compiled.messages", type: "jsona" });

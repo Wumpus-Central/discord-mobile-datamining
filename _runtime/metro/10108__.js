@@ -1,33 +1,7 @@
 // === Module 10108: ? ===
 
 // Module 10108
-const require = globalThis.__r;
+import registerAsset from "module_1119" /* 1119 */;
 
-for (const key10013 in require("module_10109")) {
-  arg5[key10013] = require("module_10109")[key10013];
-  continue;
-}
-for (const key10017 in require("ReplacementModesAndroid")) {
-  arg5[key10017] = require("ReplacementModesAndroid")[key10017];
-  continue;
-}
-for (const key10021 in require("purchaseUpdatedListener")) {
-  arg5[key10021] = require("purchaseUpdatedListener")[key10021];
-  continue;
-}
-for (const key10025 in require("module_10123")) {
-  arg5[key10025] = require("module_10123")[key10025];
-  continue;
-}
-for (const key10029 in require("module_10124")) {
-  arg5[key10029] = require("module_10124")[key10029];
-  continue;
-}
-for (const key10033 in require("PurchaseError")) {
-  arg5[key10033] = require("PurchaseError")[key10033];
-  continue;
-}
-for (const key10037 in require("module_10125")) {
-  arg5[key10037] = require("module_10125")[key10037];
-  continue;
-}
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 58, height: 10, scales: [1], hash: "1533a367e393d67870a037175a9f83d1", name: "img_logo_bundle_horizontal", type: "png" });

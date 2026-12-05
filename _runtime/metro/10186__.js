@@ -1,7 +1,33 @@
 // === Module 10186: ? ===
 
 // Module 10186
-import registerAsset from "module_1119" /* 1119 */;
+const require = globalThis.__r;
 
-
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/premium/illustrations", width: 51, height: 36, scales: [2, 3], hash: "d8a20104f4217083a13e0ca284c4bad2", name: "img_premium_resubscribe_mobile", type: "png" });
+for (const key10013 in require("module_10187")) {
+  arg5[key10013] = require("module_10187")[key10013];
+  continue;
+}
+for (const key10017 in require("ReplacementModesAndroid")) {
+  arg5[key10017] = require("ReplacementModesAndroid")[key10017];
+  continue;
+}
+for (const key10021 in require("purchaseUpdatedListener")) {
+  arg5[key10021] = require("purchaseUpdatedListener")[key10021];
+  continue;
+}
+for (const key10025 in require("module_10201")) {
+  arg5[key10025] = require("module_10201")[key10025];
+  continue;
+}
+for (const key10029 in require("module_10202")) {
+  arg5[key10029] = require("module_10202")[key10029];
+  continue;
+}
+for (const key10033 in require("PurchaseError")) {
+  arg5[key10033] = require("PurchaseError")[key10033];
+  continue;
+}
+for (const key10037 in require("module_10203")) {
+  arg5[key10037] = require("module_10203")[key10037];
+  continue;
+}

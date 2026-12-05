@@ -1,7 +1,7 @@
 // === Module 15806: ? ===
 
 // Module 15806
-import _mod15798 from "module_15798" /* 15798 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default (arg0, arg1, arg2) => 0 === _mod15798(arg0, arg1, arg2);
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "ebf39623cd7d642af1c5756d58046968", name: "SignPostIcon", type: "png" });

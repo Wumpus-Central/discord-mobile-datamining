@@ -1,132 +1,48 @@
 // === Module 16102: ? ===
 
 // Module 16102
-import _mod17 from "module_17" /* 17 */;
-import _possibleConstructorReturn from "_possibleConstructorReturn" /* 93 */;
-import base64Decode from "base64Decode" /* 16103 */;
-import _createClass from "_createClass" /* 42 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
-import _wrapNativeSuper from "_wrapNativeSuper" /* 158 */;
+import _mod16082 from "module_16082" /* 16082 */;
+import _mod16103 from "module_16103" /* 16103 */;
 
-let QuotaExceededError = global;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+let tmp = _mod16082.process && _mod16082.process.versions;
+if (!tmp) {
+  tmp = _mod16082.Deno && _mod16082.Deno.version;
+  const tmp2 = _mod16082.Deno && _mod16082.Deno.version;
+}
+let str = tmp;
+if (tmp) {
+  str = tmp.v8;
+}
+let tmp3;
+if (str) {
+  const parts = str.split(".");
+  if (parts[0] <= 0) {
+    let num3 = +parts[0] + parts[1];
+  } else {
+    num3 = 1;
   }
+  tmp3 = num3;
+  let tmp4 = parts;
 }
-_possibleConstructorReturn;
-const NativeModules = _mod17.NativeModules;
-class TypeMismatchError {
-  constructor() {
-    self = this;
-    tmp = closure_3(this, QuotaExceededError);
-    tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(QuotaExceededError);
-    tmp3 = closure_4;
-    if (closure_6()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
+let _module = !tmp3;
+if (!tmp3) {
+  _module = _mod16103;
+}
+if (_module) {
+  const match = _mod16103.match(/Edge\/(\d+)/);
+  let tmp8 = !match;
+  if (match) {
+    tmp8 = match[1] >= 74;
   }
+  _module = tmp8;
+  tmp4 = match;
 }
-QuotaExceededError = TypeMismatchError;
-_inherits(TypeMismatchError, _wrapNativeSuper(Error));
-let closure_8 = _createClass(TypeMismatchError);
-class QuotaExceededError {
-  constructor() {
-    self = this;
-    tmp = closure_3(this, QuotaExceededError);
-    tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(QuotaExceededError);
-    tmp3 = closure_4;
-    if (closure_6()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
-  }
+if (_module) {
+  _module = _mod16103.match(/Chrome\/(\d+)/);
+  tmp4 = _module;
 }
-_inherits(QuotaExceededError, _wrapNativeSuper(Error));
-let closure_9 = _createClass(QuotaExceededError);
-if (typeof global.crypto !== "object") {
-  global.crypto = {};
+if (_module) {
+  tmp3 = +tmp4[1];
 }
-if (typeof global.crypto.getRandomValues !== "function") {
-  global.crypto.getRandomValues = function getRandomValues(uint8Array) {
-    if (!(uint8Array instanceof Int8Array)) {
-      const _Uint8Array = Uint8Array;
-      if (!(uint8Array instanceof Uint8Array)) {
-        const _Int16Array = Int16Array;
-        if (!(uint8Array instanceof Int16Array)) {
-          const _Uint16Array = Uint16Array;
-          if (!(uint8Array instanceof Uint16Array)) {
-            const _Int32Array = Int32Array;
-            if (!(uint8Array instanceof Int32Array)) {
-              const _Uint32Array = Uint32Array;
-              if (!(uint8Array instanceof Uint32Array)) {
-                const _Uint8ClampedArray = Uint8ClampedArray;
-                if (!(uint8Array instanceof Uint8ClampedArray)) {
-                  const tmp4 = new closure_8("Expected an integer array");
-                  throw tmp4;
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-    if (uint8Array.byteLength > 65536) {
-      const tmp19 = new closure_9("Can only request a maximum of 65536 bytes");
-      throw tmp19;
-    } else {
-      const byteLength = uint8Array.byteLength;
-      if (NativeModules.RNGetRandomValues) {
-        const RNGetRandomValues = NativeModules.RNGetRandomValues;
-        let randomBase64 = RNGetRandomValues.getRandomBase64(byteLength);
-      } else if (NativeModules.ExpoRandom) {
-        const ExpoRandom2 = NativeModules.ExpoRandom;
-        randomBase64 = ExpoRandom2.getRandomBase64String(byteLength);
-      } else if (QuotaExceededError.ExpoModules) {
-        const ExpoRandom = QuotaExceededError.ExpoModules.ExpoRandom;
-        randomBase64 = ExpoRandom.getRandomBase64String(byteLength);
-      } else {
-        const _Error = Error;
-        const error = new Error("Native module not found");
-        throw error;
-      }
-      const _Uint8Array2 = Uint8Array;
-      uint8Array = new Uint8Array(uint8Array.buffer, uint8Array.byteOffset, uint8Array.byteLength);
-      base64Decode(randomBase64, uint8Array);
-      return uint8Array;
-    }
-  };
-}
+
+export default tmp3;

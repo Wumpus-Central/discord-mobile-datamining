@@ -1,13 +1,7 @@
 // === Module 7284: ? ===
 
 // Module 7284
-import _mod17 from "module_17" /* 17 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-const StyleSheet = _mod17.StyleSheet;
-const obj = { backdrop: null };
-const obj2 = {};
-const merged = Object.assign(StyleSheet.absoluteFillObject);
-obj2.backgroundColor = "black";
-obj.backdrop = obj2;
 
-export const styles = StyleSheet.create(obj);
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "69dddc8653cca8ffd8b6435928647a3f", name: "MobilePhoneIcon", type: "png" });
