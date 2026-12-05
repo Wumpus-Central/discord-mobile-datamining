@@ -1,22 +1,22 @@
-// === Module 14949: ApplicationDetails ===
+// === Module 15018: ApplicationDetails ===
 
-// Module 14949 (ApplicationDetails)
+// Module 15018 (ApplicationDetails)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import scopes from "scopes" /* 5851 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5852 */;
-import LinkIcon from "LinkIcon" /* 5939 */;
-import ClockIcon from "ClockIcon" /* 5952 */;
-import LockIcon from "LockIcon" /* 6789 */;
-import disclosures from "disclosures" /* 7868 */;
-import Utils from "Utils" /* 7870 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9176 */;
-import ShieldIcon from "ShieldIcon" /* 10711 */;
-import RobotIcon from "RobotIcon" /* 11937 */;
-import HammerIcon from "HammerIcon" /* 12332 */;
-import EmbedIcon from "EmbedIcon" /* 14950 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import scopes from "scopes" /* 5822 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
+import LinkIcon from "LinkIcon" /* 5912 */;
+import ClockIcon from "ClockIcon" /* 5925 */;
+import LockIcon from "LockIcon" /* 6762 */;
+import disclosures from "disclosures" /* 7837 */;
+import Utils from "Utils" /* 7839 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9148 */;
+import ShieldIcon from "ShieldIcon" /* 10761 */;
+import RobotIcon from "RobotIcon" /* 11989 */;
+import HammerIcon from "HammerIcon" /* 12384 */;
+import EmbedIcon from "EmbedIcon" /* 15019 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -36,7 +36,7 @@ function ApplicationDetailsEntry(children) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { applicationDetails: { flexDirection: "column", gap: 16 }, entry: { flexDirection: "row", alignItems: "center", gap: 8 }, entryText: { flex: 1 }, entryIcon: null };
 let size = { width: 16, height: 16, tintColor: nativeDefault.colors.TEXT_MUTED };
 obj2.entryIcon = size;

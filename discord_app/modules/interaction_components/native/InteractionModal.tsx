@@ -1,20 +1,20 @@
-// === Module 20398: InteractionModal ===
+// === Module 20166: InteractionModal ===
 
-// Module 20398 (InteractionModal)
+// Module 20166 (InteractionModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import Pressables from "Pressables" /* 6835 */;
-import XSmallIcon from "XSmallIcon" /* 6910 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
-import InlineNotice from "InlineNotice" /* 8066 */;
-import ComponentStateContext from "ComponentStateContext" /* 8636 */;
-import renderComponents from "renderComponents" /* 12229 */;
-import InteractionModalUtils from "InteractionModalUtils" /* 12235 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import Pressables from "Pressables" /* 6808 */;
+import XSmallIcon from "XSmallIcon" /* 6883 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
+import InlineNotice from "InlineNotice" /* 8035 */;
+import ComponentStateContext from "ComponentStateContext" /* 8607 */;
+import renderComponents from "renderComponents" /* 12281 */;
+import InteractionModalUtils from "InteractionModalUtils" /* 12287 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -104,11 +104,11 @@ class InteractionModal {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
-const InteractionModalState = fn(12236).InteractionModalState;
+const InteractionModalState = fn(12288).InteractionModalState;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const interaction_modal = "interaction_modal";
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { modal: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, scroll: { flex: 1 }, modalContent: null, header: null, titleView: null, icon: null, footer: null, closeButton: null, closeIcon: null, error: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.modalContent = { flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };

@@ -1,15 +1,15 @@
-// === Module 9468: GameProfileGuildCard ===
+// === Module 9440: GameProfileGuildCard ===
 
-// Module 9468 (GameProfileGuildCard)
+// Module 9440 (GameProfileGuildCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import GuildIcon from "GuildIcon" /* 6677 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7295 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9345 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9463 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import GuildIcon from "GuildIcon" /* 6650 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7268 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9317 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9435 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;
@@ -20,7 +20,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const sum = nativeDefault.space.PX_48 + nativeDefault.space.PX_8;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { card: { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, guildContent: null, guildHeaderRow: null, guildIcon: null, guildIconImage: null, guildIconLoading: null, guildInfo: null, guildNameDescriptionContainer: null, guildNameRow: null, guildName: null, memberCountsContainer: null, memberCountContainer: null, onlineEllipse: null, membersEllipse: null, skeletonGuildIcon: null, skeletonGuildInfo: null, skeletonGuildInfoSmall: null, skeletonGuildInfoLarge: null, skeletonGuildName: null, skeletonGuildDescription: null, skeletonMemberCounts: null };
 let obj3 = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.guildContent = { flexDirection: "column", padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };

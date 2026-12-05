@@ -1,84 +1,84 @@
-// === Module 6724: utils/ChannelUtils ===
+// === Module 6697: utils/ChannelUtils ===
 
-// Module 6724 (utils/ChannelUtils)
+// Module 6697 (utils/ChannelUtils)
+import _modDef6698 from "module_6698" /* 6698 */;
+import _modDef6699 from "module_6699" /* 6699 */;
+import _modDef6700 from "module_6700" /* 6700 */;
+import _modDef6701 from "module_6701" /* 6701 */;
+import _modDef6702 from "module_6702" /* 6702 */;
+import _modDef6703 from "module_6703" /* 6703 */;
+import _modDef6704 from "module_6704" /* 6704 */;
+import _modDef6705 from "module_6705" /* 6705 */;
+import _modDef6706 from "module_6706" /* 6706 */;
+import _modDef6707 from "module_6707" /* 6707 */;
+import _modDef6708 from "module_6708" /* 6708 */;
+import _modDef6709 from "module_6709" /* 6709 */;
+import _modDef6710 from "module_6710" /* 6710 */;
+import _modDef6711 from "module_6711" /* 6711 */;
+import _modDef6712 from "module_6712" /* 6712 */;
+import _modDef6713 from "module_6713" /* 6713 */;
+import _modDef6714 from "module_6714" /* 6714 */;
+import _modDef6715 from "module_6715" /* 6715 */;
+import _modDef6716 from "module_6716" /* 6716 */;
+import _modDef6717 from "module_6717" /* 6717 */;
+import _modDef6718 from "module_6718" /* 6718 */;
+import _modDef6719 from "module_6719" /* 6719 */;
+import _modDef6720 from "module_6720" /* 6720 */;
+import _modDef6721 from "module_6721" /* 6721 */;
+import _modDef6722 from "module_6722" /* 6722 */;
+import _modDef6723 from "module_6723" /* 6723 */;
+import _modDef6724 from "module_6724" /* 6724 */;
 import _modDef6725 from "module_6725" /* 6725 */;
-import _modDef6726 from "module_6726" /* 6726 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6726 */;
 import _modDef6727 from "module_6727" /* 6727 */;
 import _modDef6728 from "module_6728" /* 6728 */;
-import _modDef6729 from "module_6729" /* 6729 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6729 */;
 import _modDef6730 from "module_6730" /* 6730 */;
 import _modDef6731 from "module_6731" /* 6731 */;
 import _modDef6732 from "module_6732" /* 6732 */;
-import _modDef6733 from "module_6733" /* 6733 */;
 import _modDef6734 from "module_6734" /* 6734 */;
 import _modDef6735 from "module_6735" /* 6735 */;
 import _modDef6736 from "module_6736" /* 6736 */;
-import _modDef6737 from "module_6737" /* 6737 */;
-import _modDef6738 from "module_6738" /* 6738 */;
-import _modDef6739 from "module_6739" /* 6739 */;
-import _modDef6740 from "module_6740" /* 6740 */;
-import _modDef6741 from "module_6741" /* 6741 */;
-import _modDef6742 from "module_6742" /* 6742 */;
-import _modDef6743 from "module_6743" /* 6743 */;
-import _modDef6744 from "module_6744" /* 6744 */;
-import _modDef6745 from "module_6745" /* 6745 */;
-import _modDef6746 from "module_6746" /* 6746 */;
-import _modDef6747 from "module_6747" /* 6747 */;
-import _modDef6748 from "module_6748" /* 6748 */;
-import _modDef6749 from "module_6749" /* 6749 */;
-import _modDef6750 from "module_6750" /* 6750 */;
-import _modDef6751 from "module_6751" /* 6751 */;
-import _modDef6752 from "module_6752" /* 6752 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6753 */;
-import _modDef6754 from "module_6754" /* 6754 */;
-import _modDef6755 from "module_6755" /* 6755 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6756 */;
-import _modDef6757 from "module_6757" /* 6757 */;
-import _modDef6758 from "module_6758" /* 6758 */;
-import _modDef6759 from "module_6759" /* 6759 */;
-import _modDef6761 from "module_6761" /* 6761 */;
-import _modDef6762 from "module_6762" /* 6762 */;
-import _modDef6763 from "module_6763" /* 6763 */;
-import ExperimentalLfgIcon from "ExperimentalLfgIcon" /* 6764 */;
-import ChatIcon2 from "ChatIcon" /* 6765 */;
-import ThreadLockIcon from "ThreadLockIcon" /* 6766 */;
-import ThreadIcon2 from "ThreadIcon" /* 6767 */;
-import FolderIcon from "FolderIcon" /* 6768 */;
-import BookCheckIcon from "BookCheckIcon" /* 6769 */;
-import TextWarningIcon2 from "TextWarningIcon" /* 6770 */;
-import TextSpoilerIcon2 from "TextSpoilerIcon" /* 6771 */;
-import TextLockIcon2 from "TextLockIcon" /* 6772 */;
-import TextControllerIcon from "TextControllerIcon" /* 6773 */;
-import TextIcon2 from "TextIcon" /* 6774 */;
-import ImageWarningIcon2 from "ImageWarningIcon" /* 6775 */;
-import ForumWarningIcon2 from "ForumWarningIcon" /* 6776 */;
-import ForumSpoilerIcon3 from "ForumSpoilerIcon" /* 6777 */;
-import ExperimentalLfgLockIcon from "ExperimentalLfgLockIcon" /* 6778 */;
-import ImageLockIcon from "ImageLockIcon" /* 6779 */;
-import ForumLockIcon2 from "ForumLockIcon" /* 6780 */;
-import ImageIcon2 from "ImageIcon" /* 6781 */;
-import ForumIcon2 from "ForumIcon" /* 6782 */;
-import GroupIcon from "GroupIcon" /* 6783 */;
-import AtIcon from "AtIcon" /* 6784 */;
-import AnnouncementsWarningIcon2 from "AnnouncementsWarningIcon" /* 6785 */;
-import AnnouncementsSpoilerIcon2 from "AnnouncementsSpoilerIcon" /* 6786 */;
-import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6787 */;
-import AnnouncementsIcon2 from "AnnouncementsIcon" /* 6788 */;
-import LockIcon3 from "LockIcon" /* 6789 */;
-import StageLockIcon2 from "StageLockIcon" /* 6790 */;
-import StageIcon2 from "StageIcon" /* 6791 */;
-import VoiceLockIcon3 from "VoiceLockIcon" /* 6792 */;
-import VoiceWarningIcon2 from "VoiceWarningIcon" /* 6793 */;
-import VoiceNormalSpoilerIcon from "VoiceNormalSpoilerIcon" /* 6794 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6795 */;
-import HubIcon from "HubIcon" /* 6796 */;
-import AppsWarningIcon from "AppsWarningIcon" /* 6797 */;
-import AppsSpoilerIcon2 from "AppsSpoilerIcon" /* 6798 */;
-import AppsLockIcon from "AppsLockIcon" /* 6799 */;
-import AppsIcon2 from "AppsIcon" /* 6800 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import ExperimentalLfgIcon from "ExperimentalLfgIcon" /* 6737 */;
+import ChatIcon2 from "ChatIcon" /* 6738 */;
+import ThreadLockIcon from "ThreadLockIcon" /* 6739 */;
+import ThreadIcon2 from "ThreadIcon" /* 6740 */;
+import FolderIcon from "FolderIcon" /* 6741 */;
+import BookCheckIcon from "BookCheckIcon" /* 6742 */;
+import TextWarningIcon2 from "TextWarningIcon" /* 6743 */;
+import TextSpoilerIcon2 from "TextSpoilerIcon" /* 6744 */;
+import TextLockIcon2 from "TextLockIcon" /* 6745 */;
+import TextControllerIcon from "TextControllerIcon" /* 6746 */;
+import TextIcon2 from "TextIcon" /* 6747 */;
+import ImageWarningIcon2 from "ImageWarningIcon" /* 6748 */;
+import ForumWarningIcon2 from "ForumWarningIcon" /* 6749 */;
+import ForumSpoilerIcon3 from "ForumSpoilerIcon" /* 6750 */;
+import ExperimentalLfgLockIcon from "ExperimentalLfgLockIcon" /* 6751 */;
+import ImageLockIcon from "ImageLockIcon" /* 6752 */;
+import ForumLockIcon2 from "ForumLockIcon" /* 6753 */;
+import ImageIcon2 from "ImageIcon" /* 6754 */;
+import ForumIcon2 from "ForumIcon" /* 6755 */;
+import GroupIcon from "GroupIcon" /* 6756 */;
+import AtIcon from "AtIcon" /* 6757 */;
+import AnnouncementsWarningIcon2 from "AnnouncementsWarningIcon" /* 6758 */;
+import AnnouncementsSpoilerIcon2 from "AnnouncementsSpoilerIcon" /* 6759 */;
+import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6760 */;
+import AnnouncementsIcon2 from "AnnouncementsIcon" /* 6761 */;
+import LockIcon3 from "LockIcon" /* 6762 */;
+import StageLockIcon2 from "StageLockIcon" /* 6763 */;
+import StageIcon2 from "StageIcon" /* 6764 */;
+import VoiceLockIcon3 from "VoiceLockIcon" /* 6765 */;
+import VoiceWarningIcon2 from "VoiceWarningIcon" /* 6766 */;
+import VoiceNormalSpoilerIcon from "VoiceNormalSpoilerIcon" /* 6767 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6768 */;
+import HubIcon from "HubIcon" /* 6769 */;
+import AppsWarningIcon from "AppsWarningIcon" /* 6770 */;
+import AppsSpoilerIcon2 from "AppsSpoilerIcon" /* 6771 */;
+import AppsLockIcon from "AppsLockIcon" /* 6772 */;
+import AppsIcon2 from "AppsIcon" /* 6773 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -100,9 +100,9 @@ function getChannelIcon(channel, ignoreTraits) {
       isGameInvitesChannelResult = channel.isGameInvitesChannel();
     }
     if (true === isGameInvitesChannelResult) {
-      let tmp97 = _modDef6754;
+      let tmp97 = _modDef6727;
     } else {
-      tmp97 = _modDef6744;
+      tmp97 = _modDef6717;
     }
     return tmp97;
   } else {
@@ -114,10 +114,10 @@ function getChannelIcon(channel, ignoreTraits) {
         if (ChannelTypes.PUBLIC_THREAD !== type) {
           if (ChannelTypes.MEDIA_THREAD !== type) {
             if (ChannelTypes.GUILD_CATEGORY === type) {
-              return _modDef6727;
+              return _modDef6700;
             } else if (ChannelTypes.GUILD_TEXT === type) {
               if (isRulesChannel) {
-                let tmp79 = _modDef6755;
+                let tmp79 = _modDef6728;
               } else {
                 if (isNSFWResult) {
                   ignoreTraits = undefined;
@@ -125,7 +125,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits) {
-                    tmp79 = _modDef6740;
+                    tmp79 = _modDef6713;
                   }
                 }
                 if (channel.isSpoilerChannel()) {
@@ -134,7 +134,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits1 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits1) {
-                    _modDef6741;
+                    _modDef6714;
                   }
                 }
                 if (isRoleRequiredDefault(channel)) {
@@ -143,19 +143,19 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits2 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits2) {
-                    _modDef6750;
+                    _modDef6723;
                   }
                 }
                 if (null != channel.linkedLobby) {
-                  let tmp82Result2 = _modDef6757;
+                  let tmp82Result2 = _modDef6730;
                 } else {
-                  tmp82Result2 = _modDef6728;
+                  tmp82Result2 = _modDef6701;
                 }
               }
               return tmp79;
             } else if (ChannelTypes.GUILD_FORUM === type) {
               if (isRulesChannel) {
-                let tmp66 = _modDef6755;
+                let tmp66 = _modDef6728;
               } else {
                 if (isNSFWResult) {
                   let ignoreTraits3;
@@ -163,7 +163,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits3 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits3) {
-                    tmp66 = importDefault(isMediaChannelResult ? 6749 : 6746);
+                    tmp66 = importDefault(isMediaChannelResult ? 6722 : 6719);
                   }
                 }
                 if (channel.isSpoilerChannel()) {
@@ -172,7 +172,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits4 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits4) {
-                    _modDef6747;
+                    _modDef6720;
                   }
                 }
                 if (isRoleRequiredDefault(channel)) {
@@ -182,22 +182,22 @@ function getChannelIcon(channel, ignoreTraits) {
                   }
                   if (!ignoreTraits5) {
                     if (channel.isGameInvitesChannel()) {
-                      let tmp69Result = _modDef6758;
+                      let tmp69Result = _modDef6731;
                     } else {
-                      tmp69Result = importDefault(isMediaChannelResult ? 6759 : 6760);
+                      tmp69Result = importDefault(isMediaChannelResult ? 6732 : 6733);
                     }
                   }
                 }
                 if (channel.isGameInvitesChannel()) {
-                  let tmp69Result2 = _modDef6754;
+                  let tmp69Result2 = _modDef6727;
                 } else {
-                  tmp69Result2 = importDefault(isMediaChannelResult ? 6748 : 6745);
+                  tmp69Result2 = importDefault(isMediaChannelResult ? 6721 : 6718);
                 }
               }
               return tmp66;
             } else if (ChannelTypes.GUILD_MEDIA === type) {
               if (isRulesChannel) {
-                let tmp56 = _modDef6755;
+                let tmp56 = _modDef6728;
               } else {
                 if (isNSFWResult) {
                   let ignoreTraits6;
@@ -205,7 +205,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits6 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits6) {
-                    tmp56 = _modDef6749;
+                    tmp56 = _modDef6722;
                   }
                 }
                 if (channel.isSpoilerChannel()) {
@@ -214,7 +214,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits7 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits7) {
-                    _modDef6747;
+                    _modDef6720;
                   }
                 }
                 if (isRoleRequiredDefault(channel)) {
@@ -223,19 +223,19 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits8 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits8) {
-                    let tmp59Result = _modDef6759;
+                    let tmp59Result = _modDef6732;
                   }
                 }
-                tmp59Result = _modDef6748;
+                tmp59Result = _modDef6721;
               }
               return tmp56;
             } else if (ChannelTypes.GROUP_DM === type) {
-              return _modDef6730;
+              return _modDef6703;
             } else if (ChannelTypes.DM === type) {
-              return _modDef6731;
+              return _modDef6704;
             } else if (ChannelTypes.GUILD_ANNOUNCEMENT === type) {
               if (isRulesChannel) {
-                let tmp43 = _modDef6755;
+                let tmp43 = _modDef6728;
               } else {
                 if (isNSFWResult) {
                   let ignoreTraits9;
@@ -243,7 +243,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits9 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits9) {
-                    tmp43 = _modDef6742;
+                    tmp43 = _modDef6715;
                   }
                 }
                 if (channel.isSpoilerChannel()) {
@@ -252,7 +252,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits10 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits10) {
-                    _modDef6743;
+                    _modDef6716;
                   }
                 }
                 if (isRoleRequiredDefault(channel)) {
@@ -261,10 +261,10 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits11 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits11) {
-                    let tmp46Result = _modDef6761;
+                    let tmp46Result = _modDef6734;
                   }
                 }
-                tmp46Result = _modDef6732;
+                tmp46Result = _modDef6705;
               }
               return tmp43;
             } else if (ChannelTypes.GUILD_STAGE_VOICE === type) {
@@ -275,9 +275,9 @@ function getChannelIcon(channel, ignoreTraits) {
                 }
                 if (!ignoreTraits12) {
                   if (isRoleRequiredDefault(channel)) {
-                    let tmp32Result = _modDef6762;
+                    let tmp32Result = _modDef6735;
                   } else {
-                    tmp32Result = _modDef6739;
+                    tmp32Result = _modDef6712;
                   }
                   return tmp32Result;
                 }
@@ -288,7 +288,7 @@ function getChannelIcon(channel, ignoreTraits) {
                   ignoreTraits13 = ignoreTraits.ignoreTraits;
                 }
                 if (!ignoreTraits13) {
-                  _modDef6762;
+                  _modDef6735;
                 }
               }
               if (isRoleRequiredDefault(channel)) {
@@ -297,13 +297,13 @@ function getChannelIcon(channel, ignoreTraits) {
                   ignoreTraits14 = ignoreTraits.ignoreTraits;
                 }
                 if (!ignoreTraits14) {
-                  let tmp36Result = _modDef6739;
+                  let tmp36Result = _modDef6712;
                 }
               }
-              tmp36Result = _modDef6733;
+              tmp36Result = _modDef6706;
             } else if (ChannelTypes.GUILD_VOICE === type) {
               if (obj.textFocused) {
-                let tmp17Result = _modDef6744;
+                let tmp17Result = _modDef6717;
               } else {
                 if (result) {
                   let ignoreTraits15;
@@ -312,9 +312,9 @@ function getChannelIcon(channel, ignoreTraits) {
                   }
                   if (!ignoreTraits15) {
                     if (isRoleRequiredDefault(channel)) {
-                      tmp17Result = _modDef6762;
+                      tmp17Result = _modDef6735;
                     } else {
-                      tmp17Result = _modDef6736;
+                      tmp17Result = _modDef6709;
                     }
                   }
                 }
@@ -324,7 +324,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits16 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits16) {
-                    _modDef6762;
+                    _modDef6735;
                   }
                 }
                 if (isRoleRequiredDefault(channel)) {
@@ -333,7 +333,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits17 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits17) {
-                    _modDef6736;
+                    _modDef6709;
                   }
                 }
                 if (isNSFWResult) {
@@ -342,7 +342,7 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits18 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits18) {
-                    _modDef6737;
+                    _modDef6710;
                   }
                 }
                 if (channel.isSpoilerChannel()) {
@@ -351,14 +351,14 @@ function getChannelIcon(channel, ignoreTraits) {
                     ignoreTraits19 = ignoreTraits.ignoreTraits;
                   }
                   if (!ignoreTraits19) {
-                    let tmp21Result4 = _modDef6738;
+                    let tmp21Result4 = _modDef6711;
                   }
                 }
-                tmp21Result4 = _modDef6734;
+                tmp21Result4 = _modDef6707;
               }
               return tmp17Result;
             } else if (ChannelTypes.GUILD_DIRECTORY === type) {
-              return _modDef6735;
+              return _modDef6708;
             } else if (ChannelTypes.GUILD_APP === type) {
               if (isNSFWResult) {
                 let ignoreTraits20;
@@ -366,7 +366,7 @@ function getChannelIcon(channel, ignoreTraits) {
                   ignoreTraits20 = ignoreTraits.ignoreTraits;
                 }
                 if (!ignoreTraits20) {
-                  return _modDef6751;
+                  return _modDef6724;
                 }
               }
               if (channel.isSpoilerChannel()) {
@@ -375,7 +375,7 @@ function getChannelIcon(channel, ignoreTraits) {
                   ignoreTraits21 = ignoreTraits.ignoreTraits;
                 }
                 if (!ignoreTraits21) {
-                  _modDef6752;
+                  _modDef6725;
                 }
               }
               if (isRoleRequiredDefault(channel)) {
@@ -384,10 +384,10 @@ function getChannelIcon(channel, ignoreTraits) {
                   ignoreTraits22 = ignoreTraits.ignoreTraits;
                 }
                 if (!ignoreTraits22) {
-                  let tmp10Result = _modDef6763;
+                  let tmp10Result = _modDef6736;
                 }
               }
-              tmp10Result = _modDef6729;
+              tmp10Result = _modDef6702;
             } else {
               if (ChannelTypes.GUILD_STORE !== type) {
                 if (ChannelTypes.GUILD_SPACE !== type) {
@@ -402,14 +402,14 @@ function getChannelIcon(channel, ignoreTraits) {
     }
     const type2 = channel.type;
     if (ChannelTypes.PRIVATE_THREAD === type2) {
-      let tmp90 = _modDef6725;
+      let tmp90 = _modDef6698;
     } else {
       if (ChannelTypes.ANNOUNCEMENT_THREAD !== type2) {
         if (ChannelTypes.PUBLIC_THREAD !== type2) {
           tmp90 = null;
         }
       }
-      tmp90 = _modDef6726;
+      tmp90 = _modDef6699;
     }
     return tmp90;
   }
@@ -744,7 +744,7 @@ let result = size.fileFinishedImporting("utils/native/ChannelUtils.tsx");
 
 export function getThreadChannelIcon(arg0) {
   if (ChannelTypes.PRIVATE_THREAD === arg0) {
-    return _modDef6725;
+    return _modDef6698;
   } else {
     if (ChannelTypes.ANNOUNCEMENT_THREAD !== arg0) {
       if (ChannelTypes.PUBLIC_THREAD !== arg0) {
@@ -753,7 +753,7 @@ export function getThreadChannelIcon(arg0) {
         }
       }
     }
-    return _modDef6726;
+    return _modDef6699;
   }
 }
 export function getSimpleChannelIcon(channel) {
@@ -763,25 +763,25 @@ export function getSimpleChannelIcon(channel) {
       if (ChannelTypes.PUBLIC_THREAD !== type) {
         if (ChannelTypes.MEDIA_THREAD !== type) {
           if (ChannelTypes.GUILD_CATEGORY === type) {
-            return _modDef6727;
+            return _modDef6700;
           } else {
             if (ChannelTypes.GUILD_TEXT !== type) {
               if (ChannelTypes.GUILD_FORUM !== type) {
                 if (ChannelTypes.GUILD_MEDIA !== type) {
                   if (ChannelTypes.GUILD_APP === type) {
-                    return _modDef6729;
+                    return _modDef6702;
                   } else if (ChannelTypes.GROUP_DM === type) {
-                    return _modDef6730;
+                    return _modDef6703;
                   } else if (ChannelTypes.DM === type) {
-                    return _modDef6731;
+                    return _modDef6704;
                   } else if (ChannelTypes.GUILD_ANNOUNCEMENT === type) {
-                    return _modDef6732;
+                    return _modDef6705;
                   } else if (ChannelTypes.GUILD_STAGE_VOICE === type) {
-                    return _modDef6733;
+                    return _modDef6706;
                   } else if (ChannelTypes.GUILD_VOICE === type) {
-                    return _modDef6734;
+                    return _modDef6707;
                   } else if (ChannelTypes.GUILD_DIRECTORY === type) {
-                    return _modDef6735;
+                    return _modDef6708;
                   } else {
                     if (ChannelTypes.GUILD_STORE !== type) {
                       if (ChannelTypes.GUILD_SPACE !== type) {
@@ -793,7 +793,7 @@ export function getSimpleChannelIcon(channel) {
                 }
               }
             }
-            return _modDef6728;
+            return _modDef6701;
           }
         }
       }
@@ -801,14 +801,14 @@ export function getSimpleChannelIcon(channel) {
   }
   const type2 = channel.type;
   if (ChannelTypes.PRIVATE_THREAD === type2) {
-    let tmp21 = _modDef6725;
+    let tmp21 = _modDef6698;
   } else {
     if (ChannelTypes.ANNOUNCEMENT_THREAD !== type2) {
       if (ChannelTypes.PUBLIC_THREAD !== type2) {
         tmp21 = null;
       }
     }
-    tmp21 = _modDef6726;
+    tmp21 = _modDef6699;
   }
   return tmp21;
 }
@@ -822,55 +822,55 @@ export function getChannelIconWithGuild(channel, guild) {
 export function getChannelMentionIcon(iconType) {
   switch (iconType) {
     case "voice":
-      return _modDef6734;
+      return _modDef6707;
     case "voice-locked":
-      return _modDef6736;
+      return _modDef6709;
     case "voice-nsfw":
-      return _modDef6737;
+      return _modDef6710;
     case "voice-spoiler":
-      return _modDef6738;
+      return _modDef6711;
     case "stage":
-      return _modDef6733;
+      return _modDef6706;
     case "stage-locked":
-      return _modDef6739;
+      return _modDef6712;
     case "text":
-      return _modDef6728;
+      return _modDef6701;
     case "text-nsfw":
-      return _modDef6740;
+      return _modDef6713;
     case "text-spoiler":
-      return _modDef6741;
+      return _modDef6714;
     case "announcement":
-      return _modDef6732;
+      return _modDef6705;
     case "announcement-nsfw":
-      return _modDef6742;
+      return _modDef6715;
     case "announcement-spoiler":
-      return _modDef6743;
+      return _modDef6716;
     case "thread":
-      return _modDef6726;
+      return _modDef6699;
     case "post":
-      let tmp21 = _modDef6744;
+      let tmp21 = _modDef6717;
       return tmp21;
     case "message":
-      tmp21 = _modDef6744;
+      tmp21 = _modDef6717;
       return tmp21;
     case "forum":
-      return _modDef6745;
+      return _modDef6718;
     case "forum-nsfw":
-      return _modDef6746;
+      return _modDef6719;
     case "forum-spoiler":
-      return _modDef6747;
+      return _modDef6720;
     case "media":
-      return _modDef6748;
+      return _modDef6721;
     case "media-nsfw":
-      return _modDef6749;
+      return _modDef6722;
     case "locked":
-      return _modDef6750;
+      return _modDef6723;
     case "app":
-      return _modDef6729;
+      return _modDef6702;
     case "app-nsfw":
-      return _modDef6751;
+      return _modDef6724;
     case "app-spoiler":
-      return _modDef6752;
+      return _modDef6725;
     default:
       return null;
   }

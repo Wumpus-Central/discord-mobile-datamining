@@ -1,6 +1,6 @@
-// === Module 16940: OrbsArcadeExperiment ===
+// === Module 16889: OrbsArcadeExperiment ===
 
-// Module 16940 (OrbsArcadeExperiment)
+// Module 16889 (OrbsArcadeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

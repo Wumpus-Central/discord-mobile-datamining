@@ -1,30 +1,30 @@
-// === Module 20112: VoicePanelTitleButton ===
+// === Module 19880: VoicePanelTitleButton ===
 
-// Module 20112 (VoicePanelTitleButton)
+// Module 19880 (VoicePanelTitleButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import BaseTextButton from "BaseTextButton" /* 5751 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import useChannelNameDefault from "useChannelName" /* 5832 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6056 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6062 */;
-import _modDef6729 from "module_6729" /* 6729 */;
-import _modDef6733 from "module_6733" /* 6733 */;
-import GroupIcon from "GroupIcon" /* 6783 */;
-import _modDef7614 from "module_7614" /* 7614 */;
-import native from "native" /* 9119 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12455 */;
-import ShieldLockIcon from "ShieldLockIcon" /* 14453 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18843 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20060 */;
-import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 20110 */;
-import _modDef20113 from "module_20113" /* 20113 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import BaseTextButton from "BaseTextButton" /* 5722 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import useChannelNameDefault from "useChannelName" /* 5803 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6029 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6035 */;
+import _modDef6702 from "module_6702" /* 6702 */;
+import _modDef6706 from "module_6706" /* 6706 */;
+import GroupIcon from "GroupIcon" /* 6756 */;
+import _modDef7587 from "module_7587" /* 7587 */;
+import native from "native" /* 9091 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12507 */;
+import ShieldLockIcon from "ShieldLockIcon" /* 14517 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18610 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 19828 */;
+import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19878 */;
+import _modDef19881 from "module_19881" /* 19881 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import StageInstanceStore from "StageInstanceStore" /* 5072 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import StageInstanceStore from "StageInstanceStore" /* 5040 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 require = fn;
 function ChannelButtonIcons() {
@@ -32,7 +32,7 @@ function ChannelButtonIcons() {
   const obj2 = { size: "xs", accessibilityLabel: null };
   const intl = util.intl;
   obj2.accessibilityLabel = intl.string(util.t.VHXh8a);
-  items = [React6(ShieldLockIcon.ShieldLockIcon, obj2), React6(BaseTextButton.BaseTextButton.Icon, { source: _modDef7614 })];
+  items = [React6(ShieldLockIcon.ShieldLockIcon, obj2), React6(BaseTextButton.BaseTextButton.Icon, { source: _modDef7587 })];
   obj.children = items;
   return refs(View, obj);
 }
@@ -42,7 +42,7 @@ function ChannelButton(channelId) {
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   let str = useChannelNameDefault(stateFromStores);
   const obj = channelId(504);
-  const isCallSecureFramesVerified = channelId(9281).useIsCallSecureFramesVerified({ channelId });
+  const isCallSecureFramesVerified = channelId(9253).useIsCallSecureFramesVerified({ channelId });
   const obj3 = { accessibilityRole: "button", accessibilityHint: null, text: null, icon: null, iconOpticalOffsetMargin: null, iconPosition: "end", onPress: null, maxFontSizeMultiplier: 2 };
   const intl = channelId(1113).intl;
   obj3.accessibilityHint = intl.string(channelId(1113).t["Y2b7+e"]);
@@ -53,12 +53,12 @@ function ChannelButton(channelId) {
   if (isCallSecureFramesVerified) {
     let tmp3Result = closure_9(ChannelButtonIcons, {});
   } else {
-    tmp3Result = _modDef7614;
+    tmp3Result = _modDef7587;
   }
   obj3.icon = tmp3Result;
   obj3.iconOpticalOffsetMargin = -nativeDefault.space.PX_4;
   obj3.onPress = channelId.onPress;
-  return closure_9(channelId(9119).HeaderButton, obj3);
+  return closure_9(channelId(9091).HeaderButton, obj3);
 }
 function StreamButton(arg0) {
   ({ participant, onPress } = arg0);
@@ -71,7 +71,7 @@ function StreamButton(arg0) {
   const intl2 = util.intl;
   obj2.accessibilityLabel = intl2.formatToPlainString(util.t.I0mOAs, { username: name });
   obj2.text = name;
-  obj2.icon = _modDef20113;
+  obj2.icon = _modDef19881;
   obj2.onPress = onPress;
   return React6(native.HeaderButton, obj2);
 }
@@ -91,11 +91,11 @@ function ActivityButton(participant) {
     str = "???";
   }
   obj3.text = str;
-  obj3.icon = _modDef6729;
+  obj3.icon = _modDef6702;
   obj3.onPress = participant.onPress;
-  const items1 = [closure_9(participant(9119).HeaderButton, obj3), closure_9(QuestActivityButtonDefault, { applicationId: participant.applicationId })];
+  const items1 = [closure_9(participant(9091).HeaderButton, obj3), closure_9(QuestActivityButtonDefault, { applicationId: participant.applicationId })];
   obj2.children = items1;
-  return closure_10(participant(5735).Stack, obj2);
+  return closure_10(participant(5706).Stack, obj2);
 }
 function UserButton(participant) {
   participant = participant.participant;
@@ -142,9 +142,9 @@ function StageButton(channelId) {
   const stateFromStores1 = channelId(504).useStateFromStores(items2, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(504);
   const tmp6 = useChannelNameDefault(stateFromStores1);
-  const isStageUnifiedCall = channelId(11463).useIsStageUnifiedCall(stateFromStores1, "VoicePanelTitleButton");
+  const isStageUnifiedCall = channelId(11513).useIsStageUnifiedCall(stateFromStores1, "VoicePanelTitleButton");
   let topic;
-  const obj3 = channelId(11463);
+  const obj3 = channelId(11513);
   if (stateFromStores != null) {
     topic = stateFromStores.topic;
   }
@@ -171,16 +171,16 @@ function StageButton(channelId) {
     const intl2 = tmp(1113).intl;
     obj6.accessibilityHint = intl2.string(tmp(1113).t["Y2b7+e"]);
     obj6.text = topic;
-    obj6.icon = _modDef6733;
+    obj6.icon = _modDef6706;
     obj6.onPress = onPress;
   }
-  return closure_9(channelId(9119).HeaderButton, obj6);
+  return closure_9(channelId(9091).HeaderButton, obj6);
 }
 const View = fn(17).View;
-const ParticipantTypes = fn(5426).ParticipantTypes;
+const ParticipantTypes = fn(5394).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { userIcons: { marginLeft: -6 }, channelButtons: { alignItems: "center", flexDirection: "row", gap: 2 }, stageCounts: { alignItems: "center", flexDirection: "row", gap: nativeDefault.space.PX_4 }, stageCountsGroupIcon: null, stageCountsText: null };
 let obj3 = { alignItems: "center", flexDirection: "row", gap: nativeDefault.space.PX_4 };
 obj.stageCountsGroupIcon = { marginStart: nativeDefault.space.PX_4 };
@@ -192,18 +192,18 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/shared/VoicePanelTitleButton.tsx");
 
 export default noop.memo(function VoicePanelTitleButton() {
-  const context = noop.useContext(channelId(11495));
+  const context = noop.useContext(channelId(11547));
   const guildId = context.guildId;
   channelId = context.channelId;
   ({ channelType, focused } = context);
-  const derivedStateFromSharedValue = guildId(8874).useDerivedStateFromSharedValue(focused, (id) => {
+  const derivedStateFromSharedValue = guildId(8845).useDerivedStateFromSharedValue(focused, (id) => {
     id = undefined;
     if (id != null) {
       id = id.id;
     }
     return id;
   });
-  const tmp3 = channelId(20109)(derivedStateFromSharedValue, channelId, guildId);
+  const tmp3 = channelId(19877)(derivedStateFromSharedValue, channelId, guildId);
   items = [guildId, channelId];
   const onPress = noop.useCallback(() => {
     const result = VoicePanelSettingsActionCreators.openVoicePanelSettingsActionSheet(guildId, channelId);

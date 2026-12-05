@@ -1,6 +1,6 @@
-// === Module 12650: ? ===
+// === Module 12702: ? ===
 
-// Module 12650
+// Module 12702
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wireframe_spritesheet.webp.js");

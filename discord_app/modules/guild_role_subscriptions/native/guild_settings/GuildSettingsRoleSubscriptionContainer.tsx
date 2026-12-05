@@ -1,13 +1,13 @@
-// === Module 20920: GuildSettingsRoleSubscriptionContainer ===
+// === Module 20682: GuildSettingsRoleSubscriptionContainer ===
 
-// Module 20920 (GuildSettingsRoleSubscriptionContainer)
-import ErrorBlockDefault from "ErrorBlock" /* 12998 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17129 */;
-import WarningNoticeDefault from "WarningNotice" /* 20845 */;
-import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20895 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20912 */;
+// Module 20682 (GuildSettingsRoleSubscriptionContainer)
+import ErrorBlockDefault from "ErrorBlock" /* 13057 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17207 */;
+import WarningNoticeDefault from "WarningNotice" /* 20607 */;
+import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20657 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20674 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 require = fn;
 function ApplicationRejectedNotice(guildId) {
@@ -89,7 +89,7 @@ get_ActivityIndicator = fn(17);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_9 = createStyles.createStyles({ container: { flex: 1 }, warningBlockContainer: { marginHorizontal: 16, marginTop: 16 }, spinner: { marginTop: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_settings/GuildSettingsRoleSubscriptionContainer.tsx");

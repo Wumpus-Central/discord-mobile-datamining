@@ -1,6 +1,6 @@
-// === Module 16169: createSocketGate ===
+// === Module 16240: createSocketGate ===
 
-// Module 16169 (createSocketGate)
+// Module 16240 (createSocketGate)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const size = fn(2);
@@ -59,7 +59,7 @@ export default function createSocketGate(cooldownMs) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

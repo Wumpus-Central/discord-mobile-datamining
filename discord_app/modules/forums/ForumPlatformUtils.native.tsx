@@ -1,6 +1,6 @@
-// === Module 7979: ForumPlatformUtils ===
+// === Module 7948: ForumPlatformUtils ===
 
-// Module 7979 (ForumPlatformUtils)
+// Module 7948 (ForumPlatformUtils)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

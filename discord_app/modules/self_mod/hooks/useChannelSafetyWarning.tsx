@@ -1,7 +1,7 @@
-// === Module 11539: useChannelSafetyWarning ===
+// === Module 11591: useChannelSafetyWarning ===
 
-// Module 11539 (useChannelSafetyWarning)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10522 */;
+// Module 11591 (useChannelSafetyWarning)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10572 */;
 
 const require = globalThis.__r;
 

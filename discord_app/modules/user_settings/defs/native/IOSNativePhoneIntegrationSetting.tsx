@@ -1,14 +1,14 @@
-// === Module 17411: IOSNativePhoneIntegrationSetting ===
+// === Module 17489: IOSNativePhoneIntegrationSetting ===
 
-// Module 17411 (IOSNativePhoneIntegrationSetting)
+// Module 17489 (IOSNativePhoneIntegrationSetting)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef3302 from "module_3302" /* 3302 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17407 */;
-import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 17412 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11687 */;
+import _modDef3270 from "module_3270" /* 3270 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17485 */;
+import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 17490 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -39,7 +39,7 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3302["eled/j"]);
+  return intl.string(_modDef3270["eled/j"]);
 };
 obj3.parent = MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN;
 obj3.usePredicate = function usePredicate() {

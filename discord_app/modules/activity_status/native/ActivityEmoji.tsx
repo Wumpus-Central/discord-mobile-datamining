@@ -1,13 +1,13 @@
-// === Module 10489: ActivityEmoji ===
+// === Module 10539: ActivityEmoji ===
 
-// Module 10489 (ActivityEmoji)
+// Module 10539 (ActivityEmoji)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiDefault from "Emoji" /* 7602 */;
+import EmojiDefault from "Emoji" /* 7575 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_5 = createStyles.createStyles({ emoji: { flexShrink: 0, width: "100%", height: "100%" }, text: { textAlign: "center", fontFamily: "system-ui" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activity_status/native/ActivityEmoji.tsx");
@@ -25,7 +25,7 @@ export default function ActivityEmoji(emoji) {
   importDefault = undefined;
   const tmp = closure_5();
   let ReactionIcon = emoji;
-  const AnimateEmoji = emoji(5043).AnimateEmoji;
+  const AnimateEmoji = emoji(5011).AnimateEmoji;
   let animated;
   const setting = AnimateEmoji.useSetting();
   if (emoji != null) {
@@ -60,7 +60,7 @@ export default function ActivityEmoji(emoji) {
     }
   }
   if (null == emoji) {
-    ReactionIcon = ReactionIcon(9479).ReactionIcon;
+    ReactionIcon = ReactionIcon(9451).ReactionIcon;
     const obj = { style, size: "sm" };
     <ReactionIcon style={style} size="sm" />;
   } else {

@@ -1,19 +1,19 @@
-// === Module 20219: SpeakerSpotIllustration ===
+// === Module 19987: SpeakerSpotIllustration ===
 
-// Module 20219 (SpeakerSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6926 */;
-import _modDef20220 from "module_20220" /* 20220 */;
-import _modDef20221 from "module_20221" /* 20221 */;
-import _modDef20222 from "module_20222" /* 20222 */;
+// Module 19987 (SpeakerSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6899 */;
+import _modDef19988 from "module_19988" /* 19988 */;
+import _modDef19989 from "module_19989" /* 19989 */;
+import _modDef19990 from "module_19990" /* 19990 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20220 }, 3: null };
-let obj2 = { uri: _modDef20220 };
-obj[2] = { uri: _modDef20221 };
-const obj3 = { uri: _modDef20221 };
-obj[3] = { uri: _modDef20222 };
+let obj = { 1: null, 2: { uri: _modDef19988 }, 3: null };
+let obj2 = { uri: _modDef19988 };
+obj[2] = { uri: _modDef19989 };
+const obj3 = { uri: _modDef19989 };
+obj[3] = { uri: _modDef19990 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpeakerSpotIllustration.native.tsx");
 

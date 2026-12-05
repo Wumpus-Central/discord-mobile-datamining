@@ -1,13 +1,13 @@
-// === Module 11036: GIFPickerCategoryView ===
+// === Module 11086: GIFPickerCategoryView ===
 
-// Module 11036 (GIFPickerCategoryView)
+// Module 11086 (GIFPickerCategoryView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 9193 */;
-import StarIcon from "StarIcon" /* 9844 */;
-import AnalyticsIcon from "AnalyticsIcon" /* 11037 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 9165 */;
+import StarIcon from "StarIcon" /* 9815 */;
+import AnalyticsIcon from "AnalyticsIcon" /* 11087 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 fn(1071).GIFPickerResultTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.xs, flex: 1 }, gifImage: null, gifOverlay: null, categoryName: null, categoryNameIcon: null };
 const obj3 = { backgroundColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.xs, flex: 1 };
 obj2.gifImage = { borderRadius: nativeDefault.radii.xs, flex: 1 };

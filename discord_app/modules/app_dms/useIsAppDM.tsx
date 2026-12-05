@@ -1,6 +1,6 @@
-// === Module 12932: useIsAppDM ===
+// === Module 12991: useIsAppDM ===
 
-// Module 12932 (useIsAppDM)
+// Module 12991 (useIsAppDM)
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

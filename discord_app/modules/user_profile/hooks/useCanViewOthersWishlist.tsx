@@ -1,11 +1,11 @@
-// === Module 15681: useCanViewOthersWishlist ===
+// === Module 15751: useCanViewOthersWishlist ===
 
-// Module 15681 (useCanViewOthersWishlist)
-import useCanDMDefault from "useCanDM" /* 12721 */;
-import WishlistVisibility from "WishlistVisibility" /* 15682 */;
-import WishlistStore from "WishlistStore" /* 8749 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+// Module 15751 (useCanViewOthersWishlist)
+import useCanDMDefault from "useCanDM" /* 12773 */;
+import WishlistVisibility from "WishlistVisibility" /* 15752 */;
+import WishlistStore from "WishlistStore" /* 8720 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 
 const require = globalThis.__r;
 

@@ -1,9 +1,9 @@
-// === Module 10975: openEmojiActionSheet ===
+// === Module 11025: openEmojiActionSheet ===
 
-// Module 10975 (openEmojiActionSheet)
+// Module 11025 (openEmojiActionSheet)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 10976 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11026 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;

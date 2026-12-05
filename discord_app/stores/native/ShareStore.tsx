@@ -1,17 +1,17 @@
-// === Module 16110: ShareStore ===
+// === Module 16181: ShareStore ===
 
-// Module 16110 (ShareStore)
+// Module 16181 (ShareStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8966 */;
+import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8938 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

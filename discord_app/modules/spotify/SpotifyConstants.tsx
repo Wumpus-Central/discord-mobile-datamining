@@ -1,7 +1,7 @@
-// === Module 7749: SpotifyConstants ===
+// === Module 7720: SpotifyConstants ===
 
-// Module 7749 (SpotifyConstants)
-import Platforms from "Platforms" /* 7447 */;
+// Module 7720 (SpotifyConstants)
+import Platforms from "Platforms" /* 7420 */;
 
 const spotify = "spotify";
 let c1 = "spotify:";
@@ -14,13 +14,13 @@ const obj2 = {
   PLAYER_PLAY: "" + "https://api.spotify.com/v1" + "/me/player/play",
   PLAYER_PAUSE: "" + "https://api.spotify.com/v1" + "/me/player/pause",
   PLAYER_REPEAT: "" + "https://api.spotify.com/v1" + "/me/player/repeat",
-  WEB_OPEN(ALBUM, album_id) {
+  WEB_OPEN(arg0, arg1) {
     let str = mobile;
     if (mobile === undefined) {
       str = "desktop";
     }
-    const encodeURIComponentResult = encodeURIComponent(ALBUM);
-    return "https://open.spotify.com/" + encodeURIComponentResult + "/" + encodeURIComponent(album_id) + "?utm_source=discord&utm_medium=" + str;
+    const encodeURIComponentResult = encodeURIComponent(arg0);
+    return "https://open.spotify.com/" + encodeURIComponentResult + "/" + encodeURIComponent(arg1) + "?utm_source=discord&utm_medium=" + str;
   },
   IMAGE(arg0) {
     return "https://i.scdn.co/image/" + encodeURIComponent(arg0);

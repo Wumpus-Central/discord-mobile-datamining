@@ -1,6 +1,6 @@
-// === Module 8617: MarkupEligibilityUtils ===
+// === Module 8588: MarkupEligibilityUtils ===
 
-// Module 8617 (MarkupEligibilityUtils)
+// Module 8588 (MarkupEligibilityUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

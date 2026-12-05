@@ -1,14 +1,14 @@
-// === Module 20735: GuildSettingsModalIntegrationCommand ===
+// === Module 20497: GuildSettingsModalIntegrationCommand ===
 
-// Module 20735 (GuildSettingsModalIntegrationCommand)
+// Module 20497 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6854 */;
-import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20704 */;
+import NavigatorHeader from "NavigatorHeader" /* 6827 */;
+import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20466 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20707 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20469 */;
 
 require = fn;
 function CommandPermissions(guildId) {
@@ -61,14 +61,14 @@ function CommandPermissions(guildId) {
   callback = originalApplicationPermissions.useCallback(id2(function*() {
     _undefined(null);
     closure_10(true);
-    yield tmp26(20710).saveCommandPermissions({ applicationId: id, command, editedPermissions: editedTargetPermissions, guildId, originalApplicationPermissions });
+    yield tmp26(20472).saveCommandPermissions({ applicationId: id, command, editedPermissions: editedTargetPermissions, guildId, originalApplicationPermissions });
     if (1 === tmp7) {
       dependencyMap = 0;
       closure_128_0 = tmp26;
-      closure_129_11(new tmp3(5890)(closure_128_0));
+      closure_129_11(new tmp3(5861)(closure_128_0));
       closure_129_10(false);
       c5 = 3;
-      new tmp3(5890)(closure_128_0);
+      new tmp3(5861)(closure_128_0);
     } else if (arg0 === 1) {
       c5 = 3;
       throw value;
@@ -158,7 +158,7 @@ function CommandPermissions(guildId) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, formContent: null, icon: null, headerText: null };
 const obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.formContent = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };

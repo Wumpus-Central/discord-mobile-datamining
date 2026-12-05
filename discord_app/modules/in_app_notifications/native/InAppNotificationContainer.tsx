@@ -1,24 +1,24 @@
-// === Module 10775: InAppNotificationContainer ===
+// === Module 10825: InAppNotificationContainer ===
 
-// Module 10775 (InAppNotificationContainer)
+// Module 10825 (InAppNotificationContainer)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import useMountEffectDefault from "useMountEffect" /* 5745 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10760 */;
-import MessageNotificationDefault from "MessageNotification" /* 10777 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 10823 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 10826 */;
-import BugReporterNotification from "BugReporterNotification" /* 10827 */;
-import AlertNotificationDefault from "AlertNotification" /* 10871 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 10872 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 11419 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11456 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11459 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11460 */;
+import useMountEffectDefault from "useMountEffect" /* 5716 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10810 */;
+import MessageNotificationDefault from "MessageNotification" /* 10827 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 10873 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 10876 */;
+import BugReporterNotification from "BugReporterNotification" /* 10877 */;
+import AlertNotificationDefault from "AlertNotification" /* 10921 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 10922 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 11469 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11506 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11509 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11510 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10776 */;
+import NativeMenuStore from "NativeMenuStore" /* 10826 */;
 
 const require = globalThis.__r;
 
@@ -67,7 +67,7 @@ function NotificationWrapper(notification) {
   }
 }
 let StyleSheet = fn(17).StyleSheet;
-const InAppNotificationConstants = fn(10761);
+const InAppNotificationConstants = fn(10811);
 ({ DEFAULT_ANIMATION_TIMING: metroImportDefault, extrapolateConfig: closure_8, MIN_SWIPE_DISTANCE: closure_9, MIN_SWIPE_VELOCITY: closure_10, PAN_INPUT_RANGE: closure_11, NOTIFICATION_CONTAINER_MARGIN } = InAppNotificationConstants);
 const Constants = fn(1071);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
@@ -75,7 +75,7 @@ const jsx = fn(21).jsx;
 let obj = { duration: 200, easing: null };
 const Easing = fn(1658).Easing;
 obj.easing = Easing.in(fn(1658).Easing.ease);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_16 = createStyles.createStyles({ safeAreaContainer: { position: "absolute", left: 0, right: 0, backgroundColor: "transparent", marginTop: 8, top: 0, bottom: 0 }, animatedContainer: { marginLeft: NOTIFICATION_CONTAINER_MARGIN, marginRight: NOTIFICATION_CONTAINER_MARGIN } });
 let closure_18 = { code: "(function InAppNotificationContainerTsx1(){let[scheduleOnRN,setInitialized]=this.__closure;return scheduleOnRN(setInitialized,true);})" };
 let closure_19 = { code: "(function InAppNotificationContainerTsx2(){let[startY,notificationGestureY,velocityY,scheduleOnRN,setPanning]=this.__closure;startY.set(notificationGestureY.get());velocityY.set(0);scheduleOnRN(setPanning,true);})" };
@@ -104,8 +104,8 @@ export default function InAppNotificationContainer(notification) {
   const tmp = closure_16();
   let isIOSResult = require("utils/PlatformUtils").isIOS();
   if (isIOSResult) {
-    isIOSResult = tmp2(11467).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
-    const tmp2Result = tmp2(11467);
+    isIOSResult = tmp2(11517).shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
+    const tmp2Result = tmp2(11517);
   }
   items = [notification];
   const memo = noop.useMemo(() => InAppNotificationUtils.extractMetadataFromNotification(c0), items);
@@ -175,7 +175,7 @@ export default function InAppNotificationContainer(notification) {
       AnalyticsUtilsDefault.track(constants2.IN_APP_NOTIFICATION_SHOWN, obj2);
     }
   }, items3);
-  const Gesture = tmp2(6993).Gesture;
+  const Gesture = tmp2(6966).Gesture;
   const tmp2Result11 = require("initialize");
   const items4 = [closure_19, sharedValue2, sharedValue, sharedValue1, require("module_1711").scheduleOnRN, tmp12[1]];
   _require = undefined;

@@ -1,13 +1,13 @@
-// === Module 15616: UserProfileGameFriendActionSheet ===
+// === Module 15686: UserProfileGameFriendActionSheet ===
 
-// Module 15616 (UserProfileGameFriendActionSheet)
+// Module 15686 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13445 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13504 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 
 require = fn;
 function GameFriendApplicationRow(application) {
@@ -41,7 +41,7 @@ get_ActivityIndicator = fn(17);
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { applicationNameWrapper: { flexDirection: "row", justifyContent: "flex-start", alignItems: "center", gap: 12 }, gameIcon: null };
 let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.sm };
 obj2.gameIcon = size;
@@ -87,7 +87,7 @@ export default function UserProfileGameFriendActionSheet(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

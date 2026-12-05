@@ -1,7 +1,7 @@
-// === Module 20910: ListingImageUtil ===
+// === Module 20672: ListingImageUtil ===
 
-// Module 20910 (ListingImageUtil)
-import StoreUtils from "StoreUtils" /* 5964 */;
+// Module 20672 (ListingImageUtil)
+import StoreUtils from "StoreUtils" /* 5937 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/ListingImageUtil.tsx");

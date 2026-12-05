@@ -1,8 +1,8 @@
-// === Module 7629: BottomSheetRotationResync ===
+// === Module 7602: BottomSheetRotationResync ===
 
-// Module 7629 (BottomSheetRotationResync)
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7624 */;
+// Module 7602 (BottomSheetRotationResync)
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7597 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

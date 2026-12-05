@@ -1,12 +1,12 @@
-// === Module 15858: Ellipsis ===
+// === Module 15929: Ellipsis ===
 
-// Module 15858 (Ellipsis)
+// Module 15929 (Ellipsis)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5762 */;
+import timing_timing from "timing/timing" /* 5733 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 const _modDef1658 = _mod1658;
 
@@ -103,7 +103,7 @@ const View = fn(17).View;
 const jsx = fn(21).jsx;
 let c7 = 233.33333333333334;
 let c8 = 116.66666666666667;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { typingIndicator: { justifyContent: "center", alignItems: "center", flexDirection: "row", marginRight: 4 }, typingIndicatorDot: null };
 let size = { backgroundColor: nativeDefault.colors.TEXT_DEFAULT, borderRadius: nativeDefault.radii.round, marginRight: 2, height: 6, width: 6 };
 obj.typingIndicatorDot = size;

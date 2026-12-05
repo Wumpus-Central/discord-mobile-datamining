@@ -1,12 +1,12 @@
-// === Module 12074: handleJoinEmbeddedActivity ===
+// === Module 12126: handleJoinEmbeddedActivity ===
 
-// Module 12074 (handleJoinEmbeddedActivity)
+// Module 12126 (handleJoinEmbeddedActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 
 const require = globalThis.__r;
 
@@ -22,7 +22,7 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -200,15 +200,15 @@ let closure_10 = async function _handleJoinEmbeddedActivityInternal(arg0) {
           const result = closure_130_0(closure_130_2[16]).maybeDisconnectFromCurrentActivity(currentEmbeddedActivity.location);
           const obj5 = closure_130_0(closure_130_2[16]);
         }
-        const obj21 = { channelId: closure_129_1, applicationId: closure_129_0, isStart: false, analyticsLocations: closure_129_3, locationObject: closure_129_2, componentId: closure_129_4, sectionName: closure_129_5, source: closure_129_6, inviterUserId: closure_129_7, customId: closure_129_8, referrerId: closure_129_9 };
+        const obj21 = { channelId: closure_129_1, applicationId: closure_129_0, isStart: false, analyticsLocations: closure_129_3, locationObject: closure_129_2, componentId: closure_129_4, sectionName: closure_129_5, source: closure_129_6, inviterUserId: closure_129_7, customId: closure_129_8, referrerId: closure_129_9, launchApplication: closure_129_15 };
         c3 = 5;
         c4 = 1;
         const obj22 = { value: closure_130_0(closure_130_2[16]).runPrimaryAppCommandOrJoinEmbeddedActivity(obj21), done: false };
         return obj22;
       }
-    } catch (tmp118) {
+    } catch (tmp119) {
       c4 = tmp;
-      throw tmp118;
+      throw tmp119;
     }
   }
 };

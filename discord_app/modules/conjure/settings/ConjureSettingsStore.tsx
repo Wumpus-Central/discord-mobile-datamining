@@ -1,6 +1,6 @@
-// === Module 7843: ConjureSettingsStore ===
+// === Module 7812: ConjureSettingsStore ===
 
-// Module 7843 (ConjureSettingsStore)
+// Module 7812 (ConjureSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

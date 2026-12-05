@@ -1,8 +1,8 @@
-// === Module 18738: isHomeDrawerChannelInChannelList ===
+// === Module 18504: isHomeDrawerChannelInChannelList ===
 
-// Module 18738 (isHomeDrawerChannelInChannelList)
+// Module 18504 (isHomeDrawerChannelInChannelList)
 import initialize from "initialize" /* 504 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 
 require = fn;
 const size = fn(2);

@@ -1,9 +1,9 @@
-// === Module 19331: useConjureProjectEventLine ===
+// === Module 19099: useConjureProjectEventLine ===
 
-// Module 19331 (useConjureProjectEventLine)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11724 */;
+// Module 19099 (useConjureProjectEventLine)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11777 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

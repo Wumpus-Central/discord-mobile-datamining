@@ -1,9 +1,9 @@
-// === Module 9942: imagePreConvert ===
+// === Module 9913: imagePreConvert ===
 
-// Module 9942 (imagePreConvert)
+// Module 9913 (imagePreConvert)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import UploadPlatform from "UploadPlatform" /* 6542 */;
-import imageFilename from "imageFilename" /* 6587 */;
+import UploadPlatform from "UploadPlatform" /* 6515 */;
+import imageFilename from "imageFilename" /* 6560 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -46,7 +46,7 @@ let closure_5 = async function _maybePreConvertImageItem() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

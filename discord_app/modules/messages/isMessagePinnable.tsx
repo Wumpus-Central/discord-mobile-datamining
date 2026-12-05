@@ -1,9 +1,9 @@
-// === Module 11888: isMessagePinnable ===
+// === Module 11940: isMessagePinnable ===
 
-// Module 11888 (isMessagePinnable)
-import isSystemMessageDefault from "isSystemMessage" /* 6598 */;
-import ThreadHooks from "ThreadHooks" /* 7745 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+// Module 11940 (isMessagePinnable)
+import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
+import ThreadHooks from "ThreadHooks" /* 7716 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 
 require = fn;
 const Constants = fn(1071);

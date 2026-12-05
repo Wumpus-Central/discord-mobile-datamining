@@ -1,20 +1,20 @@
-// === Module 13168: DoubleTapToReactActionSheet ===
+// === Module 13227: DoubleTapToReactActionSheet ===
 
-// Module 13168 (DoubleTapToReactActionSheet)
+// Module 13227 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8439 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8410 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
 
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;
@@ -121,7 +121,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { emoji: { width: 48, height: 48, zIndex: 2 }, selectedCustomEmoji: { width: 48, height: 48 }, selectedTextEmoji: null, selectedEmojiText: null, content: null, emojiContainer: null, alignCenter: null, emojiSelectRow: null, header: null, emojiName: null, burstContainer: null };
 let PlatformUtils = fn(1381);
 let num = 36;
@@ -321,7 +321,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -337,7 +337,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
           } else {
             let tmp22 = tmp2;
             if (memo) {
-              const DoubleTapReactionEmoji = tmp2(5043).DoubleTapReactionEmoji;
+              const DoubleTapReactionEmoji = tmp2(5011).DoubleTapReactionEmoji;
               const obj5 = { emojiId: first.id, emojiName: null, animated: null, disableDoubleTap: false };
               tmp22 = first;
               obj5.emojiName = first.name;
@@ -356,12 +356,12 @@ export default function DoubleTapToReactActionSheet(emoji) {
           const obj = { value, done: true };
           return obj;
         }
-        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7663).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
+        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7636).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
         tmp22(1258).track(constants.DOUBLE_TAP_REACT_EMOJI_UPDATED, obj7);
         const _setTimeout = setTimeout;
         const timerId = setTimeout(() => closure_0(emoji[24]).showDoubleTapEmojiUpdatedToast({ emoji }), 500);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp24) {
         c3 = tmp;
         throw tmp24;

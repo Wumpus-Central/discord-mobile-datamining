@@ -1,7 +1,7 @@
-// === Module 17018: QuestDockCreativeContext ===
+// === Module 17096: QuestDockCreativeContext ===
 
-// Module 17018 (QuestDockCreativeContext)
-import AdCreativeType from "AdCreativeType" /* 6085 */;
+// Module 17096 (QuestDockCreativeContext)
+import AdCreativeType from "AdCreativeType" /* 6058 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

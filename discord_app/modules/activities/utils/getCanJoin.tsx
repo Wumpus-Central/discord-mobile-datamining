@@ -1,14 +1,14 @@
-// === Module 12047: getCanJoin ===
+// === Module 12099: getCanJoin ===
 
-// Module 12047 (getCanJoin)
+// Module 12099 (getCanJoin)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import hasFlagDefault from "hasFlag" /* 9326 */;
-import isInviteActiveDefault from "isInviteActive" /* 12048 */;
-import getPartySize from "getPartySize" /* 12050 */;
-import isPartyFull from "isPartyFull" /* 12052 */;
-import getIsInParty from "getIsInParty" /* 12053 */;
-import getIsAskToJoin from "getIsAskToJoin" /* 12054 */;
-import getRemoteJoinableActivityPlatform from "getRemoteJoinableActivityPlatform" /* 12055 */;
+import hasFlagDefault from "hasFlag" /* 9298 */;
+import isInviteActiveDefault from "isInviteActive" /* 12100 */;
+import getPartySize from "getPartySize" /* 12102 */;
+import isPartyFull from "isPartyFull" /* 12104 */;
+import getIsInParty from "getIsInParty" /* 12105 */;
+import getIsAskToJoin from "getIsAskToJoin" /* 12106 */;
+import getRemoteJoinableActivityPlatform from "getRemoteJoinableActivityPlatform" /* 12107 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

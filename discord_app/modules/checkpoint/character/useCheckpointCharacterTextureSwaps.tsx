@@ -1,6 +1,6 @@
-// === Module 12657: useCheckpointCharacterTextureSwaps ===
+// === Module 12709: useCheckpointCharacterTextureSwaps ===
 
-// Module 12657 (useCheckpointCharacterTextureSwaps)
+// Module 12709 (useCheckpointCharacterTextureSwaps)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -16,7 +16,7 @@ let closure_3 = async function _swapTextures(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -86,7 +86,7 @@ let closure_3 = async function _swapTextures(arg0) {
                                     const obj2 = { value, done: true };
                                     return obj2;
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "JSON", done: "JSON" };
                                   }
                                 } else {
                                   try {
@@ -122,7 +122,7 @@ let closure_3 = async function _swapTextures(arg0) {
                                         const result = closure_1_5.set(closure_129_0, closure_129_1);
                                       }
                                       c4 = 3;
-                                      return { value: "JSON", done: null };
+                                      return { value: "JSON", done: "JSON" };
                                     }
                                   } catch (tmp17) {
                                     c4 = tmp;
@@ -220,7 +220,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -272,7 +272,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
                 closure_2_4(referencedAssets);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp13) {
             c2 = tmp;

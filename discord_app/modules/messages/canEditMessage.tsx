@@ -1,9 +1,9 @@
-// === Module 6597: canEditMessage ===
+// === Module 6570: canEditMessage ===
 
-// Module 6597 (canEditMessage)
-import MessageRecordUtils from "MessageRecordUtils" /* 6142 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6598 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6599 */;
+// Module 6570 (canEditMessage)
+import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// === Module 12959: AppLauncherAutocompleteOption ===
+// === Module 13018: AppLauncherAutocompleteOption ===
 
-// Module 12959 (AppLauncherAutocompleteOption)
+// Module 13018 (AppLauncherAutocompleteOption)
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import useToken from "useToken" /* 5727 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import Pressables from "Pressables" /* 6835 */;
-import InputFieldContainer from "InputFieldContainer" /* 6959 */;
-import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 12958 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import useToken from "useToken" /* 5698 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import Pressables from "Pressables" /* 6808 */;
+import InputFieldContainer from "InputFieldContainer" /* 6932 */;
+import useAnimationDelayedAutoFocus from "useAnimationDelayedAutoFocus" /* 13017 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -17,7 +17,7 @@ require = fn;
 const View = fn(17).View;
 const ANDROID_FOREGROUND_RIPPLE = fn(1192).ANDROID_FOREGROUND_RIPPLE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_8 = createStyles.createStyles({ content: { flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/native/options/autocomplete/AppLauncherAutocompleteOption.tsx");
@@ -31,7 +31,7 @@ export default function AppLauncherAutocompleteOption(arg0) {
       tmp();
     }
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12960, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13019, dependencyMap.paths), "AppLauncherAutocompleteActionSheet", {
       option,
       initChoice,
       onChoiceSelect(arg0) {

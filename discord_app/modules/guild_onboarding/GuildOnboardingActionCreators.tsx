@@ -1,19 +1,19 @@
-// === Module 7443: GuildOnboardingActionCreators ===
+// === Module 7416: GuildOnboardingActionCreators ===
 
-// Module 7443 (GuildOnboardingActionCreators)
+// Module 7416 (GuildOnboardingActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6636 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
+import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6609 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7557 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ImpersonateStore from "ImpersonateStore" /* 5123 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import ImpersonateStore from "ImpersonateStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7438 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7411 */;
 import apply from "apply" /* 12 */;
 
 require = fn;
@@ -95,8 +95,8 @@ function _updateOnboardingResponses(c0, arg1) {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, AnalyticsPages: closure_11, Endpoints: closure_12 } = Constants);
-const GuildMemberFlags = fn(5136).GuildMemberFlags;
-const ReadStateTypes = fn(6073).ReadStateTypes;
+const GuildMemberFlags = fn(5104).GuildMemberFlags;
+const ReadStateTypes = fn(6046).ReadStateTypes;
 let obj = {
   selectOption(guildId, id, id2, selected) {
     let dispatch = GuildOnboardingPromptsStore.getOnboardingPrompt(id);
@@ -153,22 +153,22 @@ obj.completeOnboarding = function completeOnboarding(c0, c2) {
     tmp = dependencyMap[dependencyMap.length - 1];
   }
   const selectedOptions = GuildOnboardingPromptsStore.getSelectedOptions(c0);
-  const selectedRoleIds = items1(7444).getSelectedRoleIds(selectedOptions);
-  const obj2 = items1(7444);
-  const selectedChannelIds = items1(7444).getSelectedChannelIds(selectedOptions);
+  const selectedRoleIds = items1(7417).getSelectedRoleIds(selectedOptions);
+  const obj2 = items1(7417);
+  const selectedChannelIds = items1(7417).getSelectedChannelIds(selectedOptions);
   if (GuildOnboardingPromptsStore.getEnabled(c0)) {
     let defaultChannelIds = GuildOnboardingPromptsStore.getDefaultChannelIds(c0);
   } else {
     defaultChannelIds = [];
   }
-  const obj3 = items1(7444);
-  const tmp2Result = items1(7444);
-  [arr3, arr4] = items1(7444).getChannelCoverageForOnboarding(c0, dependencyMap, defaultChannelIds);
+  const obj3 = items1(7417);
+  const tmp2Result = items1(7417);
+  [arr3, arr4] = items1(7417).getChannelCoverageForOnboarding(c0, dependencyMap, defaultChannelIds);
   items = [...defaultChannelIds];
   const mapped = items.map((item) => channel.getChannel(item));
   const found = mapped.filter(tmp2(1257).isNotNullish);
-  const tmp6 = _slicedToArray(items1(7444).getChannelCoverageForOnboarding(c0, dependencyMap, defaultChannelIds), 2);
-  const tmp2Result11 = items1(7580);
+  const tmp6 = _slicedToArray(items1(7417).getChannelCoverageForOnboarding(c0, dependencyMap, defaultChannelIds), 2);
+  const tmp2Result11 = items1(7553);
   if (null == tmp) {
     items1 = [];
   } else {
@@ -177,13 +177,13 @@ obj.completeOnboarding = function completeOnboarding(c0, c2) {
   }
   const connections = GuildOnboardingPromptsStore.getConnections(c0);
   set = new Set(items);
-  const providerConnectionState = items1(7444).getProviderConnectionState(connections);
-  const tmp2Result12 = items1(7444);
-  const applicationConnectionState = items1(7444).getApplicationConnectionState(connections);
-  const tmp2Result13 = items1(7444);
+  const providerConnectionState = items1(7417).getProviderConnectionState(connections);
+  const tmp2Result12 = items1(7417);
+  const applicationConnectionState = items1(7417).getApplicationConnectionState(connections);
+  const tmp2Result13 = items1(7417);
   const obj4 = {};
   const obj8 = AnalyticsUtilsDefault;
-  const merged = Object.assign(items1(5599).collectGuildAnalyticsMetadata(c0));
+  const merged = Object.assign(items1(5567).collectGuildAnalyticsMetadata(c0));
   obj4.step = dependencyMap.length - 1;
   let num2 = 0;
   if (null != tmp) {
@@ -201,18 +201,18 @@ obj.completeOnboarding = function completeOnboarding(c0, c2) {
   ({ connected: obj9.provider_connections_connected, notConnected: obj9.provider_connections_not_connected } = providerConnectionState);
   ({ connected: obj9.application_connections_connected, notConnected: obj9.application_connections_not_connected } = applicationConnectionState);
   obj8.track(constants.GUILD_ONBOARDING_STEP_COMPLETED, obj4);
-  const tmp2Result14 = items1(5599);
-  const tmp2Result15 = items1(7581);
+  const tmp2Result14 = items1(5567);
+  const tmp2Result15 = items1(7554);
   tmp2Result15.ackGuildFeature(c0, ReadStateTypes.GUILD_ONBOARDING_QUESTION, SnowflakeUtilsDefault.fromTimestamp(Date.now()));
   _updateOnboardingResponses(c0, true);
   if (ImpersonateStore.isFullServerPreview(c0)) {
-    const result = tmp2(6636).updateImpersonatedChannels(c0, items, []);
-    const tmp2Result16 = tmp2(6636);
+    const result = tmp2(6609).updateImpersonatedChannels(c0, items, []);
+    const tmp2Result16 = tmp2(6609);
     const obj5 = { optInEnabled: defaultChannelIds.length > 0 };
-    const result1 = tmp2(6636).updateImpersonatedData(c0, obj5);
-    const tmp2Result17 = tmp2(6636);
+    const result1 = tmp2(6609).updateImpersonatedData(c0, obj5);
+    const tmp2Result17 = tmp2(6609);
     const _Array = Array;
-    const result2 = tmp2(6636).updateImpersonatedRoles(c0, Array.from(selectedRoleIds));
+    const result2 = tmp2(6609).updateImpersonatedRoles(c0, Array.from(selectedRoleIds));
     const currentUser = UserStore.getCurrentUser();
     if (null != currentUser) {
       const member = GuildMemberStore.getMember(c0, currentUser.id);
@@ -225,13 +225,13 @@ obj.completeOnboarding = function completeOnboarding(c0, c2) {
       }
       const obj6 = { memberOptions: null };
       const obj7 = { flags: null };
-      const tmp2Result19 = tmp2(6636);
+      const tmp2Result19 = tmp2(6609);
       obj7.flags = tmp2(1407).setFlag(num3, GuildMemberFlags.COMPLETED_ONBOARDING, true);
       obj6.memberOptions = obj7;
       const result3 = tmp2Result19.updateImpersonatedData(c0, obj6);
       const tmp2Result20 = tmp2(1407);
     }
-    const tmp2Result18 = tmp2(6636);
+    const tmp2Result18 = tmp2(6609);
   }
   const tmp12Result = SnowflakeUtilsDefault;
 };
@@ -269,7 +269,7 @@ obj.resetOnboarding = function resetOnboarding(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -295,7 +295,7 @@ obj.resetOnboarding = function resetOnboarding(arg0) {
                 v0 = 0;
               }
               const obj6 = { flags: null };
-              const obj2 = v0(7591);
+              const obj2 = v0(7564);
               obj6.flags = v0(1407).setFlag(v0, constants.COMPLETED_ONBOARDING, false);
               dependencyMap = 1;
               c1 = 1;
@@ -312,7 +312,7 @@ obj.resetOnboarding = function resetOnboarding(arg0) {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp13) {
         c1 = tmp;
         throw tmp13;

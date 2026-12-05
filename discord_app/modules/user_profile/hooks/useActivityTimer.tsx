@@ -1,8 +1,8 @@
-// === Module 8881: useActivityTimer ===
+// === Module 8852: useActivityTimer ===
 
-// Module 8881 (useActivityTimer)
+// Module 8852 (useActivityTimer)
 import DurationsDefault from "Durations" /* 1088 */;
-import utils from "utils" /* 8658 */;
+import utils from "utils" /* 8629 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -14,7 +14,7 @@ let result = size.fileFinishedImporting("modules/user_profile/hooks/useActivityT
 export default function useActivityTimer(start) {
   start = start.start;
   let first;
-  const interval = new first(5062).Interval();
+  const interval = new first(5030).Interval();
   first = _slicedToArray(closure_5(interval), 1)[0];
   const tmp3 = _slicedToArray(closure_5(() => Date.now()), 2);
   importDefault = tmp3[1];

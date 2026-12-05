@@ -1,6 +1,6 @@
-// === Module 6044: SessionHeartbeatScheduler ===
+// === Module 6017: SessionHeartbeatScheduler ===
 
-// Module 6044 (SessionHeartbeatScheduler)
+// Module 6017 (SessionHeartbeatScheduler)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
@@ -8,16 +8,16 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SessionUtils from "SessionUtils" /* 9698 */;
-import SessionForegroundUtils2 from "SessionForegroundUtils" /* 9798 */;
-import SessionRouteUtils2 from "SessionRouteUtils" /* 15057 */;
-import MonotonicClock from "MonotonicClock" /* 15058 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15060 */;
+import SessionUtils from "SessionUtils" /* 9669 */;
+import SessionForegroundUtils2 from "SessionForegroundUtils" /* 9769 */;
+import SessionRouteUtils2 from "SessionRouteUtils" /* 15126 */;
+import MonotonicClock from "MonotonicClock" /* 15127 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15129 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6045 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import IdleStore from "IdleStore" /* 6018 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 
 require = fn;
 function trackHeartbeat() {
@@ -41,7 +41,7 @@ let closure_26 = async function _trackHeartbeat() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -88,7 +88,7 @@ let closure_26 = async function _trackHeartbeat() {
           const obj11 = { initialized: closure_129_1.createdAtTimestamp };
           obj10.data = obj11;
           closure_130_1(closure_130_2[11]).addBreadcrumb(obj10);
-          const obj12 = { client_heartbeat_initialization_timestamp: closure_129_1.createdAtTimestamp, client_heartbeat_version: 31 };
+          const obj12 = { client_heartbeat_initialization_timestamp: closure_129_1.createdAtTimestamp, client_heartbeat_version: 32 };
           const obj2 = closure_130_1(closure_130_2[11]);
           const merged = Object.assign(closure_130_0(closure_130_2[13]).getClientHeartbeatPiggybackProperties());
           const idleSince = closure_130_6.getIdleSince();
@@ -200,7 +200,7 @@ function scheduleHeartbeatTracking() {
         items1.push("rtc_connected");
       }
     }
-    obj6 = { active: items1.length > 0, ver: 31, reasons: items1 };
+    obj6 = { active: items1.length > 0, ver: 32, reasons: items1 };
     const result = socket.handleActiveStateChange(obj6);
   }
   const obj2 = { message: `Heartbeat Track State Parameters Changed. Foregrounded ${closure_22}, Connection State: ${closure_21}` };
@@ -240,7 +240,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -279,7 +279,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp16) {
       c3 = tmp;
@@ -365,7 +365,7 @@ let closure_39 = async function _getSession() {
       const obj5 = { value, done: true };
       return obj5;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -523,9 +523,9 @@ let c18 = 0;
 let c19 = 0;
 let closure_20 = { state: "uninitialized" };
 let state = RTCConnectionStore.getState();
-const SessionForegroundUtils = fn(9798);
+const SessionForegroundUtils = fn(9769);
 let closure_22 = SessionForegroundUtils.isForegrounded();
-const SessionRouteUtils = fn(15057);
+const SessionRouteUtils = fn(15126);
 let closure_23 = SessionRouteUtils.isActiveUserRoute();
 let token = AuthenticationStore.getToken();
 const size = fn(2);
@@ -550,7 +550,7 @@ export function initSessionHeartbeatScheduler() {
       }
       if (result) {
         if (obj2.monotonicNowMs() - closure_1_19 > closure_1_11) {
-          AnalyticsUtilsDefault.track(constants.CLIENT_HEARTBEAT_SKIPPED, { client_heartbeat_version: 31 });
+          AnalyticsUtilsDefault.track(constants.CLIENT_HEARTBEAT_SKIPPED, { client_heartbeat_version: 32 });
         }
         obj2 = MonotonicClock;
       }

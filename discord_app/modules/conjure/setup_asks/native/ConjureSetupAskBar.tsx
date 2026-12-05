@@ -1,15 +1,15 @@
-// === Module 19470: ConjureSetupAskBar ===
+// === Module 19238: ConjureSetupAskBar ===
 
-// Module 19470 (ConjureSetupAskBar)
+// Module 19238 (ConjureSetupAskBar)
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19337 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19105 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { bar: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_4 }, label: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_4 };
 obj2.label = { flex: 1, flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: nativeDefault.space.PX_8 };
@@ -27,23 +27,23 @@ export default function ConjureSetupAskBar(onPress) {
   const obj2 = { style: tmp.label, children: null };
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: null };
   const intl = projectId(1113).intl;
-  obj3.children = intl.string(ask(4370).DLw3tf);
-  const items1 = [closure_5(projectId(5736).Text, obj3), ];
+  obj3.children = intl.string(ask(4338).DLw3tf);
+  const items1 = [closure_5(projectId(5707).Text, obj3), ];
   const obj4 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl2 = projectId(1113).intl;
-  obj4.children = intl2.formatToPlainString(ask(4370).GCBZ4y, { count: ask.needed });
-  items1[1] = closure_5(projectId(5736).Text, obj4);
+  obj4.children = intl2.formatToPlainString(ask(4338).GCBZ4y, { count: ask.needed });
+  items1[1] = closure_5(projectId(5707).Text, obj4);
   obj2.children = items1;
   const items2 = [closure_6(View, obj2), , ];
   const obj6 = { variant: "primary", size: "sm", text: null, onPress: null };
   const intl3 = projectId(1113).intl;
-  obj6.text = intl3.string(ask(4370).OCzOAI);
+  obj6.text = intl3.string(ask(4338).OCzOAI);
   obj6.onPress = callback;
-  items2[1] = closure_5(projectId(5750).Button, obj6);
-  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6910).XSmallIcon, { size: "sm" }), onPress: onPress.onDismiss, accessibilityLabel: null };
+  items2[1] = closure_5(projectId(5721).Button, obj6);
+  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6883).XSmallIcon, { size: "sm" }), onPress: onPress.onDismiss, accessibilityLabel: null };
   const intl4 = projectId(1113).intl;
-  obj7.accessibilityLabel = intl4.string(ask(4370)["920tul"]);
-  items2[2] = closure_5(projectId(8069).IconButton, obj7);
+  obj7.accessibilityLabel = intl4.string(ask(4338)["920tul"]);
+  items2[2] = closure_5(projectId(8038).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(19139), obj);
+  return closure_6(ask(18907), obj);
 };

@@ -1,13 +1,13 @@
-// === Module 16698: FamilyCenterModalDataTooltip ===
+// === Module 16771: FamilyCenterModalDataTooltip ===
 
-// Module 16698 (FamilyCenterModalDataTooltip)
+// Module 16771 (FamilyCenterModalDataTooltip)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2904 from "module_2904" /* 2904 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import Modal from "Modal" /* 11955 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12404 */;
+import _modDef2874 from "module_2874" /* 2874 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import Modal from "Modal" /* 12007 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12456 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -31,9 +31,9 @@ function FamilyCenterModalDataTooltipScreen() {
   const intl = require("util").intl;
   obj = require("useAgeSpecificText");
   const intl2 = require("util").intl;
-  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2904.n6LOrh), intl2.string(_modDef2904.JNLpDZ));
+  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2874.n6LOrh), intl2.string(_modDef2874.JNLpDZ));
   _require = useIsParentExperienceDefault();
-  const stringResult = intl.string(_modDef2904.n6LOrh);
+  const stringResult = intl.string(_modDef2874.n6LOrh);
   const sortedActivityTypeConfigs = require("FamilyCenterUtils").getSortedActivityTypeConfigs();
   const obj3 = { children: null };
   const obj4 = { children: null };
@@ -62,9 +62,9 @@ function FamilyCenterModalDataTooltipScreen() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { [USER_INTERACTION]: fn(6765).ChatIcon, [USER_CALLED]: fn(12405).PhoneIcon, [USER_ADD]: fn(5928).FriendsIcon, [GUILD_ADD]: fn(15010).ServerGridIcon, [GUILD_INTERACTION]: fn(6767).ThreadIcon, [PURCHASES]: fn(8056).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(5952).ClockIcon, [GIFTS]: fn(12407).GiftIcon };
-({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8306).TeenActionDisplayType);
-let createStyles = fn(5218);
+let obj = { [USER_INTERACTION]: fn(6738).ChatIcon, [USER_CALLED]: fn(12457).PhoneIcon, [USER_ADD]: fn(5901).FriendsIcon, [GUILD_ADD]: fn(15079).ServerGridIcon, [GUILD_INTERACTION]: fn(6740).ThreadIcon, [PURCHASES]: fn(8025).CreditCardIcon, [TOTAL_VOICE_MINUTES]: fn(5925).ClockIcon, [GIFTS]: fn(12459).GiftIcon };
+({ USER_INTERACTION, USER_CALLED, USER_ADD, GUILD_ADD, GUILD_INTERACTION, PURCHASES, TOTAL_VOICE_MINUTES, GIFTS } = fn(8277).TeenActionDisplayType);
+let createStyles = fn(5186);
 let obj3 = { row: { display: "flex", flexDirection: "row", width: "100%", alignItems: "center", marginBottom: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm }, content: { flexShrink: 1 }, iconContainer: null, header: null, icon: null };
 let size = { display: "flex", alignItems: "center", justifyContent: "center", width: 40, height: 40, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round, flexShrink: 0, marginRight: nativeDefault.space.PX_12 };
 obj3.iconContainer = size;
@@ -73,7 +73,7 @@ obj3.header = { marginBottom: nativeDefault.space.PX_4 };
 let obj5 = { marginBottom: nativeDefault.space.PX_4 };
 obj3.icon = { tintColor: nativeDefault.colors.TEXT_BRAND };
 let closure_8 = createStyles.createStyles(obj3);
-createStyles = fn(5218);
+createStyles = fn(5186);
 let obj7 = { container: null, groupHeader: null };
 const obj6 = { tintColor: nativeDefault.colors.TEXT_BRAND };
 obj7.container = { display: "flex", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, width: "100%" };

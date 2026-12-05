@@ -1,23 +1,44 @@
-// === Module 14799: UserProfileWidgetDraggableCard ===
+// === Module 14863: UserProfileWidgetDraggableCard ===
 
-// Module 14799 (UserProfileWidgetDraggableCard)
+// Module 14863 (UserProfileWidgetDraggableCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Card from "Card" /* 6828 */;
-import DragHandle from "DragHandle" /* 6830 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import useSortable from "useSortable" /* 14800 */;
+import Card from "Card" /* 6801 */;
+import DragHandle from "DragHandle" /* 6803 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import useSortable from "useSortable" /* 14864 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { handleCard: { flexDirection: "row", alignItems: "stretch", overflow: "hidden" }, dragHandleWrapper: { flexDirection: "row", alignItems: "stretch", flexGrow: 0, flexShrink: 1 }, dragHandle: { minWidth: 40, height: "100%" }, handleCardContent: { flexGrow: 0, flexShrink: 1, flexBasis: "100%", padding: nativeDefault.space.PX_16, paddingStart: nativeDefault.space.PX_4 } };
 let closure_6 = createStyles.createStyles(obj);
-const memoResult = noop.memo(function UserProfileWidgetDraggableCardBase(children) {
-  return React4(Card.Card, { radius: 12, draggable: true, children: children.children });
+const memoResult = noop.memo(function UserProfileWidgetDraggableCardBase(isPreview) {
+  let flag = isPreview.isPreview;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const obj = { onLayout: isPreview.onLayout, draggable: true, radius: 12, variant: null, shadow: null, style: null, children: null };
+  let str = "primary";
+  if (flag) {
+    str = "surface-highest";
+  }
+  obj.variant = str;
+  let str2;
+  if (flag) {
+    str2 = "high";
+  }
+  obj.shadow = str2;
+  let obj2;
+  if (flag) {
+    obj2 = { minHeight: 170 };
+  }
+  obj.style = obj2;
+  obj.children = isPreview.children;
+  return React4(Card.Card, obj);
 });
 const metroImportDefault = memoResult;
 let obj3 = { flexGrow: 0, flexShrink: 1, flexBasis: "100%", padding: nativeDefault.space.PX_16, paddingStart: nativeDefault.space.PX_4 };
@@ -35,11 +56,19 @@ const memoResult1 = noop.memo(function UserProfileWidgetHandleDraggableCard(arg0
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetDraggableCard.tsx");
 
-export default noop.memo(function UserProfileWidgetDraggableCard(arg0) {
-  ({ id, children } = arg0);
+export default noop.memo(function UserProfileWidgetDraggableCard(isPreview) {
+  let flag = isPreview.isPreview;
+  ({ id, children } = isPreview);
+  if (flag === undefined) {
+    flag = false;
+  }
+  const sortable = useSortable.useSortable(id);
   const obj2 = {};
-  const merged = Object.assign(useSortable.useSortable(id).animatedWrapperProps);
-  obj2.children = React4(memoResult, { children });
+  const merged = Object.assign(sortable.animatedWrapperProps);
+  const obj3 = { isPreview: flag };
+  const merged1 = Object.assign(sortable.itemProps);
+  obj3.children = children;
+  obj2.children = React4(memoResult, obj3);
   return React4(_modDef1658.View, obj2);
 });
 export const UserProfileWidgetDraggableCardBase = memoResult;

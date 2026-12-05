@@ -1,13 +1,13 @@
-// === Module 6527: StickersUtils ===
+// === Module 6500: StickersUtils ===
 
-// Module 6527 (StickersUtils)
+// Module 6500 (StickersUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import ForceSdrEmojisStickersExperiment from "ForceSdrEmojisStickersExperiment" /* 2029 */;
-import StickersTypes from "StickersTypes" /* 6133 */;
+import StickersTypes from "StickersTypes" /* 6106 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 require = fn;
 function getStickerExtensionFromFormatType(PNG) {
@@ -27,14 +27,14 @@ function getStickerExtensionFromFormatType(PNG) {
     throw error;
   }
 }
-const StickersConstants = fn(5046);
+const StickersConstants = fn(5014);
 ({ DEFAULT_STICKER_DIMENSIONS: closure_4, STICKER_APPLICATION_ID: hasOwnProperty, StickerAnimationSettings: closure_6 } = StickersConstants);
 const Endpoints = fn(1071).Endpoints;
 const API_ENDPOINT = GLOBAL_ENV.API_ENDPOINT;
 const MEDIA_PROXY_ENDPOINT = GLOBAL_ENV.MEDIA_PROXY_ENDPOINT;
 ({ PROJECT_ENV: closure_10, ASSET_ENDPOINT } = GLOBAL_ENV);
 const CDN_HOST = GLOBAL_ENV.CDN_HOST;
-const values = Object.values(fn(6133).StickerExtensions);
+const values = Object.values(fn(6106).StickerExtensions);
 const decodeURIComponentResult = decodeURIComponent(Endpoints.STICKER_ASSET("[\\d]+", "(" + values.join("|") + ")"));
 const regExp = new RegExp("(" + location.protocol + ASSET_ENDPOINT + "|" + location.protocol + MEDIA_PROXY_ENDPOINT + ")(" + decodeURIComponentResult + ")", "ig");
 const regExp1 = new RegExp("" + location.protocol + API_ENDPOINT + "(" + decodeURIComponentResult + ")", "ig");

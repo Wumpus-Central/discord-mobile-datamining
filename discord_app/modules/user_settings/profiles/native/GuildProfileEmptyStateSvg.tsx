@@ -1,7 +1,7 @@
-// === Module 16472: GuildProfileEmptyStateSvg ===
+// === Module 16544: GuildProfileEmptyStateSvg ===
 
-// Module 16472 (GuildProfileEmptyStateSvg)
-import inlineStyles from "inlineStyles" /* 8071 */;
+// Module 16544 (GuildProfileEmptyStateSvg)
+import inlineStyles from "inlineStyles" /* 8040 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

@@ -1,15 +1,15 @@
-// === Module 7920: PlayStationLinkLanding ===
+// === Module 7889: PlayStationLinkLanding ===
 
-// Module 7920 (PlayStationLinkLanding)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import _modDef7921 from "module_7921" /* 7921 */;
+// Module 7889 (PlayStationLinkLanding)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import _modDef7890 from "module_7890" /* 7890 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_4 = fn(7919).PlayStationLinkModalScenes;
+let closure_4 = fn(7888).PlayStationLinkModalScenes;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ image: { width: 230, height: 160 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkLanding.tsx");
@@ -28,19 +28,19 @@ export function PlayStationLinkLanding(platformType) {
     obj.label = intl.string(navigation(1113).t["+eJP7o"]);
     const intl2 = navigation(1113).intl;
     obj.subLabel = intl2.string(navigation(1113).t["+0VIUh"]);
-    obj.icon = navigation(6795).VoiceNormalIcon;
+    obj.icon = navigation(6768).VoiceNormalIcon;
     items = [obj, ];
     const obj2 = { label: null, icon: null };
     const intl3 = navigation(1113).intl;
     obj2.label = intl3.string(navigation(1113).t.ZH4QFa);
-    obj2.icon = navigation(7890).GameControllerIcon;
+    obj2.icon = navigation(7859).GameControllerIcon;
     items[1] = obj2;
     return items;
   }, []);
   const callback = noop.useCallback(() => {
     navigation.push(constants.PRE_CONNECT);
   }, items);
-  const memo1 = noop.useMemo(() => ({ uri: _modDef7921 }), []);
+  const memo1 = noop.useMemo(() => ({ uri: _modDef7890 }), []);
   const obj3 = { platformType: platformType.platformType, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null };
   let intl2 = navigation(1113).intl;
   obj3.headerConnect = intl2.string(navigation(1113).t.xAWHOy);
@@ -49,5 +49,5 @@ export function PlayStationLinkLanding(platformType) {
   obj3.body = intl.format(navigation(1113).t.kqZQNe, { helpdeskArticleUrl: articleURL });
   obj3.onNext = callback;
   obj3.valueProps = memo;
-  return jsx(navigation(7893).TwoWayLinkLanding, { platformType: platformType.platformType, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null });
+  return jsx(navigation(7862).TwoWayLinkLanding, { platformType: platformType.platformType, img: memo1, imgStyle: tmp.image, headerConnect: null, headerReconnect: null, body: null, onNext: null, valueProps: null });
 }

@@ -1,6 +1,6 @@
-// === Module 5989: QRLoginUtils ===
+// === Module 5962: QRLoginUtils ===
 
-// Module 5989 (QRLoginUtils)
+// Module 5962 (QRLoginUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// === Module 13948: Footer ===
+// === Module 14011: Footer ===
 
-// Module 13948 (Footer)
+// Module 14011 (Footer)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 13949 */;
-import _modDef13950 from "module_13950" /* 13950 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14012 */;
+import _modDef14013 from "module_14013" /* 14013 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ container: { flex: 1, flexDirection: "column", alignItems: "center", width: "100%" }, footerText: { marginBottom: 24 }, button: { marginBottom: 40 }, easterEggSpacing: { position: "absolute", top: 40 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/Footer.tsx");
@@ -46,7 +46,7 @@ export default function Footer(showSubscribeButton) {
     easterEggSpacing = tmp.easterEggSpacing;
   }
   const tmp2Result = FastImageDefault;
-  items2[1] = React4(tmp2Result, { style: easterEggSpacing, source: _modDef13950 });
+  items2[1] = React4(tmp2Result, { style: easterEggSpacing, source: _modDef14013 });
   obj.children = items2;
   return timestampProducer(View, obj);
 };

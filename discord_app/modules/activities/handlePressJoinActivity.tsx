@@ -1,18 +1,18 @@
-// === Module 14118: handlePressJoinActivity ===
+// === Module 14182: handlePressJoinActivity ===
 
-// Module 14118 (handlePressJoinActivity)
+// Module 14182 (handlePressJoinActivity)
 import util from "util" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14054 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14115 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14118 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14179 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 
 require = fn;
 function handlePressJoinActivity(arg0) {
@@ -145,7 +145,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -174,7 +174,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp13) {
           c0 = tmp;
           throw tmp13;

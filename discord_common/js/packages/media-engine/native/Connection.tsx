@@ -1,24 +1,24 @@
-// === Module 5463: Connection ===
+// === Module 5431: Connection ===
 
-// Module 5463 (Connection)
+// Module 5431 (Connection)
 import _modDef1412 from "module_1412" /* 1412 */;
 import inject from "inject" /* 2138 */;
 import RosterUpdate from "RosterUpdate" /* 2142 */;
-import VideoQualityManager from "VideoQualityManager" /* 5465 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5468 */;
-import _modDef5469 from "module_5469" /* 5469 */;
-import VideoCodecUtils from "VideoCodecUtils" /* 5512 */;
-import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5516 */;
-import reduceDefault from "reduce" /* 5517 */;
-import _modDef5520 from "module_5520" /* 5520 */;
+import VideoQualityManager from "VideoQualityManager" /* 5433 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5436 */;
+import _modDef5437 from "module_5437" /* 5437 */;
+import VideoCodecUtils from "VideoCodecUtils" /* 5480 */;
+import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5484 */;
+import reduceDefault from "reduce" /* 5485 */;
+import _modDef5488 from "module_5488" /* 5488 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BaseConnection from "BaseConnection" /* 5464 */;
+import BaseConnection from "BaseConnection" /* 5432 */;
 
 require = fn;
-let Constants = fn(5430);
+let Constants = fn(5398);
 ({ StatsFilter: hasOwnProperty, ExperimentFlags: closure_6, DESKTOP_BITRATE_ENHANCED: metroImportDefault, DESKTOP_BITRATE: closure_8, MEDIA_SINK_WANTS_PROPERTIES: closure_9, MediaTypes: closure_10, SIMULCAST_HQ_QUALITY: closure_11 } = Constants);
-Constants = fn(5453);
+Constants = fn(5421);
 ({ NATIVE_MODE_VALUES: closure_12, InputModes: map1, ConnectionStates: closure_14, Codecs: closure_15, MediaEngineContextTypes: closure_16, SpeakingFlags: closure_17, ResolutionTypes: closure_18, NativeFeatures: closure_19, NoiseCancellerError: closure_20, DEFAULT_VOLUME: closure_21, DEFAULT_STREAM_VOLUME: closure_22, DEFAULT_SOUNDSHARE_VOICE_BITRATE: closure_23, DEFAULT_CALL_BITRATE: closure_24, DEFAULT_CALL_MIN_BITRATE: closure_25, DEFAULT_CALL_MAX_BITRATE: closure_26, DEFAULT_PRIORITY_SPEAKER_DUCKING: closure_27, PING_INTERVAL: closure_28 } = Constants);
 let c29 = 0;
 let Connection;
@@ -225,7 +225,7 @@ class Connection extends tmp4 {
       closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.VideoCodecError, arg0);
     };
     tmp1.handleVideo = function handleVideo(arg0, ssrc, arg2, arr) {
-      const tmp2 = _modDef5469(closure_0.videoStreamParameters);
+      const tmp2 = _modDef5437(closure_0.videoStreamParameters);
       closure_0 = tmp2;
       if (arg0 === closure_0.userId) {
         if (null != arr) {
@@ -373,8 +373,8 @@ class Connection extends tmp4 {
               closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 0);
             } else if (diff > 0) {
               if (diff1 >= 0) {
-                closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 100 * _modDef5520(diff1 / (diff + diff1), 0, 1));
-                const tmp6 = _modDef5520(diff1 / (diff + diff1), 0, 1);
+                closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 100 * _modDef5488(diff1 / (diff + diff1), 0, 1));
+                const tmp6 = _modDef5488(diff1 / (diff + diff1), 0, 1);
               }
             }
             const outbound = rtp.rtp.outbound;
@@ -789,7 +789,7 @@ prototype["getStats"] = function getStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,8 +1,8 @@
-// === Module 21082: externalFingerprint ===
+// === Module 20844: externalFingerprint ===
 
-// Module 21082 (externalFingerprint)
+// Module 20844 (externalFingerprint)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import keysSorter from "keysSorter" /* 5853 */;
+import keysSorter from "keysSorter" /* 5824 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

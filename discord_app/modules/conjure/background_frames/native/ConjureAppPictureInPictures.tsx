@@ -1,11 +1,11 @@
-// === Module 20030: ConjureAppPictureInPictures ===
+// === Module 19798: ConjureAppPictureInPictures ===
 
-// Module 20030 (ConjureAppPictureInPictures)
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16232 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20034 */;
-import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 20038 */;
+// Module 19798 (ConjureAppPictureInPictures)
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16303 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19802 */;
+import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 19806 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5413 */;
+import FramesStore from "FramesStore" /* 5381 */;
 
 require = fn;
 function ConjureAppPictureInPictureLayer(frameIds) {
@@ -88,11 +88,11 @@ function ConjureAppPictureInPictureWithSize(frameId) {
   return closure_8(windowWidth(stateFromStores[14]), obj2);
 }
 const View = fn(17).View;
-const FramesConstants = fn(5414);
+const FramesConstants = fn(5382);
 ({ asLaunched: closure_6, getPipOrientationLockStateForFrame: metroImportDefault } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_10 = createStyles.createStyles({ layer: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0 }, hidden: { opacity: 0 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/background_frames/native/ConjureAppPictureInPictures.tsx");

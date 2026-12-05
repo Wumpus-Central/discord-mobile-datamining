@@ -1,20 +1,20 @@
-// === Module 12255: ForumPostGridHeader ===
+// === Module 12307: ForumPostGridHeader ===
 
-// Module 12255 (ForumPostGridHeader)
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12256 */;
-import ForumPostUsername from "ForumPostUsername" /* 12258 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12267 */;
-import ForumPostNewTagDefault from "ForumPostNewTag" /* 12268 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 12269 */;
+// Module 12307 (ForumPostGridHeader)
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12308 */;
+import ForumPostUsername from "ForumPostUsername" /* 12310 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12319 */;
+import ForumPostNewTagDefault from "ForumPostNewTag" /* 12320 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 12321 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ForumTimestampFormats = fn(8254).ForumTimestampFormats;
-const ChannelFlags = fn(5074).ChannelFlags;
+const ForumTimestampFormats = fn(8223).ForumTimestampFormats;
+const ChannelFlags = fn(5042).ChannelFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_8 = createStyles.createStyles({ pinIcon: { marginEnd: 8 }, container: { display: "flex", flexDirection: "column", marginBottom: 4 }, details: { flexDirection: "row", alignItems: "center", marginBottom: 4 }, timestampText: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/grid/ForumPostGridHeader.tsx");

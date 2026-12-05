@@ -1,20 +1,20 @@
-// === Module 16792: PremiumManageSubscriptionsSetting ===
+// === Module 16865: PremiumManageSubscriptionsSetting ===
 
-// Module 16792 (PremiumManageSubscriptionsSetting)
+// Module 16865 (PremiumManageSubscriptionsSetting)
 import util from "util" /* 1113 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10102 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10131 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10180 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10209 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(11687);
+const SettingBuilders = fn(11739);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["z5YcJ+"]);
   },
   parent: null,
-  IconComponent: fn(16793).SubscriptionIcon,
+  IconComponent: fn(16866).SubscriptionIcon,
   usePreNavigationAction: function useCanNavigateToPaymentSetting() {
     return noop.useCallback(() => {
       const isPaymentsBlocked = BlockedPaymentsCountryExperiment.getIsPaymentsBlocked();
@@ -26,7 +26,7 @@ const route = SettingBuilders.createRoute({
       return flag;
     }, []);
   },
-  usePredicate: fn(2178).useHasPremiumSubscriptionToDisplay,
+  usePredicate: fn(2179).useHasPremiumSubscriptionToDisplay,
   screen: {
     route: fn(1071).UserSettingsSections.PREMIUM_MANAGE_PLAN,
     getComponent() {

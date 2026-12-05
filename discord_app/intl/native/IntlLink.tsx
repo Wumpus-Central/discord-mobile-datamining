@@ -1,14 +1,14 @@
-// === Module 9875: IntlLink ===
+// === Module 9846: IntlLink ===
 
-// Module 9875 (IntlLink)
+// Module 9846 (IntlLink)
 import nativeDefault from "native" /* 575 */;
 import _modDef2073 from "module_2073" /* 2073 */;
-import LinkingDefault from "Linking" /* 5922 */;
+import LinkingDefault from "Linking" /* 5895 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_5 = createStyles.createStyles((arg0) => {
   const link = { color: nativeDefault.colors.TEXT_LINK, textDecorationLine: null };
   let str = "none";
@@ -46,6 +46,6 @@ export function IntlLink(children) {
     }
   }
   const tmp = target;
-  const tmp3 = closure_5(noop.useContext(target(5232).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
-  return jsx(tmp(1188).LegacyText, { accessible: true, accessibilityRole: str, onPress: fn, style: closure_5(noop.useContext(target(5232).AccessibilityPreferencesContext).alwaysShowLinkDecorations).link, children: children.children });
+  const tmp3 = closure_5(noop.useContext(target(5200).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
+  return jsx(tmp(1188).LegacyText, { accessible: true, accessibilityRole: str, onPress: fn, style: closure_5(noop.useContext(target(5200).AccessibilityPreferencesContext).alwaysShowLinkDecorations).link, children: children.children });
 }

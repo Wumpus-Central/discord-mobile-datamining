@@ -1,6 +1,6 @@
-// === Module 17087: ? ===
+// === Module 17165: ? ===
 
-// Module 17087
+// Module 17165
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/QuestBar_3DOrbs_2X.png.js");

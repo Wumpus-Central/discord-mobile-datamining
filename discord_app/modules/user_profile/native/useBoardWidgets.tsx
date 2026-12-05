@@ -1,8 +1,8 @@
-// === Module 14891: useBoardWidgets ===
+// === Module 14955: useBoardWidgets ===
 
-// Module 14891 (useBoardWidgets)
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14769 */;
-import BoardWidgetUtils from "BoardWidgetUtils" /* 14892 */;
+// Module 14955 (useBoardWidgets)
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14833 */;
+import BoardWidgetUtils from "BoardWidgetUtils" /* 14956 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

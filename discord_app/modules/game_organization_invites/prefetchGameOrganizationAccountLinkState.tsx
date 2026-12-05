@@ -1,11 +1,11 @@
-// === Module 12186: prefetchGameOrganizationAccountLinkState ===
+// === Module 12238: prefetchGameOrganizationAccountLinkState ===
 
-// Module 12186 (prefetchGameOrganizationAccountLinkState)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7637 */;
+// Module 12238 (prefetchGameOrganizationAccountLinkState)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7610 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7578 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11400 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7551 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11450 */;
 
 const require = fn;
 let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
@@ -19,7 +19,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
       } else if (1 === tmp7) {
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } else if (arg0 === 1) {
         c6 = 3;
         throw value;
@@ -95,8 +95,8 @@ let closure_9 = async function _prefetchGameOrganizationAccountLinkState(arg0) {
     }
   }
 };
-const FetchState = fn(7578).FetchState;
-let closure_8 = fn(11401).GameOrganizationInviteStates;
+const FetchState = fn(7551).FetchState;
+let closure_8 = fn(11451).GameOrganizationInviteStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/prefetchGameOrganizationAccountLinkState.tsx");
 

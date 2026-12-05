@@ -1,13 +1,13 @@
-// === Module 8816: useProfileFrameLayerAsset ===
+// === Module 8787: useProfileFrameLayerAsset ===
 
-// Module 8816 (useProfileFrameLayerAsset)
+// Module 8787 (useProfileFrameLayerAsset)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ Image: closure_4, PixelRatio: hasOwnProperty } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7687).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7660).UserProfileThemeTypes;
 const map = new Map();
 const map1 = new Map();
 let size = fn(2);

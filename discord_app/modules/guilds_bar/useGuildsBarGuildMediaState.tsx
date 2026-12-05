@@ -1,7 +1,7 @@
-// === Module 18749: useGuildsBarGuildMediaState ===
+// === Module 18515: useGuildsBarGuildMediaState ===
 
-// Module 18749 (useGuildsBarGuildMediaState)
-import GuildMediaStateStore from "GuildMediaStateStore" /* 15441 */;
+// Module 18515 (useGuildsBarGuildMediaState)
+import GuildMediaStateStore from "GuildMediaStateStore" /* 15510 */;
 
 const require = globalThis.__r;
 

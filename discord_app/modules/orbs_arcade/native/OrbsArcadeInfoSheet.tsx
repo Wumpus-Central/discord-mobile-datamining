@@ -1,10 +1,10 @@
-// === Module 16963: OrbsArcadeInfoSheet ===
+// === Module 17042: OrbsArcadeInfoSheet ===
 
-// Module 16963 (OrbsArcadeInfoSheet)
-import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 16954 */;
-import OrbsArcadeGameGraphicDefault from "OrbsArcadeGameGraphic" /* 16964 */;
+// Module 17042 (OrbsArcadeInfoSheet)
+import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 17033 */;
+import OrbsArcadeGameGraphicDefault from "OrbsArcadeGameGraphic" /* 17043 */;
 import noop from "module_19" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16934 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17014 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -29,12 +29,12 @@ export default function OrbsArcadeInfoSheet(gameId) {
     const intl2 = tmp(1113).intl;
     obj3.description = intl2.string(tmp(1113).t.GSj8gp);
     const obj4 = { game: stateFromStores, sheetKey: "OrbsArcadeInfoSheet", location: null, surface: null, secondaryAction: null, direction: "vertical" };
-    tmpResult = tmp(16964);
-    obj4.location = tmp(16944).OrbsArcadeCtaLocation.INFO_SHEET;
+    tmpResult = tmp(17043);
+    obj4.location = tmp(17023).OrbsArcadeCtaLocation.INFO_SHEET;
     obj4.surface = gameId.surface;
-    obj4.secondaryAction = tmp(16954).OrbsArcadeSheetSecondaryAction.CLOSE;
+    obj4.secondaryAction = tmp(17033).OrbsArcadeSheetSecondaryAction.CLOSE;
     obj3.actions = jsx(OrbsArcadeSheetActionsDefault, { game: stateFromStores, sheetKey: "OrbsArcadeInfoSheet", location: null, surface: null, secondaryAction: null, direction: "vertical" });
-    tmp5Result2 = jsx(tmp(10646).PromoSheet, { gradientColor: "blue", illustration: tmp5Result, title: null, description: null, actions: null });
+    tmp5Result2 = jsx(tmp(10696).PromoSheet, { gradientColor: "blue", illustration: tmp5Result, title: null, description: null, actions: null });
   }
   return tmp5Result2;
 };

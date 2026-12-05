@@ -1,18 +1,18 @@
-// === Module 12368: useAgeVerificationMethods ===
+// === Module 12420: useAgeVerificationMethods ===
 
-// Module 12368 (useAgeVerificationMethods)
+// Module 12420 (useAgeVerificationMethods)
 import util from "util" /* 1113 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
-import MetricEvents from "MetricEvents" /* 5975 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8009 */;
-import GoogleWalletExperiment from "GoogleWalletExperiment" /* 12369 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5943 */;
+import MetricEvents from "MetricEvents" /* 5948 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7978 */;
+import GoogleWalletExperiment from "GoogleWalletExperiment" /* 12421 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 5870 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5841 */;
 
 require = fn;
-const AgeVerificationConstants = fn(5871);
+const AgeVerificationConstants = fn(5842);
 ({ VERIFICATION_METHOD_TITLE_MAP: metroImportDefault, VerificationMethod: closure_8 } = AgeVerificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/hooks/useAgeVerificationMethods.tsx");
@@ -85,7 +85,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -99,8 +99,8 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      const obj5 = id(5872);
-                      const result = obj5.trackAgeVerificationModalClicked(id, id(5872).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY, id(5872).AgeVerificationModalCta.METHOD_SELECT, id);
+                      const obj5 = id(5843);
+                      const result = obj5.trackAgeVerificationModalClicked(id, id(5843).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY, id(5843).AgeVerificationModalCta.METHOD_SELECT, id);
                       v1 = 1;
                       c1 = 1;
                       const obj4 = { value: v1(id), done: false };
@@ -115,7 +115,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                     return obj;
                   } else {
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp5) {
                   c1 = tmp;

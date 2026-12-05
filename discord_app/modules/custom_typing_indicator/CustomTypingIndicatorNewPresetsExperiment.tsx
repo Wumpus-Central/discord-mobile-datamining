@@ -1,6 +1,6 @@
-// === Module 17274: CustomTypingIndicatorNewPresetsExperiment ===
+// === Module 17352: CustomTypingIndicatorNewPresetsExperiment ===
 
-// Module 17274 (CustomTypingIndicatorNewPresetsExperiment)
+// Module 17352 (CustomTypingIndicatorNewPresetsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

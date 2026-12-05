@@ -1,10 +1,10 @@
-// === Module 18041: YouBarStackNavigator ===
+// === Module 18123: YouBarStackNavigator ===
 
-// Module 18041 (YouBarStackNavigator)
-import notifications_Notifications from "notifications/Notifications" /* 18888 */;
+// Module 18123 (YouBarStackNavigator)
+import notifications_Notifications from "notifications/Notifications" /* 18656 */;
 import noop from "module_19" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 
 require = fn;
 function getGuildsComponent() {
@@ -18,28 +18,18 @@ function getICYMIComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const YouBarNavigatorScreens = fn(10279).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10329).YouBarNavigatorScreens;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const NativeStackNavigator = fn(10532);
+const NativeStackNavigator = fn(10582);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5218);
-let closure_13 = createStyles.createStyles((marginTop) => {
-  const obj = { container: null, screen: null };
-  const obj2 = {};
-  const merged = Object.assign(absoluteFillObject.absoluteFillObject);
-  obj2.top = -marginTop;
-  obj.container = obj2;
-  obj.screen = { marginTop };
-  return obj;
-});
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/YouBarStackNavigator.tsx");
 
 export default noop.memo(function YouBarStackNavigator() {
-  const ref = accessibilityNativeStackOptions.useRef(undefined);
+  const ref = noop.useRef(undefined);
   items = [SelectedGuildStore];
-  const stateFromStores = current(504).useStateFromStores(items, () => guildId.getGuildId());
+  const stateFromStores = current(accessibilityNativeStackOptions[10]).useStateFromStores(items, () => guildId.getGuildId());
   if (tmp5) {
     let obj3 = { guildId: stateFromStores, channelId: null };
     const channelId = SelectedChannelStore.getChannelId(stateFromStores);
@@ -47,29 +37,26 @@ export default noop.memo(function YouBarStackNavigator() {
     ref.current = obj3;
   }
   current = ref.current;
-  iCYMIEnabled(19009)();
-  let obj2 = current(504);
+  iCYMIEnabled(accessibilityNativeStackOptions[11])();
+  let obj2 = current(accessibilityNativeStackOptions[10]);
   tmp5 = null == ref.current && null != stateFromStores;
-  iCYMIEnabled = current(8955).useICYMIEnabled("TabsNavigator");
-  const tmp10 = closure_13(iCYMIEnabled(11791)().topGap);
-  dependencyMap = tmp10;
-  const tmp2Result = current(8955);
-  accessibilityNativeStackOptions = current(7338).useAccessibilityNativeStackOptions();
-  const items1 = [accessibilityNativeStackOptions, tmp10];
-  const obj4 = { style: tmp10.container, children: null };
-  const memo = obj.useMemo(() => {
+  iCYMIEnabled = current(accessibilityNativeStackOptions[12]).useICYMIEnabled("TabsNavigator");
+  const tmp2Result = current(accessibilityNativeStackOptions[12]);
+  accessibilityNativeStackOptions = current(accessibilityNativeStackOptions[13]).useAccessibilityNativeStackOptions();
+  const items1 = [accessibilityNativeStackOptions];
+  const obj4 = { style: absoluteFillObject.absoluteFillObject, children: null };
+  const memo = noop.useMemo(() => {
     const obj = {};
     const merged = Object.assign(accessibilityNativeStackOptions);
     obj.headerShown = false;
     obj.gestureEnabled = true;
     obj.fullScreenGestureEnabled = true;
-    obj.contentStyle = screen.screen;
     return obj;
   }, items1);
   const obj5 = { children: null };
   const obj6 = { id: "tabs", screenOptions: memo, children: null };
   const items2 = [current, iCYMIEnabled, accessibilityNativeStackOptions];
-  obj6.children = accessibilityNativeStackOptions.useMemo(() => {
+  obj6.children = noop.useMemo(() => {
     items = [
       React6(Screen.Screen, {
         name: YouBarNavigatorScreens.GUILDS,
@@ -109,6 +96,6 @@ export default noop.memo(function YouBarStackNavigator() {
     return closure_2_11(refs, obj3);
   }, items2);
   obj5.children = closure_9(Navigator.Navigator, obj6);
-  obj4.children = closure_9(current(7630).LayerScope, obj5);
+  obj4.children = closure_9(current(accessibilityNativeStackOptions[14]).LayerScope, obj5);
   return closure_9(closure_5, obj4);
 });

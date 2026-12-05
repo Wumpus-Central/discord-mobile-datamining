@@ -1,6 +1,6 @@
-// === Module 2189: PremiumSubscription ===
+// === Module 2191: PremiumSubscription ===
 
-// Module 2189 (PremiumSubscription)
+// Module 2191 (PremiumSubscription)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 

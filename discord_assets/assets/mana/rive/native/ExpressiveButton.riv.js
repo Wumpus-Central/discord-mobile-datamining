@@ -1,6 +1,6 @@
-// === Module 5364: ? ===
+// === Module 5332: ? ===
 
-// Module 5364
+// Module 5332
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/ExpressiveButton.riv.js");

@@ -1,12 +1,12 @@
-// === Module 14970: conjureSettingsConnection ===
+// === Module 15039: conjureSettingsConnection ===
 
-// Module 14970 (conjureSettingsConnection)
+// Module 15039 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7858 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14965 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7827 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7843 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7812 */;
 
 require = fn;
 function noteSettingsWrite(arg0) {
@@ -37,7 +37,7 @@ let closure_8 = async function _fetchProjectSettings(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -169,7 +169,7 @@ let closure_11 = async function _fetchWithRetry(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -224,7 +224,7 @@ let closure_11 = async function _fetchWithRetry(arg0) {
         const backoff = closure_130_1.backoff;
         backoff.succeed();
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp29) {
       if (tmp4 === c4) {
@@ -285,7 +285,7 @@ let closure_13 = async function _submitProjectSettings(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

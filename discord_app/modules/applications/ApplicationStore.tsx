@@ -1,6 +1,6 @@
-// === Module 2169: ApplicationStore ===
+// === Module 2170: ApplicationStore ===
 
-// Module 2169 (ApplicationStore)
+// Module 2170 (ApplicationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -304,10 +304,21 @@ const applicationStore = new ApplicationStore(DispatcherDefault, {
   },
   APPLICATIONS_FETCH_FAIL: function handleApplicationsFetchFail(arg0) {
     let flag = false;
-    for (const item10008 of tmp) {
-      value = map5.get(item10008);
-      let result = map5.set(item10008, false);
-      flag = false !== value;
+    const iter = arg0.applicationIds[Symbol.iterator]();
+    const nextResult = iter.next();
+    while (iter !== undefined) {
+      let tmp3 = nextResult;
+      value = map5.get(nextResult);
+      if (true === tmp) {
+        let deleteResult = map5.delete(tmp3);
+      } else {
+        let result = map5.set(tmp3, false);
+      }
+      let tmp9 = flag;
+      if (!flag) {
+        tmp9 = value !== map5.get(tmp3);
+      }
+      flag = tmp9;
       continue;
     }
     return flag;

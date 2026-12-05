@@ -1,13 +1,13 @@
-// === Module 19090: useConjurePreviewAddBotPrompt ===
+// === Module 18858: useConjurePreviewAddBotPrompt ===
 
-// Module 19090 (useConjurePreviewAddBotPrompt)
-import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
-import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 14967 */;
+// Module 18858 (useConjurePreviewAddBotPrompt)
+import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
+import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 15036 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7841 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7810 */;
 
 const require = globalThis.__r;
 
@@ -68,7 +68,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp7) {
           c3 = 0;

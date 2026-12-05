@@ -1,6 +1,6 @@
-// === Module 17955: NavigationConstants ===
+// === Module 18038: NavigationConstants ===
 
-// Module 17955 (NavigationConstants)
+// Module 18038 (NavigationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/NavigationConstants.tsx");

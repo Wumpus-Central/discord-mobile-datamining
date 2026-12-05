@@ -1,6 +1,6 @@
-// === Module 6827: TableRowGroupContext ===
+// === Module 6800: TableRowGroupContext ===
 
-// Module 6827 (TableRowGroupContext)
+// Module 6800 (TableRowGroupContext)
 import _mod19 from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 11985: ? ===
+// === Module 12037: ? ===
 
-// Module 11985
+// Module 12037
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/img_group_dm_illustration-2x.png.js");

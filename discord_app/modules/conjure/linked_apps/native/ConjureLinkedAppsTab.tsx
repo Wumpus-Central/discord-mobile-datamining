@@ -1,11 +1,11 @@
-// === Module 19174: ConjureLinkedAppsTab ===
+// === Module 18942: ConjureLinkedAppsTab ===
 
-// Module 19174 (ConjureLinkedAppsTab)
+// Module 18942 (ConjureLinkedAppsTab)
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5645 */;
-import AlertModal from "AlertModal" /* 5662 */;
-import ConjureLinkedAppBuildSheetDefault from "ConjureLinkedAppBuildSheet" /* 19175 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import AlertModal from "AlertModal" /* 5633 */;
+import ConjureLinkedAppBuildSheetDefault from "ConjureLinkedAppBuildSheet" /* 18943 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -42,7 +42,7 @@ function SettingRow(onBuildChange) {
   };
   return closure_4(require("TableRow").TableRow, obj);
 }
-const canPublishProject = fn(5402).canPublishProject;
+const canPublishProject = fn(5370).canPublishProject;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const ConjureLinkedAppSheet = "ConjureLinkedAppSheet";
@@ -64,9 +64,9 @@ export default function ConjureLinkedAppsTab(linkedApps) {
     let obj3 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: null };
     let intl = tmp2(1113).intl;
     let obj4 = { name: linkedApps.name };
-    obj3.children = intl.formatToPlainString(tmp4(4370).uLPdNT, obj4);
+    obj3.children = intl.formatToPlainString(tmp4(4338).uLPdNT, obj4);
     items = [
-      c4(tmp2(5736).Text, obj3),
+      c4(tmp2(5707).Text, obj3),
       callers.map((project_id) => {
           project_id = project_id.project_id;
           const name = tmp;
@@ -116,11 +116,11 @@ export default function ConjureLinkedAppsTab(linkedApps) {
             closure_0 = project_id;
             const obj2 = { key: "ConjureRemoveLinkedApp-" + project_id, title: null, content: null, confirmText: null, variant: "destructive", onConfirm: null };
             const intl = util.intl;
-            obj2.title = intl.formatToPlainString(_modDef4370.zSfIvv, { name });
+            obj2.title = intl.formatToPlainString(_modDef4338.zSfIvv, { name });
             const intl2 = util.intl;
-            obj2.content = intl2.formatToPlainString(_modDef4370["7TX+mR"], { name });
+            obj2.content = intl2.formatToPlainString(_modDef4338["7TX+mR"], { name });
             const intl3 = util.intl;
-            obj2.confirmText = intl3.string(_modDef4370.vDZEGQ);
+            obj2.confirmText = intl3.string(_modDef4338.vDZEGQ);
             obj2.onConfirm = function onConfirm() {
               return _undefined2(closure_0);
             };
@@ -144,7 +144,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
         })
     ];
     obj2.children = items;
-    tmpResult = tmp(tmp2(5735).Stack, obj2);
+    tmpResult = tmp(tmp2(5706).Stack, obj2);
   }
   let items1 = [tmpResult, , ];
   let tmpResult2 = null;
@@ -153,9 +153,9 @@ export default function ConjureLinkedAppsTab(linkedApps) {
     let obj6 = { variant: "body-xs/semibold", color: "text-muted", accessibilityRole: "header", children: null };
     let intl2 = tmp2(1113).intl;
     let obj7 = { name: linkedApps.name };
-    obj6.children = intl2.formatToPlainString(tmp4(4370).L3Bf1s, obj7);
+    obj6.children = intl2.formatToPlainString(tmp4(4338).L3Bf1s, obj7);
     const items2 = [
-      c4(tmp2(5736).Text, obj6),
+      c4(tmp2(5707).Text, obj6),
       targets.map((project_id) => {
           project_id = project_id.project_id;
           const linkedAppTargetSidesResult = linkedApps(_undefined[12]).linkedAppTargetSides(project_id, project_id);
@@ -206,14 +206,14 @@ export default function ConjureLinkedAppsTab(linkedApps) {
         })
     ];
     obj5.children = items2;
-    tmpResult2 = tmp(tmp2(5735).Stack, obj5);
+    tmpResult2 = tmp(tmp2(5706).Stack, obj5);
   }
   items1[1] = tmpResult2;
   if (!failed) {
     if (!linkedApps.saved) {
       items1[2] = null;
       obj.children = items1;
-      return tmp(linkedApps(5735).Stack, obj);
+      return tmp(linkedApps(5706).Stack, obj);
     }
   }
   let str = "text-muted";
@@ -232,7 +232,7 @@ export default function ConjureLinkedAppsTab(linkedApps) {
   }
   obj8.accessibilityLiveRegion = str3;
   let intl3 = tmp2(1113).intl;
-  const tmp4Result = onOpenSettings(4370);
+  const tmp4Result = onOpenSettings(4338);
   obj8.children = intl3.string(failed ? tmp4Result.dIEOrl : tmp4Result["/d6saK"]);
-  c4(linkedApps(5736).Text, obj8);
+  c4(linkedApps(5707).Text, obj8);
 };

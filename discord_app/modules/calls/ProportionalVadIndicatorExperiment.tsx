@@ -1,6 +1,6 @@
-// === Module 5546: ProportionalVadIndicatorExperiment ===
+// === Module 5514: ProportionalVadIndicatorExperiment ===
 
-// Module 5546 (ProportionalVadIndicatorExperiment)
+// Module 5514 (ProportionalVadIndicatorExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 
 const obj = { kind: "user", name: "2025-12-proportional-vad-indicator", defaultConfig: { enabled: false }, variations: null };

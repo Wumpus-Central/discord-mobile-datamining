@@ -1,18 +1,18 @@
-// === Module 18334: WaterwheelsDiscoverGameCard ===
+// === Module 18416: WaterwheelsDiscoverGameCard ===
 
-// Module 18334 (WaterwheelsDiscoverGameCard)
+// Module 18416 (WaterwheelsDiscoverGameCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _modDef2712 from "module_2712" /* 2712 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8953 */;
-import GameProfileRankPillDefault from "GameProfileRankPill" /* 9401 */;
-import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9550 */;
-import ServerIcon from "ServerIcon" /* 10637 */;
-import useCoverColorDefault from "useCoverColor" /* 18335 */;
-import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18336 */;
+import _modDef2682 from "module_2682" /* 2682 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
+import GameProfileRankPillDefault from "GameProfileRankPill" /* 9373 */;
+import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9521 */;
+import ServerIcon from "ServerIcon" /* 10687 */;
+import useCoverColorDefault from "useCoverColor" /* 18417 */;
+import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18418 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;
@@ -38,8 +38,8 @@ function GameMeta(arg0) {
   dependencyMap = undefined;
   const tmp = closure_11();
   _require = tmp;
-  ({ data, isLoading } = gameId(9574)(gameId));
-  const filteredGuilds = gameId(9577)(gameId, data).filteredGuilds;
+  ({ data, isLoading } = gameId(9545)(gameId));
+  const filteredGuilds = gameId(9548)(gameId, data).filteredGuilds;
   let num;
   if (profile != null) {
     const communityGuildIds = profile.communityGuildIds;
@@ -55,7 +55,7 @@ function GameMeta(arg0) {
     tmp5 = gameId;
   }
   gameId = tmp5;
-  const tmp4 = gameId(9574)(gameId);
+  const tmp4 = gameId(9545)(gameId);
   dependencyMap = _slicedToArray(noop.useState(null), 2)[1];
   items = [tmp5];
   const effect = noop.useEffect(() => {
@@ -78,12 +78,12 @@ function GameMeta(arg0) {
     if (filteredGuilds.length < 10) {
       const intl2 = require("util").intl;
       let obj4 = { count: length };
-      let formatToPlainStringResult = intl2.formatToPlainString(tmp2(2712)["3UaWuf"], obj4);
+      let formatToPlainStringResult = intl2.formatToPlainString(tmp2(2682)["3UaWuf"], obj4);
       let tmp10 = _require;
     } else {
       const intl = require("util").intl;
       obj = { count: tmp21 };
-      formatToPlainStringResult = intl.formatToPlainString(tmp2(2712).CRxf9v, obj);
+      formatToPlainStringResult = intl.formatToPlainString(tmp2(2682).CRxf9v, obj);
       tmp10 = _require;
     }
     let obj5 = { style: tmp.meta, children: null };
@@ -116,25 +116,25 @@ function GameMeta(arg0) {
     });
     const items1 = [closure_8(closure_6, obj6), ];
     const obj7 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: formatToPlainStringResult };
-    items1[1] = closure_8(tmp10(5736).Text, obj7);
+    items1[1] = closure_8(tmp10(5707).Text, obj7);
     obj5.children = items1;
     return closure_9(closure_6, obj5);
   }
   const tmp6 = _slicedToArray(noop.useState(null), 2);
 }
 get_ActivityIndicator = fn(17);
-({ Pressable: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
+({ PixelRatio, Platform, Pressable: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(8767).PlatformType.DESKTOP] = fn(9543).ScreenIcon;
-obj.mobile = fn(7310).MobilePhoneIcon;
-obj[fn(8767).PlatformType.XBOX] = fn(9386).XboxNeutralIcon;
-obj[fn(8767).PlatformType.PLAYSTATION] = fn(9545).PlaystationNeutralIcon;
-obj[fn(8767).PlatformType.NINTENDO] = fn(9547).NintendoSwitchNeutralIcon;
-obj[fn(8767).PlatformType.ROBLOX] = fn(9376).RobloxNeutralIcon;
-const createStyles = fn(5218);
-let obj3 = { row: { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 }, header: null, identity: null, identityCopy: null, subtitle: null, subtitleIcon: null, name: null, icon: null, shadow: null, card: null, art: null, image: null, body: null, coverShadow: null, cover: null, coverBorder: null, copy: null, text: null, meta: null, pile: null, community: null, communityOverlap: null, platform: null, rank: null };
+obj[fn(8738).PlatformType.DESKTOP] = fn(9514).ScreenIcon;
+obj.mobile = fn(7283).MobilePhoneIcon;
+obj[fn(8738).PlatformType.XBOX] = fn(9358).XboxNeutralIcon;
+obj[fn(8738).PlatformType.PLAYSTATION] = fn(9516).PlaystationNeutralIcon;
+obj[fn(8738).PlatformType.NINTENDO] = fn(9518).NintendoSwitchNeutralIcon;
+obj[fn(8738).PlatformType.ROBLOX] = fn(9348).RobloxNeutralIcon;
+const createStyles = fn(5186);
+let obj3 = { row: { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 }, header: null, identity: null, identityCopy: null, subtitle: null, subtitleIcon: null, name: null, icon: null, shadow: null, card: null, art: null, image: null, bannerImage: null, body: null, coverShadow: null, cover: null, coverBorder: null, copy: null, text: null, meta: null, pile: null, community: null, communityOverlap: null, platform: null, rank: null };
 let obj4 = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
 obj3.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 let obj5 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
@@ -153,62 +153,67 @@ const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj3.shadow = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 let obj9 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj3.card = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };
-obj3.art = { height: 140, width: "100%" };
+const PlatformUtils = fn(1381);
+let num = 140;
+if (PlatformUtils.isAndroid()) {
+  num = PixelRatio.roundToNearestPixel(140);
+}
+obj3.art = { height: num, width: "100%" };
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj3.image = {};
+let obj12 = {};
+const merged2 = Object.assign(StyleSheet.absoluteFillObject);
+obj12.bottom = 1 / PixelRatio.get();
+obj3.bannerImage = obj12;
 const rect = { paddingHorizontal: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_12, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, position: "absolute", bottom: 0, left: 0, right: 0 };
 obj3.body = rect;
 const size2 = { width: 70, height: 100, borderRadius: 7, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
-const merged2 = Object.assign(nativeDefault.shadows.SHADOW_LOW);
+const merged3 = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj3.coverShadow = size2;
 obj3.cover = { width: 70, height: 100, borderRadius: 7, overflow: "hidden", alignItems: "center", justifyContent: "center" };
-let obj12 = {};
-const merged3 = Object.assign(StyleSheet.absoluteFillObject);
-obj12.borderRadius = 7;
-obj12.borderWidth = 1;
-obj12.borderColor = nativeDefault.colors.BORDER_MUTED;
-obj3.coverBorder = obj12;
+let obj14 = {};
+const merged4 = Object.assign(StyleSheet.absoluteFillObject);
+obj14.borderRadius = 7;
+obj14.borderWidth = 1;
+obj14.borderColor = nativeDefault.colors.BORDER_MUTED;
+obj3.coverBorder = obj14;
 let obj10 = { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };
 let obj11 = {};
 obj3.copy = { flex: 1, minWidth: 0, gap: nativeDefault.space.PX_12 };
-let obj13 = { flex: 1, minWidth: 0, gap: nativeDefault.space.PX_12 };
+let obj15 = { flex: 1, minWidth: 0, gap: nativeDefault.space.PX_12 };
 obj3.text = { gap: nativeDefault.space.PX_4 / 2 };
-let obj14 = { gap: nativeDefault.space.PX_4 / 2 };
+let obj16 = { gap: nativeDefault.space.PX_4 / 2 };
 obj3.meta = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: 16 };
 obj3.pile = { flexDirection: "row", alignItems: "center" };
 const size3 = { width: 16, height: 16, borderRadius: 5.4, alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj3.community = size3;
-let obj15 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: 16 };
+let obj17 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: 16 };
 obj3.communityOverlap = { marginLeft: -nativeDefault.space.PX_4 - 2, marginRight: -2, marginVertical: -2, borderWidth: 2, borderRadius: 7.4, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj3.platform = { width: 16, height: 16 };
 const rect1 = { position: "absolute", top: nativeDefault.space.PX_12, left: nativeDefault.space.PX_12 };
 obj3.rank = rect1;
 let closure_11 = createStyles.createStyles(obj3);
 size = fn(2);
-let result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverGameCard.tsx");
+const result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverGameCard.tsx");
 
 export default function WaterwheelsDiscoverGameCard(game) {
   game = game.game;
   ({ gameReason, attribution, onAction: importDefault, onAdded: dependencyMap } = game);
   _slicedToArray = undefined;
-  let gameId;
+  noop = undefined;
   let tmp = closure_11();
-  [tmp3, c3] = gameId.useState(0);
-  const tmp2 = _slicedToArray(gameId.useState(0), 2);
-  const scaledTextLineHeight = game(5774).useScaledTextLineHeight("body-sm/normal");
-  obj = game(5774);
-  const scaledTextLineHeight1 = game(5774).useScaledTextLineHeight("body-xs/medium");
-  const result = 2 * Math.max(0, scaledTextLineHeight - 18);
-  const result1 = 2 * Math.max(0, scaledTextLineHeight1 - 16);
-  const obj2 = game(5774);
+  [tmp3, c3] = noop.useState(0);
+  const tmp2 = _slicedToArray(noop.useState(0), 2);
+  [tmp5, c4] = noop.useState(null);
+  const tmp4 = _slicedToArray(noop.useState(null), 2);
   items = [GameStore];
   const items1 = [game.gameId];
   const stateFromStores = game(504).useStateFromStores(items, () => GameStore.getGame(game.gameId), items1);
-  gameId = undefined;
+  let gameId;
   if (attribution != null) {
     gameId = attribution.gameId;
   }
-  const obj3 = game(504);
+  obj = game(504);
   const items2 = [GameStore];
   const items3 = [gameId];
   const stateFromStores1 = game(504).useStateFromStores(items2, () => {
@@ -231,8 +236,8 @@ export default function WaterwheelsDiscoverGameCard(game) {
   }
   let sizedImageAssetURL = null;
   if (null != coverUrl) {
-    sizedImageAssetURL = tmp4(2161).getSizedImageAssetURL(coverUrl, { size: 70 });
-    const tmp4Result5 = tmp4(2161);
+    sizedImageAssetURL = tmp6(2162).getSizedImageAssetURL(coverUrl, { size: 70 });
+    const tmp6Result5 = tmp6(2162);
   }
   let heroUrl = game.heroUrl;
   if (heroUrl == null) {
@@ -252,22 +257,22 @@ export default function WaterwheelsDiscoverGameCard(game) {
   if (heroUrl == null) {
     heroUrl = null;
   }
-  let tmp21 = null;
-  const tmp4Result = game(504);
+  let tmp19 = null;
+  const tmp6Result = game(504);
   if (null == heroUrl) {
-    tmp21 = sizedImageAssetURL;
+    tmp19 = sizedImageAssetURL;
   }
-  let tmp20Result = useCoverColorDefault(game.gameId, tmp21);
-  const token = game(5727).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  const tmp4Result6 = game(5727);
+  let tmp18Result = useCoverColorDefault(game.gameId, tmp19);
+  const token = game(5698).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  const tmp6Result6 = game(5698);
   let sizedImageAssetURL1 = null;
-  const token1 = game(5727).useToken(nativeDefault.colors.BACKGROUND_MOD_SUBTLE);
+  const token1 = game(5698).useToken(nativeDefault.colors.BACKGROUND_MOD_SUBTLE);
   if (null != heroUrl) {
     sizedImageAssetURL1 = null;
     if (tmp3 > 0) {
-      const obj4 = { size: tmp3 };
-      sizedImageAssetURL1 = tmp4(2161).getSizedImageAssetURL(heroUrl, obj4);
-      const tmp4Result8 = tmp4(2161);
+      const obj2 = { size: tmp3 };
+      sizedImageAssetURL1 = tmp6(2162).getSizedImageAssetURL(heroUrl, obj2);
+      const tmp6Result8 = tmp6(2162);
     }
   }
   let iconURL;
@@ -275,12 +280,12 @@ export default function WaterwheelsDiscoverGameCard(game) {
     iconURL = stateFromStores.getIconURL(40);
   }
   if (null != stateFromStores1) {
-    const intl2 = tmp4(1113).intl;
-    const obj5 = { game: stateFromStores1.name };
-    let formatToPlainStringResult = intl2.formatToPlainString(_modDef2712["J+/jOw"], obj5);
+    const intl2 = tmp6(1113).intl;
+    const obj3 = { game: stateFromStores1.name };
+    let formatToPlainStringResult = intl2.formatToPlainString(_modDef2682["J+/jOw"], obj3);
   } else {
-    const intl = tmp4(1113).intl;
-    formatToPlainStringResult = intl.string(_modDef2712["2q/u2J"]);
+    const intl = tmp6(1113).intl;
+    formatToPlainStringResult = intl.string(_modDef2682["2q/u2J"]);
   }
   let description = null;
   if (game.description !== gameReason) {
@@ -289,10 +294,19 @@ export default function WaterwheelsDiscoverGameCard(game) {
   let joined;
   if (stateFromStores != null) {
     const genres = stateFromStores.genres;
-    const mapped = genres.map(tmp4(9397).getGenreText);
+    const mapped = genres.map(tmp6(9369).getGenreText);
     joined = mapped.join(", ");
   }
+  let id;
+  if (tmp5 != null) {
+    id = tmp5.id;
+  }
+  let num3 = 0;
+  if (id === game.gameId) {
+    num3 = tmp5.height;
+  }
   let isIntegerResult = null != game.l30Rank;
+  const bound = Math.max(0, num3 - 100);
   if (isIntegerResult) {
     const _Number = Number;
     isIntegerResult = Number.isInteger(game.l30Rank);
@@ -302,9 +316,9 @@ export default function WaterwheelsDiscoverGameCard(game) {
   }
   let formatToPlainStringResult1 = null;
   if (isIntegerResult) {
-    const intl3 = tmp4(1113).intl;
-    const obj6 = { rank: game.l30Rank };
-    formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2712.mnK52O, obj6);
+    const intl3 = tmp6(1113).intl;
+    const obj4 = { rank: game.l30Rank };
+    formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2682.mnK52O, obj4);
   }
   function openGame() {
     obj = { type: WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME, value: { game_id: game.gameId } };
@@ -318,39 +332,39 @@ export default function WaterwheelsDiscoverGameCard(game) {
     }
     return tmp;
   });
-  const obj7 = { style: tmp.row, children: null };
-  const obj8 = { style: tmp.header, children: null };
-  const obj9 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
+  const obj5 = { style: tmp.row, children: null };
+  const obj6 = { style: tmp.header, children: null };
+  const obj7 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
   const items5 = [game.name, formatToPlainStringResult];
   const joined1 = found.join(", ");
-  obj9.accessibilityLabel = items5.join(", ");
-  obj9.onPress = openGame;
+  obj7.accessibilityLabel = items5.join(", ");
+  obj7.onPress = openGame;
   if (null != iconURL) {
-    const obj10 = { accessible: false, source: null, style: null };
-    const obj11 = { uri: iconURL };
-    obj10.source = obj11;
-    obj10.style = tmp.icon;
-    let tmp37 = closure_8(FastImageDefault, obj10);
+    const obj8 = { accessible: false, source: null, style: null };
+    const obj9 = { uri: iconURL };
+    obj8.source = obj9;
+    obj8.style = tmp.icon;
+    let tmp37 = closure_8(FastImageDefault, obj8);
     let tmp36 = closure_8;
   } else {
     tmp36 = closure_8;
-    const obj12 = { style: tmp.icon };
-    tmp37 = closure_8(closure_6, obj12);
+    const obj10 = { style: tmp.icon };
+    tmp37 = closure_8(closure_6, obj10);
   }
   const items6 = [tmp37, ];
-  const obj13 = { style: tmp.identityCopy, children: null };
-  const items7 = [tmp36(game(5736).Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: game.name }), ];
-  const obj15 = { style: tmp.subtitle, children: null };
-  const obj14 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: game.name };
-  const tmp4Result7 = game(5727);
-  const items8 = [tmp36(game(7890).GameControllerIcon, { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false }), tmp36(game(5736).Text, { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: formatToPlainStringResult })];
-  obj15.children = items8;
-  items7[1] = closure_9(closure_6, obj15);
-  obj13.children = items7;
-  items6[1] = closure_9(closure_6, obj13);
-  obj9.children = items6;
+  const obj11 = { style: tmp.identityCopy, children: null };
+  const items7 = [tmp36(game(5707).Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: game.name }), ];
+  const obj13 = { style: tmp.subtitle, children: null };
+  const obj12 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: game.name };
+  const tmp6Result7 = game(5698);
+  const items8 = [tmp36(game(7859).GameControllerIcon, { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false }), tmp36(game(5707).Text, { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: formatToPlainStringResult })];
+  obj13.children = items8;
+  items7[1] = closure_9(closure_6, obj13);
+  obj11.children = items7;
+  items6[1] = closure_9(closure_6, obj11);
+  obj7.children = items6;
   const items9 = [
-    closure_9(closure_5, obj9),
+    closure_9(gameId, obj7),
     tmp36(WaterwheelsDiscoverGameAddButtonDefault, {
       gameId: game.gameId,
       gameName: game.name,
@@ -359,35 +373,35 @@ export default function WaterwheelsDiscoverGameCard(game) {
       }
     })
   ];
-  obj8.children = items9;
-  const items10 = [closure_9(closure_6, obj8), ];
-  const obj19 = { style: tmp.shadow, children: null };
+  obj6.children = items9;
+  const items10 = [closure_9(closure_6, obj6), ];
+  const obj17 = { style: tmp.shadow, children: null };
   const items11 = [tmp.card, ];
-  let num3 = 192;
+  let num4 = 192;
   if (isIntegerResult) {
-    num3 = 200;
+    num4 = 200;
   }
-  const obj20 = { style: items11, accessibilityRole: "button", accessibilityLabel: joined1, accessibilityHint: null, onPress: null, onLayout: null, children: null };
-  items11[1] = { height: num3 + (result + result1) };
-  const intl4 = tmp4(1113).intl;
-  obj20.accessibilityHint = intl4.string(_modDef2712.xH6QTw);
-  obj20.onPress = openGame;
-  obj20.onLayout = function onLayout(nativeEvent) {
+  const obj18 = { style: items11, accessibilityRole: "button", accessibilityLabel: joined1, accessibilityHint: null, onPress: null, onLayout: null, children: null };
+  items11[1] = { height: num4 + bound };
+  const intl4 = tmp6(1113).intl;
+  obj18.accessibilityHint = intl4.string(_modDef2682.xH6QTw);
+  obj18.onPress = openGame;
+  obj18.onLayout = function onLayout(nativeEvent) {
     return _undefined(nativeEvent.nativeEvent.layout.width);
   };
-  const obj21 = { style: tmp.art, children: null };
+  const obj19 = { style: tmp.art, children: null };
   let tmp36Result = null;
   if (null != sizedImageAssetURL1) {
-    const obj22 = { accessible: false, source: null, style: null, resizeMode: "cover" };
-    const obj23 = { uri: sizedImageAssetURL1 };
-    obj22.source = obj23;
-    obj22.style = tmp.image;
-    tmp36Result = tmp36(FastImageDefault, obj22);
+    const obj20 = { accessible: false, source: null, style: null, resizeMode: "cover" };
+    const obj21 = { uri: sizedImageAssetURL1 };
+    obj20.source = obj21;
+    obj20.style = tmp.bannerImage;
+    tmp36Result = tmp36(FastImageDefault, obj20);
   }
   const items12 = [tmp36Result, ];
-  const obj16 = { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  const obj17 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: formatToPlainStringResult };
-  const obj18 = {
+  const obj14 = { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false };
+  const obj15 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: formatToPlainStringResult };
+  const obj16 = {
     gameId: game.gameId,
     gameName: game.name,
     onAdded() {
@@ -395,84 +409,90 @@ export default function WaterwheelsDiscoverGameCard(game) {
     }
   };
   if (null != sizedImageAssetURL1) {
-    const obj32 = _modDef671(token);
+    const obj30 = _modDef671(token);
     const items13 = [_modDef671(token).alpha(0).hex(), , ];
     const alphaResult = _modDef671(token).alpha(0);
-    const obj34 = _modDef671(token);
+    const obj32 = _modDef671(token);
     items13[1] = _modDef671(token).alpha(0.9).hex();
     items13[2] = token;
     let items14 = items13;
     const alphaResult1 = _modDef671(token).alpha(0.9);
   } else {
-    if (tmp20Result == null) {
-      tmp20Result = token1;
+    if (tmp18Result == null) {
+      tmp18Result = token1;
     }
-    items14 = [tmp20Result, token];
+    items14 = [tmp18Result, token];
   }
-  const obj24 = { colors: items14, locations: null, style: null };
+  const obj22 = { colors: items14, locations: null, style: null };
   let items15;
   if (null != sizedImageAssetURL1) {
     items15 = [0.17857, 0.65714, 0.97143];
   }
-  obj24.locations = items15;
-  obj24.style = tmp.image;
-  items12[1] = tmp36(LinearGradientDefault, obj24);
-  obj21.children = items12;
-  const items16 = [closure_9(closure_6, obj21), , ];
+  obj22.locations = items15;
+  obj22.style = tmp.image;
+  items12[1] = tmp36(LinearGradientDefault, obj22);
+  obj19.children = items12;
+  const items16 = [closure_9(closure_6, obj19), , ];
   let tmp36Result5 = null;
   if (isIntegerResult) {
     tmp36Result5 = null;
     if (null != game.l30Rank) {
-      const obj25 = { style: tmp.rank, children: null };
-      const obj26 = { rank: game.l30Rank, compact: true };
-      obj25.children = tmp36(GameProfileRankPillDefault, obj26);
-      tmp36Result5 = tmp36(closure_6, obj25);
+      const obj23 = { style: tmp.rank, children: null };
+      const obj24 = { rank: game.l30Rank, compact: true };
+      obj23.children = tmp36(GameProfileRankPillDefault, obj24);
+      tmp36Result5 = tmp36(closure_6, obj23);
     }
   }
   items16[1] = tmp36Result5;
-  const obj27 = { style: tmp.body, children: null };
-  const obj28 = { style: tmp.coverShadow, children: null };
-  const obj29 = { style: tmp.cover, children: null };
+  const obj25 = { style: tmp.body, children: null };
+  const obj26 = { style: tmp.coverShadow, children: null };
+  const obj27 = { style: tmp.cover, children: null };
   if (null != sizedImageAssetURL) {
-    const obj30 = { accessible: false, source: null, style: null, resizeMode: "cover" };
-    const obj31 = { uri: sizedImageAssetURL };
-    obj30.source = obj31;
-    obj30.style = tmp.image;
-    let tmp36Result6 = tmp36(FastImageDefault, obj30);
+    const obj28 = { accessible: false, source: null, style: null, resizeMode: "cover" };
+    const obj29 = { uri: sizedImageAssetURL };
+    obj28.source = obj29;
+    obj28.style = tmp.image;
+    let tmp36Result6 = tmp36(FastImageDefault, obj28);
   } else {
-    const obj33 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-    tmp36Result6 = tmp36(tmp4(7890).GameControllerIcon, obj33);
+    const obj31 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
+    tmp36Result6 = tmp36(tmp6(7859).GameControllerIcon, obj31);
   }
   const items17 = [tmp36Result6, tmp36(closure_6, { pointerEvents: "none", style: tmp.coverBorder })];
-  obj29.children = items17;
-  obj28.children = closure_9(closure_6, obj29);
-  const items18 = [tmp36(closure_6, obj28), ];
-  const obj36 = { style: tmp.copy, children: null };
-  const obj37 = { style: tmp.text, children: null };
+  obj27.children = items17;
+  obj26.children = closure_9(closure_6, obj27);
+  const items18 = [tmp36(closure_6, obj26), ];
+  const obj34 = {
+    style: tmp.copy,
+    onLayout(height) {
+      return _undefined2({ id: game.gameId, height: height.nativeEvent.layout.height });
+    },
+    children: null
+  };
+  const obj35 = { style: tmp.text, children: null };
   let tmp36Result7 = null;
   if (null != description) {
-    const obj38 = { variant: "body-sm/normal", color: "text-default", lineClamp: 2, children: description };
-    tmp36Result7 = tmp36(tmp4(5736).Text, obj38);
+    const obj36 = { variant: "body-sm/normal", color: "text-default", lineClamp: 2, children: description };
+    tmp36Result7 = tmp36(tmp6(5707).Text, obj36);
   }
   const items19 = [tmp36Result7, ];
   let tmp36Result8 = null;
   if (null != joined) {
     tmp36Result8 = null;
     if ("" !== joined) {
-      const obj39 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: joined };
-      tmp36Result8 = tmp36(tmp4(5736).Text, obj39);
+      const obj37 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: joined };
+      tmp36Result8 = tmp36(tmp6(5707).Text, obj37);
     }
   }
   items19[1] = tmp36Result8;
-  obj37.children = items19;
-  const items20 = [closure_9(closure_6, obj37), tmp36(GameMeta, { gameId: game.gameId, profile: stateFromStores })];
-  obj36.children = items20;
-  items18[1] = closure_9(closure_6, obj36);
-  obj27.children = items18;
-  items16[2] = closure_9(closure_6, obj27);
-  obj20.children = items16;
-  obj19.children = closure_9(closure_5, obj20);
-  items10[1] = tmp36(closure_6, obj19);
-  obj7.children = items10;
-  return closure_9(closure_6, obj7);
+  obj35.children = items19;
+  const items20 = [closure_9(closure_6, obj35), tmp36(GameMeta, { gameId: game.gameId, profile: stateFromStores })];
+  obj34.children = items20;
+  items18[1] = closure_9(closure_6, obj34, game.gameId);
+  obj25.children = items18;
+  items16[2] = closure_9(closure_6, obj25);
+  obj18.children = items16;
+  obj17.children = closure_9(gameId, obj18);
+  items10[1] = tmp36(closure_6, obj17);
+  obj5.children = items10;
+  return closure_9(closure_6, obj5);
 };

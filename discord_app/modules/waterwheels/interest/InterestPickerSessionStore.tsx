@@ -1,6 +1,6 @@
-// === Module 8951: InterestPickerSessionStore ===
+// === Module 8922: InterestPickerSessionStore ===
 
-// Module 8951 (InterestPickerSessionStore)
+// Module 8922 (InterestPickerSessionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -56,13 +56,6 @@ prototype["getState"] = function getState() {
 prototype["getPicks"] = function getPicks() {
   items = [...closure_0];
   return items;
-};
-prototype["hasSeenPicker"] = function hasSeenPicker() {
-  let tmp = c1;
-  if (!c1) {
-    tmp = picks.length > 0;
-  }
-  return tmp;
 };
 prototype["isPickerOpen"] = function isPickerOpen() {
   return c2;

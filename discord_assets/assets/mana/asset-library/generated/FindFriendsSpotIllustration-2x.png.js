@@ -1,6 +1,6 @@
-// === Module 13514: ? ===
+// === Module 13573: ? ===
 
-// Module 13514
+// Module 13573
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FindFriendsSpotIllustration-2x.png.js");

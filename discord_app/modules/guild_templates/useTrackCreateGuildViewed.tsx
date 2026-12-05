@@ -1,10 +1,10 @@
-// === Module 12121: useTrackCreateGuildViewed ===
+// === Module 12173: useTrackCreateGuildViewed ===
 
-// Module 12121 (useTrackCreateGuildViewed)
+// Module 12173 (useTrackCreateGuildViewed)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
 
-const GuildTemplateStates = fn(6039).GuildTemplateStates;
+const GuildTemplateStates = fn(6012).GuildTemplateStates;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_templates/useTrackCreateGuildViewed.tsx");

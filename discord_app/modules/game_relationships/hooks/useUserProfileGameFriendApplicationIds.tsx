@@ -1,8 +1,8 @@
-// === Module 15684: useUserProfileGameFriendApplicationIds ===
+// === Module 15754: useUserProfileGameFriendApplicationIds ===
 
-// Module 15684 (useUserProfileGameFriendApplicationIds)
+// Module 15754 (useUserProfileGameFriendApplicationIds)
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;

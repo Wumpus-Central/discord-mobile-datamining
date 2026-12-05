@@ -1,21 +1,21 @@
-// === Module 19743: YouScreenContainer ===
+// === Module 19511: YouScreenContainer ===
 
-// Module 19743 (YouScreenContainer)
+// Module 19511 (YouScreenContainer)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useChatLayoutDefault from "useChatLayout" /* 5397 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11790 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18043 */;
-import YouScreenDefault from "YouScreen" /* 19744 */;
+import useChatLayoutDefault from "useChatLayout" /* 5365 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11843 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18125 */;
+import YouScreenDefault from "YouScreen" /* 19512 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const RootNavigatorScreen = fn(10279).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10329).RootNavigatorScreen;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { container: { flex: 1, overflow: "hidden", alignItems: "center", justifyContent: "center" }, androidContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, borderRadius: nativeDefault.radii.none }, wrapper: { flex: 1 } };
 let closure_6 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, borderRadius: nativeDefault.radii.none };

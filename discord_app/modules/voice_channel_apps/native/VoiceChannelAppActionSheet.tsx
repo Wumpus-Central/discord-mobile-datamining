@@ -1,9 +1,9 @@
-// === Module 19792: VoiceChannelAppActionSheet ===
+// === Module 19560: VoiceChannelAppActionSheet ===
 
-// Module 19792 (VoiceChannelAppActionSheet)
-import _modDef4468 from "module_4468" /* 4468 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import VoiceChannelAppIconDefault from "VoiceChannelAppIcon" /* 19791 */;
+// Module 19560 (VoiceChannelAppActionSheet)
+import _modDef4436 from "module_4436" /* 4436 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import VoiceChannelAppIconDefault from "VoiceChannelAppIcon" /* 19559 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/voice_channel_apps/native/Voi
 
 export default function VoiceChannelAppActionSheet(guildId) {
   ({ selectedApplicationId, onChange } = guildId);
-  const voiceChannelAppSettingOptions = onChange(19789).useVoiceChannelAppSettingOptions(guildId.guildId, selectedApplicationId);
+  const voiceChannelAppSettingOptions = onChange(19557).useVoiceChannelAppSettingOptions(guildId.guildId, selectedApplicationId);
   ({ options, listState } = voiceChannelAppSettingOptions);
   items = [onChange];
   const callback = noop.useCallback((arg0) => {
@@ -27,8 +27,8 @@ export default function VoiceChannelAppActionSheet(guildId) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }, items);
   const intl = onChange(1113).intl;
-  const stringResult = intl.string(_modDef4468.AdT7SZ);
-  const obj2 = { header: closure_4(onChange(7621).BottomSheetTitleHeader, { title: stringResult }), children: null };
+  const stringResult = intl.string(_modDef4436.AdT7SZ);
+  const obj2 = { header: closure_4(onChange(7594).BottomSheetTitleHeader, { title: stringResult }), children: null };
   const obj3 = { accessibilityLabel: stringResult, value: null, onChange: null, helperText: null, hasIcons: true, children: null };
   if (selectedApplicationId == null) {
     selectedApplicationId = none;
@@ -40,25 +40,25 @@ export default function VoiceChannelAppActionSheet(guildId) {
     let stringResult1 = intl4.string(onChange(1113).t.ZTNur7);
   } else if ("failed" === listState) {
     const intl3 = onChange(1113).intl;
-    stringResult1 = intl3.string(_modDef4468.X2xOBn);
+    stringResult1 = intl3.string(_modDef4436.X2xOBn);
   } else if ("empty" === listState) {
     const intl2 = onChange(1113).intl;
-    stringResult1 = intl2.string(_modDef4468["4S6iHa"]);
+    stringResult1 = intl2.string(_modDef4436["4S6iHa"]);
   }
   obj3.helperText = stringResult1;
   const items1 = [
     options.map((iconApplication) => {
       ({ applicationId, name } = iconApplication);
-      return closure_1_4(onChange(6918).TableRadioRow, { value: applicationId, label: name, icon: closure_1_4(VoiceChannelAppIconDefault, { applicationId, name, iconApplication: iconApplication.iconApplication }) }, applicationId);
+      return closure_1_4(onChange(6891).TableRadioRow, { value: applicationId, label: name, icon: closure_1_4(VoiceChannelAppIconDefault, { applicationId, name, iconApplication: iconApplication.iconApplication }) }, applicationId);
     }),
 
   ];
   const obj4 = { value: none, label: null };
   const intl5 = onChange(1113).intl;
-  obj4.label = intl5.string(_modDef4468.KEB4Rm);
-  items1[1] = closure_4(onChange(6918).TableRadioRow, obj4);
+  obj4.label = intl5.string(_modDef4436.KEB4Rm);
+  items1[1] = closure_4(onChange(6891).TableRadioRow, obj4);
   obj3.children = items1;
-  obj2.children = closure_5(onChange(6915).TableRadioGroup, obj3);
-  return closure_4(onChange(7677).ActionSheet, obj2);
+  obj2.children = closure_5(onChange(6888).TableRadioGroup, obj3);
+  return closure_4(onChange(7650).ActionSheet, obj2);
 };
 export const VOICE_CHANNEL_APP_ACTION_SHEET_KEY = "VoiceChannelAppActionSheet";

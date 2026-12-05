@@ -1,6 +1,6 @@
-// === Module 13037: downsampleWaveform ===
+// === Module 13096: downsampleWaveform ===
 
-// Module 13037 (downsampleWaveform)
+// Module 13096 (downsampleWaveform)
 import _modDef38 from "module_38" /* 38 */;
 import size from "module_2" /* 2 */;
 

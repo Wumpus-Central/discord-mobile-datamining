@@ -1,14 +1,14 @@
-// === Module 16607: AccountIgnoredUsersSetting ===
+// === Module 16680: AccountIgnoredUsersSetting ===
 
-// Module 16607 (AccountIgnoredUsersSetting)
+// Module 16680 (AccountIgnoredUsersSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 
 require = fn;
-const SettingBuilders = fn(11687);
+const SettingBuilders = fn(11739);
 const route = SettingBuilders.createRoute({
-  IconComponent: fn(6953).EyeSlashIcon,
+  IconComponent: fn(6926).EyeSlashIcon,
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["93ZDWE"]);
@@ -19,7 +19,7 @@ const route = SettingBuilders.createRoute({
     const intl = util.intl;
     return intl.format(util.t.rXUeOl, { numberOfIgnoredUsers: stateFromStoresArray.length });
   },
-  parent: fn(8445).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8416).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   screen: {
     route: fn(1071).UserSettingsSections.IGNORED_USERS,
     getComponent() {

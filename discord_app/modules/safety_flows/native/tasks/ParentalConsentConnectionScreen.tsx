@@ -1,25 +1,25 @@
-// === Module 21061: ParentalConsentConnectionScreen ===
+// === Module 20823: ParentalConsentConnectionScreen ===
 
-// Module 21061 (ParentalConsentConnectionScreen)
+// Module 20823 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import _modDef3270 from "module_3270" /* 3270 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16685 */;
+import _modDef3238 from "module_3238" /* 3238 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16758 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8305 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8276 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_9 = fn(8306).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
+let closure_9 = fn(8277).CONNECT_GUARDIAN_BOTTOM_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "https://support.discord.com/hc/articles/14155060633623";
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { body: { marginTop: nativeDefault.space.PX_24 }, cardSection: { alignItems: "center" }, cardTitle: null };
 let obj3 = { marginTop: nativeDefault.space.PX_24 };
 obj2.cardTitle = { marginTop: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_24, textAlign: "center" };
@@ -126,7 +126,7 @@ export default function ParentalConsentConnectionScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -191,10 +191,10 @@ export default function ParentalConsentConnectionScreen() {
     const obj2 = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: null, body: null };
     const obj = ActionSheetActionCreatorsDefault;
     const intl = util.intl;
-    obj2.title = intl.string(_modDef3270.dMMSA0);
+    obj2.title = intl.string(_modDef3238.dMMSA0);
     const intl2 = util.intl;
-    obj2.body = intl2.format(_modDef3270["6GaRTu"], { link });
-    obj.openLazy(asyncRequireImpl(16686, dependencyMap.paths), closure_9, obj2);
+    obj2.body = intl2.format(_modDef3238["6GaRTu"], { link });
+    obj.openLazy(asyncRequireImpl(16759, dependencyMap.paths), closure_9, obj2);
   }, items7);
   let obj4 = { title: null, subtitle: null, subtitleColor: "text-muted", submitting: null, footer: null, children: null };
   const tmp14Result = tmp14(noop.useState(false), 2);

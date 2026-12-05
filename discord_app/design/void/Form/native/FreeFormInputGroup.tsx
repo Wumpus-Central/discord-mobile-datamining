@@ -1,21 +1,21 @@
-// === Module 6938: FreeFormInputGroup ===
+// === Module 6911: FreeFormInputGroup ===
 
-// Module 6938 (FreeFormInputGroup)
+// Module 6911 (FreeFormInputGroup)
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import RedesignCompat from "RedesignCompat" /* 6916 */;
-import TextInput from "TextInput" /* 6939 */;
-import FreeFormLabelDefault from "FreeFormLabel" /* 7288 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7289 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7291 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import RedesignCompat from "RedesignCompat" /* 6889 */;
+import TextInput from "TextInput" /* 6912 */;
+import FreeFormLabelDefault from "FreeFormLabel" /* 7261 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7262 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7264 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ label: { marginBottom: 8 }, input: { flexGrow: 1, marginBottom: 8 }, error: { marginBottom: 8 }, hint: { marginBottom: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/Form/native/FreeFormInputGroup.tsx");

@@ -1,9 +1,9 @@
-// === Module 5391: GuildThemePresets ===
+// === Module 5359: GuildThemePresets ===
 
-// Module 5391 (GuildThemePresets)
+// Module 5359 (GuildThemePresets)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
-import CustomThemesRandomUtils from "CustomThemesRandomUtils" /* 5392 */;
+import CustomThemesRandomUtils from "CustomThemesRandomUtils" /* 5360 */;
 import size from "module_2" /* 2 */;
 
 const ThemeTypes = Constants.ThemeTypes;
@@ -124,7 +124,7 @@ export function getGuildThemePreset(presetId) {
   return tmp;
 }
 export function getDefaultGuildThemePresetSettings() {
-  return { presetId: mapped[0].id, customUserThemeSettings: "t" };
+  return { presetId: mapped[0].id, customUserThemeSettings: "isArray" };
 }
 export function getGuildThemePresetAppearance(preset, stateFromStores) {
   return stateFromStores === ThemeTypes.LIGHT ? preset.lightAppearance : preset.darkAppearance;

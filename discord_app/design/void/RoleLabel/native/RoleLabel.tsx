@@ -1,17 +1,17 @@
-// === Module 10916: RoleLabel ===
+// === Module 10966: RoleLabel ===
 
-// Module 10916 (RoleLabel)
+// Module 10966 (RoleLabel)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1188 */;
-import Form from "Form" /* 8213 */;
+import Form from "Form" /* 8182 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({ container: { display: "flex", flexDirection: "row" }, roleDot: { marginRight: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/RoleLabel/native/RoleLabel.tsx");

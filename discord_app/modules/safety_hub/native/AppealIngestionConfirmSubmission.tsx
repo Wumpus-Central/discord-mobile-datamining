@@ -1,17 +1,17 @@
-// === Module 12384: AppealIngestionConfirmSubmission ===
+// === Module 12436: AppealIngestionConfirmSubmission ===
 
-// Module 12384 (AppealIngestionConfirmSubmission)
+// Module 12436 (AppealIngestionConfirmSubmission)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8010 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12357 */;
-import AppealIngestionModal from "AppealIngestionModal" /* 12372 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12375 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12380 */;
-import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12385 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7979 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12409 */;
+import AppealIngestionModal from "AppealIngestionModal" /* 12424 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12427 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12432 */;
+import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12437 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8037 */;
+import SafetyHubStore from "SafetyHubStore" /* 8006 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ const View = fn(17).View;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_8 = createStyles.createStyles({ container: { flex: 1, paddingHorizontal: 16 }, detailsAction: { marginBottom: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionConfirmSubmission.tsx");
@@ -85,10 +85,10 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
               closure_1_1(572).dispatch({ type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput });
               const obj = closure_1_1(572);
               const obj2 = { type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput };
-              closure_1_1(5645).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+              closure_1_1(5616).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             },
             onClose() {
-              return closure_1_1(5645).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+              return closure_1_1(5616).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             }
           });
         },

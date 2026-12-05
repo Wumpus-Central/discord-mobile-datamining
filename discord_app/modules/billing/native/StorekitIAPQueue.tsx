@@ -1,7 +1,7 @@
-// === Module 10127: StorekitIAPQueue ===
+// === Module 10205: StorekitIAPQueue ===
 
-// Module 10127 (StorekitIAPQueue)
-import utils_PriceUtils from "utils/PriceUtils" /* 6003 */;
+// Module 10205 (StorekitIAPQueue)
+import utils_PriceUtils from "utils/PriceUtils" /* 5976 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -58,7 +58,7 @@ function productSK2ToIAPProduct(subscription) {
     str2 = "PAYASYOUGO";
   }
 }
-const convertToAlpha2 = fn(5864).convertToAlpha2;
+const convertToAlpha2 = fn(5835).convertToAlpha2;
 const RNIapIosSk2 = fn(17).NativeModules.RNIapIosSk2;
 class StorekitIAPQueueClass {
   constructor() {
@@ -139,7 +139,7 @@ prototype["processQueue"] = function processQueue() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

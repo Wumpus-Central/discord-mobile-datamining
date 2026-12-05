@@ -1,11 +1,11 @@
-// === Module 9090: NUFVoiceChannelsTemplate ===
+// === Module 9062: NUFVoiceChannelsTemplate ===
 
-// Module 9090 (NUFVoiceChannelsTemplate)
+// Module 9062 (NUFVoiceChannelsTemplate)
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9083 */;
-import NUFTemplateDefault from "NUFTemplate" /* 9091 */;
-import _modDef9092 from "module_9092" /* 9092 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
+import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9055 */;
+import NUFTemplateDefault from "NUFTemplate" /* 9063 */;
+import _modDef9064 from "module_9064" /* 9064 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -20,7 +20,7 @@ export default function NUFVoiceChannelsTemplate(channel) {
   obj.title = intl.string(channel(1113).t.w5HAll);
   const intl2 = channel(1113).intl;
   obj.description = intl2.string(channel(1113).t.Ww4hhq);
-  obj.imageSrc = _modDef9092;
+  obj.imageSrc = _modDef9064;
   const intl3 = channel(1113).intl;
   obj.CTALabel = intl3.string(channel(1113).t.eIi3Om);
   obj.onCTAPress = function onCTAPress() {

@@ -1,6 +1,6 @@
-// === Module 16664: HarvesterConstants ===
+// === Module 16737: HarvesterConstants ===
 
-// Module 16664 (HarvesterConstants)
+// Module 16737 (HarvesterConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/harvester/HarvesterConstants.tsx");

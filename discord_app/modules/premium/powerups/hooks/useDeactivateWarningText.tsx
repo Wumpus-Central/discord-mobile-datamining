@@ -1,13 +1,13 @@
-// === Module 13356: useDeactivateWarningText ===
+// === Module 13415: useDeactivateWarningText ===
 
-// Module 13356 (useDeactivateWarningText)
+// Module 13415 (useDeactivateWarningText)
 import util from "util" /* 1113 */;
-import _modDef2936 from "module_2936" /* 2936 */;
-import Powerups from "Powerups" /* 8404 */;
+import _modDef2906 from "module_2906" /* 2906 */;
+import Powerups from "Powerups" /* 8375 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;
 
@@ -68,17 +68,17 @@ export default function useDeactivateWarningText(arg0, skuId) {
       if (stateFromStores2 > 0) {
         const intl5 = util.intl;
         const obj2 = { perk: tmp.title, memberCount: tmp14 };
-        let formatToPlainStringResult = intl5.formatToPlainString(_modDef2936["4jSvr1"], obj2);
+        let formatToPlainStringResult = intl5.formatToPlainString(_modDef2906["4jSvr1"], obj2);
       } else {
         const intl4 = util.intl;
         const obj3 = { perk: tmp.title };
-        formatToPlainStringResult = intl4.formatToPlainString(_modDef2936.cavtEo, obj3);
+        formatToPlainStringResult = intl4.formatToPlainString(_modDef2906.cavtEo, obj3);
       }
     } else {
       if (Powerups.VANITY_URL_POWERUP_SKU_ID === skuId) {
         const intl3 = util.intl;
         const string = intl3.string;
-        const tmp11 = _modDef2936;
+        const tmp11 = _modDef2906;
         if (stateFromStores1) {
           let stringResult = string(tmp11.hN75yb);
           let tmp13 = importDefault;
@@ -100,14 +100,14 @@ export default function useDeactivateWarningText(arg0, skuId) {
                   num = 0;
                 }
                 obj.memberCount = num;
-                formatToPlainStringResult1 = intl.formatToPlainString(_modDef2936["4jSvr1"], obj);
+                formatToPlainStringResult1 = intl.formatToPlainString(_modDef2906["4jSvr1"], obj);
                 tmp7 = importDefault;
               }
             }
           }
         }
         const intl2 = util.intl;
-        formatToPlainStringResult1 = intl2.string(_modDef2936.Vf2ZcR);
+        formatToPlainStringResult1 = intl2.string(_modDef2906.Vf2ZcR);
         tmp7 = importDefault;
       }
       const obj4 = { text: formatToPlainStringResult1, critical: tmp.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID };
@@ -119,7 +119,7 @@ export default function useDeactivateWarningText(arg0, skuId) {
       if (tmp20) {
         const obj5 = { text: null, critical: true };
         const intl6 = util.intl;
-        obj5.text = intl6.string(tmp7(2936).M4XL5n);
+        obj5.text = intl6.string(tmp7(2906).M4XL5n);
         items.push(obj5);
       }
       return items;

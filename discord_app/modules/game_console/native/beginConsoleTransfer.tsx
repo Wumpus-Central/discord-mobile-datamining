@@ -1,8 +1,8 @@
-// === Module 14289: beginConsoleTransfer ===
+// === Module 14353: beginConsoleTransfer ===
 
-// Module 14289 (beginConsoleTransfer)
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14290 */;
-import transferToXboxDefault from "transferToXbox" /* 14302 */;
+// Module 14353 (beginConsoleTransfer)
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14354 */;
+import transferToXboxDefault from "transferToXbox" /* 14366 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let closure_5 = async function _beginConsoleTransfer(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -82,7 +82,7 @@ let closure_5 = async function _beginConsoleTransfer(arg0) {
         return obj;
       }
       c5 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp35) {
       c5 = tmp;
       throw tmp35;

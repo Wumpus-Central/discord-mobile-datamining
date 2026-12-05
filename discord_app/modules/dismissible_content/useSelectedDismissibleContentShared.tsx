@@ -1,13 +1,13 @@
-// === Module 9678: useSelectedDismissibleContentShared ===
+// === Module 9649: useSelectedDismissibleContentShared ===
 
-// Module 9678 (useSelectedDismissibleContentShared)
+// Module 9649 (useSelectedDismissibleContentShared)
 import noop from "module_19" /* 19 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5054 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5022 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/dismissible_content/useSelectedDismissibleContentShared.tsx");
 
@@ -36,7 +36,7 @@ export function useSelectedDismissibleContentShared(visibleContent, markAsDismis
       }
       let tmp6 = content !== visibleContent;
       if (!tmp6) {
-        let result = closure_0(5058).isGuildDismissibleContent(tmp5);
+        let result = closure_0(5026).isGuildDismissibleContent(tmp5);
         if (result) {
           const lastDismissed2 = tmp2.lastDismissed;
           guildId = undefined;
@@ -46,7 +46,7 @@ export function useSelectedDismissibleContentShared(visibleContent, markAsDismis
           result = guildId !== closure_1_2;
         }
         tmp6 = result;
-        const obj = closure_0(5058);
+        const obj = closure_0(5026);
       }
       tmp = tmp6;
       tmp2 = lastDismissed;

@@ -1,6 +1,6 @@
-// === Module 8657: getFallbackHeroColor ===
+// === Module 8628: getFallbackHeroColor ===
 
-// Module 8657 (getFallbackHeroColor)
+// Module 8628 (getFallbackHeroColor)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 8251: ForumChannelAnalyticsManager ===
+// === Module 8220: ForumChannelAnalyticsManager ===
 
-// Module 8251 (ForumChannelAnalyticsManager)
+// Module 8220 (ForumChannelAnalyticsManager)
 import "ChannelStore";
 
 const obj2 = Object.create(function ForumChannelAnalyticsManager() {

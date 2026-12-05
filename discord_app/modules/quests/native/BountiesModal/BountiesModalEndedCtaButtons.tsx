@@ -1,14 +1,14 @@
-// === Module 16870: BountiesModalEndedCtaButtons ===
+// === Module 16950: BountiesModalEndedCtaButtons ===
 
-// Module 16870 (BountiesModalEndedCtaButtons)
+// Module 16950 (BountiesModalEndedCtaButtons)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import QuestContent from "QuestContent" /* 6083 */;
-import AdCreativeType from "AdCreativeType" /* 6085 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9831 */;
+import QuestContent from "QuestContent" /* 6056 */;
+import AdCreativeType from "AdCreativeType" /* 6058 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9676 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9802 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ export default function BountiesModalEndedCtaButtons(bounty) {
           const result = obj.openAdGameLinkDirectly(obj2, { content: QuestContent.QuestContent.VIDEO_MODAL_END_CARD, ctaContent: AnalyticsTypes.QuestContentCTA.OPEN_GAME_LINK, impressionId: _undefined2(), sourceQuestContent });
         }
     };
-    const items3 = [closure_3(tmp2(5750).Button, obj4), ];
+    const items3 = [closure_3(tmp2(5721).Button, obj4), ];
     let tmp13Result = null;
     if (showCloseButton) {
       const obj5 = { variant: "secondary-overlay", text: null, size: "lg", disabled: null, onPress: null };
@@ -79,7 +79,7 @@ export default function BountiesModalEndedCtaButtons(bounty) {
       obj5.text = intl.string(tmp2(1113).t.cpT0Cq);
       obj5.disabled = flag;
       obj5.onPress = bounty.onClose;
-      tmp13Result = closure_3(tmp2(5750).Button, obj5);
+      tmp13Result = closure_3(tmp2(5721).Button, obj5);
     }
     items3[1] = tmp13Result;
     obj3.children = items3;

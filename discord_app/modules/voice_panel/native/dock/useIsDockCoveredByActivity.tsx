@@ -1,12 +1,12 @@
-// === Module 20086: useIsDockCoveredByActivity ===
+// === Module 19854: useIsDockCoveredByActivity ===
 
-// Module 20086 (useIsDockCoveredByActivity)
-import ActivityPanelUtils from "ActivityPanelUtils" /* 20040 */;
-import FramesStore from "FramesStore" /* 5413 */;
+// Module 19854 (useIsDockCoveredByActivity)
+import ActivityPanelUtils from "ActivityPanelUtils" /* 19808 */;
+import FramesStore from "FramesStore" /* 5381 */;
 
 require = fn;
-const ActivityPanelModes = fn(5416).ActivityPanelModes;
-const isLaunched = fn(5414).isLaunched;
+const ActivityPanelModes = fn(5384).ActivityPanelModes;
+const isLaunched = fn(5382).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useIsDockCoveredByActivity.tsx");
 

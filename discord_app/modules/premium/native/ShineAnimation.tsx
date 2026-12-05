@@ -1,11 +1,10 @@
-// === Module 10160: ShineAnimation ===
+// === Module 10221: ShineAnimation ===
 
-// Module 10160 (ShineAnimation)
+// Module 10221 (ShineAnimation)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5930 */;
+import timing_timing from "timing/timing" /* 5733 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +16,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = Object.freeze({ FLASH_TIME_PERCENT: 0.72, FLASH_DURATION_PERCENT: 0.08 });
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { container: { overflow: "hidden" }, shineContainer: null, shine: null, shineInner: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj.shineContainer = {};
@@ -36,7 +35,7 @@ let result = size.fileFinishedImporting("modules/premium/native/ShineAnimation.t
 
 export default noop.memo(function ShineAnimation(arg0) {
   _require = undefined;
-  ({ source, style } = arg0);
+  ({ image, style } = arg0);
   const tmp = closure_8();
   const sharedValue = require("module_1658").useSharedValue(0);
   _require = sharedValue;
@@ -108,7 +107,7 @@ export default noop.memo(function ShineAnimation(arg0) {
   const obj5 = { style: tmp.shine, children: closure_5(c4, { style: tmp.shineInner }) };
   items6[1] = closure_5(c4, obj5);
   obj4.children = items6;
-  const items7 = [closure_6(c4, obj4), closure_5(FastImageDefault, { source })];
+  const items7 = [closure_6(c4, obj4), closure_5(require("PremiumImage").PremiumImage, { image })];
   obj3.children = items7;
   return closure_6(_modDef1658.View, obj3);
 });

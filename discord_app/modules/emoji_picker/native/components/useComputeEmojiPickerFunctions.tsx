@@ -1,11 +1,11 @@
-// === Module 10938: useComputeEmojiPickerFunctions ===
+// === Module 10988: useComputeEmojiPickerFunctions ===
 
-// Module 10938 (useComputeEmojiPickerFunctions)
+// Module 10988 (useComputeEmojiPickerFunctions)
 import applyDefault from "apply" /* 12 */;
-import FunctionUtils from "FunctionUtils" /* 2165 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 10931 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 10939 */;
+import FunctionUtils from "FunctionUtils" /* 2166 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 10981 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 10989 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -191,9 +191,9 @@ function pushNativeCategory(emojiSections) {
   emojiSections = emojiSections.emojiSections;
   emojiSections.push(emojiSections.renderingData);
 }
-const EmojiPickerConstants = fn(6093);
+const EmojiPickerConstants = fn(6066);
 ({ EmojiCategories: hasOwnProperty, EmojiCategoryTypes: closure_6 } = EmojiPickerConstants);
-const constants3 = fn(10935).EmojiPickerRenderingDataType;
+const constants3 = fn(10985).EmojiPickerRenderingDataType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/useComputeEmojiPickerFunctions.tsx");
 

@@ -1,10 +1,10 @@
-// === Module 5417: getURLForApplication ===
+// === Module 5385: getURLForApplication ===
 
-// Module 5417 (getURLForApplication)
+// Module 5385 (getURLForApplication)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import _slicedToArray from "module_32" /* 32 */;
-import TestModeStore from "TestModeStore" /* 5418 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5419 */;
+import TestModeStore from "TestModeStore" /* 5386 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5387 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/getURLForApplication.tsx");

@@ -1,9 +1,9 @@
-// === Module 8823: useProductPurchaseState ===
+// === Module 8794: useProductPurchaseState ===
 
-// Module 8823 (useProductPurchaseState)
+// Module 8794 (useProductPurchaseState)
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import compactDefault from "compact" /* 8824 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8326 */;
+import compactDefault from "compact" /* 8795 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8297 */;
 
 const require = globalThis.__r;
 

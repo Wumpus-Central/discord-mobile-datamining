@@ -1,16 +1,16 @@
-// === Module 7918: PlayStationLinkModal ===
+// === Module 7887: PlayStationLinkModal ===
 
-// Module 7918 (PlayStationLinkModal)
+// Module 7887 (PlayStationLinkModal)
 import util from "util" /* 1113 */;
-import HeaderActionButton from "HeaderActionButton" /* 7885 */;
-import _modDef7886 from "module_7886" /* 7886 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7917 */;
+import HeaderActionButton from "HeaderActionButton" /* 7854 */;
+import _modDef7855 from "module_7855" /* 7855 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7886 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function CloseButton() {
   const obj = {
-    source: _modDef7886,
+    source: _modDef7855,
     onPress: function onClose() {
       return PlayStationLinkModalActionCreatorsDefault.hideModal();
     },
@@ -19,14 +19,14 @@ function CloseButton() {
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
   return jsx(HeaderActionButton.HeaderActionButton, {
-    source: _modDef7886,
+    source: _modDef7855,
     onPress: function onClose() {
       return PlayStationLinkModalActionCreatorsDefault.hideModal();
     },
     accessibilityLabel: null
   });
 }
-const constants = fn(7919).PlayStationLinkModalScenes;
+const constants = fn(7888).PlayStationLinkModalScenes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkModal.tsx");

@@ -1,29 +1,29 @@
-// === Module 9878: ChannelCallStore ===
+// === Module 9849: ChannelCallStore ===
 
-// Module 9878 (ChannelCallStore)
+// Module 9849 (ChannelCallStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import DeviceOrientation from "DeviceOrientation" /* 8935 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9880 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9881 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9883 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+import DeviceOrientation from "DeviceOrientation" /* 8906 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9851 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 9852 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9854 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import apply from "apply" /* 12 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(9879);
+const ChannelCallConstants = fn(9850);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5426).ParticipantTypes;
-const timeout = new fn(5062).Timeout();
+const ParticipantTypes = fn(5394).ParticipantTypes;
+const timeout = new fn(5030).Timeout();
 let obj = { focus: true, pipFocus: false, isGestureEnabled: true, voiceChatDrawerState: VoiceChatDrawerState.CLOSED, voiceCallOverlayLayoutStates: null };
 let obj2 = {};
-let size = { x: "t", y: "Symbol", width: "code", height: "code", screenOrientation: fn(8935).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004574275165834327, isInitialized: 1833276373818195000000000000000000000000000000000000000000000000000000, isVisible: 1867224963566816400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
+let size = { x: "t", y: "Symbol", width: "color", height: "scales", screenOrientation: fn(8906).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "face" };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "code", height: "code", screenOrientation: fn(8935).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004574275165834327, isInitialized: 1833276373818195000000000000000000000000000000000000000000000000000000, isVisible: 1867224963566816400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 };
+const size1 = { x: "t", y: "Symbol", width: "color", height: "scales", screenOrientation: fn(8906).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1069463633>", isVisible: "face" };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;
 let closure_8 = Object.freeze(obj);

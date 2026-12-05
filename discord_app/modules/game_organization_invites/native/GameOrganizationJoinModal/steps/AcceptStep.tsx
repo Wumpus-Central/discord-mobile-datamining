@@ -1,6 +1,6 @@
-// === Module 12156: AcceptStep ===
+// === Module 12208: AcceptStep ===
 
-// Module 12156 (AcceptStep)
+// Module 12208 (AcceptStep)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -8,12 +8,12 @@ import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const GameOrganizationInviteConstants = fn(11401);
+const GameOrganizationInviteConstants = fn(11451);
 ({ GameOrganizationInviteJoinImpressionSteps: metroImportDefault, GameOrganizationCharacterMode: closure_8, GameOrganizationInviteAcceptStatus: closure_9 } = GameOrganizationInviteConstants);
-const onPress = fn(12150).closeGameOrganizationJoinModal;
+const onPress = fn(12202).closeGameOrganizationJoinModal;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { text: { textAlign: "center" }, buttonGroup: { paddingVertical: 0 }, divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -37,7 +37,7 @@ export function AcceptStep(code) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -202,7 +202,7 @@ export function AcceptStep(code) {
     const items2 = [tmp19Result, ];
     let obj7 = { spacing: tmp2(tmp3[8]).space.PX_48, children: null };
     let obj8 = { spacing: tmp2(tmp3[8]).space.PX_24, children: null };
-    let obj9 = { variant: "heading-lg/semibold", style: tmp.text, children: null };
+    let obj9 = { variant: "body-md/normal", color: "text-subtle", style: tmp.text, children: null };
     let intl = tmp6(tmp3[18]).intl;
     let str = displayNoun;
     if (displayNoun == null) {

@@ -1,9 +1,9 @@
-// === Module 19398: ConjureTaskOutcome ===
+// === Module 19166: ConjureTaskOutcome ===
 
-// Module 19398 (ConjureTaskOutcome)
+// Module 19166 (ConjureTaskOutcome)
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureDuration from "ConjureDuration" /* 10708 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureDuration from "ConjureDuration" /* 10758 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureTaskOutcome.tsx");
@@ -16,7 +16,7 @@ export function taskTitle(task) {
     return labelText;
   }
   const intl = util.intl;
-  labelText = intl.string(_modDef4370.KcFvbo);
+  labelText = intl.string(_modDef4338.KcFvbo);
 }
 export function describeTaskOutcome(task) {
   if (null != task.labelText) {
@@ -37,11 +37,11 @@ export function describeTaskOutcome(task) {
     if ("failed" === status) {
       const intl6 = util.intl;
       const obj3 = { task: sum };
-      return intl6.formatToPlainString(_modDef4370.YrVgOf, obj3);
+      return intl6.formatToPlainString(_modDef4338.YrVgOf, obj3);
     } else if ("cancelled" === status) {
       const intl5 = util.intl;
       const obj4 = { task: sum };
-      return intl5.formatToPlainString(_modDef4370.kWfWa6, obj4);
+      return intl5.formatToPlainString(_modDef4338.kWfWa6, obj4);
     } else if ("done" === status) {
       if (null != task.resultText) {
         if ("" !== task.resultText) {
@@ -52,18 +52,18 @@ export function describeTaskOutcome(task) {
       if (null != task.durationMs) {
         const intl4 = util.intl;
         const obj5 = { task: sum, duration: ConjureDuration.describeDuration(task.durationMs) };
-        resultText = intl4.formatToPlainString(_modDef4370["++9woZ"], obj5);
+        resultText = intl4.formatToPlainString(_modDef4338["++9woZ"], obj5);
       } else {
         const intl3 = util.intl;
         const obj7 = { task: sum };
-        resultText = intl3.formatToPlainString(_modDef4370.nmI9Uh, obj7);
+        resultText = intl3.formatToPlainString(_modDef4338.nmI9Uh, obj7);
       }
     } else {
       const intl2 = util.intl;
       const obj8 = { task: sum };
-      return intl2.formatToPlainString(_modDef4370.nmI9Uh, obj8);
+      return intl2.formatToPlainString(_modDef4338.nmI9Uh, obj8);
     }
   }
   const intl = util.intl;
-  str2 = intl.string(_modDef4370.KcFvbo);
+  str2 = intl.string(_modDef4338.KcFvbo);
 }

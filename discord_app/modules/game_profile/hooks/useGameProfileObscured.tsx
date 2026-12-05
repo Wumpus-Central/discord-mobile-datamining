@@ -1,8 +1,8 @@
-// === Module 6805: useGameProfileObscured ===
+// === Module 6778: useGameProfileObscured ===
 
-// Module 6805 (useGameProfileObscured)
+// Module 6778 (useGameProfileObscured)
 import initialize from "initialize" /* 504 */;
-import utils from "utils" /* 6806 */;
+import utils from "utils" /* 6779 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

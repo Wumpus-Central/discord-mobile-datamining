@@ -1,6 +1,6 @@
-// === Module 2166: GameDetectionTypes ===
+// === Module 2167: GameDetectionTypes ===
 
-// Module 2166 (GameDetectionTypes)
+// Module 2167 (GameDetectionTypes)
 import Record from "Record" /* 1409 */;
 
 const createExecutable = fn(2147).createExecutable;

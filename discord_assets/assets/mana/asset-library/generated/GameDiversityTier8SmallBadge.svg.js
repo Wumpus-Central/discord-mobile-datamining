@@ -1,6 +1,6 @@
-// === Module 15625: ? ===
+// === Module 15695: ? ===
 
-// Module 15625
+// Module 15695
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameDiversityTier8SmallBadge.svg.js");

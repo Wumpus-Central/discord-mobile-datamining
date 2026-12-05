@@ -1,10 +1,10 @@
-// === Module 13774: GiftingPostPurchaseStep ===
+// === Module 13836: GiftingPostPurchaseStep ===
 
-// Module 13774 (GiftingPostPurchaseStep)
+// Module 13836 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3006 from "module_3006" /* 3006 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10316 */;
+import _modDef2976 from "module_2976" /* 2976 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10366 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_10 = createStyles.createStyles((arg0, arg1) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null, sections: null, footer: null };
   const obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -29,23 +29,21 @@ let closure_11 = { backgroundColor: "transparent", shadowColor: "transparent" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/gifting/native/views/post_purchase/GiftingPostPurchaseStep.tsx");
 
-export default function GiftingPostPurchaseStep(state) {
-  ({ badgeProgress, claimedRewardSkuIds } = state.state);
-  let navigation;
-  let onClose;
-  let analyticsLocations;
-  _slicedToArray = undefined;
-  const headerHeight = navigation(analyticsLocations[7]).useHeaderHeight();
-  const tmp5 = closure_10(headerHeight, onClose(analyticsLocations[8])().bottom);
+export default function GiftingPostPurchaseStep(quantity) {
+  const giftingPostPurchaseState = navigation(analyticsLocations[7]).useGiftingPostPurchaseState(quantity);
+  ({ badgeProgress, claimedRewardSkuIds } = giftingPostPurchaseState);
   let obj = navigation(analyticsLocations[7]);
-  navigation = navigation(analyticsLocations[9]).useNavigation();
-  const obj2 = navigation(analyticsLocations[9]);
-  onClose = navigation(analyticsLocations[10]).useNativeGiftContext().onClose;
+  const headerHeight = navigation(analyticsLocations[8]).useHeaderHeight();
+  const tmp6 = closure_10(headerHeight, onClose(analyticsLocations[9])().bottom);
+  const obj2 = navigation(analyticsLocations[8]);
+  navigation = navigation(analyticsLocations[10]).useNavigation();
   const obj3 = navigation(analyticsLocations[10]);
-  analyticsLocations = onClose(analyticsLocations[11])(onClose(analyticsLocations[12]).GIFTING_POST_PURCHASE_MODAL).analyticsLocations;
-  const tmp7 = onClose(analyticsLocations[11]);
+  onClose = navigation(analyticsLocations[11]).useNativeGiftContext().onClose;
+  const obj4 = navigation(analyticsLocations[11]);
+  analyticsLocations = onClose(analyticsLocations[12])(onClose(analyticsLocations[13]).GIFTING_POST_PURCHASE_MODAL).analyticsLocations;
+  const tmp8 = onClose(analyticsLocations[12]);
   items = [UserStore];
-  const stateFromStores = navigation(analyticsLocations[13]).useStateFromStores(items, () => {
+  const stateFromStores = navigation(analyticsLocations[14]).useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
     let id;
     if (currentUser != null) {
@@ -53,19 +51,19 @@ export default function GiftingPostPurchaseStep(state) {
     }
     return id;
   });
-  const obj4 = navigation(analyticsLocations[13]);
-  [tmp10, c3] = noop.useState(navigation(analyticsLocations[14]).GiftingPostPurchaseSectionKey.PROMO);
+  const obj5 = navigation(analyticsLocations[14]);
+  [tmp11, _slicedToArray] = noop.useState(navigation(analyticsLocations[15]).GiftingPostPurchaseSectionKey.PROMO);
   const items1 = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
     const obj = { title: null, headerTransparent: true, headerStyle: null };
     const intl = util.intl;
-    obj.title = intl.formatToPlainString(_modDef3006.qDxWRO, { count: 1 });
+    obj.title = intl.formatToPlainString(_modDef2976.qDxWRO, { count: 1 });
     obj.headerStyle = headerStyle;
     navigation.setOptions(obj);
   }, items1);
   const callback = noop.useCallback((arg0) => {
     closure_0 = arg0;
-    _undefined((arg0) => {
+    _slicedToArray((arg0) => {
       let tmp = null;
       if (arg0 !== closure_0) {
         tmp = closure_0;
@@ -78,64 +76,64 @@ export default function GiftingPostPurchaseStep(state) {
     onClose();
     utils_openGiftModal.openGiftModal({ analyticsLocations });
   }, items2);
-  let tmp17Result4 = null != badgeProgress;
-  let tmp17Result3 = claimedRewardSkuIds.length > 0 && null != stateFromStores;
-  let tmp16 = tmp17Result4;
-  if (tmp17Result4) {
-    tmp16 = tmp17Result3;
+  let tmp18Result4 = null != badgeProgress;
+  let tmp18Result3 = claimedRewardSkuIds.length > 0 && null != stateFromStores;
+  let tmp17 = tmp18Result4;
+  if (tmp18Result4) {
+    tmp17 = tmp18Result3;
   }
-  const obj5 = { value: analyticsLocations, children: null };
-  const obj6 = { style: tmp5.container, children: null };
-  const tmp9 = _slicedToArray(noop.useState(navigation(analyticsLocations[14]).GiftingPostPurchaseSectionKey.PROMO), 2);
-  const items3 = [closure_8(navigation(analyticsLocations[18]).ExpressiveGradient, { color: "blue", backgroundColor: onClose(analyticsLocations[6]).colors.BACKGROUND_BASE_LOW }), , ];
-  const obj8 = { contentContainerStyle: tmp5.content, children: null };
-  const items4 = [closure_8(navigation(analyticsLocations[19]).GiftBoxSpotIllustration, { height: 138, accessible: false }), ];
-  const obj9 = { style: tmp5.sections, children: null };
-  let tmp17Result = null != badgeProgress;
-  if (tmp17Result) {
-    const obj10 = { badgeProgress, isExpanded: null, onToggle: null, onSendGift: null };
-    let tmp23 = null;
-    if (tmp16) {
-      tmp23 = tmp10 === tmp(tmp2[14]).GiftingPostPurchaseSectionKey.BADGE;
+  const obj6 = { value: analyticsLocations, children: null };
+  const obj7 = { style: tmp6.container, children: null };
+  const tmp10 = _slicedToArray(noop.useState(navigation(analyticsLocations[15]).GiftingPostPurchaseSectionKey.PROMO), 2);
+  const items3 = [closure_8(navigation(analyticsLocations[19]).ExpressiveGradient, { color: "blue", backgroundColor: onClose(analyticsLocations[6]).colors.BACKGROUND_BASE_LOW }), , ];
+  const obj9 = { contentContainerStyle: tmp6.content, children: null };
+  const items4 = [closure_8(navigation(analyticsLocations[20]).GiftBoxSpotIllustration, { height: 138, accessible: false }), ];
+  const obj10 = { style: tmp6.sections, children: null };
+  let tmp18Result = null != badgeProgress;
+  if (tmp18Result) {
+    const obj11 = { badgeProgress, isExpanded: null, onToggle: null, onSendGift: null };
+    let tmp24 = null;
+    if (tmp17) {
+      tmp24 = tmp11 === tmp(tmp2[15]).GiftingPostPurchaseSectionKey.BADGE;
     }
-    obj10.isExpanded = tmp23;
-    obj10.onToggle = callback;
-    obj10.onSendGift = callback1;
-    tmp17Result = closure_8(tmp4(tmp2[20]), obj10);
-    const tmp4Result = tmp4(tmp2[20]);
-  }
-  const items5 = [tmp17Result, ];
-  if (tmp17Result3) {
-    const obj11 = { claimedRewardSkuIds, currentUserId: stateFromStores, isExpanded: null, onToggle: null, onUnlock: null };
-    let tmp25 = null;
-    if (tmp16) {
-      tmp25 = tmp10 === tmp(tmp2[14]).GiftingPostPurchaseSectionKey.PROMO;
-    }
-    obj11.isExpanded = tmp25;
+    obj11.isExpanded = tmp24;
     obj11.onToggle = callback;
-    obj11.onUnlock = callback1;
-    tmp17Result3 = closure_8(tmp4(tmp2[21]), obj11);
-    const tmp4Result2 = tmp4(tmp2[21]);
+    obj11.onSendGift = callback1;
+    tmp18Result = closure_8(tmp5(tmp2[21]), obj11);
+    const tmp5Result = tmp5(tmp2[21]);
   }
-  items5[1] = tmp17Result3;
-  obj9.children = items5;
-  items4[1] = closure_9(closure_6, obj9);
-  obj8.children = items4;
-  items3[1] = closure_9(closure_5, obj8);
-  if (tmp17Result4) {
-    tmp17Result4 = !tmp16;
+  const items5 = [tmp18Result, ];
+  if (tmp18Result3) {
+    const obj12 = { claimedRewardSkuIds, currentUserId: stateFromStores, isExpanded: null, onToggle: null, onUnlock: null };
+    let tmp26 = null;
+    if (tmp17) {
+      tmp26 = tmp11 === tmp(tmp2[15]).GiftingPostPurchaseSectionKey.PROMO;
+    }
+    obj12.isExpanded = tmp26;
+    obj12.onToggle = callback;
+    obj12.onUnlock = callback1;
+    tmp18Result3 = closure_8(tmp5(tmp2[22]), obj12);
+    const tmp5Result2 = tmp5(tmp2[22]);
   }
-  if (tmp17Result4) {
-    const obj12 = { style: tmp5.footer, children: null };
-    const obj13 = { variant: "primary", grow: true, icon: tmp4(tmp2[23]), text: null, onPress: null };
-    let intl = tmp(tmp2[15]).intl;
-    obj13.text = intl.string(tmp4(tmp2[16]).pDCIPB);
-    obj13.onPress = callback1;
-    obj12.children = closure_8(tmp(tmp2[22]).Button, obj13);
-    tmp17Result4 = closure_8(closure_6, obj12);
+  items5[1] = tmp18Result3;
+  obj10.children = items5;
+  items4[1] = closure_9(closure_6, obj10);
+  obj9.children = items4;
+  items3[1] = closure_9(closure_5, obj9);
+  if (tmp18Result4) {
+    tmp18Result4 = !tmp17;
   }
-  items3[2] = tmp17Result4;
-  obj6.children = items3;
-  obj5.children = closure_9(closure_6, obj6);
-  return closure_8(navigation(analyticsLocations[11]).AnalyticsLocationProvider, obj5);
+  if (tmp18Result4) {
+    const obj13 = { style: tmp6.footer, children: null };
+    const obj14 = { variant: "primary", grow: true, icon: tmp5(tmp2[24]), text: null, onPress: null };
+    let intl = tmp(tmp2[16]).intl;
+    obj14.text = intl.string(tmp5(tmp2[17]).pDCIPB);
+    obj14.onPress = callback1;
+    obj13.children = closure_8(tmp(tmp2[23]).Button, obj14);
+    tmp18Result4 = closure_8(closure_6, obj13);
+  }
+  items3[2] = tmp18Result4;
+  obj7.children = items3;
+  obj6.children = closure_9(closure_6, obj7);
+  return closure_8(navigation(analyticsLocations[12]).AnalyticsLocationProvider, obj6);
 };

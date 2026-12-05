@@ -1,14 +1,14 @@
-// === Module 12878: LearnMoreAboutAppsSection ===
+// === Module 12937: LearnMoreAboutAppsSection ===
 
-// Module 12878 (LearnMoreAboutAppsSection)
+// Module 12937 (LearnMoreAboutAppsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import LinkingDefault from "Linking" /* 5922 */;
-import Pressables from "Pressables" /* 6835 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12030 */;
-import TrackSectionHeaderDefault from "TrackSectionHeader" /* 12879 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import LinkingDefault from "Linking" /* 5895 */;
+import Pressables from "Pressables" /* 6808 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12082 */;
+import TrackSectionHeaderDefault from "TrackSectionHeader" /* 12938 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { marginTop: nativeDefault.space.PX_32, borderRadius: nativeDefault.radii.lg, alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, paddingHorizontal: nativeDefault.space.PX_64 }, body: { textAlign: "center" }, divider: null, linkButton: null };
 const obj3 = { marginTop: nativeDefault.space.PX_32, borderRadius: nativeDefault.radii.lg, alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, paddingHorizontal: nativeDefault.space.PX_64 };
 obj2.divider = { height: nativeDefault.space.PX_16 };

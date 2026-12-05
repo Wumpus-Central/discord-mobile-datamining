@@ -1,18 +1,18 @@
-// === Module 12912: application_view/Header ===
+// === Module 12971: application_view/Header ===
 
-// Module 12912 (application_view/Header)
+// Module 12971 (application_view/Header)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import ClipboardUtils from "ClipboardUtils" /* 7669 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8655 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12059 */;
-import AppLauncherBackButtonDefault from "AppLauncherBackButton" /* 12913 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 12914 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8626 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12111 */;
+import AppLauncherBackButtonDefault from "AppLauncherBackButton" /* 12972 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 12973 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppLauncherStore from "AppLauncherStore" /* 12060 */;
+import AppLauncherStore from "AppLauncherStore" /* 12112 */;
 
 const require = globalThis.__r;
 
@@ -25,7 +25,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const xl = nativeDefault.radii.xl;
 let c10 = 105;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { headerContainer: { position: "absolute", top: -16, left: 0, right: 0, minHeight: 161 }, expandedHeaderBanner: { height: 105 }, appIconMask: null, collapsedHeaderBanner: null, collapsedHeaderBannerOverlay: null, loadingIcon: null, actionsWrapper: null };
 const rect = { position: "absolute", padding: 4, bottom: -40, left: 16, backgroundColor: SCREEN_BACKGROUND_COLOR, borderRadius: nativeDefault.radii.xl + 4 };
 obj2.appIconMask = rect;
@@ -56,8 +56,8 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    appLauncherIconSource = tmp(12831).getAppLauncherIconSource(application);
-    const tmpResult = tmp(12831);
+    appLauncherIconSource = tmp(12883).getAppLauncherIconSource(application);
+    const tmpResult = tmp(12883);
   }
   let obj = require("initialize");
   let str = require("useToken").useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
@@ -76,7 +76,7 @@ export default function Header(application) {
   const tmp6Result = useAvatarColorDefault(tmp7, str);
   if (null != appLauncherIconSource) {
     let obj2 = { iconSource: appLauncherIconSource, iconBorderRadius: xl, iconSize: 72 };
-    let tmp12 = closure_7(tmp5(12836), obj2);
+    let tmp12 = closure_7(tmp5(12888), obj2);
     let tmp13 = closure_7;
   } else {
     let obj3 = { style: tmp3.loadingIcon };
@@ -186,16 +186,16 @@ export default function Header(application) {
   let str2 = "";
   const animatedStyle3 = require("module_1658").useAnimatedStyle(HeaderTsx4);
   if (null != application) {
-    str2 = tmp(12059).getSectionName(application);
-    const tmpResult14 = tmp(12059);
+    str2 = tmp(12111).getSectionName(application);
+    const tmpResult14 = tmp(12111);
   }
   let result = null != application;
   if (result) {
     result = "flags" in application;
   }
   if (result) {
-    result = tmp(2155).supportsEmbeddedSurface(application, tmp(5415).EmbeddedSurfaceType.MAIN);
-    const tmpResult15 = tmp(2155);
+    result = tmp(2156).supportsEmbeddedSurface(application, tmp(5383).EmbeddedSurfaceType.MAIN);
+    const tmpResult15 = tmp(2156);
   }
   dependencyMap = result;
   id = UserStore.getCurrentUser();
@@ -228,7 +228,7 @@ export default function Header(application) {
       const obj11 = {
         size: "sm",
         variant: "secondary-overlay",
-        icon: tmp5(5940),
+        icon: tmp5(5913),
         onPress() {
               AnalyticsUtilsDefault.track(AnalyticEvents.APP_LAUNCHER_APPLICATION_LINK_COPIED, { application_id: _undefined.id, source });
               const obj2 = { application_id: _undefined.id, source };
@@ -256,13 +256,13 @@ export default function Header(application) {
       };
       const intl = tmp(1113).intl;
       obj11.accessibilityLabel = intl.string(tmp(1113).t.XWDihq);
-      const items15 = [tmp13(tmp(8069).IconButton, obj11), ];
+      const items15 = [tmp13(tmp(8038).IconButton, obj11), ];
       const obj12 = { application, onAddAppMenuClick };
-      items15[1] = tmp13(tmp5(12915), obj12);
+      items15[1] = tmp13(tmp5(12974), obj12);
       obj10.children = items15;
       tmp38Result = closure_8(tmp39, obj10);
     }
-    tmpResult16 = tmp(12059);
+    tmpResult16 = tmp(12111);
   }
   items11[2] = tmp38Result;
   obj4.children = items11;

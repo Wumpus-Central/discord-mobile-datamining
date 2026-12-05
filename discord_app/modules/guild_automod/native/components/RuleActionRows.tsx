@@ -1,15 +1,15 @@
-// === Module 20607: RuleActionRows ===
+// === Module 20369: RuleActionRows ===
 
-// Module 20607 (RuleActionRows)
+// Module 20369 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import TableRow from "TableRow" /* 6826 */;
-import FormCheckbox from "FormCheckbox" /* 6845 */;
-import getActionInfo from "getActionInfo" /* 20587 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import TableRow from "TableRow" /* 6799 */;
+import FormCheckbox from "FormCheckbox" /* 6818 */;
+import getActionInfo from "getActionInfo" /* 20349 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 require = fn;
 function RuleActionRow(onPress) {
@@ -54,11 +54,11 @@ function RuleActionRow(onPress) {
     return timestampProducer(TableRow.TableRow, obj2);
   }
 }
-let closure_4 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(12339).AutomodActionType;
+let closure_4 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
+const AutomodActionType = fn(12391).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { subLabel: { marginTop: nativeDefault.space.PX_4 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -67,7 +67,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20581).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20343).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };
@@ -175,7 +175,7 @@ export default function RuleActionRows(rule) {
         }
       }, actionType);
     });
-    tmp3 = closure_6(tmp(6917).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(6890).TableRowGroup, obj2);
   }
   return tmp3;
 };

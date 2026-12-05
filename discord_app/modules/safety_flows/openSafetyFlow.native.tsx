@@ -1,8 +1,8 @@
-// === Module 21046: openSafetyFlow ===
+// === Module 20808: openSafetyFlow ===
 
-// Module 21046 (openSafetyFlow)
+// Module 20808 (openSafetyFlow)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
 
 const require = fn;
 let closure_6 = async function _openSafetyFlow() {
@@ -16,7 +16,7 @@ let closure_6 = async function _openSafetyFlow() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -99,7 +99,7 @@ let closure_6 = async function _openSafetyFlow() {
             } else {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             if (4 === tmp7) {
@@ -153,7 +153,7 @@ let closure_6 = async function _openSafetyFlow() {
               if (null == value) {
                 c5 = 0;
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             closure_130_3 = (function getInitialScreenForTask(task_type) {
@@ -178,7 +178,7 @@ let closure_6 = async function _openSafetyFlow() {
           }
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         c7 = 3;
       }

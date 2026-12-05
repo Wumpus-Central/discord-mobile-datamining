@@ -1,6 +1,6 @@
-// === Module 5129: ImpersonateTypes ===
+// === Module 5097: ImpersonateTypes ===
 
-// Module 5129 (ImpersonateTypes)
+// Module 5097 (ImpersonateTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/impersonate/ImpersonateTypes.tsx");

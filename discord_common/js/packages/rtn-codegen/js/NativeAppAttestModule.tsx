@@ -1,6 +1,6 @@
-// === Module 8201: NativeAppAttestModule ===
+// === Module 8170: NativeAppAttestModule ===
 
-// Module 8201 (NativeAppAttestModule)
+// Module 8170 (NativeAppAttestModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

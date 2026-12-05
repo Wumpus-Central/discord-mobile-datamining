@@ -1,19 +1,19 @@
-// === Module 17847: CollectiblesShopViewAllCategoryItems ===
+// === Module 17930: CollectiblesShopViewAllCategoryItems ===
 
-// Module 17847 (CollectiblesShopViewAllCategoryItems)
+// Module 17930 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import springPresets from "springPresets" /* 5753 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8362 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9503 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import springPresets from "springPresets" /* 5724 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8333 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9475 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5739 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8731 */;
-import IAPStore from "IAPStore" /* 6012 */;
+import DevSettingsStore from "DevSettingsStore" /* 5710 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8702 */;
+import IAPStore from "IAPStore" /* 5985 */;
 
 require = fn;
 function CategoryItemsBySku(categorySkuId) {
@@ -220,7 +220,7 @@ function CategoryItemsBySku(categorySkuId) {
   if (category != null) {
     logoUrl = category.logoUrl;
   }
-  const obj8 = { logoUrl, buttonColor: "t", categoryName: 1979711849 };
+  const obj8 = { logoUrl, buttonColor: "t", categoryName: -1 };
   let name;
   if (category != null) {
     name = category.name;
@@ -372,7 +372,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, UserSettingsSections: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { rootContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, border: null, errorContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.border = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };

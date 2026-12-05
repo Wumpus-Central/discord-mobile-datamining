@@ -1,9 +1,9 @@
-// === Module 9812: QuestOrbMultiplierUtils ===
+// === Module 9783: QuestOrbMultiplierUtils ===
 
-// Module 9812 (QuestOrbMultiplierUtils)
+// Module 9783 (QuestOrbMultiplierUtils)
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;
 import user from "user" /* 1402 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
 import size from "module_2" /* 2 */;
 
 let obj = { UPSELL: "UPSELL", NITRO: "NITRO", XBOX_GAME_PASS: "XBOX_GAME_PASS", INELIGIBLE: "INELIGIBLE" };

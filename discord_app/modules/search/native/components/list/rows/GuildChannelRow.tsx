@@ -1,13 +1,13 @@
-// === Module 19606: GuildChannelRow ===
+// === Module 19374: GuildChannelRow ===
 
-// Module 19606 (GuildChannelRow)
+// Module 19374 (GuildChannelRow)
 import nativeDefault from "native" /* 575 */;
-import useChannelNameDefault from "useChannelName" /* 5832 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
-import SearchListRow from "SearchListRow" /* 19584 */;
-import ChannelContent from "ChannelContent" /* 19607 */;
-import renderChannelItem from "renderChannelItem" /* 19609 */;
+import useChannelNameDefault from "useChannelName" /* 5803 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
+import SearchListRow from "SearchListRow" /* 19352 */;
+import ChannelContent from "ChannelContent" /* 19375 */;
+import renderChannelItem from "renderChannelItem" /* 19377 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,9 +20,9 @@ function GuildChannelLabel(channel) {
   return <View style={closure_6().content}>{null}</View>;
 }
 const View = fn(17).View;
-const layout = fn(9062).CHANNEL_LIST_SEARCH_LAYOUT;
+const layout = fn(9034).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { container: { paddingVertical: 10 }, content: { flexDirection: "row", alignItems: "center" }, iconContainer: { marginRight: 0 }, simpleIcon: null };
 let size = { width: 20, height: 20, marginRight: 8, tintColor: nativeDefault.colors.TEXT_MUTED };
 obj.simpleIcon = size;

@@ -1,7 +1,7 @@
-// === Module 19408: conjureOverlayPreview ===
+// === Module 19176: conjureOverlayPreview ===
 
-// Module 19408 (conjureOverlayPreview)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+// Module 19176 (conjureOverlayPreview)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = { width: 320, height: 240 };

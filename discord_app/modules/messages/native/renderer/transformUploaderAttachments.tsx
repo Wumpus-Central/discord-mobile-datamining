@@ -1,11 +1,11 @@
-// === Module 14678: transformUploaderAttachments ===
+// === Module 14742: transformUploaderAttachments ===
 
-// Module 14678 (transformUploaderAttachments)
+// Module 14742 (transformUploaderAttachments)
 import util from "util" /* 1113 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5828 */;
-import CloudUpload from "CloudUpload" /* 6540 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8375 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8649 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5799 */;
+import CloudUpload from "CloudUpload" /* 6513 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8346 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8620 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

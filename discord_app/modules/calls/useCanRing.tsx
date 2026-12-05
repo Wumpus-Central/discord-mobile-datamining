@@ -1,10 +1,10 @@
-// === Module 7999: useCanRing ===
+// === Module 7968: useCanRing ===
 
-// Module 7999 (useCanRing)
+// Module 7968 (useCanRing)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8000 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import CallStore from "CallStore" /* 7969 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 
 const require = globalThis.__r;
 

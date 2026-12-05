@@ -1,9 +1,9 @@
-// === Module 13178: GamePlatformBadges ===
+// === Module 13237: GamePlatformBadges ===
 
-// Module 13178 (GamePlatformBadges)
+// Module 13237 (GamePlatformBadges)
 import util from "util" /* 1113 */;
-import GamePlatformAvailability from "GamePlatformAvailability" /* 13177 */;
-import GamePlatformAvailabilityUtils from "GamePlatformAvailabilityUtils" /* 13179 */;
+import GamePlatformAvailability from "GamePlatformAvailability" /* 13236 */;
+import GamePlatformAvailabilityUtils from "GamePlatformAvailabilityUtils" /* 13238 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/GamePlatformBadges.tsx");

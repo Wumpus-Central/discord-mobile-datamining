@@ -1,13 +1,13 @@
-// === Module 18768: GuildsBarFooterWrapper ===
+// === Module 18534: GuildsBarFooterWrapper ===
 
-// Module 18768 (GuildsBarFooterWrapper)
+// Module 18534 (GuildsBarFooterWrapper)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
-import NativeViewDefault from "NativeView" /* 6680 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18023 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18052 */;
-import createStyles from "createStyles" /* 5218 */;
+import useToken from "useToken" /* 5698 */;
+import NativeViewDefault from "NativeView" /* 6653 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18134 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18470 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const GUILD_ITEM_HIT_SLOP = GuildsBarConstants.GUILD_ITEM_HIT_SLOP;

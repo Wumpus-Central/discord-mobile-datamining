@@ -1,26 +1,26 @@
-// === Module 11906: EditAttachmentActionSheet ===
+// === Module 11958: EditAttachmentActionSheet ===
 
-// Module 11906 (EditAttachmentActionSheet)
+// Module 11958 (EditAttachmentActionSheet)
 import util from "util" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6825 */;
-import TextArea from "TextArea" /* 7424 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
-import ActionSheet from "ActionSheet" /* 7677 */;
-import useBottomSheetRef from "useBottomSheetRef" /* 8678 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6798 */;
+import TextArea from "TextArea" /* 7397 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
+import ActionSheet from "ActionSheet" /* 7650 */;
+import useBottomSheetRef from "useBottomSheetRef" /* 8649 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MessageStore from "MessageStore" /* 6140 */;
+import MessageStore from "MessageStore" /* 6113 */;
 
 require = fn;
-let closure_7 = fn(5223).LEGACY_SPOILER_ATTACHMENT_PREFIX;
+let closure_7 = fn(5191).LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = fn(1071).MessageAttachmentFlags;
-let maxLength = fn(11338).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
+let maxLength = fn(11388).MAX_ATTACHMENT_DESCRIPTION_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);
@@ -52,7 +52,7 @@ export default function EditAttachmentActionSheet(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -147,7 +147,7 @@ export default function EditAttachmentActionSheet(arg0) {
   const tmp7Result3 = first1(first2.useState(false), 2);
   first2 = tmp7Result3[0];
   closure_6 = tmp7Result3[1];
-  const tmp5 = attachment(8873)(attachment);
+  const tmp5 = attachment(8844)(attachment);
   [tmp17, c7] = first1(first2.useState(), 2);
   let intl = util.intl;
   let stringResult = intl.string(util.t.Y8ujqr);

@@ -1,11 +1,11 @@
-// === Module 16301: DevToolsLazy ===
+// === Module 16372: DevToolsLazy ===
 
-// Module 16301 (DevToolsLazy)
+// Module 16372 (DevToolsLazy)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import noop from "module_19" /* 19 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9696 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9695 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9667 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9666 */;
 
 require = fn;
 const NativeModules = fn(17).NativeModules;
@@ -13,11 +13,11 @@ const jsx = fn(21).jsx;
 let items = [
   {
     input: "o",
-    modifierFlags: fn(5731).KeyModifierFlags.keyModifierControl,
+    modifierFlags: fn(5702).KeyModifierFlags.keyModifierControl,
     eventName: "keyCommandShowDevTools",
     discoverabilityTitle: "Open DevTools Panel",
     onKeyCommand() {
-      asyncRequireImpl(16302, dependencyMap.paths).then((navigateToDevTools) => {
+      asyncRequireImpl(16373, dependencyMap.paths).then((navigateToDevTools) => {
         navigateToDevTools.navigateToDevTools();
       });
       return true;
@@ -46,10 +46,10 @@ export default function DevToolsLazy() {
     obj = PlatformUtils;
   });
   const obj2 = stateFromStores(504);
-  const keyCommands = stateFromStores(5731).useKeyCommands(stateFromStores ? items : []);
+  const keyCommands = stateFromStores(5702).useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(17947).default, {});
+      return jsx(tmp(18030).default, {});
     }
   }
   return null;

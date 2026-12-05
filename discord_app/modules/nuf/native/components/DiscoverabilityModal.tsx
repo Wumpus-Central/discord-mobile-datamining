@@ -1,14 +1,14 @@
-// === Module 13617: DiscoverabilityModal ===
+// === Module 13676: DiscoverabilityModal ===
 
-// Module 13617 (DiscoverabilityModal)
+// Module 13676 (DiscoverabilityModal)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import Navigator from "Navigator" /* 7338 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13507 */;
-import ContactSyncNameInputDefault from "ContactSyncNameInput" /* 13521 */;
-import NUFActionCreators from "NUFActionCreators" /* 13528 */;
+import Navigator from "Navigator" /* 7311 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13566 */;
+import ContactSyncNameInputDefault from "ContactSyncNameInput" /* 13580 */;
+import NUFActionCreators from "NUFActionCreators" /* 13587 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -60,9 +60,9 @@ function DiscoverabilityNameScene() {
   }, items);
   let obj = { style: tmp.container, children: null };
   const callback = noop.useCallback((arg0) => {
-    const result = allowPhone(13528).startContactSyncForDiscoverability(arg0);
-    const obj = allowPhone(13528);
-    const result1 = allowPhone(13528).closeDiscoverabilityModal(false);
+    const result = allowPhone(13587).startContactSyncForDiscoverability(arg0);
+    const obj = allowPhone(13587);
+    const result1 = allowPhone(13587).closeDiscoverabilityModal(false);
   }, []);
   const obj2 = { onNext: callback, loading: false, initialName: null };
   const tmp2 = useContactSyncModalStore();
@@ -128,10 +128,10 @@ class DiscoverabilityModal {
   }
 }
 const View = fn(17).View;
-const useContactSyncModalStore = fn(13500).useContactSyncModalStore;
+const useContactSyncModalStore = fn(13559).useContactSyncModalStore;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
-let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingBottom: 44, paddingTop: fn(6912).NAV_BAR_HEIGHT + 32 } };
+const createStyles = fn(5186);
+let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingBottom: 44, paddingTop: fn(6885).NAV_BAR_HEIGHT + 32 } };
 let closure_8 = createStyles.createStyles(obj2);
 DiscoverabilityModal.modalConfig = { animation: fn(1071).ModalAnimation.SLIDE_IN_OUT };
 const size = fn(2);

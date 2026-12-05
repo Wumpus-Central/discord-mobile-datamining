@@ -1,7 +1,7 @@
-// === Module 5112: api/Stats ===
+// === Module 5080: api/Stats ===
 
-// Module 5112 (api/Stats)
-import Host2 from "Host" /* 5105 */;
+// Module 5080 (api/Stats)
+import Host2 from "Host" /* 5073 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/api/Stats.tsx");

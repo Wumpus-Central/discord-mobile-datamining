@@ -1,6 +1,6 @@
-// === Module 7859: ConjurePreviewPauseStore ===
+// === Module 7828: ConjurePreviewPauseStore ===
 
-// Module 7859 (ConjurePreviewPauseStore)
+// Module 7828 (ConjurePreviewPauseStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

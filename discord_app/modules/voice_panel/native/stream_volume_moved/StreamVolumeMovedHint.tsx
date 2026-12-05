@@ -1,18 +1,18 @@
-// === Module 20131: StreamVolumeMovedHint ===
+// === Module 19899: StreamVolumeMovedHint ===
 
-// Module 20131 (StreamVolumeMovedHint)
+// Module 19899 (StreamVolumeMovedHint)
 import nativeDefault from "native" /* 575 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import noop from "module_19" /* 19 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15598 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15668 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(15598).clearStreamVolumeMovedHint;
+let closure_6 = fn(15668).clearStreamVolumeMovedHint;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: null, pill: null };
 const rect = { position: "absolute", top: 0, right: 0, bottom: 0, left: 0, alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_8 };
 obj2.container = rect;
@@ -69,7 +69,7 @@ export default function StreamVolumeMovedHint(streamKey) {
     const items4 = [tmp.pill, animatedStyle];
     obj3.style = items4;
     const obj4 = { variant: "body-md/semibold", color: "text-overlay-light", children: stringResult };
-    obj3.children = jsx(tmp2(5736).Text, { variant: "body-md/semibold", color: "text-overlay-light", children: stringResult });
+    obj3.children = jsx(tmp2(5707).Text, { variant: "body-md/semibold", color: "text-overlay-light", children: stringResult });
     obj2.children = jsx(state(1658).View, { style: null, children: null });
     tmp13 = <View style={tmp.container} pointerEvents="none">{null}</View>;
   }

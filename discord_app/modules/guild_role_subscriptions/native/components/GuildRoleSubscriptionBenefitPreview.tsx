@@ -1,12 +1,12 @@
-// === Module 20951: GuildRoleSubscriptionBenefitPreview ===
+// === Module 20713: GuildRoleSubscriptionBenefitPreview ===
 
-// Module 20951 (GuildRoleSubscriptionBenefitPreview)
+// Module 20713 (GuildRoleSubscriptionBenefitPreview)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7688 */;
-import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17147 */;
-import EmojiIconDefault from "EmojiIcon" /* 17155 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17158 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7661 */;
+import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17225 */;
+import EmojiIconDefault from "EmojiIcon" /* 17233 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17236 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -84,10 +84,10 @@ function EmojiBenefitRow(benefit) {
   return timestampProducer(BaseBenefitRow, obj);
 }
 const View = fn(17).View;
-const constants = fn(17121).GuildRoleSubscriptionBenefitTypes;
+const constants = fn(17199).GuildRoleSubscriptionBenefitTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ container: { flexDirection: "row", justifyContent: "flex-start" }, emojiContainer: { width: 24, height: 24, alignSelf: "flex-start", alignItems: "center", justifyContent: "center", marginEnd: 16 }, benefitColumn: { flexDirection: "column", flexGrow: 1, flex: 1, alignItems: "flex-start", justifyContent: "center" }, benefitDescription: { flex: 1, marginTop: 2 }, channelRow: { flexDirection: "row", alignItems: "center", justifyContent: "center" }, channelIcon: { marginEnd: 8 }, emojiRow: { flexDirection: "row", justifyContent: "flex-start", alignItems: "center" }, emojiColons: { paddingHorizontal: 2 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitPreview.tsx");

@@ -1,6 +1,6 @@
-// === Module 20894: useFetchHighlightedCreatorGuildDetails ===
+// === Module 20656: useFetchHighlightedCreatorGuildDetails ===
 
-// Module 20894 (useFetchHighlightedCreatorGuildDetails)
+// Module 20656 (useFetchHighlightedCreatorGuildDetails)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -25,7 +25,7 @@ export default function useFetchHighlightedCreatorGuildDetails(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 13570: ? ===
+// === Module 13629: ? ===
 
-// Module 13570
+// Module 13629
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WorldIllocon-2x.png.js");

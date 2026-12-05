@@ -1,16 +1,16 @@
-// === Module 8513: StageRaiseHandSystemMessage ===
+// === Module 8484: StageRaiseHandSystemMessage ===
 
-// Module 8513 (StageRaiseHandSystemMessage)
+// Module 8484 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5825 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6052 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6025 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 
 require = fn;
 const Constants = fn(1071);

@@ -1,8 +1,8 @@
-// === Module 7687: Constants ===
+// === Module 7660: Constants ===
 
-// Module 7687 (Constants)
+// Module 7660 (Constants)
 import native from "native" /* 1188 */;
-import IconSize from "IconSize" /* 6958 */;
+import IconSize from "IconSize" /* 6931 */;
 import size from "module_2" /* 2 */;
 
 const XXLARGE = native.AvatarSizes.XXLARGE;

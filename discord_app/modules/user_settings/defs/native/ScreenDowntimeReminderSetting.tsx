@@ -1,14 +1,14 @@
-// === Module 17432: ScreenDowntimeReminderSetting ===
+// === Module 17510: ScreenDowntimeReminderSetting ===
 
-// Module 17432 (ScreenDowntimeReminderSetting)
+// Module 17510 (ScreenDowntimeReminderSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16719 */;
-import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17433 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10743 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 16792 */;
+import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 17511 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10793 */;
 
 require = fn;
-let SettingBuilders = fn(11687);
+let SettingBuilders = fn(11739);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -18,7 +18,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(util.t.TummoQ);
   },
-  parent: fn(8445).MobileUserSettings.NOTIFICATIONS,
+  parent: fn(8416).MobileUserSettings.NOTIFICATIONS,
   useValue() {
     items = [NotificationSettingsStore];
     return initialize.useStateFromStores(items, () => NotificationSettingsStore.screenDowntimeReminder);
@@ -34,10 +34,10 @@ const toggle = SettingBuilders.createToggle({
     return hasActiveParentLinks;
   }
 });
-SettingBuilders = fn(11687);
+SettingBuilders = fn(11739);
 const obj4 = {};
 const merged = Object.assign(toggle);
-obj4.parent = fn(17407).MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY;
+obj4.parent = fn(17485).MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY;
 const toggle1 = SettingBuilders.createToggle(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/ScreenDowntimeReminderSetting.tsx");

@@ -1,7 +1,7 @@
-// === Module 19977: updateTheme ===
+// === Module 19745: updateTheme ===
 
-// Module 19977 (updateTheme)
-import NativeThemeModuleDefault from "NativeThemeModule" /* 16121 */;
+// Module 19745 (updateTheme)
+import NativeThemeModuleDefault from "NativeThemeModule" /* 16192 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/native/updateTheme.tsx");

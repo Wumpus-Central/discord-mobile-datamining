@@ -1,7 +1,7 @@
-// === Module 19339: conjureSecretsRequests ===
+// === Module 19107: conjureSecretsRequests ===
 
-// Module 19339 (conjureSecretsRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14965 */;
+// Module 19107 (conjureSecretsRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -20,7 +20,7 @@ let closure_4 = async function _submitProjectSecrets(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -56,7 +56,7 @@ let closure_4 = async function _submitProjectSecrets(arg0) {
             throw new closure_131_3("secret request expired");
           } else if (closure_130_0.ok) {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;

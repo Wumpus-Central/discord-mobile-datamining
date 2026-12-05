@@ -1,11 +1,11 @@
-// === Module 20733: openGuildSettingsRemoveAppAlert ===
+// === Module 20495: openGuildSettingsRemoveAppAlert ===
 
-// Module 20733 (openGuildSettingsRemoveAppAlert)
-import useAlertStore from "useAlertStore" /* 5658 */;
+// Module 20495 (openGuildSettingsRemoveAppAlert)
+import useAlertStore from "useAlertStore" /* 5629 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 
 require = fn;
 function RemoveAppAlert(guildId) {
@@ -25,7 +25,7 @@ function RemoveAppAlert(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -63,7 +63,7 @@ function RemoveAppAlert(guildId) {
           c3 = 0;
           closure_128_6.current = null;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp20) {
         if (tmp4 === c3) {
@@ -101,7 +101,7 @@ function RemoveAppAlert(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ function RemoveAppAlert(guildId) {
         } else {
           dependencyMap = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp23) {
         if (tmp4 === dependencyMap) {

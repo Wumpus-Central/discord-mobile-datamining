@@ -1,11 +1,11 @@
-// === Module 13352: GuildBoostPurchasingUtils ===
+// === Module 13411: GuildBoostPurchasingUtils ===
 
-// Module 13352 (GuildBoostPurchasingUtils)
+// Module 13411 (GuildBoostPurchasingUtils)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 
 require = fn;
 function alertUnableToManageSub(body, source) {
@@ -27,7 +27,7 @@ let closure_12 = async function _launchGuildBoostFlowOrAlert(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -153,10 +153,10 @@ let closure_12 = async function _launchGuildBoostFlowOrAlert(arg0) {
                     let num3 = 0;
                     const sum = interval.numPremiumGuild + num2;
                     if (null != closure_1_6) {
-                      const numPremiumGuildSubscriptions = closure_0(2178).getNumPremiumGuildSubscriptions(closure_1_6.additionalPlans);
-                      const obj = closure_0(2178);
-                      num3 = numPremiumGuildSubscriptions + c1(2178).getNumIncludedPremiumGuildSubscriptionSlots(closure_1_6.planId);
-                      const obj2 = c1(2178);
+                      const numPremiumGuildSubscriptions = closure_0(2179).getNumPremiumGuildSubscriptions(closure_1_6.additionalPlans);
+                      const obj = closure_0(2179);
+                      num3 = numPremiumGuildSubscriptions + c1(2179).getNumIncludedPremiumGuildSubscriptionSlots(closure_1_6.planId);
+                      const obj2 = c1(2179);
                     }
                     tmp = sum > num3;
                   }

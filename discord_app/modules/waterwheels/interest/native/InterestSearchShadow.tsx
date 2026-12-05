@@ -1,13 +1,13 @@
-// === Module 18364: InterestSearchShadow ===
+// === Module 18442: InterestSearchShadow ===
 
-// Module 18364 (InterestSearchShadow)
+// Module 18442 (InterestSearchShadow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5727 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import InterestScrollHeader from "InterestScrollHeader" /* 18362 */;
+import useToken from "useToken" /* 5698 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import InterestScrollHeader from "InterestScrollHeader" /* 18438 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { backing: null, shadow: null, bar: null, barAndroid: null, fill: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, height: nativeDefault.space.PX_26 + nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.backing = rect;

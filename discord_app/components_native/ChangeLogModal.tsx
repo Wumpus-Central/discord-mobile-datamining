@@ -1,18 +1,18 @@
-// === Module 17470: ChangeLogModal ===
+// === Module 17548: ChangeLogModal ===
 
-// Module 17470 (ChangeLogModal)
+// Module 17548 (ChangeLogModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import NavigatorHeader from "NavigatorHeader" /* 6854 */;
-import Navigator from "Navigator" /* 7338 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8532 */;
-import openMediaModal from "openMediaModal" /* 8866 */;
-import common_VideoDefault from "common/Video" /* 8905 */;
-import _modDef11052 from "module_11052" /* 11052 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12356 */;
-import _modDef17471 from "module_17471" /* 17471 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import NavigatorHeader from "NavigatorHeader" /* 6827 */;
+import Navigator from "Navigator" /* 7311 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8503 */;
+import openMediaModal from "openMediaModal" /* 8837 */;
+import common_VideoDefault from "common/Video" /* 8876 */;
+import _modDef11102 from "module_11102" /* 11102 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12408 */;
+import _modDef17549 from "module_17549" /* 17549 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -133,18 +133,18 @@ function hideChangeLog() {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const CHANGELOG_MODAL_KEY = fn(5120).CHANGELOG_MODAL_KEY;
+const CHANGELOG_MODAL_KEY = fn(5088).CHANGELOG_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = 0.5625;
-let createStyles = fn(5218);
+let createStyles = fn(5186);
 let obj2 = { video: { alignSelf: "center" }, videoWrapper: { marginBottom: 8 }, videoSpecial: { borderRadius: nativeDefault.radii.xs, overflow: "hidden" }, videoOverlay: { position: "absolute", width: "100%", height: "100%" }, playButton: null, playIcon: null, empty: null };
 let size = { position: "absolute", top: "50%", left: "50%", marginLeft: -28, marginTop: -28, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, width: 56, height: 56 };
 obj2.playButton = size;
 obj2.playIcon = { width: 21, height: 21 };
 obj2.empty = { width: "100%", height: 240, alignItems: "center", paddingTop: 48 };
 let closure_10 = createStyles.createLegacyClassComponentStyles(obj2);
-createStyles = fn(5218);
+createStyles = fn(5186);
 let obj4 = { bulletPoint: null, listItem: null, listText: null, listItemContent: null };
 let size1 = { width: 7, height: 7, borderRadius: 3.5, marginRight: 13, marginTop: 7, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
 obj4.bulletPoint = size1;
@@ -172,7 +172,7 @@ ListItem.prototype["render"] = function render() {
   obj.children = items;
   return React5(View, obj);
 };
-ListItem.contextType = fn(5279).ThemeContext;
+ListItem.contextType = fn(5247).ThemeContext;
 const PureComponent2 = noop.PureComponent;
 class ChangeLog extends PureComponent2 {
   constructor() {
@@ -274,7 +274,7 @@ prototype["renderVideo"] = function renderVideo() {
             },
         useLocalHTML: true
       };
-      items = [closure_7(_modDef17471, obj4), ];
+      items = [closure_7(_modDef17549, obj4), ];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };
@@ -305,9 +305,9 @@ prototype["renderVideo"] = function renderVideo() {
   let tmp12Result = null;
   if (null != video) {
     const obj9 = { accessibilityLabel: "Play Video", accessibilityRole: "button", style: tmp.videoOverlay, onPress: self.playVideo, children: null };
-    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11052, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1188).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
+    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11102, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1188).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
     obj9.children = closure_7(TouchableHitBoxDefault, obj10);
-    tmp12Result = closure_7(tmp18(6835).PressableOpacity, obj9);
+    tmp12Result = closure_7(tmp18(6808).PressableOpacity, obj9);
     const tmp15Result = TouchableHitBoxDefault;
   }
   items1[1] = tmp12Result;
@@ -322,7 +322,7 @@ prototype["render"] = function render() {
   obj.onScroll = this.handleScroll;
   return metroImportDefault(ChangeLogStandardTemplateDefault, obj);
 };
-ChangeLog.contextType = fn(5279).ThemeContext;
+ChangeLog.contextType = fn(5247).ThemeContext;
 size = fn(2);
 let result = size.fileFinishedImporting("components_native/ChangeLogModal.tsx");
 

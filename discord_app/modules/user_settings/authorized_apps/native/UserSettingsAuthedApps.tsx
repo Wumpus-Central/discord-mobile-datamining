@@ -1,32 +1,33 @@
-// === Module 16760: UserSettingsAuthedApps ===
+// === Module 16833: UserSettingsAuthedApps ===
 
-// Module 16760 (UserSettingsAuthedApps)
+// Module 16833 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5947 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7330 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7334 */;
-import applications from "applications" /* 7869 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9167 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9176 */;
-import EmbedIcon from "EmbedIcon" /* 14950 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7617 */;
+import applications from "applications" /* 7838 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9139 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9148 */;
+import EmbedIcon from "EmbedIcon" /* 15019 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7578 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7551 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
-const FetchState = fn(7578).FetchState;
+const FetchState = fn(7551).FetchState;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { spinner: { padding: nativeDefault.space.PX_16 }, emptyText: null, headerDescription: null, appListHeader: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.emptyText = { marginTop: nativeDefault.space.PX_16 };
-const obj4 = { marginTop: nativeDefault.space.PX_16 };
+let obj4 = { marginTop: nativeDefault.space.PX_16 };
 obj2.headerDescription = { marginTop: nativeDefault.space.PX_8 };
 const obj5 = { marginTop: nativeDefault.space.PX_8 };
 obj2.appListHeader = { marginBottom: nativeDefault.space.PX_16 };
@@ -56,23 +57,18 @@ export function useAuthorizedApps() {
   const stateFromStoresObject = appAuthTokens(504).useStateFromStoresObject(items, () => ({ fetchState: authStore.getFetchState(), appAuthTokens: authStore.getNewestTokensForNonChildrenApplications() }));
   appAuthTokens = stateFromStoresObject.appAuthTokens;
   const obj = appAuthTokens(504);
-  const focusEffect = appAuthTokens(1506).useFocusEffect(noop.useCallback(() => closure_1(dependencyMap[13]).fetch(), []));
-  closure_1 = tmp3;
-  const items1 = [appAuthTokens, stateFromStoresObject.fetchState !== FetchState.FETCHED];
-  const obj2 = appAuthTokens(1506);
-  return {
-    loading: stateFromStoresObject.fetchState !== FetchState.FETCHED,
-    apps: noop.useMemo(() => {
-      items = [];
-      if (closure_1) {
-        let sorted = items;
-      } else {
-        HermesBuiltin.arraySpread(appAuthTokens, 0);
-        sorted = items.sort((id, id2) => Number(id2.id) - Number(id.id));
-      }
-      return sorted;
-    }, items1)
-  };
+  const focusEffect = appAuthTokens(1506).useFocusEffect(noop.useCallback(() => AuthorizedAppsActionCreatorsDefault.fetch(), []));
+  let tmp3 = 0 === appAuthTokens.length;
+  if (tmp3) {
+    tmp3 = stateFromStoresObject.fetchState !== FetchState.FETCHED;
+  }
+  const obj4 = { loading: tmp3, apps: null };
+  const items1 = [appAuthTokens];
+  obj4.apps = noop.useMemo(() => {
+    items = [...appAuthTokens];
+    return items.sort((id, id2) => Number(id2.id) - Number(id.id));
+  }, items1);
+  return obj4;
 }
 export function AuthorizedAppsHeader() {
   const tmp = closure_12();
@@ -118,5 +114,5 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  return closure_10(app(6826).TableRow, obj2);
+  return closure_10(app(6799).TableRow, obj2);
 }

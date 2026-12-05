@@ -1,13 +1,13 @@
-// === Module 20596: TriggerFields ===
+// === Module 20358: TriggerFields ===
 
-// Module 20596 (TriggerFields)
+// Module 20358 (TriggerFields)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20580 */;
-import MentionSpamTriggerFieldsDefault from "MentionSpamTriggerFields" /* 20597 */;
-import DefaultKeywordListTriggerFieldsDefault from "DefaultKeywordListTriggerFields" /* 20598 */;
-import ApplicationTriggerFieldsDefault from "ApplicationTriggerFields" /* 20602 */;
-import KeywordFilterTriggerFieldsDefault from "KeywordFilterTriggerFields" /* 20606 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20342 */;
+import MentionSpamTriggerFieldsDefault from "MentionSpamTriggerFields" /* 20359 */;
+import DefaultKeywordListTriggerFieldsDefault from "DefaultKeywordListTriggerFields" /* 20360 */;
+import ApplicationTriggerFieldsDefault from "ApplicationTriggerFields" /* 20364 */;
+import KeywordFilterTriggerFieldsDefault from "KeywordFilterTriggerFields" /* 20368 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

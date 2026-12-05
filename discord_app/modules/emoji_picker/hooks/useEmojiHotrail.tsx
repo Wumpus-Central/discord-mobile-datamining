@@ -1,9 +1,9 @@
-// === Module 10928: useEmojiHotrail ===
+// === Module 10978: useEmojiHotrail ===
 
-// Module 10928 (useEmojiHotrail)
+// Module 10978 (useEmojiHotrail)
 import noop from "module_19" /* 19 */;
 
-const EMOJI_ROW_SIZE = fn(6093).EMOJI_ROW_SIZE;
+const EMOJI_ROW_SIZE = fn(6066).EMOJI_ROW_SIZE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/emoji_picker/hooks/useEmojiHotrail.tsx");
 

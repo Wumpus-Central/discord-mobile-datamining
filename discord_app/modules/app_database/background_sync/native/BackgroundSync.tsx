@@ -1,22 +1,22 @@
-// === Module 20314: background_sync/BackgroundSync ===
+// === Module 20082: background_sync/BackgroundSync ===
 
-// Module 20314 (background_sync/BackgroundSync)
+// Module 20082 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5096 */;
-import modules_Messages from "modules/Messages" /* 9714 */;
-import GuildVersionsDefault from "GuildVersions" /* 9769 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9770 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9772 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
+import modules_Messages from "modules/Messages" /* 9685 */;
+import GuildVersionsDefault from "GuildVersions" /* 9740 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9741 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9743 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import "ChannelStore";
-import ReadStateStore from "ReadStateStore" /* 5411 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import FileSystemStore from "FileSystemStore" /* 9716 */;
+import FileSystemStore from "FileSystemStore" /* 9687 */;
 
 require = fn;
 let closure_17 = async function _backgroundSync(arg0) {
@@ -35,7 +35,7 @@ let closure_17 = async function _backgroundSync(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -272,7 +272,7 @@ let closure_20 = async function _backgroundSyncPrivateChannels(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -403,7 +403,7 @@ let closure_22 = async function _backgroundSyncGuildData(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -617,7 +617,7 @@ let closure_24 = async function _backgroundSyncGuildChannels(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     while (true) {
@@ -920,7 +920,7 @@ let closure_26 = async function _processChannelChanges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     while (true) {
@@ -979,7 +979,7 @@ let closure_26 = async function _processChannelChanges(arg0) {
             }
           }
           c12 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {
@@ -1040,14 +1040,14 @@ function writeMessageChanges(transaction, arg1, arg2, arg3, arg4) {
     }
   }, "Background Sync");
 }
-const ChannelRecord = fn(5071);
+const ChannelRecord = fn(5039);
 ({ isPrivate: hasOwnProperty, isThread: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Endpoints: closure_12, MAX_MESSAGES_PER_CHANNEL: map1 } = Constants);
-const StickersStore = fn(6131);
-const ChannelStore = fn(5067);
-const EmojiStore = fn(6090);
-const GuildStore = fn(5089);
+const StickersStore = fn(6104);
+const ChannelStore = fn(5035);
+const EmojiStore = fn(6063);
+const GuildStore = fn(5057);
 let closure_14 = new LoggerDefault("BackgroundSync");
 let closure_15 = 4 * DurationsDefault.Millis.HOUR;
 const lastSyncTime = "lastSyncTime";

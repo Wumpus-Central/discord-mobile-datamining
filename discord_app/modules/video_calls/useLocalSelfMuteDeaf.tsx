@@ -1,6 +1,6 @@
-// === Module 9270: useLocalSelfMuteDeaf ===
+// === Module 9242: useLocalSelfMuteDeaf ===
 
-// Module 9270 (useLocalSelfMuteDeaf)
+// Module 9242 (useLocalSelfMuteDeaf)
 import initialize from "initialize" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

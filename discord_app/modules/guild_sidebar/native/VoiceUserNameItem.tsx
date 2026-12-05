@@ -1,12 +1,12 @@
-// === Module 18154: VoiceUserNameItem ===
+// === Module 18236: VoiceUserNameItem ===
 
-// Module 18154 (VoiceUserNameItem)
+// Module 18236 (VoiceUserNameItem)
 import util from "util" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6519 */;
-import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9322 */;
-import VoiceGuildTagDefault from "VoiceGuildTag" /* 18155 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6492 */;
+import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9294 */;
+import VoiceGuildTagDefault from "VoiceGuildTag" /* 18237 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsxs: closure_6, jsx: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_8 = createStyles.createStyles({ container: { marginLeft: 8, flex: 1, flexDirection: "row" }, tag: { flexDirection: "row", alignItems: "center", paddingLeft: 8 }, measuringTag: { opacity: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/VoiceUserNameItem.tsx");

@@ -1,6 +1,6 @@
-// === Module 6836: StyleSheetUtils ===
+// === Module 6809: StyleSheetUtils ===
 
-// Module 6836 (StyleSheetUtils)
+// Module 6809 (StyleSheetUtils)
 import size from "module_2" /* 2 */;
 
 const obj = { getStyleProp: null };

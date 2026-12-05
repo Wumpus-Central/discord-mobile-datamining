@@ -1,7 +1,7 @@
-// === Module 14496: useFrameBySurface ===
+// === Module 14560: useFrameBySurface ===
 
-// Module 14496 (useFrameBySurface)
-import FramesStore from "FramesStore" /* 5413 */;
+// Module 14560 (useFrameBySurface)
+import FramesStore from "FramesStore" /* 5381 */;
 
 const require = globalThis.__r;
 

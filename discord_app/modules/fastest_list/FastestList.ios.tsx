@@ -1,8 +1,8 @@
-// === Module 7411: fastest_list/FastestList ===
+// === Module 7384: fastest_list/FastestList ===
 
-// Module 7411 (fastest_list/FastestList)
-import FastestListItemTypeDefault from "FastestListItemType" /* 7404 */;
-import FastList from "FastList" /* 7412 */;
+// Module 7384 (fastest_list/FastestList)
+import FastestListItemTypeDefault from "FastestListItemType" /* 7377 */;
+import FastList from "FastList" /* 7385 */;
 import noop_mod from "module_19" /* 19 */;
 
 require = fn;

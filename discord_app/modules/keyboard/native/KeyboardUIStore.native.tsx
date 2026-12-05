@@ -227,9 +227,9 @@ const KeyboardEvents = KeyboardChatScrollView.KeyboardEvents;
 KeyboardEvents.addListener(str, (height) => {
   height = height.height;
   const result = KeyboardStateDebuggingDefault.reactNativeKeyboardDidShow(height, "KeyboardUIStore");
-  _require = { keyboardHeight: height, keyboardDuration: height.duration, systemKeyboardOpen: true };
+  const obj2 = { keyboardHeight: height, keyboardDuration: height.duration, systemKeyboardOpen: height > 0 };
   importDefault = undefined;
-  require("ReactBatchUpdates").batchUpdates(() => obj.setState((arg0) => {
+  obj2(1265).batchUpdates(() => obj.setState((arg0) => {
     let tmp = DEFAULT_APP_ENTRY_KEY;
     if (null != DEFAULT_APP_ENTRY_KEY) {
       items = [tmp];
@@ -239,8 +239,8 @@ KeyboardEvents.addListener(str, (height) => {
     }
     tmp = APP_ENTRY_KEYS[Symbol.iterator]();
   }));
-  const obj2 = require("ReactBatchUpdates");
-  require("KeyboardManagerUtils").onKeyboardChanged(true);
+  const obj3 = obj2(1265);
+  obj2(2023).onKeyboardChanged(true);
   const item = set1.forEach((fn) => fn(false));
 });
 const KeyboardEvents2 = KeyboardChatScrollView.KeyboardEvents;

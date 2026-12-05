@@ -1,7 +1,7 @@
-// === Module 19235: ConjureHeaderIconButton ===
+// === Module 19003: ConjureHeaderIconButton ===
 
-// Module 19235 (ConjureHeaderIconButton)
-import ClipView from "ClipView" /* 8794 */;
+// Module 19003 (ConjureHeaderIconButton)
+import ClipView from "ClipView" /* 8765 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles((width) => {
   const obj = { button: { width: 40, height: 40, alignItems: "center", justifyContent: "center" }, icon: { width: 24, height: 24 }, disabledIcon: { opacity: 0.5 }, badge: null };
   const size = { position: "absolute", left: 24 - width, top: 24 - width, width, height: width, alignItems: "center", justifyContent: "center" };
@@ -71,6 +71,6 @@ export default function ConjureHeaderIconButton(ref) {
     tmp3Result = closure_5(View, obj5);
   }
   obj.children = tmp3Result;
-  return closure_5(badgeSize(6835).PressableOpacity, obj);
+  return closure_5(badgeSize(6808).PressableOpacity, obj);
 };
 export const CONJURE_HEADER_BADGE_SIZE = 8;

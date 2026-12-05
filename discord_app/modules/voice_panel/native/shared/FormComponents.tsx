@@ -1,18 +1,18 @@
-// === Module 9267: FormComponents ===
+// === Module 9239: FormComponents ===
 
-// Module 9267 (FormComponents)
+// Module 9239 (FormComponents)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import NativeViewDefault from "NativeView" /* 6680 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7985 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9268 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9324 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
+import NativeViewDefault from "NativeView" /* 6653 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7954 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9240 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9296 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
 
 require = fn;
 function VoiceBadges(arg0) {
@@ -42,7 +42,7 @@ function VoiceBadges(arg0) {
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { marginHorizontal: 16 }, voiceBadgesContainer: { flexDirection: "row" }, iconWrapper: { marginLeft: 8, padding: 6, backgroundColor: nativeDefault.colors.MOBILE_VOICE_PANEL_BADGE_BACKGROUND, borderRadius: nativeDefault.radii.round }, icon: null, notConnectedAvatar: null, memberRow: null, trailingContainer: null };
 let size = { width: 16, height: 16, tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 obj2.icon = size;

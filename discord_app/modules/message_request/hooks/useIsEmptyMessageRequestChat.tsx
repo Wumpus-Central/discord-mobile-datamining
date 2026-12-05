@@ -1,7 +1,7 @@
-// === Module 13421: useIsEmptyMessageRequestChat ===
+// === Module 13480: useIsEmptyMessageRequestChat ===
 
-// Module 13421 (useIsEmptyMessageRequestChat)
-import MessageStore from "MessageStore" /* 6140 */;
+// Module 13480 (useIsEmptyMessageRequestChat)
+import MessageStore from "MessageStore" /* 6113 */;
 
 const require = globalThis.__r;
 

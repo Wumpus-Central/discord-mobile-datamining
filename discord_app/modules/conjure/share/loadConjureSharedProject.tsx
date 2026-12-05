@@ -1,13 +1,14 @@
-// === Module 11723: loadConjureSharedProject ===
+// === Module 11775: loadConjureSharedProject ===
 
-// Module 11723 (loadConjureSharedProject)
-import conjureProjectLink from "conjureProjectLink" /* 5858 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7637 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
+// Module 11775 (loadConjureSharedProject)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
+import conjureProjectLink from "conjureProjectLink" /* 5829 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7610 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11720 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11772 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -23,7 +24,7 @@ function resetSessionLoads() {
 }
 function load() {
   const self = this;
-  const apply = closure_11.apply;
+  const apply = closure_12.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -31,7 +32,7 @@ function load() {
   }
   return applyArgumentsResult;
 }
-let closure_11 = async function _load(arg0, arg1, arg2) {
+let closure_12 = async function _load(arg0, arg1, arg2) {
   let loading = arg0;
   closure_1 = arg1;
   closure_2 = arg2;
@@ -49,7 +50,7 @@ let closure_11 = async function _load(arg0, arg1, arg2) {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -79,7 +80,7 @@ let closure_11 = async function _load(arg0, arg1, arg2) {
             const obj4 = {
               value: (function attemptLoad() {
                         const self = this;
-                        const apply = closure_1_12.apply;
+                        const apply = closure_1_13.apply;
                         if (typeof apply === "unknown") {
                           let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                         } else {
@@ -108,7 +109,7 @@ let closure_11 = async function _load(arg0, arg1, arg2) {
           c6 = 0;
           closure_131_0();
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         closure_5 = tmp18;
@@ -122,7 +123,7 @@ let closure_11 = async function _load(arg0, arg1, arg2) {
     }
   })();
 };
-let closure_12 = async function _attemptLoad(arg0) {
+let closure_13 = async function _attemptLoad(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -133,7 +134,7 @@ let closure_12 = async function _attemptLoad(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -167,7 +168,7 @@ let closure_12 = async function _attemptLoad(arg0) {
           const obj6 = {
             value: (function resolveStatus() {
                       const self = this;
-                      const apply = closure_1_13.apply;
+                      const apply = closure_1_14.apply;
                       if (typeof apply === "unknown") {
                         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                       } else {
@@ -196,9 +197,9 @@ let closure_12 = async function _attemptLoad(arg0) {
         }
         loading = closure_131_0.loading;
         loading.delete(closure_131_3);
-        if (closure_131_0 !== closure_132_8) {
+        if (closure_131_0 !== closure_132_9) {
           let hasItem;
-          if (closure_132_8 != null) {
+          if (closure_132_9 != null) {
             const loading2 = tmp22.loading;
             hasItem = loading2.has(closure_131_3);
           }
@@ -212,7 +213,7 @@ let closure_12 = async function _attemptLoad(arg0) {
             tmp26 = "loading" !== type;
           }
           if (!tmp26) {
-            closure_132_14(closure_131_3, null);
+            closure_132_15(closure_131_3, null);
           }
           c7 = 3;
         } else {
@@ -222,19 +223,19 @@ let closure_12 = async function _attemptLoad(arg0) {
         closure_131_5 = backoffs.get(closure_131_3);
         if (null == closure_131_4) {
           if (null == closure_131_5) {
-            const tmp62 = new closure_132_1(closure_132_2[8])(5000, 300000);
+            const tmp62 = new closure_132_1(closure_132_2[9])(5000, 300000);
             closure_131_5 = tmp62;
             const backoffs3 = closure_131_0.backoffs;
             const result1 = backoffs3.set(closure_131_3, closure_131_5);
           }
           closure_131_5.fail(() => {
-            let hasItem = loading !== closure_2_8;
+            let hasItem = loading !== closure_2_9;
             if (!hasItem) {
               loading = loading.loading;
               hasItem = loading.has(closure_1_3);
             }
             if (!hasItem) {
-              closure_2_10(loading, closure_1_1, closure_1_2);
+              closure_2_11(loading, closure_1_1, closure_1_2);
             }
           });
           c7 = 3;
@@ -246,7 +247,7 @@ let closure_12 = async function _attemptLoad(arg0) {
           }
           const backoffs2 = closure_131_0.backoffs;
           backoffs2.delete(closure_131_3);
-          closure_132_14(closure_131_3, closure_131_4);
+          closure_132_15(closure_131_3, closure_131_4);
           obj3 = closure_131_5;
         }
       }
@@ -260,18 +261,18 @@ let closure_12 = async function _attemptLoad(arg0) {
     }
   }
 };
-let closure_13 = async function _resolveStatus(arg0) {
+let closure_14 = async function _resolveStatus(arg0) {
   if (c9 === 2) {
     c9 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp5 === 3) {
+  } else if (tmp6 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -285,8 +286,8 @@ let closure_13 = async function _resolveStatus(arg0) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          closure_5 = tmp2;
-          closure_4 = tmp6;
+          closure_5 = tmp3;
+          closure_4 = tmp7;
           closure_132_0 = closure_0;
           closure_132_1 = closure_1;
           closure_132_2 = closure_2;
@@ -302,47 +303,21 @@ let closure_13 = async function _resolveStatus(arg0) {
             return obj5;
           }
         }
-      } else if (1 === tmp6) {
+      } else if (1 === tmp7) {
         if (arg0 === 1) {
           c9 = 3;
           throw value;
         } else if (arg0 === 2) {
           c9 = 3;
-          const obj7 = { value, done: true };
-          return obj7;
+          const obj6 = { value, done: true };
+          return obj6;
         }
-      } else if (2 === tmp6) {
-        if (arg0 === 1) {
-          c9 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c9 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else if (closure_133_5.getProjectLimitFailureCode() === closure_133_7.INVALID_ACCESS) {
-          c9 = 3;
-          const obj9 = { value: { type: "info_only" }, done: true };
-          return obj9;
-        } else {
-          closure_132_5 = false;
-          c7 = 1;
-          const obj6 = closure_133_0(closure_133_2[5]);
-          const session = closure_132_2.session;
-          c3 = closure_132_1;
-          if (closure_132_1 == null) {
-            c3 = undefined;
-          }
-          c8 = 4;
-          c9 = 1;
-          const obj10 = { value: obj6.getProject(closure_132_3, undefined, session, c3), done: false };
-          return obj10;
-        }
-      } else if (3 === tmp6) {
+      } else if (2 === tmp7) {
         c7 = 0;
         closure_132_7 = closure_6;
-        const tmp32 = closure_133_1(closure_133_2[10])(closure_132_7);
-        if (closure_133_7.INVALID_ACCESS !== tmp32) {
-          if (closure_133_7.UNKNOWN_CONJURE_PROJECT !== tmp32) {
+        const tmp33 = closure_133_1(closure_133_2[11])(closure_132_7);
+        if (closure_133_7.INVALID_ACCESS !== tmp33) {
+          if (closure_133_7.UNKNOWN_CONJURE_PROJECT !== tmp33) {
             throw closure_132_7;
           }
         }
@@ -357,25 +332,25 @@ let closure_13 = async function _resolveStatus(arg0) {
       } else if (arg0 === 2) {
         c7 = 0;
         c9 = 3;
-        const obj15 = { value, done: true };
-        return obj15;
+        const obj12 = { value, done: true };
+        return obj12;
       } else {
         closure_132_6 = value;
-        let tmp9 = null != closure_132_1;
-        if (tmp9) {
-          tmp9 = true === closure_132_6.body.share_ticket_valid;
+        let tmp10 = null != closure_132_1;
+        if (tmp10) {
+          tmp10 = true === closure_132_6.body.share_ticket_valid;
         }
-        closure_132_5 = tmp9;
+        closure_132_5 = tmp10;
         c7 = 0;
         if (null == closure_132_1) {
           const ticketOnlyProjectIds2 = closure_132_2.ticketOnlyProjectIds;
           ticketOnlyProjectIds2.delete(closure_132_3);
         } else {
-          let tmp13 = closure_132_5;
+          let tmp14 = closure_132_5;
           if (closure_132_5) {
-            tmp13 = !closure_132_4;
+            tmp14 = !closure_132_4;
           }
-          if (tmp13) {
+          if (tmp14) {
             const ticketOnlyProjectIds = closure_132_2.ticketOnlyProjectIds;
             ticketOnlyProjectIds.add(closure_132_3);
           }
@@ -391,33 +366,48 @@ let closure_13 = async function _resolveStatus(arg0) {
       closure_132_3 = conjureProjectId;
       if (null == closure_132_3) {
         c9 = 3;
-        const obj16 = { value: { type: "unavailable" }, done: true };
-        return obj16;
+        const obj13 = { value: { type: "unavailable" }, done: true };
+        return obj13;
       } else {
-        let tmp69 = null != closure_133_5.getProject(closure_132_3);
-        if (tmp69) {
+        let tmp59 = null != closure_133_5.getProject(closure_132_3);
+        if (tmp59) {
           const ticketOnlyProjectIds3 = closure_132_2.ticketOnlyProjectIds;
-          tmp69 = !ticketOnlyProjectIds3.has(closure_132_3);
+          tmp59 = !ticketOnlyProjectIds3.has(closure_132_3);
         }
-        closure_132_4 = tmp69;
+        closure_132_4 = tmp59;
         if (null == closure_132_1) {
           if (closure_132_4) {
-            const obj17 = { type: "ready", projectId: closure_132_3, ticketValid: false };
+            const obj14 = { type: "ready", projectId: closure_132_3, ticketValid: false };
             c9 = 3;
-            const obj18 = { value: obj17, done: true };
-            return obj18;
+            const obj15 = { value: obj14, done: true };
+            return obj15;
           }
         }
-        c8 = 2;
-        c9 = 1;
-        const obj19 = { value: closure_133_0(closure_133_2[5]).fetchProjectLimit(), done: false };
-        return obj19;
+        if (obj9.hasConjureGuildWithoutExposure(closure_133_8)) {
+          closure_132_5 = false;
+          c7 = 1;
+          const obj11 = closure_133_0(closure_133_2[5]);
+          const session = closure_132_2.session;
+          c3 = closure_132_1;
+          if (closure_132_1 == null) {
+            c3 = undefined;
+          }
+          c8 = 3;
+          c9 = 1;
+          const obj16 = { value: obj11.getProject(closure_132_3, undefined, session, c3), done: false };
+          return obj16;
+        } else {
+          c9 = 3;
+          const obj17 = { value: { type: "info_only" }, done: true };
+          return obj17;
+        }
+        obj9 = closure_133_0(closure_133_2[8]);
       }
-    } catch (tmp78) {
-      closure_6 = tmp78;
-      if (tmp3 === c7) {
-        c9 = tmp;
-        throw tmp78;
+    } catch (tmp80) {
+      closure_6 = tmp80;
+      if (tmp4 === c7) {
+        c9 = tmp2;
+        throw tmp80;
       } else {
         c8 = tmp;
       }
@@ -428,6 +418,7 @@ function dispatchStatus(linkCode, status) {
   Dispatcher.dispatch({ type: "CONJURE_SHARED_PROJECT_STATUS", linkCode, status });
 }
 const AbortCodes = fn(1071).AbortCodes;
+const loadConjureSharedProject = "loadConjureSharedProject";
 const subscription = Dispatcher.subscribe("LOGOUT", resetSessionLoads);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/loadConjureSharedProject.tsx");
@@ -473,12 +464,22 @@ export default function loadConjureSharedProject(arg0) {
         return Promise.resolve();
       } else {
         const status = ConjureSharedProjectStore.getStatus(arg0, tmp);
-        if (null == status) {
-          let resolved = load(tmp23, arg0, tmp);
-        } else {
-          resolved = Promise.resolve();
+        let type;
+        if (status != null) {
+          type = status.type;
         }
-        return resolved;
+        let result1 = "info_only" === type;
+        if (result1) {
+          result1 = ConjureGuildExperiment.hasConjureGuildWithoutExposure(loadConjureSharedProject);
+          const tmp35Result = ConjureGuildExperiment;
+        }
+        if (null != status) {
+          if (!result1) {
+            let resolved = Promise.resolve();
+          }
+          return resolved;
+        }
+        resolved = load(tmp23, arg0, tmp);
       }
     }
   }

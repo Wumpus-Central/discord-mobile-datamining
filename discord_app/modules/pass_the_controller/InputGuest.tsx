@@ -1,9 +1,9 @@
-// === Module 15342: InputGuest ===
+// === Module 15411: InputGuest ===
 
-// Module 15342 (InputGuest)
+// Module 15411 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InputEvent from "InputEvent" /* 15338 */;
+import InputEvent from "InputEvent" /* 15407 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -131,7 +131,7 @@ prototype["_captureMouse"] = function _captureMouse() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

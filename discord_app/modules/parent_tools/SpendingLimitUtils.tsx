@@ -1,6 +1,6 @@
-// === Module 16623: SpendingLimitUtils ===
+// === Module 16696: SpendingLimitUtils ===
 
-// Module 16623 (SpendingLimitUtils)
+// Module 16696 (SpendingLimitUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitUtils.tsx");

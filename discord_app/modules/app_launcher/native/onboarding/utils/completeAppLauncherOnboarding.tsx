@@ -1,8 +1,8 @@
-// === Module 12826: completeAppLauncherOnboarding ===
+// === Module 12878: completeAppLauncherOnboarding ===
 
-// Module 12826 (completeAppLauncherOnboarding)
-import dismissible_content from "dismissible_content" /* 5051 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
+// Module 12878 (completeAppLauncherOnboarding)
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/app_launcher/native/onboarding/utils/completeAppLauncherOnboarding.tsx");

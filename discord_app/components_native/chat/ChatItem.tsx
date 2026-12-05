@@ -1,17 +1,17 @@
-// === Module 9980: ChatItem ===
+// === Module 9977: ChatItem ===
 
-// Module 9980 (ChatItem)
+// Module 9977 (ChatItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6598 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8650 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 9981 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 9982 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 9983 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8621 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 9978 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 9979 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 9980 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;
 function DCDChatItem(message) {
@@ -41,12 +41,12 @@ function DCDChatItem(message) {
 }
 const View = fn(17).View;
 const MessageTypes = fn(1071).MessageTypes;
-const RowGeneratorConstants = fn(8375);
+const RowGeneratorConstants = fn(8346);
 ({ RowType: closure_8, Changeset: closure_9 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_14 = createStyles.createStyles((marginLeft, marginTop, paddingTop) => {
   const obj = { container: { position: "relative", overflow: "hidden", paddingTop }, offset: { marginTop: -marginTop, marginLeft: -marginLeft }, gradient: { position: "absolute", bottom: 0, height: 24, width: "100%" }, itemRow: { backgroundColor: "transparent" } };
   return obj;
@@ -195,6 +195,6 @@ export default function _default(rowGenerator) {
   }
   const tmp3 = onLayout(messageSizeCacheRef.useState(0), 2);
 };
-export const DCDMessageView = fn(9982).default;
-export const DCDSystemMessageView = fn(9983).default;
-export const DCDAutoModerationSystemMessageView = fn(9981).default;
+export const DCDMessageView = fn(9979).default;
+export const DCDSystemMessageView = fn(9980).default;
+export const DCDAutoModerationSystemMessageView = fn(9978).default;

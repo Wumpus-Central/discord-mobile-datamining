@@ -1,8 +1,8 @@
-// === Module 12985: getAppDMApplication ===
+// === Module 13044: getAppDMApplication ===
 
-// Module 12985 (getAppDMApplication)
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+// Module 13044 (getAppDMApplication)
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const size = fn(2);

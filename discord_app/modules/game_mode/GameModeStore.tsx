@@ -1,6 +1,6 @@
-// === Module 5220: GameModeStore ===
+// === Module 5188: GameModeStore ===
 
-// Module 5220 (GameModeStore)
+// Module 5188 (GameModeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
@@ -32,7 +32,7 @@ function syncExperimentAssignment() {
   }
   return false;
 }
-const DefaultGameModeSettings = fn(5221).DefaultGameModeSettings;
+const DefaultGameModeSettings = fn(5189).DefaultGameModeSettings;
 let obj = {};
 let merged = Object.assign(DefaultGameModeSettings);
 let c6 = false;

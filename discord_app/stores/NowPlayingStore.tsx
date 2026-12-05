@@ -1,11 +1,11 @@
-// === Module 15480: NowPlayingStore ===
+// === Module 15549: NowPlayingStore ===
 
-// Module 15480 (NowPlayingStore)
+// Module 15549 (NowPlayingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15481 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8590 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
+import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15550 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
@@ -16,7 +16,14 @@ function _handlePresenceUpdate(user) {
   if (null == user) {
     return false;
   } else {
-    const found = activities.filter((type) => type.type !== user(dependencyMap[3]).ActivityTypes.CUSTOM_STATUS);
+    const found = activities.filter((type) => {
+      let tmp3 = type.type !== user(dependencyMap[3]).ActivityTypes.CUSTOM_STATUS;
+      if (tmp3) {
+        tmp3 = !user(dependencyMap[4]).isConjurePresenceActivity(type);
+        const tmpResult = user(dependencyMap[4]);
+      }
+      return tmp3;
+    });
     if (0 === found.length) {
       let flag2 = false;
       if (null != obj2[user.id]) {

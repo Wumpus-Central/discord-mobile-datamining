@@ -1,6 +1,6 @@
-// === Module 8012: SafetyHubModels ===
+// === Module 7981: SafetyHubModels ===
 
-// Module 8012 (SafetyHubModels)
+// Module 7981 (SafetyHubModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/SafetyHubModels.tsx");

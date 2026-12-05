@@ -1,14 +1,14 @@
-// === Module 17856: updatePersistentCodesEnabled ===
+// === Module 17939: updatePersistentCodesEnabled ===
 
-// Module 17856 (updatePersistentCodesEnabled)
+// Module 17939 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9300 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9304 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9272 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9276 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 
 require = fn;
 function savePersistentCodesEnabled() {
@@ -37,7 +37,7 @@ let closure_10 = async function _savePersistentCodesEnabled() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -125,7 +125,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -198,7 +198,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -216,9 +216,9 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                       c0 = 1;
                       const obj4 = {
                         value: closure_1_9(closure_0, () => {
-                                  c1(6046).disconnect();
-                                  const obj = c1(6046);
-                                  const voiceChannel = c1(6046).selectVoiceChannel(dependencyMap);
+                                  c1(6019).disconnect();
+                                  const obj = c1(6019);
+                                  const voiceChannel = c1(6019).selectVoiceChannel(dependencyMap);
                                 }),
                         done: false
                       };
@@ -233,7 +233,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                     return obj;
                   } else {
                     c0 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } catch (tmp7) {
                   c0 = tmp;
@@ -264,7 +264,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
         throw value;
       } else if (arg0 !== 2) {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } else {
         c1 = 3;
         let obj = { value, done: true };
@@ -276,7 +276,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
     }
   }
 };
-let closure_7 = fn(9301).SECURE_FRAMES_PUBLIC_KEY_VERSION;
+let closure_7 = fn(9273).SECURE_FRAMES_PUBLIC_KEY_VERSION;
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/updatePersistentCodesEnabled.tsx");

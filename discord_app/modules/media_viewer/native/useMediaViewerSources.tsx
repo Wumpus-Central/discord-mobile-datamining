@@ -1,7 +1,7 @@
-// === Module 8867: useMediaViewerSources ===
+// === Module 8838: useMediaViewerSources ===
 
-// Module 8867 (useMediaViewerSources)
-import ZustandStore from "ZustandStore" /* 5805 */;
+// Module 8838 (useMediaViewerSources)
+import ZustandStore from "ZustandStore" /* 5776 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => {

@@ -1,14 +1,14 @@
-// === Module 14318: SingleScreenshare ===
+// === Module 14382: SingleScreenshare ===
 
-// Module 14318 (SingleScreenshare)
+// Module 14382 (SingleScreenshare)
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
 import noop from "module_19" /* 19 */;
 
-const ChannelCallStore = fn(9878);
+const ChannelCallStore = fn(9849);
 ({ resetFocus: c2, toggleFocus: c3 } = ChannelCallStore);
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 const obj2 = { stageStreamContainer: { backgroundColor: nativeDefault.colors.BLACK } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -16,7 +16,7 @@ const result = size.fileFinishedImporting("modules/video_calls/native/components
 
 export default function SingleScreenshare(channel) {
   channel = channel.channel;
-  channel(5745)(() => {
+  channel(5716)(() => {
     closure_1_2();
   });
   const obj = {
@@ -36,7 +36,7 @@ export default function SingleScreenshare(channel) {
     stageStreamContainer = tmp.stageStreamContainer;
   }
   obj.containerStyle = stageStreamContainer;
-  return jsx(channel(14319), {
+  return jsx(channel(14383), {
     participant: channel.participant,
     onSingleTap() {
       closure_1_3();

@@ -1,12 +1,12 @@
-// === Module 14967: conjurePreviewAddBotPromptConnection ===
+// === Module 15036: conjurePreviewAddBotPromptConnection ===
 
-// Module 14967 (conjurePreviewAddBotPromptConnection)
+// Module 15036 (conjurePreviewAddBotPromptConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 
 require = fn;
 function conjurePreviewBotAdded(arg0) {
@@ -21,7 +21,7 @@ function conjurePreviewBotAdded(arg0) {
     let obj = require;
     let result = dependencyMap;
     if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-      obj = obj(7828);
+      obj = obj(7797);
       result = obj.conjurePendingBotPermissions(integrationStatus);
       let tmp5 = null == result;
     } else {
@@ -41,7 +41,7 @@ let closure_7 = async function _answerIfBotReady(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -156,7 +156,7 @@ export const previewAddBotPromptFrameHandlers = {
         let obj = require;
         let result1 = dependencyMap;
         if (obj2.approvesConjureProjectPermissions(integrationStatus)) {
-          obj = obj(7828);
+          obj = obj(7797);
           result1 = obj.conjurePendingBotPermissions(integrationStatus);
           let tmp9 = null == result1;
         } else {

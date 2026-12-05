@@ -1,9 +1,9 @@
-// === Module 8529: LabFeatureStore ===
+// === Module 8500: LabFeatureStore ===
 
-// Module 8529 (LabFeatureStore)
+// Module 8500 (LabFeatureStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LabFeatures from "LabFeatures" /* 8530 */;
+import LabFeatures from "LabFeatures" /* 8501 */;
 
 const LabFeaturesDefault = LabFeatures;
 

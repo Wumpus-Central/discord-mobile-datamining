@@ -1,26 +1,26 @@
-// === Module 7817: UserProfileStore ===
+// === Module 7786: UserProfileStore ===
 
-// Module 7817 (UserProfileStore)
+// Module 7786 (UserProfileStore)
 import applyDefault from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import Timers from "Timers" /* 5062 */;
-import WidgetType from "WidgetType" /* 7818 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7819 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7821 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7822 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7823 */;
-import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7824 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7825 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import Timers from "Timers" /* 5030 */;
+import WidgetType from "WidgetType" /* 7787 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7788 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7790 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7791 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7792 */;
+import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7793 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7794 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import SortedGuildStore from "SortedGuildStore" /* 6069 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import SortedGuildStore from "SortedGuildStore" /* 6042 */;
 
 require = fn;
 function createUserWidgetFromServer(data) {
@@ -518,7 +518,7 @@ function handleProfileFetchFailure(arg0) {
   set.delete(userId);
   let value4 = map1.get(userId);
   if (value4 == null) {
-    obj = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "color" };
+    obj = { connectedAccounts: [], applicationRoleConnections: [], premiumSince: null, premiumGuildSince: null, application: null, legacyUsername: null, userId, banner: null, accentColor: null, bio: "", pronouns: "", premiumType: null, fetchStartedAt: 0, fetchEndedAt: 0, fetchError: "round" };
     value4 = obj;
   }
   const timestamp = Date.now();

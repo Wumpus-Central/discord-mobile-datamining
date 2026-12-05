@@ -1,11 +1,11 @@
-// === Module 17333: ToastDurationSetting ===
+// === Module 17411: ToastDurationSetting ===
 
-// Module 17333 (ToastDurationSetting)
+// Module 17411 (ToastDurationSetting)
 import util from "util" /* 1113 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12917 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17229 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12976 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17307 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;
 function formatToastDuration(seconds) {
@@ -14,13 +14,13 @@ function formatToastDuration(seconds) {
 }
 const Accessibility = fn(1071).Accessibility;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11687);
+const SettingBuilders = fn(11739);
 const slider = SettingBuilders.createSlider({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["3oxlia"]);
   },
-  parent: fn(8445).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8416).MobileUserSettings.ACCESSIBILITY,
   useProps: function useToastDurationSettingProps() {
     items = [AccessibilityStore];
     stateFromStores = stateFromStores(onChange[6]).useStateFromStores(items, () => minToastDurationMs.minToastDurationMs / 1000);

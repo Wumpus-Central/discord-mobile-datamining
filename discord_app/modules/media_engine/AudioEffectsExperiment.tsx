@@ -1,6 +1,6 @@
-// === Module 15836: AudioEffectsExperiment ===
+// === Module 15907: AudioEffectsExperiment ===
 
-// Module 15836 (AudioEffectsExperiment)
+// Module 15907 (AudioEffectsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// === Module 16935: OrbsArcadeRewardUtils ===
+// === Module 17015: OrbsArcadeRewardUtils ===
 
-// Module 16935 (OrbsArcadeRewardUtils)
+// Module 17015 (OrbsArcadeRewardUtils)
 import util from "util" /* 1113 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16936 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17016 */;
 import size from "module_2" /* 2 */;
 
 function getOrbsArcadeRewardStatus(reward, gameState, ownedRewardSkuIds) {

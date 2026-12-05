@@ -1,19 +1,19 @@
-// === Module 16722: WizardHatAndBookSpotIllustration ===
+// === Module 16795: WizardHatAndBookSpotIllustration ===
 
-// Module 16722 (WizardHatAndBookSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6926 */;
-import _modDef16723 from "module_16723" /* 16723 */;
-import _modDef16724 from "module_16724" /* 16724 */;
-import _modDef16725 from "module_16725" /* 16725 */;
+// Module 16795 (WizardHatAndBookSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6899 */;
+import _modDef16796 from "module_16796" /* 16796 */;
+import _modDef16797 from "module_16797" /* 16797 */;
+import _modDef16798 from "module_16798" /* 16798 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef16723 }, 3: null };
-let obj2 = { uri: _modDef16723 };
-obj[2] = { uri: _modDef16724 };
-const obj3 = { uri: _modDef16724 };
-obj[3] = { uri: _modDef16725 };
+let obj = { 1: null, 2: { uri: _modDef16796 }, 3: null };
+let obj2 = { uri: _modDef16796 };
+obj[2] = { uri: _modDef16797 };
+const obj3 = { uri: _modDef16797 };
+obj[3] = { uri: _modDef16798 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WizardHatAndBookSpotIllustration.native.tsx");
 

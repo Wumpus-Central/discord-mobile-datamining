@@ -1,19 +1,19 @@
-// === Module 5242: ClientThemesBackgroundStore ===
+// === Module 5210: ClientThemesBackgroundStore ===
 
-// Module 5242 (ClientThemesBackgroundStore)
+// Module 5210 (ClientThemesBackgroundStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
-import UserUtils from "UserUtils" /* 5274 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5278 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
+import UserUtils from "UserUtils" /* 5242 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5246 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -175,9 +175,9 @@ function handleUserSettingsProtoStoreUpdate() {
     user = undefined;
   }
 }
-const isGuildTextChannelType = fn(5071).isGuildTextChannelType;
+const isGuildTextChannelType = fn(5039).isGuildTextChannelType;
 const dependencyMap = fn(1242).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5243).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5211).HexagonCampaignPerk;
 const SystemThemeState = fn(1196).SystemThemeState;
 let closure_15 = true;
 let c16 = false;

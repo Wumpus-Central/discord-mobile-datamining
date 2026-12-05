@@ -1,19 +1,19 @@
-// === Module 21055: SafetyFlowTaskScreen ===
+// === Module 20817: SafetyFlowTaskScreen ===
 
-// Module 21055 (SafetyFlowTaskScreen)
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ModalScreen from "ModalScreen" /* 8013 */;
-import ModalContent from "ModalContent" /* 8015 */;
-import ModalFooter from "ModalFooter" /* 12155 */;
-import ModalActionButton from "ModalActionButton" /* 13677 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21053 */;
+// Module 20817 (SafetyFlowTaskScreen)
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ModalScreen from "ModalScreen" /* 7982 */;
+import ModalContent from "ModalContent" /* 7984 */;
+import ModalFooter from "ModalFooter" /* 12207 */;
+import ModalActionButton from "ModalActionButton" /* 13736 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 20815 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_5 = createStyles.createStyles({ header: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_flows/native/SafetyFlowTaskScreen.tsx");

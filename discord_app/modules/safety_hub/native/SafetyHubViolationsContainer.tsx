@@ -1,22 +1,22 @@
-// === Module 16546: SafetyHubViolationsContainer ===
+// === Module 16619: SafetyHubViolationsContainer ===
 
-// Module 16546 (SafetyHubViolationsContainer)
+// Module 16619 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8010 */;
-import SafetyHubModels from "SafetyHubModels" /* 8012 */;
-import WarningIcon from "WarningIcon" /* 8067 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12356 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12357 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 12746 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 13776 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7979 */;
+import SafetyHubModels from "SafetyHubModels" /* 7981 */;
+import WarningIcon from "WarningIcon" /* 8036 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12408 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12409 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 12798 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 13839 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8037 */;
+import SafetyHubStore from "SafetyHubStore" /* 8006 */;
 
 require = fn;
 function SafetyHubViolationsHeader(arg0) {
@@ -161,7 +161,7 @@ function ClassificationDetail(classification) {
   let obj4 = {
     accessibilityRole: "button",
     onPress() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12354, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12406, dependencyMap.paths), { classificationId: id, source: React5.StandingTab });
     },
     children: null
   };
@@ -311,12 +311,12 @@ class SafetyHubViolationsContainer {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SafetyHubConstants = fn(8011);
+const SafetyHubConstants = fn(7980);
 ({ SafetyHubAnalyticsActionSource: closure_8, SafetyHubAnalyticsActions: closure_9 } = SafetyHubConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { connectedContainer: { display: "flex", marginTop: nativeDefault.space.PX_12, marginBottom: 36, gap: nativeDefault.space.PX_12 }, container: null, header: null, detailContainerOuter: null, detailContainerOuterNew: null, detailContainerInner: null, iconBackground: null, chevron: null, incidentDate: null, incidentDateNew: null, newText: null, emptyState: null, separator: null, moreButtonContainer: null, moreButton: null, headerTextContainer: null };
 let obj3 = { display: "flex", marginTop: nativeDefault.space.PX_12, marginBottom: 36, gap: nativeDefault.space.PX_12 };
 obj2.container = { backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.md, padding: nativeDefault.space.PX_8, width: "100%" };

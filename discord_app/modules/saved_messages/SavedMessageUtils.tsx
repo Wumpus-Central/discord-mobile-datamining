@@ -1,13 +1,13 @@
-// === Module 11435: SavedMessageUtils ===
+// === Module 11485: SavedMessageUtils ===
 
-// Module 11435 (SavedMessageUtils)
+// Module 11485 (SavedMessageUtils)
 import util from "util" /* 1113 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 const require = globalThis.__r;
 
@@ -29,7 +29,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -74,11 +74,11 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
             if (null == closure_130_2.recipients) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else if (closure_130_2.recipients.length > 1) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               const recipients = closure_130_2.recipients;
               c6 = 3;
@@ -109,7 +109,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
         const obj11 = { openChannel: true, navigationReplace: closure_131_0(closure_131_2[11]).isGuildsOnTopOfTabs() };
         tmp20(CHANNELResult, obj11);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp34) {
         closure_4 = tmp34;
         if (tmp4 === c5) {
@@ -122,7 +122,7 @@ let closure_12 = async function _savedMessageJumpToMessage(arg0, arg1) {
     }
   })();
 };
-const ChannelRecord = fn(5071);
+const ChannelRecord = fn(5039);
 ({ PrivateChannelRecord: hasOwnProperty, UnknownChannelRecord: closure_6 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Routes: closure_10 } = Constants);
@@ -156,7 +156,7 @@ export function useDueInString(arg0) {
     const obj2 = { duration: null };
     const time = dueAt.getTime();
     tmp9 = obj;
-    obj2.duration = _modDef2173.duration(time - now.getTime(), "millisecond").humanize();
+    obj2.duration = _modDef2174.duration(time - now.getTime(), "millisecond").humanize();
     obj.dueInText = intl.formatToPlainString(H4gnX9, obj2);
     obj.isOverdue = now > dueAt;
     return obj;

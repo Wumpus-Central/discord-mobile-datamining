@@ -1,13 +1,13 @@
-// === Module 12189: handleTapConjureProjectEmbed ===
+// === Module 12241: handleTapConjureProjectEmbed ===
 
-// Module 12189 (handleTapConjureProjectEmbed)
+// Module 12241 (handleTapConjureProjectEmbed)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9682 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11725 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12190 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9653 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11778 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12242 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11720 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11772 */;
 
 require = fn;
 let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
@@ -21,7 +21,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -59,7 +59,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
                   }
                   c6 = 1;
                   c7 = 1;
-                  const obj6 = { value: asyncRequireImpl(12193, dependencyMap.paths), done: false };
+                  const obj6 = { value: asyncRequireImpl(12245, dependencyMap.paths), done: false };
                   return obj6;
                 } else {
                   openConjureMakeYourOwnDefault(tmp32);
@@ -87,7 +87,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
     }
   }
 };
-const canRemixProject = fn(5402).canRemixProject;
+const canRemixProject = fn(5370).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

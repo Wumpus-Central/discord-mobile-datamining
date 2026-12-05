@@ -1,7 +1,7 @@
-// === Module 6856: useDesignToggle ===
+// === Module 6829: useDesignToggle ===
 
-// Module 6856 (useDesignToggle)
-import DesignTogglesStore from "DesignTogglesStore" /* 6857 */;
+// Module 6829 (useDesignToggle)
+import DesignTogglesStore from "DesignTogglesStore" /* 6830 */;
 
 const require = globalThis.__r;
 

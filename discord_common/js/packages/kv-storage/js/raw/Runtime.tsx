@@ -1,6 +1,6 @@
-// === Module 5106: Runtime ===
+// === Module 5074: Runtime ===
 
-// Module 5106 (Runtime)
+// Module 5074 (Runtime)
 import logger_Logger from "logger/Logger" /* 4 */;
 import size from "module_2" /* 2 */;
 
@@ -94,7 +94,7 @@ prototype["completeOperation"] = function completeOperation(value, timings, nowR
 prototype["initialize"] = function initialize() {
   const self = this;
   if (!this.initialized) {
-    const KV_RAW = self(5098).KV_RAW;
+    const KV_RAW = self(5066).KV_RAW;
     const obj = {
       status(handle) {
           return self.onStatus(handle);

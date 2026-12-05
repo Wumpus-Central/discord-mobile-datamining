@@ -1,9 +1,9 @@
-// === Module 8976: showSearchableDestinationListModal ===
+// === Module 8948: showSearchableDestinationListModal ===
 
-// Module 8976 (showSearchableDestinationListModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import useIsWindowLarge from "useIsWindowLarge" /* 7295 */;
+// Module 8948 (showSearchableDestinationListModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import ChatInputUtils from "ChatInputUtils" /* 5772 */;
+import useIsWindowLarge from "useIsWindowLarge" /* 7268 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/share/native/showSearchableDestinationListModal.tsx");

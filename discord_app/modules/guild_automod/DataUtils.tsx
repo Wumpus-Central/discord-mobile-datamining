@@ -1,6 +1,6 @@
-// === Module 12345: DataUtils ===
+// === Module 12397: DataUtils ===
 
-// Module 12345 (DataUtils)
+// Module 12397 (DataUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/DataUtils.tsx");
@@ -51,7 +51,7 @@ export function _transformMetadataToCamelCase(body) {
                                   if (null != closure_1_0[item]) {
                                     let _Object = Object;
                                     let keys = Object.keys(tmp3);
-                                    reduced = keys.reduce(/* F104106 */ function() { ... }, {});
+                                    reduced = keys.reduce(/* F103243 */ function() { ... }, {});
                                   }
                                   acc[camelCaseResult] = reduced;
                                 }
@@ -133,7 +133,7 @@ export function _transformMetadataToSnakeCase(metadata) {
                                   if (null != closure_1_0[item]) {
                                     let _Object = Object;
                                     let keys = Object.keys(tmp3);
-                                    reduced = keys.reduce(/* F104107 */ function() { ... }, {});
+                                    reduced = keys.reduce(/* F103244 */ function() { ... }, {});
                                   }
                                   acc[snakeCaseResult] = reduced;
                                 }

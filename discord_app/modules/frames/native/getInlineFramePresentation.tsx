@@ -1,7 +1,7 @@
-// === Module 19241: getInlineFramePresentation ===
+// === Module 19009: getInlineFramePresentation ===
 
-// Module 19241 (getInlineFramePresentation)
-import FramesConstants from "FramesConstants" /* 5414 */;
+// Module 19009 (getInlineFramePresentation)
+import FramesConstants from "FramesConstants" /* 5382 */;
 import size from "module_2" /* 2 */;
 
 const FrameLayoutModes = FramesConstants.FrameLayoutModes;

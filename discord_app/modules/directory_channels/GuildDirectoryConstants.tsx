@@ -1,9 +1,9 @@
-// === Module 13076: GuildDirectoryConstants ===
+// === Module 13135: GuildDirectoryConstants ===
 
-// Module 13076 (GuildDirectoryConstants)
+// Module 13135 (GuildDirectoryConstants)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

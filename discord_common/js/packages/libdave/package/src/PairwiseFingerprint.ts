@@ -1,7 +1,7 @@
-// === Module 9289: PairwiseFingerprint ===
+// === Module 9261: PairwiseFingerprint ===
 
-// Module 9289 (PairwiseFingerprint)
-import KeyFingerprint from "KeyFingerprint" /* 9288 */;
+// Module 9261 (PairwiseFingerprint)
+import KeyFingerprint from "KeyFingerprint" /* 9260 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

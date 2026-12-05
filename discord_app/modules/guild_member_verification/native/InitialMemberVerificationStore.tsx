@@ -1,6 +1,6 @@
-// === Module 6661: InitialMemberVerificationStore ===
+// === Module 6634: InitialMemberVerificationStore ===
 
-// Module 6661 (InitialMemberVerificationStore)
+// Module 6634 (InitialMemberVerificationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

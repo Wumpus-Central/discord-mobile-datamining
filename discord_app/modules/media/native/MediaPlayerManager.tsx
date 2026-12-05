@@ -1,6 +1,6 @@
-// === Module 16262: MediaPlayerManager ===
+// === Module 16333: MediaPlayerManager ===
 
-// Module 16262 (MediaPlayerManager)
+// Module 16333 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,17 +8,17 @@ import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5416 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import VoicePanelStore from "VoicePanelStore" /* 7971 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import MessageStore from "MessageStore" /* 6140 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import VoicePanelStore from "VoicePanelStore" /* 7940 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import MessageStore from "MessageStore" /* 6113 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16263 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16334 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
@@ -36,12 +36,12 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
   const obj = {
     activeMediaPlayerSource: "JSON",
     mediaSourceMessage: "String",
-    canAccessMedia: "fileBytes",
+    canAccessMedia: "fileFinishedImporting",
     isPlaying: false,
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "Suomi",
+    showPip: "robot",
     closePip() {
       ReactBatchUpdates.batchUpdates(() => closure_1_0({ showPip: false }));
     },
@@ -286,7 +286,7 @@ prototype["handleMediaPlayerPlaybackSourceChanged"] = function handleMediaPlayer
     closure_16.verbose("Playback source changed: " + id);
     const activeMediaPlayerSource = state.activeMediaPlayerSource;
     if (!tmp6(activeMediaPlayerSource, source)) {
-      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "springify" };
+      const obj2 = { activeMediaPlayerSource: source, mediaSourceMessage: null, progress: "fileFinishedImporting", rate: false, isPlaying: false, wasPipClosedByUser: "response" };
       let orFetchMediaSourceMessage;
       if (null != source) {
         orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(source);

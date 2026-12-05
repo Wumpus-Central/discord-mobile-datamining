@@ -1,11 +1,11 @@
-// === Module 12133: build_overrides/BuildOverrideUtils ===
+// === Module 12185: build_overrides/BuildOverrideUtils ===
 
-// Module 12133 (build_overrides/BuildOverrideUtils)
+// Module 12185 (build_overrides/BuildOverrideUtils)
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1378 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12134 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12135 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12186 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 12187 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11645 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11697 */;
 
 require = fn;
 function setBuildOverrideForBranch(id) {
@@ -32,7 +32,7 @@ let closure_8 = async function _setBuildOverride(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -107,7 +107,7 @@ let closure_10 = async function _clearBuildOverride() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -165,7 +165,7 @@ let closure_11 = async function _toggleOverride(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -207,7 +207,7 @@ let closure_11 = async function _toggleOverride(arg0) {
               if (null != id1) {
                 setBuildOverrideForBranch(id1);
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
             obj10 = BuildOverrideUtils;
@@ -252,7 +252,7 @@ let closure_12 = async function _setBuildOverrideFromLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,8 +1,8 @@
-// === Module 8413: useIsAccessibilityServiceEnabled ===
+// === Module 8384: useIsAccessibilityServiceEnabled ===
 
-// Module 8413 (useIsAccessibilityServiceEnabled)
-import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5660 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5719 */;
+// Module 8384 (useIsAccessibilityServiceEnabled)
+import NativeDeviceAccessibilityModuleDefault from "NativeDeviceAccessibilityModule" /* 5631 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5690 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// === Module 11781: UserProfileSection ===
+// === Module 11834: UserProfileSection ===
 
-// Module 11781 (UserProfileSection)
+// Module 11834 (UserProfileSection)
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5215 */;
-import native from "native" /* 5279 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7665 */;
-import FormDivider from "FormDivider" /* 8219 */;
+import ColorUtils from "ColorUtils" /* 5183 */;
+import native from "native" /* 5247 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7638 */;
+import FormDivider from "FormDivider" /* 8188 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { titleContainer: { flexDirection: "row", marginBottom: 12, justifyContent: "space-between" }, title: { flexDirection: "row" }, section: { marginHorizontal: 12, marginTop: 12, marginBottom: 8 }, contentContainer: { borderWidth: 1, borderRadius: nativeDefault.radii.sm, borderColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

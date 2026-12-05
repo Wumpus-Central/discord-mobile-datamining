@@ -1,6 +1,6 @@
-// === Module 10743: NotificationSettingsStore ===
+// === Module 10793: NotificationSettingsStore ===
 
-// Module 10743 (NotificationSettingsStore)
+// Module 10793 (NotificationSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

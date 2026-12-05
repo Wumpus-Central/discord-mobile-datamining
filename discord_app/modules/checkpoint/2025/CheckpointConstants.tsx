@@ -1,6 +1,6 @@
-// === Module 14545: checkpoint/CheckpointConstants ===
+// === Module 14609: checkpoint/CheckpointConstants ===
 
-// Module 14545 (checkpoint/CheckpointConstants)
+// Module 14609 (checkpoint/CheckpointConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkpoint/2025/CheckpointConstants.tsx");

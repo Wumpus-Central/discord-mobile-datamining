@@ -1,7 +1,7 @@
-// === Module 11504: VoicePanelPIPHandoff ===
+// === Module 11556: VoicePanelPIPHandoff ===
 
-// Module 11504 (VoicePanelPIPHandoff)
-import VoicePanelPIPCardThawDefault from "VoicePanelPIPCardThaw" /* 11505 */;
+// Module 11556 (VoicePanelPIPHandoff)
+import VoicePanelPIPCardThawDefault from "VoicePanelPIPCardThaw" /* 11557 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

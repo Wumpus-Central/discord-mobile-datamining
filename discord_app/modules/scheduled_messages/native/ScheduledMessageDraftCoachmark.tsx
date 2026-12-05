@@ -1,8 +1,8 @@
-// === Module 13242: ScheduledMessageDraftCoachmark ===
+// === Module 13301: ScheduledMessageDraftCoachmark ===
 
-// Module 13242 (ScheduledMessageDraftCoachmark)
+// Module 13301 (ScheduledMessageDraftCoachmark)
 import util from "util" /* 1113 */;
-import useCoachmark from "useCoachmark" /* 11371 */;
+import useCoachmark from "useCoachmark" /* 11421 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,7 +11,7 @@ function AttachedCoachmark(buttonRef) {
   const coachmark = useCoachmark.useCoachmark(buttonRef.buttonRef, merged);
   return null;
 }
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/scheduled_messages/native/ScheduledMessageDraftCoachmark.tsx");

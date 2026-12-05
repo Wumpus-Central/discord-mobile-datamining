@@ -1,19 +1,19 @@
-// === Module 16618: AgeNoticeSettingsNotices ===
+// === Module 16691: AgeNoticeSettingsNotices ===
 
-// Module 16618 (AgeNoticeSettingsNotices)
+// Module 16691 (AgeNoticeSettingsNotices)
 import nativeDefault from "native" /* 575 */;
-import _modDef3626 from "module_3626" /* 3626 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5882 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8005 */;
-import useUserIsTeen from "useUserIsTeen" /* 8303 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 11816 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16485 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16525 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 16619 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16620 */;
+import _modDef3594 from "module_3594" /* 3594 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5833 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5846 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5853 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
+import useUserIsTeen from "useUserIsTeen" /* 8274 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16557 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16586 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16598 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 16692 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -33,7 +33,7 @@ function TeenNotice(noticeType) {
   const obj2 = { type: "info", message: null, role: "status" };
   const intl = noticeType(1113).intl;
   obj2.message = intl.format(noticeType.message, { handleOnAgeGatedContentHook: callback });
-  obj.children = jsx(noticeType(8066).InlineNotice, { type: "info", message: null, role: "status" });
+  obj.children = jsx(noticeType(8035).InlineNotice, { type: "info", message: null, role: "status" });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsTeenNotice {
@@ -49,7 +49,7 @@ function UnconfirmedNotice(noticeType) {
   }
   let CONTENT_AND_SOCIAL_NOTICE = noticeType.entryPoint;
   if (CONTENT_AND_SOCIAL_NOTICE === undefined) {
-    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5872).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
+    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5843).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
   }
   items = [AGE_CONFIRMATION_NOTICE];
   const effect = noop.useEffect(() => {
@@ -75,7 +75,7 @@ function UnconfirmedNotice(noticeType) {
   obj3.text = intl2.string(AGE_CONFIRMATION_NOTICE(1113).t.FDSSia);
   obj3.onPress = callback1;
   obj2.action = obj3;
-  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8066).InlineNotice, { type: "info", message: null, role: "status", action: null });
+  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8035).InlineNotice, { type: "info", message: null, role: "status", action: null });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsUnconfirmedNotice {
@@ -85,32 +85,32 @@ class MessageRequestsUnconfirmedNotice {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(5881).AGE_NOTICE_SETTINGS_LOCATION;
-const Constants = fn(7976);
+let closure_6 = fn(5852).AGE_NOTICE_SETTINGS_LOCATION;
+const Constants = fn(7945);
 ({ SafetySettingsNoticeAction: metroImportDefault, SafetySettingsNoticeType: closure_8 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { marginBottom: nativeDefault.space.PX_8 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeSettingsNotices.tsx");
 
 export function ContentFiltersTeenNotice() {
-  return <TeenNotice message={_modDef3626.HBnyJM} noticeType={constants2.SENSITIVE_CONTENT_FILTER_TEEN_NOTICE} />;
+  return <TeenNotice message={_modDef3594.HBnyJM} noticeType={constants2.SENSITIVE_CONTENT_FILTER_TEEN_NOTICE} />;
 }
 export { MessageRequestsTeenNotice };
 export function ContentFiltersUnconfirmedNotice() {
-  return <UnconfirmedNotice message={_modDef3626.HGJo1F} />;
+  return <UnconfirmedNotice message={_modDef3594.HGJo1F} />;
 }
 export { MessageRequestsUnconfirmedNotice };
 export function ProfilePrivacyNotice() {
   const profilePrivacyNoticeVariant = useProfilePrivacyLock.useProfilePrivacyNoticeVariant();
   if ("unconfirmed" === profilePrivacyNoticeVariant) {
-    const obj2 = { message: _modDef3626.HGJo1F, noticeType: constants2.PROFILE_PRIVACY_NOTICE, entryPoint: AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.PROFILE_VISIBILITY_SETTINGS };
-    return <UnconfirmedNotice message={_modDef3626.HGJo1F} noticeType={constants2.PROFILE_PRIVACY_NOTICE} entryPoint={AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.PROFILE_VISIBILITY_SETTINGS} />;
+    const obj2 = { message: _modDef3594.HGJo1F, noticeType: constants2.PROFILE_PRIVACY_NOTICE, entryPoint: AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.PROFILE_VISIBILITY_SETTINGS };
+    return <UnconfirmedNotice message={_modDef3594.HGJo1F} noticeType={constants2.PROFILE_PRIVACY_NOTICE} entryPoint={AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.PROFILE_VISIBILITY_SETTINGS} />;
   } else if ("teen" === profilePrivacyNoticeVariant) {
-    const obj3 = { message: _modDef3626.HBnyJM, noticeType: constants2.PROFILE_PRIVACY_NOTICE };
-    return <TeenNotice message={_modDef3626.HBnyJM} noticeType={constants2.PROFILE_PRIVACY_NOTICE} />;
+    const obj3 = { message: _modDef3594.HBnyJM, noticeType: constants2.PROFILE_PRIVACY_NOTICE };
+    return <TeenNotice message={_modDef3594.HBnyJM} noticeType={constants2.PROFILE_PRIVACY_NOTICE} />;
   } else if (undefined === profilePrivacyNoticeVariant) {
     return null;
   }

@@ -1,6 +1,6 @@
-// === Module 11755: CategoryCollapseActionCreators ===
+// === Module 11808: CategoryCollapseActionCreators ===
 
-// Module 11755 (CategoryCollapseActionCreators)
+// Module 11808 (CategoryCollapseActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

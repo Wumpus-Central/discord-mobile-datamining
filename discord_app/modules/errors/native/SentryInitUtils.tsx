@@ -12,11 +12,11 @@ import DesignIds from "DesignIds" /* 1360 */;
 import ClientInfoUtilsAll from "ClientInfoUtils" /* 1380 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import DeviceUtils from "DeviceUtils" /* 5175 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5971 */;
-import MetricEvents from "MetricEvents" /* 5975 */;
-import AppCrashedReasons2 from "AppCrashedReasons" /* 15848 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 15849 */;
+import DeviceUtils from "DeviceUtils" /* 5143 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 5944 */;
+import MetricEvents from "MetricEvents" /* 5948 */;
+import AppCrashedReasons2 from "AppCrashedReasons" /* 15919 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 15920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -35,7 +35,7 @@ let closure_15 = async function _maybeBackfillMissingBreadcrumbsFromTelemetryRin
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -554,8 +554,8 @@ function trackCrash(event, hint, arg2) {
   }
   items[1] = "level:" + level;
   obj6.tags = items;
-  tmp26(5970).increment(obj6, true);
-  const tmp26Result = tmp26(5970);
+  tmp26(5943).increment(obj6, true);
+  const tmp26Result = tmp26(5943);
 }
 const NativeModules = fn(17).NativeModules;
 const Constants = fn(1071);
@@ -636,7 +636,7 @@ export function initSentry() {
             if (tmp15Result14.isAndroid()) {
               str2 = "android";
             }
-            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "35820500000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@358.5.0-2+358205", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
+            const obj3 = { tunnel: `/error-reporting-proxy/${str2}`, autoInitializeNativeSdk: false, beforeSend, dist: "35820600000000", dsn: SentryStaffDsn, environment: ReleaseChannel, tracesSampleRate: 0, sampleRate: 1, ignoreErrors, release: "discord_android@358.6.0-2+358206", tracePropagationTargets: null, integrations: null, beforeBreadcrumb: null };
             items = [PRIMARY_DOMAIN];
             obj3.tracePropagationTargets = items;
             const items1 = [registerSpanErrorInstrumentation, , ];
@@ -667,7 +667,7 @@ export function initSentry() {
             };
             tmp15Result13.init(obj3);
             const tmp15Result16 = _mod674;
-            _mod674.setTag("buildNumber", "35820500000000");
+            _mod674.setTag("buildNumber", "35820600000000");
             const tmp15Result17 = _mod674;
             _mod674.setTag("appVersion", constants.Version);
             const tmp15Result18 = _mod674;

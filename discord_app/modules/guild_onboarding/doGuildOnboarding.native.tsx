@@ -1,22 +1,22 @@
-// === Module 7434: doGuildOnboarding ===
+// === Module 7407: doGuildOnboarding ===
 
-// Module 7434 (doGuildOnboarding)
+// Module 7407 (doGuildOnboarding)
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2027 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import _mod7436 from "module_7436" /* 7436 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7443 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import _mod7409 from "module_7409" /* 7409 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7416 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5407 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5375 */;
 
 require = fn;
 function getBaseAnimationData() {
-  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7436)));
+  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7409)));
 }
 let closure_14 = async function _doGuildOnboarding(arg0) {
   let guildId = arg0;
@@ -114,7 +114,7 @@ let closure_15 = async function _fetchLandingAsset(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -226,7 +226,7 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: dependencyMap[guildId],
       isFirstOpen: true
     };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7592, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7565, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -240,7 +240,7 @@ function openAndWaitForOnboarding(guildId) {
         const obj = closure_0(dependencyMap[21]);
       }
     });
-    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7592, dependencyMap.paths), {
+    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7565, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -252,7 +252,7 @@ function openAndWaitForOnboarding(guildId) {
   });
 }
 const Image = fn(17).Image;
-let closure_8 = fn(7435).GUILD_ONBOARDING_MODAL_KEY;
+let closure_8 = fn(7408).GUILD_ONBOARDING_MODAL_KEY;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_9, Routes: closure_10 } = Constants);
 let closure_12 = {};

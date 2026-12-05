@@ -1,8 +1,8 @@
-// === Module 20019: getFrameSurfaceQueryParams ===
+// === Module 19787: getFrameSurfaceQueryParams ===
 
-// Module 20019 (getFrameSurfaceQueryParams)
+// Module 19787 (getFrameSurfaceQueryParams)
 import _modDef38 from "module_38" /* 38 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5415 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/getFrameSurfaceQueryParams.tsx");

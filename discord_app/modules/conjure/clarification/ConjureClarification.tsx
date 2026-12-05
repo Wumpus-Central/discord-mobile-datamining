@@ -1,11 +1,11 @@
-// === Module 19266: ConjureClarification ===
+// === Module 19034: ConjureClarification ===
 
-// Module 19266 (ConjureClarification)
+// Module 19034 (ConjureClarification)
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import useChannelName from "useChannelName" /* 5832 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import useChannelName from "useChannelName" /* 5803 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -48,15 +48,15 @@ const ChannelTypes = fn(1071).ChannelTypes;
 let closure_7 = { [ChannelTypes.GUILD_TEXT]: "text", [ChannelTypes.GUILD_VOICE]: "voice", [ChannelTypes.GUILD_ANNOUNCEMENT]: "announcement", [ChannelTypes.GUILD_STAGE_VOICE]: "stage", [ChannelTypes.GUILD_FORUM]: "forum", [ChannelTypes.GUILD_MEDIA]: "media" };
 let closure_8 = { channel: "#", role: "@", user: "@", project: "", server: "" };
 let obj = { channel: null, role: null, user: null, project: null, server: null };
-let items = [_modDef4370["9+dfPT"], _modDef4370.pGSJqE];
+let items = [_modDef4338["9+dfPT"], _modDef4338.pGSJqE];
 obj.channel = items;
-let items1 = [_modDef4370["2VkCoD"], _modDef4370.c8YlX8];
+let items1 = [_modDef4338["2VkCoD"], _modDef4338.c8YlX8];
 obj.role = items1;
-let items2 = [_modDef4370.GZIAxl, _modDef4370["4bptbQ"]];
+let items2 = [_modDef4338.GZIAxl, _modDef4338["4bptbQ"]];
 obj.user = items2;
-const items3 = [_modDef4370.twlOb6, _modDef4370.twlOb6];
+const items3 = [_modDef4338.twlOb6, _modDef4338.twlOb6];
 obj.project = items3;
-const items4 = [_modDef4370.ZWXDeI, _modDef4370.ZWXDeI];
+const items4 = [_modDef4338.ZWXDeI, _modDef4338.ZWXDeI];
 obj.server = items4;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/clarification/ConjureClarification.tsx");
@@ -119,7 +119,7 @@ export function clarificationDraftPlaceholder(options) {
   if (tmp2) {
     tmp2 = null == options.input;
   }
-  const tmp4 = _modDef4370;
+  const tmp4 = _modDef4338;
   return intl.string(tmp2 ? tmp4.yLN1x6 : tmp4["tOC+tn"]);
 }
 export function isClarificationComplete(questions, arg1) {
@@ -321,7 +321,7 @@ export function uploadNoteAnswer(upload, multi, str) {
               if (tmp != str.attachment) {
                 const obj2 = { kind: "image", attachment: str.attachment, text: null };
                 const intl = util.intl;
-                obj2.text = intl.string(_modDef4370.wTsP5l);
+                obj2.text = intl.string(_modDef4338.wTsP5l);
                 tmp2 = obj2;
               } else {
                 const options = upload.options;

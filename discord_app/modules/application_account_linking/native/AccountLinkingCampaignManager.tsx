@@ -1,13 +1,13 @@
-// === Module 21078: AccountLinkingCampaignManager ===
+// === Module 20840: AccountLinkingCampaignManager ===
 
-// Module 21078 (AccountLinkingCampaignManager)
+// Module 20840 (AccountLinkingCampaignManager)
 import BackoffDefault from "Backoff" /* 559 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15444 */;
-import ConsentStore from "ConsentStore" /* 5886 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15513 */;
+import ConsentStore from "ConsentStore" /* 5857 */;
 import UserStore from "UserStore" /* 1389 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19951 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19719 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
 let require = fn;
 const Consents = fn(1071).Consents;
@@ -52,7 +52,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -170,7 +170,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                         closure_131_0.pendingSession = null;
                       }
                       sessionGeneration = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                     obj13 = _self(tmp8[8]);
                   }
@@ -206,7 +206,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                     closure_131_0.pendingSession = null;
                   }
                   sessionGeneration = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   c5 = 3;
                   currentUser = 5;
@@ -220,7 +220,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                   closure_131_0.pendingSession = null;
                 }
                 sessionGeneration = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           } else if (4 === tmp11) {
@@ -256,7 +256,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                 closure_131_0.pendingSession = null;
               }
               sessionGeneration = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (6 === tmp11) {
             c5 = 3;
@@ -288,7 +288,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                 closure_131_0.pendingSession = null;
               }
               sessionGeneration = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
           c5 = 0;

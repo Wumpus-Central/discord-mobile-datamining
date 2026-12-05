@@ -1,27 +1,27 @@
-// === Module 9300: SecureFramesUtils ===
+// === Module 9272: SecureFramesUtils ===
 
-// Module 9300 (SecureFramesUtils)
+// Module 9272 (SecureFramesUtils)
 import _modDef38 from "module_38" /* 38 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import _mod9285 from "module_9285" /* 9285 */;
-import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9302 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9303 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9304 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import _mod9257 from "module_9257" /* 9257 */;
+import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9274 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9275 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9276 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5444 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5412 */;
 
 const require = globalThis.__r;
 
@@ -73,7 +73,7 @@ let closure_21 = async function _isPublicKeyMatch(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ let closure_23 = async function _uploadCurrentUserPublicKey(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -215,7 +215,7 @@ let closure_23 = async function _uploadCurrentUserPublicKey(arg0) {
         const result = closure_130_1(closure_130_2[11]).addUploadedKeyVersion(closure_129_0);
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp25) {
       closure_3 = tmp25;
@@ -243,7 +243,7 @@ let closure_25 = async function _ensureCurrentUserPublicKey(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -271,7 +271,7 @@ let closure_25 = async function _ensureCurrentUserPublicKey(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp8) {
       c1 = tmp;
       throw tmp8;
@@ -289,7 +289,7 @@ let closure_26 = async function _isCurrentUserPublicKeyMatch(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -419,7 +419,7 @@ function getIsSecureFramesKeyInconsistent(userId, items) {
   }
   const tmp = _slicedToArray(items, 2);
 }
-const SecureFramesConstants = fn(9301);
+const SecureFramesConstants = fn(9273);
 ({ AnalyticsSecureFramesUserVerification: closure_11, SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_12 } = SecureFramesConstants);
 const Constants = fn(1071);
 ({ LinkingTypes: map1, Routes: closure_14, Endpoints: closure_15, HelpdeskArticles: closure_16 } = Constants);
@@ -449,7 +449,7 @@ export function deleteVerification(userId, arg1, isOtherUserKeyPersistent) {
   if (isOtherUserKeyPersistent) {
     const _Uint8Array = Uint8Array;
     const uint8Array = new Uint8Array(arg1);
-    const serializeKeyResult = _mod9285.serializeKey(uint8Array);
+    const serializeKeyResult = _mod9257.serializeKey(uint8Array);
     const result = SecureFramesActionCreatorsDefault.deleteSecureFramesVerifiedKey(userId, serializeKeyResult);
   } else {
     const result1 = SecureFramesActionCreatorsDefault.deleteSecureFramesTransientKey(userId);
@@ -485,8 +485,8 @@ export function deleteUserPersistentVerifications(userId) {
   let result = SecureFramesPlatformUtilsDefault.openSecureFramesUpdateConfirmation(obj3);
 }
 export function getSecureFramesUserVerifiedTimestamp(timestamp) {
-  const tmp3 = _modDef2173(timestamp);
-  const diffResult = _modDef2173().diff(tmp3, "s");
+  const tmp3 = _modDef2174(timestamp);
+  const diffResult = _modDef2174().diff(tmp3, "s");
   if (diffResult > 12 * DurationsDefault.Seconds.DAYS_30) {
     const _Math6 = Math;
     const rounded = Math.round(diffResult / (12 * DurationsDefault.Seconds.DAYS_30));
@@ -528,7 +528,7 @@ export function getSecureFramesUserVerifiedTimestamp(timestamp) {
     const obj8 = { count: diffResult };
     return intl.formatToPlainString(util.t["/w0Qpw"], obj8);
   }
-  const obj = _modDef2173();
+  const obj = _modDef2174();
 }
 export function getUserVerificationDeeplink(userId, arg1) {
   return "" + location.protocol + "//" + location.host + gesture.FEATURE(constants2.DAVE_PROTOCOL_VERIFICATION) + "?userId=" + userId + "&fingerprint=" + encodeURIComponent(arg1);

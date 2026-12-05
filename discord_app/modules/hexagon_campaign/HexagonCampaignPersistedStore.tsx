@@ -1,6 +1,6 @@
-// === Module 16109: HexagonCampaignPersistedStore ===
+// === Module 16180: HexagonCampaignPersistedStore ===
 
-// Module 16109 (HexagonCampaignPersistedStore)
+// Module 16180 (HexagonCampaignPersistedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

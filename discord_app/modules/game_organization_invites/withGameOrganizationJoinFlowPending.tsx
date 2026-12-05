@@ -1,6 +1,6 @@
-// === Module 12143: withGameOrganizationJoinFlowPending ===
+// === Module 12195: withGameOrganizationJoinFlowPending ===
 
-// Module 12143 (withGameOrganizationJoinFlowPending)
+// Module 12195 (withGameOrganizationJoinFlowPending)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -20,7 +20,7 @@ let closure_3 = async function _withGameOrganizationJoinFlowPending() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

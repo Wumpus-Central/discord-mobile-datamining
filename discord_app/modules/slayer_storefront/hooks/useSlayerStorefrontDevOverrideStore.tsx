@@ -1,6 +1,6 @@
-// === Module 8771: useSlayerStorefrontDevOverrideStore ===
+// === Module 8742: useSlayerStorefrontDevOverrideStore ===
 
-// Module 8771 (useSlayerStorefrontDevOverrideStore)
+// Module 8742 (useSlayerStorefrontDevOverrideStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

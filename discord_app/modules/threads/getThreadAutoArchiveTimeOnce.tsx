@@ -1,9 +1,9 @@
-// === Module 6138: getThreadAutoArchiveTimeOnce ===
+// === Module 6111: getThreadAutoArchiveTimeOnce ===
 
-// Module 6138 (getThreadAutoArchiveTimeOnce)
+// Module 6111 (getThreadAutoArchiveTimeOnce)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
 
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/getThreadAutoArchiveTimeOnce.tsx");

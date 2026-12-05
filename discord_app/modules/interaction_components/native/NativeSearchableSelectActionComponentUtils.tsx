@@ -1,17 +1,17 @@
-// === Module 8646: NativeSearchableSelectActionComponentUtils ===
+// === Module 8617: NativeSearchableSelectActionComponentUtils ===
 
-// Module 8646 (NativeSearchableSelectActionComponentUtils)
+// Module 8617 (NativeSearchableSelectActionComponentUtils)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6153 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6724 */;
-import RoleIconUtils from "RoleIconUtils" /* 7668 */;
-import _modDef8647 from "module_8647" /* 8647 */;
-import _modDef8648 from "module_8648" /* 8648 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6126 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
+import RoleIconUtils from "RoleIconUtils" /* 7641 */;
+import _modDef8618 from "module_8618" /* 8618 */;
+import _modDef8619 from "module_8619" /* 8619 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
           if (null == roleIconData) {
             const obj2 = {};
             const merged1 = Object.assign(type);
-            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8647).uri;
+            obj2.iconSrc = utils_AvatarUtils.ensureAvatarSource(_modDef8618).uri;
             if (null != role.colorString) {
               let hex2intResult = utils_ColorUtils.hex2int(role.colorString);
               const tmpResult10 = utils_ColorUtils;
@@ -95,7 +95,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
         let tmpResult11 = utils_AvatarUtils;
         let hex2int = tmpResult11.ensureAvatarSource;
         if (channel.type === constants.GUILD_CATEGORY) {
-          let channelIconWithGuild = _modDef8648;
+          let channelIconWithGuild = _modDef8619;
         } else {
           channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, id);
           const tmpResult12 = utils_ChannelUtils;
@@ -113,7 +113,7 @@ export function transformSearchableSelectOptions(initialSnowflakeSelectOptions, 
 }
 export function getChannelIconData(channel, guild) {
   if (channel.type === constants.GUILD_CATEGORY) {
-    let channelIconWithGuild = _modDef8648;
+    let channelIconWithGuild = _modDef8619;
   } else {
     channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, guild);
   }

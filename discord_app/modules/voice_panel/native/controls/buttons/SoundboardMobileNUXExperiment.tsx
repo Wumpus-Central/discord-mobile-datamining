@@ -1,6 +1,6 @@
-// === Module 18862: SoundboardMobileNUXExperiment ===
+// === Module 18630: SoundboardMobileNUXExperiment ===
 
-// Module 18862 (SoundboardMobileNUXExperiment)
+// Module 18630 (SoundboardMobileNUXExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,22 @@
-// === Module 13169: SelectDoubleTapEmojiRow ===
+// === Module 13228: SelectDoubleTapEmojiRow ===
 
-// Module 13169 (SelectDoubleTapEmojiRow)
+// Module 13228 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiDefault from "Emoji" /* 7602 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8417 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11365 */;
+import EmojiDefault from "Emoji" /* 7575 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8388 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11415 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_SHEET_MAX_WIDTH = fn(7623).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7596).ACTION_SHEET_MAX_WIDTH;
 const EmojiConstants = fn(1392);
 ({ EMOJI_URL_BASE_SIZE: metroImportDefault, EmojiIntention: closure_8 } = EmojiConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { emoji: { width: 24, height: 24 }, customEmoji: { width: 24, height: 24 }, textEmoji: null, emojiRow: null, emojiPressable: null, selectedEmojiPressable: null, emojiWrapper: null, selectedEmojiWrapper: null, chooseEmojiButton: null, customReactionOverlay: null, selectedCustomReactionIcon: null };
 let PlatformUtils = fn(1381);
 let num = 20;
@@ -100,7 +100,7 @@ let closure_13 = noop.memo(function EmojiButton(emoji) {
   obj4.src = url;
   obj3.children = closure_9(EmojiDefault, obj4);
   obj2.children = closure_9(View, obj3);
-  return closure_9(emoji(6835).PressableOpacity, obj2);
+  return closure_9(emoji(6808).PressableOpacity, obj2);
 });
 const obj11 = { color: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_TEXT };
 size = fn(2);

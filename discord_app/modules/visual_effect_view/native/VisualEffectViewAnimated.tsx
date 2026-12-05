@@ -1,7 +1,7 @@
-// === Module 5721: VisualEffectViewAnimated ===
+// === Module 5692: VisualEffectViewAnimated ===
 
-// Module 5721 (VisualEffectViewAnimated)
-import VisualEffectViewDefault from "VisualEffectView" /* 5722 */;
+// Module 5692 (VisualEffectViewAnimated)
+import VisualEffectViewDefault from "VisualEffectView" /* 5693 */;
 import module_1658 from "module_1658" /* 1658 */;
 
 const VisualEffectView = module_1658.createAnimatedComponent(VisualEffectViewDefault);

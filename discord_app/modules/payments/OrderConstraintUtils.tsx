@@ -1,11 +1,10 @@
-// === Module 6006: OrderConstraintUtils ===
+// === Module 5979: OrderConstraintUtils ===
 
-// Module 6006 (OrderConstraintUtils)
+// Module 5979 (OrderConstraintUtils)
 import util from "util" /* 1113 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2191 */;
-import _modDef3786 from "module_3786" /* 3786 */;
-import PaymentConstants from "PaymentConstants" /* 5960 */;
-import OrderConstants from "OrderConstants" /* 6005 */;
+import _modDef3754 from "module_3754" /* 3754 */;
+import PaymentConstants from "PaymentConstants" /* 5933 */;
+import OrderConstants from "OrderConstants" /* 5978 */;
 import size from "module_2" /* 2 */;
 
 function isSpendingLimitReasonCode(reason_code) {
@@ -14,8 +13,39 @@ function isSpendingLimitReasonCode(reason_code) {
 function isOrderDriftReasonCode(reason_code) {
   return reason_code === ConstraintReasonCode.ORDER_HYDRATION_DRIFT;
 }
+function getOrderConstraintMessage(reason_code, intl) {
+  if (ConstraintReasonCode.SPENDING_LIMIT_REACHED !== reason_code) {
+    if (ConstraintReasonCode.SPENDING_LIMIT_WILL_EXCEED !== reason_code) {
+      if (ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE === reason_code) {
+        const intl7 = util.intl;
+        return intl7.string(util.t.keFvXM);
+      } else if (ConstraintReasonCode.SKU_ALREADY_OWNED === reason_code) {
+        const intl6 = util.intl;
+        return intl6.string(util.t.m371Mx);
+      } else if (ConstraintReasonCode.BUNDLE_PARTIALLY_OWNED === reason_code) {
+        const intl5 = util.intl;
+        return intl5.string(util.t.v9oC0p);
+      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_ACTIVE_MOBILE_SUBSCRIPTION === reason_code) {
+        const intl4 = util.intl;
+        return intl4.string(util.t.NbveHD);
+      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_SUBSCRIPTION_GROUP_MEMBER === reason_code) {
+        const intl2 = util.intl;
+        const obj = { premiumGroupProductName: null };
+        const intl3 = util.intl;
+        obj.premiumGroupProductName = intl3.string(_modDef3754.aFBQ3d);
+        return intl2.formatToPlainString(_modDef3754.Mssjzg, obj);
+      } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
+        intl = util.intl;
+        return intl.string(util.t["0LgOKH"]);
+      } else {
+        return intl;
+      }
+    }
+  }
+  const intl8 = util.intl;
+  return intl8.string(util.t["73Islf"]);
+}
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
-let closure_4 = PremiumGroupConstants.getPremiumGroupProductName;
 const items = [, ];
 ({ SPENDING_LIMIT_REACHED: arr[0], SPENDING_LIMIT_WILL_EXCEED: arr[1] } = ConstraintReasonCode);
 const set = new Set(items);
@@ -58,33 +88,8 @@ export function getBlockingConstraintReasonCode(status, unsatisfiedConstraints) 
     return null;
   }
 }
-export function getOrderConstraintMessage(reason_code, intl) {
-  if (ConstraintReasonCode.SPENDING_LIMIT_REACHED !== reason_code) {
-    if (ConstraintReasonCode.SPENDING_LIMIT_WILL_EXCEED !== reason_code) {
-      if (ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE === reason_code) {
-        const intl6 = util.intl;
-        return intl6.string(util.t.keFvXM);
-      } else if (ConstraintReasonCode.SKU_ALREADY_OWNED === reason_code) {
-        const intl5 = util.intl;
-        return intl5.string(util.t.m371Mx);
-      } else if (ConstraintReasonCode.BUNDLE_PARTIALLY_OWNED === reason_code) {
-        const intl4 = util.intl;
-        return intl4.string(util.t.v9oC0p);
-      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_ACTIVE_MOBILE_SUBSCRIPTION === reason_code) {
-        const intl3 = util.intl;
-        return intl3.string(util.t.NbveHD);
-      } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_SUBSCRIPTION_GROUP_MEMBER === reason_code) {
-        const intl2 = util.intl;
-        const obj = { premiumGroupProductName: closure_4() };
-        return intl2.formatToPlainString(_modDef3786.Mssjzg, obj);
-      } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
-        intl = util.intl;
-        return intl.string(util.t["0LgOKH"]);
-      } else {
-        return intl;
-      }
-    }
-  }
-  const intl7 = util.intl;
-  return intl7.string(util.t["73Islf"]);
+export { getOrderConstraintMessage };
+export function getOrbConstraintMessage(reason_code) {
+  const intl = util.intl;
+  return getOrderConstraintMessage(reason_code, intl.string(util.t.fqJZ11));
 }

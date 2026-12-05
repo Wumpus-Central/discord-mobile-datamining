@@ -1,6 +1,6 @@
-// === Module 12487: ? ===
+// === Module 12539: ? ===
 
-// Module 12487
+// Module 12539
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_01_blossom.webp.js");

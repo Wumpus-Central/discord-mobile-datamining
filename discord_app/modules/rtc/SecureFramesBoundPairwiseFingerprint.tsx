@@ -1,11 +1,11 @@
-// === Module 9307: SecureFramesBoundPairwiseFingerprint ===
+// === Module 9279: SecureFramesBoundPairwiseFingerprint ===
 
-// Module 9307 (SecureFramesBoundPairwiseFingerprint)
+// Module 9279 (SecureFramesBoundPairwiseFingerprint)
 import byteLengthDefault from "byteLength" /* 206 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 
 const require = fn;
 function memoizedPairwiseFingerprint(id, secureFramesRosterMapEntry1, arg2, secureFramesRosterMapEntry) {
@@ -28,7 +28,7 @@ function memoizedPairwiseFingerprint(id, secureFramesRosterMapEntry1, arg2, secu
         return uint8Array;
       });
     } else {
-      const obj4 = joined(9285);
+      const obj4 = joined(9257);
       const _Uint8Array = Uint8Array;
       const uint8Array2 = new Uint8Array(secureFramesRosterMapEntry1);
       const _Uint8Array2 = Uint8Array;
@@ -59,7 +59,7 @@ let closure_11 = async function _computeBoundPairwiseFingerprint(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -122,8 +122,8 @@ let closure_11 = async function _computeBoundPairwiseFingerprint(arg0) {
     }
   }
 };
-let closure_7 = fn(9301).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
-const Features = fn(5430).Features;
+let closure_7 = fn(9273).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
+const Features = fn(5398).Features;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/rtc/SecureFramesBoundPairwiseFingerprint.tsx");

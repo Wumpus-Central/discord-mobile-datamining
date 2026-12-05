@@ -1,15 +1,15 @@
-// === Module 5250: DismissibleContentUnsafeUtils ===
+// === Module 5218: DismissibleContentUnsafeUtils ===
 
-// Module 5250 (DismissibleContentUnsafeUtils)
+// Module 5218 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5050 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5052 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5058 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5272 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5018 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5026 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5240 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 
 const require = globalThis.__r;
 
@@ -134,7 +134,7 @@ let closure_7 = async function _UNSAFE_markDismissibleContentAsDismissed(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -224,7 +224,7 @@ let closure_9 = async function _UNSAFE_markTimeRecurringGuildDismissibleContentA
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -261,7 +261,7 @@ let closure_9 = async function _UNSAFE_markTimeRecurringGuildDismissibleContentA
       } else {
         const result1 = closure_132_0(closure_132_2[6]).markDismissibleContentAsDismissedPostProcessing(closure_131_0, closure_131_1);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp13) {
       c6 = tmp;
@@ -286,7 +286,7 @@ let closure_10 = async function _UNSAFE_markSnowflakeBoundGuildDismissibleConten
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -326,7 +326,7 @@ let closure_10 = async function _UNSAFE_markSnowflakeBoundGuildDismissibleConten
         } else {
           const result1 = closure_133_0(closure_133_2[6]).markDismissibleContentAsDismissedPostProcessing(closure_132_0, closure_132_1);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c7 = tmp;

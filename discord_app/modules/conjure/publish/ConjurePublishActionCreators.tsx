@@ -1,17 +1,17 @@
-// === Module 10693: ConjurePublishActionCreators ===
+// === Module 10743: ConjurePublishActionCreators ===
 
-// Module 10693 (ConjurePublishActionCreators)
+// Module 10743 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7847 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7858 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10694 */;
-import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10696 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7816 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7827 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10744 */;
+import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10746 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FramesStore from "FramesStore" /* 5413 */;
+import FramesStore from "FramesStore" /* 5381 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7795 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 
 require = fn;
 function unpublishProject() {
@@ -35,7 +35,7 @@ let closure_10 = async function _unpublishProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -121,7 +121,7 @@ let closure_11 = async function _unpublishLiveApp(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -221,7 +221,7 @@ let closure_12 = async function _refreshPublishedProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -424,7 +424,7 @@ let closure_15 = async function _refreshPublishedApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -467,7 +467,7 @@ let closure_15 = async function _refreshPublishedApplication() {
             closure_132_16(closure_131_0, closure_131_1, closure_131_2);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c6 = tmp;

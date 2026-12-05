@@ -1,10 +1,10 @@
-// === Module 6027: useAndroidAndLegacyIOSPremiumTrialOfferCandidates ===
+// === Module 6000: useAndroidAndLegacyIOSPremiumTrialOfferCandidates ===
 
-// Module 6027 (useAndroidAndLegacyIOSPremiumTrialOfferCandidates)
+// Module 6000 (useAndroidAndLegacyIOSPremiumTrialOfferCandidates)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import useTrialOffer from "useTrialOffer" /* 6028 */;
-import ProductIds from "ProductIds" /* 8573 */;
-import IAPStore from "IAPStore" /* 6012 */;
+import useTrialOffer from "useTrialOffer" /* 6001 */;
+import ProductIds from "ProductIds" /* 8544 */;
+import IAPStore from "IAPStore" /* 5985 */;
 
 require = fn;
 const PremiumConstants = fn(1391);

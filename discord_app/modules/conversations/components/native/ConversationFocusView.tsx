@@ -1,10 +1,10 @@
-// === Module 11806: ConversationFocusView ===
+// === Module 11859: ConversationFocusView ===
 
-// Module 11806 (ConversationFocusView)
+// Module 11859 (ConversationFocusView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11787 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11792 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11840 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11845 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_9 = createStyles.createStyles((backgroundColor) => {
   const obj = { container: { flex: 1, backgroundColor }, pendingContent: { flex: 1, paddingVertical: nativeDefault.space.PX_24, alignItems: "center", gap: nativeDefault.space.PX_32, backgroundColor } };
   return obj;

@@ -1,7 +1,7 @@
-// === Module 5745: useMountEffect ===
+// === Module 5716: useMountEffect ===
 
-// Module 5745 (useMountEffect)
-import hooks_useMountEffect from "hooks/useMountEffect" /* 5746 */;
+// Module 5716 (useMountEffect)
+import hooks_useMountEffect from "hooks/useMountEffect" /* 5717 */;
 import size from "module_2" /* 2 */;
 
 const hooks_useMountEffectDefault = hooks_useMountEffect;

@@ -1,8 +1,8 @@
-// === Module 8734: CollectiblesPromotionBadgeUtils ===
+// === Module 8705: CollectiblesPromotionBadgeUtils ===
 
-// Module 8734 (CollectiblesPromotionBadgeUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7728 */;
-import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8694 */;
+// Module 8705 (CollectiblesPromotionBadgeUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7699 */;
+import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8665 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesPromotionBadgeUtils.tsx");

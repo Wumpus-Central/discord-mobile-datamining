@@ -1,14 +1,14 @@
-// === Module 14727: UserProfileEmbed ===
+// === Module 14791: UserProfileEmbed ===
 
-// Module 14727 (UserProfileEmbed)
+// Module 14791 (UserProfileEmbed)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1113 */;
-import Constants from "Constants" /* 5847 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8378 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8405 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11698 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11699 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12752 */;
+import Constants from "Constants" /* 5818 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8349 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11750 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11751 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12804 */;
 import size from "module_2" /* 2 */;
 
 const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;

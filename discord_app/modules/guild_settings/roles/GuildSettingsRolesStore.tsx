@@ -1,23 +1,23 @@
-// === Module 20745: GuildSettingsRolesStore ===
+// === Module 20507: GuildSettingsRolesStore ===
 
-// Module 20745 (GuildSettingsRolesStore)
+// Module 20507 (GuildSettingsRolesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PlainRecord from "PlainRecord" /* 5082 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5125 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5127 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6703 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13212 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20740 */;
-import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20746 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
+import PlainRecord from "PlainRecord" /* 5050 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5095 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6676 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13271 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20502 */;
+import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20508 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9175 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20747 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20509 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

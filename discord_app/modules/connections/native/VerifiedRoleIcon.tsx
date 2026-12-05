@@ -1,11 +1,11 @@
-// === Module 7683: VerifiedRoleIcon ===
+// === Module 7656: VerifiedRoleIcon ===
 
-// Module 7683 (VerifiedRoleIcon)
+// Module 7656 (VerifiedRoleIcon)
 import nativeDefault from "native" /* 575 */;
-import LinkIcon from "LinkIcon" /* 5939 */;
-import useRoleIconProps from "useRoleIconProps" /* 7667 */;
-import getHigherContrastColor from "getHigherContrastColor" /* 7684 */;
-import RoleIconDefault from "RoleIcon" /* 7685 */;
+import LinkIcon from "LinkIcon" /* 5912 */;
+import useRoleIconProps from "useRoleIconProps" /* 7640 */;
+import getHigherContrastColor from "getHigherContrastColor" /* 7657 */;
+import RoleIconDefault from "RoleIcon" /* 7658 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ const Constants = fn(1071);
 const jsx = fn(21).jsx;
 const WHITE = nativeDefault.unsafe_rawColors.WHITE;
 const PRIMARY_630 = nativeDefault.unsafe_rawColors.PRIMARY_630;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { iconContainer: { alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

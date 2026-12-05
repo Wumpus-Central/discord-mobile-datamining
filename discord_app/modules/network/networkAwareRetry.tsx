@@ -1,8 +1,8 @@
-// === Module 10168: networkAwareRetry ===
+// === Module 10229: networkAwareRetry ===
 
-// Module 10168 (networkAwareRetry)
+// Module 10229 (networkAwareRetry)
 import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import retryAsyncDefault from "retryAsync" /* 5037 */;
+import retryAsyncDefault from "retryAsync" /* 5005 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -17,7 +17,7 @@ let closure_4 = async function _waitUntilOnline(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -176,7 +176,7 @@ export default function networkAwareRetry(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -240,7 +240,7 @@ export default function networkAwareRetry(arg0) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp22) {
         c4 = tmp;

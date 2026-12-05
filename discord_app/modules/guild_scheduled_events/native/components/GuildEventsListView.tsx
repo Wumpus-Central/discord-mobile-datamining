@@ -1,10 +1,10 @@
-// === Module 14458: GuildEventsListView ===
+// === Module 14522: GuildEventsListView ===
 
-// Module 14458 (GuildEventsListView)
+// Module 14522 (GuildEventsListView)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import GuildEventsNoContentDefault from "GuildEventsNoContent" /* 14459 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14460 */;
+import GuildEventsNoContentDefault from "GuildEventsNoContent" /* 14523 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14524 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

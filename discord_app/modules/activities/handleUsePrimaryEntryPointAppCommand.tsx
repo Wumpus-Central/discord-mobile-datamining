@@ -1,9 +1,9 @@
-// === Module 12099: handleUsePrimaryEntryPointAppCommand ===
+// === Module 12151: handleUsePrimaryEntryPointAppCommand ===
 
-// Module 12099 (handleUsePrimaryEntryPointAppCommand)
-import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 12076 */;
+// Module 12151 (handleUsePrimaryEntryPointAppCommand)
+import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 12128 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
@@ -23,7 +23,7 @@ let closure_7 = async function _handleUsePrimaryEntryPointAppCommand(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -115,7 +115,7 @@ let closure_8 = async function _handleUsePrimaryEntryPointAppCommandInternal(arg
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -173,7 +173,7 @@ let closure_8 = async function _handleUsePrimaryEntryPointAppCommandInternal(arg
                 if (tmp14) {
                   closure_130_2(closure_130_3[5]).markActivityUsed(closure_129_0.id);
                   const obj3 = closure_130_2(closure_130_3[5]);
-                  const obj7 = { channelId: closure_129_2, applicationId: closure_129_0.id, isStart: true, componentId: closure_129_4, commandOrigin: closure_129_5, sectionName: closure_129_6, locationObject: closure_129_1, analyticsLocations: closure_129_3, source: closure_129_7, onExecutedCallback: closure_129_8, referrerId: closure_129_9, customId: closure_129_10, inviterUserId: closure_129_11, onConfirmActivityLaunchChecksAlertOpen: closure_129_12 };
+                  const obj7 = { channelId: closure_129_2, applicationId: closure_129_0.id, isStart: true, componentId: closure_129_4, commandOrigin: closure_129_5, sectionName: closure_129_6, locationObject: closure_129_1, analyticsLocations: closure_129_3, source: closure_129_7, onExecutedCallback: closure_129_8, referrerId: closure_129_9, customId: closure_129_10, inviterUserId: closure_129_11, onConfirmActivityLaunchChecksAlertOpen: closure_129_12, launchApplication: closure_129_0 };
                   c3 = 2;
                   c4 = 1;
                   const obj8 = { value: closure_130_0(closure_130_3[6]).runPrimaryAppCommandOrJoinEmbeddedActivity(obj7), done: false };
@@ -199,9 +199,9 @@ let closure_8 = async function _handleUsePrimaryEntryPointAppCommandInternal(arg
         }
         tmp11 = tmp6;
       }
-    } catch (tmp38) {
+    } catch (tmp39) {
       c4 = tmp;
-      throw tmp38;
+      throw tmp39;
     }
   }
 };

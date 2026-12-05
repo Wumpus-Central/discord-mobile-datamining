@@ -1,17 +1,17 @@
-// === Module 21014: AVErrorManager ===
+// === Module 20776: AVErrorManager ===
 
-// Module 21014 (AVErrorManager)
+// Module 20776 (AVErrorManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AVError from "AVError" /* 5622 */;
-import ErrorDefinitions from "ErrorDefinitions" /* 21015 */;
-import AVErrorAnalytics from "AVErrorAnalytics" /* 21035 */;
+import AVError from "AVError" /* 5593 */;
+import ErrorDefinitions from "ErrorDefinitions" /* 20777 */;
+import AVErrorAnalytics from "AVErrorAnalytics" /* 20797 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import AVErrorStore from "AVErrorStore" /* 14063 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import AVErrorStore from "AVErrorStore" /* 14127 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
 require = fn;
 function setDifference(set, set2) {

@@ -1,10 +1,10 @@
-// === Module 13403: useFetchGuildBoostSlots ===
+// === Module 13462: useFetchGuildBoostSlots ===
 
-// Module 13403 (useFetchGuildBoostSlots)
+// Module 13462 (useFetchGuildBoostSlots)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8475 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8446 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 
 const require = fn;
@@ -33,7 +33,7 @@ export default function useFetchGuildBoostSlots() {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -78,7 +78,7 @@ export default function useFetchGuildBoostSlots() {
             } else {
               v1(false);
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp13) {
             c2 = tmp;

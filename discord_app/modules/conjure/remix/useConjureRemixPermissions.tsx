@@ -1,13 +1,13 @@
-// === Module 10666: useConjureRemixPermissions ===
+// === Module 10716: useConjureRemixPermissions ===
 
-// Module 10666 (useConjureRemixPermissions)
-import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
-import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10667 */;
+// Module 10716 (useConjureRemixPermissions)
+import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
+import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10717 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 
 const require = globalThis.__r;
 const conjureRemixApprovablePermissionsDefault = conjureRemixApprovablePermissions;

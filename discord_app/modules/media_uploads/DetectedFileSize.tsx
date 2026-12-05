@@ -1,6 +1,6 @@
-// === Module 6593: DetectedFileSize ===
+// === Module 6566: DetectedFileSize ===
 
-// Module 6593 (DetectedFileSize)
+// Module 6566 (DetectedFileSize)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_1 = async function _getDetectedFileSize(arg0) {
@@ -14,7 +14,7 @@ let closure_1 = async function _getDetectedFileSize(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

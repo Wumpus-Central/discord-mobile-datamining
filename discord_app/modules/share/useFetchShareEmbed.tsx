@@ -1,6 +1,6 @@
-// === Module 15140: useFetchShareEmbed ===
+// === Module 15209: useFetchShareEmbed ===
 
-// Module 15140 (useFetchShareEmbed)
+// Module 15209 (useFetchShareEmbed)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ export default function useFetchShareEmbed(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -61,7 +61,7 @@ export default function useFetchShareEmbed(arg0) {
                   items = [current];
                   c4 = 3;
                   c5 = 1;
-                  const obj10 = { value: current(12351).unfurlEmbedUrl(items), done: false };
+                  const obj10 = { value: current(12403).unfurlEmbedUrl(items), done: false };
                   return obj10;
                 } else {
                   c5 = 3;
@@ -98,7 +98,7 @@ export default function useFetchShareEmbed(arg0) {
                     }
                   });
                   c5 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 } else if (0 === closure_128_1.embeds.length) {
                   tmp4(undefined);
                   c3 = 0;

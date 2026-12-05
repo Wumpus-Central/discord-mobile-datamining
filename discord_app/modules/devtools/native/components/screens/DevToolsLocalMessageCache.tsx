@@ -1,16 +1,16 @@
-// === Module 17516: DevToolsLocalMessageCache ===
+// === Module 17594: DevToolsLocalMessageCache ===
 
-// Module 17516 (DevToolsLocalMessageCache)
+// Module 17594 (DevToolsLocalMessageCache)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import TableRow from "TableRow" /* 6826 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9725 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import TableRow from "TableRow" /* 6799 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9696 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 function CacheLogEntry(entry) {

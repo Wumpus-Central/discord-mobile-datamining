@@ -1,6 +1,6 @@
-// === Module 18249: GuildBoostingProgressBarActionCreators ===
+// === Module 18331: GuildBoostingProgressBarActionCreators ===
 
-// Module 18249 (GuildBoostingProgressBarActionCreators)
+// Module 18331 (GuildBoostingProgressBarActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

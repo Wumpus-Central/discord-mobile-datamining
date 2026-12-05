@@ -1,6 +1,6 @@
-// === Module 5550: WebStreamingOptimizationsExperiment ===
+// === Module 5518: WebStreamingOptimizationsExperiment ===
 
-// Module 5550 (WebStreamingOptimizationsExperiment)
+// Module 5518 (WebStreamingOptimizationsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// === Module 8756: WishlistActionCreators ===
+// === Module 8727: WishlistActionCreators ===
 
-// Module 8756 (WishlistActionCreators)
+// Module 8727 (WishlistActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import StorefrontUtils from "StorefrontUtils" /* 7726 */;
+import StorefrontUtils from "StorefrontUtils" /* 7697 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 import UserStore from "UserStore" /* 1389 */;
-import BillingInfoStore from "BillingInfoStore" /* 2179 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7722 */;
-import WishlistRecord from "WishlistRecord" /* 8750 */;
+import BillingInfoStore from "BillingInfoStore" /* 2180 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7693 */;
+import WishlistRecord from "WishlistRecord" /* 8721 */;
 
 require = fn;
 function extraWishlistParams() {
@@ -44,7 +44,7 @@ function maybeDispatchAdditionalActions(wishlist_items) {
     const tmpResult = StorefrontUtils;
   }
 }
-const getWishlistSkuIds = fn(8750).getWishlistSkuIds;
+const getWishlistSkuIds = fn(8721).getWishlistSkuIds;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, Endpoints: closure_11, PaymentGateways: closure_12 } = Constants);
 const size = fn(2);
@@ -114,7 +114,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -341,7 +341,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,13 +1,17 @@
-// === Module 13670: ChannelTabRoutes ===
+// === Module 13729: ChannelTabRoutes ===
 
-// Module 13670 (ChannelTabRoutes)
+// Module 13729 (ChannelTabRoutes)
+import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import matchPathCompat from "matchPathCompat" /* 5256 */;
-import RouteUtils from "RouteUtils" /* 5269 */;
+import _modDef2874 from "module_2874" /* 2874 */;
+import _modDef2906 from "module_2906" /* 2906 */;
+import _modDef3430 from "module_3430" /* 3430 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import matchPathCompat from "matchPathCompat" /* 5224 */;
+import RouteUtils from "RouteUtils" /* 5237 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {
@@ -19,68 +23,275 @@ function getRouteTabForLocation(location) {
   if (str === undefined) {
     str = "";
   }
-  if (pathname === Routes.FRIENDS) {
-    const obj2 = { kind: "route", routePath: pathname, routeLabel: null };
-    const intl5 = util.intl;
-    obj2.routeLabel = intl5.string(util.t.TdEu5X);
-    let tmp5 = obj2;
-  } else if (pathname.startsWith(Routes.COLLECTIBLES_SHOP)) {
-    const obj3 = { kind: "route", routePath: Routes.COLLECTIBLES_SHOP, routeLabel: null };
-    const intl4 = util.intl;
-    obj3.routeLabel = intl4.string(util.t.pWG4ze);
-    tmp5 = obj3;
-  } else if (pathname.startsWith(Routes.QUEST_HOME)) {
-    const obj4 = { kind: "route", routePath: Routes.QUEST_HOME, routeLabel: null };
-    const intl3 = util.intl;
-    obj4.routeLabel = intl3.string(util.t.JALI2K);
-    tmp5 = obj4;
-  } else if (pathname.startsWith(Routes.APPLICATION_STORE)) {
-    const obj5 = { kind: "route", routePath: Routes.APPLICATION_STORE, routeLabel: null };
-    const intl2 = util.intl;
-    obj5.routeLabel = intl2.string(util.t.Ipxkog);
-    tmp5 = obj5;
-  } else {
-    const obj6 = { path, exact: true };
-    tmp5 = null;
-    if (null != obj.matchPath(pathname, obj6)) {
-      const obj7 = { kind: "route", routePath: null, routeLabel: null };
+  if (pathname !== Routes.APP) {
+    const _HermesInternal2 = HermesInternal;
+    if (!pathname.startsWith("" + tmp.APP + "/")) {
       const _HermesInternal = HermesInternal;
-      obj7.routePath = "" + pathname + search + str;
-      const intl = util.intl;
-      obj7.routeLabel = intl.string(_modDef4370.uk6jhJ);
-      tmp5 = obj7;
+      const combined = "" + pathname + search + str;
+      const pathname2 = _mod1100.parsePath(combined).pathname;
+      let str2 = "";
+      if (undefined !== pathname2) {
+        str2 = pathname2;
+      }
+      const obj2 = { path: path3 };
+      const matchPathResult = matchPathCompat.matchPath(str2, obj2);
+      if (null != matchPathResult) {
+        if (isStaticChannelRoute(matchPathResult.params.page)) {
+          obj3 = { page: matchPathResult.params.page, guildId: matchPathResult.params.guildId };
+          let obj6 = obj3;
+        }
+        const page = obj6.page;
+        if ("other" !== page) {
+          const obj4 = { kind: "route", routePath: combined, routeLabel: null };
+          let stringResult;
+          if (obj3[page] != null) {
+            stringResult = tmp13();
+          }
+          if (stringResult == null) {
+            const intl = util.intl;
+            stringResult = intl.string(util.t["/7xJCF"]);
+          }
+          obj4.routeLabel = stringResult;
+          let tmp12 = obj4;
+        } else {
+          matchPathCompat;
+          { path: null }.path = path2;
+          tmp12 = null;
+          const obj5 = { path: null };
+        }
+        return tmp12;
+      }
+      const found = items.find((path) => {
+        path = path.path;
+        if (true === path.exact) {
+          let startsWithResult = str === path;
+        } else {
+          startsWithResult = str === path;
+          if (!startsWithResult) {
+            const _HermesInternal = HermesInternal;
+            startsWithResult = obj.startsWith("" + path + "/");
+          }
+          obj = str;
+        }
+        return startsWithResult;
+      });
+      let str3;
+      if (found != null) {
+        str3 = found.page;
+      }
+      if (str3 == null) {
+        str3 = "other";
+      }
+      obj6 = { page: str3, guildId: null };
+      const tmp3Result = matchPathCompat;
     }
-    obj = matchPathCompat;
   }
-  return tmp5;
+  return null;
 }
 ({ ME: c3, Routes } = Constants);
-({ isStaticChannelRoute: hasOwnProperty, StaticChannelRoute } = ChannelConstants);
+const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
+const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;
 const RouteParam = RouteUtils.RouteParam;
-const path = Routes.CHANNEL(RouteParam.guildId(), StaticChannelRoute.CONJURE, ":projectId?");
 const RouteParam2 = RouteUtils.RouteParam;
+let path = Routes.CHANNEL(RouteParam.guildId(), RouteParam2.channelId(), ":messageId?");
 const RouteParam3 = RouteUtils.RouteParam;
-const path2 = Routes.CHANNEL(RouteParam2.guildId(), RouteParam3.channelId(), ":messageId?");
+const path2 = Routes.CHANNEL(RouteParam3.guildId());
+const RouteParam4 = RouteUtils.RouteParam;
+const path3 = Routes.CHANNEL(RouteParam4.guildId(), ":page");
+const items = [{ page: "friends", path: Routes.FRIENDS, exact: true }, { page: "collectibles_shop", path: Routes.COLLECTIBLES_SHOP }, { page: "quests", path: Routes.QUEST_HOME }, { page: "nitro", path: Routes.APPLICATION_STORE }, { page: "discover", path: Routes.GLOBAL_DISCOVERY }, { page: "discover", path: Routes.GUILD_DISCOVERY }, { page: "message_requests", path: Routes.MESSAGE_REQUESTS }, { page: "icymi", path: Routes.ICYMI }, { page: "library", path: Routes.APPLICATION_LIBRARY }, { page: "family_center", path: Routes.FAMILY_CENTER }, { page: "my_projects", path: Routes.CONJURE }, ];
+const guildIdResult = RouteParam.guildId();
+let obj = { page: "friends", path: Routes.FRIENDS, exact: true };
+items[11] = { page: "notifications", path: Routes.CHANNEL(RouteConstants.NOTIFICATIONS_INBOX), exact: true };
+let obj3 = {
+  friends() {
+    const intl = util.intl;
+    return intl.string(util.t.TdEu5X);
+  },
+  collectibles_shop() {
+    const intl = util.intl;
+    return intl.string(util.t.pWG4ze);
+  },
+  quests() {
+    const intl = util.intl;
+    return intl.string(util.t.JALI2K);
+  },
+  nitro() {
+    const intl = util.intl;
+    return intl.string(util.t.Ipxkog);
+  },
+  discover() {
+    const intl = util.intl;
+    return intl.string(util.t["4nEZLk"]);
+  },
+  message_requests() {
+    const intl = util.intl;
+    return intl.string(util.t.e7GWjQ);
+  },
+  icymi() {
+    const intl = util.intl;
+    return intl.string(util.t["jnXV/V"]);
+  },
+  library() {
+    const intl = util.intl;
+    return intl.string(util.t.cw57ar);
+  },
+  family_center() {
+    const intl = util.intl;
+    return intl.string(_modDef2874.RZqaJn);
+  },
+  my_projects() {
+    const intl = util.intl;
+    return intl.string(_modDef4338.FVmAxT);
+  },
+  notifications() {
+    const intl = util.intl;
+    return intl.string(util.t.HcoRu0);
+  }
+};
+obj3[StaticChannelRoute.CONJURE] = () => {
+  const intl = util.intl;
+  return intl.string(_modDef4338.uk6jhJ);
+};
+obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
+  const intl = util.intl;
+  return intl.string(_modDef4338.uk6jhJ);
+};
+obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
+  const intl = util.intl;
+  return intl.string(util.t["KzCF/6"]);
+};
+obj3[StaticChannelRoute.GAME_SHOP] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.vyaWs7);
+};
+obj3[StaticChannelRoute.GUILD_SHOP] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.al5EXL);
+};
+obj3[StaticChannelRoute.MEMBER_APPLICATIONS] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.oclz3Z);
+};
+obj3[StaticChannelRoute.MEMBER_SAFETY] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.oclz3Z);
+};
+obj3[StaticChannelRoute.GUILD_HOME] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.VbpLyU);
+};
+obj3[StaticChannelRoute.CHANNEL_BROWSER] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.et6wav);
+};
+obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.h9mGOP);
+};
+obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
+  const intl = util.intl;
+  return intl.string(_modDef2906.yv3DJJ);
+};
+obj3[StaticChannelRoute.GAME_SERVERS] = () => {
+  const intl = util.intl;
+  return intl.string(_modDef3430.vCzwM7);
+};
+obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
+  const intl = util.intl;
+  return intl.string(util.t.xHEzFh);
+};
+obj3[StaticChannelRoute.GUILD_SPACE] = () => {
+  const intl = util.intl;
+  return intl.string(util.t["04IVMq"]);
+};
 const result = size.fileFinishedImporting("modules/tabs/ChannelTabRoutes.tsx");
 
-export function getChannelTabPageName(routePath) {
-  const first = routePath.split(/[?#]/)[0];
-  if (Routes.FRIENDS === first) {
-    return "friends";
-  } else if (Routes.COLLECTIBLES_SHOP === first) {
-    return "shop";
-  } else if (Routes.QUEST_HOME === first) {
-    return "quests";
-  } else if (Routes.APPLICATION_STORE === first) {
-    return "nitro";
-  } else {
-    const obj2 = { path, exact: true };
-    let str = "other";
-    if (null != obj.matchPath(first, obj2)) {
-      str = "conjure";
-    }
-    return str;
+export function getChannelTabPage(routePath) {
+  const pathname = _mod1100.parsePath(routePath).pathname;
+  let str = "";
+  if (undefined !== pathname) {
+    str = pathname;
   }
+  const matchPathResult = matchPathCompat.matchPath(str, { path: path3 });
+  if (null != matchPathResult) {
+    if (isStaticChannelRoute(matchPathResult.params.page)) {
+      obj3 = { page: matchPathResult.params.page, guildId: matchPathResult.params.guildId };
+      return obj3;
+    }
+  }
+  const found = items.find((path) => {
+    path = path.path;
+    if (true === path.exact) {
+      let startsWithResult = str === path;
+    } else {
+      startsWithResult = str === path;
+      if (!startsWithResult) {
+        const _HermesInternal = HermesInternal;
+        startsWithResult = obj.startsWith("" + path + "/");
+      }
+      obj = str;
+    }
+    return startsWithResult;
+  });
+  let page;
+  if (found != null) {
+    page = found.page;
+  }
+  if (page == null) {
+    page = "other";
+  }
+  return { page, guildId: null };
+}
+export function getChannelTabPageName(routePath) {
+  const pathname = _mod1100.parsePath(routePath).pathname;
+  let str = "";
+  if (undefined !== pathname) {
+    str = pathname;
+  }
+  const matchPathResult = matchPathCompat.matchPath(str, { path: path3 });
+  if (null != matchPathResult) {
+    if (isStaticChannelRoute(matchPathResult.params.page)) {
+      obj3 = { page: matchPathResult.params.page, guildId: matchPathResult.params.guildId };
+    }
+    const page = { page: str2, guildId: null }.page;
+    if ("friends" !== page) {
+      if ("quests" !== page) {
+        if ("nitro" !== page) {
+          if ("collectibles_shop" === page) {
+            return "shop";
+          } else if (StaticChannelRoute.CONJURE === page) {
+            return "conjure";
+          } else {
+            return "other";
+          }
+        }
+      }
+    }
+    return page;
+  }
+  const found = items.find((path) => {
+    path = path.path;
+    if (true === path.exact) {
+      let startsWithResult = str === path;
+    } else {
+      startsWithResult = str === path;
+      if (!startsWithResult) {
+        const _HermesInternal = HermesInternal;
+        startsWithResult = obj.startsWith("" + path + "/");
+      }
+      obj = str;
+    }
+    return startsWithResult;
+  });
+  str2 = undefined;
+  if (found != null) {
+    str2 = found.page;
+  }
+  if (str2 == null) {
+    str2 = "other";
+  }
+  const obj2 = { path: path3 };
+  const tmpResult = matchPathCompat;
 }
 export function getFriendsTabLocation() {
   const obj = { kind: "route", routePath: Routes.FRIENDS, routeLabel: null };
@@ -96,10 +307,10 @@ export function getTabLocationForPath(path) {
   if (null != tmp4) {
     return tmp4;
   } else {
-    const obj3 = { path: path2, exact: true };
+    obj3 = { path, exact: true };
     const matchPathResult = matchPathCompat.matchPath(pathname, obj3);
     if (null != matchPathResult) {
-      if (!hasOwnProperty(matchPathResult.params.channelId)) {
+      if (!isStaticChannelRoute(matchPathResult.params.channelId)) {
         const params = matchPathResult.params;
         const guildId = params.guildId;
         const obj4 = { kind: "channel", channelId: params.channelId, guildId: null };

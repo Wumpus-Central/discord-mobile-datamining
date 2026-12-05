@@ -1,14 +1,14 @@
-// === Module 17280: CustomTypingIndicatorEmojiSlots ===
+// === Module 17358: CustomTypingIndicatorEmojiSlots ===
 
-// Module 17280 (CustomTypingIndicatorEmojiSlots)
+// Module 17358 (CustomTypingIndicatorEmojiSlots)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import springPresets from "springPresets" /* 5753 */;
-import EmojiDefault from "Emoji" /* 7602 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11365 */;
-import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12797 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import springPresets from "springPresets" /* 5724 */;
+import EmojiDefault from "Emoji" /* 7575 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11415 */;
+import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12849 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -118,8 +118,8 @@ function CustomTypingIndicatorEmojiSlot(index) {
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsx = fn(21).jsx;
 let c7 = 28;
-let items = [fn(17281).EmojiAngryFaceWithHornsIcon, fn(17283).EmojiColdFaceIcon, fn(17285).EmojiCowboyHatFaceIcon, fn(17287).EmojiCryingFaceIcon, fn(17289).EmojiDisguisedFaceIcon, fn(17291).EmojiFaceVomitingIcon, fn(17293).EmojiFaceWithMonocleIcon, fn(17295).EmojiFaceWithSpiralEyesIcon, fn(17297).EmojiMeltingFaceIcon, fn(17299).EmojiMoneyMouthFaceIcon, fn(17301).EmojiNerdFaceIcon, fn(17303).EmojiPartyingFaceIcon, fn(17305).EmojiSalutingFaceIcon, fn(17307).EmojiSkullIcon, fn(17309).EmojiSmilingFaceWithHornsIcon, fn(17311).EmojiSmilingFaceWithSunglassesIcon, fn(17313).EmojiSquintingFaceWithTongueIcon, fn(17315).EmojiUpsideDownFaceIcon, fn(17317).EmojiWoozyFaceIcon, fn(17319).EmojiZanyFaceIcon, fn(17321).EmojiRollingOnTheFloorLaughingIcon, fn(17323).EmojiSmilingFaceWithHeartsIcon];
-const createStyles = fn(5218);
+let items = [fn(17359).EmojiAngryFaceWithHornsIcon, fn(17361).EmojiColdFaceIcon, fn(17363).EmojiCowboyHatFaceIcon, fn(17365).EmojiCryingFaceIcon, fn(17367).EmojiDisguisedFaceIcon, fn(17369).EmojiFaceVomitingIcon, fn(17371).EmojiFaceWithMonocleIcon, fn(17373).EmojiFaceWithSpiralEyesIcon, fn(17375).EmojiMeltingFaceIcon, fn(17377).EmojiMoneyMouthFaceIcon, fn(17379).EmojiNerdFaceIcon, fn(17381).EmojiPartyingFaceIcon, fn(17383).EmojiSalutingFaceIcon, fn(17385).EmojiSkullIcon, fn(17387).EmojiSmilingFaceWithHornsIcon, fn(17389).EmojiSmilingFaceWithSunglassesIcon, fn(17391).EmojiSquintingFaceWithTongueIcon, fn(17393).EmojiUpsideDownFaceIcon, fn(17395).EmojiWoozyFaceIcon, fn(17397).EmojiZanyFaceIcon, fn(17399).EmojiRollingOnTheFloorLaughingIcon, fn(17401).EmojiSmilingFaceWithHeartsIcon];
+const createStyles = fn(5186);
 let closure_9 = createStyles.createStyles({ slot: { flex: 1, height: 64, alignItems: "center", justifyContent: "center" } });
 let closure_11 = { code: "(function CustomTypingIndicatorEmojiSlotsTsx1(){let[withSpring,interpolate,pressed,PLACEHOLDER_EMOJI_ACTIVE_SCALE,ON_PRESS_SPRING]=this.__closure;return{transform:[{scale:withSpring(interpolate(pressed.get(),[0,1],[1,PLACEHOLDER_EMOJI_ACTIVE_SCALE]),ON_PRESS_SPRING)}]};})" };
 let size = fn(2);
@@ -145,5 +145,5 @@ export default function CustomTypingIndicatorEmojiSlots(emojis) {
     obj.onChange = onChange;
     return <CustomTypingIndicatorEmojiSlot key={index} index={index} emoji={null} emojisKey={null} placeholderIcon={null} onChange={null} />;
   });
-  return jsx(emojis(5735).Stack, { direction: "horizontal", spacing: 8, children: null });
+  return jsx(emojis(5706).Stack, { direction: "horizontal", spacing: 8, children: null });
 };

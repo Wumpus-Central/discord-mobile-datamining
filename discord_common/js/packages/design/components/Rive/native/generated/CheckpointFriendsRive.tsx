@@ -1,8 +1,8 @@
-// === Module 5355: CheckpointFriendsRive ===
+// === Module 5323: CheckpointFriendsRive ===
 
-// Module 5355 (CheckpointFriendsRive)
-import BaseRive from "BaseRive" /* 5287 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5340 */;
+// Module 5323 (CheckpointFriendsRive)
+import BaseRive from "BaseRive" /* 5255 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5308 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

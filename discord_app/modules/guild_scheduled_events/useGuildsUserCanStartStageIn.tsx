@@ -1,11 +1,11 @@
-// === Module 9131: useGuildsUserCanStartStageIn ===
+// === Module 9103: useGuildsUserCanStartStageIn ===
 
-// Module 9131 (useGuildsUserCanStartStageIn)
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+// Module 9103 (useGuildsUserCanStartStageIn)
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 
 const require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5148).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5116).GUILD_VOCAL_CHANNELS_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useGuildsUserCanStartStageIn.tsx");
 

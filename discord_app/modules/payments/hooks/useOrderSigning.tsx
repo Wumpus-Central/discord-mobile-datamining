@@ -1,15 +1,15 @@
-// === Module 9514: useOrderSigning ===
+// === Module 9486: useOrderSigning ===
 
-// Module 9514 (useOrderSigning)
-import BillingErrorDefault from "BillingError" /* 5891 */;
-import ClientBillingError2 from "ClientBillingError" /* 5967 */;
+// Module 9486 (useOrderSigning)
+import BillingErrorDefault from "BillingError" /* 5862 */;
+import ClientBillingError2 from "ClientBillingError" /* 5940 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
 const noop = fn(19);
 ({ useCallback: hasOwnProperty, useState: closure_6 } = noop);
-const OrderStatus = fn(5960).OrderStatus;
+const OrderStatus = fn(5933).OrderStatus;
 const prototype = function OrderSigningFailedError(arg0) {
   const tmp2 = new tmp(concat(arg0), concat);
   tmp2.name = "OrderSigningFailed";
@@ -74,7 +74,7 @@ export function useOrderSigning(order) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

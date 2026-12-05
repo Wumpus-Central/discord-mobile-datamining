@@ -1,6 +1,6 @@
-// === Module 5582: SpatialAudioConstants ===
+// === Module 5550: SpatialAudioConstants ===
 
-// Module 5582 (SpatialAudioConstants)
+// Module 5550 (SpatialAudioConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/spatial_audio/SpatialAudioConstants.tsx");

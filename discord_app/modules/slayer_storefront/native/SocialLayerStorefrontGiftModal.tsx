@@ -1,12 +1,12 @@
-// === Module 10413: SocialLayerStorefrontGiftModal ===
+// === Module 10463: SocialLayerStorefrontGiftModal ===
 
-// Module 10413 (SocialLayerStorefrontGiftModal)
+// Module 10463 (SocialLayerStorefrontGiftModal)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10393 */;
-import SocialLayerStorefrontGiftProductDetailsDefault from "SocialLayerStorefrontGiftProductDetails" /* 13727 */;
-import SocialLayerStorefrontGiftPurchaseSectionDefault from "SocialLayerStorefrontGiftPurchaseSection" /* 13728 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10443 */;
+import SocialLayerStorefrontGiftProductDetailsDefault from "SocialLayerStorefrontGiftProductDetails" /* 13789 */;
+import SocialLayerStorefrontGiftPurchaseSectionDefault from "SocialLayerStorefrontGiftPurchaseSection" /* 13790 */;
 import noop from "module_19" /* 19 */;
-import SKUStore from "SKUStore" /* 6600 */;
+import SKUStore from "SKUStore" /* 6573 */;
 
 require = fn;
 const Constants = fn(1071);

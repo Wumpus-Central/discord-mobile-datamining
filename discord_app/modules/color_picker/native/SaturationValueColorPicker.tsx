@@ -1,12 +1,12 @@
-// === Module 16322: SaturationValueColorPicker ===
+// === Module 16393: SaturationValueColorPicker ===
 
-// Module 16322 (SaturationValueColorPicker)
+// Module 16393 (SaturationValueColorPicker)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 16320 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 16391 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -75,7 +75,7 @@ function ColorBox(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { justifyContent: "center", alignItems: "center", position: "relative" }, selector: null, colorBox: null, colorBoxInner: null };
 let size = { top: 0, left: 0, position: "absolute", width: 24, height: 24, borderRadius: nativeDefault.radii.md, borderWidth: 2 };
 obj2.selector = size;

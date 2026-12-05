@@ -1,19 +1,19 @@
-// === Module 6144: InteractionComponentUtils ===
+// === Module 6117: InteractionComponentUtils ===
 
-// Module 6144 (InteractionComponentUtils)
+// Module 6117 (InteractionComponentUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import v1 from "v1" /* 1271 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2122 */;
-import CheckpointConstants from "CheckpointConstants" /* 6145 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6147 */;
-import InteractionTypes from "InteractionTypes" /* 6149 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6150 */;
-import getComponentChildren from "getComponentChildren" /* 6151 */;
-import MediaTypes from "MediaTypes" /* 6152 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6153 */;
+import CheckpointConstants from "CheckpointConstants" /* 6118 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6120 */;
+import InteractionTypes from "InteractionTypes" /* 6122 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6123 */;
+import getComponentChildren from "getComponentChildren" /* 6124 */;
+import MediaTypes from "MediaTypes" /* 6125 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6126 */;
 import size from "module_2" /* 2 */;
 
 function flattenComponents(components) {
@@ -263,7 +263,7 @@ function transformComponent(type) {
       ({ id: obj23.id, content: obj23.content } = type);
       return obj68;
     } else if (tmp(2122).ComponentType.THUMBNAIL === type2) {
-      const obj69 = { type: tmp(2122).ComponentType.THUMBNAIL, id: type.id, media: tmp(6152).toUnfurledMediaItem(type.media), description: null, spoiler: null };
+      const obj69 = { type: tmp(2122).ComponentType.THUMBNAIL, id: type.id, media: tmp(6125).toUnfurledMediaItem(type.media), description: null, spoiler: null };
       ({ description: obj21.description, spoiler: obj21.spoiler } = type);
       return obj69;
     } else if (tmp(2122).ComponentType.MEDIA_GALLERY === type2) {
@@ -276,7 +276,7 @@ function transformComponent(type) {
       });
       return obj70;
     } else if (tmp(2122).ComponentType.FILE === type2) {
-      const obj71 = { type: tmp(2122).ComponentType.FILE, id: type.id, file: tmp(6152).toUnfurledMediaItem(type.file), name: null, size: null, spoiler: null };
+      const obj71 = { type: tmp(2122).ComponentType.FILE, id: type.id, file: tmp(6125).toUnfurledMediaItem(type.file), name: null, size: null, spoiler: null };
       ({ name: obj18.name, size: obj18.size, spoiler: obj18.spoiler } = type);
       return obj71;
     } else if (tmp(2122).ComponentType.SEPARATOR === type2) {
@@ -338,13 +338,13 @@ function transformComponent(type) {
       if (CheckpointVersions.V2025 === version) {
         const obj77 = { type: null, id: null, checkpointData: null };
         ({ type: obj11.type, id: obj11.id } = type);
-        obj77.checkpointData = tmp(6154).transformCheckpoint2025CardComponent(checkpoint_data);
+        obj77.checkpointData = tmp(6127).transformCheckpoint2025CardComponent(checkpoint_data);
         let tmp18 = obj77;
-        const tmpResult5 = tmp(6154);
+        const tmpResult5 = tmp(6127);
       } else {
         tmp18 = null;
         if (tmp16.V2026 === version) {
-          const result = tmp(6167).transformCheckpoint2026CardComponent(checkpoint_data);
+          const result = tmp(6140).transformCheckpoint2026CardComponent(checkpoint_data);
           let tmp19 = null;
           if (null != result) {
             const obj78 = { type: null, id: null, checkpointData: null };
@@ -353,7 +353,7 @@ function transformComponent(type) {
             tmp19 = obj78;
           }
           tmp18 = tmp19;
-          const tmpResult6 = tmp(6167);
+          const tmpResult6 = tmp(6140);
         }
       }
       return tmp18;

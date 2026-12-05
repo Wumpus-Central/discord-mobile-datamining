@@ -1,15 +1,15 @@
-// === Module 13213: MultiAccountActionCreators ===
+// === Module 13272: MultiAccountActionCreators ===
 
-// Module 13213 (MultiAccountActionCreators)
+// Module 13272 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5884 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import MultiAccountStore from "MultiAccountStore" /* 13209 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import MultiAccountStore from "MultiAccountStore" /* 13268 */;
 
 const require = fn;
 const Constants = fn(1071);
@@ -32,7 +32,7 @@ export function validateMultiAccountTokens() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

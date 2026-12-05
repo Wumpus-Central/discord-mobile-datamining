@@ -1,16 +1,16 @@
-// === Module 20361: FeedbackManager ===
+// === Module 20129: FeedbackManager ===
 
-// Module 20361 (FeedbackManager)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
-import FeedbackManager from "feedback/FeedbackManager" /* 20362 */;
+// Module 20129 (FeedbackManager)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
+import FeedbackManager from "feedback/FeedbackManager" /* 20130 */;
 
 require = fn;
-const FeedbackType = fn(11857).FeedbackType;
+const FeedbackType = fn(11909).FeedbackType;
 const prototype = function FeedbackManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;

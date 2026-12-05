@@ -1,9 +1,9 @@
-// === Module 16530: AgeGroupConfirmSetting ===
+// === Module 16603: AgeGroupConfirmSetting ===
 
-// Module 16530 (AgeGroupConfirmSetting)
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16528 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+// Module 16603 (AgeGroupConfirmSetting)
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16601 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

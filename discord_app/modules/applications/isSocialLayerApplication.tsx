@@ -1,9 +1,9 @@
-// === Module 13417: isSocialLayerApplication ===
+// === Module 13476: isSocialLayerApplication ===
 
-// Module 13417 (isSocialLayerApplication)
+// Module 13476 (isSocialLayerApplication)
 import Constants from "Constants" /* 1071 */;
-import scopes2 from "scopes" /* 5851 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7872 */;
+import scopes2 from "scopes" /* 5822 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7841 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationFlags = Constants.ApplicationFlags;

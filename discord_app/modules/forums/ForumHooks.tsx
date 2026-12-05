@@ -1,40 +1,40 @@
-// === Module 9071: ForumHooks ===
+// === Module 9043: ForumHooks ===
 
-// Module 9071 (ForumHooks)
+// Module 9043 (ForumHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5076 */;
-import useMessageAuthor from "useMessageAuthor" /* 6518 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7581 */;
-import ForumUtils from "ForumUtils" /* 8253 */;
-import ThreadUtils from "ThreadUtils" /* 8277 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8546 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5044 */;
+import useMessageAuthor from "useMessageAuthor" /* 6491 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
+import ForumUtils from "ForumUtils" /* 8222 */;
+import ThreadUtils from "ThreadUtils" /* 8246 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8517 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6136 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6137 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8248 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6057 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6110 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8217 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6030 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
 import UserStore from "UserStore" /* 1389 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9072 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8244 */;
-import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9073 */;
-import ForumSearchStore from "ForumSearchStore" /* 8245 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9044 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8213 */;
+import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9045 */;
+import ForumSearchStore from "ForumSearchStore" /* 8214 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ForumTimestampFormats = fn(8254).ForumTimestampFormats;
+const ForumTimestampFormats = fn(8223).ForumTimestampFormats;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_20, AnalyticsObjects: closure_21, EMPTY_STRING_SNOWFLAKE_ID: closure_22, Permissions: closure_23 } = Constants);
-const ChannelFlags = fn(5074).ChannelFlags;
+const ChannelFlags = fn(5042).ChannelFlags;
 let closure_25 = fn(1112).MAX_THREAD_UNREAD_MESSAGE_COUNT;
 let closure_26 = { isNew: false, hasUnreads: false };
 const size = fn(2);
@@ -418,7 +418,7 @@ export function useForumPostMessageAuthor(message, thread) {
   items = [UserStore];
   const stateFromStores = id(504).useStateFromStores(items, () => UserStore.getUser(id));
   const obj = id(504);
-  const nullableMessageAuthor = id(6518).useNullableMessageAuthor(message);
+  const nullableMessageAuthor = id(6491).useNullableMessageAuthor(message);
   const items1 = [guildId, id];
   const effect = noop.useEffect(() => {
     let tmp2 = null != id;

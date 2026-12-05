@@ -1,9 +1,9 @@
-// === Module 12286: installApplicationOnDemandIfNeeded ===
+// === Module 12338: installApplicationOnDemandIfNeeded ===
 
-// Module 12286 (installApplicationOnDemandIfNeeded)
+// Module 12338 (installApplicationOnDemandIfNeeded)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 
 const require = fn;
 let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
@@ -17,7 +17,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -104,9 +104,9 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
         }
         const promise = new Promise((arg0) => {
           const clientId = arg0;
-          closure_1_0(5801).dismissKeyboard();
-          let obj = closure_1_0(5801);
-          closure_1_0(12202).openOAuth2Modal({
+          closure_1_0(5772).dismissKeyboard();
+          let obj = closure_1_0(5772);
+          closure_1_0(12254).openOAuth2Modal({
             clientId,
             integrationType,
             scopes,

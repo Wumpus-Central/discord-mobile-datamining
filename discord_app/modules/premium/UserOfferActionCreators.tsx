@@ -1,13 +1,13 @@
-// === Module 8582: UserOfferActionCreators ===
+// === Module 8553: UserOfferActionCreators ===
 
-// Module 8582 (UserOfferActionCreators)
+// Module 8553 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8583 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6033 */;
-import UserOfferStore from "UserOfferStore" /* 6029 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8554 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6006 */;
+import UserOfferStore from "UserOfferStore" /* 6002 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -63,7 +63,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "getGuild", paymentGatewayOverride: "defineProperty" };
+            obj7 = { offerId: "JSON", paymentGatewayOverride: "String" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;

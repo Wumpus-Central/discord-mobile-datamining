@@ -1,16 +1,16 @@
-// === Module 20050: useMorphablePanelGesture ===
+// === Module 19818: useMorphablePanelGesture ===
 
-// Module 20050 (useMorphablePanelGesture)
+// Module 19818 (useMorphablePanelGesture)
 import _mod1711 from "module_1711" /* 1711 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11500 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 20048 */;
-import triggerIOSHapticDefault from "triggerIOSHaptic" /* 20051 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11552 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 19816 */;
+import triggerIOSHapticDefault from "triggerIOSHaptic" /* 19819 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MorphablePanelConstants = fn(11497);
+const MorphablePanelConstants = fn(11549);
 ({ IS_IOS: closure_4, MIN_PAN_GESTURE_MOVE: hasOwnProperty, MorphablePanelModes } = MorphablePanelConstants);
 ({ PANEL_TAP_GESTURE_MAX_DISTANCE: metroImportDefault, PIP_POP_HEIGHT: closure_8, POP_RESISTANCE: closure_9 } = MorphablePanelConstants);
 let closure_10 = { code: "(function useMorphablePanelGestureTsx1(){let[onTapGestureStart]=this.__closure;var _onTapGestureStart;(_onTapGestureStart=onTapGestureStart)===null||_onTapGestureStart===void 0||_onTapGestureStart();})" };

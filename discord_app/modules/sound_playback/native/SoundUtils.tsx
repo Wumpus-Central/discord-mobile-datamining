@@ -1,11 +1,11 @@
-// === Module 10772: sound_playback/SoundUtils ===
+// === Module 10822: sound_playback/SoundUtils ===
 
-// Module 10772 (sound_playback/SoundUtils)
+// Module 10822 (sound_playback/SoundUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef10773 from "module_10773" /* 10773 */;
-import _modDef10774 from "module_10774" /* 10774 */;
+import _modDef10823 from "module_10823" /* 10823 */;
+import _modDef10824 from "module_10824" /* 10824 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -120,7 +120,7 @@ obj5.call_ringing = MetaQuestUtils.isMetaQuest() ? obj.MEDIA : obj.RING_TONE;
 MetaQuestUtils = fn(1630);
 obj5.call_ringing_halloween = MetaQuestUtils.isMetaQuest() ? obj.MEDIA : obj.RING_TONE;
 ({ VOICE: obj2.camera_on, VOICE: obj2.camera_off, VOICE: obj2.deafen, VOICE: obj2.disconnect, NOTIFICATION: obj2.mention1, NOTIFICATION: obj2.mention2, NOTIFICATION: obj2.mention3, NOTIFICATION: obj2.message1, NOTIFICATION: obj2.message2, NOTIFICATION: obj2.message3, VOICE: obj2.mute, VOICE: obj2.ptt_start, VOICE: obj2.ptt_stop, VOICE: obj2.reconnect, VOICE: obj2.stage_waiting, VOICE: obj2.stream_ended, VOICE: obj2.stream_started, VOICE: obj2.stream_user_joined, VOICE: obj2.stream_user_left, VOICE: obj2.soundboard_sound, VOICE: obj2.undeafen, VOICE: obj2.unmute, VOICE: obj2.user_join, VOICE: obj2.user_leave, VOICE: obj2.user_moved, MEDIA: obj2.vibing_wumpus, NOTIFICATION_NO_VIBRATION: obj2.activity_end, NOTIFICATION_NO_VIBRATION: obj2.activity_launch, NOTIFICATION_NO_VIBRATION: obj2.activity_user_join, NOTIFICATION_NO_VIBRATION: obj2.activity_user_left } = obj);
-const obj8 = { stage_waiting: _modDef10773, vibing_wumpus: _modDef10774 };
+const obj8 = { stage_waiting: _modDef10823, vibing_wumpus: _modDef10824 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/sound_playback/native/SoundUtils.tsx");
 fn = (mobileAudioSound, soundboard_sound, c1, DEFAULT) => {
@@ -281,7 +281,7 @@ prototype2["ensureSound"] = function ensureSound() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

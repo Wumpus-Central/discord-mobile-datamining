@@ -1,13 +1,13 @@
-// === Module 13524: ContactSyncInviteFriends ===
+// === Module 13583: ContactSyncInviteFriends ===
 
-// Module 13524 (ContactSyncInviteFriends)
+// Module 13583 (ContactSyncInviteFriends)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import showShareActionSheet from "showShareActionSheet" /* 8965 */;
-import _modDef13525 from "module_13525" /* 13525 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import showShareActionSheet from "showShareActionSheet" /* 8937 */;
+import _modDef13584 from "module_13584" /* 13584 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -19,7 +19,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: 16 }, art: { marginBottom: 16 }, title: { marginBottom: 8, textAlign: "center" }, subtitle: { lineHeight: 18, textAlign: "center" }, button: { marginTop: nativeDefault.space.PX_24, marginHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_32 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -33,7 +33,7 @@ export default function ContactSyncInviteFriends() {
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { style: tmp.art, source: null };
   let obj = require("initialize");
-  obj4.source = _modDef13525;
+  obj4.source = _modDef13584;
   const items1 = [closure_7(FastImageDefault, obj4), , ];
   const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   let intl = require("util").intl;

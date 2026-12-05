@@ -1,18 +1,19 @@
-// === Module 8578: PremiumSubscriptionOfferUtil ===
+// === Module 8549: PremiumSubscriptionOfferUtil ===
 
-// Module 8578 (PremiumSubscriptionOfferUtil)
+// Module 8549 (PremiumSubscriptionOfferUtil)
 import initialize from "initialize" /* 504 */;
 import Server from "Server" /* 2122 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6026 */;
-import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8579 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8580 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8581 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8582 */;
-import ReverseTrialUtils from "ReverseTrialUtils" /* 8584 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5999 */;
+import PremiumSubscriptionTrialUtil from "PremiumSubscriptionTrialUtil" /* 8550 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8551 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8552 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8553 */;
+import ReverseTrialUtils from "ReverseTrialUtils" /* 8555 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 
 const require = globalThis.__r;
 
@@ -80,8 +81,8 @@ function useHasDiscountApplied() {
   let tmp4 = null != prop;
   if (tmp4) {
     const _Date = Date;
-    tmp4 = _modDef2173(Date.now()) <= _modDef2173(prop);
-    const tmp6Result = _modDef2173(Date.now());
+    tmp4 = _modDef2174(Date.now()) <= _modDef2174(prop);
+    const tmp6Result = _modDef2174(Date.now());
   }
   return tmp4;
 }
@@ -105,8 +106,8 @@ export function useIsInPremiumOfferExperience() {
     let tmp11 = null != prop;
     if (tmp11) {
       const _Date = Date;
-      tmp11 = _modDef2173(Date.now()) <= _modDef2173(prop);
-      const tmp13Result = _modDef2173(Date.now());
+      tmp11 = _modDef2174(Date.now()) <= _modDef2174(prop);
+      const tmp13Result = _modDef2174(Date.now());
     }
     return null != premiumTrialOffer || hasActiveTrial || null != tmp6 || tmp11;
   } else {
@@ -115,6 +116,32 @@ export function useIsInPremiumOfferExperience() {
 }
 export { useHasDiscountApplied };
 export { getDiscountInfo };
+export function canUseApiDiscountInfo(hasActiveDiscount) {
+  hasActiveDiscount = hasActiveDiscount.hasActiveDiscount;
+  if (hasActiveDiscount) {
+    hasActiveDiscount = !PremiumUtils.isBoostOnlySubscription(hasActiveDiscount);
+  }
+  return hasActiveDiscount;
+}
+export function getDiscountInfoFromApi(activeDiscount) {
+  activeDiscount = activeDiscount.activeDiscount;
+  let marketingInfo = null;
+  if (activeDiscount.hasActiveDiscount) {
+    marketingInfo = null;
+    if (null != activeDiscount) {
+      const metadata = activeDiscount.metadata;
+      let active_discount_id;
+      if (metadata != null) {
+        active_discount_id = metadata.active_discount_id;
+      }
+      marketingInfo = null;
+      if (activeDiscount.id === active_discount_id) {
+        marketingInfo = activeDiscount.getMarketingInfo();
+      }
+    }
+  }
+  return marketingInfo;
+}
 export function useActiveDiscountInfo() {
   items = [SubscriptionStore];
   const stateFromStores = initialize.useStateFromStores(items, () => premiumTypeSubscription.getPremiumTypeSubscription());
@@ -203,8 +230,8 @@ export function useShouldFetchChurnOffer() {
     let tmp8 = null != prop;
     if (tmp8) {
       const _Date = Date;
-      tmp8 = _modDef2173(Date.now()) <= _modDef2173(prop);
-      const tmp10Result = _modDef2173(Date.now());
+      tmp8 = _modDef2174(Date.now()) <= _modDef2174(prop);
+      const tmp10Result = _modDef2174(Date.now());
     }
     let tmp13 = null !== stateFromStores && stateFromStores.hasPremiumNitroMonthly && !tmp8;
     if (tmp13) {

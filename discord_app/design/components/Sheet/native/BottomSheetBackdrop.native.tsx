@@ -1,16 +1,16 @@
-// === Module 7628: Sheet/BottomSheetBackdrop ===
+// === Module 7601: Sheet/BottomSheetBackdrop ===
 
-// Module 7628 (Sheet/BottomSheetBackdrop)
+// Module 7601 (Sheet/BottomSheetBackdrop)
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import Backdrop from "Backdrop" /* 5720 */;
-import BottomSheetModal from "BottomSheetModal" /* 6965 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
+import Backdrop from "Backdrop" /* 5691 */;
+import BottomSheetModal from "BottomSheetModal" /* 6938 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_4 = createStyles.createStyles({ container: { flex: 1 } });
 let closure_5 = { code: "(function BottomSheetBackdropNativeTsx1(){let[scheduleOnRN,handleOnPress]=this.__closure;scheduleOnRN(handleOnPress);})" };
 let closure_6 = { code: "(function BottomSheetBackdropNativeTsx2(){let[interpolate,animatedIndex,disappearsOnIndex,appearsOnIndex,opacity]=this.__closure;return{opacity:interpolate(animatedIndex.get(),[-1,disappearsOnIndex,appearsOnIndex],[0,0,opacity])};})" };

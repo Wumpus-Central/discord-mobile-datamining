@@ -1,7 +1,7 @@
-// === Module 13381: useGuildPowerupOnShowMore ===
+// === Module 13440: useGuildPowerupOnShowMore ===
 
-// Module 13381 (useGuildPowerupOnShowMore)
-import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 13326 */;
+// Module 13440 (useGuildPowerupOnShowMore)
+import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 13385 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

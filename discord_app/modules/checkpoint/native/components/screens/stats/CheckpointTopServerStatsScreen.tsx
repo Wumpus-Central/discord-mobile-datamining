@@ -1,27 +1,27 @@
-// === Module 12706: CheckpointTopServerStatsScreen ===
+// === Module 12758: CheckpointTopServerStatsScreen ===
 
-// Module 12706 (CheckpointTopServerStatsScreen)
+// Module 12758 (CheckpointTopServerStatsScreen)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3590 from "module_3590" /* 3590 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6516 */;
-import GuildIcon from "GuildIcon" /* 6677 */;
-import ServerIcon from "ServerIcon" /* 10637 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12663 */;
-import CheckpointTextDefault from "CheckpointText" /* 12665 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12673 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12694 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12695 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12696 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12702 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 12703 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12705 */;
-import CheckpointStore from "CheckpointStore" /* 12430 */;
-import CheckpointConstants from "CheckpointConstants" /* 6145 */;
+import _modDef3558 from "module_3558" /* 3558 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6489 */;
+import GuildIcon from "GuildIcon" /* 6650 */;
+import ServerIcon from "ServerIcon" /* 10687 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12715 */;
+import CheckpointTextDefault from "CheckpointText" /* 12717 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12725 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12746 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12747 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12748 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12754 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 12755 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12757 */;
+import CheckpointStore from "CheckpointStore" /* 12482 */;
+import CheckpointConstants from "CheckpointConstants" /* 6118 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -89,13 +89,13 @@ export default function CheckpointTopServerStatsScreen() {
   if (null != checkpointTopPercent) {
     const intl2 = util.intl;
     const obj2 = { numDays: rounded, percent: checkpointTopPercent };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef3590.BRQODX, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef3558.BRQODX, obj2);
   }
   const obj3 = { centered: tmp4, children: null };
   const obj4 = { style: tmp4 ? tmp.wideContainer : tmp.container, children: null };
   const obj5 = { style: tmp4 ? tmp.wideSpotlightContainer : tmp.spotlightContainer, children: null };
   let tmp13Result = null != stateFromStores;
-  const stringResult = intl.string(_modDef3590["M+a+t1"]);
+  const stringResult = intl.string(_modDef3558["M+a+t1"]);
   if (tmp13Result) {
     const obj6 = { style: tmp.spotlight, children: null };
     const items1 = [timestampProducer(CheckpointRankTagDefault, { rank: 1 }), ];
@@ -154,11 +154,11 @@ export default function CheckpointTopServerStatsScreen() {
           return closure_1_6(CheckpointEmphasisDefault, { children }, arg1);
         }
     };
-    let formatResult = intl4.format(_modDef3590.sIDTV1, obj18);
+    let formatResult = intl4.format(_modDef3558.sIDTV1, obj18);
   } else {
     const intl3 = util.intl;
     const obj19 = { numDays: rounded };
-    formatResult = intl3.format(_modDef3590.nLCUQ4, obj19);
+    formatResult = intl3.format(_modDef3558.nLCUQ4, obj19);
   }
   obj17.children = formatResult;
   items6[2] = timestampProducer(CheckpointTextDefault, obj17);

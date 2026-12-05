@@ -1,6 +1,6 @@
-// === Module 5971: ReleaseChannelUtils ===
+// === Module 5944: ReleaseChannelUtils ===
 
-// Module 5971 (ReleaseChannelUtils)
+// Module 5944 (ReleaseChannelUtils)
 import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
 
 const ReleaseChannel = ClientInfoUtils.getConstants().ReleaseChannel;

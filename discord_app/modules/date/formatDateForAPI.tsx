@@ -1,6 +1,6 @@
-// === Module 17973: formatDateForAPI ===
+// === Module 18056: formatDateForAPI ===
 
-// Module 17973 (formatDateForAPI)
+// Module 18056 (formatDateForAPI)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/date/formatDateForAPI.tsx");

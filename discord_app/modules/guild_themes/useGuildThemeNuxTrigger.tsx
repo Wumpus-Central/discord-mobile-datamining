@@ -1,14 +1,14 @@
-// === Module 18190: guild_themes/useGuildThemeNuxTrigger ===
+// === Module 18272: guild_themes/useGuildThemeNuxTrigger ===
 
-// Module 18190 (guild_themes/useGuildThemeNuxTrigger)
-import dismissible_content from "dismissible_content" /* 5051 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9672 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 15156 */;
+// Module 18272 (guild_themes/useGuildThemeNuxTrigger)
+import dismissible_content from "dismissible_content" /* 5019 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9643 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 15225 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let constants = fn(5064).DismissibleContentGroupName;
+let constants = fn(5032).DismissibleContentGroupName;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_themes/useGuildThemeNuxTrigger.tsx");
 

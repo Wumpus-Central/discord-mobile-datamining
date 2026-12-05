@@ -1,6 +1,6 @@
-// === Module 18324: WaterwheelsDiscoverAnalyticsSession ===
+// === Module 18406: WaterwheelsDiscoverAnalyticsSession ===
 
-// Module 18324 (WaterwheelsDiscoverAnalyticsSession)
+// Module 18406 (WaterwheelsDiscoverAnalyticsSession)
 import v1 from "v1" /* 1271 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;

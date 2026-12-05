@@ -1,9 +1,9 @@
-// === Module 15745: MessageRequestUtils ===
+// === Module 15816: MessageRequestUtils ===
 
-// Module 15745 (MessageRequestUtils)
+// Module 15816 (MessageRequestUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import MessageRequestStore from "MessageRequestStore" /* 5409 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
+import MessageRequestStore from "MessageRequestStore" /* 5377 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/message_request/MessageRequestUtils.tsx");

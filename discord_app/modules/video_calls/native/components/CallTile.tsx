@@ -1,23 +1,23 @@
-// === Module 14347: CallTile ===
+// === Module 14411: CallTile ===
 
-// Module 14347 (CallTile)
+// Module 14411 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5787 */;
-import _modDef7907 from "module_7907" /* 7907 */;
-import RevealProvider from "RevealProvider" /* 9886 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14348 */;
-import _modDef14353 from "module_14353" /* 14353 */;
-import _modDef14354 from "module_14354" /* 14354 */;
-import _modDef14355 from "module_14355" /* 14355 */;
-import _modDef14356 from "module_14356" /* 14356 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 14357 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
+import _modDef7876 from "module_7876" /* 7876 */;
+import RevealProvider from "RevealProvider" /* 9857 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14412 */;
+import _modDef14417 from "module_14417" /* 14417 */;
+import _modDef14418 from "module_14418" /* 14418 */;
+import _modDef14419 from "module_14419" /* 14419 */;
+import _modDef14420 from "module_14420" /* 14420 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 14421 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -32,7 +32,7 @@ class StreamPreviewTile {
     obj1 = {
       guildId: participant.stream.guildId,
       userId: participant.user.id,
-      style: { aspectRatio: "fileBytes", borderRadius: false },
+      style: { aspectRatio: "fileFinishedImporting", borderRadius: false },
       disableTransition: true,
       onPress() {
             return closure_1_8();
@@ -45,17 +45,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14353;
+    let tmp3 = _modDef14417;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14354;
+      tmp3 = _modDef14418;
     } else if (constants2.XBOX === voicePlatform) {
-      tmp3 = _modDef7907;
+      tmp3 = _modDef7876;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14355;
+      tmp3 = _modDef14419;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14356;
+      tmp3 = _modDef14420;
     }
   }
   let tmp14 = null;
@@ -157,16 +157,16 @@ class TileOverlay {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(9878);
+const ChannelCallStore = fn(9849);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
-const CallConstants = fn(5426);
+const CallConstants = fn(5394);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { liveContainer: { position: "absolute", top: 8, right: 8 }, titleIcon: { marginRight: 6 }, usernameContainer: null, usernamePosition: null, streamPreview: null, screenshareContainer: null, stageStreamContainer: null };
 let obj3 = { flexDirection: "row", alignItems: "center", alignSelf: "flex-start", backgroundColor: null, borderRadius: null, paddingHorizontal: 8, paddingVertical: 4 };
-const ColorUtils = fn(5215);
+const ColorUtils = fn(5183);
 obj3.backgroundColor = ColorUtils.hexOpacityToRgba(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.usernameContainer = obj3;

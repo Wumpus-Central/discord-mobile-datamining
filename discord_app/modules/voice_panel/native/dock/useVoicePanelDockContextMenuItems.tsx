@@ -1,23 +1,25 @@
-// === Module 18830: useVoicePanelDockContextMenuItems ===
+// === Module 18597: useVoicePanelDockContextMenuItems ===
 
-// Module 18830 (useVoicePanelDockContextMenuItems)
+// Module 18597 (useVoicePanelDockContextMenuItems)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import util from "util" /* 1113 */;
-import _modDef3526 from "module_3526" /* 3526 */;
-import UserPlusIcon from "UserPlusIcon" /* 5933 */;
-import ChatIcon from "ChatIcon" /* 6765 */;
-import SettingsIcon from "SettingsIcon" /* 10588 */;
-import VideoIcon2 from "VideoIcon" /* 10781 */;
-import VideoSlashIcon from "VideoSlashIcon" /* 15602 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18836 */;
-import MobilePhoneXIcon from "MobilePhoneXIcon" /* 18837 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18839 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18841 */;
+import _modDef3494 from "module_3494" /* 3494 */;
+import UserPlusIcon from "UserPlusIcon" /* 5906 */;
+import ChatIcon from "ChatIcon" /* 6738 */;
+import SettingsIcon from "SettingsIcon" /* 10638 */;
+import VideoIcon2 from "VideoIcon" /* 10831 */;
+import VideoSlashIcon from "VideoSlashIcon" /* 15672 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18603 */;
+import MobilePhoneXIcon from "MobilePhoneXIcon" /* 18604 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18606 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18608 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
+let closure_3 = ["onPress", "isDestructive"];
 const ComponentActions = fn(1071).ComponentActions;
 const VoicePanelDockContextMenu = "VoicePanelDockContextMenu";
 const size = fn(2);
@@ -25,41 +27,43 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useVo
 
 export default function useVoicePanelDockContextMenuItems(id, arg1) {
   _require = arg1;
-  guildId = canInviteMembers.useContext(guildId(id[2])).guildId;
+  guildId = noop.useContext(guildId(id[3])).guildId;
   id = id.id;
-  canInviteMembers = require("useCanInviteMembers").useCanInviteMembers(id);
-  const tmp2 = guildId(id[4])(id);
-  closure_4 = tmp2;
+  let tmp = guildId(id[4])(id, closure_7);
+  closure_3 = tmp;
+  const canInviteMembers = require("useCanInviteMembers").useCanInviteMembers(id);
+  const tmp3 = guildId(id[6])(id);
+  noop = tmp3;
   let obj = require("useCanInviteMembers");
   const inviteMembersCallback = require("useInviteMembersCallback").useInviteMembersCallback(id);
-  const tmp4 = guildId(id[6])(id, inviteMembersCallback, "dock context menu");
-  closure_6 = tmp4;
-  const tmp5 = guildId(id[7])(id, inviteMembersCallback);
+  const tmp5 = guildId(id[8])(id, closure_7, "dock context menu");
   closure_7 = tmp5;
+  const tmp6 = guildId(id[9])(id, closure_7);
+  closure_8 = tmp6;
   const isGuildStageVoiceResult = id.isGuildStageVoice();
-  const tmp7 = guildId(id[8])(id);
-  closure_9 = tmp7;
+  const tmp8 = guildId(id[10])(id);
+  closure_10 = tmp8;
   let obj2 = require("useInviteMembersCallback");
   const isStageVideoEnabled = require("StageMediaHooks").useIsStageVideoEnabled(id.guild_id);
   items = [arg1];
-  const callback = canInviteMembers.useCallback((arg0) => {
+  const callback = noop.useCallback((arg0) => {
     closure_0();
     const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
     ComponentDispatch.dispatch(arg0, { source: trackVoicePanelTabOpened.VoicePanelTabAnalyticsSources.DOCK_CONTEXT_MENU });
   }, items);
-  let items1 = [canInviteMembers, tmp2, inviteMembersCallback, , , , , , , , , , , , , , , ];
-  ({ isFeatureEnabled: arr2[3], videoBlocked: arr2[4], text: arr2[5], isActive: arr2[6], onPress: arr2[7] } = tmp4);
-  ({ videoSupported: arr2[8], videoBlocked: arr2[9], isVideoEnabled: arr2[10], onPress: arr2[11] } = tmp5);
-  items1[12] = isGuildStageVoiceResult;
-  items1[13] = tmp7;
-  items1[14] = isStageVideoEnabled;
-  items1[15] = callback;
-  items1[16] = guildId;
-  items1[17] = id;
-  return canInviteMembers.useMemo(() => {
+  let items1 = [tmp, canInviteMembers, tmp3, inviteMembersCallback, , , , , , , , , , , , , , , ];
+  ({ isFeatureEnabled: arr2[4], videoBlocked: arr2[5], text: arr2[6], isActive: arr2[7], onPress: arr2[8] } = tmp5);
+  ({ videoSupported: arr2[9], videoBlocked: arr2[10], isVideoEnabled: arr2[11], onPress: arr2[12] } = tmp6);
+  items1[13] = isGuildStageVoiceResult;
+  items1[14] = tmp8;
+  items1[15] = isStageVideoEnabled;
+  items1[16] = callback;
+  items1[17] = guildId;
+  items1[18] = id;
+  return noop.useMemo(() => {
     let tmp = canInviteMembers;
     if (canInviteMembers) {
-      tmp = !constants;
+      tmp = !closure_5;
     }
     items = [];
     if (tmp) {
@@ -72,10 +76,10 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
     }
     let tmp12 = isGuildStageVoiceResult;
     if (!isGuildStageVoiceResult) {
-      const isFeatureEnabled = closure_6.isFeatureEnabled;
+      const isFeatureEnabled = closure_7.isFeatureEnabled;
       let tmp13 = !isFeatureEnabled;
       if (!isFeatureEnabled) {
-        tmp13 = !closure_6.videoBlocked;
+        tmp13 = !closure_7.videoBlocked;
       }
       tmp12 = tmp13;
     }
@@ -83,15 +87,15 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
     if (tmp12) {
       let tmp16 = !isGuildStageVoiceResult;
       if (isGuildStageVoiceResult) {
-        let tmp17 = closure_9;
-        if (closure_9) {
+        let tmp17 = closure_10;
+        if (closure_10) {
           tmp17 = isStageVideoEnabled;
         }
         tmp16 = tmp17;
       }
       if (tmp16) {
-        tmp16 = closure_7.videoSupported || closure_7.videoBlocked;
-        const tmp18 = closure_7.videoSupported || closure_7.videoBlocked;
+        tmp16 = closure_8.videoSupported || closure_8.videoBlocked;
+        const tmp18 = closure_8.videoSupported || closure_8.videoBlocked;
       }
       if (!tmp16) {
         if (!isGuildStageVoiceResult) {
@@ -100,7 +104,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
           obj2.label = intl3.string(util.t.aeuOoh);
           obj2.IconComponent = ActivitiesIcon.ActivitiesIcon;
           obj2.action = function action() {
-            return callback(constants.VOICE_PANEL_OPEN_APP_LAUNCHER_TAB);
+            return callback(inviteMembersCallback.VOICE_PANEL_OPEN_APP_LAUNCHER_TAB);
           };
           items1.push(obj2);
         }
@@ -109,31 +113,42 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
         obj3.label = intl4.string(util.t["5KxXrK"]);
         obj3.IconComponent = ChatIcon.ChatIcon;
         obj3.action = function action() {
-          return callback(constants.VOICE_PANEL_OPEN_CHAT_TAB);
+          return callback(inviteMembersCallback.VOICE_PANEL_OPEN_CHAT_TAB);
         };
         items1.push(obj3);
-        const items2 = [items, items1, ];
         const obj4 = { label: null, IconComponent: null, action: null };
         const intl5 = util.intl;
         obj4.label = intl5.string(util.t.NiTd0e);
         obj4.IconComponent = SettingsIcon.SettingsIcon;
         obj4.action = function action() {
-          return closure_0(id[22]).openVoicePanelSettingsActionSheet(guildId, closure_1_2);
+          return closure_0(id[24]).openVoicePanelSettingsActionSheet(guildId, closure_1_2);
         };
-        const items3 = [obj4];
-        items2[2] = items3;
-        return items2.filter((item) => item.length > 0);
+        const items2 = [obj4];
+        if (null != closure_3) {
+          ({ onPress: onPress3, isDestructive } = closure_3);
+          const obj5 = {};
+          const merged = Object.assign(_objectWithoutProperties(closure_3, closure_3));
+          obj5.action = onPress3;
+          let str = "default";
+          if (isDestructive) {
+            str = "destructive";
+          }
+          obj5.variant = str;
+          items2.push(obj5);
+        }
+        const items3 = [items, items1, items2];
+        return items3.filter((item) => item.length > 0);
       } else {
-        let onPress2 = closure_7;
+        let onPress2 = closure_8;
         const intl2 = util.intl;
         const string = intl2.string;
-        const tmp23 = _modDef3526;
-        if (closure_7.isVideoEnabled) {
+        const tmp23 = _modDef3494;
+        if (closure_8.isVideoEnabled) {
           let stringResult = string(tmp23.q0eP6a);
         } else {
           stringResult = string(tmp23.aySLZX);
         }
-        let obj5 = { label: stringResult, IconComponent: null, action: null };
+        let obj6 = { label: stringResult, IconComponent: null, action: null };
         let tmp25Result = dependencyMap;
         if (onPress2.isVideoEnabled) {
           tmp25Result = VideoSlashIcon;
@@ -141,26 +156,26 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
         } else {
           VideoIcon = VideoIcon2.VideoIcon;
         }
-        obj5.IconComponent = VideoIcon;
+        obj6.IconComponent = VideoIcon;
         onPress2 = onPress2.onPress;
-        obj5.action = onPress2;
-        obj5 = items1.push(obj5);
+        obj6.action = onPress2;
+        obj6 = items1.push(obj6);
       }
     } else {
-      let obj6 = { label: null, IconComponent: null, action: null };
-      let onPress = closure_6;
-      obj6.label = closure_6.text;
+      let obj7 = { label: null, IconComponent: null, action: null };
+      let onPress = closure_7;
+      obj7.label = closure_7.text;
       let tmp14Result = dependencyMap;
-      if (closure_6.isActive) {
+      if (closure_7.isActive) {
         tmp14Result = MobilePhoneXIcon;
         let MobilePhoneShareIcon = tmp14Result.MobilePhoneXIcon;
       } else {
         MobilePhoneShareIcon = MobilePhoneShareIcon2.MobilePhoneShareIcon;
       }
-      obj6.IconComponent = MobilePhoneShareIcon;
+      obj7.IconComponent = MobilePhoneShareIcon;
       onPress = onPress.onPress;
-      obj6.action = onPress;
-      obj6 = items1.push(obj6);
+      obj7.action = onPress;
+      obj7 = items1.push(obj7);
     }
   }, items1);
 };

@@ -1,17 +1,17 @@
-// === Module 17635: OrbsFlowTestModal ===
+// === Module 17713: OrbsFlowTestModal ===
 
-// Module 17635 (OrbsFlowTestModal)
+// Module 17713 (OrbsFlowTestModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7322 */;
-import LayerScope from "LayerScope" /* 7630 */;
-import HeaderShared from "HeaderShared" /* 9040 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10542 */;
-import BalanceWidgetMenuDefault from "BalanceWidgetMenu" /* 17636 */;
-import OrbCheckoutMenuDefault from "OrbCheckoutMenu" /* 17639 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
+import LayerScope from "LayerScope" /* 7603 */;
+import HeaderShared from "HeaderShared" /* 9012 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10592 */;
+import BalanceWidgetMenuDefault from "BalanceWidgetMenu" /* 17714 */;
+import OrbCheckoutMenuDefault from "OrbCheckoutMenu" /* 17717 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -85,9 +85,9 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const NativeStackNavigator = fn(10532);
+const NativeStackNavigator = fn(10582);
 let closure_9 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, container: null, title: null, balancePillContainer: null };
 let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.container = { padding: nativeDefault.space.PX_16 };

@@ -1,6 +1,6 @@
-// === Module 20259: NativeAppStartup ===
+// === Module 20027: NativeAppStartup ===
 
-// Module 20259 (NativeAppStartup)
+// Module 20027 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -9,14 +9,14 @@ import TokenManagerAll from "TokenManager" /* 1098 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5113 */;
-import timeRequireDefault from "timeRequire" /* 9729 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 15907 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21083 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21084 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5081 */;
+import timeRequireDefault from "timeRequire" /* 9700 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 15978 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20845 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20846 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 
 require = fn;
@@ -250,7 +250,7 @@ let closure_27 = async function _trackFirstLaunched() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -410,7 +410,7 @@ let closure_39 = async function _init(_payload) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -486,7 +486,7 @@ let closure_40 = async function _initializeApp() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -619,7 +619,7 @@ let closure_40 = async function _initializeApp() {
           closure_129_0(closure_129_3[69]);
           const sessionHeartbeatScheduler = closure_129_0(closure_129_3[70]).initSessionHeartbeatScheduler();
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         if (closure_128_0) {
           let resolved = Promise.resolve();
@@ -701,11 +701,11 @@ let closure_40 = async function _initializeApp() {
         promise = new Promise((arg0) => {
           closure_0 = arg0;
           closure_0(paths[45])(paths[55], paths.paths).then((result) => result.default.loadCacheAsync(closure_2_4(closure_2_0(paths[56]).computeInitialNavigationState(), 1)[0], async () => {
-            closure_0(16120).updateSaturation(closure_0(5219).default.saturation);
-            obj = closure_0(16120);
-            closure_0(19976).updateVisualRefresh(true);
-            const obj2 = closure_0(19976);
-            closure_0(19977).updateTheme(closure_0(1193).default.theme);
+            closure_0(16191).updateSaturation(closure_0(5187).default.saturation);
+            obj = closure_0(16191);
+            closure_0(19744).updateVisualRefresh(true);
+            const obj2 = closure_0(19744);
+            closure_0(19745).updateTheme(closure_0(1193).default.theme);
             closure_1_0();
           }));
         });
@@ -750,7 +750,7 @@ let closure_41 = async function _initHeadlessTask() {
       obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -849,14 +849,14 @@ function initializeTokenStorage() {
   global();
   const obj5 = { storageHasToken: null != Storage3.get(closure_1_17), tokenManagerHasToken: null != TokenManagerAll.getToken() };
 }
-const module_20260 = fn(20260);
-const superagentPatch = fn(20262);
+const module_20028 = fn(20028);
+const superagentPatch = fn(20030);
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, NativeEventEmitter: metroImportDefault, Linking: closure_8, LogBox: closure_9, NativeModules: closure_10 } = get_ActivityIndicator);
-const logThirdPartyImportsDone = fn(20288);
-let closure_11 = fn(2194).subscribeToIntlLoadingSuccess;
-const AnalyticsTrackingStore = fn(6043);
-const ManagerRegistry = fn(20289);
+const logThirdPartyImportsDone = fn(20056);
+let closure_11 = fn(2196).subscribeToIntlLoadingSuccess;
+const AnalyticsTrackingStore = fn(6016);
+const ManagerRegistry = fn(20057);
 const Constants = fn(1071);
 ({ AppStates: closure_14, AnalyticEvents: closure_15, FIRST_RUN_DATE_KEY: closure_16, TOKEN_KEY: closure_17, STORAGE_SECURE_KEYS: closure_18, Platforms: closure_19 } = Constants);
 const loadImports = TTITrackerDefault.loadImports;
@@ -879,7 +879,7 @@ let closure_25 = new DeepLinkProcessorDefault(function handleLinkingEventURL(url
     const mapDeepLinkEventResult = DeepLinkEventMapping.mapDeepLinkEvent(url, closure_1, tmp8);
   });
 });
-const future = new fn(9927).Future();
+const future = new fn(9898).Future();
 let obj = { None: 0, [0]: "None", HeadlessRan: 1, [1]: "HeadlessRan", Full: 2, [2]: "Full" };
 const None = obj.None;
 let promise = new Promise((arg0) => {

@@ -1,8 +1,8 @@
-// === Module 9724: KvMessage ===
+// === Module 9695: KvMessage ===
 
-// Module 9724 (KvMessage)
+// Module 9695 (KvMessage)
 import _slicedToArray from "module_32" /* 32 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;

@@ -1,7 +1,7 @@
-// === Module 5459: Camera ===
+// === Module 5427: Camera ===
 
-// Module 5459 (Camera)
-import VideoDefault from "Video" /* 5455 */;
+// Module 5427 (Camera)
+import VideoDefault from "Video" /* 5423 */;
 import noop from "module_19" /* 19 */;
 
 class Camera {

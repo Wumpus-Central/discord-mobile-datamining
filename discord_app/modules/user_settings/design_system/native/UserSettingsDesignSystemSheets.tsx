@@ -1,18 +1,18 @@
-// === Module 17765: UserSettingsDesignSystemSheets ===
+// === Module 17843: UserSettingsDesignSystemSheets ===
 
-// Module 17765 (UserSettingsDesignSystemSheets)
+// Module 17843 (UserSettingsDesignSystemSheets)
 import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import Card from "Card" /* 6828 */;
-import TextInput from "TextInput" /* 6939 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
-import ActionSheet from "ActionSheet" /* 7677 */;
-import ActionSheetRow from "ActionSheetRow" /* 7679 */;
-import PromoSheet from "PromoSheet" /* 10646 */;
-import _modDef17766 from "module_17766" /* 17766 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import Card from "Card" /* 6801 */;
+import TextInput from "TextInput" /* 6912 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
+import ActionSheet from "ActionSheet" /* 7650 */;
+import ActionSheetRow from "ActionSheetRow" /* 7652 */;
+import PromoSheet from "PromoSheet" /* 10696 */;
+import _modDef17844 from "module_17844" /* 17844 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,13 +38,13 @@ function DemoActionSheet() {
   let tmp14Result = first;
   if (first) {
     const obj2 = { onPress: NOOP, label: tmp12 };
-    tmp14Result = metroImportDefault(tmp15(9137).ActionSheetHeaderPressableText, obj2);
+    tmp14Result = metroImportDefault(tmp15(9109).ActionSheetHeaderPressableText, obj2);
   }
   obj.leading = tmp14Result;
   let tmp14Result2 = tmp2;
   if (tmp2) {
     const obj3 = { onPress: NOOP };
-    tmp14Result2 = metroImportDefault(tmp15(7678).ActionSheetCloseButton, obj3);
+    tmp14Result2 = metroImportDefault(tmp15(7651).ActionSheetCloseButton, obj3);
   }
   const obj4 = { header: metroImportDefault(BottomSheetTitleHeader.BottomSheetTitleHeader, obj), children: null };
   obj.trailing = tmp14Result2;
@@ -99,7 +99,7 @@ function DemoPromoSheet() {
   const obj2 = { graphic: null, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: null };
   const obj3 = { type: "image", src: null, aspectRatio: "16/9" };
   const tmp = metroImportDefault(components_Button_Button.Button, obj);
-  obj3.src = { uri: _modDef17766 };
+  obj3.src = { uri: _modDef17844 };
   obj2.graphic = obj3;
   obj2.actions = tmp;
   return metroImportDefault(PromoSheet.PromoSheet, obj2);
@@ -108,7 +108,7 @@ const ScrollView = fn(17).ScrollView;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_9 = createStyles.createStyles({ container: { padding: 16, alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/design_system/native/UserSettingsDesignSystemSheets.tsx");

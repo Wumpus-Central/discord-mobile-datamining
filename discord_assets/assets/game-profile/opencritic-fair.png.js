@@ -1,6 +1,6 @@
-// === Module 9422: ? ===
+// === Module 9394: ? ===
 
-// Module 9422
+// Module 9394
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/game-profile/opencritic-fair.png.js");

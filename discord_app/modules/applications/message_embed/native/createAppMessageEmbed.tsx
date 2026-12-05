@@ -1,37 +1,37 @@
-// === Module 12751: createAppMessageEmbed ===
+// === Module 12803: createAppMessageEmbed ===
 
-// Module 12751 (createAppMessageEmbed)
+// Module 12803 (createAppMessageEmbed)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7637 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import ClipboardUtils from "ClipboardUtils" /* 7669 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7769 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8405 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12058 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12059 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12068 */;
-import ApplicationUtils from "ApplicationUtils" /* 12202 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12753 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12754 */;
-import getPlayInContext from "getPlayInContext" /* 12755 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12757 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 12758 */;
+import ChatInputUtils from "ChatInputUtils" /* 5772 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7610 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7740 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12110 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12111 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12120 */;
+import ApplicationUtils from "ApplicationUtils" /* 12254 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12805 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12806 */;
+import getPlayInContext from "getPlayInContext" /* 12807 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12809 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 12810 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7770 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7741 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 
 require = fn;
-const FetchState = fn(7770).FetchState;
+const FetchState = fn(7741).FetchState;
 const AppLauncherRouteName = fn(1504).AppLauncherRouteName;
-const CodedLinkExtendedType = fn(12752).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12804).CodedLinkExtendedType;
 let closure_10 = ["embedded_cover"];
 let c11 = 512;
 const size = fn(2);
@@ -42,9 +42,7 @@ export function getAppLinkGateResult(arg0) {
   ({ channel, theme } = arg0);
   const application = ApplicationStore.getApplication(appId);
   if (null == application) {
-    if (false === ApplicationStore.isFetchingApplication(appId)) {
-      const application1 = ApplicationActionCreators.fetchApplication(appId);
-    }
+    const application1 = ApplicationActionCreators.fetchApplication(appId, { opportunistic: true });
     return { state: "unavailable" };
   } else {
     const currentUser = UserStore.getCurrentUser();
@@ -63,32 +61,32 @@ export function getAppLinkGateResult(arg0) {
         const intl2 = util.intl;
         stringResult = intl2.string(util.t.NIZyKq);
       }
-      const obj3 = { state: "blocked", model: null };
-      const obj4 = {};
+      const obj2 = { state: "blocked", model: null };
+      const obj3 = {};
       const merged = Object.assign(intl);
-      obj4.displayType = CodedLinksTypes.AppMessageEmbedDisplayType.BLOCKED;
-      obj4.appId = "";
-      obj4.messageId = message.id;
-      obj4.title = null;
+      obj3.displayType = CodedLinksTypes.AppMessageEmbedDisplayType.BLOCKED;
+      obj3.appId = "";
+      obj3.messageId = message.id;
+      obj3.title = null;
       intl = util.intl;
       message = intl.string;
       messageResult = message(util.t.bZBN64);
-      obj4.header = messageResult;
-      obj4.info = stringResult;
-      obj4.tagline = null;
-      obj4.iconSrc = null;
-      obj4.staticBannerSrc = null;
-      obj4.bannerRatio = "bot";
-      obj4.actions = [];
-      obj4.embedUrl = null;
-      obj4.extendedType = CodedLinkExtendedType.APP_MESSAGE_EMBED;
-      obj4.gradientColors = [];
-      obj4.type = null;
-      obj4.headerText = null;
-      obj3.model = obj4;
+      obj3.header = messageResult;
+      obj3.info = stringResult;
+      obj3.tagline = null;
+      obj3.iconSrc = null;
+      obj3.staticBannerSrc = null;
+      obj3.bannerRatio = "bot";
+      obj3.actions = [];
+      obj3.embedUrl = null;
+      obj3.extendedType = CodedLinkExtendedType.APP_MESSAGE_EMBED;
+      obj3.gradientColors = [];
+      obj3.type = null;
+      obj3.headerText = null;
+      obj2.model = obj3;
     } else {
-      const obj5 = { state: "display", app: application };
-      return obj5;
+      const obj4 = { state: "display", app: application };
+      return obj4;
     }
   }
 }

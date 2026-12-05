@@ -1,10 +1,10 @@
-// === Module 9665: Task ===
+// === Module 9636: Task ===
 
-// Module 9665 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6086 */;
-import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9666 */;
-import v2_Video from "v2/Video" /* 9667 */;
-import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9668 */;
+// Module 9636 (Task)
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6059 */;
+import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9637 */;
+import v2_Video from "v2/Video" /* 9638 */;
+import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9639 */;
 import size from "module_2" /* 2 */;
 
 function _firstPartyTasksFromServer(tasks) {

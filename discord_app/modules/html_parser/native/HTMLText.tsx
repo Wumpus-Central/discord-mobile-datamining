@@ -1,9 +1,9 @@
-// === Module 9458: html_parser/HTMLText ===
+// === Module 9430: html_parser/HTMLText ===
 
-// Module 9458 (html_parser/HTMLText)
-import Text_Text from "Text/Text" /* 5736 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7946 */;
-import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9460 */;
+// Module 9430 (html_parser/HTMLText)
+import Text_Text from "Text/Text" /* 5707 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7915 */;
+import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -87,7 +87,7 @@ function RunGroup(arg0) {
   return tmp3;
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_4 = createStyles.createStyles({ italic: { fontStyle: "italic" }, underline: { textDecorationLine: "underline" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/html_parser/native/HTMLText.tsx");
@@ -96,23 +96,23 @@ export function HTMLText(onLinkPress) {
   const runs = onLinkPress.runs;
   let DEFAULT_TEXT_VARIANT = onLinkPress.textVariant;
   if (DEFAULT_TEXT_VARIANT === undefined) {
-    DEFAULT_TEXT_VARIANT = runs(9459).DEFAULT_TEXT_VARIANT;
+    DEFAULT_TEXT_VARIANT = runs(9431).DEFAULT_TEXT_VARIANT;
   }
   let DEFAULT_BOLD_TEXT_VARIANT = onLinkPress.boldTextVariant;
   if (DEFAULT_BOLD_TEXT_VARIANT === undefined) {
-    DEFAULT_BOLD_TEXT_VARIANT = runs(9459).DEFAULT_BOLD_TEXT_VARIANT;
+    DEFAULT_BOLD_TEXT_VARIANT = runs(9431).DEFAULT_BOLD_TEXT_VARIANT;
   }
   let DEFAULT_HEADING_VARIANTS = onLinkPress.headingVariants;
   if (DEFAULT_HEADING_VARIANTS === undefined) {
-    DEFAULT_HEADING_VARIANTS = runs(9459).DEFAULT_HEADING_VARIANTS;
+    DEFAULT_HEADING_VARIANTS = runs(9431).DEFAULT_HEADING_VARIANTS;
   }
   let native = onLinkPress.headingColor;
   if (native === undefined) {
-    native = runs(9459).DEFAULT_HEADING_COLORS.native;
+    native = runs(9431).DEFAULT_HEADING_COLORS.native;
   }
   let DEFAULT_LINK_COLOR = onLinkPress.linkColor;
   if (DEFAULT_LINK_COLOR === undefined) {
-    DEFAULT_LINK_COLOR = runs(9459).DEFAULT_LINK_COLOR;
+    DEFAULT_LINK_COLOR = runs(9431).DEFAULT_LINK_COLOR;
   }
   let flag = onLinkPress.linksAccessible;
   if (flag === undefined) {

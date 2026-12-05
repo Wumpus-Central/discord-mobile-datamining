@@ -1,11 +1,11 @@
-// === Module 17044: VideoQuestModalCloseButton ===
+// === Module 17122: VideoQuestModalCloseButton ===
 
-// Module 17044 (VideoQuestModalCloseButton)
+// Module 17122 (VideoQuestModalCloseButton)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Pressables from "Pressables" /* 6835 */;
-import XSmallIcon from "XSmallIcon" /* 6910 */;
+import Pressables from "Pressables" /* 6808 */;
+import XSmallIcon from "XSmallIcon" /* 6883 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

@@ -1,6 +1,6 @@
-// === Module 5062: Timers ===
+// === Module 5030: Timers ===
 
-// Module 5062 (Timers)
+// Module 5030 (Timers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 class Timeout {
@@ -233,7 +233,7 @@ prototype5["_flush"] = function _flush() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

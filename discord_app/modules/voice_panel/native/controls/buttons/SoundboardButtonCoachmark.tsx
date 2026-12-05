@@ -1,10 +1,10 @@
-// === Module 20218: SoundboardButtonCoachmark ===
+// === Module 19986: SoundboardButtonCoachmark ===
 
-// Module 20218 (SoundboardButtonCoachmark)
+// Module 19986 (SoundboardButtonCoachmark)
 import util from "util" /* 1113 */;
-import _modDef13340 from "module_13340" /* 13340 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18863 */;
-import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 20219 */;
+import _modDef13399 from "module_13399" /* 13399 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18631 */;
+import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 19987 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,9 +12,9 @@ function SoundboardButtonCoachmarkImage() {
   return <View style={closure_7().imageContainer}>{jsx(SpeakerSpotIllustration.SpeakerSpotIllustration, { width: 150, resizeMode: "contain" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/SoundboardButtonCoachmark.tsx");
@@ -46,7 +46,7 @@ export default function SoundboardButtonCoachmark(isVisible) {
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.DISMISS);
     };
-    obj.buttonIcon = _modDef13340;
+    obj.buttonIcon = _modDef13399;
     const intl3 = util.intl;
     obj.buttonLabel = intl3.string(util.t["6EJvHt"]);
     obj.onButtonPress = onButtonPress;

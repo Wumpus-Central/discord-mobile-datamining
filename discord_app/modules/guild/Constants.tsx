@@ -1,6 +1,6 @@
-// === Module 13480: Constants ===
+// === Module 13539: Constants ===
 
-// Module 13480 (Constants)
+// Module 13539 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild/Constants.tsx");

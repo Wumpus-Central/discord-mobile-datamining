@@ -1,24 +1,24 @@
-// === Module 14540: ForwardPreview ===
+// === Module 14604: ForwardPreview ===
 
-// Module 14540 (ForwardPreview)
+// Module 14604 (ForwardPreview)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1498 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import useThemeDefault from "useTheme" /* 6022 */;
-import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6167 */;
-import ImageIcon from "ImageIcon" /* 6781 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8650 */;
-import ClipView from "ClipView" /* 8794 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9406 */;
-import ChatItemDefault from "ChatItem" /* 9980 */;
-import AttachmentIcon2 from "AttachmentIcon" /* 9984 */;
-import ImagesIcon2 from "ImagesIcon" /* 13344 */;
-import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14541 */;
-import MosaicMediaType from "MosaicMediaType" /* 14542 */;
-import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14543 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import useThemeDefault from "useTheme" /* 5995 */;
+import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6140 */;
+import ImageIcon from "ImageIcon" /* 6754 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8621 */;
+import ClipView from "ClipView" /* 8765 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9378 */;
+import ChatItemDefault from "ChatItem" /* 9977 */;
+import AttachmentIcon2 from "AttachmentIcon" /* 9981 */;
+import ImagesIcon2 from "ImagesIcon" /* 13403 */;
+import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14605 */;
+import MosaicMediaType from "MosaicMediaType" /* 14606 */;
+import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14607 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
@@ -33,7 +33,7 @@ function MessagePreview(content) {
     TEXT_SUBTLE = tmp(575).colors.TEXT_SUBTLE;
   }
   const tmp3 = useThemeDefault();
-  const tmp4 = attachmentCount(5218).createNativeStyleProperties({ seeMoreLabelColor: TEXT_SUBTLE })(tmp3);
+  const tmp4 = attachmentCount(5186).createNativeStyleProperties({ seeMoreLabelColor: TEXT_SUBTLE })(tmp3);
   importDefault = tmp4;
   items = [tmp4.seeMoreLabelColor, attachmentCount];
   const callback = noop.useCallback((message) => {
@@ -51,7 +51,7 @@ function MessagePreview(content) {
     return obj;
   }, []);
   const obj2 = { pointerEvents: "none", horizontalOffset: 0, modifyRow: callback, message: null, rowGenerator: null };
-  let obj = attachmentCount(5218);
+  let obj = attachmentCount(5186);
   const obj3 = { messageSnapshots: [], content: content.contentMessage.content };
   obj2.message = message.merge(obj3);
   obj2.rowGenerator = memo;
@@ -61,7 +61,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let c7 = 56;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { forwardPreview: { flexDirection: "row", gap: nativeDefault.space.PX_12, alignItems: "center" }, quote: null, contentWrapper: null, attachmentPreview: null, attachmentPreviewVideo: null, videoThumbnail: null, playIcon: null, attachmentPreviewOverflow: null, overflowCount: null, attachmentRow: null, largeIcon: null };
 let size = { width: 4, height: "100%", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: 2 };
 obj2.quote = size;

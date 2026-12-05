@@ -1,12 +1,12 @@
-// === Module 20292: FriendInviteUtils ===
+// === Module 20060: FriendInviteUtils ===
 
-// Module 20292 (FriendInviteUtils)
+// Module 20060 (FriendInviteUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7954 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7923 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 
 require = fn;
 const size = fn(2);

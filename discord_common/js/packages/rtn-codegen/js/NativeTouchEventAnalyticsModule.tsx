@@ -1,6 +1,6 @@
-// === Module 16276: NativeTouchEventAnalyticsModule ===
+// === Module 16347: NativeTouchEventAnalyticsModule ===
 
-// Module 16276 (NativeTouchEventAnalyticsModule)
+// Module 16347 (NativeTouchEventAnalyticsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

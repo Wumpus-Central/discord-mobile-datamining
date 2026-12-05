@@ -1,9 +1,9 @@
-// === Module 10824: RetryIcon ===
+// === Module 10874: RetryIcon ===
 
-// Module 10824 (RetryIcon)
+// Module 10874 (RetryIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod10825 from "module_10825" /* 10825 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod10875 from "module_10875" /* 10875 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RetryIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10825, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10875, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

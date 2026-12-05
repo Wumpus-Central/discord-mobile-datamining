@@ -1,9 +1,9 @@
-// === Module 19435: ConjureClarificationCard ===
+// === Module 19203: ConjureClarificationCard ===
 
-// Module 19435 (ConjureClarificationCard)
+// Module 19203 (ConjureClarificationCard)
 import nativeDefault from "native" /* 575 */;
-import ConjureClarification from "ConjureClarification" /* 19266 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19437 */;
+import ConjureClarification from "ConjureClarification" /* 19034 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19205 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, optionHeader: null, footer: null, customField: null, actions: null, backAction: null, noImage: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.optionHeader = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

@@ -1,8 +1,8 @@
-// === Module 7855: conjureManagedCopyConnection ===
+// === Module 7824: conjureManagedCopyConnection ===
 
-// Module 7855 (conjureManagedCopyConnection)
+// Module 7824 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyConnection.tsx");

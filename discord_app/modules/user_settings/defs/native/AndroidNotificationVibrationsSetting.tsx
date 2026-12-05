@@ -1,14 +1,14 @@
-// === Module 17422: AndroidNotificationVibrationsSetting ===
+// === Module 17500: AndroidNotificationVibrationsSetting ===
 
-// Module 17422 (AndroidNotificationVibrationsSetting)
+// Module 17500 (AndroidNotificationVibrationsSetting)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef3302 from "module_3302" /* 3302 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17403 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17407 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17401 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11687 */;
+import _modDef3270 from "module_3270" /* 3270 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17481 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17485 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17479 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 ({ useAndroidNotificationVibrationsEnabled: c3, setAndroidNotificationVibrationsEnabled } = AndroidNotificationSettingsStore);
@@ -52,7 +52,7 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3302.KHzigZ);
+  return intl.string(_modDef3270.KHzigZ);
 };
 obj3.parent = MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN;
 obj3.usePredicate = function usePredicate() {

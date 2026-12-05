@@ -1,28 +1,28 @@
-// === Module 13118: SearchUtils ===
+// === Module 13177: SearchUtils ===
 
-// Module 13118 (SearchUtils)
+// Module 13177 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import useChannelName from "useChannelName" /* 5832 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 13116 */;
-import SearchTokens from "SearchTokens" /* 13119 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import useChannelName from "useChannelName" /* 5803 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 13175 */;
+import SearchTokens from "SearchTokens" /* 13178 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5879 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5850 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(9062).SearchTabs;
+const SearchTabs = fn(9034).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({ SearchPopoutModes: map1, IS_SEARCH_ANSWER_TOKEN: closure_14, IS_SEARCH_FILTER_TOKEN: closure_15, SearchModes: closure_16, ME, GuildFeatures: closure_17 } = Constants);
@@ -87,7 +87,7 @@ export function getSearchTabFetchId(searchContext, MESSAGES, searchResultsQuery)
   return "" + channelId + "-" + MESSAGES + "-" + searchResultsQuery;
 }
 export function getChannelActiveAgoTimestamp(arg0) {
-  const diffResult = _modDef2173().diff(_modDef2173(arg0), "s");
+  const diffResult = _modDef2174().diff(_modDef2174(arg0), "s");
   if (diffResult > c19) {
     const _Math5 = Math;
     const rounded = Math.round(diffResult / tmp3);
@@ -125,7 +125,7 @@ export function getChannelActiveAgoTimestamp(arg0) {
     const intl = util.intl;
     return intl.string(util.t["5Ldpkc"]);
   }
-  const obj = _modDef2173();
+  const obj = _modDef2174();
 }
 export function getIndexingErrorText(searchContext) {
   const type = searchContext.type;

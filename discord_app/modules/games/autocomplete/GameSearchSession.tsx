@@ -1,9 +1,9 @@
-// === Module 8990: GameSearchSession ===
+// === Module 8962: GameSearchSession ===
 
-// Module 8990 (GameSearchSession)
+// Module 8962 (GameSearchSession)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtils from "AnalyticsUtils" /* 1258 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6803 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6776 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsUtilsDefault = AnalyticsUtils;

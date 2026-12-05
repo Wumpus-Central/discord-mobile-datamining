@@ -1,24 +1,24 @@
-// === Module 14730: EmbeddedActivityInstanceEmbed ===
+// === Module 14794: EmbeddedActivityInstanceEmbed ===
 
-// Module 14730 (EmbeddedActivityInstanceEmbed)
+// Module 14794 (EmbeddedActivityInstanceEmbed)
 import util from "util" /* 1113 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7637 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12753 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12754 */;
-import getPlayInContext from "getPlayInContext" /* 12755 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12757 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 12914 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14714 */;
-import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14731 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7610 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12805 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12806 */;
+import getPlayInContext from "getPlayInContext" /* 12807 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12809 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 12973 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14778 */;
+import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14795 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const CodedLinkExtendedType = fn(12752).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12804).CodedLinkExtendedType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/EmbeddedActivityInstanceEmbed.tsx");
 

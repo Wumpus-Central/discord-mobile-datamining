@@ -1,6 +1,6 @@
-// === Module 6575: IosImageTypesManager ===
+// === Module 6548: IosImageTypesManager ===
 
-// Module 6575 (IosImageTypesManager)
+// Module 6548 (IosImageTypesManager)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1446 */;
 import _slicedToArray from "module_32" /* 32 */;

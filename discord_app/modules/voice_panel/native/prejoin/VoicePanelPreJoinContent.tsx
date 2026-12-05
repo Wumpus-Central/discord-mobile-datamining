@@ -1,40 +1,40 @@
-// === Module 20160: VoicePanelPreJoinContent ===
+// === Module 19928: VoicePanelPreJoinContent ===
 
-// Module 20160 (VoicePanelPreJoinContent)
+// Module 19928 (VoicePanelPreJoinContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5743 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6046 */;
-import NativeViewDefault from "NativeView" /* 6680 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6943 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7642 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7969 */;
-import FormComponents from "FormComponents" /* 9267 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
-import StreamActionCreators from "StreamActionCreators" /* 11818 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12866 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20150 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5714 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
+import NativeViewDefault from "NativeView" /* 6653 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6916 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7615 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7938 */;
+import FormComponents from "FormComponents" /* 9239 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
+import StreamActionCreators from "StreamActionCreators" /* 11870 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19918 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
-import GameConsoleStore from "GameConsoleStore" /* 5422 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15462 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import GameConsoleStore from "GameConsoleStore" /* 5390 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15531 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import SessionsStore from "SessionsStore" /* 5423 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import SessionsStore from "SessionsStore" /* 5391 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 
 require = fn;
 function StreamPreview(channelId) {
@@ -166,7 +166,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -184,12 +184,12 @@ function ActivityInfo(activity) {
               if (null != inputApplication) {
                 const obj6 = { channelId, applicationId: inputApplication.id, launchId: v3.launchId, inputApplication, analyticsLocations: num3 };
                 v3 = num3;
-                const obj7 = { value: v3(14118).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14182).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
-              const voiceChannel = _undefined2(6046).selectVoiceChannel(channelId);
-              const obj2 = _undefined2(6046);
+              const voiceChannel = _undefined2(6019).selectVoiceChannel(channelId);
+              const obj2 = _undefined2(6019);
             }
           } else {
             num3 = 1;
@@ -228,15 +228,15 @@ function ActivityInfo(activity) {
     const intl = tmp4(1113).intl;
     let obj7 = { n: arr2.length };
     obj6.children = intl.format(tmp4(1113).t["n/IJ6Y"], obj7);
-    const items6 = [closure_25(tmp4(5736).Text, obj6), ];
+    const items6 = [closure_25(tmp4(5707).Text, obj6), ];
     const obj8 = { activeOpacity: 0.7, onPress: callback, style: tmp.previewImageWrapper, accessible: false, children: null };
     const obj9 = { style: tmp.previewImage, children: null };
-    const tmp2Result = tmp2(6680);
+    const tmp2Result = tmp2(6653);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20148), obj10);
-    const items7 = [closure_25(tmp2(6680), obj9), ];
+    obj9.children = closure_25(tmp2(19916), obj10);
+    const items7 = [closure_25(tmp2(6653), obj9), ];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
-    const tmp2Result3 = tmp2(6680);
+    const tmp2Result3 = tmp2(6653);
     const obj12 = { text: null, size: "sm", iconPosition: "start", variant: "primary-overlay", icon: null, onPress: null };
     const intl2 = tmp4(1113).intl;
     const obj13 = { name: first.name };
@@ -250,15 +250,15 @@ function ActivityInfo(activity) {
     }
     tmp27[0] = iconURL;
     obj14.source = tmp27;
-    obj12.icon = closure_25(tmp4(5750).Button.Icon, obj14);
+    obj12.icon = closure_25(tmp4(5721).Button.Icon, obj14);
     obj12.onPress = callback;
-    obj11.children = closure_25(tmp4(5750).Button, obj12);
-    items7[1] = closure_25(tmp2(6680), obj11);
+    obj11.children = closure_25(tmp4(5721).Button, obj12);
+    items7[1] = closure_25(tmp2(6653), obj11);
     obj8.children = items7;
-    items6[1] = closure_26(tmp4(6835).PressableOpacity, obj8);
+    items6[1] = closure_26(tmp4(6808).PressableOpacity, obj8);
     obj5.children = items6;
     tmp21Result = closure_26(tmp2Result, obj5);
-    const tmp2Result4 = tmp2(6680);
+    const tmp2Result4 = tmp2(6653);
   }
   return tmp21Result;
 }
@@ -512,17 +512,17 @@ function renderItem(arg0, arg1, transitionState, transitionCleanUp) {
   return closure_1_25(PreJoinTransitioner, { transitionState, transitionCleanUp }, arg0);
 }
 const StyleSheet = fn(17).StyleSheet;
-const MODE_CHANGE_PHYSICS = fn(11496).MODE_CHANGE_PHYSICS;
-const EDGE_GUTTER = fn(11499).EDGE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(11548).MODE_CHANGE_PHYSICS;
+const EDGE_GUTTER = fn(11551).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(15466).VoiceChannelWarningSurfaces;
-const Features = fn(5430).Features;
+const constants4 = fn(15535).VoiceChannelWarningSurfaces;
+const Features = fn(5398).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
-const createStyles = fn(5218);
-let obj = { contentWrapper: { paddingTop: EDGE_GUTTER + fn(11502).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 }, channelInfoWrapper: { paddingHorizontal: 16 }, subheading: { textAlign: "center", paddingTop: 16, paddingBottom: 16 }, previewImageWrapper: null, previewImage: null, activityInfoWrapper: null, activityInfoHeader: null, joinButtonWrapper: null, optInChannelsContainer: null, blockedMemberWarning: null, consolePreJoinPadding: null };
-let obj3 = { paddingTop: EDGE_GUTTER + fn(11502).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 };
+const createStyles = fn(5186);
+let obj = { contentWrapper: { paddingTop: EDGE_GUTTER + fn(11554).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 }, channelInfoWrapper: { paddingHorizontal: 16 }, subheading: { textAlign: "center", paddingTop: 16, paddingBottom: 16 }, previewImageWrapper: null, previewImage: null, activityInfoWrapper: null, activityInfoHeader: null, joinButtonWrapper: null, optInChannelsContainer: null, blockedMemberWarning: null, consolePreJoinPadding: null };
+let obj3 = { paddingTop: EDGE_GUTTER + fn(11554).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 };
 obj.previewImageWrapper = { position: "relative", width: "100%", aspectRatio: 1.7777777777777777, borderRadius: nativeDefault.radii.lg, overflow: "hidden", justifyContent: "center", backgroundColor: nativeDefault.colors.BLACK };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -709,10 +709,10 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/prejoin/VoicePanelPreJoinContent.tsx");
 
 export default noop.memo(function VoicePanelPreJoinWrapper() {
-  const context = noop.useContext(guildId(11495));
+  const context = noop.useContext(guildId(11547));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18884)(channelId);
+  const tmp2 = guildId(18652)(channelId);
   dependencyMap = tmp2;
   items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
   let items1 = [tmp2, channelId, guildId];
@@ -752,6 +752,6 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       };
       return obj;
     }
-  }, items1, channelId(20163).areVoicePanelPreJoinContentPropsEqual);
-  return closure_25(channelId(5279).TransitionItem, { item: stateFromStores, renderItem });
+  }, items1, channelId(19931).areVoicePanelPreJoinContentPropsEqual);
+  return closure_25(channelId(5247).TransitionItem, { item: stateFromStores, renderItem });
 });

@@ -1,27 +1,27 @@
-// === Module 18194: useGuildPowerupsCoachmark ===
+// === Module 18276: useGuildPowerupsCoachmark ===
 
-// Module 18194 (useGuildPowerupsCoachmark)
+// Module 18276 (useGuildPowerupsCoachmark)
 import nativeDefault from "native" /* 575 */;
-import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13331 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13332 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13334 */;
-import _modDef18196 from "module_18196" /* 18196 */;
-import _modDef18197 from "module_18197" /* 18197 */;
+import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13390 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13391 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13393 */;
+import _modDef18278 from "module_18278" /* 18278 */;
+import _modDef18279 from "module_18279" /* 18279 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8485);
+const GuildPowerupsConstants = fn(8456);
 ({ GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET: closure_6, GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET: metroImportDefault, GuildPowerupType: closure_8 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_9, AnalyticsSections: closure_10 } = Constants);
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = { coachmarkImage: null, coachmarkCover: null, boostGemBackground: null };
   const size = { height: 120, width: 260 - 2 * nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.md };
@@ -163,7 +163,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj9.visible = true;
           obj9.renderImgComponent = function renderImgComponent() {
             if (powerups.length > 1) {
-              let str = _modDef18196;
+              let str = _modDef18278;
             } else {
               str = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(powerups[0], stateFromStores1, true);
               if (str == null) {
@@ -224,7 +224,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj12.renderImgComponent = function renderImgComponent() {
             guildPowerupBannerImage = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(found1, stateFromStores1, true);
             if (guildPowerupBannerImage == null) {
-              guildPowerupBannerImage = _modDef18197;
+              guildPowerupBannerImage = _modDef18279;
             }
             const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !stateFromStores1, style: null };
             items = [, ];

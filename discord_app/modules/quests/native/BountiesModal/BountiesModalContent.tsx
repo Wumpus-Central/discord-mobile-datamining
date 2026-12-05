@@ -1,23 +1,23 @@
-// === Module 16878: BountiesModalContent ===
+// === Module 16958: BountiesModalContent ===
 
-// Module 16878 (BountiesModalContent)
+// Module 16958 (BountiesModalContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import QuestContent from "QuestContent" /* 6083 */;
-import AdCreativeType from "AdCreativeType" /* 6085 */;
-import timingPresets from "timingPresets" /* 6665 */;
-import AnalyticsActions from "AnalyticsActions" /* 9694 */;
-import QuestDataUtils from "QuestDataUtils" /* 9699 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9705 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9832 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9859 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14390 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16821 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import QuestContent from "QuestContent" /* 6056 */;
+import AdCreativeType from "AdCreativeType" /* 6058 */;
+import timingPresets from "timingPresets" /* 6638 */;
+import AnalyticsActions from "AnalyticsActions" /* 9665 */;
+import QuestDataUtils from "QuestDataUtils" /* 9670 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9676 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9803 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9830 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 14454 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16901 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BountyStore from "BountyStore" /* 9689 */;
+import BountyStore from "BountyStore" /* 9660 */;
 
 require = fn;
 function BountiesModalContentInner(bounty) {
@@ -117,7 +117,7 @@ function BountiesModalContentInner(bounty) {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -188,7 +188,7 @@ function BountiesModalContentInner(bounty) {
                 do {
                   let _Math = Math;
                   let result = arr[num3] / tmp4;
-                  let rounded = Math.round(result * (closure_1_0(10297).EXPECTED_ORB_LOTTIE_ANIMATION_DURATION_MS - 100));
+                  let rounded = Math.round(result * (closure_1_0(10347).EXPECTED_ORB_LOTTIE_ANIMATION_DURATION_MS - 100));
                   let obj2 = { time: num4, type: "continuous", duration: rounded, intensity: num + tmp5 * (num3 / 5), sharpness: 0.5 };
                   let arr4 = items.push(obj2);
                   sum = num4 + rounded;
@@ -198,13 +198,13 @@ function BountiesModalContentInner(bounty) {
                 items.push({ time: sum + 100, type: "transient", intensity: 1, sharpness: 0.95 });
                 arr = Array.from({ length: 6 }, (arg0, arg1) => 6 - arg1);
                 const obj3 = { time: sum + 100, type: "transient", intensity: 1, sharpness: 0.95 };
-                closure_1_0(5649).triggerPattern(items);
-                const tmp7Result = closure_1_0(5649);
+                closure_1_0(5620).triggerPattern(items);
+                const tmp7Result = closure_1_0(5620);
               })();
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp39) {
         if (tmp4 === c3) {
@@ -412,9 +412,9 @@ function BountiesModalContentWithAppStore(arg0) {
   return closure_17(height(sharedValue[42]).BountyVideoEndAppStoreProvider, obj2);
 }
 const View = fn(17).View;
-const QuestConstants = fn(6078);
+const QuestConstants = fn(6051);
 ({ BOUNTY_ORB_AMOUNT: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
-const BountiesModalConstants = fn(16825);
+const BountiesModalConstants = fn(16905);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_10, getBountyVideoEndPeekTargetScale: closure_11 } = BountiesModalConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, ComponentActions: map1 } = Constants);
@@ -423,7 +423,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 let c18 = 0.5625;
 const initialProgress = { timestampSec: 0, maxTimestampSec: 0, duration: 0 };
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_20 = createStyles.createStyles(() => {
   const obj = { videoWrapper: { position: "absolute" }, closeButton: { position: "absolute" }, bottomContainer: { position: "absolute", bottom: nativeDefault.space.PX_24, justifyContent: "flex-end" }, bottomContainerFullWidth: null, bottomContainerNotFullWidth: null };
   const rect = { left: nativeDefault.space.PX_16, right: nativeDefault.space.PX_16 };

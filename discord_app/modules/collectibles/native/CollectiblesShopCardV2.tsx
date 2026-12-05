@@ -1,16 +1,16 @@
-// === Module 9486: CollectiblesShopCardV2 ===
+// === Module 9458: CollectiblesShopCardV2 ===
 
-// Module 9486 (CollectiblesShopCardV2)
+// Module 9458 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import v1 from "v1" /* 1271 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5925 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8684 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8702 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8655 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8673 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
 
 require = fn;
 function CollectiblesShopCardInternalV2(product) {
@@ -38,7 +38,7 @@ function CollectiblesShopCardInternalV2(product) {
   handleToggle = undefined;
   closure_9 = undefined;
   ({ disableBundleStaticBackground, muteBundleStaticBackground } = product);
-  const tmp = closure_12();
+  const tmp = closure_11();
   const defaultVariantIndex = require("useDefaultVariantIndex").useDefaultVariantIndex(product);
   const obj = require("useDefaultVariantIndex");
   selectedProduct = require("CollectiblesProductUtils").getSelectedProduct(product, defaultVariantIndex);
@@ -253,34 +253,28 @@ function CollectiblesShopCardV2Inner(product) {
   let result = require("CollectiblesUtils").isPremiumCollectiblesProduct(selectedProduct);
   const obj9 = require("CollectiblesUtils");
   let result1 = require("CollectiblesUtils").isFreeCollectiblesProduct(selectedProduct);
-  let tmp13 = result;
+  let tmp11 = result;
   if (result) {
-    tmp13 = !canUseCollectiblesResult;
+    tmp11 = !canUseCollectiblesResult;
   }
-  if (tmp13) {
-    tmp13 = !result1;
+  if (tmp11) {
+    tmp11 = !result1;
   }
-  closure_6 = tmp13;
+  closure_6 = tmp11;
   if (!result1) {
     if (result) {
       result = canUseCollectiblesResult;
     }
     result1 = result;
   }
-  const items1 = [result1, isPartiallyOwnedBundle, isPurchased, tmp13];
+  const items1 = [result1, isPartiallyOwnedBundle, isPurchased, tmp11];
   if (product.skuId !== result1.FRACTIONAL_PREMIUM_1_DAY) {
-    let tmp19 = null;
-    if (tmpResult.isFractionalNitroPricingSku(product.skuId)) {
-      tmp19 = closure_9(tmp(tmp2[39]).FractionalNitroPricingExposure, { location: "product_card" });
-    }
-    const items2 = [tmp19, ];
     const obj11 = { product, onPress: null, collectibleProductState: null, unpublishedAt: null, solidBackground: null, preferVCPrice: null, isDisabled: null, cardWidth: null, cardStyle: null, hideWishlistButton: null, hidePrice: null, disableBundleStaticBackground: null, muteBundleStaticBackground: null };
     if (onPress == null) {
       onPress = callback;
     }
-    const obj12 = { children: null };
     obj11.onPress = onPress;
-    obj11.collectibleProductState = tmp14;
+    obj11.collectibleProductState = tmp12;
     obj11.unpublishedAt = unpublishedAt;
     obj11.solidBackground = solidBackground;
     obj11.preferVCPrice = preferVCPrice;
@@ -291,26 +285,23 @@ function CollectiblesShopCardV2Inner(product) {
     obj11.hidePrice = hidePrice;
     obj11.disableBundleStaticBackground = disableBundleStaticBackground;
     obj11.muteBundleStaticBackground = muteBundleStaticBackground;
-    items2[1] = closure_9(CollectiblesShopCardInternalV2, obj11);
-    obj12.children = items2;
-    let tmp16Result = closure_10(closure_11, obj12);
-    tmpResult = tmp(tmp2[39]);
+    let tmp14Result = closure_9(CollectiblesShopCardInternalV2, obj11);
   } else {
-    tmp16Result = null;
+    tmp14Result = null;
   }
-  return tmp16Result;
+  return tmp14Result;
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, View: closure_4 } = get_ActivityIndicator);
 const CollectiblesShopConstants = fn(1073);
 ({ EXTERNAL_PRODUCT_SKU_IDS: metroImportDefault, ShopCtaEnum: closure_8 } = CollectiblesShopConstants);
 const jsxProd = fn(21);
-({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
+({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let num = 170;
 if (PixelRatio.getFontScale() >= 1.78) {
   num = 302;
 }
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { card: null, topRowOverlay: null, badge: null, badgePill: null, badgeOverrideText: null, badgePillDarkMode: null, badgePillLightMode: null, wishlistButton: null };
 let size = { position: "relative", height: num, width: 150, display: "flex", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj.card = size;
@@ -323,7 +314,7 @@ obj.badgePillDarkMode = { backgroundColor: nativeDefault.colors.WHITE };
 let obj4 = { backgroundColor: nativeDefault.colors.WHITE };
 obj.badgePillLightMode = { backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND };
 obj.wishlistButton = { marginLeft: "auto", flexShrink: 0 };
-let closure_12 = createStyles.createStyles(obj);
+let closure_11 = createStyles.createStyles(obj);
 let obj5 = { backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopCardV2.tsx");

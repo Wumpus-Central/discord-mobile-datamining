@@ -1,11 +1,11 @@
-// === Module 13093: GuildDirectoryAddAlert ===
+// === Module 13152: GuildDirectoryAddAlert ===
 
-// Module 13093 (GuildDirectoryAddAlert)
+// Module 13152 (GuildDirectoryAddAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import common_AlertDefault from "common/Alert" /* 5768 */;
-import GuildIcon from "GuildIcon" /* 6677 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import common_AlertDefault from "common/Alert" /* 5739 */;
+import GuildIcon from "GuildIcon" /* 6650 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { guildIcon: { marginBottom: 16, borderRadius: nativeDefault.radii.sm }, title: { marginBottom: 8, textAlign: "center" }, description: { textAlign: "center" }, container: { alignItems: "center", justifyContent: "center" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

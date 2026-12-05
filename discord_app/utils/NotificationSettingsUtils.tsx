@@ -1,19 +1,19 @@
-// === Module 7585: NotificationSettingsUtils ===
+// === Module 7558: NotificationSettingsUtils ===
 
-// Module 7585 (NotificationSettingsUtils)
+// Module 7558 (NotificationSettingsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7586 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import MessageStore from "MessageStore" /* 6140 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7559 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import MessageStore from "MessageStore" /* 6113 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserNotificationSettings } = Constants);
-const constants2 = fn(5163).NotificationSettingsUpdateType;
-const UnreadSetting = fn(6073).UnreadSetting;
+const constants2 = fn(5131).NotificationSettingsUpdateType;
+const UnreadSetting = fn(6046).UnreadSetting;
 const UserSettingsConstants = fn(1081);
 ({ ChannelNotificationSettingsFlags: closure_11, GuildNotificationSettingsFlags: closure_12 } = UserSettingsConstants);
 const NotificationLabels = { ForumThreadsCreatedOn: "enabled forum thread created notifs", ForumThreadsCreatedOff: "disabled forum thread created notifs", SuppressEveryoneOn: "enabled suppress everyone", SuppressEveryoneOff: "disabled suppress everyone", SuppressRolesOn: "enabled suppress roles", SuppressRolesOff: "disabled suppress roles", HighlightsOn: "enabled highlights", HighlightsOff: "disabled highlights", MobilePushOn: "enabled mobile push notifications", MobilePushOff: "disabled mobile push notifications", UnreadsAll: "unreads set to all messages", UnreadsMentions: "unreads set to mentions", UnreadsDefault: "unreads set to the default", NotificationsAll: "notifications set to all messages", NotificationsMentions: "notifications set to mentions", NotificationsNothing: "notifications set to nothing", NotificationsDefault: "notifications set to the default", OptedIn: "opted in to entity", OptedOut: "opted out from entity", Favorited: "favorited", UnFavorited: "unfavorited", Muted: "muted", Unmuted: "unmuted", MutedScheduledEvents: "muted scheduled events", UnmutedScheduledEvents: "unmuted scheduled events", OverrideDeleted: "channel override deleted" };
@@ -60,12 +60,12 @@ export const NotificationLabel = {
     }
     return UnreadsDefault;
   },
-  notifications(ONLY_MENTIONS) {
-    if (ONLY_MENTIONS === UserNotificationSettings.ALL_MESSAGES) {
+  notifications(arg0) {
+    if (arg0 === UserNotificationSettings.ALL_MESSAGES) {
       let NotificationsDefault = obj.NotificationsAll;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.ONLY_MENTIONS) {
+    } else if (arg0 === UserNotificationSettings.ONLY_MENTIONS) {
       NotificationsDefault = obj.NotificationsMentions;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.NO_MESSAGES) {
+    } else if (arg0 === UserNotificationSettings.NO_MESSAGES) {
       NotificationsDefault = obj.NotificationsNothing;
     } else {
       NotificationsDefault = obj.NotificationsDefault;

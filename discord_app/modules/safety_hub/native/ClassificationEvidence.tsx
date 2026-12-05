@@ -1,17 +1,17 @@
-// === Module 12376: ClassificationEvidence ===
+// === Module 12428: ClassificationEvidence ===
 
-// Module 12376 (ClassificationEvidence)
+// Module 12428 (ClassificationEvidence)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ClassificationMessageEvidenceDefault from "ClassificationMessageEvidence" /* 12377 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ClassificationMessageEvidenceDefault from "ClassificationMessageEvidence" /* 12429 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { cardShadow: null, flaggedContent: null, sectionContainer: null };
 const native = fn(1188);
 obj2.cardShadow = native.generateBoxShadowStyle(fn(1188).FOUR_DP_ELEVATION_SHADOW_PARAMS);

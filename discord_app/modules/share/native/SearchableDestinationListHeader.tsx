@@ -1,18 +1,18 @@
-// === Module 9039: SearchableDestinationListHeader ===
+// === Module 9011: SearchableDestinationListHeader ===
 
-// Module 9039 (SearchableDestinationListHeader)
+// Module 9011 (SearchableDestinationListHeader)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Link from "Link" /* 1506 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import NavigatorHeader from "NavigatorHeader" /* 6854 */;
-import _mod6861 from "module_6861" /* 6861 */;
-import HeaderShared from "HeaderShared" /* 9040 */;
+import NavigatorHeader from "NavigatorHeader" /* 6827 */;
+import _mod6834 from "module_6834" /* 6834 */;
+import HeaderShared from "HeaderShared" /* 9012 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 const obj2 = { headerLeftContainer: { paddingLeft: nativeDefault.space.PX_16 }, headerRightContainer: null, header: null };
 let obj3 = { paddingLeft: nativeDefault.space.PX_16 };
 obj2.headerRightContainer = { paddingRight: nativeDefault.space.PX_16 };
@@ -67,7 +67,7 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight = num + nativeDefault.space.PX_8;
   }
   obj3.headerStatusBarHeight = headerStatusBarHeight;
-  return jsx(_mod6861.Header, {
+  return jsx(_mod6834.Header, {
     headerStyle: tmp.header,
     title,
     headerTitle(children) {

@@ -1,7 +1,7 @@
-// === Module 19246: useFramePoolBorrow ===
+// === Module 19014: useFramePoolBorrow ===
 
-// Module 19246 (useFramePoolBorrow)
-import FramePoolManagerDefault from "FramePoolManager" /* 16234 */;
+// Module 19014 (useFramePoolBorrow)
+import FramePoolManagerDefault from "FramePoolManager" /* 16305 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

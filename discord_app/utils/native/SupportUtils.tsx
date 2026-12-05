@@ -1,10 +1,10 @@
-// === Module 17465: SupportUtils ===
+// === Module 17543: SupportUtils ===
 
-// Module 17465 (SupportUtils)
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import LinkingDefault from "Linking" /* 5922 */;
+// Module 17543 (SupportUtils)
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import LinkingDefault from "Linking" /* 5895 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 
 const require = fn;
 let closure_6 = async function _emailSupport() {
@@ -18,7 +18,7 @@ let closure_6 = async function _emailSupport() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -64,7 +64,7 @@ let closure_6 = async function _emailSupport() {
       } else {
         openURL(value);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp11) {
       c3 = tmp;

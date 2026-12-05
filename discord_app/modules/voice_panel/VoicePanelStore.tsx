@@ -1,6 +1,6 @@
-// === Module 7971: VoicePanelStore ===
+// === Module 7940: VoicePanelStore ===
 
-// Module 7971 (VoicePanelStore)
+// Module 7940 (VoicePanelStore)
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 

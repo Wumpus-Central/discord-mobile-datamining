@@ -1,12 +1,12 @@
-// === Module 7620: FormIcon ===
+// === Module 7593: FormIcon ===
 
-// Module 7620 (FormIcon)
+// Module 7593 (FormIcon)
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_3 = createStyles.createStyles({ icon: { opacity: 0.6 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/Form/native/FormIcon.tsx");

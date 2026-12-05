@@ -1,12 +1,12 @@
-// === Module 10752: NavigationHistoryStore ===
+// === Module 10802: NavigationHistoryStore ===
 
-// Module 10752 (NavigationHistoryStore)
+// Module 10802 (NavigationHistoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import useChatLayout from "useChatLayout" /* 5397 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import useChatLayout from "useChatLayout" /* 5365 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 require = fn;
 function getIdFromHistoryItem(str) {

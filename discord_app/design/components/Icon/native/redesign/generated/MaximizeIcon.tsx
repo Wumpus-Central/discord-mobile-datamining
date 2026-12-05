@@ -1,9 +1,9 @@
-// === Module 19440: MaximizeIcon ===
+// === Module 19208: MaximizeIcon ===
 
-// Module 19440 (MaximizeIcon)
+// Module 19208 (MaximizeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod12769 from "module_12769" /* 12769 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod12821 from "module_12821" /* 12821 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MaximizeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12769, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12821, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

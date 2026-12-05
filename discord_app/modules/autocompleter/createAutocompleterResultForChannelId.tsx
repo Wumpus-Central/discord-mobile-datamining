@@ -1,13 +1,13 @@
-// === Module 8994: createAutocompleterResultForChannelId ===
+// === Module 8966: createAutocompleterResultForChannelId ===
 
-// Module 8994 (createAutocompleterResultForChannelId)
-import useChannelName from "useChannelName" /* 5832 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+// Module 8966 (createAutocompleterResultForChannelId)
+import useChannelName from "useChannelName" /* 5803 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-fn(6601).AutocompleterResultTypes;
+fn(6574).AutocompleterResultTypes;
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/autocompleter/createAutocompleterResultForChannelId.tsx");

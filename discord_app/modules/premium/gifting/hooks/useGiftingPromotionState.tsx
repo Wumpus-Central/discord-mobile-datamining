@@ -1,10 +1,10 @@
-// === Module 13784: useGiftingPromotionState ===
+// === Module 13847: useGiftingPromotionState ===
 
-// Module 13784 (useGiftingPromotionState)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+// Module 13847 (useGiftingPromotionState)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
-import PromotionsStore from "PromotionsStore" /* 9587 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
+import PromotionsStore from "PromotionsStore" /* 9558 */;
 
 const require = fn;
 const size = fn(2);

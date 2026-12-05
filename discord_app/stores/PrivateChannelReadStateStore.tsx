@@ -1,14 +1,14 @@
-// === Module 15486: PrivateChannelReadStateStore ===
+// === Module 15555: PrivateChannelReadStateStore ===
 
-// Module 15486 (PrivateChannelReadStateStore)
+// Module 15555 (PrivateChannelReadStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FunctionUtils from "FunctionUtils" /* 2165 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import ReadStateStore from "ReadStateStore" /* 5411 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5408 */;
+import FunctionUtils from "FunctionUtils" /* 2166 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5376 */;
 import size from "module_2" /* 2 */;
 
 function rebuildUnreads() {

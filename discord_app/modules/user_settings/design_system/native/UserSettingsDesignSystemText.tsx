@@ -1,13 +1,13 @@
-// === Module 17711: UserSettingsDesignSystemText ===
+// === Module 17789: UserSettingsDesignSystemText ===
 
-// Module 17711 (UserSettingsDesignSystemText)
+// Module 17789 (UserSettingsDesignSystemText)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import TextVariants from "TextVariants" /* 5737 */;
-import TableRow from "TableRow" /* 6826 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
+import useToken from "useToken" /* 5698 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import TextVariants from "TextVariants" /* 5708 */;
+import TableRow from "TableRow" /* 6799 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

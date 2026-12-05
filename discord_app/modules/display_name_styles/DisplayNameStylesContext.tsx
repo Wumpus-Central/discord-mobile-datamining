@@ -1,6 +1,6 @@
-// === Module 6521: DisplayNameStylesContext ===
+// === Module 6494: DisplayNameStylesContext ===
 
-// Module 6521 (DisplayNameStylesContext)
+// Module 6494 (DisplayNameStylesContext)
 import _mod19 from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

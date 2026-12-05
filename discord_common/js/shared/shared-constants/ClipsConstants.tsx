@@ -1,6 +1,6 @@
-// === Module 14774: shared/ClipsConstants ===
+// === Module 14838: shared/ClipsConstants ===
 
-// Module 14774 (shared/ClipsConstants)
+// Module 14838 (shared/ClipsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ClipsConstants.tsx");

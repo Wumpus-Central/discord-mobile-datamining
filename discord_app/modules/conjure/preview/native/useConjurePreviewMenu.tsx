@@ -1,13 +1,13 @@
-// === Module 19220: useConjurePreviewMenu ===
+// === Module 18988: useConjurePreviewMenu ===
 
-// Module 19220 (useConjurePreviewMenu)
+// Module 18988 (useConjurePreviewMenu)
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import ToastUtils from "ToastUtils" /* 5924 */;
-import conjureExternalConnections from "conjureExternalConnections" /* 19197 */;
-import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19222 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ToastUtils from "ToastUtils" /* 5897 */;
+import conjureExternalConnections from "conjureExternalConnections" /* 18965 */;
+import conjureProjectMenuItems from "conjureProjectMenuItems" /* 18990 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7843 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7812 */;
 
 require = fn;
 const size = fn(2);
@@ -40,7 +40,7 @@ export default function useConjurePreviewMenu(projectId) {
           connect(found);
         } else {
           const intl = util.intl;
-          ToastUtils.presentError(intl.string(_modDef4370["jCQ/1B"]));
+          ToastUtils.presentError(intl.string(_modDef4338["jCQ/1B"]));
         }
       }
     } else {

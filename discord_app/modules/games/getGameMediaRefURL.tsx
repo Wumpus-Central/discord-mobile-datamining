@@ -1,9 +1,9 @@
-// === Module 2156: getGameMediaRefURL ===
+// === Module 2157: getGameMediaRefURL ===
 
-// Module 2156 (getGameMediaRefURL)
+// Module 2157 (getGameMediaRefURL)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import StringUtils from "StringUtils" /* 2157 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2161 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2162 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/getGameMediaRefURL.tsx");

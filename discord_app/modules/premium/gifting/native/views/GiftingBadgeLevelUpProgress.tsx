@@ -1,20 +1,20 @@
-// === Module 13756: GiftingBadgeLevelUpProgress ===
+// === Module 13818: GiftingBadgeLevelUpProgress ===
 
-// Module 13756 (GiftingBadgeLevelUpProgress)
+// Module 13818 (GiftingBadgeLevelUpProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3000 from "module_3000" /* 3000 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10343 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10344 */;
+import _modDef2970 from "module_2970" /* 2970 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10393 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10394 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(8858).getSingleRequirementThreshold;
+let closure_4 = fn(8829).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { gap: nativeDefault.space.PX_4, width: "100%" }, barRow: null, progressBarTrack: null, progressBarFill: null, labels: null };
 let obj3 = { gap: nativeDefault.space.PX_4, width: "100%" };
 obj2.barRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -68,7 +68,7 @@ export default function GiftingBadgeLevelUpProgress(style) {
   const obj9 = { style: tmp.labels, children: null };
   const obj10 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const intl = util.intl;
-  obj10.children = intl.format(_modDef3000.iIpfQe, { count: progress, threshold: tmp6 });
+  obj10.children = intl.format(_modDef2970.iIpfQe, { count: progress, threshold: tmp6 });
   obj9.children = hasOwnProperty(Text_Text.Text, obj10);
   items3[1] = hasOwnProperty(View, obj9);
   obj2.children = items3;

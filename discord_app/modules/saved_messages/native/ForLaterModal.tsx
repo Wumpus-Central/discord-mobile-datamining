@@ -1,14 +1,14 @@
-// === Module 11423: ForLaterModal ===
+// === Module 11473: ForLaterModal ===
 
-// Module 11423 (ForLaterModal)
+// Module 11473 (ForLaterModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import native from "native" /* 5279 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5390 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import HeaderShared from "HeaderShared" /* 9040 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
-import ForLaterScreenDefault from "ForLaterScreen" /* 11424 */;
+import native from "native" /* 5247 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5358 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import HeaderShared from "HeaderShared" /* 9012 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
+import ForLaterScreenDefault from "ForLaterScreen" /* 11474 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,7 +46,7 @@ function ForLaterModalContent(type) {
   tmp4Result = require("PlatformUtils");
   obj3.headerLeft = require("NavigatorHeader").getHeaderCloseButton(ModalActionCreatorsDefault.pop);
   ({ headerLeftContainer: obj2.headerLeftContainerStyle, headerRightContainer: obj2.headerRightContainerStyle, header: obj2.headerStyle } = tmp);
-  items = [closure_4(require("module_6861").Header, obj3), ];
+  items = [closure_4(require("module_6834").Header, obj3), ];
   const obj4 = { type, onClose: null };
   const tmp4Result2 = require("NavigatorHeader");
   obj4.onClose = ModalActionCreatorsDefault.pop;
@@ -57,7 +57,7 @@ function ForLaterModalContent(type) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { flex: 1 }, modal: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, height: "100%" }, header: { backgroundColor: "transparent" }, headerLeftContainer: null, headerRightContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, height: "100%" };
 obj2.headerLeftContainer = { paddingLeft: nativeDefault.space.PX_16 };

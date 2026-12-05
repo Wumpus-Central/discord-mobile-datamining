@@ -1,8 +1,8 @@
-// === Module 9918: useCanSpeakInChannel ===
+// === Module 9889: useCanSpeakInChannel ===
 
-// Module 9918 (useCanSpeakInChannel)
+// Module 9889 (useCanSpeakInChannel)
 import initialize from "initialize" /* 504 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5825 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const useAudienceRequestToSpeakStateDefault = useAudienceRequestToSpeakState;

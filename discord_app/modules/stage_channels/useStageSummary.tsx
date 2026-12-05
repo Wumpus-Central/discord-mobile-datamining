@@ -1,9 +1,9 @@
-// === Module 14217: useStageSummary ===
+// === Module 14281: useStageSummary ===
 
-// Module 14217 (useStageSummary)
+// Module 14281 (useStageSummary)
 import util from "util" /* 1113 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6056 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6062 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6029 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6035 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/useStageSummary.tsx");

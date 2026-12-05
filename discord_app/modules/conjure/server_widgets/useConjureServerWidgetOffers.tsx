@@ -1,16 +1,16 @@
-// === Module 15642: useConjureServerWidgetOffers ===
+// === Module 15712: useConjureServerWidgetOffers ===
 
-// Module 15642 (useConjureServerWidgetOffers)
+// Module 15712 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7821 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 15643 */;
-import useAddableWidgets from "useAddableWidgets" /* 15645 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7790 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 15713 */;
+import useAddableWidgets from "useAddableWidgets" /* 15715 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10695 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10745 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15641 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15711 */;
 
 const require = globalThis.__r;
 
@@ -32,7 +32,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -175,7 +175,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
             closure_2 = dependencyMap[Symbol.iterator]();
             if (closure_2 === undefined) {
               c12 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             } else {
               c9 = 1;
               closure_136_3 = tmp33;
@@ -353,7 +353,7 @@ export default function useConjureServerWidgetOffers() {
   const stateFromStores5 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items7, () => GuildStore.getGuilds());
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp10Result];
   return noop.useMemo(() => {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(7821).ApplicationWidget);
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(7790).ApplicationWidget);
     const map = new Map();
     const iter = stateFromStores2[Symbol.iterator]();
     const nextResult = iter.next();
@@ -364,7 +364,7 @@ export default function useConjureServerWidgetOffers() {
       let arr2 = stateFromStores4[application_id];
       let found1;
       if (arr2 != null) {
-        found1 = arr2.find((status) => status.status === stateFromStores2(15644).ApplicationWidgetConfigStatus.PUBLISHED);
+        found1 = arr2.find((status) => status.status === stateFromStores2(15714).ApplicationWidgetConfigStatus.PUBLISHED);
       }
       let tmp6 = found1;
       let result = null != guild_id;

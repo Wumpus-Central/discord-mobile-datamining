@@ -1,6 +1,6 @@
-// === Module 6416: ? ===
+// === Module 6389: ? ===
 
-// Module 6416
+// Module 6389
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/spellbound.png.js");

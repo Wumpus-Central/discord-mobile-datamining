@@ -1,27 +1,27 @@
-// === Module 19893: PlayableGameHeader ===
+// === Module 19661: PlayableGameHeader ===
 
-// Module 19893 (PlayableGameHeader)
+// Module 19661 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import timing_timing from "timing/timing" /* 5762 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import timing_timing from "timing/timing" /* 5733 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const orbAmount = fn(6078).PLAYABLE_REWARD_ORB_QUANTITY;
+const orbAmount = fn(6051).PLAYABLE_REWARD_ORB_QUANTITY;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let c10 = 1.25;
-const TextVariantsFlat = fn(5737).TextVariantsFlat;
+const TextVariantsFlat = fn(5708).TextVariantsFlat;
 const lineHeight = TextVariantsFlat.find((name) => "body-sm/medium" === name.name).lineHeight;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_13 = { damping: 20, stiffness: 240, mass: 1 };
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { header: { height: 56, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_8 }, info: null, titleGroup: null, productNameLayer: null, textShadow: null, subtitle: null };
 let obj3 = { height: 56, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingHorizontal: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, paddingTop: nativeDefault.space.PX_8 };
 obj2.info = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, flex: 1, minWidth: 0 };
@@ -194,7 +194,7 @@ export default function PlayableGameHeader(playable) {
   obj12.importantForAccessibility = str3;
   const obj13 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, maxFontSizeMultiplier, style: tmp.textShadow, children: null };
   const intl = tmp5(tmp3[15]).intl;
-  obj13.children = intl.string(require("module_4818")["08Kgg0"]);
+  obj13.children = intl.string(require("module_4786")["08Kgg0"]);
   obj12.children = closure_8(require("Text/Text").Text, obj13);
   items13[1] = closure_8(require("module_1658").View, obj12);
   obj9.children = items13;
@@ -209,7 +209,7 @@ export default function PlayableGameHeader(playable) {
   ({ textShadow: arr16[0], subtitle: arr16[1] } = tmp);
   obj15.style = items15;
   const intl2 = tmp5(tmp3[15]).intl;
-  obj15.children = intl2.formatToPlainString(require("module_4818").Hshnic, { orbAmount });
+  obj15.children = intl2.formatToPlainString(require("module_4786").Hshnic, { orbAmount });
   obj14.children = closure_8(require("Text/Text").Text, obj15);
   items14[1] = closure_8(require("module_1658").View, obj14);
   obj8.children = items14;

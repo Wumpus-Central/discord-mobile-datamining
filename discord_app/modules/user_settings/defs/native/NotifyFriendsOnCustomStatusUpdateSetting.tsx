@@ -1,23 +1,23 @@
-// === Module 17918: NotifyFriendsOnCustomStatusUpdateSetting ===
+// === Module 18001: NotifyFriendsOnCustomStatusUpdateSetting ===
 
-// Module 17918 (NotifyFriendsOnCustomStatusUpdateSetting)
+// Module 18001 (NotifyFriendsOnCustomStatusUpdateSetting)
 import util from "util" /* 1113 */;
-import _modDef3140 from "module_3140" /* 3140 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import SettingsConstants from "SettingsConstants" /* 8445 */;
-import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 17919 */;
-import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 17920 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import _modDef3110 from "module_3110" /* 3110 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import SettingsConstants from "SettingsConstants" /* 8416 */;
+import NotifyFriendsOnCustomStatusUpdateUtils from "NotifyFriendsOnCustomStatusUpdateUtils" /* 18002 */;
+import NotifyFriendsOnCustomStatusUpdateExperiment from "NotifyFriendsOnCustomStatusUpdateExperiment" /* 18003 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3140.AOUyrx);
+    return intl.string(_modDef3110.AOUyrx);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3140.bZ094C);
+    return intl.string(_modDef3110.bZ094C);
   },
   parent: SettingsConstants.MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.NotifyFriendsOnCustomStatusUpdate.useSetting,

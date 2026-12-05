@@ -1,9 +1,9 @@
-// === Module 20668: StickerPlusIcon ===
+// === Module 20430: StickerPlusIcon ===
 
-// Module 20668 (StickerPlusIcon)
+// Module 20430 (StickerPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod20669 from "module_20669" /* 20669 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod20431 from "module_20431" /* 20431 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StickerPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod20669, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod20431, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,78 +1,84 @@
-// === Module 2184: SubscriptionRecord ===
+// === Module 2185: SubscriptionRecord ===
 
-// Module 2184 (SubscriptionRecord)
+// Module 2185 (SubscriptionRecord)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import PremiumSubscription from "PremiumSubscription" /* 2189 */;
+import PremiumSubscription from "PremiumSubscription" /* 2191 */;
 import Record from "Record" /* 1409 */;
-import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2185 */;
-import InvoiceRecord from "InvoiceRecord" /* 2186 */;
+import SubscriptionActiveDiscountRecord from "SubscriptionActiveDiscountRecord" /* 2186 */;
+import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2187 */;
+import InvoiceRecord from "InvoiceRecord" /* 2188 */;
 
 require = fn;
 function createSubscriptionItemFromServer(id) {
   return { id: id.id, planId: id.plan_id, quantity: id.quantity };
 }
 const Constants = fn(1071);
-({ PaymentGateways: hasOwnProperty, SubscriptionStatusTypes: closure_6, SubscriptionStatusTypesSets: metroImportDefault, SubscriptionTypes: closure_8 } = Constants);
-const BillingConstants = fn(2188);
-({ SubscriptionPauseReason: closure_9, SubscriptionPauseReasonSets: closure_10 } = BillingConstants);
+({ PaymentGateways: closure_6, SubscriptionStatusTypes: metroImportDefault, SubscriptionStatusTypesSets: closure_8, SubscriptionTypes: closure_9 } = Constants);
+const BillingConstants = fn(2190);
+({ SubscriptionPauseReason: closure_10, SubscriptionPauseReasonSets: closure_11 } = BillingConstants);
 const PremiumConstants = fn(1391);
-({ PREMIUM_PLANS: closure_11, SubscriptionPlanInfo: closure_12, SubscriptionPlans: map1 } = PremiumConstants);
+({ PREMIUM_PLANS: closure_12, SubscriptionPlanInfo: map1, SubscriptionPlans: closure_14 } = PremiumConstants);
 let SubscriptionRecord;
 class SubscriptionRecord extends tmp2 {
   constructor(arg0) {
-    tmp7 = new SubscriptionRecord(tmp6, tmp5, tmp4, tmp3, tmp2, tmp);
-    ({ id: tmp7.id, type: tmp7.type, items: tmp7.items, createdAt: tmp7.createdAt, canceledAt: tmp7.canceledAt, currentPeriodStart: tmp7.currentPeriodStart, currentPeriodEnd: tmp7.currentPeriodEnd, status: tmp7.status, paymentSourceId: tmp7.paymentSourceId, paymentGateway: tmp7.paymentGateway, paymentGatewayPlanId: tmp7.paymentGatewayPlanId, paymentGatewaySubscriptionId: tmp7.paymentGatewaySubscriptionId, trialId: tmp7.trialId, trialEndsAt: tmp7.trialEndsAt, renewalMutations: tmp7.renewalMutations, currency: tmp7.currency, pauseEndsAt: tmp7.pauseEndsAt, pauseReason: tmp7.pauseReason, metadata: tmp7.metadata, latestInvoice: tmp7.latestInvoice, useStorekitResubscribe: tmp7.useStorekitResubscribe, price: tmp7.price, userId: tmp7.userId, streakStartedAt: tmp7.streakStartedAt, eligiblePaymentGateways: tmp7.eligiblePaymentGateways, priceChange: tmp7.priceChange, giftSubscription: tmp7.giftSubscription } = global);
-    renewalMutations = tmp7.renewalMutations;
+    tmp6 = new SubscriptionRecord(tmp5, tmp4, tmp3, tmp2, tmp);
+    ({ id: tmp6.id, type: tmp6.type, items: tmp6.items, createdAt: tmp6.createdAt, canceledAt: tmp6.canceledAt, currentPeriodStart: tmp6.currentPeriodStart, currentPeriodEnd: tmp6.currentPeriodEnd, status: tmp6.status, paymentSourceId: tmp6.paymentSourceId, paymentGateway: tmp6.paymentGateway, paymentGatewayPlanId: tmp6.paymentGatewayPlanId, paymentGatewaySubscriptionId: tmp6.paymentGatewaySubscriptionId, trialId: tmp6.trialId, trialEndsAt: tmp6.trialEndsAt, renewalMutations: tmp6.renewalMutations, currency: tmp6.currency, pauseEndsAt: tmp6.pauseEndsAt, pauseReason: tmp6.pauseReason, metadata: tmp6.metadata, activeDiscount } = global);
+    if (activeDiscount == null) {
+      activeDiscount = null;
+    }
+    tmp6.activeDiscount = activeDiscount;
+    ({ latestInvoice: tmp6.latestInvoice, useStorekitResubscribe: tmp6.useStorekitResubscribe, price: tmp6.price, userId: tmp6.userId, streakStartedAt: tmp6.streakStartedAt, eligiblePaymentGateways: tmp6.eligiblePaymentGateways, priceChange: tmp6.priceChange, giftSubscription: tmp6.giftSubscription } = global);
+    renewalMutations = tmp6.renewalMutations;
     planId = global.items[0].planId;
     closure_0 = planId;
     planId = null;
     if (global.type === SubscriptionTypes.PREMIUM) {
-      tmp11 = SubscriptionPlanInfo;
+      tmp10 = SubscriptionPlanInfo;
       ({ interval, intervalCount } = SubscriptionPlanInfo[global.items[0].planId]);
-      tmp12 = closure_0;
-      tmp13 = closure_2;
-      obj = closure_0(closure_2[6]);
+      tmp11 = closure_0;
+      tmp12 = closure_2;
+      obj = closure_0(closure_2[7]);
       basePlanIdForSubscriptionItems = obj.getBasePlanIdForSubscriptionItems(global.items, interval, intervalCount);
       closure_0 = basePlanIdForSubscriptionItems;
-      tmp9 = null;
-      tmp10 = basePlanIdForSubscriptionItems;
+      tmp8 = null;
+      tmp9 = basePlanIdForSubscriptionItems;
       if (null != renewalMutations) {
-        tmp12Result = tmp12(tmp13[6]);
-        basePlanIdForSubscriptionItems1 = tmp12Result.getBasePlanIdForSubscriptionItems(renewalMutations.items, interval, intervalCount);
+        tmp11Result = tmp11(tmp12[7]);
+        basePlanIdForSubscriptionItems1 = tmp11Result.getBasePlanIdForSubscriptionItems(renewalMutations.items, interval, intervalCount);
         planId = basePlanIdForSubscriptionItems1;
-        tmp9 = basePlanIdForSubscriptionItems1;
-        tmp10 = basePlanIdForSubscriptionItems;
+        tmp8 = basePlanIdForSubscriptionItems1;
+        tmp9 = basePlanIdForSubscriptionItems;
       }
     } else {
-      tmp8 = null != renewalMutations;
-      if (tmp8) {
+      tmp7 = null != renewalMutations;
+      if (tmp7) {
         num = 0;
-        tmp8 = renewalMutations.items.length > 0;
+        tmp7 = renewalMutations.items.length > 0;
       }
-      tmp9 = null;
-      tmp10 = planId;
-      if (tmp8) {
+      tmp8 = null;
+      tmp9 = planId;
+      if (tmp7) {
         planId2 = renewalMutations.items[0].planId;
         planId = planId2;
-        tmp9 = planId2;
-        tmp10 = planId;
+        tmp8 = planId2;
+        tmp9 = planId;
       }
     }
-    tmp7.planId = tmp10;
+    tmp6.planId = tmp9;
     items = global.items;
-    tmp7.additionalPlans = items.filter((planId) => planId.planId !== basePlanIdForSubscriptionItems);
-    tmp16 = null != renewalMutations && null != tmp9;
-    if (tmp16) {
-      renewalMutations.planId = tmp9;
+    tmp6.additionalPlans = items.filter((planId) => planId.planId !== basePlanIdForSubscriptionItems);
+    tmp15 = null != renewalMutations && null != tmp8;
+    if (tmp15) {
+      renewalMutations.planId = tmp8;
       items1 = renewalMutations.items;
       renewalMutations.additionalPlans = items1.filter((planId) => planId.planId !== planId2);
     }
-    return tmp7;
+    return tmp6;
   }
 }
 const prototype = SubscriptionRecord.prototype;
 SubscriptionRecord["createFromServer"] = function createFromServer(id) {
-  const obj = { id: id.id, type: id.type, createdAt: new Date(id.created_at), canceledAt: null, currentPeriodStart: null, currentPeriodEnd: null, status: null, paymentSourceId: null, paymentGateway: null, paymentGatewayPlanId: null, paymentGatewaySubscriptionId: null, trialId: null, trialEndsAt: null, items: null, renewalMutations: null, streakStartedAt: null, currency: null, pauseEndsAt: null, pauseReason: null, metadata: null, useStorekitResubscribe: null, price: null, userId: null };
+  const obj = { id: id.id, type: id.type, createdAt: new Date(id.created_at), canceledAt: null, currentPeriodStart: null, currentPeriodEnd: null, status: null, paymentSourceId: null, paymentGateway: null, paymentGatewayPlanId: null, paymentGatewaySubscriptionId: null, trialId: null, trialEndsAt: null, items: null, renewalMutations: null, streakStartedAt: null, currency: null, pauseEndsAt: null, pauseReason: null, metadata: null, activeDiscount: null, useStorekitResubscribe: null, price: null, userId: null };
   let date1 = null;
   if (null != id.canceled_at) {
     const _Date = Date;
@@ -114,7 +120,13 @@ SubscriptionRecord["createFromServer"] = function createFromServer(id) {
     date6 = new Date(id.pause_ends_at);
   }
   obj.pauseEndsAt = date6;
-  ({ pause_reason: obj.pauseReason, metadata: obj.metadata, use_storekit_resubscribe: obj.useStorekitResubscribe, price: obj.price, user_id: obj.userId } = id);
+  ({ pause_reason: obj.pauseReason, metadata: obj.metadata } = id);
+  let fromServer = null;
+  if (null != id.active_discount) {
+    fromServer = SubscriptionActiveDiscountRecord.createFromServer(id.active_discount);
+  }
+  obj.activeDiscount = fromServer;
+  ({ use_storekit_resubscribe: obj.useStorekitResubscribe, price: obj.price, user_id: obj.userId } = id);
   if (null != id.latest_invoice) {
     const obj3 = { latestInvoice: InvoiceRecord.createInvoiceFromServer(id.latest_invoice) };
     let obj4 = obj3;
@@ -127,13 +139,13 @@ SubscriptionRecord["createFromServer"] = function createFromServer(id) {
     prop = null;
   }
   obj.eligiblePaymentGateways = prop;
-  let fromServer = null;
+  let fromServer1 = null;
   if (null != id.price_change) {
-    fromServer = GooglePlayPriceChangeRecord.createFromServer(id.price_change);
+    fromServer1 = GooglePlayPriceChangeRecord.createFromServer(id.price_change);
   }
-  obj.priceChange = fromServer;
+  obj.priceChange = fromServer1;
   const gift_subscription = id.gift_subscription;
-  let tmp24 = gift_subscription;
+  let tmp26 = gift_subscription;
   if (null != gift_subscription) {
     const obj9 = { id: null, status: null, recipientUserId: null, acceptanceExpiresAt: null, initialGiftCode: null, initialEntitlementId: null };
     ({ id: obj5.id, status: obj5.status, recipient_user_id: obj5.recipientUserId } = gift_subscription);
@@ -141,9 +153,9 @@ SubscriptionRecord["createFromServer"] = function createFromServer(id) {
     const date7 = new Date(gift_subscription.acceptance_expires_at);
     obj9.acceptanceExpiresAt = date7;
     ({ initial_gift_code: obj5.initialGiftCode, initial_entitlement_id: obj5.initialEntitlementId } = gift_subscription);
-    tmp24 = obj9;
+    tmp26 = obj9;
   }
-  obj.giftSubscription = tmp24;
+  obj.giftSubscription = tmp26;
   return new SubscriptionRecord(obj);
 };
 prototype["getCurrentSubscriptionPlanIdForGroup"] = function getCurrentSubscriptionPlanIdForGroup(items) {
@@ -187,13 +199,13 @@ Object.defineProperty(prototype, "planIdForCurrencies", {
 });
 Object.defineProperty(prototype, "planIdFromItems", {
   get: function planIdFromItems() {
-    return this.getCurrentSubscriptionPlanIdForGroup(Object.values(state));
+    return this.getCurrentSubscriptionPlanIdForGroup(Object.values(gesture));
   },
   set: undefined
 });
 Object.defineProperty(prototype, "premiumPlanIdFromItems", {
   get: function premiumPlanIdFromItems() {
-    items = [...closure_1_11];
+    items = [...closure_1_12];
     return this.getCurrentSubscriptionPlanIdForGroup(items);
   },
   set: undefined
@@ -273,7 +285,7 @@ Object.defineProperty(prototype, "isBoostOnly", {
     items = this.items;
     return items.every((planId) => {
       items = [, ];
-      ({ PREMIUM_MONTH_GUILD: arr[0], PREMIUM_YEAR_GUILD: arr[1] } = closure_1_13);
+      ({ PREMIUM_MONTH_GUILD: arr[0], PREMIUM_YEAR_GUILD: arr[1] } = closure_1_14);
       return items.includes(planId.planId);
     });
   },

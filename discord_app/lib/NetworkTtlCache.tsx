@@ -1,6 +1,6 @@
-// === Module 15454: NetworkTtlCache ===
+// === Module 15523: NetworkTtlCache ===
 
-// Module 15454 (NetworkTtlCache)
+// Module 15523 (NetworkTtlCache)
 import size from "module_2" /* 2 */;
 
 const React = { IDLE: "idle", LOADING: "loading", SUCCESS: "success", ERROR: "error" };

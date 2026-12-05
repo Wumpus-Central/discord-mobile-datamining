@@ -1,12 +1,12 @@
-// === Module 20706: GuildSettingsModalIntegrationCommandPermissions ===
+// === Module 20468: GuildSettingsModalIntegrationCommandPermissions ===
 
-// Module 20706 (GuildSettingsModalIntegrationCommandPermissions)
-import NavigatorHeader from "NavigatorHeader" /* 6854 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20710 */;
+// Module 20468 (GuildSettingsModalIntegrationCommandPermissions)
+import NavigatorHeader from "NavigatorHeader" /* 6827 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20472 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20707 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20469 */;
 
 require = fn;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
@@ -63,7 +63,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -87,7 +87,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
               const _Object = Object;
               c4 = 2;
               c5 = 1;
-              const obj5 = { value: tmp34(20710).saveApplicationPermissions(id, guildId, Object.values(editedApplication)), done: false };
+              const obj5 = { value: tmp34(20472).saveApplicationPermissions(id, guildId, Object.values(editedApplication)), done: false };
               return obj5;
             }
           }
@@ -95,7 +95,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
           if (1 === getEditedApplication) {
             dependencyMap = 0;
             closure_128_0 = tmp34;
-            const tmp21 = new tmp3(5890)(closure_128_0);
+            const tmp21 = new tmp3(5861)(closure_128_0);
             closure_129_6(tmp21);
           } else if (arg0 === 1) {
             c5 = 3;
@@ -106,9 +106,9 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            tmp34(20710).resetPermissions();
+            tmp34(20472).resetPermissions();
             dependencyMap = 0;
-            const obj = tmp34(20710);
+            const obj = tmp34(20472);
           }
           getEditedApplication = closure_129_5(false);
         }

@@ -1,9 +1,9 @@
-// === Module 8906: media_playback/Video ===
+// === Module 8877: media_playback/Video ===
 
-// Module 8906 (media_playback/Video)
-import MediaPlaybackExperiment from "MediaPlaybackExperiment" /* 8907 */;
-import NativeVideo from "NativeVideo" /* 8909 */;
-import _mod8911 from "module_8911" /* 8911 */;
+// Module 8877 (media_playback/Video)
+import MediaPlaybackExperiment from "MediaPlaybackExperiment" /* 8878 */;
+import NativeVideo from "NativeVideo" /* 8880 */;
+import _mod8882 from "module_8882" /* 8882 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export default noop.memo(function Video(ref) {
     const obj3 = {};
     const merged2 = Object.assign(merged);
     obj3.ref = ref;
-    return jsx(_mod8911.default, {});
+    return jsx(_mod8882.default, {});
   }
   obj = MediaPlaybackExperiment;
 });

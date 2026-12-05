@@ -1,19 +1,19 @@
-// === Module 19730: CompassSpotIllustration ===
+// === Module 19498: CompassSpotIllustration ===
 
-// Module 19730 (CompassSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6926 */;
-import _modDef19731 from "module_19731" /* 19731 */;
-import _modDef19732 from "module_19732" /* 19732 */;
-import _modDef19733 from "module_19733" /* 19733 */;
+// Module 19498 (CompassSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6899 */;
+import _modDef19499 from "module_19499" /* 19499 */;
+import _modDef19500 from "module_19500" /* 19500 */;
+import _modDef19501 from "module_19501" /* 19501 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19731 }, 3: null };
-let obj2 = { uri: _modDef19731 };
-obj[2] = { uri: _modDef19732 };
-const obj3 = { uri: _modDef19732 };
-obj[3] = { uri: _modDef19733 };
+let obj = { 1: null, 2: { uri: _modDef19499 }, 3: null };
+let obj2 = { uri: _modDef19499 };
+obj[2] = { uri: _modDef19500 };
+const obj3 = { uri: _modDef19500 };
+obj[3] = { uri: _modDef19501 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CompassSpotIllustration.native.tsx");
 

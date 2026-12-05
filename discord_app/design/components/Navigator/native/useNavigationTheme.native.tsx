@@ -1,8 +1,8 @@
-// === Module 7381: useNavigationTheme ===
+// === Module 7354: useNavigationTheme ===
 
-// Module 7381 (useNavigationTheme)
+// Module 7354 (useNavigationTheme)
 import Link from "Link" /* 1506 */;
-import shared from "shared" /* 5225 */;
+import shared from "shared" /* 5193 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

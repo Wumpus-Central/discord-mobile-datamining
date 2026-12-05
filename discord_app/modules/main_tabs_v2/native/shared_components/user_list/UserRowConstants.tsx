@@ -1,6 +1,6 @@
-// === Module 8979: UserRowConstants ===
+// === Module 8951: UserRowConstants ===
 
-// Module 8979 (UserRowConstants)
+// Module 8951 (UserRowConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/UserRowConstants.tsx");

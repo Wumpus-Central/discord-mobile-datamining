@@ -1,23 +1,23 @@
-// === Module 13385: GuildPowerupsPerkCard ===
+// === Module 13444: GuildPowerupsPerkCard ===
 
-// Module 13385 (GuildPowerupsPerkCard)
+// Module 13444 (GuildPowerupsPerkCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5225 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import useThemeDefault from "useTheme" /* 6022 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13334 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13335 */;
-import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13382 */;
+import shared from "shared" /* 5193 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import useThemeDefault from "useTheme" /* 5995 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13393 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13394 */;
+import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13441 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { marginHorizontal: nativeDefault.space.PX_16 }, card: { padding: 0, overflow: "hidden" }, contentContainer: null, imageContainer: null, gradient: null, headerContainer: null, badge: null };
 let obj3 = { marginHorizontal: nativeDefault.space.PX_16 };
 obj2.contentContainer = { gap: nativeDefault.space.PX_16, padding: nativeDefault.space.PX_16 };

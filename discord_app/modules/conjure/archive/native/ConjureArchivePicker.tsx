@@ -1,11 +1,11 @@
-// === Module 19231: ConjureArchivePicker ===
+// === Module 18999: ConjureArchivePicker ===
 
-// Module 19231 (ConjureArchivePicker)
+// Module 18999 (ConjureArchivePicker)
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import FilePickerUtils from "FilePickerUtils" /* 10841 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19123 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19154 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import FilePickerUtils from "FilePickerUtils" /* 10891 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18891 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18922 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -51,7 +51,7 @@ let closure_8 = async function _sendConjureArchiveImport(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -89,7 +89,7 @@ let closure_8 = async function _sendConjureArchiveImport(arg0) {
         items = [closure_131_2];
         closure_132_5(closure_131_0, closure_131_1, items);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp14) {
       c6 = tmp;
@@ -97,7 +97,7 @@ let closure_8 = async function _sendConjureArchiveImport(arg0) {
     }
   }
 };
-const ConjureConnectionStore = fn(7830);
+const ConjureConnectionStore = fn(7799);
 ({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 let closure_6 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
 const size = fn(2);
@@ -120,7 +120,7 @@ export function describeConjureArchiveRejection(bytes) {
     const obj2 = { size: null };
     const tmpResult = ConjureAttachmentTypes;
     obj2.size = tmpResult.formatConjureAttachmentLimit(ConjureAttachmentTypes.conjureAttachmentLimit(bytes.contentType));
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4370.ThxcOX, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4338.ThxcOX, obj2);
     const tmpResult2 = ConjureAttachmentTypes;
   }
   return formatToPlainStringResult;

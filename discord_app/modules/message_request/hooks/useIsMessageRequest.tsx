@@ -1,8 +1,8 @@
-// === Module 11538: useIsMessageRequest ===
+// === Module 11590: useIsMessageRequest ===
 
-// Module 11538 (useIsMessageRequest)
-import MessageRequestStore from "MessageRequestStore" /* 5409 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5410 */;
+// Module 11590 (useIsMessageRequest)
+import MessageRequestStore from "MessageRequestStore" /* 5377 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
 
 const require = globalThis.__r;
 

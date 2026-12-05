@@ -1,7 +1,7 @@
-// === Module 5172: RoleSubscriptionEmojiUtils ===
+// === Module 5140: RoleSubscriptionEmojiUtils ===
 
-// Module 5172 (RoleSubscriptionEmojiUtils)
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5173 */;
+// Module 5140 (RoleSubscriptionEmojiUtils)
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5141 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/RoleSubscriptionEmojiUtils.tsx");

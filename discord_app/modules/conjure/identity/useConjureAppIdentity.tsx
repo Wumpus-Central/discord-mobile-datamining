@@ -1,7 +1,7 @@
-// === Module 19110: useConjureAppIdentity ===
+// === Module 18878: useConjureAppIdentity ===
 
-// Module 19110 (useConjureAppIdentity)
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+// Module 18878 (useConjureAppIdentity)
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 
 const require = globalThis.__r;
 

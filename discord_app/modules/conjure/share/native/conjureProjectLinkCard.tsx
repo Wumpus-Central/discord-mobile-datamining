@@ -1,15 +1,15 @@
-// === Module 11721: conjureProjectLinkCard ===
+// === Module 11773: conjureProjectLinkCard ===
 
-// Module 11721 (conjureProjectLinkCard)
-import useMessageAuthor from "useMessageAuthor" /* 6518 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9682 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11722 */;
+// Module 11773 (conjureProjectLinkCard)
+import useMessageAuthor from "useMessageAuthor" /* 6491 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9653 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11774 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11720 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11772 */;
 
 require = fn;
 function readConjureProjectLinkCard(applicationId, ticket, memo2) {
@@ -75,7 +75,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   return null;
 }
 let closure_2 = ["application"];
-const canRemixProject = fn(5402).canRemixProject;
+const canRemixProject = fn(5370).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
 

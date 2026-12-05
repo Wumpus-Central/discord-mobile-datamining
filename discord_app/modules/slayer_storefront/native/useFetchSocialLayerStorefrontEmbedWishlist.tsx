@@ -1,19 +1,19 @@
-// === Module 11718: useFetchSocialLayerStorefrontEmbedWishlist ===
+// === Module 11770: useFetchSocialLayerStorefrontEmbedWishlist ===
 
-// Module 11718 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8755 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8756 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8758 */;
+// Module 11770 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8726 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8727 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
-import WishlistStore from "WishlistStore" /* 8749 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
+import WishlistStore from "WishlistStore" /* 8720 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "nl-SR", updatedAt: "nl", storedUpdatedAt: false, fetching: null, error: null };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: "onFinishTransitioning", updatedAt: "M10 10h2v1H8v-2h1v-1h1v2ZM13 10h-1v-1h1v1Z", storedUpdatedAt: null, fetching: "secondary", error: null };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 

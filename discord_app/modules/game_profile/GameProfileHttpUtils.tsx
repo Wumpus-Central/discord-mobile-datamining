@@ -1,15 +1,15 @@
-// === Module 9482: GameProfileHttpUtils ===
+// === Module 9454: GameProfileHttpUtils ===
 
-// Module 9482 (GameProfileHttpUtils)
+// Module 9454 (GameProfileHttpUtils)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StoreUtils from "StoreUtils" /* 5964 */;
+import StoreUtils from "StoreUtils" /* 5937 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8330 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
-import GameProfileStore from "GameProfileStore" /* 9361 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 8301 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import GameProfileStore from "GameProfileStore" /* 9333 */;
 
 require = fn;
 let closure_9 = async function _getShopCollection() {
@@ -54,7 +54,7 @@ let closure_10 = async function _fetchSimilarGames(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -102,7 +102,7 @@ let closure_10 = async function _fetchSimilarGames(arg0) {
         const obj7 = { type: "GAME_PROFILE_GET_SIMILAR_GAMES_SUCCESS", gameId: closure_130_0, games: closure_130_1 };
         closure_131_1(closure_131_2[6]).dispatch(obj7);
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp18) {
       c5 = tmp;
@@ -163,7 +163,7 @@ let closure_12 = async function _getGameAnnouncements() {
   })();
 };
 const Endpoints = fn(1071).Endpoints;
-let closure_8 = fn(9483).SIMILAR_GAMES_BLOCKED_GAME_IDS;
+let closure_8 = fn(9455).SIMILAR_GAMES_BLOCKED_GAME_IDS;
 const initialize = fn(504);
 let obj2 = {
   getQueryId(arg0, arg1) {
@@ -203,7 +203,7 @@ let closure_11 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -243,7 +243,7 @@ let closure_11 = asyncGeneratorStep(async (arg0) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp7) {
       c1 = tmp;
       throw tmp7;

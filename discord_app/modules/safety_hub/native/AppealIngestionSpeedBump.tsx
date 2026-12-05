@@ -1,22 +1,22 @@
-// === Module 12373: AppealIngestionSpeedBump ===
+// === Module 12425: AppealIngestionSpeedBump ===
 
-// Module 12373 (AppealIngestionSpeedBump)
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12375 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12380 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12381 */;
+// Module 12425 (AppealIngestionSpeedBump)
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12427 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12432 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12433 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8037 */;
+import SafetyHubStore from "SafetyHubStore" /* 8006 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8011);
+const SafetyHubConstants = fn(7980);
 ({ SafetyHubAnalyticsActions: hasOwnProperty, SafetyHubLinks: closure_6 } = SafetyHubConstants);
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_10 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch", paddingHorizontal: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionSpeedBump.tsx");
@@ -104,7 +104,7 @@ export default function AppealIngestionSpeedBump(arg0) {
     const obj9 = { variant: "body-xs/normal", children: null };
     const intl6 = tmp2(1113).intl;
     obj9.children = intl6.format(tmp2(1113).t.WMUgCX, {});
-    isDsaEligible = closure_8(tmp2(5736).Text, obj9);
+    isDsaEligible = closure_8(tmp2(5707).Text, obj9);
   }
   const obj10 = { children: null };
   items2[5] = isDsaEligible;

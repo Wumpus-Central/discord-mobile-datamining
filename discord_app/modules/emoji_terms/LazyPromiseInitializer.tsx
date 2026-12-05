@@ -1,6 +1,6 @@
-// === Module 6097: LazyPromiseInitializer ===
+// === Module 6070: LazyPromiseInitializer ===
 
-// Module 6097 (LazyPromiseInitializer)
+// Module 6070 (LazyPromiseInitializer)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_terms/LazyPromiseInitializer.tsx");

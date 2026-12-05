@@ -1,25 +1,25 @@
-// === Module 8414: PollsUtils ===
+// === Module 8385: PollsUtils ===
 
-// Module 8414 (PollsUtils)
+// Module 8385 (PollsUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import v1 from "v1" /* 1271 */;
-import utils_StringUtils from "utils/StringUtils" /* 2158 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import useMessageAuthor from "useMessageAuthor" /* 6518 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8419 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8415 */;
-import MessageStore from "MessageStore" /* 6140 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import utils_StringUtils from "utils/StringUtils" /* 2159 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import useMessageAuthor from "useMessageAuthor" /* 6491 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8390 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8386 */;
+import MessageStore from "MessageStore" /* 6113 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 
 const require = globalThis.__r;
 
 require = fn;
 function getSampleOfVoterUsernamesForAnswer(message, id) {
   const channelId = message.getChannelId();
-  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(8417).ReactionTypes.VOTE);
+  const reactions = MessageReactionsStore.getReactions(channelId, message.id, { id, name: "", animated: false }, closure_9, channel(8388).ReactionTypes.VOTE);
   channel = ChannelStore.getChannel(channelId);
   let guildId = null;
   if (null != channel) {
@@ -94,7 +94,7 @@ function formatVoterTooltipText(arr, arg1) {
     return intl.formatToPlainString(util.t.yVX6kE, obj);
   }
 }
-const PollsConstants = fn(8418);
+const PollsConstants = fn(8389);
 ({ POLL_RESULT_MESSAGE_POLL_TITLE_MAX_VISIBLE_CHARS: closure_8, VOTES_TOOLTIP_MAX_USERS: closure_9 } = PollsConstants);
 const Constants = fn(1071);
 ({ ChannelTypesSets: closure_10, Permissions: closure_11 } = Constants);

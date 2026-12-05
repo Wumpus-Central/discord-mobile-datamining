@@ -1,14 +1,14 @@
-// === Module 8005: AgeVerificationActionCreators ===
+// === Module 7974: AgeVerificationActionCreators ===
 
-// Module 8005 (AgeVerificationActionCreators)
+// Module 7974 (AgeVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import useAlertStore from "useAlertStore" /* 5658 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import LinkingDefault from "Linking" /* 5922 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7981 */;
-import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8205 */;
-import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8206 */;
-import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8207 */;
+import useAlertStore from "useAlertStore" /* 5629 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import LinkingDefault from "Linking" /* 5895 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7950 */;
+import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8174 */;
+import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8175 */;
+import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8176 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -40,13 +40,13 @@ function openIncodeAgeVerificationModal(arg0) {
   if (flag) {
     (async () => {
       closure_0 = tmp3;
-      await tmp3(6560).requestPermission(constants.CAMERA, { showAuthorizationError: true });
+      await tmp3(6533).requestPermission(constants.CAMERA, { showAuthorizationError: true });
       if (1 === tmp7) {
         dependencyMap = 0;
-        tmp3(7981).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
+        tmp3(7950).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
         closure_129_0();
         c4 = 3;
-        tmp3(7981);
+        tmp3(7950);
       } else if (2 === tmp7) {
         if (arg0 === 1) {
           c4 = 3;
@@ -59,7 +59,7 @@ function openIncodeAgeVerificationModal(arg0) {
           const v3 = 3;
           c4 = 1;
           return {
-            value: tmp3(5783).pushLazy(v3(async () => {
+            value: tmp3(5754).pushLazy(v3(async () => {
                   await tmp2(paths[10])(paths[9], paths.paths);
                   closure_128_0 = value.default;
                   return () => closure_3_15(closure_1_0, { webviewUrl, onClose, onComplete });
@@ -175,11 +175,11 @@ function showManualReviewFallbackModal(AUTOMATED_UNDERAGE_APPEALS, arg1) {
     const obj = require("useAlertStore");
   }
 }
-const AgeVerificationConstants = fn(5871);
+const AgeVerificationConstants = fn(5842);
 ({ AGE_VERIFICATION_MODAL_KEY: hasOwnProperty, AGE_VERIFICATION_GET_STARTED_MODAL_KEY: closure_6, AGE_VERIFICATION_QUEST_UNSUPPORTED_ALERT_KEY: metroImportDefault, MANUAL_REVIEW_DECIDED_TEEN_ALERT_KEY: closure_8, MANUAL_REVIEW_FALLBACK_ALERT_KEY: closure_9, MANUAL_REVIEW_PENDING_ALERT_KEY: closure_10, VerificationVendorName: closure_11 } = AgeVerificationConstants);
-let closure_12 = fn(8006).AGE_VERIFICATION_INCODE_PATH;
-const NativePermissionTypes = fn(6553).NativePermissionTypes;
-const SafetyToastType = fn(7976).SafetyToastType;
+let closure_12 = fn(7975).AGE_VERIFICATION_INCODE_PATH;
+const NativePermissionTypes = fn(6526).NativePermissionTypes;
+const SafetyToastType = fn(7945).SafetyToastType;
 const jsx = fn(21).jsx;
 let c18 = false;
 const size = fn(2);
@@ -236,7 +236,7 @@ export default {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -254,7 +254,7 @@ export default {
                   entryPoint = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj5 = { value: entryPoint(8035).shouldShowManualReviewFallback(entryPoint), done: false };
+                  const obj5 = { value: entryPoint(8004).shouldShowManualReviewFallback(entryPoint), done: false };
                   return obj5;
                 }
               } else if (arg0 === 1) {
@@ -268,7 +268,7 @@ export default {
                 if (value) {
                   showManualReviewFallbackModal(closure_129_0, closure_129_1);
                 } else {
-                  onClose(5783).pushLazy(v3(async () => {
+                  onClose(5754).pushLazy(v3(async () => {
                     await tmp2(paths[10])(paths[23], paths.paths);
                     closure_128_0 = value.default;
                     return () => closure_3_15(closure_1_0, {
@@ -282,7 +282,7 @@ export default {
                       }
                     });
                   }), {}, closure_1_6);
-                  const obj = onClose(5783);
+                  const obj = onClose(5754);
                 }
                 v3 = 3;
               }

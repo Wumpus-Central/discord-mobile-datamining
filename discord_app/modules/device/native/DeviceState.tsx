@@ -1,6 +1,6 @@
-// === Module 5568: device/DeviceState ===
+// === Module 5536: device/DeviceState ===
 
-// Module 5568 (device/DeviceState)
+// Module 5536 (device/DeviceState)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -16,7 +16,7 @@ let closure_5 = async function _getDeviceState() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

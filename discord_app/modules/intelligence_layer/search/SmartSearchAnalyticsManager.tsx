@@ -1,10 +1,10 @@
-// === Module 13138: SmartSearchAnalyticsManager ===
+// === Module 13197: SmartSearchAnalyticsManager ===
 
-// Module 13138 (SmartSearchAnalyticsManager)
+// Module 13197 (SmartSearchAnalyticsManager)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import SearchUtils from "SearchUtils" /* 13118 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13111 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import SearchUtils from "SearchUtils" /* 13177 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13170 */;
 
 require = fn;
 function getCitationCompositionProperties(citations) {

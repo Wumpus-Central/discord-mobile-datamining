@@ -1,6 +1,6 @@
-// === Module 8797: ClipViewNativeComponent ===
+// === Module 8768: ClipViewNativeComponent ===
 
-// Module 8797 (ClipViewNativeComponent)
+// Module 8768 (ClipViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

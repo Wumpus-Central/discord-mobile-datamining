@@ -1,20 +1,20 @@
-// === Module 16916: restoreHexagonCampaignPerks ===
+// === Module 16996: restoreHexagonCampaignPerks ===
 
-// Module 16916 (restoreHexagonCampaignPerks)
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5246 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5277 */;
-import AppIconUtils from "AppIconUtils" /* 13888 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16340 */;
-import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 16910 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 16911 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16912 */;
-import saveHexagonCampaignDisplayNameStyles from "saveHexagonCampaignDisplayNameStyles" /* 16915 */;
+// Module 16996 (restoreHexagonCampaignPerks)
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5245 */;
+import AppIconUtils from "AppIconUtils" /* 13951 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16411 */;
+import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 16990 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 16991 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 16992 */;
+import saveHexagonCampaignDisplayNameStyles from "saveHexagonCampaignDisplayNameStyles" /* 16995 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16109 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16180 */;
 
 require = fn;
 function restoreHexagonCampaignPerk(CLIENT_THEME, arg1) {
@@ -93,7 +93,7 @@ let closure_12 = async function _restoreExpiredHexagonCampaignPerks() {
   const _Boolean = Boolean;
   return value.every(Boolean);
 };
-const HexagonCampaignConstants = fn(5243);
+const HexagonCampaignConstants = fn(5211);
 ({ DEFAULT_HEXAGON_CAMPAIGN_APP_ICON_ID: closure_8, HexagonCampaignPerk: closure_9 } = HexagonCampaignConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/restoreHexagonCampaignPerks.tsx");

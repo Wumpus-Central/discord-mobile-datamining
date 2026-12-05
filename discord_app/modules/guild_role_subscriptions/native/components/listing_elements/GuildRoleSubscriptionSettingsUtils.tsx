@@ -1,8 +1,8 @@
-// === Module 19035: GuildRoleSubscriptionSettingsUtils ===
+// === Module 18803: GuildRoleSubscriptionSettingsUtils ===
 
-// Module 19035 (GuildRoleSubscriptionSettingsUtils)
-import StoreUtils from "StoreUtils" /* 5964 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5143 */;
+// Module 18803 (GuildRoleSubscriptionSettingsUtils)
+import StoreUtils from "StoreUtils" /* 5937 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5111 */;
 
 require = fn;
 const size = fn(2);

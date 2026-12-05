@@ -1,9 +1,9 @@
-// === Module 10085: PremiumGroupWordmark ===
+// === Module 10075: PremiumGroupWordmark ===
 
-// Module 10085 (PremiumGroupWordmark)
+// Module 10075 (PremiumGroupWordmark)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
-import inlineStyles from "inlineStyles" /* 8071 */;
+import useToken from "useToken" /* 5698 */;
+import inlineStyles from "inlineStyles" /* 8040 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

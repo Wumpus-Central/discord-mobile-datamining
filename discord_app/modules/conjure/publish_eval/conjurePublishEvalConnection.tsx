@@ -1,9 +1,9 @@
-// === Module 10705: conjurePublishEvalConnection ===
+// === Module 10755: conjurePublishEvalConnection ===
 
-// Module 10705 (conjurePublishEvalConnection)
+// Module 10755 (conjurePublishEvalConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import v1 from "v1" /* 1271 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
 import size from "module_2" /* 2 */;
 
 function rejectPendingPublishEval(projectId) {

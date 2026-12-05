@@ -1,6 +1,6 @@
-// === Module 5037: retryAsync ===
+// === Module 5005: retryAsync ===
 
-// Module 5037 (retryAsync)
+// Module 5005 (retryAsync)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function throwIfAborted(aborted) {
@@ -107,7 +107,7 @@ let closure_7 = async function _retryAsync(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -157,7 +157,7 @@ let closure_7 = async function _retryAsync(arg0, arg1) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -235,7 +235,7 @@ let closure_7 = async function _retryAsync(arg0, arg1) {
                                   } else {
                                     function onAbort() { ... }
                                     const _setTimeout = setTimeout;
-                                    const timeout = setTimeout(/* F146819 */ function() { ... }, closure_0);
+                                    const timeout = setTimeout(/* F145642 */ function() { ... }, closure_0);
                                     const listener = obj.addEventListener("abort", onAbort, { once: true });
                                   }
                                 }));
@@ -289,7 +289,7 @@ let closure_7 = async function _retryAsync(arg0, arg1) {
                         return obj;
                       }
                       c7 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp54) {
                     if (tmp4 === v0) {

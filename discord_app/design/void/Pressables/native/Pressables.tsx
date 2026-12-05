@@ -1,9 +1,9 @@
-// === Module 6835: Pressables ===
+// === Module 6808: Pressables ===
 
-// Module 6835 (Pressables)
+// Module 6808 (Pressables)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import StyleSheetUtilsDefault from "StyleSheetUtils" /* 6836 */;
+import StyleSheetUtilsDefault from "StyleSheetUtils" /* 6809 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,10 +90,10 @@ function PressableBase(androidRippleConfig) {
   }, items1)} style={memo} ref={innerRef} />;
 }
 const Pressable = fn(17).Pressable;
-const IOS_POINTER_STYLE = fn(5759).IOS_POINTER_STYLE;
+const IOS_POINTER_STYLE = fn(5730).IOS_POINTER_STYLE;
 const getThemedRippleConfig = fn(1192).getThemedRippleConfig;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { pressedHighlight: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

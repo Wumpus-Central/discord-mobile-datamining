@@ -1,37 +1,37 @@
-// === Module 8288: InAppReportModal ===
+// === Module 8259: InAppReportModal ===
 
-// Module 8288 (InAppReportModal)
+// Module 8259 (InAppReportModal)
 import util from "util" /* 1113 */;
-import Navigator from "Navigator" /* 7338 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7885 */;
-import showReportModal from "showReportModal" /* 8285 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8287 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8369 */;
+import Navigator from "Navigator" /* 7311 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7854 */;
+import showReportModal from "showReportModal" /* 8254 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8258 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8340 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const IN_APP_REPORTS_NODE = fn(8289).IN_APP_REPORTS_NODE;
+const IN_APP_REPORTS_NODE = fn(8260).IN_APP_REPORTS_NODE;
 let jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/in_app_reports/native/components/InAppReportModal.tsx");
 
-export default function InAppReportModal(arg0) {
-  ({ reportType: require, menu } = arg0);
-  ({ afterSubmit: dependencyMap, isEligibleForFeedback: asyncGeneratorStep } = arg0);
-  _slicedToArray = undefined;
+export default function InAppReportModal(initialReportId) {
+  ({ reportType: require, menu } = initialReportId);
+  ({ afterSubmit: dependencyMap, voiceCallSession: asyncGeneratorStep, isEligibleForFeedback: _slicedToArray } = initialReportId);
   noop = undefined;
   c6 = undefined;
   jsx = undefined;
+  c8 = undefined;
   first = undefined;
-  closure_9 = undefined;
-  c10 = undefined;
+  closure_10 = undefined;
   c11 = undefined;
   c12 = undefined;
   c13 = undefined;
   c14 = undefined;
   c15 = undefined;
+  c16 = undefined;
   function addOnCloseCallback(HeaderActionButton) {
     closure_0 = HeaderActionButton;
     _undefined3((arg0) => {
@@ -41,22 +41,22 @@ export default function InAppReportModal(arg0) {
     });
   }
   function closeModal() {
-    const result = in_app_reports_ReportUtils.trackCloseReportModalAnalytics(closure_1_0, c12, first);
+    const result = in_app_reports_ReportUtils.trackCloseReportModalAnalytics(closure_1_0, c13, first);
     showReportModal.hideReportModal();
     const item = _undefined2.forEach((fn) => fn());
-    if (asyncGeneratorStep) {
+    if (_slicedToArray) {
       const result1 = in_app_reports_ReportUtils.showInAppReportsFeedbackModal(closure_1_0, first);
       const tmpResult = in_app_reports_ReportUtils;
     }
   }
-  ({ nodes: c4, root_node_id: c5, success_node_id: c6, fail_node_id: c7 } = menu);
-  [first, closure_9] = noop.useState(undefined);
-  [c10, c11] = noop.useState(undefined);
+  ({ nodes: c5, root_node_id: c6, success_node_id: c7, fail_node_id: c8 } = menu);
+  [first, closure_10] = noop.useState(initialReportId.initialReportId);
+  [c11, c12] = noop.useState(undefined);
   const tmp3 = _slicedToArray(noop.useState(undefined), 2);
-  [c12, c13] = noop.useState([]);
+  [c13, c14] = noop.useState([]);
   const tmp4 = _slicedToArray(noop.useState([]), 2);
-  [c14, c15] = noop.useState([]);
-  menu(5745)(() => {
+  [c15, c16] = noop.useState([]);
+  menu(5716)(() => {
     const orFetchLinkedUsers = FamilyCenterUtils.getOrFetchLinkedUsers();
   });
   items = [closeModal, first];
@@ -69,10 +69,10 @@ export default function InAppReportModal(arg0) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj2 = { value, done: true };
+          return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ export default function InAppReportModal(arg0) {
               closure_129_3 = undefined;
               c3 = 1;
               c4 = 1;
-              const obj5 = { value: nodeMap(reportSubType[11]).submitReport(closure_1, closure_0, closure_0), done: false };
+              const obj5 = { value: nodeMap(8258).submitReport(closure_1, closure_0, closure_0), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -102,8 +102,8 @@ export default function InAppReportModal(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj = { value, done: true };
-            return obj;
+            const obj6 = { value, done: true };
+            return obj6;
           } else {
             closure_129_1 = value;
             let report_id;
@@ -115,35 +115,37 @@ export default function InAppReportModal(arg0) {
             }
             closure_129_2 = report_id;
             if (null != closure_129_2) {
-              onNavigate(closure_129_2);
+              closure_1_10(closure_129_2);
+              const result = nodeMap(8255).markVoiceCallReported(c3, closure_129_2);
+              const obj = nodeMap(8255);
             }
             closure_129_3 = closure_129_0[closure_129_0.length - 1];
-            closure_1_11(c4[closure_129_3.nodeRef].report_type);
+            closure_1_12(reportId[closure_129_3.nodeRef].report_type);
             if (null != closure_2) {
               addOnCloseCallback(closure_2);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
-        } catch (tmp32) {
+        } catch (tmp37) {
           c4 = tmp;
-          throw tmp32;
+          throw tmp37;
         }
       }
     };
-    if (null == _undefined[reportId]) {
-      const result = in_app_reports_ReportUtils.trackCloseReportModalAnalytics(nodeMap, c12, onSubmit);
+    if (null == _undefined[closure_6]) {
+      let result = in_app_reports_ReportUtils.trackCloseReportModalAnalytics(nodeMap, c13, onNavigate);
       const tmp5 = nodeMap;
-      const tmp7 = onSubmit;
+      const tmp7 = onNavigate;
       showReportModal.hideReportModal();
       const item = _undefined2.forEach((fn) => fn());
-      if (successNodeId) {
+      if (failNodeId) {
         const result1 = in_app_reports_ReportUtils.showInAppReportsFeedbackModal(tmp5, tmp7);
         const tmp3Result = in_app_reports_ReportUtils;
       }
       return {};
     } else {
-      let obj3 = { initialStack: null, screens: null };
+      const obj3 = { initialStack: null, screens: null };
       let obj4 = { name, params: null };
       let obj5 = { node: tmp2, history: [] };
       obj4.params = obj5;
@@ -151,10 +153,10 @@ export default function InAppReportModal(arg0) {
       obj3.initialStack = items;
       nodeMap = tmp;
       const reportType = nodeMap;
-      const reportSubType = c10;
-      successNodeId = closure_6;
-      _undefined = addOnCloseCallback;
-      reportId = onSubmit;
+      const reportSubType = c11;
+      const successNodeId = addOnCloseCallback;
+      failNodeId = onSubmit;
+      _undefined = onNavigate;
       closure_6 = closeModal;
       onSubmit = function onSubmit(arg0) {
         const self = this;
@@ -166,18 +168,18 @@ export default function InAppReportModal(arg0) {
         }
         return applyArgumentsResult;
       };
-      function onNavigate(arg0) {
+      onNavigate = function onNavigate(arg0) {
         closure_0 = arg0;
-        closure_1_13((arg0) => {
+        closure_1_14((arg0) => {
           items = [];
           items[HermesBuiltin.arraySpread(arg0, 0)] = closure_0;
           return items;
         });
-      }
-      const obj6 = {};
+      };
+      let obj6 = {};
       const obj7 = {
         headerRight() {
-            const obj = { source: menu(7886), onPress, accessibilityLabel: null };
+            const obj = { source: menu(7855), onPress, accessibilityLabel: null };
             const intl = util.intl;
             obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
             return addOnCloseCallback(HeaderActionButton2.HeaderActionButton, obj);

@@ -1,7 +1,7 @@
-// === Module 6561: ProcessArgs ===
+// === Module 6534: ProcessArgs ===
 
-// Module 6561 (ProcessArgs)
-import DiscordNativeDefault from "DiscordNative" /* 5028 */;
+// Module 6534 (ProcessArgs)
+import DiscordNativeDefault from "DiscordNative" /* 4996 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function ProcessArgs() {

@@ -1,9 +1,9 @@
-// === Module 13636: ForumPlatformHooks ===
+// === Module 13695: ForumPlatformHooks ===
 
-// Module 13636 (ForumPlatformHooks)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import ForumChannelSeenManagerDefault from "ForumChannelSeenManager" /* 9076 */;
+// Module 13695 (ForumPlatformHooks)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import ForumChannelSeenManagerDefault from "ForumChannelSeenManager" /* 9048 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,13 +1,13 @@
-// === Module 20428: useGameOrganizationInviteFetch ===
+// === Module 20189: useGameOrganizationInviteFetch ===
 
-// Module 20428 (useGameOrganizationInviteFetch)
+// Module 20189 (useGameOrganizationInviteFetch)
 import DurationsDefault from "Durations" /* 1088 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 11966 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 11967 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12018 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12019 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11400 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11450 */;
 
-const constants = fn(11401).GameOrganizationInviteStates;
+const constants = fn(11451).GameOrganizationInviteStates;
 const initialize = fn(504);
 const obj2 = {
   getQueryId: fn(1071).QueryIds.GAME_ORGANIZATION_INVITE,
@@ -15,16 +15,20 @@ const obj2 = {
   failureStaleAfter: 5 * DurationsDefault.Seconds.MINUTE,
   retryConfig: { retryableErrors: isRetryableFetchErrorDefault },
   get(arg0) {
-    const invite = GameOrganizationInviteStore.getInvite(arg0);
-    state = undefined;
-    if (invite != null) {
-      state = invite.state;
+    if (null == arg0) {
+      return null;
+    } else {
+      const invite = GameOrganizationInviteStore.getInvite(arg0);
+      state = undefined;
+      if (invite != null) {
+        state = invite.state;
+      }
+      let tmp5 = null;
+      if (state === constants.RESOLVED) {
+        tmp5 = invite;
+      }
+      return tmp5;
     }
-    let tmp3 = null;
-    if (state === constants.RESOLVED) {
-      tmp3 = invite;
-    }
-    return tmp3;
   },
   load: null
 };
@@ -39,7 +43,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -52,10 +56,10 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
           c1 = 3;
           const obj4 = { value, done: true };
           return obj4;
-        } else {
+        } else if (null != closure_0) {
           c2 = 1;
           c1 = 1;
-          const obj5 = { value: GameOrganizationInviteActionCreatorsDefault.resolveGameOrganizationInvite(closure_0), done: false };
+          const obj5 = { value: GameOrganizationInviteActionCreatorsDefault.resolveGameOrganizationInvite(tmp5), done: false };
           return obj5;
         }
       } else if (arg0 === 1) {
@@ -65,13 +69,12 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         c1 = 3;
         const obj = { value, done: true };
         return obj;
-      } else {
-        c1 = 3;
-        return { value: "JSON", done: null };
       }
-    } catch (tmp8) {
+      c1 = 3;
+      return { value: "JSON", done: "JSON" };
+    } catch (tmp9) {
       c1 = tmp;
-      throw tmp8;
+      throw tmp9;
     }
   }
 });

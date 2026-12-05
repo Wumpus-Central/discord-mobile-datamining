@@ -1,18 +1,18 @@
-// === Module 17078: QuestDockContentCollapsed ===
+// === Module 17156: QuestDockContentCollapsed ===
 
-// Module 17078 (QuestDockContentCollapsed)
+// Module 17156 (QuestDockContentCollapsed)
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16987 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17065 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
 
 require = fn;
-const QuestDockMode = fn(6078).QuestDockMode;
-let closure_5 = fn(16986).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+const QuestDockMode = fn(6051).QuestDockMode;
+let closure_5 = fn(17064).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { questDockContentCollapsed: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);

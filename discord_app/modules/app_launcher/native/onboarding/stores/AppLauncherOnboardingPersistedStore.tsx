@@ -1,6 +1,6 @@
-// === Module 12824: AppLauncherOnboardingPersistedStore ===
+// === Module 12876: AppLauncherOnboardingPersistedStore ===
 
-// Module 12824 (AppLauncherOnboardingPersistedStore)
+// Module 12876 (AppLauncherOnboardingPersistedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

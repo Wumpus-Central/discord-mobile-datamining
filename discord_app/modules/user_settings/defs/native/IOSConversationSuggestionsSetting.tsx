@@ -1,23 +1,23 @@
-// === Module 16653: IOSConversationSuggestionsSetting ===
+// === Module 16726: IOSConversationSuggestionsSetting ===
 
-// Module 16653 (IOSConversationSuggestionsSetting)
+// Module 16726 (IOSConversationSuggestionsSetting)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod5133 from "module_5133" /* 5133 */;
+import _mod5101 from "module_5101" /* 5101 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const identity = fn(1260);
 let closure_4 = identity.createWithEqualityFn(() => ({ isEnabled: true }));
 fn(17).NativeModules.IntentsHandler;
-const SettingBuilders = fn(11687);
+const SettingBuilders = fn(11739);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.J8foZq);
   },
-  parent: fn(8445).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8416).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useIOSConversationSuggestionsSettingValue() {
     const effect = noop.useEffect(() => {
       conversationSuggestionsEnabled = conversationSuggestionsEnabled.getConversationSuggestionsEnabled();
@@ -26,7 +26,7 @@ const toggle = SettingBuilders.createToggle({
         isEnabled(closure_2[4]).batchUpdates(() => state.setState({ isEnabled }));
       });
     }, []);
-    return closure_4((isEnabled) => isEnabled.isEnabled, _mod5133.shallow);
+    return closure_4((isEnabled) => isEnabled.isEnabled, _mod5101.shallow);
   },
   onValueChange: function onIOSConversationSuggestionsSettingValueChange(arg0) {
     const result = IntentsHandler.setConversationSuggestionsEnabled(arg0);

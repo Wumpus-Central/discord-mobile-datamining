@@ -1,20 +1,20 @@
-// === Module 9156: ChannelPermissionsUtils ===
+// === Module 9128: ChannelPermissionsUtils ===
 
-// Module 9156 (ChannelPermissionsUtils)
+// Module 9128 (ChannelPermissionsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1113 */;
 import Server from "Server" /* 2122 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import GuildRecord from "GuildRecord" /* 5085 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5128 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import ChannelUtils from "ChannelUtils" /* 5823 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7978 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9157 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5125 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5096 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import ChannelUtils from "ChannelUtils" /* 5794 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7947 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9129 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

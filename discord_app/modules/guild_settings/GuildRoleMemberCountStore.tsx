@@ -1,6 +1,6 @@
-// === Module 7600: GuildRoleMemberCountStore ===
+// === Module 7573: GuildRoleMemberCountStore ===
 
-// Module 7600 (GuildRoleMemberCountStore)
+// Module 7573 (GuildRoleMemberCountStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

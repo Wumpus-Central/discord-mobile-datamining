@@ -1,12 +1,12 @@
-// === Module 8564: JoinRequestNotificationSystemMessage ===
+// === Module 8535: JoinRequestNotificationSystemMessage ===
 
-// Module 8564 (JoinRequestNotificationSystemMessage)
+// Module 8535 (JoinRequestNotificationSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6037 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5252 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6010 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

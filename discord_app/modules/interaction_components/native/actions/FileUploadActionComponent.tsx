@@ -1,20 +1,20 @@
-// === Module 12241: FileUploadActionComponent ===
+// === Module 12293: FileUploadActionComponent ===
 
-// Module 12241 (FileUploadActionComponent)
+// Module 12293 (FileUploadActionComponent)
 import util from "util" /* 1113 */;
-import FileSizeUtils from "FileSizeUtils" /* 5895 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6144 */;
-import TableRow from "TableRow" /* 6826 */;
-import XSmallIcon from "XSmallIcon" /* 6910 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7652 */;
-import IconButton from "IconButton" /* 8069 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9941 */;
-import AttachmentPreview from "AttachmentPreview" /* 10853 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11305 */;
-import FileUpIcon from "FileUpIcon" /* 12242 */;
+import FileSizeUtils from "FileSizeUtils" /* 5866 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6117 */;
+import TableRow from "TableRow" /* 6799 */;
+import XSmallIcon from "XSmallIcon" /* 6883 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7625 */;
+import IconButton from "IconButton" /* 8038 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9912 */;
+import AttachmentPreview from "AttachmentPreview" /* 10903 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11355 */;
+import FileUpIcon from "FileUpIcon" /* 12294 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 const require = globalThis.__r;
 const AttachmentPreviewDefault = AttachmentPreview;
@@ -71,11 +71,11 @@ function File(upload) {
   return React6(TableRow.TableRow, obj);
 }
 const View = fn(17).View;
-const DraftType = fn(8242).DraftType;
+const DraftType = fn(8211).DraftType;
 const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_11 = createStyles.createStyles({ defaultAttachmentIconWrapper: { width: 32, alignItems: "center" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/native/actions/FileUploadActionComponent.tsx");
@@ -136,7 +136,7 @@ export default function FileUploadActionComponent(maxValues) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -172,7 +172,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp5) {
           let v1 = 0;
@@ -259,7 +259,7 @@ export default function FileUploadActionComponent(maxValues) {
       extensions: allowedExtensions,
       uploadLimit: InteractionModal,
       onDismissKeyboard() {
-        return InteractionModal(11306).hideMediaKeyboardActionSheet();
+        return InteractionModal(11356).hideMediaKeyboardActionSheet();
       },
       onRestoreKeyboard: effectiveUploadLimit,
       onSelectFiles(arg0) {
@@ -291,7 +291,7 @@ export default function FileUploadActionComponent(maxValues) {
             item = item.item;
             const result = InteractionModal(customId[29]).hideMediaKeyboardActionSheet();
             if (item.isIncluded) {
-              const found = currentUploads.find((item) => InteractionModal(6550).doesImageMatchUpload(item.node.image, item));
+              const found = currentUploads.find((item) => InteractionModal(6523).doesImageMatchUpload(item.node.image, item));
               if (null != found) {
                 callback1(found.id);
               }
@@ -311,8 +311,8 @@ export default function FileUploadActionComponent(maxValues) {
             obj.handleViewAllDialog(obj2);
           },
         onManageLimited() {
-            obj = InteractionModal(11305);
-            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11306).hideMediaKeyboardActionSheet, onRestoreKeyboard });
+            obj = InteractionModal(11355);
+            const result = obj.handleLimitedPickerDialog({ onDismissKeyboard: InteractionModal(11356).hideMediaKeyboardActionSheet, onRestoreKeyboard });
           },
         onClose: tmp4(customId[29]).hideMediaKeyboardActionSheet,
         onBack: tmp4(customId[29]).hideMediaKeyboardActionSheet

@@ -1,6 +1,6 @@
-// === Module 9651: useUserProfileFloatingNavBarColors ===
+// === Module 9622: useUserProfileFloatingNavBarColors ===
 
-// Module 9651 (useUserProfileFloatingNavBarColors)
+// Module 9622 (useUserProfileFloatingNavBarColors)
 import _modDef671 from "module_671" /* 671 */;
 import noop from "module_19" /* 19 */;
 

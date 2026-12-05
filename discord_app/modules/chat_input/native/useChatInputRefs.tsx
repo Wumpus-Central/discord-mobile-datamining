@@ -1,29 +1,29 @@
-// === Module 12803: useChatInputRefs ===
+// === Module 12855: useChatInputRefs ===
 
-// Module 12803 (useChatInputRefs)
+// Module 12855 (useChatInputRefs)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6035 */;
-import StickersUtils from "StickersUtils" /* 6527 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8265 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11891 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 11893 */;
-import ChatInputSendUtils from "ChatInputSendUtils" /* 12246 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12804 */;
+import ChatInputUtils from "ChatInputUtils" /* 5772 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
+import StickersUtils from "StickersUtils" /* 6500 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8234 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11943 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 11945 */;
+import ChatInputSendUtils from "ChatInputSendUtils" /* 12298 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12856 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
-import StickersStore from "StickersStore" /* 6131 */;
-import DraftStore from "DraftStore" /* 8242 */;
-import EditMessageStore from "EditMessageStore" /* 11652 */;
-import SlowmodeStore from "SlowmodeStore" /* 9939 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8237 */;
+import StickersStore from "StickersStore" /* 6104 */;
+import DraftStore from "DraftStore" /* 8211 */;
+import EditMessageStore from "EditMessageStore" /* 11704 */;
+import SlowmodeStore from "SlowmodeStore" /* 9910 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const DraftType = fn(8242).DraftType;
-let closure_11 = fn(9897).updateChatInputContainerHeight;
+const DraftType = fn(8211).DraftType;
+let closure_11 = fn(9868).updateChatInputContainerHeight;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const COMMAND_SENTINEL = fn(6700).COMMAND_SENTINEL;
-const MessageSendLocation = fn(5223).MessageSendLocation;
+const COMMAND_SENTINEL = fn(6673).COMMAND_SENTINEL;
+const MessageSendLocation = fn(5191).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/useChatInputRefs.tsx");
 
@@ -41,7 +41,7 @@ export default function useChatInputRefs(chatInputProps) {
   const chatInputNative = noop.useRef(null);
   const chatInputSendButton = noop.useRef(null);
   const chatInputTextFlushedResponses = noop.useRef(new Map());
-  const tmp2 = chatInputTextFieldHeight(6688)(() => ChatInputUtils.createInputRefTracker(chatInputProps.channel.id, chatInputProps.screenIndex));
+  const tmp2 = chatInputTextFieldHeight(6661)(() => ChatInputUtils.createInputRefTracker(chatInputProps.channel.id, chatInputProps.screenIndex));
   closure_12 = tmp2;
   const propsPrev = noop.useRef(chatInputProps);
   const props = noop.useRef(chatInputProps);
@@ -67,7 +67,7 @@ export default function useChatInputRefs(chatInputProps) {
       closure_1_12.handleRef(null, channel.channel.id);
     };
   }, items2);
-  state = noop.useRef(chatInputTextFieldHeight(6688)(() => ({ editId: null, focused: false, selectionStart: 0, selectionEnd: 0, text: chatInputProps.defaultValue, textPrev: chatInputProps.defaultValue, textFieldContentSize: 0, textFieldHeight: chatInputTextFieldHeight })));
+  state = noop.useRef(chatInputTextFieldHeight(6661)(() => ({ editId: null, focused: false, selectionStart: 0, selectionEnd: 0, text: chatInputProps.defaultValue, textPrev: chatInputProps.defaultValue, textFieldContentSize: 0, textFieldHeight: chatInputTextFieldHeight })));
   noop.useRef({ handledHereMention: false, sending: false });
   const items3 = [tmp2];
   const memo = noop.useMemo(() => {
@@ -264,61 +264,71 @@ export default function useChatInputRefs(chatInputProps) {
       },
       handleSaveEditing(text) {
         function handleSaveEditing(text) {
-          const channel = props.current.channel;
-          closure_1_1.cancel();
-          editingMessage = editingMessage.getEditingMessage(channel.id);
-          if (null != editingMessage) {
-            const obj2 = { channel, isEdit: true };
-            const handleLegacyCommandsResult = chatInputProps(dependencyMap[32]).handleLegacyCommands(text, obj2);
-            let content1;
-            if (handleLegacyCommandsResult != null) {
-              content1 = handleLegacyCommandsResult.content;
+          const current = chatInputRef.current;
+          let result;
+          if (current != null) {
+            const applicationCommandManager = current.getApplicationCommandManager();
+            if (applicationCommandManager != null) {
+              result = applicationCommandManager.flagUnresolvedMentionInputs(text);
             }
-            let content = text;
-            if (null != content1) {
-              content = handleLegacyCommandsResult.content;
-            }
-            if (content !== obj.getEditingTextValue(channel.id)) {
-              const current2 = chatInputRef.current;
-              let applicationCommandManager;
-              if (current2 != null) {
-                applicationCommandManager = current2.getApplicationCommandManager();
+          }
+          if (true !== result) {
+            const channel = props.current.channel;
+            closure_1_1.cancel();
+            editingMessage = editingMessage.getEditingMessage(channel.id);
+            if (null != editingMessage) {
+              const obj = { channel, isEdit: true };
+              const handleLegacyCommandsResult = chatInputProps(dependencyMap[32]).handleLegacyCommands(text, obj);
+              let content1;
+              if (handleLegacyCommandsResult != null) {
+                content1 = handleLegacyCommandsResult.content;
               }
-              let mentionGames;
-              if (applicationCommandManager != null) {
-                mentionGames = applicationCommandManager.getMentionGames();
+              let content = text;
+              if (null != content1) {
+                content = handleLegacyCommandsResult.content;
               }
-              let mentionTimestamps;
-              if (applicationCommandManager != null) {
-                mentionTimestamps = applicationCommandManager.getMentionTimestamps();
-              }
-              let result = content;
-              if (null != mentionTimestamps) {
-                result = content;
-                if (mentionTimestamps.size > 0) {
-                  result = chatInputProps(dependencyMap[16]).serializeComposerTimestampMentions(content, mentionTimestamps);
-                  const tmp21Result = chatInputProps(dependencyMap[16]);
+              if (content !== obj6.getEditingTextValue(channel.id)) {
+                const current3 = chatInputRef.current;
+                let applicationCommandManager1;
+                if (current3 != null) {
+                  applicationCommandManager1 = current3.getApplicationCommandManager();
+                }
+                let mentionGames;
+                if (applicationCommandManager1 != null) {
+                  mentionGames = applicationCommandManager1.getMentionGames();
+                }
+                let mentionTimestamps;
+                if (applicationCommandManager1 != null) {
+                  mentionTimestamps = applicationCommandManager1.getMentionTimestamps();
+                }
+                let result1 = content;
+                if (null != mentionTimestamps) {
+                  result1 = content;
+                  if (mentionTimestamps.size > 0) {
+                    result1 = chatInputProps(dependencyMap[16]).serializeComposerTimestampMentions(content, mentionTimestamps);
+                    const tmp23Result = chatInputProps(dependencyMap[16]);
+                  }
+                }
+                const obj3 = chatInputTextFieldHeight(dependencyMap[33]);
+                const parsed = obj3.parse(channel, result1, undefined, mentionGames);
+                if (parsed.content !== editingMessage.content) {
+                  chatInputTextFieldHeight(dependencyMap[30]).editMessage(channel.id, editingMessage.id, parsed);
+                  const tmp8Result = chatInputTextFieldHeight(dependencyMap[30]);
+                }
+                if (applicationCommandManager1 != null) {
+                  const result2 = applicationCommandManager1.clearTimestampMentions();
                 }
               }
-              const obj3 = chatInputTextFieldHeight(dependencyMap[33]);
-              const parsed = obj3.parse(channel, result, undefined, mentionGames);
-              if (parsed.content !== editingMessage.content) {
-                chatInputTextFieldHeight(dependencyMap[30]).editMessage(channel.id, editingMessage.id, parsed);
-                const tmp8Result = chatInputTextFieldHeight(dependencyMap[30]);
+              const obj7 = chatInputProps(dependencyMap[32]);
+              chatInputTextFieldHeight(dependencyMap[30]).endEditMessage(channel.id);
+              const current2 = chatInputRef.current;
+              if (current2 != null) {
+                current2.showSideActions();
               }
-              if (applicationCommandManager != null) {
-                const result1 = applicationCommandManager.clearTimestampMentions();
-              }
+              const obj5 = chatInputTextFieldHeight(dependencyMap[30]);
             }
-            const obj6 = chatInputProps(dependencyMap[32]);
-            chatInputTextFieldHeight(dependencyMap[30]).endEditMessage(channel.id);
-            const current = chatInputRef.current;
-            if (current != null) {
-              current.showSideActions();
-            }
-            const obj5 = chatInputTextFieldHeight(dependencyMap[30]);
+            obj6 = editingMessage;
           }
-          obj = editingMessage;
         }
         if (null == text) {
           text = ChatInputNativeCommandsDefault.getText(channelOnCooldown.current, ref3.current, handleSaveEditing);
@@ -332,23 +342,33 @@ export default function useChatInputRefs(chatInputProps) {
           threadCreationCallback.cancel();
           if (null != props.current.threadCreationCallback) {
             const text = chatInputTextFieldHeight(ref[14]).getText(channelOnCooldown.current, ref3.current, (text) => {
-              const obj2 = { text, params: null };
-              const obj3 = {};
-              const merged = Object.assign(ref.current);
-              obj3.chatInputRef = chatInputRef;
-              obj2.params = obj3;
-              const result = ChatInputSendUtils.chatInputValidateContentLength(obj2);
-              if (null != result) {
-                obj4 = { text: result.content, threadCreationCallback };
-                const result1 = ChatInputSendUtils.chatInputCreateThread(obj4);
-                const current = chatInputRef.current;
-                if (current != null) {
-                  const applicationCommandManager = current.getApplicationCommandManager();
-                  if (applicationCommandManager != null) {
-                    const result2 = applicationCommandManager.clearTimestampMentions();
-                  }
+              const current = chatInputRef.current;
+              let result;
+              if (current != null) {
+                const applicationCommandManager = current.getApplicationCommandManager();
+                if (applicationCommandManager != null) {
+                  result = applicationCommandManager.flagUnresolvedMentionInputs(text);
                 }
-                const tmpResult = ChatInputSendUtils;
+              }
+              if (true !== result) {
+                const obj = { text, params: null };
+                const obj2 = {};
+                const merged = Object.assign(ref.current);
+                obj2.chatInputRef = chatInputRef;
+                obj.params = obj2;
+                const result1 = ChatInputSendUtils.chatInputValidateContentLength(obj);
+                if (null != result1) {
+                  const obj3 = { text: result1.content, threadCreationCallback };
+                  const result2 = ChatInputSendUtils.chatInputCreateThread(obj3);
+                  const current2 = chatInputRef.current;
+                  if (current2 != null) {
+                    const applicationCommandManager1 = current2.getApplicationCommandManager();
+                    if (applicationCommandManager1 != null) {
+                      const result3 = applicationCommandManager1.clearTimestampMentions();
+                    }
+                  }
+                  const tmp6Result = ChatInputSendUtils;
+                }
               }
             });
             ref4.current.sending = false;
@@ -364,7 +384,7 @@ export default function useChatInputRefs(chatInputProps) {
                 const merged = Object.assign(ref.current);
                 obj4.chatInputRef = chatInputRef;
                 obj2.params = obj4;
-                const result = threadCreationCallback(12246).chatInputSendApplicationCommand(obj2);
+                const result = threadCreationCallback(12298).chatInputSendApplicationCommand(obj2);
               });
             }
             if (!sendCommandResult) {
@@ -372,28 +392,35 @@ export default function useChatInputRefs(chatInputProps) {
                 if (null != props.current.pendingEdit) {
                   closure_1_1.cancel();
                   const current = chatInputRef.current;
-                  let tmp8 = chatInputRef;
                   if (current != null) {
                     current.handleSaveEditing(text);
-                    tmp8 = tmp12;
                   }
                 } else {
-                  closure_1_1.cancel();
-                  const obj2 = { text, params: null };
-                  const obj3 = {};
-                  const merged = Object.assign(tmp.current);
-                  tmp8 = chatInputRef;
-                  obj3.chatInputRef = chatInputRef;
-                  obj2.params = obj3;
-                  const result = chatInputProps(12246).chatInputHandleSendText(obj2);
-                  const obj = chatInputProps(12246);
+                  const current3 = chatInputRef.current;
+                  let result;
+                  if (current3 != null) {
+                    const applicationCommandManager = current3.getApplicationCommandManager();
+                    if (applicationCommandManager != null) {
+                      result = applicationCommandManager.flagUnresolvedMentionInputs(text);
+                    }
+                  }
+                  if (true !== result) {
+                    closure_1_1.cancel();
+                    const obj = { text, params: null };
+                    obj4 = {};
+                    const merged = Object.assign(tmp.current);
+                    obj4.chatInputRef = chatInputRef;
+                    obj.params = obj4;
+                    const result1 = chatInputProps(12298).chatInputHandleSendText(obj);
+                    const obj3 = chatInputProps(12298);
+                  }
                 }
-                const keyboardType = chatInputProps(5803).getKeyboardType();
+                const keyboardType = chatInputProps(5774).getKeyboardType();
                 if (keyboardType === chatInputProps(1631).KeyboardTypes.SYSTEM) {
-                  const current2 = tmp8.current;
+                  const current2 = chatInputRef.current;
                   current2.focus();
                 }
-                obj4 = chatInputProps(5803);
+                const obj2 = chatInputProps(5774);
               });
               let obj = chatInputTextFieldHeight(ref[14]);
             }
@@ -440,27 +467,45 @@ export default function useChatInputRefs(chatInputProps) {
         if (!SlowmodeStore.isChannelOnCooldown(channel)) {
           let current2 = sticker;
           if (null != sticker) {
-            if (!obj7.isStandardSticker(current2)) {
-              const text = ref.current.text;
+            if (obj8.isStandardSticker(current2)) {
+              if (null == StickersStore.getStickerPack(current2.pack_id)) {
+                return false;
+              }
+            }
+            const current3 = ref.current;
+            const text = current3.text;
+            let dismissKeyboardResult = chatInputRef;
+            const current4 = chatInputRef.current;
+            let result;
+            if (current4 != null) {
+              const applicationCommandManager = current4.getApplicationCommandManager();
+              if (applicationCommandManager != null) {
+                result = applicationCommandManager.flagUnresolvedMentionInputs(text);
+              }
+            }
+            if (true === result) {
+              return false;
+            } else {
               let sum = text;
               if (null != tokenStart) {
                 const substr = text.slice(0, tokenStart);
-                sum = substr + text.slice(tmp6);
+                sum = substr + text.slice(current3.selectionEnd);
               }
               const obj = { text: sum, params: null };
               const obj2 = {};
               const merged = Object.assign(closure_14.current);
-              let dismissKeyboardResult = chatInputRef;
-              obj2.chatInputRef = chatInputRef;
+              obj2.chatInputRef = dismissKeyboardResult;
               obj.params = obj2;
-              const result = ChatInputSendUtils.chatInputValidateContentLength(obj);
-              if (null != result) {
+              const result1 = ChatInputSendUtils.chatInputValidateContentLength(obj);
+              if (null == result1) {
+                return tmp12;
+              } else {
                 closure_1.cancel();
                 if (null != threadCreationCallback) {
                   items = [current2.id];
-                  const result1 = threadCreationCallback(sum, items);
+                  const result2 = threadCreationCallback(sum, items);
                 } else {
-                  const obj8 = MessageActionCreatorsDefault;
+                  const obj9 = MessageActionCreatorsDefault;
                   const id = channel.id;
                   const items1 = [current2.id];
                   const obj3 = {};
@@ -472,35 +517,36 @@ export default function useChatInputRefs(chatInputProps) {
                     scheduledTimestamp = scheduledMessage.scheduledTimestamp;
                   }
                   obj3.scheduledTimestamp = scheduledTimestamp;
-                  obj8.sendStickers(id, items1, result, obj3);
-                  const current3 = dismissKeyboardResult.current;
-                  if (current3 != null) {
-                    const applicationCommandManager = current3.getApplicationCommandManager();
-                    if (applicationCommandManager != null) {
-                      const result2 = applicationCommandManager.clearTimestampMentions();
+                  obj9.sendStickers(id, items1, result1, obj3);
+                  const current5 = dismissKeyboardResult.current;
+                  if (current5 != null) {
+                    const applicationCommandManager1 = current5.getApplicationCommandManager();
+                    if (applicationCommandManager1 != null) {
+                      const result3 = applicationCommandManager1.clearTimestampMentions();
                     }
                   }
                   PendingReplyActionCreators.deletePendingReply(channel.id);
-                  const tmp27Result2 = PendingReplyActionCreators;
+                  const tmp29Result2 = PendingReplyActionCreators;
                   DraftActionCreatorsDefault.saveDraft(channel.id, "", DraftType.ChannelMessage);
-                  const current4 = dismissKeyboardResult.current;
-                  if (current4 != null) {
-                    current4.clearText();
+                  const current6 = dismissKeyboardResult.current;
+                  if (current6 != null) {
+                    current6.clearText();
                   }
-                  const current5 = dismissKeyboardResult.current;
-                  if (current5 != null) {
-                    current5.showSideActions();
+                  const current7 = dismissKeyboardResult.current;
+                  if (current7 != null) {
+                    current7.showSideActions();
                   }
-                  const tmp31Result = DraftActionCreatorsDefault;
+                  const tmp32Result = DraftActionCreatorsDefault;
                 }
                 current2 = dismissKeyboardResult.current;
                 dismissKeyboardResult = current2.dismissKeyboard();
               }
-              const tmp27Result = ChatInputSendUtils;
+              const tmp29Result = ChatInputSendUtils;
             }
-            obj7 = StickersUtils;
+            obj8 = StickersUtils;
           }
         }
+        return false;
       },
       hideSideActions() {
         const current = ref.current;

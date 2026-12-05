@@ -1,11 +1,11 @@
-// === Module 11042: StickerSendability ===
+// === Module 11092: StickerSendability ===
 
-// Module 11042 (StickerSendability)
-import PremiumUtilsDefault from "PremiumUtils" /* 2178 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5155 */;
-import StickersUtils from "StickersUtils" /* 6527 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import StickersPackStore from "StickersPackStore" /* 6134 */;
+// Module 11092 (StickerSendability)
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import StickersUtils from "StickersUtils" /* 6500 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import StickersPackStore from "StickersPackStore" /* 6107 */;
 
 require = fn;
 function getStickerSendability(item10025, currentUser, channel) {

@@ -1,9 +1,9 @@
-// === Module 8954: DiscoverRequestDeadline ===
+// === Module 8925: DiscoverRequestDeadline ===
 
-// Module 8954 (DiscoverRequestDeadline)
+// Module 8925 (DiscoverRequestDeadline)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-let closure_1 = async function _withDiscoverRequestDeadline(arg0, arg1) {
+let closure_2 = async function _withDiscoverRequestDeadline(arg0, arg1) {
   let signal = arg0;
   closure_1 = arg1;
   c3 = 0;
@@ -20,7 +20,7 @@ let closure_1 = async function _withDiscoverRequestDeadline(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -39,24 +39,47 @@ let closure_1 = async function _withDiscoverRequestDeadline(arg0, arg1) {
             closure_130_1 = closure_1;
             closure_130_2 = undefined;
             let signal2;
+            closure_130_4 = undefined;
             let timeout;
             signal2 = signal.signal;
+            closure_130_4 = false;
             const _setTimeout = setTimeout;
-            timeout = setTimeout(() => signal.abort(), 30000);
+            timeout = setTimeout(() => {
+              c4 = true;
+              signal.abort();
+            }, 30000);
             c5 = 1;
             const promise = new Promise((arg0, arg1) => {
               closure_0 = arg0;
               closure_1 = arg1;
-              closure_2 = function o() {
-                const error = new Error("Discover request aborted");
-                return closure_1(error);
+              closure_2 = function n() {
+                if (c4) {
+                  if (typeof closure_1 === "function") {
+                    let tmp6 = new tmp("Discover request aborted", tmp7, tmp, new.target, c3);
+                  } else {
+                    throw new TypeError("Trying to call a non-function");
+                  }
+                } else {
+                  const _Error = Error;
+                  tmp6 = new Error("Discover request aborted");
+                }
+                return closure_1(tmp6);
               };
-              const listener = closure_3.addEventListener("abort", closure_2, { once: true });
+              const addEventListener = closure_3.addEventListener;
+              const listener = addEventListener("abort", closure_2, { once: true });
               if (closure_3.aborted) {
                 if (typeof closure_2 === "function") {
-                  const _Error = Error;
-                  let error = new Error("Discover request aborted");
-                  closure_130_1(error);
+                  if (c4) {
+                    if (typeof closure_1 === "function") {
+                      let error = new `abort`("Discover request aborted", tmp2, tmp, addEventListener, tmp12);
+                    } else {
+                      throw new TypeError("Trying to call a non-function");
+                    }
+                  } else {
+                    let _Error = Error;
+                    error = new Error("Discover request aborted");
+                  }
+                  closure_131_1(error);
                 } else {
                   throw new TypeError("Trying to call a non-function");
                 }
@@ -122,13 +145,19 @@ let closure_1 = async function _withDiscoverRequestDeadline(arg0, arg1) {
     }
   })();
 };
+const prototype = function DiscoverRequestDeadlineError() {
+  return new tmp("Discover request aborted", new.target);
+}.prototype;
+class prototype extends Error {
+}
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/icymi/DiscoverRequestDeadline.tsx");
 
 export const DISCOVER_REQUEST_DEADLINE_MS = 30000;
+export const DiscoverRequestDeadlineError = prototype;
 export function withDiscoverRequestDeadline() {
   const self = this;
-  const apply = closure_1.apply;
+  const apply = closure_2.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

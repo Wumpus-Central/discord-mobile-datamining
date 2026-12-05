@@ -1,11 +1,11 @@
-// === Module 9574: useGameProfileCommunities ===
+// === Module 9545: useGameProfileCommunities ===
 
-// Module 9574 (useGameProfileCommunities)
+// Module 9545 (useGameProfileCommunities)
 import DurationsDefault from "Durations" /* 1088 */;
-import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9576 */;
+import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9547 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameStore from "GameStore" /* 2145 */;
-import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9575 */;
+import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9546 */;
 
 require = fn;
 function getCommunityGuildIds(arg0) {
@@ -64,7 +64,7 @@ let closure_6 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -95,7 +95,7 @@ let closure_6 = asyncGeneratorStep(async (arg0) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;

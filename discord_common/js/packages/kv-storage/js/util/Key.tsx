@@ -1,7 +1,7 @@
-// === Module 5102: Key ===
+// === Module 5070: Key ===
 
-// Module 5102 (Key)
-import TableId from "TableId" /* 5103 */;
+// Module 5070 (Key)
+import TableId from "TableId" /* 5071 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/util/Key.tsx");

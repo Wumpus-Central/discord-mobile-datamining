@@ -1,14 +1,14 @@
-// === Module 16761: AddConnectionActionSheet ===
+// === Module 16834: AddConnectionActionSheet ===
 
-// Module 16761 (AddConnectionActionSheet)
+// Module 16834 (AddConnectionActionSheet)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2153 */;
-import shared from "shared" /* 5225 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import TableRow from "TableRow" /* 6826 */;
+import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2154 */;
+import shared from "shared" /* 5193 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import TableRow from "TableRow" /* 6799 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
@@ -19,10 +19,10 @@ function AddApplicationIdentityTableRow(application) {
   _require = undefined;
   let analyticsLocations;
   ({ start, end } = application);
-  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7639)(application));
-  const tmp2 = analyticsLocations(7639)(application);
-  analyticsLocations = analyticsLocations(7636)(analyticsLocations(7663).ACTION_SHEET).analyticsLocations;
-  const tmp3 = analyticsLocations(7636);
+  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7612)(application));
+  const tmp2 = analyticsLocations(7612)(application);
+  analyticsLocations = analyticsLocations(7609)(analyticsLocations(7636).ACTION_SHEET).analyticsLocations;
+  const tmp3 = analyticsLocations(7609);
   const tmp4 = closure_7();
   const iconSource = application.getIconSource(require("native").getIconSize(require("native").IconSizes.LARGE));
   const obj2 = {

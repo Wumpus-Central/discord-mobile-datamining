@@ -1,10 +1,10 @@
-// === Module 14905: InAppReportsLeaveGuildElement ===
+// === Module 14968: InAppReportsLeaveGuildElement ===
 
-// Module 14905 (InAppReportsLeaveGuildElement)
+// Module 14968 (InAppReportsLeaveGuildElement)
 import util from "util" /* 1113 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5599 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5644 */;
-import common_AlertDefault from "common/Alert" /* 5768 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
+import common_AlertDefault from "common/Alert" /* 5739 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -44,7 +44,10 @@ export default function LeaveGuildElement(guild) {
   if (guild != null) {
     name = guild.name;
   }
-  obj.description = intl3.formatToPlainString(guild(reportId[7]).t["26mR6/"], { guildName: name });
+  const tmp5 = reportId;
+  const tmp6 = guild.addCallback(reportId[6]);
+  const tmp7 = guild;
+  obj.description = jsx(guild(reportId[8]).Text, { variant: "body-xs/medium", color: "text-subtle", children: intl3.formatToPlainString(guild(reportId[7]).t["26mR6/"], { guildName: name }) });
   obj.onPress = function handleLeaveGuild() {
     const obj2 = { title: null, body: null, confirmText: null, cancelText: null, onConfirm: null, confirmColor: null };
     const intl = util.intl;
@@ -63,6 +66,6 @@ export default function LeaveGuildElement(guild) {
     obj2.confirmColor = common_AlertDefault.Colors.RED;
     actions_AlertActionCreatorsDefault.show(obj2);
   };
-  obj.icon = jsx(guild(reportId[10]).DoorExitIcon, { color: "text-feedback-critical" });
-  return jsx(guild.addCallback(reportId[6]), { title: null, disabledTitle: null, description: null, disabled: null, variant: "danger", onPress: null, icon: null });
+  obj.icon = jsx(tmp7(tmp5[11]).DoorExitIcon, { color: "text-feedback-critical" });
+  return <tmp6 title={null} disabledTitle={null} description={null} disabled={null} variant="danger" onPress={null} icon={null} />;
 };

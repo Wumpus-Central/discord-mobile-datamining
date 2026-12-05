@@ -1,7 +1,7 @@
-// === Module 6656: MemberVerificationConstants ===
+// === Module 6629: MemberVerificationConstants ===
 
-// Module 6656 (MemberVerificationConstants)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5254 */;
+// Module 6629 (MemberVerificationConstants)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ field_type: MemberVerificationTypes.VerificationFormFieldTypes.VERIFICATION }];

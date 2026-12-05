@@ -1,12 +1,12 @@
-// === Module 8658: utils ===
+// === Module 8629: utils ===
 
-// Module 8658 (utils)
+// Module 8629 (utils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8654 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8659 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8625 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8630 */;
 import size from "module_2" /* 2 */;
 
 function calculateTimestampDurations(end, now) {
@@ -96,8 +96,8 @@ function formatEndedTimestamp(entry, arg1, timestamp, arg3) {
   if (formatSet === undefined) {
     formatSet = closure_6;
   }
-  const obj2 = _modDef2173(timestamp);
-  const tmp3 = _modDef2173;
+  const obj2 = _modDef2174(timestamp);
+  const tmp3 = _modDef2174;
   const diffResult = obj2.diff(tmp3(SnowflakeUtilsDefault.extractTimestamp(entry.id)), "s");
   const absolute = Math.abs(diffResult);
   if (absolute < DurationsDefault.Seconds.MINUTE) {
@@ -390,7 +390,7 @@ export function getResurrectedEntryLastPlayTime(entry) {
   return date;
 }
 export function getFullResurrectedBadgeText(arg0) {
-  const obj = _modDef2173();
+  const obj = _modDef2174();
   const diffResult = obj.diff(arg0, "months");
   const intl = util.intl;
   const obj2 = { months: diffResult, weeks: 0, days: null };

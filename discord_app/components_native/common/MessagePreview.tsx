@@ -1,9 +1,9 @@
-// === Module 19796: MessagePreview ===
+// === Module 19564: MessagePreview ===
 
-// Module 19796 (MessagePreview)
+// Module 19564 (MessagePreview)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8964 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8936 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -30,5 +30,5 @@ export default function MessagePreview(channelId) {
   const effect = noop.useEffect(() => () => {
     jumpTargetId(closure_1_2[6]).clearMessages();
   }, []);
-  return jsx(onBeforeJumpToMessage(11807).ChatPreview, { channelId: channelId.channelId, messages: stateFromStoresObject.messages, jumpToChatProps: memo, analyticsLocation });
+  return jsx(onBeforeJumpToMessage(11860).ChatPreview, { channelId: channelId.channelId, messages: stateFromStoresObject.messages, jumpToChatProps: memo, analyticsLocation });
 };

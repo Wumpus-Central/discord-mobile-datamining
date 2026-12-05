@@ -1,8 +1,8 @@
-// === Module 5930: FastImage ===
+// === Module 5903: FastImage ===
 
-// Module 5930 (FastImage)
+// Module 5903 (FastImage)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import FastImageNativeComponentDefault from "FastImageNativeComponent" /* 5931 */;
+import FastImageNativeComponentDefault from "FastImageNativeComponent" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

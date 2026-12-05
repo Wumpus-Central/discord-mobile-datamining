@@ -1,9 +1,9 @@
-// === Module 8257: notificationSettingsPresetUtils ===
+// === Module 8226: notificationSettingsPresetUtils ===
 
-// Module 8257 (notificationSettingsPresetUtils)
+// Module 8226 (notificationSettingsPresetUtils)
 import Constants from "Constants" /* 1071 */;
-import _mod5987 from "module_5987" /* 5987 */;
-import ReadStateConstants from "ReadStateConstants" /* 6073 */;
+import _mod5960 from "module_5960" /* 5960 */;
+import ReadStateConstants from "ReadStateConstants" /* 6046 */;
 import size from "module_2" /* 2 */;
 
 const UserNotificationSettings = Constants.UserNotificationSettings;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/notifications/settings/utils/
 export { Presets };
 export function presetFromSettings(guildUnreadSetting, UserGuildSettingsStore) {
   items = [UserGuildSettingsStore, guildUnreadSetting];
-  const match = _mod5987.match(items);
+  const match = _mod5960.match(items);
   const items1 = [UserNotificationSettings.ALL_MESSAGES, UnreadSetting.ALL_MESSAGES];
   const items2 = [UserNotificationSettings.ONLY_MENTIONS, UnreadSetting.UNSET];
   const withResult = match.with(items1, () => constants.ALL_MESSAGES);

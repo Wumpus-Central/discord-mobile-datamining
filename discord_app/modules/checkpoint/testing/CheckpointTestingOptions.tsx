@@ -1,19 +1,19 @@
-// === Module 15701: CheckpointTestingOptions ===
+// === Module 15772: CheckpointTestingOptions ===
 
-// Module 15701 (CheckpointTestingOptions)
-import _modDef3592 from "module_3592" /* 3592 */;
+// Module 15772 (CheckpointTestingOptions)
+import _modDef3560 from "module_3560" /* 3560 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-let closure_2 = fn(15699).getCheckpointMitigationMock;
+let closure_2 = fn(15770).getCheckpointMitigationMock;
 const items = [
   {
     id: "open",
-    label: _modDef3592.yLZjcu,
+    label: _modDef3560.yLZjcu,
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12435).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
     }
   },
 ,
@@ -21,7 +21,7 @@ const items = [
 ,
 
 ];
-const obj2 = { id: "reset", label: _modDef3592["2DL3aX"], description: _modDef3592.X1JWCe, action: null };
+const obj2 = { id: "reset", label: _modDef3560["2DL3aX"], description: _modDef3560.X1JWCe, action: null };
 let closure_3 = asyncGeneratorStep(async () => {
   if (c2 === 2) {
     c2 = 3;
@@ -33,7 +33,7 @@ let closure_3 = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -50,7 +50,7 @@ let closure_3 = asyncGeneratorStep(async () => {
           closure_0 = tmp4;
           c1 = 1;
           c2 = 1;
-          const obj5 = { value: UNAVAILABLE(12438).resetCheckpoint(), done: false };
+          const obj5 = { value: UNAVAILABLE(12490).resetCheckpoint(), done: false };
           return obj5;
         }
       } else if (arg0 === 1) {
@@ -91,60 +91,60 @@ obj2.action = function action() {
   return applyArgumentsResult;
 };
 items[1] = obj2;
-fn(15700).CheckpointMocks.FAKE_DATA;
+fn(15771).CheckpointMocks.FAKE_DATA;
 items[2] = {
   id: "open-fake-data",
-  label: _modDef3592.kPBZ5M,
+  label: _modDef3560.kPBZ5M,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12435).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
   }
 };
-fn(15700).CheckpointMocks.GLOBAL_STATS;
+fn(15771).CheckpointMocks.GLOBAL_STATS;
 items[3] = {
   id: "open-global-stats",
-  label: _modDef3592.UwiUbM,
+  label: _modDef3560.UwiUbM,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12435).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
   }
 };
-fn(15700).CheckpointMocks.ZERO_STATS;
+fn(15771).CheckpointMocks.ZERO_STATS;
 items[4] = {
   id: "open-zero-stats",
-  label: _modDef3592.BYW9oX,
+  label: _modDef3560.BYW9oX,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12435).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
   }
 };
 const items1 = [...items];
-const UNAVAILABLE = fn(15700).CheckpointMocks.UNAVAILABLE;
+const UNAVAILABLE = fn(15771).CheckpointMocks.UNAVAILABLE;
 let obj = {
   id: "open",
-  label: _modDef3592.yLZjcu,
+  label: _modDef3560.yLZjcu,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12435).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
   }
 };
 const items2 = [
   {
     id: "open-unavailable",
-    label: _modDef3592["58TARv"],
+    label: _modDef3560["58TARv"],
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12435).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
     }
   }
 ];

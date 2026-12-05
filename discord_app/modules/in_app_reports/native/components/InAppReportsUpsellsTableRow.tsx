@@ -1,7 +1,7 @@
-// === Module 14900: InAppReportsUpsellsTableRow ===
+// === Module 14969: InAppReportsUpsellsTableRow ===
 
-// Module 14900 (InAppReportsUpsellsTableRow)
-import TableRow from "TableRow" /* 6826 */;
+// Module 14969 (InAppReportsUpsellsTableRow)
+import TableRow from "TableRow" /* 6799 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

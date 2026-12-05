@@ -1,19 +1,19 @@
-// === Module 13896: LaptopSpotIllustration ===
+// === Module 13959: LaptopSpotIllustration ===
 
-// Module 13896 (LaptopSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6926 */;
-import _modDef13897 from "module_13897" /* 13897 */;
-import _modDef13898 from "module_13898" /* 13898 */;
-import _modDef13899 from "module_13899" /* 13899 */;
+// Module 13959 (LaptopSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6899 */;
+import _modDef13960 from "module_13960" /* 13960 */;
+import _modDef13961 from "module_13961" /* 13961 */;
+import _modDef13962 from "module_13962" /* 13962 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13897 }, 3: null };
-let obj2 = { uri: _modDef13897 };
-obj[2] = { uri: _modDef13898 };
-const obj3 = { uri: _modDef13898 };
-obj[3] = { uri: _modDef13899 };
+let obj = { 1: null, 2: { uri: _modDef13960 }, 3: null };
+let obj2 = { uri: _modDef13960 };
+obj[2] = { uri: _modDef13961 };
+const obj3 = { uri: _modDef13961 };
+obj[3] = { uri: _modDef13962 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LaptopSpotIllustration.native.tsx");
 

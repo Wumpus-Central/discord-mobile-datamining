@@ -1,19 +1,19 @@
-// === Module 18705: GuildsBar ===
+// === Module 18471: GuildsBar ===
 
-// Module 18705 (GuildsBar)
-import NativeViewDefault from "NativeView" /* 6680 */;
-import FastListDefault from "FastList" /* 7412 */;
-import StartupProfilerDefault from "StartupProfiler" /* 11726 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18204 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18706 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18714 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18780 */;
+// Module 18471 (GuildsBar)
+import NativeViewDefault from "NativeView" /* 6653 */;
+import FastListDefault from "FastList" /* 7385 */;
+import StartupProfilerDefault from "StartupProfiler" /* 11779 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18286 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18472 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18480 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18547 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBar.tsx");
@@ -80,7 +80,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   }, items1);
   let obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(11726).Profiles.Guilds;
+  obj.profile = fastListRef(11779).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp10 = StartupProfilerDefault;
@@ -98,14 +98,15 @@ export default noop.memo(function GuildsBar(enableHome) {
   obj4.optimizeListItemRender = true;
   obj4.persistantKeys = persistantKeys;
   obj4.disableRecyclingOnFullCompute = true;
+  let obj5;
   if (flag) {
-    const obj5 = { overflow: "visible" };
+    obj5 = { overflow: "visible" };
   }
   obj4.style = obj5;
   obj4.nativeID = "guilds-bar-fast-list";
   const items2 = [closure_4(FastListDefault, obj4), closure_4(GuildsBarDragPreviewDefault, {})];
   obj3.children = items2;
   obj2.children = closure_5(tmp12, obj3);
-  obj.children = closure_4(fastListRef(6993).GestureDetector, obj2);
+  obj.children = closure_4(fastListRef(6966).GestureDetector, obj2);
   return closure_4(tmp10, obj);
 });

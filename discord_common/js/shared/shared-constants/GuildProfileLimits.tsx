@@ -1,6 +1,6 @@
-// === Module 6633: GuildProfileLimits ===
+// === Module 6606: GuildProfileLimits ===
 
-// Module 6633 (GuildProfileLimits)
+// Module 6606 (GuildProfileLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildProfileLimits.tsx");

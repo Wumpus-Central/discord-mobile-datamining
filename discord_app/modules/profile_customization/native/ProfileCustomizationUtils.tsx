@@ -1,9 +1,9 @@
-// === Module 8844: profile_customization/ProfileCustomizationUtils ===
+// === Module 8815: profile_customization/ProfileCustomizationUtils ===
 
-// Module 8844 (profile_customization/ProfileCustomizationUtils)
+// Module 8815 (profile_customization/ProfileCustomizationUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import VideoBackground from "VideoBackground" /* 8845 */;
+import VideoBackground from "VideoBackground" /* 8816 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/profile_customization/native/ProfileCustomizationUtils.tsx");

@@ -1,10 +1,10 @@
-// === Module 19278: conjureAttachmentDrafts ===
+// === Module 19046: conjureAttachmentDrafts ===
 
-// Module 19278 (conjureAttachmentDrafts)
+// Module 19046 (conjureAttachmentDrafts)
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19123 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19154 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18891 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18922 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
@@ -129,10 +129,10 @@ function takeConjureAttachmentRefs(projectId, chat) {
   }
 }
 let closure_3 = ["converted"];
-const sendUserMessage = fn(7830).sendUserMessage;
+const sendUserMessage = fn(7799).sendUserMessage;
 let closure_7 = [];
 let c8 = 1;
-const zustandStore = fn(5805).createZustandStore(() => ({ draftsByProject: {} }));
+const zustandStore = fn(5776).createZustandStore(() => ({ draftsByProject: {} }));
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("LOGOUT", () => {
   const keys = Object.keys(zustandStore.getState().draftsByProject);
@@ -156,12 +156,12 @@ export function conjureAttachmentTooLargeText(contentType) {
   const obj = { size: null };
   const obj2 = ConjureAttachmentTypes;
   obj.size = obj2.formatConjureAttachmentLimit(ConjureAttachmentTypes.conjureAttachmentLimit(contentType));
-  return intl.formatToPlainString(_modDef4370.JZ59Bo, obj);
+  return intl.formatToPlainString(_modDef4338.JZ59Bo, obj);
 }
 export function uploadConjureAttachment(arg0, size, name, contentType) {
   _require = contentType;
   if (obj.isConjureAttachmentWithinLimit(size.size, contentType)) {
-    let tmpResult = tmp(19154);
+    let tmpResult = tmp(18922);
     const result = tmpResult.uploadAttachmentBytes(arg0, size, name, contentType);
     let catchPromise = result.catch((error) => {
       if (error instanceof conjureAttachmentRequests.ConjureAttachmentTooLargeError) {
@@ -170,7 +170,7 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
         const obj2 = { size: null };
         const tmpResult = ConjureAttachmentTypes;
         obj2.size = tmpResult.formatConjureAttachmentLimit(ConjureAttachmentTypes.conjureAttachmentLimit(closure_0));
-        obj.errorText = intl.formatToPlainString(_modDef4370.JZ59Bo, obj2);
+        obj.errorText = intl.formatToPlainString(_modDef4338.JZ59Bo, obj2);
         return obj;
       } else {
         throw error;
@@ -180,11 +180,11 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
     let obj2 = { errorText: null };
     let intl = tmp(1113).intl;
     const obj3 = { size: null };
-    const tmpResult3 = tmp(19123);
-    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(19123).conjureAttachmentLimit(contentType));
-    obj2.errorText = intl.formatToPlainString(_modDef4370.JZ59Bo, obj3);
+    const tmpResult3 = tmp(18891);
+    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(18891).conjureAttachmentLimit(contentType));
+    obj2.errorText = intl.formatToPlainString(_modDef4338.JZ59Bo, obj3);
     catchPromise = Promise.resolve(obj2);
-    const tmpResult4 = tmp(19123);
+    const tmpResult4 = tmp(18891);
   }
   return catchPromise;
 }

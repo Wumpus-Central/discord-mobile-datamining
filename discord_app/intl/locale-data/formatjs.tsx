@@ -1,6 +1,6 @@
-// === Module 4967: formatjs ===
+// === Module 4935: formatjs ===
 
-// Module 4967 (formatjs)
+// Module 4935 (formatjs)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import size from "module_2" /* 2 */;
 
@@ -8,80 +8,80 @@ const result = size.fileFinishedImporting("intl/locale-data/formatjs.tsx");
 
 export const formatjsLocales = {
   bg() {
-    return asyncRequireImpl(4968, dependencyMap.paths);
+    return asyncRequireImpl(4936, dependencyMap.paths);
   },
   cs() {
-    return asyncRequireImpl(4969, dependencyMap.paths);
+    return asyncRequireImpl(4937, dependencyMap.paths);
   },
   da() {
-    return asyncRequireImpl(4970, dependencyMap.paths);
+    return asyncRequireImpl(4938, dependencyMap.paths);
   },
   de() {
-    return asyncRequireImpl(4971, dependencyMap.paths);
+    return asyncRequireImpl(4939, dependencyMap.paths);
   },
   el() {
-    return asyncRequireImpl(4972, dependencyMap.paths);
+    return asyncRequireImpl(4940, dependencyMap.paths);
   },
-  () => asyncRequireImpl(4973, dependencyMap.paths),
-  () => asyncRequireImpl(4974, dependencyMap.paths),
-  () => asyncRequireImpl(4975, dependencyMap.paths),
-  () => asyncRequireImpl(4975, dependencyMap.paths),
+  () => asyncRequireImpl(4941, dependencyMap.paths),
+  () => asyncRequireImpl(4942, dependencyMap.paths),
+  () => asyncRequireImpl(4943, dependencyMap.paths),
+  () => asyncRequireImpl(4943, dependencyMap.paths),
   fi() {
-    return asyncRequireImpl(4976, dependencyMap.paths);
+    return asyncRequireImpl(4944, dependencyMap.paths);
   },
   fr() {
-    return asyncRequireImpl(4977, dependencyMap.paths);
+    return asyncRequireImpl(4945, dependencyMap.paths);
   },
   hr() {
-    return asyncRequireImpl(4978, dependencyMap.paths);
+    return asyncRequireImpl(4946, dependencyMap.paths);
   },
   hu() {
-    return asyncRequireImpl(4979, dependencyMap.paths);
+    return asyncRequireImpl(4947, dependencyMap.paths);
   },
   it() {
-    return asyncRequireImpl(4980, dependencyMap.paths);
+    return asyncRequireImpl(4948, dependencyMap.paths);
   },
   ja() {
-    return asyncRequireImpl(4981, dependencyMap.paths);
+    return asyncRequireImpl(4949, dependencyMap.paths);
   },
   ko() {
-    return asyncRequireImpl(4982, dependencyMap.paths);
+    return asyncRequireImpl(4950, dependencyMap.paths);
   },
   lt() {
-    return asyncRequireImpl(4983, dependencyMap.paths);
+    return asyncRequireImpl(4951, dependencyMap.paths);
   },
   nl() {
-    return asyncRequireImpl(4984, dependencyMap.paths);
+    return asyncRequireImpl(4952, dependencyMap.paths);
   },
   no() {
-    return asyncRequireImpl(4985, dependencyMap.paths);
+    return asyncRequireImpl(4953, dependencyMap.paths);
   },
   pl() {
-    return asyncRequireImpl(4986, dependencyMap.paths);
+    return asyncRequireImpl(4954, dependencyMap.paths);
   },
-  () => asyncRequireImpl(4987, dependencyMap.paths),
+  () => asyncRequireImpl(4955, dependencyMap.paths),
   ro() {
-    return asyncRequireImpl(4988, dependencyMap.paths);
+    return asyncRequireImpl(4956, dependencyMap.paths);
   },
   ru() {
-    return asyncRequireImpl(4989, dependencyMap.paths);
+    return asyncRequireImpl(4957, dependencyMap.paths);
   },
-  () => asyncRequireImpl(4990, dependencyMap.paths),
+  () => asyncRequireImpl(4958, dependencyMap.paths),
   th() {
-    return asyncRequireImpl(4991, dependencyMap.paths);
+    return asyncRequireImpl(4959, dependencyMap.paths);
   },
   tr() {
-    return asyncRequireImpl(4992, dependencyMap.paths);
+    return asyncRequireImpl(4960, dependencyMap.paths);
   },
   uk() {
-    return asyncRequireImpl(4993, dependencyMap.paths);
+    return asyncRequireImpl(4961, dependencyMap.paths);
   },
   vi() {
-    return asyncRequireImpl(4994, dependencyMap.paths);
+    return asyncRequireImpl(4962, dependencyMap.paths);
   },
-  () => asyncRequireImpl(4995, dependencyMap.paths),
-  () => asyncRequireImpl(4996, dependencyMap.paths),
+  () => asyncRequireImpl(4963, dependencyMap.paths),
+  () => asyncRequireImpl(4964, dependencyMap.paths),
   hi() {
-    return asyncRequireImpl(4997, dependencyMap.paths);
+    return asyncRequireImpl(4965, dependencyMap.paths);
   }
 };

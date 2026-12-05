@@ -1,9 +1,9 @@
-// === Module 14223: HandRequestSpeakListIcon ===
+// === Module 14287: HandRequestSpeakListIcon ===
 
-// Module 14223 (HandRequestSpeakListIcon)
+// Module 14287 (HandRequestSpeakListIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod14224 from "module_14224" /* 14224 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod14288 from "module_14288" /* 14288 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HandRequestSpeakListIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14224, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14288, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

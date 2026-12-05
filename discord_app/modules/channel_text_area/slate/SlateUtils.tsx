@@ -1,6 +1,6 @@
-// === Module 11086: SlateUtils ===
+// === Module 11136: SlateUtils ===
 
-// Module 11086 (SlateUtils)
+// Module 11136 (SlateUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_text_area/slate/SlateUtils.tsx");

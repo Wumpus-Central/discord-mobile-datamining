@@ -1,10 +1,10 @@
-// === Module 9832: AppStoreOverlayTelemetryManager ===
+// === Module 9803: AppStoreOverlayTelemetryManager ===
 
-// Module 9832 (AppStoreOverlayTelemetryManager)
+// Module 9803 (AppStoreOverlayTelemetryManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

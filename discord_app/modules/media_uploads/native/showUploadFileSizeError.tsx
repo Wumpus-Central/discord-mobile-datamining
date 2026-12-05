@@ -1,27 +1,27 @@
-// === Module 9944: showUploadFileSizeError ===
+// === Module 9915: showUploadFileSizeError ===
 
-// Module 9944 (showUploadFileSizeError)
+// Module 9915 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import FileSizeUtils from "FileSizeUtils" /* 5895 */;
-import UploadUtils from "UploadUtils" /* 6543 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6544 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6552 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7663 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9945 */;
-import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9946 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9947 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import FileSizeUtils from "FileSizeUtils" /* 5866 */;
+import UploadUtils from "UploadUtils" /* 6516 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6517 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6525 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9916 */;
+import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9917 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9918 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9919 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5223).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5191).FileUploadErrorTypes;
 const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
 const constants = { NITRO_UPSELL: "Nitro Upsell", OVER_MAX_SIZE: "Over Max Size" };

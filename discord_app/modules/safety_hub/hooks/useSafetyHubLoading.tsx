@@ -1,8 +1,8 @@
-// === Module 16542: useSafetyHubLoading ===
+// === Module 16615: useSafetyHubLoading ===
 
-// Module 16542 (useSafetyHubLoading)
+// Module 16615 (useSafetyHubLoading)
 import initialize from "initialize" /* 504 */;
-import SafetyHubStore from "SafetyHubStore" /* 8037 */;
+import SafetyHubStore from "SafetyHubStore" /* 8006 */;
 
 require = fn;
 const size = fn(2);

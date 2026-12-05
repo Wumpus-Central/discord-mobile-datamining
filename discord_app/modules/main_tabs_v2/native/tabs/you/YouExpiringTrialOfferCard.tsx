@@ -1,26 +1,26 @@
-// === Module 19772: YouExpiringTrialOfferCard ===
+// === Module 19540: YouExpiringTrialOfferCard ===
 
-// Module 19772 (YouExpiringTrialOfferCard)
+// Module 19540 (YouExpiringTrialOfferCard)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import useCountdownDefault from "useCountdown" /* 6023 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19773 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import useCountdownDefault from "useCountdown" /* 5996 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19541 */;
 import noop from "module_19" /* 19 */;
-import NoticeStore from "NoticeStore" /* 15452 */;
+import NoticeStore from "NoticeStore" /* 15521 */;
 
 const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, HelpdeskArticles: metroImportDefault, HorizontalGradient: closure_8, NoticeTypes: closure_9 } = Constants);
-const Gradients = fn(6015).Gradients;
+const Gradients = fn(5988).Gradients;
 let closure_11 = fn(1391).PREMIUM_TIER_2_TRIAL_FOR_EVERYONE_TRIAL_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { header: { flexDirection: "row", alignItems: "flex-start", marginBottom: 16, marginRight: 32 }, closeButton: { position: "absolute", top: 16, right: 16 }, closeIcon: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT }, linearGradient: { width: "100%", height: "100%", position: "absolute", overflow: "hidden" }, primaryCTA: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 obj2.primaryCTA = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS_LG, gap: 4 };
@@ -31,16 +31,16 @@ let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/you/Yo
 export default function YouExpiringTrialOfferCard(navigateToPremium) {
   navigateToPremium = navigateToPremium.navigateToPremium;
   let shouldShowExpiringTrialOfferCard;
-  importDefault = _modDef2173().add(5, "days");
+  importDefault = _modDef2174().add(5, "days");
   const tmp3 = closure_16();
   dependencyMap = tmp3;
-  let obj = _modDef2173();
+  let obj = _modDef2174();
   items = [shouldShowExpiringTrialOfferCard];
   const stateFromStores = navigateToPremium(563).useStateFromStores(items, () => shouldShowExpiringTrialOfferCard.getNoticeType());
   let obj2 = navigateToPremium(563);
-  const premiumTrialOffer = navigateToPremium(6026).usePremiumTrialOffer();
+  const premiumTrialOffer = navigateToPremium(5999).usePremiumTrialOffer();
   let num = 0;
-  let obj3 = navigateToPremium(6026);
+  let obj3 = navigateToPremium(5999);
   if (null != premiumTrialOffer) {
     num = 0;
     if (null != premiumTrialOffer.expiresAt) {
@@ -49,7 +49,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = useCountdownDefault(num, closure_15);
-  shouldShowExpiringTrialOfferCard = navigateToPremium(19771).useShouldShowExpiringTrialOfferCard();
+  shouldShowExpiringTrialOfferCard = navigateToPremium(19539).useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {
     let tmp = shouldShowExpiringTrialOfferCard;
@@ -72,10 +72,10 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         } else {
           PREMIUM_TRIAL = constants2.PREMIUM_TRIAL;
         }
-        const articleURL = tmp(2192).getArticleURL(PREMIUM_TRIAL);
+        const articleURL = tmp(2194).getArticleURL(PREMIUM_TRIAL);
         let obj4 = { style: tmp3.header, children: null };
         const tmp16 = premiumTrialOffer;
-        const tmpResult = tmp(2192);
+        const tmpResult = tmp(2194);
         const subscriptionTrial = premiumTrialOffer.subscriptionTrial;
         let interval;
         if (subscriptionTrial != null) {
@@ -88,7 +88,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
           intervalCount = subscriptionTrial2.intervalCount;
         }
         obj5.intervalCount = intervalCount;
-        const result = tmp4(2178).formatIntervalDuration(obj5);
+        const result = tmp4(2179).formatIntervalDuration(obj5);
         if (time.days > 0) {
           const intl3 = tmp4(1113).intl;
           const obj6 = { days: time.days, trialPeriod: result, termsUrl: articleURL };
@@ -108,7 +108,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         }
         const obj9 = { children: null };
         const obj10 = { variant: "heading-xs/medium", color: "text-default", children: formatResult };
-        obj4.children = closure_12(tmp4(5736).Text, obj10);
+        obj4.children = closure_12(tmp4(5707).Text, obj10);
         const items2 = [closure_12(tmp16, obj4), , ];
         const obj11 = { style: tmp3.closeButton, accessibilityRole: "button", accessibilityLabel: null, hitSlop: null, onPress: null, children: null };
         const intl4 = tmp4(1113).intl;
@@ -124,7 +124,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         };
         const size = { width: 16, height: 16, color: tmp3.closeIcon.color };
         obj11.children = closure_12(tmp4(1188).CloseIcon, size);
-        items2[1] = closure_12(tmp4(6835).PressableOpacity, obj11);
+        items2[1] = closure_12(tmp4(6808).PressableOpacity, obj11);
         const obj12 = { style: tmp3.primaryCTA, text: null, onPress: null, renderIcon: null, renderLinearGradient: null };
         const intl5 = tmp4(1113).intl;
         obj12.text = intl5.string(tmp4(1113).t.J61px0);
@@ -155,14 +155,14 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         };
         items2[2] = closure_12(tmp4(1188).ShinyButton, obj12);
         obj9.children = items2;
-        const tmp4Result2 = tmp4(2178);
+        const tmp4Result2 = tmp4(2179);
         const obj13 = { style: navigateToPremium.style, children: closure_14(closure_13, obj9) };
-        return closure_12(tmp(7686), obj13);
+        return closure_12(tmp(7659), obj13);
       }
     }
     return null;
   } else {
     return null;
   }
-  const tmp4Result = navigateToPremium(19771);
+  const tmp4Result = navigateToPremium(19539);
 };

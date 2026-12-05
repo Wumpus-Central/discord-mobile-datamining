@@ -1,11 +1,11 @@
-// === Module 10805: useGetInitialMessagePreview ===
+// === Module 10855: useGetInitialMessagePreview ===
 
-// Module 10805 (useGetInitialMessagePreview)
-import isForwardMessageDefault from "isForwardMessage" /* 6599 */;
+// Module 10855 (useGetInitialMessagePreview)
+import isForwardMessageDefault from "isForwardMessage" /* 6572 */;
 import noop from "module_19" /* 19 */;
-import MessageRecord from "MessageRecord" /* 5161 */;
+import MessageRecord from "MessageRecord" /* 5129 */;
 
-const MessageSnapshotRecord = fn(5161).MessageSnapshotRecord;
+const MessageSnapshotRecord = fn(5129).MessageSnapshotRecord;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/hooks/useGetInitialMessagePreview.tsx");
 

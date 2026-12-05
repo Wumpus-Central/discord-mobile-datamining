@@ -1,9 +1,9 @@
-// === Module 20916: RoleTierEditStore ===
+// === Module 20678: RoleTierEditStore ===
 
-// Module 20916 (RoleTierEditStore)
+// Module 20678 (RoleTierEditStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod5133 from "module_5133" /* 5133 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17128 */;
+import _mod5101 from "module_5101" /* 5101 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17206 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -14,11 +14,11 @@ function usePriceTiers(guildId) {
     items = [, , ];
     ({ priceTiers: arr[0], priceTierState: arr[1], loadPriceTiers: arr[2] } = arg0);
     return items;
-  }, require("module_5133").shallow), 3);
+  }, require("module_5101").shallow), 3);
   const tiers = tmp[0];
   closure_2 = tmp3;
   dependencyMap = tmp[2];
-  tiers(5745)(() => {
+  tiers(5716)(() => {
     let tmp2 = null == first;
     if (tmp2) {
       tmp2 = closure_2 !== obj.LOADING;
@@ -77,7 +77,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0) => {
     return (async () => {
       closure_1 = tmp3;
       priceTiers(1265).batchUpdates(() => priceTiers({ priceTierState: constants.LOADING }));
-      await closure_2_2(7715).getPriceTiers(priceTiers);
+      await closure_2_2(7686).getPriceTiers(priceTiers);
       if (1 === tmp7) {
         c2 = 0;
         priceTiers(1265).batchUpdates(() => priceTiers({ priceTierState: constants.ERROR }));
@@ -138,19 +138,19 @@ export function useGroupCoverState() {
     items = [, ];
     ({ groupCover: arr[0], setGroupCover: arr[1] } = arg0);
     return items;
-  }, _mod5133.shallow);
+  }, _mod5101.shallow);
 }
 export function useGroupDescriptionState() {
   return withEqualityFn((arg0) => {
     items = [, ];
     ({ groupDescription: arr[0], setGroupDescription: arr[1] } = arg0);
     return items;
-  }, _mod5133.shallow);
+  }, _mod5101.shallow);
 }
 export function useGroupIsFullGateState() {
   return withEqualityFn((arg0) => {
     items = [, ];
     ({ groupIsFullGate: arr[0], setGroupIsFullGate: arr[1] } = arg0);
     return items;
-  }, _mod5133.shallow);
+  }, _mod5101.shallow);
 }

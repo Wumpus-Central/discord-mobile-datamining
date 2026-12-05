@@ -1,23 +1,23 @@
-// === Module 16439: UserProfileBadgesEditButton ===
+// === Module 16510: UserProfileBadgesEditButton ===
 
-// Module 16439 (UserProfileBadgesEditButton)
+// Module 16510 (UserProfileBadgesEditButton)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import BadgeUtils from "BadgeUtils" /* 13828 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 13847 */;
-import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16440 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import BadgeUtils from "BadgeUtils" /* 13891 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 13910 */;
+import openCustomizeBadgesSheet from "openCustomizeBadgesSheet" /* 16511 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10334 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { content: { flexGrow: 1, flexShrink: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, badge: { width: 32, height: 32 }, overflowCount: { marginLeft: 2 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

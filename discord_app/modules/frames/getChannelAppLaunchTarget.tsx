@@ -1,14 +1,14 @@
-// === Module 18252: getChannelAppLaunchTarget ===
+// === Module 18334: getChannelAppLaunchTarget ===
 
-// Module 18252 (getChannelAppLaunchTarget)
-import getURLForApplicationDefault from "getURLForApplication" /* 5417 */;
-import AgeGateUtils from "AgeGateUtils" /* 5878 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5905 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+// Module 18334 (getChannelAppLaunchTarget)
+import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
+import AgeGateUtils from "AgeGateUtils" /* 5849 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5878 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 
 require = fn;
-const FramesConstants = fn(5414);
+const FramesConstants = fn(5382);
 ({ getFrameSurfaceForChannel: hasOwnProperty, makeFrameId: closure_6 } = FramesConstants);
 const Constants = fn(1071);
 ({ ChannelTypes: metroImportDefault, Permissions: closure_8 } = Constants);

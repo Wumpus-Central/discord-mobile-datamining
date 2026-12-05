@@ -1,12 +1,13 @@
-// === Module 8268: ApplicationCommandStore ===
+// === Module 8237: ApplicationCommandStore ===
 
-// Module 8268 (ApplicationCommandStore)
+// Module 8237 (ApplicationCommandStore)
+import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8274 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8269 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 
 require = fn;
 function handleInit() {
@@ -146,6 +147,7 @@ function handleUpdateOptionStates(channelId) {
   return true;
 }
 const dependencyMap = {};
+let closure_9 = [];
 const Store = initializeDefault.Store;
 class ApplicationCommandStore extends Store {
 }
@@ -266,6 +268,17 @@ prototype["getOption"] = function getOption(arg0, arg1) {
   }
   return found;
 };
+prototype["getMentionInputErrorLocations"] = function getMentionInputErrorLocations(id) {
+  if (!(id in dependencyMap)) {
+    const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
+    dependencyMap[id] = obj;
+  }
+  let mentionInputErrorLocations = dependencyMap[id].mentionInputErrorLocations;
+  if (mentionInputErrorLocations == null) {
+    mentionInputErrorLocations = closure_9;
+  }
+  return mentionInputErrorLocations;
+};
 prototype["getState"] = function getState(arg0) {
   if (!(arg0 in dependencyMap)) {
     const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
@@ -347,6 +360,24 @@ const applicationCommandStore = new ApplicationCommandStore(DispatcherDefault, {
       flag = flag2;
     }
     if (!flag) {
+      flag = true;
+    }
+    return flag;
+  },
+  APPLICATION_COMMAND_SET_MENTION_INPUT_ERROR: function handleSetMentionInputError(arg0) {
+    ({ channelId, locations } = arg0);
+    if (!(channelId in dependencyMap)) {
+      const obj = { activeCommand: null, activeCommandSection: null, activeOptionName: null, preferredCommandId: null, optionStates: {}, initialValues: {}, commandOrigin: null };
+      dependencyMap[channelId] = obj;
+    }
+    let mentionInputErrorLocations = tmp2.mentionInputErrorLocations;
+    if (mentionInputErrorLocations == null) {
+      mentionInputErrorLocations = closure_9;
+    }
+    const isEqualResult = apply.isEqual(mentionInputErrorLocations, locations);
+    let flag = !isEqualResult;
+    if (!isEqualResult) {
+      tmp2.mentionInputErrorLocations = locations;
       flag = true;
     }
     return flag;

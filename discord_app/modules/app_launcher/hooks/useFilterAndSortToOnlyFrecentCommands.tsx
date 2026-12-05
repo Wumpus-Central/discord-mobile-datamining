@@ -1,8 +1,8 @@
-// === Module 12937: useFilterAndSortToOnlyFrecentCommands ===
+// === Module 12996: useFilterAndSortToOnlyFrecentCommands ===
 
-// Module 12937 (useFilterAndSortToOnlyFrecentCommands)
+// Module 12996 (useFilterAndSortToOnlyFrecentCommands)
 import noop from "module_19" /* 19 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9926 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9897 */;
 
 const require = fn;
 const size = fn(2);

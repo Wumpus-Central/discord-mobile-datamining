@@ -5,7 +5,8 @@ import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
 import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2151 */;
-import ActivityApplications from "ActivityApplications" /* 2152 */;
+import EmbeddedActivityFocusedLayout from "EmbeddedActivityFocusedLayout" /* 2152 */;
+import ActivityApplications from "ActivityApplications" /* 2153 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;
@@ -13,12 +14,13 @@ const items = ["1037680572660727838", "235088799074484224", "1007373802981822582
 const items1 = ["1247266306231898122", "1257458870390099989", "1276239071764680926"];
 const items2 = ["755600276941176913", "880218832743055411", "1050941315912835122", "880218394199220334"];
 const obj = { label_type: Server.EmbeddedActivityLabelTypes.NONE, release_phase: "", label_from: null, label_until: null, omit_badge_from_surfaces: [] };
-const obj2 = { application_id: "", requires_age_gate: false, legacy_responsive_aspect_ratio: false, default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, tablet_default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, supported_platforms: null, client_platform_config: null, has_csp_exception: false, displays_advertisements: false, blocked_locales: null, supported_locales: null };
+const obj2 = { application_id: "", requires_age_gate: false, legacy_responsive_aspect_ratio: false, default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, tablet_default_orientation_lock_state: EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.UNLOCKED, supported_platforms: null, client_platform_config: null, has_csp_exception: false, displays_advertisements: false, blocked_locales: null, supported_locales: null, default_focused_layout: null };
 const items3 = [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.WEB];
 obj2.supported_platforms = items3;
 obj2.client_platform_config = { [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.WEB]: obj, [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.IOS]: obj, [EmbeddedActivitySupportedPlatforms.EmbeddedActivitySupportedPlatforms.ANDROID]: obj };
 obj2.blocked_locales = [];
 obj2.supported_locales = [];
+obj2.default_focused_layout = EmbeddedActivityFocusedLayout.EmbeddedActivityFocusedLayout.RESIZABLE;
 const items4 = [, , , ];
 ({ GUILD_TEXT: arr5[0], DM: arr5[1], GROUP_DM: arr5[2], GUILD_SPACE: arr5[3] } = ChannelTypes);
 const items5 = [];

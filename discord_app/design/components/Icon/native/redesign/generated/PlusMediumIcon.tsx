@@ -1,9 +1,9 @@
-// === Module 13623: PlusMediumIcon ===
+// === Module 13682: PlusMediumIcon ===
 
-// Module 13623 (PlusMediumIcon)
+// Module 13682 (PlusMediumIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod12988 from "module_12988" /* 12988 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod13047 from "module_13047" /* 13047 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PlusMediumIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12988, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13047, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

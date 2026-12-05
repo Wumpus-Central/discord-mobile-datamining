@@ -1,12 +1,12 @@
-// === Module 11608: PinotMemberSettingState ===
+// === Module 11660: PinotMemberSettingState ===
 
-// Module 11608 (PinotMemberSettingState)
+// Module 11660 (PinotMemberSettingState)
 import initialize from "initialize" /* 504 */;
 import wrappers from "wrappers" /* 1228 */;
-import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11609 */;
+import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11661 */;
 
 require = fn;
-const UserSettingDefinitions = fn(5047);
+const UserSettingDefinitions = fn(5015);
 const defineProtoSettingResult = UserSettingDefinitions.defineProtoSetting("privacy", "swpMessagePromotionOptedOut", (value) => {
   value = undefined;
   if (value != null) {

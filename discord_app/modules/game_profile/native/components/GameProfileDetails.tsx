@@ -1,13 +1,13 @@
-// === Module 9542: GameProfileDetails ===
+// === Module 9513: GameProfileDetails ===
 
-// Module 9542 (GameProfileDetails)
+// Module 9513 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Server from "Server" /* 2122 */;
-import DateUtilsAll from "DateUtils" /* 5040 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import LinkingDefault from "Linking" /* 5922 */;
-import SKUUtils from "SKUUtils" /* 9397 */;
+import DateUtilsAll from "DateUtils" /* 5008 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import LinkingDefault from "Linking" /* 5895 */;
+import SKUUtils from "SKUUtils" /* 9369 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,17 +30,17 @@ function GameProfileWebsiteLink(action) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const IGDB_ATTRIBUTION_LINK = fn(8946).IGDB_ATTRIBUTION_LINK;
+const IGDB_ATTRIBUTION_LINK = fn(8917).IGDB_ATTRIBUTION_LINK;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(8767).PlatformType.DESKTOP] = fn(9543).ScreenIcon;
-obj.mobile = fn(7310).MobilePhoneIcon;
-obj[fn(8767).PlatformType.XBOX] = fn(9386).XboxNeutralIcon;
-obj[fn(8767).PlatformType.PLAYSTATION] = fn(9545).PlaystationNeutralIcon;
-obj[fn(8767).PlatformType.NINTENDO] = fn(9547).NintendoSwitchNeutralIcon;
-obj[fn(8767).PlatformType.ROBLOX] = fn(9376).RobloxNeutralIcon;
-const createStyles = fn(5218);
+obj[fn(8738).PlatformType.DESKTOP] = fn(9514).ScreenIcon;
+obj.mobile = fn(7283).MobilePhoneIcon;
+obj[fn(8738).PlatformType.XBOX] = fn(9358).XboxNeutralIcon;
+obj[fn(8738).PlatformType.PLAYSTATION] = fn(9516).PlaystationNeutralIcon;
+obj[fn(8738).PlatformType.NINTENDO] = fn(9518).NintendoSwitchNeutralIcon;
+obj[fn(8738).PlatformType.ROBLOX] = fn(9348).RobloxNeutralIcon;
+const createStyles = fn(5186);
 let obj3 = { container: { gap: nativeDefault.space.PX_8 }, headerText: null, detailsContainer: null, detailsRow: null, detailsRowValue: null, detailsRowBottomBorder: null, platformsContainer: null, linksContainer: null };
 let obj4 = { gap: nativeDefault.space.PX_8 };
 obj3.headerText = { paddingHorizontal: nativeDefault.space.PX_8 };
@@ -66,8 +66,8 @@ export default function GameProfileDetails(game) {
   const hideLinks = game.hideLinks;
   const tmp = closure_11();
   dependencyMap = tmp;
-  const gameProfileLinks = game(9549).useGameProfileLinks(game);
-  const tmp5 = trackAction(9550)(game);
+  const gameProfileLinks = game(9520).useGameProfileLinks(game);
+  const tmp5 = trackAction(9521)(game);
   length = tmp5;
   items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);
@@ -132,7 +132,7 @@ export default function GameProfileDetails(game) {
               items.push(obj2);
             }
             if (length.length <= 0) {
-              const mapped3 = gameProfileLinks.map((item) => trackAction(9551)(item, trackAction(575).colors.ICON_SUBTLE));
+              const mapped3 = gameProfileLinks.map((item) => trackAction(9522)(item, trackAction(575).colors.ICON_SUBTLE));
               const found = mapped3.filter((item) => null != item);
               let tmp75 = !hideLinks;
               if (!hideLinks) {
@@ -174,7 +174,7 @@ export default function GameProfileDetails(game) {
               const obj8 = {
                 style: dependencyMap.platformsContainer,
                 children: length.map((item) => {
-                            obj = { size: "md", color: trackAction(575).colors.ICON_SUBTLE, accessibilityLabel: game(9550).getGameProfilePlatformText(item) };
+                            obj = { size: "md", color: trackAction(575).colors.ICON_SUBTLE, accessibilityLabel: game(9521).getGameProfilePlatformText(item) };
                             return closure_1_8(closure_1_10[item], obj, item);
                           })
               };
@@ -222,7 +222,7 @@ export default function GameProfileDetails(game) {
     let obj3 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: null };
     let intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t["7OjmmH"]);
-    let items1 = [closure_8(tmp2(5736).Heading, obj3), ];
+    let items1 = [closure_8(tmp2(5707).Heading, obj3), ];
     let obj4 = {
       style: tmp.detailsContainer,
       children: memo.map((children, index) => {

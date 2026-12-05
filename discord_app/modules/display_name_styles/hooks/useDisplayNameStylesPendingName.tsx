@@ -1,9 +1,9 @@
-// === Module 16435: useDisplayNameStylesPendingName ===
+// === Module 16506: useDisplayNameStylesPendingName ===
 
-// Module 16435 (useDisplayNameStylesPendingName)
-import UserUtilsDefault from "UserUtils" /* 5274 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8668 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
+// Module 16506 (useDisplayNameStylesPendingName)
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 
 const require = globalThis.__r;
 

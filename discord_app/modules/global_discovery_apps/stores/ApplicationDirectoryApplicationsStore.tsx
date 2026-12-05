@@ -1,6 +1,6 @@
-// === Module 7638: ApplicationDirectoryApplicationsStore ===
+// === Module 7611: ApplicationDirectoryApplicationsStore ===
 
-// Module 7638 (ApplicationDirectoryApplicationsStore)
+// Module 7611 (ApplicationDirectoryApplicationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
@@ -56,6 +56,9 @@ prototype["getApplicationLastFetchTime"] = function getApplicationLastFetchTime(
 };
 ApplicationDirectoryApplicationsStore.displayName = "ApplicationDirectoryApplicationsStore";
 const applicationDirectoryApplicationsStore = new ApplicationDirectoryApplicationsStore(DispatcherDefault, {
+  LOGOUT: function handleLogout() {
+    set = new Set();
+  },
   APPLICATION_DIRECTORY_FETCH_APPLICATION: function handleFetchAppDirectoryApplication(applicationId) {
     obj = {};
     const merged = Object.assign(obj);

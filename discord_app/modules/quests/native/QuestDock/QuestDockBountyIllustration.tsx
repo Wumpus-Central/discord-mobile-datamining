@@ -1,15 +1,15 @@
-// === Module 17085: QuestDockBountyIllustration ===
+// === Module 17163: QuestDockBountyIllustration ===
 
-// Module 17085 (QuestDockBountyIllustration)
+// Module 17163 (QuestDockBountyIllustration)
 import initialize from "initialize" /* 504 */;
-import native from "native" /* 5279 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9799 */;
-import QuestDockHooks from "QuestDockHooks" /* 16983 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17086 */;
-import _modDef17087 from "module_17087" /* 17087 */;
+import native from "native" /* 5247 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9770 */;
+import QuestDockHooks from "QuestDockHooks" /* 17061 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17164 */;
+import _modDef17165 from "module_17165" /* 17165 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;
 function useRivePlaybackGateRef() {
@@ -85,7 +85,7 @@ function QuestDock3DOrbsIllustration() {
   const obj3 = { source: null, style: null, resizeMode: "contain", enableAnimation: null, paused: null, accessible: false };
   const obj4 = { uri: null };
   obj2 = QuestDockHooks;
-  obj4.uri = _modDef17087;
+  obj4.uri = _modDef17165;
   obj3.source = obj4;
   obj3.style = tmp.fill;
   obj3.enableAnimation = !stateFromStores;
@@ -108,11 +108,11 @@ class QuestDockBountyOrbIllustration {
   }
 }
 const View = fn(17).View;
-const QuestsExperimentLocations = fn(6078).QuestsExperimentLocations;
-const QuestDockConstants = fn(16986);
+const QuestsExperimentLocations = fn(6051).QuestsExperimentLocations;
+const QuestDockConstants = fn(17064);
 ({ QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT } = QuestDockConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { frame: { marginRight: -QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT + 5 }, hands: null, orbs: null, fill: { flex: 1 } };
 let size = { width: 124, height: QUEST_DOCK_COLLAPSED_HEIGHT, transform: null };
 let items = [{ translateY: -2 }];

@@ -1,10 +1,10 @@
-// === Module 7978: ChannelPermissionsConstants ===
+// === Module 7947: ChannelPermissionsConstants ===
 
-// Module 7978 (ChannelPermissionsConstants)
+// Module 7947 (ChannelPermissionsConstants)
 import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import ForumPlatformUtilsDefault from "ForumPlatformUtils" /* 7979 */;
-import GuildTiVPlatformUtilsDefault from "GuildTiVPlatformUtils" /* 7980 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import ForumPlatformUtilsDefault from "ForumPlatformUtils" /* 7948 */;
+import GuildTiVPlatformUtilsDefault from "GuildTiVPlatformUtils" /* 7949 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

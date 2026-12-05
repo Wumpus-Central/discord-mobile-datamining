@@ -3,7 +3,7 @@
 // Module 501 (DerivedQosDataStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DerivedQosDataStorage from "DerivedQosDataStorage" /* 15908 */;
+import DerivedQosDataStorage from "DerivedQosDataStorage" /* 15979 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

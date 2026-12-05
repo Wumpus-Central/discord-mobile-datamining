@@ -1,18 +1,18 @@
-// === Module 19887: PlayableGameScreen ===
+// === Module 19655: PlayableGameScreen ===
 
-// Module 19887 (PlayableGameScreen)
+// Module 19655 (PlayableGameScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Link from "Link" /* 1506 */;
-import native from "native" /* 5279 */;
-import useAlertStore from "useAlertStore" /* 5658 */;
-import AlertModal from "AlertModal" /* 5662 */;
-import leaveFrame from "leaveFrame" /* 7815 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19889 */;
+import native from "native" /* 5247 */;
+import useAlertStore from "useAlertStore" /* 5629 */;
+import AlertModal from "AlertModal" /* 5633 */;
+import leaveFrame from "leaveFrame" /* 7784 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19657 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5413 */;
-import PlayableStore from "PlayableStore" /* 16981 */;
+import FramesStore from "FramesStore" /* 5381 */;
+import PlayableStore from "PlayableStore" /* 17059 */;
 
 require = fn;
 function PlayableGameScreenBody(navigation) {
@@ -211,13 +211,13 @@ function PlayableGameScreenBody(navigation) {
 }
 const View = fn(17).View;
 const ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5414);
+const FramesConstants = fn(5382);
 ({ isLaunched: closure_9, FrameLayoutModes } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = "playable-leave-game-confirm";
-let closure_13 = { layoutMode: FrameLayoutModes.FOCUSED, portraitSafeAreasConfig: fn(19888).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG };
-const createStyles = fn(5218);
+let closure_13 = { layoutMode: FrameLayoutModes.FOCUSED, portraitSafeAreasConfig: fn(19656).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG };
+const createStyles = fn(5186);
 let closure_14 = createStyles.createStyles((paddingTop) => {
   const obj = { container: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, game: null, header: null };
   const obj2 = { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

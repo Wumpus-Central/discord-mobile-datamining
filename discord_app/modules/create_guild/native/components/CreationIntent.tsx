@@ -1,32 +1,32 @@
-// === Module 13563: CreationIntent ===
+// === Module 13622: CreationIntent ===
 
-// Module 13563 (CreationIntent)
+// Module 13622 (CreationIntent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5719 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5729 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7594 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13506 */;
-import ChairIllocon from "ChairIllocon" /* 13564 */;
-import WorldIllocon from "WorldIllocon" /* 13568 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5690 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5700 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13565 */;
+import ChairIllocon from "ChairIllocon" /* 13623 */;
+import WorldIllocon from "WorldIllocon" /* 13627 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const CreateGuildConstants = fn(7321);
+const CreateGuildConstants = fn(7294);
 ({ CreateGuildModalStates: closure_6, GuildTemplateTriggers: metroImportDefault, NUXGuildTemplatesAnalytics: closure_8 } = CreateGuildConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsLocations: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5218);
-let obj2 = { contentContainer: { flex: 1, marginTop: fn(6912).NAV_BAR_HEIGHT }, scrollContainer: null, headerContainer: null, headerTitle: null, headerDescription: null, sections: null, skipDescription: null };
-let obj3 = { flex: 1, marginTop: fn(6912).NAV_BAR_HEIGHT };
+const createStyles = fn(5186);
+let obj2 = { contentContainer: { flex: 1, marginTop: fn(6885).NAV_BAR_HEIGHT }, scrollContainer: null, headerContainer: null, headerTitle: null, headerDescription: null, sections: null, skipDescription: null };
+let obj3 = { flex: 1, marginTop: fn(6885).NAV_BAR_HEIGHT };
 obj2.scrollContainer = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.headerContainer = { alignItems: "center", paddingVertical: 20, paddingHorizontal: 16 };
 obj2.headerTitle = { textAlign: "center", marginBottom: 8 };
@@ -112,7 +112,7 @@ export default function CreationIntent(arg0) {
   const items3 = [closure_12(ref, obj4), , ];
   let obj7 = { style: tmp.sections, children: null };
   const obj8 = { hasIcons: true, children: null };
-  const tmp13 = trigger(13095);
+  const tmp13 = trigger(13154);
   const obj9 = { Icon: null, message: null, onPress: null };
   if (closure_14) {
     obj9.Icon = ChairIllocon.ChairIllocon;
@@ -128,10 +128,10 @@ export default function CreationIntent(arg0) {
     obj10.onPress = function onPress() {
       onPress(true);
     };
-    items4[1] = closure_11(trigger(13095), obj10);
+    items4[1] = closure_11(trigger(13154), obj10);
     obj8.children = items4;
     let tmp15 = obj8;
-    const tmp12Result = trigger(13095);
+    const tmp12Result = trigger(13154);
   } else {
     obj9.Icon = WorldIllocon.WorldIllocon;
     const intl3 = util.intl;
@@ -146,10 +146,10 @@ export default function CreationIntent(arg0) {
     obj11.onPress = function onPress() {
       onPress(false);
     };
-    items5[1] = closure_11(trigger(13095), obj11);
+    items5[1] = closure_11(trigger(13154), obj11);
     obj8.children = items5;
     tmp15 = obj8;
-    const tmp12Result2 = trigger(13095);
+    const tmp12Result2 = trigger(13154);
   }
   obj7.children = closure_12(TableRowGroup.TableRowGroup, tmp15);
   items3[1] = closure_11(ref, obj7);

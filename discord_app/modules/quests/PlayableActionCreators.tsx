@@ -1,8 +1,8 @@
-// === Module 17116: PlayableActionCreators ===
+// === Module 17194: PlayableActionCreators ===
 
-// Module 17116 (PlayableActionCreators)
+// Module 17194 (PlayableActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6044 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6017 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let closure_5 = async function _claimPlayableReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -103,7 +103,7 @@ let closure_5 = async function _claimPlayableReward(arg0) {
         closure_133_1(closure_133_2[6]).dispatch(obj10);
         c7 = 0;
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp36) {
       closure_6 = tmp36;

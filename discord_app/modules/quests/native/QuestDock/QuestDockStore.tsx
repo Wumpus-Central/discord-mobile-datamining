@@ -1,10 +1,10 @@
-// === Module 16984: QuestDockStore ===
+// === Module 17062: QuestDockStore ===
 
-// Module 16984 (QuestDockStore)
+// Module 17062 (QuestDockStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import QuestConstants from "QuestConstants" /* 6078 */;
-import QuestDockUtils from "QuestDockUtils" /* 16985 */;
+import QuestConstants from "QuestConstants" /* 6051 */;
+import QuestDockUtils from "QuestDockUtils" /* 17063 */;
 import size from "module_2" /* 2 */;
 
 const QuestDockMode = QuestConstants.QuestDockMode;

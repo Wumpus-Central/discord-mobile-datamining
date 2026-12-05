@@ -1,6 +1,6 @@
-// === Module 5378: ? ===
+// === Module 5346: ? ===
 
-// Module 5378
+// Module 5346
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/TeenScreenTime.riv.js");

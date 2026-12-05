@@ -1,17 +1,17 @@
-// === Module 9247: StageSparkle ===
+// === Module 9219: StageSparkle ===
 
-// Module 9247 (StageSparkle)
+// Module 9219 (StageSparkle)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5279 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import _modDef9248 from "module_9248" /* 9248 */;
+import native from "native" /* 5247 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import _modDef9220 from "module_9220" /* 9220 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function StageSparkleInner(style) {
   ({ IconComponent, icon } = style);
   if (icon === undefined) {
-    icon = _modDef9248;
+    icon = _modDef9220;
   }
   const tmp3 = closure_6();
   const obj = { style: null, children: null };
@@ -29,15 +29,15 @@ function StageSparkleInner(style) {
   }
   obj2.children = tmp6Result;
   const items1 = [React4(View, obj2), ];
-  const obj5 = { style: tmp3.sparkles, source: tmp10(9249) };
-  items1[1] = React4(tmp10(5930), obj5);
+  const obj5 = { style: tmp3.sparkles, source: tmp10(9221) };
+  items1[1] = React4(tmp10(5903), obj5);
   obj.children = items1;
   return hasOwnProperty(View, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { width: 88, height: 88, alignItems: "center", justifyContent: "center" }, iconContainer: null, iconStyle: null, sparkles: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: 28, height: 56, width: 56, alignItems: "center", justifyContent: "center" };
 obj2.iconContainer = size;

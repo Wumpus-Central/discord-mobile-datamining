@@ -1,6 +1,6 @@
-// === Module 7656: getDefaultProviderDescription ===
+// === Module 7629: getDefaultProviderDescription ===
 
-// Module 7656 (getDefaultProviderDescription)
+// Module 7629 (getDefaultProviderDescription)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;

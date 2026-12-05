@@ -1,25 +1,25 @@
-// === Module 14419: ConjureProjectsSheet ===
+// === Module 14483: ConjureProjectsSheet ===
 
-// Module 14419 (ConjureProjectsSheet)
+// Module 14483 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import useMountEffectDefault from "useMountEffect" /* 5745 */;
-import TableRow from "TableRow" /* 6826 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import BottomSheetModal from "BottomSheetModal" /* 6965 */;
-import Search_SearchBar from "Search/SearchBar" /* 7390 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7621 */;
-import ActionSheet from "ActionSheet" /* 7677 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
-import IconButton from "IconButton" /* 8069 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9680 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10675 */;
-import _modDef10718 from "module_10718" /* 10718 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 13709 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14420 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14423 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import useMountEffectDefault from "useMountEffect" /* 5716 */;
+import TableRow from "TableRow" /* 6799 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import BottomSheetModal from "BottomSheetModal" /* 6938 */;
+import Search_SearchBar from "Search/SearchBar" /* 7363 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
+import ActionSheet from "ActionSheet" /* 7650 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import IconButton from "IconButton" /* 8038 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9651 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10725 */;
+import _modDef10768 from "module_10768" /* 10768 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 13768 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14484 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 14487 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -29,7 +29,7 @@ function confirmPin() {
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { scrollContent: { gap: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16 + arg0 } };
   return obj;
@@ -51,12 +51,12 @@ export default function ConjureProjectsSheet() {
   });
   const obj = { title: null, trailing: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef4370.uk6jhJ);
+  obj.title = intl.string(_modDef4338.uk6jhJ);
   let tmp10Result;
   if ("you_screen" === placement) {
-    const obj2 = { icon: _modDef10718, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
+    const obj2 = { icon: _modDef10768, variant: "tertiary", size: "sm", accessibilityLabel: null, onPress: null };
     const intl2 = util.intl;
-    obj2.accessibilityLabel = intl2.string(_modDef4370.qCBh6V);
+    obj2.accessibilityLabel = intl2.string(_modDef4338.qCBh6V);
     obj2.onPress = confirmPin;
     tmp10Result = hasOwnProperty(IconButton.IconButton, obj2);
   }
@@ -65,16 +65,16 @@ export default function ConjureProjectsSheet() {
   const obj4 = { contentContainerStyle: tmp3.scrollContent, scrollIndicatorInsets: { bottom }, keyboardShouldPersistTaps: "handled", children: null };
   const obj5 = { size: "md", onChange: tmp6, placeholder: null, accessibilityLabel: null };
   const intl3 = util.intl;
-  obj5.placeholder = intl3.string(_modDef4370["2y8sUh"]);
+  obj5.placeholder = intl3.string(_modDef4338["2y8sUh"]);
   const intl4 = util.intl;
-  obj5.accessibilityLabel = intl4.string(_modDef4370.u0kEN9);
+  obj5.accessibilityLabel = intl4.string(_modDef4338.u0kEN9);
   items = [hasOwnProperty(Search_SearchBar.SearchBar, obj5), , ];
   const obj6 = { hasIcons: true, children: null };
   const obj7 = { label: null, subLabel: null, icon: null, arrow: true, onPress: null };
   const intl5 = util.intl;
-  obj7.label = intl5.string(_modDef4370.bnVYYC);
+  obj7.label = intl5.string(_modDef4338.bnVYYC);
   const intl6 = util.intl;
-  obj7.subLabel = intl6.string(_modDef4370.gnzLwZ);
+  obj7.subLabel = intl6.string(_modDef4338.gnzLwZ);
   obj7.icon = hasOwnProperty(ConjureProjectIcon.ConjureNewProjectIcon, { size: "list" });
   obj7.onPress = function onPress() {
     return openConjureHomeScreenDefault(undefined, { focusComposer: true });

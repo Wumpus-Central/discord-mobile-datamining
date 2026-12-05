@@ -1,18 +1,18 @@
-// === Module 8506: RoleSubscriptionPurchaseSystemMessage ===
+// === Module 8477: RoleSubscriptionPurchaseSystemMessage ===
 
-// Module 8506 (RoleSubscriptionPurchaseSystemMessage)
+// Module 8477 (RoleSubscriptionPurchaseSystemMessage)
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import useMessageAuthor from "useMessageAuthor" /* 6518 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8431 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8433 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8435 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8460 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8465 */;
-import transformSticker from "transformSticker" /* 8466 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import useMessageAuthor from "useMessageAuthor" /* 6491 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8431 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8436 */;
+import transformSticker from "transformSticker" /* 8437 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 require = fn;
 const SystemChannelFlags = fn(1071).SystemChannelFlags;

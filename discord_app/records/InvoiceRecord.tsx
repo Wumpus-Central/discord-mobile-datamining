@@ -1,7 +1,7 @@
-// === Module 2186: InvoiceRecord ===
+// === Module 2188: InvoiceRecord ===
 
-// Module 2186 (InvoiceRecord)
-import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2187 */;
+// Module 2188 (InvoiceRecord)
+import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2189 */;
 import Record from "Record" /* 1409 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 8628: sanitizeMediaDimension ===
+// === Module 8599: sanitizeMediaDimension ===
 
-// Module 8628 (sanitizeMediaDimension)
+// Module 8599 (sanitizeMediaDimension)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/sanitizeMediaDimension.tsx");

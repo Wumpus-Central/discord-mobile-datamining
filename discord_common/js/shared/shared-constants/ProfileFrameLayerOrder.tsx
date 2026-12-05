@@ -1,6 +1,6 @@
-// === Module 8810: ProfileFrameLayerOrder ===
+// === Module 8781: ProfileFrameLayerOrder ===
 
-// Module 8810 (ProfileFrameLayerOrder)
+// Module 8781 (ProfileFrameLayerOrder)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileFrameLayerOrder.tsx");

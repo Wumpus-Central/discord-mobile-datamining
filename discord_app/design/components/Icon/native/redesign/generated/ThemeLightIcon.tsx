@@ -1,9 +1,9 @@
-// === Module 17185: ThemeLightIcon ===
+// === Module 17263: ThemeLightIcon ===
 
-// Module 17185 (ThemeLightIcon)
+// Module 17263 (ThemeLightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod17186 from "module_17186" /* 17186 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod17264 from "module_17264" /* 17264 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThemeLightIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17186, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17264, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

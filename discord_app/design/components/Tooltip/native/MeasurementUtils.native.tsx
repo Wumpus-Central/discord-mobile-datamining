@@ -1,6 +1,6 @@
-// === Module 8714: MeasurementUtils ===
+// === Module 8685: MeasurementUtils ===
 
-// Module 8714 (MeasurementUtils)
+// Module 8685 (MeasurementUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function retryMeasurements() {
@@ -24,7 +24,7 @@ let closure_4 = async function _retryMeasurements(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

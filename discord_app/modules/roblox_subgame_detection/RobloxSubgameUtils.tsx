@@ -1,9 +1,9 @@
-// === Module 5913: RobloxSubgameUtils ===
+// === Module 5886: RobloxSubgameUtils ===
 
-// Module 5913 (RobloxSubgameUtils)
+// Module 5886 (RobloxSubgameUtils)
 import applyDefault from "apply" /* 12 */;
-import RobloxSubgameTypes from "RobloxSubgameTypes" /* 5914 */;
-import RobloxSubgamePlatformUtilsDefault from "RobloxSubgamePlatformUtils" /* 5915 */;
+import RobloxSubgameTypes from "RobloxSubgameTypes" /* 5887 */;
+import RobloxSubgamePlatformUtilsDefault from "RobloxSubgamePlatformUtils" /* 5888 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

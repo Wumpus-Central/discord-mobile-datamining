@@ -1,15 +1,15 @@
-// === Module 19954: IncentivizedAccountLinkConfirmationBottomSheet ===
+// === Module 19722: IncentivizedAccountLinkConfirmationBottomSheet ===
 
-// Module 19954 (IncentivizedAccountLinkConfirmationBottomSheet)
+// Module 19722 (IncentivizedAccountLinkConfirmationBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import _modDef3852 from "module_3852" /* 3852 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import LinkingDefault from "Linking" /* 5922 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 14533 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19955 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import _modDef3820 from "module_3820" /* 3820 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import LinkingDefault from "Linking" /* 5895 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 14597 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19723 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,9 +21,9 @@ const result = size.fileFinishedImporting("modules/application_account_linking/n
 export default function IncentivizedAccountLinkConfirmationBottomSheet(orbCount) {
   let obj = { title: null, description: null, actions: null };
   const intl = util.intl;
-  obj.title = intl.formatToPlainString(_modDef3852.g56Cg0, { orbCount: orbCount.orbCount });
+  obj.title = intl.formatToPlainString(_modDef3820.g56Cg0, { orbCount: orbCount.orbCount });
   const intl2 = util.intl;
-  obj.description = intl2.string(_modDef3852["Mh/Ooc"]);
+  obj.description = intl2.string(_modDef3820["Mh/Ooc"]);
   let obj2 = { text: null, icon: null, iconPosition: "end", size: "lg", onPress: null };
   const intl3 = util.intl;
   obj2.text = intl3.string(util.t.aRIFWD);

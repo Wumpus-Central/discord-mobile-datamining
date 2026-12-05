@@ -1,7 +1,7 @@
-// === Module 8878: computeGlobalSpoilerDisplay ===
+// === Module 8849: computeGlobalSpoilerDisplay ===
 
-// Module 8878 (computeGlobalSpoilerDisplay)
-import PermissionStore from "PermissionStore" /* 5150 */;
+// Module 8849 (computeGlobalSpoilerDisplay)
+import PermissionStore from "PermissionStore" /* 5118 */;
 
 const require = globalThis.__r;
 

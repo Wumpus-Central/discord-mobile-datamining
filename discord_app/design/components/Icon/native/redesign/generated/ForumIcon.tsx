@@ -1,9 +1,9 @@
-// === Module 6782: ForumIcon ===
+// === Module 6755: ForumIcon ===
 
-// Module 6782 (ForumIcon)
+// Module 6755 (ForumIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod6745 from "module_6745" /* 6745 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod6718 from "module_6718" /* 6718 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ForumIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6745, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6718, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

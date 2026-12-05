@@ -1,8 +1,8 @@
-// === Module 19003: ICYMIWaterwheelsRow ===
+// === Module 18771: ICYMIWaterwheelsRow ===
 
-// Module 19003 (ICYMIWaterwheelsRow)
-import useWaterwheelsActions from "useWaterwheelsActions" /* 18311 */;
-import WaterwheelsCard from "WaterwheelsCard" /* 18317 */;
+// Module 18771 (ICYMIWaterwheelsRow)
+import useWaterwheelsActions from "useWaterwheelsActions" /* 18393 */;
+import WaterwheelsCard from "WaterwheelsCard" /* 18399 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

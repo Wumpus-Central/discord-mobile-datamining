@@ -1,19 +1,19 @@
-// === Module 19760: DisplayNameLockeAbstractUI ===
+// === Module 19528: DisplayNameLockeAbstractUI ===
 
-// Module 19760 (DisplayNameLockeAbstractUI)
-import assetHelpers from "assetHelpers" /* 6926 */;
-import _modDef19761 from "module_19761" /* 19761 */;
-import _modDef19762 from "module_19762" /* 19762 */;
-import _modDef19763 from "module_19763" /* 19763 */;
+// Module 19528 (DisplayNameLockeAbstractUI)
+import assetHelpers from "assetHelpers" /* 6899 */;
+import _modDef19529 from "module_19529" /* 19529 */;
+import _modDef19530 from "module_19530" /* 19530 */;
+import _modDef19531 from "module_19531" /* 19531 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19761 }, 3: null };
-let obj2 = { uri: _modDef19761 };
-obj[2] = { uri: _modDef19762 };
-const obj3 = { uri: _modDef19762 };
-obj[3] = { uri: _modDef19763 };
+let obj = { 1: null, 2: { uri: _modDef19529 }, 3: null };
+let obj2 = { uri: _modDef19529 };
+obj[2] = { uri: _modDef19530 };
+const obj3 = { uri: _modDef19530 };
+obj[3] = { uri: _modDef19531 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameLockeAbstractUI.native.tsx");
 

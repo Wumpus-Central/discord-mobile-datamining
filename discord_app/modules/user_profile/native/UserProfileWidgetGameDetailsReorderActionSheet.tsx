@@ -1,13 +1,13 @@
-// === Module 14785: UserProfileWidgetGameDetailsReorderActionSheet ===
+// === Module 14849: UserProfileWidgetGameDetailsReorderActionSheet ===
 
-// Module 14785 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 14849 (UserProfileWidgetGameDetailsReorderActionSheet)
 import util from "util" /* 1113 */;
-import WidgetUtils from "WidgetUtils" /* 14773 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14779 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14786 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14799 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 14802 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 14805 */;
+import WidgetUtils from "WidgetUtils" /* 14837 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14843 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14850 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14863 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14866 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 14869 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -77,10 +77,10 @@ function ManaDragAndDropGameDetailsReorderActionSheet(widgetType) {
     const found = games.find((gameId) => gameId.gameId === closure_0);
     let tmp2 = null;
     if (null != found) {
-      const obj = { children: null };
+      const obj = { isPreview: true, children: null };
       const obj2 = { userId: currentUserId, game: found };
       obj.children = <closure_8 userId={currentUserId} game={found} />;
-      tmp2 = jsx(UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase, { children: null });
+      tmp2 = jsx(UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase, { isPreview: true, children: null });
     }
     return tmp2;
   }, items);

@@ -1,18 +1,18 @@
-// === Module 16954: OrbsArcadeSheetActions ===
+// === Module 17033: OrbsArcadeSheetActions ===
 
-// Module 16954 (OrbsArcadeSheetActions)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16935 */;
-import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 16945 */;
-import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 16955 */;
-import OrbsArcadePlayButtonDefault from "OrbsArcadePlayButton" /* 16958 */;
+// Module 17033 (OrbsArcadeSheetActions)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17015 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17024 */;
+import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 17034 */;
+import OrbsArcadePlayButtonDefault from "OrbsArcadePlayButton" /* 17037 */;
 import noop from "module_19" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16934 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17014 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({ buttonGroup: { paddingVertical: 0 } });
 let obj2 = { PLAY: "PLAY", CLAIM: "CLAIM" };
 let obj3 = { CLOSE: "CLOSE", HOW_TO_PLAY: "HOW_TO_PLAY" };
@@ -74,7 +74,7 @@ export default function OrbsArcadeSheetActions(game) {
       let tmp19 = null;
       if (null != tmp7) {
         ({ text: obj6.text, onPress: obj6.onPress } = tmp7);
-        tmp19 = closure_4(tmp10(5750).Button, { grow: true, size: "lg", variant: "secondary", text: null, onPress: null });
+        tmp19 = closure_4(tmp10(5721).Button, { grow: true, size: "lg", variant: "secondary", text: null, onPress: null });
         const obj5 = { grow: true, size: "lg", variant: "secondary", text: null, onPress: null };
       }
       items3[1] = tmp19;

@@ -1,6 +1,6 @@
-// === Module 15623: ? ===
+// === Module 15693: ? ===
 
-// Module 15623
+// Module 15693
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameTimeTier9SmallBadge.svg.js");

@@ -1,10 +1,10 @@
-// === Module 19778: RegionStore ===
+// === Module 19546: RegionStore ===
 
-// Module 19778 (RegionStore)
+// Module 19546 (RegionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 let c3 = null;
 let closure_4 = {};

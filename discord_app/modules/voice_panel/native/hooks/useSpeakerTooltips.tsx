@@ -1,19 +1,19 @@
-// === Module 20117: useSpeakerTooltips ===
+// === Module 19885: useSpeakerTooltips ===
 
-// Module 20117 (useSpeakerTooltips)
+// Module 19885 (useSpeakerTooltips)
 import util from "util" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 20120 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 19888 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ConsoleVoiceUpsellStore = fn(20115);
+const ConsoleVoiceUpsellStore = fn(19883);
 ({ setVoiceUpsellDismissed: hasOwnProperty, useConsoleVoiceUpsellStore: closure_6 } = ConsoleVoiceUpsellStore);
-const VoicePanelControlsModes = fn(11494).VoicePanelControlsModes;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const VoicePanelControlsModes = fn(11546).VoicePanelControlsModes;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsx = fn(21).jsx;
 let closure_10 = { code: "(function useSpeakerTooltipsTsx1(){let[controlsSpecs]=this.__closure;return controlsSpecs.get().mode;})" };
 let closure_11 = { code: "(function useSpeakerTooltipsTsx2(currentControlsMode,previous){let[scheduleOnRN,setIsShowingControls,VoicePanelControlsModes]=this.__closure;if(currentControlsMode===previous)return;scheduleOnRN(setIsShowingControls,currentControlsMode===VoicePanelControlsModes.FLOATING_DEFAULT);})" };

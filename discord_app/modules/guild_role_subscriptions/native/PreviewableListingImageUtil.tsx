@@ -1,7 +1,7 @@
-// === Module 20909: PreviewableListingImageUtil ===
+// === Module 20671: PreviewableListingImageUtil ===
 
-// Module 20909 (PreviewableListingImageUtil)
-import ListingImageUtilAll from "ListingImageUtil" /* 20910 */;
+// Module 20671 (PreviewableListingImageUtil)
+import ListingImageUtilAll from "ListingImageUtil" /* 20672 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/PreviewableListingImageUtil.tsx");

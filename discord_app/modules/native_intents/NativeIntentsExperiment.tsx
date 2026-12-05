@@ -1,7 +1,7 @@
-// === Module 21042: NativeIntentsExperiment ===
+// === Module 20804: NativeIntentsExperiment ===
 
-// Module 21042 (NativeIntentsExperiment)
-import createExperiment from "module_5632" /* 5632 */;
+// Module 20804 (NativeIntentsExperiment)
+import createExperiment from "module_5603" /* 5603 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", id: "2025-06_native_intents", label: "Native Intents", defaultConfig: { searchEnabled: false, clearEnabled: false, activityEnabled: false }, treatments: null };

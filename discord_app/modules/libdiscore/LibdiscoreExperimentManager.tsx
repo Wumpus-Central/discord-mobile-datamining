@@ -1,12 +1,12 @@
-// === Module 21040: LibdiscoreExperimentManager ===
+// === Module 20802: LibdiscoreExperimentManager ===
 
-// Module 21040 (LibdiscoreExperimentManager)
+// Module 20802 (LibdiscoreExperimentManager)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import js_shim_shim from "js_shim/shim" /* 1367 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5093 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5061 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
 require = fn;
 function experimentStoreUpdateHandler() {

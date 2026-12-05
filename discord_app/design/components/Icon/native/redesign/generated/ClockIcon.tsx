@@ -1,9 +1,9 @@
-// === Module 5952: ClockIcon ===
+// === Module 5925: ClockIcon ===
 
-// Module 5952 (ClockIcon)
+// Module 5925 (ClockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod5953 from "module_5953" /* 5953 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod5926 from "module_5926" /* 5926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod5953, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod5926, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

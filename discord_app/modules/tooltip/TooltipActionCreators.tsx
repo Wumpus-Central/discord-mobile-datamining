@@ -1,6 +1,6 @@
-// === Module 11025: TooltipActionCreators ===
+// === Module 11075: TooltipActionCreators ===
 
-// Module 11025 (TooltipActionCreators)
+// Module 11075 (TooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

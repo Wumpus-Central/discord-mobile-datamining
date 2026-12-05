@@ -1,13 +1,13 @@
-// === Module 5535: WindowVisibilityVideoManager ===
+// === Module 5503: WindowVisibilityVideoManager ===
 
-// Module 5535 (WindowVisibilityVideoManager)
+// Module 5503 (WindowVisibilityVideoManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ExternalPipDefault from "ExternalPip" /* 5536 */;
-import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5539 */;
-import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5540 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5454 */;
+import ExternalPipDefault from "ExternalPip" /* 5504 */;
+import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5507 */;
+import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5508 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5422 */;
 
 require = fn;
 const WindowVisibilityEvent = { WindowVisibilityChanged: "window-visibility-changed", IncomingVideoEnabledChanged: "incoming-video-enabled-changed" };

@@ -1,6 +1,6 @@
-// === Module 8604: parseContentForSuppressNotifications ===
+// === Module 8575: parseContentForSuppressNotifications ===
 
-// Module 8604 (parseContentForSuppressNotifications)
+// Module 8575 (parseContentForSuppressNotifications)
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("^" + "@silent" + "(\\s|$)");

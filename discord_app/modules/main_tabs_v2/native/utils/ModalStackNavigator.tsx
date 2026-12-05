@@ -1,14 +1,14 @@
-// === Module 10531: ModalStackNavigator ===
+// === Module 10581: ModalStackNavigator ===
 
-// Module 10531 (ModalStackNavigator)
-import Navigator from "Navigator" /* 7338 */;
-import HeaderShared from "HeaderShared" /* 9040 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10542 */;
+// Module 10581 (ModalStackNavigator)
+import Navigator from "Navigator" /* 7311 */;
+import HeaderShared from "HeaderShared" /* 9012 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10592 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const NativeStackNavigator = fn(10532);
+const NativeStackNavigator = fn(10582);
 let closure_4 = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/utils/ModalStackNavigator.tsx");

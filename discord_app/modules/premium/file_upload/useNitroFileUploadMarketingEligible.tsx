@@ -1,9 +1,9 @@
-// === Module 19971: useNitroFileUploadMarketingEligible ===
+// === Module 19739: useNitroFileUploadMarketingEligible ===
 
-// Module 19971 (useNitroFileUploadMarketingEligible)
+// Module 19739 (useNitroFileUploadMarketingEligible)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6544 */;
-import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 14613 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6517 */;
+import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 14677 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

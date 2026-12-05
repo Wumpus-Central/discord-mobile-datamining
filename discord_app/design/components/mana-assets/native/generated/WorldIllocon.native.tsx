@@ -1,20 +1,20 @@
-// === Module 13568: WorldIllocon ===
+// === Module 13627: WorldIllocon ===
 
-// Module 13568 (WorldIllocon)
-import FastImageDefault from "FastImage" /* 5930 */;
-import assetHelpers from "assetHelpers" /* 6926 */;
-import _modDef13569 from "module_13569" /* 13569 */;
-import _modDef13570 from "module_13570" /* 13570 */;
-import _modDef13571 from "module_13571" /* 13571 */;
+// Module 13627 (WorldIllocon)
+import FastImageDefault from "FastImage" /* 5903 */;
+import assetHelpers from "assetHelpers" /* 6899 */;
+import _modDef13628 from "module_13628" /* 13628 */;
+import _modDef13629 from "module_13629" /* 13629 */;
+import _modDef13630 from "module_13630" /* 13630 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13569 }, 3: null };
-const obj2 = { uri: _modDef13569 };
-obj[2] = { uri: _modDef13570 };
-const obj3 = { uri: _modDef13570 };
-obj[3] = { uri: _modDef13571 };
+let obj = { 1: null, 2: { uri: _modDef13628 }, 3: null };
+const obj2 = { uri: _modDef13628 };
+obj[2] = { uri: _modDef13629 };
+const obj3 = { uri: _modDef13629 };
+obj[3] = { uri: _modDef13630 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WorldIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function WorldIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6926).getAssetSource(obj);
+  obj.source = num(6899).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

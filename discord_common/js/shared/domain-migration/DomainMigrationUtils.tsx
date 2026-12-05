@@ -1,6 +1,6 @@
-// === Module 6645: DomainMigrationUtils ===
+// === Module 6618: DomainMigrationUtils ===
 
-// Module 6645 (DomainMigrationUtils)
+// Module 6618 (DomainMigrationUtils)
 import size from "module_2" /* 2 */;
 
 const DomainMigrationMessageFrom = { MIGRATION_SOURCE_DOMAIN: 0, [0]: "MIGRATION_SOURCE_DOMAIN", MIGRATION_DESTINATION_DOMAIN: 1, [1]: "MIGRATION_DESTINATION_DOMAIN" };

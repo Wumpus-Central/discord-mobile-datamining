@@ -1,6 +1,6 @@
-// === Module 14462: useStartEvent ===
+// === Module 14526: useStartEvent ===
 
-// Module 14462 (useStartEvent)
+// Module 14526 (useStartEvent)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ export default function useStartEvent() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -86,14 +86,14 @@ export default function useStartEvent() {
               c6 = 1;
               c7 = 3;
               c8 = 1;
-              const obj7 = { value: closure_1(14463).preStartEventActions(closure_131_0, closure_131_3), done: false };
+              const obj7 = { value: closure_1(14527).preStartEventActions(closure_131_0, closure_131_3), done: false };
               return obj7;
             }
           } else {
             if (2 === tmp7) {
               c6 = 0;
               closure_131_5 = closure_5;
-              const aPIError = new closure_0(5889).APIError(closure_131_5);
+              const aPIError = new closure_0(5860).APIError(closure_131_5);
               closure_131_4 = aPIError;
               closure_132_1(closure_131_4);
               closure_132_0(false);
@@ -111,7 +111,7 @@ export default function useStartEvent() {
               } else {
                 c7 = 4;
                 c8 = 1;
-                const obj10 = { value: closure_1(14463).setEventAsActive(closure_131_0, closure_131_1), done: false };
+                const obj10 = { value: closure_1(14527).setEventAsActive(closure_131_0, closure_131_1), done: false };
                 return obj10;
               }
             } else if (4 === tmp7) {
@@ -126,7 +126,7 @@ export default function useStartEvent() {
               } else {
                 c7 = 5;
                 c8 = 1;
-                const obj13 = { value: closure_0(14464).navigateToEvent(closure_131_0, closure_131_2), done: false };
+                const obj13 = { value: closure_0(14528).navigateToEvent(closure_131_0, closure_131_2), done: false };
                 return obj13;
               }
             } else if (5 === tmp7) {
@@ -141,7 +141,7 @@ export default function useStartEvent() {
               } else {
                 c7 = 6;
                 c8 = 1;
-                const obj15 = { value: closure_0(14464).postStartActions(closure_131_0, closure_131_2), done: false };
+                const obj15 = { value: closure_0(14528).postStartActions(closure_131_0, closure_131_2), done: false };
                 return obj15;
               }
             } else if (arg0 === 1) {

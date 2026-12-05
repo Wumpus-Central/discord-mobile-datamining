@@ -1,8 +1,8 @@
-// === Module 11019: GIFPickerUtils ===
+// === Module 11069: GIFPickerUtils ===
 
-// Module 11019 (GIFPickerUtils)
+// Module 11069 (GIFPickerUtils)
 import Constants from "Constants" /* 1071 */;
-import GifProvider from "GifProvider" /* 11018 */;
+import GifProvider from "GifProvider" /* 11068 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;
@@ -29,10 +29,10 @@ export function getGIFThumbnailForFavorite(providerName) {
     }
   }
 }
-export function calculateAnalyticsMetadata(analyticsID, TRENDING_GIFS, arg2) {
-  if (null != TRENDING_GIFS) {
+export function calculateAnalyticsMetadata(analyticsID, type, arg2) {
+  if (null != type) {
     const obj2 = {};
-    obj2[TRENDING_GIFS] = 1;
+    obj2[type] = 1;
     let obj = obj2;
   } else {
     obj = {};

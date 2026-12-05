@@ -1,6 +1,6 @@
-// === Module 5395: RootNavigationRef ===
+// === Module 5363: RootNavigationRef ===
 
-// Module 5395 (RootNavigationRef)
+// Module 5363 (RootNavigationRef)
 import Link from "Link" /* 1506 */;
 import size from "module_2" /* 2 */;
 

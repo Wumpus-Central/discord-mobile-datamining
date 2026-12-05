@@ -1,6 +1,6 @@
-// === Module 5056: ShopMarketingFatigueExperiment ===
+// === Module 5024: ShopMarketingFatigueExperiment ===
 
-// Module 5056 (ShopMarketingFatigueExperiment)
+// Module 5024 (ShopMarketingFatigueExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// === Module 20898: useIsCreatorMonetizationRequestRejected ===
+// === Module 20660: useIsCreatorMonetizationRequestRejected ===
 
-// Module 20898 (useIsCreatorMonetizationRequestRejected)
+// Module 20660 (useIsCreatorMonetizationRequestRejected)
 import util from "util" /* 1113 */;
-import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 20844 */;
+import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 20606 */;
 import size from "module_2" /* 2 */;
 
 const constants = CreatorMonetizationEligibilityConstants.CreatorMonetizationApplicationState;

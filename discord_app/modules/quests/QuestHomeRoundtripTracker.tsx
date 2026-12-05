@@ -1,11 +1,11 @@
-// === Module 17064: QuestHomeRoundtripTracker ===
+// === Module 17142: QuestHomeRoundtripTracker ===
 
-// Module 17064 (QuestHomeRoundtripTracker)
+// Module 17142 (QuestHomeRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5970 */;
-import MetricEvents from "MetricEvents" /* 5975 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9820 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5943 */;
+import MetricEvents from "MetricEvents" /* 5948 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9791 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

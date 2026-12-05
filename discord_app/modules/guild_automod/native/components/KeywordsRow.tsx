@@ -1,8 +1,8 @@
-// === Module 20600: KeywordsRow ===
+// === Module 20362: KeywordsRow ===
 
-// Module 20600 (KeywordsRow)
+// Module 20362 (KeywordsRow)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ export default function KeywordsRow(label) {
     const intl = tmp2(1113).intl;
     StringResult = intl.string(tmp2(1113).t.PoWNfe);
   }
-  obj.trailing = keywords(label(5736).Text, { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: StringResult });
+  obj.trailing = keywords(label(5707).Text, { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: StringResult });
   obj.onPress = function handlePress() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { title: label, description, keywords, onSave };
@@ -34,8 +34,8 @@ export default function KeywordsRow(label) {
       obj4 = { type, maxWordCount };
     }
     const merged = Object.assign(obj4);
-    obj.openLazy(asyncRequireImpl(20601, dependencyMap.paths), "AutomodKeywords", obj2);
-    const tmp = asyncRequireImpl(20601, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(20363, dependencyMap.paths), "AutomodKeywords", obj2);
+    const tmp = asyncRequireImpl(20363, dependencyMap.paths);
   };
-  return keywords(label(6826).TableRow, obj);
+  return keywords(label(6799).TableRow, obj);
 };

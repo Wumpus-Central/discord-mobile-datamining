@@ -1,11 +1,11 @@
-// === Module 7984: ChangelogStore ===
+// === Module 7953: ChangelogStore ===
 
-// Module 7984 (ChangelogStore)
+// Module 7953 (ChangelogStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 require = fn;
@@ -13,7 +13,7 @@ function handleUserSettingsProtoStoreChange() {
   const LastReceivedChangelogId = UserSettings.LastReceivedChangelogId;
   const setting = LastReceivedChangelogId.getSetting();
 }
-const ChangelogConstants = fn(5120);
+const ChangelogConstants = fn(5088);
 ({ AssetType: closure_4, ChangelogLoadState: hasOwnProperty } = ChangelogConstants);
 const dependencyMap = {};
 const loadedChangelogs = {};

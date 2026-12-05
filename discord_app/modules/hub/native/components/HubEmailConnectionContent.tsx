@@ -1,45 +1,41 @@
-// === Module 13597: HubEmailConnectionContent ===
+// === Module 13656: HubEmailConnectionContent ===
 
-// Module 13597 (HubEmailConnectionContent)
+// Module 13656 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import native from "native" /* 1188 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5232 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13593 */;
-import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13600 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5200 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import TextInput from "TextInput" /* 6912 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13652 */;
+import InkQuillSpotIllustration from "InkQuillSpotIllustration" /* 13659 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(13583);
+const HubConstants = fn(13642);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_14 = createStyles.createStyles((arg0) => {
-  const obj = { container: { paddingHorizontal: 16 }, header: { marginTop: 16, marginBottom: 16, alignSelf: "center" }, scrollViewContainer: { flexGrow: 2 }, title: { textAlign: "center", marginBottom: 8 }, description: { alignItems: "center", marginBottom: 24 }, descriptionText: { textAlign: "center" }, learnMore: null, input: null, textInput: null, placeholder: null, growSpacing: null, buttonContainer: null };
+  const obj = { container: { paddingHorizontal: 16 }, header: { marginTop: 16, marginBottom: 16, alignSelf: "center" }, scrollViewContainer: { flexGrow: 2 }, title: { textAlign: "center", marginBottom: 8 }, description: { alignItems: "center", marginBottom: 24 }, descriptionText: { textAlign: "center" }, learnMore: null, input: null, growSpacing: null, buttonContainer: null };
   let str = "none";
   if (arg0) {
     str = "underline";
   }
   obj.learnMore = { alignSelf: "center", textDecorationLine: str };
   obj.input = { marginBottom: 32 };
-  obj.textInput = { borderRadius: nativeDefault.radii.lg };
-  const obj2 = { borderRadius: nativeDefault.radii.lg };
-  obj.placeholder = { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT };
-  const obj3 = { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT };
   obj.growSpacing = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
-  const obj4 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
+  const obj2 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
   obj.buttonContainer = { paddingHorizontal: nativeDefault.space.PX_16 };
   return obj;
 });
@@ -66,7 +62,7 @@ export default function HubEmailConnectionContent(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -274,10 +270,10 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(7322)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(7295)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(7322)().insets.bottom + invite(575).space.PX_16 };
+  let obj7 = { paddingBottom: invite(7295)().insets.bottom + invite(575).space.PX_16 };
   const tmp19 = ref;
   const items2 = [closure_12(c6, { style: tmp3.header, children: closure_12(InkQuillSpotIllustration.InkQuillSpotIllustration, { scale: 0.75 }) }), closure_12(Text_Text.Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp3.title, accessibilityRole: "header", children: formatToPlainStringResult }), , ];
   let obj11 = { style: tmp3.description, children: null };
@@ -297,22 +293,17 @@ export default function HubEmailConnectionContent(arg0) {
   const obj13 = { children: null };
   obj11.children = mapped;
   items2[2] = closure_12(c6, obj11);
-  const obj14 = { label: null, placeholder: null, placeholderTextColor: null, value: null, textContentType: "emailAddress", autoCapitalize: "none", keyboardType: "email-address", hint: null, textStyle: null, onChangeText: null, style: null, clearButtonVisibility: null, error: null, onFocus: null, onBlur: null };
-  const obj10 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp3.title, accessibilityRole: "header", children: formatToPlainStringResult };
-  let obj9 = { style: tmp3.header, children: closure_12(InkQuillSpotIllustration.InkQuillSpotIllustration, { scale: 0.75 }) };
+  const obj14 = { label: null, required: true, placeholder: null, value: null, textContentType: "emailAddress", autoCapitalize: "none", keyboardType: "email-address", description: null, onChange: null, containerStyle: null, clearable: true, errorMessage: null, onFocus: null, onBlur: null };
   const intl5 = util.intl;
   obj14.label = intl5.string(util.t["K/7rLI"]);
   const intl6 = util.intl;
   obj14.placeholder = intl6.string(util.t.ImAOh5);
-  obj14.placeholderTextColor = tmp3.placeholder.color;
   obj14.value = value;
   const intl7 = util.intl;
-  obj14.hint = intl7.format(util.t.RPT0vj, { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY });
-  obj14.textStyle = tmp3.textInput;
-  obj14.onChangeText = tmp4[1];
-  obj14.style = tmp3.input;
-  obj14.clearButtonVisibility = native.ClearButtonVisibility.WITH_CONTENT;
-  obj14.error = stringResult1;
+  obj14.description = intl7.format(util.t.RPT0vj, { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY });
+  obj14.onChange = tmp4[1];
+  obj14.containerStyle = tmp3.input;
+  obj14.errorMessage = stringResult1;
   obj14.onFocus = function onFocus() {
     const timerId = setTimeout(() => {
       const current = ref.current;
@@ -329,7 +320,7 @@ export default function HubEmailConnectionContent(arg0) {
       }
     }, 100);
   };
-  items2[3] = closure_12(invite(6938), obj14);
+  items2[3] = closure_12(TextInput.TextInput, obj14);
   obj8.children = items2;
   const items3 = [closure_13(c6, obj8), closure_12(c6, { style: tmp3.growSpacing }), ];
   const obj17 = { style: tmp3.buttonContainer, children: null };

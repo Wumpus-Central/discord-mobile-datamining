@@ -1,9 +1,9 @@
-// === Module 14714: useEmbeddedActivityParticipantAvatarUris ===
+// === Module 14778: useEmbeddedActivityParticipantAvatarUris ===
 
-// Module 14714 (useEmbeddedActivityParticipantAvatarUris)
+// Module 14778 (useEmbeddedActivityParticipantAvatarUris)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

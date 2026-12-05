@@ -1,10 +1,10 @@
-// === Module 2191: PremiumGroupConstants ===
+// === Module 2193: PremiumGroupConstants ===
 
-// Module 2191 (PremiumGroupConstants)
+// Module 2193 (PremiumGroupConstants)
 import util from "util" /* 1113 */;
-import _modDef3786 from "module_3786" /* 3786 */;
+import _modDef3754 from "module_3754" /* 3754 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2192 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2194 */;
 import size from "module_2" /* 2 */;
 
 ({ SubscriptionStatusTypes, HelpdeskArticles } = Constants);
@@ -20,7 +20,7 @@ export const HELP_CENTER_LINK = articleURL;
 export const CANNOT_INVITE_STATUSES = items;
 export function getPremiumGroupProductName() {
   const intl = util.intl;
-  return intl.string(_modDef3786.aFBQ3d);
+  return intl.string(_modDef3754.aFBQ3d);
 }
 export function getPremiumGroupCountryName() {
   const intl = util.intl;

@@ -1,10 +1,10 @@
-// === Module 8651: SuspiciousDownloadUtils ===
+// === Module 8622: SuspiciousDownloadUtils ===
 
-// Module 8651 (SuspiciousDownloadUtils)
+// Module 8622 (SuspiciousDownloadUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import _modDef8652 from "module_8652" /* 8652 */;
+import _modDef8623 from "module_8623" /* 8623 */;
 
-const set = new Set(_modDef8652);
+const set = new Set(_modDef8623);
 let obj = { "github.com": null, "bitbucket.org": null, "gitlab.com": null };
 const regExp = new RegExp("/releases\\S*/download|archive/refs/\\S*|/i/raw/i/\\S*|/user-attachments\\S*");
 obj["github.com"] = regExp;

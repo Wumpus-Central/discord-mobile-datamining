@@ -1,10 +1,10 @@
-// === Module 15296: TableSliderRow ===
+// === Module 15365: TableSliderRow ===
 
-// Module 15296 (TableSliderRow)
-import Text_Text from "Text/Text" /* 5736 */;
-import TableRowGroupContext from "TableRowGroupContext" /* 6827 */;
-import Card from "Card" /* 6828 */;
-import Slider from "Slider" /* 14256 */;
+// Module 15365 (TableSliderRow)
+import Text_Text from "Text/Text" /* 5707 */;
+import TableRowGroupContext from "TableRowGroupContext" /* 6800 */;
+import Card from "Card" /* 6801 */;
+import Slider from "Slider" /* 14320 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ header: { flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center" }, label: { flexShrink: 1 }, slider: { marginStart: -4, marginTop: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableSliderRow.native.tsx");

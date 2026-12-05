@@ -1,25 +1,25 @@
-// === Module 20248: VoicePanelControlsAppLauncher ===
+// === Module 20016: VoicePanelControlsAppLauncher ===
 
-// Module 20248 (VoicePanelControlsAppLauncher)
+// Module 20016 (VoicePanelControlsAppLauncher)
 import _modDef38 from "module_38" /* 38 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8874 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 12864 */;
-import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13052 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8845 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 12923 */;
+import VoicePanelControlsDrawerTitleDefault from "VoicePanelControlsDrawerTitle" /* 13111 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelControlsConstants = fn(11494);
+const VoicePanelControlsConstants = fn(11546);
 ({ VoicePanelControlsModes: hasOwnProperty, CONTROLS_DRAWER_HEADER_SIZE } = VoicePanelControlsConstants);
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_10 = createStyles.createStyles({ container: { width: "100%", paddingTop: CONTROLS_DRAWER_HEADER_SIZE } });
 let closure_11 = { code: "(function VoicePanelControlsAppLauncherTsx1(){let[gestureSpecs]=this.__closure;return gestureSpecs.get().active;})" };
 let closure_12 = { code: "(function VoicePanelControlsAppLauncherTsx2(){let[gestureSpecs]=this.__closure;return gestureSpecs.get().isDrawer;})" };

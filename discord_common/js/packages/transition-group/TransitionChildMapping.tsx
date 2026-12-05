@@ -1,6 +1,6 @@
-// === Module 13220: TransitionChildMapping ===
+// === Module 13279: TransitionChildMapping ===
 
-// Module 13220 (TransitionChildMapping)
+// Module 13279 (TransitionChildMapping)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

@@ -1,15 +1,15 @@
-// === Module 20543: NotificationSettingsModalStore ===
+// === Module 20305: NotificationSettingsModalStore ===
 
-// Module 20543 (NotificationSettingsModalStore)
+// Module 20305 (NotificationSettingsModalStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5071 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7583 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7582 */;
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5600 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7556 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7555 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

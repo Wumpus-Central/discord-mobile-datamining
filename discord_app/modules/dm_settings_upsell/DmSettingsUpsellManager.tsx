@@ -1,10 +1,10 @@
-// === Module 20341: DmSettingsUpsellManager ===
+// === Module 20109: DmSettingsUpsellManager ===
 
-// Module 20341 (DmSettingsUpsellManager)
+// Module 20109 (DmSettingsUpsellManager)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import DmSettingsUpsellActionCreatorsDefault from "DmSettingsUpsellActionCreators" /* 20342 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import DmSettingsUpsellActionCreatorsDefault from "DmSettingsUpsellActionCreators" /* 20110 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

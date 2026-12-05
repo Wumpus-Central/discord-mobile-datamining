@@ -1,6 +1,6 @@
-// === Module 15744: OverlayVisibility ===
+// === Module 15815: OverlayVisibility ===
 
-// Module 15744 (OverlayVisibility)
+// Module 15815 (OverlayVisibility)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/overlay/OverlayVisibility.native.tsx");

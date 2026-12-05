@@ -1,9 +1,9 @@
-// === Module 11007: FlagIcon ===
+// === Module 11057: FlagIcon ===
 
-// Module 11007 (FlagIcon)
+// Module 11057 (FlagIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod11008 from "module_11008" /* 11008 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod11058 from "module_11058" /* 11058 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FlagIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11008, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11058, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,29 +1,29 @@
-// === Module 5790: GatewayConnectionStore ===
+// === Module 5761: GatewayConnectionStore ===
 
-// Module 5790 (GatewayConnectionStore)
+// Module 5761 (GatewayConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9820 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15343 */;
-import ConnectionStateDefault from "ConnectionState" /* 15355 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15376 */;
-import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15385 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9791 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15412 */;
+import ConnectionStateDefault from "ConnectionState" /* 15424 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15445 */;
+import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15454 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5791 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5762 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8000 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import CallStore from "CallStore" /* 7969 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import RTCRegionStore from "RTCRegionStore" /* 5524 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5792 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import RTCRegionStore from "RTCRegionStore" /* 5492 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
 
 require = fn;
 let closure_28 = async function _handleConnectionOpen(arg0) {
@@ -41,7 +41,7 @@ let closure_28 = async function _handleConnectionOpen(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -52,8 +52,8 @@ let closure_28 = async function _handleConnectionOpen(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             closure_2 = tmp5;
             closure_1 = tmp2;
@@ -68,26 +68,32 @@ let closure_28 = async function _handleConnectionOpen(arg0) {
             closure_129_0 = {};
             const Storage3 = require("Storage").Storage;
             value = Storage3.get("discord_update_restart_timestamp");
-            let tmp19 = null != value;
-            if (tmp19) {
+            let tmp9 = null != value;
+            if (tmp9) {
               const _Date = Date;
               const _parseInt = parseInt;
               const timestamp = Date.now();
-              tmp19 = timestamp - parseInt(value, 10) < 300000;
+              tmp9 = timestamp - parseInt(value, 10) < 300000;
             }
             const Storage = require("Storage").Storage;
             Storage.remove("discord_update_restart_timestamp");
             voiceChannelId = voiceChannelId.getVoiceChannelId();
             closure_129_1 = voiceChannelId;
-            if (null != voiceChannelId) {
+            if (null == voiceChannelId) {
+              const localVoiceState = closure_130_0(closure_130_3[16]).localVoiceState;
+              localVoiceState.update(closure_129_0, true);
+              closure_130_25 = false;
+              closure_130_27 = null;
+              c4 = 3;
+            } else {
               const Storage4 = require("Storage").Storage;
               const value2 = Storage4.get("discord_watchdog_restart_timestamp");
-              let tmp26 = null != value2;
-              if (tmp26) {
+              let tmp16 = null != value2;
+              if (tmp16) {
                 const _Date2 = Date;
                 const _parseInt2 = parseInt;
                 const timestamp1 = Date.now();
-                tmp26 = timestamp1 - parseInt(value2, 10) < 60000;
+                tmp16 = timestamp1 - parseInt(value2, 10) < 60000;
               }
               const Storage2 = require("Storage").Storage;
               Storage2.remove("discord_watchdog_restart_timestamp");
@@ -108,8 +114,8 @@ let closure_28 = async function _handleConnectionOpen(arg0) {
                 }
               }
               if ("reload" !== type) {
-                if (!tmp26) {
-                  if (!tmp19) {
+                if (!tmp16) {
+                  if (!tmp9) {
                     let lastCrash;
                     if (processUtils != null) {
                       processUtils = processUtils.processUtils;
@@ -122,50 +128,42 @@ let closure_28 = async function _handleConnectionOpen(arg0) {
                     }
                     c3 = 1;
                     c4 = 1;
-                    const obj4 = { value: lastCrash, done: false };
-                    return obj4;
+                    const obj5 = { value: lastCrash, done: false };
+                    return obj5;
                   }
                 }
               }
-              channel = closure_130_10.getChannel(closure_129_1);
-              if (null != channel) {
-                const obj5 = { guildId: channel.getGuildId(), channelId: closure_129_1 };
-                closure_129_0 = obj5;
-                closure_130_1(closure_130_3[20])(closure_129_1);
-              }
             }
-            const localVoiceState = closure_130_0(closure_130_3[16]).localVoiceState;
-            localVoiceState.update(closure_129_0, true);
-            closure_130_25 = false;
-            closure_130_27 = null;
-            c4 = 3;
+            channel = closure_130_10.getChannel(closure_129_1);
+            if (null != channel) {
+              const obj6 = { guildId: channel.getGuildId(), channelId: closure_129_1 };
+              closure_129_0 = obj6;
+              closure_130_1(closure_130_3[21])(closure_129_1);
+            }
           }
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
-        } else if (arg0 !== 2) {
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
           let rendererCrashReason;
           if (value != null) {
             rendererCrashReason = value.rendererCrashReason;
           }
-          if (null == rendererCrashReason) {
-            if (closure_130_25) {
-              let tmp11 = null;
-              if (null != closure_129_1) {
-                tmp11 = closure_129_1;
-              }
-              const result = closure_130_12.setLastSessionVoiceChannelId(tmp11);
-              const voiceChannel = closure_130_1(closure_130_3[21]).selectVoiceChannel(null);
-              const obj = closure_130_1(closure_130_3[21]);
-            }
+          let tmp33 = null;
+          if (null != closure_129_1) {
+            tmp33 = closure_129_1;
           }
+          const result = closure_130_12.setLastSessionVoiceChannelId(tmp33);
+          const voiceChannel = closure_130_1(closure_130_3[22]).selectVoiceChannel(null);
+          const obj3 = closure_130_1(closure_130_3[22]);
         }
-        c4 = 3;
-        const obj6 = { value, done: true };
-        return obj6;
-      } catch (tmp55) {
+      } catch (tmp60) {
         c4 = tmp;
-        throw tmp55;
+        throw tmp60;
       }
     }
   })();
@@ -187,8 +185,8 @@ function handleLocalPresenceChange() {
 const Constants = fn(1071);
 ({ RTCConnectionStates: closure_17, AppStates: closure_18 } = Constants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-const MediaEngineContextTypes = fn(5430).MediaEngineContextTypes;
-fn(15343).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
+const MediaEngineContextTypes = fn(5398).MediaEngineContextTypes;
+fn(15412).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
 let closure_22 = new LoggerDefault("ConnectionStore");
 let closure_23 = 0;
 let c24 = null;
@@ -528,13 +526,13 @@ const gatewayConnectionStore = new GatewayConnectionStore(DispatcherDefault, {
     if (socket.isSessionEstablished()) {
       if (!allowMultiple) {
         const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-        _require = allActiveStreamKeys.find((item) => closure_0(5797).decodeStreamKey(item).ownerId === id.getId());
+        _require = allActiveStreamKeys.find((item) => closure_0(5768).decodeStreamKey(item).ownerId === id.getId());
         const allActiveStreamKeys1 = StreamRTCConnectionStore.getAllActiveStreamKeys();
         const found = allActiveStreamKeys1.filter((item) => item !== closure_0);
         const item = found.forEach((item) => {
-          const socket = closure_0(15343).socket;
+          const socket = closure_0(15412).socket;
           if (socket.isSessionEstablished()) {
-            const socket2 = closure_0(15343).socket;
+            const socket2 = closure_0(15412).socket;
             socket2.streamDelete(item);
           }
         });

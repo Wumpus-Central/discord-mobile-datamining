@@ -1,24 +1,24 @@
-// === Module 17243: AccessibilitySetting ===
+// === Module 17321: AccessibilitySetting ===
 
-// Module 17243 (AccessibilitySetting)
+// Module 17321 (AccessibilitySetting)
 import util from "util" /* 1113 */;
-import Badge from "Badge" /* 6842 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9672 */;
+import Badge from "Badge" /* 6815 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9643 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsx = fn(21).jsx;
-let items = [fn(5051).DismissibleContent.MOBILE_ACCESSIBILITY_COLOR_SETTINGS];
-const SettingBuilders = fn(11687);
+let items = [fn(5019).DismissibleContent.MOBILE_ACCESSIBILITY_COLOR_SETTINGS];
+const SettingBuilders = fn(11739);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.G0neg7);
   },
   parent: null,
-  IconComponent: fn(17244).AccessibilityIcon,
+  IconComponent: fn(17322).AccessibilityIcon,
   useTrailing() {
     [tmp4, r10012] = useSelectedDismissibleContent.useSelectedDismissibleContent(items);
     let tmp5 = null;
@@ -35,7 +35,7 @@ const route = SettingBuilders.createRoute({
     return tmp5;
   },
   usePreNavigationAction() {
-    const tmp = _slicedToArray(first(9672).useSelectedDismissibleContent(items), 2);
+    const tmp = _slicedToArray(first(9643).useSelectedDismissibleContent(items), 2);
     first = tmp[0];
     dependencyMap = tmp3;
     items = [tmp[1], first];

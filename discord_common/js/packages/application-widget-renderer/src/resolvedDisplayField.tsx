@@ -1,8 +1,8 @@
-// === Module 14827: resolvedDisplayField ===
+// === Module 14891: resolvedDisplayField ===
 
-// Module 14827 (resolvedDisplayField)
-import resolvedValues from "resolvedValues" /* 14828 */;
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 14829 */;
+// Module 14891 (resolvedDisplayField)
+import resolvedValues from "resolvedValues" /* 14892 */;
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 14893 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("../discord_common/js/packages/application-widget-renderer/src/resolvedDisplayField.tsx");

@@ -1,6 +1,6 @@
-// === Module 8493: ApplicationCommands ===
+// === Module 8464: ApplicationCommands ===
 
-// Module 8493 (ApplicationCommands)
+// Module 8464 (ApplicationCommands)
 import _slicedToArray from "module_32" /* 32 */;
 
 const re1 = /<\/([^\s]+):(\d+)>(?:\s?(.*))?/;

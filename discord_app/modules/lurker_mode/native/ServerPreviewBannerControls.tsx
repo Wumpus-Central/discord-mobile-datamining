@@ -1,12 +1,12 @@
-// === Module 18201: ServerPreviewBannerControls ===
+// === Module 18283: ServerPreviewBannerControls ===
 
-// Module 18201 (ServerPreviewBannerControls)
+// Module 18283 (ServerPreviewBannerControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef6859 from "module_6859" /* 6859 */;
-import IconButton from "IconButton" /* 8069 */;
-import transitionToGuild from "transitionToGuild" /* 8963 */;
-import ServerPreviewPillDefault from "ServerPreviewPill" /* 18202 */;
+import _modDef6832 from "module_6832" /* 6832 */;
+import IconButton from "IconButton" /* 8038 */;
+import transitionToGuild from "transitionToGuild" /* 8935 */;
+import ServerPreviewPillDefault from "ServerPreviewPill" /* 18284 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const MOBILE_GUILD_UPSELL_LIST = fn(1071).MOBILE_GUILD_UPSELL_LIST;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { row: null };
 const rect = { position: "absolute", top: nativeDefault.space.PX_16, left: nativeDefault.space.PX_16, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.row = rect;
@@ -27,7 +27,7 @@ export default function ServerPreviewBannerControls() {
   const callback = noop.useCallback(() => {
     transitionToGuild.transitionToGuild(MOBILE_GUILD_UPSELL_LIST);
   }, []);
-  const obj2 = { size: "md", variant: "secondary-overlay", icon: _modDef6859, onPress: callback, accessibilityLabel: null, maxFontSizeMultiplier: 1.5 };
+  const obj2 = { size: "md", variant: "secondary-overlay", icon: _modDef6832, onPress: callback, accessibilityLabel: null, maxFontSizeMultiplier: 1.5 };
   const intl = util.intl;
   obj2.accessibilityLabel = intl.string(util.t["13/7kX"]);
   items = [timestampProducer(IconButton.IconButton, obj2), timestampProducer(ServerPreviewPillDefault, {})];

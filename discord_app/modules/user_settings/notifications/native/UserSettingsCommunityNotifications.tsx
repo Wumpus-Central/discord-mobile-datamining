@@ -1,18 +1,18 @@
-// === Module 17426: UserSettingsCommunityNotifications ===
+// === Module 17504: UserSettingsCommunityNotifications ===
 
-// Module 17426 (UserSettingsCommunityNotifications)
+// Module 17504 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import TableSwitchRow from "TableSwitchRow" /* 7680 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import TableSwitchRow from "TableSwitchRow" /* 7653 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10742 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10792 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -38,9 +38,9 @@ export default function UserSettingsCommunityNotifications() {
           obj2.label = intl.string(util.t.u6dc5B);
           obj2.value = !stateFromStores[item].disableRaidAlertNag;
           obj2.onValueChange = function onValueChange() {
-            const result = stateFromStores(5048).updateUserGuildSettings(closure_0, (disableRaidAlertNag) => {
+            const result = stateFromStores(5016).updateUserGuildSettings(closure_0, (disableRaidAlertNag) => {
               disableRaidAlertNag.disableRaidAlertNag = !disableRaidAlertNag.disableRaidAlertNag;
-            }, stateFromStores(5048).UserSettingsDelay.INFREQUENT_USER_ACTION);
+            }, stateFromStores(5016).UserSettingsDelay.INFREQUENT_USER_ACTION);
           };
           items = [React4(TableSwitchRow.TableSwitchRow, obj2), ];
           const obj3 = { label: null, value: null, onValueChange: null };
@@ -48,17 +48,17 @@ export default function UserSettingsCommunityNotifications() {
           obj3.label = intl2.string(util.t.P8MG6q);
           obj3.value = !stateFromStores[item].disableRaidAlertPush;
           obj3.onValueChange = function onValueChange() {
-            const result = stateFromStores(5048).updateUserGuildSettings(closure_0, (disableRaidAlertPush) => {
+            const result = stateFromStores(5016).updateUserGuildSettings(closure_0, (disableRaidAlertPush) => {
               disableRaidAlertPush.disableRaidAlertPush = !disableRaidAlertPush.disableRaidAlertPush;
-            }, stateFromStores(5048).UserSettingsDelay.INFREQUENT_USER_ACTION);
+            }, stateFromStores(5016).UserSettingsDelay.INFREQUENT_USER_ACTION);
           };
           items[1] = React4(TableSwitchRow.TableSwitchRow, obj3);
           obj.children = items;
           return hasOwnProperty(TableRowGroup.TableRowGroup, obj, item);
         })
     };
-    obj3.children = closure_4(tmp2(5735).Stack, obj4);
-    tmp5 = closure_4(tmp2(8213).Form, obj3);
+    obj3.children = closure_4(tmp2(5706).Stack, obj4);
+    tmp5 = closure_4(tmp2(8182).Form, obj3);
   }
   return tmp5;
 };

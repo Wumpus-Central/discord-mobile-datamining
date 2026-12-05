@@ -1,17 +1,17 @@
-// === Module 6650: AppWindowContext ===
+// === Module 6623: AppWindowContext ===
 
-// Module 6650 (AppWindowContext)
-import WindowIdUtils2 from "WindowIdUtils" /* 6652 */;
-import WindowInteractingUtils from "WindowInteractingUtils" /* 6653 */;
+// Module 6623 (AppWindowContext)
+import WindowIdUtils2 from "WindowIdUtils" /* 6625 */;
+import WindowInteractingUtils from "WindowInteractingUtils" /* 6626 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WindowStore from "WindowStore" /* 6651 */;
+import WindowStore from "WindowStore" /* 6624 */;
 
 require = fn;
 let jsx = fn(21).jsx;
 let componentDispatcher = new fn(1108).ComponentDispatcher();
 let obj = { appContext: fn(1071).AppContext.APP, renderWindow: window, windowDispatch: componentDispatcher, windowId: null };
-const WindowIdUtils = fn(6652);
+const WindowIdUtils = fn(6625);
 obj.windowId = WindowIdUtils.getMainWindowId();
 const context = noop.createContext(obj);
 const map = new Map();

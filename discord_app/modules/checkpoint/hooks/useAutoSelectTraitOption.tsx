@@ -1,6 +1,6 @@
-// === Module 12741: useAutoSelectTraitOption ===
+// === Module 12793: useAutoSelectTraitOption ===
 
-// Module 12741 (useAutoSelectTraitOption)
+// Module 12793 (useAutoSelectTraitOption)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -38,7 +38,7 @@ function getInitialTraitOption(availableTraitOptions) {
   }
   return found[0];
 }
-let items = [fn(6146).CheckpointTraitRarity.ULTRA, fn(6146).CheckpointTraitRarity.EPIC, fn(6146).CheckpointTraitRarity.RARE, fn(6146).CheckpointTraitRarity.COMMON, fn(6146).CheckpointTraitRarity.DEFAULT];
+let items = [fn(6119).CheckpointTraitRarity.ULTRA, fn(6119).CheckpointTraitRarity.EPIC, fn(6119).CheckpointTraitRarity.RARE, fn(6119).CheckpointTraitRarity.COMMON, fn(6119).CheckpointTraitRarity.DEFAULT];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/hooks/useAutoSelectTraitOption.tsx");
 

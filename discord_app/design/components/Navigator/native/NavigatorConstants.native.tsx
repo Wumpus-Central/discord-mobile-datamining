@@ -1,6 +1,6 @@
-// === Module 6912: NavigatorConstants ===
+// === Module 6885: NavigatorConstants ===
 
-// Module 6912 (NavigatorConstants)
+// Module 6885 (NavigatorConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Navigator/native/NavigatorConstants.native.tsx");

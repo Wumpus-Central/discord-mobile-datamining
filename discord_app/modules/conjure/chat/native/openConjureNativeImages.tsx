@@ -1,6 +1,6 @@
-// === Module 19157: openConjureNativeImages ===
+// === Module 18925: openConjureNativeImages ===
 
-// Module 19157 (openConjureNativeImages)
+// Module 18925 (openConjureNativeImages)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -31,7 +31,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -66,7 +66,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "JSON" };
                           }
                         } else {
                           try {
@@ -162,7 +162,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
       } else if (1 === tmp7) {
         c5 = 0;
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } else if (arg0 === 1) {
         c7 = 3;
         throw value;
@@ -179,7 +179,7 @@ let closure_6 = async function _openConjureNativeImages(arg0) {
         obj6.initialIndex = Math.max(0, closure_131_1);
         closure_132_0(closure_132_1[3]).openMediaModal(obj6);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp18) {
       if (tmp4 === c5) {

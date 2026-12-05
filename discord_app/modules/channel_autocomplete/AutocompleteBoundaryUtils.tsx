@@ -1,8 +1,8 @@
-// === Module 8603: AutocompleteBoundaryUtils ===
+// === Module 8574: AutocompleteBoundaryUtils ===
 
-// Module 8603 (AutocompleteBoundaryUtils)
+// Module 8574 (AutocompleteBoundaryUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6700 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6673 */;
 import size from "module_2" /* 2 */;
 
 function isAutocompleteSeparatingBoundary(c22, selectionStart) {

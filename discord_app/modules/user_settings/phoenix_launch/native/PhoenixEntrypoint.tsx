@@ -1,8 +1,8 @@
-// === Module 17684: PhoenixEntrypoint ===
+// === Module 17762: PhoenixEntrypoint ===
 
-// Module 17684 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16646 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17685 */;
+// Module 17762 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16719 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17763 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/native/PhoenixEntrypoint.tsx");

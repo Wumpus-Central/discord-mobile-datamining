@@ -1,7 +1,7 @@
-// === Module 6646: RunningGameDetectionTransforms ===
+// === Module 6619: RunningGameDetectionTransforms ===
 
-// Module 6646 (RunningGameDetectionTransforms)
-import Client from "Client" /* 6531 */;
+// Module 6619 (RunningGameDetectionTransforms)
+import Client from "Client" /* 6504 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

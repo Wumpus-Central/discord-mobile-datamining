@@ -1,20 +1,20 @@
-// === Module 10984: EmojiActionCreators ===
+// === Module 11034: EmojiActionCreators ===
 
-// Module 10984 (EmojiActionCreators)
+// Module 11034 (EmojiActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import wrappers from "wrappers" /* 1228 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5164 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6095 */;
-import InlineUploaderDefault from "InlineUploader" /* 6585 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6068 */;
+import InlineUploaderDefault from "InlineUploader" /* 6558 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
-import EmojiPackStore from "EmojiPackStore" /* 5169 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6071 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiPackStore from "EmojiPackStore" /* 5137 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6044 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ let closure_11 = async function _updateEmoji(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -218,7 +218,7 @@ export function favoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(5048).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(5016).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync("favoriteEmojis", async (emojis) => {
       const emojis1 = emojis.emojis;
       let tmp = emojis1;
@@ -272,13 +272,13 @@ export function reorderFavoriteEmoji(id, id2) {
   if (null != id) {
     let name = id.id;
     if (name == null) {
-      const result = name2(5164).convertSurrogateToBase(id.surrogates);
+      const result = name2(5132).convertSurrogateToBase(id.surrogates);
       let name1;
       if (result != null) {
         name1 = result.name;
       }
       name = name1;
-      let obj = name2(5164);
+      let obj = name2(5132);
     }
     if (name == null) {
       name = id.name;
@@ -290,13 +290,13 @@ export function reorderFavoriteEmoji(id, id2) {
   if (null != id2) {
     name2 = id2.id;
     if (name2 == null) {
-      const result1 = name2(5164).convertSurrogateToBase(id2.surrogates);
+      const result1 = name2(5132).convertSurrogateToBase(id2.surrogates);
       let name3;
       if (result1 != null) {
         name3 = result1.name;
       }
       name2 = name3;
-      const obj2 = name2(5164);
+      const obj2 = name2(5132);
     }
     if (name2 == null) {
       name2 = id2.name;
@@ -305,7 +305,7 @@ export function reorderFavoriteEmoji(id, id2) {
   }
   name2 = tmp6;
   if (tmp11) {
-    const FrecencyUserSettingsActionCreators = name(5048).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(5016).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync("favoriteEmojis", async (emojis) => {
       emojis = emojis.emojis;
       let tmp = emojis;
@@ -369,7 +369,7 @@ export function unfavoriteEmoji(customEmojiFromJoinedGuild) {
   }
   name = tmp;
   if (null != tmp) {
-    const FrecencyUserSettingsActionCreators = name(5048).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = name(5016).FrecencyUserSettingsActionCreators;
     FrecencyUserSettingsActionCreators.updateAsync("favoriteEmojis", async (emojis) => {
       const emojis1 = emojis.emojis;
       let tmp = emojis1;

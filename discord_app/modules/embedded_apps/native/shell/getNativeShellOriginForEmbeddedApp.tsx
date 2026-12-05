@@ -1,8 +1,8 @@
-// === Module 14157: getNativeShellOriginForEmbeddedApp ===
+// === Module 14221: getNativeShellOriginForEmbeddedApp ===
 
-// Module 14157 (getNativeShellOriginForEmbeddedApp)
-import getURLForApplication from "getURLForApplication" /* 5417 */;
-import nativeShellOrigin2 from "nativeShellOrigin" /* 14158 */;
+// Module 14221 (getNativeShellOriginForEmbeddedApp)
+import getURLForApplication from "getURLForApplication" /* 5385 */;
+import nativeShellOrigin2 from "nativeShellOrigin" /* 14222 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/getNativeShellOriginForEmbeddedApp.tsx");

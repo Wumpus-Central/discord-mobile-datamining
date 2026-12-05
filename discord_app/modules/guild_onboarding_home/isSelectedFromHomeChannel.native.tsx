@@ -1,13 +1,13 @@
-// === Module 11509: isSelectedFromHomeChannel ===
+// === Module 11561: isSelectedFromHomeChannel ===
 
-// Module 11509 (isSelectedFromHomeChannel)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5394 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8269 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+// Module 11561 (isSelectedFromHomeChannel)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 
 require = fn;
-const isGuildHomeChannel = fn(5074).isGuildHomeChannel;
+const isGuildHomeChannel = fn(5042).isGuildHomeChannel;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/isSelectedFromHomeChannel.native.tsx");
 

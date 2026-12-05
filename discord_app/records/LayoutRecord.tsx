@@ -1,6 +1,6 @@
-// === Module 15408: LayoutRecord ===
+// === Module 15477: LayoutRecord ===
 
-// Module 15408 (LayoutRecord)
+// Module 15477 (LayoutRecord)
 import Record from "Record" /* 1409 */;
 
 const size = fn(2);

@@ -1,8 +1,8 @@
-// === Module 13449: UserProfileConfirmVideoUnstableConnection ===
+// === Module 13508: UserProfileConfirmVideoUnstableConnection ===
 
-// Module 13449 (UserProfileConfirmVideoUnstableConnection)
+// Module 13508 (UserProfileConfirmVideoUnstableConnection)
 import util from "util" /* 1113 */;
-import AlertModal from "AlertModal" /* 5662 */;
+import AlertModal from "AlertModal" /* 5633 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,15 +1,15 @@
-// === Module 14566: MediaModalOverlayFooter ===
+// === Module 14630: MediaModalOverlayFooter ===
 
-// Module 14566 (MediaModalOverlayFooter)
+// Module 14630 (MediaModalOverlayFooter)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6993 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11730 */;
-import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 14567 */;
-import MediaMessagePreviewDefault from "MediaMessagePreview" /* 14568 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11783 */;
+import useMediaModalFooterBackgroundDefault from "useMediaModalFooterBackground" /* 14631 */;
+import MediaMessagePreviewDefault from "MediaMessagePreview" /* 14632 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,8 +20,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
-let obj2 = { drawerContainer: { overflow: "hidden", backgroundColor: "assign" }, drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 }, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+const createStyles = fn(5186);
+let obj2 = { drawerContainer: { overflow: "hidden", backgroundColor: "backgroundColor" }, drawerHeaderTab: { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 }, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
 let c9 = -1;
 let items = [{ code: "(function clamp_MediaModalOverlayFooterTsx1(value,min,max){return Math.max(Math.min(value,max),min);})" }];
@@ -684,7 +684,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items28 = [animatedStyle1, tmp.thumbnailsContainer];
     obj13.style = items28;
     const obj14 = { syncer };
-    obj13.children = tmp81(tmp53(14558), obj14);
+    obj13.children = tmp81(tmp53(14622), obj14);
     tmp81Result = tmp81(tmp53(1658).View, obj13);
   }
   const rect = { bottom: true, left: true, right: true, children: null };

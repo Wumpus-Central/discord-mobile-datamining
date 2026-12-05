@@ -1,18 +1,18 @@
-// === Module 16726: FamilyCenterAcceptedLinks ===
+// === Module 16799: FamilyCenterAcceptedLinks ===
 
-// Module 16726 (FamilyCenterAcceptedLinks)
+// Module 16799 (FamilyCenterAcceptedLinks)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import _modDef2904 from "module_2904" /* 2904 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import useUserLinks from "useUserLinks" /* 8304 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12403 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12404 */;
-import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 16727 */;
-import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 16728 */;
-import _modDef16733 from "module_16733" /* 16733 */;
+import _modDef2874 from "module_2874" /* 2874 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import useUserLinks from "useUserLinks" /* 8275 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12455 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12456 */;
+import FamilyCenterEmptyDefault from "FamilyCenterEmpty" /* 16800 */;
+import FamilyCenterLinkRowDefault from "FamilyCenterLinkRow" /* 16801 */;
+import _modDef16806 from "module_16806" /* 16806 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,27 +27,27 @@ function FamilyCenterAcceptedLinkRow(otherUser) {
     }
     const obj = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, style: null, children: null };
     const obj3 = { name: str1 };
-    obj.accessibilityLabel = intl.formatToPlainString(_modDef2904.T7DUoU, obj3);
+    obj.accessibilityLabel = intl.formatToPlainString(_modDef2874.T7DUoU, obj3);
     obj.onPress = function handleDisconnect() {
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16731, dependencyMap.paths), { otherUser: str });
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(16804, dependencyMap.paths), { otherUser: str });
     };
     obj.style = tmp.actionButton;
-    const obj4 = { size: str(1188).Icon.Sizes.SMALL, disableColor: true, source: _modDef16733 };
+    const obj4 = { size: str(1188).Icon.Sizes.SMALL, disableColor: true, source: _modDef16806 };
     obj.children = closure_7(str(1188).Icon, obj4);
-    obj2.actions = closure_7(str(6835).PressableOpacity, obj);
+    obj2.actions = closure_7(str(6808).PressableOpacity, obj);
     tmp4Result = closure_7(FamilyCenterLinkRowDefault, obj2);
   }
   return tmp4Result;
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8306);
+const FamilyCenterConstants = fn(8277);
 ({ MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: closure_4, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: hasOwnProperty, UserLinkStatus: closure_6 } = FamilyCenterConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5218);
+let createStyles = fn(5186);
 let obj2 = { container: { marginTop: 24 }, content: { display: "flex", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.md }, empty: { padding: 20, alignSelf: "center" }, header: { marginBottom: 10 } };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5218);
+createStyles = fn(5186);
 let obj5 = { actionButton: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center", height: 32, width: 32 };
 obj5.actionButton = size;
@@ -64,14 +64,14 @@ export default function FamilyCenterAcceptedLinks() {
   const tmp5Result = useAgeSpecificText;
   const intl2 = util.intl;
   const obj3 = { style: tmp.container, children: null };
-  const ageSpecificText = tmp5Result.useAgeSpecificText(intl.formatToPlainString(_modDef2904["+tnO34"], obj2), intl2.formatToPlainString(_modDef2904["pu6/U0"], obj2));
+  const ageSpecificText = tmp5Result.useAgeSpecificText(intl.formatToPlainString(_modDef2874["+tnO34"], obj2), intl2.formatToPlainString(_modDef2874["pu6/U0"], obj2));
   items = [metroImportDefault(Text_Text.Text, { style: tmp.header, variant: "body-sm/medium", color: "text-default", children: ageSpecificText }), ];
   const obj5 = { style: tmp.content, children: null };
   if (0 === activeLinkUsers.length) {
     const obj6 = { style: tmp.empty, children: null };
     const obj7 = { text: null };
     const intl3 = util.intl;
-    obj7.text = intl3.string(_modDef2904.C4ScLD);
+    obj7.text = intl3.string(_modDef2874.C4ScLD);
     obj6.children = metroImportDefault(FamilyCenterEmptyDefault, obj7);
     let mapped = metroImportDefault(View, obj6);
     const tmp2Result = FamilyCenterEmptyDefault;

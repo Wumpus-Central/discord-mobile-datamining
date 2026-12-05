@@ -1,9 +1,9 @@
-// === Module 11343: PencilSparkleIcon ===
+// === Module 11393: PencilSparkleIcon ===
 
-// Module 11343 (PencilSparkleIcon)
+// Module 11393 (PencilSparkleIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod11344 from "module_11344" /* 11344 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod11394 from "module_11394" /* 11394 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PencilSparkleIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11344, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11394, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

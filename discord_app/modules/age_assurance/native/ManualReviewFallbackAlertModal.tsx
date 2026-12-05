@@ -1,11 +1,11 @@
-// === Module 8207: ManualReviewFallbackAlertModal ===
+// === Module 8176: ManualReviewFallbackAlertModal ===
 
-// Module 8207 (ManualReviewFallbackAlertModal)
+// Module 8176 (ManualReviewFallbackAlertModal)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef3690 from "module_3690" /* 3690 */;
-import AlertModal from "AlertModal" /* 5662 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8208 */;
+import _modDef3658 from "module_3658" /* 3658 */;
+import AlertModal from "AlertModal" /* 5633 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8177 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,9 +17,9 @@ const result = size.fileFinishedImporting("modules/age_assurance/native/ManualRe
 export default function ManualReviewFallbackAlertModal() {
   const obj = { title: null, content: null, actions: null, trackingProps: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef3690["+c5sxg"]);
+  obj.title = intl.string(_modDef3658["+c5sxg"]);
   const intl2 = util.intl;
-  obj.content = intl2.string(_modDef3690["RFLH++"]);
+  obj.content = intl2.string(_modDef3658["RFLH++"]);
   const obj2 = { children: null };
   const obj3 = { text: null };
   const intl3 = util.intl;
@@ -27,7 +27,7 @@ export default function ManualReviewFallbackAlertModal() {
   items = [React3(AlertModal.AlertActionButton, obj3, "got-it"), ];
   const obj4 = { variant: "secondary", text: null, onPress: null };
   const intl4 = util.intl;
-  obj4.text = intl4.string(_modDef3690.Z61nkt);
+  obj4.text = intl4.string(_modDef3658.Z61nkt);
   obj4.onPress = function onPress() {
     return ManualReviewActionCreators.handleManualReviewCta();
   };

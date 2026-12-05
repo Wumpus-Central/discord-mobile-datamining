@@ -1,6 +1,6 @@
-// === Module 9784: AcceptInviteConstants ===
+// === Module 9755: AcceptInviteConstants ===
 
-// Module 9784 (AcceptInviteConstants)
+// Module 9755 (AcceptInviteConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInviteConstants.tsx");

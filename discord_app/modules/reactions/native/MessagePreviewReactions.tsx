@@ -1,10 +1,10 @@
-// === Module 11391: MessagePreviewReactions ===
+// === Module 11441: MessagePreviewReactions ===
 
-// Module 11391 (MessagePreviewReactions)
+// Module 11441 (MessagePreviewReactions)
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8398 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8401 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8964 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8369 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8372 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8936 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -27,13 +27,13 @@ export default function MessagePreviewReactions(emoji) {
     return null != message ? message.reactions : closure_7;
   }, items1);
   const obj = channelId(504);
-  const obj2 = { value: messageId(7636)(messageId(7663).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
+  const obj2 = { value: messageId(7609)(messageId(7636).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji: emoji.emoji, reactions: stateFromStores };
-    let tmp4Result = jsx(channelId(11375).MessageReactionsContent, { channelId, messageId, emoji: emoji.emoji, reactions: stateFromStores });
+    let tmp4Result = jsx(channelId(11425).MessageReactionsContent, { channelId, messageId, emoji: emoji.emoji, reactions: stateFromStores });
   } else {
-    tmp4Result = jsx(channelId(11375).MessageReactionsEmpty, {});
+    tmp4Result = jsx(channelId(11425).MessageReactionsEmpty, {});
   }
   obj2.children = tmp4Result;
-  return jsx(channelId(7636).AnalyticsLocationProvider, { value: messageId(7636)(messageId(7663).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null });
+  return jsx(channelId(7609).AnalyticsLocationProvider, { value: messageId(7609)(messageId(7636).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null });
 };

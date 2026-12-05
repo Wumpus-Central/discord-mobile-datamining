@@ -1,17 +1,17 @@
-// === Module 19549: ThreadParentMessage ===
+// === Module 19317: ThreadParentMessage ===
 
-// Module 19549 (ThreadParentMessage)
+// Module 19317 (ThreadParentMessage)
 import initialize from "initialize" /* 504 */;
 import router_utils from "router_utils" /* 1099 */;
-import Pressables from "Pressables" /* 6835 */;
-import RowGeneratorDefault from "RowGenerator" /* 8374 */;
-import ChatItemDefault from "ChatItem" /* 9980 */;
+import Pressables from "Pressables" /* 6808 */;
+import RowGeneratorDefault from "RowGenerator" /* 8345 */;
+import ChatItemDefault from "ChatItem" /* 9977 */;
 import noop from "module_19" /* 19 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8397 */;
-import MessageStore from "MessageStore" /* 6140 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8368 */;
+import MessageStore from "MessageStore" /* 6113 */;
 
 require = fn;
-const ReferencedMessageState = fn(8397).ReferencedMessageState;
+const ReferencedMessageState = fn(8368).ReferencedMessageState;
 const jsx = fn(21).jsx;
 let rowGenerator = new RowGeneratorDefault();
 rowGenerator.setOptions({ renderCodedLinks: false, renderGiftCode: false, renderActivityInstanceEmbed: false, renderActivityInviteEmbed: false, renderEmbeds: true, ignoreMentioned: true, inlineAttachmentMedia: true, inlineEmbedMedia: true, renderReactions: false, renderReplies: true, renderThreadEmbeds: false });

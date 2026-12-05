@@ -1,6 +1,6 @@
-// === Module 5136: GuildMemberConstants ===
+// === Module 5104: GuildMemberConstants ===
 
-// Module 5136 (GuildMemberConstants)
+// Module 5104 (GuildMemberConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member/GuildMemberConstants.tsx");

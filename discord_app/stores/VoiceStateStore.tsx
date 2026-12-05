@@ -1,12 +1,12 @@
-// === Module 5424: VoiceStateStore ===
+// === Module 5392: VoiceStateStore ===
 
-// Module 5424 (VoiceStateStore)
+// Module 5392 (VoiceStateStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import _slicedToArray from "module_32" /* 32 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5425 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5393 */;
 
 require = fn;
 function updateVoiceState(arg0, arg1, fn) {
@@ -146,7 +146,7 @@ function handleGuildCreateOrDelete(guild) {
   delete tmp2[tmp];
 }
 const ME = fn(1071).ME;
-const VoicePlatforms = fn(5426).VoicePlatforms;
+const VoicePlatforms = fn(5394).VoicePlatforms;
 let c9 = 0;
 let closure_10 = 0;
 const dependencyMap = {};

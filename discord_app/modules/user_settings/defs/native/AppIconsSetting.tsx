@@ -1,13 +1,13 @@
-// === Module 17451: AppIconsSetting ===
+// === Module 17529: AppIconsSetting ===
 
-// Module 17451 (AppIconsSetting)
+// Module 17529 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import AppIconUtils from "AppIconUtils" /* 13888 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17452 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16522 */;
-import SettingBuilders from "SettingBuilders" /* 11687 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import AppIconUtils from "AppIconUtils" /* 13951 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 17530 */;
+import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16595 */;
+import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

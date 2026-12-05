@@ -1,11 +1,11 @@
-// === Module 15405: VoiceChannelAnimationStateStore ===
+// === Module 15474: VoiceChannelAnimationStateStore ===
 
-// Module 15405 (VoiceChannelAnimationStateStore)
+// Module 15474 (VoiceChannelAnimationStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 
 function resetAllState() {
   (function clearAllTimers() {

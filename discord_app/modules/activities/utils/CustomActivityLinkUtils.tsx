@@ -1,10 +1,10 @@
-// === Module 14698: CustomActivityLinkUtils ===
+// === Module 14762: CustomActivityLinkUtils ===
 
-// Module 14698 (CustomActivityLinkUtils)
+// Module 14762 (CustomActivityLinkUtils)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14701 */;
+import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14765 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14699 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 14763 */;
 
 require = fn;
 function fetchCustomActivityLink() {
@@ -28,7 +28,7 @@ let closure_7 = async function _fetchCustomActivityLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -117,7 +117,7 @@ let closure_8 = async function _getCustomActivityLinkParams(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

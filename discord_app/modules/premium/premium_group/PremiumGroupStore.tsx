@@ -1,10 +1,10 @@
-// === Module 13944: PremiumGroupStore ===
+// === Module 14007: PremiumGroupStore ===
 
-// Module 13944 (PremiumGroupStore)
+// Module 14007 (PremiumGroupStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumGroupActionCreators from "PremiumGroupActionCreators" /* 13945 */;
-import SubscriptionStore from "SubscriptionStore" /* 2183 */;
+import PremiumGroupActionCreators from "PremiumGroupActionCreators" /* 14008 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 
 require = fn;
 function handleMutationStart() {
@@ -18,7 +18,7 @@ function handleMutationSuccess(subscriptionId) {
 function handleMutationFailure() {
   closure_6.membersData.isUpdating = false;
 }
-const PremiumGroupConstants = fn(2191);
+const PremiumGroupConstants = fn(2193);
 ({ PremiumGroupAPIErrorCodes: c3, TOTAL_PREMIUM_GROUP_MEMBER_SEATS: closure_4 } = PremiumGroupConstants);
 const NOOP_NULL = fn(1071).NOOP_NULL;
 let closure_6 = { membersData: { data: null, isFetching: false, isUpdating: false }, membershipData: { data: null, isFetching: false, hasFetched: false } };

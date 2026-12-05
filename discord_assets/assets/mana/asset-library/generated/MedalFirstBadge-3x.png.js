@@ -1,6 +1,6 @@
-// === Module 10507: ? ===
+// === Module 10557: ? ===
 
-// Module 10507
+// Module 10557
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MedalFirstBadge-3x.png.js");

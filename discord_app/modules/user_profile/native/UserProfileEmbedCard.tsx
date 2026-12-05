@@ -1,15 +1,15 @@
-// === Module 11698: UserProfileEmbedCard ===
+// === Module 11750: UserProfileEmbedCard ===
 
-// Module 11698 (UserProfileEmbedCard)
+// Module 11750 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8407 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8632 */;
-import useDisplayProfile from "useDisplayProfile" /* 8761 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8378 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8603 */;
+import useDisplayProfile from "useDisplayProfile" /* 8732 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 
 require = fn;
 function readUserProfileEmbedCard(code, guild_id, id) {

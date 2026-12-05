@@ -1,16 +1,16 @@
-// === Module 7816: conjureAppInServer ===
+// === Module 7785: conjureAppInServer ===
 
-// Module 7816 (conjureAppInServer)
+// Module 7785 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7705 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7828 */;
+import ConjureUtils from "ConjureUtils" /* 7678 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -62,7 +62,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -213,7 +213,7 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5148).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
@@ -350,7 +350,7 @@ export function readConjureAppServerPresence(install_scope) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5403);
+              obj2 = application_id(5371);
             }
             str2 = tmp7;
           }

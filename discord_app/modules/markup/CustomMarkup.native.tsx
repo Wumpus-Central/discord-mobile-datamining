@@ -1,12 +1,12 @@
-// === Module 5769: CustomMarkup ===
+// === Module 5740: CustomMarkup ===
 
-// Module 5769 (CustomMarkup)
+// Module 5740 (CustomMarkup)
 import _modDef2073 from "module_2073" /* 2073 */;
-import MarkupTypes from "MarkupTypes" /* 5770 */;
-import MarkupReactRules from "MarkupReactRules" /* 5771 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6697 */;
-import MarkupRulesDefault from "MarkupRules" /* 6698 */;
+import MarkupTypes from "MarkupTypes" /* 5741 */;
+import MarkupReactRules from "MarkupReactRules" /* 5742 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6666 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6670 */;
+import MarkupRulesDefault from "MarkupRules" /* 6671 */;
 import size from "module_2" /* 2 */;
 
 const MarkupReactRulesDefault = MarkupReactRules;

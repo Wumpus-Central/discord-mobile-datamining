@@ -1,9 +1,9 @@
-// === Module 14927: openConjureProjectLinkSheet ===
+// === Module 14996: openConjureProjectLinkSheet ===
 
-// Module 14927 (openConjureProjectLinkSheet)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 14928 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+// Module 14996 (openConjureProjectLinkSheet)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 14997 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/openConjureProjectLinkSheet.tsx");

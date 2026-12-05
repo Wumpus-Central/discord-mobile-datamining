@@ -1,15 +1,15 @@
-// === Module 11752: OptInOnboardingUtils ===
+// === Module 11805: OptInOnboardingUtils ===
 
-// Module 11752 (OptInOnboardingUtils)
+// Module 11805 (OptInOnboardingUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7443 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7584 */;
-import isOptInEnabled from "isOptInEnabled" /* 9049 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7416 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7557 */;
+import isOptInEnabled from "isOptInEnabled" /* 9021 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5148 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6072 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
 
 require = fn;
 function optIntoAllChannelsForExistingMember(id, arg1) {
@@ -43,10 +43,10 @@ function optIntoAllChannelsForExistingMember(id, arg1) {
   const obj2 = GuildOnboardingActionCreatorsDefault;
   const result = obj2.onboardExistingMember(id, new Set(mapped));
 }
-let GuildChannelStore = fn(5148);
+let GuildChannelStore = fn(5116);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: closure_4, GUILD_VOCAL_CHANNELS_KEY: hasOwnProperty } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
-const GuildMemberFlags = fn(5136).GuildMemberFlags;
+const GuildMemberFlags = fn(5104).GuildMemberFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/opt_in_channels/OptInOnboardingUtils.tsx");
 

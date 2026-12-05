@@ -1,9 +1,9 @@
-// === Module 10274: useFetchCollectiblesProductCategory ===
+// === Module 10324: useFetchCollectiblesProductCategory ===
 
-// Module 10274 (useFetchCollectiblesProductCategory)
-import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10275 */;
+// Module 10324 (useFetchCollectiblesProductCategory)
+import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10325 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8310 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
 
 const require = globalThis.__r;
 

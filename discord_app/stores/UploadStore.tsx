@@ -1,9 +1,9 @@
-// === Module 8402: UploadStore ===
+// === Module 8373: UploadStore ===
 
-// Module 8402 (UploadStore)
+// Module 8373 (UploadStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageStore from "MessageStore" /* 6140 */;
+import MessageStore from "MessageStore" /* 6113 */;
 
 const re1 = /^(assets-library|ph|file):\/\//;
 const re2 = /^content:\/\//;

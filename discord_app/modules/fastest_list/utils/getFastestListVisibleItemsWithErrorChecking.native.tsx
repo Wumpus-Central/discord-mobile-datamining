@@ -1,7 +1,7 @@
-// === Module 7409: getFastestListVisibleItemsWithErrorChecking ===
+// === Module 7382: getFastestListVisibleItemsWithErrorChecking ===
 
-// Module 7409 (getFastestListVisibleItemsWithErrorChecking)
-import FastestListLogger from "FastestListLogger" /* 7399 */;
+// Module 7382 (getFastestListVisibleItemsWithErrorChecking)
+import FastestListLogger from "FastestListLogger" /* 7372 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/utils/getFastestListVisibleItemsWithErrorChecking.native.tsx");

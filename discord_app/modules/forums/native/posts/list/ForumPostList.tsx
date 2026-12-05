@@ -1,20 +1,20 @@
-// === Module 12277: ForumPostList ===
+// === Module 12329: ForumPostList ===
 
-// Module 12277 (ForumPostList)
-import ForumTagHooks from "ForumTagHooks" /* 10885 */;
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12256 */;
-import ForumPostAppliedTags from "ForumPostAppliedTags" /* 12266 */;
-import ForumPostListBodyDefault from "ForumPostListBody" /* 12278 */;
-import ForumPostListFooterDefault from "ForumPostListFooter" /* 12283 */;
+// Module 12329 (ForumPostList)
+import ForumTagHooks from "ForumTagHooks" /* 10935 */;
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12308 */;
+import ForumPostAppliedTags from "ForumPostAppliedTags" /* 12318 */;
+import ForumPostListBodyDefault from "ForumPostListBody" /* 12330 */;
+import ForumPostListFooterDefault from "ForumPostListFooter" /* 12335 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ChannelFlags = fn(5074).ChannelFlags;
+const ChannelFlags = fn(5042).ChannelFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_9 = createStyles.createStyles({ header: { display: "flex", flexDirection: "row", alignItems: "center", marginBottom: 8 }, content: { flex: 1, marginBottom: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/list/ForumPostList.tsx");

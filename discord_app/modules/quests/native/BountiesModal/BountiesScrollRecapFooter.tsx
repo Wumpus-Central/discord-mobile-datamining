@@ -1,17 +1,17 @@
-// === Module 16871: BountiesScrollRecapFooter ===
+// === Module 16951: BountiesScrollRecapFooter ===
 
-// Module 16871 (BountiesScrollRecapFooter)
+// Module 16951 (BountiesScrollRecapFooter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import OrbsIcon from "OrbsIcon" /* 8720 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import OrbsIcon from "OrbsIcon" /* 8691 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles(() => {
   const obj = { container: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_4 }, orbRow: null, orbAmount: null };
   const obj2 = { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_4 };

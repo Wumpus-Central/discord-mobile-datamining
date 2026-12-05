@@ -1,25 +1,25 @@
-// === Module 12727: CheckpointHeader ===
+// === Module 12779: CheckpointHeader ===
 
-// Module 12727 (CheckpointHeader)
+// Module 12779 (CheckpointHeader)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5783 */;
-import _modDef6175 from "module_6175" /* 6175 */;
-import _modDef6176 from "module_6176" /* 6176 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6795 */;
-import XSmallIcon from "XSmallIcon" /* 6910 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12438 */;
-import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12458 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12667 */;
-import VoiceXIcon from "VoiceXIcon" /* 12728 */;
-import CheckpointStore from "CheckpointStore" /* 12430 */;
-import CheckpointConstants from "CheckpointConstants" /* 6145 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
+import _modDef6148 from "module_6148" /* 6148 */;
+import _modDef6149 from "module_6149" /* 6149 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6768 */;
+import XSmallIcon from "XSmallIcon" /* 6883 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12490 */;
+import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12510 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12719 */;
+import VoiceXIcon from "VoiceXIcon" /* 12780 */;
+import CheckpointStore from "CheckpointStore" /* 12482 */;
+import CheckpointConstants from "CheckpointConstants" /* 6118 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 function handleClose() {
@@ -42,11 +42,11 @@ let result = size.fileFinishedImporting("modules/checkpoint/native/components/Ch
 export default function CheckpointHeader(logoAnimatedUri) {
   logoAnimatedUri = logoAnimatedUri.logoAnimatedUri;
   if (logoAnimatedUri === undefined) {
-    logoAnimatedUri = _modDef6175;
+    logoAnimatedUri = _modDef6148;
   }
   let logoStaticUri = logoAnimatedUri.logoStaticUri;
   if (logoStaticUri === undefined) {
-    logoStaticUri = _modDef6176;
+    logoStaticUri = _modDef6149;
   }
   let color = logoAnimatedUri.color;
   if (color === undefined) {

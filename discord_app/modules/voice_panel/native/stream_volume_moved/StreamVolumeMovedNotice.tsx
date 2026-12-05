@@ -1,25 +1,25 @@
-// === Module 20247: StreamVolumeMovedNotice ===
+// === Module 20015: StreamVolumeMovedNotice ===
 
-// Module 20247 (StreamVolumeMovedNotice)
+// Module 20015 (StreamVolumeMovedNotice)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import TableRow from "TableRow" /* 6826 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9672 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11495 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import TableRow from "TableRow" /* 6799 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9643 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const showStreamVolumeMovedHint = fn(15598).showStreamVolumeMovedHint;
-const VoicePanelControlsModes = fn(11494).VoicePanelControlsModes;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const showStreamVolumeMovedHint = fn(15668).showStreamVolumeMovedHint;
+const VoicePanelControlsModes = fn(11546).VoicePanelControlsModes;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/stream_volume_moved/StreamVolumeMovedNotice.tsx");

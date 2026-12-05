@@ -1,27 +1,26 @@
-// === Module 14042: PremiumTierCard ===
+// === Module 14105: PremiumTierCard ===
 
-// Module 14042 (PremiumTierCard)
+// Module 14105 (PremiumTierCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PremiumUtils from "PremiumUtils" /* 2178 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import Card from "Card" /* 6828 */;
-import _modDef8586 from "module_8586" /* 8586 */;
-import _modDef10089 from "module_10089" /* 10089 */;
-import _modDef10143 from "module_10143" /* 10143 */;
-import _modDef10144 from "module_10144" /* 10144 */;
-import _modDef14043 from "module_14043" /* 14043 */;
-import _modDef14044 from "module_14044" /* 14044 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import Card from "Card" /* 6801 */;
+import _modDef8557 from "module_8557" /* 8557 */;
+import PremiumImages from "PremiumImages" /* 10079 */;
+import PremiumImage from "PremiumImage" /* 10080 */;
+import _modDef14106 from "module_14106" /* 14106 */;
+import _modDef14107 from "module_14107" /* 14107 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const PremiumTypes = fn(1391).PremiumTypes;
-const getPremiumGradientColor = fn(6015).getPremiumGradientColor;
+const getPremiumGradientColor = fn(5988).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { header: { marginTop: 24, padding: 16 }, textLogoTier0: { width: 158, height: 32 }, textLogoTier1: { width: 185, height: 32 }, textLogoTier2: { width: 80, height: 32 }, wumpusLogo: { position: "absolute", top: 0, right: 24, zIndex: 1 }, wumpusLogoTier0: { width: 83, height: 100 }, wumpusLogoTier1: { width: 86, height: 100 }, wumpusLogoTier2: { width: 133, height: 100 }, body: { padding: 16, borderBottomRightRadius: nativeDefault.radii.xs, borderBottomLeftRadius: nativeDefault.radii.xs } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -45,11 +44,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14043;
+    let tmp5Result = _modDef14106;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14044;
+    tmp5Result = _modDef14107;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8586;
+    tmp5Result = _modDef8557;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);
@@ -62,18 +61,18 @@ export default function _default(premiumType) {
   } else if (PremiumTypes.TIER_2 === premiumType) {
     wumpusLogoTier2 = tmp.wumpusLogoTier2;
   }
-  const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, source: null };
+  const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, image: null };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result4 = _modDef10089;
+    let tier2Wumpus = PremiumImages.PremiumImages.tier0Wumpus;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result4 = _modDef10143;
+    tier2Wumpus = PremiumImages.PremiumImages.tier1Wumpus;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result4 = _modDef10144;
+    tier2Wumpus = PremiumImages.PremiumImages.tier2Wumpus;
   }
   const obj5 = { children: null };
-  obj4.source = tmp5Result4;
-  items[1] = timestampProducer(FastImageDefault, obj4);
+  obj4.image = tier2Wumpus;
+  items[1] = timestampProducer(PremiumImage.PremiumImage, obj4);
   items[2] = timestampProducer(View, { style: tmp.body, children });
   obj5.children = items;
   const children1 = React5(metroImportDefault, obj5);

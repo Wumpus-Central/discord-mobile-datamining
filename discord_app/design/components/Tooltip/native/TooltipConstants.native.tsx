@@ -1,7 +1,7 @@
-// === Module 8712: TooltipConstants ===
+// === Module 8683: TooltipConstants ===
 
-// Module 8712 (TooltipConstants)
-import spring_spring from "spring/spring" /* 5747 */;
+// Module 8683 (TooltipConstants)
+import spring_spring from "spring/spring" /* 5718 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { overshootClamping: true, damping: 35, stiffness: 450, mass: 0.5 };

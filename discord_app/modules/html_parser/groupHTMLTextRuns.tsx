@@ -1,6 +1,6 @@
-// === Module 9460: groupHTMLTextRuns ===
+// === Module 9432: groupHTMLTextRuns ===
 
-// Module 9460 (groupHTMLTextRuns)
+// Module 9432 (groupHTMLTextRuns)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/html_parser/groupHTMLTextRuns.tsx");

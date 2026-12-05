@@ -1,12 +1,12 @@
-// === Module 8284: MenuTypes ===
+// === Module 8253: MenuTypes ===
 
-// Module 8284 (MenuTypes)
-import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5869 */;
+// Module 8253 (MenuTypes)
+import MediaTakedownRegulation from "MediaTakedownRegulation" /* 5840 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/in_app_reports/MenuTypes.tsx");
 
-export const ReportNames = { GUILD: "guild", GUILD_DISCOVERY: "guild_discovery", GUILD_DIRECTORY_ENTRY: "guild_directory_entry", MESSAGE: "message", STAGE_CHANNEL: "stage_channel", GUILD_SCHEDULED_EVENT: "guild_scheduled_event", FIRST_DM: "first_dm", USER: "user", APPLICATION: "application", WIDGET: "widget" };
+export const ReportNames = { GUILD: "guild", GUILD_DISCOVERY: "guild_discovery", GUILD_DIRECTORY_ENTRY: "guild_directory_entry", MESSAGE: "message", STAGE_CHANNEL: "stage_channel", VOICE_CALL: "voice_call", GUILD_SCHEDULED_EVENT: "guild_scheduled_event", FIRST_DM: "first_dm", USER: "user", APPLICATION: "application", WIDGET: "widget" };
 export const ModeratorReportNames = { MESSAGE: "report_to_mod_message" };
 export const UnauthenticatedReportNames = { MESSAGE: "message_urf", USER: "user_urf", GUILD: "guild_urf", MEDIA_TAKEDOWN: "media_takedown" };
 export const MediaTakedownRegulation = MediaTakedownRegulation.MediaTakedownRegulation;

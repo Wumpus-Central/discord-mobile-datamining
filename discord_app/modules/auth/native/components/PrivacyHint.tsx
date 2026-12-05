@@ -1,12 +1,12 @@
-// === Module 17997: PrivacyHint ===
+// === Module 18080: PrivacyHint ===
 
-// Module 17997 (PrivacyHint)
+// Module 18080 (PrivacyHint)
 import util from "util" /* 1113 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5280 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import FormCheckbox from "FormCheckbox" /* 6845 */;
-import Form from "Form" /* 8213 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 17998 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import FormCheckbox from "FormCheckbox" /* 6818 */;
+import Form from "Form" /* 8182 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18081 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -47,12 +47,12 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, Pressable: closure_4 } = get_ActivityIndicator);
-const usePromoEmailConsentStore = fn(5885).usePromoEmailConsentStore;
-const useRegistrationUIStore = fn(17960).useRegistrationUIStore;
+const usePromoEmailConsentStore = fn(5856).usePromoEmailConsentStore;
+const useRegistrationUIStore = fn(18043).useRegistrationUIStore;
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_10 = createStyles.createStyles({ multiItem: { flexDirection: "column", gap: 16 }, checkbox: { flexDirection: "row", alignItems: "flex-start", gap: 8 }, radio: { flexDirection: "row", alignItems: "center", gap: 8 }, checkboxLabel: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/PrivacyHint.tsx");

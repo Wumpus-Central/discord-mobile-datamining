@@ -1,10 +1,10 @@
-// === Module 5082: PlainRecord ===
+// === Module 5050: PlainRecord ===
 
-// Module 5082 (PlainRecord)
+// Module 5050 (PlainRecord)
 import _modDef38 from "module_38" /* 38 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
-import SetUtils from "SetUtils" /* 5084 */;
-import PlainRecord from "js_shim/PlainRecord" /* 5083 */;
+import SetUtils from "SetUtils" /* 5052 */;
+import PlainRecord from "js_shim/PlainRecord" /* 5051 */;
 
 const discord_common_shallowEqualDefault = discord_common_shallowEqual;
 
@@ -66,7 +66,7 @@ function isPlainRecordDataEqual(arg0, arg1) {
     return true;
   }
 }
-const TypeTag = fn(5083).TypeTag;
+const TypeTag = fn(5051).TypeTag;
 const size = fn(2);
 const result = size.fileFinishedImporting("lib/PlainRecord.tsx");
 

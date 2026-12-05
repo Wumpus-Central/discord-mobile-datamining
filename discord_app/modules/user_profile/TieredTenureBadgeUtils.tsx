@@ -1,7 +1,7 @@
-// === Module 7823: TieredTenureBadgeUtils ===
+// === Module 7792: TieredTenureBadgeUtils ===
 
-// Module 7823 (TieredTenureBadgeUtils)
-import _modDef2173 from "module_2173" /* 2173 */;
+// Module 7792 (TieredTenureBadgeUtils)
+import _modDef2174 from "module_2174" /* 2174 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ export function getEarnedOnDate(earnedTenureBadge, premiumSince) {
   } else if (null == dependencyMap[earnedTenureBadge]) {
     return null;
   } else {
-    const obj = _modDef2173(premiumSince);
+    const obj = _modDef2174(premiumSince);
     obj.add(tmp3.tenureReqNumMonths, "months");
     obj.add(1, "days");
     return obj.toDate();
@@ -43,7 +43,7 @@ export function getEarnedTenureBadge(premiumSince) {
           let tmp6 = dependencyMap[length[diff]];
           toDateResult = null;
           if (null != tmp6) {
-            let obj = _modDef2173(premiumSince);
+            let obj = _modDef2174(premiumSince);
             let addResult = obj.add(tmp6.tenureReqNumMonths, "months");
             let addResult1 = obj.add(1, "days");
             toDateResult = obj.toDate();

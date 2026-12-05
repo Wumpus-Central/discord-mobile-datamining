@@ -1,6 +1,6 @@
-// === Module 5086: ServerNSFWLevelExperiment ===
+// === Module 5054: ServerNSFWLevelExperiment ===
 
-// Module 5086 (ServerNSFWLevelExperiment)
+// Module 5054 (ServerNSFWLevelExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

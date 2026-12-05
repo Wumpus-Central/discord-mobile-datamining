@@ -1,20 +1,20 @@
-// === Module 16756: PlayStationTwoWayLinkUpsell ===
+// === Module 16829: PlayStationTwoWayLinkUpsell ===
 
-// Module 16756 (PlayStationTwoWayLinkUpsell)
+// Module 16829 (PlayStationTwoWayLinkUpsell)
 import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7917 */;
-import OneWayToTwoWayLinkUpsell from "OneWayToTwoWayLinkUpsell" /* 16754 */;
-import _modDef16757 from "module_16757" /* 16757 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7886 */;
+import OneWayToTwoWayLinkUpsell from "OneWayToTwoWayLinkUpsell" /* 16827 */;
+import _modDef16830 from "module_16830" /* 16830 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ HelpdeskArticles: c3, AnalyticsLocations: closure_4, PlatformTypes: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ upsellImage: { alignSelf: "center", width: 84, marginLeft: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationTwoWayLinkUpsell.tsx");
@@ -28,7 +28,7 @@ export function PlayStationTwoWayLinkUpsell() {
   const intl2 = util.intl;
   obj2.body = intl2.format(util.t.lTZBit, { help_article: articleURL });
   const obj3 = { style: tmp.upsellImage, source: null, resizeMode: "contain" };
-  obj3.source = _modDef16757;
+  obj3.source = _modDef16830;
   obj2.img = jsx(FastImageDefault, { style: tmp.upsellImage, source: null, resizeMode: "contain" });
   obj2.newIndicatorDismissibleContent = dismissible_content.DismissibleContent.PS_ONE_WAY_RECONNECT;
   obj2.onPress = function onPress() {

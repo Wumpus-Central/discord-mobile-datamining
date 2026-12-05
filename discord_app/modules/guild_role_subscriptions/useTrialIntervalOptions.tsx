@@ -1,10 +1,10 @@
-// === Module 17146: useTrialIntervalOptions ===
+// === Module 17224: useTrialIntervalOptions ===
 
-// Module 17146 (useTrialIntervalOptions)
+// Module 17224 (useTrialIntervalOptions)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const TIER_TRIAL_INTERVALS = fn(17121).TIER_TRIAL_INTERVALS;
+const TIER_TRIAL_INTERVALS = fn(17199).TIER_TRIAL_INTERVALS;
 const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/useTrialIntervalOptions.tsx");
@@ -18,9 +18,9 @@ export default function useTrialIntervalOptions(active_trial) {
       if (value.interval === constants.DAY) {
         if (7 === value.interval_count) {
           const intl = active_trial(1113).intl;
-          const obj3 = { defaultLimit: active_trial(17145).formatPlanIntervalDuration(value) };
+          const obj3 = { defaultLimit: active_trial(17223).formatPlanIntervalDuration(value) };
           let formatToPlainStringResult = intl.formatToPlainString(active_trial(1113).t.XfSsr1, obj3);
-          const obj4 = active_trial(17145);
+          const obj4 = active_trial(17223);
         }
         obj.label = formatToPlainStringResult;
         let tmp5 = value.interval === tmp.DAY;
@@ -30,8 +30,8 @@ export default function useTrialIntervalOptions(active_trial) {
         obj.isDefault = tmp5;
         return obj;
       }
-      formatToPlainStringResult = active_trial(17145).formatPlanIntervalDuration(value);
-      const obj2 = active_trial(17145);
+      formatToPlainStringResult = active_trial(17223).formatPlanIntervalDuration(value);
+      const obj2 = active_trial(17223);
     });
     let selectedOption = closure_0;
     if (null != closure_0) {

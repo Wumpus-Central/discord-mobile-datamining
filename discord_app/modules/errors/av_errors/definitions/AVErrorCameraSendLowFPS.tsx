@@ -1,13 +1,13 @@
-// === Module 21034: AVErrorCameraSendLowFPS ===
+// === Module 20796: AVErrorCameraSendLowFPS ===
 
-// Module 21034 (AVErrorCameraSendLowFPS)
+// Module 20796 (AVErrorCameraSendLowFPS)
 import DurationsDefault from "Durations" /* 1088 */;
-import AVError from "AVError" /* 5622 */;
-import AVErrorContext from "AVErrorContext" /* 21017 */;
-import AVErrorUtils from "AVErrorUtils" /* 21020 */;
+import AVError from "AVError" /* 5593 */;
+import AVErrorContext from "AVErrorContext" /* 20779 */;
+import AVErrorUtils from "AVErrorUtils" /* 20782 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 
 require = fn;
 let closure_5 = 20 * DurationsDefault.Millis.SECOND;

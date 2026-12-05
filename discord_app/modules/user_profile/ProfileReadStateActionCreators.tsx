@@ -1,15 +1,15 @@
-// === Module 15708: ProfileReadStateActionCreators ===
+// === Module 15779: ProfileReadStateActionCreators ===
 
-// Module 15708 (ProfileReadStateActionCreators)
+// Module 15779 (ProfileReadStateActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7825 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7826 */;
-import ProfileReadStateEndpoints2 from "ProfileReadStateEndpoints" /* 15709 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7794 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7795 */;
+import ProfileReadStateEndpoints2 from "ProfileReadStateEndpoints" /* 15780 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import WishlistStore from "WishlistStore" /* 8749 */;
+import WishlistStore from "WishlistStore" /* 8720 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7817 */;
+import UserProfileStore from "UserProfileStore" /* 7786 */;
 
 require = fn;
 function canAckProfileWishlist(id, wishlistId) {
@@ -44,7 +44,7 @@ let closure_10 = async function _ackProfileWishlist(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -173,7 +173,7 @@ let closure_11 = async function _sendWishlistAck(arg0) {
       if (id !== closure_131_1) {
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } else {
         const obj8 = { type: "PROFILE_READ_STATE_ACK", ownerId: closure_131_0, ackedAt: null };
         const result = closure_132_0(closure_132_2[6]).parseProfileReadState(closure_131_2.body);

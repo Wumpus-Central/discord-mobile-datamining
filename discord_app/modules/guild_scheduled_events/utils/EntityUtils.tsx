@@ -1,9 +1,9 @@
-// === Module 9111: EntityUtils ===
+// === Module 9083: EntityUtils ===
 
-// Module 9111 (EntityUtils)
-import ChannelStore from "ChannelStore" /* 5067 */;
+// Module 9083 (EntityUtils)
+import ChannelStore from "ChannelStore" /* 5035 */;
 
-const GuildScheduledEventsConstants = fn(5073);
+const GuildScheduledEventsConstants = fn(5041);
 ({ GuildScheduledEventEntityTypes: closure_1, EntityChannelTypes: c2 } = GuildScheduledEventsConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/EntityUtils.tsx");

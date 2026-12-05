@@ -1,6 +1,6 @@
-// === Module 5901: SignalHelpers ===
+// === Module 5872: SignalHelpers ===
 
-// Module 5901 (SignalHelpers)
+// Module 5872 (SignalHelpers)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -23,7 +23,7 @@ prototype["signalAllAcceptedCredentials"] = function signalAllAcceptedCredential
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -37,13 +37,13 @@ prototype["signalAllAcceptedCredentials"] = function signalAllAcceptedCredential
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const result = credentials(5902).encodeUserIdForWebAuthn(closure_1);
+            const result = credentials(5873).encodeUserIdForWebAuthn(closure_1);
             const mapped = credentials.map((cred_id) => cred_id.cred_id);
             const found = mapped.filter((item) => "" !== item);
             const obj4 = { rpId, encodedId: result, allAcceptedCredentialIds: found, credentials };
             logger.info("signalAllAcceptedCredentials", obj4);
-            const obj5 = credentials(5902);
-            const result1 = v1(5903).signalAllAcceptedCredentials(rpId, result, found);
+            const obj5 = credentials(5873);
+            const result1 = v1(5874).signalAllAcceptedCredentials(rpId, result, found);
             v1 = 1;
             credentials = 1;
             const obj6 = { value: result1.catch(logger.warn), done: false };
@@ -58,7 +58,7 @@ prototype["signalAllAcceptedCredentials"] = function signalAllAcceptedCredential
           return obj;
         } else {
           credentials = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp5) {
         credentials = tmp;
@@ -80,7 +80,7 @@ prototype["signalCurrentUserDetails"] = function signalCurrentUserDetails(user) 
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ prototype["signalCurrentUserDetails"] = function signalCurrentUserDetails(user) 
           return obj;
         } else {
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         dependencyMap = tmp;
@@ -145,7 +145,7 @@ prototype["signalUnknownCredential"] = function signalUnknownCredential(credenti
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -186,7 +186,7 @@ prototype["signalUnknownCredential"] = function signalUnknownCredential(credenti
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp12) {
         c0 = tmp;

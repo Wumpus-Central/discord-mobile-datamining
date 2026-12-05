@@ -1,6 +1,6 @@
-// === Module 15527: ShopThisLookAnalyticsUtils ===
+// === Module 15597: ShopThisLookAnalyticsUtils ===
 
-// Module 15527 (ShopThisLookAnalyticsUtils)
+// Module 15597 (ShopThisLookAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;

@@ -1,11 +1,11 @@
-// === Module 14527: ChannelMemberCountStore ===
+// === Module 14591: ChannelMemberCountStore ===
 
-// Module 14527 (ChannelMemberCountStore)
+// Module 14591 (ChannelMemberCountStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 
 let closure_4 = Object.freeze({ online: null, total: null });
 let closure_5 = {};

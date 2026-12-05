@@ -4,8 +4,8 @@
 import NativeDeviceLocaleModule from "NativeDeviceLocaleModule" /* 1114 */;
 import intl_util from "intl/util" /* 1115 */;
 import native from "native" /* 1188 */;
-import IntlLink from "IntlLink" /* 9875 */;
-import _modDef15901 from "module_15901" /* 15901 */;
+import IntlLink from "IntlLink" /* 9846 */;
+import _modDef15972 from "module_15972" /* 15972 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -65,7 +65,7 @@ export const getLanguages = fn(1115).getLanguages;
 export function useSyncMessages(arg0) {
   return intl_util.useSyncMessages(arg0, withFormattersResult);
 }
-export const t = fn(15896)._defaultMessages;
-export const international = _modDef15901;
+export const t = fn(15967)._defaultMessages;
+export const international = _modDef15972;
 export const systemLocale = str;
 export const initialLocale = normalizedLocale;

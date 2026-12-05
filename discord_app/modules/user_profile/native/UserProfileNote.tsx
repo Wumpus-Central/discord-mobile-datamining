@@ -1,8 +1,8 @@
-// === Module 15607: UserProfileNote ===
+// === Module 15677: UserProfileNote ===
 
-// Module 15607 (UserProfileNote)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import openEditNoteModalDefault from "openEditNoteModal" /* 15609 */;
+// Module 15677 (UserProfileNote)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import openEditNoteModalDefault from "openEditNoteModal" /* 15679 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

@@ -1,6 +1,6 @@
-// === Module 11889: countContentTypes ===
+// === Module 11941: countContentTypes ===
 
-// Module 11889 (countContentTypes)
+// Module 11941 (countContentTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/countContentTypes.tsx");

@@ -1,14 +1,14 @@
-// === Module 10350: PremiumGiftPromotionDetails ===
+// === Module 10400: PremiumGiftPromotionDetails ===
 
-// Module 10350 (PremiumGiftPromotionDetails)
+// Module 10400 (PremiumGiftPromotionDetails)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import SKUPreview from "SKUPreview" /* 8744 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import SKUPreview from "SKUPreview" /* 8715 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;
 function PremiumGiftPromotionDetailsBase(arg0) {
@@ -66,7 +66,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-let createStyles = fn(5218);
+let createStyles = fn(5186);
 let closure_10 = createStyles.createStyles(() => {
   const obj = { container: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 }, image: null, textContainer: null };
   const size = { width: 64, height: 64, borderRadius: nativeDefault.radii.xs };
@@ -74,7 +74,7 @@ let closure_10 = createStyles.createStyles(() => {
   obj.textContainer = { flex: 1, alignSelf: "center" };
   return obj;
 });
-createStyles = fn(5218);
+createStyles = fn(5186);
 let closure_13 = createStyles.createStyles((width) => {
   const obj = { preview: null, lockedOverlay: null };
   const size = { width, height: width, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, border: { borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 }, overflow: "hidden" };
@@ -148,7 +148,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
     if (flag) {
       let obj3 = { style: tmp2.lockedOverlay, children: null };
       const obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-      obj3.children = closure_7(tmp9(6789).LockIcon, obj4);
+      obj3.children = closure_7(tmp9(6762).LockIcon, obj4);
       flag = closure_7(closure_5, obj3);
     }
     items1[1] = flag;

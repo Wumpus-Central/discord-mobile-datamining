@@ -1,6 +1,6 @@
-// === Module 11841: ? ===
+// === Module 11893: ? ===
 
-// Module 11841
+// Module 11893
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/plant-live-2.png.js");

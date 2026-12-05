@@ -1,21 +1,21 @@
-// === Module 5427: SoundboardStore ===
+// === Module 5395: SoundboardStore ===
 
-// Module 5427 (SoundboardStore)
+// Module 5395 (SoundboardStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import FrecencyDefault from "Frecency" /* 5442 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5590 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import FrecencyDefault from "Frecency" /* 5410 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5558 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import UserStore from "UserStore" /* 1389 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 15742 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 15813 */;
 import apply_mod from "apply" /* 12 */;
 
 require = fn;
@@ -75,7 +75,7 @@ function syncLocalSoundboardMutesFromUserSettings(proto) {
   }
   tmp2 = entries[Symbol.iterator]();
 }
-const SoundboardConstants = fn(6714);
+const SoundboardConstants = fn(6687);
 ({ DEFAULT_SOUND_GUILD_ID: closure_8, EMPTY_SOUND_ID_LIST: closure_9, EMPTY_SOUND_LIST } = SoundboardConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
@@ -121,7 +121,7 @@ let obj2 = {
       }
       return num2;
     }
-    obj = _modDef2173();
+    obj = _modDef2174();
   },
   lookupKey(arg0) {
     return arg0;
@@ -157,7 +157,7 @@ let closure_26 = new FrecencyDefault({
       }
       return num2;
     }
-    obj = _modDef2173();
+    obj = _modDef2174();
   },
   lookupKey(arg0) {
     return arg0;
@@ -527,8 +527,8 @@ const soundboardStore = new SoundboardStore(DispatcherDefault, {
   TOP_SOUNDBOARD_SOUNDS_FETCH_SUCCESS: function handleTopSoundboardSoundsLoaded(topSoundsMetadata) {
     topSoundsMetadata = topSoundsMetadata.topSoundsMetadata;
     const obj = { soundIds: topSoundsMetadata.map((soundId) => soundId.soundId), topSoundsTTL: null };
-    const obj2 = _modDef2173();
-    obj.topSoundsTTL = _modDef2173().add(1, "days").valueOf();
+    const obj2 = _modDef2174();
+    obj.topSoundsTTL = _modDef2174().add(1, "days").valueOf();
     const result = map1.set(topSoundsMetadata.guildId, obj);
   }
 });

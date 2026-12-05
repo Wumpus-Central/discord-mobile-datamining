@@ -1,7 +1,7 @@
-// === Module 10919: StickerPickerConstants ===
+// === Module 10969: StickerPickerConstants ===
 
-// Module 10919 (StickerPickerConstants)
-import StickersTypes from "StickersTypes" /* 6133 */;
+// Module 10969 (StickerPickerConstants)
+import StickersTypes from "StickersTypes" /* 6106 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import size from "module_2" /* 2 */;
 

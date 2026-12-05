@@ -1,16 +1,16 @@
-// === Module 14996: GuildBoostingMarketingPersistentCta ===
+// === Module 15065: GuildBoostingMarketingPersistentCta ===
 
-// Module 14996 (GuildBoostingMarketingPersistentCta)
+// Module 15065 (GuildBoostingMarketingPersistentCta)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import GuildIcon from "GuildIcon" /* 6677 */;
-import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13402 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import GuildIcon from "GuildIcon" /* 6650 */;
+import GuildBoostingSubscribeButtonDefault from "GuildBoostingSubscribeButton" /* 13461 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 const _modDef1658 = _mod1658;
 const GuildIconDefault = GuildIcon;
@@ -21,7 +21,7 @@ const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = { stiffness: 70, damping: 10 };
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { wrapper: { display: "flex", alignItems: "center", position: "absolute", width: "100%", zIndex: 1, bottom: -76 }, innerWraper: null, guildInfoContainer: null, guildIcon: null, guildIconText: null, guildName: null, buttonContainer: null, button: null, border: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, display: "flex", flexDirection: "row", alignItems: "center", position: "relative", height: 76, width: 343, borderRadius: 76, paddingLeft: 13, paddingVertical: 13, paddingRight: 27 };
 obj2.innerWraper = size;

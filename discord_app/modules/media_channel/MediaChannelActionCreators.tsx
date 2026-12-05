@@ -1,6 +1,6 @@
-// === Module 12351: MediaChannelActionCreators ===
+// === Module 12403: MediaChannelActionCreators ===
 
-// Module 12351 (MediaChannelActionCreators)
+// Module 12403 (MediaChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -48,7 +48,7 @@ let closure_6 = async function _unfurlEmbedUrl() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

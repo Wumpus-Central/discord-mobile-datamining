@@ -1,9 +1,9 @@
-// === Module 20389: MessageSessionMetadataManager ===
+// === Module 20157: MessageSessionMetadataManager ===
 
-// Module 20389 (MessageSessionMetadataManager)
+// Module 20157 (MessageSessionMetadataManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

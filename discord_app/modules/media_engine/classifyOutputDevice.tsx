@@ -1,7 +1,7 @@
-// === Module 5621: classifyOutputDevice ===
+// === Module 5592: classifyOutputDevice ===
 
-// Module 5621 (classifyOutputDevice)
-import Constants from "Constants" /* 5430 */;
+// Module 5592 (classifyOutputDevice)
+import Constants from "Constants" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_DEVICE_ID = Constants.DEFAULT_DEVICE_ID;

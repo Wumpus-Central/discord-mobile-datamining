@@ -1,9 +1,9 @@
-// === Module 10730: BellSlashIcon ===
+// === Module 10780: BellSlashIcon ===
 
-// Module 10730 (BellSlashIcon)
+// Module 10780 (BellSlashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod10731 from "module_10731" /* 10731 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod10781 from "module_10781" /* 10781 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BellSlashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10731, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10781, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

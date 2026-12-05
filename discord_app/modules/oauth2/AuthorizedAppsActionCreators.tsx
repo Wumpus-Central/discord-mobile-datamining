@@ -1,9 +1,9 @@
-// === Module 7644: AuthorizedAppsActionCreators ===
+// === Module 7617: AuthorizedAppsActionCreators ===
 
-// Module 7644 (AuthorizedAppsActionCreators)
+// Module 7617 (AuthorizedAppsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7578 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7551 */;
 
 const require = globalThis.__r;
 
@@ -53,7 +53,7 @@ let closure_10 = async function _fetchAuthorizedApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -120,9 +120,9 @@ let closure_10 = async function _fetchAuthorizedApps() {
     }
   })();
 };
-const FetchState = fn(7578).FetchState;
+const FetchState = fn(7551).FetchState;
 const Endpoints = fn(1071).Endpoints;
-const batchInvocationManager = new fn(5062).BatchInvocationManager(fetchAuthorizedApps, {
+const batchInvocationManager = new fn(5030).BatchInvocationManager(fetchAuthorizedApps, {
   predicate(arg0) {
     return AuthorizedAppsStore.getFetchStateForApplication(arg0) !== FetchState.FETCHING;
   },

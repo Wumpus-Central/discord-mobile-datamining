@@ -1,6 +1,6 @@
-// === Module 17676: useMountTimer ===
+// === Module 17754: useMountTimer ===
 
-// Module 17676 (useMountTimer)
+// Module 17754 (useMountTimer)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

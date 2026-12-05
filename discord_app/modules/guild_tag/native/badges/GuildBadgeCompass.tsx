@@ -1,8 +1,8 @@
-// === Module 15175: GuildBadgeCompass ===
+// === Module 15244: GuildBadgeCompass ===
 
-// Module 15175 (GuildBadgeCompass)
-import inlineStyles from "inlineStyles" /* 8071 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15165 */;
+// Module 15244 (GuildBadgeCompass)
+import inlineStyles from "inlineStyles" /* 8040 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15234 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

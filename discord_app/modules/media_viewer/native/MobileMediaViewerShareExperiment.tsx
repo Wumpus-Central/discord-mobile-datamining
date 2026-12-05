@@ -1,6 +1,6 @@
-// === Module 8969: MobileMediaViewerShareExperiment ===
+// === Module 8941: MobileMediaViewerShareExperiment ===
 
-// Module 8969 (MobileMediaViewerShareExperiment)
+// Module 8941 (MobileMediaViewerShareExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

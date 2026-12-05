@@ -1,6 +1,6 @@
-// === Module 15307: ? ===
+// === Module 15376: ? ===
 
-// Module 15307
+// Module 15376
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Toast/ToastTypes.shared.tsx");

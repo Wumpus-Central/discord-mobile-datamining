@@ -1,7 +1,7 @@
-// === Module 13418: shouldWarnAuthorizedAppTwoWay ===
+// === Module 13477: shouldWarnAuthorizedAppTwoWay ===
 
-// Module 13418 (shouldWarnAuthorizedAppTwoWay)
-import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 7904 */;
+// Module 13477 (shouldWarnAuthorizedAppTwoWay)
+import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 7873 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/authorized_apps/shouldWarnAuthorizedAppTwoWay.tsx");

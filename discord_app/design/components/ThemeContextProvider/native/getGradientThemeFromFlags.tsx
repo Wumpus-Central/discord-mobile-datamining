@@ -1,7 +1,7 @@
-// === Module 5387: getGradientThemeFromFlags ===
+// === Module 5355: getGradientThemeFromFlags ===
 
-// Module 5387 (getGradientThemeFromFlags)
-import native from "native" /* 5279 */;
+// Module 5355 (getGradientThemeFromFlags)
+import native from "native" /* 5247 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/ThemeContextProvider/native/getGradientThemeFromFlags.tsx");

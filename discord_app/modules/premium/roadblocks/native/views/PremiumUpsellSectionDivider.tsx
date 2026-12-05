@@ -1,20 +1,20 @@
-// === Module 10949: PremiumUpsellSectionDivider ===
+// === Module 10999: PremiumUpsellSectionDivider ===
 
-// Module 10949 (PremiumUpsellSectionDivider)
+// Module 10999 (PremiumUpsellSectionDivider)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 10950 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11000 */;
 import noop from "module_19" /* 19 */;
 
-const LockIcon2 = LockIcon(6789);
+const LockIcon2 = LockIcon(6762);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const Gradients = fn(6015).Gradients;
+const Gradients = fn(5988).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_8 = createStyles.createStyles((arg0) => {
   let num;
   if (arg0 === obj2.START) {

@@ -1,6 +1,6 @@
-// === Module 19968: RecurringReferralReminderExperiment ===
+// === Module 19736: RecurringReferralReminderExperiment ===
 
-// Module 19968 (RecurringReferralReminderExperiment)
+// Module 19736 (RecurringReferralReminderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

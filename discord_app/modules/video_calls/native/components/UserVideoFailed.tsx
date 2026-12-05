@@ -1,18 +1,18 @@
-// === Module 20142: UserVideoFailed ===
+// === Module 19910: UserVideoFailed ===
 
-// Module 20142 (UserVideoFailed)
+// Module 19910 (UserVideoFailed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
-import AVError from "AVError" /* 5622 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 14073 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
+import AVError from "AVError" /* 5593 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 14137 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5218 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

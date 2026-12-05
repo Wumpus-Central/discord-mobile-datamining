@@ -1,17 +1,18 @@
-// === Module 14644: OrbCheckoutModalContext ===
+// === Module 14708: OrbCheckoutModalContext ===
 
-// Module 14644 (OrbCheckoutModalContext)
+// Module 14708 (OrbCheckoutModalContext)
 import jsxProd from "jsxProd" /* 21 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7730 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14645 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 5979 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7701 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14709 */;
 import noop from "module_19" /* 19 */;
-import OrderRecord from "OrderRecord" /* 5999 */;
+import OrderRecord from "OrderRecord" /* 5972 */;
 import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
 ({ useContext: c2, useMemo: c3 } = noop);
 const jsx = jsxProd.jsx;
-let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: false, blockingConstraintReasonCode: null, orbProductContext: "extend", orbChargeAmount: null, isOrdersCheckout: null, onRedeemVirtualCurrency: "2026-11-mobile-orb-redemption-thru-orders" };
+let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: false, blockingConstraintReasonCode: null, orbProductContext: "extend", orbChargeAmount: null, isOrdersCheckout: null, onRedeemVirtualCurrency: 1 };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
 obj.onRedeemVirtualCurrency = function onRedeemVirtualCurrency() {
@@ -137,7 +138,7 @@ export function OrbCheckoutModalContextProvider(children) {
       }
       if (null == tmp2) {
         if (null != closure_18) {
-          let orbConstraintMessage = OrbCheckoutUtils.getOrbConstraintMessage(tmp4);
+          let orbConstraintMessage = OrderConstraintUtils.getOrbConstraintMessage(tmp4);
         }
         return orbConstraintMessage;
       }

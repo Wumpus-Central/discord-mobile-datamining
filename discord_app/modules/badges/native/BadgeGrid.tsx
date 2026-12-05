@@ -1,6 +1,6 @@
-// === Module 16442: BadgeGrid ===
+// === Module 16513: BadgeGrid ===
 
-// Module 16442 (BadgeGrid)
+// Module 16513 (BadgeGrid)
 import nativeDefault from "native" /* 575 */;
 
 const PX_16 = nativeDefault.space.PX_16;

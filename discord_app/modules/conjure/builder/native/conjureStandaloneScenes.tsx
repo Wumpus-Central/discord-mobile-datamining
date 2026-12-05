@@ -1,10 +1,10 @@
-// === Module 19088: conjureStandaloneScenes ===
+// === Module 18856: conjureStandaloneScenes ===
 
-// Module 19088 (conjureStandaloneScenes)
+// Module 18856 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ChannelConstants from "ChannelConstants" /* 5074 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10675 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10725 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

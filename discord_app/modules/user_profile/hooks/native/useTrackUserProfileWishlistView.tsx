@@ -1,8 +1,8 @@
-// === Module 15710: useTrackUserProfileWishlistView ===
+// === Module 15781: useTrackUserProfileWishlistView ===
 
-// Module 15710 (useTrackUserProfileWishlistView)
+// Module 15781 (useTrackUserProfileWishlistView)
 import noop from "module_19" /* 19 */;
-import WishlistStore from "WishlistStore" /* 8749 */;
+import WishlistStore from "WishlistStore" /* 8720 */;
 import size from "module_2" /* 2 */;
 
 ({ useEffect: c2, useRef: c3 } = noop);

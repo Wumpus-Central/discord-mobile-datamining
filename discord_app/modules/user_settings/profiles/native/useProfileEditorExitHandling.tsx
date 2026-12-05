@@ -1,20 +1,20 @@
-// === Module 16347: useProfileEditorExitHandling ===
+// === Module 16418: useProfileEditorExitHandling ===
 
-// Module 16347 (useProfileEditorExitHandling)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7325 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14607 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14776 */;
+// Module 16418 (useProfileEditorExitHandling)
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7298 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14671 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14840 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10284 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10334 */;
 
 require = fn;
 function discardPendingChanges() {
   UserSettingsAccountActionCreators.resetAllPending();
   WidgetActionCreatorsDefault.clearPendingWidgets();
 }
-const RootNavigatorScreen = fn(10279).RootNavigatorScreen;
+const RootNavigatorScreen = fn(10329).RootNavigatorScreen;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useProfileEditorExitHandling.tsx");
 
@@ -29,10 +29,10 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   first = tmp2[0];
   closure_6 = tmp2[1];
   const effect = first.useEffect(() => () => {
-    const result = hasUnsavedChanges(7325).resetAndCloseUserProfileForm();
+    const result = hasUnsavedChanges(7298).resetAndCloseUserProfileForm();
     closure_1_6.resetState();
-    const obj = hasUnsavedChanges(7325);
-    shouldBlockExit(14776).clearPendingWidgets();
+    const obj = hasUnsavedChanges(7298);
+    shouldBlockExit(14840).clearPendingWidgets();
   }, []);
   items = [onSave, getReturnSection];
   onSave = first.useCallback(onSave(function*() {

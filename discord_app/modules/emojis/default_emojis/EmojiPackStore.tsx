@@ -1,10 +1,10 @@
-// === Module 5169: EmojiPackStore ===
+// === Module 5137: EmojiPackStore ===
 
-// Module 5169 (EmojiPackStore)
+// Module 5137 (EmojiPackStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 5170 */;
-import emojiPacksFromServer from "emojiPacksFromServer" /* 5171 */;
+import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 5138 */;
+import emojiPacksFromServer from "emojiPacksFromServer" /* 5139 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 
 require = fn;

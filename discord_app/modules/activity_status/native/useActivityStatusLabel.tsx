@@ -1,19 +1,19 @@
-// === Module 14521: useActivityStatusLabel ===
+// === Module 14585: useActivityStatusLabel ===
 
-// Module 14521 (useActivityStatusLabel)
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10471 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10472 */;
-import isGameActivityDefault from "isGameActivity" /* 10479 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10482 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+// Module 14585 (useActivityStatusLabel)
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10521 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10522 */;
+import isGameActivityDefault from "isGameActivity" /* 10529 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10532 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 
 const util = v0wJXSh(1113);
-const VoiceActivityStatus = v0wJXSh(10487);
+const VoiceActivityStatus = v0wJXSh(10537);
 require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activity_status/native/useActivityStatusLabel.tsx");

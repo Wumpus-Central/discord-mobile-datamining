@@ -1,6 +1,6 @@
-// === Module 11893: PendingReplyActionCreators ===
+// === Module 11945: PendingReplyActionCreators ===
 
-// Module 11893 (PendingReplyActionCreators)
+// Module 11945 (PendingReplyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

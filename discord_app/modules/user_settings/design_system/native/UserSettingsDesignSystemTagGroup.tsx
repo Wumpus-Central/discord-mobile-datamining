@@ -1,12 +1,12 @@
-// === Module 17761: UserSettingsDesignSystemTagGroup ===
+// === Module 17839: UserSettingsDesignSystemTagGroup ===
 
-// Module 17761 (UserSettingsDesignSystemTagGroup)
+// Module 17839 (UserSettingsDesignSystemTagGroup)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5727 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import Card from "Card" /* 6828 */;
-import TagGroup from "TagGroup" /* 15297 */;
+import useToken from "useToken" /* 5698 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import Card from "Card" /* 6801 */;
+import TagGroup from "TagGroup" /* 15366 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, narrow: { width: "60%" } };
 let closure_7 = createStyles.createStyles(obj2);
 let items = [{ id: "art", label: "Art" }, { id: "music", label: "Music" }];

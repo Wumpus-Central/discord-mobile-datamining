@@ -1,38 +1,38 @@
-// === Module 5795: StreamRTCConnection ===
+// === Module 5766: StreamRTCConnection ===
 
-// Module 5795 (StreamRTCConnection)
+// Module 5766 (StreamRTCConnection)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5224 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5451 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5554 */;
-import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5617 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5909 */;
-import VideoStreamStatsDefault from "VideoStreamStats" /* 5910 */;
-import combineFragmentVideoStatsDefault from "combineFragmentVideoStats" /* 5911 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5912 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15324 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15325 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5192 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5522 */;
+import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5588 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5882 */;
+import VideoStreamStatsDefault from "VideoStreamStats" /* 5883 */;
+import combineFragmentVideoStatsDefault from "combineFragmentVideoStats" /* 5884 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5885 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15393 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15394 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5616 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import HookErrorStore from "HookErrorStore" /* 5908 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import HookErrorStore from "HookErrorStore" /* 5881 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import NetworkStore from "NetworkStore" /* 5565 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import RTCRegionStore from "RTCRegionStore" /* 5524 */;
-import RTCConnection from "RTCConnection" /* 5432 */;
+import NetworkStore from "NetworkStore" /* 5533 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import RTCRegionStore from "RTCRegionStore" /* 5492 */;
+import RTCConnection from "RTCConnection" /* 5400 */;
 
 require = fn;
-const getSystemAnalyticsInfo = fn(5445).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5413).getSystemAnalyticsInfo;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, MediaEngineHookTypes: closure_15, RTCConnectionStates: closure_16 } = Constants);
-const MediaEngineContextTypes = fn(5430).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5398).MediaEngineContextTypes;
 let closure_18 = 5 * DurationsDefault.Millis.SECOND;
 let closure_19 = { DETACHED: 0, [0]: "DETACHED", WAITING: 1, [1]: "WAITING", ATTACHED: 2, [2]: "ATTACHED", STARTED: 3, [3]: "STARTED", PLAYING: 4, [4]: "PLAYING", SILENCE: 5, [5]: "SILENCE" };
 class StreamRTCConnection extends tmp3 {
@@ -322,14 +322,14 @@ prototype["initializeEvents"] = function initializeEvents() {
             obj3.hdr_frames_capable = hdr_frames_capable;
             obj3.hdr_frames = hdr_frames;
             const obj2 = self(1258);
-            obj3.discord_is_elevated = self(5224).getDiscordIsElevated();
+            obj3.discord_is_elevated = self(5192).getDiscordIsElevated();
             obj3.target_window_elevated = target_window_elevated;
             obj3.pipewire_frames = pipewire_frames;
             obj3.x11_frames = x11_frames;
             obj3.videohook_backend = videohook_backend;
             const merged = Object.assign(tmp);
             obj2.track(constants.SCREENSHARE_FINISHED, obj3);
-            const tmp2Result = self(5224);
+            const tmp2Result = self(5192);
           });
         });
       }
@@ -348,10 +348,10 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj2 = {};
-            const merged = Object.assign(self(15324)(desktopSource1));
+            const merged = Object.assign(self(15393)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj.track(constants.SOUNDSHARE_ATTACHED, obj2);
-            const tmp6 = self(15324);
+            const tmp6 = self(15393);
           }
         });
       }
@@ -382,14 +382,14 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj = {};
-            const merged = Object.assign(self(15324)(desktopSource1));
+            const merged = Object.assign(self(15393)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj3.track(constants.SOUNDSHARE_TRANSMITTING, obj);
             if (null != hookError.getHookError(constants2.SOUND)) {
               self(572).dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               const tmp13Result = self(572);
             }
-            const tmp16 = self(15324);
+            const tmp16 = self(15393);
           }
         });
       }
@@ -453,8 +453,8 @@ prototype["initializeEvents"] = function initializeEvents() {
             obj5.num_viewers = closure_1_1.analyticsContext.numViewers;
             obj5.time_connected_to_first_frame_delivered = closure_1_1.getDuration();
             const obj2 = self(1258);
-            const obj4 = c0(5434);
-            obj5.time_total_to_first_frame = c0(5434).now() - closure_1_1.getCreatedTime();
+            const obj4 = c0(5402);
+            obj5.time_total_to_first_frame = c0(5402).now() - closure_1_1.getCreatedTime();
             let NumberResult = null;
             if (undefined !== remoteVideoStreamCreatedTimestamp.remoteVideoStreamCreatedTimestamp) {
               NumberResult = null;
@@ -519,7 +519,7 @@ prototype["initializeEvents"] = function initializeEvents() {
             }
             obj5.time_remote_user_to_first_frame_decrypted = NumberResult6;
             obj2.track(constants.RECEIVER_FIRST_FRAME_DELIVERED, obj5);
-            const nowResult = c0(5434).now();
+            const nowResult = c0(5402).now();
           }
         });
       }
@@ -608,7 +608,7 @@ prototype["initializeEvents"] = function initializeEvents() {
     const obj2 = { type: "MEDIA_ENGINE_VIDEO_SOURCE_QUALITY_CHANGED", guildId, channelId, senderUserId, maxResolution: null, maxFrameRate: null, context: null };
     let tmp4 = arg3;
     if (senderUserId === id) {
-      tmp4 = self(5617)("StreamRTCConnection", guildId, arg3, maxFrameRate);
+      tmp4 = self(5588)("StreamRTCConnection", guildId, arg3, maxFrameRate);
     }
     obj2.maxResolution = tmp4;
     obj2.maxFrameRate = maxFrameRate;

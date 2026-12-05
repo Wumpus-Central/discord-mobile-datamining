@@ -1,6 +1,6 @@
-// === Module 17824: VisibilitySensor ===
+// === Module 17907: VisibilitySensor ===
 
-// Module 17824 (VisibilitySensor)
+// Module 17907 (VisibilitySensor)
 import _mod17 from "module_17" /* 17 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import noop_mod from "module_19" /* 19 */;

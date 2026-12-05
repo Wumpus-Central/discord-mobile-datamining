@@ -1,11 +1,11 @@
-// === Module 20469: InterestPickedGames ===
+// === Module 20231: InterestPickedGames ===
 
-// Module 20469 (InterestPickedGames)
+// Module 20231 (InterestPickedGames)
 import nativeDefault from "native" /* 575 */;
-import _modDef2712 from "module_2712" /* 2712 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import useGameRecordsDefault from "useGameRecords" /* 14771 */;
+import _modDef2682 from "module_2682" /* 2682 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import useGameRecordsDefault from "useGameRecords" /* 14835 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const PX_24 = nativeDefault.space.PX_24;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { alignItems: "center", paddingVertical: nativeDefault.space.PX_8 }, icon: null, fallback: null };
 let size = { width: PX_24, height: PX_24, borderRadius: nativeDefault.radii.sm };
 obj2.icon = size;
@@ -36,7 +36,7 @@ export default function InterestPickedGames(gameIds) {
     let obj3 = { games: null };
     const mapped = arr.map((name) => name.name);
     obj3.games = mapped.join(", ");
-    obj2["aria-label"] = intl.formatToPlainString(_modDef2712.z5uqej, obj3);
+    obj2["aria-label"] = intl.formatToPlainString(_modDef2682.z5uqej, obj3);
     obj2.shape = require("ClipView").CutoutShape.RoundedRect;
     obj2.size = PX_24;
     obj2.gap = nativeDefault.space.PX_4 / 2;

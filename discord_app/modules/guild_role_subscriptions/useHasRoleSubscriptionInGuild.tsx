@@ -1,10 +1,10 @@
-// === Module 7711: useHasRoleSubscriptionInGuild ===
+// === Module 7682: useHasRoleSubscriptionInGuild ===
 
-// Module 7711 (useHasRoleSubscriptionInGuild)
+// Module 7682 (useHasRoleSubscriptionInGuild)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5130 */;
-import GuildRoleStore from "GuildRoleStore" /* 5124 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;
 

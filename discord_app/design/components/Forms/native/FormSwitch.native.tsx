@@ -1,13 +1,13 @@
-// === Module 7681: FormSwitch ===
+// === Module 7654: FormSwitch ===
 
-// Module 7681 (FormSwitch)
+// Module 7654 (FormSwitch)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import HapticUtils from "HapticUtils" /* 5647 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5648 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import IconDefault from "Icon" /* 5752 */;
-import springPresets from "springPresets" /* 5753 */;
+import HapticUtils from "HapticUtils" /* 5618 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import IconDefault from "Icon" /* 5723 */;
+import springPresets from "springPresets" /* 5724 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ require = fn;
 let jsx = fn(21).jsx;
 let module_1658 = module_1658_mod;
 let closure_6 = module_1658.createAnimatedComponent(fn(17).Pressable);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { switch: null, unselectedIcon: null, selectedIcon: null, knob: null };
 let size = { width: nativeDefault.modules.mobile.CONTROL_SWITCH_WIDTH, height: nativeDefault.modules.mobile.CONTROL_SWITCH_HEIGHT, padding: nativeDefault.space.PX_4 - 1, flexGrow: 0, flexShrink: 0, borderRadius: nativeDefault.radii.lg, borderWidth: 1, backgroundColor: nativeDefault.colors.SWITCH_BACKGROUND_DEFAULT, borderColor: nativeDefault.colors.SWITCH_BORDER_DEFAULT };
 obj.switch = size;
@@ -225,14 +225,14 @@ export function FormSwitch(onValueChange) {
   } else {
     const obj7 = { source: null, size: null, style: null };
     if (tmp6) {
-      obj7.source = tmp10(6846);
-      obj7.size = tmp10(5752).Sizes.SMALL_20;
+      obj7.source = tmp10(6819);
+      obj7.size = tmp10(5723).Sizes.SMALL_20;
       const items7 = [tmp9.selectedIcon, iconAnimation];
       obj7.style = items7;
       let tmp38 = obj7;
     } else {
-      obj7.source = tmp10(7682);
-      obj7.size = tmp10(5752).Sizes.SMALL;
+      obj7.source = tmp10(7655);
+      obj7.size = tmp10(5723).Sizes.SMALL;
       const items8 = [tmp9.unselectedIcon, tmp35];
       obj7.style = items8;
       tmp38 = obj7;

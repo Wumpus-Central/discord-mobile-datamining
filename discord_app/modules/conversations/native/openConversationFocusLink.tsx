@@ -1,6 +1,6 @@
-// === Module 11782: openConversationFocusLink ===
+// === Module 11835: openConversationFocusLink ===
 
-// Module 11782 (openConversationFocusLink)
+// Module 11835 (openConversationFocusLink)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_3 = async function _openConversationFocusLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,9 +1,9 @@
-// === Module 11515: ChatViewWrapper ===
+// === Module 11567: ChatViewWrapper ===
 
-// Module 11515 (ChatViewWrapper)
-import ChatViewWrapperAnimatedKeyboardDefault from "ChatViewWrapperAnimatedKeyboard" /* 11517 */;
-import ChatViewWrapperBaseDefault from "ChatViewWrapperBase" /* 11533 */;
-import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 11516 */;
+// Module 11567 (ChatViewWrapper)
+import ChatViewWrapperAnimatedKeyboardDefault from "ChatViewWrapperAnimatedKeyboard" /* 11569 */;
+import ChatViewWrapperBaseDefault from "ChatViewWrapperBase" /* 11585 */;
+import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 11568 */;
 import size from "module_2" /* 2 */;
 
 if (AnimatedKeyboardExperiment.isAnimatedAndroidKeyboard()) {

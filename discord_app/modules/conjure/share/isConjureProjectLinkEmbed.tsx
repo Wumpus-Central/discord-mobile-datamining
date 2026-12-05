@@ -1,8 +1,8 @@
-// === Module 8631: isConjureProjectLinkEmbed ===
+// === Module 8602: isConjureProjectLinkEmbed ===
 
-// Module 8631 (isConjureProjectLinkEmbed)
+// Module 8602 (isConjureProjectLinkEmbed)
 import Constants from "Constants" /* 1071 */;
-import conjureProjectLink from "conjureProjectLink" /* 5858 */;
+import conjureProjectLink from "conjureProjectLink" /* 5829 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedTypes = Constants.MessageEmbedTypes;

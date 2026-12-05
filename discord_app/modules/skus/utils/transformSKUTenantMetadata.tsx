@@ -1,6 +1,6 @@
-// === Module 2176: transformSKUTenantMetadata ===
+// === Module 2177: transformSKUTenantMetadata ===
 
-// Module 2176 (transformSKUTenantMetadata)
+// Module 2177 (transformSKUTenantMetadata)
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import size from "module_2" /* 2 */;
 

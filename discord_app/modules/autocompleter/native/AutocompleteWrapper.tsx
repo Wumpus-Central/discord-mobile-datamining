@@ -1,31 +1,31 @@
-// === Module 13172: AutocompleteWrapper ===
+// === Module 13231: AutocompleteWrapper ===
 
-// Module 13172 (AutocompleteWrapper)
+// Module 13231 (AutocompleteWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import Server from "Server" /* 2122 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5599 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6602 */;
-import TimestampUtils from "TimestampUtils" /* 6719 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7377 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
-import GameSearchSession from "GameSearchSession" /* 8990 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8991 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9572 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9948 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10908 */;
-import AutocompleteOptions from "AutocompleteOptions" /* 11079 */;
-import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11091 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13007 */;
-import Autocomplete from "Autocomplete" /* 13173 */;
-import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13184 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6575 */;
+import TimestampUtils from "TimestampUtils" /* 6692 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7350 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
+import GameSearchSession from "GameSearchSession" /* 8962 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8963 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9543 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9919 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 10958 */;
+import AutocompleteOptions from "AutocompleteOptions" /* 11129 */;
+import TimestampSuggestionUtils from "TimestampSuggestionUtils" /* 11141 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13066 */;
+import Autocomplete from "Autocomplete" /* 13232 */;
+import ChannelAutocompleteAnalytics from "ChannelAutocompleteAnalytics" /* 13243 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5790 */;
-import StickersStore from "StickersStore" /* 6131 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8237 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import StickersStore from "StickersStore" /* 6104 */;
 
 require = fn;
 function getItemKey(type, arg1) {
@@ -74,12 +74,12 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AutoCompleteResultTypes: closure_11, WHITESPACE_RE: closure_12, AnalyticEvents: map1, UpsellTypes: closure_14 } = Constants);
-const BOOLEAN_CHOICES = fn(6699).BOOLEAN_CHOICES;
-const ApplicationCommandsConstants = fn(10909);
+const BOOLEAN_CHOICES = fn(6672).BOOLEAN_CHOICES;
+const ApplicationCommandsConstants = fn(10959);
 ({ AUTOCOMPLETE_EMOJI_ROW_HEIGHT: closure_16, AUTOCOMPLETE_ROW_HEIGHT: closure_17 } = ApplicationCommandsConstants);
-const ChannelAutocompleteConstants = fn(6700);
+const ChannelAutocompleteConstants = fn(6673);
 ({ MENTION_SENTINEL: closure_18, CHANNEL_SENTINEL: closure_19, EMOJI_SENTINEL: closure_20, COMMAND_SENTINEL: closure_21, GAME_MENTION_INPUT_PREFIX: closure_22, TIMESTAMP_MENTION_INPUT_PREFIX: closure_23 } = ChannelAutocompleteConstants);
-const AutocompleteTypes = fn(11080).AutocompleteTypes;
+const AutocompleteTypes = fn(11130).AutocompleteTypes;
 const EmojiInteractionPoint = fn(1392).EmojiInteractionPoint;
 const jsxProd = fn(21);
 ({ jsx: closure_26, Fragment: closure_27, jsxs: closure_28 } = jsxProd);
@@ -87,8 +87,8 @@ let c29 = "body-sm/semibold";
 const hairlineWidth = StyleSheet.hairlineWidth;
 let c31 = 200;
 let closure_32 = { allowSpaces: true, maxQueryLength: 64 };
-let obj = { allowSpaces: true, maxQueryLength: fn(6803).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
-const createStyles = fn(5218);
+let obj = { allowSpaces: true, maxQueryLength: fn(6776).GAME_AUTOCOMPLETE_MAX_QUERY_LENGTH };
+const createStyles = fn(5186);
 let closure_34 = createStyles.createStyles((borderRadius, borderWidth, borderTopWidth, marginHorizontal, marginBottom) => {
   obj = { autocompletePositionRelative: { position: "relative" }, autocompleteWrapper: null, autocompleteContainer: null, autocomplete: null, applicationCommands: null, resultsList: null, sectionDivider: null, sectionTitle: null, stickersAutocompleteList: null, stickersAutocompleteContent: null };
   let str = "absolute";
@@ -188,10 +188,11 @@ class ACWrapper {
     obj = analyticsLocations(canMentionEveryone[24]);
     items = [];
     items[0] = optionStates;
-    stateFromStoresObject = obj.useStateFromStoresObject(items, () => ({ optionStates: ApplicationCommandStore.getOptionStates(channel.id), activeOption: ApplicationCommandStore.getActiveOption(channel.id), activeCommand: ApplicationCommandStore.getActiveCommand(channel.id), activeSection: ApplicationCommandStore.getActiveCommandSection(channel.id) }));
+    stateFromStoresObject = obj.useStateFromStoresObject(items, () => ({ optionStates: ApplicationCommandStore.getOptionStates(channel.id), activeOption: ApplicationCommandStore.getActiveOption(channel.id), activeCommand: ApplicationCommandStore.getActiveCommand(channel.id), activeSection: ApplicationCommandStore.getActiveCommandSection(channel.id), mentionInputErrorLocations: ApplicationCommandStore.getMentionInputErrorLocations(channel.id) }));
     optionStates = stateFromStoresObject.optionStates;
     activeOption = stateFromStoresObject.activeOption;
     activeCommand = stateFromStoresObject.activeCommand;
+    ({ mentionInputErrorLocations, activeSection } = stateFromStoresObject);
     obj2 = analyticsLocations(canMentionEveryone[25]);
     tmp4 = channel;
     token = obj2.useToken(channel(canMentionEveryone[19]).modules.mobile.TABLE_ROW_HEIGHT);
@@ -823,7 +824,7 @@ class ACWrapper {
     items18 = [];
     items18[0] = autocompleteType;
     effect6 = obj5.useEffect(() => autocompleteType === AutocompleteTypes.GAME_MENTIONS ? (() => {
-      const gameSearchSession = analyticsLocations(8990).getGameSearchSession(analyticsLocations(9572).GameSearchSurface.CHAT_MENTION, analyticsLocations(8991).GameSearchFilterGroup.DEFAULT);
+      const gameSearchSession = analyticsLocations(8962).getGameSearchSession(analyticsLocations(9543).GameSearchSurface.CHAT_MENTION, analyticsLocations(8963).GameSearchFilterGroup.DEFAULT);
       return gameSearchSession.end();
     }) : undefined, items18);
     closure_52 = obj5.useRef(null);
@@ -1332,20 +1333,20 @@ class ACWrapper {
     items30[1] = prop;
     obj1.style = items30;
     tmp95 = closure_26;
-    obj37 = { style: null, children: null };
+    obj39 = { style: null, children: null };
     items31 = [, ];
     items31[0] = tmp78Result.autocompleteContainer;
     items31[1] = tmp82;
-    obj37.style = items31;
+    obj39.style = items31;
     tmp93Result2 = null != autocompleteType;
     if (tmp93Result2) {
       tmp97 = closure_27;
       tmp98 = selectionEnd;
       tmp95Result = autocompleteType === selectionEnd.SLASHES_DISCOVERY;
       if (tmp95Result) {
-        obj38 = { channel: null, onPressSlashItem: null, onHeightChange: null, canOnlyUseTextCommands: null };
-        obj38.channel = channel;
-        obj38.onPressSlashItem = function onPressSlashItem(command, section, visualSection) {
+        obj40 = { channel: null, onPressSlashItem: null, onHeightChange: null, canOnlyUseTextCommands: null };
+        obj40.channel = channel;
+        obj40.onPressSlashItem = function onPressSlashItem(command, section, visualSection) {
           let num = autocompleteSelectionStart;
           if (autocompleteSelectionStart == null) {
             num = 0;
@@ -1353,23 +1354,23 @@ class ACWrapper {
           callback3({ command, section, type: constants.SLASH, visualSection, location: ApplicationCommandTypes.ApplicationCommandTriggerLocations.DISCOVERY }, num);
           obj = { command, section, type: constants.SLASH, visualSection, location: ApplicationCommandTypes.ApplicationCommandTriggerLocations.DISCOVERY };
         };
-        obj38.onHeightChange = tmp70;
-        obj38.canOnlyUseTextCommands = canOnlyUseTextCommands;
-        tmp95Result = tmp95(tmp4(tmp2[53]), obj38);
+        obj40.onHeightChange = tmp70;
+        obj40.canOnlyUseTextCommands = canOnlyUseTextCommands;
+        tmp95Result = tmp95(tmp4(tmp2[53]), obj40);
       }
       items32 = [, , , , , ];
       items32[0] = tmp95Result;
       tmp95Result1 = autocompleteType === tmp98.SLASHES;
       if (tmp95Result1) {
-        obj39 = { channel: null, query: null, onPressCommandItem: null, style: null, ItemSeparatorComponent: null, onCommandsChange: null };
-        obj39.channel = channel;
+        obj41 = { channel: null, query: null, onPressCommandItem: null, style: null, ItemSeparatorComponent: null, onCommandsChange: null };
+        obj41.channel = channel;
         str = query;
         tmp4Result = tmp4(tmp2[55]);
         if (query == null) {
           str = "";
         }
-        obj39.query = str;
-        obj39.onPressCommandItem = function onPressCommandItem(commands, found) {
+        obj41.query = str;
+        obj41.onPressCommandItem = function onPressCommandItem(commands, found) {
           let num = autocompleteSelectionStart;
           if (autocompleteSelectionStart == null) {
             num = 0;
@@ -1382,9 +1383,9 @@ class ACWrapper {
         tmp103 = items29;
         num4 = 0;
         items33[HermesBuiltin.arraySpread(items29, 0)] = tmp78Result.applicationCommands;
-        obj39.style = items33;
-        obj39.ItemSeparatorComponent = tmp(tmp2[33]).getItemSeparator;
-        obj39.onCommandsChange = function onCommandsChange(commands) {
+        obj41.style = items33;
+        obj41.ItemSeparatorComponent = tmp(tmp2[33]).getItemSeparator;
+        obj41.onCommandsChange = function onCommandsChange(commands) {
           let num = 0;
           if (0 !== commands) {
             if (context) {
@@ -1393,47 +1394,47 @@ class ACWrapper {
           }
           closure_57(num);
         };
-        tmp95Result1 = tmp95(tmp4Result, obj39);
+        tmp95Result1 = tmp95(tmp4Result, obj41);
       }
       items32[1] = tmp95Result1;
       tmp93Result1 = autocompleteType === tmp98.EMOJIS_AND_STICKERS;
       if (tmp93Result1) {
         tmp93Result = hasStickerResults;
         if (hasStickerResults) {
-          obj40 = { children: null };
-          obj41 = { style: null, children: null };
+          obj42 = { children: null };
+          obj43 = { style: null, children: null };
           items34 = [, ];
           items34[0] = tmp78Result.sectionTitle;
-          obj42 = { height: null };
-          obj42.height = scaledTextLineHeight;
-          items34[1] = obj42;
-          obj41.style = items34;
-          obj43 = { variant: null, children: null };
-          obj43.variant = tmp6;
+          obj44 = { height: null };
+          obj44.height = scaledTextLineHeight;
+          items34[1] = obj44;
+          obj43.style = items34;
+          obj45 = { variant: null, children: null };
+          obj45.variant = tmp6;
           intl = tmp(tmp2[57]).intl;
-          obj44 = { prefix: null };
-          obj44.prefix = query;
-          obj43.children = intl.format(tmp(tmp2[57]).t.uferGG, obj44);
-          obj41.children = tmp95(tmp(tmp2[56]).Text, obj43);
+          obj46 = { prefix: null };
+          obj46.prefix = query;
+          obj45.children = intl.format(tmp(tmp2[57]).t.uferGG, obj46);
+          obj43.children = tmp95(tmp(tmp2[56]).Text, obj45);
           items35 = [, ];
-          items35[0] = tmp95(tmp94, obj41);
-          obj45 = { ref: null, maintainVisibleContentPosition: null, horizontal: true, style: null, contentContainerStyle: null, keyExtractor: null, data: null, extraData: null, renderItem: null, showsHorizontalScrollIndicator: false, contentInset: null };
-          obj45.ref = ref2;
-          obj45.maintainVisibleContentPosition = { disabled: true };
+          items35[0] = tmp95(tmp94, obj43);
+          obj47 = { ref: null, maintainVisibleContentPosition: null, horizontal: true, style: null, contentContainerStyle: null, keyExtractor: null, data: null, extraData: null, renderItem: null, showsHorizontalScrollIndicator: false, contentInset: null };
+          obj47.ref = ref2;
+          obj47.maintainVisibleContentPosition = { disabled: true };
           items36 = [, ];
           items36[0] = items29;
           items36[1] = tmp78Result.stickersAutocompleteList;
-          obj45.style = items36;
-          obj45.contentContainerStyle = tmp78Result.stickersAutocompleteContent;
+          obj47.style = items36;
+          obj47.contentContainerStyle = tmp78Result.stickersAutocompleteContent;
           tmp106 = closure_35;
-          obj45.keyExtractor = closure_35;
-          obj45.data = stickerResults;
-          obj45.extraData = first4;
-          obj45.renderItem = callback6;
-          obj45.contentInset = { right: 12 };
-          items35[1] = tmp95(tmp(tmp2[58]).FlashList, obj45);
-          obj40.children = items35;
-          tmp93Result = tmp93(tmp97, obj40);
+          obj47.keyExtractor = closure_35;
+          obj47.data = stickerResults;
+          obj47.extraData = first4;
+          obj47.renderItem = callback6;
+          obj47.contentInset = { right: 12 };
+          items35[1] = tmp95(tmp(tmp2[58]).FlashList, obj47);
+          obj42.children = items35;
+          tmp93Result = tmp93(tmp97, obj42);
         }
         items37 = [, , ];
         items37[0] = tmp93Result;
@@ -1441,106 +1442,120 @@ class ACWrapper {
           hasStickerResults = hasNonStickerResults;
         }
         if (hasStickerResults) {
-          obj46 = { style: null };
-          obj46.style = tmp78Result.sectionDivider;
-          hasStickerResults = tmp95(tmp4(tmp2[59]), obj46);
+          obj48 = { style: null };
+          obj48.style = tmp78Result.sectionDivider;
+          hasStickerResults = tmp95(tmp4(tmp2[59]), obj48);
         }
         items37[1] = hasStickerResults;
         tmp95Result2 = hasNonStickerResults;
         if (hasNonStickerResults) {
-          obj47 = { style: null, children: null };
+          obj49 = { style: null, children: null };
           items38 = [, ];
           items38[0] = tmp78Result.sectionTitle;
-          obj48 = { height: null };
-          obj48.height = scaledTextLineHeight;
-          items38[1] = obj48;
-          obj47.style = items38;
-          obj49 = { variant: null, children: null };
-          obj49.variant = tmp6;
+          obj50 = { height: null };
+          obj50.height = scaledTextLineHeight;
+          items38[1] = obj50;
+          obj49.style = items38;
+          obj51 = { variant: null, children: null };
+          obj51.variant = tmp6;
           intl2 = tmp(tmp2[57]).intl;
-          obj50 = { prefix: null };
+          obj52 = { prefix: null };
           tmp108 = closure_20;
           tmp109 = globalThis;
           _HermesInternal = HermesInternal;
           str2 = "";
-          obj50.prefix = "" + closure_20 + query;
-          obj49.children = intl2.format(tmp(tmp2[57]).t.ksAVYt, obj50);
-          obj47.children = tmp95(tmp(tmp2[56]).Text, obj49);
-          tmp95Result2 = tmp95(tmp94, obj47);
+          obj52.prefix = "" + closure_20 + query;
+          obj51.children = intl2.format(tmp(tmp2[57]).t.ksAVYt, obj52);
+          obj49.children = tmp95(tmp(tmp2[56]).Text, obj51);
+          tmp95Result2 = tmp95(tmp94, obj49);
         }
-        obj51 = { children: null };
+        obj53 = { children: null };
         items37[2] = tmp95Result2;
-        obj51.children = items37;
-        tmp93Result1 = tmp93(tmp97, obj51);
+        obj53.children = items37;
+        tmp93Result1 = tmp93(tmp97, obj53);
       }
       items32[2] = tmp93Result1;
       tmp95Result3 = autocompleteType === tmp98.GAME_MENTIONS;
       if (tmp95Result3) {
-        obj52 = { onLayout: null, children: null };
-        obj52.onLayout = function onLayout(nativeEvent) {
+        obj54 = { onLayout: null, children: null };
+        obj54.onLayout = function onLayout(nativeEvent) {
           return _undefined2(nativeEvent.nativeEvent.layout.height);
         };
-        obj52.children = tmp95(tmp4(tmp2[60]), {});
-        tmp95Result3 = tmp95(tmp94, obj52);
+        hasItem = null != anchor;
+        tmp4Result1 = tmp4(tmp2[60]);
+        if (hasItem) {
+          hasItem = mentionInputErrorLocations.includes(anchor);
+        }
+        obj55 = { error: null };
+        obj55.error = hasItem;
+        obj54.children = tmp95(tmp4Result1, obj55);
+        tmp95Result3 = tmp95(tmp94, obj54);
       }
       items32[3] = tmp95Result3;
       tmp95Result4 = autocompleteType === tmp98.TIMESTAMPS;
       if (tmp95Result4) {
-        obj53 = { onLayout: null, children: null };
-        obj53.onLayout = function onLayout(nativeEvent) {
+        obj56 = { onLayout: null, children: null };
+        obj56.onLayout = function onLayout(nativeEvent) {
           return _undefined3(nativeEvent.nativeEvent.layout.height);
         };
-        obj53.children = tmp95(tmp4(tmp2[28]), {});
-        tmp95Result4 = tmp95(tmp94, obj53);
+        hasItem1 = null != anchor2;
+        tmp4Result2 = tmp4(tmp2[28]);
+        if (hasItem1) {
+          hasItem1 = mentionInputErrorLocations.includes(anchor2);
+        }
+        obj57 = { error: null };
+        obj57.error = hasItem1;
+        obj56.children = tmp95(tmp4Result2, obj57);
+        tmp95Result4 = tmp95(tmp94, obj56);
       }
       items32[4] = tmp95Result4;
       if (hasNonStickerResults) {
-        obj54 = { ref: null, maintainVisibleContentPosition: null, style: null, keyExtractor: null, getItemType: null, data: null, renderItem: null, ItemSeparatorComponent: null, onContentSizeChange: null };
-        obj54.ref = ref1;
-        obj54.maintainVisibleContentPosition = { disabled: true };
+        obj58 = { ref: null, maintainVisibleContentPosition: null, style: null, keyExtractor: null, getItemType: null, data: null, renderItem: null, ItemSeparatorComponent: null, onContentSizeChange: null };
+        obj58.ref = ref1;
+        obj58.maintainVisibleContentPosition = { disabled: true };
         items39 = [, ];
         items39[0] = items29;
         items39[1] = tmp78Result.resultsList;
-        obj54.style = items39;
-        tmp112 = closure_35;
-        obj54.keyExtractor = closure_35;
-        obj54.getItemType = function getItemType(type) {
+        obj58.style = items39;
+        tmp116 = closure_35;
+        obj58.keyExtractor = closure_35;
+        obj58.getItemType = function getItemType(type) {
           return type.type;
         };
-        obj54.data = nonStickerResults;
-        obj54.renderItem = callback6;
-        obj54.ItemSeparatorComponent = tmp(tmp2[33]).getItemSeparator;
-        obj54.onContentSizeChange = function onContentSizeChange(arg0, arg1) {
+        obj58.data = nonStickerResults;
+        obj58.renderItem = callback6;
+        obj58.ItemSeparatorComponent = tmp(tmp2[33]).getItemSeparator;
+        obj58.onContentSizeChange = function onContentSizeChange(arg0, arg1) {
           return closure_45(arg1);
         };
-        hasNonStickerResults = tmp95(tmp(tmp2[58]).FlashList, obj54);
+        hasNonStickerResults = tmp95(tmp(tmp2[58]).FlashList, obj58);
       }
-      obj55 = { children: null };
+      obj59 = { children: null };
       items32[5] = hasNonStickerResults;
-      obj55.children = items32;
-      tmp93Result2 = tmp93(tmp97, obj55);
+      obj59.children = items32;
+      tmp93Result2 = tmp93(tmp97, obj59);
     }
-    obj37.children = tmp93Result2;
+    obj39.children = tmp93Result2;
     items40 = [, ];
-    items40[0] = tmp95(tmp4(tmp2[52]).View, obj37);
+    items40[0] = tmp95(tmp4(tmp2[52]).View, obj39);
     tmp95Result5 = null != activeCommand && !commandsDisabled;
     if (tmp95Result5) {
-      obj56 = { style: null, children: null };
-      obj56.style = memo6;
-      obj57 = { command: null, section: null, guildId: null, onPressOption: null, currentOption: null, optionStates: null };
-      obj57.command = activeCommand;
-      obj57.section = stateFromStoresObject.activeSection;
-      obj57.guildId = channel.guild_id;
-      obj57.onPressOption = callback4;
-      obj57.currentOption = activeOption;
-      obj57.optionStates = optionStates;
-      obj56.children = tmp95(tmp4(tmp2[61]), obj57);
-      tmp95Result5 = tmp95(tmp94, obj56);
+      obj60 = { style: null, children: null };
+      obj60.style = memo6;
+      obj61 = { command: null, section: null, guildId: null, onPressOption: null, currentOption: null, optionStates: null };
+      obj61.command = activeCommand;
+      obj61.section = activeSection;
+      obj61.guildId = channel.guild_id;
+      obj61.onPressOption = callback4;
+      obj61.currentOption = activeOption;
+      obj61.optionStates = optionStates;
+      obj60.children = tmp95(tmp4(tmp2[61]), obj61);
+      tmp95Result5 = tmp95(tmp94, obj60);
     }
     items40[1] = tmp95Result5;
     obj1.children = items40;
-    obj58 = { style: tmp78Result.autocompletePositionRelative, children: tmp93(tmp94, obj1) };
-    return tmp95(tmp94, obj58);
+    obj62 = { style: tmp78Result.autocompletePositionRelative, children: tmp93(tmp94, obj1) };
+    return tmp95(tmp94, obj62);
   }
 }
 ACWrapper.displayName = "AutocompleteWrapper";

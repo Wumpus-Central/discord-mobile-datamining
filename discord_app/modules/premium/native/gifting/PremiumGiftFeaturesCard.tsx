@@ -1,31 +1,31 @@
-// === Module 10345: PremiumGiftFeaturesCard ===
+// === Module 10395: PremiumGiftFeaturesCard ===
 
-// Module 10345 (PremiumGiftFeaturesCard)
+// Module 10395 (PremiumGiftFeaturesCard)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import StringUtils from "StringUtils" /* 2157 */;
-import native from "native" /* 5279 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import TextStylesDefault from "TextStyles" /* 5820 */;
-import ClockIcon from "ClockIcon" /* 5952 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9591 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10072 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10084 */;
-import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10086 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10088 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10095 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10338 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10346 */;
-import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10347 */;
-import MarketingComponentHooks from "MarketingComponentHooks" /* 10348 */;
-import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10349 */;
-import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10350 */;
-import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10351 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import native from "native" /* 5247 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import TextStylesDefault from "TextStyles" /* 5791 */;
+import ClockIcon from "ClockIcon" /* 5925 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9562 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10062 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10074 */;
+import PremiumFeaturesLogoDefault from "PremiumFeaturesLogo" /* 10076 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10078 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10173 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10388 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10396 */;
+import useShouldShowGiftingPromotionDecoDefault from "useShouldShowGiftingPromotionDeco" /* 10397 */;
+import MarketingComponentHooks from "MarketingComponentHooks" /* 10398 */;
+import SlayerStorefrontTimeUtils from "SlayerStorefrontTimeUtils" /* 10399 */;
+import PremiumGiftPromotionDetailsDefault from "PremiumGiftPromotionDetails" /* 10400 */;
+import PremiumGiftCountdownBadgeDefault from "PremiumGiftCountdownBadge" /* 10401 */;
 import noop from "module_19" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9587 */;
+import PromotionsStore from "PromotionsStore" /* 9558 */;
 
 require = fn;
 function PremiumGiftPlanSelectPromotionDetails(config) {
@@ -115,7 +115,7 @@ const obj13 = { marginTop: nativeDefault.space.PX_24 };
 obj12.compact = { marginTop: nativeDefault.space.PX_12 };
 const obj14 = { marginTop: nativeDefault.space.PX_12 };
 obj12.smallCompact = { marginTop: nativeDefault.space.PX_8 };
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_15 = createStyles.createStyles(() => {
   obj = { card: null, logo: null, pricing: null, featureTitle: null, features: null, button: null, featureIcon: null, featureText: null, promotionDetailsContainer: null, countdownBadge: null };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);

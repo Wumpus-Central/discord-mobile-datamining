@@ -1,10 +1,10 @@
-// === Module 7693: hotspot/HotspotStore ===
+// === Module 7666: hotspot/HotspotStore ===
 
-// Module 7693 (hotspot/HotspotStore)
+// Module 7666 (hotspot/HotspotStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConferenceModeConstants from "ConferenceModeConstants" /* 1078 */;
-import ProcessArgs2 from "ProcessArgs" /* 6561 */;
+import ProcessArgs2 from "ProcessArgs" /* 6534 */;
 import size from "module_2" /* 2 */;
 
 const CONFERENCE_MODE_ENABLED = ConferenceModeConstants.CONFERENCE_MODE_ENABLED;

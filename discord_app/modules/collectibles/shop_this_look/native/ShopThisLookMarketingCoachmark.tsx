@@ -1,9 +1,9 @@
-// === Module 15538: ShopThisLookMarketingCoachmark ===
+// === Module 15608: ShopThisLookMarketingCoachmark ===
 
-// Module 15538 (ShopThisLookMarketingCoachmark)
+// Module 15608 (ShopThisLookMarketingCoachmark)
 import util from "util" /* 1113 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15527 */;
-import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15539 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15597 */;
+import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 15609 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,10 +11,10 @@ function ShopThisLookMarketingCoachmarkImage() {
   return <View style={closure_7().imageContainer}>{jsx(BumpingFistsSpotIllustration.BumpingFistsSpotIllustration, { width: 100, height: 56, resizeMode: "contain" })}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
-const UserProfileThemeTypes = fn(7687).UserProfileThemeTypes;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
+const UserProfileThemeTypes = fn(7660).UserProfileThemeTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/shop_this_look/native/ShopThisLookMarketingCoachmark.tsx");

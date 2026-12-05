@@ -1,8 +1,8 @@
-// === Module 18227: SearchableDestinationListRow ===
+// === Module 18309: SearchableDestinationListRow ===
 
-// Module 18227 (SearchableDestinationListRow)
-import formatResults from "formatResults" /* 8980 */;
-import sortByMatchScore from "sortByMatchScore" /* 8982 */;
+// Module 18309 (SearchableDestinationListRow)
+import formatResults from "formatResults" /* 8952 */;
+import sortByMatchScore from "sortByMatchScore" /* 8954 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,23 +22,23 @@ export default function SearchableDestinationListRow(result) {
     if (null != onPressDestination) {
       const fn = () => onPressDestination(formatResults.getDestinationIdFromResult(result));
     }
-    if (tmp2(8982).AutocompleterResultTypes.USER === type) {
+    if (tmp2(8954).AutocompleterResultTypes.USER === type) {
       const obj = {};
       const merged1 = Object.assign(merged);
       obj.user = record;
-      const tmp18 = onPressDestination(10462);
-      obj.type = tmp2(9775).getRelationshipType(record.id);
+      const tmp18 = onPressDestination(10512);
+      obj.type = tmp2(9746).getRelationshipType(record.id);
       obj.onPress = fn;
       return <tmp18 />;
-    } else if (tmp2(8982).AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (tmp2(8954).AutocompleterResultTypes.GROUP_DM === type) {
       const obj2 = {};
       const merged2 = Object.assign(merged);
       obj2.channel = record;
       obj2.onPress = fn;
-      return jsx(onPressDestination(10517), {});
+      return jsx(onPressDestination(10567), {});
     } else {
-      if (tmp2(8982).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-        if (tmp2(8982).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+      if (tmp2(8954).AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+        if (tmp2(8954).AutocompleterResultTypes.VOICE_CHANNEL !== type) {
           return tmp2(1257).assertNever(type);
         }
       }
@@ -46,7 +46,7 @@ export default function SearchableDestinationListRow(result) {
       const merged3 = Object.assign(merged);
       obj3.channel = record;
       obj3.onPress = fn;
-      return jsx(onPressDestination(10519), {});
+      return jsx(onPressDestination(10569), {});
     }
   }
 };

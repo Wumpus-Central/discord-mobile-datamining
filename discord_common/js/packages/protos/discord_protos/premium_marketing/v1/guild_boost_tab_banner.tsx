@@ -1,10 +1,10 @@
-// === Module 9621: guild_boost_tab_banner ===
+// === Module 9592: guild_boost_tab_banner ===
 
-// Module 9621 (guild_boost_tab_banner)
+// Module 9592 (guild_boost_tab_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9594 */;
-import help_article from "help_article" /* 9595 */;
-import theme_aware_asset from "theme_aware_asset" /* 9598 */;
+import localized_string from "localized_string" /* 9565 */;
+import help_article from "help_article" /* 9566 */;
+import theme_aware_asset from "theme_aware_asset" /* 9569 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

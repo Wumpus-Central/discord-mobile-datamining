@@ -1,7 +1,7 @@
-// === Module 5398: useWindowSizeClassifier ===
+// === Module 5366: useWindowSizeClassifier ===
 
-// Module 5398 (useWindowSizeClassifier)
-import useBaseAppContainerDimensions from "useBaseAppContainerDimensions" /* 5399 */;
+// Module 5366 (useWindowSizeClassifier)
+import useBaseAppContainerDimensions from "useBaseAppContainerDimensions" /* 5367 */;
 import size from "module_2" /* 2 */;
 
 const useBaseAppContainerDimensionsDefault = useBaseAppContainerDimensions;

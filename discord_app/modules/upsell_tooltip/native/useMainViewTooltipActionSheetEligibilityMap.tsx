@@ -1,42 +1,42 @@
-// === Module 19966: useMainViewTooltipActionSheetEligibilityMap ===
+// === Module 19734: useMainViewTooltipActionSheetEligibilityMap ===
 
-// Module 19966 (useMainViewTooltipActionSheetEligibilityMap)
+// Module 19734 (useMainViewTooltipActionSheetEligibilityMap)
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5250 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6026 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7642 */;
-import useAuthorizedAppsToken from "useAuthorizedAppsToken" /* 7643 */;
-import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8576 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8580 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9591 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10259 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10338 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10343 */;
-import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12781 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17274 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17651 */;
-import RobloxConnectionCoachmark from "RobloxConnectionCoachmark" /* 19924 */;
-import bloonsTDBattlesUpsellExperiment2 from "bloonsTDBattlesUpsellExperiment" /* 19960 */;
-import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 19967 */;
-import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 19968 */;
-import PremiumTrialOfferActionSheetKillSwitchExperiment2 from "PremiumTrialOfferActionSheetKillSwitchExperiment" /* 19969 */;
-import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 19970 */;
-import useNitroFileUploadMarketingEligible from "useNitroFileUploadMarketingEligible" /* 19971 */;
-import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19972 */;
-import useHexagonCampaignExpirySheetEligibility from "useHexagonCampaignExpirySheetEligibility" /* 19973 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5999 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7615 */;
+import useAuthorizedAppsToken from "useAuthorizedAppsToken" /* 7616 */;
+import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8547 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8551 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9562 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10309 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10388 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10393 */;
+import CustomTypingIndicatorExperiment from "CustomTypingIndicatorExperiment" /* 12833 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17352 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17729 */;
+import RobloxConnectionCoachmark from "RobloxConnectionCoachmark" /* 19692 */;
+import bloonsTDBattlesUpsellExperiment2 from "bloonsTDBattlesUpsellExperiment" /* 19728 */;
+import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 19735 */;
+import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 19736 */;
+import PremiumTrialOfferActionSheetKillSwitchExperiment2 from "PremiumTrialOfferActionSheetKillSwitchExperiment" /* 19737 */;
+import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 19738 */;
+import useNitroFileUploadMarketingEligible from "useNitroFileUploadMarketingEligible" /* 19739 */;
+import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19740 */;
+import useHexagonCampaignExpirySheetEligibility from "useHexagonCampaignExpirySheetEligibility" /* 19741 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6031 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19926 */;
-import PromotionsStore from "PromotionsStore" /* 9587 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6004 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19694 */;
+import PromotionsStore from "PromotionsStore" /* 9558 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5061 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
 
 require = fn;
-let closure_10 = fn(7640).ApplicationAccountLinkingConstants;
+let closure_10 = fn(7613).ApplicationAccountLinkingConstants;
 const PremiumConstants = fn(1391);
 ({ PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID, PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_REACTIVATION_TRIAL_ID } = PremiumConstants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;

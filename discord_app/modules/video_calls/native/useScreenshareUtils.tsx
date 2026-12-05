@@ -1,19 +1,19 @@
-// === Module 12104: useScreenshareUtils ===
+// === Module 12156: useScreenshareUtils ===
 
-// Module 12104 (useScreenshareUtils)
+// Module 12156 (useScreenshareUtils)
 import util from "util" /* 1113 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import inject from "inject" /* 2138 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5797 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7636 */;
-import CallsUtils from "CallsUtils" /* 9256 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10894 */;
-import StreamActionCreators from "StreamActionCreators" /* 11818 */;
-import useHasVideoPermission from "useHasVideoPermission" /* 12103 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12110 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
+import CallsUtils from "CallsUtils" /* 9228 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 10944 */;
+import StreamActionCreators from "StreamActionCreators" /* 11870 */;
+import useHasVideoPermission from "useHasVideoPermission" /* 12155 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12162 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5796 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 const require = globalThis.__r;
@@ -49,8 +49,8 @@ function startStream() {
   obj = inject;
 }
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const Features = fn(5430).Features;
-const DeviceUtils = fn(5175);
+const Features = fn(5398).Features;
+const DeviceUtils = fn(5143);
 const systemVersionMajor = DeviceUtils.getSystemVersionMajor();
 const BroadcastUploadManager = fn(17).NativeModules.BroadcastUploadManager;
 const size = fn(2);
@@ -97,7 +97,7 @@ export default function useScreenshareUtils(arg0) {
         if (tmp11) {
           if (flag) {
             let fn = function l() {
-              return closure_0(12105).showMobileGoLiveActionSheet(closure_1);
+              return closure_0(12157).showMobileGoLiveActionSheet(closure_1);
             };
           } else {
             fn = tmp14;
@@ -110,20 +110,20 @@ export default function useScreenshareUtils(arg0) {
         }
       } else {
         fn = function l() {
-          const obj = closure_0(5622);
-          obj.reportAVError({ type: closure_0(5622).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
-          const obj2 = { type: closure_0(5622).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-          const result = closure_0(9256).showMinOSScreenshareRequirementAlert();
+          const obj = closure_0(5593);
+          obj.reportAVError({ type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
+          const obj2 = { type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
+          const result = closure_0(9228).showMinOSScreenshareRequirementAlert();
         };
       }
       obj.onPress = fn;
       if (obj2.isMetaQuest()) {
-        importDefault(tmp ? 12115 : 12116);
+        importDefault(tmp ? 12167 : 12168);
       } else {
         if (showMobileGoLiveUpsell) {
-          let tmp20 = 12117;
+          let tmp20 = 12169;
         } else {
-          tmp20 = tmp ? 12118 : 12117;
+          tmp20 = tmp ? 12170 : 12169;
         }
         obj.imgSource = importDefault(tmp20);
         return obj;
@@ -159,7 +159,7 @@ export function getStreamPressHandler(analyticsLocations) {
     if (hasPermission) {
       if (showMobileGoLiveUpsell) {
         let fn = function l() {
-          return closure_0(12105).showMobileGoLiveActionSheet(closure_1);
+          return closure_0(12157).showMobileGoLiveActionSheet(closure_1);
         };
       } else {
         fn = tmp;
@@ -172,10 +172,10 @@ export function getStreamPressHandler(analyticsLocations) {
     }
   } else {
     fn = function l() {
-      const obj = closure_0(5622);
-      obj.reportAVError({ type: closure_0(5622).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
-      const obj2 = { type: closure_0(5622).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-      const result = closure_0(9256).showMinOSScreenshareRequirementAlert();
+      const obj = closure_0(5593);
+      obj.reportAVError({ type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
+      const obj2 = { type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
+      const result = closure_0(9228).showMinOSScreenshareRequirementAlert();
     };
   }
   return fn;

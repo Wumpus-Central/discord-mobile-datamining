@@ -1,9 +1,9 @@
-// === Module 12111: SpeedometerIcon ===
+// === Module 12163: SpeedometerIcon ===
 
-// Module 12111 (SpeedometerIcon)
+// Module 12163 (SpeedometerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod12112 from "module_12112" /* 12112 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod12164 from "module_12164" /* 12164 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SpeedometerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12112, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12164, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

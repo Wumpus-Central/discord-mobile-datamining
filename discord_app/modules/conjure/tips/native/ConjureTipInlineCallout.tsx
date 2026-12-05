@@ -1,17 +1,17 @@
-// === Module 19449: ConjureTipInlineCallout ===
+// === Module 19217: ConjureTipInlineCallout ===
 
-// Module 19449 (ConjureTipInlineCallout)
+// Module 19217 (ConjureTipInlineCallout)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import XSmallIcon from "XSmallIcon" /* 6910 */;
-import IconButton from "IconButton" /* 8069 */;
+import XSmallIcon from "XSmallIcon" /* 6883 */;
+import IconButton from "IconButton" /* 8038 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { dismissible: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,18 +1,18 @@
-// === Module 13176: GamePlatformBadgeRow ===
+// === Module 13235: GamePlatformBadgeRow ===
 
-// Module 13176 (GamePlatformBadgeRow)
+// Module 13235 (GamePlatformBadgeRow)
 import nativeDefault from "native" /* 575 */;
-import GamePlatformBadges from "GamePlatformBadges" /* 13178 */;
+import GamePlatformBadges from "GamePlatformBadges" /* 13237 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(13177).GamePlatformAvailability.DESKTOP] = fn(9543).ScreenIcon;
-obj[fn(13177).GamePlatformAvailability.MOBILE] = fn(7310).MobilePhoneIcon;
-obj[fn(13177).GamePlatformAvailability.CONSOLE] = fn(7890).GameControllerIcon;
-obj[fn(13177).GamePlatformAvailability.ROBLOX] = fn(9376).RobloxNeutralIcon;
-const createStyles = fn(5218);
+obj[fn(13236).GamePlatformAvailability.DESKTOP] = fn(9514).ScreenIcon;
+obj[fn(13236).GamePlatformAvailability.MOBILE] = fn(7283).MobilePhoneIcon;
+obj[fn(13236).GamePlatformAvailability.CONSOLE] = fn(7859).GameControllerIcon;
+obj[fn(13236).GamePlatformAvailability.ROBLOX] = fn(9348).RobloxNeutralIcon;
+const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({ row: { width: "auto" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/games/native/GamePlatformBadgeRow.tsx");
@@ -22,7 +22,7 @@ export default noop.memo(function GamePlatformBadgeRow(platforms) {
   items = [platforms];
   const memo = noop.useMemo(() => GamePlatformBadges.sortGamePlatformAvailability(platforms), items);
   const tmp = closure_6();
-  return jsx(platforms(5735).Stack, {
+  return jsx(platforms(5706).Stack, {
     direction: "horizontal",
     align: "center",
     spacing: nativeDefault.space.PX_4,

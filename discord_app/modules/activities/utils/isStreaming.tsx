@@ -1,8 +1,8 @@
-// === Module 8855: isStreaming ===
+// === Module 8826: isStreaming ===
 
-// Module 8855 (isStreaming)
+// Module 8826 (isStreaming)
 import Constants from "Constants" /* 2149 */;
-import ActivityTypes from "ActivityTypes" /* 5602 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
 import size from "module_2" /* 2 */;
 
 function _isStreaming(type) {

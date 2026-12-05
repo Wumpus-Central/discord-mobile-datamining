@@ -1,12 +1,12 @@
-// === Module 12089: joinFrameActivity ===
+// === Module 12141: joinFrameActivity ===
 
-// Module 12089 (joinFrameActivity)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7983 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12046 */;
+// Module 12141 (joinFrameActivity)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12098 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 
 require = fn;
 let closure_12 = async function _joinFrameActivity(arg0) {
@@ -20,7 +20,7 @@ let closure_12 = async function _joinFrameActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -422,7 +422,7 @@ let closure_13 = async function _getVoiceChannelAppChannelId(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -507,10 +507,10 @@ let closure_14 = async function _getActivityChannelId() {
   }
   return channel_id1;
 };
-const makeFrameId = fn(5414).makeFrameId;
+const makeFrameId = fn(5382).makeFrameId;
 const Constants = fn(1071);
 ({ AbortCodes: closure_8, ChannelTypes: closure_9, RPCEvents: closure_10 } = Constants);
-const ActivityIntent = fn(12069).ActivityIntent;
+const ActivityIntent = fn(12121).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/joinFrameActivity.tsx");
 

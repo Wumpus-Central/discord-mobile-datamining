@@ -1,10 +1,10 @@
-// === Module 15560: useTimestampTickedNow ===
+// === Module 15630: useTimestampTickedNow ===
 
-// Module 15560 (useTimestampTickedNow)
+// Module 15630 (useTimestampTickedNow)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 const require = globalThis.__r;
 
@@ -46,7 +46,7 @@ export function useTimestampTickedNow() {
   importDefault = result;
   const items1 = [result];
   const effect = noop.useEffect(() => {
-    const interval = new closure_0(5062).Interval();
+    const interval = new closure_0(5030).Interval();
     interval.start(c1, () => {
       const timestamp = Date.now();
       const rounded = Math.floor(timestamp / c1(1088).Millis.SECOND);

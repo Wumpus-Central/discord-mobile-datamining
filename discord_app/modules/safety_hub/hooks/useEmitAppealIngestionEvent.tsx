@@ -1,12 +1,12 @@
-// === Module 12374: useEmitAppealIngestionEvent ===
+// === Module 12426: useEmitAppealIngestionEvent ===
 
-// Module 12374 (useEmitAppealIngestionEvent)
+// Module 12426 (useEmitAppealIngestionEvent)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8037 */;
+import SafetyHubStore from "SafetyHubStore" /* 8006 */;
 
 const require = fn;
-let closure_5 = fn(8011).SafetyHubAnalyticsActionSource;
+let closure_5 = fn(7980).SafetyHubAnalyticsActionSource;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_6, AnalyticEvents: metroImportDefault } = Constants);
 const size = fn(2);

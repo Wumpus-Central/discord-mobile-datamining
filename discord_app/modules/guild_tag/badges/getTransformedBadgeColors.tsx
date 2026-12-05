@@ -1,6 +1,6 @@
-// === Module 15166: getTransformedBadgeColors ===
+// === Module 15235: getTransformedBadgeColors ===
 
-// Module 15166 (getTransformedBadgeColors)
+// Module 15235 (getTransformedBadgeColors)
 import _modDef671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

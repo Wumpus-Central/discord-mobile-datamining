@@ -1,6 +1,6 @@
-// === Module 11500: updateSharedValueIfChanged ===
+// === Module 11552: updateSharedValueIfChanged ===
 
-// Module 11500 (updateSharedValueIfChanged)
+// Module 11552 (updateSharedValueIfChanged)
 import _mod1711 from "module_1711" /* 1711 */;
 import size from "module_2" /* 2 */;
 

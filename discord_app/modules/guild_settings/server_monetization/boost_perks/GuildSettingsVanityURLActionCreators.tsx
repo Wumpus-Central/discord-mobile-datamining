@@ -1,6 +1,6 @@
-// === Module 9206: GuildSettingsVanityURLActionCreators ===
+// === Module 9178: GuildSettingsVanityURLActionCreators ===
 
-// Module 9206 (GuildSettingsVanityURLActionCreators)
+// Module 9178 (GuildSettingsVanityURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

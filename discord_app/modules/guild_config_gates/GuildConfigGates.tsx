@@ -1,9 +1,9 @@
-// === Module 20776: GuildConfigGates ===
+// === Module 20538: GuildConfigGates ===
 
-// Module 20776 (GuildConfigGates)
+// Module 20538 (GuildConfigGates)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildConfigGatesStore from "GuildConfigGatesStore" /* 20777 */;
+import GuildConfigGatesStore from "GuildConfigGatesStore" /* 20539 */;
 
 require = fn;
 const Endpoints = fn(1071).Endpoints;
@@ -40,7 +40,7 @@ let closure_3 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,17 +1,17 @@
-// === Module 9809: QuestRewardUtils ===
+// === Module 9780: QuestRewardUtils ===
 
-// Module 9809 (QuestRewardUtils)
+// Module 9780 (QuestRewardUtils)
 import util from "util" /* 1113 */;
-import _modDef2173 from "module_2173" /* 2173 */;
-import QuestTypes from "QuestTypes" /* 6081 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9659 */;
-import QuestDataUtils from "QuestDataUtils" /* 9699 */;
-import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9810 */;
-import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9811 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9812 */;
-import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9813 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9814 */;
-import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9815 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import QuestTypes from "QuestTypes" /* 6054 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9630 */;
+import QuestDataUtils from "QuestDataUtils" /* 9670 */;
+import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9781 */;
+import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9782 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9783 */;
+import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9784 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9785 */;
+import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9786 */;
 import size from "module_2" /* 2 */;
 
 function _getDefaultRewardName(rewardsConfig, stateFromStores, arg2) {
@@ -133,7 +133,7 @@ export function getCollectibleQuestRewardDuration(config) {
         const date = new Date(config.expiresAt);
         const _Date2 = Date;
         const date1 = new Date(tmp5.expiresAt);
-        const diffResult = _modDef2173(date1).diff(date, "days");
+        const diffResult = _modDef2174(date1).diff(date, "days");
         const _Math3 = Math;
         let num = 0;
         const rounded = Math.floor(diffResult / 30);
@@ -152,7 +152,7 @@ export function getCollectibleQuestRewardDuration(config) {
           const obj3 = { months: sum };
           return intl3.formatToPlainString(util.t.kridzK, obj3);
         } else {
-          const diffResult1 = _modDef2173(date1).diff(date, "days");
+          const diffResult1 = _modDef2174(date1).diff(date, "days");
           if (diffResult1 >= 7) {
             const _Math = Math;
             const rounded2 = Math.ceil(diffResult1 / 7);
@@ -164,9 +164,9 @@ export function getCollectibleQuestRewardDuration(config) {
             const obj = { days: diffResult1 };
             return intl.formatToPlainString(util.t["k2UNz+"], obj);
           }
-          const obj6 = _modDef2173(date1);
+          const obj6 = _modDef2174(date1);
         }
-        const obj5 = _modDef2173(date1);
+        const obj5 = _modDef2174(date1);
       }
     }
   }

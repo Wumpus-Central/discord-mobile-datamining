@@ -1,11 +1,11 @@
-// === Module 20649: GuildSettingsEmojiStore ===
+// === Module 20411: GuildSettingsEmojiStore ===
 
-// Module 20649 (GuildSettingsEmojiStore)
+// Module 20411 (GuildSettingsEmojiStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import EmojiRecord from "EmojiRecord" /* 20650 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5251 */;
+import EmojiRecord from "EmojiRecord" /* 20412 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import priv from "priv" /* 1458 */;
 
 const dependencyMap = {};

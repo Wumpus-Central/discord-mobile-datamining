@@ -1,8 +1,8 @@
-// === Module 7706: ConjureGuildExperiment ===
+// === Module 5573: ConjureGuildExperiment ===
 
-// Module 7706 (ConjureGuildExperiment)
-import ConjureUserExperiment from "ConjureUserExperiment" /* 7707 */;
-import GuildStore from "GuildStore" /* 5089 */;
+// Module 5573 (ConjureGuildExperiment)
+import ConjureUserExperiment from "ConjureUserExperiment" /* 5574 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;
 
@@ -53,7 +53,7 @@ function isConjureGuildEnabledWithoutExposure(id, ConjureServerApplicationIds) {
   }
   return enabled;
 }
-function hasConjureGuildWithoutExposure(ConjureProjectReconnectManager) {
+function hasConjureGuildWithoutExposure(PresenceStore) {
   const values = Object.values(GuildStore.getGuilds());
   for (const item10012 of values) {
     if (isConjureGuildEnabledWithoutExposure(item10012.id, arg0)) {

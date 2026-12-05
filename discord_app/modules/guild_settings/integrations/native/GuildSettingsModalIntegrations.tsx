@@ -1,29 +1,29 @@
-// === Module 20634: GuildSettingsModalIntegrations ===
+// === Module 20396: GuildSettingsModalIntegrations ===
 
-// Module 20634 (GuildSettingsModalIntegrations)
+// Module 20396 (GuildSettingsModalIntegrations)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16195 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19819 */;
+import ApplicationSubscriptionsActionCreatorsAll from "ApplicationSubscriptionsActionCreators" /* 16266 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19587 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20635 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9203 */;
+import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20397 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9175 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let useGuildIndexState = fn(9924).useGuildIndexState;
-const FetchState = fn(20635).FetchState;
+let useGuildIndexState = fn(9895).useGuildIndexState;
+const FetchState = fn(20397).FetchState;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, GuildSettingsSections: closure_12, Permissions: map1, PlatformTypes } = Constants);
-let closure_14 = fn(20636).INTEGRATIONS_SEARCH_MIN_APPS;
+let closure_14 = fn(20398).INTEGRATIONS_SEARCH_MIN_APPS;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
 let items = [, ];
 ({ TWITCH: arr[0], YOUTUBE: arr[1] } = PlatformTypes);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { screenContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, screenContent: null, platformIcon: null, emptyStateText: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.screenContent = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_12 };

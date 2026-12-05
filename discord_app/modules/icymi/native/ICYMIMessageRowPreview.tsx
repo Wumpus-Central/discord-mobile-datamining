@@ -1,12 +1,12 @@
-// === Module 18983: ICYMIMessageRowPreview ===
+// === Module 18751: ICYMIMessageRowPreview ===
 
-// Module 18983 (ICYMIMessageRowPreview)
+// Module 18751 (ICYMIMessageRowPreview)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5043 */;
-import createStyles from "createStyles" /* 5218 */;
-import RowGeneratorDefault from "RowGenerator" /* 8374 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8650 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9063 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import createStyles from "createStyles" /* 5186 */;
+import RowGeneratorDefault from "RowGenerator" /* 8345 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8621 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9035 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
   if (str === undefined) {
     str = "none";
   }
-  const tmp = messageOptions(6022)();
+  const tmp = messageOptions(5995)();
   let obj = createStyles;
   dependencyMap = obj.createNativeStyleProperties({ seeMoreLabelColor: messageOptions(575).colors.TEXT_DEFAULT })(tmp);
   const RenderEmbeds = UserSettings.RenderEmbeds;
@@ -33,7 +33,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     obj.setOptions({ renderEmbeds: setting, inlineEmbedMedia: setting1, inlineAttachmentMedia: setting2, renderReactions: false, animateEmoji: false, gifAutoPlay: false, renderReplies: false, renderCodedLinks: false, renderGiftCode: false, renderActivityInviteEmbed: false, renderThreadEmbeds: false, renderForumPostActions: false, ignoreMentioned: true, enableSwipeActions: false, renderExecutedCommands: false, useAlternateEmbedColors: true });
     return obj;
   }, items);
-  return setting2(messageOptions(9980), {
+  return setting2(messageOptions(9977), {
     pointerEvents: str,
     horizontalOffset: 0,
     modifyRow(arg0) {
@@ -161,11 +161,11 @@ export const MessageRowPreview = noop.memo(function MessageRowPreview(message) {
     obj.pointerEvents = merged.pointerEvents;
     return obj;
   }, items);
-  const tmp3 = merged(6599)(message);
+  const tmp3 = merged(6572)(message);
   let obj = {};
   const merged1 = Object.assign(memo);
   const obj2 = {};
-  const merged2 = Object.assign(message(8376).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8347).DEFAULT_OPTIONS);
   obj2.ignoreMentioned = true;
   obj2.renderReplies = false;
   obj2.renderThreadEmbeds = false;

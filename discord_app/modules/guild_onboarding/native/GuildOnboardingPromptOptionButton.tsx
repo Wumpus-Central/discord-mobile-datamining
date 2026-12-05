@@ -1,16 +1,16 @@
-// === Module 7598: GuildOnboardingPromptOptionButton ===
+// === Module 7571: GuildOnboardingPromptOptionButton ===
 
-// Module 7598 (GuildOnboardingPromptOptionButton)
+// Module 7571 (GuildOnboardingPromptOptionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5227 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7599 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7572 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
 
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;
@@ -23,7 +23,7 @@ const jsxProd = fn(21);
 let obj = { duration: 200, easing: null };
 let Easing = fn(1658).Easing;
 obj.easing = Easing.out(fn(1658).Easing.ease);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj3 = { container: { borderRadius: nativeDefault.radii.md, borderWidth: 2, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: 8 }, optionButton: { paddingVertical: 12, paddingHorizontal: 16, display: "flex", flexDirection: "row", alignItems: "center" }, optionTextEmoji: { fontSize: 24, lineHeight: 24, marginRight: 12, paddingTop: 5 }, optionImageEmoji: { height: 24, width: 24, marginRight: 12 }, optionText: { flexShrink: 1 }, checkIcon: null, newBadgeWrapper: null, newBadge: null, roleCount: null };
 let size = { position: "absolute", top: -6, right: -6, width: 20, height: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center" };
 obj3.checkIcon = size;
@@ -478,9 +478,9 @@ export default function PromptOptionButton(option) {
       str = "";
     }
     obj8.name = str;
-    obj7.children = ref(tmp14(7602), obj8);
+    obj7.children = ref(tmp14(7575), obj8);
     tmp71Result = tmp71(c5, obj7);
-    const tmp14Result = tmp14(7602);
+    const tmp14Result = tmp14(7575);
   }
   const items19 = [tmp71Result, ];
   const obj10 = { style: tmp.optionText, children: null };
@@ -488,7 +488,7 @@ export default function PromptOptionButton(option) {
   let tmp77Result = null != option.description && option.description.length > 0;
   if (tmp77Result) {
     const obj12 = { variant: "body-xs/medium", color: "text-default", children: option.description };
-    tmp77Result = tmp77(tmp2(5736).Text, obj12);
+    tmp77Result = tmp77(tmp2(5707).Text, obj12);
   }
   items20[1] = tmp77Result;
   obj10.children = items20;
@@ -504,7 +504,7 @@ export default function PromptOptionButton(option) {
     let intl = tmp2(1113).intl;
     const obj15 = { memberCount: num };
     obj14.children = intl.format(tmp2(1113).t.EgKsZA, obj15);
-    obj13.children = tmp77(tmp2(5736).Text, obj14);
+    obj13.children = tmp77(tmp2(5707).Text, obj14);
     tmp77Result2 = tmp77(tmp14(1658).View, obj13);
   }
   items21[1] = tmp77Result2;

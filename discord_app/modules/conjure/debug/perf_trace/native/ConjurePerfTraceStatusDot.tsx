@@ -1,14 +1,14 @@
-// === Module 19525: ConjurePerfTraceStatusDot ===
+// === Module 19293: ConjurePerfTraceStatusDot ===
 
-// Module 19525 (ConjurePerfTraceStatusDot)
+// Module 19293 (ConjurePerfTraceStatusDot)
 import nativeDefault from "native" /* 575 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19517 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19285 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 const obj2 = { dot: { width: 8, height: 8, borderRadius: 4 }, running: { backgroundColor: nativeDefault.colors.STATUS_WARNING }, ok: null, error: null };
 const obj3 = { backgroundColor: nativeDefault.colors.STATUS_WARNING };
 obj2.ok = { backgroundColor: nativeDefault.colors.STATUS_POSITIVE };

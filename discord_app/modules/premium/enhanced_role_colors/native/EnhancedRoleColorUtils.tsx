@@ -1,9 +1,9 @@
-// === Module 8432: enhanced_role_colors/EnhancedRoleColorUtils ===
+// === Module 8403: enhanced_role_colors/EnhancedRoleColorUtils ===
 
-// Module 8432 (enhanced_role_colors/EnhancedRoleColorUtils)
+// Module 8403 (enhanced_role_colors/EnhancedRoleColorUtils)
 import _modDef671 from "module_671" /* 671 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6703 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6676 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;

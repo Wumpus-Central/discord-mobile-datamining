@@ -1,26 +1,26 @@
-// === Module 18834: useVoicePanelVideoToggle ===
+// === Module 18601: useVoicePanelVideoToggle ===
 
-// Module 18834 (useVoicePanelVideoToggle)
+// Module 18601 (useVoicePanelVideoToggle)
 import util from "util" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5658 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5821 */;
-import CallsUtils from "CallsUtils" /* 9256 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9921 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14516 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18835 */;
+import useAlertStore from "useAlertStore" /* 5629 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5792 */;
+import CallsUtils from "CallsUtils" /* 9228 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9892 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14580 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18602 */;
 import noop from "module_19" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9898 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9869 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 
 const require = globalThis.__r;
 const VoicePanelVideoGuardErrorAlertDefault = VoicePanelVideoGuardErrorAlert;
 const VoicePanelNoVideoPermissionsAlertDefault = VoicePanelNoVideoPermissionsAlert;
 
 require = fn;
-const Features = fn(5430).Features;
+const Features = fn(5398).Features;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/useVoicePanelVideoToggle.tsx");

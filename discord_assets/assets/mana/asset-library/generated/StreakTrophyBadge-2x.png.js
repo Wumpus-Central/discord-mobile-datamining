@@ -1,6 +1,6 @@
-// === Module 10510: ? ===
+// === Module 10560: ? ===
 
-// Module 10510
+// Module 10560
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StreakTrophyBadge-2x.png.js");

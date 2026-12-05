@@ -1,16 +1,16 @@
-// === Module 14284: VoicePanelRiveMicButton ===
+// === Module 14348: VoicePanelRiveMicButton ===
 
-// Module 14284 (VoicePanelRiveMicButton)
-import MicrophoneRive from "MicrophoneRive" /* 5367 */;
-import IconSize from "IconSize" /* 6958 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9277 */;
-import MicrophoneIcon2 from "MicrophoneIcon" /* 12455 */;
+// Module 14348 (VoicePanelRiveMicButton)
+import MicrophoneRive from "MicrophoneRive" /* 5335 */;
+import IconSize from "IconSize" /* 6931 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9249 */;
+import MicrophoneIcon2 from "MicrophoneIcon" /* 12507 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_4 = createStyles.createStyles((arg0) => {
   const obj = { container: null };
   const size = { width: IconSize.ICON_SIZE[arg0], height: IconSize.ICON_SIZE[arg0], pointerEvents: "none" };

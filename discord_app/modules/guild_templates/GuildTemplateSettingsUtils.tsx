@@ -1,12 +1,12 @@
-// === Module 20787: GuildTemplateSettingsUtils ===
+// === Module 20549: GuildTemplateSettingsUtils ===
 
-// Module 20787 (GuildTemplateSettingsUtils)
+// Module 20549 (GuildTemplateSettingsUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6038 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
 
 const require = globalThis.__r;
 
@@ -41,11 +41,11 @@ export function useGuildTemplate(guildId) {
     closure_0 = async function _fetchGuildTemplate(arg0) {
       closure_129_0 = closure_0;
       tmp3(null);
-      await closure_2_1(8002).loadTemplatesForGuild(closure_0);
+      await closure_2_1(7971).loadTemplatesForGuild(closure_0);
       if (1 === tmp7) {
         c4 = 0;
         closure_129_1 = closure_3;
-        const aPIError = new guildId(5889).APIError(closure_129_1);
+        const aPIError = new guildId(5860).APIError(closure_129_1);
         tmp3(aPIError);
         closure_1(closure_129_0);
         c6 = 3;

@@ -1,9 +1,9 @@
-// === Module 14021: useOutboundPromotionRedemptionEndDate ===
+// === Module 14084: useOutboundPromotionRedemptionEndDate ===
 
-// Module 14021 (useOutboundPromotionRedemptionEndDate)
-import DateUtils from "DateUtils" /* 5040 */;
+// Module 14084 (useOutboundPromotionRedemptionEndDate)
+import DateUtils from "DateUtils" /* 5008 */;
 import noop from "module_19" /* 19 */;
-import hooks from "module_2173" /* 2173 */;
+import hooks from "module_2174" /* 2174 */;
 
 require = fn;
 let closure_4 = hooks.duration(30, "days");

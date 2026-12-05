@@ -1,46 +1,53 @@
-// === Module 13194: GameMentionSearchBar ===
+// === Module 13253: GameMentionSearchBar ===
 
-// Module 13194 (GameMentionSearchBar)
+// Module 13253 (GameMentionSearchBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import GameControllerIcon from "GameControllerIcon" /* 7890 */;
-import Form from "Form" /* 8213 */;
-import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13180 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import GameControllerIcon from "GameControllerIcon" /* 7859 */;
+import Form from "Form" /* 8182 */;
+import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13239 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { container: { backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND }, headerRow: null, icon: null, description: null, divider: null };
-let obj3 = { backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND };
-obj.headerRow = { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: fn(13180).GAME_MENTION_SEARCH_BAR_HEADER_PADDING_VERTICAL };
+const obj3 = { backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND };
+obj.headerRow = { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: fn(13239).GAME_MENTION_SEARCH_BAR_HEADER_PADDING_VERTICAL };
 obj.icon = { marginRight: 12 };
-const obj4 = { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: fn(13180).GAME_MENTION_SEARCH_BAR_HEADER_PADDING_VERTICAL };
-obj.description = { paddingHorizontal: 16, paddingBottom: fn(13180).GAME_MENTION_SEARCH_BAR_DESCRIPTION_PADDING_BOTTOM };
-const obj5 = { paddingHorizontal: 16, paddingBottom: fn(13180).GAME_MENTION_SEARCH_BAR_DESCRIPTION_PADDING_BOTTOM };
+const obj4 = { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: fn(13239).GAME_MENTION_SEARCH_BAR_HEADER_PADDING_VERTICAL };
+obj.description = { paddingHorizontal: 16, paddingBottom: fn(13239).GAME_MENTION_SEARCH_BAR_DESCRIPTION_PADDING_BOTTOM };
+let obj5 = { paddingHorizontal: 16, paddingBottom: fn(13239).GAME_MENTION_SEARCH_BAR_DESCRIPTION_PADDING_BOTTOM };
 obj.divider = { marginLeft: 0, backgroundColor: nativeDefault.colors.MOBILE_COMMAND_BAR_DIVIDER };
 let closure_5 = createStyles.createStyles(obj);
 let obj6 = { marginLeft: 0, backgroundColor: nativeDefault.colors.MOBILE_COMMAND_BAR_DIVIDER };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_mentions/native/GameMentionSearchBar.tsx");
 
-export default noop.memo(function GameMentionSearchBar() {
+export default noop.memo(function GameMentionSearchBar(error) {
+  error = error.error;
   const tmp = closure_5();
   const obj = { style: tmp.container, children: null };
-  const obj2 = { accessible: true, accessibilityRole: "header", children: null };
-  const obj3 = { style: tmp.headerRow, children: null };
+  const obj2 = { style: tmp.headerRow, children: null };
   items = [React3(GameControllerIcon.GameControllerIcon, { size: "sm", style: tmp.icon }), React3(Text_Text.Text, { variant: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_TITLE_VARIANT, color: "mobile-text-heading-primary", children: "@game" })];
-  obj3.children = items;
-  const items1 = [React4(View, obj3), ];
-  const obj6 = { style: tmp.description, variant: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_DESCRIPTION_VARIANT, color: "text-muted", children: null };
+  obj2.children = items;
+  const items1 = [React4(View, obj2), ];
+  const obj5 = { style: tmp.description, variant: useGameMentionSearchBarHeight.GAME_MENTION_SEARCH_BAR_DESCRIPTION_VARIANT, color: null, children: null };
+  let str = "text-muted";
+  if (error) {
+    str = "text-feedback-critical";
+  }
+  obj5.color = str;
   const intl = util.intl;
-  obj6.children = intl.string(util.t["1kR88y"]);
-  items1[1] = React3(Text_Text.Text, obj6);
-  obj2.children = items1;
-  const items2 = [React4(View, obj2), React3(Form.FormDivider, { style: tmp.divider })];
+  const t = util.t;
+  const obj6 = { accessible: true, accessibilityRole: "header", children: null };
+  obj5.children = intl.string(error ? t.Amioqg : t["1kR88y"]);
+  items1[1] = React3(Text_Text.Text, obj5);
+  obj6.children = items1;
+  const items2 = [React4(View, obj6), React3(Form.FormDivider, { style: tmp.divider })];
   obj.children = items2;
   return React4(View, obj);
 });

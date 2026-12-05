@@ -1,6 +1,6 @@
-// === Module 15294: useToggleButtonProps ===
+// === Module 15363: useToggleButtonProps ===
 
-// Module 15294 (useToggleButtonProps)
+// Module 15363 (useToggleButtonProps)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Button/native/useToggleButtonProps.native.tsx");

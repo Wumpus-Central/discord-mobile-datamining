@@ -1,9 +1,9 @@
-// === Module 20746: GuildRoleConnectionsConfigurationStore ===
+// === Module 20508: GuildRoleConnectionsConfigurationStore ===
 
-// Module 20746 (GuildRoleConnectionsConfigurationStore)
+// Module 20508 (GuildRoleConnectionsConfigurationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 const map = new Map();
 const Store = initializeDefault.Store;

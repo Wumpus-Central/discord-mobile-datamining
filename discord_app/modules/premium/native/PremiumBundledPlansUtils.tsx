@@ -1,7 +1,7 @@
-// === Module 10081: PremiumBundledPlansUtils ===
+// === Module 10071: PremiumBundledPlansUtils ===
 
-// Module 10081 (PremiumBundledPlansUtils)
-import ProductIds from "ProductIds" /* 8573 */;
+// Module 10071 (PremiumBundledPlansUtils)
+import ProductIds from "ProductIds" /* 8544 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -233,11 +233,11 @@ export function excludeNitroOnlyPlansForActiveTrial(premiumTier) {
 }
 export { getSubscriptionItemsForProduct };
 export function getModifySubscriptionItemsForProduct(productId, subscription) {
-  if (productId in found(8573).AppStorePremiumProductIdsToPremiumBundledItems) {
-    const tmp8 = tmp(8573).AppStorePremiumProductIdsToPremiumBundledItems[productId];
+  if (productId in found(8544).AppStorePremiumProductIdsToPremiumBundledItems) {
+    const tmp8 = tmp(8544).AppStorePremiumProductIdsToPremiumBundledItems[productId];
     if (null != tmp8.premiumTier) {
       if (tmpResult.isBoostOnlySubscription(subscription)) {
-        const itemsWithUpsertedPremiumPlanId = tmp(2178).getItemsWithUpsertedPremiumPlanId(subscription, tmp8.basePlanId);
+        const itemsWithUpsertedPremiumPlanId = tmp(2179).getItemsWithUpsertedPremiumPlanId(subscription, tmp8.basePlanId);
         const reversed = itemsWithUpsertedPremiumPlanId.reverse();
         const additionalPlans = tmp8.additionalPlans;
         found = additionalPlans.find((planId) => set.has(planId.planId));
@@ -256,7 +256,7 @@ export function getModifySubscriptionItemsForProduct(productId, subscription) {
         }
         return mapped;
       }
-      tmpResult = tmp(2178);
+      tmpResult = tmp(2179);
     }
     return getSubscriptionItemsForProduct(productId);
   } else {

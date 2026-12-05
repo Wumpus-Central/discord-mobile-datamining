@@ -1,14 +1,14 @@
-// === Module 6926: assetHelpers ===
+// === Module 6899: assetHelpers ===
 
-// Module 6926 (assetHelpers)
+// Module 6899 (assetHelpers)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = _mod17.PixelRatio;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/assetHelpers.native.tsx");
 
-export function getAssetSource(arg0) {
-  return arg0[Math.min(Math, Math.ceil(Math, PixelRatio.get(PixelRatio)), 3)];
+export function getAssetSource(sources) {
+  return sources[Math.min(Math, Math.ceil(Math, PixelRatio.get(PixelRatio)), 3)];
 }
 export function getAssetSizeStyle(size) {
   ({ width, height, scale } = size);

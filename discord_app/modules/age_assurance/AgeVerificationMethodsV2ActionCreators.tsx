@@ -1,8 +1,8 @@
-// === Module 8042: AgeVerificationMethodsV2ActionCreators ===
+// === Module 8011: AgeVerificationMethodsV2ActionCreators ===
 
-// Module 8042 (AgeVerificationMethodsV2ActionCreators)
+// Module 8011 (AgeVerificationMethodsV2ActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8010 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7979 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -81,7 +81,7 @@ let closure_9 = async function _getAgeVerificationMethodsV() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

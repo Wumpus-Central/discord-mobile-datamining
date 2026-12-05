@@ -1,9 +1,9 @@
-// === Module 11443: BellZIcon ===
+// === Module 11493: BellZIcon ===
 
-// Module 11443 (BellZIcon)
+// Module 11493 (BellZIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5929 */;
-import _mod11444 from "module_11444" /* 11444 */;
+import BaseIconImage from "BaseIconImage" /* 5902 */;
+import _mod11494 from "module_11494" /* 11494 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BellZIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11444, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11494, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,16 +1,16 @@
-// === Module 13860: TieredTenureBadgeActionSheet ===
+// === Module 13923: TieredTenureBadgeActionSheet ===
 
-// Module 13860 (TieredTenureBadgeActionSheet)
+// Module 13923 (TieredTenureBadgeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5787 */;
-import FastImageDefault from "FastImage" /* 5930 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7823 */;
-import openUserSettings from "openUserSettings" /* 8234 */;
-import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 13800 */;
-import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 13861 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5758 */;
+import FastImageDefault from "FastImage" /* 5903 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7792 */;
+import openUserSettings from "openUserSettings" /* 8203 */;
+import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 13863 */;
+import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 13924 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -74,7 +74,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const TIERED_TENURE_BADGE_ACTION_SHEET = "TIERED_TENURE_BADGE_ACTION_SHEET";
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { headerContainer: { paddingHorizontal: 24, alignItems: "center" }, title: { marginTop: 8, paddingHorizontal: 12, textAlign: "center" }, subtitle: { marginTop: 8, textAlign: "center" }, container: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center", paddingHorizontal: 24, marginTop: 16 }, rowContainer: { flexDirection: "row", width: "100%", height: 160, gap: 8, justifyContent: "center", alignItems: "center", marginTop: 24 }, rowContainerWithUsersBadge: { height: 186 }, badgeContainer: { minWidth: 110, height: "100%", paddingTop: 16, alignItems: "center", paddingHorizontal: 8 }, usersBadgeContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, borderWidth: 1.2, borderColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, borderRadius: nativeDefault.radii.sm }, badgeName: { marginTop: 8 }, badgeRequirement: { marginTop: 4 }, badgePremiumSince: { width: 90, marginTop: 4, textAlign: "center" }, footer: { marginHorizontal: 24 } };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 6059: getParticipantUserKey ===
+// === Module 6032: getParticipantUserKey ===
 
-// Module 6059 (getParticipantUserKey)
+// Module 6032 (getParticipantUserKey)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/getParticipantUserKey.tsx");

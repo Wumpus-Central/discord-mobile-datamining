@@ -1,14 +1,14 @@
-// === Module 17638: OrbWalletEntryRow ===
+// === Module 17716: OrbWalletEntryRow ===
 
-// Module 17638 (OrbWalletEntryRow)
+// Module 17716 (OrbWalletEntryRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2444 from "module_2444" /* 2444 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import Card from "Card" /* 6828 */;
-import Badge from "Badge" /* 6842 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7688 */;
-import OrbsIcon from "OrbsIcon" /* 8720 */;
+import _modDef2414 from "module_2414" /* 2414 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import Card from "Card" /* 6801 */;
+import Badge from "Badge" /* 6815 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7661 */;
+import OrbsIcon from "OrbsIcon" /* 8691 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function OrbWalletEntryBadge(notificationType) {
     const obj = { type: null, variant: "primary" };
     const obj2 = { text: null };
     const intl = util.intl;
-    obj2.text = intl.string(_modDef2444.WmfVjs);
+    obj2.text = intl.string(_modDef2414.WmfVjs);
     obj.type = obj2;
     return hasOwnProperty(Badge.Badge, obj);
   } else {
@@ -28,10 +28,10 @@ function OrbWalletEntryBadge(notificationType) {
   }
 }
 const View = fn(17).View;
-const constants = fn(15471).ClientUnreadNotificationType;
+const constants = fn(15540).ClientUnreadNotificationType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { row: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_24 }, balance: null, balanceText: null, trailing: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_24 };
 obj2.balance = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

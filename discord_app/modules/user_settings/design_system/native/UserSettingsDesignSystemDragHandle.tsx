@@ -1,15 +1,15 @@
-// === Module 17778: UserSettingsDesignSystemDragHandle ===
+// === Module 17861: UserSettingsDesignSystemDragHandle ===
 
-// Module 17778 (UserSettingsDesignSystemDragHandle)
+// Module 17861 (UserSettingsDesignSystemDragHandle)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5735 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import LinearGradientDefault from "LinearGradient" /* 5763 */;
-import TableRow from "TableRow" /* 6826 */;
-import Card from "Card" /* 6828 */;
-import DragHandle from "DragHandle" /* 6830 */;
-import TableRowGroup from "TableRowGroup" /* 6917 */;
-import SettingsIcon from "SettingsIcon" /* 10588 */;
+import Stack_Stack from "Stack/Stack" /* 5706 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import TableRow from "TableRow" /* 6799 */;
+import Card from "Card" /* 6801 */;
+import DragHandle from "DragHandle" /* 6803 */;
+import TableRowGroup from "TableRowGroup" /* 6890 */;
+import SettingsIcon from "SettingsIcon" /* 10638 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -86,7 +86,7 @@ const NOOP = fn(1071).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 const colors = ["purple", "orange"];
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, handles: null, handleWithLabel: null, heading: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.handles = { flexDirection: "row", alignItems: "center", gap: 24, padding: 16, borderRadius: nativeDefault.radii.md };

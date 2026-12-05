@@ -1,24 +1,24 @@
-// === Module 16143: ConjureVoiceSessionCoordinator ===
+// === Module 16214: ConjureVoiceSessionCoordinator ===
 
-// Module 16143 (ConjureVoiceSessionCoordinator)
+// Module 16214 (ConjureVoiceSessionCoordinator)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5421 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5580 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5583 */;
-import RPCErrorDefault from "RPCError" /* 7761 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16145 */;
-import FramesStore from "FramesStore" /* 5413 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5551 */;
+import RPCErrorDefault from "RPCError" /* 7732 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16216 */;
+import FramesStore from "FramesStore" /* 5381 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 
 let obj2 = fn;
 const RPCErrors = fn(1071).RPCErrors;
-const constants = fn(5582).SpatialAudioOverrideSource;
-const Constants = fn(5430);
+const constants = fn(5550).SpatialAudioOverrideSource;
+const Constants = fn(5398);
 ({ Features: closure_11, MediaEngineContextTypes: closure_12 } = Constants);
 let closure_13 = { x: 0, y: 0, z: -1 };
 let closure_14 = { isSpatial: true, distanceAttenuation: { enabled: true }, airAbsorption: { enabled: true } };
@@ -138,15 +138,15 @@ prototype["start"] = function start(id) {
               const tmp15 = new RPCErrorDefault(obj, "This app can only start a voice session in a voice channel in the server it is installed in");
               throw tmp15;
             }
-            tmp41Result2 = tmp41(16144);
+            tmp41Result2 = tmp41(16215);
           }
-          tmp41Result = tmp41(16144);
+          tmp41Result = tmp41(16215);
         } else {
           obj2 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
           const tmp8 = new RPCErrorDefault(obj2, "Only an app running in your voice channel can start a voice session");
           throw tmp8;
         }
-        obj13 = handleFrameLifecycleChange(16144);
+        obj13 = handleFrameLifecycleChange(16215);
       }
       const sessions = self.sessions;
       value = sessions.get(frameId);
@@ -217,16 +217,16 @@ prototype["enableSpatial"] = function enableSpatial(socket, session_id) {
 prototype["setAcoustics"] = function setAcoustics(socket, session_id, acoustics) {
   const self = this;
   if (this.getSpatialCapabilities().available) {
-    obj2 = obj2(16146);
+    obj2 = obj2(16217);
     const roomError = obj2.getRoomError(acoustics);
     if (null != roomError) {
       const obj3 = { errorCode: RPCErrors.INVALID_PAYLOAD };
       const tmp22 = new RPCErrorDefault(obj3, roomError);
       throw tmp22;
     } else {
-      validateSessionResult.acoustics = tmp11(16146).toSpatialAudioOverrides(acoustics);
+      validateSessionResult.acoustics = tmp11(16217).toSpatialAudioOverrides(acoustics);
       const result = self.syncSpatialAudioOverrides();
-      const tmp11Result = tmp11(16146);
+      const tmp11Result = tmp11(16217);
     }
     tmp11 = obj2;
   } else {
@@ -353,7 +353,7 @@ prototype["update"] = function update(id, id, arg2, arr) {
             if (!set.has(user_id)) {
               set.add(user_id);
               obj2 = { userId: user_id, position: null };
-              obj2.position = obj2(16147).toListenerRelativePosition(closure_0, user_id.position);
+              obj2.position = obj2(16218).toListenerRelativePosition(closure_0, user_id.position);
               return obj2;
             }
           }

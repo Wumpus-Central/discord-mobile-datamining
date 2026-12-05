@@ -1,6 +1,6 @@
-// === Module 7640: ApplicationAccountLinkingConstants ===
+// === Module 7613: ApplicationAccountLinkingConstants ===
 
-// Module 7640 (ApplicationAccountLinkingConstants)
+// Module 7613 (ApplicationAccountLinkingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_account_linking/ApplicationAccountLinkingConstants.tsx");

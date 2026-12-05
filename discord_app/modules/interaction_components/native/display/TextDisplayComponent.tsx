@@ -1,17 +1,17 @@
-// === Module 12238: TextDisplayComponent ===
+// === Module 12290: TextDisplayComponent ===
 
-// Module 12238 (TextDisplayComponent)
-import MarkupUtilsDefault from "MarkupUtils" /* 6693 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8546 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 11809 */;
+// Module 12290 (TextDisplayComponent)
+import MarkupUtilsDefault from "MarkupUtils" /* 6666 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8517 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 11862 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 
 require = fn;
-let closure_8 = fn(8635).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
+let closure_8 = fn(8606).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/native/display/TextDisplayComponent.tsx");

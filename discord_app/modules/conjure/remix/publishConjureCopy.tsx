@@ -1,12 +1,12 @@
-// === Module 10678: publishConjureCopy ===
+// === Module 10728: publishConjureCopy ===
 
-// Module 10678 (publishConjureCopy)
+// Module 10728 (publishConjureCopy)
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
-import transitionToGuild from "transitionToGuild" /* 8963 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10679 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import transitionToGuild from "transitionToGuild" /* 8935 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10729 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 
 require = fn;
 function needsInstallConsent(arg0) {
@@ -61,7 +61,7 @@ let closure_8 = async function _allowConjureRemixPermissions(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -156,7 +156,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,6 +1,6 @@
-// === Module 6150: interactions/InteractionTypes ===
+// === Module 6123: interactions/InteractionTypes ===
 
-// Module 6150 (interactions/InteractionTypes)
+// Module 6123 (interactions/InteractionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interactions/InteractionTypes.tsx");

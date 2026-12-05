@@ -1,17 +1,17 @@
-// === Module 14148: BaseEmbeddedAppWebView ===
+// === Module 14212: BaseEmbeddedAppWebView ===
 
-// Module 14148 (BaseEmbeddedAppWebView)
+// Module 14212 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5643 */;
-import WebView from "WebView" /* 8021 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14149 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
+import WebView from "WebView" /* 7990 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14213 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5419 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5387 */;
 
 require = fn;
 function getSafeArea(arg0, arg1) {
@@ -299,7 +299,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -466,7 +466,7 @@ function BaseEmbeddedAppWebViewContent(shellBridgeSecret) {
 }
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_10 = createStyles.createStyles({ webView: { backgroundColor: "transparent" } });
 let closure_11 = new LoggerDefault("BaseEmbeddedAppWebView");
 const size = fn(2);

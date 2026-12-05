@@ -1,21 +1,21 @@
-// === Module 11081: executeCommand ===
+// === Module 11131: executeCommand ===
 
-// Module 11081 (executeCommand)
-import MessageQueue from "MessageQueue" /* 6537 */;
-import UploadUtils from "UploadUtils" /* 6543 */;
-import FileUtils from "FileUtils" /* 6548 */;
-import UploadLimits from "UploadLimits" /* 6577 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7827 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8276 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8640 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11087 */;
+// Module 11131 (executeCommand)
+import MessageQueue from "MessageQueue" /* 6510 */;
+import UploadUtils from "UploadUtils" /* 6516 */;
+import FileUtils from "FileUtils" /* 6521 */;
+import UploadLimits from "UploadLimits" /* 6550 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7796 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8611 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11137 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmojiStore from "EmojiStore" /* 6090 */;
-import LocaleStore from "LocaleStore" /* 2193 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8249 */;
+import EmojiStore from "EmojiStore" /* 6063 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8268 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8237 */;
 
 const MessageQueueDefault = MessageQueue;
 
@@ -36,7 +36,7 @@ let closure_16 = async function _executeCommand(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -658,7 +658,7 @@ let closure_17 = async function _retryCommandMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -723,8 +723,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce: null, attachments: null, maxSizeCallback: null, analytics_location: null, sectionName: null, source: null };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(10664).createNonce();
-      let obj2 = onMessageSuccess(10664);
+      nonce = onMessageSuccess(10714).createNonce();
+      let obj2 = onMessageSuccess(10714);
     }
     message.nonce = nonce;
     message.attachments = attachments;
@@ -734,7 +734,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message.source = tmp4;
     const obj5 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: null };
     ({ messageId: obj4.messageId, onCreate: obj4.onCreate, onSuccess: obj4.onSuccess, onFailure: obj4.onFailure } = interactionLifecycleOptions);
-    const obj7 = { interactionType: onMessageSuccess(6149).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
+    const obj7 = { interactionType: onMessageSuccess(6122).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
     obj5.data = obj7;
     InteractionActionCreatorsAll.addQueued(message.nonce, obj5);
     if (null != attachments) {
@@ -785,8 +785,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     }
     closure_129_0 = message;
     closure_129_1 = onMessageSuccess;
-    const obj10 = { type: onMessageSuccess(6537).MessageDataType.COMMAND, message };
-    message(6537).enqueue(obj10, (ok) => {
+    const obj10 = { type: onMessageSuccess(6510).MessageDataType.COMMAND, message };
+    message(6510).enqueue(obj10, (ok) => {
       ({ nonce, applicationId, channelId, guildId } = closure_0);
       if (guildId == null) {
         guildId = null;
@@ -801,7 +801,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       }
       const obj = onMessageSuccess(dependencyMap[27]);
     });
-    const obj6 = message(6537);
+    const obj6 = message(6510);
   }
 }
 function displayInteractionLifecycleInChat() {
@@ -832,7 +832,7 @@ let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1015,7 +1015,7 @@ let closure_23 = async function _getMaxAndTotalFileSize(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -1100,7 +1100,7 @@ let closure_24 = async function _stageAttachments(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1131,10 +1131,10 @@ let closure_24 = async function _stageAttachments(arg0) {
             }
             const intl = closure_0(1113).intl;
             const obj2 = { maxSize: null };
-            const obj = closure_2(8640);
-            obj2.maxSize = closure_0(6548).sizeString(dependencyMap);
+            const obj = closure_2(8611);
+            obj2.maxSize = closure_0(6521).sizeString(dependencyMap);
             obj.setFailed(closure_1_1, constants.ENTITY_TOO_LARGE, intl.formatToPlainString(closure_0(1113).t.fxEKdS, obj2));
-            const obj3 = closure_0(6548);
+            const obj3 = closure_0(6521);
           };
           const obj11 = UploadLimits;
           effectiveUploadLimit = obj11.getEffectiveUploadLimit(FileUtils.maxFileSize(closure_2));
@@ -1228,7 +1228,7 @@ let closure_24 = async function _stageAttachments(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes: closure_11, AnalyticEvents: closure_12, MessageTypes: map1, NON_USER_BOT_DISCRIMINATOR: closure_14 } = Constants);
-let closure_15 = fn(5223).DEFAULT_MOBILE_PRE_COMPRESSION_MAX_ATTACHMENT_SIZE;
+let closure_15 = fn(5191).DEFAULT_MOBILE_PRE_COMPRESSION_MAX_ATTACHMENT_SIZE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/executeCommand.tsx");
 

@@ -1,21 +1,21 @@
-// === Module 13293: GuildPowerupsModal ===
+// === Module 13352: GuildPowerupsModal ===
 
-// Module 13293 (GuildPowerupsModal)
+// Module 13352 (GuildPowerupsModal)
 import nativeDefault from "native" /* 575 */;
-import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 13326 */;
-import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13360 */;
-import GuildPowerupsLevelsSectionDefault from "GuildPowerupsLevelsSection" /* 13377 */;
-import GuildPowerupsPerksSectionDefault from "GuildPowerupsPerksSection" /* 13383 */;
+import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 13385 */;
+import openGuildPowerupsMultiPerkBottomSheetDefault from "openGuildPowerupsMultiPerkBottomSheet" /* 13419 */;
+import GuildPowerupsLevelsSectionDefault from "GuildPowerupsLevelsSection" /* 13436 */;
+import GuildPowerupsPerksSectionDefault from "GuildPowerupsPerksSection" /* 13442 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const GuildPowerupsConstants = fn(8485);
+const GuildPowerupsConstants = fn(8456);
 ({ BoostInfoType: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, headerLeftContainer: null, headerRightContainer: null, boostInfoContainer: null, boostInfoSeparator: null, scrollView: null, boostButtonContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.headerLeftContainer = { paddingLeft: nativeDefault.space.PX_16 };
@@ -37,7 +37,7 @@ export default function GuildPowerupsModal(guildId) {
   guildId = guildId.guildId;
   const analyticsLocation = guildId.analyticsLocation;
   const autoOpenPerkId = guildId.autoOpenPerkId;
-  const autoOpenRequestId = guildId.autoOpenRequestId;
+  const modalKey = guildId.modalKey;
   let buildGuildPowerupsSections;
   let ref;
   const gameServerEnabled = guildId(autoOpenPerkId[6]).useGameServerEnabled(guildId, "GuildPowerupsModal");
@@ -57,50 +57,57 @@ export default function GuildPowerupsModal(guildId) {
   }
   const tmp10 = analyticsLocation(autoOpenPerkId[11]);
   buildGuildPowerupsSections = guildId(autoOpenPerkId[12]).useBuildGuildPowerupsSections(guildId, gameServerEnabled);
-  ref = autoOpenRequestId.useRef(undefined);
-  const items2 = [autoOpenPerkId, autoOpenRequestId, guildId, buildGuildPowerupsSections, analyticsLocation];
-  const effect = autoOpenRequestId.useEffect(() => {
+  ref = modalKey.useRef(false);
+  const items2 = [autoOpenPerkId, guildId, modalKey, buildGuildPowerupsSections, analyticsLocation];
+  const effect = modalKey.useEffect(() => {
     if (null != autoOpenPerkId) {
-      if (null != autoOpenRequestId) {
-        if (ref.current !== tmp34) {
-          const iter = buildGuildPowerupsSections[Symbol.iterator]();
-          while (iter !== undefined) {
-            let listings = iter.next().listings;
-            for (const item10011 of listings) {
-              if ("singlePerk" === item10011.type) {
-                if (item10011.powerup.skuId === autoOpenPerkId) {
-                  ref.current = autoOpenRequestId;
-                  let obj2 = { guildId, powerup: item10011.powerup, sourceAnalyticsLocation: analyticsLocation };
-                  let tmp30 = openGuildPowerupsBottomSheetDefault(obj2);
-                  obj.return();
-                  iter.return();
-                }
-              }
-              if ("multiPerk" === item10011.type) {
-                if (item10011.group !== autoOpenPerkId) {
-                  let powerups = item10011.powerups;
-                }
-                ref.current = autoOpenRequestId;
-                let obj3 = {
-                  guildId,
-                  listing: item10011,
-                  onDismiss() {
-                                return analyticsLocation(autoOpenPerkId[15]).pop();
-                              }
-                };
-                let tmp19 = openGuildPowerupsMultiPerkBottomSheetDefault(obj3);
+      if (!ref.current) {
+        const iter = buildGuildPowerupsSections[Symbol.iterator]();
+        while (iter !== undefined) {
+          let listings = iter.next().listings;
+          for (const item10016 of listings) {
+            if ("singlePerk" === item10016.type) {
+              if (item10016.powerup.skuId === autoOpenPerkId) {
+                let flag2 = true;
+                ref.current = true;
+                let obj2 = { guildId, powerup: item10016.powerup, sourceAnalyticsLocation: analyticsLocation };
+                let tmp28 = openGuildPowerupsBottomSheetDefault(obj2);
                 obj.return();
                 iter.return();
               }
-              continue;
+            }
+            if ("multiPerk" === item10016.type) {
+              if (item10016.group !== autoOpenPerkId) {
+                let powerups = item10016.powerups;
+              }
+              let flag = true;
+              ref.current = true;
+              let obj3 = {
+                guildId,
+                listing: item10016,
+                onDismiss() {
+                            if (null != modalKey) {
+                              let popWithKeyResult = analyticsLocation(autoOpenPerkId[15]).popWithKey(tmp);
+                              const obj = analyticsLocation(autoOpenPerkId[15]);
+                            } else {
+                              popWithKeyResult = analyticsLocation(autoOpenPerkId[15]).pop();
+                              const arr = analyticsLocation(autoOpenPerkId[15]);
+                            }
+                            return popWithKeyResult;
+                          }
+              };
+              let tmp19 = openGuildPowerupsMultiPerkBottomSheetDefault(obj3);
+              obj.return();
+              iter.return();
             }
             continue;
           }
+          continue;
         }
       }
     }
   }, items2);
-  const callback = autoOpenRequestId.useCallback(() => {
+  const callback = modalKey.useCallback(() => {
     analyticsLocation(autoOpenPerkId[15]).pop();
   }, []);
   const tmpResult = guildId(autoOpenPerkId[12]);

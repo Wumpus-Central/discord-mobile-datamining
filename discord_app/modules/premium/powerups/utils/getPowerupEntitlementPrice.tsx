@@ -1,6 +1,6 @@
-// === Module 8482: getPowerupEntitlementPrice ===
+// === Module 8453: getPowerupEntitlementPrice ===
 
-// Module 8482 (getPowerupEntitlementPrice)
+// Module 8453 (getPowerupEntitlementPrice)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getPowerupEntitlementPrice.tsx");

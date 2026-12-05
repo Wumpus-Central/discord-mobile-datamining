@@ -1,11 +1,11 @@
-// === Module 5142: CreatorMonetizationRestrictionsUtils ===
+// === Module 5110: CreatorMonetizationRestrictionsUtils ===
 
-// Module 5142 (CreatorMonetizationRestrictionsUtils)
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5143 */;
-import GuildStore from "GuildStore" /* 5089 */;
+// Module 5110 (CreatorMonetizationRestrictionsUtils)
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5111 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
-const FetchState = fn(5143).FetchState;
-const constants = fn(5144).CreatorMonetizationRestrictions;
+const FetchState = fn(5111).FetchState;
+const constants = fn(5112).CreatorMonetizationRestrictions;
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/creator_monetization_review/CreatorMonetizationRestrictionsUtils.tsx");

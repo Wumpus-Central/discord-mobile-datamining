@@ -1,9 +1,9 @@
-// === Module 20516: SelfPresenceStoreManager ===
+// === Module 20278: SelfPresenceStoreManager ===
 
-// Module 20516 (SelfPresenceStoreManager)
+// Module 20278 (SelfPresenceStoreManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7772 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
 function handleChange() {
   const obj = DispatcherDefault;

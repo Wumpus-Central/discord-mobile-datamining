@@ -1,11 +1,11 @@
-// === Module 19310: ConjureIdeasIntroTip ===
+// === Module 19078: ConjureIdeasIntroTip ===
 
-// Module 19310 (ConjureIdeasIntroTip)
+// Module 19078 (ConjureIdeasIntroTip)
 import util from "util" /* 1113 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import LightbulbIcon from "LightbulbIcon" /* 10997 */;
-import ConjureTipCallout from "ConjureTipCallout" /* 19311 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import LightbulbIcon from "LightbulbIcon" /* 11047 */;
+import ConjureTipCallout from "ConjureTipCallout" /* 19079 */;
 import noop from "module_19" /* 19 */;
 
 const ConjureTipCalloutDefault = ConjureTipCallout;
@@ -14,23 +14,23 @@ require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let obj = {};
-const merged = Object.assign(fn(19294).CONJURE_IDEAS_INTRO_TIP_BASE);
+const merged = Object.assign(fn(19062).CONJURE_IDEAS_INTRO_TIP_BASE);
 obj.render = function render(arg0, context) {
   const onAskForIdeas = context.context.onAskForIdeas;
   const dismiss = context.dismiss;
   const obj = { icon: LightbulbIcon.LightbulbIcon, onDismiss: dismiss, children: null };
   const obj2 = { children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef4370.OJlbhX);
+  obj2.children = intl.string(_modDef4338.OJlbhX);
   items = [React3(ConjureTipCallout.ConjureTipTitle, obj2), , ];
   const obj3 = { children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.string(_modDef4370["3vJBni"]);
+  obj3.children = intl2.string(_modDef4338["3vJBni"]);
   items[1] = React3(ConjureTipCallout.ConjureTipBody, obj3);
   const obj4 = { children: null };
   const obj5 = { variant: "primary", size: "sm", text: null, disabled: null, onPress: null };
   const intl3 = util.intl;
-  obj5.text = intl3.string(_modDef4370["U/bLzU"]);
+  obj5.text = intl3.string(_modDef4338["U/bLzU"]);
   obj5.disabled = null == onAskForIdeas;
   obj5.onPress = function onPress() {
     if (dismiss != null) {

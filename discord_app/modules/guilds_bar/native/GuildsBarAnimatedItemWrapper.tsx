@@ -1,13 +1,13 @@
-// === Module 18716: GuildsBarAnimatedItemWrapper ===
+// === Module 18482: GuildsBarAnimatedItemWrapper ===
 
-// Module 18716 (GuildsBarAnimatedItemWrapper)
+// Module 18482 (GuildsBarAnimatedItemWrapper)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import native from "native" /* 5279 */;
-import useToken from "useToken" /* 5727 */;
-import NativeViewDefault from "NativeView" /* 6680 */;
-import usePressabilityDefault from "usePressability" /* 18717 */;
-import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 18718 */;
+import native from "native" /* 5247 */;
+import useToken from "useToken" /* 5698 */;
+import NativeViewDefault from "NativeView" /* 6653 */;
+import usePressabilityDefault from "usePressability" /* 18483 */;
+import useHomeDrawerToggleAccessibilityActionDefault from "useHomeDrawerToggleAccessibilityAction" /* 18484 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -198,14 +198,14 @@ class UnreadIndicator {
 function renderUnreadIndicator(arg0, sharedId, transitionState, cleanUp) {
   return React5(UnreadIndicator, { sharedId: sharedId.sharedId, id: sharedId.id, selected: sharedId.selected, transitionState, cleanUp }, arg0);
 }
-const IOS_POINTER_STYLE = fn(5759).IOS_POINTER_STYLE;
-const GuildsBarConstants = fn(18023);
+const IOS_POINTER_STYLE = fn(5730).IOS_POINTER_STYLE;
+const GuildsBarConstants = fn(18470);
 ({ GUILD_ITEM_HIT_SLOP: hasOwnProperty, GUILD_ITEM_INSET_LEFT: closure_6, useGuildWrapperSize: metroImportDefault } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { mass: 0.8, damping: 100, stiffness: 150 };
 let closure_11 = { mass: 0.25, damping: 100, stiffness: 200 };
-let createStyles = fn(5218);
+let createStyles = fn(5186);
 const application_id = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {
@@ -218,7 +218,7 @@ const application_id = createStyles.createStyles(() => {
   obj.expandedChildrenWrapper = rect;
   return obj;
 });
-createStyles = fn(5218);
+createStyles = fn(5186);
 let closure_13 = createStyles.createStyles((arg0, arg1, width, height) => {
   const obj = { pressableWrapper: null, itemShape: null, itemShapeSelected: null };
   const size = { position: "relative", paddingTop: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, paddingBottom: nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN, paddingLeft, height, width: width + hasOwnProperty.left + hasOwnProperty.right };
@@ -328,7 +328,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
   GuildsBarAnimatedItemWrapperTsx4.__workletHash = 1300086607522;
   GuildsBarAnimatedItemWrapperTsx4.__initData = tmp9;
   const animatedStyle = require("module_1658").useAnimatedStyle(GuildsBarAnimatedItemWrapperTsx4);
-  const enableHome = noop.useContext(tmp2(18052).HomeDrawerStateContext).enableHome;
+  const enableHome = noop.useContext(tmp2(18134).HomeDrawerStateContext).enableHome;
   const obj3 = require("module_1658");
   const drawerOpen = require("useDrawerState").useDrawerOpen(enableHome);
   const items2 = [isDragTarget, dragState, num, overState, zIndex, tmp];
@@ -410,7 +410,7 @@ export default function GuildsBarAnimatedItemWrapper(id) {
         let AccessibilityAnnouncer = require;
         const intl = util.intl;
         const t = util.t;
-        AccessibilityAnnouncer = AccessibilityAnnouncer(5227).AccessibilityAnnouncer;
+        AccessibilityAnnouncer = AccessibilityAnnouncer(5195).AccessibilityAnnouncer;
         AccessibilityAnnouncer.announce(intl.string(expanded ? t.CUnsOR : t.jsudFd));
         ref.current = expanded;
         const stringResult = intl.string(expanded ? t.CUnsOR : t.jsudFd);
@@ -542,8 +542,8 @@ export default function GuildsBarAnimatedItemWrapper(id) {
       tmp41 = expandedChildren;
     }
     obj10.children = tmp41;
-    tmp29Result = tmp29(tmp4(6680), obj10);
-    const tmp4Result6 = tmp4(6680);
+    tmp29Result = tmp29(tmp4(6653), obj10);
+    const tmp4Result6 = tmp4(6653);
   }
   items14[1] = tmp29Result;
   obj9.children = items14;

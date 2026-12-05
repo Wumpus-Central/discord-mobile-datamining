@@ -1,6 +1,6 @@
-// === Module 13283: LayerStore ===
+// === Module 13342: LayerStore ===
 
-// Module 13283 (LayerStore)
+// Module 13342 (LayerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

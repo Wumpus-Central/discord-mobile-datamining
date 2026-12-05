@@ -1,28 +1,28 @@
-// === Module 13257: ChatInputGuard ===
+// === Module 13316: ChatInputGuard ===
 
-// Module 13257 (ChatInputGuard)
+// Module 13316 (ChatInputGuard)
 import nativeDefault from "native" /* 575 */;
 import Radius from "Radius" /* 669 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import ButtonGroup from "ButtonGroup" /* 6064 */;
-import IconButton from "IconButton" /* 8069 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9057 */;
-import native from "native" /* 9119 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10459 */;
-import CountDownDefault from "CountDown" /* 10547 */;
-import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10552 */;
-import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13041 */;
-import JumpToPresentButtonDefault from "JumpToPresentButton" /* 13047 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import ButtonGroup from "ButtonGroup" /* 6037 */;
+import IconButton from "IconButton" /* 8038 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9029 */;
+import native from "native" /* 9091 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
+import CountDownDefault from "CountDown" /* 10597 */;
+import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10602 */;
+import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13100 */;
+import JumpToPresentButtonDefault from "JumpToPresentButton" /* 13106 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(9897).updateChatInputContainerHeight;
+let closure_6 = fn(9868).updateChatInputContainerHeight;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { container: { paddingHorizontal: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_8 }, content: null, underlay: null, wrapper: null, floating: null, text: null, subtext: null, spacing: null };
   let lg;
@@ -141,7 +141,7 @@ export function ChatInputGuardContainer(screenIndex) {
   const channelId = screenIndex.channelId;
   ({ onJumpToPresent, children } = screenIndex);
   const tmp3 = useIsUsingClientThemeDefault();
-  const chatInputFloatingOverlayStyle = screenIndex(13042).useChatInputFloatingOverlayStyle();
+  const chatInputFloatingOverlayStyle = screenIndex(13101).useChatInputFloatingOverlayStyle();
   const tmp6 = closure_9(tmp3);
   items = [screenIndex];
   const obj2 = { style: null, onLayout: null, collapsable: false, children: null };
@@ -151,7 +151,7 @@ export function ChatInputGuardContainer(screenIndex) {
   const items1 = [getChatInputPositionStyleDefault({ isCreatingThread: false }), chatInputFloatingOverlayStyle];
   obj2.style = items1;
   obj2.onLayout = callback;
-  const items2 = [closure_7(screenIndex(13042).ChatInputScrimGradient, {}), ];
+  const items2 = [closure_7(screenIndex(13101).ChatInputScrimGradient, {}), ];
   const obj3 = { style: tmp6.container, children: null };
   let tmp10Result = null;
   if (!tmp3) {
@@ -167,7 +167,7 @@ export function ChatInputGuardContainer(screenIndex) {
   const items4 = [tmp10Result3, children];
   obj5.children = items4;
   items3[1] = closure_8(closure_5, obj5);
-  const obj = screenIndex(13042);
+  const obj = screenIndex(13101);
   let tmp10Result4 = null;
   if (tmp4Result.isIOS()) {
     tmp10Result4 = null;

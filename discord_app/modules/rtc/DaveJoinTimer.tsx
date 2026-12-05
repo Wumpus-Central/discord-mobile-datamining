@@ -1,7 +1,7 @@
-// === Module 5528: DaveJoinTimer ===
+// === Module 5496: DaveJoinTimer ===
 
-// Module 5528 (DaveJoinTimer)
-import TimeUtils from "TimeUtils" /* 5434 */;
+// Module 5496 (DaveJoinTimer)
+import TimeUtils from "TimeUtils" /* 5402 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/DaveJoinTimer.tsx");

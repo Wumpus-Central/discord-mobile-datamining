@@ -1,31 +1,31 @@
-// === Module 9923: EmbeddedActivitiesActionCreators ===
+// === Module 9894: EmbeddedActivitiesActionCreators ===
 
-// Module 9923 (EmbeddedActivitiesActionCreators)
+// Module 9894 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import dismissible_content from "dismissible_content" /* 5051 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5052 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5139 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5779 */;
-import createProxyTicket from "createProxyTicket" /* 7812 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9888 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+import createProxyTicket from "createProxyTicket" /* 7781 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9859 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2169 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5412 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11819 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11871 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5424 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5066 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 
 require = fn;
 let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0) {
-  if (c17 === 2) {
-    c17 = 3;
+  if (c18 === 2) {
+    c18 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
   } else if (tmp6 === 3) {
     if (arg0 === 1) {
@@ -34,254 +34,267 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
-      c17 = 2;
-      if (0 === c16) {
+      c18 = 2;
+      if (0 === c17) {
         if (arg0 === 1) {
-          c17 = 3;
+          c18 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c17 = 3;
+          c18 = 3;
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          closure_13 = tmp3;
-          closure_12 = tmp7;
-          closure_140_0 = undefined;
-          closure_140_1 = undefined;
-          closure_140_2 = undefined;
-          closure_140_3 = undefined;
-          closure_140_4 = undefined;
-          closure_140_5 = undefined;
-          closure_140_6 = undefined;
-          closure_140_7 = undefined;
-          closure_140_8 = undefined;
-          closure_140_9 = undefined;
-          closure_140_10 = undefined;
-          closure_140_11 = undefined;
-          closure_140_12 = undefined;
-          closure_140_13 = undefined;
-          closure_140_14 = undefined;
-          ({ channelId: closure_140_0, applicationId: closure_140_1, isStart: closure_140_2, analyticsLocations: closure_140_3, locationObject: closure_140_4, componentId: closure_140_5, commandOrigin: closure_140_6, sectionName: closure_140_7, source: closure_140_8, onExecutedCallback: closure_140_9, referrerId: closure_140_10, customId: closure_140_11, inviterUserId: closure_140_12, renderInFramePool: closure_140_13, onConfirmActivityLaunchChecksAlertOpen: closure_140_14 } = closure_0);
+          closure_14 = tmp3;
+          closure_13 = tmp7;
+          closure_141_0 = undefined;
+          closure_141_1 = undefined;
+          closure_141_2 = undefined;
+          closure_141_3 = undefined;
+          closure_141_4 = undefined;
+          closure_141_5 = undefined;
+          closure_141_6 = undefined;
+          closure_141_7 = undefined;
+          closure_141_8 = undefined;
+          closure_141_9 = undefined;
+          closure_141_10 = undefined;
+          closure_141_11 = undefined;
+          closure_141_12 = undefined;
+          closure_141_13 = undefined;
+          closure_141_14 = undefined;
+          closure_141_15 = undefined;
+          ({ channelId: closure_141_0, applicationId: closure_141_1, isStart: closure_141_2, analyticsLocations: closure_141_3, locationObject: closure_141_4, componentId: closure_141_5, commandOrigin: closure_141_6, sectionName: closure_141_7, source: closure_141_8, onExecutedCallback: closure_141_9, referrerId: closure_141_10, customId: closure_141_11, inviterUserId: closure_141_12, renderInFramePool: closure_141_13, onConfirmActivityLaunchChecksAlertOpen: closure_141_14, launchApplication: closure_141_15 } = closure_0);
           let channel;
-          closure_140_16 = undefined;
+          closure_141_17 = undefined;
           let application;
-          closure_140_18 = undefined;
-          closure_140_19 = undefined;
-          closure_140_20 = undefined;
-          closure_140_21 = undefined;
+          closure_141_19 = undefined;
+          closure_141_20 = undefined;
+          closure_141_21 = undefined;
+          closure_141_22 = undefined;
           let currentUser;
-          closure_140_23 = undefined;
-          closure_140_24 = undefined;
-          closure_140_25 = undefined;
-          c16 = 1;
+          closure_141_24 = undefined;
+          closure_141_25 = undefined;
+          closure_141_26 = undefined;
           c17 = 1;
+          c18 = 1;
           return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
-          c17 = 3;
+          c18 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c17 = 3;
+          c18 = 3;
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          channel = closure_141_10.getChannel(closure_140_0);
+          channel = closure_142_10.getChannel(closure_141_0);
           let guildId;
           if (channel != null) {
-            guildId = obj35.getGuildId();
+            guildId = obj36.getGuildId();
           }
           c1 = guildId;
           if (guildId == null) {
             c1 = undefined;
           }
-          closure_140_16 = c1;
-          if (null == closure_140_16) {
+          closure_141_17 = c1;
+          if (null == closure_141_17) {
             let isPrivateResult;
             if (channel != null) {
               isPrivateResult = obj15.isPrivate();
             }
             if (!isPrivateResult) {
-              c17 = 3;
+              c18 = 3;
               return { value: false, done: true };
             }
             obj15 = channel;
           }
-          application = closure_141_6.getApplication(closure_140_1);
+          application = closure_142_6.getApplication(closure_141_1);
           let result = null != application;
           if (result) {
-            result = closure_141_0(closure_141_2[17]).canLaunchContextlessFrame(application);
-            const obj16 = closure_141_0(closure_141_2[17]);
+            result = closure_142_0(closure_142_2[17]).canLaunchContextlessFrame(application);
+            const obj16 = closure_142_0(closure_142_2[17]);
           }
-          closure_140_18 = result;
-          closure_140_19 = closure_141_0(closure_141_2[18]).createNonce();
-          c15 = 1;
-          const windowOpen = closure_141_8.getWindowOpen(closure_141_21.ACTIVITY_POPOUT);
-          if (true !== closure_140_13) {
-            closure_141_1(closure_141_2[19]).clearMainFrameSlot();
-            const obj18 = closure_141_1(closure_141_2[19]);
+          closure_141_19 = result;
+          closure_141_20 = closure_142_0(closure_142_2[18]).createNonce();
+          c16 = 1;
+          const windowOpen = closure_142_8.getWindowOpen(closure_142_21.ACTIVITY_POPOUT);
+          if (true !== closure_141_13) {
+            closure_142_1(closure_142_2[19]).clearMainFrameSlot();
+            const obj18 = closure_142_1(closure_142_2[19]);
           }
-          if (closure_140_18) {
-            closure_141_1(closure_141_2[20])(closure_140_0);
+          if (closure_141_19) {
+            closure_142_1(closure_142_2[20])(closure_141_0);
           }
-          const obj17 = closure_141_0(closure_141_2[18]);
-          obj35 = channel;
-          const obj6 = { applicationId: closure_140_1, launch: null };
-          const obj7 = { customId: closure_140_11, referrerId: closure_140_10 };
+          const obj17 = closure_142_0(closure_142_2[18]);
+          obj36 = channel;
+          const obj6 = { applicationId: closure_141_1, launch: null };
+          const obj7 = { customId: closure_141_11, referrerId: closure_141_10 };
           obj6.launch = obj7;
           if (obj19.tryLaunchAsFrame(obj6)) {
-            if (!closure_140_18) {
-              c15 = 0;
-              c17 = 3;
-              const obj8 = { value: tmp225, done: true };
+            if (!closure_141_19) {
+              c16 = 0;
+              c18 = 3;
+              const obj8 = { value: tmp235, done: true };
               return obj8;
             } else {
-              let obj9 = { isStart: closure_140_2, inviterUserId: closure_140_12, channelId: null, guildId: null, locationKind: null };
-              let channelId2 = closure_140_0;
-              if (closure_140_0 == null) {
+              let obj9 = { isStart: closure_141_2, inviterUserId: closure_141_12, channelId: null, guildId: null, locationKind: null };
+              let channelId2 = closure_141_0;
+              if (closure_141_0 == null) {
                 channelId2 = null;
               }
               obj9.channelId = channelId2;
-              guildId = closure_140_16;
-              if (closure_140_16 == null) {
+              guildId = closure_141_17;
+              if (closure_141_17 == null) {
                 guildId = null;
               }
               obj9.guildId = guildId;
-              if (null != closure_140_16) {
-                let PRIVATE_CHANNEL2 = closure_141_0(closure_141_2[23]).EmbeddedActivityLocationKind.GUILD_CHANNEL;
+              if (null != closure_141_17) {
+                let PRIVATE_CHANNEL2 = closure_142_0(closure_142_2[23]).EmbeddedActivityLocationKind.GUILD_CHANNEL;
               } else {
-                PRIVATE_CHANNEL2 = closure_141_0(closure_141_2[23]).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
+                PRIVATE_CHANNEL2 = closure_142_0(closure_142_2[23]).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
               }
               obj9.locationKind = PRIVATE_CHANNEL2;
-              obj9 = closure_141_0(closure_141_2[22]).stashPendingFrameLaunch(closure_140_1, obj9);
-              const obj27 = closure_141_0(closure_141_2[22]);
+              obj9 = closure_142_0(closure_142_2[22]).stashPendingFrameLaunch(closure_141_1, obj9);
+              const obj28 = closure_142_0(closure_142_2[22]);
             }
           } else {
-            const obj10 = { type: "EMBEDDED_ACTIVITY_LAUNCH_START", nonce: closure_140_19, applicationId: closure_140_1, channelId: null, componentId: null, analyticsLocations: null, source: null, commandOrigin: null, inviterUserId: null, launchParams: null };
-            let channelId = closure_140_0;
-            if (closure_140_0 == null) {
+            const obj10 = { type: "EMBEDDED_ACTIVITY_LAUNCH_START", nonce: closure_141_20, applicationId: closure_141_1, channelId: null, componentId: null, analyticsLocations: null, source: null, commandOrigin: null, inviterUserId: null, launchParams: null, focusedActivityLayout: null };
+            let channelId = closure_141_0;
+            if (closure_141_0 == null) {
               channelId = null;
             }
             obj10.channelId = channelId;
-            obj10.componentId = closure_140_5;
-            obj10.analyticsLocations = closure_140_3;
-            obj10.source = closure_140_8;
-            obj10.commandOrigin = closure_140_6;
-            obj10.inviterUserId = closure_140_12;
-            const obj11 = { customId: closure_140_11, referrerId: closure_140_10, renderInFramePool: closure_140_13 };
+            obj10.componentId = closure_141_5;
+            obj10.analyticsLocations = closure_141_3;
+            obj10.source = closure_141_8;
+            obj10.commandOrigin = closure_141_6;
+            obj10.inviterUserId = closure_141_12;
+            const obj11 = { customId: closure_141_11, referrerId: closure_141_10, renderInFramePool: closure_141_13 };
             obj10.launchParams = obj11;
-            closure_141_1(closure_141_2[24]).dispatch(obj10);
-            const obj22 = closure_141_1(closure_141_2[24]);
-            c5 = closure_140_0;
-            if (closure_140_0 == null) {
-              c5 = undefined;
+            const obj12 = { commandOrigin: closure_141_6, embeddedActivityConfig: null };
+            closure_5 = closure_141_15;
+            const obj22 = closure_142_1(closure_142_2[24]);
+            if (closure_141_15 == null) {
+              closure_5 = application;
             }
-            items = [closure_141_0(closure_141_2[25]).createProxyTicket(closure_140_1, c5), closure_141_1(closure_141_2[26])(closure_140_1)];
-            c16 = 3;
-            c17 = 1;
-            const obj12 = { value: Promise.all(items), done: false };
-            return obj12;
+            let prop;
+            if (closure_5 != null) {
+              prop = closure_5.embeddedActivityConfig;
+            }
+            obj12.embeddedActivityConfig = prop;
+            obj10.focusedActivityLayout = closure_142_1(closure_142_2[25])(obj12);
+            obj22.dispatch(obj10);
+            const tmp215 = closure_142_1(closure_142_2[25]);
+            c6 = closure_141_0;
+            if (closure_141_0 == null) {
+              c6 = undefined;
+            }
+            items = [closure_142_0(closure_142_2[26]).createProxyTicket(closure_141_1, c6), closure_142_1(closure_142_2[27])(closure_141_1)];
+            c17 = 3;
+            c18 = 1;
+            const obj14 = { value: Promise.all(items), done: false };
+            return obj14;
           }
-          obj19 = closure_141_0(closure_141_2[21]);
+          obj19 = closure_142_0(closure_142_2[21]);
         }
       } else if (2 === tmp7) {
-        c15 = 0;
-        closure_140_26 = closure_14;
-        if (closure_140_18) {
-          c17 = 3;
+        c16 = 0;
+        closure_141_27 = closure_15;
+        if (closure_141_19) {
+          c18 = 3;
           return { value: false, done: true };
         } else {
-          if (null != closure_140_16) {
-            let PRIVATE_CHANNEL = closure_141_0(closure_141_2[23]).EmbeddedActivityLocationKind.GUILD_CHANNEL;
+          if (null != closure_141_17) {
+            let PRIVATE_CHANNEL = closure_142_0(closure_142_2[23]).EmbeddedActivityLocationKind.GUILD_CHANNEL;
           } else {
-            PRIVATE_CHANNEL = closure_141_0(closure_141_2[23]).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
+            PRIVATE_CHANNEL = closure_142_0(closure_142_2[23]).EmbeddedActivityLocationKind.PRIVATE_CHANNEL;
           }
-          closure_140_25 = PRIVATE_CHANNEL;
-          let obj14 = { type: "EMBEDDED_ACTIVITY_LAUNCH_FAIL", nonce: closure_140_19, applicationId: closure_140_1, channelId: null, guildId: null, isStart: null, error: null, locationKind: null };
-          let channelId6 = closure_140_0;
-          if (closure_140_0 == null) {
+          closure_141_26 = PRIVATE_CHANNEL;
+          let obj20 = { type: "EMBEDDED_ACTIVITY_LAUNCH_FAIL", nonce: closure_141_20, applicationId: closure_141_1, channelId: null, guildId: null, isStart: null, error: null, locationKind: null };
+          let channelId6 = closure_141_0;
+          if (closure_141_0 == null) {
             channelId6 = null;
           }
-          obj14.channelId = channelId6;
-          let guildId2 = closure_140_16;
-          if (closure_140_16 == null) {
+          obj20.channelId = channelId6;
+          let guildId2 = closure_141_17;
+          if (closure_141_17 == null) {
             guildId2 = null;
           }
-          obj14.guildId = guildId2;
-          obj14.isStart = closure_140_2;
-          if (!(closure_140_26 instanceof closure_141_1(closure_141_2[28]))) {
-            if (!(closure_140_26 instanceof closure_141_1(closure_141_2[29]))) {
-              if (!(closure_140_26 instanceof closure_141_1(closure_141_2[30]))) {
-                let tmp146 = new closure_141_1(closure_141_2[29])(closure_140_26);
+          obj20.guildId = guildId2;
+          obj20.isStart = closure_141_2;
+          if (!(closure_141_27 instanceof closure_142_1(closure_142_2[29]))) {
+            if (!(closure_141_27 instanceof closure_142_1(closure_142_2[30]))) {
+              if (!(closure_141_27 instanceof closure_142_1(closure_142_2[31]))) {
+                let tmp146 = new closure_142_1(closure_142_2[30])(closure_141_27);
               }
-              obj14.error = tmp146;
-              obj14.locationKind = closure_140_25;
-              obj14 = obj13.dispatch(obj14);
-              c17 = 3;
+              obj20.error = tmp146;
+              obj20.locationKind = closure_141_26;
+              obj20 = obj13.dispatch(obj20);
+              c18 = 3;
             }
           }
-          tmp146 = closure_140_26;
-          obj13 = closure_141_1(closure_141_2[24]);
+          tmp146 = closure_141_27;
+          obj13 = closure_142_1(closure_142_2[24]);
         }
       } else if (3 === tmp7) {
         if (arg0 === 1) {
-          c17 = 3;
+          c18 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c15 = 0;
-          c17 = 3;
-          const obj20 = { value, done: true };
-          return obj20;
+          c16 = 0;
+          c18 = 3;
+          const obj21 = { value, done: true };
+          return obj21;
         } else {
-          closure_140_20 = value;
-          closure_140_21 = closure_141_3(closure_140_20, 1)[0];
-          const obj21 = { type: "EMBEDDED_ACTIVITY_LAUNCH_SET_PROXY_TICKET", applicationId: closure_140_1, channelId: null, proxyTicket: null };
-          let channelId3 = closure_140_0;
-          if (closure_140_0 == null) {
+          closure_141_21 = value;
+          closure_141_22 = closure_142_3(closure_141_21, 1)[0];
+          const obj23 = { type: "EMBEDDED_ACTIVITY_LAUNCH_SET_PROXY_TICKET", applicationId: closure_141_1, channelId: null, proxyTicket: null };
+          let channelId3 = closure_141_0;
+          if (closure_141_0 == null) {
             channelId3 = null;
           }
-          obj21.channelId = channelId3;
-          obj21.proxyTicket = closure_140_21;
-          closure_141_1(closure_141_2[24]).dispatch(obj21);
-          currentUser = closure_141_13.getCurrentUser();
+          obj23.channelId = channelId3;
+          obj23.proxyTicket = closure_141_22;
+          closure_142_1(closure_142_2[24]).dispatch(obj23);
+          currentUser = closure_142_13.getCurrentUser();
           if (null != currentUser) {
-            if (closure_140_2) {
-              let JOIN = closure_141_18.LAUNCH;
+            if (closure_141_2) {
+              let JOIN = closure_142_18.LAUNCH;
             } else {
-              JOIN = closure_141_18.JOIN;
+              JOIN = closure_142_18.JOIN;
             }
-            const obj23 = { type: JOIN, userId: null, guildId: null, channelId: null, channelType: null, applicationId: null, locationObject: null, analyticsLocations: null, source: null, referrerId: null, inviterUserId: null };
+            const obj24 = { type: JOIN, userId: null, guildId: null, channelId: null, channelType: null, applicationId: null, locationObject: null, analyticsLocations: null, source: null, referrerId: null, inviterUserId: null };
             let id;
             if (currentUser != null) {
               id = currentUser.id;
             }
-            obj23.userId = id;
-            obj23.guildId = closure_140_16;
-            obj23.channelId = closure_140_0;
+            obj24.userId = id;
+            obj24.guildId = closure_141_17;
+            obj24.channelId = closure_141_0;
             let type;
             if (channel != null) {
               type = channel.type;
             }
-            obj23.channelType = type;
-            obj23.applicationId = closure_140_1;
-            obj23.locationObject = closure_140_4;
-            let analyticsLocations = closure_140_3;
-            if (closure_140_3 == null) {
+            obj24.channelType = type;
+            obj24.applicationId = closure_141_1;
+            obj24.locationObject = closure_141_4;
+            let analyticsLocations = closure_141_3;
+            if (closure_141_3 == null) {
               analyticsLocations = [];
             }
-            obj23.analyticsLocations = analyticsLocations;
-            obj23.source = closure_140_8;
-            obj23.referrerId = closure_140_10;
-            obj23.inviterUserId = closure_140_12;
-            closure_141_1(closure_141_2[27])(obj23);
-            const tmp274 = closure_141_1(closure_141_2[27]);
+            obj24.analyticsLocations = analyticsLocations;
+            obj24.source = closure_141_8;
+            obj24.referrerId = closure_141_10;
+            obj24.inviterUserId = closure_141_12;
+            closure_142_1(closure_142_2[28])(obj24);
+            const tmp284 = closure_142_1(closure_142_2[28]);
           }
-          if (closure_140_2) {
-            if (null != closure_140_0) {
+          if (closure_141_2) {
+            if (null != closure_141_0) {
               if ((function isSupportedChannelType(arg0, type) {
                 type = undefined;
                 if (type != null) {
@@ -289,9 +302,9 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 }
                 let tmp2 = type === constants.GUILD_VOICE;
                 application = application.getApplication(arg0);
-                const result = closure_1_0(2155).supportsEmbeddedSurface(application, closure_1_0(5415).EmbeddedSurfaceType.MAIN);
-                const obj = closure_1_0(2155);
-                const result1 = closure_1_0(12087).isActivityInTextSupportedForChannel(type);
+                const result = closure_1_0(2156).supportsEmbeddedSurface(application, closure_1_0(5383).EmbeddedSurfaceType.MAIN);
+                const obj = closure_1_0(2156);
+                const result1 = closure_1_0(12139).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -299,11 +312,11 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                   tmp2 = result1;
                 }
                 return tmp2;
-              })(closure_140_1, channel)) {
-                const obj24 = { applicationId: closure_140_1, nonce: closure_140_19, channelId: closure_140_0, guildId: closure_140_16, commandOrigin: closure_140_6, sectionName: closure_140_7, source: closure_140_8, onExecutedCallback: closure_140_9, onConfirmActivityLaunchChecksAlertOpen: closure_140_14 };
-                c16 = 5;
-                c17 = 1;
-                const obj26 = {
+              })(closure_141_1, channel)) {
+                const obj25 = { applicationId: closure_141_1, nonce: closure_141_20, channelId: closure_141_0, guildId: closure_141_17, commandOrigin: closure_141_6, sectionName: closure_141_7, source: closure_141_8, onExecutedCallback: closure_141_9, onConfirmActivityLaunchChecksAlertOpen: closure_141_14 };
+                c17 = 5;
+                c18 = 1;
+                const obj27 = {
                   value: (function maybeSendPrimaryAppCommand() {
                                   const self = this;
                                   const apply = closure_1_26.apply;
@@ -313,19 +326,19 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                                     applyArgumentsResult = apply(self, arguments);
                                   }
                                   return applyArgumentsResult;
-                                })(obj24),
+                                })(obj25),
                   done: false
                 };
-                return obj26;
+                return obj27;
               }
             }
-            const tmp942 = new closure_141_1(closure_141_2[28])(closure_141_1(closure_141_2[28]).Reasons.INVALID_CHANNEL);
+            const tmp942 = new closure_142_1(closure_142_2[29])(closure_142_1(closure_142_2[29]).Reasons.INVALID_CHANNEL);
             throw tmp942;
           } else {
-            const obj28 = { applicationId: closure_140_1, channelId: closure_140_0, isStart: closure_140_2, guildId: closure_140_16 };
-            c16 = 4;
-            c17 = 1;
-            const obj29 = {
+            const obj29 = { applicationId: closure_141_1, channelId: closure_141_0, isStart: closure_141_2, guildId: closure_141_17 };
+            c17 = 4;
+            c18 = 1;
+            const obj30 = {
               value: (function joinEmbeddedActivity() {
                           const self = this;
                           const apply = closure_1_28.apply;
@@ -335,79 +348,79 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                             applyArgumentsResult = apply(self, arguments);
                           }
                           return applyArgumentsResult;
-                        })(obj28),
+                        })(obj29),
               done: false
             };
-            return obj29;
+            return obj30;
           }
-          const obj33 = closure_141_1(closure_141_2[24]);
+          const obj34 = closure_142_1(closure_142_2[24]);
         }
       } else {
         if (4 === tmp7) {
           if (arg0 === 1) {
-            c17 = 3;
+            c18 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c15 = 0;
-            c17 = 3;
-            const obj30 = { value, done: true };
-            return obj30;
+            c16 = 0;
+            c18 = 3;
+            const obj31 = { value, done: true };
+            return obj31;
           } else {
-            closure_140_24 = value;
-            if (closure_140_9 != null) {
-              closure_140_9();
+            closure_141_25 = value;
+            if (closure_141_9 != null) {
+              closure_141_9();
             }
-            if ("failure" === closure_140_24.result) {
-              const tmp432 = new closure_141_1(closure_141_2[28])(closure_141_1(closure_141_2[28]).Reasons.LEGACY_LAUNCH_CLIENT_VALIDATION_FAILED, closure_140_24.reason);
+            if ("failure" === closure_141_25.result) {
+              const tmp432 = new closure_142_1(closure_142_2[29])(closure_142_1(closure_142_2[29]).Reasons.LEGACY_LAUNCH_CLIENT_VALIDATION_FAILED, closure_141_25.reason);
               throw tmp432;
             }
           }
         } else if (arg0 === 1) {
-          c17 = 3;
+          c18 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c15 = 0;
-          c17 = 3;
-          const obj31 = { value, done: true };
-          return obj31;
+          c16 = 0;
+          c18 = 3;
+          const obj32 = { value, done: true };
+          return obj32;
         } else {
-          closure_140_23 = value;
-          if ("failure" === closure_140_23.result) {
-            if (closure_140_23.reason === closure_141_25.FAILED_ACTIVITY_LAUNCH_CHECKS) {
-              const obj32 = { type: "EMBEDDED_ACTIVITY_LAUNCH_CANCEL", nonce: closure_140_19, applicationId: closure_140_1, channelId: null };
-              let channelId5 = closure_140_0;
-              if (closure_140_0 == null) {
+          closure_141_24 = value;
+          if ("failure" === closure_141_24.result) {
+            if (closure_141_24.reason === closure_142_25.FAILED_ACTIVITY_LAUNCH_CHECKS) {
+              const obj33 = { type: "EMBEDDED_ACTIVITY_LAUNCH_CANCEL", nonce: closure_141_20, applicationId: closure_141_1, channelId: null };
+              let channelId5 = closure_141_0;
+              if (closure_141_0 == null) {
                 channelId5 = null;
               }
-              obj32.channelId = channelId5;
-              closure_141_1(closure_141_2[24]).dispatch(obj32);
-              c15 = 0;
-              c17 = 3;
+              obj33.channelId = channelId5;
+              closure_142_1(closure_142_2[24]).dispatch(obj33);
+              c16 = 0;
+              c18 = 3;
               return { value: false, done: true };
             } else {
-              const tmp1111 = new closure_141_1(closure_141_2[28])(closure_141_1(closure_141_2[28]).Reasons.PRIMARY_APP_COMMAND_NOT_FOUND);
+              const tmp1111 = new closure_142_1(closure_142_2[29])(closure_142_1(closure_142_2[29]).Reasons.PRIMARY_APP_COMMAND_NOT_FOUND);
               throw tmp1111;
             }
           }
         }
-        const obj34 = { type: "EMBEDDED_ACTIVITY_LAUNCH_SUCCESS", nonce: closure_140_19, applicationId: closure_140_1, channelId: null };
-        let channelId4 = closure_140_0;
-        if (closure_140_0 == null) {
+        const obj35 = { type: "EMBEDDED_ACTIVITY_LAUNCH_SUCCESS", nonce: closure_141_20, applicationId: closure_141_1, channelId: null };
+        let channelId4 = closure_141_0;
+        if (closure_141_0 == null) {
           channelId4 = null;
         }
-        obj34.channelId = channelId4;
-        closure_141_1(closure_141_2[24]).dispatch(obj34);
-        c15 = 0;
-        c17 = 3;
+        obj35.channelId = channelId4;
+        closure_142_1(closure_142_2[24]).dispatch(obj35);
+        c16 = 0;
+        c18 = 3;
         return { value: true, done: true };
       }
-    } catch (tmp246) {
-      closure_14 = tmp246;
-      if (tmp4 === c15) {
-        c17 = tmp2;
-        throw tmp246;
+    } catch (tmp256) {
+      closure_15 = tmp256;
+      if (tmp4 === c16) {
+        c18 = tmp2;
+        throw tmp256;
       } else {
-        c16 = tmp;
+        c17 = tmp;
       }
     }
   }
@@ -423,7 +436,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -475,13 +488,13 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
           c4 = 1;
           c5 = 3;
           c6 = 1;
-          const obj5 = { value: closure_130_1(closure_130_2[34])(closure_129_2, closure_129_0), done: false };
+          const obj5 = { value: closure_130_1(closure_130_2[35])(closure_129_2, closure_129_0), done: false };
           return obj5;
         }
       } else if (2 === tmp7) {
         c4 = 0;
         closure_129_18 = closure_3;
-        if (closure_129_18.message === closure_130_0(closure_130_2[34]).NO_PRIMARY_APP_COMMAND_ERROR) {
+        if (closure_129_18.message === closure_130_0(closure_130_2[35]).NO_PRIMARY_APP_COMMAND_ERROR) {
           const obj6 = { result: "failure", reason: closure_130_25.NO_PRIMARY_APP_COMMAND };
           c6 = 3;
           const obj7 = { value: obj6, done: true };
@@ -502,7 +515,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
           } else {
             closure_129_9 = value;
             c4 = 0;
-            closure_129_10 = closure_129_9.handler !== closure_130_0(closure_130_2[35]).ApplicationCommandHandler.APP_HANDLER;
+            closure_129_10 = closure_129_9.handler !== closure_130_0(closure_130_2[36]).ApplicationCommandHandler.APP_HANDLER;
             if (!closure_129_10) {
               if (!closure_130_22.includes(closure_129_0)) {
                 if (null != closure_129_2) {
@@ -546,7 +559,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                   const obj13 = { applicationId: closure_129_0, application, channel, currentEmbeddedApplication: application2, user: currentUser, onConfirmActivityLaunchChecksAlertOpen: closure_129_8, shouldClosePopoutOnLeaveCurrentEmbeddedApplication: false };
                   c5 = 8;
                   c6 = 1;
-                  const obj14 = { value: closure_130_0(closure_130_2[37]).confirmActivityLaunchChecks(obj13), done: false };
+                  const obj14 = { value: closure_130_0(closure_130_2[38]).confirmActivityLaunchChecks(obj13), done: false };
                   return obj14;
                 }
               }
@@ -591,26 +604,26 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                               const obj3 = { status: error_status, body: null };
                               const obj4 = { message: error_message, code: error_code };
                               obj3.body = obj4;
-                              const tmp21 = new nonce(5890)(obj3);
+                              const tmp21 = new nonce(5861)(obj3);
                               closure_1_1(tmp21);
                             }
                           }
                         }
                         if (null != error_reason_code) {
-                          if (error_reason_code in nonce(6148).ReasonCodes) {
-                            const tmp14 = new nonce(6148)(error_reason_code);
+                          if (error_reason_code in nonce(6121).ReasonCodes) {
+                            const tmp14 = new nonce(6121)(error_reason_code);
                             closure_1_1(tmp14);
                           }
                         }
                         const obj = nonce(1258);
-                        const tmp3Result = nonce(6148);
-                        closure_1_1(new nonce(6148)(nonce(6148).ReasonCodes.UNKNOWN));
-                        const tmp3Result1 = new nonce(6148)(nonce(6148).ReasonCodes.UNKNOWN);
+                        const tmp3Result = nonce(6121);
+                        closure_1_1(new nonce(6121)(nonce(6121).ReasonCodes.UNKNOWN));
+                        const tmp3Result1 = new nonce(6121)(nonce(6121).ReasonCodes.UNKNOWN);
                       }
                     };
                   }
                 };
-                nonce(11081)(obj);
+                nonce(11131)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -640,7 +653,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
             const obj19 = { applicationId: closure_129_0, channel: channel2, commandIntegrationTypes: closure_129_9.integration_types };
             c5 = 6;
             c6 = 1;
-            const obj20 = { value: closure_130_0(closure_130_2[36]).installApplicationOnDemandIfNeeded(obj19), done: false };
+            const obj20 = { value: closure_130_0(closure_130_2[37]).installApplicationOnDemandIfNeeded(obj19), done: false };
             return obj20;
           }
         } else if (6 === tmp7) {
@@ -710,7 +723,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -767,7 +780,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
           } else {
             c4 = 2;
             c5 = 1;
-            const obj7 = { value: closure_131_1(closure_131_2[40])(closure_130_6, closure_130_1), done: false };
+            const obj7 = { value: closure_131_1(closure_131_2[41])(closure_130_6, closure_130_1), done: false };
             return obj7;
           }
         }
@@ -798,41 +811,41 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
                     return obj13;
                   } else {
                     const obj14 = { channelId: closure_130_1, isContentGated: null, ChannelStore: null, GuildStore: null, PermissionStore: null, VoiceStateStore: null };
-                    const obj41 = closure_131_0(closure_131_2[41]);
-                    obj14.isContentGated = closure_131_0(closure_131_2[42]).isChannelContentGated(channel);
+                    const obj41 = closure_131_0(closure_131_2[42]);
+                    obj14.isContentGated = closure_131_0(closure_131_2[43]).isChannelContentGated(channel);
                     obj14.ChannelStore = closure_131_10;
                     obj14.GuildStore = closure_131_11;
                     obj14.PermissionStore = closure_131_12;
                     obj14.VoiceStateStore = closure_131_14;
                     embeddedActivityLaunchability = obj41.getEmbeddedActivityLaunchability(obj14);
-                    if (embeddedActivityLaunchability !== closure_131_0(closure_131_2[41]).EmbeddedActivityLaunchability.CAN_LAUNCH) {
+                    if (embeddedActivityLaunchability !== closure_131_0(closure_131_2[42]).EmbeddedActivityLaunchability.CAN_LAUNCH) {
                       closure_130_10 = closure_131_27.LAUNCHABILITY_CHECK_FAILED_OTHER;
-                      if (embeddedActivityLaunchability === closure_131_0(closure_131_2[41]).EmbeddedActivityLaunchability.NO_USE_EMBEDDED_ACTIVITIES_PERMISSION) {
+                      if (embeddedActivityLaunchability === closure_131_0(closure_131_2[42]).EmbeddedActivityLaunchability.NO_USE_EMBEDDED_ACTIVITIES_PERMISSION) {
                         closure_130_10 = closure_131_27.NO_USE_EMBEDDED_ACTIVITIES_PERMISSION;
-                        const result = closure_131_0(closure_131_2[43]).showActivitiesInvalidPermissionsAlert();
+                        const result = closure_131_0(closure_131_2[44]).showActivitiesInvalidPermissionsAlert();
                         { result: "failure", reason: null }[1] = closure_130_10;
                         c5 = 3;
-                        const obj27 = closure_131_0(closure_131_2[43]);
-                      } else if (embeddedActivityLaunchability !== closure_131_0(closure_131_2[41]).EmbeddedActivityLaunchability.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS) {
-                        if (embeddedActivityLaunchability === closure_131_0(closure_131_2[41]).EmbeddedActivityLaunchability.CHANNEL_CONTENT_GATED) {
+                        const obj27 = closure_131_0(closure_131_2[44]);
+                      } else if (embeddedActivityLaunchability !== closure_131_0(closure_131_2[42]).EmbeddedActivityLaunchability.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS) {
+                        if (embeddedActivityLaunchability === closure_131_0(closure_131_2[42]).EmbeddedActivityLaunchability.CHANNEL_CONTENT_GATED) {
                           closure_130_10 = closure_131_27.CHANNEL_CONTENT_GATED;
                           const obj15 = { title: null, body: null, hideActionSheet: false };
-                          const intl3 = closure_131_0(closure_131_2[45]).intl;
-                          obj15.title = intl3.string(closure_131_0(closure_131_2[45]).t["IOy+I5"]);
-                          const intl4 = closure_131_0(closure_131_2[45]).intl;
-                          obj15.body = intl4.string(closure_131_0(closure_131_2[45]).t.pKLV22);
-                          closure_131_1(closure_131_2[44]).show(obj15);
-                          const obj44 = closure_131_1(closure_131_2[44]);
+                          const intl3 = closure_131_0(closure_131_2[46]).intl;
+                          obj15.title = intl3.string(closure_131_0(closure_131_2[46]).t["IOy+I5"]);
+                          const intl4 = closure_131_0(closure_131_2[46]).intl;
+                          obj15.body = intl4.string(closure_131_0(closure_131_2[46]).t.pKLV22);
+                          closure_131_1(closure_131_2[45]).show(obj15);
+                          const obj44 = closure_131_1(closure_131_2[45]);
                         }
                       }
                       closure_130_10 = closure_131_27.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS;
                       const obj17 = { title: null, body: null, hideActionSheet: false };
-                      const intl = closure_131_0(closure_131_2[45]).intl;
-                      obj17.title = intl.string(closure_131_0(closure_131_2[45]).t["IOy+I5"]);
-                      const intl2 = closure_131_0(closure_131_2[45]).intl;
-                      obj17.body = intl2.string(closure_131_0(closure_131_2[45]).t.UXoQTp);
-                      closure_131_1(closure_131_2[44]).show(obj17);
-                      const obj25 = closure_131_1(closure_131_2[44]);
+                      const intl = closure_131_0(closure_131_2[46]).intl;
+                      obj17.title = intl.string(closure_131_0(closure_131_2[46]).t["IOy+I5"]);
+                      const intl2 = closure_131_0(closure_131_2[46]).intl;
+                      obj17.body = intl2.string(closure_131_0(closure_131_2[46]).t.UXoQTp);
+                      closure_131_1(closure_131_2[45]).show(obj17);
+                      const obj25 = closure_131_1(closure_131_2[45]);
                     } else {
                       currentEmbeddedActivity = closure_131_15.getCurrentEmbeddedActivity();
                       application = undefined;
@@ -851,11 +864,11 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
                         const obj18 = { applicationId: closure_130_0, application: closure_130_7, channel, currentEmbeddedApplication: application, user: currentUser };
                         c4 = 3;
                         c5 = 1;
-                        const obj19 = { value: closure_131_0(closure_131_2[37]).confirmActivityLaunchChecks(obj18), done: false };
+                        const obj19 = { value: closure_131_0(closure_131_2[38]).confirmActivityLaunchChecks(obj18), done: false };
                         return obj19;
                       }
                     }
-                    const obj43 = closure_131_0(closure_131_2[42]);
+                    const obj43 = closure_131_0(closure_131_2[43]);
                   }
                 }
               }
@@ -890,7 +903,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
               return obj28;
             } else if (value) {
               const obj29 = { trackedActionData: null, retries: 3, oldFormErrors: true, rejectWithError: true };
-              const obj30 = { event: closure_131_0(closure_131_2[48]).NetworkActionNames.EMBEDDED_ACTIVITIES_LAUNCH, properties: null };
+              const obj30 = { event: closure_131_0(closure_131_2[49]).NetworkActionNames.EMBEDDED_ACTIVITIES_LAUNCH, properties: null };
               const obj31 = { guild_id: closure_130_3, channel_id: closure_130_1, application_id: closure_130_0, session_id: sessionId };
               obj30.properties = obj31;
               obj29.trackedActionData = obj30;
@@ -907,7 +920,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
                 const merged = Object.assign(closure_130_15);
                 c4 = 5;
                 c5 = 1;
-                const obj33 = { value: closure_131_1(closure_131_2[49]).post(request), done: false };
+                const obj33 = { value: closure_131_1(closure_131_2[50]).post(request), done: false };
                 return obj33;
               } else {
                 const obj34 = { result: "failure", reason: closure_131_27.OTHER };
@@ -928,13 +941,13 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
           return obj37;
         }
         if (null != channel) {
-          closure_130_13 = closure_131_1(closure_131_2[46])(channel.id);
+          closure_130_13 = closure_131_1(closure_131_2[47])(channel.id);
           closure_130_14 = closure_131_16.includes(channel.type);
           if (closure_130_13) {
             const obj38 = { channelId: channel.id, bypassChangeModal: null != application };
             c4 = 4;
             c5 = 1;
-            const obj39 = { value: closure_131_1(closure_131_2[47])(obj38), done: false };
+            const obj39 = { value: closure_131_1(closure_131_2[48])(obj38), done: false };
             return obj39;
           } else {
             const obj40 = { result: "failure", reason: closure_131_27.AIT_NOT_ENABLED_FOR_USER };
@@ -1009,7 +1022,7 @@ let closure_30 = async function _uploadImageAttachment(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1047,7 +1060,7 @@ let closure_30 = async function _uploadImageAttachment(arg0) {
           c6 = 0;
           closure_131_1 = closure_5;
           closure_132_1(closure_132_2[24]).dispatch({ type: "UPLOAD_ACTIVITY_IMAGE_ATTACHMENT_FAIL" });
-          const tmp27 = new closure_132_1(closure_132_2[29])(closure_131_1);
+          const tmp27 = new closure_132_1(closure_132_2[30])(closure_131_1);
           c8 = 3;
           const obj8 = { value: tmp27, done: true };
           return obj8;
@@ -1081,11 +1094,11 @@ let closure_30 = async function _uploadImageAttachment(arg0) {
   })();
 };
 let closure_31 = async function _sendEmbeddedActivityInvite() {
-  await closure_130_1(closure_130_2[54]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[55]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_2 }, closure_129_3);
+  await closure_130_1(closure_130_2[55]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_2 }, closure_129_3);
   closure_129_5 = value;
   if (null != closure_130_10.getChannel(closure_129_1)) {
-    closure_130_1(closure_130_2[56]).sendInvite(closure_129_1, closure_129_5.code, closure_129_3, closure_129_4);
-    closure_130_1(closure_130_2[56]);
+    closure_130_1(closure_130_2[57]).sendInvite(closure_129_1, closure_129_5.code, closure_129_3, closure_129_4);
+    closure_130_1(closure_130_2[57]);
   }
   await "JSON";
   closure_1 = tmp2;
@@ -1093,9 +1106,9 @@ let closure_31 = async function _sendEmbeddedActivityInvite() {
   return "formatToPlainString";
 };
 let closure_32 = async function _sendEmbeddedActivityInviteUser() {
-  await closure_130_1(closure_130_2[54]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[55]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 }, closure_129_3);
+  await closure_130_1(closure_130_2[55]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 }, closure_129_3);
   closure_129_6 = value;
-  await closure_130_1(closure_130_2[57]).ensurePrivateChannel(closure_129_2);
+  await closure_130_1(closure_130_2[58]).ensurePrivateChannel(closure_129_2);
   closure_129_7 = value;
   const channel = closure_130_10.getChannel(closure_129_7);
   if (null == channel) {
@@ -1104,11 +1117,11 @@ let closure_32 = async function _sendEmbeddedActivityInviteUser() {
     throw error;
   }
   if (null != closure_129_5) {
-    const content = closure_130_1(closure_130_2[58]).parse(channel, closure_129_5).content;
-    closure_130_1(closure_130_2[58]);
+    const content = closure_130_1(closure_130_2[59]).parse(channel, closure_129_5).content;
+    closure_130_1(closure_130_2[59]);
   }
-  { target_type: closure_130_0(closure_130_2[55]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 };
-  closure_130_1(closure_130_2[56]).sendInvite(closure_129_7, closure_129_6.code, closure_129_3, closure_129_4, content);
+  { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 };
+  closure_130_1(closure_130_2[57]).sendInvite(closure_129_7, closure_129_6.code, closure_129_3, closure_129_4, content);
   await "JSON";
   closure_1 = tmp2;
   ({ channelId: closure_129_0, applicationId: closure_129_1, userId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4, prefixedContent: closure_129_5 } = closure_0);
@@ -1125,7 +1138,7 @@ let closure_33 = async function _validateTestMode(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -1191,7 +1204,7 @@ let closure_34 = async function _refreshProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1252,10 +1265,10 @@ let closure_34 = async function _refreshProxyTicket() {
           let tmp36 = closure_133_1(closure_133_2[24]);
           let dispatch = tmp36.dispatch;
           let obj9 = { type: "EMBEDDED_ACTIVITY_LAUNCH_FAIL", nonce: closure_133_0(closure_133_2[18]).createNonce(), applicationId: closure_132_0, channelId: closure_132_1, guildId: closure_132_4, locationKind: closure_132_5, error: null };
-          if (!(closure_132_6 instanceof closure_133_1(closure_133_2[28]))) {
-            if (!(closure_132_6 instanceof closure_133_1(closure_133_2[29]))) {
-              if (!(closure_132_6 instanceof closure_133_1(closure_133_2[30]))) {
-                let tmp63 = new closure_133_1(closure_133_2[29])(closure_132_6);
+          if (!(closure_132_6 instanceof closure_133_1(closure_133_2[29]))) {
+            if (!(closure_132_6 instanceof closure_133_1(closure_133_2[30]))) {
+              if (!(closure_132_6 instanceof closure_133_1(closure_133_2[31]))) {
+                let tmp63 = new closure_133_1(closure_133_2[30])(closure_132_6);
               }
               obj9.error = tmp63;
               dispatch(obj9);
@@ -1307,12 +1320,12 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(9924).getOrFetchApplicationCommandIndexForTarget;
+let closure_5 = fn(9895).getOrFetchApplicationCommandIndexForTarget;
 let closure_16 = fn(2149).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);
 const INSTALL_LESS_APP_IDS = fn(1366).INSTALL_LESS_APP_IDS;
-const ContentDismissActionType = fn(5064).ContentDismissActionType;
+const ContentDismissActionType = fn(5032).ContentDismissActionType;
 let closure_25 = { NO_PRIMARY_APP_COMMAND: 1, [1]: "NO_PRIMARY_APP_COMMAND", UNAUTHORIZED: 2, [2]: "UNAUTHORIZED", NO_CHANNEL: 3, [3]: "NO_CHANNEL", FAILED_ACTIVITY_LAUNCH_CHECKS: 4, [4]: "FAILED_ACTIVITY_LAUNCH_CHECKS" };
 let closure_27 = { OTHER: 0, [0]: "OTHER", NO_APPLICATION_ID: 1, [1]: "NO_APPLICATION_ID", UNKNOWN_USER_OR_APPLICATION: 2, [2]: "UNKNOWN_USER_OR_APPLICATION", INVALID_CHANNEL: 3, [3]: "INVALID_CHANNEL", LAUNCHABILITY_CHECK_FAILED_OTHER: 4, [4]: "LAUNCHABILITY_CHECK_FAILED_OTHER", NO_USE_EMBEDDED_ACTIVITIES_PERMISSION: 5, [5]: "NO_USE_EMBEDDED_ACTIVITIES_PERMISSION", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS: 6, [6]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS", FAILED_ACTIVITY_LAUNCH_CHECKS: 7, [7]: "FAILED_ACTIVITY_LAUNCH_CHECKS", NOT_CONNECTED_TO_VOICE_CHANNEL: 8, [8]: "NOT_CONNECTED_TO_VOICE_CHANNEL", AIT_NOT_ENABLED_FOR_USER: 9, [9]: "AIT_NOT_ENABLED_FOR_USER", CHANNEL_CONTENT_GATED: 10, [10]: "CHANNEL_CONTENT_GATED" };
 const size = fn(2);

@@ -1,14 +1,14 @@
-// === Module 13363: usePowerupGroupConfig ===
+// === Module 13422: usePowerupGroupConfig ===
 
-// Module 13363 (usePowerupGroupConfig)
+// Module 13422 (usePowerupGroupConfig)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import _modDef2936 from "module_2936" /* 2936 */;
-import GuildTagUtils from "GuildTagUtils" /* 8673 */;
-import _modDef13364 from "module_13364" /* 13364 */;
-import _modDef13365 from "module_13365" /* 13365 */;
+import _modDef2906 from "module_2906" /* 2906 */;
+import GuildTagUtils from "GuildTagUtils" /* 8644 */;
+import _modDef13423 from "module_13423" /* 13423 */;
+import _modDef13424 from "module_13424" /* 13424 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5089 */;
+import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;
 
@@ -31,17 +31,17 @@ export default function usePowerupGroupConfig(arg0, arg1) {
   const items1 = [arg1, stateFromStores];
   return noop.useMemo(() => {
     if ("guildTagsBadgePacks" === group.group) {
-      const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "JSON", forceStaticImages: "JSON" };
+      const obj2 = { title: null, description: null, image: null, disabledReason: null, badge: "JSON", forceStaticImages: "no-hide-descendants" };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef2936.KC9HRW);
+      obj2.title = intl.string(_modDef2906.KC9HRW);
       const intl2 = util.intl;
-      obj2.description = intl2.string(_modDef2936.GJiSmP);
-      const obj3 = { staticUrl: _modDef13364, animatedUrl: _modDef13365 };
+      obj2.description = intl2.string(_modDef2906.GJiSmP);
+      const obj3 = { staticUrl: _modDef13423, animatedUrl: _modDef13424 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {
         const intl3 = util.intl;
-        stringResult = intl3.string(_modDef2936.lvk1Gc);
+        stringResult = intl3.string(_modDef2906.lvk1Gc);
       }
       obj2.disabledReason = stringResult;
       return obj2;

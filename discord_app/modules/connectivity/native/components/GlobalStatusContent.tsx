@@ -1,30 +1,30 @@
-// === Module 14185: GlobalStatusContent ===
+// === Module 14249: GlobalStatusContent ===
 
-// Module 14185 (GlobalStatusContent)
+// Module 14249 (GlobalStatusContent)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useThemeDefault from "useTheme" /* 6022 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 9884 */;
-import StatusBarDefault from "StatusBar" /* 9893 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9918 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11461 */;
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14182 */;
-import GlobalStageChannelStatusDefault from "GlobalStageChannelStatus" /* 14186 */;
+import useThemeDefault from "useTheme" /* 5995 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 9855 */;
+import StatusBarDefault from "StatusBar" /* 9864 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9889 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11511 */;
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14246 */;
+import GlobalStageChannelStatusDefault from "GlobalStageChannelStatus" /* 14250 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5428 */;
-import SessionsStore from "SessionsStore" /* 5423 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import SessionsStore from "SessionsStore" /* 5391 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const RTC_PANEL_HEIGHT = fn(14181).RTC_PANEL_HEIGHT;
+const RTC_PANEL_HEIGHT = fn(14245).RTC_PANEL_HEIGHT;
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { bgNeutral: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, bg: null, container: null };
 const obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.bg = { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360 };
@@ -105,8 +105,8 @@ export default function ConnectivityGlobalStatusContent() {
   const isThemeDarkResult = require("shared").isThemeDark(useThemeDefault());
   let isScreenLandscape = require("useIsScreenLandscape").useIsScreenLandscape();
   if (isScreenLandscape) {
-    isScreenLandscape = tmp5(5394).isModalOpen(ChannelCallModalDefault);
-    const tmp5Result5 = tmp5(5394);
+    isScreenLandscape = tmp5(5362).isModalOpen(ChannelCallModalDefault);
+    const tmp5Result5 = tmp5(5362);
   }
   if (isScreenLandscape) {
     isScreenLandscape = tmp5(1381).isAndroid();

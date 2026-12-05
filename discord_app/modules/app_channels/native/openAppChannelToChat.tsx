@@ -1,8 +1,8 @@
-// === Module 13653: openAppChannelToChat ===
+// === Module 13712: openAppChannelToChat ===
 
-// Module 13653 (openAppChannelToChat)
-import transitionToChannel from "transitionToChannel" /* 5776 */;
-import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9065 */;
+// Module 13712 (openAppChannelToChat)
+import transitionToChannel from "transitionToChannel" /* 5747 */;
+import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9037 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/native/openAppChannelToChat.tsx");

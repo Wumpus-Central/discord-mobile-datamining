@@ -1,12 +1,12 @@
-// === Module 5394: NavigationRouteUtils ===
+// === Module 5362: NavigationRouteUtils ===
 
-// Module 5394 (NavigationRouteUtils)
+// Module 5362 (NavigationRouteUtils)
 import v1 from "v1" /* 1271 */;
 import Link from "Link" /* 1506 */;
-import RootNavigationRef from "RootNavigationRef" /* 5395 */;
-import Types from "Types" /* 5785 */;
-import ChatInputUtils from "ChatInputUtils" /* 5801 */;
-import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9785 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import Types from "Types" /* 5756 */;
+import ChatInputUtils from "ChatInputUtils" /* 5772 */;
+import NativeTTIManagerModuleDefault from "NativeTTIManagerModule" /* 9756 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const require = globalThis.__r;
@@ -266,7 +266,7 @@ export function navigateToChannel(openChannel) {
   return false;
 }
 export function navigateToRootTab(drawerOpen) {
-  const rootNavigationRef = icymiScreen(5395).getRootNavigationRef();
+  const rootNavigationRef = icymiScreen(5363).getRootNavigationRef();
   ({ screen, forceNavigate } = drawerOpen);
   if (null != rootNavigationRef) {
     if (rootNavigationRef.isReady()) {
@@ -285,13 +285,13 @@ export function navigateToRootTab(drawerOpen) {
             const obj2 = { screen, params: null };
             const obj3 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
             obj2.params = obj3;
-            const rootNavigationRef1 = tmp(5395).getRootNavigationRef();
+            const rootNavigationRef1 = tmp(5363).getRootNavigationRef();
             if (null != rootNavigationRef1) {
               if (rootNavigationRef1.isReady()) {
                 if (tmp3) {
                   const rootState = rootNavigationRef1.getRootState();
                   const obj4 = { name: "tabs", key: null, params: null };
-                  const tmpResult3 = tmp(5396);
+                  const tmpResult3 = tmp(5364);
                   const _HermesInternal = HermesInternal;
                   obj4.key = "tabs-" + tmp(1271).v4();
                   obj4.params = obj2;
@@ -311,7 +311,7 @@ export function navigateToRootTab(drawerOpen) {
                 }
               }
             }
-            const tmpResult = tmp(5395);
+            const tmpResult = tmp(5363);
           } else {
             const obj6 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
             rootNavigationRef.setParams(obj6);
@@ -729,7 +729,7 @@ export function getOpenModalKey() {
 }
 export function useOpenModalKey() {
   let tmp = _slicedToArray(closure_5(() => {
-    const rootNavigationRef = closure_0(5395).getRootNavigationRef();
+    const rootNavigationRef = closure_0(5363).getRootNavigationRef();
     let tmp;
     if (null != rootNavigationRef) {
       if (rootNavigationRef.isReady()) {
@@ -762,7 +762,7 @@ export function useOpenModalKey() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5395).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5363).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -789,7 +789,7 @@ export function useOpenModalKey() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5395);
+        const obj = closure_0(5363);
       });
     }
   }, []);
@@ -810,7 +810,7 @@ export function getCurrentNavigationRouteName() {
 }
 export function useCurrentNavigationRouteName() {
   let tmp = _slicedToArray(closure_5(() => {
-    const rootNavigationRef = closure_0(5395).getRootNavigationRef();
+    const rootNavigationRef = closure_0(5363).getRootNavigationRef();
     let tmp;
     if (null != rootNavigationRef) {
       if (rootNavigationRef.isReady()) {
@@ -829,7 +829,7 @@ export function useCurrentNavigationRouteName() {
     let rootNavigationRef = RootNavigationRef.getRootNavigationRef();
     if (null != rootNavigationRef) {
       return rootNavigationRef.addListener("state", () => {
-        const rootNavigationRef = closure_0(5395).getRootNavigationRef();
+        const rootNavigationRef = closure_0(5363).getRootNavigationRef();
         let tmp2;
         if (null != rootNavigationRef) {
           if (rootNavigationRef.isReady()) {
@@ -842,7 +842,7 @@ export function useCurrentNavigationRouteName() {
           }
         }
         closure_1_0(tmp2);
-        const obj = closure_0(5395);
+        const obj = closure_0(5363);
       });
     }
   }, []);

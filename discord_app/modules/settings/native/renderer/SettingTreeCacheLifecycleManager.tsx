@@ -1,7 +1,7 @@
-// === Module 20517: SettingTreeCacheLifecycleManager ===
+// === Module 20279: SettingTreeCacheLifecycleManager ===
 
-// Module 20517 (SettingTreeCacheLifecycleManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7589 */;
+// Module 20279 (SettingTreeCacheLifecycleManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
 const prototype = function SettingTreeManagerLifecycleManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

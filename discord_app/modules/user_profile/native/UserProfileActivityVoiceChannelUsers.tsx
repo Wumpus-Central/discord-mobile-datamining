@@ -1,11 +1,11 @@
-// === Module 15585: UserProfileActivityVoiceChannelUsers ===
+// === Module 15655: UserProfileActivityVoiceChannelUsers ===
 
-// Module 15585 (UserProfileActivityVoiceChannelUsers)
+// Module 15655 (UserProfileActivityVoiceChannelUsers)
 import util from "util" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5831 */;
-import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 13424 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 13483 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5601 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
 
 const UserProfileStackedActionSheetDefault = UserProfileStackedActionSheet;
 
@@ -14,8 +14,8 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  const avatarDecoration = user(9892).useAvatarDecoration(user, channel.guild_id);
-  const obj = user(9892);
+  const avatarDecoration = user(9863).useAvatarDecoration(user, channel.guild_id);
+  const obj = user(9863);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ status: PresenceStore.getStatus(user.id), isMobileOnline: PresenceStore.isMobileOnline(user.id), isVROnline: PresenceStore.isVROnline(user.id) }));
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
@@ -25,7 +25,7 @@ function UserRow(user) {
   obj3.icon = jsx(user(1188).Avatar, { user, avatarDecoration, size: user(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId: channel.guild_id, status, isMobileOnline, isVROnline, autoStatusCutout: true });
   obj3.start = start;
   obj3.end = end;
-  return jsx(user(6826).TableRow, { onPress, label: null, icon: null, start: null, end: null });
+  return jsx(user(6799).TableRow, { onPress, label: null, icon: null, start: null, end: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

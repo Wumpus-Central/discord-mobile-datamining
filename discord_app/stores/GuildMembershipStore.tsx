@@ -1,6 +1,6 @@
-// === Module 5069: GuildMembershipStore ===
+// === Module 5037: GuildMembershipStore ===
 
-// Module 5069 (GuildMembershipStore)
+// Module 5037 (GuildMembershipStore)
 import initializeDefault from "initialize" /* 504 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
 

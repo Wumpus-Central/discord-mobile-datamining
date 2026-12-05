@@ -1,14 +1,14 @@
-// === Module 13520: SkipHeaderButton ===
+// === Module 13579: SkipHeaderButton ===
 
-// Module 13520 (SkipHeaderButton)
+// Module 13579 (SkipHeaderButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import HeaderShared from "HeaderShared" /* 9040 */;
+import HeaderShared from "HeaderShared" /* 9012 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 const obj2 = { button: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT }, insideNavigatorButton: { paddingRight: 16 } };
 let closure_3 = createStyles.createStyles(obj2);
 const size = fn(2);

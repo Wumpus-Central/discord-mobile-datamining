@@ -1,9 +1,9 @@
-// === Module 16401: useOpenChangeAvatarActionSheet ===
+// === Module 16472: useOpenChangeAvatarActionSheet ===
 
-// Module 16401 (useOpenChangeAvatarActionSheet)
+// Module 16472 (useOpenChangeAvatarActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5645 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8674 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8645 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -64,7 +64,7 @@ export default function useOpenChangeAvatarActionSheet(user) {
       };
     }
     obj2.handleEditAvatarDecorationSelect = editAvatarDecoration;
-    const tmp3 = asyncRequireImpl(16331, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(16402, dependencyMap.paths);
     obj2.showRemoveAvatar = ProfileCustomizationUtils.showRemoveAvatar(pendingAvatar, user.avatar);
     obj2.analyticsLocations = analyticsLocations;
     obj.openLazy(tmp3, "Change Avatar", obj2);

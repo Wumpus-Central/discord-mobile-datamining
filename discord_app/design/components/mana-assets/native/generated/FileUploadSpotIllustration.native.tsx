@@ -1,19 +1,19 @@
-// === Module 19945: FileUploadSpotIllustration ===
+// === Module 19713: FileUploadSpotIllustration ===
 
-// Module 19945 (FileUploadSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6926 */;
-import _modDef19946 from "module_19946" /* 19946 */;
-import _modDef19947 from "module_19947" /* 19947 */;
-import _modDef19948 from "module_19948" /* 19948 */;
+// Module 19713 (FileUploadSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6899 */;
+import _modDef19714 from "module_19714" /* 19714 */;
+import _modDef19715 from "module_19715" /* 19715 */;
+import _modDef19716 from "module_19716" /* 19716 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19946 }, 3: null };
-let obj2 = { uri: _modDef19946 };
-obj[2] = { uri: _modDef19947 };
-const obj3 = { uri: _modDef19947 };
-obj[3] = { uri: _modDef19948 };
+let obj = { 1: null, 2: { uri: _modDef19714 }, 3: null };
+let obj2 = { uri: _modDef19714 };
+obj[2] = { uri: _modDef19715 };
+const obj3 = { uri: _modDef19715 };
+obj[3] = { uri: _modDef19716 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FileUploadSpotIllustration.native.tsx");
 

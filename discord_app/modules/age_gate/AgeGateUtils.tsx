@@ -1,23 +1,24 @@
-// === Module 5878: AgeGateUtils ===
+// === Module 5849: AgeGateUtils ===
 
-// Module 5878 (AgeGateUtils)
+// Module 5849 (AgeGateUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2192 */;
-import GuildRecord from "GuildRecord" /* 5085 */;
-import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5861 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5862 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5872 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5874 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5875 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5880 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5883 */;
-import NSFWContentGate from "NSFWContentGate" /* 5904 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5879 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5121 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5832 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5833 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5845 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5846 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5851 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5854 */;
+import shouldShowAdminRestrictedServerGate from "shouldShowAdminRestrictedServerGate" /* 5875 */;
+import NSFWContentGate from "NSFWContentGate" /* 5877 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5850 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
@@ -551,40 +552,51 @@ export function maybeShowAgeGate(guildId, channelId, JOIN_LARGE_GUILD_UNDERAGE) 
     flag3 = false;
     if (null != guildId) {
       const guild = GuildStore.getGuild(guildId);
-      let tmp8 = null != guild;
-      if (tmp8) {
-        tmp8 = isGuildNSFW(guild);
+      let tmp7 = null != guild;
+      if (tmp7) {
+        tmp7 = isGuildNSFW(guild);
       }
-      flag3 = tmp8;
+      flag3 = tmp7;
     }
   }
   let NSFW_SERVER = JOIN_LARGE_GUILD_UNDERAGE;
   if (flag3) {
+    let currentlySelectedChannelId = channelId;
+    if (channelId == null) {
+      currentlySelectedChannelId = SelectedChannelStore.getCurrentlySelectedChannelId();
+    }
+    let channel = null;
+    if (null != currentlySelectedChannelId) {
+      channel = ChannelStore.getChannel(currentlySelectedChannelId);
+    }
+    if (isChannelContentGated(channel)) {
+      shouldShowAdminRestrictedServerGate;
+    }
     if (null == NSFW_SERVER) {
       NSFW_SERVER = AgeGateSource.NSFW_SERVER;
     }
     AgeGateModalActionCreators.openAgeGateModal(NSFW_SERVER);
   } else {
     const currentUser1 = UserStore.getCurrentUser();
-    let tmp11 = null != currentUser1 && null == currentUser1.nsfwAllowed;
-    if (tmp11) {
+    let tmp10 = null != currentUser1 && null == currentUser1.nsfwAllowed;
+    if (tmp10) {
       const currentUser2 = UserStore.getCurrentUser();
       let flag4 = false;
       if (null != currentUser2) {
         flag4 = true !== currentUser2.nsfwAllowed || shouldAgeVerifyForAgeGate2.shouldAgeVerifyForAgeGate();
-        const tmp15 = true !== currentUser2.nsfwAllowed || shouldAgeVerifyForAgeGate2.shouldAgeVerifyForAgeGate();
+        const tmp14 = true !== currentUser2.nsfwAllowed || shouldAgeVerifyForAgeGate2.shouldAgeVerifyForAgeGate();
       }
-      let tmp17 = !flag4;
+      let tmp15 = !flag4;
       if (flag4) {
-        tmp17 = null == channelId;
+        tmp15 = null == channelId;
       }
-      let tmp18 = !tmp17;
-      if (!tmp17) {
-        tmp18 = isChannelContentGated(ChannelStore.getChannel(channelId));
+      let tmp16 = !tmp15;
+      if (!tmp15) {
+        tmp16 = isChannelContentGated(ChannelStore.getChannel(channelId));
       }
-      tmp11 = tmp18;
+      tmp10 = tmp16;
     }
-    if (tmp11) {
+    if (tmp10) {
       let NSFW_CHANNEL = NSFW_SERVER;
       if (NSFW_SERVER == null) {
         NSFW_CHANNEL = AgeGateSource.NSFW_CHANNEL;

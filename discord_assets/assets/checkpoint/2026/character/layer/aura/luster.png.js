@@ -1,6 +1,6 @@
-// === Module 6494: ? ===
+// === Module 6467: ? ===
 
-// Module 6494
+// Module 6467
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/luster.png.js");

@@ -1,6 +1,6 @@
-// === Module 5610: ? ===
+// === Module 5581: ? ===
 
-// Module 5610
+// Module 5581
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/video-backgrounds/backgrounds/vaporwave.png.js");

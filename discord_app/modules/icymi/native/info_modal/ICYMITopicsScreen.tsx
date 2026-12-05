@@ -1,29 +1,29 @@
-// === Module 18963: ICYMITopicsScreen ===
+// === Module 18731: ICYMITopicsScreen ===
 
-// Module 18963 (ICYMITopicsScreen)
+// Module 18731 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5280 */;
-import components_Button_Button from "components/Button/Button" /* 5750 */;
-import BookCheckIcon from "BookCheckIcon" /* 6769 */;
-import ForumIcon from "ForumIcon" /* 6782 */;
-import GameControllerIcon from "GameControllerIcon" /* 7890 */;
-import TvIcon from "TvIcon" /* 10476 */;
-import MusicIcon from "MusicIcon" /* 10481 */;
-import FoodIcon from "FoodIcon" /* 11001 */;
-import BicycleIcon from "BicycleIcon" /* 11003 */;
-import PencilSparkleIcon from "PencilSparkleIcon" /* 11343 */;
-import RobotIcon from "RobotIcon" /* 11937 */;
-import MedalIcon from "MedalIcon" /* 12212 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12408 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16114 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 17178 */;
-import ScienceIcon from "ScienceIcon" /* 18965 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18966 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
+import components_Button_Button from "components/Button/Button" /* 5721 */;
+import BookCheckIcon from "BookCheckIcon" /* 6742 */;
+import ForumIcon from "ForumIcon" /* 6755 */;
+import GameControllerIcon from "GameControllerIcon" /* 7859 */;
+import TvIcon from "TvIcon" /* 10526 */;
+import MusicIcon from "MusicIcon" /* 10531 */;
+import FoodIcon from "FoodIcon" /* 11051 */;
+import BicycleIcon from "BicycleIcon" /* 11053 */;
+import PencilSparkleIcon from "PencilSparkleIcon" /* 11393 */;
+import RobotIcon from "RobotIcon" /* 11989 */;
+import MedalIcon from "MedalIcon" /* 12264 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12460 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16185 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17256 */;
+import ScienceIcon from "ScienceIcon" /* 18733 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18734 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18957 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18725 */;
 
 require = fn;
 function WordTopic(categoryid) {
@@ -78,10 +78,10 @@ function WordTopic(categoryid) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const GuildPrimaryCategory = fn(18964).GuildPrimaryCategory;
+const GuildPrimaryCategory = fn(18732).GuildPrimaryCategory;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 }, footer: null, title: null, subtitle: null, separator: null, topicsContainer: null, scrollContentContainer: null };
 const rect = { position: "absolute", bottom: 0, left: nativeDefault.space.PX_24, right: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_8 };
 obj2.footer = rect;
@@ -119,7 +119,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -207,11 +207,11 @@ export default function ICYMITopicsScreen() {
   let obj3 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
   let intl = first(1113).intl;
   obj3.children = intl.string(first(1113).t.Y5d99L);
-  const children = [closure_10(first(5736).Text, obj3), , , , ];
+  const children = [closure_10(first(5707).Text, obj3), , , , ];
   const obj4 = { variant: "body-sm/normal", color: "text-muted", style: tmp.subtitle, children: null };
   const intl2 = first(1113).intl;
   obj4.children = intl2.string(first(1113).t.MGZsfv);
-  children[1] = closure_10(first(5736).Text, obj4);
+  children[1] = closure_10(first(5707).Text, obj4);
   children[2] = closure_10(closure_6, { style: tmp.separator });
   let obj6 = { showsVerticalScrollIndicator: false, style: tmp.container, contentContainerStyle: tmp.scrollContentContainer, contentInset: { bottom: 72 + bottom }, children: null };
   let obj2 = first(504);
@@ -229,7 +229,7 @@ export default function ICYMITopicsScreen() {
     const intl3 = tmp7(1113).intl;
     obj11.text = intl3.string(tmp7(1113).t.PDTjLN);
     obj11.onPress = callback;
-    obj9.children = closure_10(tmp7(5750).Button, obj11);
+    obj9.children = closure_10(tmp7(5721).Button, obj11);
     tmp12Result = closure_10(closure_6, obj9);
   }
   children[4] = tmp12Result;

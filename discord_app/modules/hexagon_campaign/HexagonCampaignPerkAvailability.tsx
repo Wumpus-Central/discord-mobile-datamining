@@ -1,9 +1,9 @@
-// === Module 5248: HexagonCampaignPerkAvailability ===
+// === Module 5216: HexagonCampaignPerkAvailability ===
 
-// Module 5248 (HexagonCampaignPerkAvailability)
+// Module 5216 (HexagonCampaignPerkAvailability)
 import initialize from "initialize" /* 504 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5246 */;
-import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5249 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;
+import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5217 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

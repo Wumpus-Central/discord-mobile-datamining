@@ -1,16 +1,16 @@
-// === Module 15597: UserProfileStreamVolumeScrollTarget ===
+// === Module 15667: UserProfileStreamVolumeScrollTarget ===
 
-// Module 15597 (UserProfileStreamVolumeScrollTarget)
+// Module 15667 (UserProfileStreamVolumeScrollTarget)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
-import StreamVolumeMovedStore_mod from "StreamVolumeMovedStore" /* 15598 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import StreamVolumeMovedStore_mod from "StreamVolumeMovedStore" /* 15668 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let StreamVolumeMovedStore = fn(15598);
+let StreamVolumeMovedStore = fn(15668);
 ({ clearScrollToStreamVolume: closure_6, hideStreamVolumeCoachmark: metroImportDefault, showStreamVolumeCoachmark: closure_8 } = StreamVolumeMovedStore);
 let StreamVolumeMovedStore = StreamVolumeMovedStore_mod;
 const jsx = fn(21).jsx;

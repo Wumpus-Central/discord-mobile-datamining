@@ -1,19 +1,19 @@
-// === Module 11399: MessageImpressionAnalyticsHelpers ===
+// === Module 11449: MessageImpressionAnalyticsHelpers ===
 
-// Module 11399 (MessageImpressionAnalyticsHelpers)
-import InviteCodeUtils from "InviteCodeUtils" /* 5835 */;
-import CodedLink from "CodedLink" /* 5837 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5845 */;
-import MessageViewTrackingManager from "MessageViewTrackingManager" /* 11405 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11407 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11408 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11409 */;
+// Module 11449 (MessageImpressionAnalyticsHelpers)
+import InviteCodeUtils from "InviteCodeUtils" /* 5806 */;
+import CodedLink from "CodedLink" /* 5808 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5816 */;
+import MessageViewTrackingManager from "MessageViewTrackingManager" /* 11455 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11457 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11458 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11459 */;
 import noop from "module_19" /* 19 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11400 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11450 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5089 */;
-import InviteStore from "InviteStore" /* 5834 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5429 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import InviteStore from "InviteStore" /* 5805 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 
 const require = globalThis.__r;
 const MessageViewTrackingManagerDefault = MessageViewTrackingManager;
@@ -49,9 +49,9 @@ function shouldTrackVoiceInviteEmbed(state) {
 }
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, GuildFeatures: closure_10, InviteStates: closure_11, MessageFlags: closure_12 } = Constants);
-const LinkType = fn(11404).LinkType;
-let closure_14 = fn(11401).GameOrganizationInviteStates;
-const InviteTypes = fn(5847).InviteTypes;
+const LinkType = fn(11454).LinkType;
+let closure_14 = fn(11451).GameOrganizationInviteStates;
+const InviteTypes = fn(5818).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
 
@@ -371,7 +371,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
         continue;
       }
     });
-    const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(items, tmp(11405).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
+    const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(items, tmp(11455).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
   }
   tmp = _require;
 }

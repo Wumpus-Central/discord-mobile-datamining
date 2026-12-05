@@ -1,23 +1,23 @@
-// === Module 7857: conjurePreviewConnection ===
+// === Module 7826: conjurePreviewConnection ===
 
-// Module 7857 (conjurePreviewConnection)
+// Module 7826 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7785 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7791 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7794 */;
-import conjureChatConnection from "conjureChatConnection" /* 7846 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7858 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7860 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10693 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14880 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 14956 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 14961 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 14964 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14965 */;
-import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 14966 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7763 */;
+import conjureChatConnection from "conjureChatConnection" /* 7815 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7827 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7829 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10743 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 14944 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15025 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 15030 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15033 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
+import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 15035 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 
 require = fn;
 let closure_6 = async function _refetchWidgetData() {
@@ -31,7 +31,7 @@ let closure_6 = async function _refetchWidgetData() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -112,7 +112,7 @@ let closure_8 = async function _uploadOverlayBackground(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ let closure_8 = async function _uploadOverlayBackground(arg0) {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -171,7 +171,7 @@ let closure_9 = async function _resetOverlayBackground(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -203,7 +203,7 @@ let closure_9 = async function _resetOverlayBackground(arg0) {
         closure_129_0 = value;
         if (closure_129_0.ok) {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;

@@ -1,23 +1,23 @@
-// === Module 19334: useConjureVoiceChannelPin ===
+// === Module 19102: useConjureVoiceChannelPin ===
 
-// Module 19334 (useConjureVoiceChannelPin)
-import useChannelName from "useChannelName" /* 5832 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10692 */;
+// Module 19102 (useConjureVoiceChannelPin)
+import useChannelName from "useChannelName" /* 5803 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10742 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5067 */;
-import GuildChannelStore from "GuildChannelStore" /* 5148 */;
-import PermissionStore from "PermissionStore" /* 5150 */;
-import RelationshipStore from "RelationshipStore" /* 5160 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5402 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7845 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7814 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5148).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5116).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
 const size = fn(2);
@@ -109,7 +109,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

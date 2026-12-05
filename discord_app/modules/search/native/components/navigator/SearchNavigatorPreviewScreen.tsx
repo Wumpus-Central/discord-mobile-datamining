@@ -1,14 +1,14 @@
-// === Module 19837: SearchNavigatorPreviewScreen ===
+// === Module 19605: SearchNavigatorPreviewScreen ===
 
-// Module 19837 (SearchNavigatorPreviewScreen)
-import TrackingDefault from "Tracking" /* 13132 */;
+// Module 19605 (SearchNavigatorPreviewScreen)
+import TrackingDefault from "Tracking" /* 13191 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const ScrollView = fn(17).ScrollView;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ container: { flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/navigator/SearchNavigatorPreviewScreen.tsx");

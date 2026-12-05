@@ -1,9 +1,9 @@
-// === Module 8632: NativeChatCapabilities ===
+// === Module 8603: NativeChatCapabilities ===
 
-// Module 8632 (NativeChatCapabilities)
+// Module 8603 (NativeChatCapabilities)
 import _mod17 from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NativeChatModuleDefault from "NativeChatModule" /* 8633 */;
+import NativeChatModuleDefault from "NativeChatModule" /* 8604 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;

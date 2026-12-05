@@ -1,13 +1,13 @@
-// === Module 20854: HowItWorksSection ===
+// === Module 20616: HowItWorksSection ===
 
-// Module 20854 (HowItWorksSection)
+// Module 20616 (HowItWorksSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5736 */;
-import PerksTicketSpotIllustration from "PerksTicketSpotIllustration" /* 20855 */;
-import AnnouncementMegaphoneSpotIllustration from "AnnouncementMegaphoneSpotIllustration" /* 20859 */;
-import CoinsAndBagSpotIllustration from "CoinsAndBagSpotIllustration" /* 20863 */;
+import Text_Text from "Text/Text" /* 5707 */;
+import PerksTicketSpotIllustration from "PerksTicketSpotIllustration" /* 20617 */;
+import AnnouncementMegaphoneSpotIllustration from "AnnouncementMegaphoneSpotIllustration" /* 20621 */;
+import CoinsAndBagSpotIllustration from "CoinsAndBagSpotIllustration" /* 20625 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ function HowItWorksCard(Illustration) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj2 = { container: { flex: 1 }, horizontalContainer: { flex: 1, flexDirection: "row" }, card: { flex: 1, marginVertical: 6, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, alignItems: "center", borderRadius: nativeDefault.radii.sm, overflow: "hidden" }, cardNumber: null, howItWorksCardDescription: null, howItWorksCardIcon: null };
 let size = { width: 18, height: 18, position: "absolute", top: 9, start: 9, textAlign: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: 9, overflow: "hidden" };
 obj2.cardNumber = size;

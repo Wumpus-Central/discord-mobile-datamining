@@ -1,12 +1,12 @@
-// === Module 5606: getDefaultBackgroundData ===
+// === Module 5577: getDefaultBackgroundData ===
 
-// Module 5606 (getDefaultBackgroundData)
+// Module 5577 (getDefaultBackgroundData)
 import util from "util" /* 1113 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5594 */;
-import _modDef5607 from "module_5607" /* 5607 */;
-import _modDef5608 from "module_5608" /* 5608 */;
-import _modDef5609 from "module_5609" /* 5609 */;
-import _modDef5610 from "module_5610" /* 5610 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5562 */;
+import _modDef5578 from "module_5578" /* 5578 */;
+import _modDef5579 from "module_5579" /* 5579 */;
+import _modDef5580 from "module_5580" /* 5580 */;
+import _modDef5581 from "module_5581" /* 5581 */;
 import size from "module_2" /* 2 */;
 
 const DefaultVideoBackground = VideoBackgroundConstants.DefaultVideoBackground;
@@ -15,19 +15,19 @@ const result = size.fileFinishedImporting("modules/video_backgrounds/getDefaultB
 
 export default function getDefaultBackgroundData() {
   const obj = {};
-  const obj2 = { id: DefaultVideoBackground.OPTION_1, source: _modDef5607, name: null };
+  const obj2 = { id: DefaultVideoBackground.OPTION_1, source: _modDef5578, name: null };
   const intl = util.intl;
   obj2.name = intl.string(util.t.SHUTBj);
   obj[DefaultVideoBackground.OPTION_1] = obj2;
-  const obj3 = { id: DefaultVideoBackground.OPTION_2, source: _modDef5608, name: null };
+  const obj3 = { id: DefaultVideoBackground.OPTION_2, source: _modDef5579, name: null };
   const intl2 = util.intl;
   obj3.name = intl2.string(util.t.UxTcIq);
   obj[DefaultVideoBackground.OPTION_2] = obj3;
-  const obj4 = { id: DefaultVideoBackground.OPTION_3, source: _modDef5609, name: null };
+  const obj4 = { id: DefaultVideoBackground.OPTION_3, source: _modDef5580, name: null };
   const intl3 = util.intl;
   obj4.name = intl3.string(util.t.HFBsc8);
   obj[DefaultVideoBackground.OPTION_3] = obj4;
-  const obj5 = { id: DefaultVideoBackground.OPTION_4, source: _modDef5610, name: null };
+  const obj5 = { id: DefaultVideoBackground.OPTION_4, source: _modDef5581, name: null };
   const intl4 = util.intl;
   obj5.name = intl4.string(util.t["/Dl3+Z"]);
   obj[DefaultVideoBackground.OPTION_4] = obj5;

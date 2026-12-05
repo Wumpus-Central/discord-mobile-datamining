@@ -1,6 +1,6 @@
-// === Module 20270: trackZoomedInHttpRequest ===
+// === Module 20038: trackZoomedInHttpRequest ===
 
-// Module 20270 (trackZoomedInHttpRequest)
+// Module 20038 (trackZoomedInHttpRequest)
 import Constants from "Constants" /* 1071 */;
 import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2127 */;
 import size from "module_2" /* 2 */;

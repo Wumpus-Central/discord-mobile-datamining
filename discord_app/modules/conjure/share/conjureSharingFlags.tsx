@@ -1,7 +1,7 @@
-// === Module 13708: conjureSharingFlags ===
+// === Module 13767: conjureSharingFlags ===
 
-// Module 13708 (conjureSharingFlags)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5403 */;
+// Module 13767 (conjureSharingFlags)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharingFlags.tsx");

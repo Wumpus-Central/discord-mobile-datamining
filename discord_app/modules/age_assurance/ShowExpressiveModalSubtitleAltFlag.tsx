@@ -1,9 +1,9 @@
-// === Module 8058: ShowExpressiveModalSubtitleAltFlag ===
+// === Module 8027: ShowExpressiveModalSubtitleAltFlag ===
 
-// Module 8058 (ShowExpressiveModalSubtitleAltFlag)
+// Module 8027 (ShowExpressiveModalSubtitleAltFlag)
 import initialize from "initialize" /* 504 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8010 */;
-import SafetyHubStore from "SafetyHubStore" /* 8037 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7979 */;
+import SafetyHubStore from "SafetyHubStore" /* 8006 */;
 
 require = fn;
 const ApexExperiment = fn(1454);

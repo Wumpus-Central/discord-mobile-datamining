@@ -1,15 +1,15 @@
-// === Module 13476: VoiceMessageChat ===
+// === Module 13535: VoiceMessageChat ===
 
-// Module 13476 (VoiceMessageChat)
+// Module 13535 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5747 */;
-import springPresets from "springPresets" /* 5753 */;
-import timing_timing from "timing/timing" /* 5762 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6584 */;
+import spring_spring from "spring/spring" /* 5718 */;
+import springPresets from "springPresets" /* 5724 */;
+import timing_timing from "timing/timing" /* 5733 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6557 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5219 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 const require = globalThis.__r;
 const module_1658 = _mod1658;
@@ -217,19 +217,19 @@ function DurationLabel(durationMillis) {
   }
   obj4.color = str;
   obj4.children = memo;
-  items5[1] = closure_13(tmp2(5736).Text, obj4);
+  items5[1] = closure_13(tmp2(5707).Text, obj4);
   obj3.children = items5;
   return closure_14(tmp4(1658).View, obj3);
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(12775).useVoiceMessagesUIStore;
-const VoiceMessageConstants = fn(12776);
+const useVoiceMessagesUIStore = fn(12827).useVoiceMessagesUIStore;
+const VoiceMessageConstants = fn(12828);
 ({ VOICE_RECORDING_MAX_DURATION_MILLIS: closure_8, VOICE_RECORDING_MAX_DURATION_OFFSET: closure_9, VOICE_RECORDING_REALLY_WARN_DURATION_MILLIS: closure_10, VOICE_RECORDING_WARN_DURATION_MILLIS: closure_11, WAVEFORM_WAVE_MAX_VALUE: closure_12 } = VoiceMessageConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 let closure_16 = module_1658.createAnimatedComponent(ActivityIndicator);
-const createStyles = fn(5218);
+const createStyles = fn(5186);
 let obj = { container: { height: "100%", flexDirection: "row", alignItems: "center", paddingVertical: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_CONTAINER_PADDING_VERTICAL, paddingHorizontal: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_PADDING_HORIZONTAL, gap: nativeDefault.modules.mobile.VOICE_MESSAGE_CHAT_GAP, borderRadius: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_BORDER_RADIUS, backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_DEFAULT, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_ACTIVE }, loading: { position: "absolute", left: 12 }, dot: null, dotDismissed: null, waveformContainer: null, waveformBar: null, durationContainer: null, duration: null };
 let size = { height: 6, width: 6, backgroundColor: nativeDefault.unsafe_rawColors.RED_400, borderRadius: nativeDefault.radii.round };
 obj.dot = size;
@@ -277,7 +277,7 @@ export default noop.memo(function VoiceMessageChat(isRecording) {
     if (!timeout) {
       const _setTimeout = setTimeout;
       timeout = setTimeout(() => {
-        const obj = c0(5762);
+        const obj = c0(5733);
         const result = _undefined2.set(obj.withTiming(1, { easing: c0(1658).Easing.quad, duration: 200 }));
       }, 1000);
       return () => {

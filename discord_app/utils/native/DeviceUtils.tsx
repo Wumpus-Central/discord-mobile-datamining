@@ -1,6 +1,6 @@
-// === Module 5175: DeviceUtils ===
+// === Module 5143: DeviceUtils ===
 
-// Module 5175 (DeviceUtils)
+// Module 5143 (DeviceUtils)
 import Storage3 from "Storage" /* 510 */;
 import NativeDeviceModule from "NativeDeviceModule" /* 1353 */;
 
@@ -97,6 +97,12 @@ export function getDeviceBrand() {
 }
 export function getDeviceProduct() {
   return closure_3.deviceProduct;
+}
+export function getDeviceName() {
+  return closure_3.deviceName;
+}
+export function getDeviceType() {
+  return closure_3.deviceType;
 }
 export function getDeviceManufacturer() {
   return closure_3.deviceManufacturer;

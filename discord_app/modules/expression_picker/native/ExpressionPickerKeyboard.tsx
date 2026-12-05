@@ -1,21 +1,21 @@
-// === Module 19258: ExpressionPickerKeyboard ===
+// === Module 19026: ExpressionPickerKeyboard ===
 
-// Module 19258 (ExpressionPickerKeyboard)
+// Module 19026 (ExpressionPickerKeyboard)
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
-import native from "native" /* 5279 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 10922 */;
-import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11526 */;
-import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 12861 */;
-import getEmojiTextDefault from "getEmojiText" /* 13225 */;
+import native from "native" /* 5247 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 10972 */;
+import useKeyboardActionSheetHeightDefault from "useKeyboardActionSheetHeight" /* 11578 */;
+import PortalKeyboardBottomSheetDefault from "PortalKeyboardBottomSheet" /* 12920 */;
+import getEmojiTextDefault from "getEmojiText" /* 13284 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const KEYBOARD_ANIMATION_CONFIG = fn(12816).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(12868).KEYBOARD_ANIMATION_CONFIG;
 let jsx = fn(21).jsx;
 let closure_7 = { code: "(function ExpressionPickerKeyboardTsx1(){let[bottomSheetIndex]=this.__closure;return Math.max(bottomSheetIndex.get(),0)>0;})" };
 let closure_8 = { code: "(function ExpressionPickerKeyboardTsx2(){let[bottomSheetExpandingOrExpanded,maximum,minimum]=this.__closure;return{height:bottomSheetExpandingOrExpanded.get()?maximum:minimum};})" };
@@ -63,11 +63,13 @@ export default noop.memo(function ExpressionPickerKeyboard(channel) {
   const items3 = [chatInputRef];
   const callback2 = isScreenReaderEnabled.useCallback((sticker) => {
     const current = _undefined.current;
-    current.handleSelectSticker(sticker);
     const current2 = _undefined.current;
     current2.openSystemKeyboard();
-    const current3 = _undefined.current;
-    current3.setText("");
+    if (handleSelectStickerResult) {
+      const current3 = _undefined.current;
+      current3.setText("");
+    }
+    handleSelectStickerResult = current.handleSelectSticker(sticker);
   }, items2);
   const callback3 = isScreenReaderEnabled.useCallback(() => {
     const current = _undefined.current;

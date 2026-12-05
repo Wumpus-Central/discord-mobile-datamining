@@ -1,8 +1,8 @@
-// === Module 5347: BountiesScrollIndicatorRive ===
+// === Module 5315: BountiesScrollIndicatorRive ===
 
-// Module 5347 (BountiesScrollIndicatorRive)
-import BaseRive from "BaseRive" /* 5287 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5340 */;
+// Module 5315 (BountiesScrollIndicatorRive)
+import BaseRive from "BaseRive" /* 5255 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5308 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

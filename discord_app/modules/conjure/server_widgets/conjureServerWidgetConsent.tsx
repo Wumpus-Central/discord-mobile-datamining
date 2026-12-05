@@ -1,11 +1,11 @@
-// === Module 15652: conjureServerWidgetConsent ===
+// === Module 15722: conjureServerWidgetConsent ===
 
-// Module 15652 (conjureServerWidgetConsent)
+// Module 15722 (conjureServerWidgetConsent)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14776 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14840 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import WidgetStore from "WidgetStore" /* 14768 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15641 */;
+import WidgetStore from "WidgetStore" /* 14832 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15711 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ let closure_6 = async function _exchangeConsentCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -63,7 +63,7 @@ let closure_6 = async function _exchangeConsentCode() {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -102,7 +102,7 @@ let closure_9 = async function _addConjureWidgetToProfile() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -187,7 +187,7 @@ let closure_10 = async function _exchangeAndAdd(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -292,7 +292,7 @@ let closure_10 = async function _exchangeAndAdd(arg0) {
               obj13.text = intl.formatToPlainString(closure_133_0(closure_133_2[7]).t.PnKwcR, obj14);
               closure_132_4(obj13);
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } else if (5 === tmp9) {
@@ -337,7 +337,7 @@ let closure_11 = async function _finishTurnOn(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
