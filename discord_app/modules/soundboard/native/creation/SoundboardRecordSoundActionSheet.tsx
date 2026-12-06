@@ -160,7 +160,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -215,7 +215,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
                 } else {
                   c3 = 0;
                   c5 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp15) {
                 closure_2 = tmp15;
@@ -265,7 +265,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -320,7 +320,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
                   } else {
                     c3 = 0;
                     c5 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp15) {
                   closure_2 = tmp15;
@@ -496,7 +496,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     const obj9 = {
       waveform: tmp6[0],
       durationMillis: tmp7[0],
-      maxDurationMillis: 1000 * tmp9(20447).MAX_RECORDING_SECONDS,
+      maxDurationMillis: 1000 * tmp9(20449).MAX_RECORDING_SECONDS,
     };
     obj8.recording = obj9;
     const obj10 = { style: tmp.trashButton, children: null };
@@ -526,7 +526,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     const obj12 = { style: tmp.idlePill, children: null };
     const obj13 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl3 = tmp9(1113).intl;
-    const obj14 = { maxSeconds: tmp9(20447).MAX_RECORDING_SECONDS };
+    const obj14 = { maxSeconds: tmp9(20449).MAX_RECORDING_SECONDS };
     obj13.children = intl3.formatToPlainString(tmp9(1113).t.TYmU48, obj14);
     obj12.children = tmp26(tmp9(5707).Text, obj13);
     tmp26Result2 = tmp26(tmp28, obj12);

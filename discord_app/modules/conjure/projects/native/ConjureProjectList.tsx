@@ -172,12 +172,12 @@ export default function ConjureProjectList(guildId) {
   ({ participating, shared, fetchState } = require("useConjureServerProjects")(guildId));
   const arr = require("useConjureOtherOwnProjects")(guildId);
   items = [guildId];
-  const callback = memo1.useCallback((arg0) => {
+  const callback = memo1.useCallback((id) => {
     let str = project_list;
     if (project_list === undefined) {
       str = "project_list";
     }
-    const result = conjureStandaloneScenes.pushServerProjectScreen(closure_0, arg0, str);
+    const result = conjureStandaloneScenes.pushServerProjectScreen(closure_0, id, str);
   }, items);
   const items1 = [guildId, callback];
   const memo = memo1.useMemo(
@@ -259,7 +259,7 @@ export default function ConjureProjectList(guildId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

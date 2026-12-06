@@ -46,7 +46,7 @@ let closure_13 = module_560.create((arg0) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ let closure_13 = module_560.create((arg0) => {
             closure_129_0({ campaignsLoading: false });
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp43) {
         if (tmp5 === c3) {
@@ -152,7 +152,7 @@ export default function useCampaignDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

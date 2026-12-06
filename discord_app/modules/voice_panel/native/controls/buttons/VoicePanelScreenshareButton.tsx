@@ -70,7 +70,7 @@ const MetaQuestUtils = fn(1630);
 if (MetaQuestUtils.isMetaQuest()) {
   let MobilePhoneShareIcon = fn(13402).ScreenArrowIcon;
 } else {
-  MobilePhoneShareIcon = fn(18606).MobilePhoneShareIcon;
+  MobilePhoneShareIcon = fn(18607).MobilePhoneShareIcon;
 }
 const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({

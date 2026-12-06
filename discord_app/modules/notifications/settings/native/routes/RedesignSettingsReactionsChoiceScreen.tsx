@@ -22,7 +22,7 @@ export default noop.memo(function RedesignSettingsReactionsChoiceScreen() {
   const node = noop.useMemo(() => {
     const obj2 = { sections: null };
     const obj = stackNavigation(11739);
-    items = [stackNavigation(18013).buildReactionsChoiceSettingsSection()];
+    items = [stackNavigation(18014).buildReactionsChoiceSettingsSection()];
     obj2.sections = items;
     return obj.createList(obj2);
   }, []);

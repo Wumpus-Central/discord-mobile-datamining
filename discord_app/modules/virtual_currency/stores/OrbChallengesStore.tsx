@@ -86,7 +86,7 @@ class OrbChallengesStore extends Store {
       nitroGatedOrbMultiplier: null,
       achievementUnreadState: null,
       lastFetchedPremiumType: "formatToPlainString",
-      userOpenedWalletViaProfileDCF: "M14 5H9v1h5V5Z",
+      userOpenedWalletViaProfileDCF: "M9 7H8v1h1V7ZM11 8h-1v1h1V8ZM14 6H9v1h5V6Z",
     };
     tmp21.challengesForOrbWalletCache = null;
     return tmp21;
@@ -132,7 +132,7 @@ prototype["handleReset"] = function handleReset() {
     nitroGatedOrbMultiplier: null,
     achievementUnreadState: null,
     lastFetchedPremiumType: "formatToPlainString",
-    userOpenedWalletViaProfileDCF: "M14 5H9v1h5V5Z",
+    userOpenedWalletViaProfileDCF: "M9 7H8v1h1V7ZM11 8h-1v1h1V8ZM14 6H9v1h5V6Z",
   };
 };
 prototype["handleConnectionOpen"] = function handleConnectionOpen() {

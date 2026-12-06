@@ -33,7 +33,7 @@ let obj2 = {
     }
     return null == avatar;
   },
-  transitionToStep: fn(20202).openAddAvatarModal,
+  transitionToStep: fn(20203).openAddAvatarModal,
 };
 const items = [obj2, , , , ,];
 let obj3 = {
@@ -128,7 +128,7 @@ const prototype = function NewUserManager() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

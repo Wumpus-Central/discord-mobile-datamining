@@ -103,7 +103,7 @@ export default function AddCommandPermissionsSheet(guildId) {
   items = [c4];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
-  const tmp6 = stateFromStores(20483)({
+  const tmp6 = stateFromStores(20485)({
     editPermissions,
     guildId,
     hasMemberSearch,

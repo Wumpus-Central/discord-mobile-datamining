@@ -121,7 +121,7 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: "robot",
+    shouldShowThread: 2540,
   });
   return metroImportDefault(_modDef1658.View, obj2);
 }

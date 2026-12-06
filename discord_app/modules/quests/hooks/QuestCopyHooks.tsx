@@ -779,7 +779,7 @@ export function useModalCtaConfig(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -819,7 +819,7 @@ export function useModalCtaConfig(quest) {
           obj6.sourceQuestContent = closure_128_4;
           tmp4(9802).openGameLinkDirectly(closure_128_0, obj6);
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         dependencyMap = tmp;

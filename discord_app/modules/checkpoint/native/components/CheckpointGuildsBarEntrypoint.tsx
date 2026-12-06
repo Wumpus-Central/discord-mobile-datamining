@@ -6,7 +6,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
 import GuildsBarAnimatedItemWrapperDefault from "../../../guilds_bar/native/GuildsBarAnimatedItemWrapper.tsx";
 import HomeDrawerShared from "../../../home_drawer/native/HomeDrawerShared.tsx";
-import _modDef18529 from "../../../../../_runtime/metro/18529__.js";
+import _modDef18530 from "../../../../../_runtime/metro/18530__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import GuildsBarDnDStore from "../../../guilds_bar/native/GuildsBarDnDStore.tsx";
 
@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const CHECKPOINT_PRIMARY = fn(6118).CHECKPOINT_PRIMARY;
 const ContentDismissActionType = fn(5032).ContentDismissActionType;
-const GUILD_ITEM_INSET_LEFT = fn(18470).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(18471).GUILD_ITEM_INSET_LEFT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const colors = ["#000000", "rgba(0, 0, 0, 0.5)", "#000000"];
@@ -172,7 +172,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     const intl2 = util.intl;
     obj.description = intl2.string(_modDef3558.BFc4lY);
     obj.visible = !isModalOpen;
-    obj.graphic = { type: "image", src: _modDef18529, aspectRatio: "16/9" };
+    obj.graphic = { type: "image", src: _modDef18530, aspectRatio: "16/9" };
     obj.onDismiss = function onDismiss() {
       return _undefined(constants.USER_DISMISS);
     };
@@ -197,7 +197,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     overState: "y",
     config: memo1,
     label: null,
-    expandedChildren: "\u{1F646}\u200D\u2640\uFE0F",
+    expandedChildren: "\u{1F9CF}",
     children: true,
   };
   const tmpResult2 = require("useCoachmark");

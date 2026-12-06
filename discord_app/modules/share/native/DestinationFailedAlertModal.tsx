@@ -56,11 +56,11 @@ function FailedUserRow(user) {
       user,
       guildId: "Boolean",
       status: true,
-      isMobileOnline: null,
+      isMobileOnline: false,
       isVROnline: null,
-      size: null,
-      avatarDecoration: true,
-      autoStatusCutout: "mix",
+      size: true,
+      avatarDecoration: 148,
+      autoStatusCutout: "nl-BQ",
     };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {

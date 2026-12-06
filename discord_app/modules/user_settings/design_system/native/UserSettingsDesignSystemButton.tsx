@@ -19,7 +19,7 @@ import ToggleButton from "../../../../design/components/Button/native/ToggleButt
 import useToggleButtonProps from "../../../../design/components/Button/native/useToggleButtonProps.native.tsx";
 import ToggleIconButton from "../../../../design/components/Button/native/ToggleIconButton.native.tsx";
 import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState.tsx";
-import _modDef17793 from "../../../../../_runtime/metro/17793__.js";
+import _modDef17794 from "../../../../../_runtime/metro/17794__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -69,7 +69,7 @@ function ExampleButton(arg0) {
   obj.size = buttonSize;
   let tmpResult;
   if (showIcon) {
-    tmpResult = _modDef17793;
+    tmpResult = _modDef17794;
   }
   obj.icon = tmpResult;
   obj.iconPosition = iconPosition;

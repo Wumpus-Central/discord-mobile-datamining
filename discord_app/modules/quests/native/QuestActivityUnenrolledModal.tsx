@@ -68,7 +68,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           } else {
             v1(5754).pop();
             dependencyMap = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           dependencyMap = tmp;

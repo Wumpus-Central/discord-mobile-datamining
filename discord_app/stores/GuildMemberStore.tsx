@@ -91,7 +91,7 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
       colorString: null,
       colorStrings: null,
       colorRoleId: "backgroundColor",
-      hoistRoleId: "TableRow",
+      hoistRoleId: "PX_4",
       iconRoleId: "x",
       highestRoleId: "isArray",
     };

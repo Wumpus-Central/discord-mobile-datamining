@@ -482,7 +482,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       if (0 !== tenantMetadata.tenantMetadata.socialLayer.carouselItems.length) {
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          let obj4 = { primaryIconAsset: "JSON", primaryIconLabel: "String" };
+          let obj4 = { primaryIconAsset: "find", primaryIconLabel: "AnalyticEvents" };
         } else {
           const obj3 = StoreUtils;
           obj4 = {
@@ -495,7 +495,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "JSON", primaryIconLabel: "String" };
+  return { primaryIconAsset: "find", primaryIconLabel: "AnalyticEvents" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;

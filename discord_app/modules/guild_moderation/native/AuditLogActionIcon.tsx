@@ -3,9 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import native from "../../../design/void/native.tsx";
 import ChatIcon from "../../../design/components/Icon/native/redesign/generated/ChatIcon.tsx";
 import RobotIcon2 from "../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
-import _modDef20388 from "../../../../_runtime/metro/20388__.js";
-import _modDef20389 from "../../../../_runtime/metro/20389__.js";
 import _modDef20390 from "../../../../_runtime/metro/20390__.js";
+import _modDef20391 from "../../../../_runtime/metro/20391__.js";
+import _modDef20392 from "../../../../_runtime/metro/20392__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -14,13 +14,13 @@ function AuditIcons(action) {
   const tmp = closure_10();
   const tmp2 = hasOwnProperty(action);
   if (constants.CREATE === tmp2) {
-    let tmp4 = _modDef20388;
+    let tmp4 = _modDef20390;
   } else if (constants.UPDATE === tmp2) {
-    tmp4 = _modDef20389;
+    tmp4 = _modDef20391;
   } else {
     tmp4 = null;
     if (constants.DELETE === tmp2) {
-      tmp4 = _modDef20390;
+      tmp4 = _modDef20392;
     }
   }
   if (action === constants2.MESSAGE_DELETE) {
@@ -49,7 +49,7 @@ function AuditIcons(action) {
   return React6(View, obj);
 }
 const View = fn(17).View;
-const AuditLogRecord = fn(20378);
+const AuditLogRecord = fn(20380);
 ({ getTargetType: closure_4, getActionType: hasOwnProperty } = AuditLogRecord);
 const Constants = fn(1071);
 ({ AuditLogTargetTypes, AuditLogActionTypes: closure_6, AuditLogActions: metroImportDefault } = Constants);
@@ -75,31 +75,31 @@ obj2.iconComponent = { width: 22, height: 22 };
 obj2.actionImage = { position: "absolute" };
 let closure_10 = createStyles.createStyles(obj2);
 let obj3 = {
-  [ALL]: fn(20384).ListBulletsIcon,
-  [CHANNEL]: fn(20318).ChannelListIcon,
-  [CHANNEL_OVERWRITE]: fn(20318).ChannelListIcon,
+  [ALL]: fn(20386).ListBulletsIcon,
+  [CHANNEL]: fn(20320).ChannelListIcon,
+  [CHANNEL_OVERWRITE]: fn(20320).ChannelListIcon,
   [EMOJI]: fn(9451).ReactionIcon,
   [GUILD]: fn(5920).CircleInformationIcon,
   [GUILD_PROFILE]: fn(5920).CircleInformationIcon,
-  [INTEGRATION]: fn(19562).PuzzlePieceIcon,
+  [INTEGRATION]: fn(19563).PuzzlePieceIcon,
   [INVITE]: fn(5912).LinkIcon,
   [ROLE]: fn(11057).FlagIcon,
   [USER]: fn(6756).GroupIcon,
-  [WEBHOOK]: fn(19459).WebhookIcon,
+  [WEBHOOK]: fn(19460).WebhookIcon,
   [STAGE_INSTANCE]: fn(6764).StageIcon,
   [GUILD_SCHEDULED_EVENT]: fn(9201).CalendarIcon,
   [GUILD_SCHEDULED_EVENT_EXCEPTION]: fn(9201).CalendarIcon,
   [THREAD]: fn(6740).ThreadIcon,
   [STICKER]: fn(10833).StickerIcon,
   [APPLICATION_COMMAND]: fn(12079).SlashBoxIcon,
-  [AUTO_MODERATION_RULE]: fn(19459).WebhookIcon,
+  [AUTO_MODERATION_RULE]: fn(19460).WebhookIcon,
   [GUILD_SOUNDBOARD]: fn(13398).SoundboardIcon,
   [ONBOARDING_PROMPT]: fn(6756).GroupIcon,
   [GUILD_ONBOARDING]: fn(6756).GroupIcon,
   [HOME_SETTINGS]: fn(6756).GroupIcon,
   [GUILD_MEMBER_VERIFICATION]: fn(6756).GroupIcon,
-  [VOICE_CHANNEL_STATUS]: fn(20318).ChannelListIcon,
-  [GUILD_HOME]: fn(20386).HomeIcon,
+  [VOICE_CHANNEL_STATUS]: fn(20320).ChannelListIcon,
+  [GUILD_HOME]: fn(20388).HomeIcon,
   [UNKNOWN]: fn(10353).CircleQuestionIcon,
 };
 ({

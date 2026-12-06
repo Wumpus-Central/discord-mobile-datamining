@@ -90,9 +90,9 @@ const jsxProd = fn(21);
 let obj = { screen_capture: fn(9514).ScreenIcon, connect_user_to_voice: fn(6768).VoiceNormalIcon };
 let obj2 = { app_channel: fn(6773).AppsIcon };
 obj2[fn(5371).ConjureSupportedSurface.BOT] = fn(11989).RobotIcon;
-obj2[fn(5371).ConjureSupportedSurface.ACTIVITY] = fn(18608).ActivitiesIcon;
+obj2[fn(5371).ConjureSupportedSurface.ACTIVITY] = fn(18609).ActivitiesIcon;
 obj2[fn(5371).ConjureSupportedSurface.VOICE_CHANNEL] = fn(6768).VoiceNormalIcon;
-obj2[fn(5371).ConjureSupportedSurface.PROFILE_WIDGET] = fn(18886).BadgeIcon;
+obj2[fn(5371).ConjureSupportedSurface.PROFILE_WIDGET] = fn(18887).BadgeIcon;
 obj2[fn(5371).ConjureSupportedSurface.AUTOMOD] = fn(10761).ShieldIcon;
 obj2[fn(5371).ConjureSupportedSurface.OVERLAY] = fn(13759).WindowTopIcon;
 const createStyles = fn(5186);
@@ -184,7 +184,7 @@ export default function ConjurePublishReviewDetails(review) {
   let tmp12 = null;
   if (review.managedCopy) {
     obj2 = { projectId: review.projectId };
-    tmp12 = closure_4(appChannelsPrivate(18888), obj2);
+    tmp12 = closure_4(appChannelsPrivate(18889), obj2);
   }
   items = [tmp12, , , , , , , ,];
   const obj3 = { children: null };
@@ -204,7 +204,7 @@ export default function ConjurePublishReviewDetails(review) {
       },
       onConjure: review.onConjureIcon,
     };
-    const items1 = [closure_4(appChannelsPrivate(18890).ConjureAppIconTile, obj4), ,];
+    const items1 = [closure_4(appChannelsPrivate(18891).ConjureAppIconTile, obj4), ,];
     const obj5 = { label: null, value: null, onChange: null, maxLength: null, disabled: null, errorMessage: null };
     const intl2 = appChannelsPrivate(1113).intl;
     obj5.label = intl2.string(appChannelsPrivate(4338).knevPu);
@@ -256,7 +256,7 @@ export default function ConjurePublishReviewDetails(review) {
   let tmp21Result2 = null;
   if (null != review.placement) {
     ({ placement: obj12.placement, saving: obj12.disabled } = review);
-    tmp21Result2 = tmp21(appChannelsPrivate(18894), { placement: null, disabled: null });
+    tmp21Result2 = tmp21(appChannelsPrivate(18895), { placement: null, disabled: null });
     const obj15 = { placement: null, disabled: null };
   }
   items[2] = tmp21Result2;
@@ -291,11 +291,11 @@ export default function ConjurePublishReviewDetails(review) {
   obj34.rows = devicePermissions.map((item) => {
     obj = { icon: closure_1_7[item], label: null };
     const intl = appChannelsPrivate(1113).intl;
-    obj.label = intl.string(appChannelsPrivate(18870).CONJURE_REVIEW_PERMISSION_LABELS[item]);
+    obj.label = intl.string(appChannelsPrivate(18871).CONJURE_REVIEW_PERMISSION_LABELS[item]);
     return closure_1_4(ContentRow, obj, item);
   });
   items[7] = tmp21(RowSection, obj34);
-  items[8] = tmp21(appChannelsPrivate(18895), { remix: review.remix, disabled: review.saving });
+  items[8] = tmp21(appChannelsPrivate(18896), { remix: review.remix, disabled: review.saving });
   obj17.children = items;
   return closure_6(closure_5, obj17);
 }

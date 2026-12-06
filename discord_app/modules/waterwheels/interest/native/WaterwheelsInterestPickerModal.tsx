@@ -32,7 +32,6 @@ class WaterwheelsInterestPickerModal {
     closure_8 = undefined;
     closure_9 = undefined;
     closure_10 = undefined;
-    closure_11 = undefined;
     completePicker = function completePicker(arg0, arg1) {
       if (!ref.current) {
         const interestPickerCompletion = InterestPickerCompletion.getInterestPickerCompletion(arg0, arg1);
@@ -41,8 +40,8 @@ class WaterwheelsInterestPickerModal {
           callback(tmp6);
         } else {
           let trackResult = constants;
-          const obj3 = {};
-          const merged = Object.assign(obj4);
+          obj3 = {};
+          const merged = Object.assign(obj3);
           obj3.max_row_seen = ref3.current;
           obj3.pick_count = pick_count;
           obj3.pick_ids = pick_ids;
@@ -65,22 +64,19 @@ class WaterwheelsInterestPickerModal {
     tmp3 = closure_2;
     tmp = closure_15();
     obj = c0(closure_2[11]);
-    navigation = obj.useNavigation();
-    closure_1 = navigation;
-    obj2 = c0(closure_2[12]);
-    interestPickerGameList = obj2.useInterestPickerGameList(WaterwheelsInterestPickerModal);
-    closure_2 = interestPickerGameList;
+    interestPickerGameList = obj.useInterestPickerGameList(WaterwheelsInterestPickerModal);
+    closure_1 = interestPickerGameList;
     num = 1;
     first = closure_3(
-      closure_4.useState(() => ref2.getPicks()),
+      closure_4.useState(() => ref3.getPicks()),
       1,
     )[0];
-    closure_3 = first;
+    closure_2 = first;
     first1 = closure_3(
       closure_4.useState(() => (flag ? first : [])),
       1,
     )[0];
-    closure_4 = first1;
+    closure_3 = first1;
     items = [, ,];
     items[0] = interestPickerGameList;
     items[1] = flag;
@@ -111,13 +107,13 @@ class WaterwheelsInterestPickerModal {
         }
       }
     }, items);
-    closure_5 = memo;
-    obj3 = c0(closure_2[14]);
-    waterwheelsDiscoverEnabled = obj3.useWaterwheelsDiscoverEnabled(WaterwheelsInterestPickerModal);
-    closure_6 = waterwheelsDiscoverEnabled;
-    closure_7 = closure_4.useRef(false);
+    closure_4 = memo;
+    obj2 = c0(closure_2[13]);
+    waterwheelsDiscoverEnabled = obj2.useWaterwheelsDiscoverEnabled(WaterwheelsInterestPickerModal);
+    closure_5 = waterwheelsDiscoverEnabled;
+    closure_6 = closure_4.useRef(false);
+    closure_7 = closure_4.useRef(0);
     closure_8 = closure_4.useRef(0);
-    closure_9 = closure_4.useRef(0);
     items1 = [];
     items1[0] = first;
     callback = closure_4.useCallback((items) => {
@@ -134,7 +130,6 @@ class WaterwheelsInterestPickerModal {
           someResult = items.some((item) => !set.has(item));
         }
         const result = InterestPickerActionCreators.setInterestPickerPicks(items);
-        const result1 = InterestPickerActionCreators.markInterestPickerSeen();
         const discoverSnapshot = ICYMIStore.getDiscoverSnapshot();
         if (someResult) {
           const dehydrated = ICYMIActionCreatorsDefault.fetchDehydrated({
@@ -142,21 +137,21 @@ class WaterwheelsInterestPickerModal {
             clearDiscoverSnapshot: true,
           });
         } else {
-          let tmp24 = "idle" === discoverSnapshot.status;
-          if (!tmp24) {
-            let tmp25 = "success" === discoverSnapshot.status;
-            if (tmp25) {
-              let tmp27 = null == discoverSnapshot.loadedAt;
-              if (!tmp27) {
+          let tmp23 = "idle" === discoverSnapshot.status;
+          if (!tmp23) {
+            let tmp24 = "success" === discoverSnapshot.status;
+            if (tmp24) {
+              let tmp26 = null == discoverSnapshot.loadedAt;
+              if (!tmp26) {
                 const _Date = Date;
                 const diff = Date.now() - discoverSnapshot.loadedAt;
-                tmp27 = diff >= DiscoverRequestState.DISCOVER_SNAPSHOT_MAX_AGE_MS;
+                tmp26 = diff >= DiscoverRequestState.DISCOVER_SNAPSHOT_MAX_AGE_MS;
               }
-              tmp25 = tmp27;
+              tmp24 = tmp26;
             }
-            tmp24 = tmp25;
+            tmp23 = tmp24;
           }
-          if (tmp24) {
+          if (tmp23) {
             const dehydrated1 = ICYMIActionCreatorsDefault.fetchDehydrated();
           }
         }
@@ -167,7 +162,7 @@ class WaterwheelsInterestPickerModal {
         }
       }
     }, items1);
-    closure_10 = callback;
+    closure_9 = callback;
     items2 = [, ,];
     items2[0] = interestPickerGameList;
     items2[1] = waterwheelsDiscoverEnabled;
@@ -182,7 +177,7 @@ class WaterwheelsInterestPickerModal {
       }
       if (tmp) {
         const _Date = Date;
-        closure_8.current = Date.now();
+        closure_7.current = Date.now();
         const obj2 = {
           arm: InterestPickerPerformance.DISCOVER_PICKER_ARM,
           catalog_version: InterestPickerCatalogs.INTEREST_PICKER_CATALOG_VERSION,
@@ -191,36 +186,12 @@ class WaterwheelsInterestPickerModal {
       }
     }, items2);
     effect1 = closure_4.useEffect(() => {
-      const result = flag(interestPickerGameList[15]).setInterestPickerOpen(true);
-      return () => flag(interestPickerGameList[15]).setInterestPickerOpen(false);
+      const result = flag(first[14]).setInterestPickerOpen(true);
+      return () => flag(first[14]).setInterestPickerOpen(false);
     }, []);
-    items3 = [,];
-    items3[0] = flag;
-    items3[1] = navigation;
-    effect2 = closure_4.useEffect(
-      () =>
-        navigation.addListener("beforeRemove", () => {
-          let current = closure_1_0;
-          if (!closure_1_0) {
-            current = ref.current;
-          }
-          if (!current) {
-            current = !flag(interestPickerGameList[14]).getWaterwheelsDiscoverEnabled(
-              WaterwheelsInterestPickerModal,
-              false,
-            );
-            const obj = flag(interestPickerGameList[14]);
-          }
-          if (!current) {
-            const result = flag(interestPickerGameList[15]).markInterestPickerSeen();
-            const obj2 = flag(interestPickerGameList[15]);
-          }
-        }),
-      items3,
-    );
-    items4 = [];
-    items4[0] = waterwheelsDiscoverEnabled;
-    effect3 = closure_4.useEffect(() => {
+    items3 = [];
+    items3[0] = waterwheelsDiscoverEnabled;
+    effect2 = closure_4.useEffect(() => {
       let current = waterwheelsDiscoverEnabled;
       if (!waterwheelsDiscoverEnabled) {
         current = ref.current;
@@ -228,13 +199,13 @@ class WaterwheelsInterestPickerModal {
       if (!current) {
         ModalActionCreatorsDefault.popWithKey(closure_10);
       }
-    }, items4);
-    items5 = [, , ,];
-    items5[0] = memo;
-    items5[1] = callback;
-    items5[2] = waterwheelsDiscoverEnabled;
-    items5[3] = flag;
-    effect4 = closure_4.useEffect(() => {
+    }, items3);
+    items4 = [, , ,];
+    items4[0] = memo;
+    items4[1] = callback;
+    items4[2] = waterwheelsDiscoverEnabled;
+    items4[3] = flag;
+    effect3 = closure_4.useEffect(() => {
       if (tmp) {
         if (flag) {
           ModalActionCreatorsDefault.popWithKey(closure_10);
@@ -243,20 +214,20 @@ class WaterwheelsInterestPickerModal {
         }
       }
       tmp = null == memo && waterwheelsDiscoverEnabled;
-    }, items5);
+    }, items4);
     if (null != memo) {
       if (null != interestPickerGameList) {
         if (waterwheelsDiscoverEnabled) {
           obj1 = { arm: null, catalog_version: null };
-          obj1.arm = tmp2(tmp3[21]).DISCOVER_PICKER_ARM;
-          obj1.catalog_version = tmp2(tmp3[13]).INTEREST_PICKER_CATALOG_VERSION;
-          closure_11 = obj1;
-          tmp16 = jsx;
-          obj8 = { style: null, children: null };
-          obj8.style = tmp.screen;
-          tmp18 = closure_1;
-          tmp17 = closure_5;
-          obj9 = {
+          obj1.arm = tmp2(tmp3[20]).DISCOVER_PICKER_ARM;
+          obj1.catalog_version = tmp2(tmp3[12]).INTEREST_PICKER_CATALOG_VERSION;
+          closure_10 = obj1;
+          tmp14 = jsx;
+          obj7 = { style: null, children: null };
+          obj7.style = tmp.screen;
+          tmp16 = closure_1;
+          tmp15 = closure_5;
+          obj8 = {
             catalog: null,
             performanceContext: null,
             title: null,
@@ -270,60 +241,60 @@ class WaterwheelsInterestPickerModal {
             onContinue: null,
             onSkip: null,
           };
-          obj9.catalog = memo;
-          obj10 = {};
-          tmp20 = obj10;
-          tmp21 = obj1;
-          tmp19 = closure_1(tmp3[23]);
+          obj8.catalog = memo;
+          obj9 = {};
+          tmp18 = obj9;
+          tmp19 = obj1;
+          tmp17 = closure_1(tmp3[22]);
           merged = Object.assign(obj1);
           str = "modal";
-          obj10.surface = "modal";
-          obj9.performanceContext = obj10;
-          intl = tmp2(tmp3[24]).intl;
-          obj9.title = intl.string(closure_1(tmp3[25])["5MUKTF"]);
-          intl2 = tmp2(tmp3[24]).intl;
-          obj9.subtitle = intl2.string(closure_1(tmp3[25]).JHGKEA);
+          obj9.surface = "modal";
+          obj8.performanceContext = obj9;
+          intl = tmp2(tmp3[23]).intl;
+          obj8.title = intl.string(closure_1(tmp3[24])["5MUKTF"]);
+          intl2 = tmp2(tmp3[23]).intl;
+          obj8.subtitle = intl2.string(closure_1(tmp3[24]).JHGKEA);
           if (flag) {
             num = 0;
           }
-          obj9.minSelection = num;
-          obj9.initialSelection = first1;
-          obj9.allowEmptySelection = flag;
-          obj9.onRowSeen = function onRowSeen(arg0) {
+          obj8.minSelection = num;
+          obj8.initialSelection = first1;
+          obj8.allowEmptySelection = flag;
+          obj8.onRowSeen = function onRowSeen(arg0) {
             ref3.current = Math.max(ref3.current, arg0);
           };
-          obj9.onGameToggle = function onGameToggle(game_id, grid_position, selected) {
+          obj8.onGameToggle = function onGameToggle(game_id, grid_position, selected) {
             if (!flag) {
               const obj2 = {};
-              const merged = Object.assign(obj4);
+              const merged = Object.assign(obj3);
               obj2.game_id = game_id;
               obj2.grid_position = grid_position;
               obj2.selected = selected;
               AnalyticsUtilsDefault.track(constants.WATERWHEELS_INTEREST_PICKER_TILE_TOGGLE, obj2);
             }
           };
-          obj9.onSearch = function onSearch(query_length, result_count) {
+          obj8.onSearch = function onSearch(query_length, result_count) {
             if (!flag) {
               const obj2 = {};
-              const merged = Object.assign(obj4);
+              const merged = Object.assign(obj3);
               obj2.query_length = query_length;
               obj2.result_count = result_count;
               obj2.no_results = 0 === result_count;
               AnalyticsUtilsDefault.track(constants.WATERWHEELS_INTEREST_PICKER_SEARCH, obj2);
             }
           };
-          obj9.onContinue = function onContinue(arg0) {
+          obj8.onContinue = function onContinue(arg0) {
             completePicker(arg0, false);
           };
-          obj9.onSkip = function onSkip(arg0) {
+          obj8.onSkip = function onSkip(arg0) {
             if (flag) {
               ModalActionCreatorsDefault.popWithKey(closure_10);
             } else {
               completePicker(arg0, true);
             }
           };
-          obj8.children = tmp16(tmp19, obj9);
-          return tmp16(tmp17, obj8);
+          obj7.children = tmp14(tmp17, obj8);
+          return tmp14(tmp15, obj7);
         }
       }
     }
@@ -331,8 +302,8 @@ class WaterwheelsInterestPickerModal {
   }
 }
 const View = fn(17).View;
-const GRID_COLUMNS = fn(18419).GRID_COLUMNS;
-let closure_10 = fn(18427).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
+const GRID_COLUMNS = fn(18420).GRID_COLUMNS;
+let closure_10 = fn(18428).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, WATERWHEELS: closure_12, ModalAnimation } = Constants);
 const jsx = fn(21).jsx;

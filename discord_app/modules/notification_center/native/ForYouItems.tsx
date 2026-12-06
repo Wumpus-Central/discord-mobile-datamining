@@ -582,7 +582,7 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
       let tmp6 = rowIndex;
     } else {
       let obj2 = { label: null, icon: null, IconComponent: null, onPress: null };
-      const intl2 = tmp2(notificationCenterItemAcked[18]).intl;
+      let intl2 = tmp2(notificationCenterItemAcked[18]).intl;
       obj2.label = intl2.string(tmp2(notificationCenterItemAcked[18]).t["08rqg5"]);
       obj2.icon = rowIndex(notificationCenterItemAcked[35]);
       obj2.IconComponent = tmp2(notificationCenterItemAcked[36]).LightbulbIcon;
@@ -613,12 +613,12 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function* () {
-        yield tmp3(18667).deleteNotificationCenterItem(tmp3);
+        yield tmp3(18668).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };
-          const intl = tmp3(1113).intl;
-          obj7.text = intl.string(tmp3(1113).t.WDxhvB);
+          const intl2 = tmp3(1113).intl;
+          obj7.text = intl2.string(tmp3(1113).t.WDxhvB);
           rowIndex(5898).open("REMOVE_NOTIFICATION_ERROR", obj7);
           c4 = 3;
           rowIndex(5898);
@@ -626,6 +626,9 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
           c4 = 3;
           throw value;
         } else if (arg0 !== 2) {
+          const AccessibilityAnnouncer = tmp3(5195).AccessibilityAnnouncer;
+          const intl = tmp3(1113).intl;
+          AccessibilityAnnouncer.announce(intl.string(tmp3(1113).t["4ZT33b"]));
           c3 = 0;
         }
         return value;
@@ -642,18 +645,18 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
       };
       items.unshift(obj3);
     }
-    let result = item(notificationCenterItemAcked[45]).showSimpleActionSheet({
+    let result = item(notificationCenterItemAcked[46]).showSimpleActionSheet({
       key: "ForYouItemLongPress",
       options: items,
       hasIcons: true,
     });
     tmp = item;
-    const tmp2Result = item(notificationCenterItemAcked[45]);
+    const tmp2Result = item(notificationCenterItemAcked[46]);
   }, items2);
   let tmp2Result = item(notificationCenterItemAcked[30]);
   [tmp10, tmp11] = callback(str2.useState(undefined), 2);
   const tmp9 = callback(str2.useState(undefined), 2);
-  const itemActionButtonPropsV2 = item(notificationCenterItemAcked[46]).useItemActionButtonPropsV2(
+  const itemActionButtonPropsV2 = item(notificationCenterItemAcked[47]).useItemActionButtonPropsV2(
     item,
     callback,
     navigation,
@@ -666,7 +669,7 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
   );
   const actionsNode = itemActionButtonPropsV2.actionsNode;
   ({ actionButtons, accessibilityActions, onAccessibilityAction } = itemActionButtonPropsV2);
-  const tmp2Result6 = item(notificationCenterItemAcked[46]);
+  const tmp2Result6 = item(notificationCenterItemAcked[47]);
   const parserWithoutLinks = onSoftAckItem(notificationCenterItemAcked[16]).getParserWithoutLinks(closure_25());
   let obj4 = onSoftAckItem(notificationCenterItemAcked[16]);
   const parserWithoutLinks1 = onSoftAckItem(notificationCenterItemAcked[16]).getParserWithoutLinks(closure_24());
@@ -692,7 +695,7 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
       actionsNode,
       compactMode,
     };
-    tmp18Result = closure_21(tmp2(tmp3[46]).ForYouItemActionButtons, obj2);
+    tmp18Result = closure_21(tmp2(tmp3[47]).ForYouItemActionButtons, obj2);
   }
   str2 = "body-md/semibold";
   if (isSoftAcked) {
@@ -705,15 +708,15 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
         return nativeID2(ApplicationName, { applicationId, textVariant: str2 });
       },
     };
-    tmp10 = rowIndex(tmp3[47])(obj3);
+    tmp10 = rowIndex(tmp3[48])(obj3);
   }
   let obj5 = onSoftAckItem(notificationCenterItemAcked[16]);
   let tmp20 = rowIndex;
-  const extractTimestampResult = rowIndex(notificationCenterItemAcked[48]).extractTimestamp(item.id);
+  const extractTimestampResult = rowIndex(notificationCenterItemAcked[49]).extractTimestamp(item.id);
   let isAndroidResult = !tmp16;
   if (null != actionsNode) {
-    isAndroidResult = tmp2(tmp3[50]).isAndroid();
-    const tmp2Result7 = tmp2(tmp3[50]);
+    isAndroidResult = tmp2(tmp3[51]).isAndroid();
+    const tmp2Result7 = tmp2(tmp3[51]);
   }
   const obj6 = {
     accessible: isAndroidResult,
@@ -758,11 +761,11 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
     }
   }
   const items5 = [tmp25Result, ,];
-  const obj8 = rowIndex(notificationCenterItemAcked[48]);
+  const obj8 = rowIndex(notificationCenterItemAcked[49]);
   items5[1] = closure_21(closure_7, {
     style: tmp.itemV2,
     "aria-hidden": null != actionsNode,
-    children: closure_21(item(notificationCenterItemAcked[51]).ForYouItemImage, { item, compactMode }),
+    children: closure_21(item(notificationCenterItemAcked[52]).ForYouItemImage, { item, compactMode }),
   });
   const obj10 = { style: { flex: 1, flexDirection: "row" }, children: null };
   const obj11 = { style: tmp.col, children: null };
@@ -788,7 +791,7 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
     if (tmp2Result8.isAndroid()) {
       tmp29 = items;
     }
-    tmp2Result8 = tmp2(tmp3[50]);
+    tmp2Result8 = tmp2(tmp3[51]);
   }
   obj12.accessibilityActions = tmp29;
   let tmp30;
@@ -828,9 +831,9 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
     };
     items9[2] = rowBodyAcked2;
     obj14.style = items9;
-    obj14.accessibilityLabel = tmp2(tmp3[52]).getRelativeTimestamp(extractTimestampResult, false);
-    const tmp2Result9 = tmp2(tmp3[52]);
-    obj14.children = tmp2(tmp3[52]).getRelativeTimestamp(extractTimestampResult);
+    obj14.accessibilityLabel = tmp2(tmp3[53]).getRelativeTimestamp(extractTimestampResult, false);
+    const tmp2Result9 = tmp2(tmp3[53]);
+    obj14.children = tmp2(tmp3[53]).getRelativeTimestamp(extractTimestampResult);
     items8[1] = closure_21(tmp2(tmp3[14]).Text, obj14);
     obj12.children = items8;
     const items10 = [closure_22(closure_7, obj12), , , ,];
@@ -851,8 +854,8 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
         id = closure_19;
       }
       obj15.userId = id;
-      tmp27Result = closure_21(tmp20(tmp3[53]), obj15);
-      const tmp20Result = tmp20(tmp3[53]);
+      tmp27Result = closure_21(tmp20(tmp3[54]), obj15);
+      const tmp20Result = tmp20(tmp3[54]);
     }
     items10[1] = tmp27Result;
     const message = item.message;
@@ -878,14 +881,14 @@ let closure_36 = noop.memo(function ForYouRowWrapped(item) {
     obj10.children = closure_22(closure_7, obj11);
     items5[2] = closure_21(closure_7, obj10);
     obj6.children = items5;
-    return closure_22(tmp2(tmp3[49]).PressableHighlight, obj6);
+    return closure_22(tmp2(tmp3[50]).PressableHighlight, obj6);
   } else {
     isSoftAcked ? parserWithoutLinks(tmp10) : parserWithoutLinks1(tmp10);
   }
   const obj9 = {
     style: tmp.itemV2,
     "aria-hidden": null != actionsNode,
-    children: closure_21(item(notificationCenterItemAcked[51]).ForYouItemImage, { item, compactMode }),
+    children: closure_21(item(notificationCenterItemAcked[52]).ForYouItemImage, { item, compactMode }),
   };
 });
 const obj26 = { marginTop: 4, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
@@ -910,16 +913,16 @@ export const ForYouItems = noop.memo(function ForYouItemsWrapped(loadMore) {
   let chatDockHeight;
   const tmp = closure_29();
   closure_9 = tmp;
-  const NotificationCenterAckedBeforeId = loadMore(onSoftAckItem[55]).NotificationCenterAckedBeforeId;
+  const NotificationCenterAckedBeforeId = loadMore(onSoftAckItem[56]).NotificationCenterAckedBeforeId;
   const setting = NotificationCenterAckedBeforeId.useSetting();
   const items1 = [closure_9];
   const stateFromStores = loadMore(onSoftAckItem[25]).useStateFromStores(items1, () => closure_9.roleStyle);
   let obj = loadMore(onSoftAckItem[25]);
   const items2 = [onPressLoad];
   const stateFromStores1 = loadMore(onSoftAckItem[25]).useStateFromStores(items2, () => callback.isRefreshing());
-  const ChannelListLayoutSetting = loadMore(onSoftAckItem[55]).ChannelListLayoutSetting;
+  const ChannelListLayoutSetting = loadMore(onSoftAckItem[56]).ChannelListLayoutSetting;
   const setting1 = ChannelListLayoutSetting.useSetting();
-  const tmp8 = setting1 === loadMore(onSoftAckItem[56]).ChannelListLayoutTypes.COMPACT;
+  const tmp8 = setting1 === loadMore(onSoftAckItem[57]).ChannelListLayoutTypes.COMPACT;
   const compactMode = tmp8;
   const items3 = [loadMore];
   onPressLoad = suggestedFriendAdded.useCallback(() => {
@@ -1008,7 +1011,7 @@ export const ForYouItems = noop.memo(function ForYouItemsWrapped(loadMore) {
       NotificationCenterStoreActions.refreshNotifications();
     }
   }, items6);
-  const tmp14 = shouldScrollToTop(onSoftAckItem[68])();
+  const tmp14 = shouldScrollToTop(onSoftAckItem[69])();
   const height = tmp14.height;
   let num = 0;
   ({ ref, onLayout } = tmp14);
@@ -1017,7 +1020,7 @@ export const ForYouItems = noop.memo(function ForYouItemsWrapped(loadMore) {
   }
   let obj2 = loadMore(onSoftAckItem[25]);
   let obj3 = suggestedFriendAdded;
-  chatDockHeight = loadMore(onSoftAckItem[69]).useChatDockHeight();
+  chatDockHeight = loadMore(onSoftAckItem[70]).useChatDockHeight();
   const items7 = [chatDockHeight];
   let obj4 = { style: tmp.container, ref, onLayout, children: null };
   let tmp19 = !nestedInLaunchPad;
@@ -1030,7 +1033,7 @@ export const ForYouItems = noop.memo(function ForYouItemsWrapped(loadMore) {
   let obj6 = {
     ref: ref1,
     data: items,
-    ListEmptyComponent: closure_21(loadMore(onSoftAckItem[71]).ForYouEmptyState, { height: num }),
+    ListEmptyComponent: closure_21(loadMore(onSoftAckItem[72]).ForYouEmptyState, { height: num }),
     onScroll,
     refreshControl: closure_21(flag, {
       onRefresh: callback2,
@@ -1046,7 +1049,7 @@ export const ForYouItems = noop.memo(function ForYouItemsWrapped(loadMore) {
     viewabilityConfig,
     contentContainerStyle: memo,
   };
-  items8[1] = closure_21(loadMore(onSoftAckItem[70]).FlashList, obj6);
+  items8[1] = closure_21(loadMore(onSoftAckItem[71]).FlashList, obj6);
   obj4.children = items8;
   return closure_22(onAddSuggestionAnimationFinish, obj4);
 });

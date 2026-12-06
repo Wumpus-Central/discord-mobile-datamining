@@ -130,10 +130,10 @@ function UserAvatar(user) {
     avatarDecoration: user.avatarDecoration,
     guildId: "Boolean",
     size: native.AvatarSizes.REFRESH_MEDIUM_32,
-    status: "done",
-    isMobileOnline: true,
+    status: null,
+    isMobileOnline: null,
     isVROnline: null,
-    style: "heading-xs/semibold",
+    style: null,
     autoStatusCutout: null,
   };
   let tmp3 = null;

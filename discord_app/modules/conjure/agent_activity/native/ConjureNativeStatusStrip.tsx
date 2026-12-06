@@ -239,13 +239,13 @@ export default function ConjureNativeStatusStrip(projectId) {
   }
   obj2.publishPending = tmp8;
   obj2.publishing = stateFromStores;
-  const thinkingLabelResult = projectId(19056).thinkingLabel(obj2);
+  const thinkingLabelResult = projectId(19057).thinkingLabel(obj2);
   const intl = tmp2(1113).intl;
   const stringResult = intl.string(thinkingLabelResult);
   let runesUsedLabelsResult = null;
   if (null != projectUsage) {
-    runesUsedLabelsResult = tmp2(19056).runesUsedLabels(projectUsage);
-    const tmp2Result2 = tmp2(19056);
+    runesUsedLabelsResult = tmp2(19057).runesUsedLabels(projectUsage);
+    const tmp2Result2 = tmp2(19057);
   }
   let tmp12 = null != activity;
   if (tmp12) {
@@ -327,7 +327,7 @@ export default function ConjureNativeStatusStrip(projectId) {
       return closure_9(View, obj3);
     }
   }
-  const tmp19 = thinkingLabelResult === projectId(19056).RECALLING_LINES[0];
+  const tmp19 = thinkingLabelResult === projectId(19057).RECALLING_LINES[0];
   let tmp20 = thinking;
   if (!thinking) {
     tmp20 = tmp19;
@@ -368,5 +368,5 @@ export default function ConjureNativeStatusStrip(projectId) {
   obj14.onPress = onToggleThinking;
   obj14.children = closure_8(ThinkingIndicator, { line: stringResult, rotating: tmp19, immediate: saving });
   tmp17Result6 = closure_8(tmp2(6808).PressableOpacity, obj14);
-  const tmp2Result = projectId(19056);
+  const tmp2Result = projectId(19057);
 }

@@ -544,7 +544,7 @@ export default noop.memo(function JoinRequestActionSheetContent(displayProfile) 
   obj6.children = mapped;
   items1[2] = closure_8(View, obj6);
   items1[3] = closure_8(closure_17, { joinRequest, user });
-  items1[4] = closure_8(memo(18844), {
+  items1[4] = closure_8(memo(18845), {
     guildId: joinRequest.guildId,
     userId: joinRequest.userId,
     selectedJoinRequestId: joinRequest.joinRequestId,

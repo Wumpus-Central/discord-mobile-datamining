@@ -228,7 +228,7 @@ const jsxProd = fn(21);
 let c12 = "playable-leave-game-confirm";
 let closure_13 = {
   layoutMode: FrameLayoutModes.FOCUSED,
-  portraitSafeAreasConfig: fn(19656).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG,
+  portraitSafeAreasConfig: fn(19657).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG,
 };
 const createStyles = fn(5186);
 let closure_14 = createStyles.createStyles((paddingTop) => {

@@ -29,7 +29,7 @@ const PX_24 = nativeDefault.space.PX_24;
 let obj = {
   games: fn(7859).GameControllerIcon,
   apps: fn(6773).AppsIcon,
-  profile_widget: fn(19246).WidgetsIcon,
+  profile_widget: fn(19247).WidgetsIcon,
   overlay_widget: fn(9514).ScreenIcon,
   automod: fn(10761).ShieldIcon,
   chat_bot: fn(11989).RobotIcon,

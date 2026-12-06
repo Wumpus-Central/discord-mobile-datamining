@@ -18,8 +18,8 @@ export default function DataAndPrivacySettings() {
   stackNavigation = stackNavigation(1505).useStackNavigation();
   closure_129_0 = stackNavigation;
   let obj = stackNavigation(1505);
-  const pinotDataPrivacySections = stackNavigation(17946).usePinotDataPrivacySections();
-  let obj2 = stackNavigation(17946);
+  const pinotDataPrivacySections = stackNavigation(17947).usePinotDataPrivacySections();
+  let obj2 = stackNavigation(17947);
   let obj4 = { settings: null, subLabel: null };
   items = [MobileUserSettings.USE_DATA_TO_IMPROVE_DISCORD];
   obj4.settings = items;

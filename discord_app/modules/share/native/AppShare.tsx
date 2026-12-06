@@ -126,7 +126,7 @@ export default function AppShare(targetUserId) {
   } else {
     const items5 = [closure_9(tmp9(7351).SceneLoadingIndicator, {}), , ,];
     const obj5 = { appEntryKey: share };
-    items5[1] = closure_9(tmp9(19669).ActionSheetContainer, obj5);
+    items5[1] = closure_9(tmp9(19670).ActionSheetContainer, obj5);
     items5[2] = closure_9(AppToastContainerDefault, { appChrome: false });
     items5[3] = closure_9(tmp9(5633).AlertModalContainer, {});
     obj3.children = items5;

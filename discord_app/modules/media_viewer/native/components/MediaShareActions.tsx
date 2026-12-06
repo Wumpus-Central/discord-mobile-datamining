@@ -143,7 +143,7 @@ function useMediaShareActions(source) {
             message: stateFromStores,
             source: "media-viewer",
             initialSelectedDestinations: "t",
-            forwardOptions: "Whether to show the example icon on the left (default) or right.",
+            forwardOptions: 1,
           };
           const obj4 = { onlyAttachmentIds: null };
           items = [attachmentId];
@@ -156,7 +156,7 @@ function useMediaShareActions(source) {
           message: stateFromStores,
           source: "media-viewer",
           initialSelectedDestinations: "t",
-          forwardOptions: "Whether to show the example icon on the left (default) or right.",
+          forwardOptions: 1,
         };
         const obj7 = { onlyEmbedIndices: null };
         const items1 = [source.mediaIndex];

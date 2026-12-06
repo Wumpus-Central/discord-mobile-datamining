@@ -16,7 +16,7 @@ export default function CommandList(onPressCommand) {
   let TableRowGroup = onPressCommand;
   let obj = dependencyMap;
   const tmp = closure_5();
-  const integrationPermissionCommandSearch = onPressCommand(20490).useIntegrationPermissionCommandSearch();
+  const integrationPermissionCommandSearch = onPressCommand(20492).useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
     if (0 !== tmp4) {
@@ -80,7 +80,7 @@ export default function CommandList(onPressCommand) {
       closure_4(TableRowGroup(5706).Stack, obj3);
     }
   }
-  let obj2 = onPressCommand(20490);
+  let obj2 = onPressCommand(20492);
   let intl = TableRowGroup(1113).intl;
   const string = intl.string;
   const t = TableRowGroup(1113).t;

@@ -39,13 +39,13 @@ export default function openConjureSetupAskForm(projectId, kind) {
       onSaved: null,
       isPreview: true,
     });
-    obj3.key = askId(18897).CONJURE_SETTINGS_SHEET_KEY;
+    obj3.key = askId(18898).CONJURE_SETTINGS_SHEET_KEY;
     obj4.showActionSheet(obj3);
   } else {
     const obj6 = { content: null, key: null };
     const obj10 = { projectId, request: kind.request };
     obj6.content = jsx(ConjureSecretsSheetDefault, { projectId, request: kind.request });
-    obj6.key = askId(19106).CONJURE_SECRETS_SHEET_KEY;
+    obj6.key = askId(19107).CONJURE_SECRETS_SHEET_KEY;
     askId(5616).showActionSheet(obj6);
     const obj = askId(5616);
   }

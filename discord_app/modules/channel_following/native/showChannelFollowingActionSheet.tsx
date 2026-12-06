@@ -62,7 +62,7 @@ export function showChannelFollowingActionSheet(id, guildId, targetChannelId, ta
             onSuccess() {
               closure_1(dependencyMap[5]).openLazy({
                 importer() {
-                  return closure_1_0(paths[4])(paths[6], paths.paths).then(/* F141020 */ function() { ... });
+                  return closure_1_0(paths[4])(paths[6], paths.paths).then(/* F141027 */ function() { ... });
                 },
                 hideActionSheet: true,
                 isDismissable: false
@@ -78,7 +78,7 @@ export function showChannelFollowingActionSheet(id, guildId, targetChannelId, ta
             importer() {
               return closure_1_0(paths[4])(paths[6], paths.paths).then((result) => {
                 closure_0 = result.default;
-                return /* F144424 */ function() { ... };
+                return /* F144432 */ function() { ... };
               });
             },
             hideActionSheet: true,

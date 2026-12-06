@@ -76,7 +76,7 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  let obj = guildId(18846);
+  let obj = guildId(18847);
   const tmp2 = applicationStatus;
   const guildJoinRequests = obj.useSortedMemberApplications({
     guildId,
@@ -84,8 +84,8 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
     sortOrder: guildId(5222).GuildJoinRequestSortOrders.TIMESTAMP_DESC,
   }).guildJoinRequests;
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5222).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
-  const fetchNextPage = guildId(18847).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
-  const obj3 = guildId(18847);
+  const fetchNextPage = guildId(18848).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
+  const obj3 = guildId(18848);
   items = [onEndReached];
   const items1 = [guildId, applicationStatus];
   const stateFromStores = guildId(504).useStateFromStores(

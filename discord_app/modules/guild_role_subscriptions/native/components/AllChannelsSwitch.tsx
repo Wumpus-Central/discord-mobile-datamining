@@ -3,8 +3,8 @@ import util from "../../../../intl/index.native.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRadioGroup from "../../../../design/components/TableRow/native/TableRadioGroup.native.tsx";
 import TableRadioRow from "../../../../design/components/TableRow/native/TableRadioRow.native.tsx";
-import _modDef20708 from "../../../../../_runtime/metro/20708__.js";
-import _modDef20709 from "../../../../../_runtime/metro/20709__.js";
+import _modDef20710 from "../../../../../_runtime/metro/20710__.js";
+import _modDef20711 from "../../../../../_runtime/metro/20711__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -34,7 +34,7 @@ export default function AllChannelsSwitch(channelAccessFormat) {
   };
   const obj3 = {
     value: AllChannelAccessOptions.SOME_CHANNELS_ACCESS,
-    icon: hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20708 }),
+    icon: hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20710 }),
     label: null,
     disabled: null,
   };
@@ -43,8 +43,8 @@ export default function AllChannelsSwitch(channelAccessFormat) {
   obj3.disabled = disabled;
   items = [hasOwnProperty(TableRadioRow.TableRadioRow, obj3)];
   const obj5 = { value: AllChannelAccessOptions.ALL_CHANNELS_ACCESS, icon: null, label: null, disabled: null };
-  const obj4 = { source: _modDef20708 };
-  obj5.icon = hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20709 });
+  const obj4 = { source: _modDef20710 };
+  obj5.icon = hasOwnProperty(TableRow.TableRow.Icon, { source: _modDef20711 });
   const intl2 = util.intl;
   obj5.label = intl2.string(util.t.l4Tr7X);
   obj5.disabled = disabled;

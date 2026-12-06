@@ -412,7 +412,7 @@ function WaterwheelsDiscoverCardContent(entry) {
         return dependencyMap(entry, arg0);
       },
     };
-    return closure_11(onAction(18416), obj2);
+    return closure_11(onAction(18417), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_11(ServerRowCard, obj3);
@@ -433,7 +433,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return onConnectionOpen(entry, provider);
         },
       };
-      obj4.children = closure_11(onAction(18422), obj5);
+      obj4.children = closure_11(onAction(18423), obj5);
       return closure_11(closure_7, obj4);
     } else {
       const obj = { style: tmp.row, children: null };
@@ -445,7 +445,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return callback(arg0, "button");
         },
       };
-      obj.children = closure_11(onAction(18401), obj6);
+      obj.children = closure_11(onAction(18402), obj6);
       return closure_11(closure_7, obj);
     }
   } else if ("carousel" === type) {
@@ -580,6 +580,6 @@ export default function WaterwheelsDiscoverCard(entry) {
   obj.resetKeys = items;
   const merged = Object.assign(entry);
   obj.children = closure_11(WaterwheelsDiscoverCardContent, {});
-  return closure_11(require("../../../../../_runtime/metro/18424__.js").ErrorBoundary, obj);
+  return closure_11(require("../../../../../_runtime/metro/18425__.js").ErrorBoundary, obj);
 }
 export { ServerActionButton };

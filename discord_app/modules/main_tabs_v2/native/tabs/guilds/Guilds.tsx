@@ -20,11 +20,11 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guil
 
 export default noop.memo(
   function GuildsOnly() {
-    const trackTabPerformance = enabled(18125).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-    let obj = enabled(18125);
+    const trackTabPerformance = enabled(18126).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+    let obj = enabled(18126);
     const tmp5 = isChatBesideChannelList(5358)();
     const isEligibleForQuests = enabled(9650).getIsEligibleForQuests();
-    const GuildsRenderExperiment = enabled(18126).GuildsRenderExperiment;
+    const GuildsRenderExperiment = enabled(18127).GuildsRenderExperiment;
     enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
     isChatBesideChannelList = undefined;
     dependencyMap = undefined;
@@ -105,9 +105,9 @@ export default noop.memo(
     if (!enabled) {
       const obj3 = { gradient: tmp5, children: null };
       const items1 = [
-        closure_8(tmp4(18127), {}),
-        closure_8(tmp4(18550), {}),
-        closure_8(tmp4(18593), { placement: "channel-list" }),
+        closure_8(tmp4(18128), {}),
+        closure_8(tmp4(18551), {}),
+        closure_8(tmp4(18594), { placement: "channel-list" }),
         ,
       ];
       let tmp10Result = isEligibleForQuests;
@@ -116,7 +116,7 @@ export default noop.memo(
       }
       const obj4 = { children: null };
       items1[3] = tmp10Result;
-      items1[4] = closure_8(tmp(18109).BackgroundChatHost, {});
+      items1[4] = closure_8(tmp(18110).BackgroundChatHost, {});
       obj4.children = items1;
       obj3.children = closure_9(tmp(17068).QuestDockExternalCoordinationContextProvider, obj4);
       let tmp10Result2 = closure_8(tmp(5247).ThemeContextProvider, obj3);

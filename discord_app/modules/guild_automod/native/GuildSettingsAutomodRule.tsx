@@ -9,8 +9,8 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const useAutomodRulesList = fn(20339).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20341);
+const useAutomodRulesList = fn(20341).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20343);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } =
   GuildSettingsAutomodRuleStore);
 const MAX_RULE_NAME_LENGTH = fn(12391).MAX_RULE_NAME_LENGTH;
@@ -97,7 +97,7 @@ export default function GuildSettingsAutomodRule(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -135,7 +135,7 @@ export default function GuildSettingsAutomodRule(guildId) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           c3 = tmp;
@@ -319,7 +319,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -366,7 +366,7 @@ export default function GuildSettingsAutomodRule(guildId) {
                       v0(closure_130_1, closure_0);
                       closure_1.pop();
                       c6 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } catch (tmp41) {
                     closure_3 = tmp41;

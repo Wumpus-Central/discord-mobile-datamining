@@ -8,7 +8,7 @@ import collectibles_CollectiblesUtils from "CollectiblesUtils.tsx";
 import ImprovedMobileShopLoadingExperiment from "../experiments/ImprovedMobileShopLoadingExperiment.tsx";
 import CollectiblesShopManager2 from "../CollectiblesShopManager.tsx";
 import NativePaymentHooksDefault from "../../payments/native/hooks/NativePaymentHooks.android.tsx";
-import takeWhileDefault from "../../../../_runtime/17878_takeWhile.js";
+import takeWhileDefault from "../../../../_runtime/17879_takeWhile.js";
 import ShopCategory from "ShopCategory.tsx";
 import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";

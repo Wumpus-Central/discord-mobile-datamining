@@ -136,7 +136,7 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   const obj6 = { style: tmp.iconContainer, children: null };
   const tmp16Result = closure_8(onLongPress(9192).BellIcon, obj2);
   const items4 = [
-    closure_8(onLongPress(18583).YouBarButtonIcon, {
+    closure_8(onLongPress(18584).YouBarButtonIcon, {
       icon: closure_8(onLongPress(9192).BellIcon, obj2),
       hasBadge: stateFromStores > 0 && 0 === value,
       badgeStyle: tmp.overdueReminderDot,
@@ -162,5 +162,5 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   obj4.onLongPress = onLongPress;
   obj4.hitSlop = hitSlop;
   obj5.children = closure_8(onLongPress(8038).IconButton, obj4);
-  return closure_8(onLongPress(18583).YouBarButtonContainer, obj5);
+  return closure_8(onLongPress(18584).YouBarButtonContainer, obj5);
 });

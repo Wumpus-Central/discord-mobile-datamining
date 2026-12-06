@@ -22,7 +22,7 @@ obj[OverlayWidgets.GUILDS] = {
   dragAnywhere: false,
   layoutPolicy: fn(15480).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "ref" },
+    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "max" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -35,7 +35,7 @@ let obj2 = {
   dragAnywhere: false,
   layoutPolicy: fn(15480).OverlayWidgetLayoutPolicy.OPTIONAL,
   defaultSettings: {
-    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "ref" },
+    anchor: { left: 0.175, top: 0.05, bottom: "color", right: "max" },
     size: { width: "auto", height: 0.65 },
     pinned: false,
     minSize: { width: 312, height: 300 },
@@ -74,7 +74,7 @@ obj[OverlayWidgets.VOICE] = {
   dragAnywhere: true,
   layoutPolicy: fn(15480).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "fill", right: "IconComponent" },
+    anchor: { left: 0.011, top: 0.011, bottom: "backgroundColor", right: "fill" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -87,7 +87,7 @@ let obj4 = {
   dragAnywhere: true,
   layoutPolicy: fn(15480).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.011, top: 0.011, bottom: "fill", right: "IconComponent" },
+    anchor: { left: 0.011, top: 0.011, bottom: "backgroundColor", right: "fill" },
     size: { width: "auto", height: "auto" },
     pinned: true,
     minSize: { width: 272, height: 100 },
@@ -230,7 +230,7 @@ obj[OverlayWidgets.NOTIFICATIONS] = {
   dragAnywhere: true,
   layoutPolicy: fn(15480).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.02, bottom: "fill", right: "assign" },
+    anchor: { left: 0.01, top: 0.02, bottom: "backgroundColor", right: "fill" },
     size: { height: "auto", width: "auto" },
     pinned: true,
     minSize: { width: 320, height: 100 },
@@ -243,7 +243,7 @@ const obj10 = {
   dragAnywhere: true,
   layoutPolicy: fn(15480).OverlayWidgetLayoutPolicy.REQUIRED,
   defaultSettings: {
-    anchor: { left: 0.01, top: 0.02, bottom: "fill", right: "assign" },
+    anchor: { left: 0.01, top: 0.02, bottom: "backgroundColor", right: "fill" },
     size: { height: "auto", width: "auto" },
     pinned: true,
     minSize: { width: 320, height: 100 },

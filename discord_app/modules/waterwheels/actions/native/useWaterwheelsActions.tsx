@@ -44,7 +44,7 @@ let closure_18 = async function _openWaterwheelsGame(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -112,7 +112,7 @@ let closure_18 = async function _openWaterwheelsGame(arg0) {
         c5 = 0;
         closure_130_2.dispose();
         c7 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } else if (4 === tmp12) {
         if (arg0 === 1) {
           c7 = 3;
@@ -181,7 +181,7 @@ let closure_18 = async function _openWaterwheelsGame(arg0) {
         c5 = 0;
         closure_130_2.dispose();
         c7 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp103) {
       closure_4 = tmp103;
@@ -225,7 +225,7 @@ let closure_20 = async function _requestNotifications() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -255,7 +255,7 @@ let closure_20 = async function _requestNotifications() {
         return obj;
       }
       c0 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp10) {
       c0 = tmp;
       throw tmp10;
@@ -360,7 +360,7 @@ let closure_24 = async function _openWaterwheelsGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -453,11 +453,11 @@ let closure_24 = async function _openWaterwheelsGuild(arg0) {
             c4 = 0;
             closure_129_1.dispose();
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
         c6 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
       c4 = 0;
       closure_129_1.dispose();
@@ -503,7 +503,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -585,7 +585,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                 }
               }
               c14 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
             break;
           case 1:
@@ -614,7 +614,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -803,7 +803,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -959,7 +959,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -1133,7 +1133,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                               const obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "JSON", done: "JSON" };
+                              return { value: "JSON", done: null };
                             }
                           } else {
                             try {
@@ -1330,7 +1330,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: "JSON" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -1518,7 +1518,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
               return obj61;
             } else {
               c14 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
             break;
           case 11:
@@ -1594,7 +1594,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -1753,7 +1753,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       try {
@@ -1940,7 +1940,7 @@ let closure_26 = async function _joinWaterwheelsGuild() {
               return obj88;
             } else {
               c14 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
             break;
           case 25:

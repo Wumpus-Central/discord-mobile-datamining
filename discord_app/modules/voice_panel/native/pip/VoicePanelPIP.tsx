@@ -469,7 +469,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F145453 */ function() { ... });
+          found = allTouches.filter(/* F145459 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1134,7 +1134,7 @@ let StyleSheet = get_ActivityIndicator.StyleSheet;
 const VoicePanelConstants = fn(11548);
 ({ DRAWER_SPRING_PHYSICS: closure_9, VoicePanelModes: closure_10, SECONDARY_PIP_TOP_MARGIN } = VoicePanelConstants);
 const VoicePanelControlsModes = fn(11546).VoicePanelControlsModes;
-const VoicePanelPIPConstants = fn(19797);
+const VoicePanelPIPConstants = fn(19798);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
 const ActivityPanelModes = fn(5384).ActivityPanelModes;
 const isLaunched = fn(5382).isLaunched;

@@ -25,7 +25,7 @@ let closure_22 = async function _getApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -139,7 +139,7 @@ let closure_23 = async function _getCategories() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -203,7 +203,7 @@ let closure_24 = async function _getSimilarApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -317,7 +317,7 @@ let closure_25 = async function _search(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -467,7 +467,7 @@ let closure_26 = async function _fetchCollections() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -611,7 +611,7 @@ let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -742,7 +742,7 @@ export function getEmbedApplication(applicationId) {
               let obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -777,7 +777,7 @@ export function getEmbedApplication(applicationId) {
                 closure_128_3 = tmp45;
                 if (closure_129_3 !== closure_1_20) {
                   c5 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   let status;
                   if (tmp45 != null) {
@@ -831,7 +831,7 @@ export function getEmbedApplication(applicationId) {
                                       let obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "JSON", done: "JSON" };
+                                      return { value: "JSON", done: null };
                                     }
                                   } else {
                                     try {
@@ -866,7 +866,7 @@ export function getEmbedApplication(applicationId) {
                                         closure_128_3 = tmp45;
                                         if (closure_129_3 !== closure_1_20) {
                                           c5 = 3;
-                                          return { value: "JSON", done: "JSON" };
+                                          return { value: "JSON", done: null };
                                         } else {
                                           let status;
                                           if (tmp45 != null) {
@@ -908,7 +908,7 @@ export function getEmbedApplication(applicationId) {
                                       }
                                       c3 = 0;
                                       c5 = 3;
-                                      return { value: "JSON", done: "JSON" };
+                                      return { value: "JSON", done: null };
                                     } catch (tmp45) {
                                       if (tmp4 === c3) {
                                         c5 = tmp2;
@@ -948,7 +948,7 @@ export function getEmbedApplication(applicationId) {
               }
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp45) {
               if (tmp4 === c3) {
                 c5 = tmp2;

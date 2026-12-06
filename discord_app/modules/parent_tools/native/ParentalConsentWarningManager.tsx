@@ -45,7 +45,7 @@ function maybePresentModal(daysRemaining) {
   if (tmp5) {
     const obj = { daysRemaining };
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(20250, dependencyMap.paths),
+      asyncRequireImpl(20251, dependencyMap.paths),
       "ParentalConsentWarningModal",
       obj,
     );

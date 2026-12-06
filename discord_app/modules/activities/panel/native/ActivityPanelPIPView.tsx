@@ -381,7 +381,7 @@ const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
   ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_12,
   LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: map1,
 } = ActivityPanelConstants);
-let closure_14 = fn(19656).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_14 = fn(19657).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 let ThemeTypes = fn(1071).ThemeTypes;
 const PIP_WINDOW_OFFSET = fn(11549).PIP_WINDOW_OFFSET;
 const ActivityLayoutMode = fn(12121).ActivityLayoutMode;

@@ -72,8 +72,8 @@ function MusicMuteButton(channelId) {
         return StageMusicActionCreators.updateStageMusicMuted(!stateFromStores);
       },
     };
-    closure_24(tmp(19832), obj4);
-    const tmpResult = tmp(19832);
+    closure_24(tmp(19833), obj4);
+    const tmpResult = tmp(19833);
   }
   return tmp10;
 }
@@ -833,7 +833,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   if (channelType !== require("ChannelTypes").ChannelTypes.GUILD_STAGE_VOICE) {
     flag =
       obj4.useConfig({ location: "VoicePanelHeader" }).treatment ===
-      tmp5(19875).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
+      tmp5(19876).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
   }
   const tmp5Result21 = require("../../../../../_runtime/metro/01658__.js");
   let canInviteMembers = require("useCanInviteMembers").useCanInviteMembers(channelId);
@@ -986,8 +986,8 @@ export default noop.memo(function VoicePanelHeader(layout) {
     tmp107Result = null;
     if (!isDockEnabled) {
       const obj10 = { baseColor: tmp2(575).colors.BLACK, minHeight: 0 };
-      tmp107Result = closure_24(tmp2(18782), obj10);
-      const tmp2Result7 = tmp2(18782);
+      tmp107Result = closure_24(tmp2(18783), obj10);
+      const tmp2Result7 = tmp2(18783);
     }
   }
   items28[1] = tmp107Result;
@@ -995,7 +995,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   let tmp107Result7 = null;
   if (tmp13 === ParticipantTypes.USER) {
     const obj12 = { isHeaderHidden: derivedValue2 };
-    tmp107Result7 = closure_24(tmp2(19878), obj12);
+    tmp107Result7 = closure_24(tmp2(19879), obj12);
   }
   const items29 = [tmp107Result7];
   const obj13 = { style: null, animatedProps, children: null };
@@ -1038,7 +1038,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   let tmp107Result10 = null;
   if (null != stateFromStores) {
     const obj20 = { channel: stateFromStores, inCall: tmp107Result12 };
-    tmp107Result10 = closure_24(tmp2(19891), obj20);
+    tmp107Result10 = closure_24(tmp2(19892), obj20);
   }
   items34[3] = tmp107Result10;
   if (canInviteMembers) {
@@ -1047,15 +1047,15 @@ export default noop.memo(function VoicePanelHeader(layout) {
     const obj22 = { channelName: stateFromStores1 };
     obj21.accessibilityLabel = intl3.formatToPlainString(tmp5(1113).t["dHHb/2"], obj22);
     obj21.onPress = inviteMembersCallback;
-    canInviteMembers = closure_24(tmp2(19832), obj21);
-    const tmp2Result11 = tmp2(19832);
+    canInviteMembers = closure_24(tmp2(19833), obj21);
+    const tmp2Result11 = tmp2(19833);
   }
   items34[4] = canInviteMembers;
   let tmp107Result11 = null;
   if (null != stateFromStores2) {
-    const obj23 = { icon: tmp2(19893), onPress: callback1, accessibilityLabel: stateFromStores2 };
-    tmp107Result11 = closure_24(tmp2(19832), obj23);
-    const tmp2Result12 = tmp2(19832);
+    const obj23 = { icon: tmp2(19894), onPress: callback1, accessibilityLabel: stateFromStores2 };
+    tmp107Result11 = closure_24(tmp2(19833), obj23);
+    const tmp2Result12 = tmp2(19833);
   }
   items34[5] = tmp107Result11;
   if (tmp107Result12) {
@@ -1063,7 +1063,7 @@ export default noop.memo(function VoicePanelHeader(layout) {
   }
   if (tmp107Result12) {
     const obj24 = { channelId };
-    tmp107Result12 = closure_24(tmp2(19894), obj24);
+    tmp107Result12 = closure_24(tmp2(19895), obj24);
   }
   items34[6] = tmp107Result12;
   obj18.children = items34;

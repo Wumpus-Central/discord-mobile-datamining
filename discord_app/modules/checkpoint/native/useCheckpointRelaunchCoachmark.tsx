@@ -7,7 +7,7 @@ const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/native/useCheckpointRelaunchCoachmark.tsx");
 
-export const useIsCheckpointRelaunchCoachmarkEligible = fn(18553).useIsCheckpointRelaunchCoachmarkEligible;
+export const useIsCheckpointRelaunchCoachmarkEligible = fn(18554).useIsCheckpointRelaunchCoachmarkEligible;
 export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
   visibleContent = visibleContent.visibleContent;
   const markAsDismissed = visibleContent.markAsDismissed;
@@ -44,7 +44,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -61,7 +61,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
               v1 = 1;
               c2 = 1;
               const obj5 = {
-                value: tmp4(12487).openCheckpoint(tmp4(18553).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE),
+                value: tmp4(12487).openCheckpoint(tmp4(18554).CHECKPOINT_RELAUNCH_COACHMARK_SOURCE),
                 done: false,
               };
               return obj5;
@@ -78,7 +78,7 @@ export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
               v1(constants.TAKE_ACTION);
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c2 = tmp;

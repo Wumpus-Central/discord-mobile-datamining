@@ -16,7 +16,7 @@ class ConjurePreviewTargetSheet {
     items[1] = targets;
     callback = closure_3.useCallback((arg0) => {
       closure_0 = arg0;
-      const found = targets.find((item) => targets(18861).previewTargetKey(item) === closure_0);
+      const found = targets.find((item) => targets(18862).previewTargetKey(item) === closure_0);
       if (null != found) {
         onChange(found);
       }
@@ -35,10 +35,10 @@ class ConjurePreviewTargetSheet {
     obj1.value = obj3.previewTargetKey(global.target);
     obj1.onChange = callback;
     obj1.children = targets.map((item) => {
-      const previewTargetKeyResult = targets(18861).previewTargetKey(item);
+      const previewTargetKeyResult = targets(18862).previewTargetKey(item);
       const obj2 = { label: null, value: null };
-      const obj = targets(18861);
-      obj2.label = targets(18861).getPreviewTargetLabel(item);
+      const obj = targets(18862);
+      obj2.label = targets(18862).getPreviewTargetLabel(item);
       obj2.value = previewTargetKeyResult;
       return jsx(targets(6891).TableRadioRow, { label: null, value: null }, previewTargetKeyResult);
     });

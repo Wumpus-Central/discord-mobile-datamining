@@ -66,16 +66,16 @@ import _modDef15808 from "../../../../_runtime/metro/15808__.js";
 import _modDef16851 from "../../../../_runtime/metro/16851__.js";
 import _modDef17054 from "../../../../_runtime/metro/17054__.js";
 import _modDef17202 from "../../../../_runtime/metro/17202__.js";
-import _modDef18195 from "../../../../_runtime/metro/18195__.js";
-import _modDef18590 from "../../../../_runtime/metro/18590__.js";
-import _modDef18592 from "../../../../_runtime/metro/18592__.js";
-import _modDef20387 from "../../../../_runtime/metro/20387__.js";
-import _modDef20858 from "../../../../_runtime/metro/20858__.js";
-import _modDef20859 from "../../../../_runtime/metro/20859__.js";
+import _modDef18196 from "../../../../_runtime/metro/18196__.js";
+import _modDef18591 from "../../../../_runtime/metro/18591__.js";
+import _modDef18593 from "../../../../_runtime/metro/18593__.js";
+import _modDef20389 from "../../../../_runtime/metro/20389__.js";
 import _modDef20860 from "../../../../_runtime/metro/20860__.js";
 import _modDef20861 from "../../../../_runtime/metro/20861__.js";
 import _modDef20862 from "../../../../_runtime/metro/20862__.js";
 import _modDef20863 from "../../../../_runtime/metro/20863__.js";
+import _modDef20864 from "../../../../_runtime/metro/20864__.js";
+import _modDef20865 from "../../../../_runtime/metro/20865__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_icons.tsx");
@@ -86,7 +86,7 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   ArrowAngleLeftUpIcon: _modDef11980,
   ArrowAngleRightUpIcon: _modDef9010,
   ArrowLargeLeftIcon: _modDef6832,
-  ArrowLargeRightIcon: _modDef20858,
+  ArrowLargeRightIcon: _modDef20860,
   AttachmentIcon: _modDef9982,
   BellZIcon: _modDef11494,
   BoostGemIcon: _modDef10068,
@@ -96,15 +96,15 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   CheckmarkSmallIcon: _modDef7579,
   ChevronSmallDownIcon: _modDef12799,
   ChevronSmallRightIcon: _modDef6813,
-  CircleErrorIcon: _modDef20859,
-  CircleInformationIcon: _modDef20860,
+  CircleErrorIcon: _modDef20861,
+  CircleInformationIcon: _modDef20862,
   CircleQuestionIcon: _modDef17054,
   ClipsIcon: _modDef16851,
   ClockWarningIcon: _modDef12381,
-  ConnectionAverageIcon: _modDef20861,
-  ConnectionBadIcon: _modDef20862,
-  ConnectionFineIcon: _modDef18592,
-  ConnectionUnknownIcon: _modDef18590,
+  ConnectionAverageIcon: _modDef20863,
+  ConnectionBadIcon: _modDef20864,
+  ConnectionFineIcon: _modDef18593,
+  ConnectionUnknownIcon: _modDef18591,
   DownloadIcon: _modDef5919,
   EyeIcon: _modDef6929,
   EyeSlashIcon: _modDef6927,
@@ -112,8 +112,8 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   GifIcon: _modDef8579,
   GroupIcon: _modDef6703,
   HandRequestSpeakIcon: _modDef11515,
-  HomeIcon: _modDef20387,
-  ImageBrokenIcon: _modDef20863,
+  HomeIcon: _modDef20389,
+  ImageBrokenIcon: _modDef20865,
   ImageIcon: _modDef6721,
   ImageWarningIcon: _modDef6722,
   LinkIcon: _modDef5913,
@@ -142,7 +142,7 @@ export const NATIVE_REQUIRED_ASSETS_ICONS = {
   ShieldIcon: _modDef10762,
   SignPostIcon: _modDef15806,
   SlashBoxIcon: _modDef12080,
-  SpotifyNeutralIcon: _modDef18195,
+  SpotifyNeutralIcon: _modDef18196,
   StageIcon: _modDef6706,
   StickerIcon: _modDef10834,
   SuperReactionIcon: _modDef10066,

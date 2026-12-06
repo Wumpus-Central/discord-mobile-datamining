@@ -21,7 +21,7 @@ let closure_13 = async function _requestAndroidNotificationPermission() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -64,7 +64,7 @@ let closure_13 = async function _requestAndroidNotificationPermission() {
           return obj8;
         } else {
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
         const obj2 = closure_129_1(closure_129_2[11]);
       } else if (arg0 === 1) {
@@ -90,7 +90,7 @@ let closure_13 = async function _requestAndroidNotificationPermission() {
       }
       c3 = 0;
       c5 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp30) {
       closure_2 = tmp30;
       if (tmp4 === c3) {
@@ -113,7 +113,7 @@ let closure_14 = async function _requestPushNotificationPermission(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -206,7 +206,7 @@ let closure_15 = async function _enableProvisionalPushNotification() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -261,7 +261,7 @@ let closure_15 = async function _enableProvisionalPushNotification() {
           });
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp13) {
       c3 = tmp;
@@ -311,7 +311,7 @@ export function useShowReactivationPrompt() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -345,7 +345,7 @@ export function useShowReactivationPrompt() {
               tmp4(true);
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c2 = tmp;

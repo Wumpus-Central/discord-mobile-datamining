@@ -11,7 +11,7 @@ import GameStore from "../../../games/GameStore.tsx";
 import InterestPickerSessionStore from "../../interest/InterestPickerSessionStore.tsx";
 
 require = fn;
-const MAX_SELECTIONS = fn(18419).MAX_SELECTIONS;
+const MAX_SELECTIONS = fn(18420).MAX_SELECTIONS;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/discover/native/WaterwheelsDiscoverGameAddButton.tsx");

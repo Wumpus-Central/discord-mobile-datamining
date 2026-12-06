@@ -1,18 +1,23 @@
 // discord_app/modules/conjure/create/conjureMakeYourOwnServerId.tsx
-import ConjureGuildExperiment from "../experiments/ConjureGuildExperiment.tsx";
-import size from "../../../../_runtime/metro/00002__.js";
+import ConjureUtils from "../shared/ConjureUtils.tsx";
+import GuildStore from "../../../stores/GuildStore.tsx";
 
+require = fn;
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/create/conjureMakeYourOwnServerId.tsx");
 
-export default function conjureMakeYourOwnServerId(guildId) {
-  let tmp = null;
-  if (null != guildId) {
-    const obj2 = { guildId, location: "openConjureMakeYourOwn" };
-    tmp = null;
-    if (obj.isConjureGuildEnabled(obj2)) {
-      tmp = guildId;
-    }
-    obj = ConjureGuildExperiment;
+export default function conjureMakeYourOwnServerId(arg0) {
+  let guild = null;
+  if (null != arg0) {
+    guild = GuildStore.getGuild(arg0);
   }
-  return tmp;
+  let id = null;
+  if (null != guild) {
+    id = null;
+    if (obj.canStartConjureProject(guild, "openConjureMakeYourOwn")) {
+      id = guild.id;
+    }
+    obj = ConjureUtils;
+  }
+  return id;
 }

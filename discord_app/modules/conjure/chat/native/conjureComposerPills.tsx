@@ -58,7 +58,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   const map = new Map();
   return {
-    text: draft.replace(map(19084).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19085).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       if (null != arg1) {
         const user = UserStore.getUser(arg1);
         let name = arg1;

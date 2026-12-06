@@ -181,7 +181,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -260,7 +260,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6653);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(19916), obj10);
+    obj9.children = closure_25(tmp2(19917), obj10);
     const items7 = [closure_25(tmp2(6653), obj9)];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6653);
@@ -861,7 +861,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
   const context = noop.useContext(guildId(11547));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18652)(channelId);
+  const tmp2 = guildId(18653)(channelId);
   dependencyMap = tmp2;
   items = [
     SortedVoiceStateStore,
@@ -911,7 +911,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       }
     },
     items1,
-    channelId(19931).areVoicePanelPreJoinContentPropsEqual,
+    channelId(19932).areVoicePanelPreJoinContentPropsEqual,
   );
   return closure_25(channelId(5247).TransitionItem, { item: stateFromStores, renderItem });
 });

@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../../../discord_common/js/packages/token
 import FastImageDefault from "../../../../../../components_native/common/FastImage.tsx";
 import CreateChannelModalActionCreatorsDefault from "../../../../../../actions/native/CreateChannelModalActionCreators.tsx";
 import GuildSettingsActionCreatorsDefault from "../../../../../guild_settings/GuildSettingsActionCreators.tsx";
-import _modDef18366 from "../../../../../../../_runtime/metro/18366__.js";
 import _modDef18367 from "../../../../../../../_runtime/metro/18367__.js";
+import _modDef18368 from "../../../../../../../_runtime/metro/18368__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 import PermissionStore from "../../../../../../stores/PermissionStore.tsx";
 
@@ -69,7 +69,7 @@ export default noop.memo(function ChannelsEmpty(guild) {
   if (canCustomizeGuild) {
     const obj5 = { style: tmp.personalizeButtonWrapper, children: null };
     const obj6 = { icon: null, label: null, onPress: null };
-    const obj7 = { source: _modDef18366, disableColor: true };
+    const obj7 = { source: _modDef18367, disableColor: true };
     obj6.icon = closure_7(tmp2(1188).Icon, obj7);
     const intl = tmp2(1113).intl;
     obj6.label = intl.string(tmp2(1113).t["Yhi9/N"]);
@@ -81,7 +81,7 @@ export default noop.memo(function ChannelsEmpty(guild) {
   const obj8 = { style: tmp.content, children: null };
   const obj9 = { source: null };
   const obj4 = { paddingBottom: guild(17070).useYouBarTotalHeight(16) };
-  obj9.source = _modDef18367;
+  obj9.source = _modDef18368;
   const items6 = [closure_7(FastImageDefault, obj9), , ,];
   const obj10 = { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", style: null, children: null };
   const items7 = [,];

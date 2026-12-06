@@ -61,9 +61,9 @@ const VoicePanelModes = fn(11548).VoicePanelModes;
 let closure_9 = {
   participantType: "formatToPlainString",
   selectedParticipantId: "delete",
-  selectedParticipantSpeaking: 0,
+  selectedParticipantSpeaking: "GiftBadgePostPurchase",
   selectedParticipantStreamId: null,
-  selectedParticipantUserId: 3775,
+  selectedParticipantUserId: "heading-xs/medium",
 };
 let items = [ChannelRTCStore, ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];
 const size = fn(2);

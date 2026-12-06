@@ -178,16 +178,26 @@ const jsxProd = fn(21);
 const createStyles = fn(5186);
 let obj2 = {
   form: { flex: 1 },
+  notMember: { padding: nativeDefault.modules.mobile.TABLE_ROW_PADDING },
   formContent: { paddingTop: 16 },
-  stackPadding: { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING },
-  userInfo: { height: 63 },
-  avatar: { width: 40, height: 40 },
-  rowLabel: { flexDirection: "row" },
-  ctaButton: { marginTop: 8, marginBottom: 8 },
-  actionButtonLeft: { marginRight: 0, marginLeft: 0, paddingRight: 0, paddingLeft: 16 },
-  actionButtonRight: { marginRight: 0, marginLeft: 0, paddingRight: 16, paddingLeft: 0 },
-  actionButtonContainer: { flexBasis: "auto" },
+  stackPadding: null,
+  userInfo: null,
+  avatar: null,
+  rowLabel: null,
+  ctaButton: null,
+  actionButtonLeft: null,
+  actionButtonRight: null,
+  actionButtonContainer: null,
 };
+let obj3 = { padding: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
+obj2.stackPadding = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
+obj2.userInfo = { height: 63 };
+obj2.avatar = { width: 40, height: 40 };
+obj2.rowLabel = { flexDirection: "row" };
+obj2.ctaButton = { marginTop: 8, marginBottom: 8 };
+obj2.actionButtonLeft = { marginRight: 0, marginLeft: 0, paddingRight: 0, paddingLeft: 16 };
+obj2.actionButtonRight = { marginRight: 0, marginLeft: 0, paddingRight: 16, paddingLeft: 0 };
+obj2.actionButtonContainer = { flexBasis: "auto" };
 let closure_21 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
 class RolesList extends PureComponent {
@@ -455,19 +465,24 @@ prototype["render"] = function render() {
     canDisableCommunication,
   } = this.props);
   if (null == member) {
-    return null;
+    const obj2 = { style: tmp.notMember, children: null };
+    const obj3 = { variant: "body-md/normal", color: "text-muted", children: null };
+    const intl7 = util.intl;
+    obj3.children = intl7.string(util.t.UsD2YP);
+    obj2.children = collapsedCategories(Text_Text.Text, obj3);
+    return collapsedCategories(View, obj2);
   } else {
-    const obj2 = { style: tmp.rowLabel, children: null };
-    const obj3 = { variant: "body-sm/medium", children: UserUtilsDefault.getUserTag(user) };
-    items = [collapsedCategories(Text_Text.Text, obj3)];
-    let tmp17Result = null;
+    const obj4 = { style: tmp.rowLabel, children: null };
+    const obj5 = { variant: "body-sm/medium", children: UserUtilsDefault.getUserTag(user) };
+    items = [collapsedCategories(Text_Text.Text, obj5)];
+    let tmp21Result = null;
     if (user.bot) {
       const obj = { verified: user.isVerifiedBot() };
-      tmp17Result = collapsedCategories(BotTagDefault, obj);
-      const tmp20Result = BotTagDefault;
+      tmp21Result = collapsedCategories(BotTagDefault, obj);
+      const tmp24Result = BotTagDefault;
     }
-    items[1] = tmp17Result;
-    obj2.children = items;
+    items[1] = tmp21Result;
+    obj4.children = items;
     if (null == member) {
       let bot = timestampProducer(guild, user);
       if (!bot) {
@@ -476,32 +491,32 @@ prototype["render"] = function render() {
       if (!bot) {
         bot = user.bot;
       }
-      let tmp17Result3;
+      let tmp21Result3;
       if (!bot) {
-        const obj4 = { hasIcons: false, children: null };
-        const obj5 = { variant: "danger", label: null, onPress: null };
+        const obj6 = { hasIcons: false, children: null };
+        const obj7 = { variant: "danger", label: null, onPress: null };
         const intl2 = util.intl;
-        obj5.label = intl2.string(util.t.Z5s7PM);
-        obj5.onPress = self.handleTransferOwnership;
-        obj4.children = collapsedCategories(TableRow2.TableRow, obj5);
-        tmp17Result3 = collapsedCategories(TableRowGroup2.TableRowGroup, obj4);
+        obj7.label = intl2.string(util.t.Z5s7PM);
+        obj7.onPress = self.handleTransferOwnership;
+        obj6.children = collapsedCategories(TableRow2.TableRow, obj7);
+        tmp21Result3 = collapsedCategories(TableRowGroup2.TableRowGroup, obj6);
       }
-      const obj6 = { style: tmp.form, contentContainerStyle: null, children: null };
+      const obj8 = { style: tmp.form, contentContainerStyle: null, children: null };
       const items1 = [tmp.formContent, self.props.contentContainerStyle];
-      obj6.contentContainerStyle = items1;
-      const obj7 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: null };
-      const obj8 = { hasIcons: true, children: null };
-      const obj9 = { icon: null, label: null };
-      const obj10 = { style: tmp.avatar, user, guildId: guild.id };
-      obj9.icon = collapsedCategories(native.Avatar, obj10);
-      obj9.label = tmp6;
-      obj8.children = collapsedCategories(TableRow2.TableRow, obj9);
-      const items2 = [collapsedCategories(TableRowGroup2.TableRowGroup, obj8), , , , , ,];
+      obj8.contentContainerStyle = items1;
+      const obj9 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: null };
+      const obj10 = { hasIcons: true, children: null };
+      const obj11 = { icon: null, label: null };
+      const obj12 = { style: tmp.avatar, user, guildId: guild.id };
+      obj11.icon = collapsedCategories(native.Avatar, obj12);
+      obj11.label = tmp6;
+      obj10.children = collapsedCategories(TableRow2.TableRow, obj11);
+      const items2 = [collapsedCategories(TableRowGroup2.TableRowGroup, obj10), , , , , ,];
       if (!canChangeNick) {
         canChangeNick = currentUser.id === user.id;
       }
       if (canChangeNick) {
-        const obj11 = {
+        const obj13 = {
           label: null,
           value: null,
           placeholder: null,
@@ -511,20 +526,20 @@ prototype["render"] = function render() {
           errorMessage: null,
         };
         const intl3 = util.intl;
-        obj11.label = intl3.string(util.t["621LJD"]);
+        obj13.label = intl3.string(util.t["621LJD"]);
         if (str == null) {
           str = "";
         }
-        obj11.value = str;
+        obj13.value = str;
         const intl4 = util.intl;
-        obj11.placeholder = intl4.string(util.t.h7UKXj);
+        obj13.placeholder = intl4.string(util.t.h7UKXj);
         ({ handleChangeNickname: obj16.onChange, handleSaveNickname: obj16.onBlur } = self);
-        obj11.errorMessage = tmp3;
-        canChangeNick = collapsedCategories(TextInput.TextInput, obj11);
+        obj13.errorMessage = tmp3;
+        canChangeNick = collapsedCategories(TextInput.TextInput, obj13);
       }
       items2[1] = canChangeNick;
       if (canManageRoles) {
-        const obj12 = {
+        const obj14 = {
           guild,
           sortedGuildRoles: tmp2,
           roles: null,
@@ -539,11 +554,11 @@ prototype["render"] = function render() {
         if (editRoles == null) {
           editRoles = [];
         }
-        obj12.roles = editRoles;
-        obj12.currentUserId = currentUser.id;
-        obj12.isEditing = isEditing;
+        obj14.roles = editRoles;
+        obj14.currentUserId = currentUser.id;
+        obj14.isEditing = isEditing;
         ({ handleToggleRole: obj17.onToggleRole, handleStartEditingRoles: obj17.onStartEditing } = self);
-        canManageRoles = collapsedCategories(RolesList, obj12);
+        canManageRoles = collapsedCategories(RolesList, obj14);
       }
       items2[2] = canManageRoles;
       if (canDisableCommunication) {
@@ -551,60 +566,60 @@ prototype["render"] = function render() {
       }
       items2[3] = canDisableCommunication;
       if (canKick) {
-        const obj13 = { hasIcons: false, children: null };
-        const obj14 = { variant: "danger", label: null, onPress: null };
+        const obj15 = { hasIcons: false, children: null };
+        const obj18 = { variant: "danger", label: null, onPress: null };
         const intl5 = util.intl;
-        const obj15 = { user: UserUtilsDefault.getName(user) };
-        obj14.label = intl5.formatToPlainString(util.t.yOiJHB, obj15);
-        obj14.onPress = self.handleKick;
-        obj13.children = collapsedCategories(TableRow2.TableRow, obj14);
-        canKick = collapsedCategories(TableRowGroup2.TableRowGroup, obj13);
-        const tmp20Result5 = UserUtilsDefault;
+        const obj19 = { user: UserUtilsDefault.getName(user) };
+        obj18.label = intl5.formatToPlainString(util.t.yOiJHB, obj19);
+        obj18.onPress = self.handleKick;
+        obj15.children = collapsedCategories(TableRow2.TableRow, obj18);
+        canKick = collapsedCategories(TableRowGroup2.TableRowGroup, obj15);
+        const tmp24Result5 = UserUtilsDefault;
       }
       items2[4] = canKick;
       if (canBan) {
-        const obj18 = { hasIcons: false, children: null };
-        const obj19 = { variant: "danger", label: null, onPress: null };
+        const obj20 = { hasIcons: false, children: null };
+        const obj21 = { variant: "danger", label: null, onPress: null };
         const intl6 = util.intl;
-        const obj20 = { user: UserUtilsDefault.getName(user) };
-        obj19.label = intl6.formatToPlainString(util.t.TuAZuW, obj20);
-        obj19.onPress = self.handleBan;
-        obj18.children = collapsedCategories(TableRow2.TableRow, obj19);
-        canBan = collapsedCategories(TableRowGroup2.TableRowGroup, obj18);
-        const tmp20Result6 = UserUtilsDefault;
+        const obj22 = { user: UserUtilsDefault.getName(user) };
+        obj21.label = intl6.formatToPlainString(util.t.TuAZuW, obj22);
+        obj21.onPress = self.handleBan;
+        obj20.children = collapsedCategories(TableRow2.TableRow, obj21);
+        canBan = collapsedCategories(TableRowGroup2.TableRowGroup, obj20);
+        const tmp24Result6 = UserUtilsDefault;
       }
       items2[5] = canBan;
-      items2[6] = tmp17Result3;
-      obj7.children = items2;
-      obj6.children = closure_1_19(Stack_Stack.Stack, obj7);
-      return collapsedCategories(Form.Form, obj6);
+      items2[6] = tmp21Result3;
+      obj9.children = items2;
+      obj8.children = closure_1_19(Stack_Stack.Stack, obj9);
+      return collapsedCategories(Form.Form, obj8);
     } else {
       const result = CommunicationDisabledUtils.isMemberCommunicationDisabled(member);
       const TableRowGroup = TableRowGroup2.TableRowGroup;
-      const obj21 = { hasIcons: false, children: null };
+      const obj23 = { hasIcons: false, children: null };
       const TableRow = TableRow2.TableRow;
-      let obj22 = { variant: "danger", label: null, onPress: null };
+      let obj24 = { variant: "danger", label: null, onPress: null };
       const intl = util.intl;
       const formatToPlainString = intl.formatToPlainString;
       let handleClearCommunicationDisabled = util.t;
       if (result) {
-        const obj23 = { user: UserUtilsDefault.getName(user) };
-        obj22.label = formatToPlainString(handleClearCommunicationDisabled.RuL6o7, obj23);
+        const obj25 = { user: UserUtilsDefault.getName(user) };
+        obj24.label = formatToPlainString(handleClearCommunicationDisabled.RuL6o7, obj25);
         handleClearCommunicationDisabled = self.handleClearCommunicationDisabled;
-        obj22.onPress = handleClearCommunicationDisabled;
-        obj22 = collapsedCategories(TableRow, obj22);
-        obj21.children = obj22;
-        let tmp17Result4 = collapsedCategories(TableRowGroup, obj21);
-        const tmp20Result7 = UserUtilsDefault;
+        obj24.onPress = handleClearCommunicationDisabled;
+        obj24 = collapsedCategories(TableRow, obj24);
+        obj23.children = obj24;
+        let tmp21Result4 = collapsedCategories(TableRowGroup, obj23);
+        const tmp24Result7 = UserUtilsDefault;
       } else {
-        const obj24 = { user: UserUtilsDefault.getName(user) };
-        obj22[1] = formatToPlainString(handleClearCommunicationDisabled.FN7NIS, obj24);
-        obj22[2] = self.handleSetCommunicationDisabled;
-        obj21.children = collapsedCategories(TableRow, obj22);
-        tmp17Result4 = collapsedCategories(TableRowGroup, obj21);
-        const tmp20Result8 = UserUtilsDefault;
+        const obj26 = { user: UserUtilsDefault.getName(user) };
+        obj24[1] = formatToPlainString(handleClearCommunicationDisabled.FN7NIS, obj26);
+        obj24[2] = self.handleSetCommunicationDisabled;
+        obj23.children = collapsedCategories(TableRow, obj24);
+        tmp21Result4 = collapsedCategories(TableRowGroup, obj23);
+        const tmp24Result8 = UserUtilsDefault;
       }
-      const tmp18Result = CommunicationDisabledUtils;
+      const tmp22Result = CommunicationDisabledUtils;
     }
   }
 };

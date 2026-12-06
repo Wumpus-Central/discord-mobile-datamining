@@ -15,8 +15,8 @@ const result = size.fileFinishedImporting("modules/safety_flows/native/OverviewS
 
 export default function OverviewScreen() {
   let tmp = closure_6();
-  task = task(20813).useSafetyFlowTask().task;
-  let obj = task(20813);
+  task = task(20815).useSafetyFlowTask().task;
+  let obj = task(20815);
   const navigation = task(1505).useNavigation();
   items = [task, navigation];
   const callback = noop.useCallback(() => {
@@ -48,7 +48,7 @@ export default function OverviewScreen() {
     const tasks = flow_context.tasks;
     if (tasks != null) {
       mapped = tasks.map((task_type, index) => {
-        const obj = { tip: task(20809).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
+        const obj = { tip: task(20811).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
         return closure_1_4(navigation(11611), obj, task_type.task_type);
       });
     }
@@ -66,7 +66,7 @@ export default function OverviewScreen() {
   obj8.children = closure_5(task(5706).Stack, obj3);
   const items3 = [closure_4(task(7984).ModalContent, obj8)];
   const obj10 = { children: null };
-  const items4 = [closure_4(navigation(20815), {})];
+  const items4 = [closure_4(navigation(20817), {})];
   const obj11 = { variant: "primary", text: null, onPress: null };
   const intl4 = tmp2(1113).intl;
   obj11.text = intl4.string(navigation(3238).Ks6opt);

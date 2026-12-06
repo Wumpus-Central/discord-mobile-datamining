@@ -522,10 +522,10 @@ export default noop.memo(function GuildLiveChannelNotice(guild) {
   let activeEventOrStageInstanceChannel;
   const tmp = closure_29();
   const tmp2 = activeEventOrStageInstanceChannel;
-  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18293).useActiveEventOrStageInstanceChannel(
+  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18294).useActiveEventOrStageInstanceChannel(
     guild.id,
   );
-  let obj = activeEventOrStageInstanceChannel(18293);
+  let obj = activeEventOrStageInstanceChannel(18294);
   const guildActiveEvent = activeEventOrStageInstanceChannel(9066).useGuildActiveEvent(guild.id);
   let obj2 = activeEventOrStageInstanceChannel(9066);
   items = [StageInstanceStore];

@@ -53,7 +53,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const lg = nativeDefault.radii.lg;
-let closure_8 = 1 / fn(20437).WAVEFORM_BAR_COUNT;
+let closure_8 = 1 / fn(20439).WAVEFORM_BAR_COUNT;
 let items = [{ name: "increment" }, { name: "decrement" }];
 let items1 = [
   {

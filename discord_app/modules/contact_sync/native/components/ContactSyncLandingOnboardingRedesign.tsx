@@ -61,7 +61,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -93,7 +93,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
               closure_128_0();
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c2 = tmp;

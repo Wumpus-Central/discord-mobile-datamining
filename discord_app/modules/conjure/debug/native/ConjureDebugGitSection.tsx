@@ -31,11 +31,11 @@ let obj5 = {
   checkout: fn(6741).FolderIcon,
   edit: fn(9987).PencilIcon,
   remote: fn(14465).CloudIcon,
-  commits: fn(19307).ListNumberedIcon,
+  commits: fn(19308).ListNumberedIcon,
   calendar: fn(9201).CalendarIcon,
-  save: fn(19309).SaveIcon,
+  save: fn(19310).SaveIcon,
   objects: fn(10687).ServerIcon,
-  download: fn(19311).CloudDownloadIcon,
+  download: fn(19312).CloudDownloadIcon,
   size: fn(12163).SpeedometerIcon,
   file: fn(10852).FileIcon,
 };
@@ -46,9 +46,9 @@ let items1 = [fn(8036).WarningIcon, nativeDefault.colors.ICON_FEEDBACK_WARNING];
 obj6.warning = items1;
 let items2 = [fn(6922).CircleXIcon, nativeDefault.colors.ICON_FEEDBACK_CRITICAL];
 obj6.error = items2;
-let items3 = [fn(17780).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
+let items3 = [fn(17781).ArrowSmallUpIcon, nativeDefault.colors.ICON_MUTED];
 obj6.ahead = items3;
-let items4 = [fn(17782).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
+let items4 = [fn(17783).ArrowSmallDownIcon, nativeDefault.colors.ICON_MUTED];
 obj6.behind = items4;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/debug/native/ConjureDebugGitSection.tsx");

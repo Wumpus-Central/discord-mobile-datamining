@@ -29,7 +29,7 @@ export function createDefaultReaction(arg0) {
           name: "Array",
           animated: customGuildEmoji.animated,
           src: true,
-          displayName: "getAlert",
+          displayName: "_clearOutcomes",
         };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);

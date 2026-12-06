@@ -26,8 +26,8 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "color",
-  source: null,
-  incrementableActions: null,
+  source: false,
+  incrementableActions: 553217,
 };
 const values = Object.values(obj);
 obj2.incrementableActions = Object.fromEntries(

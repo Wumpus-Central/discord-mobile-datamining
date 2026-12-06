@@ -266,7 +266,7 @@ function YouAccountRadioGroup() {
     let obj5 = { style: tmp.manage, children: null };
     const obj6 = {
       onPress() {
-        return multiAccountUsers(18566)();
+        return multiAccountUsers(18567)();
       },
       children: null,
     };
@@ -327,7 +327,7 @@ function FocusModeSetting() {
             const obj = closure_1_0(10806);
             closure_1_1(5616).hideActionSheet();
             const obj2 = closure_1_1(5616);
-            const result = closure_1_0(18561).showYouAccountActionSheet();
+            const result = closure_1_0(18562).showYouAccountActionSheet();
           },
         };
         require("ActionSheetActionCreators").openLazy(

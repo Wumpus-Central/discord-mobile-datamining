@@ -139,7 +139,7 @@ export function CustomStatusActivityCard(user) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -161,7 +161,7 @@ export function CustomStatusActivityCard(user) {
               if (null != c1.emoji) {
                 c2 = 1;
                 v3 = 1;
-                const obj5 = { value: user(18191).getEmojiSource(c1.emoji), done: false };
+                const obj5 = { value: user(18192).getEmojiSource(c1.emoji), done: false };
                 return obj5;
               } else {
                 v3 = 3;
@@ -180,7 +180,7 @@ export function CustomStatusActivityCard(user) {
               const obj8 = { emoji: c1.emoji, emojiSource: closure_128_0 };
               c2 = 2;
               v3 = 1;
-              const obj9 = { value: user(18192).getEmojiDominantColors(obj8), done: false };
+              const obj9 = { value: user(18193).getEmojiDominantColors(obj8), done: false };
               return obj9;
             }
           } else if (arg0 === 1) {

@@ -101,7 +101,7 @@ function CreateThreadViewInner(screenIndex) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -123,13 +123,13 @@ function CreateThreadViewInner(screenIndex) {
                 current(null);
                 c5 = 1;
                 if (null == parentMessageId.parentMessageId) {
-                  current(closure_0(19316).makeEmptyTitleError());
-                  const obj8 = closure_0(19316);
+                  current(closure_0(19317).makeEmptyTitleError());
+                  const obj8 = closure_0(19317);
                   closure_0(5772).dismissKeyboard();
                   tmp60.current = false;
                   c5 = 0;
                   c7 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
                 v2 = 2;
                 c7 = 1;
@@ -147,8 +147,8 @@ function CreateThreadViewInner(screenIndex) {
                 code = body.code;
               }
               if (code === constants.AUTOMOD_TITLE_BLOCKED) {
-                current(closure_0(19316).makeAutomodViolationError(closure_130_0.body, closure_0));
-                const obj5 = closure_0(19316);
+                current(closure_0(19317).makeAutomodViolationError(closure_130_0.body, closure_0));
+                const obj5 = closure_0(19317);
                 closure_0(5772).dismissKeyboard();
                 const obj6 = closure_0(5772);
               } else {
@@ -170,8 +170,8 @@ function CreateThreadViewInner(screenIndex) {
                   tmp23 = null != name;
                 }
                 if (tmp23) {
-                  current(closure_0(19316).makeApiNameRequiredError());
-                  const obj3 = closure_0(19316);
+                  current(closure_0(19317).makeApiNameRequiredError());
+                  const obj3 = closure_0(19317);
                   closure_0(5772).dismissKeyboard();
                   const obj4 = closure_0(5772);
                 }
@@ -247,7 +247,7 @@ function CreateThreadViewInner(screenIndex) {
       style: tmp.threadIconContainer,
       children: closure_13(require("ThreadIcon").ThreadIcon, { size: "lg" }),
     }),
-    closure_13(parentChannel(19315), {
+    closure_13(parentChannel(19316), {
       ref: ref1,
       chatInputRef: ref,
       threadSettingsDraft,
@@ -298,7 +298,7 @@ function CreateThreadViewInner(screenIndex) {
     const obj15 = { style: tmp.border };
     const items8 = [closure_13(closure_6, obj15)];
     const obj16 = { channelId: parentChannel.id, messageId: threadSettingsDraft.parentMessageId };
-    items8[1] = closure_13(tmp2(19317).ThreadCreationStarterMessage, obj16);
+    items8[1] = closure_13(tmp2(19318).ThreadCreationStarterMessage, obj16);
     obj14.children = items8;
     tmp21Result = closure_14(closure_6, obj14);
   }

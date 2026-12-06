@@ -36,7 +36,7 @@ export default function FavoritesGuildActionSheet(onClose) {
   obj5.onPress = function onPress() {
     onClose();
     ModalActionCreatorsDefault.pushLazy(
-      asyncRequireImpl(18250, dependencyMap.paths),
+      asyncRequireImpl(18251, dependencyMap.paths),
       undefined,
       "FavoritesGuildCleanupModal",
     );

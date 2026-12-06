@@ -220,7 +220,7 @@ export default function getJankScreenName() {
             screen,
             expectedScreenIds: "",
             focusedRoute: "t",
-            chatScreens: "ConjureAppBuildRequestProjectSheet",
+            chatScreens: "SOUNDBOARD_MOBILE_FLOATING_CTA",
           };
           let obj10 = obj9;
         } else {

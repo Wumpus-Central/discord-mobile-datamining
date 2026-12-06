@@ -28,23 +28,23 @@ let obj2 = {};
 let size = {
   x: "t",
   y: "Symbol",
-  width: "color",
-  height: "scales",
+  width: "colors",
+  height: "useRef",
   screenOrientation: fn(8906).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
-  isInitialized: "<string:1069463633>",
-  isVisible: "face",
+  hasUserInteractedSinceOrientationChange: null,
+  isInitialized: null,
+  isVisible: null,
 };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
 const size1 = {
   x: "t",
   y: "Symbol",
-  width: "color",
-  height: "scales",
+  width: "colors",
+  height: "useRef",
   screenOrientation: fn(8906).OrientationType.PORTRAIT,
-  hasUserInteractedSinceOrientationChange: "<string:3951369912>",
-  isInitialized: "<string:1069463633>",
-  isVisible: "face",
+  hasUserInteractedSinceOrientationChange: null,
+  isInitialized: null,
+  isVisible: null,
 };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;

@@ -15,10 +15,10 @@ let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
   wishlistId: "defineProperty",
-  wishlist: "onFinishTransitioning",
-  updatedAt: "M10 10h2v1H8v-2h1v-1h1v2ZM13 10h-1v-1h1v1Z",
-  storedUpdatedAt: null,
-  fetching: "secondary",
+  wishlist: "nl-CW",
+  updatedAt: "nl",
+  storedUpdatedAt: false,
+  fetching: null,
   error: null,
 };
 const size = fn(2);

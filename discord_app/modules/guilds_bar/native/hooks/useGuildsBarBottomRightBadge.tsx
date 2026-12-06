@@ -108,7 +108,7 @@ export default function useGuildsBarBottomRightBadge(mentionCount) {
       obj8.cutouts = items2;
       return obj8;
     } else {
-      return { badge: null, cutout: "t", cutouts: "state" };
+      return { badge: null, cutout: "t", cutouts: "string" };
     }
   }, items1);
 }

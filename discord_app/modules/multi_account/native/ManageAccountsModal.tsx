@@ -30,7 +30,7 @@ function RemoveMultiAccountUserButton(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -80,7 +80,7 @@ function RemoveMultiAccountUserButton(user) {
             const obj = v3(13272);
           }
           v3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         v3 = tmp;
@@ -305,7 +305,7 @@ let Constants = fn(13269);
   MAX_ACCOUNTS: map1,
   MultiAccountSwitchLocation: closure_14,
 } = Constants);
-const ManageAccountsScreens = fn(18568).ManageAccountsScreens;
+const ManageAccountsScreens = fn(18569).ManageAccountsScreens;
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AuthStates: closure_17 } = Constants);
 const jsxProd = fn(21);
@@ -400,7 +400,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return obj;
       },
       children() {
-        return closure_1_18(isEditing(18073), {
+        return closure_1_18(isEditing(18074), {
           handleLogin(login, password, undelete) {
             isEditing(5855).login({ login, password, undelete });
           },
@@ -425,7 +425,7 @@ export default noop.memo(function ManageAccountsModal(initialRouteName) {
         return { headerShown: false };
       },
       children() {
-        return closure_1_18(isEditing(18072), { isMultiAccount: true });
+        return closure_1_18(isEditing(18073), { isMultiAccount: true });
       },
     }),
   ];

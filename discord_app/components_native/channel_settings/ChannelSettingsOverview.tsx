@@ -127,7 +127,7 @@ const ChannelRecord = fn(5039);
   GUILD_WEBHOOK_CHANNEL_TYPES: closure_14,
 } = ChannelRecord);
 const isGuildNSFW = fn(5053).isGuildNSFW;
-let closure_25 = fn(19547).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(19548).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_26,
@@ -418,7 +418,7 @@ class ChannelSettingsOverview extends PureComponent {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -941,7 +941,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(19553).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(19554).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1405,7 +1405,7 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
     const obj4 = { text: stringResult };
     obj3.trailing = closure_47(self(6799).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(5045).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(19561).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(19562).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {
@@ -1768,7 +1768,7 @@ prototype["renderCategory"] = function renderCategory() {
         const obj = self(5803);
       }
       const obj2 = {
-        icon: closure_47(tmp7(18263).FolderPlusIcon, {}),
+        icon: closure_47(tmp7(18264).FolderPlusIcon, {}),
         label: null,
         trailing: null,
         arrow: null,

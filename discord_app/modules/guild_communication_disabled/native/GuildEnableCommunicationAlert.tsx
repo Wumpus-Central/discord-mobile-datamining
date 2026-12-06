@@ -45,7 +45,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -77,7 +77,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           obj7.text = intl.string(tmp4(1113).t["/Mmbfv"]);
           v1(5898).open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj7);
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         dependencyMap = tmp;

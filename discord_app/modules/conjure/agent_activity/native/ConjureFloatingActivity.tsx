@@ -119,7 +119,7 @@ export default function ConjureFloatingActivity(agents) {
     if (null != todos) {
       const obj5 = { style: tmp.panel, children: null };
       const obj6 = { todos, agents: agents.agents, live: todosLive, announceProgress: false };
-      obj5.children = closure_6(tmp13(19169), obj6);
+      obj5.children = closure_6(tmp13(19170), obj6);
       tmp14 = closure_6(View, obj5);
     }
   }

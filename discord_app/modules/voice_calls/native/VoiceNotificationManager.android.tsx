@@ -31,10 +31,10 @@ class VoiceNotificationManager {
       channelId: "Symbol",
       connectionState: "defineProperty",
       selfMute: false,
-      deafened: "not_verified",
-      isPushToTalk: "softball",
-      embeddedActivity: "tennis",
-      isStreaming: "volleyball",
+      deafened: "rate_limited",
+      isPushToTalk: null,
+      embeddedActivity: "ultra-thin",
+      isStreaming: "dark",
     };
     obj.handleVoiceStateChange = function handleVoiceStateChange() {
       const channelId = RTCConnectionStore.getChannelId();
@@ -275,10 +275,10 @@ obj2.state = {
   channelId: "Symbol",
   connectionState: "defineProperty",
   selfMute: false,
-  deafened: "not_verified",
-  isPushToTalk: "softball",
-  embeddedActivity: "tennis",
-  isStreaming: "volleyball",
+  deafened: "rate_limited",
+  isPushToTalk: null,
+  embeddedActivity: "ultra-thin",
+  isStreaming: "dark",
 };
 obj2.handleVoiceStateChange = function handleVoiceStateChange() {
   const channelId = RTCConnectionStore.getChannelId();

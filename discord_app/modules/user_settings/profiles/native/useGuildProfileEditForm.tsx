@@ -137,7 +137,7 @@ export default function useGuildProfileEditForm() {
             const obj = { value, done: true };
             return obj;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -247,7 +247,7 @@ export default function useGuildProfileEditForm() {
                   }
                 }
                 c6 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else if (1 === tmp6) {
               if (arg0 === 1) {

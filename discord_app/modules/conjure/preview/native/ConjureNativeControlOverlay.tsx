@@ -229,7 +229,7 @@ export default function ConjureNativeControlOverlay(arg0) {
           let tmp46Result = closure_6(tmp2(15322).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
           const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(17834).SparklesIcon, obj8);
+          tmp46Result = closure_6(tmp2(17835).SparklesIcon, obj8);
         }
         const items11 = [tmp46Result, ,];
         const obj9 = {

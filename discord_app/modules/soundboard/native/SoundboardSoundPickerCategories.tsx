@@ -12,7 +12,7 @@ import IndicatorDot from "../../../design/components/IndicatorDot/native/Indicat
 import TrophyIcon from "../../../design/components/Icon/native/redesign/generated/TrophyIcon.tsx";
 import PremiumFeatureUpsellUtils from "../../premium/roadblocks/native/utils/PremiumFeatureUpsellUtils.tsx";
 import _modDef11096 from "../../../../_runtime/metro/11096__.js";
-import _modDef18647 from "../../../../_runtime/metro/18647__.js";
+import _modDef18648 from "../../../../_runtime/metro/18648__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
@@ -51,13 +51,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     name = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef18647;
+    tmp5 = _modDef18648;
     tmp6 = null;
     tmp16Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     name = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef18647;
+    tmp5 = _modDef18648;
     tmp6 = null;
     tmp16Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {

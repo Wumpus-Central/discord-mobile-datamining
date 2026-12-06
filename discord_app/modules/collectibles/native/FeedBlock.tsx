@@ -5,7 +5,7 @@ import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import CollectiblesActionCreators from "../CollectiblesActionCreators.tsx";
 import collectibles_CollectiblesUtils from "CollectiblesUtils.tsx";
-import uniqByDefault from "../../../../_runtime/17896_uniqBy.js";
+import uniqByDefault from "../../../../_runtime/17897_uniqBy.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 import ThemeStore from "../../user_settings/ThemeStore.tsx";
@@ -89,9 +89,9 @@ export default function _default(screen) {
   const stateFromStores = screen(504).useStateFromStores(items, () => screen(closure_2[10]).isThemeDark(memo.theme));
   let obj2 = screen(504);
   const isInImprovedMobileShopLoading = screen(9492).useIsInImprovedMobileShopLoading();
-  const tmp5 = isInImprovedMobileShopLoading(17895)();
+  const tmp5 = isInImprovedMobileShopLoading(17896)();
   dependencyMap = tmp5;
-  let tmp6 = isInImprovedMobileShopLoading(17876)(feedBlock);
+  let tmp6 = isInImprovedMobileShopLoading(17877)(feedBlock);
   const shownSkuIds = tmp6.shownSkuIds;
   ({ resolvedSkuIds, isPersonalized } = tmp6);
   if (!isInImprovedMobileShopLoading) {
@@ -153,10 +153,10 @@ export default function _default(screen) {
   const tmpResult4 = screen(16974);
   const filteredAndSortedProducts = tmpResult4.useFilteredAndSortedProducts({
     products: memo2,
-    maxProducts: screen(17876).MAX_FEED_PRODUCTS,
+    maxProducts: screen(17877).MAX_FEED_PRODUCTS,
     screen,
   });
-  let obj4 = { products: memo2, maxProducts: screen(17876).MAX_FEED_PRODUCTS, screen };
+  let obj4 = { products: memo2, maxProducts: screen(17877).MAX_FEED_PRODUCTS, screen };
   const items5 = [collectiblesShopProducts];
   const stateFromStores1 = screen(504).useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
   const tmpResult5 = screen(504);
@@ -253,11 +253,11 @@ export default function _default(screen) {
     disableBundleStaticBackground: null,
   };
   const tmpResult6 = screen(8673);
-  obj11.loadingCardsNum = screen(17876).MAX_FEED_PRODUCTS;
+  obj11.loadingCardsNum = screen(17877).MAX_FEED_PRODUCTS;
   obj11.preferVCPrice = preferVCPrice;
   obj11.accessibilityLabel = stringResult;
   obj11.disableBundleStaticBackground = disableBundleStaticBackground;
-  items8[1] = closure_9(isInImprovedMobileShopLoading(17908), obj11);
+  items8[1] = closure_9(isInImprovedMobileShopLoading(17909), obj11);
   const obj12 = { style: feedFooterOrbImage.feedFooter, children: null };
   const obj13 = { variant: "heading-lg/semibold", accessibilityRole: "header", children: null };
   const intl4 = tmp(1113).intl;
@@ -312,12 +312,12 @@ export default function _default(screen) {
       accessibilityElementsHidden: true,
       importantForAccessibility: "no-hide-descendants",
     };
-    const obj15 = { uri: tmp4(stateFromStores1 ? 17915 : 17916) };
+    const obj15 = { uri: tmp4(stateFromStores1 ? 17916 : 17917) };
     obj.source = obj15;
     obj.enableAnimation = !stateFromStores1;
     feedFooterOrbImage = feedFooterOrbImage.feedFooterOrbImage;
     obj.style = feedFooterOrbImage;
-    const tmp25 = stateFromStores1 ? 17915 : 17916;
+    const tmp25 = stateFromStores1 ? 17916 : 17917;
   } else {
     const obj16 = {
       source: null,
@@ -326,11 +326,11 @@ export default function _default(screen) {
       importantForAccessibility: "no-hide-descendants",
     };
     if (stateFromStores) {
-      obj16.source = tmp(17917);
+      obj16.source = tmp(17918);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       let tmp24 = obj16;
     } else {
-      obj16.source = tmp(17918);
+      obj16.source = tmp(17919);
       obj16.style = feedFooterOrbImage.feedFooterImage;
       tmp24 = obj16;
     }
@@ -341,5 +341,5 @@ export default function _default(screen) {
     obj5.children = closure_10(tmp19, obj6);
     return tmp17(tmp(7609).AnalyticsLocationProvider, obj5);
   }
-  const tmp4Result4 = isInImprovedMobileShopLoading(17908);
+  const tmp4Result4 = isInImprovedMobileShopLoading(17909);
 }

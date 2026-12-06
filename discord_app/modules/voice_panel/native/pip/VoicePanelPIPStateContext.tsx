@@ -6,9 +6,9 @@ let size = {
   mode: "AnalyticEvents",
   width: false,
   height: null,
-  containerHeight: "body-xs/medium",
-  showSecondaryPIP: "text-default",
-  scale: null,
+  containerHeight: "yes",
+  showSecondaryPIP: null,
+  scale: "\u{1F3C4}\u{1F3FB}\u200D\u2640\uFE0F",
 };
 const ReanimatedHelperTypes = fn(7386);
 size.scale = ReanimatedHelperTypes.createFakeSharedValue(1);

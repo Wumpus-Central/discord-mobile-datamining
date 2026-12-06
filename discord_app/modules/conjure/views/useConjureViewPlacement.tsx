@@ -96,10 +96,10 @@ export default function useConjureViewPlacement(install_scope, views) {
         previewAppChannels = views.previewAppChannels;
       }
       obj4.buildAppChannels = previewAppChannels;
-      let result = tmp6(18871).initialConjureViewPlacement(views, obj4);
+      let result = tmp6(18872).initialConjureViewPlacement(views, obj4);
       tmp10(result);
       tmp13(result);
-      const tmp6Result = tmp6(18871);
+      const tmp6Result = tmp6(18872);
     }
   }
   let views1;
@@ -197,7 +197,7 @@ export default function useConjureViewPlacement(install_scope, views) {
             if (appChannels1 == null) {
               appChannels1 = [];
             }
-            obj5.rows = tmp6(18871).conjureViewRows(draft, views1, appChannels1);
+            obj5.rows = tmp6(18872).conjureViewRows(draft, views1, appChannels1);
             obj5.setLaunchable = function setLaunchable(arg0) {
               closure_0 = arg0;
               return closure_11((arg0) => {
@@ -259,14 +259,14 @@ export default function useConjureViewPlacement(install_scope, views) {
             obj5.removeAppChannel = function removeAppChannel(key) {
               closure_0 = key;
               return closure_11((appChannels) => {
-                const f142567 = () => null;
+                const f142576 = () => null;
                 const obj = {};
                 const merged = Object.assign(appChannels);
                 appChannels = appChannels.appChannels;
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f142569(key);
+                    items = f142578(key);
                     if (items == null) {
                       items = [];
                     }
@@ -281,10 +281,10 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_0 = key;
               closure_1 = arg1;
               return closure_11((appChannels) => {
-                const f142568 = (arg0) => {
+                const f142577 = (arg0) => {
                   const obj = {};
                   const merged = Object.assign(arg0);
-                  obj.name = f142568;
+                  obj.name = f142577;
                   return obj;
                 };
                 let obj = {};
@@ -293,7 +293,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f142569(key);
+                    items = f142578(key);
                     if (items == null) {
                       items = [];
                     }
@@ -308,10 +308,10 @@ export default function useConjureViewPlacement(install_scope, views) {
               closure_0 = key;
               closure_1 = arg1;
               return closure_11((appChannels) => {
-                const f142569 = (arg0) => {
+                const f142578 = (arg0) => {
                   const obj = {};
                   const merged = Object.assign(arg0);
-                  obj.view = f142569;
+                  obj.view = f142578;
                   return obj;
                 };
                 let obj = {};
@@ -320,7 +320,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                 obj.appChannels = appChannels.flatMap((key) => {
                   let tmp = key;
                   if (key.key === closure_0) {
-                    items = f142569(key);
+                    items = f142578(key);
                     if (items == null) {
                       items = [];
                     }
@@ -397,9 +397,9 @@ export default function useConjureViewPlacement(install_scope, views) {
             obj5.unplacedNotice = formatToPlainStringResult1;
             obj5.isMissing = isMissing;
             obj5.blocked = memo.blocked;
-            const tmp6Result3 = tmp6(18871);
+            const tmp6Result3 = tmp6(18872);
             const obj9 = { live: isConjureLiveResult, placed: views.placed };
-            obj5.wire = tmp6(18871).conjureViewPlacementToSend(draft, first1, obj9);
+            obj5.wire = tmp6(18872).conjureViewPlacementToSend(draft, first1, obj9);
             return obj5;
           }
         }

@@ -17,7 +17,7 @@ let closure_5 = async function _initializeAndroidNotificationSettingsStore() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -126,10 +126,10 @@ let closure_5 = async function _initializeAndroidNotificationSettingsStore() {
 };
 const identity = fn(1260);
 let closure_4 = identity.createWithEqualityFn(() => ({
-  isLightsEnabled: "t",
-  isVibrationsEnabled: "Symbol",
-  isSoundsEnabled: "color",
-  isNotifyEveryTime: "scales",
+  isLightsEnabled: "label",
+  isVibrationsEnabled: "fileFinishedImporting",
+  isSoundsEnabled: "replace",
+  isNotifyEveryTime: "AnalyticEvents",
 }));
 const size = fn(2);
 let result = size.fileFinishedImporting(

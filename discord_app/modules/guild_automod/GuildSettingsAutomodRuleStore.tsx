@@ -31,12 +31,12 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
     createNewEditingRule(guildId, triggerType, arg2) {
       let obj = arg2;
       const obj2 = {};
-      const merged = Object.assign(obj2(20342).createDefaultRule(guildId, triggerType));
+      const merged = Object.assign(obj2(20344).createDefaultRule(guildId, triggerType));
       if (arg2 == null) {
         obj = {};
       }
       const merged1 = Object.assign(obj);
-      const obj3 = obj2(20342);
+      const obj3 = obj2(20344);
       obj2(1265).batchUpdates(() => obj2({ editingRule: obj2, hasChanges: false }));
       return obj2;
     },
@@ -62,7 +62,7 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -90,42 +90,42 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
             } else {
               c8 = 1;
               if (obj27.isRuleKeywordFilter(closure_0)) {
-                const obj8 = closure_0(20347);
+                const obj8 = closure_0(20349);
                 const keywordFilter = closure_0.triggerMetadata.keywordFilter;
                 dependencyMap = keywordFilter;
                 if (keywordFilter == null) {
                   dependencyMap = [];
                 }
                 closure_0.triggerMetadata.keywordFilter = obj8.sortKeywords(
-                  closure_0(20347).dedupeKeywords(dependencyMap),
+                  closure_0(20349).dedupeKeywords(dependencyMap),
                 );
-                const obj9 = closure_0(20347);
-                const obj10 = closure_0(20347);
+                const obj9 = closure_0(20349);
+                const obj10 = closure_0(20349);
                 const allowList = closure_0.triggerMetadata.allowList;
                 closure_3 = allowList;
                 if (allowList == null) {
                   closure_3 = [];
                 }
-                closure_0.triggerMetadata.allowList = obj10.sortKeywords(closure_0(20347).dedupeKeywords(closure_3));
-                const obj11 = closure_0(20347);
+                closure_0.triggerMetadata.allowList = obj10.sortKeywords(closure_0(20349).dedupeKeywords(closure_3));
+                const obj11 = closure_0(20349);
               }
-              obj27 = closure_0(20342);
+              obj27 = closure_0(20344);
               if (obj12.isRuleDefaultKeywordListFilter(closure_0)) {
-                const obj13 = closure_0(20347);
+                const obj13 = closure_0(20349);
                 const allowList2 = closure_0.triggerMetadata.allowList;
                 closure_4 = allowList2;
                 if (allowList2 == null) {
                   closure_4 = [];
                 }
-                closure_0.triggerMetadata.allowList = obj13.sortKeywords(closure_0(20347).dedupeKeywords(closure_4));
-                const obj14 = closure_0(20347);
+                closure_0.triggerMetadata.allowList = obj13.sortKeywords(closure_0(20349).dedupeKeywords(closure_4));
+                const obj14 = closure_0(20349);
               }
-              obj12 = closure_0(20342);
-              const result = closure_0(20343).validateRuleByTriggerConfigOrThrow(closure_0, tmp98);
-              const obj15 = closure_0(20343);
-              const result1 = closure_0(20342).validateRuleBeforeSaveOrThrow(closure_0);
+              obj12 = closure_0(20344);
+              const result = closure_0(20345).validateRuleByTriggerConfigOrThrow(closure_0, tmp98);
+              const obj15 = closure_0(20345);
+              const result1 = closure_0(20344).validateRuleBeforeSaveOrThrow(closure_0);
               c8 = 2;
-              const obj16 = closure_0(20342);
+              const obj16 = closure_0(20344);
               closure_0(1265).batchUpdates(() => {
                 closure_1_0({ isLoading: true });
               });
@@ -138,9 +138,9 @@ let closure_6 = identity.createWithEqualityFn((arg0, arg1) => {
                   const obj21 = { value: closure_0(12396).updateAutomodRule(closure_0), done: false };
                   return obj21;
                 }
-                obj19 = closure_0(20340);
+                obj19 = closure_0(20342);
               }
-              obj18 = closure_0(20342);
+              obj18 = closure_0(20344);
               c9 = 3;
               c10 = 1;
               const obj23 = { value: closure_0(12396).createAutomodRule(closure_0), done: false };

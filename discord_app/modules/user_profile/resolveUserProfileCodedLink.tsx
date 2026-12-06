@@ -21,9 +21,9 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
     const tmpResult = tmp(11751);
   } else {
     isUserProfileEmbedRenderingMobileEnabled =
-      tmp(20188).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
+      tmp(20189).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
     tmp6 = tmp;
-    const tmpResult2 = tmp(20188);
+    const tmpResult2 = tmp(20189);
   }
   if (isUserProfileEmbedRenderingMobileEnabled) {
     let tmp10;

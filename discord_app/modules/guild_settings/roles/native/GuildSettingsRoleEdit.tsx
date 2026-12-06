@@ -38,11 +38,11 @@ require = fn;
 let closure_4 = ["guild"];
 const View = fn(17).View;
 const isEveryoneRole = fn(5093).isEveryoneRole;
-const RoleColorsStyle = fn(20507).RoleColorsStyle;
-const constants = fn(20502).GuildSettingsRoleEditSections;
+const RoleColorsStyle = fn(20509).RoleColorsStyle;
+const constants = fn(20504).GuildSettingsRoleEditSections;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_18, DEFAULT_ROLE_COLOR: closure_19, GuildSettingsSections: closure_20 } = Constants);
-const HOLOGRAPHIC_ROLE_COLORS = fn(20509).HOLOGRAPHIC_ROLE_COLORS;
+const HOLOGRAPHIC_ROLE_COLORS = fn(20511).HOLOGRAPHIC_ROLE_COLORS;
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
 const createStyles = fn(5186);
@@ -194,10 +194,10 @@ class GuildSettingsRoleEdit extends PureComponent {
           closure_2 = editedRoleConnectionConfigurationsMap.get(id);
         }
         function success() {
-          applyArgumentsResult(20521).commitSectionChanges(id, effectiveSection);
+          applyArgumentsResult(20523).commitSectionChanges(id, effectiveSection);
           navigation.pop();
           closure_2_0.setState({ submitting: false, formErrors: {} });
-          const obj = applyArgumentsResult(20521);
+          const obj = applyArgumentsResult(20523);
           const obj3 = { text: null, variant: "success" };
           const intl = applyArgumentsResult(1113).intl;
           obj3.text = intl.string(applyArgumentsResult(1113).t.ulZn1j);
@@ -232,11 +232,11 @@ class GuildSettingsRoleEdit extends PureComponent {
                 result.then(success, failure);
                 const obj5 = closure_3_0(11825);
               } else if (typeof success === "function") {
-                closure_3_0(20521).commitSectionChanges(closure_1_5, effectiveSection);
+                closure_3_0(20523).commitSectionChanges(closure_1_5, effectiveSection);
                 navigation.pop();
                 const obj2 = { submitting: false, formErrors: {} };
                 closure_0.setState(obj2);
-                const obj = closure_3_0(20521);
+                const obj = closure_3_0(20523);
                 obj4 = { text: null, variant: "success" };
                 const intl = closure_3_0(1113).intl;
                 obj4.text = intl.string(closure_3_0(1113).t.ulZn1j);
@@ -304,7 +304,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -341,7 +341,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             v1(6579).deleteRole(closure_128_1.id, closure_128_2.id);
             closure_128_3.pop();
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } catch (tmp18) {
             c2 = tmp;
             throw tmp18;
@@ -396,11 +396,11 @@ class GuildSettingsRoleEdit extends PureComponent {
             const id = closure_2_0.props.role.id;
             const effectiveSection = closure_2_0.getEffectiveSection();
             if (effectiveSection === constants.VERIFICATIONS) {
-              const result = applyArgumentsResult(20521).discardConnectionsChanges(id);
-              const obj2 = applyArgumentsResult(20521);
+              const result = applyArgumentsResult(20523).discardConnectionsChanges(id);
+              const obj2 = applyArgumentsResult(20523);
             } else {
-              const result1 = applyArgumentsResult(20521).discardSectionChanges(id, effectiveSection);
-              const obj = applyArgumentsResult(20521);
+              const result1 = applyArgumentsResult(20523).discardSectionChanges(id, effectiveSection);
+              const obj = applyArgumentsResult(20523);
             }
             closure_0(true);
           };

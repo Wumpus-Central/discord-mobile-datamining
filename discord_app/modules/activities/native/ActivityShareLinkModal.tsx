@@ -103,7 +103,7 @@ export default function ActivityShareLinkModal(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -155,7 +155,7 @@ export default function ActivityShareLinkModal(applicationId) {
                       const obj4 = { value, done: true };
                       return obj4;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -191,7 +191,7 @@ export default function ActivityShareLinkModal(applicationId) {
                         return obj;
                       }
                       c1 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     } catch (tmp12) {
                       c1 = tmp;
                       throw tmp12;

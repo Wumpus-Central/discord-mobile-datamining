@@ -61,7 +61,7 @@ let closure_23 = async function _handleAttachFile(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -758,7 +758,7 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F144415 */ function() { ... });
+                              someResult = assets.some(/* F144423 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
@@ -1132,7 +1132,7 @@ function showSimpleMediaKeyboard(channel) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F144415 */ function() { ... });
+                              someResult = assets.some(/* F144423 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }

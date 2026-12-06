@@ -208,14 +208,14 @@ export default function PollAnswerInput(answer) {
     blurOnSubmit: false,
     style: null,
     selectionColor: "color",
-    textContentType: -1370422365,
-    accessibilityLabel: 1946227200,
-    accessibilityHint: 13,
-    maxLength: 13,
-    returnKeyType: 0,
-    required: 0,
-    autoCorrect: -161918719,
-    "aria-invalid": true,
+    textContentType: "marginTop",
+    accessibilityLabel: "Array",
+    accessibilityHint: "color",
+    maxLength: "next",
+    returnKeyType: "AnalyticEvents",
+    required: "LengthDelimited",
+    autoCorrect: "t",
+    "aria-invalid": "backgroundColor",
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

@@ -163,7 +163,7 @@ export default function DisconnectCancelButton(props) {
   if (first === constants.ACTIVITY) {
     PhoneHangUpIcon = tmp8(13714).DoorExitIcon;
   } else if (first === constants.STREAM) {
-    PhoneHangUpIcon = tmp8(19982).ScreenXIcon;
+    PhoneHangUpIcon = tmp8(19983).ScreenXIcon;
   } else {
     PhoneHangUpIcon = tmp8(9040).PhoneHangUpIcon;
   }

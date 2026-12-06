@@ -145,7 +145,7 @@ function EditListingButton(editStateId) {
     obj5.icon = tmp11Result6;
     obj5.onPress = editStateId.onPress;
     obj5.onLongPress = function onLongPress() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20684, dependencyMap.paths), "TierArchiveOrDelete", {
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20686, dependencyMap.paths), "TierArchiveOrDelete", {
         editStateId,
         guildId,
         groupListingId,
@@ -270,7 +270,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
               if (first != null) {
                 id = first.id;
               }
-              guildEligibleForTierTemplates(20686).pushTierEditScene(navigation, {
+              guildEligibleForTierTemplates(20688).pushTierEditScene(navigation, {
                 groupListingId: id,
                 initialEditStateId,
                 onBeforeDispatchNewListing(id) {
@@ -284,7 +284,7 @@ function GuildSettingsRoleSubscriptionsTiersInner(guildId) {
                   });
                 },
               });
-              let obj = guildEligibleForTierTemplates(20686);
+              let obj = guildEligibleForTierTemplates(20688);
               const obj2 = {
                 groupListingId: id,
                 initialEditStateId,

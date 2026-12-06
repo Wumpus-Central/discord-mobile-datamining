@@ -52,14 +52,14 @@ export default function _default(subblock) {
     date = new Date(unpublishedAt);
   }
   let obj6 = {
-    onChange: subblock(17894).useTrackProductCardImpression(
+    onChange: subblock(17895).useTrackProductCardImpression(
       subblock.categoryStoreListingId,
       "mobile_home",
       "featured_block",
     ).handleCardVisibilityChange,
     children: null,
   };
-  let obj5 = subblock(17894);
+  let obj5 = subblock(17895);
   const obj7 = {
     accessibilityRole: "button",
     accessibilityLabel: null,

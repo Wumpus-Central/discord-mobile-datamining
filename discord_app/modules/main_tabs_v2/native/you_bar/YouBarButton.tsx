@@ -95,7 +95,7 @@ class YouBarButtonIcon {
         left: size2 - badgeSize + num3,
         top: size2 - badgeSize + num4,
         right: "backgroundColor",
-        bottom: "TableRow",
+        bottom: "PX_4",
         padding: "x",
         minWidth: "isArray",
       };

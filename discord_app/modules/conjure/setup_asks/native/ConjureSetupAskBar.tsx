@@ -70,5 +70,5 @@ export default function ConjureSetupAskBar(onPress) {
   obj7.accessibilityLabel = intl4.string(ask(4338)["920tul"]);
   items2[2] = closure_5(projectId(8038).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(18907), obj);
+  return closure_6(ask(18908), obj);
 }

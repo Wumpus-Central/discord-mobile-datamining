@@ -245,9 +245,9 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(17888);
+      let tmp3Result = tmp3(17889);
     } else {
-      tmp3Result = tmp3(17889);
+      tmp3Result = tmp3(17890);
     }
     tmpResult = tmp(5193);
   }

@@ -51,7 +51,7 @@ function showMessageRequestRestrictionModal(arg0) {
   };
   AlertActionCreatorsDefault.show(obj2);
 }
-const UserSettingsSafetySelectedGuildStore = fn(17958);
+const UserSettingsSafetySelectedGuildStore = fn(17959);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } =
   UserSettingsSafetySelectedGuildStore);
 let closure_6 = fn(11740).GUILD_SELECT_ALL_SERVERS_OPTION_ID;

@@ -532,7 +532,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     const obj13 = {
                       label: "formatToPlainString",
                       disabled: null,
-                      footerLabel: "\u{1F938}\u{1F3FF}\u200D\u2640\uFE0F",
+                      footerLabel: "\u{1F938}\u{1F3FE}\u200D\u2642\uFE0F",
                     };
                     const intl9 = tmp4(1113).intl;
                     const obj14 = { username: message.author.globalName, appName: name_override };
@@ -550,7 +550,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
                     obj16 = {
                       label: "formatToPlainString",
                       disabled: null,
-                      footerLabel: "\u{1F938}\u{1F3FF}\u200D\u2640\uFE0F",
+                      footerLabel: "\u{1F938}\u{1F3FE}\u200D\u2642\uFE0F",
                     };
                     const intl7 = tmp4(1113).intl;
                     obj16.footerLabel = intl7.string(tmp4(1113).t.OAB5TK);
@@ -728,14 +728,14 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
             gradientColors: 0,
             iconSrc: null,
             isPlatformSupported: "t",
-            isSpotifyParty: "color",
-            maxPartySize: "find",
-            partyMemberAvatarURIs: "TypeError",
-            partySizeText: "flex-end",
-            platformIconKeys: "center",
-            coverImageUrl: null,
+            isSpotifyParty: "JSON",
+            maxPartySize: "backgroundColor",
+            partyMemberAvatarURIs: "JSON",
+            partySizeText: "t",
+            platformIconKeys: 24,
+            coverImageUrl: 24,
             detailsText: null,
-            title: 1,
+            title: "dd65d7e499998d0d8096b10bdc086bb5",
           };
           const intl = tmp4(1113).intl;
           obj20.headerText = intl.string(tmp4(1113).t.pkq6Vq);

@@ -7,7 +7,7 @@ import FastImageDefault from "../../../../components_native/common/FastImage.tsx
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import ConjureMessageTime from "../ConjureMessageTime.tsx";
 import ConjureMessageActionSheet from "ConjureMessageActionSheet.tsx";
-import _modDef19090 from "../../../../../_runtime/metro/19090__.js";
+import _modDef19091 from "../../../../../_runtime/metro/19091__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -71,9 +71,9 @@ let obj2 = {
   agentAvatar: null,
 };
 let size = {
-  width: fn(19075).MESSAGE_AVATAR_SIZE,
-  height: fn(19075).MESSAGE_AVATAR_SIZE,
-  borderRadius: fn(19075).MESSAGE_AVATAR_SIZE / 2,
+  width: fn(19076).MESSAGE_AVATAR_SIZE,
+  height: fn(19076).MESSAGE_AVATAR_SIZE,
+  borderRadius: fn(19076).MESSAGE_AVATAR_SIZE / 2,
 };
 obj2.agentAvatar = size;
 const metroImportDefault = createStyles.createStyles(obj2);
@@ -138,7 +138,7 @@ export function ConjureUserAvatar(size) {
 export function ConjureAvatar() {
   const obj = { source: null, style: null };
   const tmp = closure_7();
-  obj.source = _modDef19090;
+  obj.source = _modDef19091;
   obj.style = tmp.agentAvatar;
   return hasOwnProperty(FastImageDefault, obj);
 }

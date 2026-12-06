@@ -2,7 +2,7 @@
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import NativeImageManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeImageManagerModule.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef19659 from "../../../../discord_assets/assets/quests/playables/playable_edge_glow.webp.js";
+import _modDef19660 from "../../../../discord_assets/assets/quests/playables/playable_edge_glow.webp.js";
 import usePlayableRewardProgressDefault from "usePlayableRewardProgress.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -52,7 +52,7 @@ function PlayableEdgeGlow(onFinished) {
     onError: null,
   };
   const obj5 = { uri: null };
-  obj5.uri = _modDef19659;
+  obj5.uri = _modDef19660;
   obj4.source = obj5;
   obj4.style = StyleSheet.absoluteFillObject;
   obj4.onLoad = callback;
@@ -116,7 +116,7 @@ export default function PlayableCompletionGlow(playable) {
   const items1 = [tmp8];
   const effect = noop.useEffect(() => {
     if (closure_1) {
-      const obj2 = { uri: _modDef19659 };
+      const obj2 = { uri: _modDef19660 };
       NativeImageManagerModuleDefault.preload(obj2);
     }
   }, items1);

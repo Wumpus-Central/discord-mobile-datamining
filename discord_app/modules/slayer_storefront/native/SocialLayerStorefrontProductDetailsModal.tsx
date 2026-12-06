@@ -332,7 +332,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       sku_id: skuId,
       guild_id: true,
       application_id: true,
-      cta_type: "getAlert",
+      cta_type: "_clearOutcomes",
       location_stack: null,
     };
     let applicationId;

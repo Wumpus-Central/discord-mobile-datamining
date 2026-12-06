@@ -51,7 +51,7 @@ function SettingsSection(guild) {
     const obj4 = { label: null, arrow: true, icon: null, onPress: null };
     const intl2 = tmp2(1113).intl;
     obj4.label = intl2.string(tmp2(1113).t.OGiMXJ);
-    const obj5 = { IconComponent: tmp2(20318).ChannelListIcon };
+    const obj5 = { IconComponent: tmp2(20320).ChannelListIcon };
     obj4.icon = closure_15(tmp2(6799).TableRow.Icon, obj5);
     obj4.onPress = function onPress() {
       guild = GuildSettingsModalChannelsStore.initGuild(guild.id);
@@ -70,7 +70,7 @@ function SettingsSection(guild) {
     const obj6 = { label: null, arrow: true, icon: null, onPress: null };
     const intl3 = tmp2(1113).intl;
     obj6.label = intl3.string(tmp2(1113).t.CIsNZw);
-    const obj7 = { IconComponent: tmp2(19562).PuzzlePieceIcon };
+    const obj7 = { IconComponent: tmp2(19563).PuzzlePieceIcon };
     obj6.icon = closure_15(tmp2(6799).TableRow.Icon, obj7);
     obj6.onPress = function onPress() {
       return importDefault(constants2.INTEGRATIONS);
@@ -90,8 +90,8 @@ function SettingsSection(guild) {
     items.push(closure_15(tmp2(6799).TableRow, obj8, "server-tag"));
   }
   if (isGuildAdmin) {
-    isGuildAdmin = tmp2(20320).canSeeVanityUrlSettings(guild);
-    const tmp2Result2 = tmp2(20320);
+    isGuildAdmin = tmp2(20322).canSeeVanityUrlSettings(guild);
+    const tmp2Result2 = tmp2(20322);
   }
   if (isGuildAdmin) {
     const obj10 = { label: null, arrow: true, icon: null, onPress: null };
@@ -412,8 +412,8 @@ function GuildSettingsModalLandingInner(guild) {
     canViewGuildAnalytics,
   } = stateFromStoresObject);
   const obj4 = guild(504);
-  const obj6 = guild(20324);
-  const tmp11 = guild(20324).useChannelsAllowedToUnlink(guild.id).length > 0;
+  const obj6 = guild(20326);
+  const tmp11 = guild(20326).useChannelsAllowedToUnlink(guild.id).length > 0;
   const canManageGuildRoleSubscriptions = guild(7690).useCanManageGuildRoleSubscriptions(guild);
   let result = canManageGuild;
   if (canManageGuild) {
@@ -431,7 +431,7 @@ function GuildSettingsModalLandingInner(guild) {
   obj8.contentContainerStyle = items4;
   const obj9 = { style: { paddingHorizontal: token }, spacing: updateErrors(575).space.PX_24, children: null };
   const items5 = [
-    closure_15(updateErrors(19595), {
+    closure_15(updateErrors(19596), {
       iconProps: {
         onUpload: function handleGuildIconUpload(icon) {
           GuildSettingsActionCreatorsDefault.updateIcon(guild.id, icon);
@@ -475,7 +475,7 @@ function GuildSettingsModalLandingInner(guild) {
   let tmp17Result = canManageGuildRoleSubscriptions;
   if (canManageGuildRoleSubscriptions) {
     const obj12 = { guild, pushScreen: callback };
-    tmp17Result = closure_15(tmp3(20325), obj12);
+    tmp17Result = closure_15(tmp3(20327), obj12);
   }
   const obj13 = { children: null };
   items5[6] = tmp17Result;

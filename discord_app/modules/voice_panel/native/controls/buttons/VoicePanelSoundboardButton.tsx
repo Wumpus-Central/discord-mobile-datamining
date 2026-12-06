@@ -33,11 +33,11 @@ export default function SoundboardButton(wrapperSpecs) {
   wrapperSpecs = wrapperSpecs.wrapperSpecs;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_9();
-  const voicePanelButtonStyles = channelId(19971).useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(19971);
+  const voicePanelButtonStyles = channelId(19972).useVoicePanelButtonStyles(wrapperSpecs);
+  const obj2 = channelId(19972);
   ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(
     channelId,
-    channelId(18629).SoundboardButtonLocation.VOICE_PANEL_CONTROLS,
+    channelId(18630).SoundboardButtonLocation.VOICE_PANEL_CONTROLS,
   ));
   if (disabled) {
     let color = nativeDefault.colors.ICON_MUTED;
@@ -46,11 +46,11 @@ export default function SoundboardButton(wrapperSpecs) {
   }
   const tmp6Result = useSoundboardConfigDefault(
     channelId,
-    channelId(18629).SoundboardButtonLocation.VOICE_PANEL_CONTROLS,
+    channelId(18630).SoundboardButtonLocation.VOICE_PANEL_CONTROLS,
   );
   let tmp21Result =
-    channelId(18627).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
-  const tmp4Result = channelId(18627);
+    channelId(18628).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
+  const tmp4Result = channelId(18628);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const tmp4Result4 = channelId(504);
@@ -63,7 +63,7 @@ export default function SoundboardButton(wrapperSpecs) {
   if (visible) {
     tmp11 = derivedStateFromSharedValue;
   }
-  const soundboardMobileNUXConfig = channelId(18630).useSoundboardMobileNUXConfig({
+  const soundboardMobileNUXConfig = channelId(18631).useSoundboardMobileNUXConfig({
     location: "VoicePanelSoundboardButton",
     trackExposure: tmp11,
   });

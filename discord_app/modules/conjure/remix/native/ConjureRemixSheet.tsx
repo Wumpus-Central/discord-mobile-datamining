@@ -219,7 +219,7 @@ export default function ConjureRemixSheet(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -303,7 +303,7 @@ export default function ConjureRemixSheet(project) {
                   if (tmp99 != closure_129_0) {
                     if (closure_129_1.ok) {
                       c4 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     } else {
                       _var(tmp2[24]).presentError(closure_129_1.message);
                       if (!closure_129_1.kept) {
