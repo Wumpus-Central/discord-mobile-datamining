@@ -425,7 +425,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "JSON", contentType: "String" };
+              obj2 = { data: "find", contentType: "AnalyticEvents" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

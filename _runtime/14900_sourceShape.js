@@ -32,7 +32,7 @@ function mirrorShape(arg0, _zod, ownKeysResult, fn) {
     if (iter.enumerable) {
       if (iter.get) {
         closure_0 = iter;
-        const f132598 = () => {
+        const f132606 = () => {
           let tmp3Result = tmp2;
           if (closure_2) {
             tmp3Result = tmp3(tmp2, tmp);
@@ -42,7 +42,7 @@ function mirrorShape(arg0, _zod, ownKeysResult, fn) {
         const _Object2 = Object;
         const obj2 = {
           get() {
-                const tmp = f141728();
+                const tmp = f141735();
                 Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                 return tmp;
               },
@@ -200,15 +200,15 @@ function extended(_zod, arg1) {
     closure_1 = arg1;
     function _loop2(iter) {
       closure_0 = iter;
-      iter = Object.getOwnPropertyDescriptor(f141728, iter);
+      iter = Object.getOwnPropertyDescriptor(f141735, iter);
       if (iter.enumerable) {
         if (iter.get) {
           closure_0 = iter;
-          f141728 = () => closure_1[closure_0];
+          f141735 = () => closure_1[closure_0];
           const _Object2 = Object;
           const obj2 = {
             get() {
-                  const tmp = f141728();
+                  const tmp = f141735();
                   Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                   return tmp;
                 },
@@ -859,15 +859,15 @@ export function safeExtend(_zod, arg1) {
       closure_1 = arg1;
       function _loop2(iter) {
         closure_0 = iter;
-        iter = Object.getOwnPropertyDescriptor(f141728, iter);
+        iter = Object.getOwnPropertyDescriptor(f141735, iter);
         if (iter.enumerable) {
           if (iter.get) {
             closure_0 = iter;
-            f141728 = () => closure_1[closure_0];
+            f141735 = () => closure_1[closure_0];
             const _Object2 = Object;
             const obj2 = {
               get() {
-                    const tmp = f141728();
+                    const tmp = f141735();
                     Object.defineProperty(this, closure_0, { value: tmp, writable: true, enumerable: true, configurable: true });
                     return tmp;
                   },

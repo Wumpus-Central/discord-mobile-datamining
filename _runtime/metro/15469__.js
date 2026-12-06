@@ -850,7 +850,7 @@ dependencyMap = asyncGeneratorStep(async function(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -4359,7 +4359,7 @@ const items15 = [
                 const obj = { value, done: true };
                 return obj;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               while (true) {
@@ -4450,7 +4450,7 @@ const items15 = [
                 const obj = { value, done: true };
                 return obj;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               while (true) {
@@ -5978,7 +5978,7 @@ const items23 = [
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               while (true) {
@@ -6391,7 +6391,7 @@ const entry23 = {
                 obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -7337,7 +7337,7 @@ const items32 = [
                 obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -8279,7 +8279,7 @@ const entry36 = {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -8580,7 +8580,7 @@ export { custom };
 export const late = { object: _module2Result14.lazycreate };
 export const ZodFirstPartyTypeKind = obj6;
 export (name) => {
-  let f109653 = name;
+  let f109659 = name;
   let obj = arg1;
   if (arg1 === undefined) {
     let obj2 = { message: null };
@@ -8588,7 +8588,7 @@ export (name) => {
     obj2.message = "Input not instance of " + name.name;
     obj = obj2;
   }
-  f109653 = (arg0) => arg0 instanceof f109653;
+  f109659 = (arg0) => arg0 instanceof f109659;
   if (obj === undefined) {
     obj = {};
   }

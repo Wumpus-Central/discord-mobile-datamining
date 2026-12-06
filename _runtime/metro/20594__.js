@@ -1,8 +1,7 @@
 // === Module 20594: ? ===
 
 // Module 20594
-const regex = RegExp("[\\u200d\\ud800-\\udfff\\u0300-\\u036f\\ufe20-\\ufe2f\\u20d0-\\u20ff\\ufe0e\\ufe0f]");
+import _mod20595 from "module_20595" /* 20595 */;
 
-export default function hasUnicode(arg0) {
-  return regex.test(arg0);
-};
+
+export default _mod20595("toUpperCase");
