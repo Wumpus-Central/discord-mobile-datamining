@@ -1,10 +1,10 @@
-// === Module 19275: ConjureTemplateWizard ===
+// === Module 19276: ConjureTemplateWizard ===
 
-// Module 19275 (ConjureTemplateWizard)
+// Module 19276 (ConjureTemplateWizard)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureUtils from "ConjureUtils" /* 7678 */;
-import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19276 */;
+import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19277 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -28,7 +28,7 @@ let closure_7 = async function _startConjureTemplateWizard(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

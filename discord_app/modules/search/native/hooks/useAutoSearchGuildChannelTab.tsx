@@ -1,6 +1,6 @@
-// === Module 19452: useAutoSearchGuildChannelTab ===
+// === Module 19453: useAutoSearchGuildChannelTab ===
 
-// Module 19452 (useAutoSearchGuildChannelTab)
+// Module 19453 (useAutoSearchGuildChannelTab)
 import apply from "apply" /* 12 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13169 */;
 import SearchUtils from "SearchUtils" /* 13177 */;

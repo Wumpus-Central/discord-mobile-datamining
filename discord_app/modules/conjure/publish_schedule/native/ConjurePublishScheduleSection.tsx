@@ -1,10 +1,10 @@
-// === Module 18939: ConjurePublishScheduleSection ===
+// === Module 18940: ConjurePublishScheduleSection ===
 
-// Module 18939 (ConjurePublishScheduleSection)
+// Module 18940 (ConjurePublishScheduleSection)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import AlertModal from "AlertModal" /* 5633 */;
-import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 18940 */;
+import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 18941 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default function ConjurePublishScheduleSection(projectId) {
         obj5.children = intl3.string(tmp(4338).ubcNP7);
         const items1 = [closure_3(tmp7(5707).Text, obj5), ];
         const obj6 = { spacing: tmp(575).space.PX_8, children: null };
-        const result = tmp7(18941).publishScheduleDetails(tmp3.saved);
+        const result = tmp7(18942).publishScheduleDetails(tmp3.saved);
         const items2 = [result.map((children, index) => closure_1_3(projectId(dependencyMap[5]).Text, { variant: "body-sm/normal", children }, index)), ];
         const obj7 = { variant: "secondary", text: null, disabled: null, onPress: null };
         const intl4 = tmp7(1113).intl;
@@ -73,7 +73,7 @@ export default function ConjurePublishScheduleSection(projectId) {
         items1[1] = closure_4(tmp7(5706).Stack, obj6);
         obj4.children = items1;
         tmp6Result = closure_4(closure_5, obj4);
-        const tmp7Result = tmp7(18941);
+        const tmp7Result = tmp7(18942);
       }
     }
     items[2] = tmp6Result;

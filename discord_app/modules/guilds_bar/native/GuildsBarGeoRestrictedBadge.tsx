@@ -1,6 +1,6 @@
-// === Module 18533: GuildsBarGeoRestrictedBadge ===
+// === Module 18534: GuildsBarGeoRestrictedBadge ===
 
-// Module 18533 (GuildsBarGeoRestrictedBadge)
+// Module 18534 (GuildsBarGeoRestrictedBadge)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import _modDef16845 from "module_16845" /* 16845 */;

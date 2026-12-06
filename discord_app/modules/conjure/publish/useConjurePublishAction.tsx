@@ -168,7 +168,7 @@ let closure_21 = async function _requestConjureInstallConsent(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -351,7 +351,7 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -624,7 +624,7 @@ let closure_25 = async function _waitForAppChannel(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -717,7 +717,7 @@ let closure_28 = async function _runConjurePublishAction(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -949,7 +949,7 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -978,15 +978,15 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f140865 = requestConsent;
+                f140872 = requestConsent;
                 if (requestConsent == null) {
-                  f140865 = (arg0) => closure_2_20(arg0, closure_1_4);
+                  f140872 = (arg0) => closure_2_20(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f140865(closure_0), done: false };
+                const obj4 = { value: f140872(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_19(closure_133_0, closure_133_4);
@@ -1028,7 +1028,7 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             return obj6;
           } else {
             c10 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (3 === tmp8) {
           if (arg0 === 1) {
@@ -1053,7 +1053,7 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
           return obj;
         }
         c10 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp49) {
         closure_7 = tmp49;
         if (tmp5 === c8) {

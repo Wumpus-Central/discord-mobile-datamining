@@ -1,6 +1,6 @@
-// === Module 19732: HexagonCampaignExpiredPromoSheet ===
+// === Module 19733: HexagonCampaignExpiredPromoSheet ===
 
-// Module 19732 (HexagonCampaignExpiredPromoSheet)
+// Module 19733 (HexagonCampaignExpiredPromoSheet)
 import _modDef4722 from "module_4722" /* 4722 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -37,7 +37,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -133,7 +133,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

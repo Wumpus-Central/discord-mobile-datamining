@@ -1,11 +1,11 @@
-// === Module 20483: useAddCommandPermissions ===
+// === Module 20485: useAddCommandPermissions ===
 
-// Module 20483 (useAddCommandPermissions)
+// Module 20485 (useAddCommandPermissions)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8244 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
-import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 20484 */;
-import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 20486 */;
+import useIntegrationPermissionChannelSearch from "useIntegrationPermissionChannelSearch" /* 20486 */;
+import useIntegrationPermissionMemberSearch from "useIntegrationPermissionMemberSearch" /* 20488 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

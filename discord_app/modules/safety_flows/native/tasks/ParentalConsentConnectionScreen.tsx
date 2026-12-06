@@ -1,6 +1,6 @@
-// === Module 20823: ParentalConsentConnectionScreen ===
+// === Module 20825: ParentalConsentConnectionScreen ===
 
-// Module 20823 (ParentalConsentConnectionScreen)
+// Module 20825 (ParentalConsentConnectionScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
@@ -126,7 +126,7 @@ export default function ParentalConsentConnectionScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

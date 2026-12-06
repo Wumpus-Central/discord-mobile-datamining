@@ -1,13 +1,13 @@
-// === Module 18184: HappeningNowCardLiveStage ===
+// === Module 18185: HappeningNowCardLiveStage ===
 
-// Module 18184 (HappeningNowCardLiveStage)
+// Module 18185 (HappeningNowCardLiveStage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
 import HappeningNowCard from "HappeningNowCard" /* 17291 */;
-import useLiveStageData from "useLiveStageData" /* 18185 */;
+import useLiveStageData from "useLiveStageData" /* 18186 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

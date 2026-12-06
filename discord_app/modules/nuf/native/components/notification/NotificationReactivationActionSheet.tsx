@@ -1,12 +1,12 @@
-// === Module 20243: NotificationReactivationActionSheet ===
+// === Module 20244: NotificationReactivationActionSheet ===
 
-// Module 20243 (NotificationReactivationActionSheet)
+// Module 20244 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13266 */;
-import _modDef20244 from "module_20244" /* 20244 */;
+import _modDef20245 from "module_20245" /* 20245 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,7 +45,7 @@ export default function NotificationReactivationActionSheet(location) {
   }, items1);
   let obj = { children: null };
   let obj2 = { style: tmp.container, children: null };
-  const obj3 = { style: tmp.image, source: _modDef20244, resizeMode: "contain" };
+  const obj3 = { style: tmp.image, source: _modDef20245, resizeMode: "contain" };
   const items2 = [closure_7(FastImageDefault, obj3), , , ];
   const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: null };
   const intl = _location(1113).intl;

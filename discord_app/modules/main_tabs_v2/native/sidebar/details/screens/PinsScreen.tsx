@@ -1,8 +1,8 @@
-// === Module 19606: PinsScreen ===
+// === Module 19607: PinsScreen ===
 
-// Module 19606 (PinsScreen)
+// Module 19607 (PinsScreen)
 import nativeDefault from "native" /* 575 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 19448 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 19449 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 

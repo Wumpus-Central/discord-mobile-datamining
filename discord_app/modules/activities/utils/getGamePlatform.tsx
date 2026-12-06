@@ -1,6 +1,6 @@
-// === Module 19478: getGamePlatform ===
+// === Module 19479: getGamePlatform ===
 
-// Module 19478 (getGamePlatform)
+// Module 19479 (getGamePlatform)
 import ActivityTypes from "ActivityTypes" /* 5570 */;
 import ActivityGamePlatforms2 from "ActivityGamePlatforms" /* 7871 */;
 import isOnXboxDefault from "isOnXbox" /* 15553 */;

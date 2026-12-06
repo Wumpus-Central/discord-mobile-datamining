@@ -1,6 +1,6 @@
-// === Module 18583: YouBarButton ===
+// === Module 18584: YouBarButton ===
 
-// Module 18583 (YouBarButton)
+// Module 18584 (YouBarButton)
 import nativeDefault from "native" /* 575 */;
 import IconButton from "IconButton" /* 8038 */;
 import ClipView from "ClipView" /* 8765 */;
@@ -85,7 +85,7 @@ class YouBarButtonIcon {
     items2[0] = memo;
     items2[1] = hasBadge;
     memo1 = obj2.useMemo(() => {
-      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "backgroundColor", bottom: "TableRow", padding: "x", minWidth: "isArray" };
+      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "backgroundColor", bottom: "PX_4", padding: "x", minWidth: "isArray" };
       return rect;
     }, items1);
     obj6 = { style: { position: "relative", height: tmp, width: tmp }, children: null };

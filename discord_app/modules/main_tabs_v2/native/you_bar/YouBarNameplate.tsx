@@ -1,6 +1,6 @@
-// === Module 18576: YouBarNameplate ===
+// === Module 18577: YouBarNameplate ===
 
-// Module 18576 (YouBarNameplate)
+// Module 18577 (YouBarNameplate)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;

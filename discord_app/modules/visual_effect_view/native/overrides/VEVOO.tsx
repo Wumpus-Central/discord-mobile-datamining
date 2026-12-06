@@ -1,6 +1,6 @@
-// === Module 18031: VEVOO ===
+// === Module 18032: VEVOO ===
 
-// Module 18031 (VEVOO)
+// Module 18032 (VEVOO)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import spring_spring from "spring/spring" /* 5718 */;
@@ -8,9 +8,9 @@ import springPresets from "springPresets" /* 5724 */;
 import XSmallIcon from "XSmallIcon" /* 6883 */;
 import Form from "Form" /* 8182 */;
 import ActionButtonDefault from "ActionButton" /* 10540 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18032 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18034 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18035 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18033 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18035 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18036 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5710 */;
 

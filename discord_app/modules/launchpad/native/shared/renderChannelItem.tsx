@@ -1,6 +1,6 @@
-// === Module 19377: renderChannelItem ===
+// === Module 19378: renderChannelItem ===
 
-// Module 19377 (renderChannelItem)
+// Module 19378 (renderChannelItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useChannelName from "useChannelName" /* 5803 */;
@@ -8,9 +8,9 @@ import GuildIconDefault from "GuildIcon" /* 6650 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9020 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9185 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 9975 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19378 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19379 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19381 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19379 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19380 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19382 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;

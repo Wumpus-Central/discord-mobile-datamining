@@ -1,6 +1,6 @@
-// === Module 18344: useVoiceChannelStartTime ===
+// === Module 18345: useVoiceChannelStartTime ===
 
-// Module 18344 (useVoiceChannelStartTime)
+// Module 18345 (useVoiceChannelStartTime)
 import ChannelInfoActionCreators from "ChannelInfoActionCreators" /* 11746 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;

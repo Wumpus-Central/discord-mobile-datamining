@@ -1,12 +1,12 @@
-// === Module 19818: useMorphablePanelGesture ===
+// === Module 19819: useMorphablePanelGesture ===
 
-// Module 19818 (useMorphablePanelGesture)
+// Module 19819 (useMorphablePanelGesture)
 import _mod1711 from "module_1711" /* 1711 */;
 import HapticUtils from "HapticUtils" /* 5618 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11552 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 19816 */;
-import triggerIOSHapticDefault from "triggerIOSHaptic" /* 19819 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 19817 */;
+import triggerIOSHapticDefault from "triggerIOSHaptic" /* 19820 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

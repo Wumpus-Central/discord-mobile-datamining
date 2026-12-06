@@ -1,12 +1,12 @@
-// === Module 18584: YouBarICYMIButton ===
+// === Module 18585: YouBarICYMIButton ===
 
-// Module 18584 (YouBarICYMIButton)
+// Module 18585 (YouBarICYMIButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
 import FlashIcon from "FlashIcon" /* 15635 */;
-import YouBarButtonDefault from "YouBarButton" /* 18583 */;
-import useICYMITabBadgeDefault from "useICYMITabBadge" /* 18585 */;
+import YouBarButtonDefault from "YouBarButton" /* 18584 */;
+import useICYMITabBadgeDefault from "useICYMITabBadge" /* 18586 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

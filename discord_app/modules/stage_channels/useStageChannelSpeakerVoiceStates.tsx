@@ -1,6 +1,6 @@
-// === Module 18349: useStageChannelSpeakerVoiceStates ===
+// === Module 18350: useStageChannelSpeakerVoiceStates ===
 
-// Module 18349 (useStageChannelSpeakerVoiceStates)
+// Module 18350 (useStageChannelSpeakerVoiceStates)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _slicedToArray from "module_32" /* 32 */;

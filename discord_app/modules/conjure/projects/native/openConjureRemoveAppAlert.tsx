@@ -1,6 +1,6 @@
-// === Module 19000: openConjureRemoveAppAlert ===
+// === Module 19001: openConjureRemoveAppAlert ===
 
-// Module 19000 (openConjureRemoveAppAlert)
+// Module 19001 (openConjureRemoveAppAlert)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import useAlertStore from "useAlertStore" /* 5629 */;
@@ -32,7 +32,7 @@ function ConjureRemoveFromServerAlert(target) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ function ConjureRemoveFromServerAlert(target) {
             const obj6 = { text: closure_128_0, variant: "success" };
             tmp5(5898).open("CONJURE_APP_REMOVED", obj6);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
       } catch (tmp23) {
@@ -137,7 +137,7 @@ function ConjureRemoveTestBotAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function ConjureRemoveTestBotAlert(arg0) {
         } else {
           dependencyMap = 0;
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp24) {
         if (tmp4 === dependencyMap) {
@@ -242,7 +242,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -287,7 +287,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             throw error;
           } else {
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         }
       } catch (tmp23) {

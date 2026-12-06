@@ -1,9 +1,9 @@
-// === Module 19763: UnreadBadge ===
+// === Module 19764: UnreadBadge ===
 
-// Module 19763 (UnreadBadge)
+// Module 19764 (UnreadBadge)
 import useFontScale from "useFontScale" /* 5728 */;
 import shared_components_Badge from "shared_components/Badge" /* 9025 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19378 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19379 */;
 import noop from "module_19" /* 19 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;

@@ -20,12 +20,12 @@ export default function NoFillQuestDock(noFillDecision) {
   _require = tmp;
   youBarTotalHeight = require("useYouBarTotalHeight").useYouBarTotalHeight();
   if (null == noFillDecision.adContentId) {
-    const obj2 = { ref: "JSON", accessibilityElementsHidden: "no-hide-descendants", importantForAccessibility: "none", pointerEvents: null, style: "thead" };
+    const obj2 = { ref: "JSON", accessibilityElementsHidden: "no-hide-descendants", importantForAccessibility: "none", pointerEvents: null, style: "del" };
     items = [tmp.placeholder, ];
     const obj3 = { bottom: youBarTotalHeight - 1 };
     items[1] = obj3;
     obj2.style = items;
-    let tmp7 = <View ref="JSON" accessibilityElementsHidden="no-hide-descendants" importantForAccessibility="none" pointerEvents={null} style="thead" />;
+    let tmp7 = <View ref="JSON" accessibilityElementsHidden="no-hide-descendants" importantForAccessibility="none" pointerEvents={null} style="del" />;
   } else {
     const obj4 = {
       adContentId: noFillDecision.adContentId,

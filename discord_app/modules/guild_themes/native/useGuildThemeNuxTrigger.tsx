@@ -1,8 +1,8 @@
-// === Module 18266: useGuildThemeNuxTrigger ===
+// === Module 18267: useGuildThemeNuxTrigger ===
 
-// Module 18266 (useGuildThemeNuxTrigger)
+// Module 18267 (useGuildThemeNuxTrigger)
 import initialize from "initialize" /* 504 */;
-import guild_themes_useGuildThemeNuxTriggerDefault from "guild_themes/useGuildThemeNuxTrigger" /* 18272 */;
+import guild_themes_useGuildThemeNuxTriggerDefault from "guild_themes/useGuildThemeNuxTrigger" /* 18273 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5617 */;
 

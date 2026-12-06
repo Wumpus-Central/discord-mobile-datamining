@@ -1,6 +1,6 @@
-// === Module 19030: useConjureRemixNotice ===
+// === Module 19031: useConjureRemixNotice ===
 
-// Module 19030 (useConjureRemixNotice)
+// Module 19031 (useConjureRemixNotice)
 import _modDef4338 from "module_4338" /* 4338 */;
 import conjureRemixConnection from "conjureRemixConnection" /* 10713 */;
 import noop from "module_19" /* 19 */;

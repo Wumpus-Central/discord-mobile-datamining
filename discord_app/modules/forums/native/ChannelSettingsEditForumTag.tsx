@@ -1,6 +1,6 @@
-// === Module 19599: ChannelSettingsEditForumTag ===
+// === Module 19600: ChannelSettingsEditForumTag ===
 
-// Module 19599 (ChannelSettingsEditForumTag)
+// Module 19600 (ChannelSettingsEditForumTag)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;

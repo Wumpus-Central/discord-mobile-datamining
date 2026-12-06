@@ -1,6 +1,6 @@
-// === Module 20451: GuildSettingsServerTagUpsellCard ===
+// === Module 20453: GuildSettingsServerTagUpsellCard ===
 
-// Module 20451 (GuildSettingsServerTagUpsellCard)
+// Module 20453 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5734 */;
 import Powerups from "Powerups" /* 8375 */;
@@ -79,7 +79,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   const obj13 = { variant: "primary", size: "lg", text: null, icon: null, iconPosition: "start", onPress: null };
   const intl3 = tmp2(1113).intl;
   obj13.text = intl3.string(guildId(1113).t.kMRDWs);
-  obj13.icon = closure_7(guildId(18326).BoostTier2Icon, { color: "white" });
+  obj13.icon = closure_7(guildId(18327).BoostTier2Icon, { color: "white" });
   obj13.onPress = guildId.onUnlockPress;
   items5[2] = closure_7(guildId(5721).Button, obj13);
   obj7.children = items5;

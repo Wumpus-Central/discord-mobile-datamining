@@ -1,6 +1,6 @@
-// === Module 17826: DesignSystemStackSetting ===
+// === Module 17827: DesignSystemStackSetting ===
 
-// Module 17826 (DesignSystemStackSetting)
+// Module 17827 (DesignSystemStackSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

@@ -1,6 +1,6 @@
-// === Module 18145: ChannelUnreadBadge ===
+// === Module 18146: ChannelUnreadBadge ===
 
-// Module 18145 (ChannelUnreadBadge)
+// Module 18146 (ChannelUnreadBadge)
 import useFontScale from "useFontScale" /* 5728 */;
 import shared_components_Badge from "shared_components/Badge" /* 9025 */;
 import ChannelListLayout from "ChannelListLayout" /* 10835 */;

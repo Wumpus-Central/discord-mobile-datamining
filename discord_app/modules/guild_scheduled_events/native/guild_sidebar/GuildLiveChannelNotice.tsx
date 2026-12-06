@@ -1,6 +1,6 @@
-// === Module 18294: GuildLiveChannelNotice ===
+// === Module 18295: GuildLiveChannelNotice ===
 
-// Module 18294 (GuildLiveChannelNotice)
+// Module 18295 (GuildLiveChannelNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -390,8 +390,8 @@ export default noop.memo(function GuildLiveChannelNotice(guild) {
   let activeEventOrStageInstanceChannel;
   const tmp = closure_29();
   const tmp2 = activeEventOrStageInstanceChannel;
-  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18293).useActiveEventOrStageInstanceChannel(guild.id);
-  let obj = activeEventOrStageInstanceChannel(18293);
+  activeEventOrStageInstanceChannel = activeEventOrStageInstanceChannel(18294).useActiveEventOrStageInstanceChannel(guild.id);
+  let obj = activeEventOrStageInstanceChannel(18294);
   const guildActiveEvent = activeEventOrStageInstanceChannel(9066).useGuildActiveEvent(guild.id);
   let obj2 = activeEventOrStageInstanceChannel(9066);
   items = [StageInstanceStore];

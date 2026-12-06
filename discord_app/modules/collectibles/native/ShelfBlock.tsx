@@ -1,6 +1,6 @@
-// === Module 17919: ShelfBlock ===
+// === Module 17920: ShelfBlock ===
 
-// Module 17919 (ShelfBlock)
+// Module 17920 (ShelfBlock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;

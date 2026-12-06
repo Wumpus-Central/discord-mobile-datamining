@@ -1,9 +1,9 @@
-// === Module 18651: useAccessiblePTT ===
+// === Module 18652: useAccessiblePTT ===
 
-// Module 18651 (useAccessiblePTT)
+// Module 18652 (useAccessiblePTT)
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5690 */;
 import useStableCallbackDefault from "useStableCallback" /* 7287 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18652 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18653 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

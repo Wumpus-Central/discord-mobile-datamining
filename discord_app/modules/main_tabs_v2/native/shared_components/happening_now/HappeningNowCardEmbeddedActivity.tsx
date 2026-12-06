@@ -1,6 +1,6 @@
-// === Module 18199: HappeningNowCardEmbeddedActivity ===
+// === Module 18200: HappeningNowCardEmbeddedActivity ===
 
-// Module 18199 (HappeningNowCardEmbeddedActivity)
+// Module 18200 (HappeningNowCardEmbeddedActivity)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;

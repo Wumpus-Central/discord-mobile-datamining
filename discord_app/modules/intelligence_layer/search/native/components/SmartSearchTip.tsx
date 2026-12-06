@@ -1,6 +1,6 @@
-// === Module 19406: SmartSearchTip ===
+// === Module 19407: SmartSearchTip ===
 
-// Module 19406 (SmartSearchTip)
+// Module 19407 (SmartSearchTip)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;

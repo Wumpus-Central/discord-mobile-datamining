@@ -1,6 +1,6 @@
-// === Module 19705: CollectiblesMobileAnnouncementActionSheet ===
+// === Module 19706: CollectiblesMobileAnnouncementActionSheet ===
 
-// Module 19705 (CollectiblesMobileAnnouncementActionSheet)
+// Module 19706 (CollectiblesMobileAnnouncementActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
@@ -10,8 +10,8 @@ import FastImageDefault from "FastImage" /* 5903 */;
 import BottomSheetModal from "BottomSheetModal" /* 6938 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import _modDef19706 from "module_19706" /* 19706 */;
 import _modDef19707 from "module_19707" /* 19707 */;
+import _modDef19708 from "module_19708" /* 19708 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -55,7 +55,7 @@ function CatEarsBackdrop() {
   obj4.style = items3;
   const obj5 = { source: null, style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
   const obj6 = { uri: null };
-  obj6.uri = _modDef19706;
+  obj6.uri = _modDef19707;
   obj5.source = obj6;
   obj5.style = tmp.mascotImage;
   obj4.children = React5(FastImageDefault, obj5);
@@ -130,7 +130,7 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   let obj = { onDismiss: callback1, backdropChildren: memo, children: null };
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-  const obj4 = { uri: _modDef19707 };
+  const obj4 = { uri: _modDef19708 };
   obj3.source = obj4;
   obj3.style = tmp.framePreviewImage;
   const items3 = [closure_8(FastImageDefault, obj3), , , ];
@@ -147,7 +147,7 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   const intl3 = markAsDismissed(1113).intl;
   obj8.text = intl3.string(markAsDismissed(1113).t.MkVbBY);
   items4[1] = closure_8(FeatureRow, obj8);
-  const obj9 = { icon: closure_8(markAsDismissed(19708).ShopIllocon, { size: 32 }), text: null };
+  const obj9 = { icon: closure_8(markAsDismissed(19709).ShopIllocon, { size: 32 }), text: null };
   const intl4 = markAsDismissed(1113).intl;
   obj9.text = intl4.string(markAsDismissed(1113).t["/4bQuG"]);
   items4[2] = closure_8(FeatureRow, obj9);

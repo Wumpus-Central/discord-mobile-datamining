@@ -1,11 +1,11 @@
-// === Module 19621: MessageRequestRowSenderDetails ===
+// === Module 19622: MessageRequestRowSenderDetails ===
 
-// Module 19621 (MessageRequestRowSenderDetails)
+// Module 19622 (MessageRequestRowSenderDetails)
 import nativeDefault from "native" /* 575 */;
 import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1419 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import MessageRequestPreviewDefault from "MessageRequestPreview" /* 19623 */;
-import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19624 */;
+import MessageRequestPreviewDefault from "MessageRequestPreview" /* 19624 */;
+import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19625 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 
@@ -44,12 +44,12 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     return tmp2;
   });
   let obj = otherUser(504);
-  const messageRequestRelativeTimestampText = otherUser(19622).useMessageRequestRelativeTimestampText(channel);
+  const messageRequestRelativeTimestampText = otherUser(19623).useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const rounded = Math.floor(random * utils_AvatarUtilsDefault.DEFAULT_AVATARS.length);
   const obj3 = { style: tmp.avatarContainer, children: null };
   if (null != otherUser) {
-    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration: 2.18 };
+    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration: "sm" };
     let avatarDecoration;
     if (otherUser != null) {
       avatarDecoration = otherUser.avatarDecoration;

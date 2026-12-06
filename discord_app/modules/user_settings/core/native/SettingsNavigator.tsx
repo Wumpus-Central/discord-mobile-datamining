@@ -1,6 +1,6 @@
-// === Module 19648: SettingsNavigator ===
+// === Module 19649: SettingsNavigator ===
 
-// Module 19648 (SettingsNavigator)
+// Module 19649 (SettingsNavigator)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,7 +8,7 @@ import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
 import SettingRendererUtils from "SettingRendererUtils" /* 16562 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 19649 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 19650 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16560 */;

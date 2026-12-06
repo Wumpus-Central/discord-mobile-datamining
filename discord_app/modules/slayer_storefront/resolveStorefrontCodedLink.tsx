@@ -1,6 +1,6 @@
-// === Module 20190: resolveStorefrontCodedLink ===
+// === Module 20191: resolveStorefrontCodedLink ===
 
-// Module 20190 (resolveStorefrontCodedLink)
+// Module 20191 (resolveStorefrontCodedLink)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SKUStore from "SKUStore" /* 6573 */;
@@ -36,7 +36,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -80,7 +80,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     return obj;
                   }
                   v3 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp9) {
                 v3 = tmp;
@@ -101,7 +101,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -139,7 +139,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                     c3 = 0;
                     set.delete(closure_128_0);
                     c4 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp23) {
                   closure_2 = tmp23;
@@ -178,7 +178,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -225,7 +225,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   return obj;
                 }
                 v3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp9) {
               v3 = tmp;
@@ -246,7 +246,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -284,7 +284,7 @@ export default function resolveStorefrontCodedLink(arg0, code) {
                   c3 = 0;
                   set.delete(closure_128_0);
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp23) {
                 closure_2 = tmp23;

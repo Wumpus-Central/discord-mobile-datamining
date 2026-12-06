@@ -1,6 +1,6 @@
-// === Module 17785: CreateBugReportSetting ===
+// === Module 17786: CreateBugReportSetting ===
 
-// Module 17785 (CreateBugReportSetting)
+// Module 17786 (CreateBugReportSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1364 */;
@@ -33,7 +33,7 @@ const toggle = SettingBuilders.createToggle({
   useDescription: function useCreateBugReportSettingDescription() {
     return "Photo permission is required";
   },
-  usePredicate: fn(17772).useBugReporterExperimentSettingPredicate
+  usePredicate: fn(17773).useBugReporterExperimentSettingPredicate
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/CreateBugReportSetting.tsx");

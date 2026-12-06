@@ -1,12 +1,12 @@
-// === Module 20071: AppAnalyticsManager ===
+// === Module 20072: AppAnalyticsManager ===
 
-// Module 20071 (AppAnalyticsManager)
+// Module 20072 (AppAnalyticsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import Timers from "Timers" /* 5030 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
 import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5886 */;
-import getGamePlatformDefault from "getGamePlatform" /* 19478 */;
+import getGamePlatformDefault from "getGamePlatform" /* 19479 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;

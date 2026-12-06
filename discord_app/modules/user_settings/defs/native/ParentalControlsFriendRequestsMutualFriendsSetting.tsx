@@ -1,6 +1,6 @@
-// === Module 17986: ParentalControlsFriendRequestsMutualFriendsSetting ===
+// === Module 17987: ParentalControlsFriendRequestsMutualFriendsSetting ===
 
-// Module 17986 (ParentalControlsFriendRequestsMutualFriendsSetting)
+// Module 17987 (ParentalControlsFriendRequestsMutualFriendsSetting)
 import util from "util" /* 1113 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;

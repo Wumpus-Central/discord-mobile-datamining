@@ -1,6 +1,6 @@
-// === Module 19318: AppChannel ===
+// === Module 19319: AppChannel ===
 
-// Module 19318 (AppChannel)
+// Module 19319 (AppChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -14,9 +14,9 @@ import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9037 
 import conjureDMAppChannel from "conjureDMAppChannel" /* 10805 */;
 import useChannelContentGate from "useChannelContentGate" /* 11538 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11673 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19009 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19327 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19329 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19010 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19328 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19330 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -171,7 +171,7 @@ function AppChannel(arg0) {
   return tmp4Result;
 }
 const View = fn(17).View;
-let closure_5 = fn(19319).useConjureFrameUpdateAvailable;
+let closure_5 = fn(19320).useConjureFrameUpdateAvailable;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let createStyles = fn(5186);

@@ -1,6 +1,6 @@
-// === Module 17865: UserSettingsDesignSystemAIShimmer ===
+// === Module 17866: UserSettingsDesignSystemAIShimmer ===
 
-// Module 17865 (UserSettingsDesignSystemAIShimmer)
+// Module 17866 (UserSettingsDesignSystemAIShimmer)
 import Stack_Stack from "Stack/Stack" /* 5706 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;

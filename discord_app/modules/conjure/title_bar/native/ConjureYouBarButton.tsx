@@ -1,6 +1,6 @@
-// === Module 18582: ConjureYouBarButton ===
+// === Module 18583: ConjureYouBarButton ===
 
-// Module 18582 (ConjureYouBarButton)
+// Module 18583 (ConjureYouBarButton)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1506 */;
 import MagicWandIcon from "MagicWandIcon" /* 10763 */;
@@ -8,7 +8,7 @@ import useConjureWandStatusDefault from "useConjureWandStatus" /* 14468 */;
 import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14477 */;
 import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14479 */;
 import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14484 */;
-import YouBarButtonDefault from "YouBarButton" /* 18583 */;
+import YouBarButtonDefault from "YouBarButton" /* 18584 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

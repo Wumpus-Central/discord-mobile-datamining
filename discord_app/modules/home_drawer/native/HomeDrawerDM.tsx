@@ -1,6 +1,6 @@
-// === Module 18526: HomeDrawerDM ===
+// === Module 18527: HomeDrawerDM ===
 
-// Module 18526 (HomeDrawerDM)
+// Module 18527 (HomeDrawerDM)
 import Text_Text from "Text/Text" /* 5707 */;
 import useChannelName from "useChannelName" /* 5803 */;
 import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9035 */;
@@ -37,9 +37,9 @@ function HomeDrawerDMExpandedChildren(channel) {
     return tmp2;
   });
   let obj2 = channel(504);
-  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(18527).useBaseChannelUnreadBadgeState(channel, false).unread });
+  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(18528).useBaseChannelUnreadBadgeState(channel, false).unread });
   closure_4 = tmp3;
-  const obj3 = channel(18527);
+  const obj3 = channel(18528);
   const items2 = [UserGuildSettingsStore];
   const stateFromStores1 = channel(504).useStateFromStores(items2, () => UserGuildSettingsStore.getChannelMuteConfig(channel.guild_id, channel.id));
   const items3 = [stateFromStores1];
@@ -95,7 +95,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18494).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18495).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = fn(17).View;
 const isMultiUserDM = fn(5039).isMultiUserDM;

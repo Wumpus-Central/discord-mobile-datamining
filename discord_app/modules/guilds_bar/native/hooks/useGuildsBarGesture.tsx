@@ -1,6 +1,6 @@
-// === Module 18472: useGuildsBarGesture ===
+// === Module 18473: useGuildsBarGesture ===
 
-// Module 18472 (useGuildsBarGesture)
+// Module 18473 (useGuildsBarGesture)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -17,7 +17,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import SortedGuildStore from "SortedGuildStore" /* 6042 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18473 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18474 */;
 import debounce from "debounce" /* 551 */;
 
 const require = globalThis.__r;
@@ -277,7 +277,7 @@ function getItemAndNodeFromTouchEvent(absoluteY, arg1, c4, map) {
 }
 const Dimensions = fn(17).Dimensions;
 const GuildsNodeType = fn(6042).GuildsNodeType;
-const GuildsBarConstants = fn(18470);
+const GuildsBarConstants = fn(18471);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11 } = GuildsBarConstants);
 let c12 = 160;
 let obj = { pan: null, itemMeasurements: null, activeIndex: null };
@@ -592,7 +592,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    state1.setStateShallow({ dragSpecs: "JSON", overSpecs: "String" });
+    state1.setStateShallow({ dragSpecs: "find", overSpecs: "AnalyticEvents" });
     value = gestureState.get();
     if (null != value.mode) {
       const obj11 = {};

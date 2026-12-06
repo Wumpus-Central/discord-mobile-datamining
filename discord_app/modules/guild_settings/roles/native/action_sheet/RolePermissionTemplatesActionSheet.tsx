@@ -1,6 +1,6 @@
-// === Module 20532: RolePermissionTemplatesActionSheet ===
+// === Module 20534: RolePermissionTemplatesActionSheet ===
 
-// Module 20532 (RolePermissionTemplatesActionSheet)
+// Module 20534 (RolePermissionTemplatesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -9,7 +9,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616
 import ToastUtils from "ToastUtils" /* 5897 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
 import ActionSheet from "ActionSheet" /* 7650 */;
-import GuildSettingsRoleTemplateDefault from "GuildSettingsRoleTemplate" /* 20510 */;
+import GuildSettingsRoleTemplateDefault from "GuildSettingsRoleTemplate" /* 20512 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

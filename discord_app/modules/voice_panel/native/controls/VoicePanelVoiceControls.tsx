@@ -1,6 +1,6 @@
-// === Module 20004: VoicePanelVoiceControls ===
+// === Module 20005: VoicePanelVoiceControls ===
 
-// Module 20004 (VoicePanelVoiceControls)
+// Module 20005 (VoicePanelVoiceControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
@@ -14,10 +14,10 @@ import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" 
 import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14313 */;
 import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14333 */;
 import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14548 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19875 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19999 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20005 */;
-import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20015 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19876 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20000 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20006 */;
+import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20016 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import module_1658 from "module_1658" /* 1658 */;

@@ -1,14 +1,14 @@
-// === Module 19932: VoicePanelVoiceChannelApp ===
+// === Module 19933: VoicePanelVoiceChannelApp ===
 
-// Module 19932 (VoicePanelVoiceChannelApp)
+// Module 19933 (VoicePanelVoiceChannelApp)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2026 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18652 */;
-import useControlsLockDefault from "useControlsLock" /* 19867 */;
-import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 19892 */;
-import VoiceChannelAppSurfaceDefault from "VoiceChannelAppSurface" /* 19934 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18653 */;
+import useControlsLockDefault from "useControlsLock" /* 19868 */;
+import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 19893 */;
+import VoiceChannelAppSurfaceDefault from "VoiceChannelAppSurface" /* 19935 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import VoicePanelStore from "VoicePanelStore" /* 7940 */;

@@ -1,6 +1,6 @@
-// === Module 20563: EnableCommunityModalActionCreators ===
+// === Module 20565: EnableCommunityModalActionCreators ===
 
-// Module 20563 (EnableCommunityModalActionCreators)
+// Module 20565 (EnableCommunityModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
@@ -23,7 +23,7 @@ export default {
       rulesChannelId = CREATE_NEW_CHANNEL_VALUE;
     }
     GuildSettingsActionCreatorsDefault.updateGuild({ rulesChannelId });
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20564, dependencyMap.paths), undefined, ENABLED_COMMUNITY_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(20566, dependencyMap.paths), undefined, ENABLED_COMMUNITY_MODAL_KEY);
     const tmpResult = ModalActionCreatorsDefault;
   },
   close() {

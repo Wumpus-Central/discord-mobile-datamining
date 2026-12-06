@@ -1,13 +1,13 @@
-// === Module 18876: useConjurePublishReview ===
+// === Module 18877: useConjurePublishReview ===
 
-// Module 18876 (useConjurePublishReview)
+// Module 18877 (useConjurePublishReview)
 import conjureAppInServer from "conjureAppInServer" /* 7785 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9128 */;
-import conjurePublishReview from "conjurePublishReview" /* 18870 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18877 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18880 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18881 */;
+import conjurePublishReview from "conjurePublishReview" /* 18871 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18878 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18881 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18882 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(18883);
+const useConjureViewPlacementDefault = tmp(18884);
 require = fn;
 const isProjectOwner = fn(5370).isProjectOwner;
 const Constants = fn(1071);
@@ -146,8 +146,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(18882).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(18882);
+    result = tmp4(18883).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(18883);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -215,8 +215,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(18871).conjureViewPlacementCreatedChannels(tmp26.draft, appChannels);
-    const tmp4Result13 = tmp4(18871);
+    length = tmp4(18872).conjureViewPlacementCreatedChannels(tmp26.draft, appChannels);
+    const tmp4Result13 = tmp4(18872);
   }
   let tmp28 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp29 = null;

@@ -1,6 +1,6 @@
-// === Module 19023: MediaKeyboardAccessoriesContainer ===
+// === Module 19024: MediaKeyboardAccessoriesContainer ===
 
-// Module 19023 (MediaKeyboardAccessoriesContainer)
+// Module 19024 (MediaKeyboardAccessoriesContainer)
 import _modDef1658 from "module_1658" /* 1658 */;
 import noop from "module_19" /* 19 */;
 import NativeMenuStore from "NativeMenuStore" /* 10826 */;

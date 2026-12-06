@@ -1,6 +1,6 @@
-// === Module 18626: VoicePanelDockControls ===
+// === Module 18627: VoicePanelDockControls ===
 
-// Module 18626 (VoicePanelDockControls)
+// Module 18627 (VoicePanelDockControls)
 import native from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HapticUtils from "HapticUtils" /* 5618 */;
@@ -12,11 +12,11 @@ import _modDef9041 from "module_9041" /* 9041 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import VoiceActionUtils from "VoiceActionUtils" /* 13296 */;
 import _modDef13399 from "module_13399" /* 13399 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18623 */;
-import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18627 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18629 */;
-import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18650 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18653 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18624 */;
+import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18628 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18630 */;
+import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18651 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18654 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

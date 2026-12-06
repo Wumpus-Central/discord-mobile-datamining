@@ -1,16 +1,16 @@
-// === Module 18528: CheckpointGuildsBarEntrypoint ===
+// === Module 18529: CheckpointGuildsBarEntrypoint ===
 
-// Module 18528 (CheckpointGuildsBarEntrypoint)
+// Module 18529 (CheckpointGuildsBarEntrypoint)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3558 from "module_3558" /* 3558 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18482 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18494 */;
-import _modDef18529 from "module_18529" /* 18529 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18483 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18495 */;
+import _modDef18530 from "module_18530" /* 18530 */;
 import noop from "module_19" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18473 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18474 */;
 
 const require = globalThis.__r;
 
@@ -27,7 +27,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const CHECKPOINT_PRIMARY = fn(6118).CHECKPOINT_PRIMARY;
 const ContentDismissActionType = fn(5032).ContentDismissActionType;
-const GUILD_ITEM_INSET_LEFT = fn(18470).GUILD_ITEM_INSET_LEFT;
+const GUILD_ITEM_INSET_LEFT = fn(18471).GUILD_ITEM_INSET_LEFT;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const colors = ["#000000", "rgba(0, 0, 0, 0.5)", "#000000"];
@@ -139,7 +139,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
     const intl2 = util.intl;
     obj.description = intl2.string(_modDef3558.BFc4lY);
     obj.visible = !isModalOpen;
-    obj.graphic = { type: "image", src: _modDef18529, aspectRatio: "16/9" };
+    obj.graphic = { type: "image", src: _modDef18530, aspectRatio: "16/9" };
     obj.onDismiss = function onDismiss() {
       return _undefined(constants.USER_DISMISS);
     };
@@ -156,7 +156,7 @@ export default noop.memo(function CheckpointGuildsBarEntrypoint(markAsDismissed)
   const callback2 = obj3.useCallback(() => {
     coachmark(false);
   }, items8);
-  const obj8 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: null, expandedChildren: "\u{1F646}\u200D\u2640\uFE0F", children: true };
+  const obj8 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: null, expandedChildren: "\u{1F9CF}", children: true };
   const tmpResult2 = require("useCoachmark");
   let intl = tmp(1113).intl;
   obj8.label = intl.string(_modDef3558["8hclXY"]);

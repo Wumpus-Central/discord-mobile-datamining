@@ -1,25 +1,25 @@
-// === Module 18215: RedesignChannelList ===
+// === Module 18216: RedesignChannelList ===
 
-// Module 18215 (RedesignChannelList)
+// Module 18216 (RedesignChannelList)
 import ChannelListState from "ChannelListState" /* 9720 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12075 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
-import GuildsRenderExperiment2 from "GuildsRenderExperiment" /* 18126 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18134 */;
-import RedesignGuildHeaderDefault from "RedesignGuildHeader" /* 18243 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18286 */;
-import ChannelsUnreadBarsDefault from "ChannelsUnreadBars" /* 18287 */;
-import renderRedesignChannelListItem from "renderRedesignChannelListItem" /* 18295 */;
-import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18372 */;
-import GuildUpsellChannelListDefault from "GuildUpsellChannelList" /* 18379 */;
-import WaterwheelsDiscoverPanelDefault from "WaterwheelsDiscoverPanel" /* 18392 */;
-import GuildsEmptyDefault from "GuildsEmpty" /* 18454 */;
-import NsfwGateGuildSidebarDefault from "NsfwGateGuildSidebar" /* 18468 */;
+import GuildsRenderExperiment2 from "GuildsRenderExperiment" /* 18127 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18135 */;
+import RedesignGuildHeaderDefault from "RedesignGuildHeader" /* 18244 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18287 */;
+import ChannelsUnreadBarsDefault from "ChannelsUnreadBars" /* 18288 */;
+import renderRedesignChannelListItem from "renderRedesignChannelListItem" /* 18296 */;
+import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18373 */;
+import GuildUpsellChannelListDefault from "GuildUpsellChannelList" /* 18380 */;
+import WaterwheelsDiscoverPanelDefault from "WaterwheelsDiscoverPanel" /* 18393 */;
+import GuildsEmptyDefault from "GuildsEmpty" /* 18455 */;
+import NsfwGateGuildSidebarDefault from "NsfwGateGuildSidebar" /* 18469 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import ChannelListStore from "ChannelListStore" /* 9718 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18128 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18129 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
@@ -41,7 +41,7 @@ function GuildChannelsList(shouldRender) {
   const merged = Object.assign(shouldRender, Object.assign({ shouldRender: 0 }));
   let found1;
   dependencyMap = undefined;
-  const found = found1(18373)(merged.guild).filter(merged(18295).isMobileGuildActionRow);
+  const found = found1(18374)(merged.guild).filter(merged(18296).isMobileGuildActionRow);
   const hasItem = found.includes(ChannelListGuildActionRow.GUILD_CONJURE);
   merged(9653);
   found1 = found;
@@ -51,10 +51,10 @@ function GuildChannelsList(shouldRender) {
       found1 = found.filter((item) => item !== constants.GUILD_CONJURE);
     }
   }
-  const arr = found1(18373)(merged.guild);
+  const arr = found1(18374)(merged.guild);
   const tmp4 = merged;
-  ({ rows: c2, gameClaimMarkAsDismissed, applicationAccountLinkMarkAsDismissed, startApplicationAccountLinkAuthorization, accountLinkApplication } = found1(18375)(merged.guild));
-  const tmp9 = found1(18375)(merged.guild);
+  ({ rows: c2, gameClaimMarkAsDismissed, applicationAccountLinkMarkAsDismissed, startApplicationAccountLinkAuthorization, accountLinkApplication } = found1(18376)(merged.guild));
+  const tmp9 = found1(18376)(merged.guild);
   items = [ChannelListStore];
   const stateFromStoresObject = tmp4(504).useStateFromStoresObject(items, () => ChannelListStore.getGuild(merged.guild.id, { guildActionRows: found1, channelNoticeRows }));
   let tmp13 = null;
@@ -95,7 +95,7 @@ function ChannelsWrapper(selectedGuildId) {
           obj5.guild = stateFromStores;
           obj5.selectedChannelId = selectedChannelId;
           obj5.selectedVoiceChannelId = stateFromStores1;
-          return closure_16(tmp2(18459).default, obj5);
+          return closure_16(tmp2(18460).default, obj5);
         } else {
           if (tmp2Result2.shouldNSFWGateGuild(selectedGuildId)) {
             const obj6 = { style: merged.style, guildId: selectedGuildId };

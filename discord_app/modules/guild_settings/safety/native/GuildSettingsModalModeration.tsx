@@ -1,6 +1,6 @@
-// === Module 20337: GuildSettingsModalModeration ===
+// === Module 20339: GuildSettingsModalModeration ===
 
-// Module 20337 (GuildSettingsModalModeration)
+// Module 20339 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;

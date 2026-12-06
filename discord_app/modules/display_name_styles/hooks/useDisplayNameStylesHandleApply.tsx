@@ -46,7 +46,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -200,7 +200,7 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                         closure_1_8();
                       }
                       c5 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "JSON", done: null };
                     } catch (tmp79) {
                       closure_2 = tmp79;
                       if (tmp5 === c3) {

@@ -1,6 +1,6 @@
-// === Module 20272: RTCReconnectTimeoutManager ===
+// === Module 20274: RTCReconnectTimeoutManager ===
 
-// Module 20272 (RTCReconnectTimeoutManager)
+// Module 20274 (RTCReconnectTimeoutManager)
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;

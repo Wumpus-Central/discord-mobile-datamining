@@ -1,6 +1,6 @@
-// === Module 20753: NativeNotificationsManager ===
+// === Module 20755: NativeNotificationsManager ===
 
-// Module 20753 (NativeNotificationsManager)
+// Module 20755 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PushNotificationDefault from "PushNotification" /* 13261 */;
@@ -35,7 +35,7 @@ const prototype = function NativeNotificationsManager() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ const prototype = function NativeNotificationsManager() {
                 if (null == closure_133_3) {
                   c8 = 0;
                   c10 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } else {
                   const _Map = Map;
                   const map = new Map();

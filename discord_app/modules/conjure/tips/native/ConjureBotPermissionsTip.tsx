@@ -1,6 +1,6 @@
-// === Module 19072: ConjureBotPermissionsTip ===
+// === Module 19073: ConjureBotPermissionsTip ===
 
-// Module 19072 (ConjureBotPermissionsTip)
+// Module 19073 (ConjureBotPermissionsTip)
 import util from "util" /* 1113 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import ShieldIcon from "ShieldIcon" /* 10761 */;
@@ -17,7 +17,7 @@ function BotPermissionsHint(arg0) {
     let obj = { icon: ShieldIcon.ShieldIcon, children: null };
     let intl = util.intl;
     let obj2 = { permissions: null, onAllow: null };
-    const tmp5 = pendingBotPermissions(19073);
+    const tmp5 = pendingBotPermissions(19074);
     const result = conjureBotPermissions.conjureBotPermissionNames(pendingBotPermissions);
     obj2.permissions = result.join(", ");
     dependencyMap = asyncGeneratorStep(async () => {
@@ -31,7 +31,7 @@ function BotPermissionsHint(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -109,7 +109,7 @@ function BotPermissionsHint(arg0) {
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19063).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(19064).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   context = context.context;
   const publish = context.publish;

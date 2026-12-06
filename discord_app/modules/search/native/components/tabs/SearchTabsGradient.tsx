@@ -1,6 +1,6 @@
-// === Module 19451: SearchTabsGradient ===
+// === Module 19452: SearchTabsGradient ===
 
-// Module 19451 (SearchTabsGradient)
+// Module 19452 (SearchTabsGradient)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import TabsGradientDefault from "TabsGradient" /* 13689 */;

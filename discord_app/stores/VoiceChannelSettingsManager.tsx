@@ -1,6 +1,6 @@
-// === Module 20302: VoiceChannelSettingsManager ===
+// === Module 20304: VoiceChannelSettingsManager ===
 
-// Module 20302 (VoiceChannelSettingsManager)
+// Module 20304 (VoiceChannelSettingsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import BitRateStore from "BitRateStore" /* 15841 */;

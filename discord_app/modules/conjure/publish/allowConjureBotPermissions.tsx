@@ -1,6 +1,6 @@
-// === Module 18859: allowConjureBotPermissions ===
+// === Module 18860: allowConjureBotPermissions ===
 
-// Module 18859 (allowConjureBotPermissions)
+// Module 18860 (allowConjureBotPermissions)
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -18,7 +18,7 @@ let closure_6 = async function _allowConjureBotPermissions(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

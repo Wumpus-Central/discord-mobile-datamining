@@ -503,7 +503,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
         const tmp4Result8 = tmp4(10403);
       }
     } else {
-      const obj42 = { style: tmp13.avatar, guildId: "isArray", size: "String", user: null };
+      const obj42 = { style: tmp13.avatar, guildId: "isArray", size: "T", user: "HermesInternal" };
       const AvatarSizes = tmp(1188).AvatarSizes;
       obj42.size = tmp12 ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE;
       obj42.user = recipientUser;

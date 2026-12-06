@@ -1,6 +1,6 @@
-// === Module 18857: useConjurePreviewBot ===
+// === Module 18858: useConjurePreviewBot ===
 
-// Module 18857 (useConjurePreviewBot)
+// Module 18858 (useConjurePreviewBot)
 import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 10731 */;
 import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15044 */;
@@ -22,7 +22,7 @@ let closure_7 = async function _retryConjurePreviewBot(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

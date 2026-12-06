@@ -1,6 +1,6 @@
-// === Module 18187: HappeningNowCardActivity ===
+// === Module 18188: HappeningNowCardActivity ===
 
-// Module 18187 (HappeningNowCardActivity)
+// Module 18188 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -8,10 +8,10 @@ import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
 import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14416 */;
-import useLiveStageData from "useLiveStageData" /* 18185 */;
-import _modDef18188 from "module_18188" /* 18188 */;
+import useLiveStageData from "useLiveStageData" /* 18186 */;
 import _modDef18189 from "module_18189" /* 18189 */;
-import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18196 */;
+import _modDef18190 from "module_18190" /* 18190 */;
+import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18197 */;
 import noop from "module_19" /* 19 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -177,7 +177,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18198);
+      tmp2Result4 = tmp2(18199);
     }
   }
 }
@@ -205,7 +205,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18188, _modDef18189];
+let items = [_modDef18189, _modDef18190];
 const createStyles = fn(5186);
 let obj = { content: { flexShrink: 1, gap: 2 }, avatarStackContainer: { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 }, cardAvatar: { marginBottom: 2 }, cardImage: { height: HAPPENING_NOW_CONTENT_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, marginRight: 12, position: "relative" }, cardImageStream: { height: HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, position: "relative" }, cardImageAsset: null, cardImageAssetContainer: null, cardImageAssetBackground: null, cardImageStreamPreview: null, cardImageStreamLive: null, stageStreamLiveText: null, stagePreviewWrapper: null };
 let obj3 = { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 };

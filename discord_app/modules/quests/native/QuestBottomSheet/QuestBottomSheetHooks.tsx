@@ -86,7 +86,7 @@ export function useMobileActivityPressHandler(questId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -127,7 +127,7 @@ export function useMobileActivityPressHandler(questId) {
           obj7.questContentPosition = questContentPosition;
           tmp4(9664).captureAdUserAction(obj7);
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         dependencyMap = tmp;

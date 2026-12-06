@@ -1,6 +1,6 @@
-// === Module 19532: BadgeCustomizationProfileCoachmark ===
+// === Module 19533: BadgeCustomizationProfileCoachmark ===
 
-// Module 19532 (BadgeCustomizationProfileCoachmark)
+// Module 19533 (BadgeCustomizationProfileCoachmark)
 import util from "util" /* 1113 */;
 import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5254 */;
 import noop from "module_19" /* 19 */;

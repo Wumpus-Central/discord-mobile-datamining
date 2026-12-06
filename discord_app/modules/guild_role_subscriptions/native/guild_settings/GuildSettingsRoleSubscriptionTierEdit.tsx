@@ -1,6 +1,6 @@
-// === Module 20720: GuildSettingsRoleSubscriptionTierEdit ===
+// === Module 20722: GuildSettingsRoleSubscriptionTierEdit ===
 
-// Module 20720 (GuildSettingsRoleSubscriptionTierEdit)
+// Module 20722 (GuildSettingsRoleSubscriptionTierEdit)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;
@@ -15,17 +15,17 @@ import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestriction
 import DismissibleActionSheet from "DismissibleActionSheet" /* 11346 */;
 import ErrorBlockDefault from "ErrorBlock" /* 13057 */;
 import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17206 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20674 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20685 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20689 */;
-import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20692 */;
-import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20714 */;
-import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20716 */;
-import ActionableNoticeDefault from "ActionableNotice" /* 20721 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20676 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20687 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20691 */;
+import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20694 */;
+import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20716 */;
+import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20718 */;
+import ActionableNoticeDefault from "ActionableNotice" /* 20723 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5111 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20678 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20680 */;
 
 require = fn;
 function ArchiveOrDeleteTierSection() {

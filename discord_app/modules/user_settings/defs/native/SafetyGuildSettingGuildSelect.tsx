@@ -1,16 +1,16 @@
-// === Module 17957: SafetyGuildSettingGuildSelect ===
+// === Module 17958: SafetyGuildSettingGuildSelect ===
 
-// Module 17957 (SafetyGuildSettingGuildSelect)
+// Module 17958 (SafetyGuildSettingGuildSelect)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 17960 */;
+import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 17961 */;
 import noop from "module_19" /* 19 */;
 import SortedGuildStore from "SortedGuildStore" /* 6042 */;
 import UserSettingSearchStore from "UserSettingSearchStore" /* 16560 */;
 
 require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(17958);
+const UserSettingsSafetySelectedGuildStore = fn(17959);
 ({ getSelectedGuildId: closure_6, GUILD_SELECT_ALL_SERVERS_OPTION_ID: metroImportDefault, setSelectedGuildId: closure_8, useUserSafetySettingsSelectedGuildStore: closure_9 } = UserSettingsSafetySelectedGuildStore);
 const MobileUserSettings = fn(8416).MobileUserSettings;
 let items = [, ];
@@ -48,7 +48,7 @@ const guildSelector = SettingBuilders.createGuildSelector({
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   onPress: function onGuildSelectPress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17959, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17960, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
   }
 });
 const size = fn(2);

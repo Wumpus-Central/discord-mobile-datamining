@@ -385,7 +385,7 @@ TimeOut["waitFor"] = function waitFor(arg0, arg1) {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -568,7 +568,7 @@ export const TimeUnitMax = items;
 export function getTimeUnit(arg0, arg1) {
   closure_0 = arg0;
   importDefault = arg1;
-  const tmp2 = findLastIndexDefault(items, (unit) => f89346(unit.unit), items.findIndex((max) => {
+  const tmp2 = findLastIndexDefault(items, (unit) => f89352(unit.unit), items.findIndex((max) => {
     max = max.max;
     let tmp = max.unit === obj.NONE;
     if (tmp) {
@@ -582,7 +582,7 @@ export function getTimeUnit(arg0, arg1) {
   if (null != tmp2) {
     return tmp2.unit;
   } else {
-    const found = items.find((unit) => f89346(unit.unit));
+    const found = items.find((unit) => f89352(unit.unit));
     let unit = null;
     if (null != found) {
       unit = found.unit;
@@ -608,8 +608,8 @@ export function getTimeAndUnit(rounded, items) {
     return obj2;
   } else {
     closure_0 = rounded;
-    const f89346 = (dependencyMap) => closure_0.includes(dependencyMap);
-    const tmp12 = f89346(5404)(items, (unit) => f89346(unit.unit), items.findIndex((max) => {
+    const f89352 = (dependencyMap) => closure_0.includes(dependencyMap);
+    const tmp12 = f89352(5404)(items, (unit) => f89352(unit.unit), items.findIndex((max) => {
       max = max.max;
       let tmp = max.unit === obj.NONE;
       if (tmp) {
@@ -623,7 +623,7 @@ export function getTimeAndUnit(rounded, items) {
     if (null != tmp12) {
       let unit = tmp12.unit;
     } else {
-      const found = items.find((unit) => f89346(unit.unit));
+      const found = items.find((unit) => f89352(unit.unit));
       unit = null;
       if (null != found) {
         unit = found.unit;

@@ -1,10 +1,10 @@
-// === Module 18928: ConjureGameSettingRow ===
+// === Module 18929: ConjureGameSettingRow ===
 
-// Module 18928 (ConjureGameSettingRow)
+// Module 18929 (ConjureGameSettingRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
-import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18931 */;
+import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18932 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ export default function ConjureGameSettingRow(def) {
   def = def.def;
   ({ hint, value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  closure_3 = def(18929).useConjureGameNameLookup();
+  closure_3 = def(18930).useConjureGameNameLookup();
   items = value;
   if (!Array.isArray(value)) {
     items = [];
@@ -33,7 +33,7 @@ export default function ConjureGameSettingRow(def) {
   if (isArray) {
     isArray = !pickingEmpty;
   }
-  if (def.key === def(18930).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
+  if (def.key === def(18931).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
     const intl = tmp2(1113).intl;
     hint = intl.string(_modDef4338.cqWCNY);
   } else if (hint == null) {

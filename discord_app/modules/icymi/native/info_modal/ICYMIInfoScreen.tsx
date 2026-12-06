@@ -1,6 +1,6 @@
-// === Module 18723: ICYMIInfoScreen ===
+// === Module 18724: ICYMIInfoScreen ===
 
-// Module 18723 (ICYMIInfoScreen)
+// Module 18724 (ICYMIInfoScreen)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -60,7 +60,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
             dependencyMap(true);
             v1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: tmp2(18724).maybeFetchGuildDiscoveryCategories(), done: false };
+            const obj5 = { value: tmp2(18725).maybeFetchGuildDiscoveryCategories(), done: false };
             return obj5;
           } else {
             v1(5754).pop();
@@ -136,7 +136,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   let obj5 = { source: null, style: null };
   const obj6 = { uri: null };
   let obj = extendedOnboarding(1505);
-  obj6.uri = navigation(18726);
+  obj6.uri = navigation(18727);
   obj5.source = obj6;
   obj5.style = tmp.bgImage;
   const items5 = [closure_9(navigation(5903), obj5), ];
@@ -148,15 +148,15 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const obj9 = { style: tmp.header, children: null };
   const obj8 = { marginTop: top + navigation(575).space.PX_12 };
   if (tmp5 === ThemeTypes.LIGHT) {
-    let tmp2Result = tmp2(18727);
+    let tmp2Result = tmp2(18728);
   } else {
-    tmp2Result = tmp2(18728);
+    tmp2Result = tmp2(18729);
   }
   const items7 = [closure_9(navigation(5903), { source: { uri: tmp2Result }, style: tmp.headerImg }), , , ];
   const obj11 = { source: null, style: null };
   const obj10 = { source: { uri: tmp2Result }, style: tmp.headerImg };
   const tmp17 = navigation(5903);
-  obj11.source = navigation(18729);
+  obj11.source = navigation(18730);
   obj11.style = tmp.flashIcon;
   items7[1] = closure_9(navigation(5903), obj11);
   const obj12 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };

@@ -1,6 +1,6 @@
-// === Module 19474: trackGuildViewedClickstream ===
+// === Module 19475: trackGuildViewedClickstream ===
 
-// Module 19474 (trackGuildViewedClickstream)
+// Module 19475 (trackGuildViewedClickstream)
 import Constants from "Constants" /* 1071 */;
 import RouteUtils from "RouteUtils" /* 5237 */;
 import Clickstream from "Clickstream" /* 8230 */;

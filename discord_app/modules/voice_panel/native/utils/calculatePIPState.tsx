@@ -1,7 +1,7 @@
-// === Module 19862: calculatePIPState ===
+// === Module 19863: calculatePIPState ===
 
-// Module 19862 (calculatePIPState)
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19796 */;
+// Module 19863 (calculatePIPState)
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19797 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20519: GuildSettingsRoleItem ===
+// === Module 20521: GuildSettingsRoleItem ===
 
-// Module 20519 (GuildSettingsRoleItem)
+// Module 20521 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -111,7 +111,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -140,7 +140,7 @@ export default noop.memo(function GuildSettingsRoleItem(guildId) {
                 }
                 GuildActionCreatorsDefault.deleteRole(guildId, tmp2.id);
                 c2 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } catch (tmp16) {
                 c2 = tmp;
                 throw tmp16;

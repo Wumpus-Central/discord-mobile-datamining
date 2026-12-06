@@ -1,11 +1,11 @@
-// === Module 17766: PhoenixSettingsScreen ===
+// === Module 17767: PhoenixSettingsScreen ===
 
-// Module 17766 (PhoenixSettingsScreen)
+// Module 17767 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10055 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10174 */;
-import switchToPhoenix from "switchToPhoenix" /* 17767 */;
+import switchToPhoenix from "switchToPhoenix" /* 17768 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -63,7 +63,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           v2(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;

@@ -1,6 +1,6 @@
-// === Module 20557: GuildSettingsModalCommunity ===
+// === Module 20559: GuildSettingsModalCommunity ===
 
-// Module 20557 (GuildSettingsModalCommunity)
+// Module 20559 (GuildSettingsModalCommunity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
@@ -17,7 +17,7 @@ import GuildSettingsStore from "GuildSettingsStore" /* 9175 */;
 
 require = fn;
 let closure_6 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
-const calculateLocaleOptions = fn(18732).calculateLocaleOptions;
+const calculateLocaleOptions = fn(18733).calculateLocaleOptions;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, GuildFeatures: map1, GuildSettingsSections: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);

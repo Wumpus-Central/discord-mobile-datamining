@@ -1,6 +1,6 @@
-// === Module 19230: ConjureFloatingActivity ===
+// === Module 19231: ConjureFloatingActivity ===
 
-// Module 19230 (ConjureFloatingActivity)
+// Module 19231 (ConjureFloatingActivity)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _modDef4338 from "module_4338" /* 4338 */;
@@ -76,7 +76,7 @@ export default function ConjureFloatingActivity(agents) {
     if (null != todos) {
       const obj5 = { style: tmp.panel, children: null };
       const obj6 = { todos, agents: agents.agents, live: todosLive, announceProgress: false };
-      obj5.children = closure_6(tmp13(19169), obj6);
+      obj5.children = closure_6(tmp13(19170), obj6);
       tmp14 = closure_6(View, obj5);
     }
   }

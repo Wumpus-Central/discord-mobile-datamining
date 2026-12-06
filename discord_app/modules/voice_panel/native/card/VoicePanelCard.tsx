@@ -1,6 +1,6 @@
-// === Module 19897: VoicePanelCard ===
+// === Module 19898: VoicePanelCard ===
 
-// Module 19897 (VoicePanelCard)
+// Module 19898 (VoicePanelCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
@@ -13,13 +13,13 @@ import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import StreamActionCreators from "StreamActionCreators" /* 11870 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
 import useVideoStreamErrorDefault from "useVideoStreamError" /* 14126 */;
-import useUserTileBackgroundDefault from "useUserTileBackground" /* 19793 */;
-import useStableParticipantDefault from "useStableParticipant" /* 19877 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19900 */;
-import computeCardBorderRadiusDefault from "computeCardBorderRadius" /* 19902 */;
-import calculateContentCenterOffsetDefault from "calculateContentCenterOffset" /* 19903 */;
-import useTapGesturesDefault from "useTapGestures" /* 19904 */;
-import useCameraEncodeErrorDefault from "useCameraEncodeError" /* 19905 */;
+import useUserTileBackgroundDefault from "useUserTileBackground" /* 19794 */;
+import useStableParticipantDefault from "useStableParticipant" /* 19878 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19901 */;
+import computeCardBorderRadiusDefault from "computeCardBorderRadius" /* 19903 */;
+import calculateContentCenterOffsetDefault from "calculateContentCenterOffset" /* 19904 */;
+import useTapGesturesDefault from "useTapGestures" /* 19905 */;
+import useCameraEncodeErrorDefault from "useCameraEncodeError" /* 19906 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5395 */;
@@ -1008,7 +1008,7 @@ function AnimatedWrapper(arg0) {
       }
     };
   } else if (isSelf) {
-    const tmp6Result20 = tmp6(19877);
+    const tmp6Result20 = tmp6(19878);
   }
   obj4.onDoubleTap = fn;
   let fn2;
@@ -1124,7 +1124,7 @@ const StreamVolumeMovedStore = fn(15668);
 const VoicePanelConstants = fn(11548);
 ({ VoicePanelCTACard: map1, VoicePanelModes: closure_14, MODE_CHANGE_PHYSICS: closure_15, SPEAKING_PHYSICS: closure_16, VoicePanelCardItemType: closure_17 } = VoicePanelConstants);
 const VoicePanelControlsModes = fn(11546).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(19797).VoicePanelPIPModes;
+let VoicePanelPIPModes = fn(19798).VoicePanelPIPModes;
 const EDGE_GUTTER = fn(11551).EDGE_GUTTER;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
 const ParticipantTypes = fn(5394).ParticipantTypes;
@@ -1680,13 +1680,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
   if (item.type === closure_17.CTA) {
     const id3 = item.id;
     if (closure_13.NO_VIDEO_PARTICIPANTS === id3) {
-      let tmp41Result = closure_24(tmp(19907), {});
+      let tmp41Result = closure_24(tmp(19908), {});
       let tmp39 = closure_24;
     } else if (closure_13.CALLER_DISCONNECTED === id3) {
-      tmp41Result = closure_24(tmp(19908), {});
+      tmp41Result = closure_24(tmp(19909), {});
       tmp39 = closure_24;
     } else if (closure_13.NO_STAGE_SPEAKERS === id3) {
-      tmp41Result = closure_24(tmp(19909), {});
+      tmp41Result = closure_24(tmp(19910), {});
       tmp39 = closure_24;
     }
     const obj4 = { cleanUp: cleanUp.cleanUp, coords: cardLayoutCoordsSubscription, id, isRTCConnected: stateFromStores, isScrollVisible: derivedValue, layoutPhysics: memo, transitionState, sharedVisible: sharedValue1, longPressProgress: sharedValue, children: null };
@@ -1694,7 +1694,7 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
     let tmp39Result = null != tmp6;
     if (tmp39Result) {
       const obj5 = { isRinging: tmp9, participant: tmp6, label: null, layout: null };
-      const tmpResult3 = tmp(19921);
+      const tmpResult3 = tmp(19922);
       let userNick;
       if (tmp4Result13.isStableParticipantWithUser(tmp6)) {
         userNick = tmp6.userNick;
@@ -1702,10 +1702,10 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       obj5.label = userNick;
       obj5.layout = callback;
       tmp39Result = tmp39(tmpResult3, obj5);
-      tmp4Result13 = tmp4(19877);
+      tmp4Result13 = tmp4(19878);
     }
     items7[1] = tmp39Result;
-    let result = tmp4(19877).isStableParticipantWithUser(tmp6);
+    let result = tmp4(19878).isStableParticipantWithUser(tmp6);
     if (result) {
       const obj6 = { speakingOrPlayingSoundboard: sharedValue2, id, userId: tmp6.user.id, isSelf, layout: callback };
       result = tmp39(closure_47, obj6);
@@ -1737,13 +1737,13 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
               }
               obj7.focusOnReady = isCall;
               obj7.layout = callback;
-              let tmp43Result = tmp43(tmp(19898), obj7);
-              const tmpResult4 = tmp(19898);
+              let tmp43Result = tmp43(tmp(19899), obj7);
+              const tmpResult4 = tmp(19899);
             }
             const obj8 = { avError: tmpResultResult, userId: user.id, style: null };
             user = StyleSheet.absoluteFill;
             obj8.style = user;
-            tmp43Result = closure_24(tmp(19910), obj8);
+            tmp43Result = closure_24(tmp(19911), obj8);
             tmp43 = closure_24;
           }
         }
@@ -1770,11 +1770,11 @@ export default noop.memo(function VoicePanelCard(cleanUp) {
       tmp39 = closure_24;
     } else if (ParticipantTypes.ACTIVITY === type2) {
       const obj12 = { sharedVisible: sharedValue1, applicationId: tmp6.applicationId, layout: callback };
-      tmp41Result = closure_24(tmp(19911), obj12, tmp6.id);
+      tmp41Result = closure_24(tmp(19912), obj12, tmp6.id);
       tmp39 = closure_24;
     }
   }
-  const obj13 = { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "backgroundColor", layout: callback, layoutPhysics: memo, channelId };
+  const obj13 = { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "color", layout: callback, layoutPhysics: memo, channelId };
   tmp41Result = closure_24(closure_42, obj13);
   tmp39 = closure_24;
   const tmp4Result12 = require("module_1658");

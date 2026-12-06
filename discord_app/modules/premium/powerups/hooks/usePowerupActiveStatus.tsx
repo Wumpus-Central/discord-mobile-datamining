@@ -114,7 +114,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
     }
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "state" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "string" };
     let first = obj3;
   } else {
     first = mapped[0];

@@ -1,6 +1,6 @@
-// === Module 18550: YouBar ===
+// === Module 18551: YouBar ===
 
-// Module 18550 (YouBar)
+// Module 18551 (YouBar)
 import apply from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,11 +17,11 @@ import transitionToGuild from "transitionToGuild" /* 8935 */;
 import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9651 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11574 */;
 import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12085 */;
-import YouBarBackgroundDefault from "YouBarBackground" /* 18575 */;
-import YouBarUserDefault from "YouBarUser" /* 18577 */;
-import YouBarNotificationsButtonDefault from "YouBarNotificationsButton" /* 18586 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18587 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18588 */;
+import YouBarBackgroundDefault from "YouBarBackground" /* 18576 */;
+import YouBarUserDefault from "YouBarUser" /* 18578 */;
+import YouBarNotificationsButtonDefault from "YouBarNotificationsButton" /* 18587 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18588 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18589 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
@@ -224,7 +224,7 @@ let closure_26 = noop.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -258,7 +258,7 @@ let closure_26 = noop.memo(function YouBar() {
           const result1 = closure_128_0.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         c3 = tmp;
@@ -398,7 +398,7 @@ let closure_26 = noop.memo(function YouBar() {
   let tmp52Result = tmp34;
   if (null != nameplate) {
     const obj6 = { nameplate, barWidth: diff, isQuestRendered: isMobileQuestDockRenderedBase, avatarSize: tmp48 };
-    tmp52Result = closure_18(tmp27(18576), obj6);
+    tmp52Result = closure_18(tmp27(18577), obj6);
   }
   items12[1] = tmp52Result;
   const obj7 = { gesture: memo3, children: null };
@@ -422,12 +422,12 @@ let closure_26 = noop.memo(function YouBar() {
   }
   if ("you_bar" === placement) {
     const obj11 = { hasNameplate: tmp34, canUnpin: tmp28.canPin };
-    let tmp52Result4 = closure_18(tmp27(18582), obj11);
+    let tmp52Result4 = closure_18(tmp27(18583), obj11);
   } else {
     tmp52Result4 = null;
     if (tmp26) {
       const obj12 = { hasNameplate: tmp34 };
-      tmp52Result4 = closure_18(tmp27(18584), obj12);
+      tmp52Result4 = closure_18(tmp27(18585), obj12);
     }
   }
   const items13 = [tmp52Result4, closure_18(YouBarNotificationsButtonDefault, { hasNameplate: null != nameplate })];

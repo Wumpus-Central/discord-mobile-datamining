@@ -1,6 +1,6 @@
-// === Module 17995: ParentalControlsUseDataForQuests3PSetting ===
+// === Module 17996: ParentalControlsUseDataForQuests3PSetting ===
 
-// Module 17995 (ParentalControlsUseDataForQuests3PSetting)
+// Module 17996 (ParentalControlsUseDataForQuests3PSetting)
 import util from "util" /* 1113 */;
 import useSelectedTeen from "useSelectedTeen" /* 8339 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16694 */;

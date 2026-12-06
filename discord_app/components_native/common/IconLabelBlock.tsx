@@ -1,6 +1,6 @@
-// === Module 19595: IconLabelBlock ===
+// === Module 19596: IconLabelBlock ===
 
-// Module 19595 (IconLabelBlock)
+// Module 19596 (IconLabelBlock)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import shared from "shared" /* 5193 */;

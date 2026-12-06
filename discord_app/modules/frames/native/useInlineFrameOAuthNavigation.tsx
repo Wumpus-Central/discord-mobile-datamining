@@ -1,6 +1,6 @@
-// === Module 19010: useInlineFrameOAuthNavigation ===
+// === Module 19011: useInlineFrameOAuthNavigation ===
 
-// Module 19010 (useInlineFrameOAuthNavigation)
+// Module 19011 (useInlineFrameOAuthNavigation)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -49,7 +49,7 @@ export default function useInlineFrameOAuthNavigation(arg0) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

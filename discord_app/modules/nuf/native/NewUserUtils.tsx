@@ -1,6 +1,6 @@
-// === Module 20220: NewUserUtils ===
+// === Module 20221: NewUserUtils ===
 
-// Module 20220 (NewUserUtils)
+// Module 20221 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -11,12 +11,12 @@ import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 891
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10616 */;
 import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13565 */;
 import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13675 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18102 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18429 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18431 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20219 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18103 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18430 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18432 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20220 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18054 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18055 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
 import UserStore from "UserStore" /* 1389 */;
 import NewUserStore from "NewUserStore" /* 5760 */;
@@ -38,7 +38,7 @@ let closure_17 = async function _shouldSkipContactSyncStep() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -127,7 +127,7 @@ let closure_23 = async function _getNextOnboardingStep() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -269,7 +269,7 @@ let closure_18 = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -349,7 +349,7 @@ let closure_18 = asyncGeneratorStep(async () => {
             } else {
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
         } else if (arg0 === 1) {
@@ -398,7 +398,7 @@ let closure_19 = asyncGeneratorStep(async () => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

@@ -1,17 +1,17 @@
-// === Module 20629: CreatorBenefitsSection ===
+// === Module 20631: CreatorBenefitsSection ===
 
-// Module 20629 (CreatorBenefitsSection)
+// Module 20631 (CreatorBenefitsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5193 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import useThemeDefault from "useTheme" /* 5995 */;
-import AvatarRoseExample from "AvatarRoseExample" /* 20630 */;
-import AvatarLokyExample from "AvatarLokyExample" /* 20634 */;
-import AvatarGraggleExample from "AvatarGraggleExample" /* 20638 */;
-import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 20642 */;
-import StarKeySpotIllustration from "StarKeySpotIllustration" /* 20646 */;
-import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 20650 */;
+import AvatarRoseExample from "AvatarRoseExample" /* 20632 */;
+import AvatarLokyExample from "AvatarLokyExample" /* 20636 */;
+import AvatarGraggleExample from "AvatarGraggleExample" /* 20640 */;
+import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 20644 */;
+import StarKeySpotIllustration from "StarKeySpotIllustration" /* 20648 */;
+import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 20652 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

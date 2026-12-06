@@ -1,6 +1,6 @@
-// === Module 20124: ExplicitMediaManager ===
+// === Module 20125: ExplicitMediaManager ===
 
-// Module 20124 (ExplicitMediaManager)
+// Module 20125 (ExplicitMediaManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import flattenDefault from "flatten" /* 5474 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
@@ -9,7 +9,7 @@ import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8593 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8595 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8596 */;
 import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 11957 */;
-import uniqWithDefault from "uniqWith" /* 20126 */;
+import uniqWithDefault from "uniqWith" /* 20127 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8368 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
@@ -168,7 +168,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
 }
 function processMessagesFromAction(firstMessages, isMessageUpdate) {
   const found = firstMessages.filter((item) => {
-    obj = obj(20125);
+    obj = obj(20126);
     let result = obj.hasAttachmentsEmbedsComponentsOrSnapshots(item);
     obj(8590);
     if (result) {
@@ -180,7 +180,7 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     if (null != referenced_message) {
       if ("referenced_message" in referenced_message) {
         if (null != referenced_message.referenced_message) {
-          obj = obj(20125);
+          obj = obj(20126);
           if (obj.hasAttachmentsEmbedsComponentsOrSnapshots(referenced_message.referenced_message)) {
             if (0 !== tmpResult.getEnabledHarmTypesForMessage(referenced_message.referenced_message)) {
               return referenced_message.referenced_message;
@@ -201,7 +201,7 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     HermesBuiltin.arraySpread(found1, HermesBuiltin.arraySpread(found, 0));
     tmp2 = items;
   }
-  const arr4 = obj2(20126)(tmp2, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+  const arr4 = obj2(20127)(tmp2, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
   const found2 = arr4.filter((item) => {
     obj = obj(8590);
     return obj.hasUnscannedMedia(item);
@@ -548,7 +548,7 @@ function maybeScanMessagesForChannelId(channelId) {
   let tmp = 0 !== messages.length;
   if (tmp) {
     const found = messages.filter((item) => {
-      obj = obj(20125);
+      obj = obj(20126);
       let result = obj.hasAttachmentsEmbedsComponentsOrSnapshots(item);
       if (result) {
         result = 0 !== obj(8590).getEnabledHarmTypesForMessage(item);
@@ -562,7 +562,7 @@ function maybeScanMessagesForChannelId(channelId) {
           messageByReference = messageByReference.getMessageByReference(type.messageReference);
           if (messageByReference.state === constants.LOADED) {
             if (null != messageByReference.message) {
-              obj = obj(20125);
+              obj = obj(20126);
               if (obj.hasAttachmentsEmbedsComponentsOrSnapshots(messageByReference.message)) {
                 if (0 !== tmp5Result.getEnabledHarmTypesForMessage(messageByReference.message)) {
                   return messageByReference.message;
@@ -584,7 +584,7 @@ function maybeScanMessagesForChannelId(channelId) {
       HermesBuiltin.arraySpread(found1, HermesBuiltin.arraySpread(found, 0));
       tmp3 = items;
     }
-    const arr5 = obj2(20126)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+    const arr5 = obj2(20127)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
     const found2 = arr5.filter((item) => {
       obj = obj(8590);
       return obj.hasUnscannedMedia(item);

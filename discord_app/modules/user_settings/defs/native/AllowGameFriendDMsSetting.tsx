@@ -1,10 +1,10 @@
-// === Module 17976: AllowGameFriendDMsSetting ===
+// === Module 17977: AllowGameFriendDMsSetting ===
 
-// Module 17976 (AllowGameFriendDMsSetting)
+// Module 17977 (AllowGameFriendDMsSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
-import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 17977 */;
+import useIsAllowGameFriendDMsSettingVisible from "useIsAllowGameFriendDMsSettingVisible" /* 17978 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 

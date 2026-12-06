@@ -1,6 +1,6 @@
-// === Module 20713: GuildRoleSubscriptionBenefitPreview ===
+// === Module 20715: GuildRoleSubscriptionBenefitPreview ===
 
-// Module 20713 (GuildRoleSubscriptionBenefitPreview)
+// Module 20715 (GuildRoleSubscriptionBenefitPreview)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7661 */;

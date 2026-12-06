@@ -1,6 +1,6 @@
-// === Module 19857: useVoicePanelParticipants ===
+// === Module 19858: useVoicePanelParticipants ===
 
-// Module 19857 (useVoicePanelParticipants)
+// Module 19858 (useVoicePanelParticipants)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;

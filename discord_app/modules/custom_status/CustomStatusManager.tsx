@@ -1,6 +1,6 @@
-// === Module 20104: CustomStatusManager ===
+// === Module 20105: CustomStatusManager ===
 
-// Module 20104 (CustomStatusManager)
+// Module 20105 (CustomStatusManager)
 import setUserStatusDefault from "setUserStatus" /* 10807 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;

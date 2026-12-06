@@ -1,19 +1,19 @@
-// === Module 20621: AnnouncementMegaphoneSpotIllustration ===
+// === Module 20623: AnnouncementMegaphoneSpotIllustration ===
 
-// Module 20621 (AnnouncementMegaphoneSpotIllustration)
+// Module 20623 (AnnouncementMegaphoneSpotIllustration)
 import assetHelpers from "assetHelpers" /* 6899 */;
-import _modDef20622 from "module_20622" /* 20622 */;
-import _modDef20623 from "module_20623" /* 20623 */;
 import _modDef20624 from "module_20624" /* 20624 */;
+import _modDef20625 from "module_20625" /* 20625 */;
+import _modDef20626 from "module_20626" /* 20626 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20622 }, 3: null };
-let obj2 = { uri: _modDef20622 };
-obj[2] = { uri: _modDef20623 };
-const obj3 = { uri: _modDef20623 };
-obj[3] = { uri: _modDef20624 };
+let obj = { 1: null, 2: { uri: _modDef20624 }, 3: null };
+let obj2 = { uri: _modDef20624 };
+obj[2] = { uri: _modDef20625 };
+const obj3 = { uri: _modDef20625 };
+obj[3] = { uri: _modDef20626 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AnnouncementMegaphoneSpotIllustration.native.tsx");
 

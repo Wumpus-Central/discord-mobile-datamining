@@ -1,6 +1,6 @@
-// === Module 17999: FriendRequestsNotesSetting ===
+// === Module 18000: FriendRequestsNotesSetting ===
 
-// Module 17999 (FriendRequestsNotesSetting)
+// Module 18000 (FriendRequestsNotesSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;

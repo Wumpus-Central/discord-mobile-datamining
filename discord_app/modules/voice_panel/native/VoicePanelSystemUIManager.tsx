@@ -1,6 +1,6 @@
-// === Module 19935: VoicePanelSystemUIManager ===
+// === Module 19936: VoicePanelSystemUIManager ===
 
-// Module 19935 (VoicePanelSystemUIManager)
+// Module 19936 (VoicePanelSystemUIManager)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 9866 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;

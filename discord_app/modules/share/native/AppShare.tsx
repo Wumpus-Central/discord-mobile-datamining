@@ -1,6 +1,6 @@
-// === Module 20876: AppShare ===
+// === Module 20878: AppShare ===
 
-// Module 20876 (AppShare)
+// Module 20878 (AppShare)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
@@ -11,7 +11,7 @@ import NativeShareManagerModuleDefault from "NativeShareManagerModule" /* 8938 *
 import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9683 */;
 import ShareScreenDefault from "ShareScreen" /* 15206 */;
 import AccessibilityManagerDefault from "AccessibilityManager" /* 16187 */;
-import AppToastContainerDefault from "AppToastContainer" /* 19742 */;
+import AppToastContainerDefault from "AppToastContainer" /* 19743 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -120,7 +120,7 @@ export default function AppShare(targetUserId) {
   } else {
     const items5 = [closure_9(tmp9(7351).SceneLoadingIndicator, {}), , , ];
     const obj5 = { appEntryKey: share };
-    items5[1] = closure_9(tmp9(19669).ActionSheetContainer, obj5);
+    items5[1] = closure_9(tmp9(19670).ActionSheetContainer, obj5);
     items5[2] = closure_9(AppToastContainerDefault, { appChrome: false });
     items5[3] = closure_9(tmp9(5633).AlertModalContainer, {});
     obj3.children = items5;

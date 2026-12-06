@@ -38,7 +38,7 @@ export default function DevToolsBountyQaScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ export default function DevToolsBountyQaScreen() {
                 toast("No dock bounty in memory. Pick a lookback window.", "bounty-qa-missing-id");
                 dependencyMap = 0;
                 c3 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               } else {
                 c1 = 3;
                 c3 = 1;

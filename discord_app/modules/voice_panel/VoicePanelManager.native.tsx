@@ -1,6 +1,6 @@
-// === Module 20745: VoicePanelManager ===
+// === Module 20747: VoicePanelManager ===
 
-// Module 20745 (VoicePanelManager)
+// Module 20747 (VoicePanelManager)
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11513 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;

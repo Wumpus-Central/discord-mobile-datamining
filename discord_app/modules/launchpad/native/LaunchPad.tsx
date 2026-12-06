@@ -1,6 +1,6 @@
-// === Module 19753: LaunchPad ===
+// === Module 19754: LaunchPad ===
 
-// Module 19753 (LaunchPad)
+// Module 19754 (LaunchPad)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -751,14 +751,14 @@ export default noop.memo(function LaunchPad(arg0) {
   let tmp59Result = 0 === str.trim().length && first3 === constants3.SEARCH;
   if (tmp59Result) {
     const obj9 = { selectedGuildId: first1, setSelectedGuild: tmp22, unreadPrivateChannelIds: stateFromStores, unreadGuilds: stateFromStoresArray, guildHistory: memo, visible };
-    tmp59Result = closure_27(tmp43(19754), obj9);
+    tmp59Result = closure_27(tmp43(19755), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(19761).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(19762).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -785,13 +785,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(19761).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(19762).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(17778), {});
+    tmp59Result2 = closure_27(tmp43(17779), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(19774), {});
-  } else {
     tmp59Result2 = closure_27(tmp43(19775), {});
+  } else {
+    tmp59Result2 = closure_27(tmp43(19776), {});
   }
   tmp56 = str.trim().length > 0;
 });

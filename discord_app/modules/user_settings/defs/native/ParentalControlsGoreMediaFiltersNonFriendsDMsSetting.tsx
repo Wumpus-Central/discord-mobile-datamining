@@ -1,6 +1,6 @@
-// === Module 17991: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting ===
+// === Module 17992: ParentalControlsGoreMediaFiltersNonFriendsDMsSetting ===
 
-// Module 17991 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
+// Module 17992 (ParentalControlsGoreMediaFiltersNonFriendsDMsSetting)
 import util from "util" /* 1113 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8596 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;

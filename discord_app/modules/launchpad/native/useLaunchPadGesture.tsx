@@ -1,6 +1,6 @@
-// === Module 19747: useLaunchPadGesture ===
+// === Module 19748: useLaunchPadGesture ===
 
-// Module 19747 (useLaunchPadGesture)
+// Module 19748 (useLaunchPadGesture)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import HapticUtils from "HapticUtils" /* 5618 */;

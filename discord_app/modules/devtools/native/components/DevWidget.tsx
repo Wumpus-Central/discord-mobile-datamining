@@ -1,6 +1,6 @@
-// === Module 18030: DevWidget ===
+// === Module 18031: DevWidget ===
 
-// Module 18030 (DevWidget)
+// Module 18031 (DevWidget)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
@@ -11,7 +11,7 @@ import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11575 */;
 import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12865 */;
 import StaffBadgeIcon from "StaffBadgeIcon" /* 17585 */;
-import VEVOODefault from "VEVOO" /* 18031 */;
+import VEVOODefault from "VEVOO" /* 18032 */;
 import noop from "module_19" /* 19 */;
 import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9666 */;
 

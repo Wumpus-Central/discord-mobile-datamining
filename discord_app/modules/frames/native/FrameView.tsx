@@ -1,12 +1,12 @@
-// === Module 19781: FrameView ===
+// === Module 19782: FrameView ===
 
-// Module 19781 (FrameView)
+// Module 19782 (FrameView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
 import leaveFrame from "leaveFrame" /* 7784 */;
 import FramePoolManagerDefault from "FramePoolManager" /* 16305 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19783 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19784 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;

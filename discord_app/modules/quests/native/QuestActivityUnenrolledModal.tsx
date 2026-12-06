@@ -1,6 +1,6 @@
-// === Module 19830: QuestActivityUnenrolledModal ===
+// === Module 19831: QuestActivityUnenrolledModal ===
 
-// Module 19830 (QuestActivityUnenrolledModal)
+// Module 19831 (QuestActivityUnenrolledModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
@@ -17,7 +17,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import QuestStore from "QuestStore" /* 9625 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19829 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19830 */;
 
 require = fn;
 function QuestActivityUnenrolledModalInner(quest) {
@@ -61,7 +61,7 @@ function QuestActivityUnenrolledModalInner(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ function QuestActivityUnenrolledModalInner(quest) {
         } else {
           v1(5754).pop();
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         dependencyMap = tmp;

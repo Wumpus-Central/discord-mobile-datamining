@@ -1,6 +1,6 @@
-// === Module 18972: ConjureVersionRestoreConfirm ===
+// === Module 18973: ConjureVersionRestoreConfirm ===
 
-// Module 18972 (ConjureVersionRestoreConfirm)
+// Module 18973 (ConjureVersionRestoreConfirm)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import useAlertStore from "useAlertStore" /* 5629 */;

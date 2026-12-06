@@ -1,9 +1,9 @@
-// === Module 17773: BugIcon ===
+// === Module 17774: BugIcon ===
 
-// Module 17773 (BugIcon)
+// Module 17774 (BugIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5902 */;
-import _mod17774 from "module_17774" /* 17774 */;
+import _mod17775 from "module_17775" /* 17775 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BugIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17774, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17775, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

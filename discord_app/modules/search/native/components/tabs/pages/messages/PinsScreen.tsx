@@ -1,9 +1,9 @@
-// === Module 19448: messages/PinsScreen ===
+// === Module 19449: messages/PinsScreen ===
 
-// Module 19448 (messages/PinsScreen)
+// Module 19449 (messages/PinsScreen)
 import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 11950 */;
 import TrackingDefault from "Tracking" /* 13191 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19445 */;
+import MessagesScreenDefault from "MessagesScreen" /* 19446 */;
 import noop from "module_19" /* 19 */;
 import ChannelPinsStore from "ChannelPinsStore" /* 11951 */;
 import SearchMessageStore from "SearchMessageStore" /* 8239 */;

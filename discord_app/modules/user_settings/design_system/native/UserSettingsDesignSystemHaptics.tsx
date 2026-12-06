@@ -1,6 +1,6 @@
-// === Module 17848: UserSettingsDesignSystemHaptics ===
+// === Module 17849: UserSettingsDesignSystemHaptics ===
 
-// Module 17848 (UserSettingsDesignSystemHaptics)
+// Module 17849 (UserSettingsDesignSystemHaptics)
 import HapticUtils from "HapticUtils" /* 5618 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
 import Patterns from "Patterns" /* 5620 */;

@@ -1,6 +1,6 @@
-// === Module 20447: SoundboardRecordingSession ===
+// === Module 20449: SoundboardRecordingSession ===
 
-// Module 20447 (SoundboardRecordingSession)
+// Module 20449 (SoundboardRecordingSession)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_1 = fn(12828).VOICE_RECORDING_MIN_DURATION_MILLIS;
@@ -32,7 +32,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ prototype["beginTake"] = function beginTake() {
       closure_129_0.startQueuedTake();
       if (closure_128_1 !== closure_129_0.takeId) {
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } else {
         closure_129_0.setStatus("idle");
         const listener2 = closure_129_0.listener;
@@ -233,7 +233,7 @@ prototype["finish"] = function finish() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

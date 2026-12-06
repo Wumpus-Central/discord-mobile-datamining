@@ -1,6 +1,6 @@
-// === Module 18413: WaterwheelsDiscoverCard ===
+// === Module 18414: WaterwheelsDiscoverCard ===
 
-// Module 18413 (WaterwheelsDiscoverCard)
+// Module 18414 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
@@ -18,8 +18,8 @@ import _mod7569 from "module_7569" /* 7569 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9317 */;
 import ServerIcon from "ServerIcon" /* 10687 */;
-import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18414 */;
-import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18415 */;
+import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18415 */;
+import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18416 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
@@ -353,7 +353,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return dependencyMap(entry, arg0);
         }
     };
-    return closure_11(onAction(18416), obj2);
+    return closure_11(onAction(18417), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_11(ServerRowCard, obj3);
@@ -374,7 +374,7 @@ function WaterwheelsDiscoverCardContent(entry) {
               return onConnectionOpen(entry, provider);
             }
       };
-      obj4.children = closure_11(onAction(18422), obj5);
+      obj4.children = closure_11(onAction(18423), obj5);
       return closure_11(closure_7, obj4);
     } else {
       const obj = { style: tmp.row, children: null };
@@ -386,7 +386,7 @@ function WaterwheelsDiscoverCardContent(entry) {
               return callback(arg0, "button");
             }
       };
-      obj.children = closure_11(onAction(18401), obj6);
+      obj.children = closure_11(onAction(18402), obj6);
       return closure_11(closure_7, obj);
     }
   } else if ("carousel" === type) {
@@ -463,6 +463,6 @@ export default function WaterwheelsDiscoverCard(entry) {
   obj.resetKeys = items;
   const merged = Object.assign(entry);
   obj.children = closure_11(WaterwheelsDiscoverCardContent, {});
-  return closure_11(require("module_18424").ErrorBoundary, obj);
+  return closure_11(require("module_18425").ErrorBoundary, obj);
 };
 export { ServerActionButton };

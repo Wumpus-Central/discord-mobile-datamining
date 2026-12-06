@@ -1,6 +1,6 @@
-// === Module 18992: ConjureChatMoreSheet ===
+// === Module 18993: ConjureChatMoreSheet ===
 
-// Module 18992 (ConjureChatMoreSheet)
+// Module 18993 (ConjureChatMoreSheet)
 import _modDef4338 from "module_4338" /* 4338 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import noop from "module_19" /* 19 */;
@@ -40,7 +40,7 @@ function MoreRow(row) {
     return jsx(row(6799).TableRow, { label: row.label, variant: str, icon: null, onPress: null });
   }
 }
-const conjureDesignFeedbackStore = fn(18993);
+const conjureDesignFeedbackStore = fn(18994);
 ({ enterConjureDesignFeedback: c3, exitConjureDesignFeedback: closure_4, useConjureDesignFeedback: hasOwnProperty } = conjureDesignFeedbackStore);
 const jsx = fn(21).jsx;
 const ConjureChatMoreSheet = "ConjureChatMoreSheet";
@@ -74,7 +74,7 @@ export default function ConjureChatMoreSheet(canAnnotate) {
     tmp = obj5;
   }
   obj4.annotate = tmp;
-  const result = id(18995).conjureChatMoreSections(obj4);
+  const result = id(18996).conjureChatMoreSections(obj4);
   const obj6 = { dismissAccessibilityLabel: null, children: null };
   const intl = tmp3(1113).intl;
   obj6.dismissAccessibilityLabel = intl.string(_modDef4338.OsD9T0);

@@ -1,6 +1,6 @@
-// === Module 20857: native_required_assets_icons ===
+// === Module 20859: native_required_assets_icons ===
 
-// Module 20857 (native_required_assets_icons)
+// Module 20859 (native_required_assets_icons)
 import _modDef5913 from "module_5913" /* 5913 */;
 import _modDef5919 from "module_5919" /* 5919 */;
 import _modDef6699 from "module_6699" /* 6699 */;
@@ -68,18 +68,18 @@ import _modDef15808 from "module_15808" /* 15808 */;
 import _modDef16851 from "module_16851" /* 16851 */;
 import _modDef17054 from "module_17054" /* 17054 */;
 import _modDef17202 from "module_17202" /* 17202 */;
-import _modDef18195 from "module_18195" /* 18195 */;
-import _modDef18590 from "module_18590" /* 18590 */;
-import _modDef18592 from "module_18592" /* 18592 */;
-import _modDef20387 from "module_20387" /* 20387 */;
-import _modDef20858 from "module_20858" /* 20858 */;
-import _modDef20859 from "module_20859" /* 20859 */;
+import _modDef18196 from "module_18196" /* 18196 */;
+import _modDef18591 from "module_18591" /* 18591 */;
+import _modDef18593 from "module_18593" /* 18593 */;
+import _modDef20389 from "module_20389" /* 20389 */;
 import _modDef20860 from "module_20860" /* 20860 */;
 import _modDef20861 from "module_20861" /* 20861 */;
 import _modDef20862 from "module_20862" /* 20862 */;
 import _modDef20863 from "module_20863" /* 20863 */;
+import _modDef20864 from "module_20864" /* 20864 */;
+import _modDef20865 from "module_20865" /* 20865 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_icons.tsx");
 
-export const NATIVE_REQUIRED_ASSETS_ICONS = { AnnouncementsIcon: _modDef6705, AppsIcon: _modDef6702, ArrowAngleLeftUpIcon: _modDef11980, ArrowAngleRightUpIcon: _modDef9010, ArrowLargeLeftIcon: _modDef6832, ArrowLargeRightIcon: _modDef20858, AttachmentIcon: _modDef9982, BellZIcon: _modDef11494, BoostGemIcon: _modDef10068, ChannelListMagnifyingGlassIcon: _modDef15808, CheckmarkLargeIcon: _modDef6823, ChatXIcon: _modDef13334, CheckmarkSmallIcon: _modDef7579, ChevronSmallDownIcon: _modDef12799, ChevronSmallRightIcon: _modDef6813, CircleErrorIcon: _modDef20859, CircleInformationIcon: _modDef20860, CircleQuestionIcon: _modDef17054, ClipsIcon: _modDef16851, ClockWarningIcon: _modDef12381, ConnectionAverageIcon: _modDef20861, ConnectionBadIcon: _modDef20862, ConnectionFineIcon: _modDef18592, ConnectionUnknownIcon: _modDef18590, DownloadIcon: _modDef5919, EyeIcon: _modDef6929, EyeSlashIcon: _modDef6927, GameControllerIcon: _modDef7860, GifIcon: _modDef8579, GroupIcon: _modDef6703, HandRequestSpeakIcon: _modDef11515, HomeIcon: _modDef20387, ImageBrokenIcon: _modDef20863, ImageIcon: _modDef6721, ImageWarningIcon: _modDef6722, LinkIcon: _modDef5913, LockIcon: _modDef6735, MagicWandIcon: _modDef10764, LockUnlockedIcon: _modDef10929, MaximizeIcon: _modDef12821, MicrophoneArrowRightIcon: _modDef14275, MicrophoneIcon: _modDef12508, MicrophoneSlashIcon: _modDef9250, MoreHorizontalIcon: _modDef7849, MusicIcon: _modDef8587, PaperIcon: _modDef14558, PauseIcon: _modDef8854, PencilIcon: _modDef8408, PhoneCallIcon: _modDef9039, PhoneHangUpIcon: _modDef9041, PinIcon: _modDef10768, PlayIcon: _modDef7902, PlaystationNeutralIcon: _modDef9517, PollsIcon: _modDef11359, ReactionIcon: _modDef9452, RefreshIcon: _modDef13776, RobotIcon: _modDef11990, ScreenIcon: _modDef9515, ShieldIcon: _modDef10762, SignPostIcon: _modDef15806, SlashBoxIcon: _modDef12080, SpotifyNeutralIcon: _modDef18195, StageIcon: _modDef6706, StickerIcon: _modDef10834, SuperReactionIcon: _modDef10066, ThreadIcon: _modDef6699, TicketIcon: _modDef17202, TopicsIcon: _modDef12092, UserCheckIcon: _modDef8566, UserCircleIcon: _modDef10575, VoiceNormalIcon: _modDef6707, VoiceXIcon: _modDef12781, WarningIcon: _modDef8037, WindowLaunchIcon: _modDef14598, WindowTopIcon: _modDef13760, XSmallIcon: _modDef6884, XboxNeutralIcon: _modDef9359 };
+export const NATIVE_REQUIRED_ASSETS_ICONS = { AnnouncementsIcon: _modDef6705, AppsIcon: _modDef6702, ArrowAngleLeftUpIcon: _modDef11980, ArrowAngleRightUpIcon: _modDef9010, ArrowLargeLeftIcon: _modDef6832, ArrowLargeRightIcon: _modDef20860, AttachmentIcon: _modDef9982, BellZIcon: _modDef11494, BoostGemIcon: _modDef10068, ChannelListMagnifyingGlassIcon: _modDef15808, CheckmarkLargeIcon: _modDef6823, ChatXIcon: _modDef13334, CheckmarkSmallIcon: _modDef7579, ChevronSmallDownIcon: _modDef12799, ChevronSmallRightIcon: _modDef6813, CircleErrorIcon: _modDef20861, CircleInformationIcon: _modDef20862, CircleQuestionIcon: _modDef17054, ClipsIcon: _modDef16851, ClockWarningIcon: _modDef12381, ConnectionAverageIcon: _modDef20863, ConnectionBadIcon: _modDef20864, ConnectionFineIcon: _modDef18593, ConnectionUnknownIcon: _modDef18591, DownloadIcon: _modDef5919, EyeIcon: _modDef6929, EyeSlashIcon: _modDef6927, GameControllerIcon: _modDef7860, GifIcon: _modDef8579, GroupIcon: _modDef6703, HandRequestSpeakIcon: _modDef11515, HomeIcon: _modDef20389, ImageBrokenIcon: _modDef20865, ImageIcon: _modDef6721, ImageWarningIcon: _modDef6722, LinkIcon: _modDef5913, LockIcon: _modDef6735, MagicWandIcon: _modDef10764, LockUnlockedIcon: _modDef10929, MaximizeIcon: _modDef12821, MicrophoneArrowRightIcon: _modDef14275, MicrophoneIcon: _modDef12508, MicrophoneSlashIcon: _modDef9250, MoreHorizontalIcon: _modDef7849, MusicIcon: _modDef8587, PaperIcon: _modDef14558, PauseIcon: _modDef8854, PencilIcon: _modDef8408, PhoneCallIcon: _modDef9039, PhoneHangUpIcon: _modDef9041, PinIcon: _modDef10768, PlayIcon: _modDef7902, PlaystationNeutralIcon: _modDef9517, PollsIcon: _modDef11359, ReactionIcon: _modDef9452, RefreshIcon: _modDef13776, RobotIcon: _modDef11990, ScreenIcon: _modDef9515, ShieldIcon: _modDef10762, SignPostIcon: _modDef15806, SlashBoxIcon: _modDef12080, SpotifyNeutralIcon: _modDef18196, StageIcon: _modDef6706, StickerIcon: _modDef10834, SuperReactionIcon: _modDef10066, ThreadIcon: _modDef6699, TicketIcon: _modDef17202, TopicsIcon: _modDef12092, UserCheckIcon: _modDef8566, UserCircleIcon: _modDef10575, VoiceNormalIcon: _modDef6707, VoiceXIcon: _modDef12781, WarningIcon: _modDef8037, WindowLaunchIcon: _modDef14598, WindowTopIcon: _modDef13760, XSmallIcon: _modDef6884, XboxNeutralIcon: _modDef9359 };

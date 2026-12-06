@@ -1,6 +1,6 @@
-// === Module 19525: VisualEffectViewTargetAndroidNativeComponent ===
+// === Module 19526: VisualEffectViewTargetAndroidNativeComponent ===
 
-// Module 19525 (VisualEffectViewTargetAndroidNativeComponent)
+// Module 19526 (VisualEffectViewTargetAndroidNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

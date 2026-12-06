@@ -1,6 +1,6 @@
-// === Module 18537: GuildsBarWaterwheelsButton ===
+// === Module 18538: GuildsBarWaterwheelsButton ===
 
-// Module 18537 (GuildsBarWaterwheelsButton)
+// Module 18538 (GuildsBarWaterwheelsButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,10 +8,10 @@ import _modDef2682 from "module_2682" /* 2682 */;
 import useToken from "useToken" /* 5698 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import CompassIcon from "CompassIcon" /* 17601 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18431 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18482 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18494 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18530 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18432 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18483 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18495 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18531 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 
@@ -49,7 +49,7 @@ export default noop.memo(function GuildsBarWaterwheelsButton() {
   const obj4 = { style: tmp.stretch, children: null };
   const memo = noop.useMemo(() => ({ onPress }), []);
   const items1 = [metroImportDefault(GuildsBarSeparatorDefault, {}), ];
-  const obj5 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: null, expandedChildren: false, children: null };
+  const obj5 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: "date", expandedChildren: "string_format", children: "regex" };
   const intl = util.intl;
   obj5.label = intl.string(_modDef2682.zFl2A4);
   obj5.expandedChildren = metroImportDefault(GuildsBarWaterwheelsExpandedChildren, {});

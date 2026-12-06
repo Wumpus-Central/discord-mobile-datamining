@@ -1,11 +1,11 @@
-// === Module 19270: ConjureCreateSheet ===
+// === Module 19271: ConjureCreateSheet ===
 
-// Module 19270 (ConjureCreateSheet)
+// Module 19271 (ConjureCreateSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
-import ConjureEffortPicker from "ConjureEffortPicker" /* 18952 */;
-import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19261 */;
-import ConjureTemplateWizardSheet from "ConjureTemplateWizardSheet" /* 19272 */;
+import ConjureEffortPicker from "ConjureEffortPicker" /* 18953 */;
+import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19262 */;
+import ConjureTemplateWizardSheet from "ConjureTemplateWizardSheet" /* 19273 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -89,7 +89,7 @@ export default function ConjureCreateSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ export default function ConjureCreateSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -221,7 +221,7 @@ export default function ConjureCreateSheet(guildId) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } catch (tmp10) {
         c2 = tmp;
         throw tmp10;
@@ -254,7 +254,7 @@ export default function ConjureCreateSheet(guildId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -391,7 +391,7 @@ export default function ConjureCreateSheet(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -414,7 +414,7 @@ export default function ConjureCreateSheet(guildId) {
               const obj7 = tmp3(5616);
               c3 = 2;
               c4 = 1;
-              const obj6 = { value: guildId(18999).pickConjureArchive(), done: false };
+              const obj6 = { value: guildId(19000).pickConjureArchive(), done: false };
               return obj6;
             }
           }
@@ -438,12 +438,12 @@ export default function ConjureCreateSheet(guildId) {
             closure_128_0 = value;
             dependencyMap = 0;
             if (null != closure_128_0) {
-              closure_128_1 = guildId(18999).describeConjureArchiveRejection(closure_128_0);
+              closure_128_1 = guildId(19000).describeConjureArchiveRejection(closure_128_0);
               if (null != closure_128_1) {
                 guildId(5897).presentError(closure_128_1);
                 const obj2 = guildId(5897);
               }
-              const obj12 = guildId(18999);
+              const obj12 = guildId(19000);
             }
             c3 = 3;
             c4 = 1;

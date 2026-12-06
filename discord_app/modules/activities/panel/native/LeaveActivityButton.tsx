@@ -1,6 +1,6 @@
-// === Module 19668: LeaveActivityButton ===
+// === Module 19669: LeaveActivityButton ===
 
-// Module 19668 (LeaveActivityButton)
+// Module 19669 (LeaveActivityButton)
 import util from "util" /* 1113 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;
 import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9841 */;

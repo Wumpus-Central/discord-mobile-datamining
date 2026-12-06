@@ -1,13 +1,13 @@
-// === Module 19581: ChannelPermissionOverwriteEditActionCreators ===
+// === Module 19582: ChannelPermissionOverwriteEditActionCreators ===
 
-// Module 19581 (ChannelPermissionOverwriteEditActionCreators)
+// Module 19582 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19577 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19578 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19576 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 19577 */;
 
 require = fn;
 function dispatchEditFailure(channelId, overwriteId, mutations) {
@@ -30,7 +30,7 @@ let closure_11 = async function _runEditValidation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -92,7 +92,7 @@ let closure_11 = async function _runEditValidation(arg0) {
               closure_133_12(closure_132_0, closure_132_1);
               c6 = 0;
               c8 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c8 = 3;
@@ -150,7 +150,7 @@ let closure_13 = async function _runEditDrain(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -252,7 +252,7 @@ let closure_13 = async function _runEditDrain(arg0) {
             closure_132_12(closure_131_0, closure_131_1);
           }
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
         c6 = 0;
         closure_132_8.delete(closure_131_2);
@@ -293,7 +293,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -322,7 +322,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -352,8 +352,8 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                       const channel = tmp50.getChannel(closure_2_0);
                       let channelPermissionOverwrite;
                       if (null != channel) {
-                        channelPermissionOverwrite = closure_0(19577).getChannelPermissionOverwrite(channel, closure_2_1);
-                        const obj10 = closure_0(19577);
+                        channelPermissionOverwrite = closure_0(19578).getChannelPermissionOverwrite(channel, closure_2_1);
+                        const obj10 = closure_0(19578);
                       }
                       if (null == channelPermissionOverwrite) {
                         c6 = 1;
@@ -365,7 +365,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                         while (closure_0 !== undefined) {
                           c5 = 1;
                           ({ flag, value } = nextResult);
-                          let obj11 = closure_0(19577);
+                          let obj11 = closure_0(19578);
                           channelPermissionOverwrite = obj11.applyChannelPermissionOverwriteEdit(channelPermissionOverwrite, flag, value);
                           c5 = 0;
                           continue;
@@ -435,7 +435,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
                     return obj14;
                   } else {
                     c7 = 3;
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "JSON", done: null };
                   }
                 } else if (arg0 === 1) {
                   c7 = 3;
@@ -555,7 +555,7 @@ let closure_14 = async function _drainPendingEdits(arg0) {
     }
   }
 };
-let closure_6 = fn(19576).getChannelPermissionOverwriteResourceKey;
+let closure_6 = fn(19577).getChannelPermissionOverwriteResourceKey;
 let closure_7 = 0;
 const set = new Set();
 const size = fn(2);

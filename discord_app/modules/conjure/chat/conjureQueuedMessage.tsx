@@ -1,6 +1,6 @@
-// === Module 19032: conjureQueuedMessage ===
+// === Module 19033: conjureQueuedMessage ===
 
-// Module 19032 (conjureQueuedMessage)
+// Module 19033 (conjureQueuedMessage)
 import conjureChatConnection from "conjureChatConnection" /* 7815 */;
 import size from "module_2" /* 2 */;
 

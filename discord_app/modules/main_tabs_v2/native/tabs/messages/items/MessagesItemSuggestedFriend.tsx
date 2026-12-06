@@ -1,6 +1,6 @@
-// === Module 18153: MessagesItemSuggestedFriend ===
+// === Module 18154: MessagesItemSuggestedFriend ===
 
-// Module 18153 (MessagesItemSuggestedFriend)
+// Module 18154 (MessagesItemSuggestedFriend)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -9,8 +9,8 @@ import UserUtilsDefault from "UserUtils" /* 5242 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
 import _mod7569 from "module_7569" /* 7569 */;
 import _mod13788 from "module_13788" /* 13788 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18154 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18155 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18155 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18156 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;

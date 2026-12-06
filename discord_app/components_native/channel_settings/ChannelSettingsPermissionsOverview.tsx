@@ -1,6 +1,6 @@
-// === Module 19571: ChannelSettingsPermissionsOverview ===
+// === Module 19572: ChannelSettingsPermissionsOverview ===
 
-// Module 19571 (ChannelSettingsPermissionsOverview)
+// Module 19572 (ChannelSettingsPermissionsOverview)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -11,7 +11,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10611 */;
 import RoleLabel from "RoleLabel" /* 10966 */;
 import CircleMinusIcon from "CircleMinusIcon" /* 17307 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19572 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 19573 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -52,7 +52,7 @@ function ChannelPermissionSyncModule(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -93,7 +93,7 @@ function ChannelPermissionSyncModule(channel) {
               const obj3 = category(12);
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c3 = tmp;

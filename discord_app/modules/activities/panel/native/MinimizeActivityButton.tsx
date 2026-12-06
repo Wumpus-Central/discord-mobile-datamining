@@ -1,6 +1,6 @@
-// === Module 19827: MinimizeActivityButton ===
+// === Module 19828: MinimizeActivityButton ===
 
-// Module 19827 (MinimizeActivityButton)
+// Module 19828 (MinimizeActivityButton)
 import _modDef12799 from "module_12799" /* 12799 */;
 import noop from "module_19" /* 19 */;
 

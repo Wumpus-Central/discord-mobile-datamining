@@ -1,6 +1,6 @@
-// === Module 17788: DesignSystemsTextSetting ===
+// === Module 17789: DesignSystemsTextSetting ===
 
-// Module 17788 (DesignSystemsTextSetting)
+// Module 17789 (DesignSystemsTextSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

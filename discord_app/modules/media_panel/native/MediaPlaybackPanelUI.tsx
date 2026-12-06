@@ -1,6 +1,6 @@
-// === Module 20020: MediaPlaybackPanelUI ===
+// === Module 20021: MediaPlaybackPanelUI ===
 
-// Module 20020 (MediaPlaybackPanelUI)
+// Module 20021 (MediaPlaybackPanelUI)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
@@ -12,10 +12,10 @@ import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import LayerScope from "LayerScope" /* 7603 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9878 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11552 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 19816 */;
-import useMorphablePanelGesture from "useMorphablePanelGesture" /* 19818 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20019 */;
-import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20021 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 19817 */;
+import useMorphablePanelGesture from "useMorphablePanelGesture" /* 19819 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20020 */;
+import MediaPlaybackPipDefault from "MediaPlaybackPip" /* 20022 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14235 */;

@@ -1,6 +1,6 @@
-// === Module 20718: components/StepsIndicator ===
+// === Module 20720: components/StepsIndicator ===
 
-// Module 20718 (components/StepsIndicator)
+// Module 20720 (components/StepsIndicator)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import Text_Text from "Text/Text" /* 5707 */;

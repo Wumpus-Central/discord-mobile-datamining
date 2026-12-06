@@ -1,6 +1,6 @@
-// === Module 17812: UserSettingsDesignSystemTabs ===
+// === Module 17813: UserSettingsDesignSystemTabs ===
 
-// Module 17812 (UserSettingsDesignSystemTabs)
+// Module 17813 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8800 */;

@@ -1,6 +1,6 @@
-// === Module 18412: InterestGuildActions ===
+// === Module 18413: InterestGuildActions ===
 
-// Module 18412 (InterestGuildActions)
+// Module 18413 (InterestGuildActions)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -19,7 +19,7 @@ let closure_8 = async function _joinInterestGuild(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

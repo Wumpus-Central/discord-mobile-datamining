@@ -1,6 +1,6 @@
-// === Module 20550: getGuildTemplateUrl ===
+// === Module 20552: getGuildTemplateUrl ===
 
-// Module 20550 (getGuildTemplateUrl)
+// Module 20552 (getGuildTemplateUrl)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_templates/getGuildTemplateUrl.tsx");

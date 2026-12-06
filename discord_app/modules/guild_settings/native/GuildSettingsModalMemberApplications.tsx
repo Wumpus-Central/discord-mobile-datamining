@@ -1,12 +1,12 @@
-// === Module 18840: GuildSettingsModalMemberApplications ===
+// === Module 18841: GuildSettingsModalMemberApplications ===
 
-// Module 18840 (GuildSettingsModalMemberApplications)
+// Module 18841 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import Text_Text from "Text/Text" /* 5707 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18841 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18842 */;
 import noop from "module_19" /* 19 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6010 */;
 
@@ -73,12 +73,12 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  let obj = guildId(18846);
+  let obj = guildId(18847);
   const tmp2 = applicationStatus;
   const guildJoinRequests = obj.useSortedMemberApplications({ guildId, applicationStatus, sortOrder: guildId(5222).GuildJoinRequestSortOrders.TIMESTAMP_DESC }).guildJoinRequests;
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5222).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
-  const fetchNextPage = guildId(18847).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
-  const obj3 = guildId(18847);
+  const fetchNextPage = guildId(18848).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
+  const obj3 = guildId(18848);
   items = [onEndReached];
   const items1 = [guildId, applicationStatus];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildJoinRequestStore.isFetching(guildId, applicationStatus), items1);

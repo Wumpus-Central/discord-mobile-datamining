@@ -1,6 +1,6 @@
-// === Module 19012: useConjureControlBar ===
+// === Module 19013: useConjureControlBar ===
 
-// Module 19012 (useConjureControlBar)
+// Module 19013 (useConjureControlBar)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7748 */;

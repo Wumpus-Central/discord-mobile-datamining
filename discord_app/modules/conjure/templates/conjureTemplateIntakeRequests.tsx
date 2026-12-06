@@ -1,6 +1,6 @@
-// === Module 19276: conjureTemplateIntakeRequests ===
+// === Module 19277: conjureTemplateIntakeRequests ===
 
-// Module 19276 (conjureTemplateIntakeRequests)
+// Module 19277 (conjureTemplateIntakeRequests)
 import util from "util" /* 1113 */;
 import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -22,7 +22,7 @@ let closure_3 = async function _fetchStoredConjureIntake(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

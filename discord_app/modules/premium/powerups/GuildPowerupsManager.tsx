@@ -1,13 +1,13 @@
-// === Module 20153: GuildPowerupsManager ===
+// === Module 20154: GuildPowerupsManager ===
 
-// Module 20153 (GuildPowerupsManager)
+// Module 20154 (GuildPowerupsManager)
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5598 */;
 import GameServerExperiment2 from "GameServerExperiment" /* 7713 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8448 */;
 import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13360 */;
 import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13381 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18273 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18274 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;

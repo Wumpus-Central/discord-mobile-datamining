@@ -1,6 +1,6 @@
-// === Module 19208: MaximizeIcon ===
+// === Module 19209: MaximizeIcon ===
 
-// Module 19208 (MaximizeIcon)
+// Module 19209 (MaximizeIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5902 */;
 import _mod12821 from "module_12821" /* 12821 */;

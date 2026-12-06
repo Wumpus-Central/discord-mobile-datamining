@@ -1,6 +1,6 @@
-// === Module 19917: ActivityShelfItemSummary ===
+// === Module 19918: ActivityShelfItemSummary ===
 
-// Module 19917 (ActivityShelfItemSummary)
+// Module 19918 (ActivityShelfItemSummary)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1658 from "module_1658" /* 1658 */;
@@ -8,7 +8,7 @@ import Text_Text from "Text/Text" /* 5707 */;
 import ButtonPill from "ButtonPill" /* 5731 */;
 import ButtonEllipsis from "ButtonEllipsis" /* 5738 */;
 import UserSummaryItemDefault from "UserSummaryItem" /* 11824 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19918 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19919 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

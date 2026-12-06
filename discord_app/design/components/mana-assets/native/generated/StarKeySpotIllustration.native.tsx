@@ -1,19 +1,19 @@
-// === Module 20646: StarKeySpotIllustration ===
+// === Module 20648: StarKeySpotIllustration ===
 
-// Module 20646 (StarKeySpotIllustration)
+// Module 20648 (StarKeySpotIllustration)
 import assetHelpers from "assetHelpers" /* 6899 */;
-import _modDef20647 from "module_20647" /* 20647 */;
-import _modDef20648 from "module_20648" /* 20648 */;
 import _modDef20649 from "module_20649" /* 20649 */;
+import _modDef20650 from "module_20650" /* 20650 */;
+import _modDef20651 from "module_20651" /* 20651 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20647 }, 3: null };
-let obj2 = { uri: _modDef20647 };
-obj[2] = { uri: _modDef20648 };
-const obj3 = { uri: _modDef20648 };
-obj[3] = { uri: _modDef20649 };
+let obj = { 1: null, 2: { uri: _modDef20649 }, 3: null };
+let obj2 = { uri: _modDef20649 };
+obj[2] = { uri: _modDef20650 };
+const obj3 = { uri: _modDef20650 };
+obj[3] = { uri: _modDef20651 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StarKeySpotIllustration.native.tsx");
 

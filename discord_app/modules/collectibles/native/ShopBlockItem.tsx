@@ -1,6 +1,6 @@
-// === Module 17885: ShopBlockItem ===
+// === Module 17886: ShopBlockItem ===
 
-// Module 17885 (ShopBlockItem)
+// Module 17886 (ShopBlockItem)
 import nativeDefault from "native" /* 575 */;
 import ShopBlockType from "ShopBlockType" /* 8311 */;
 import noop from "module_19" /* 19 */;

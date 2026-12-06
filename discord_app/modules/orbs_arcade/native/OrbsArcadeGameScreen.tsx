@@ -1,6 +1,6 @@
-// === Module 19666: OrbsArcadeGameScreen ===
+// === Module 19667: OrbsArcadeGameScreen ===
 
-// Module 19666 (OrbsArcadeGameScreen)
+// Module 19667 (OrbsArcadeGameScreen)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1506 */;
 import leaveFrame from "leaveFrame" /* 7784 */;
@@ -15,7 +15,7 @@ const FramesConstants = fn(5382);
 ({ getFrameLaunchParams: closure_8, isLaunched: closure_9, FrameLayoutModes } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const presentation = { layoutMode: FrameLayoutModes.FOCUSED, portraitSafeAreasConfig: fn(19656).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG };
+const presentation = { layoutMode: FrameLayoutModes.FOCUSED, portraitSafeAreasConfig: fn(19657).DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG };
 const createStyles = fn(5186);
 const obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BLACK }, wrapper: null, header: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BLACK };

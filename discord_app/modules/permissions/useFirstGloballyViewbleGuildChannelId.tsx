@@ -1,6 +1,6 @@
-// === Module 18176: useFirstGloballyViewbleGuildChannelId ===
+// === Module 18177: useFirstGloballyViewbleGuildChannelId ===
 
-// Module 18176 (useFirstGloballyViewbleGuildChannelId)
+// Module 18177 (useFirstGloballyViewbleGuildChannelId)
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 

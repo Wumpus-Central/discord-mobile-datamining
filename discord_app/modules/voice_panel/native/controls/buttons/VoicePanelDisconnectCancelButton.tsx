@@ -1,6 +1,6 @@
-// === Module 19981: VoicePanelDisconnectCancelButton ===
+// === Module 19982: VoicePanelDisconnectCancelButton ===
 
-// Module 19981 (VoicePanelDisconnectCancelButton)
+// Module 19982 (VoicePanelDisconnectCancelButton)
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
@@ -10,7 +10,7 @@ import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9859 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import StreamActionCreators from "StreamActionCreators" /* 11870 */;
 import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14270 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19972 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19973 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
@@ -153,7 +153,7 @@ export default function DisconnectCancelButton(props) {
   if (first === constants.ACTIVITY) {
     PhoneHangUpIcon = tmp8(13714).DoorExitIcon;
   } else if (first === constants.STREAM) {
-    PhoneHangUpIcon = tmp8(19982).ScreenXIcon;
+    PhoneHangUpIcon = tmp8(19983).ScreenXIcon;
   } else {
     PhoneHangUpIcon = tmp8(9040).PhoneHangUpIcon;
   }

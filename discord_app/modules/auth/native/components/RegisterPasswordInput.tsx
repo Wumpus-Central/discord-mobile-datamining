@@ -1,10 +1,10 @@
-// === Module 18069: RegisterPasswordInput ===
+// === Module 18070: RegisterPasswordInput ===
 
-// Module 18069 (RegisterPasswordInput)
+// Module 18070 (RegisterPasswordInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;
-import usePasswordScore from "usePasswordScore" /* 18066 */;
+import usePasswordScore from "usePasswordScore" /* 18067 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -53,7 +53,7 @@ function PasswordStrength(passwordScore) {
   return null;
 }
 let closure_3 = ["password"];
-const RegistrationUIStore = fn(18043);
+const RegistrationUIStore = fn(18044);
 ({ setRegistrationErrors: closure_8, useRegistrationUIStore: closure_9 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsxs: closure_10, jsx: closure_11, Fragment: closure_12 } = jsxProd);

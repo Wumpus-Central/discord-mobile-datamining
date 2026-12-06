@@ -1,6 +1,6 @@
-// === Module 19426: GroupDMNitroCapBanner ===
+// === Module 19427: GroupDMNitroCapBanner ===
 
-// Module 19426 (GroupDMNitroCapBanner)
+// Module 19427 (GroupDMNitroCapBanner)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5698 */;
 import LinearGradientDefault from "LinearGradient" /* 5734 */;

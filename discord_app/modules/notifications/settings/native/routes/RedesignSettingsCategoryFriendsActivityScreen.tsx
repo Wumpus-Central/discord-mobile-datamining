@@ -1,13 +1,13 @@
-// === Module 18023: RedesignSettingsCategoryFriendsActivityScreen ===
+// === Module 18024: RedesignSettingsCategoryFriendsActivityScreen ===
 
-// Module 18023 (RedesignSettingsCategoryFriendsActivityScreen)
+// Module 18024 (RedesignSettingsCategoryFriendsActivityScreen)
 import util from "util" /* 1113 */;
 import _modDef3270 from "module_3270" /* 3270 */;
 import useMountEffectDefault from "useMountEffect" /* 5716 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;
 import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17483 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18013 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18014 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18014 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

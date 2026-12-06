@@ -1,6 +1,6 @@
-// === Module 18644: useSoundboardSoundLock ===
+// === Module 18645: useSoundboardSoundLock ===
 
-// Module 18644 (useSoundboardSoundLock)
+// Module 18645 (useSoundboardSoundLock)
 import util from "util" /* 1113 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;

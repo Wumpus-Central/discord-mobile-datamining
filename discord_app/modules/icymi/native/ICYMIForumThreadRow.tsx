@@ -1,11 +1,11 @@
-// === Module 18773: ICYMIForumThreadRow ===
+// === Module 18774: ICYMIForumThreadRow ===
 
-// Module 18773 (ICYMIForumThreadRow)
+// Module 18774 (ICYMIForumThreadRow)
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8921 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;
-import ICYMIShared from "ICYMIShared" /* 18746 */;
+import ICYMIShared from "ICYMIShared" /* 18747 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -161,7 +161,7 @@ class ICYMIForumThreadRow {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createICYMIStyles = fn(18707);
+const createICYMIStyles = fn(18708);
 const React6 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = { pressable: { flex: 1, paddingLeft: marginHorizontal.inset }, container: { marginHorizontal: marginHorizontal.margin }, subtitle: { marginTop: nativeDefault.space.PX_8, marginBottom: marginHorizontal.margin }, footer: { justifyContent: "flex-end", paddingLeft: marginHorizontal.inset, marginTop: marginHorizontal.margin, gap: marginHorizontal.margin }, threadAsComments: { marginHorizontal: marginHorizontal.margin }, ICYMICardInteractionRow: { marginHorizontal: marginHorizontal.margin, marginBottom: marginHorizontal.margin } };
   return obj;

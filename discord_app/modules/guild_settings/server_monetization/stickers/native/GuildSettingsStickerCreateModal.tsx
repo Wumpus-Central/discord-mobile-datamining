@@ -1,9 +1,9 @@
-// === Module 20427: GuildSettingsStickerCreateModal ===
+// === Module 20429: GuildSettingsStickerCreateModal ===
 
-// Module 20427 (GuildSettingsStickerCreateModal)
+// Module 20429 (GuildSettingsStickerCreateModal)
 import util from "util" /* 1113 */;
 import Link from "Link" /* 1506 */;
-import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20428 */;
+import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20430 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

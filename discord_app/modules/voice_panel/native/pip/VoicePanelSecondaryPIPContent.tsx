@@ -1,6 +1,6 @@
-// === Module 19954: VoicePanelSecondaryPIPContent ===
+// === Module 19955: VoicePanelSecondaryPIPContent ===
 
-// Module 19954 (VoicePanelSecondaryPIPContent)
+// Module 19955 (VoicePanelSecondaryPIPContent)
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
 import noop from "module_19" /* 19 */;
@@ -13,8 +13,8 @@ const require = globalThis.__r;
 const _modDef1658 = tmp(1658);
 const isVoiceEmbeddedActivityDefault = tmp(11694);
 const EmbeddedActivityViewDefault = tmp(14183);
-const FrameRenderTargetDefault = tmp(19013);
-const getActivityContainerPIPStylesSpecDefault = tmp(19817);
+const FrameRenderTargetDefault = tmp(19014);
+const getActivityContainerPIPStylesSpecDefault = tmp(19818);
 const require = fn;
 const ActivityPanelModes = fn(5384).ActivityPanelModes;
 const FramesConstants = fn(5382);

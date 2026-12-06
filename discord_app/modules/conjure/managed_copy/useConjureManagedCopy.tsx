@@ -1,6 +1,6 @@
-// === Module 18879: useConjureManagedCopy ===
+// === Module 18880: useConjureManagedCopy ===
 
-// Module 18879 (useConjureManagedCopy)
+// Module 18880 (useConjureManagedCopy)
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7807 */;
 
 const require = globalThis.__r;

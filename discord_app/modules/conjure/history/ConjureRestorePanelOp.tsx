@@ -1,6 +1,6 @@
-// === Module 18975: ConjureRestorePanelOp ===
+// === Module 18976: ConjureRestorePanelOp ===
 
-// Module 18975 (ConjureRestorePanelOp)
+// Module 18976 (ConjureRestorePanelOp)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureRestorePanelOp.tsx");

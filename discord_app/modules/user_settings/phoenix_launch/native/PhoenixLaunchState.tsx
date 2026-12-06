@@ -97,10 +97,9 @@ let closure_14 = async function _refreshPhoenixLaunchState() {
       }
       let tmp13 = null;
       if (tmp11) {
-        const rollout = closure_1_2.rollout;
-        const obj3 = { isRolloutForced: null != rollout.ownerId && null != rollout.client };
+        const obj3 = { isRolloutForced: closure_0(c2[7]).isRolloutForced(closure_1_2.rollout) };
         tmp13 = obj3;
-        const tmp15 = null != rollout.ownerId && null != rollout.client;
+        const obj4 = closure_0(c2[7]);
       }
       const merged1 = Object.assign(tmp13);
       return state.setState({ hasPhoenix: closure_1_2.hasPhoenix });
@@ -167,7 +166,7 @@ let closure_18 = async function _storePhoenixRollout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -307,7 +306,7 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

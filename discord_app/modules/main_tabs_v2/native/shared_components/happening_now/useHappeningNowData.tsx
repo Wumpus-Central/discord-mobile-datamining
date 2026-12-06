@@ -1,11 +1,11 @@
-// === Module 18174: useHappeningNowData ===
+// === Module 18175: useHappeningNowData ===
 
-// Module 18174 (useHappeningNowData)
+// Module 18175 (useHappeningNowData)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12010 */;
 import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12011 */;
-import ActiveChannelsActionCreators from "ActiveChannelsActionCreators" /* 18175 */;
+import ActiveChannelsActionCreators from "ActiveChannelsActionCreators" /* 18176 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
@@ -306,7 +306,7 @@ export default function useHappeningNowData(has, guildId) {
                         if (closure_2_3) {
                           const found = embeddedActivitiesForChannel.filter((userIds) => {
                             items = [...userIds.userIds];
-                            return items.some(/* F145428 */ function() { ... });
+                            return items.some(/* F145434 */ function() { ... });
                           });
                           closure_1_4[channel.id] = found.map((activity) => ({ kind: "embedded-activity", userId, voiceState, guildId: set1, activity }));
                         } else {

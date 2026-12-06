@@ -1,12 +1,12 @@
-// === Module 18095: AuthManager ===
+// === Module 18096: AuthManager ===
 
-// Module 18095 (AuthManager)
+// Module 18096 (AuthManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import transitionToGuild from "transitionToGuild" /* 8935 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13267 */;
 import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15142 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18102 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18103 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 
@@ -41,7 +41,7 @@ class AuthManager extends tmp3 {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -79,8 +79,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18096).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18096);
+          const result = applyArgumentsResult(18097).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18097);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;

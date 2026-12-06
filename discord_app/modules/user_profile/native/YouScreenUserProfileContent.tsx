@@ -1,6 +1,6 @@
-// === Module 19526: YouScreenUserProfileContent ===
+// === Module 19527: YouScreenUserProfileContent ===
 
-// Module 19526 (YouScreenUserProfileContent)
+// Module 19527 (YouScreenUserProfileContent)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
@@ -26,13 +26,13 @@ import CheckpointProfileEntrypointDefault from "CheckpointProfileEntrypoint" /* 
 import UserProfileWishlistGrid from "UserProfileWishlistGrid" /* 15774 */;
 import UserProfileWishlistSuggestionsGridDefault from "UserProfileWishlistSuggestionsGrid" /* 15783 */;
 import BalanceWidgetMenu from "BalanceWidgetMenu" /* 17714 */;
-import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18561 */;
-import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19534 */;
-import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19535 */;
-import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19536 */;
-import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19537 */;
-import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19540 */;
-import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19542 */;
+import showYouAccountActionSheet from "showYouAccountActionSheet" /* 18562 */;
+import useOwnsAnyBadgeDefault from "useOwnsAnyBadge" /* 19535 */;
+import useIsNitroBadgeAutoUnhiddenDefault from "useIsNitroBadgeAutoUnhidden" /* 19536 */;
+import NitroBadgeUnhiddenCoachmarkDefault from "NitroBadgeUnhiddenCoachmark" /* 19537 */;
+import OrbWalletProfileIntroductionCoachmarkDefault from "OrbWalletProfileIntroductionCoachmark" /* 19538 */;
+import YouExpiringTrialOfferCardDefault from "YouExpiringTrialOfferCard" /* 19541 */;
+import UserProfileYourFriendsCardDefault from "UserProfileYourFriendsCard" /* 19543 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;

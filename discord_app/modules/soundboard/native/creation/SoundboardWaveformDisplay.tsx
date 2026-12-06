@@ -1,6 +1,6 @@
-// === Module 20446: SoundboardWaveformDisplay ===
+// === Module 20448: SoundboardWaveformDisplay ===
 
-// Module 20446 (SoundboardWaveformDisplay)
+// Module 20448 (SoundboardWaveformDisplay)
 import nativeDefault from "native" /* 575 */;
 import downsampleWaveformDefault from "downsampleWaveform" /* 13096 */;
 import VoiceMessageChat from "VoiceMessageChat" /* 13535 */;

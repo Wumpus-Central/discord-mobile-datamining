@@ -1,13 +1,13 @@
-// === Module 18471: GuildsBar ===
+// === Module 18472: GuildsBar ===
 
-// Module 18471 (GuildsBar)
+// Module 18472 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6653 */;
 import FastListDefault from "FastList" /* 7385 */;
 import StartupProfilerDefault from "StartupProfiler" /* 11779 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18286 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18472 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18480 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18547 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18287 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18473 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18481 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18548 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

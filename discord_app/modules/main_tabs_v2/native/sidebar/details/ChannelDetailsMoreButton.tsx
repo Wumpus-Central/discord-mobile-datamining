@@ -1,6 +1,6 @@
-// === Module 19462: ChannelDetailsMoreButton ===
+// === Module 19463: ChannelDetailsMoreButton ===
 
-// Module 19462 (ChannelDetailsMoreButton)
+// Module 19463 (ChannelDetailsMoreButton)
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9022 */;
 import _modDef9217 from "module_9217" /* 9217 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;

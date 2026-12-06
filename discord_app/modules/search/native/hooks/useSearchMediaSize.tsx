@@ -1,6 +1,6 @@
-// === Module 19361: useSearchMediaSize ===
+// === Module 19362: useSearchMediaSize ===
 
-// Module 19361 (useSearchMediaSize)
+// Module 19362 (useSearchMediaSize)
 import SearchConstants from "SearchConstants" /* 9034 */;
 import size from "module_2" /* 2 */;
 

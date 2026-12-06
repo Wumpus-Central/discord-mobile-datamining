@@ -1,6 +1,6 @@
-// === Module 18731: ICYMITopicsScreen ===
+// === Module 18732: ICYMITopicsScreen ===
 
-// Module 18731 (ICYMITopicsScreen)
+// Module 18732 (ICYMITopicsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
@@ -18,12 +18,12 @@ import MedalIcon from "MedalIcon" /* 12264 */;
 import PiggyBankIcon from "PiggyBankIcon" /* 12460 */;
 import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16185 */;
 import PaintPaletteIcon from "PaintPaletteIcon" /* 17256 */;
-import ScienceIcon from "ScienceIcon" /* 18733 */;
-import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18734 */;
+import ScienceIcon from "ScienceIcon" /* 18734 */;
+import PaintbrushThinIcon from "PaintbrushThinIcon" /* 18735 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18725 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18726 */;
 
 require = fn;
 function WordTopic(categoryid) {
@@ -78,7 +78,7 @@ function WordTopic(categoryid) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const GuildPrimaryCategory = fn(18732).GuildPrimaryCategory;
+const GuildPrimaryCategory = fn(18733).GuildPrimaryCategory;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5186);
@@ -119,7 +119,7 @@ export default function ICYMITopicsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

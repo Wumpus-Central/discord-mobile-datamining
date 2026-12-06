@@ -1,12 +1,12 @@
-// === Module 20130: feedback/FeedbackManager ===
+// === Module 20131: feedback/FeedbackManager ===
 
-// Module 20130 (feedback/FeedbackManager)
+// Module 20131 (feedback/FeedbackManager)
 import apply from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import FeedbackConfig from "FeedbackConfig" /* 20132 */;
+import FeedbackConfig from "FeedbackConfig" /* 20133 */;
 import HotspotStore from "hotspot/HotspotStore" /* 7666 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20131 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20132 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
 require = fn;

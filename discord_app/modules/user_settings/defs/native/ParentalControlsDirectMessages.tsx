@@ -1,6 +1,6 @@
-// === Module 17983: ParentalControlsDirectMessages ===
+// === Module 17984: ParentalControlsDirectMessages ===
 
-// Module 17983 (ParentalControlsDirectMessages)
+// Module 17984 (ParentalControlsDirectMessages)
 import util from "util" /* 1113 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16694 */;

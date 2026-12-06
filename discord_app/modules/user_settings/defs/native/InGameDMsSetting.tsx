@@ -1,6 +1,6 @@
-// === Module 17978: InGameDMsSetting ===
+// === Module 17979: InGameDMsSetting ===
 
-// Module 17978 (InGameDMsSetting)
+// Module 17979 (InGameDMsSetting)
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5011 */;

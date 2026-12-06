@@ -1,6 +1,6 @@
-// === Module 19880: VoicePanelTitleButton ===
+// === Module 19881: VoicePanelTitleButton ===
 
-// Module 19880 (VoicePanelTitleButton)
+// Module 19881 (VoicePanelTitleButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;
@@ -17,10 +17,10 @@ import native from "native" /* 9091 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import MicrophoneIcon from "MicrophoneIcon" /* 12507 */;
 import ShieldLockIcon from "ShieldLockIcon" /* 14517 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18610 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 19828 */;
-import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19878 */;
-import _modDef19881 from "module_19881" /* 19881 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18611 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 19829 */;
+import VoicePanelHeaderUserState from "VoicePanelHeaderUserState" /* 19879 */;
+import _modDef19882 from "module_19882" /* 19882 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
@@ -71,7 +71,7 @@ function StreamButton(arg0) {
   const intl2 = util.intl;
   obj2.accessibilityLabel = intl2.formatToPlainString(util.t.I0mOAs, { username: name });
   obj2.text = name;
-  obj2.icon = _modDef19881;
+  obj2.icon = _modDef19882;
   obj2.onPress = onPress;
   return React6(native.HeaderButton, obj2);
 }
@@ -203,7 +203,7 @@ export default noop.memo(function VoicePanelTitleButton() {
     }
     return id;
   });
-  const tmp3 = channelId(19877)(derivedStateFromSharedValue, channelId, guildId);
+  const tmp3 = channelId(19878)(derivedStateFromSharedValue, channelId, guildId);
   items = [guildId, channelId];
   const onPress = noop.useCallback(() => {
     const result = VoicePanelSettingsActionCreators.openVoicePanelSettingsActionSheet(guildId, channelId);

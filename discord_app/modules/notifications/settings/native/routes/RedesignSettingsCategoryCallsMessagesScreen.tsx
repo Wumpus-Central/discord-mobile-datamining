@@ -1,9 +1,9 @@
-// === Module 18021: RedesignSettingsCategoryCallsMessagesScreen ===
+// === Module 18022: RedesignSettingsCategoryCallsMessagesScreen ===
 
-// Module 18021 (RedesignSettingsCategoryCallsMessagesScreen)
+// Module 18022 (RedesignSettingsCategoryCallsMessagesScreen)
 import SettingBuilders from "SettingBuilders" /* 11739 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18013 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18014 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18014 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

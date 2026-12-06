@@ -1,6 +1,6 @@
-// === Module 18713: ItemDetailsActionSheet ===
+// === Module 18714: ItemDetailsActionSheet ===
 
-// Module 18713 (ItemDetailsActionSheet)
+// Module 18714 (ItemDetailsActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -12,7 +12,7 @@ import TableRowGroup from "TableRowGroup" /* 6890 */;
 import ActionSheet from "ActionSheet" /* 7650 */;
 import ICYMIUtils from "ICYMIUtils" /* 8920 */;
 import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11464 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18714 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18715 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;

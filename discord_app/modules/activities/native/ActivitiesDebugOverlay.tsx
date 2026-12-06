@@ -1,6 +1,6 @@
-// === Module 19914: ActivitiesDebugOverlay ===
+// === Module 19915: ActivitiesDebugOverlay ===
 
-// Module 19914 (ActivitiesDebugOverlay)
+// Module 19915 (ActivitiesDebugOverlay)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import Text_Text from "Text/Text" /* 5707 */;

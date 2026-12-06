@@ -1,6 +1,6 @@
-// === Module 20191: resolveAppDirectoryProfileCodedLink ===
+// === Module 20192: resolveAppDirectoryProfileCodedLink ===
 
-// Module 20191 (resolveAppDirectoryProfileCodedLink)
+// Module 20192 (resolveAppDirectoryProfileCodedLink)
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7610 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
@@ -17,7 +17,7 @@ let closure_4 = async function _resolveAppDirectoryProfileCodedLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -52,7 +52,7 @@ let closure_4 = async function _resolveAppDirectoryProfileCodedLink(arg0) {
           const obj = closure_130_0(closure_130_1[3]);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp20) {
       c4 = tmp;

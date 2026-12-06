@@ -1,6 +1,6 @@
-// === Module 19327: FrameSurfaceState ===
+// === Module 19328: FrameSurfaceState ===
 
-// Module 19327 (FrameSurfaceState)
+// Module 19328 (FrameSurfaceState)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;

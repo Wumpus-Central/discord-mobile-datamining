@@ -1,6 +1,6 @@
-// === Module 19744: updateVisualRefresh ===
+// === Module 19745: updateVisualRefresh ===
 
-// Module 19744 (updateVisualRefresh)
+// Module 19745 (updateVisualRefresh)
 import NativeThemeModuleDefault from "NativeThemeModule" /* 16192 */;
 import size from "module_2" /* 2 */;
 

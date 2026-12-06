@@ -1,6 +1,6 @@
-// === Module 20739: InviteSettingsModal ===
+// === Module 20741: InviteSettingsModal ===
 
-// Module 20739 (InviteSettingsModal)
+// Module 20741 (InviteSettingsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
@@ -8,7 +8,7 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
 import NavigatorHeader from "NavigatorHeader" /* 6827 */;
 import Navigator from "Navigator" /* 7311 */;
 import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10622 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20740 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20742 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -130,7 +130,7 @@ function AdvancedInstantInviteScreen() {
   obj5.onChangeTemporary = callback3;
   obj5.onChangeFlags = callback4;
   obj5.onChangeRoleIds = callback5;
-  obj4.children = jsx(channel(20741), { style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: null, temporary: null, flags: null, roleIds: null, onChangeMaxAge: null, onChangeMaxUses: null, onChangeTemporary: null, onChangeFlags: null, onChangeRoleIds: null });
+  obj4.children = jsx(channel(20743), { style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: null, temporary: null, flags: null, roleIds: null, onChangeMaxAge: null, onChangeMaxUses: null, onChangeTemporary: null, onChangeFlags: null, onChangeRoleIds: null });
   return jsx(navigation(8182).Form, { contentContainerStyle: tmp.formContainer, children: null });
 }
 const Constants = fn(1071);

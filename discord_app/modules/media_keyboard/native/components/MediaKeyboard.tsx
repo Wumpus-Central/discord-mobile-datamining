@@ -1,6 +1,6 @@
-// === Module 19020: MediaKeyboard ===
+// === Module 19021: MediaKeyboard ===
 
-// Module 19020 (MediaKeyboard)
+// Module 19021 (MediaKeyboard)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChatInputUtils from "ChatInputUtils" /* 5772 */;
@@ -14,8 +14,8 @@ import PollsIcon from "PollsIcon" /* 11358 */;
 import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11360 */;
 import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11362 */;
 import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13045 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19023 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19024 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19024 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19025 */;
 import noop from "module_19" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
 

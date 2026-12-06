@@ -1,6 +1,6 @@
-// === Module 20706: GuildRoleSubscriptionBenefitTableRow ===
+// === Module 20708: GuildRoleSubscriptionBenefitTableRow ===
 
-// Module 20706 (GuildRoleSubscriptionBenefitTableRow)
+// Module 20708 (GuildRoleSubscriptionBenefitTableRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;

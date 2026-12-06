@@ -1,6 +1,6 @@
-// === Module 18936: useConjureLinkedApps ===
+// === Module 18937: useConjureLinkedApps ===
 
-// Module 18936 (useConjureLinkedApps)
+// Module 18937 (useConjureLinkedApps)
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -106,7 +106,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       }
       return value;

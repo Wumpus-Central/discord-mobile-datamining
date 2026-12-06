@@ -1,6 +1,6 @@
-// === Module 18903: ConjureDownstreamUpdatesSwitch ===
+// === Module 18904: ConjureDownstreamUpdatesSwitch ===
 
-// Module 18903 (ConjureDownstreamUpdatesSwitch)
+// Module 18904 (ConjureDownstreamUpdatesSwitch)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7824 */;
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/conjure/managed_copy/native/C
 export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
-  const conjureDownstreamUpdates = projectId(18879).useConjureDownstreamUpdates(projectId);
+  const conjureDownstreamUpdates = projectId(18880).useConjureDownstreamUpdates(projectId);
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   importDefault = tmp5[1];
   [][0] = projectId;

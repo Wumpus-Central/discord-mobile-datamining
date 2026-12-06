@@ -1,6 +1,6 @@
-// === Module 18081: PromotionalEmailCheckBox ===
+// === Module 18082: PromotionalEmailCheckBox ===
 
-// Module 18081 (PromotionalEmailCheckBox)
+// Module 18082 (PromotionalEmailCheckBox)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

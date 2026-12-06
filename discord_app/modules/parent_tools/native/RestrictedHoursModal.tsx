@@ -1,6 +1,6 @@
-// === Module 20052: RestrictedHoursModal ===
+// === Module 20053: RestrictedHoursModal ===
 
-// Module 20052 (RestrictedHoursModal)
+// Module 20053 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5701 */;
@@ -8,8 +8,8 @@ import Text_Text from "Text/Text" /* 5707 */;
 import timing_timing from "timing/timing" /* 5733 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20051 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20055 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20052 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20056 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -145,7 +145,7 @@ function RestrictedHoursScreen(visible) {
   const obj12 = { source: null, resizeMode: "cover", style: null };
   const obj10 = { style: tmp.backgroundFill, pointerEvents: "none" };
   const tmp6Result2 = require("module_1658");
-  obj12.source = require("module_20054");
+  obj12.source = require("module_20055");
   obj12.style = tmp.sunbeamGradient;
   obj11.children = closure_7(require("FastImage"), obj12);
   items9[1] = closure_7(require("module_1658").View, obj11);

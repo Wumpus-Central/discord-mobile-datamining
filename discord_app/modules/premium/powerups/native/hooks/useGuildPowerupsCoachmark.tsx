@@ -1,12 +1,12 @@
-// === Module 18276: useGuildPowerupsCoachmark ===
+// === Module 18277: useGuildPowerupsCoachmark ===
 
-// Module 18276 (useGuildPowerupsCoachmark)
+// Module 18277 (useGuildPowerupsCoachmark)
 import nativeDefault from "native" /* 575 */;
 import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13390 */;
 import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13391 */;
 import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13393 */;
-import _modDef18278 from "module_18278" /* 18278 */;
 import _modDef18279 from "module_18279" /* 18279 */;
+import _modDef18280 from "module_18280" /* 18280 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -163,7 +163,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj9.visible = true;
           obj9.renderImgComponent = function renderImgComponent() {
             if (powerups.length > 1) {
-              let str = _modDef18278;
+              let str = _modDef18279;
             } else {
               str = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(powerups[0], stateFromStores1, true);
               if (str == null) {
@@ -224,7 +224,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
           obj12.renderImgComponent = function renderImgComponent() {
             guildPowerupBannerImage = useGetGuildPowerupBannerImage.getGuildPowerupBannerImage(found1, stateFromStores1, true);
             if (guildPowerupBannerImage == null) {
-              guildPowerupBannerImage = _modDef18279;
+              guildPowerupBannerImage = _modDef18280;
             }
             const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !stateFromStores1, style: null };
             items = [, ];

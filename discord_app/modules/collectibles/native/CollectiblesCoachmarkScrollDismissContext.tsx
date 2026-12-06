@@ -1,6 +1,6 @@
-// === Module 17893: CollectiblesCoachmarkScrollDismissContext ===
+// === Module 17894: CollectiblesCoachmarkScrollDismissContext ===
 
-// Module 17893 (CollectiblesCoachmarkScrollDismissContext)
+// Module 17894 (CollectiblesCoachmarkScrollDismissContext)
 import noop from "module_19" /* 19 */;
 
 const NOOP = fn(1082).NOOP;

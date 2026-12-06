@@ -1,6 +1,6 @@
-// === Module 20214: TouchableUploadAvatar ===
+// === Module 20215: TouchableUploadAvatar ===
 
-// Module 20214 (TouchableUploadAvatar)
+// Module 20215 (TouchableUploadAvatar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;

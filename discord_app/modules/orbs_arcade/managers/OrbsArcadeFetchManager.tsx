@@ -1,6 +1,6 @@
-// === Module 20759: OrbsArcadeFetchManager ===
+// === Module 20761: OrbsArcadeFetchManager ===
 
-// Module 20759 (OrbsArcadeFetchManager)
+// Module 20761 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17020 */;
 import OrbsArcadeStore from "OrbsArcadeStore" /* 17014 */;

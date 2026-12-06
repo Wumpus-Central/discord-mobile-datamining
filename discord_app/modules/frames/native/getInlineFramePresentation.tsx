@@ -1,6 +1,6 @@
-// === Module 19009: getInlineFramePresentation ===
+// === Module 19010: getInlineFramePresentation ===
 
-// Module 19009 (getInlineFramePresentation)
+// Module 19010 (getInlineFramePresentation)
 import FramesConstants from "FramesConstants" /* 5382 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 20222: RedesignSkipAvatarUploadAlertModal ===
+// === Module 20223: RedesignSkipAvatarUploadAlertModal ===
 
-// Module 20222 (RedesignSkipAvatarUploadAlertModal)
+// Module 20223 (RedesignSkipAvatarUploadAlertModal)
 import util from "util" /* 1113 */;
 import AlertModal from "AlertModal" /* 5633 */;
 import noop from "module_19" /* 19 */;

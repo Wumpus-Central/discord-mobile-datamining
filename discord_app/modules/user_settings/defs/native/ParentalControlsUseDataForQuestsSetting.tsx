@@ -1,6 +1,6 @@
-// === Module 17994: ParentalControlsUseDataForQuestsSetting ===
+// === Module 17995: ParentalControlsUseDataForQuestsSetting ===
 
-// Module 17994 (ParentalControlsUseDataForQuestsSetting)
+// Module 17995 (ParentalControlsUseDataForQuestsSetting)
 import util from "util" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16694 */;

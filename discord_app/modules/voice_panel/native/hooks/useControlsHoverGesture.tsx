@@ -1,6 +1,6 @@
-// === Module 19873: useControlsHoverGesture ===
+// === Module 19874: useControlsHoverGesture ===
 
-// Module 19873 (useControlsHoverGesture)
+// Module 19874 (useControlsHoverGesture)
 import _mod1711 from "module_1711" /* 1711 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import noop from "module_19" /* 19 */;

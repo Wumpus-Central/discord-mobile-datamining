@@ -1,6 +1,6 @@
-// === Module 19442: ThreadBrowserRowSubtext ===
+// === Module 19443: ThreadBrowserRowSubtext ===
 
-// Module 19442 (ThreadBrowserRowSubtext)
+// Module 19443 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;

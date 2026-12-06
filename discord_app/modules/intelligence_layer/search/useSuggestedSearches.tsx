@@ -1,6 +1,6 @@
-// === Module 19350: search/useSuggestedSearches ===
+// === Module 19351: search/useSuggestedSearches ===
 
-// Module 19350 (search/useSuggestedSearches)
+// Module 19351 (search/useSuggestedSearches)
 import SuggestedSearchStore from "SuggestedSearchStore" /* 13170 */;
 
 const require = globalThis.__r;

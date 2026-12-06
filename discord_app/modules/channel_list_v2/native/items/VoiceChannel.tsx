@@ -1,6 +1,6 @@
-// === Module 18345: VoiceChannel ===
+// === Module 18346: VoiceChannel ===
 
-// Module 18345 (VoiceChannel)
+// Module 18346 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9185 */;

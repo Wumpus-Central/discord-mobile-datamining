@@ -1,6 +1,6 @@
-// === Module 19585: IntegrationsSettingsWebhooksOverview ===
+// === Module 19586: IntegrationsSettingsWebhooksOverview ===
 
-// Module 19585 (IntegrationsSettingsWebhooksOverview)
+// Module 19586 (IntegrationsSettingsWebhooksOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -9,7 +9,7 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import Stack_Stack from "Stack/Stack" /* 5706 */;
 import NavScrim from "NavScrim" /* 7352 */;
 import Form from "Form" /* 8182 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19587 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19588 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -17,7 +17,7 @@ import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
-import WebhooksStore from "WebhooksStore" /* 19586 */;
+import WebhooksStore from "WebhooksStore" /* 19587 */;
 
 require = fn;
 function WebhookItem(avatar) {
@@ -115,7 +115,7 @@ function CreateWebhookButton(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -223,7 +223,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   }
   items[1] = tmp4Result;
   if (0 === found.length) {
-    const obj2 = { Illustration: webhookType(19590).WebhookEmpty, title: null };
+    const obj2 = { Illustration: webhookType(19591).WebhookEmpty, title: null };
     if (webhookType === constants3.CHANNEL_FOLLOWER) {
       const intl2 = webhookType(1113).intl;
       dkHRkE = webhookType(1113).t.dkHRkE;

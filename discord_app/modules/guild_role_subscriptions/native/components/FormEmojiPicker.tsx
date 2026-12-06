@@ -1,6 +1,6 @@
-// === Module 20704: FormEmojiPicker ===
+// === Module 20706: FormEmojiPicker ===
 
-// Module 20704 (FormEmojiPicker)
+// Module 20706 (FormEmojiPicker)
 import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11415 */;
 import noop from "module_19" /* 19 */;
 

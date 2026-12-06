@@ -97,7 +97,7 @@ function CheckpointAvailableModal(source) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -164,7 +164,7 @@ function CheckpointAvailableModal(source) {
               const obj = closure_0(12480);
               closure_0(8946).closeForwardModal();
               c8 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp43) {
             if (tmp4 === c6) {

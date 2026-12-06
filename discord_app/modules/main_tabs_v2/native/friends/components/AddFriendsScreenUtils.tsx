@@ -1,6 +1,6 @@
-// === Module 18155: AddFriendsScreenUtils ===
+// === Module 18156: AddFriendsScreenUtils ===
 
-// Module 18155 (AddFriendsScreenUtils)
+// Module 18156 (AddFriendsScreenUtils)
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10514 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -18,7 +18,7 @@ let closure_7 = async function _sendWave(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

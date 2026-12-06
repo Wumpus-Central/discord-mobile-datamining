@@ -1,8 +1,8 @@
-// === Module 18009: MobileNotifSettingsRendererConfig ===
+// === Module 18010: MobileNotifSettingsRendererConfig ===
 
-// Module 18009 (MobileNotifSettingsRendererConfig)
-import MobileNotifSettingsRoutesAll from "MobileNotifSettingsRoutes" /* 18010 */;
-import MobileNotifSettingsNodesAll from "MobileNotifSettingsNodes" /* 18027 */;
+// Module 18010 (MobileNotifSettingsRendererConfig)
+import MobileNotifSettingsRoutesAll from "MobileNotifSettingsRoutes" /* 18011 */;
+import MobileNotifSettingsNodesAll from "MobileNotifSettingsNodes" /* 18028 */;
 
 const obj = {};
 obj[fn(17485).MobileNotifSettings.NOTIFICATIONS_REDESIGN] = MobileNotifSettingsRoutesAll.RootRoute;

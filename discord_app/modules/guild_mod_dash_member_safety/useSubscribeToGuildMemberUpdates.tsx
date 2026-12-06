@@ -1,6 +1,6 @@
-// === Module 18834: useSubscribeToGuildMemberUpdates ===
+// === Module 18835: useSubscribeToGuildMemberUpdates ===
 
-// Module 18834 (useSubscribeToGuildMemberUpdates)
+// Module 18835 (useSubscribeToGuildMemberUpdates)
 import GuildSubscriptionsActionCreatorsAll from "GuildSubscriptionsActionCreators" /* 12010 */;
 import noop from "module_19" /* 19 */;
 

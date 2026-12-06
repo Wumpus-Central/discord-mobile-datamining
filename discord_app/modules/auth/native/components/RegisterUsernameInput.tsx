@@ -1,6 +1,6 @@
-// === Module 18068: RegisterUsernameInput ===
+// === Module 18069: RegisterUsernameInput ===
 
-// Module 18068 (RegisterUsernameInput)
+// Module 18069 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Stack_Stack from "Stack/Stack" /* 5706 */;
@@ -67,7 +67,7 @@ function UsernameStatusMessage(arg0) {
   return tmp6;
 }
 let closure_3 = ["username"];
-const RegistrationUIStore = fn(18043);
+const RegistrationUIStore = fn(18044);
 ({ setRegistrationErrors: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);

@@ -1,9 +1,9 @@
-// === Module 18721: ICYMIInfoModal ===
+// === Module 18722: ICYMIInfoModal ===
 
-// Module 18721 (ICYMIInfoModal)
+// Module 18722 (ICYMIInfoModal)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18722 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18723 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export default function ICYMIInfoModal(extendedOnboarding) {
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(),
       render() {
-        return jsx(skipIntro(18723), { extendedOnboarding });
+        return jsx(skipIntro(18724), { extendedOnboarding });
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.ICYMI_ONBOARDING_OVERVIEW,
       impressionProperties: { extended_onboarding: extendedOnboarding }
@@ -30,7 +30,7 @@ export default function ICYMIInfoModal(extendedOnboarding) {
     obj[ICYMIInfoModalTypes.ICYMIInfoScreens.DEFAULT] = obj2;
     const obj5 = NavigatorHeader;
     if (skipIntro) {
-      let headerCloseButton = obj5.getHeaderCloseButton(() => skipIntro(5754).popWithKey(extendedOnboarding(18722).ICYMI_INFO_MODAL_KEY));
+      let headerCloseButton = obj5.getHeaderCloseButton(() => skipIntro(5754).popWithKey(extendedOnboarding(18723).ICYMI_INFO_MODAL_KEY));
     } else {
       headerCloseButton = obj5.getHeaderBackButton();
     }
@@ -53,7 +53,7 @@ export default function ICYMIInfoModal(extendedOnboarding) {
         return tmp;
       },
       render() {
-        return closure_1_4(skipIntro(18731), {});
+        return closure_1_4(skipIntro(18732), {});
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.ICYMI_ONBOARDING_TOPICS
     };
@@ -76,7 +76,7 @@ export default function ICYMIInfoModal(extendedOnboarding) {
         return tmp;
       },
       render() {
-        return closure_1_4(skipIntro(18731), {});
+        return closure_1_4(skipIntro(18732), {});
       },
       impressionName: discord_common_AnalyticsUtils.ImpressionNames.ICYMI_ONBOARDING_TOPICS
     };
@@ -93,7 +93,7 @@ export default function ICYMIInfoModal(extendedOnboarding) {
       return closure_1_4(extendedOnboarding(7854).HeaderActionButton, obj);
     };
     obj7.render = function render() {
-      return closure_1_4(skipIntro(18737), {});
+      return closure_1_4(skipIntro(18738), {});
     };
     obj7.impressionName = discord_common_AnalyticsUtils.ImpressionNames.ICYMI_ONBOARDING_SELECT_GUILDS;
     obj[ICYMIInfoModalTypes.ICYMIInfoScreens.JOIN_GUILDS] = obj7;
@@ -102,12 +102,12 @@ export default function ICYMIInfoModal(extendedOnboarding) {
   let items1 = [extendedOnboarding, skipIntro];
   if (extendedOnboarding) {
     let obj2 = { screens: navigatorScreens, steps: tmp4, initialRouteName: null };
-    let ICYMIInfoScreens = tmp(18722).ICYMIInfoScreens;
+    let ICYMIInfoScreens = tmp(18723).ICYMIInfoScreens;
     obj2.initialRouteName = skipIntro ? ICYMIInfoScreens.TOPICS_CLOUD : ICYMIInfoScreens.DEFAULT;
     jsx(tmp(12235).StepModal, { screens: navigatorScreens, steps: tmp4, initialRouteName: null });
   } else {
-    let obj3 = { screens: navigatorScreens, initialRouteName: tmp(18722).ICYMIInfoScreens.DEFAULT };
-    return jsx(tmp(12007).Modal, { screens: navigatorScreens, initialRouteName: tmp(18722).ICYMIInfoScreens.DEFAULT });
+    let obj3 = { screens: navigatorScreens, initialRouteName: tmp(18723).ICYMIInfoScreens.DEFAULT };
+    return jsx(tmp(12007).Modal, { screens: navigatorScreens, initialRouteName: tmp(18723).ICYMIInfoScreens.DEFAULT });
   }
   let obj = extendedOnboarding(7311);
 };

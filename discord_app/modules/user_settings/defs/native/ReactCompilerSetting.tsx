@@ -1,6 +1,6 @@
-// === Module 17973: ReactCompilerSetting ===
+// === Module 17974: ReactCompilerSetting ===
 
-// Module 17973 (ReactCompilerSetting)
+// Module 17974 (ReactCompilerSetting)
 import UserSettings from "UserSettings" /* 5011 */;
 import ReactCompilerGating from "ReactCompilerGating" /* 15920 */;
 import WrenchIcon from "WrenchIcon" /* 17568 */;

@@ -1,13 +1,13 @@
-// === Module 19011: ConjureNativeControlOverlay ===
+// === Module 19012: ConjureNativeControlOverlay ===
 
-// Module 19011 (ConjureNativeControlOverlay)
+// Module 19012 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import spring_spring from "spring/spring" /* 5718 */;
 import springPresets from "springPresets" /* 5724 */;
 import timing_timing from "timing/timing" /* 5733 */;
-import useConjureControlBar from "useConjureControlBar" /* 19012 */;
+import useConjureControlBar from "useConjureControlBar" /* 19013 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -198,7 +198,7 @@ export default function ConjureNativeControlOverlay(arg0) {
           let tmp46Result = closure_6(tmp2(15322).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
           const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(17834).SparklesIcon, obj8);
+          tmp46Result = closure_6(tmp2(17835).SparklesIcon, obj8);
         }
         const items11 = [tmp46Result, , ];
         const obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: null, children: null };

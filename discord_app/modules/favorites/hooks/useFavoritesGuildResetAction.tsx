@@ -1,6 +1,6 @@
-// === Module 18249: useFavoritesGuildResetAction ===
+// === Module 18250: useFavoritesGuildResetAction ===
 
-// Module 18249 (useFavoritesGuildResetAction)
+// Module 18250 (useFavoritesGuildResetAction)
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
 import _modDef3920 from "module_3920" /* 3920 */;

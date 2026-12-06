@@ -1,6 +1,6 @@
-// === Module 19645: getRestrictedHiddenMediaCount ===
+// === Module 19646: getRestrictedHiddenMediaCount ===
 
-// Module 19645 (getRestrictedHiddenMediaCount)
+// Module 19646 (getRestrictedHiddenMediaCount)
 import StickersUtils from "StickersUtils" /* 6500 */;
 import formatMessageForwards from "formatMessageForwards" /* 8396 */;
 import size from "module_2" /* 2 */;

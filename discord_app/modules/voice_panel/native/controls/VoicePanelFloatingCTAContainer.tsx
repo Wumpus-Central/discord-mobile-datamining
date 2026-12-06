@@ -1,6 +1,6 @@
-// === Module 19964: VoicePanelFloatingCTAContainer ===
+// === Module 19965: VoicePanelFloatingCTAContainer ===
 
-// Module 19964 (VoicePanelFloatingCTAContainer)
+// Module 19965 (VoicePanelFloatingCTAContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import native from "native" /* 5247 */;
@@ -9,9 +9,9 @@ import RowButton from "RowButton" /* 8184 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
 import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13035 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19848 */;
-import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 19851 */;
-import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 19965 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19849 */;
+import useChannelFloatingCTAContentDefault from "useChannelFloatingCTAContent" /* 19852 */;
+import useControlsHiddenPresentationDefault from "useControlsHiddenPresentation" /* 19966 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

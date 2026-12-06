@@ -1,6 +1,6 @@
-// === Module 17804: UserSettingsDesignSystemTableRow ===
+// === Module 17805: UserSettingsDesignSystemTableRow ===
 
-// Module 17804 (UserSettingsDesignSystemTableRow)
+// Module 17805 (UserSettingsDesignSystemTableRow)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;

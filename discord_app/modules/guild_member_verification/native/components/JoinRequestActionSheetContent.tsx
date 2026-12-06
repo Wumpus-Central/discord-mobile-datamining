@@ -1,6 +1,6 @@
-// === Module 18843: JoinRequestActionSheetContent ===
+// === Module 18844: JoinRequestActionSheetContent ===
 
-// Module 18843 (JoinRequestActionSheetContent)
+// Module 18844 (JoinRequestActionSheetContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -11,7 +11,7 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 57
 import CircleXIcon from "CircleXIcon" /* 6922 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7625 */;
 import HourglassIcon from "HourglassIcon" /* 14952 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18841 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18842 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -433,7 +433,7 @@ export default noop.memo(function JoinRequestActionSheetContent(displayProfile) 
   obj6.children = mapped;
   items1[2] = closure_8(View, obj6);
   items1[3] = closure_8(closure_17, { joinRequest, user });
-  items1[4] = closure_8(memo(18844), { guildId: joinRequest.guildId, userId: joinRequest.userId, selectedJoinRequestId: joinRequest.joinRequestId });
+  items1[4] = closure_8(memo(18845), { guildId: joinRequest.guildId, userId: joinRequest.userId, selectedJoinRequestId: joinRequest.joinRequestId });
   obj.children = items1;
   return closure_9(View, obj);
 });

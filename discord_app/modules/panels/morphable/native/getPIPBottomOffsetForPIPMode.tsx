@@ -1,6 +1,6 @@
-// === Module 19671: getPIPBottomOffsetForPIPMode ===
+// === Module 19672: getPIPBottomOffsetForPIPMode ===
 
-// Module 19671 (getPIPBottomOffsetForPIPMode)
+// Module 19672 (getPIPBottomOffsetForPIPMode)
 import MorphablePanelConstants from "MorphablePanelConstants" /* 11549 */;
 import size from "module_2" /* 2 */;
 

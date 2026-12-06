@@ -1,6 +1,6 @@
-// === Module 19333: useSearchSuggestionsGesture ===
+// === Module 19334: useSearchSuggestionsGesture ===
 
-// Module 19333 (useSearchSuggestionsGesture)
+// Module 19334 (useSearchSuggestionsGesture)
 import _mod1658 from "module_1658" /* 1658 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13169 */;

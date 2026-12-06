@@ -1,6 +1,6 @@
-// === Module 17769: BuildOverridesScreen ===
+// === Module 17770: BuildOverridesScreen ===
 
-// Module 17769 (BuildOverridesScreen)
+// Module 17770 (BuildOverridesScreen)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5897 */;
 import ClipboardUtils from "ClipboardUtils" /* 7642 */;
@@ -47,7 +47,7 @@ export default noop.memo(function BuildOverridesScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ export default noop.memo(function BuildOverridesScreen() {
           c4 = 0;
           closure_129_5(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -110,7 +110,7 @@ export default noop.memo(function BuildOverridesScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -308,13 +308,13 @@ export default noop.memo(function BuildOverridesScreen() {
   let obj9 = { icon: trimmed(stateFromStores(7283).MobilePhoneIcon, {}), label: "Project", subLabel: str2 };
   const items6 = [trimmed(stateFromStores(6891).TableRadioRow, { value: "branch", label: "Branch name", icon: trimmed(stateFromStores(8797).TagIcon, {}) }), ];
   const obj11 = { value: "branch", label: "Branch name", icon: trimmed(stateFromStores(8797).TagIcon, {}) };
-  items6[1] = trimmed(stateFromStores(6891).TableRadioRow, { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(17770).HashmarkIcon, {}) });
+  items6[1] = trimmed(stateFromStores(6891).TableRadioRow, { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(17771).HashmarkIcon, {}) });
   obj10.children = items6;
   items5[1] = closure_10(stateFromStores(6888).TableRadioGroup, obj10);
   if ("branch" === first.type) {
     let HashmarkIcon = tmp3(8797).TagIcon;
   } else {
-    HashmarkIcon = tmp3(17770).HashmarkIcon;
+    HashmarkIcon = tmp3(17771).HashmarkIcon;
   }
   const obj13 = { leadingIcon: HashmarkIcon, label: null, value: null, onChange: null, placeholder: null, autoCapitalize: "none", autoCorrect: false, autoComplete: "off" };
   let str7 = "Commit SHA";
@@ -369,7 +369,7 @@ export default noop.memo(function BuildOverridesScreen() {
       if ("branch" === id.type) {
         let tmp4Result = trimmed(stateFromStores(8797).TagIcon, {});
       } else {
-        tmp4Result = trimmed(stateFromStores(17770).HashmarkIcon, {});
+        tmp4Result = trimmed(stateFromStores(17771).HashmarkIcon, {});
       }
       const obj = { icon: tmp4Result, arrow: !tmp3, label: id.id, subLabel: null, disabled: null, onPress: null };
       let str = "Active";
@@ -402,7 +402,7 @@ export default noop.memo(function BuildOverridesScreen() {
   if (null != stateFromStores) {
     tmp24 = str2;
   }
-  const obj12 = { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(17770).HashmarkIcon, {}) };
+  const obj12 = { value: "id", label: "Commit SHA", icon: trimmed(stateFromStores(17771).HashmarkIcon, {}) };
   const obj15 = {
     text: "Apply override",
     disabled: tmp22,

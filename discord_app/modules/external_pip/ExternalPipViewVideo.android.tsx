@@ -1,13 +1,13 @@
-// === Module 19792: ExternalPipViewVideo ===
+// === Module 19793: ExternalPipViewVideo ===
 
-// Module 19792 (ExternalPipViewVideo)
+// Module 19793 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ExternalPipDefault from "ExternalPip" /* 5504 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import VideoActionCreators from "VideoActionCreators" /* 19794 */;
-import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 19795 */;
+import VideoActionCreators from "VideoActionCreators" /* 19795 */;
+import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 19796 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -53,8 +53,8 @@ function ExternalPipViewVideoUser(userId) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
   }
   obj2.avatarURI = avatarURL;
-  const tmp7 = channelId(19793);
-  ({ gradientStops, backgroundColor } = channelId(19793)(obj2));
+  const tmp7 = channelId(19794);
+  ({ gradientStops, backgroundColor } = channelId(19794)(obj2));
   const items2 = [tmp.user, backgroundColor];
   const obj5 = {
     style: noop.useMemo(() => {

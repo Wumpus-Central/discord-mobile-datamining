@@ -12,7 +12,7 @@ import size from "module_2" /* 2 */;
 
 ({ useContext: c2, useMemo: c3 } = noop);
 const jsx = jsxProd.jsx;
-let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: false, blockingConstraintReasonCode: null, orbProductContext: "extend", orbChargeAmount: null, isOrdersCheckout: null, onRedeemVirtualCurrency: 1 };
+let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: false, blockingConstraintReasonCode: null, orbProductContext: "extend", orbChargeAmount: null, isOrdersCheckout: null, onRedeemVirtualCurrency: "2026-11-mobile-orb-redemption-thru-orders" };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
 obj.onRedeemVirtualCurrency = function onRedeemVirtualCurrency() {

@@ -1,6 +1,6 @@
-// === Module 18616: VoicePanelChannelOptInNotice ===
+// === Module 18617: VoicePanelChannelOptInNotice ===
 
-// Module 18616 (VoicePanelChannelOptInNotice)
+// Module 18617 (VoicePanelChannelOptInNotice)
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7557 */;
 import noop from "module_19" /* 19 */;
 

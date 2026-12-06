@@ -1,6 +1,6 @@
-// === Module 19619: MessageRequestsScreenWithTabs ===
+// === Module 19620: MessageRequestsScreenWithTabs ===
 
-// Module 19619 (MessageRequestsScreenWithTabs)
+// Module 19620 (MessageRequestsScreenWithTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8800 */;
@@ -8,8 +8,8 @@ import SegmentedControlState from "SegmentedControlState" /* 9209 */;
 import SegmentedControl from "SegmentedControl" /* 9210 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12075 */;
 import SegmentedControlPages from "SegmentedControlPages" /* 13498 */;
-import MessageRequestListDefault from "MessageRequestList" /* 19620 */;
-import SpamMessageListDefault from "SpamMessageList" /* 19636 */;
+import MessageRequestListDefault from "MessageRequestList" /* 19621 */;
+import SpamMessageListDefault from "SpamMessageList" /* 19637 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

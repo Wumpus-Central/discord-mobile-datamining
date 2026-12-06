@@ -1,6 +1,6 @@
-// === Module 19921: VoicePanelCardFloatingControls ===
+// === Module 19922: VoicePanelCardFloatingControls ===
 
-// Module 19921 (VoicePanelCardFloatingControls)
+// Module 19922 (VoicePanelCardFloatingControls)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -27,14 +27,14 @@ import StreamActionCreators from "StreamActionCreators" /* 11870 */;
 import VoiceXIcon from "VoiceXIcon" /* 12780 */;
 import _modDef14418 from "module_14418" /* 14418 */;
 import _modDef14420 from "module_14420" /* 14420 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19832 */;
-import useStableParticipant from "useStableParticipant" /* 19877 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19879 */;
-import _modDef19881 from "module_19881" /* 19881 */;
-import getRandomNumberInRangeDefault from "getRandomNumberInRange" /* 19906 */;
-import StageModeratorIcon from "StageModeratorIcon" /* 19922 */;
-import _modDef19925 from "module_19925" /* 19925 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19833 */;
+import useStableParticipant from "useStableParticipant" /* 19878 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 19880 */;
+import _modDef19882 from "module_19882" /* 19882 */;
+import getRandomNumberInRangeDefault from "getRandomNumberInRange" /* 19907 */;
+import StageModeratorIcon from "StageModeratorIcon" /* 19923 */;
 import _modDef19926 from "module_19926" /* 19926 */;
+import _modDef19927 from "module_19927" /* 19927 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
@@ -45,7 +45,7 @@ const require = globalThis.__r;
 const useVoicePanelCardUserStateIconsDefault = useVoicePanelCardUserStateIcons;
 const module_1658_mod = _mod1658;
 
-const useIsVoicePanelParticipantFocusableDefault = tmp(19855);
+const useIsVoicePanelParticipantFocusableDefault = tmp(19856);
 require = fn;
 function StreamIcon(voicePlatform) {
   voicePlatform = voicePlatform.voicePlatform;
@@ -76,7 +76,7 @@ function StreamIcon(voicePlatform) {
   VoicePanelCardFloatingControlsTsx1.__workletHash = 5506814510669;
   VoicePanelCardFloatingControlsTsx1.__initData = tmp4;
   const animatedStyle = _mod1658.useAnimatedStyle(VoicePanelCardFloatingControlsTsx1);
-  let tmp2Result = _modDef19881;
+  let tmp2Result = _modDef19882;
   if (voicePlatform === constants2.XBOX) {
     tmp2Result = _modDef9359;
   } else if (voicePlatform === constants2.MOBILE) {
@@ -261,10 +261,10 @@ let closure_32 = noop.memo(function CloseButton(participant) {
   }, items);
   let obj2 = { icon: null, onPress: null, accessibilityLabel: null };
   const tmp2 = useControlsHideStyles(controlsHidden, closure_27);
-  obj2.icon = guildId(19924);
+  obj2.icon = guildId(19925);
   obj2.onPress = callback;
-  const tmp6 = guildId(19832);
-  let result = participant(19877).isStableActivityParticipant(participant);
+  const tmp6 = guildId(19833);
+  let result = participant(19878).isStableActivityParticipant(participant);
   const intl = participant(1113).intl;
   const string = intl.string;
   const t = participant(1113).t;
@@ -325,7 +325,7 @@ let closure_34 = noop.memo(function CardFocusButton(participantId) {
   const obj3 = { style: tmp5.topRightButton, hideStyles: useControlsHideStyles(_mod1658.useDerivedValue(VoicePanelCardFloatingControlsTsx3), closure_27), layout, children: null };
   const obj4 = { icon: null, onPress: null, accessibilityLabel: null };
   const tmp11 = useControlsHideStyles(_mod1658.useDerivedValue(VoicePanelCardFloatingControlsTsx3), closure_27);
-  obj4.icon = _modDef19925;
+  obj4.icon = _modDef19926;
   obj4.onPress = callback;
   obj4.accessibilityLabel = stringResult;
   obj3.children = closure_1_16(VoicePanelIconButtonDefault, obj4);
@@ -496,7 +496,7 @@ let closure_42 = noop.memo(function RingingIcon(controlsHidden) {
   }
   const obj6 = { style: tmp28, pointerEvents: "none", children: null };
   const tmp2Result2 = _mod1658;
-  obj6.children = closure_1_16(native.Icon, { source: _modDef19926, size: native.IconSizes.SMALL_20, style: tmp.ringingIcon });
+  obj6.children = closure_1_16(native.Icon, { source: _modDef19927, size: native.IconSizes.SMALL_20, style: tmp.ringingIcon });
   obj5.children = closure_1_16(module_1658.View, obj6);
   return closure_1_16(module_1658.View, obj5);
 });
@@ -537,7 +537,7 @@ let closure_44 = noop.memo(function UserTagChiplet(arg0) {
   if (null != gameRecord) {
     if (!tmp6) {
       let obj = { game: gameRecord, userId, textColor };
-      let tmp9 = closure_16(tmp(19927), obj);
+      let tmp9 = closure_16(tmp(19928), obj);
     }
     return tmp9;
   }
@@ -858,9 +858,9 @@ export default noop.memo(function FloatingControls(arg0) {
     stateFromStores = tmp8;
   }
   if (stateFromStores) {
-    const obj6 = { controlsHidden: derivedValue, participantId: participant.id, targetName: label, isActivityParticipant: tmp4(19877).isStableActivityParticipant(participant), layout };
+    const obj6 = { controlsHidden: derivedValue, participantId: participant.id, targetName: label, isActivityParticipant: tmp4(19878).isStableActivityParticipant(participant), layout };
     stateFromStores = closure_16(closure_34, obj6);
-    const tmp4Result4 = tmp4(19877);
+    const tmp4Result4 = tmp4(19878);
   }
   children[2] = stateFromStores;
   children[3] = tmp16;

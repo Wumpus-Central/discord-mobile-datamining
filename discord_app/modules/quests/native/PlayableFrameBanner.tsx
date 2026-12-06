@@ -1,6 +1,6 @@
-// === Module 19663: PlayableFrameBanner ===
+// === Module 19664: PlayableFrameBanner ===
 
-// Module 19663 (PlayableFrameBanner)
+// Module 19664 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -86,7 +86,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

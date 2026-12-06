@@ -1,19 +1,19 @@
-// === Module 19773: LaunchPadSearchResultUser ===
+// === Module 19774: LaunchPadSearchResultUser ===
 
-// Module 19773 (LaunchPadSearchResultUser)
+// Module 19774 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
 import isStreamingDefault from "isStreaming" /* 8826 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18527 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19378 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19379 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19381 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19762 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19763 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 19764 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18528 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19379 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19380 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19382 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19763 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 19764 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 19765 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
@@ -85,7 +85,7 @@ function UserResult(user) {
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
   const items5 = [closure_12(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "7fdaf0859bdf11926b4fabd7db55b2fa", style: "tr.messages.7fdaf0859bdf11926b4fabd7db55b2fa.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "a8caf679ee3c288d2d9a4cc0635ce3cc", style: "uk.messages.a8caf679ee3c288d2d9a4cc0635ce3cc.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;

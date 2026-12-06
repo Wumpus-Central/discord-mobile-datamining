@@ -35,7 +35,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -63,7 +63,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "JSON", paymentGatewayOverride: "String" };
+            obj7 = { offerId: "find", paymentGatewayOverride: "AnalyticEvents" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;

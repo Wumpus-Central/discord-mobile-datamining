@@ -1,22 +1,22 @@
-// === Module 19171: ConjurePlanProposalCard ===
+// === Module 19172: ConjurePlanProposalCard ===
 
-// Module 19171 (ConjurePlanProposalCard)
+// Module 19172 (ConjurePlanProposalCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6666 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18924 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 18925 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 18980 */;
-import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19172 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19174 */;
-import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19177 */;
-import _modDef19178 from "module_19178" /* 19178 */;
-import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19197 */;
-import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19198 */;
-import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19200 */;
-import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19202 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18925 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 18926 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 18981 */;
+import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19173 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19175 */;
+import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19178 */;
+import _modDef19179 from "module_19179" /* 19179 */;
+import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19198 */;
+import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19199 */;
+import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19201 */;
+import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19203 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
@@ -25,7 +25,7 @@ require = fn;
 function PlanOverlayWidget(arg0) {
   ({ projectId, src, alt, size, onError } = arg0);
   const tmp = closure_13();
-  const tmp4Result = useConjureOverlayBackgroundDefault(projectId, _modDef19178);
+  const tmp4Result = useConjureOverlayBackgroundDefault(projectId, _modDef19179);
   const size2 = conjurePlanOverlayDesign.conjurePlanOverlayWidgetBox(size);
   const obj2 = { style: tmp.overlayDesign, children: null };
   let tmp9Result = null;
@@ -105,10 +105,10 @@ function PlanOverlayDesign(projectId) {
   c5 = undefined;
   const tmp = closure_13();
   dependencyMap = tmp;
-  const conjureAttachmentImage = projectId(18924).useConjureAttachmentImage(projectId, design.id);
+  const conjureAttachmentImage = projectId(18925).useConjureAttachmentImage(projectId, design.id);
   ({ src, handleError, gone } = conjureAttachmentImage);
-  let obj = projectId(18924);
-  const conjurePlanOverlaySlides = projectId(19179).useConjurePlanOverlaySlides({ ready: null != src });
+  let obj = projectId(18925);
+  const conjurePlanOverlaySlides = projectId(19180).useConjurePlanOverlaySlides({ ready: null != src });
   const slide = conjurePlanOverlaySlides.slide;
   ({ labels, pick: c4 } = conjurePlanOverlaySlides);
   if (gone) {
@@ -194,7 +194,7 @@ function PlanOverlayDesign(projectId) {
     obj4.children = items2;
     return closure_11(closure_8, obj4);
   }
-  const obj2 = projectId(19179);
+  const obj2 = projectId(19180);
   const obj3 = { ready: null != src };
 }
 function PlanReference(arg0) {
@@ -247,7 +247,7 @@ function PlanReference(arg0) {
 function PlanReferences(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_13();
-  const result = projectId(19174).conjurePlanReferenceImages(projectId.proposal);
+  const result = projectId(19175).conjurePlanReferenceImages(projectId.proposal);
   importDefault = result;
   let tmp4 = null;
   if (0 !== result.length) {
@@ -291,14 +291,14 @@ obj2.replyHint = { flexShrink: 1 };
 let obj5 = { flexDirection: "row", flexWrap: "wrap", alignItems: "center", rowGap: nativeDefault.space.PX_8, columnGap: nativeDefault.space.PX_12, padding: nativeDefault.space.PX_12, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.design = { width: "100%", aspectRatio: 1.5, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center", justifyContent: "center" };
 let obj6 = { width: "100%", aspectRatio: 1.5, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center", justifyContent: "center" };
-obj2.overlayDesign = { width: "100%", aspectRatio: fn(19172).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
+obj2.overlayDesign = { width: "100%", aspectRatio: fn(19173).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
 let obj8 = { transform: null };
 let items = [{ scale: 1.04 }];
 obj8.transform = items;
 obj2.blurredBackground = obj8;
-let obj7 = { width: "100%", aspectRatio: fn(19172).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
-obj2.overlayWidget = { position: "absolute", top: fn(19172).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19172).CONJURE_PLAN_OVERLAY_WIDGET_END };
-let obj9 = { position: "absolute", top: fn(19172).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19172).CONJURE_PLAN_OVERLAY_WIDGET_END };
+let obj7 = { width: "100%", aspectRatio: fn(19173).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
+obj2.overlayWidget = { position: "absolute", top: fn(19173).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19173).CONJURE_PLAN_OVERLAY_WIDGET_END };
+let obj9 = { position: "absolute", top: fn(19173).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19173).CONJURE_PLAN_OVERLAY_WIDGET_END };
 obj2.stack = { gap: nativeDefault.space.PX_8 };
 let obj10 = { gap: nativeDefault.space.PX_8 };
 obj2.overlayWidgetSlide = { padding: nativeDefault.space.PX_16, alignItems: "center", justifyContent: "center" };

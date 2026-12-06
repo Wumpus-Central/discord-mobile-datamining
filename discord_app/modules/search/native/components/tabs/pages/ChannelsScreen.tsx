@@ -1,6 +1,6 @@
-// === Module 19427: ChannelsScreen ===
+// === Module 19428: ChannelsScreen ===
 
-// Module 19427 (ChannelsScreen)
+// Module 19428 (ChannelsScreen)
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import TrackingDefault from "Tracking" /* 13191 */;

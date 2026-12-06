@@ -1,6 +1,6 @@
-// === Module 17795: DesignSystemsLegacyButtonSetting ===
+// === Module 17796: DesignSystemsLegacyButtonSetting ===
 
-// Module 17795 (DesignSystemsLegacyButtonSetting)
+// Module 17796 (DesignSystemsLegacyButtonSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

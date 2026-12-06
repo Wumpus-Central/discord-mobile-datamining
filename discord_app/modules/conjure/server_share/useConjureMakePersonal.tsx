@@ -1,8 +1,8 @@
-// === Module 19225: useConjureMakePersonal ===
+// === Module 19226: useConjureMakePersonal ===
 
-// Module 19225 (useConjureMakePersonal)
+// Module 19226 (useConjureMakePersonal)
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
-import conjureChangeRows from "conjureChangeRows" /* 18960 */;
+import conjureChangeRows from "conjureChangeRows" /* 18961 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -52,7 +52,7 @@ export default function useConjureMakePersonal(id) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

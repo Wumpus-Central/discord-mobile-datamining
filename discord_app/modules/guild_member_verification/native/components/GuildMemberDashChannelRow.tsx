@@ -1,6 +1,6 @@
-// === Module 18320: GuildMemberDashChannelRow ===
+// === Module 18321: GuildMemberDashChannelRow ===
 
-// Module 18320 (GuildMemberDashChannelRow)
+// Module 18321 (GuildMemberDashChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
@@ -27,7 +27,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   const tmp = closure_8();
   const id = guild.id;
-  let num = id(18321).useSubmittedGuildJoinRequestTotal({ guildId: id });
+  let num = id(18322).useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
   }
@@ -47,7 +47,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   const ChannelModes = tmp2(13224).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
   let obj2 = { onPress: callback, style: tmp.container, accessible: true, accessibilityLabel: null, accessibilityState: null, mode: null, name: null, icon: null, channelInfo: null };
-  let obj = id(18321);
+  let obj = id(18322);
   const intl = tmp2(1113).intl;
   obj2.accessibilityLabel = intl.string(id(1113).t["9Oq93m"]);
   obj2.accessibilityState = { selected };

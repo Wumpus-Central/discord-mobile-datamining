@@ -1,6 +1,6 @@
-// === Module 19905: useCameraEncodeError ===
+// === Module 19906: useCameraEncodeError ===
 
-// Module 19905 (useCameraEncodeError)
+// Module 19906 (useCameraEncodeError)
 import AVError from "AVError" /* 5593 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AVErrorStore from "AVErrorStore" /* 14127 */;

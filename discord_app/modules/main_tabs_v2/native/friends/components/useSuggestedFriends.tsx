@@ -1,6 +1,6 @@
-// === Module 18157: useSuggestedFriends ===
+// === Module 18158: useSuggestedFriends ===
 
-// Module 18157 (useSuggestedFriends)
+// Module 18158 (useSuggestedFriends)
 import applyDefault from "apply" /* 12 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 18303: GuildProgressButton ===
+// === Module 18304: GuildProgressButton ===
 
-// Module 18303 (GuildProgressButton)
+// Module 18304 (GuildProgressButton)
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
 import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13035 */;
@@ -33,7 +33,7 @@ export default function GuildProgressButton(guild) {
   }, items1);
   let obj2 = { icon: null, label: null, subLabel: null, onPress: null, trailing: null };
   let obj = guild(13343);
-  obj2.icon = jsx(guild(8184).RowButton.Icon, { source: completed(18304) });
+  obj2.icon = jsx(guild(8184).RowButton.Icon, { source: completed(18305) });
   const intl = guild(1113).intl;
   obj2.label = intl.string(guild(1113).t.o3HK3d);
   obj2.subLabel = subtitle;

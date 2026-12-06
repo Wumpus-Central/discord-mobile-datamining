@@ -1,6 +1,6 @@
-// === Module 17776: InternalBuildUpdateSetting ===
+// === Module 17777: InternalBuildUpdateSetting ===
 
-// Module 17776 (InternalBuildUpdateSetting)
+// Module 17777 (InternalBuildUpdateSetting)
 import initialize from "initialize" /* 504 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import DownloadIcon from "DownloadIcon" /* 5918 */;

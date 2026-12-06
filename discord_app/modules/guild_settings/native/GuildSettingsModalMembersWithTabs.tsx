@@ -1,15 +1,15 @@
-// === Module 18831: GuildSettingsModalMembersWithTabs ===
+// === Module 18832: GuildSettingsModalMembersWithTabs ===
 
-// Module 18831 (GuildSettingsModalMembersWithTabs)
+// Module 18832 (GuildSettingsModalMembersWithTabs)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7710 */;
 import ContextMenu from "ContextMenu" /* 9988 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 18832 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 18833 */;
-import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 18835 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 18840 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 18833 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 18834 */;
+import showMembersManagementActionSheet from "showMembersManagementActionSheet" /* 18836 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 18841 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

@@ -1,12 +1,12 @@
-// === Module 19730: BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet ===
+// === Module 19731: BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet ===
 
-// Module 19730 (BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet)
+// Module 19731 (BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet)
 import _modDef3820 from "module_3820" /* 3820 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19723 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19724 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_account_linking/native/BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet.tsx");
 
 export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet() {
-  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19728).bloonsTDBattlesUpsellExperiment;
+  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19729).bloonsTDBattlesUpsellExperiment;
   analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.ACTION_SHEET).analyticsLocations;
   let obj = { title: null, description: null, actions: null };
   const intl = analyticsLocations(1113).intl;

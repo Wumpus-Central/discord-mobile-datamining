@@ -1,6 +1,6 @@
-// === Module 18499: useFavoritesGuildUnreads ===
+// === Module 18500: useFavoritesGuildUnreads ===
 
-// Module 18499 (useFavoritesGuildUnreads)
+// Module 18500 (useFavoritesGuildUnreads)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;

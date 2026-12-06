@@ -1,6 +1,6 @@
-// === Module 17985: ParentalControlsFriendRequestsEveryoneSetting ===
+// === Module 17986: ParentalControlsFriendRequestsEveryoneSetting ===
 
-// Module 17985 (ParentalControlsFriendRequestsEveryoneSetting)
+// Module 17986 (ParentalControlsFriendRequestsEveryoneSetting)
 import util from "util" /* 1113 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
 import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16694 */;

@@ -1,6 +1,6 @@
-// === Module 17967: useAllowFriendsFromMutualGuildsOnly ===
+// === Module 17968: useAllowFriendsFromMutualGuildsOnly ===
 
-// Module 17967 (useAllowFriendsFromMutualGuildsOnly)
+// Module 17968 (useAllowFriendsFromMutualGuildsOnly)
 import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
 import noop from "module_19" /* 19 */;
 

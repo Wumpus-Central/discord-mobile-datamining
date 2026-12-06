@@ -1,10 +1,10 @@
-// === Module 18019: EffectiveNotifSettingsLayout ===
+// === Module 18020: EffectiveNotifSettingsLayout ===
 
-// Module 18019 (EffectiveNotifSettingsLayout)
+// Module 18020 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3270 from "module_3270" /* 3270 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18020 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18021 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

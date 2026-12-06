@@ -1,6 +1,6 @@
-// === Module 18201: HappeningNowCardEvent ===
+// === Module 18202: HappeningNowCardEvent ===
 
-// Module 18201 (HappeningNowCardEvent)
+// Module 18202 (HappeningNowCardEvent)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9206 */;

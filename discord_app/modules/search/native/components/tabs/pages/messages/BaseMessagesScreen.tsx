@@ -1,10 +1,10 @@
-// === Module 19431: BaseMessagesScreen ===
+// === Module 19432: BaseMessagesScreen ===
 
-// Module 19431 (BaseMessagesScreen)
+// Module 19432 (BaseMessagesScreen)
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13169 */;
 import SearchUtils from "SearchUtils" /* 13177 */;
 import TrackingDefault from "Tracking" /* 13191 */;
-import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19433 */;
+import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19434 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8239 */;
 import SearchQueryStore from "SearchQueryStore" /* 13184 */;

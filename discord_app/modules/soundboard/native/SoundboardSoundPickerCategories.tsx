@@ -1,6 +1,6 @@
-// === Module 18649: SoundboardSoundPickerCategories ===
+// === Module 18650: SoundboardSoundPickerCategories ===
 
-// Module 18649 (SoundboardSoundPickerCategories)
+// Module 18650 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -14,7 +14,7 @@ import IndicatorDot from "IndicatorDot" /* 8748 */;
 import TrophyIcon from "TrophyIcon" /* 9374 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10019 */;
 import _modDef11096 from "module_11096" /* 11096 */;
-import _modDef18647 from "module_18647" /* 18647 */;
+import _modDef18648 from "module_18648" /* 18648 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -53,13 +53,13 @@ function SoundCategoryItem(hasNewSound) {
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
     name = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef18647;
+    tmp5 = _modDef18648;
     tmp6 = null;
     tmp16Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
     name = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef18647;
+    tmp5 = _modDef18648;
     tmp6 = null;
     tmp16Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {

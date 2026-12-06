@@ -1,10 +1,10 @@
-// === Module 20757: ContentInventoryManager ===
+// === Module 20759: ContentInventoryManager ===
 
-// Module 20757 (ContentInventoryManager)
+// Module 20759 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15493 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 20758 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 20760 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
@@ -173,7 +173,7 @@ let closure_24 = async function _fetchInventory(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

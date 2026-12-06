@@ -1,6 +1,6 @@
-// === Module 18203: HappeningNowCardUser ===
+// === Module 18204: HappeningNowCardUser ===
 
-// Module 18203 (HappeningNowCardUser)
+// Module 18204 (HappeningNowCardUser)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 18118: getScreenAnalyticsName ===
+// === Module 18119: getScreenAnalyticsName ===
 
-// Module 18118 (getScreenAnalyticsName)
+// Module 18119 (getScreenAnalyticsName)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

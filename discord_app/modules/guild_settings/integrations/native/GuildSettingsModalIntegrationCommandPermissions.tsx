@@ -1,12 +1,12 @@
-// === Module 20468: GuildSettingsModalIntegrationCommandPermissions ===
+// === Module 20470: GuildSettingsModalIntegrationCommandPermissions ===
 
-// Module 20468 (GuildSettingsModalIntegrationCommandPermissions)
+// Module 20470 (GuildSettingsModalIntegrationCommandPermissions)
 import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20472 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 20474 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20469 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20471 */;
 
 require = fn;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
@@ -63,7 +63,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -87,7 +87,7 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
               const _Object = Object;
               c4 = 2;
               c5 = 1;
-              const obj5 = { value: tmp34(20472).saveApplicationPermissions(id, guildId, Object.values(editedApplication)), done: false };
+              const obj5 = { value: tmp34(20474).saveApplicationPermissions(id, guildId, Object.values(editedApplication)), done: false };
               return obj5;
             }
           }
@@ -106,9 +106,9 @@ export default function GuildSettingsModalIntegrationCommandPermissions(guildId)
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            tmp34(20472).resetPermissions();
+            tmp34(20474).resetPermissions();
             dependencyMap = 0;
-            const obj = tmp34(20472);
+            const obj = tmp34(20474);
           }
           getEditedApplication = closure_129_5(false);
         }

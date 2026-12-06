@@ -1,18 +1,18 @@
-// === Module 20410: GuildSettingsModalEmoji ===
+// === Module 20412: GuildSettingsModalEmoji ===
 
-// Module 20410 (GuildSettingsModalEmoji)
+// Module 20412 (GuildSettingsModalEmoji)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5140 */;
 import Text_Text from "Text/Text" /* 5707 */;
-import GuildSettingsModalEmoji_EmojiRow from "GuildSettingsModalEmoji/EmojiRow" /* 20413 */;
-import HeaderRow from "HeaderRow" /* 20417 */;
-import EmptyServerSettingsEmoji from "EmptyServerSettingsEmoji" /* 20418 */;
+import GuildSettingsModalEmoji_EmojiRow from "GuildSettingsModalEmoji/EmojiRow" /* 20415 */;
+import HeaderRow from "HeaderRow" /* 20419 */;
+import EmptyServerSettingsEmoji from "EmptyServerSettingsEmoji" /* 20420 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20411 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20413 */;
 import apply_mod from "apply" /* 12 */;
 
 const require = globalThis.__r;

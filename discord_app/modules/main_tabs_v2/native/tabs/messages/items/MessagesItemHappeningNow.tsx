@@ -1,11 +1,11 @@
-// === Module 18171: MessagesItemHappeningNow ===
+// === Module 18172: MessagesItemHappeningNow ===
 
-// Module 18171 (MessagesItemHappeningNow)
+// Module 18172 (MessagesItemHappeningNow)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5698 */;
 import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8766 */;
 import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13035 */;
-import HappeningNowDefault from "HappeningNow" /* 18172 */;
+import HappeningNowDefault from "HappeningNow" /* 18173 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

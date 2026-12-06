@@ -1,10 +1,10 @@
-// === Module 19986: SoundboardButtonCoachmark ===
+// === Module 19987: SoundboardButtonCoachmark ===
 
-// Module 19986 (SoundboardButtonCoachmark)
+// Module 19987 (SoundboardButtonCoachmark)
 import util from "util" /* 1113 */;
 import _modDef13399 from "module_13399" /* 13399 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18631 */;
-import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 19987 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18632 */;
+import SpeakerSpotIllustration from "SpeakerSpotIllustration" /* 19988 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

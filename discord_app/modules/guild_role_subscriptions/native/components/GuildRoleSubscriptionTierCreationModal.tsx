@@ -1,13 +1,13 @@
-// === Module 20688: GuildRoleSubscriptionTierCreationModal ===
+// === Module 20690: GuildRoleSubscriptionTierCreationModal ===
 
-// Module 20688 (GuildRoleSubscriptionTierCreationModal)
+// Module 20690 (GuildRoleSubscriptionTierCreationModal)
 import util from "util" /* 1113 */;
 import ToastUtils from "ToastUtils" /* 5897 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20678 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20680 */;
 
 require = fn;
 const GuildRoleSubscriptionsConstants = fn(17199);
@@ -35,7 +35,7 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -77,7 +77,7 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
             closure_128_3();
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c2 = tmp;
@@ -107,7 +107,7 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
   let obj2 = { guildId, editStateId, groupListingId, children: null };
   let obj3 = {
     guildId,
-    children: jsx(groupListingId(20690), {
+    children: jsx(groupListingId(20692), {
       guildId,
       modalKey,
       onDone: function handleCreate() {
@@ -123,9 +123,9 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
       steps: memo
     })
   };
-  obj2.children = jsx(guildId(20674).RoleSubscriptionSettingsDisabledContextProvider, {
+  obj2.children = jsx(guildId(20676).RoleSubscriptionSettingsDisabledContextProvider, {
     guildId,
-    children: jsx(groupListingId(20690), {
+    children: jsx(groupListingId(20692), {
       guildId,
       modalKey,
       onDone: function handleCreate() {
@@ -141,5 +141,5 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
       steps: memo
     })
   });
-  return jsx(guildId(20689).EditStateContextProvider, { guildId, editStateId, groupListingId, children: null });
+  return jsx(guildId(20691).EditStateContextProvider, { guildId, editStateId, groupListingId, children: null });
 };

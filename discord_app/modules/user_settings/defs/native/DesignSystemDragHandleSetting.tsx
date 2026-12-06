@@ -1,6 +1,6 @@
-// === Module 17860: DesignSystemDragHandleSetting ===
+// === Module 17861: DesignSystemDragHandleSetting ===
 
-// Module 17860 (DesignSystemDragHandleSetting)
+// Module 17861 (DesignSystemDragHandleSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

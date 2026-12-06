@@ -1,13 +1,13 @@
-// === Module 20529: InRolePromptNotice ===
+// === Module 20531: InRolePromptNotice ===
 
-// Module 20529 (InRolePromptNotice)
+// Module 20531 (InRolePromptNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import _modDef12350 from "module_12350" /* 12350 */;
-import GuildSettingsUtils from "GuildSettingsUtils" /* 20530 */;
+import GuildSettingsUtils from "GuildSettingsUtils" /* 20532 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

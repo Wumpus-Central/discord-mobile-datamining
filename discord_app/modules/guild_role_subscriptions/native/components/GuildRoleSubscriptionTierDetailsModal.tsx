@@ -1,18 +1,18 @@
-// === Module 20716: GuildRoleSubscriptionTierDetailsModal ===
+// === Module 20718: GuildRoleSubscriptionTierDetailsModal ===
 
-// Module 20716 (GuildRoleSubscriptionTierDetailsModal)
+// Module 20718 (GuildRoleSubscriptionTierDetailsModal)
 import util from "util" /* 1113 */;
 import TableRowGroup from "TableRowGroup" /* 6890 */;
 import TextInput from "TextInput" /* 6912 */;
 import TextArea from "TextArea" /* 7397 */;
 import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17206 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20674 */;
-import FormStylesDefault from "FormStyles" /* 20679 */;
-import FormImagePicker from "FormImagePicker" /* 20680 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20681 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20689 */;
-import FormPriceTierDefault from "FormPriceTier" /* 20717 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20676 */;
+import FormStylesDefault from "FormStyles" /* 20681 */;
+import FormImagePicker from "FormImagePicker" /* 20682 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20683 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20691 */;
+import FormPriceTierDefault from "FormPriceTier" /* 20719 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,6 +1,6 @@
-// === Module 20380: GuildFeedItemTypes ===
+// === Module 20382: GuildFeedItemTypes ===
 
-// Module 20380 (GuildFeedItemTypes)
+// Module 20382 (GuildFeedItemTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["conversation", "forum_post", "message", "message_bundle"]) };

@@ -1,12 +1,12 @@
-// === Module 18247: FavoritesGuildActionSheet ===
+// === Module 18248: FavoritesGuildActionSheet ===
 
-// Module 18247 (FavoritesGuildActionSheet)
+// Module 18248 (FavoritesGuildActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import _modDef3920 from "module_3920" /* 3920 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18248 */;
-import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18249 */;
-import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18252 */;
+import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18249 */;
+import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18250 */;
+import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18253 */;
 import noop from "module_19" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5038 */;
 
@@ -37,7 +37,7 @@ export default function FavoritesGuildActionSheet(onClose) {
   obj5.icon = closure_4(onClose(7652).ActionSheetRow.Icon, { IconComponent: onClose(6740).ThreadIcon });
   obj5.onPress = function onPress() {
     onClose();
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18250, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18251, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
   };
   obj4.children = closure_4(onClose(7652).ActionSheetRow, obj5);
   const items1 = [closure_4(onClose(7652).ActionSheetRow.Group, obj4), , ];

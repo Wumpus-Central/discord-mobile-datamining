@@ -1,6 +1,6 @@
-// === Module 18851: useAnimatedKeyboardHeight ===
+// === Module 18852: useAnimatedKeyboardHeight ===
 
-// Module 18851 (useAnimatedKeyboardHeight)
+// Module 18852 (useAnimatedKeyboardHeight)
 import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16368 */;
 import size from "module_2" /* 2 */;
 

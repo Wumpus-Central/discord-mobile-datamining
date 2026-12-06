@@ -1,21 +1,21 @@
-// === Module 19969: useControlsButtons ===
+// === Module 19970: useControlsButtons ===
 
-// Module 19969 (useControlsButtons)
+// Module 19970 (useControlsButtons)
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9889 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19875 */;
-import VoicePanelMicButton from "VoicePanelMicButton" /* 19970 */;
-import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 19973 */;
-import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 19979 */;
-import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 19981 */;
-import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 19983 */;
-import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 19984 */;
-import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 19991 */;
-import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 19994 */;
-import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 19995 */;
-import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 19996 */;
-import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 19998 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 19999 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19876 */;
+import VoicePanelMicButton from "VoicePanelMicButton" /* 19971 */;
+import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 19974 */;
+import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 19980 */;
+import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 19982 */;
+import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 19984 */;
+import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 19985 */;
+import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 19992 */;
+import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 19995 */;
+import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 19996 */;
+import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 19997 */;
+import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 19999 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20000 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

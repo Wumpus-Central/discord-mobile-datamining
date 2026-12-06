@@ -1,6 +1,6 @@
-// === Module 18728: ? ===
+// === Module 18729: ? ===
 
-// Module 18728
+// Module 18729
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/icymi/header-image-dark-3x.png.js");

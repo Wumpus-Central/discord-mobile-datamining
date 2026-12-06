@@ -1,6 +1,6 @@
-// === Module 20552: GuildSettingsModalBans ===
+// === Module 20554: GuildSettingsModalBans ===
 
-// Module 20552 (GuildSettingsModalBans)
+// Module 20554 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6576 */;

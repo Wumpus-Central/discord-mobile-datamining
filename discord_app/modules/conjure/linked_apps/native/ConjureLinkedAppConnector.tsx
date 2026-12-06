@@ -1,6 +1,6 @@
-// === Module 18946: ConjureLinkedAppConnector ===
+// === Module 18947: ConjureLinkedAppConnector ===
 
-// Module 18946 (ConjureLinkedAppConnector)
+// Module 18947 (ConjureLinkedAppConnector)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5733 */;
@@ -97,7 +97,7 @@ export default function ConjureLinkedAppConnector(flow) {
   if ("gets" === flow) {
     let obj6 = { style: tmp.headStart, children: null };
     let obj7 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    obj6.children = closure_6(tmp2(18947).ChevronSmallLeftIcon, obj7);
+    obj6.children = closure_6(tmp2(18948).ChevronSmallLeftIcon, obj7);
     let tmp15Result = closure_6(closure_4, obj6);
   } else {
     tmp15Result = null;

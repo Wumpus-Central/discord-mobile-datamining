@@ -1,6 +1,6 @@
-// === Module 20230: InterestGuildRecommendations ===
+// === Module 20231: InterestGuildRecommendations ===
 
-// Module 20230 (InterestGuildRecommendations)
+// Module 20231 (InterestGuildRecommendations)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -10,10 +10,10 @@ import Text_Text from "Text/Text" /* 5707 */;
 import GuildIconDefault from "GuildIcon" /* 6650 */;
 import ClipViewDefault from "ClipView" /* 8765 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9317 */;
-import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 18408 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18411 */;
-import InterestGuildActions from "InterestGuildActions" /* 18412 */;
-import InterestGhostDefault from "InterestGhost" /* 18443 */;
+import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 18409 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 18412 */;
+import InterestGuildActions from "InterestGuildActions" /* 18413 */;
+import InterestGhostDefault from "InterestGhost" /* 18444 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5037 */;

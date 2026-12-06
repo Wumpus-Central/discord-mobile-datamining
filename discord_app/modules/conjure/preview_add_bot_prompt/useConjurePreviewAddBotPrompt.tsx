@@ -1,6 +1,6 @@
-// === Module 18858: useConjurePreviewAddBotPrompt ===
+// === Module 18859: useConjurePreviewAddBotPrompt ===
 
-// Module 18858 (useConjurePreviewAddBotPrompt)
+// Module 18859 (useConjurePreviewAddBotPrompt)
 import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
 import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 15036 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -68,7 +68,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ export function useConjurePreviewAddBotPrompt(projectId, guildId) {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp7) {
           c3 = 0;

@@ -1,6 +1,6 @@
-// === Module 18045: Welcome ===
+// === Module 18046: Welcome ===
 
-// Module 18045 (Welcome)
+// Module 18046 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9683 */;
 import GuildInviteIconDefault from "GuildInviteIcon" /* 13547 */;
 import _modDef14781 from "module_14781" /* 14781 */;
 import _mod15166 from "module_15166" /* 15166 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18042 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18043 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 18046 */;
+import AgeGateStore from "AgeGateStore" /* 18047 */;
 import ExperimentStore from "ExperimentStore" /* 5605 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
 import UserRecord from "UserRecord" /* 1408 */;

@@ -1,9 +1,9 @@
-// === Module 18871: conjureViewPlacement ===
+// === Module 18872: conjureViewPlacement ===
 
-// Module 18871 (conjureViewPlacement)
+// Module 18872 (conjureViewPlacement)
 import apply from "apply" /* 12 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 7766 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 18872 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 18873 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -383,7 +383,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             currentName = existing.currentName;
           }
           if (currentName == null) {
-            currentName = appChannels1(18872)(existing.name);
+            currentName = appChannels1(18873)(existing.name);
           }
           return currentName;
         }),
@@ -398,7 +398,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             if (recordedName == null) {
               recordedName = name.trim();
             }
-            return name.name === appChannels1(18872)(recordedName);
+            return name.name === appChannels1(18873)(recordedName);
           });
         })
       };
@@ -418,7 +418,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             currentName = existing.currentName;
           }
           if (currentName == null) {
-            currentName = appChannels1(18872)(existing.name);
+            currentName = appChannels1(18873)(existing.name);
           }
           return currentName;
         }),
@@ -433,7 +433,7 @@ export function conjureViewRows(appChannels, views1, appChannels1) {
             if (recordedName == null) {
               recordedName = name.trim();
             }
-            return name.name === appChannels1(18872)(recordedName);
+            return name.name === appChannels1(18873)(recordedName);
           });
         })
       };
@@ -571,7 +571,7 @@ export function conjureViewPlacementCreatedChannels(draft, appChannels) {
       if (recordedName == null) {
         recordedName = name.trim();
       }
-      return name.name === appChannels1(18872)(recordedName);
+      return name.name === appChannels1(18873)(recordedName);
     });
   }).length;
 }

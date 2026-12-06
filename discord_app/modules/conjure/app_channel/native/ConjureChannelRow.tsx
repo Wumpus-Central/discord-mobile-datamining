@@ -1,12 +1,12 @@
-// === Module 18322: ConjureChannelRow ===
+// === Module 18323: ConjureChannelRow ===
 
-// Module 18322 (ConjureChannelRow)
+// Module 18323 (ConjureChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13224 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18323 */;
-import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18324 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18324 */;
+import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18325 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20690: RoleTierEditScenesModal ===
+// === Module 20692: RoleTierEditScenesModal ===
 
-// Module 20690 (RoleTierEditScenesModal)
+// Module 20692 (RoleTierEditScenesModal)
 import _modDef38 from "module_38" /* 38 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -21,7 +21,7 @@ function orderify(scene, arg1) {
   }
   return obj2;
 }
-const RoleTierEditStore = fn(20678);
+const RoleTierEditStore = fn(20680);
 ({ useCurrentTierEditScene: hasOwnProperty, useResetTierEditState: closure_6 } = RoleTierEditStore);
 let closure_7 = fn(17199).GuildRoleSubscriptionsTierScenes;
 const jsxProd = fn(21);

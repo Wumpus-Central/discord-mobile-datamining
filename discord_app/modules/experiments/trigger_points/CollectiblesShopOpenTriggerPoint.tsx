@@ -1,6 +1,6 @@
-// === Module 17872: CollectiblesShopOpenTriggerPoint ===
+// === Module 17873: CollectiblesShopOpenTriggerPoint ===
 
-// Module 17872 (CollectiblesShopOpenTriggerPoint)
+// Module 17873 (CollectiblesShopOpenTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5606 */;
 import Helpers from "Helpers" /* 10231 */;
 import size from "module_2" /* 2 */;

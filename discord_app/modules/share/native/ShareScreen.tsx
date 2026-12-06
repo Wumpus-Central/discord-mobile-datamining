@@ -146,7 +146,7 @@ export default function ShareScreen(appEntryKey) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -234,7 +234,7 @@ export default function ShareScreen(appEntryKey) {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: "JSON" };
+                                  return { value: "JSON", done: null };
                                 }
                               } else {
                                 try {
@@ -387,7 +387,7 @@ export default function ShareScreen(appEntryKey) {
             closure_129_9(false);
             closure_129_10.current = false;
             React = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           React = 3;

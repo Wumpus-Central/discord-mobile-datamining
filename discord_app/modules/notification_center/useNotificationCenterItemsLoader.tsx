@@ -1,14 +1,14 @@
-// === Module 18666: useNotificationCenterItemsLoader ===
+// === Module 18667: useNotificationCenterItemsLoader ===
 
-// Module 18666 (useNotificationCenterItemsLoader)
+// Module 18667 (useNotificationCenterItemsLoader)
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18667 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18668 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RecentMentionsStore from "RecentMentionsStore" /* 9016 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9018 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18665 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18666 */;
 
 const require = globalThis.__r;
 
@@ -126,7 +126,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

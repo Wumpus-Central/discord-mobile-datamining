@@ -1,20 +1,20 @@
-// === Module 19161: BotIllocon ===
+// === Module 19162: BotIllocon ===
 
-// Module 19161 (BotIllocon)
+// Module 19162 (BotIllocon)
 import FastImageDefault from "FastImage" /* 5903 */;
 import assetHelpers from "assetHelpers" /* 6899 */;
-import _modDef19162 from "module_19162" /* 19162 */;
 import _modDef19163 from "module_19163" /* 19163 */;
 import _modDef19164 from "module_19164" /* 19164 */;
+import _modDef19165 from "module_19165" /* 19165 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19162 }, 3: null };
-const obj2 = { uri: _modDef19162 };
-obj[2] = { uri: _modDef19163 };
-const obj3 = { uri: _modDef19163 };
-obj[3] = { uri: _modDef19164 };
+let obj = { 1: null, 2: { uri: _modDef19163 }, 3: null };
+const obj2 = { uri: _modDef19163 };
+obj[2] = { uri: _modDef19164 };
+const obj3 = { uri: _modDef19164 };
+obj[3] = { uri: _modDef19165 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BotIllocon.native.tsx");
 

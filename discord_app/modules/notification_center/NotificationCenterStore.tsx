@@ -1,6 +1,6 @@
-// === Module 18665: NotificationCenterStore ===
+// === Module 18666: NotificationCenterStore ===
 
-// Module 18665 (NotificationCenterStore)
+// Module 18666 (NotificationCenterStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

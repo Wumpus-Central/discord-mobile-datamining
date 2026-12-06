@@ -1,6 +1,6 @@
-// === Module 17979: DoubleTapEmojiSetting ===
+// === Module 17980: DoubleTapEmojiSetting ===
 
-// Module 17979 (DoubleTapEmojiSetting)
+// Module 17980 (DoubleTapEmojiSetting)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -74,7 +74,7 @@ const pressable = SettingBuilders.createPressable({
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -111,7 +111,7 @@ const pressable = SettingBuilders.createPressable({
             const obj17 = { emoji: closure_129_0 };
             const result = closure_0(tmp5[15]).showDoubleTapEmojiUpdatedToast(obj17);
             constants = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           constants = tmp;

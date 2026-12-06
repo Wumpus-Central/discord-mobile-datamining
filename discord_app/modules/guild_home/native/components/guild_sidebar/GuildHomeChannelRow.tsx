@@ -1,6 +1,6 @@
-// === Module 18313: GuildHomeChannelRow ===
+// === Module 18314: GuildHomeChannelRow ===
 
-// Module 18313 (GuildHomeChannelRow)
+// Module 18314 (GuildHomeChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13224 */;

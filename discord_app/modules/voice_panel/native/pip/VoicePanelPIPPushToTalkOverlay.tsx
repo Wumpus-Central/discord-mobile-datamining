@@ -1,6 +1,6 @@
-// === Module 19955: VoicePanelPIPPushToTalkOverlay ===
+// === Module 19956: VoicePanelPIPPushToTalkOverlay ===
 
-// Module 19955 (VoicePanelPIPPushToTalkOverlay)
+// Module 19956 (VoicePanelPIPPushToTalkOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import NativeViewDefault from "NativeView" /* 6653 */;
@@ -14,7 +14,7 @@ import module_1658_mod from "module_1658" /* 1658 */;
 
 const require = globalThis.__r;
 
-const _modDef19956 = tmp4(19956);
+const _modDef19957 = tmp4(19957);
 require = fn;
 const PUSH_TO_TALK_PIP_PHYSICS = fn(11548).PUSH_TO_TALK_PIP_PHYSICS;
 const jsxProd = fn(21);
@@ -224,7 +224,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   const items11 = [tmp5.iconContainer, animatedStyle];
   obj8.style = items11;
   const tmpResult2 = require("module_1658");
-  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef19956, disableColor: true });
+  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef19957, disableColor: true });
   obj7.children = closure_7(NativeView, obj8);
   items10[1] = closure_7(require("LegacyBaseButton").GestureDetector, obj7);
   obj5.children = items10;

@@ -1,10 +1,10 @@
-// === Module 18463: useFavoritesGuildSuggestionCandidates ===
+// === Module 18464: useFavoritesGuildSuggestionCandidates ===
 
-// Module 18463 (useFavoritesGuildSuggestionCandidates)
+// Module 18464 (useFavoritesGuildSuggestionCandidates)
 import sortByMatchScore from "sortByMatchScore" /* 8954 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8966 */;
 import noop from "module_19" /* 19 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18464 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18465 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -17,7 +17,7 @@ function getAffineChannelId(channelId) {
 function getAffineUserDMId(otherUserId) {
   return ChannelStore.getDMFromUserId(otherUserId.otherUserId);
 }
-const NO_SUGGESTIONS = fn(18308).NO_SUGGESTIONS;
+const NO_SUGGESTIONS = fn(18309).NO_SUGGESTIONS;
 const isAllowedType = fn(8968).isAllowedType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/favorites/hooks/useFavoritesGuildSuggestionCandidates.tsx");

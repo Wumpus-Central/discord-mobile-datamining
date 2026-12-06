@@ -1,11 +1,11 @@
-// === Module 18869: useConjureStartPublish ===
+// === Module 18870: useConjureStartPublish ===
 
-// Module 18869 (useConjureStartPublish)
+// Module 18870 (useConjureStartPublish)
 import conjureAppInServer from "conjureAppInServer" /* 7785 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 10731 */;
-import conjurePublishReview from "conjurePublishReview" /* 18870 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18871 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18873 */;
+import conjurePublishReview from "conjurePublishReview" /* 18871 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18872 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18874 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;

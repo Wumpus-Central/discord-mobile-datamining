@@ -1,6 +1,6 @@
-// === Module 20060: FriendInviteUtils ===
+// === Module 20061: FriendInviteUtils ===
 
-// Module 20060 (FriendInviteUtils)
+// Module 20061 (FriendInviteUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;

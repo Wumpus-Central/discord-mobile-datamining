@@ -1,6 +1,6 @@
-// === Module 18193: HappeningNowCardActivitySubtitle ===
+// === Module 18194: HappeningNowCardActivitySubtitle ===
 
-// Module 18193 (HappeningNowCardActivitySubtitle)
+// Module 18194 (HappeningNowCardActivitySubtitle)
 import util from "util" /* 1113 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
 import useChannelNameDefault from "useChannelName" /* 5803 */;

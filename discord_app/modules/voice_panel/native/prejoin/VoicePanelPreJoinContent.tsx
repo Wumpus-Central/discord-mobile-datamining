@@ -1,6 +1,6 @@
-// === Module 19928: VoicePanelPreJoinContent ===
+// === Module 19929: VoicePanelPreJoinContent ===
 
-// Module 19928 (VoicePanelPreJoinContent)
+// Module 19929 (VoicePanelPreJoinContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -19,7 +19,7 @@ import FormComponents from "FormComponents" /* 9239 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import StreamActionCreators from "StreamActionCreators" /* 11870 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19918 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19919 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -166,7 +166,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -233,7 +233,7 @@ function ActivityInfo(activity) {
     const obj9 = { style: tmp.previewImage, children: null };
     const tmp2Result = tmp2(6653);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(19916), obj10);
+    obj9.children = closure_25(tmp2(19917), obj10);
     const items7 = [closure_25(tmp2(6653), obj9), ];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
     const tmp2Result3 = tmp2(6653);
@@ -712,7 +712,7 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
   const context = noop.useContext(guildId(11547));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18652)(channelId);
+  const tmp2 = guildId(18653)(channelId);
   dependencyMap = tmp2;
   items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
   let items1 = [tmp2, channelId, guildId];
@@ -752,6 +752,6 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       };
       return obj;
     }
-  }, items1, channelId(19931).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(19932).areVoicePanelPreJoinContentPropsEqual);
   return closure_25(channelId(5247).TransitionItem, { item: stateFromStores, renderItem });
 });

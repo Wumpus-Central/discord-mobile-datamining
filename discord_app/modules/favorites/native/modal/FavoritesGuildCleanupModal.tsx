@@ -1,6 +1,6 @@
-// === Module 18250: FavoritesGuildCleanupModal ===
+// === Module 18251: FavoritesGuildCleanupModal ===
 
-// Module 18250 (FavoritesGuildCleanupModal)
+// Module 18251 (FavoritesGuildCleanupModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3920 from "module_3920" /* 3920 */;
@@ -17,7 +17,7 @@ function closeCleanup() {
 }
 function CleanupScreen() {
   const tmp3 = closure_14(loading(1633)().bottom);
-  const tmp4 = loading(18251)(closeCleanup);
+  const tmp4 = loading(18252)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: null };

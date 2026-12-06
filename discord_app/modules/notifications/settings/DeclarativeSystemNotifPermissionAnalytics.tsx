@@ -1,6 +1,6 @@
-// === Module 18017: DeclarativeSystemNotifPermissionAnalytics ===
+// === Module 18018: DeclarativeSystemNotifPermissionAnalytics ===
 
-// Module 18017 (DeclarativeSystemNotifPermissionAnalytics)
+// Module 18018 (DeclarativeSystemNotifPermissionAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16199 */;

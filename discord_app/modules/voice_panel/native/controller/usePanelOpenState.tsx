@@ -1,6 +1,6 @@
-// === Module 19864: usePanelOpenState ===
+// === Module 19865: usePanelOpenState ===
 
-// Module 19864 (usePanelOpenState)
+// Module 19865 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

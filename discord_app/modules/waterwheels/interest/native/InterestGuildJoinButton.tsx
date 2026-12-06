@@ -1,6 +1,6 @@
-// === Module 18411: InterestGuildJoinButton ===
+// === Module 18412: InterestGuildJoinButton ===
 
-// Module 18411 (InterestGuildJoinButton)
+// Module 18412 (InterestGuildJoinButton)
 import nativeDefault from "native" /* 575 */;
 import _modDef2682 from "module_2682" /* 2682 */;
 import useGetIsMountedDefault from "useGetIsMounted" /* 8817 */;
@@ -40,7 +40,7 @@ export default function InterestGuildJoinButton(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

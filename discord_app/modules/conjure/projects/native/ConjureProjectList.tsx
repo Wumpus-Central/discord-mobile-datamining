@@ -1,6 +1,6 @@
-// === Module 19266: ConjureProjectList ===
+// === Module 19267: ConjureProjectList ===
 
-// Module 19266 (ConjureProjectList)
+// Module 19267 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
@@ -11,10 +11,10 @@ import TableRowGroup from "TableRowGroup" /* 6890 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 10710 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13768 */;
-import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18324 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18856 */;
-import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 19003 */;
-import ConjureCreateSheet from "ConjureCreateSheet" /* 19270 */;
+import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18325 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18857 */;
+import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 19004 */;
+import ConjureCreateSheet from "ConjureCreateSheet" /* 19271 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -130,12 +130,12 @@ export default function ConjureProjectList(guildId) {
   ({ participating, shared, fetchState } = require("useConjureServerProjects")(guildId));
   const arr = require("useConjureOtherOwnProjects")(guildId);
   items = [guildId];
-  const callback = memo1.useCallback((arg0) => {
+  const callback = memo1.useCallback((id) => {
     let str = project_list;
     if (project_list === undefined) {
       str = "project_list";
     }
-    const result = conjureStandaloneScenes.pushServerProjectScreen(closure_0, arg0, str);
+    const result = conjureStandaloneScenes.pushServerProjectScreen(closure_0, id, str);
   }, items);
   const items1 = [guildId, callback];
   const memo = memo1.useMemo(() => conjureStandaloneScenes.projectOpener(closure_0, (arg0) => callback(arg0, "create")), items1);
@@ -202,7 +202,7 @@ export default function ConjureProjectList(guildId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

@@ -1,6 +1,6 @@
-// === Module 19741: useHexagonCampaignExpirySheetEligibility ===
+// === Module 19742: useHexagonCampaignExpirySheetEligibility ===
 
-// Module 19741 (useHexagonCampaignExpirySheetEligibility)
+// Module 19742 (useHexagonCampaignExpirySheetEligibility)
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;
 import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 16996 */;
 import _slicedToArray from "module_32" /* 32 */;

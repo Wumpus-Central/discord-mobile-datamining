@@ -1,6 +1,6 @@
-// === Module 18375: useChannelNoticeRows ===
+// === Module 18376: useChannelNoticeRows ===
 
-// Module 18375 (useChannelNoticeRows)
+// Module 18376 (useChannelNoticeRows)
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
 import _slicedToArray from "module_32" /* 32 */;

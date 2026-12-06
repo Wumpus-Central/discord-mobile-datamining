@@ -1,9 +1,9 @@
-// === Module 19947: useShowVoicePanelDockVideoPIP ===
+// === Module 19948: useShowVoicePanelDockVideoPIP ===
 
-// Module 19947 (useShowVoicePanelDockVideoPIP)
+// Module 19948 (useShowVoicePanelDockVideoPIP)
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 19946 */;
+import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 19947 */;
 
 const require = globalThis.__r;
 

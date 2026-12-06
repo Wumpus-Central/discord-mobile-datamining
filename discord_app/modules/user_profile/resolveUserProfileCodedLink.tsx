@@ -1,6 +1,6 @@
-// === Module 20187: resolveUserProfileCodedLink ===
+// === Module 20188: resolveUserProfileCodedLink ===
 
-// Module 20187 (resolveUserProfileCodedLink)
+// Module 20188 (resolveUserProfileCodedLink)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -21,9 +21,9 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
     let tmp6 = tmp;
     const tmpResult = tmp(11751);
   } else {
-    isUserProfileEmbedRenderingMobileEnabled = tmp(20188).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
+    isUserProfileEmbedRenderingMobileEnabled = tmp(20189).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
     tmp6 = tmp;
-    const tmpResult2 = tmp(20188);
+    const tmpResult2 = tmp(20189);
   }
   if (isUserProfileEmbedRenderingMobileEnabled) {
     let tmp10;

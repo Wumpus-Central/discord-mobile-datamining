@@ -152,7 +152,7 @@ function PollVotesHeader(message) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ function PollVotesHeader(message) {
               }
               closure_129_6.current = true;
               v3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           }
           const current2 = closure_129_4.current;

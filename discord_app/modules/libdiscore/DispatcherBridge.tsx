@@ -1,6 +1,6 @@
-// === Module 20872: DispatcherBridge ===
+// === Module 20874: DispatcherBridge ===
 
-// Module 20872 (DispatcherBridge)
+// Module 20874 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import libdiscoreExperiments from "libdiscoreExperiments" /* 5061 */;

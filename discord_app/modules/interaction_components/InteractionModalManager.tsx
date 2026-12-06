@@ -1,10 +1,10 @@
-// === Module 20165: InteractionModalManager ===
+// === Module 20166: InteractionModalManager ===
 
-// Module 20165 (InteractionModalManager)
+// Module 20166 (InteractionModalManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16332 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20167 */;
-import closeIFrameModalDefault from "closeIFrameModal" /* 20170 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20168 */;
+import closeIFrameModalDefault from "closeIFrameModal" /* 20171 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import InteractionStore from "InteractionStore" /* 8365 */;
@@ -22,7 +22,7 @@ let closure_8 = async function _handleInteractionModalCreate(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -107,7 +107,7 @@ let closure_8 = async function _handleInteractionModalCreate(arg0) {
           let obj = closure_130_1(closure_130_2[9]);
         }
         c4 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp19) {
       c4 = tmp;

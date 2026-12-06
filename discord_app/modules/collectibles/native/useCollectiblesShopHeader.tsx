@@ -1,6 +1,6 @@
-// === Module 17920: useCollectiblesShopHeader ===
+// === Module 17921: useCollectiblesShopHeader ===
 
-// Module 17920 (useCollectiblesShopHeader)
+// Module 17921 (useCollectiblesShopHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

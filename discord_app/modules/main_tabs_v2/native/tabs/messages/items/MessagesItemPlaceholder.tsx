@@ -1,6 +1,6 @@
-// === Module 18152: MessagesItemPlaceholder ===
+// === Module 18153: MessagesItemPlaceholder ===
 
-// Module 18152 (MessagesItemPlaceholder)
+// Module 18153 (MessagesItemPlaceholder)
 import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10625 */;
 import noop from "module_19" /* 19 */;
 

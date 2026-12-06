@@ -1,15 +1,15 @@
-// === Module 20491: GuildSettingsModalIntegrationBot ===
+// === Module 20493: GuildSettingsModalIntegrationBot ===
 
-// Module 20491 (GuildSettingsModalIntegrationBot)
+// Module 20493 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Stack_Stack from "Stack/Stack" /* 5706 */;
 import Card from "Card" /* 6801 */;
 import RobotIcon from "RobotIcon" /* 11989 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20406 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 20408 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20474 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20492 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20408 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 20410 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20476 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20494 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

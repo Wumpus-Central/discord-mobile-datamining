@@ -1,6 +1,6 @@
-// === Module 18204: HappeningNowActions ===
+// === Module 18205: HappeningNowActions ===
 
-// Module 18204 (HappeningNowActions)
+// Module 18205 (HappeningNowActions)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5707 */;
@@ -11,9 +11,9 @@ import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils
 import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13138 */;
 import _modDef13702 from "module_13702" /* 13702 */;
 import HappeningNowCardDefault from "HappeningNowCard" /* 17291 */;
-import _modDef18205 from "module_18205" /* 18205 */;
 import _modDef18206 from "module_18206" /* 18206 */;
 import _modDef18207 from "module_18207" /* 18207 */;
+import _modDef18208 from "module_18208" /* 18208 */;
 import noop from "module_19" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -61,7 +61,7 @@ export function HappeningNowCardCreateChannel(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CREATE_CHANNEL_CARD, order: 0, guild_id: guildId };
     CreateChannelModalActionCreatorsDefault.open(null, guildId, null, null);
   }, items);
-  obj.imageSource = _modDef18205;
+  obj.imageSource = _modDef18206;
   obj.onPress = callback;
   const intl = guildId(1113).intl;
   obj.text = intl.string(guildId(1113).t["fUYU+j"]);
@@ -81,7 +81,7 @@ export function HappeningNowCardCustomizeGuild(guildId) {
     const obj2 = { type: constants.GUILD_ACTION_CUSTOMIZE_CARD, order: 0, guild_id: guildId };
     GuildSettingsActionCreatorsDefault.open(guildId);
   }, items);
-  obj.imageSource = _modDef18206;
+  obj.imageSource = _modDef18207;
   obj.onPress = callback;
   obj.panelVariant = flag;
   return closure_11(closure_14, obj);
@@ -105,7 +105,7 @@ export function HappeningNowCardInvite(guildId) {
       const result = obj3.handleOpenInviteActionsheet(guild, channelId, channels, constants3.SERVER_PROFILE);
     }
   }, items);
-  obj.imageSource = _modDef18207;
+  obj.imageSource = _modDef18208;
   obj.onPress = callback;
   const intl = guildId(1113).intl;
   obj.text = intl.string(guildId(1113).t.VINpSK);

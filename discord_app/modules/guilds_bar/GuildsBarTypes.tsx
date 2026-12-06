@@ -1,6 +1,6 @@
-// === Module 18545: GuildsBarTypes ===
+// === Module 18546: GuildsBarTypes ===
 
-// Module 18545 (GuildsBarTypes)
+// Module 18546 (GuildsBarTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/GuildsBarTypes.tsx");

@@ -1,6 +1,6 @@
-// === Module 19424: ThreadMemberListHooks ===
+// === Module 19425: ThreadMemberListHooks ===
 
-// Module 19424 (ThreadMemberListHooks)
+// Module 19425 (ThreadMemberListHooks)
 import util from "util" /* 1113 */;
 import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12010 */;
 import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12011 */;

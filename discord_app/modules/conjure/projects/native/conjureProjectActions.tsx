@@ -1,6 +1,6 @@
-// === Module 18998: conjureProjectActions ===
+// === Module 18999: conjureProjectActions ===
 
-// Module 18998 (conjureProjectActions)
+// Module 18999 (conjureProjectActions)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ChannelUtils from "ChannelUtils" /* 5794 */;
@@ -10,7 +10,7 @@ import CopyIcon from "CopyIcon" /* 5916 */;
 import ClipboardUtils from "ClipboardUtils" /* 7642 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 12377 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19000 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19001 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7799 */;
@@ -28,7 +28,7 @@ let closure_13 = async function _importIntoProject(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -86,7 +86,7 @@ let closure_13 = async function _importIntoProject(arg0) {
             closure_2_1();
           }
           const intl2 = tmp3(1113).intl;
-          await tmp3(18999).sendConjureArchiveImport(id.id, closure_2_2, intl2.string(v2(4338).Owerd3));
+          await tmp3(19000).sendConjureArchiveImport(id.id, closure_2_2, intl2.string(v2(4338).Owerd3));
           if (1 === tmp7) {
             dependencyMap = 0;
             const intl = tmp3(1113).intl;
@@ -291,7 +291,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj9.label = intl9.string(tmp8(muted[10]).jYAR58);
         obj9.IconComponent = tmp3(muted[28]).EyeSlashIcon;
         obj9.action = function action() {
-          return closure_2_1(18905)(project);
+          return closure_2_1(18906)(project);
         };
         items.push(obj9);
       }
@@ -303,7 +303,7 @@ let closure_15 = async function _loadConjureProjectActions(arg0) {
         obj10.label = intl10.string(tmp8(muted[10]).mS61Dm);
         obj10.IconComponent = tmp3(muted[28]).EyeSlashIcon;
         obj10.action = function action() {
-          return closure_2_1(19000)({ project, target, action: "remove" });
+          return closure_2_1(19001)({ project, target, action: "remove" });
         };
         items.push(obj10);
       }

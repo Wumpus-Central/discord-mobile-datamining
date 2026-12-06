@@ -1,13 +1,13 @@
-// === Module 18827: GuildHomeResources ===
+// === Module 18828: GuildHomeResources ===
 
-// Module 18827 (GuildHomeResources)
+// Module 18828 (GuildHomeResources)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
 import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13115 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18821 */;
-import _modDef18829 from "module_18829" /* 18829 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 18822 */;
+import _modDef18830 from "module_18830" /* 18830 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
@@ -43,7 +43,7 @@ function ResourceChannelRow(channelId) {
   }
   const obj6 = channelId(8930);
   let flag = channelId(12314).useSharedMediaProps({ channel: stateFromStores, media: first }).shouldObscure;
-  const tmp11 = stateFromStores(18828)(firstResult);
+  const tmp11 = stateFromStores(18829)(firstResult);
   const tmp12 = null != stateFromStores && null == stateFromStores2.first() && !stateFromStores2.loadingMore && !stateFromStores2.ready && !stateFromStores2.hasFetched;
   dependencyMap = tmp12;
   const items3 = [channelId, tmp12];
@@ -156,7 +156,7 @@ export default function GuildHomeResources(guildId) {
     const intl = guildId(1113).intl;
     obj3.children = intl.string(guildId(1113).t.owvC9U);
     items = [closure_11(guildId(5707).Text, obj3), , ];
-    const obj4 = { style: tmp.emptyStateImage, source: _modDef18829 };
+    const obj4 = { style: tmp.emptyStateImage, source: _modDef18830 };
     items[1] = closure_11(FastImageDefault, obj4);
     const obj5 = {
       onPress() {

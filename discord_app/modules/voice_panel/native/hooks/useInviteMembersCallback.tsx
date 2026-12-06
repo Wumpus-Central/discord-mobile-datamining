@@ -1,6 +1,6 @@
-// === Module 18599: useInviteMembersCallback ===
+// === Module 18600: useInviteMembersCallback ===
 
-// Module 18599 (useInviteMembersCallback)
+// Module 18600 (useInviteMembersCallback)
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10616 */;
 import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12022 */;
 import noop from "module_19" /* 19 */;

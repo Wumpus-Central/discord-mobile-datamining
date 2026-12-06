@@ -1,6 +1,6 @@
-// === Module 19876: useVoicePanelNavArrowPressed ===
+// === Module 19877: useVoicePanelNavArrowPressed ===
 
-// Module 19876 (useVoicePanelNavArrowPressed)
+// Module 19877 (useVoicePanelNavArrowPressed)
 import noop from "module_19" /* 19 */;
 
 const VoicePanelControlsModes = fn(11546).VoicePanelControlsModes;

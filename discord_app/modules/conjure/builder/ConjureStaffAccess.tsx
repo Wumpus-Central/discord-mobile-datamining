@@ -1,6 +1,6 @@
-// === Module 19280: ConjureStaffAccess ===
+// === Module 19281: ConjureStaffAccess ===
 
-// Module 19280 (ConjureStaffAccess)
+// Module 19281 (ConjureStaffAccess)
 import initialize from "initialize" /* 504 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;

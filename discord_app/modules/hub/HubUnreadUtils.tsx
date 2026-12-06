@@ -1,6 +1,6 @@
-// === Module 18318: HubUnreadUtils ===
+// === Module 18319: HubUnreadUtils ===
 
-// Module 18318 (HubUnreadUtils)
+// Module 18319 (HubUnreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13134 */;
 import GuildDirectoryStore from "GuildDirectoryStore" /* 13142 */;

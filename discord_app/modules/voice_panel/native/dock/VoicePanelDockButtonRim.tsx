@@ -1,6 +1,6 @@
-// === Module 18653: VoicePanelDockButtonRim ===
+// === Module 18654: VoicePanelDockButtonRim ===
 
-// Module 18653 (VoicePanelDockButtonRim)
+// Module 18654 (VoicePanelDockButtonRim)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5698 */;
 import timing_timing from "timing/timing" /* 5733 */;

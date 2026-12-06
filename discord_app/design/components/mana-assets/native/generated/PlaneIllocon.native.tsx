@@ -1,20 +1,20 @@
-// === Module 20828: PlaneIllocon ===
+// === Module 20830: PlaneIllocon ===
 
-// Module 20828 (PlaneIllocon)
+// Module 20830 (PlaneIllocon)
 import FastImageDefault from "FastImage" /* 5903 */;
 import assetHelpers from "assetHelpers" /* 6899 */;
 import _modDef13350 from "module_13350" /* 13350 */;
-import _modDef20829 from "module_20829" /* 20829 */;
-import _modDef20830 from "module_20830" /* 20830 */;
+import _modDef20831 from "module_20831" /* 20831 */;
+import _modDef20832 from "module_20832" /* 20832 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20829 }, 3: null };
-const obj2 = { uri: _modDef20829 };
+let obj = { 1: null, 2: { uri: _modDef20831 }, 3: null };
+const obj2 = { uri: _modDef20831 };
 obj[2] = { uri: _modDef13350 };
 const obj3 = { uri: _modDef13350 };
-obj[3] = { uri: _modDef20830 };
+obj[3] = { uri: _modDef20832 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PlaneIllocon.native.tsx");
 

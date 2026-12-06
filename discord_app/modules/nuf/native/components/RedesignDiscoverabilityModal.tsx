@@ -1,6 +1,6 @@
-// === Module 20232: RedesignDiscoverabilityModal ===
+// === Module 20233: RedesignDiscoverabilityModal ===
 
-// Module 20232 (RedesignDiscoverabilityModal)
+// Module 20233 (RedesignDiscoverabilityModal)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;

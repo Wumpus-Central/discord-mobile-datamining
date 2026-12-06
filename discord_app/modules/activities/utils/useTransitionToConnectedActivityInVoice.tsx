@@ -1,6 +1,6 @@
-// === Module 19845: useTransitionToConnectedActivityInVoice ===
+// === Module 19846: useTransitionToConnectedActivityInVoice ===
 
-// Module 19845 (useTransitionToConnectedActivityInVoice)
+// Module 19846 (useTransitionToConnectedActivityInVoice)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -41,7 +41,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -89,7 +89,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                     }
                   }
                   c4 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else if (arg0 === 1) {
                 c4 = 3;

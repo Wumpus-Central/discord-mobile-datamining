@@ -1,6 +1,6 @@
-// === Module 20151: NewMemberActionsCompletedModal ===
+// === Module 20152: NewMemberActionsCompletedModal ===
 
-// Module 20151 (NewMemberActionsCompletedModal)
+// Module 20152 (NewMemberActionsCompletedModal)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import noop from "module_19" /* 19 */;

@@ -1,6 +1,6 @@
-// === Module 19855: useIsVoicePanelParticipantFocusable ===
+// === Module 19856: useIsVoicePanelParticipantFocusable ===
 
-// Module 19855 (useIsVoicePanelParticipantFocusable)
+// Module 19856 (useIsVoicePanelParticipantFocusable)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import participantHasVideo from "participantHasVideo" /* 11553 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;

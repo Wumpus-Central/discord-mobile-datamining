@@ -1,6 +1,6 @@
-// === Module 18596: VoicePanelDock ===
+// === Module 18597: VoicePanelDock ===
 
-// Module 18596 (VoicePanelDock)
+// Module 18597 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
@@ -14,10 +14,10 @@ import ContextMenuConstants from "ContextMenuConstants" /* 9989 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11552 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11580 */;
-import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 18595 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18597 */;
-import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 18620 */;
-import VoicePanelDockControlsDefault from "VoicePanelDockControls" /* 18626 */;
+import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 18596 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18598 */;
+import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 18621 */;
+import VoicePanelDockControlsDefault from "VoicePanelDockControls" /* 18627 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 

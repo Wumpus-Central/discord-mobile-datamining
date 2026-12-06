@@ -1,6 +1,6 @@
-// === Module 17952: DisableStreamPreviewsSetting ===
+// === Module 17953: DisableStreamPreviewsSetting ===
 
-// Module 17952 (DisableStreamPreviewsSetting)
+// Module 17953 (DisableStreamPreviewsSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;

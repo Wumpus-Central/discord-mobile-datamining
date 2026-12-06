@@ -1,6 +1,6 @@
-// === Module 17928: CollectiblesShopViewAllCategoryItemsSetting ===
+// === Module 17929: CollectiblesShopViewAllCategoryItemsSetting ===
 
-// Module 17928 (CollectiblesShopViewAllCategoryItemsSetting)
+// Module 17929 (CollectiblesShopViewAllCategoryItemsSetting)
 import Constants from "Constants" /* 1071 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16719 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;

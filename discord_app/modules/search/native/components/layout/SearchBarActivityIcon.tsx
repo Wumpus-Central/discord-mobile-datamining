@@ -1,6 +1,6 @@
-// === Module 19337: SearchBarActivityIcon ===
+// === Module 19338: SearchBarActivityIcon ===
 
-// Module 19337 (SearchBarActivityIcon)
+// Module 19338 (SearchBarActivityIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import timing_timing from "timing/timing" /* 5733 */;

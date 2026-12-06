@@ -1,8 +1,8 @@
-// === Module 20057: ManagerRegistry ===
+// === Module 20058: ManagerRegistry ===
 
-// Module 20057 (ManagerRegistry)
+// Module 20058 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 20841 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 20843 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

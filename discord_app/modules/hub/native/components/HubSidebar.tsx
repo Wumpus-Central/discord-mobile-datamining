@@ -1,6 +1,6 @@
-// === Module 18317: HubSidebar ===
+// === Module 18318: HubSidebar ===
 
-// Module 18317 (HubSidebar)
+// Module 18318 (HubSidebar)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5747 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10616 */;
@@ -64,7 +64,7 @@ export default function HubSidebar(guild) {
     }
     return tmp2;
   });
-  guild(18318);
+  guild(18319);
   let tmp9Result = null;
   if (null != stateFromStores) {
     let row = null;
@@ -73,7 +73,7 @@ export default function HubSidebar(guild) {
     }
     const obj4 = { style: row, children: null };
     const obj5 = { guild };
-    const items4 = [closure_7(stateFromStores(18319), obj5), , , ];
+    const items4 = [closure_7(stateFromStores(18320), obj5), , , ];
     const obj6 = { active: stateFromStores1, IconComponent: tmp(17601).CompassIcon, label: null, handleItemClick: null, unreadCount: null };
     const intl = tmp(1113).intl;
     obj6.label = intl.string(tmp(1113).t.K50GHd);

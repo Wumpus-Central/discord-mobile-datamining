@@ -1,6 +1,6 @@
-// === Module 18395: DiscoverJoiningState ===
+// === Module 18396: DiscoverJoiningState ===
 
-// Module 18395 (DiscoverJoiningState)
+// Module 18396 (DiscoverJoiningState)
 import noop from "module_19" /* 19 */;
 
 let set = new Set();

@@ -1,6 +1,6 @@
-// === Module 20108: DiceRollLifecycleManager ===
+// === Module 20109: DiceRollLifecycleManager ===
 
-// Module 20108 (DiceRollLifecycleManager)
+// Module 20109 (DiceRollLifecycleManager)
 import util from "util" /* 1113 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
 import MessageParserDefault from "MessageParser" /* 8573 */;

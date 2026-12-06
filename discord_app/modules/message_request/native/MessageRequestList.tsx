@@ -1,6 +1,6 @@
-// === Module 19620: MessageRequestList ===
+// === Module 19621: MessageRequestList ===
 
-// Module 19620 (MessageRequestList)
+// Module 19621 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import transitionToChannel from "transitionToChannel" /* 5747 */;
@@ -170,17 +170,17 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   let data;
   const tmp = closure_9();
   const bottom = data(1633)().bottom;
-  data = data(19626)();
-  dependencyMap = goToMessageRequestPreview(19628).useListHasSingleMessageRequest();
-  let obj = goToMessageRequestPreview(19628);
+  data = data(19627)();
+  dependencyMap = goToMessageRequestPreview(19629).useListHasSingleMessageRequest();
+  let obj = goToMessageRequestPreview(19629);
   const tmp2 = data;
   const isRestricted = goToMessageRequestPreview(13309).useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: null };
     const intl2 = tmp4(1113).intl;
     obj3.bodyText = intl2.string(tmp4(1113).t.SXrqTf);
-    let tmp9Result = closure_7(tmp2(19631), obj3);
-    const tmp2Result = tmp2(19631);
+    let tmp9Result = closure_7(tmp2(19632), obj3);
+    const tmp2Result = tmp2(19632);
   } else {
     items = [tmp.list, ];
     let num = 0;

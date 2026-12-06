@@ -1,6 +1,6 @@
-// === Module 19356: RecentScreen ===
+// === Module 19357: RecentScreen ===
 
-// Module 19356 (RecentScreen)
+// Module 19357 (RecentScreen)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
@@ -17,7 +17,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8239 */;
 import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13200 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19357 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19358 */;
 import SearchQueryStore from "SearchQueryStore" /* 13184 */;
 
 require = fn;
@@ -219,7 +219,7 @@ let closure_20 = noop.memo(function RecentUserScreen(searchContext) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ let closure_20 = noop.memo(function RecentUserScreen(searchContext) {
             const result = tmp2(onPressDMItem[18]).trackSuggestedSearchClicked(obj7);
             tmp5(closure_129_0, closure_129_1);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           c4 = tmp;

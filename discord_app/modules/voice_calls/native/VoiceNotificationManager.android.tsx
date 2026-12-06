@@ -29,7 +29,7 @@ class VoiceNotificationManager {
     obj = Object.create(new.target.prototype);
     closure_0 = obj;
     obj.voiceServiceHandlerId = 9000;
-    obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "not_verified", isPushToTalk: "softball", embeddedActivity: "tennis", isStreaming: "volleyball" };
+    obj.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "rate_limited", isPushToTalk: null, embeddedActivity: "ultra-thin", isStreaming: "dark" };
     obj.handleVoiceStateChange = function handleVoiceStateChange() {
       const channelId = RTCConnectionStore.getChannelId();
       state = RTCConnectionStore.getState();
@@ -247,7 +247,7 @@ prototype["getCallIcon"] = function getCallIcon(channel) {
 };
 obj2 = Object.create(VoiceNotificationManager.prototype);
 obj2.voiceServiceHandlerId = 9000;
-obj2.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "not_verified", isPushToTalk: "softball", embeddedActivity: "tennis", isStreaming: "volleyball" };
+obj2.state = { channelId: "Symbol", connectionState: "defineProperty", selfMute: false, deafened: "rate_limited", isPushToTalk: null, embeddedActivity: "ultra-thin", isStreaming: "dark" };
 obj2.handleVoiceStateChange = function handleVoiceStateChange() {
   const channelId = RTCConnectionStore.getChannelId();
   state = RTCConnectionStore.getState();

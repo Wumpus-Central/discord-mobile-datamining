@@ -1,6 +1,6 @@
-// === Module 17787: useDesignSystemsSettingPredicate ===
+// === Module 17788: useDesignSystemsSettingPredicate ===
 
-// Module 17787 (useDesignSystemsSettingPredicate)
+// Module 17788 (useDesignSystemsSettingPredicate)
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16719 */;
 import size from "module_2" /* 2 */;
 

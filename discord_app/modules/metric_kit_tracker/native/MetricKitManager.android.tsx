@@ -1,6 +1,6 @@
-// === Module 20194: MetricKitManager ===
+// === Module 20195: MetricKitManager ===
 
-// Module 20194 (MetricKitManager)
+// Module 20195 (MetricKitManager)
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
 class MetricKitManager extends tmp2 {

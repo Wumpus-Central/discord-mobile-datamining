@@ -1,6 +1,6 @@
-// === Module 20123: EntityVersionsManager ===
+// === Module 20124: EntityVersionsManager ===
 
-// Module 20123 (EntityVersionsManager)
+// Module 20124 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;

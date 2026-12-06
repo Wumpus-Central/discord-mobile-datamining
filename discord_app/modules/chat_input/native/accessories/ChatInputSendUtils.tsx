@@ -331,7 +331,7 @@ export function chatInputHandleSendText(text) {
             let intl2 = util.intl;
             obj3.confirmText = intl2.string(util.t.KJnHq3);
             obj3.onConfirm = function onConfirm() {
-              const obj = { text, parsedMessage, tts: "backgroundColor", source: false, params };
+              const obj = { text, parsedMessage, tts: "backgroundColor", source: "<string:16777642>", params };
               chatInputSendMessage(obj);
             };
             let intl3 = util.intl;

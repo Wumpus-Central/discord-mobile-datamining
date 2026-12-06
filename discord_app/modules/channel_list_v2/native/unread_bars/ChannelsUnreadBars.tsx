@@ -1,6 +1,6 @@
-// === Module 18287: ChannelsUnreadBars ===
+// === Module 18288: ChannelsUnreadBars ===
 
-// Module 18287 (ChannelsUnreadBars)
+// Module 18288 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5618 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;

@@ -1,9 +1,9 @@
-// === Module 19405: SmartSearchResults ===
+// === Module 19406: SmartSearchResults ===
 
-// Module 19405 (SmartSearchResults)
+// Module 19406 (SmartSearchResults)
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13192 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13197 */;
-import SmartSearchCitation from "SmartSearchCitation" /* 19407 */;
+import SmartSearchCitation from "SmartSearchCitation" /* 19408 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

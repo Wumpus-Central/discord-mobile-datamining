@@ -1,24 +1,24 @@
-// === Module 19779: AppComponents ===
+// === Module 19780: AppComponents ===
 
-// Module 19779 (AppComponents)
+// Module 19780 (AppComponents)
 import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5196 */;
 import AlertModal from "AlertModal" /* 5633 */;
 import PortalKeyboard from "PortalKeyboard" /* 5778 */;
 import common_NotificationsDefault from "common/Notifications" /* 10790 */;
 import ContextMenuContainer from "ContextMenuContainer" /* 15372 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19018 */;
-import MainShared from "MainShared" /* 19669 */;
-import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 19688 */;
-import FramePoolDefault from "FramePool" /* 19780 */;
-import ExternalPipViewDefault from "ExternalPipView" /* 19788 */;
-import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 19798 */;
-import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 19807 */;
-import FramePanelContainerDefault from "FramePanelContainer" /* 19834 */;
-import VoicePanelContainerDefault from "VoicePanelContainer" /* 19843 */;
-import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20017 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19019 */;
+import MainShared from "MainShared" /* 19670 */;
+import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 19689 */;
+import FramePoolDefault from "FramePool" /* 19781 */;
+import ExternalPipViewDefault from "ExternalPipView" /* 19789 */;
+import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 19799 */;
+import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 19808 */;
+import FramePanelContainerDefault from "FramePanelContainer" /* 19835 */;
+import VoicePanelContainerDefault from "VoicePanelContainer" /* 19844 */;
+import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20018 */;
 import jsxProd from "jsxProd" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import AppFreezer_mod from "AppFreezer" /* 18776 */;
+import AppFreezer_mod from "AppFreezer" /* 18777 */;
 import size from "module_2" /* 2 */;
 
 ({ jsx, jsxs, Fragment } = jsxProd);

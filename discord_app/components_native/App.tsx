@@ -32,7 +32,7 @@ import SessionAdManagerDefault from "SessionAdManager" /* 16345 */;
 import TouchEventAnalyticsManagerDefault from "TouchEventAnalyticsManager" /* 16346 */;
 import LocalMessageCacheManagerDefault from "LocalMessageCacheManager" /* 16348 */;
 import AppContainerDefault from "AppContainer" /* 16350 */;
-import MainNavigatorDefault from "MainNavigator" /* 18037 */;
+import MainNavigatorDefault from "MainNavigator" /* 18038 */;
 import noop from "module_19" /* 19 */;
 import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16179 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,13 +1,13 @@
-// === Module 19272: ConjureTemplateWizardSheet ===
+// === Module 19273: ConjureTemplateWizardSheet ===
 
-// Module 19272 (ConjureTemplateWizardSheet)
+// Module 19273 (ConjureTemplateWizardSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import TableRadioRow from "TableRadioRow" /* 6891 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 7759 */;
-import ConjureTemplateWizard from "ConjureTemplateWizard" /* 19275 */;
+import ConjureTemplateWizard from "ConjureTemplateWizard" /* 19276 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -36,7 +36,7 @@ let obj7 = { flex: 1, gap: nativeDefault.space.PX_4 };
 obj2.actions = { flexDirection: "row", gap: nativeDefault.space.PX_8 };
 obj2.action = { flex: 1 };
 let closure_17 = createStyles.createStyles(obj2);
-let obj9 = { shield: fn(19273).ChatShieldIcon, hammer: fn(12384).HammerIcon, group: fn(6756).GroupIcon };
+let obj9 = { shield: fn(19274).ChatShieldIcon, hammer: fn(12384).HammerIcon, group: fn(6756).GroupIcon };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/templates/native/ConjureTemplateWizardSheet.tsx");
 
@@ -66,7 +66,7 @@ export default function ConjureTemplateWizardSheet(template) {
   let obj = template;
   let result3 = dependencyMap;
   items = [first, closure_8];
-  const stateFromStores = template(504).useStateFromStores(items, () => template(19275).conjureTemplateWizardGuilds(first.getGuildsArray(), "ConjureTemplateWizardSheet"));
+  const stateFromStores = template(504).useStateFromStores(items, () => template(19276).conjureTemplateWizardGuilds(first.getGuildsArray(), "ConjureTemplateWizardSheet"));
   let obj2 = template(504);
   [tmp4, c6] = stateFromStores.useState(0);
   [first, closure_8] = stateFromStores.useState(() => {
@@ -115,7 +115,7 @@ export default function ConjureTemplateWizardSheet(template) {
           const obj = { templateId: _true.id };
           closure_10(current, obj);
           first3(current, dependencyMap);
-          const result = template(19275).startConjureTemplateWizard(current, _true);
+          const result = template(19276).startConjureTemplateWizard(current, _true);
           return result.then((result) => {
             if (!c0) {
               c11(result);
@@ -163,7 +163,7 @@ export default function ConjureTemplateWizardSheet(template) {
   if (tmp25) {
     tmp25 = null != stateFromStores1;
   }
-  guildId(19277)(first2, template.id, tmp25);
+  guildId(19278)(first2, template.id, tmp25);
   if (stateFromStores2) {
     stateFromStores2 = null == tmp21;
   }
@@ -183,14 +183,14 @@ export default function ConjureTemplateWizardSheet(template) {
       onCreated(first2, current);
     }
   }, items5);
-  const tmp24 = guildId(19277);
-  const conjureWizardIntroResult = obj(19275).conjureWizardIntro(tmp21);
-  const objResult6 = obj(19275);
-  let result = obj(19275).conjureWizardServerCopy(tmp21);
-  const objResult7 = obj(19275);
-  result1 = obj(19275).conjureWizardQuestions(tmp21);
-  const objResult8 = obj(19275);
-  const result2 = obj(19275).conjureTemplateWizardSteps(result1, first1);
+  const tmp24 = guildId(19278);
+  const conjureWizardIntroResult = obj(19276).conjureWizardIntro(tmp21);
+  const objResult6 = obj(19276);
+  let result = obj(19276).conjureWizardServerCopy(tmp21);
+  const objResult7 = obj(19276);
+  result1 = obj(19276).conjureWizardQuestions(tmp21);
+  const objResult8 = obj(19276);
+  const result2 = obj(19276).conjureTemplateWizardSteps(result1, first1);
   const tmp31 = result2[Math.min(Math, tmp4, result2.length - 1)];
   length = result2.length;
   let tmp32;
@@ -240,7 +240,7 @@ export default function ConjureTemplateWizardSheet(template) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -455,7 +455,7 @@ export default function ConjureTemplateWizardSheet(template) {
         obj20.text = intl5.string(tmp23(4338)["5iv8MF"]);
         let tmp56 = null == first2 || null == first;
         if (!tmp56) {
-          obj = obj(19275);
+          obj = obj(19276);
           result3 = obj.isConjureWizardComplete(result1, first3);
           tmp56 = !result3;
         }
@@ -477,8 +477,8 @@ export default function ConjureTemplateWizardSheet(template) {
         if (!tmp48) {
           let tmp55 = typeof tmp31 === "object";
           if (typeof tmp31 === "object") {
-            tmp55 = !obj(19275).canLeaveConjureWizardQuestion(tmp32, str);
-            const objResult10 = obj(19275);
+            tmp55 = !obj(19276).canLeaveConjureWizardQuestion(tmp32, str);
+            const objResult10 = obj(19276);
           }
           tmp48 = tmp55;
         }

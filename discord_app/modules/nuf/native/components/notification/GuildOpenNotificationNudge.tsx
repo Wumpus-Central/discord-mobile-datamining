@@ -1,11 +1,11 @@
-// === Module 18778: GuildOpenNotificationNudge ===
+// === Module 18779: GuildOpenNotificationNudge ===
 
-// Module 18778 (GuildOpenNotificationNudge)
+// Module 18779 (GuildOpenNotificationNudge)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7417 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13267 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18779 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 18780 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
@@ -167,7 +167,7 @@ export function useGuildOpenNudge() {
     if (tmp2) {
       const result = PushNotificationActionCreators.setPushPermissionReactivationSeen(PermissionPromptType.GUILD_OPEN_BOTTOM_SHEET);
       const obj3 = { guildId: stateFromStores, markAsDismissed };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18778, dependencyMap.paths), c16, obj3);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18779, dependencyMap.paths), c16, obj3);
     }
   }, items6);
   const tmpResult2 = stateFromStores(9643);

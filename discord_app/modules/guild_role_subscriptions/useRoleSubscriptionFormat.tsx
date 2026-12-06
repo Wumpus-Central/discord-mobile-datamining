@@ -1,6 +1,6 @@
-// === Module 20670: useRoleSubscriptionFormat ===
+// === Module 20672: useRoleSubscriptionFormat ===
 
-// Module 20670 (useRoleSubscriptionFormat)
+// Module 20672 (useRoleSubscriptionFormat)
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;

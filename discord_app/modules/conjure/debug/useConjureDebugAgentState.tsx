@@ -1,6 +1,6 @@
-// === Module 19305: useConjureDebugAgentState ===
+// === Module 19306: useConjureDebugAgentState ===
 
-// Module 19305 (useConjureDebugAgentState)
+// Module 19306 (useConjureDebugAgentState)
 import conjureDebugConnection from "conjureDebugConnection" /* 7818 */;
 import noop from "module_19" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7748 */;

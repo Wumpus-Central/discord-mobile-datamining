@@ -1,14 +1,14 @@
-// === Module 18338: ChannelInfo ===
+// === Module 18339: ChannelInfo ===
 
-// Module 18338 (ChannelInfo)
+// Module 18339 (ChannelInfo)
 import StageMediaHooks from "StageMediaHooks" /* 6024 */;
 import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12892 */;
 import Badges from "Badges" /* 15632 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18230 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18339 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18340 */;
-import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18343 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18344 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18231 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18340 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18341 */;
+import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18344 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18345 */;
 import noop from "module_19" /* 19 */;
 import NewChannelsStore from "NewChannelsStore" /* 9724 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -46,7 +46,7 @@ function LimitAndDurationInfo(channel) {
     }
     obj3.video = hasVideo;
     obj3.channel = channel;
-    let tmp6Result = jsx(tmp(18231).ConnectedUserLimit, { userCount: voiceStatesCount, video: null, channel: null });
+    let tmp6Result = jsx(tmp(18232).ConnectedUserLimit, { userCount: voiceStatesCount, video: null, channel: null });
   } else {
     const obj4 = { channel };
     tmp6Result = <DurationInfo channel={channel} />;
@@ -115,7 +115,7 @@ export default function ChannelInfo(channel) {
           const obj4 = { embeddedApps: tmp5, muted };
           tmp11Result = jsx(ChannelItemEmbeddedActivitiesDefault, { embeddedApps: tmp5, muted });
         }
-        tmpResult2 = tmp(18342);
+        tmpResult2 = tmp(18343);
       }
     }
     if (null != isSubscriptionGated) {

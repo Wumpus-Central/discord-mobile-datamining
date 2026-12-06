@@ -1,6 +1,6 @@
-// === Module 20061: AgeGateManager ===
+// === Module 20062: AgeGateManager ===
 
-// Module 20061 (AgeGateManager)
+// Module 20062 (AgeGateManager)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
 import AgeGateUtils from "AgeGateUtils" /* 5849 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -57,7 +57,7 @@ prototype["handleAgeGateModalOpen"] = function handleAgeGateModalOpen(channelId)
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

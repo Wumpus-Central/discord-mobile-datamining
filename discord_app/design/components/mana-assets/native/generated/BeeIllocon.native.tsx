@@ -1,20 +1,20 @@
-// === Module 19157: BeeIllocon ===
+// === Module 19158: BeeIllocon ===
 
-// Module 19157 (BeeIllocon)
+// Module 19158 (BeeIllocon)
 import FastImageDefault from "FastImage" /* 5903 */;
 import assetHelpers from "assetHelpers" /* 6899 */;
-import _modDef19158 from "module_19158" /* 19158 */;
 import _modDef19159 from "module_19159" /* 19159 */;
 import _modDef19160 from "module_19160" /* 19160 */;
+import _modDef19161 from "module_19161" /* 19161 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19158 }, 3: null };
-const obj2 = { uri: _modDef19158 };
-obj[2] = { uri: _modDef19159 };
-const obj3 = { uri: _modDef19159 };
-obj[3] = { uri: _modDef19160 };
+let obj = { 1: null, 2: { uri: _modDef19159 }, 3: null };
+const obj2 = { uri: _modDef19159 };
+obj[2] = { uri: _modDef19160 };
+const obj3 = { uri: _modDef19160 };
+obj[3] = { uri: _modDef19161 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BeeIllocon.native.tsx");
 

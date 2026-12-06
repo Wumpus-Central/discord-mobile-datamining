@@ -1,6 +1,6 @@
-// === Module 19008: useEdgeOnlySwipeExit ===
+// === Module 19009: useEdgeOnlySwipeExit ===
 
-// Module 19008 (useEdgeOnlySwipeExit)
+// Module 19009 (useEdgeOnlySwipeExit)
 import MainTabsNavigatorPanelContext from "MainTabsNavigatorPanelContext" /* 11574 */;
 import noop from "module_19" /* 19 */;
 

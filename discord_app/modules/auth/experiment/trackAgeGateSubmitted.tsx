@@ -1,10 +1,10 @@
-// === Module 18055: trackAgeGateSubmitted ===
+// === Module 18056: trackAgeGateSubmitted ===
 
-// Module 18055 (trackAgeGateSubmitted)
+// Module 18056 (trackAgeGateSubmitted)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 18056 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 18057 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,6 +1,6 @@
-// === Module 19346: useSmartSearchStatus ===
+// === Module 19347: useSmartSearchStatus ===
 
-// Module 19346 (useSmartSearchStatus)
+// Module 19347 (useSmartSearchStatus)
 import SmartSearchUtils from "SmartSearchUtils" /* 13172 */;
 import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13173 */;
 import SmartSearchTypes from "SmartSearchTypes" /* 13174 */;

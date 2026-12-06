@@ -1,13 +1,13 @@
-// === Module 19896: VoicePanelCardView ===
+// === Module 19897: VoicePanelCardView ===
 
-// Module 19896 (VoicePanelCardView)
+// Module 19897 (VoicePanelCardView)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import native from "native" /* 5247 */;
 import Suspender from "Suspender" /* 5658 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 19897 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 19898 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
@@ -285,7 +285,7 @@ get_ActivityIndicator = fn(17);
 const VoicePanelConstants = fn(11548);
 ({ LAYOUT_PHYSICS: closure_9, VoicePanelModes: closure_10, UI_SHOW_HIDE_PHYSICS, VOICE_PANEL_CHUNK_DIVISOR } = VoicePanelConstants);
 const VoicePanelControlsModes = fn(11546).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(19797).VoicePanelPIPModes;
+let VoicePanelPIPModes = fn(19798).VoicePanelPIPModes;
 const EDGE_GUTTER = fn(11551).EDGE_GUTTER;
 const isUserParticipant = fn(5394).isUserParticipant;
 const jsx = fn(21).jsx;

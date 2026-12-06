@@ -1,6 +1,6 @@
-// === Module 17931: useCollectiblesShopCollection ===
+// === Module 17932: useCollectiblesShopCollection ===
 
-// Module 17931 (useCollectiblesShopCollection)
+// Module 17932 (useCollectiblesShopCollection)
 import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9506 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9509 */;
 import noop from "module_19" /* 19 */;

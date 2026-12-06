@@ -1,9 +1,9 @@
-// === Module 19639: MessageRequestsPreviewScreen ===
+// === Module 19640: MessageRequestsPreviewScreen ===
 
-// Module 19639 (MessageRequestsPreviewScreen)
+// Module 19640 (MessageRequestsPreviewScreen)
 import MessageManagerDefault from "MessageManager" /* 8974 */;
 import ChatViewDefault from "ChatView" /* 11537 */;
-import RestrictedMessageRequestPreviewDefault from "RestrictedMessageRequestPreview" /* 19640 */;
+import RestrictedMessageRequestPreviewDefault from "RestrictedMessageRequestPreview" /* 19641 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 

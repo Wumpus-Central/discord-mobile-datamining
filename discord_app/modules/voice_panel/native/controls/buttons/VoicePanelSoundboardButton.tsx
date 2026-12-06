@@ -1,13 +1,13 @@
-// === Module 19984: VoicePanelSoundboardButton ===
+// === Module 19985: VoicePanelSoundboardButton ===
 
-// Module 19984 (VoicePanelSoundboardButton)
+// Module 19985 (VoicePanelSoundboardButton)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6653 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
-import useSoundboardConfigDefault from "useSoundboardConfig" /* 18629 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19972 */;
-import useSoundboardCoachmarkDefault from "useSoundboardCoachmark" /* 19985 */;
-import SoundboardButtonCoachmarkDefault from "SoundboardButtonCoachmark" /* 19986 */;
+import useSoundboardConfigDefault from "useSoundboardConfig" /* 18630 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19973 */;
+import useSoundboardCoachmarkDefault from "useSoundboardCoachmark" /* 19986 */;
+import SoundboardButtonCoachmarkDefault from "SoundboardButtonCoachmark" /* 19987 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -29,17 +29,17 @@ export default function SoundboardButton(wrapperSpecs) {
   wrapperSpecs = wrapperSpecs.wrapperSpecs;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_9();
-  const voicePanelButtonStyles = channelId(19971).useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(19971);
-  ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(channelId, channelId(18629).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
+  const voicePanelButtonStyles = channelId(19972).useVoicePanelButtonStyles(wrapperSpecs);
+  const obj2 = channelId(19972);
+  ({ disabled, visible, handlePress, disabledAccessibilityHint } = useSoundboardConfigDefault(channelId, channelId(18630).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
   if (disabled) {
     let color = nativeDefault.colors.ICON_MUTED;
   } else {
     color = voicePanelButtonStyles.iconFill.color;
   }
-  const tmp6Result = useSoundboardConfigDefault(channelId, channelId(18629).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
-  let tmp21Result = channelId(18627).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
-  const tmp4Result = channelId(18627);
+  const tmp6Result = useSoundboardConfigDefault(channelId, channelId(18630).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
+  let tmp21Result = channelId(18628).useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
+  const tmp4Result = channelId(18628);
   items = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const tmp4Result4 = channelId(504);
@@ -49,7 +49,7 @@ export default function SoundboardButton(wrapperSpecs) {
   if (visible) {
     tmp11 = derivedStateFromSharedValue;
   }
-  const soundboardMobileNUXConfig = channelId(18630).useSoundboardMobileNUXConfig({ location: "VoicePanelSoundboardButton", trackExposure: tmp11 });
+  const soundboardMobileNUXConfig = channelId(18631).useSoundboardMobileNUXConfig({ location: "VoicePanelSoundboardButton", trackExposure: tmp11 });
   const ref = noop.useRef(null);
   _slicedToArray(useSoundboardCoachmarkDefault(channelId, wrapperSpecs), 2);
   let tmp18Result = null;

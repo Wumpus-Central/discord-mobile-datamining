@@ -1,6 +1,6 @@
-// === Module 18000: NotifyFriendsOnComeOnlineSetting ===
+// === Module 18001: NotifyFriendsOnComeOnlineSetting ===
 
-// Module 18000 (NotifyFriendsOnComeOnlineSetting)
+// Module 18001 (NotifyFriendsOnComeOnlineSetting)
 import util from "util" /* 1113 */;
 import _modDef3110 from "module_3110" /* 3110 */;
 import UserSettings from "UserSettings" /* 5011 */;

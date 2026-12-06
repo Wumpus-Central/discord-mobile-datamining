@@ -1,6 +1,6 @@
-// === Module 19641: RestrictedMessagePreviewHeader ===
+// === Module 19642: RestrictedMessagePreviewHeader ===
 
-// Module 19641 (RestrictedMessagePreviewHeader)
+// Module 19642 (RestrictedMessagePreviewHeader)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;

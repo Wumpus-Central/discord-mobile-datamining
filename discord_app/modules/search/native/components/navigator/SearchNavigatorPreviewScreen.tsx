@@ -1,6 +1,6 @@
-// === Module 19605: SearchNavigatorPreviewScreen ===
+// === Module 19606: SearchNavigatorPreviewScreen ===
 
-// Module 19605 (SearchNavigatorPreviewScreen)
+// Module 19606 (SearchNavigatorPreviewScreen)
 import TrackingDefault from "Tracking" /* 13191 */;
 import noop from "module_19" /* 19 */;
 

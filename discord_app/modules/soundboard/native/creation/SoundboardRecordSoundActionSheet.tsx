@@ -1,12 +1,12 @@
-// === Module 20438: SoundboardRecordSoundActionSheet ===
+// === Module 20440: SoundboardRecordSoundActionSheet ===
 
-// Module 20438 (SoundboardRecordSoundActionSheet)
+// Module 20440 (SoundboardRecordSoundActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import ToastUtils from "ToastUtils" /* 5897 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
 import VoiceMessageUtils from "VoiceMessageUtils" /* 13095 */;
-import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 20447 */;
+import SoundboardRecordingSessionDefault from "SoundboardRecordingSession" /* 20449 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -117,7 +117,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -164,7 +164,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp15) {
               closure_2 = tmp15;
@@ -213,7 +213,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -260,7 +260,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp15) {
               closure_2 = tmp15;
@@ -425,7 +425,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
   const obj7 = { style: tmp.pill, children: null };
   if ("idle" !== tmp5) {
     const obj8 = { isRecording: tmp23, initialAnimation: sharedValue, recording: null, leftAccessory: null };
-    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(20447).MAX_RECORDING_SECONDS };
+    const obj9 = { waveform: tmp6[0], durationMillis: tmp7[0], maxDurationMillis: 1000 * tmp9(20449).MAX_RECORDING_SECONDS };
     obj8.recording = obj9;
     const obj10 = { style: tmp.trashButton, children: null };
     const obj11 = { icon: tmp2(5924), variant: null, size: "sm", maxFontSizeMultiplier: 2, accessibilityLabel: null, onPress: null };
@@ -447,7 +447,7 @@ export default function SoundboardRecordSoundActionSheet(guildId) {
     const obj12 = { style: tmp.idlePill, children: null };
     const obj13 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl3 = tmp9(1113).intl;
-    const obj14 = { maxSeconds: tmp9(20447).MAX_RECORDING_SECONDS };
+    const obj14 = { maxSeconds: tmp9(20449).MAX_RECORDING_SECONDS };
     obj13.children = intl3.formatToPlainString(tmp9(1113).t.TYmU48, obj14);
     obj12.children = tmp26(tmp9(5707).Text, obj13);
     tmp26Result2 = tmp26(tmp28, obj12);

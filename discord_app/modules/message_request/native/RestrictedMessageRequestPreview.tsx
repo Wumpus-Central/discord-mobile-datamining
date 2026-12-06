@@ -1,6 +1,6 @@
-// === Module 19640: RestrictedMessageRequestPreview ===
+// === Module 19641: RestrictedMessageRequestPreview ===
 
-// Module 19640 (RestrictedMessageRequestPreview)
+// Module 19641 (RestrictedMessageRequestPreview)
 import nativeDefault from "native" /* 575 */;
 import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13480 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -125,9 +125,9 @@ export default function RestrictedMessageRequestPreview(channelId) {
         }
       };
       const obj6 = { channel: stateFromStores, user: stateFromStores1 };
-      const items9 = [closure_10(tmp2(19641), obj6), , ];
+      const items9 = [closure_10(tmp2(19642), obj6), , ];
       const obj7 = { channelId };
-      items9[1] = closure_10(tmp2(19643), obj7);
+      items9[1] = closure_10(tmp2(19644), obj7);
       let tmp19Result = null;
       if (isEmpty) {
         const obj8 = { style: tmp.emptyChat };

@@ -1,12 +1,12 @@
-// === Module 20699: GuildRoleSubscriptionBenefitEditorModalStateStore ===
+// === Module 20701: GuildRoleSubscriptionBenefitEditorModalStateStore ===
 
-// Module 20699 (GuildRoleSubscriptionBenefitEditorModalStateStore)
+// Module 20701 (GuildRoleSubscriptionBenefitEditorModalStateStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import _mod5101 from "module_5101" /* 5101 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "getCurrentUser", description: "diversity", refId: "t" });
+let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "header", description: "diversity", refId: "t" });
 let closure_3 = identity.createWithEqualityFn((arg0) => {
   closure_0 = arg0;
   const obj = {};

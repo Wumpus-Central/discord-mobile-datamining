@@ -1,11 +1,11 @@
-// === Module 19040: conjureSettingsAsks ===
+// === Module 19041: conjureSettingsAsks ===
 
-// Module 19040 (conjureSettingsAsks)
+// Module 19041 (conjureSettingsAsks)
 import util from "util" /* 1113 */;
 import conjureChatTurns from "conjureChatTurns" /* 7749 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 18912 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19041 */;
-import conjureSettingsSummary from "conjureSettingsSummary" /* 19042 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 18913 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19042 */;
+import conjureSettingsSummary from "conjureSettingsSummary" /* 19043 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import ConjureChatStore from "ConjureChatStore" /* 7748 */;

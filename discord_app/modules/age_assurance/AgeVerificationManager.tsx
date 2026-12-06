@@ -1,6 +1,6 @@
-// === Module 20070: AgeVerificationManager ===
+// === Module 20071: AgeVerificationManager ===
 
-// Module 20070 (AgeVerificationManager)
+// Module 20071 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;

@@ -1,6 +1,6 @@
-// === Module 18467: FavoritesGuildSidebarHeader ===
+// === Module 18468: FavoritesGuildSidebarHeader ===
 
-// Module 18467 (FavoritesGuildSidebarHeader)
+// Module 18468 (FavoritesGuildSidebarHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3920 from "module_3920" /* 3920 */;
@@ -58,7 +58,7 @@ function PlaceholderRows() {
   return metroImportDefault(View, obj);
 }
 const View = fn(17).View;
-let closure_5 = fn(18308).useHasFavoritesGuildSuggestions;
+let closure_5 = fn(18309).useHasFavoritesGuildSuggestions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 const createStyles = fn(5186);

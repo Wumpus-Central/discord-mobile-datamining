@@ -1,6 +1,6 @@
-// === Module 19978: VoicePanelNsfwAlert ===
+// === Module 19979: VoicePanelNsfwAlert ===
 
-// Module 19978 (VoicePanelNsfwAlert)
+// Module 19979 (VoicePanelNsfwAlert)
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;

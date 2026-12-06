@@ -1,6 +1,6 @@
-// === Module 18265: GuildHeaderCoachmarks ===
+// === Module 18266: GuildHeaderCoachmarks ===
 
-// Module 18265 (GuildHeaderCoachmarks)
+// Module 18266 (GuildHeaderCoachmarks)
 import dismissible_content from "dismissible_content" /* 5019 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -18,12 +18,12 @@ export default function GuildHeaderCoachmarks(arg0) {
   items = [PermissionStore];
   const items1 = [guild];
   const stateFromStores = guild(504).useStateFromStores(items, () => PermissionStore.can(Permissions.MANAGE_GUILD, guild), items1);
-  stateFromStores(18266)(guild.id);
+  stateFromStores(18267)(guild.id);
   const obj = guild(504);
   const tmp6 = stateFromStores(13381)(guild.id);
   const tmp8 = stateFromStores(13374)(guild.id);
   const items2 = [stateFromStores, guild.premiumProgressBarEnabled];
-  const tmp7 = stateFromStores(18273)();
+  const tmp7 = stateFromStores(18274)();
   const memo = noop.useMemo(() => {
     let tmp = stateFromStores;
     if (stateFromStores) {
@@ -56,12 +56,12 @@ export default function GuildHeaderCoachmarks(arg0) {
   }
   if (guild(5019).DismissibleContent.BOOST_PROGRESS_BAR_MOBILE_COACHMARK === first) {
     const obj5 = { targetRef, guild, markAsDismissed: tmp15 };
-    return jsx(tmp4(18274), { targetRef, guild, markAsDismissed: tmp15 });
+    return jsx(tmp4(18275), { targetRef, guild, markAsDismissed: tmp15 });
   } else if (guild(5019).DismissibleContent.BOOST_TO_UNLOCK_COACHMARK === first) {
     let tmp19 = null;
     if (null != tmp8) {
       const obj6 = { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp12Result[1] };
-      tmp19 = jsx(tmp4(18275), { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp12Result[1] });
+      tmp19 = jsx(tmp4(18276), { guildId: guild.id, powerup: tmp8, targetRef, markAsDismissed: tmp12Result[1] });
     }
     return tmp19;
   } else {

@@ -1,6 +1,6 @@
-// === Module 20154: GuildRoomManager ===
+// === Module 20155: GuildRoomManager ===
 
-// Module 20154 (GuildRoomManager)
+// Module 20155 (GuildRoomManager)
 import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11873 */;
 import GuildRoomsExperiment from "GuildRoomsExperiment" /* 11898 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

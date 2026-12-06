@@ -1,6 +1,6 @@
-// === Module 20752: MidjourneyOnboardingManager ===
+// === Module 20754: MidjourneyOnboardingManager ===
 
-// Module 20752 (MidjourneyOnboardingManager)
+// Module 20754 (MidjourneyOnboardingManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
 
@@ -27,7 +27,7 @@ MidjourneyOnboardingManager.prototype["handleChannelCreate"] = function handleCh
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

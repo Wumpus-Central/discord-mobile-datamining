@@ -1,6 +1,6 @@
-// === Module 18243: RedesignGuildHeader ===
+// === Module 18244: RedesignGuildHeader ===
 
-// Module 18243 (RedesignGuildHeader)
+// Module 18244 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
@@ -17,9 +17,9 @@ import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9029 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
 import openGuildActionSheetDefault from "openGuildActionSheet" /* 15219 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18216 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18244 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18245 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18217 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18245 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18246 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import ActionSheetStore from "ActionSheetStore" /* 5617 */;
@@ -206,7 +206,7 @@ function ReanimatedGuildBanner(guild) {
     obj6.children = items9;
     const items11 = [closure_14(closure_6, obj6), ];
     if (tmp28Result) {
-      tmp28Result = closure_13(tmp(18283), {});
+      tmp28Result = closure_13(tmp(18284), {});
     }
     items11[1] = tmp28Result;
     obj5.children = items11;

@@ -1,6 +1,6 @@
-// === Module 18147: MessagesItemChannelContent ===
+// === Module 18148: MessagesItemChannelContent ===
 
-// Module 18147 (MessagesItemChannelContent)
+// Module 18148 (MessagesItemChannelContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
@@ -17,8 +17,8 @@ import _modDef10768 from "module_10768" /* 10768 */;
 import _modDef10863 from "module_10863" /* 10863 */;
 import _modDef11620 from "module_11620" /* 11620 */;
 import useMessagePreviewsDefault from "useMessagePreviews" /* 17312 */;
-import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18149 */;
-import MessagesItemChannelWaveDefault from "MessagesItemChannelWave" /* 18151 */;
+import usePrivateChannelWaveDefault from "usePrivateChannelWave" /* 18150 */;
+import MessagesItemChannelWaveDefault from "MessagesItemChannelWave" /* 18152 */;
 import noop from "module_19" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 
@@ -139,7 +139,7 @@ export default noop.memo(function MessagesItemChannelContent(channel) {
     tmp12 = !isChangelogChannelDefault(channel.id);
   }
   const tmpResult = channel(504);
-  const tmpResult3 = channel(18148);
+  const tmpResult3 = channel(18149);
   let id = stateFromStores;
   if (stateFromStores == null) {
     id = channel.id;

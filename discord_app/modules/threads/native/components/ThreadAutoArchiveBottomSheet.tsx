@@ -1,6 +1,6 @@
-// === Module 19553: ThreadAutoArchiveBottomSheet ===
+// === Module 19554: ThreadAutoArchiveBottomSheet ===
 
-// Module 19553 (ThreadAutoArchiveBottomSheet)
+// Module 19554 (ThreadAutoArchiveBottomSheet)
 import TableRadioRow from "TableRadioRow" /* 6891 */;
 import noop from "module_19" /* 19 */;
 

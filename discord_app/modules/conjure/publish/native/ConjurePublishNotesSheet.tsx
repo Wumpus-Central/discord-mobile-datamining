@@ -1,12 +1,12 @@
-// === Module 19112: ConjurePublishNotesSheet ===
+// === Module 19113: ConjurePublishNotesSheet ===
 
-// Module 19112 (ConjurePublishNotesSheet)
+// Module 19113 (ConjurePublishNotesSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11525 */;
-import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19113 */;
+import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19114 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -87,7 +87,7 @@ export default function ConjurePublishNotesSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

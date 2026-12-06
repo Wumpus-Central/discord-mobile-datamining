@@ -1,6 +1,6 @@
-// === Module 18202: HappeningNowCardActiveChannel ===
+// === Module 18203: HappeningNowCardActiveChannel ===
 
-// Module 18202 (HappeningNowCardActiveChannel)
+// Module 18203 (HappeningNowCardActiveChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import router_utils from "router_utils" /* 1099 */;

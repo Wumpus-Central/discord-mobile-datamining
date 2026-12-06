@@ -1,6 +1,6 @@
-// === Module 19545: ChannelSettingsOverview ===
+// === Module 19546: ChannelSettingsOverview ===
 
-// Module 19545 (ChannelSettingsOverview)
+// Module 19546 (ChannelSettingsOverview)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -46,13 +46,13 @@ import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10769 */;
 import AvailableForumTagDefault from "AvailableForumTag" /* 11399 */;
 import threadActionSheets from "threadActionSheets" /* 11460 */;
 import TableSliderRow from "TableSliderRow" /* 15365 */;
-import SecondsSliderUtils from "SecondsSliderUtils" /* 19548 */;
-import RegionActionCreatorsDefault from "RegionActionCreators" /* 19549 */;
-import openConjureDeleteAppChannelAlertDefault from "openConjureDeleteAppChannelAlert" /* 19550 */;
-import ChannelSettingsUtils from "ChannelSettingsUtils" /* 19552 */;
-import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 19553 */;
-import getCannotSwapApplicationTextDefault from "getCannotSwapApplicationText" /* 19554 */;
-import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 19555 */;
+import SecondsSliderUtils from "SecondsSliderUtils" /* 19549 */;
+import RegionActionCreatorsDefault from "RegionActionCreators" /* 19550 */;
+import openConjureDeleteAppChannelAlertDefault from "openConjureDeleteAppChannelAlert" /* 19551 */;
+import ChannelSettingsUtils from "ChannelSettingsUtils" /* 19553 */;
+import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 19554 */;
+import getCannotSwapApplicationTextDefault from "getCannotSwapApplicationText" /* 19555 */;
+import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 19556 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
@@ -62,7 +62,7 @@ import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import RegionStore from "RegionStore" /* 19546 */;
+import RegionStore from "RegionStore" /* 19547 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -120,7 +120,7 @@ const View = fn(17).View;
 const ChannelRecord = fn(5039);
 ({ EDITABLE_VOICE_SETTINGS_TYPES: metroImportDefault, isGuildTextChannelType: closure_8, THREADED_CHANNEL_TYPES: closure_9, THREAD_CHANNEL_TYPES: closure_10, SLOWMODE_CHANNEL_TYPES: closure_11, NSFW_CHANNEL_TYPES: closure_12, TOGGLE_ANNOUNCEMENT_CHANNEL_TYPES: map1, GUILD_WEBHOOK_CHANNEL_TYPES: closure_14 } = ChannelRecord);
 const isGuildNSFW = fn(5053).isGuildNSFW;
-let closure_25 = fn(19547).ChannelSettingsAutoFocusElement;
+let closure_25 = fn(19548).ChannelSettingsAutoFocusElement;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_26, BITRATE_DEFAULT: closure_27, BITRATE_MIN: closure_28, ChannelSettingsSections: closure_29, ChannelTypes: closure_30, ChannelTypesSets: closure_31, GuildFeatures: closure_32, GuildSettingsSections: items, HelpdeskArticles: closure_34, MAX_CHANNEL_NAME_LENGTH: closure_35, MAX_VOICE_USER_LIMIT: closure_36, MAX_STAGE_VOICE_USER_LIMIT: closure_37, Permissions: closure_38, SettingsPaneTypes: closure_39, SLOWMODE_VALUES: closure_40, VideoQualityMode: closure_41 } = Constants);
 const ChannelConstants = fn(5042);
@@ -316,7 +316,7 @@ class ChannelSettingsOverview extends PureComponent {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -796,7 +796,7 @@ prototype["renderAutoArchiveDuration"] = function renderAutoArchiveDuration() {
       obj.selected = autoArchiveDuration;
       obj.channel = channel;
       obj.onSelectDuration = this.handleAutoArchiveDurationChange;
-      return closure_1_47(tmp5(19553).AutoArchiveDurationOptions, obj);
+      return closure_1_47(tmp5(19554).AutoArchiveDurationOptions, obj);
     }
   }
   return null;
@@ -1250,7 +1250,7 @@ prototype["renderDefaultForumLayout"] = function renderDefaultForumLayout() {
     const obj4 = { text: stringResult };
     obj3.trailing = closure_47(self(6799).TableRow.TrailingText, obj4);
     if (channel.defaultForumLayout === GridSquareIcon(5045).ForumLayout.GRID) {
-      GridSquareIcon = GridSquareIcon(19561).GridSquareIcon;
+      GridSquareIcon = GridSquareIcon(19562).GridSquareIcon;
       obj = {};
       let tmpResult = closure_47(GridSquareIcon, obj);
     } else {
@@ -1594,7 +1594,7 @@ prototype["renderCategory"] = function renderCategory() {
         tmp7 = self;
         const obj = self(5803);
       }
-      const obj2 = { icon: closure_47(tmp7(18263).FolderPlusIcon, {}), label: null, trailing: null, arrow: null, onPress: null };
+      const obj2 = { icon: closure_47(tmp7(18264).FolderPlusIcon, {}), label: null, trailing: null, arrow: null, onPress: null };
       const intl2 = tmp7(1113).intl;
       obj2.label = intl2.string(tmp7(1113).t.vHCZwr);
       const obj3 = { text: stringResult };

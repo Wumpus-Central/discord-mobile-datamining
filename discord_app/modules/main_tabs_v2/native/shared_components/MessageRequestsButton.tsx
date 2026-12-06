@@ -1,13 +1,13 @@
-// === Module 18140: MessageRequestsButton ===
+// === Module 18141: MessageRequestsButton ===
 
-// Module 18140 (MessageRequestsButton)
+// Module 18141 (MessageRequestsButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;
 import IconButton from "IconButton" /* 8038 */;
 import _modDef10668 from "module_10668" /* 10668 */;
 import IconActionButton from "IconActionButton" /* 14563 */;
-import _mod18141 from "module_18141" /* 18141 */;
+import _mod18142 from "module_18142" /* 18142 */;
 import noop from "module_19" /* 19 */;
 import MessageRequestStore from "MessageRequestStore" /* 5377 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
@@ -32,7 +32,7 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod18141.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18142.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

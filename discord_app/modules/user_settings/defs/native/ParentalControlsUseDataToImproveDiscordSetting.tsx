@@ -1,6 +1,6 @@
-// === Module 17992: ParentalControlsUseDataToImproveDiscordSetting ===
+// === Module 17993: ParentalControlsUseDataToImproveDiscordSetting ===
 
-// Module 17992 (ParentalControlsUseDataToImproveDiscordSetting)
+// Module 17993 (ParentalControlsUseDataToImproveDiscordSetting)
 import util from "util" /* 1113 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8278 */;
 import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;

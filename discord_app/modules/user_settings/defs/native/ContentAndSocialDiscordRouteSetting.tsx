@@ -1,11 +1,11 @@
-// === Module 17974: ContentAndSocialDiscordRouteSetting ===
+// === Module 17975: ContentAndSocialDiscordRouteSetting ===
 
-// Module 17974 (ContentAndSocialDiscordRouteSetting)
+// Module 17975 (ContentAndSocialDiscordRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import FriendsIcon from "FriendsIcon" /* 5901 */;
 import SettingsConstants from "SettingsConstants" /* 8416 */;
-import ContentAndSocialScreen from "ContentAndSocialScreen" /* 17956 */;
+import ContentAndSocialScreen from "ContentAndSocialScreen" /* 17957 */;
 import SettingBuilders from "SettingBuilders" /* 11739 */;
 import size from "module_2" /* 2 */;
 

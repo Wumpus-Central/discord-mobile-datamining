@@ -1,11 +1,11 @@
-// === Module 20186: MessageCodedLinkManager ===
+// === Module 20187: MessageCodedLinkManager ===
 
-// Module 20186 (MessageCodedLinkManager)
+// Module 20187 (MessageCodedLinkManager)
 import findCodedLinksDefault from "findCodedLinks" /* 5804 */;
-import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20187 */;
-import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20190 */;
-import resolveAppDirectoryProfileCodedLinkDefault from "resolveAppDirectoryProfileCodedLink" /* 20191 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20192 */;
+import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20188 */;
+import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20191 */;
+import resolveAppDirectoryProfileCodedLinkDefault from "resolveAppDirectoryProfileCodedLink" /* 20192 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20193 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
 import InviteStore from "InviteStore" /* 5805 */;
@@ -39,7 +39,7 @@ function resolveMessageCodedLinks(content) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -67,7 +67,7 @@ function resolveMessageCodedLinks(content) {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp10) {
               c0 = tmp;
               throw tmp10;
@@ -87,7 +87,7 @@ function resolveMessageCodedLinks(content) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -115,7 +115,7 @@ function resolveMessageCodedLinks(content) {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "JSON", done: null };
             } catch (tmp10) {
               c0 = tmp;
               throw tmp10;
@@ -156,7 +156,7 @@ function resolveMessageCodedLinks(content) {
                                                     const obj2 = { value, done: true };
                                                     return obj2;
                                                   } else {
-                                                    return { value: "JSON", done: "JSON" };
+                                                    return { value: "JSON", done: null };
                                                   }
                                                 } else {
                                                   try {
@@ -170,7 +170,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj3 = { value, done: true };
                                                         return obj3;
                                                       } else {
-                                                        const useGameOrganizationInviteFetch = tmp4(20189).useGameOrganizationInviteFetch;
+                                                        const useGameOrganizationInviteFetch = tmp4(20190).useGameOrganizationInviteFetch;
                                                         items = [code];
                                                         v1 = 1;
                                                         dependencyMap = 1;
@@ -187,7 +187,7 @@ function resolveMessageCodedLinks(content) {
                                                     } else {
                                                       v1(12238)(closure_128_0).catch(closure_1_6);
                                                       dependencyMap = 3;
-                                                      return { value: "JSON", done: "JSON" };
+                                                      return { value: "JSON", done: null };
                                                     }
                                                   } catch (tmp14) {
                                                     dependencyMap = tmp;
@@ -256,7 +256,7 @@ function resolveMessageCodedLinks(content) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -284,7 +284,7 @@ function resolveMessageCodedLinks(content) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } catch (tmp10) {
                   c0 = tmp;
                   throw tmp10;
@@ -304,7 +304,7 @@ function resolveMessageCodedLinks(content) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -332,7 +332,7 @@ function resolveMessageCodedLinks(content) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 } catch (tmp10) {
                   c0 = tmp;
                   throw tmp10;
@@ -373,7 +373,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj2 = { value, done: true };
                                                         return obj2;
                                                       } else {
-                                                        return { value: "JSON", done: "JSON" };
+                                                        return { value: "JSON", done: null };
                                                       }
                                                     } else {
                                                       try {
@@ -387,7 +387,7 @@ function resolveMessageCodedLinks(content) {
                                                             const obj3 = { value, done: true };
                                                             return obj3;
                                                           } else {
-                                                            const useGameOrganizationInviteFetch = tmp4(20189).useGameOrganizationInviteFetch;
+                                                            const useGameOrganizationInviteFetch = tmp4(20190).useGameOrganizationInviteFetch;
                                                             items = [code];
                                                             v1 = 1;
                                                             dependencyMap = 1;
@@ -404,7 +404,7 @@ function resolveMessageCodedLinks(content) {
                                                         } else {
                                                           v1(12238)(closure_128_0).catch(closure_1_6);
                                                           dependencyMap = 3;
-                                                          return { value: "JSON", done: "JSON" };
+                                                          return { value: "JSON", done: null };
                                                         }
                                                       } catch (tmp14) {
                                                         dependencyMap = tmp;

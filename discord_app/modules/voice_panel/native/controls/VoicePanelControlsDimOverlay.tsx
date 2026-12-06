@@ -1,6 +1,6 @@
-// === Module 20002: VoicePanelControlsDimOverlay ===
+// === Module 20003: VoicePanelControlsDimOverlay ===
 
-// Module 20002 (VoicePanelControlsDimOverlay)
+// Module 20003 (VoicePanelControlsDimOverlay)
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
 import noop from "module_19" /* 19 */;
 

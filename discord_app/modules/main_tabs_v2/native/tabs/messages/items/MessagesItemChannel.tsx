@@ -1,13 +1,13 @@
-// === Module 18142: MessagesItemChannel ===
+// === Module 18143: MessagesItemChannel ===
 
-// Module 18142 (MessagesItemChannel)
+// Module 18143 (MessagesItemChannel)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
 import _mod7569 from "module_7569" /* 7569 */;
 import _mod13788 from "module_13788" /* 13788 */;
-import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18143 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18152 */;
+import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18144 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18153 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

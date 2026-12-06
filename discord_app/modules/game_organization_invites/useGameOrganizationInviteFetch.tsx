@@ -1,6 +1,6 @@
-// === Module 20189: useGameOrganizationInviteFetch ===
+// === Module 20190: useGameOrganizationInviteFetch ===
 
-// Module 20189 (useGameOrganizationInviteFetch)
+// Module 20190 (useGameOrganizationInviteFetch)
 import DurationsDefault from "Durations" /* 1088 */;
 import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12018 */;
 import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12019 */;
@@ -43,7 +43,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -71,7 +71,7 @@ let closure_2 = asyncGeneratorStep(async (arg0) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     } catch (tmp9) {
       c1 = tmp;
       throw tmp9;

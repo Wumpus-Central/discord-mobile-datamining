@@ -6,7 +6,6 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 
 let picks = [];
 let c1 = false;
-let c2 = false;
 let id = null;
 const PersistedStore = initializeDefault.PersistedStore;
 class InterestPickerSessionStore extends PersistedStore {
@@ -31,34 +30,21 @@ prototype["initialize"] = function initialize(ownerId) {
   if (ownerId != null) {
     ownerId1 = ownerId.ownerId;
   }
-  let tmp3 = null != ownerId1;
-  if (tmp3) {
-    let flag = ownerId.pickerSeen;
-    if (flag == null) {
-      flag = false;
-    }
-    tmp3 = flag;
+  if (ownerId1 == null) {
+    ownerId1 = null;
   }
-  c1 = tmp3;
-  let ownerId2;
-  if (ownerId != null) {
-    ownerId2 = ownerId.ownerId;
-  }
-  if (ownerId2 == null) {
-    ownerId2 = null;
-  }
-  id = ownerId2;
-  c2 = false;
+  id = ownerId1;
+  c1 = false;
 };
 prototype["getState"] = function getState() {
-  return { picks, pickerSeen, ownerId: id };
+  return { picks, ownerId: id };
 };
 prototype["getPicks"] = function getPicks() {
   items = [...closure_0];
   return items;
 };
 prototype["isPickerOpen"] = function isPickerOpen() {
-  return c2;
+  return c1;
 };
 InterestPickerSessionStore.displayName = "InterestPickerSessionStore";
 InterestPickerSessionStore.persistKey = "InterestPickerSessionStore";
@@ -67,21 +53,17 @@ const interestPickerSessionStore = new InterestPickerSessionStore(DispatcherDefa
     items = [...gameIds.gameIds];
     closure_0 = items;
   },
-  WATERWHEELS_INTEREST_PICKER_SEEN: function handleSeen() {
-    c1 = true;
-  },
   WATERWHEELS_INTEREST_PICKER_OPEN_CHANGE: function handleOpenChange(open) {
     open = open.open;
-    if (c2 === open) {
+    if (c1 === open) {
       return false;
     } else {
-      c2 = open;
+      c1 = open;
     }
   },
   LOGOUT: function handleLogout() {
     closure_0 = [];
     c1 = false;
-    c2 = false;
     id = null;
   },
   CONNECTION_OPEN: function handleConnectionOpen(user) {
@@ -93,7 +75,6 @@ const interestPickerSessionStore = new InterestPickerSessionStore(DispatcherDefa
     if (tmp) {
       closure_0 = [];
       c1 = false;
-      c2 = false;
     }
     id = user.id;
   }

@@ -1,6 +1,6 @@
-// === Module 20365: useGuildBotApplications ===
+// === Module 20367: useGuildBotApplications ===
 
-// Module 20365 (useGuildBotApplications)
+// Module 20367 (useGuildBotApplications)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9180 */;
 import noop from "module_19" /* 19 */;

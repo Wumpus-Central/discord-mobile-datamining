@@ -1,6 +1,6 @@
-// === Module 19019: PortalKeyboardRendererComponent ===
+// === Module 19020: PortalKeyboardRendererComponent ===
 
-// Module 19019 (PortalKeyboardRendererComponent)
+// Module 19020 (PortalKeyboardRendererComponent)
 import useBackPressHandler from "useBackPressHandler" /* 5701 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8390 */;
 import noop from "module_19" /* 19 */;
@@ -57,10 +57,10 @@ export default noop.memo(function PortalKeyboardRendererComponent(item) {
         return jsx(chatInputRef(12867), { context: memo1, chatInputRef, onClose: cleanUp, transitionState: state, entrypoint: tmp(12082).AppLauncherEntrypoint.TEXT });
       } else if (tmp(1631).KeyboardTypes.MEDIA === type) {
         const obj3 = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19020), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19021), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1631).KeyboardTypes.EXPRESSION === type) {
         let obj = { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state };
-        return jsx(chatInputRef(19026), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19027), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

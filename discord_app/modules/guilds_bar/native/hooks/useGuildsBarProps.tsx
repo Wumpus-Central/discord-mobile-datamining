@@ -1,8 +1,8 @@
-// === Module 18480: useGuildsBarProps ===
+// === Module 18481: useGuildsBarProps ===
 
-// Module 18480 (useGuildsBarProps)
+// Module 18481 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18534 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18535 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
@@ -15,7 +15,7 @@ import GuildStore from "GuildStore" /* 5057 */;
 import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15555 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import SortedGuildStore from "SortedGuildStore" /* 6042 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18473 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18474 */;
 
 const require = globalThis.__r;
 
@@ -76,7 +76,7 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   return tmp;
 }
 const GuildsNodeType = fn(6042).GuildsNodeType;
-const GuildsBarConstants = fn(18470);
+const GuildsBarConstants = fn(18471);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
@@ -470,13 +470,13 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18535), {}, item);
-            } else if ("empty-nux" === item) {
               return pendingFolderNode(closure_1_1(18536), {}, item);
-            } else if ("waterwheels" === item) {
+            } else if ("empty-nux" === item) {
               return pendingFolderNode(closure_1_1(18537), {}, item);
-            } else if ("create-join-guild" === item) {
+            } else if ("waterwheels" === item) {
               return pendingFolderNode(closure_1_1(18538), {}, item);
+            } else if ("create-join-guild" === item) {
+              return pendingFolderNode(closure_1_1(18539), {}, item);
             }
           })
         };
@@ -501,7 +501,7 @@ export default function useGuildsBarProps(arg0) {
       };
       obj.renderAccessory = function renderAccessory(memo1) {
         const obj = { children: null };
-        items = [pendingFolderNode(closure_1_1(18540), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18541), { fastList: memo1 })];
+        items = [pendingFolderNode(closure_1_1(18541), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18542), { fastList: memo1 })];
         obj.children = items;
         return isScreenReaderEnabled(stateFromStores3, obj);
       };

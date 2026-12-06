@@ -1,6 +1,6 @@
-// === Module 19003: ConjureHeaderIconButton ===
+// === Module 19004: ConjureHeaderIconButton ===
 
-// Module 19003 (ConjureHeaderIconButton)
+// Module 19004 (ConjureHeaderIconButton)
 import ClipView from "ClipView" /* 8765 */;
 import noop from "module_19" /* 19 */;
 

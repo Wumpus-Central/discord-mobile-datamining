@@ -1,16 +1,16 @@
-// === Module 18953: ConjureEffortTiers ===
+// === Module 18954: ConjureEffortTiers ===
 
-// Module 18953 (ConjureEffortTiers)
+// Module 18954 (ConjureEffortTiers)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 18954 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 18955 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
 let obj = { simple: _modDef4338.Mqb8mc, balanced: _modDef4338.zCZfA6, complex: _modDef4338["8l2atm"] };
-const CONJURE_MODEL_TIERS = fn(18955).CONJURE_MODEL_TIERS;
+const CONJURE_MODEL_TIERS = fn(18956).CONJURE_MODEL_TIERS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 

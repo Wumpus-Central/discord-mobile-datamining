@@ -1,6 +1,6 @@
-// === Module 18014: SystemNotifPermissionLayout ===
+// === Module 18015: SystemNotifPermissionLayout ===
 
-// Module 18014 (SystemNotifPermissionLayout)
+// Module 18015 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef3270 from "module_3270" /* 3270 */;
@@ -10,7 +10,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13260 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18015 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18016 */;
 
 require = fn;
 function SystemNotifPermissionHeader() {
@@ -179,7 +179,7 @@ export default function SystemNotifPermissionLayout(node) {
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       }
       return value;

@@ -1,13 +1,13 @@
-// === Module 20803: NativeIntentsManager ===
+// === Module 20805: NativeIntentsManager ===
 
-// Module 20803 (NativeIntentsManager)
+// Module 20805 (NativeIntentsManager)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import useChannelName from "useChannelName" /* 5803 */;
 import getChannelIcon from "getChannelIcon" /* 14772 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20804 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 20805 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20806 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 20807 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;

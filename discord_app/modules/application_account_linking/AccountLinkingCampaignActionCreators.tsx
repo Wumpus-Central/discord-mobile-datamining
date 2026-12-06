@@ -1,11 +1,11 @@
-// === Module 19724: AccountLinkingCampaignActionCreators ===
+// === Module 19725: AccountLinkingCampaignActionCreators ===
 
-// Module 19724 (AccountLinkingCampaignActionCreators)
+// Module 19725 (AccountLinkingCampaignActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19719 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19720 */;
 
 require = fn;
 function toDetectableAppName(arg0) {
@@ -65,7 +65,7 @@ let closure_11 = async function _fetchAccountLinkingCampaignDetectableApps(arg0)
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -146,7 +146,7 @@ let closure_12 = async function _fetchAccountLinkingCampaigns() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "JSON" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {

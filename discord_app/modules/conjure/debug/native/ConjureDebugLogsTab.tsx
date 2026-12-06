@@ -1,10 +1,10 @@
-// === Module 19296: ConjureDebugLogsTab ===
+// === Module 19297: ConjureDebugLogsTab ===
 
-// Module 19296 (ConjureDebugLogsTab)
+// Module 19297 (ConjureDebugLogsTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19297 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19298 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19298 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19299 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7804 */;
@@ -47,7 +47,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
   }
   const obj = { style: tmp.row, children: null };
   const obj2 = { style: tmp.rowHead, children: null };
-  let ts = tmp6(19287).formatClockTime(entry.ts);
+  let ts = tmp6(19288).formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;
   }

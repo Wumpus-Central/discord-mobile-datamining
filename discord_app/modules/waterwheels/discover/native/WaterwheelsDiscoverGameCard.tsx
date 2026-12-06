@@ -1,6 +1,6 @@
-// === Module 18416: WaterwheelsDiscoverGameCard ===
+// === Module 18417: WaterwheelsDiscoverGameCard ===
 
-// Module 18416 (WaterwheelsDiscoverGameCard)
+// Module 18417 (WaterwheelsDiscoverGameCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
@@ -11,8 +11,8 @@ import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
 import GameProfileRankPillDefault from "GameProfileRankPill" /* 9373 */;
 import useGameProfilePlatforms from "useGameProfilePlatforms" /* 9521 */;
 import ServerIcon from "ServerIcon" /* 10687 */;
-import useCoverColorDefault from "useCoverColor" /* 18417 */;
-import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18418 */;
+import useCoverColorDefault from "useCoverColor" /* 18418 */;
+import WaterwheelsDiscoverGameAddButtonDefault from "WaterwheelsDiscoverGameAddButton" /* 18419 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;

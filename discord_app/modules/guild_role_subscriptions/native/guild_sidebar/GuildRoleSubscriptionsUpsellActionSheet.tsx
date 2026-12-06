@@ -1,13 +1,13 @@
-// === Module 18354: GuildRoleSubscriptionsUpsellActionSheet ===
+// === Module 18355: GuildRoleSubscriptionsUpsellActionSheet ===
 
-// Module 18354 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 18355 (GuildRoleSubscriptionsUpsellActionSheet)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;
 import FastImageDefault from "FastImage" /* 5903 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import _modDef18355 from "module_18355" /* 18355 */;
+import _modDef18356 from "module_18356" /* 18356 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
     },
     children: null
   };
-  const obj2 = { source: _modDef18355 };
+  const obj2 = { source: _modDef18356 };
   items = [closure_6(FastImageDefault, obj2), , , , ];
   const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;

@@ -1,6 +1,6 @@
-// === Module 19770: shared/DMChannel ===
+// === Module 19771: shared/DMChannel ===
 
-// Module 19770 (shared/DMChannel)
+// Module 19771 (shared/DMChannel)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5747 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;
@@ -26,8 +26,8 @@ export default noop.memo(function DMChannel(navigationReplace) {
     flag = false;
   }
   const tmp = closure_6();
-  const tmp4 = flag(19378)();
-  const baseChannelUnreadBadgeState = channel(18527).useBaseChannelUnreadBadgeState(channel, muted);
+  const tmp4 = flag(19379)();
+  const baseChannelUnreadBadgeState = channel(18528).useBaseChannelUnreadBadgeState(channel, muted);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
   const tmp7 = flag(17312)(channel, { unread });
   let extractTimestampResult;
@@ -42,7 +42,7 @@ export default noop.memo(function DMChannel(navigationReplace) {
       str = "text-default";
     }
   }
-  const obj = channel(18527);
+  const obj = channel(18528);
   const fontScale = channel(5728).useFontScale();
   const tmp5Result = channel(5728);
   const obj2 = { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor };
@@ -57,8 +57,8 @@ export default noop.memo(function DMChannel(navigationReplace) {
   obj3.onLongPress = noop.useCallback(() => openChannelLongPressActionSheet.openChannelLongPressActionSheet(channel.id), items2);
   const merged = Object.assign(obj3);
   const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: null, latestMessageTimestamp: null, channelName: null, fontScale: null };
-  const tmp2Result3 = flag(19762);
-  obj4.unreadBadge = jsx(flag(19763), { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted });
+  const tmp2Result3 = flag(19763);
+  obj4.unreadBadge = jsx(flag(19764), { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted });
   let tmp11Result = null != tmp7;
   if (tmp11Result) {
     const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(9035).ChannelListLayoutTypes.COMPACT };
@@ -68,6 +68,6 @@ export default noop.memo(function DMChannel(navigationReplace) {
   obj4.latestMessageTimestamp = extractTimestampResult;
   obj4.channelName = flag(5803)(channel);
   obj4.fontScale = fontScale;
-  obj2.children = flag(19377)(obj4);
+  obj2.children = flag(19378)(obj4);
   return tmp2Result3(jsx(channel(6808).PressableHighlight, { style: null, underlayColor: tmp.pressableUnderlayColor.backgroundColor }));
 });

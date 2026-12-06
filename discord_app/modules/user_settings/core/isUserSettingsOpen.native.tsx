@@ -65,7 +65,7 @@ function isUserSettingsOpen() {
                             let someResult = null != routes1;
                             if (someResult) {
                               const routes = state.routes;
-                              someResult = routes.some(/* F109826 */ function() { ... });
+                              someResult = routes.some(/* F109832 */ function() { ... });
                             }
                             tmp = someResult;
                           }
@@ -130,7 +130,7 @@ export function useIsUserSettingsOpen() {
                     let someResult = null != routes1;
                     if (someResult) {
                       const routes = state.routes;
-                      someResult = routes.some(/* F109826 */ function() { ... });
+                      someResult = routes.some(/* F109832 */ function() { ... });
                     }
                     tmp = someResult;
                   }

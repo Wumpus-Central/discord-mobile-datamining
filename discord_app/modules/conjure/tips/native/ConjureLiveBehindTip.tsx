@@ -1,11 +1,11 @@
-// === Module 19077: ConjureLiveBehindTip ===
+// === Module 19078: ConjureLiveBehindTip ===
 
-// Module 19077 (ConjureLiveBehindTip)
+// Module 19078 (ConjureLiveBehindTip)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import UploadIcon from "UploadIcon" /* 10063 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 18869 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 19073 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 18870 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 19074 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ function LiveBehindHint(arg0) {
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19065).CONJURE_LIVE_BEHIND_TIP_BASE);
+const merged = Object.assign(fn(19066).CONJURE_LIVE_BEHIND_TIP_BASE);
 obj.render = function render(arg0, context) {
   const publish = context.context.publish;
   let tmp3 = null;

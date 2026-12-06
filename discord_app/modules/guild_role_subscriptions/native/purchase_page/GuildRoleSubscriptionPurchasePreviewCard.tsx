@@ -1,6 +1,6 @@
-// === Module 18808: GuildRoleSubscriptionPurchasePreviewCard ===
+// === Module 18809: GuildRoleSubscriptionPurchasePreviewCard ===
 
-// Module 18808 (GuildRoleSubscriptionPurchasePreviewCard)
+// Module 18809 (GuildRoleSubscriptionPurchasePreviewCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -135,8 +135,8 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
   const size = first.size;
   const obj7 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.header, children: null };
-  const formattedSubscriptionPlan = listingId(18804).useFormattedSubscriptionPlan(listingId);
-  const obj6 = listingId(18804);
+  const formattedSubscriptionPlan = listingId(18805).useFormattedSubscriptionPlan(listingId);
+  const obj6 = listingId(18805);
   const tmp11 = guildId;
   if (str == null) {
     str = "";
@@ -147,7 +147,7 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
   obj10.children = items1;
   items[1] = closure_9(closure_6, obj10);
   obj8.children = items;
-  const items2 = [closure_9(closure_6, obj8), closure_8(listingId(1188).Spacer, { size: 16 }), closure_8(tmp11(18810), { listingId }), ];
+  const items2 = [closure_9(closure_6, obj8), closure_8(listingId(1188).Spacer, { size: 16 }), closure_8(tmp11(18811), { listingId }), ];
   let tmp8Result6 = length > 0 || size > 0 || length2 > 0;
   if (tmp8Result6) {
     const items3 = [closure_8(tmp4(1188).Spacer, { size: 24 }), , ];
@@ -213,7 +213,7 @@ export default function GuildRoleSubscriptionPurchasePreviewCard(listingId) {
     const obj45 = {
       onPress: function handleShowAllPerks() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(18809, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
+          obj.openLazy(asyncRequireImpl(18810, dependencyMap.paths), "PurchaseCard:" + listingId, { listingId, guildId });
         }
     };
     items3[2] = closure_8(ShowAllButton, obj45);

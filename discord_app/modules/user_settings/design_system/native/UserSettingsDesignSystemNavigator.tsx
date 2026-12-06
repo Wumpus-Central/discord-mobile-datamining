@@ -1,6 +1,6 @@
-// === Module 17833: UserSettingsDesignSystemNavigator ===
+// === Module 17834: UserSettingsDesignSystemNavigator ===
 
-// Module 17833 (UserSettingsDesignSystemNavigator)
+// Module 17834 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import components_Button_Button from "components/Button/Button" /* 5721 */;
@@ -135,7 +135,7 @@ function DemoNavigator(arg0) {
     obj7.headerLeft = NavigatorHeader.getHeaderBackButton();
     obj7.headerRight = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
     obj7.headerTitle = function headerTitle() {
-      return closure_1_7(closure_1_0(6827).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(17834).SparklesIcon, { size: "sm" }) });
+      return closure_1_7(closure_1_0(6827).NavigatorHeader, { title: constants.ICON, icon: closure_1_7(closure_1_0(17835).SparklesIcon, { size: "sm" }) });
     };
     obj7.render = function render() {
       return closure_1_7(closure_1_15, { title: constants.ICON, description: "The icon sits before the title." });

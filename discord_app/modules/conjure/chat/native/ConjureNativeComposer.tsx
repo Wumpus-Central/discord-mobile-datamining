@@ -1,6 +1,6 @@
-// === Module 19239: ConjureNativeComposer ===
+// === Module 19240: ConjureNativeComposer ===
 
-// Module 19239 (ConjureNativeComposer)
+// Module 19240 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -20,20 +20,20 @@ import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13074 */;
 import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13081 */;
 import ImagesIcon from "ImagesIcon" /* 13403 */;
 import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 16898 */;
-import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18920 */;
-import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18950 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19046 */;
-import conjureMentions from "conjureMentions" /* 19084 */;
-import StopIcon from "StopIcon" /* 19115 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19209 */;
-import conjureComposerPills from "conjureComposerPills" /* 19240 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19241 */;
+import conjureStoredAttachments2 from "conjureStoredAttachments" /* 18921 */;
+import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 18951 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19047 */;
+import conjureMentions from "conjureMentions" /* 19085 */;
+import StopIcon from "StopIcon" /* 19116 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 19210 */;
+import conjureComposerPills from "conjureComposerPills" /* 19241 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19242 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7808 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19048 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19049 */;
 
 const require = globalThis.__r;
 const ConjureModelSettingsSheetDefault = ConjureModelSettingsSheet;
@@ -572,7 +572,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -589,7 +589,7 @@ export default function ConjureNativeComposer(projectId) {
             projectId = callback6;
             c1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: projectId(19209).pickConjurePhotos("mixed", projectId(18891).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE), done: false };
+            const obj5 = { value: projectId(19210).pickConjurePhotos("mixed", projectId(18892).CONJURE_MAX_ATTACHMENTS_PER_MESSAGE), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -602,7 +602,7 @@ export default function ConjureNativeComposer(projectId) {
         } else {
           projectId(value);
           dependencyMap = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         dependencyMap = tmp;
@@ -637,7 +637,7 @@ export default function ConjureNativeComposer(projectId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -686,7 +686,7 @@ export default function ConjureNativeComposer(projectId) {
               }));
             }
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c4 = tmp;
@@ -802,7 +802,7 @@ export default function ConjureNativeComposer(projectId) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -817,10 +817,10 @@ export default function ConjureNativeComposer(projectId) {
             return obj5;
           } else {
             if (c43) {
-              const obj2 = tmp4(19084);
-              const conjureTypedMentions = obj2.resolveConjureTypedMentions(tmp4(19240).encodeConjurePills(str, ref.current), closure_34);
+              const obj2 = tmp4(19085);
+              const conjureTypedMentions = obj2.resolveConjureTypedMentions(tmp4(19241).encodeConjurePills(str, ref.current), closure_34);
               if (null == onSendFiles) {
-                const result = tmp4(19046).takeConjureAttachmentRefs(tmp4, "chat");
+                const result = tmp4(19047).takeConjureAttachmentRefs(tmp4, "chat");
                 if (onSend != null) {
                   let tmp21;
                   if (result.length > 0) {
@@ -829,14 +829,14 @@ export default function ConjureNativeComposer(projectId) {
                   tmp20(conjureTypedMentions, tmp21);
                 }
                 callback11();
-                const tmp10Result = tmp4(19046);
+                const tmp10Result = tmp4(19047);
               } else {
                 c1 = 1;
                 dependencyMap = 1;
                 const obj6 = { value: tmp16(conjureTypedMentions, first1.map((file) => file.file)), done: false };
                 return obj6;
               }
-              const obj3 = tmp4(19240);
+              const obj3 = tmp4(19241);
             }
             dependencyMap = 3;
           }

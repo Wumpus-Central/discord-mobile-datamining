@@ -1,6 +1,6 @@
-// === Module 17930: CollectiblesShopViewAllCategoryItems ===
+// === Module 17931: CollectiblesShopViewAllCategoryItems ===
 
-// Module 17930 (CollectiblesShopViewAllCategoryItems)
+// Module 17931 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import spring_spring from "spring/spring" /* 5718 */;

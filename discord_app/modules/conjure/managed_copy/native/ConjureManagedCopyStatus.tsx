@@ -1,13 +1,13 @@
-// === Module 18888: ConjureManagedCopyStatus ===
+// === Module 18889: ConjureManagedCopyStatus ===
 
-// Module 18888 (ConjureManagedCopyStatus)
+// Module 18889 (ConjureManagedCopyStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import Stack_Stack from "Stack/Stack" /* 5706 */;
 import Text_Text from "Text/Text" /* 5707 */;
-import useConjureManagedCopy from "useConjureManagedCopy" /* 18879 */;
-import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18889 */;
+import useConjureManagedCopy from "useConjureManagedCopy" /* 18880 */;
+import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18890 */;
 import noop from "module_19" /* 19 */;
 
 const useConjureManagedCopyDefault = useConjureManagedCopy;

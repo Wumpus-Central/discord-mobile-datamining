@@ -1,6 +1,6 @@
-// === Module 18875: ConjurePublishSheet ===
+// === Module 18876: ConjurePublishSheet ===
 
-// Module 18875 (ConjurePublishSheet)
+// Module 18876 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -8,7 +8,7 @@ import _modDef4338 from "module_4338" /* 4338 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
 import GuildIcon from "GuildIcon" /* 6650 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 10731 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 18874 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 18875 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
@@ -48,7 +48,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -127,7 +127,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ function PublishSheetBody(project) {
             v1(entryPoint[18])(closure_128_0.id);
           }
           entryPoint = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp14) {
         entryPoint = tmp;
@@ -179,7 +179,7 @@ function PublishSheetBody(project) {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -213,7 +213,7 @@ function PublishSheetBody(project) {
           }
           if (!current) {
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           } else {
             hidePublishSheet();
             const appChannelsPrivate = closure_128_3.appChannelsPrivate;

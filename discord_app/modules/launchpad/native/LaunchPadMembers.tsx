@@ -1,12 +1,12 @@
-// === Module 19774: LaunchPadMembers ===
+// === Module 19775: LaunchPadMembers ===
 
-// Module 19774 (LaunchPadMembers)
+// Module 19775 (LaunchPadMembers)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5707 */;
 import GuildChannelUserListDefault from "GuildChannelUserList" /* 12009 */;
 import PrivateChannelUserListDefault from "PrivateChannelUserList" /* 13034 */;
-import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19423 */;
+import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19424 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
@@ -42,7 +42,7 @@ export default noop.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "color", type: -1370422365 };
+    return { channelId: "color", type: "marginTop" };
   });
   if ("private" === stateFromStoresObject.type) {
     let obj2 = { style: tmp.wrapper, children: null };

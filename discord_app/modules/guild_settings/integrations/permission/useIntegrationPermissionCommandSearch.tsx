@@ -1,10 +1,10 @@
-// === Module 20490: useIntegrationPermissionCommandSearch ===
+// === Module 20492: useIntegrationPermissionCommandSearch ===
 
-// Module 20490 (useIntegrationPermissionCommandSearch)
-import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20485 */;
+// Module 20492 (useIntegrationPermissionCommandSearch)
+import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20487 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20469 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20471 */;
 
 require = fn;
 function commandTerms(id) {

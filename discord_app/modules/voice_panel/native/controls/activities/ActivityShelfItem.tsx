@@ -1,6 +1,6 @@
-// === Module 19919: ActivityShelfItem ===
+// === Module 19920: ActivityShelfItem ===
 
-// Module 19919 (ActivityShelfItem)
+// Module 19920 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -18,10 +18,10 @@ import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12928 */;
 import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 12986 */;
 import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 12994 */;
 import _modDef13707 from "module_13707" /* 13707 */;
-import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 19916 */;
-import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 19917 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19918 */;
-import _modDef19920 from "module_19920" /* 19920 */;
+import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 19917 */;
+import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 19918 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19919 */;
+import _modDef19921 from "module_19921" /* 19921 */;
 import noop from "module_19" /* 19 */;
 
 const useActivityShelfItemDefault = useActivityShelfItem;
@@ -162,7 +162,7 @@ export default function ActivityShelfItem(arg0) {
     tmp15Result3 = null;
     if (isTestModeForApplication) {
       const obj9 = { style: tmp.developerIconContainer, children: null };
-      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef19920, color: tmp.developerIconColor.color };
+      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef19921, color: tmp.developerIconColor.color };
       obj9.children = timestampProducer(native.Icon, obj10);
       tmp15Result3 = timestampProducer(NativeViewDefault, obj9);
       const tmp3Result4 = NativeViewDefault;

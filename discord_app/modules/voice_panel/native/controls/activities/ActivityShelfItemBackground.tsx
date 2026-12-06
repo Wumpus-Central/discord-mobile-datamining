@@ -1,6 +1,6 @@
-// === Module 19916: ActivityShelfItemBackground ===
+// === Module 19917: ActivityShelfItemBackground ===
 
-// Module 19916 (ActivityShelfItemBackground)
+// Module 19917 (ActivityShelfItemBackground)
 import FastImageDefault from "FastImage" /* 5903 */;
 import NativeViewDefault from "NativeView" /* 6653 */;
 import BrokenImageDefault from "BrokenImage" /* 12927 */;

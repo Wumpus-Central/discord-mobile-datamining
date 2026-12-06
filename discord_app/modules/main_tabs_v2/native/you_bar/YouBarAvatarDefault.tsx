@@ -1,6 +1,6 @@
-// === Module 18578: YouBarAvatarDefault ===
+// === Module 18579: YouBarAvatarDefault ===
 
-// Module 18578 (YouBarAvatarDefault)
+// Module 18579 (YouBarAvatarDefault)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useToken from "useToken" /* 5698 */;

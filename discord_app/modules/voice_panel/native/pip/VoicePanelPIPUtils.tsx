@@ -1,6 +1,6 @@
-// === Module 19796: VoicePanelPIPUtils ===
+// === Module 19797: VoicePanelPIPUtils ===
 
-// Module 19796 (VoicePanelPIPUtils)
+// Module 19797 (VoicePanelPIPUtils)
 import nativeDefault from "native" /* 575 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
 import participantHasVideo from "participantHasVideo" /* 11553 */;
@@ -13,7 +13,7 @@ require = fn;
 const VoicePanelConstants = fn(11548);
 const SECONDARY_PIP_TOP_MARGIN = VoicePanelConstants.SECONDARY_PIP_TOP_MARGIN;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-const VoicePanelPIPConstants = fn(19797);
+const VoicePanelPIPConstants = fn(19798);
 ({ VoicePanelPIPModes: metroImportDefault, PIPReferenceDimensions } = VoicePanelPIPConstants);
 const SquarePIPReferenceDimensions = VoicePanelPIPConstants.SquarePIPReferenceDimensions;
 const SquareActivityPIPReferenceDimensions = VoicePanelPIPConstants.SquareActivityPIPReferenceDimensions;

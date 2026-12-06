@@ -1,10 +1,10 @@
-// === Module 18929: conjureGamePickerOptions ===
+// === Module 18930: conjureGamePickerOptions ===
 
-// Module 18929 (conjureGamePickerOptions)
+// Module 18930 (conjureGamePickerOptions)
 import initialize from "initialize" /* 504 */;
 import _mod9609 from "module_9609" /* 9609 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 12120 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 18910 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 18911 */;
 import noop from "module_19" /* 19 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import DetectableGameStore from "DetectableGameStore" /* 2164 */;

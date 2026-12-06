@@ -1,6 +1,6 @@
-// === Module 18588: ConnectionBanner ===
+// === Module 18589: ConnectionBanner ===
 
-// Module 18588 (ConnectionBanner)
+// Module 18589 (ConnectionBanner)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
@@ -12,8 +12,8 @@ import Text_Text from "Text/Text" /* 5707 */;
 import spring_spring from "spring/spring" /* 5718 */;
 import LinearGradientDefault from "LinearGradient" /* 5734 */;
 import _modDef6867 from "module_6867" /* 6867 */;
-import ConnectionUnknownIcon from "ConnectionUnknownIcon" /* 18589 */;
-import ConnectionFineIcon from "ConnectionFineIcon" /* 18591 */;
+import ConnectionUnknownIcon from "ConnectionUnknownIcon" /* 18590 */;
+import ConnectionFineIcon from "ConnectionFineIcon" /* 18592 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 15484 */;

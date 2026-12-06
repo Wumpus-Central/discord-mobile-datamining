@@ -1,6 +1,6 @@
-// === Module 18542: UnreadBars ===
+// === Module 18543: UnreadBars ===
 
-// Module 18542 (UnreadBars)
+// Module 18543 (UnreadBars)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;

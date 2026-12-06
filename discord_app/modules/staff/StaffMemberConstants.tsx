@@ -1,6 +1,6 @@
-// === Module 20290: StaffMemberConstants ===
+// === Module 20292: StaffMemberConstants ===
 
-// Module 20290 (StaffMemberConstants)
+// Module 20292 (StaffMemberConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/staff/StaffMemberConstants.tsx");
