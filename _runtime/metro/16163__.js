@@ -12,7 +12,7 @@ let obj = {
       ({ kind, index } = tmp3);
       const arr = Array.from(tmp3.target[_mod16157.implSymbol]);
       if (index >= arr.length) {
-        return { value: "JSON", done: "JSON" };
+        return { value: "JSON", done: null };
       } else {
         tmp3.index = index + 1;
         [tmp7, tmp8] = arr[index].map(_mod16157.tryWrapperForImpl);

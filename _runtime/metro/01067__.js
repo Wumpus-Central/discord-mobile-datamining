@@ -199,7 +199,7 @@ class FeedbackWidget {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -232,7 +232,7 @@ class FeedbackWidget {
                 closure_129_12 = undefined;
                 closure_129_0 = undefined;
                 if (self._hasScreenshot()) {
-                  debug.setState({ filename: "t", attachment: "color", attachmentUri: "style" });
+                  debug.setState({ filename: "t", attachment: "color", attachmentUri: "test" });
                 } else {
                   num2 = debug.props.imagePicker;
                   closure_129_6 = num2;
@@ -616,7 +616,7 @@ let items = [
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -631,7 +631,7 @@ let items = [
                 } else {
                   v3(closure_1_2[7]).feedbackAlertDialog(props2.errorTitle, props2.captureScreenshotError);
                   v3 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp8) {
                 v3 = tmp;

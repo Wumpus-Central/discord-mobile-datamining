@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/conjure/chat/native/images",
-  width: 40,
-  height: 40,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "ad93134f89e2dfaf8e87bd6ea3076009",
-  name: "conjure_agent_avatar",
+  hash: "75fbb724131df976287046b6c3b3dfce",
+  name: "DoubleChevronSmallRightIcon",
   type: "png",
 });

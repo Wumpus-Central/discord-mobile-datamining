@@ -57,7 +57,7 @@ let fn = () => {
                       let first = closure_2_0[tmp2][0];
                       let call = first.call;
                       let _exports = obj.exports;
-                      let fn = /* F138867 */ function() { ... };
+                      let fn = /* F138874 */ function() { ... };
                       let _exports2 = obj.exports;
                       let firstResult = closure_2_2;
                       if (typeof call !== "unknown") {
@@ -199,7 +199,7 @@ let fn = () => {
                   let first = closure_2_0[tmp2][0];
                   let call = first.call;
                   let _exports = obj.exports;
-                  let fn = /* F138867 */ function() { ... };
+                  let fn = /* F138874 */ function() { ... };
                   let _exports2 = obj.exports;
                   let firstResult = closure_2_2;
                   if (typeof call !== "unknown") {
@@ -855,7 +855,7 @@ let fn = () => {
           }
           arr2 = this._events[global];
           if (arr2) {
-            item = arr2.forEach(/* F143773 */ function() { ... });
+            item = arr2.forEach(/* F143781 */ function() { ... });
           }
           return;
         }
@@ -893,7 +893,7 @@ let fn = () => {
             obj = ExtendedPromise;
             tmp = new.target;
             tmp2 = new.target;
-            promise1 = new ExtendedPromise.Promise(/* F143774 */ function() { ... });
+            promise1 = new ExtendedPromise.Promise(/* F143782 */ function() { ... });
             tmp4 = promise1;
             self._promise = promise1;
             obj1 = global;
@@ -904,7 +904,7 @@ let fn = () => {
             self._onReject = obj1.onReject || obj.defaultOnReject;
             if (obj.shouldCatchExceptions(obj1)) {
               _promise = self._promise;
-              catchPromise = _promise.catch(/* F143775 */ function() { ... });
+              catchPromise = _promise.catch(/* F143783 */ function() { ... });
             }
             _resetStateResult = self._resetState();
           } else {
@@ -997,9 +997,9 @@ let fn = () => {
             tmp2 = ExtendedPromise;
             _Promise = ExtendedPromise.Promise;
             resolveResult = _Promise.resolve();
-            nextPromise = resolveResult.then(/* F143776 */ function() { ... });
-            nextPromise1 = nextPromise.then(/* F143777 */ function() { ... });
-            catchPromise = nextPromise1.catch(/* F143778 */ function() { ... });
+            nextPromise = resolveResult.then(/* F143784 */ function() { ... });
+            nextPromise1 = nextPromise.then(/* F143785 */ function() { ... });
+            catchPromise = nextPromise1.catch(/* F143786 */ function() { ... });
           }
           return self;
         }
@@ -1012,9 +1012,9 @@ let fn = () => {
             tmp2 = ExtendedPromise;
             _Promise = ExtendedPromise.Promise;
             resolveResult = _Promise.resolve();
-            nextPromise = resolveResult.then(/* F143779 */ function() { ... });
-            nextPromise1 = nextPromise.then(/* F143780 */ function() { ... });
-            catchPromise = nextPromise1.catch(/* F143781 */ function() { ... });
+            nextPromise = resolveResult.then(/* F143787 */ function() { ... });
+            nextPromise1 = nextPromise.then(/* F143788 */ function() { ... });
+            catchPromise = nextPromise1.catch(/* F143789 */ function() { ... });
           }
           return self;
         }
@@ -1317,9 +1317,9 @@ let fn = () => {
           });
           const promise = new Promise((arg0, element) => {
             closure_0 = arg0;
-            const listener = element.addEventListener("load", /* F145110 */ function() { ... });
-            const listener1 = element.addEventListener("error", /* F145111 */ function() { ... });
-            const listener2 = element.addEventListener("abort", /* F145112 */ function() { ... });
+            const listener = element.addEventListener("load", /* F145116 */ function() { ... });
+            const listener1 = element.addEventListener("error", /* F145117 */ function() { ... });
+            const listener2 = element.addEventListener("abort", /* F145118 */ function() { ... });
             head.appendChild(element);
           });
           closure_0[json] = promise;
@@ -1433,14 +1433,14 @@ let fn = () => {
         arg0.constants = obj2;
         arg0.loadAxo = function loadAxo(arg0) {
           const self = this;
-          const f143792 = () => {
-            let minified = /* F145114 */ function() { ... };
+          const f143800 = () => {
+            let minified = /* F145120 */ function() { ... };
             closure_5 = { label: 0, sent() { ... }, trys: [], ops: [] };
-            let obj = { next: /* F145109 */ function() { ... }, throw: /* F145109 */ function() { ... }, return: /* F145109 */ function() { ... } };
+            let obj = { next: /* F145115 */ function() { ... }, throw: /* F145115 */ function() { ... }, return: /* F145115 */ function() { ... } };
             let btSdkVersion = 2;
             if (typeof Symbol === "function") {
               let _Symbol = Symbol;
-              obj[Symbol.iterator] = /* F143786 */ function() { ... };
+              obj[Symbol.iterator] = /* F143794 */ function() { ... };
             }
             return obj;
           };
@@ -1460,7 +1460,7 @@ let fn = () => {
               closure_0 = value;
               let tmp4 = value;
               if (!(value instanceof closure_1)) {
-                tmp4 = new tmp(/* F145643 */ function() { ... });
+                tmp4 = new tmp(/* F145649 */ function() { ... });
               }
               tmp4.then(fulfilled, rejected);
             }
@@ -1906,7 +1906,7 @@ let fn = () => {
               if (flag) {
                 if (self.limitBroadcastToFramesArray) {
                   result = self.targetFramesAsWindows();
-                  item = result.forEach(/* F143795 */ function() { ... });
+                  item = result.forEach(/* F143803 */ function() { ... });
                   flag = true;
                 } else {
                   obj1 = { origin: null, frame: null };
@@ -1931,7 +1931,7 @@ let fn = () => {
           closure_0 = fn;
           closure_1 = arg1;
           self = this;
-          promise = new Framebus.Promise(/* F143796 */ function() { ... });
+          promise = new Framebus.Promise(/* F143804 */ function() { ... });
           return promise;
         }
         on(arg0, arg1) {
@@ -2065,8 +2065,8 @@ let fn = () => {
         targetFramesAsWindows() {
           if (this.limitBroadcastToFramesArray) {
             targetFrames = this.targetFrames;
-            mapped = targetFrames.map(/* F143798 */ function() { ... });
-            found = mapped.filter(/* F143799 */ function() { ... });
+            mapped = targetFrames.map(/* F143806 */ function() { ... });
+            found = mapped.filter(/* F143807 */ function() { ... });
           } else {
             found = [];
           }
@@ -2079,7 +2079,7 @@ let fn = () => {
             result = self.targetFramesAsWindows();
             tmp = globalThis;
             _Boolean = Boolean;
-            return Boolean(result.find(/* F143800 */ function() { ... }));
+            return Boolean(result.find(/* F143808 */ function() { ... }));
           } else {
             flag = true;
             return true;
@@ -2767,7 +2767,7 @@ let fn = () => {
             obj4 = { method: "get", endpoint: "payment_methods/amex_rewards_balance", data: null };
             obj4.data = tmp13;
             requestResult = _client.request(obj4);
-            catchPromise = requestResult.catch(/* F138930 */ function() { ... });
+            catchPromise = requestResult.catch(/* F138937 */ function() { ... });
           } else {
             tmp3 = globalThis;
             _Promise = Promise;
@@ -2797,7 +2797,7 @@ let fn = () => {
             obj4.paymentMethodNonce = global.nonce;
             obj1.data = obj4;
             requestResult = _client.request(obj1);
-            catchPromise = requestResult.catch(/* F138931 */ function() { ... });
+            catchPromise = requestResult.catch(/* F138938 */ function() { ... });
           } else {
             tmp = globalThis;
             _Promise = Promise;
@@ -2877,7 +2877,7 @@ let fn = () => {
             resolved = Promise.resolve();
           } else {
             _createPromise = self._createPromise;
-            fn = /* F138934 */ function() { ... };
+            fn = /* F138941 */ function() { ... };
             resolved = _createPromise.then(fn.bind(self));
           }
           return resolved;
@@ -2902,7 +2902,7 @@ let fn = () => {
             result = self._createPaymentRequestSynchronously(global);
           } else {
             _waitForClientResult = self._waitForClient();
-            fn = /* F138935 */ function() { ... };
+            fn = /* F138942 */ function() { ... };
             result = _waitForClientResult.then(fn.bind(self));
           }
           return result;
@@ -2914,7 +2914,7 @@ let fn = () => {
           tmp = applePayWeb.merchantCapabilities || ["supports3DS"];
           obj.merchantCapabilities = tmp;
           supportedNetworks = applePayWeb.supportedNetworks;
-          obj.supportedNetworks = supportedNetworks.map(/* F138936 */ function() { ... });
+          obj.supportedNetworks = supportedNetworks.map(/* F138943 */ function() { ... });
           return Object.assign({}, obj, global);
         }
         performValidation(arg0) {
@@ -2924,9 +2924,9 @@ let fn = () => {
           if (global) {
             if (global.validationURL) {
               _waitForClientResult = self._waitForClient();
-              nextPromise = _waitForClientResult.then(/* F138937 */ function() { ... });
-              nextPromise1 = nextPromise.then(/* F138938 */ function() { ... });
-              catchPromise = nextPromise1.catch(/* F138939 */ function() { ... });
+              nextPromise = _waitForClientResult.then(/* F138944 */ function() { ... });
+              nextPromise1 = nextPromise.then(/* F138945 */ function() { ... });
+              catchPromise = nextPromise1.catch(/* F138946 */ function() { ... });
             }
             return catchPromise;
           }
@@ -2940,9 +2940,9 @@ let fn = () => {
           self = this;
           if (global.token) {
             _waitForClientResult = self._waitForClient();
-            nextPromise = _waitForClientResult.then(/* F138940 */ function() { ... });
-            nextPromise1 = nextPromise.then(/* F138941 */ function() { ... });
-            catchPromise = nextPromise1.catch(/* F138942 */ function() { ... });
+            nextPromise = _waitForClientResult.then(/* F138947 */ function() { ... });
+            nextPromise1 = nextPromise.then(/* F138948 */ function() { ... });
+            catchPromise = nextPromise1.catch(/* F138949 */ function() { ... });
           } else {
             tmp = globalThis;
             _Promise = Promise;
@@ -3233,7 +3233,7 @@ let fn = () => {
               }
               obj.url = _clientApiBaseUrl + tmp.endpoint;
               obj.sendAnalyticsEvent = function sendAnalyticsEvent() { ... };
-              str5._request(obj, /* F143804 */ function() { ... });
+              str5._request(obj, /* F143812 */ function() { ... });
             }
           });
           tmp = promise;
@@ -4243,8 +4243,8 @@ let fn = () => {
             features = this._config.features;
             closure_0 = module;
             tmp7 = closure_1;
-            someResult = features.some(/* F138962 */ function() { ... });
-            someResult1 = closure_1.some(/* F143812 */ function() { ... });
+            someResult = features.some(/* F138969 */ function() { ... });
+            someResult1 = closure_1.some(/* F143820 */ function() { ... });
             tmp9 = !someResult1;
             if (!someResult1) {
               tmp9 = someResult;
@@ -4310,7 +4310,7 @@ let fn = () => {
               closure_0 = tmp6;
               let _Object = Object;
               let keys = Object.keys(tmp6);
-              item = keys.forEach(/* F138963 */ function() { ... });
+              item = keys.forEach(/* F138970 */ function() { ... });
               closure_1_1[tmp] = {};
               obj = {};
             } else if (typeof closure_1_0[item] === "number") {
@@ -4714,7 +4714,7 @@ let fn = () => {
               if (!correlationId) {
                 correlationId = closure_0.correlationId;
               }
-              return closure_2_1.setup({ sessionId: correlationId, clientSessionId: configuration.analyticsMetadata.sessionId, environment: configuration.gatewayConfiguration.environment }).then(/* F145118 */ function() { ... });
+              return closure_2_1.setup({ sessionId: correlationId, clientSessionId: configuration.analyticsMetadata.sessionId, environment: configuration.gatewayConfiguration.environment }).then(/* F145124 */ function() { ... });
             }).then(() => {
               let rejectResult = closure_1_2;
               if (0 === closure_1_2._instances.length) {
@@ -4728,7 +4728,7 @@ let fn = () => {
               return rejectResult;
             });
             closure_2.teardown = globalResult(function teardown() {
-              return _instances._createPromise.then(/* F145520 */ function() { ... });
+              return _instances._createPromise.then(/* F145526 */ function() { ... });
             });
             client = closure_2;
             closure_2.getDeviceData = globalResult(function getDeviceData(arg0) {
@@ -4736,7 +4736,7 @@ let fn = () => {
               if (!arg0) {
                 obj = {};
               }
-              return obj._createPromise.then(/* F145521 */ function() { ... });
+              return obj._createPromise.then(/* F145527 */ function() { ... });
             });
             let _createPromise = closure_2;
             if (closure_2._instantiatedWithAClient) {
@@ -6414,7 +6414,7 @@ let fn = () => {
             resolved = Promise.resolve();
           } else {
             _createPromise = self._createPromise;
-            fn = /* F138977 */ function() { ... };
+            fn = /* F138984 */ function() { ... };
             resolved = _createPromise.then(fn.bind(self));
           }
           return resolved;
@@ -6443,7 +6443,7 @@ let fn = () => {
           closure_0 = _getDefaultConfigResult;
           if (global.allowedPaymentMethods) {
             prop = global.allowedPaymentMethods;
-            item = prop.forEach(/* F138978 */ function() { ... });
+            item = prop.forEach(/* F138985 */ function() { ... });
           }
           return assign({}, _getDefaultConfigResult, global);
         }
@@ -6452,7 +6452,7 @@ let fn = () => {
           closure_0 = global;
           if (this._useDeferredClient) {
             _waitForClientResult = self._waitForClient();
-            fn = /* F138979 */ function() { ... };
+            fn = /* F138986 */ function() { ... };
             nextPromise = _waitForClientResult.then(fn.bind(self));
           } else {
             nextPromise = self._createPaymentDataRequestSyncronously(global);
@@ -6478,8 +6478,8 @@ let fn = () => {
           closure_0 = global;
           self = this;
           resolved = Promise.resolve();
-          nextPromise = resolved.then(/* F138980 */ function() { ... });
-          return nextPromise.catch(/* F138981 */ function() { ... });
+          nextPromise = resolved.then(/* F138987 */ function() { ... });
+          return nextPromise.catch(/* F138988 */ function() { ... });
         }
         teardown() {
           tmp = closure_2(this, closure_7(GooglePayment.prototype));
@@ -6818,7 +6818,7 @@ let fn = () => {
               tmp20 = tmp19;
               self._bus = tmp19;
               _destructor = self._destructor;
-              result = _destructor.registerFunctionForTeardown(/* F138986 */ function() { ... });
+              result = _destructor.registerFunctionForTeardown(/* F138993 */ function() { ... });
               tmp22 = closure_19;
               sendEvent = closure_19.sendEvent;
               _clientPromise = self._clientPromise;
@@ -6831,16 +6831,16 @@ let fn = () => {
               }
               _Object2 = Object;
               keys = Object.keys(global.fields);
-              fn = /* F138987 */ function() { ... };
+              fn = /* F138994 */ function() { ... };
               item = keys.forEach(fn.bind(self));
               if (self._merchantConfigurationOptions.styles) {
                 _Object3 = Object;
                 keys1 = Object.keys(self._merchantConfigurationOptions.styles);
-                item1 = keys1.forEach(/* F138988 */ function() { ... });
+                item1 = keys1.forEach(/* F138995 */ function() { ... });
               }
               _bus = self._bus;
               tmp27 = events;
-              onResult = _bus.on(events.REMOVE_FOCUS_INTERCEPTS, /* F138989 */ function() { ... });
+              onResult = _bus.on(events.REMOVE_FOCUS_INTERCEPTS, /* F138996 */ function() { ... });
               _bus2 = self._bus;
               tmp29 = closure_28;
               obj10 = { onRemoveFocusIntercepts: null, onTriggerInputFocus: null };
@@ -6848,29 +6848,29 @@ let fn = () => {
               obj10.onTriggerInputFocus = function onTriggerInputFocus() { ... };
               onResult1 = _bus2.on(events.TRIGGER_FOCUS_CHANGE, closure_28.createFocusChangeHandler(tmp, obj10));
               _bus3 = self._bus;
-              onResult2 = _bus3.on(events.READY_FOR_CLIENT, /* F138992 */ function() { ... });
+              onResult2 = _bus3.on(events.READY_FOR_CLIENT, /* F138999 */ function() { ... });
               _bus4 = self._bus;
-              onResult3 = _bus4.on(events.CARD_FORM_ENTRY_HAS_BEGUN, /* F138993 */ function() { ... });
+              onResult3 = _bus4.on(events.CARD_FORM_ENTRY_HAS_BEGUN, /* F139000 */ function() { ... });
               _bus5 = self._bus;
-              onResult4 = _bus5.on(events.BIN_AVAILABLE, /* F138994 */ function() { ... });
+              onResult4 = _bus5.on(events.BIN_AVAILABLE, /* F139001 */ function() { ... });
               _setTimeout = setTimeout;
               tmp34 = INTEGRATION_TIMEOUT_MS;
-              closure_1 = setTimeout(/* F138995 */ function() { ... }, INTEGRATION_TIMEOUT_MS);
+              closure_1 = setTimeout(/* F139002 */ function() { ... }, INTEGRATION_TIMEOUT_MS);
               _Promise = Promise;
               allPromises = Promise.all(items);
-              nextPromise = allPromises.then(/* F138996 */ function() { ... });
+              nextPromise = allPromises.then(/* F139003 */ function() { ... });
               _bus6 = self._bus;
-              onResult5 = _bus6.on(events.FRAME_READY, /* F138997 */ function() { ... });
+              onResult5 = _bus6.on(events.FRAME_READY, /* F139004 */ function() { ... });
               _bus7 = self._bus;
               closure_129_0 = obj;
-              fn2 = /* F143822 */ function() { ... };
+              fn2 = /* F143830 */ function() { ... };
               onResult6 = _bus7.on(events.INPUT_EVENT, fn2.bind(self));
               _destructor2 = self._destructor;
-              result1 = _destructor2.registerFunctionForTeardown(/* F138998 */ function() { ... });
+              result1 = _destructor2.registerFunctionForTeardown(/* F139005 */ function() { ... });
               _destructor3 = self._destructor;
-              result2 = _destructor3.registerFunctionForTeardown(/* F138999 */ function() { ... });
+              result2 = _destructor3.registerFunctionForTeardown(/* F139006 */ function() { ... });
               _destructor4 = self._destructor;
-              result3 = _destructor4.registerFunctionForTeardown(/* F139000 */ function() { ... });
+              result3 = _destructor4.registerFunctionForTeardown(/* F139007 */ function() { ... });
               return;
             }
           }
@@ -6901,7 +6901,7 @@ let fn = () => {
               str = "label";
               combined = obj2.concat(closure_14(module, "label"));
               closure_1 = combined;
-              found = combined.filter(/* F139002 */ function() { ... });
+              found = combined.filter(/* F139009 */ function() { ... });
               closure_1 = found;
               num = 0;
               closure_2 = 0;
@@ -6919,7 +6919,7 @@ let fn = () => {
                 } while (sum < length);
               }
               _destructor = this._destructor;
-              result = _destructor.registerFunctionForTeardown(/* F139003 */ function() { ... });
+              result = _destructor.registerFunctionForTeardown(/* F139010 */ function() { ... });
             } else {
               _Array = Array;
               slice = Array.prototype.slice;
@@ -6935,7 +6935,7 @@ let fn = () => {
         _getAnyFieldContainer() {
           self = this;
           keys = Object.keys(this._fields);
-          return keys.reduce(/* F139004 */ function() { ... }, null);
+          return keys.reduce(/* F139011 */ function() { ... }, null);
         }
         _cleanUpFocusIntercepts() {
           self = this;
@@ -6949,7 +6949,7 @@ let fn = () => {
             first = closure_14(self._getAnyFieldContainer(), "form")[0];
             if (first) {
               tmp5 = closure_28;
-              fn = /* F139005 */ function() { ... };
+              fn = /* F139012 */ function() { ... };
               result = closure_28.removeExtraFocusElements(first, fn.bind(self));
             } else {
               _bus = self._bus;
@@ -6970,22 +6970,22 @@ let fn = () => {
             self = this;
             global.details.invalidFields = {};
             invalidFieldKeys = global.details.invalidFieldKeys;
-            fn = /* F139006 */ function() { ... };
+            fn = /* F139013 */ function() { ... };
             item = invalidFieldKeys.forEach(fn.bind(this));
           }
           return;
         }
         getChallenges() {
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(/* F139007 */ function() { ... });
+          return _clientPromise.then(/* F139014 */ function() { ... });
         }
         getSupportedCardTypes() {
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(/* F139008 */ function() { ... });
+          return _clientPromise.then(/* F139015 */ function() { ... });
         }
         teardown() {
           self = this;
-          promise = new Promise(/* F139009 */ function() { ... });
+          promise = new Promise(/* F139016 */ function() { ... });
           return promise;
         }
         tokenize(arg0) {
@@ -6994,7 +6994,7 @@ let fn = () => {
           if (!global) {
             closure_0 = {};
           }
-          promise = new Promise(/* F139010 */ function() { ... });
+          promise = new Promise(/* F139017 */ function() { ... });
           return promise;
         }
         addClass(arg0, arg1) {
@@ -7170,7 +7170,7 @@ let fn = () => {
           } else {
             tmp = new.target;
             tmp2 = new.target;
-            rejectResult = new _Promise(/* F139011 */ function() { ... });
+            rejectResult = new _Promise(/* F139018 */ function() { ... });
           }
           return rejectResult;
         }
@@ -7299,7 +7299,7 @@ let fn = () => {
                 tmp17 = globalThis;
                 _setTimeout = setTimeout;
                 num = 5;
-                timerId = setTimeout(/* F139012 */ function() { ... }, 5);
+                timerId = setTimeout(/* F139019 */ function() { ... }, 5);
               }
             } else {
               tmp8 = closure_7;
@@ -7417,8 +7417,8 @@ let fn = () => {
             return new Promise((arg0, arg1) => {
               closure_0 = arg0;
               closure_1 = arg1;
-              closure_0.on("ready", /* F145126 */ function() { ... });
-              closure_0.on("timeout", /* F145127 */ function() { ... });
+              closure_0.on("ready", /* F145132 */ function() { ... });
+              closure_0.on("timeout", /* F145133 */ function() { ... });
             });
           });
         }),
@@ -7940,14 +7940,14 @@ let fn = () => {
                       const _Array = Array;
                       if (Array.isArray(arr)) {
                         items = [];
-                        const item = arr.forEach(/* F139020 */ function() { ... });
+                        const item = arr.forEach(/* F139027 */ function() { ... });
                         reduced = items;
                       } else {
                         reduced = arr;
                         if (typeof arr === "object") {
                           const _Object = Object;
                           const keys = Object.keys(arr);
-                          reduced = keys.reduce(/* F139021 */ function() { ... }, {});
+                          reduced = keys.reduce(/* F139028 */ function() { ... }, {});
                         }
                       }
                     }
@@ -7975,13 +7975,13 @@ let fn = () => {
                             if (typeof arr === "object") {
                               let _Object = Object;
                               let keys = Object.keys(arr);
-                              reduced = keys.reduce(/* F139021 */ function() { ... }, {});
+                              reduced = keys.reduce(/* F139028 */ function() { ... }, {});
                             }
                             items = reduced;
                           }
                         }
                         items = [];
-                        item = arr.forEach(/* F139020 */ function() { ... });
+                        item = arr.forEach(/* F139027 */ function() { ... });
                         reduced = items;
                       } else {
                         acc[formatted] = closure_1_0[item];
@@ -8032,13 +8032,13 @@ let fn = () => {
                                 if (typeof arr === "object") {
                                   let _Object = Object;
                                   let keys = Object.keys(arr);
-                                  reduced = keys.reduce(/* F139021 */ function() { ... }, {});
+                                  reduced = keys.reduce(/* F139028 */ function() { ... }, {});
                                 }
                                 items = reduced;
                               }
                             }
                             items = [];
-                            item = arr.forEach(/* F139020 */ function() { ... });
+                            item = arr.forEach(/* F139027 */ function() { ... });
                             reduced = items;
                           } else {
                             acc[formatted] = closure_1_0[item];
@@ -8060,14 +8060,14 @@ let fn = () => {
                       const _Array = Array;
                       if (Array.isArray(arr)) {
                         items = [];
-                        const item = arr.forEach(/* F139020 */ function() { ... });
+                        const item = arr.forEach(/* F139027 */ function() { ... });
                         reduced = items;
                       } else {
                         reduced = arr;
                         if (typeof arr === "object") {
                           const _Object = Object;
                           const keys = Object.keys(arr);
-                          reduced = keys.reduce(/* F139021 */ function() { ... }, {});
+                          reduced = keys.reduce(/* F139028 */ function() { ... }, {});
                         }
                       }
                     }
@@ -8262,7 +8262,7 @@ let fn = () => {
             flag = true;
             self._isTearingDown = true;
             tmp = closure_0;
-            fn = /* F139026 */ function() { ... };
+            fn = /* F139033 */ function() { ... };
             tmp2 = closure_0(self._teardownRegistry, fn.bind(self));
           }
           return;
@@ -9457,8 +9457,8 @@ let fn = () => {
         _initialize() {
           self = this;
           _client = this._client;
-          closure_2 = setTimeout(/* F139042 */ function() { ... }, INTEGRATION_TIMEOUT_MS);
-          promise = new Promise(/* F139043 */ function() { ... });
+          closure_2 = setTimeout(/* F139049 */ function() { ... }, INTEGRATION_TIMEOUT_MS);
+          promise = new Promise(/* F139050 */ function() { ... });
           return promise;
         }
         startPayment(arg0) {
@@ -9824,7 +9824,7 @@ let fn = () => {
               _isRedirectFlow = self._isRedirectFlow;
             }
             if (!_isRedirectFlow) {
-              self._startPaymentCallback = self._createStartPaymentCallback(/* F139044 */ function() { ... }, /* F139045 */ function() { ... });
+              self._startPaymentCallback = self._createStartPaymentCallback(/* F139051 */ function() { ... }, /* F139052 */ function() { ... });
               _frameService = self._frameService;
               num15 = size.width;
               if (!num15) {
@@ -9839,8 +9839,8 @@ let fn = () => {
             obj21 = { method: "post", endpoint: "local_payments/create", data: null };
             obj21.data = obj1;
             requestResult = _client.request(obj21);
-            nextPromise = requestResult.then(/* F139046 */ function() { ... });
-            catchPromise = nextPromise.catch(/* F139047 */ function() { ... });
+            nextPromise = requestResult.then(/* F139053 */ function() { ... });
+            catchPromise = nextPromise.catch(/* F139054 */ function() { ... });
             rejectResult = tmp66;
           }
           return rejectResult;
@@ -9884,8 +9884,8 @@ let fn = () => {
                 obj = { endpoint: "payment_methods/paypal_accounts", method: "post", data: null };
                 obj.data = self._formatTokenizeData(queryItems);
                 requestResult = _client.request(obj);
-                nextPromise = requestResult.then(/* F139048 */ function() { ... });
-                rejectResult = nextPromise.catch(/* F139049 */ function() { ... });
+                nextPromise = requestResult.then(/* F139055 */ function() { ... });
+                rejectResult = nextPromise.catch(/* F139056 */ function() { ... });
               }
             }
             return rejectResult;
@@ -9918,7 +9918,7 @@ let fn = () => {
           closure_1 = module;
           self = this;
           _client = this._client;
-          return /* F139050 */ function() { ... };
+          return /* F139057 */ function() { ... };
         }
         _formatTokenizePayload(arg0) {
           first = {};
@@ -10088,7 +10088,7 @@ let fn = () => {
         }
         _initialize() {
           self = this;
-          promise = new Promise(/* F139053 */ function() { ... });
+          promise = new Promise(/* F139060 */ function() { ... });
           return promise;
         }
         tokenize(arg0) {
@@ -10126,7 +10126,7 @@ let fn = () => {
               } else {
                 tmp7 = new.target;
                 tmp8 = new.target;
-                rejectResult = new _Promise(/* F139054 */ function() { ... });
+                rejectResult = new _Promise(/* F139061 */ function() { ... });
               }
             }
             return rejectResult;
@@ -10146,14 +10146,14 @@ let fn = () => {
           obj1.requestToken = obj4;
           obj.data = obj1;
           requestResult = _client.request(obj);
-          nextPromise = requestResult.then(/* F139055 */ function() { ... });
-          return nextPromise.catch(/* F139056 */ function() { ... });
+          nextPromise = requestResult.then(/* F139062 */ function() { ... });
+          return nextPromise.catch(/* F139063 */ function() { ... });
         }
         _createFrameOpenHandler(arg0, arg1) {
           closure_0 = global;
           closure_1 = module;
           self = this;
-          return window.popupBridge ? (/* F139057 */ function() { ... }) : (/* F139058 */ function() { ... });
+          return window.popupBridge ? (/* F139064 */ function() { ... }) : (/* F139065 */ function() { ... });
         }
         _tokenizeMasterpass(arg0) {
           self = this;
@@ -10175,7 +10175,7 @@ let fn = () => {
           } else {
             items = [, , ];
             ({ oauth_verifier: arr[0], oauth_token: arr[1], checkout_resource_url: arr[2] } = global);
-            if (items.some(/* F143840 */ function() { ... })) {
+            if (items.some(/* F143848 */ function() { ... })) {
               tmp2 = closure_4;
               str = "masterpass.tokenization.closed.missing-payload";
               sendEventResult1 = closure_4.sendEvent(self._client, "masterpass.tokenization.closed.missing-payload");
@@ -10198,8 +10198,8 @@ let fn = () => {
               obj1.masterpassCard = obj4;
               obj.data = obj1;
               requestResult = _client.request(obj);
-              nextPromise = requestResult.then(/* F139059 */ function() { ... });
-              rejectResult = nextPromise.catch(/* F139060 */ function() { ... });
+              nextPromise = requestResult.then(/* F139066 */ function() { ... });
+              rejectResult = nextPromise.catch(/* F139067 */ function() { ... });
             }
           }
           return rejectResult;
@@ -10212,7 +10212,7 @@ let fn = () => {
         }
         teardown() {
           self = this;
-          promise = new Promise(/* F139061 */ function() { ... });
+          promise = new Promise(/* F139068 */ function() { ... });
           return promise;
         }
       }
@@ -10338,7 +10338,7 @@ let fn = () => {
           self._googleMerchantId = "18278000977346790994";
           self._supportedPaymentMethods = self._constructDefaultSupportedPaymentMethods();
           keys = Object.keys(self._supportedPaymentMethods);
-          fn = /* F139065 */ function() { ... };
+          fn = /* F139072 */ function() { ... };
           self._defaultSupportedPaymentMethods = keys.map(fn.bind(self));
           obj1 = { channel: self._componentId };
           tmp4 = new closure_2(obj1);
@@ -10361,7 +10361,7 @@ let fn = () => {
             obj1 = { supportedMethods: "basic-card", data: null };
             obj5 = { supportedNetworks: null };
             supportedCardTypes = creditCards.supportedCardTypes;
-            obj5.supportedNetworks = supportedCardTypes.reduce(/* F139066 */ function() { ... }, []);
+            obj5.supportedNetworks = supportedCardTypes.reduce(/* F139073 */ function() { ... }, []);
             obj1.data = obj5;
             obj.basicCard = obj1;
           }
@@ -10394,7 +10394,7 @@ let fn = () => {
             _Promise = Promise;
             tmp2 = new.target;
             tmp3 = new.target;
-            rejectResult = new Promise(/* F139067 */ function() { ... });
+            rejectResult = new Promise(/* F139074 */ function() { ... });
           }
           return rejectResult;
         }
@@ -10428,7 +10428,7 @@ let fn = () => {
         tokenize(arg0) {
           closure_0 = global;
           self = this;
-          promise = new Promise(/* F139068 */ function() { ... });
+          promise = new Promise(/* F139075 */ function() { ... });
           return promise;
         }
         canMakePayment(arg0) {
@@ -10440,11 +10440,11 @@ let fn = () => {
               _Promise2 = Promise;
               tmp7 = new.target;
               tmp8 = new.target;
-              promise = new Promise(/* F139070 */ function() { ... });
+              promise = new Promise(/* F139077 */ function() { ... });
               tmp17 = promise;
             } else {
               prop = global.supportedPaymentMethods;
-              item = prop.forEach(/* F139069 */ function() { ... });
+              item = prop.forEach(/* F139076 */ function() { ... });
               tmp6 = supportedMethods;
             }
             _Promise3 = tmp2.Promise;
@@ -10744,11 +10744,11 @@ let fn = () => {
           }
           obj4 = { authorization: global.authorization, client: global.client, debug: global.debug, assetsUrl: closure_3.create(global.authorization), name: "PayPal Checkout" };
           obj5 = closure_2.create(obj4);
-          fn = /* F139074 */ function() { ... };
+          fn = /* F139081 */ function() { ... };
           self._clientPromise = obj5.then(fn.bind(self));
           if (global.client) {
             _clientPromise = self._clientPromise;
-            fn2 = /* F139075 */ function() { ... };
+            fn2 = /* F139082 */ function() { ... };
             nextPromise = _clientPromise.then(fn2.bind(self));
           } else {
             tmp4 = globalThis;
@@ -10763,12 +10763,12 @@ let fn = () => {
           tmp = new closure_4();
           closure_1 = tmp;
           configuration = global.getConfiguration();
-          closure_2 = setTimeout(/* F139076 */ function() { ... }, INTEGRATION_TIMEOUT_MS);
+          closure_2 = setTimeout(/* F139083 */ function() { ... }, INTEGRATION_TIMEOUT_MS);
           obj._assetsUrl = `${tmp2.gatewayConfiguration.paypal.assetsUrl}/web/3.112.1`;
           obj._isDebug = configuration.isDebug;
           obj._loadingFrameUrl = `${`${obj._assetsUrl}/html/paypal-landing-frame`}${closure_12(obj._isDebug)}.html`;
           obj1 = { name: "braintreepaypallanding", dispatchFrameUrl: `${`${obj._assetsUrl}/html/dispatch-frame`}${closure_12(obj._isDebug)}.html`, openFrameUrl: obj._loadingFrameUrl };
-          fn = /* F139077 */ function() { ... };
+          fn = /* F139084 */ function() { ... };
           obj3 = closure_9.create(obj1, fn.bind(obj));
           return tmp;
         }
@@ -10783,7 +10783,7 @@ let fn = () => {
               str = "paypal-checkout.createPayment";
               sendEventResult = closure_0.sendEvent(this._clientPromise, "paypal-checkout.createPayment");
               result = this._createPaymentResource(global);
-              nextPromise = result.then(/* F139078 */ function() { ... });
+              nextPromise = result.then(/* F139085 */ function() { ... });
             }
             return nextPromise;
           }
@@ -10810,8 +10810,8 @@ let fn = () => {
             sendEventResult = closure_0.sendEvent(self._clientPromise, "paypal-checkout.credit.offered");
           }
           _clientPromise = self._clientPromise;
-          nextPromise = _clientPromise.then(/* F139079 */ function() { ... });
-          return nextPromise.catch(/* F139080 */ function() { ... });
+          nextPromise = _clientPromise.then(/* F139086 */ function() { ... });
+          return nextPromise.catch(/* F139087 */ function() { ... });
         }
         updatePayment(arg0) {
           self = this;
@@ -10827,8 +10827,8 @@ let fn = () => {
                 str3 = "paypal-checkout.updatePayment";
                 sendEventResult = sendEvent(_clientPromise, "paypal-checkout.updatePayment");
                 _clientPromise1 = self._clientPromise;
-                nextPromise = _clientPromise1.then(/* F139081 */ function() { ... });
-                catchPromise = nextPromise.catch(/* F139082 */ function() { ... });
+                nextPromise = _clientPromise1.then(/* F139088 */ function() { ... });
+                catchPromise = nextPromise.catch(/* F139089 */ function() { ... });
               } else {
                 str = "paypal-checkout.updatePayment.inconsistent-currencies";
                 sendEventResult1 = sendEvent(_clientPromise, "paypal-checkout.updatePayment.inconsistent-currencies");
@@ -10883,7 +10883,7 @@ let fn = () => {
             rejectResult = Promise.reject(tmp25);
           } else {
             tmp = closure_17;
-            item = closure_17.forEach(/* F139083 */ function() { ... });
+            item = closure_17.forEach(/* F139090 */ function() { ... });
             tmp3 = closure_1;
             if (closure_1) {
               tmp9 = globalThis;
@@ -10913,9 +10913,9 @@ let fn = () => {
               str = "paypal-checkout.startVaultInitiatedCheckout.started";
               sendEventResult1 = closure_0.sendEvent(self._clientPromise, "paypal-checkout.startVaultInitiatedCheckout.started");
               result = self._waitForVaultInitiatedCheckoutDependencies();
-              nextPromise = result.then(/* F139084 */ function() { ... });
-              catchPromise = nextPromise.catch(/* F139085 */ function() { ... });
-              rejectResult = catchPromise.then(/* F139086 */ function() { ... });
+              nextPromise = result.then(/* F139091 */ function() { ... });
+              catchPromise = nextPromise.catch(/* F139092 */ function() { ... });
+              rejectResult = catchPromise.then(/* F139093 */ function() { ... });
             }
           }
           return rejectResult;
@@ -10946,7 +10946,7 @@ let fn = () => {
               str5 = "0.7";
               self._modalBackdrop.style.opacity = "0.7";
               _modalBackdrop2 = self._modalBackdrop;
-              fn = /* F139087 */ function() { ... };
+              fn = /* F139094 */ function() { ... };
               str6 = "click";
               listener = _modalBackdrop2.addEventListener("click", fn.bind(self));
             }
@@ -10974,23 +10974,23 @@ let fn = () => {
             sendEventResult = closure_0.sendEvent(self._clientPromise, "paypal-checkout.startVaultInitiatedCheckout.canceled.by-merchant");
           }
           result = self._waitForVaultInitiatedCheckoutDependencies();
-          fn = /* F139088 */ function() { ... };
+          fn = /* F139095 */ function() { ... };
           return result.then(fn.bind(self));
         }
         focusVaultInitiatedCheckoutWindow() {
           result = this._waitForVaultInitiatedCheckoutDependencies();
-          fn = /* F139089 */ function() { ... };
+          fn = /* F139096 */ function() { ... };
           return result.then(fn.bind(this));
         }
         _createFrameServiceCallback(arg0) {
           closure_0 = global;
           self = this;
-          return /* F139090 */ function() { ... };
+          return /* F139097 */ function() { ... };
         }
         _waitForVaultInitiatedCheckoutDependencies() {
           self = this;
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(/* F139091 */ function() { ... });
+          return _clientPromise.then(/* F139098 */ function() { ... });
         }
         _constructVaultCheckutUrl(arg0) {
           text = `${this._assetsUrl}/html/${global}`;
@@ -11009,13 +11009,13 @@ let fn = () => {
           obj.vault = flag;
           sendEventResult = closure_0.sendEvent(self._clientPromise, "paypal-checkout.tokenization.started");
           _clientPromise = self._clientPromise;
-          nextPromise = _clientPromise.then(/* F139092 */ function() { ... });
-          nextPromise1 = nextPromise.then(/* F139093 */ function() { ... });
-          return nextPromise1.catch(/* F139094 */ function() { ... });
+          nextPromise = _clientPromise.then(/* F139099 */ function() { ... });
+          nextPromise1 = nextPromise.then(/* F139100 */ function() { ... });
+          return nextPromise1.catch(/* F139101 */ function() { ... });
         }
         getClientId() {
           _clientPromise = this._clientPromise;
-          return _clientPromise.then(/* F139095 */ function() { ... });
+          return _clientPromise.then(/* F139102 */ function() { ... });
         }
         loadPayPalSDK(arg0) {
           closure_0 = global;
@@ -11068,7 +11068,7 @@ let fn = () => {
             self._paypalScript.onload = function onload() { ... };
             _Object = Object;
             keys = Object.keys(dataAttributes);
-            fn = /* F139097 */ function() { ... };
+            fn = /* F139104 */ function() { ... };
             item = keys.forEach(fn.bind(self));
             if (tmp6["client-id"]) {
               _Promise = Promise;
@@ -11076,9 +11076,9 @@ let fn = () => {
             } else {
               resolved = self.getClientId();
             }
-            fn2 = /* F139098 */ function() { ... };
+            fn2 = /* F139105 */ function() { ... };
             nextPromise = resolved.then(fn2.bind(self));
-            fn3 = /* F139099 */ function() { ... };
+            fn3 = /* F139106 */ function() { ... };
             return promise.then(fn3.bind(self));
           } else {
             if (dataAttributes["client-metadata-id"]) {
@@ -11196,7 +11196,7 @@ let fn = () => {
           everyResult = !currency;
           if (currency) {
             shippingOptions = global.shippingOptions;
-            everyResult = shippingOptions.every(/* F139100 */ function() { ... });
+            everyResult = shippingOptions.every(/* F139107 */ function() { ... });
           }
           return everyResult;
         }
@@ -11342,8 +11342,8 @@ let fn = () => {
             removeChildResult = parentNode.removeChild(self._paypalScript);
           }
           _frameServicePromise = self._frameServicePromise;
-          catchPromise = _frameServicePromise.catch(/* F139101 */ function() { ... });
-          return catchPromise.then(/* F139102 */ function() { ... });
+          catchPromise = _frameServicePromise.catch(/* F139108 */ function() { ... });
+          return catchPromise.then(/* F139109 */ function() { ... });
         }
       }
       handler = global("../lib/analytics");
@@ -11387,7 +11387,7 @@ let fn = () => {
           }, INTEGRATION_TIMEOUT_MS);
           promise = new Promise((arg0) => {
             _self = arg0;
-            self.create({ name: constants.LANDING_FRAME_NAME, dispatchFrameUrl: `${`${closure_0._assetsUrl}/html/dispatch-frame`}${closure_1_3(closure_0._isDebug)}.html`, openFrameUrl: _self._loadingFrameUrl }, /* F143849 */ function() { ... });
+            self.create({ name: constants.LANDING_FRAME_NAME, dispatchFrameUrl: `${`${closure_0._assetsUrl}/html/dispatch-frame`}${closure_1_3(closure_0._isDebug)}.html`, openFrameUrl: _self._loadingFrameUrl }, /* F143857 */ function() { ... });
           });
           return promise;
         }
@@ -11812,16 +11812,16 @@ let fn = () => {
           self = this;
           obj = { authorization: global.authorization, client: global.client, debug: global.debug, assetsUrl: closure_1.create(global.authorization), name: "PreferredPaymentMethods" };
           obj1 = closure_2.create(obj);
-          this._clientPromise = obj1.catch(/* F139117 */ function() { ... });
+          this._clientPromise = obj1.catch(/* F139124 */ function() { ... });
           sendEventResult = closure_0.sendEvent(this._clientPromise, "preferred-payment-methods.initialized");
           return Promise.resolve(this);
         }
         fetchPreferredPaymentMethods() {
           self = this;
           _clientPromise = this._clientPromise;
-          nextPromise = _clientPromise.then(/* F139118 */ function() { ... });
-          nextPromise1 = nextPromise.then(/* F139119 */ function() { ... });
-          return nextPromise1.catch(/* F139120 */ function() { ... });
+          nextPromise = _clientPromise.then(/* F139125 */ function() { ... });
+          nextPromise1 = nextPromise.then(/* F139126 */ function() { ... });
+          return nextPromise1.catch(/* F139127 */ function() { ... });
         }
       }
       handler = global("../lib/analytics");
@@ -11890,7 +11890,7 @@ let fn = () => {
             size.width = width;
             closure_2.create(size, (open) => {
               closure_3.sendEvent(open, "sepa.popup.initialized");
-              open.open({}, /* F145130 */ function() { ... });
+              open.open({}, /* F145136 */ function() { ... });
               open.redirect(approvalUrl.approvalUrl);
             });
           });
@@ -12015,15 +12015,15 @@ let fn = () => {
               if (MANDATE_TYPE_ENUM.includes(global.mandateType)) {
                 tmp14 = closure_3;
                 mandate = closure_3.createMandate(self._client, tmp);
-                nextPromise = mandate.then(/* F139130 */ function() { ... });
+                nextPromise = mandate.then(/* F139137 */ function() { ... });
                 if (self._isRedirectFlow) {
                   tmp16 = globalThis;
                   _Promise2 = Promise;
                   resolved = Promise.resolve();
                 } else {
-                  nextPromise1 = nextPromise.then(/* F139131 */ function() { ... });
-                  nextPromise2 = nextPromise1.then(/* F139132 */ function() { ... });
-                  resolved = nextPromise2.catch(/* F139133 */ function() { ... });
+                  nextPromise1 = nextPromise.then(/* F139138 */ function() { ... });
+                  nextPromise2 = nextPromise1.then(/* F139139 */ function() { ... });
+                  resolved = nextPromise2.catch(/* F139140 */ function() { ... });
                 }
                 tmp17 = resolved;
               } else {
@@ -12188,7 +12188,7 @@ let fn = () => {
             resolved = Promise.resolve();
           } else {
             _createPromise = self._createPromise;
-            fn = /* F139137 */ function() { ... };
+            fn = /* F139144 */ function() { ... };
             resolved = _createPromise.then(fn.bind(self));
           }
           return resolved;
@@ -12215,11 +12215,11 @@ let fn = () => {
             result1 = self._formatVerifyCardOptions(global);
             closure_0 = result1;
             _formatLookupDataResult = self._formatLookupData(result1);
-            nextPromise = _formatLookupDataResult.then(/* F139138 */ function() { ... });
-            nextPromise1 = nextPromise.then(/* F139139 */ function() { ... });
-            nextPromise2 = nextPromise1.then(/* F139140 */ function() { ... });
-            nextPromise3 = nextPromise2.then(/* F139141 */ function() { ... });
-            rejectResult = nextPromise3.catch(/* F139142 */ function() { ... });
+            nextPromise = _formatLookupDataResult.then(/* F139145 */ function() { ... });
+            nextPromise1 = nextPromise.then(/* F139146 */ function() { ... });
+            nextPromise2 = nextPromise1.then(/* F139147 */ function() { ... });
+            nextPromise3 = nextPromise2.then(/* F139148 */ function() { ... });
+            rejectResult = nextPromise3.catch(/* F139149 */ function() { ... });
           }
           return rejectResult;
         }
@@ -12247,7 +12247,7 @@ let fn = () => {
           self = this;
           closure_2 = `payment_methods/${global}/three_d_secure/lookup`;
           _waitForClientResult = this._waitForClient();
-          return _waitForClientResult.then(/* F139143 */ function() { ... });
+          return _waitForClientResult.then(/* F139150 */ function() { ... });
         }
         _existsAndIsNumeric(arg0) {
           isArray = null == global;
@@ -12331,7 +12331,7 @@ let fn = () => {
           self._verifyCardPromisePlus = _verifyCardPromisePlus;
           result = self._handleLookupResponse(global, obj);
           prop = self._verifyCardPromisePlus;
-          return prop.then(/* F139144 */ function() { ... });
+          return prop.then(/* F139151 */ function() { ... });
         }
         _handleLookupResponse(arg0, arg1) {
           acsUrl = global.lookup;
@@ -12486,7 +12486,7 @@ let fn = () => {
           obj = { channel: tmp, verifyDomain: lookupResponse };
           obj2 = new closure_8(obj);
           closure_4 = `${`${this._assetsUrl}/html/three-d-secure-authentication-complete-frame.html?channel=`}${encodeURIComponent(tmp)}&`;
-          onResult = obj2.on(closure_13, /* F139145 */ function() { ... });
+          onResult = obj2.on(closure_13, /* F139152 */ function() { ... });
           onResult1 = obj2.on(closure_11.AUTHENTICATION_COMPLETE, global.handleAuthResponse);
           return obj2;
         }
@@ -12668,7 +12668,7 @@ let fn = () => {
           } else {
             callResult = call(self, global);
           }
-          onResult = self.on(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, /* F139146 */ function() { ... });
+          onResult = self.on(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, /* F139153 */ function() { ... });
           return;
         }
         _createCardinalConfigurationOptions(arg0) {
@@ -12681,7 +12681,7 @@ let fn = () => {
         }
         _addV1IframeToPage() {
           obj = { element: this._v1Modal };
-          _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, /* F139147 */ function() { ... });
+          _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, /* F139154 */ function() { ... });
           return;
         }
         _setupFrameworkSpecificListeners() {
@@ -12741,7 +12741,7 @@ let fn = () => {
                 tmp15 = InlineIframeFramework;
                 obj = { element: null };
                 obj.element = element;
-                _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, /* F139148 */ function() { ... });
+                _emitResult = this._emit(InlineIframeFramework.events.AUTHENTICATION_IFRAME_AVAILABLE, obj, /* F139155 */ function() { ... });
               }
             }
           }
@@ -12800,7 +12800,7 @@ let fn = () => {
           _v1Bus = this._v1Bus;
           teardownResult = _v1Bus.teardown();
           removeFrameResult = module.removeFrame();
-          fn = /* F139150 */ function() { ... };
+          fn = /* F139157 */ function() { ... };
           tmp3 = closure_1(fn.bind(this))();
           return;
         }
@@ -12830,7 +12830,7 @@ let fn = () => {
           _formatLookupData = closure_0.prototype._formatLookupData;
           call = _formatLookupData.call;
           promise = typeof call === "unknown" ? _formatLookupData(global) : call(self, global);
-          return promise.then(/* F139151 */ function() { ... });
+          return promise.then(/* F139158 */ function() { ... });
         }
         _presentChallenge(arg0, arg1) {
           obj = { showLoader: module.showLoader, lookupResponse: global.lookup, nonce: global.paymentMethod.nonce, removeFrame: module.removeFrame };
@@ -12870,13 +12870,13 @@ let fn = () => {
         }
         setUpEventListeners(arg0) {
           closure_0 = global;
-          onResult = this.on(SongbirdFramework.events.LOOKUP_COMPLETE, /* F139152 */ function() { ... });
-          onResult1 = this.on(SongbirdFramework.events.CUSTOMER_CANCELED, /* F139153 */ function() { ... });
-          onResult2 = this.on(SongbirdFramework.events["UI.CLOSE"], /* F139154 */ function() { ... });
-          onResult3 = this.on(SongbirdFramework.events["UI.RENDER"], /* F139155 */ function() { ... });
-          onResult4 = this.on(SongbirdFramework.events["UI.RENDERHIDDEN"], /* F139156 */ function() { ... });
-          onResult5 = this.on(SongbirdFramework.events["UI.LOADING.CLOSE"], /* F139157 */ function() { ... });
-          onResult6 = this.on(SongbirdFramework.events["UI.LOADING.RENDER"], /* F139158 */ function() { ... });
+          onResult = this.on(SongbirdFramework.events.LOOKUP_COMPLETE, /* F139159 */ function() { ... });
+          onResult1 = this.on(SongbirdFramework.events.CUSTOMER_CANCELED, /* F139160 */ function() { ... });
+          onResult2 = this.on(SongbirdFramework.events["UI.CLOSE"], /* F139161 */ function() { ... });
+          onResult3 = this.on(SongbirdFramework.events["UI.RENDER"], /* F139162 */ function() { ... });
+          onResult4 = this.on(SongbirdFramework.events["UI.RENDERHIDDEN"], /* F139163 */ function() { ... });
+          onResult5 = this.on(SongbirdFramework.events["UI.LOADING.CLOSE"], /* F139164 */ function() { ... });
+          onResult6 = this.on(SongbirdFramework.events["UI.LOADING.RENDER"], /* F139165 */ function() { ... });
           return;
         }
         prepareLookup(arg0) {
@@ -12884,17 +12884,17 @@ let fn = () => {
           closure_1 = assign({}, global);
           self = this;
           dfReferenceId = this.getDfReferenceId();
-          nextPromise = dfReferenceId.then(/* F139159 */ function() { ... });
-          nextPromise1 = nextPromise.then(/* F139160 */ function() { ... });
-          catchPromise = nextPromise1.catch(/* F139161 */ function() { ... });
-          nextPromise2 = catchPromise.then(/* F139162 */ function() { ... });
-          return nextPromise2.then(/* F139163 */ function() { ... });
+          nextPromise = dfReferenceId.then(/* F139166 */ function() { ... });
+          nextPromise1 = nextPromise.then(/* F139167 */ function() { ... });
+          catchPromise = nextPromise1.catch(/* F139168 */ function() { ... });
+          nextPromise2 = catchPromise.then(/* F139169 */ function() { ... });
+          return nextPromise2.then(/* F139170 */ function() { ... });
         }
         initializeChallengeWithLookupResponse(arg0, arg1) {
           closure_0 = global;
           closure_1 = module;
           setupSongbirdResult = this.setupSongbird();
-          fn = /* F139164 */ function() { ... };
+          fn = /* F139171 */ function() { ... };
           return setupSongbirdResult.then(fn.bind(this));
         }
         handleSongbirdError(arg0) {
@@ -12912,7 +12912,7 @@ let fn = () => {
           closure_1 = Date.now();
           Cardinal = window.Cardinal;
           triggerResult = Cardinal.trigger("bin.process", global);
-          return triggerResult.then(/* F139165 */ function() { ... });
+          return triggerResult.then(/* F139172 */ function() { ... });
         }
         transformBillingAddress(arg0, arg1) {
           if (module) {
@@ -12980,8 +12980,8 @@ let fn = () => {
             str = "reason-unknown";
             self._v2SetupFailureReason = "reason-unknown";
             _loadCardinalScriptResult = self._loadCardinalScript(obj);
-            nextPromise = _loadCardinalScriptResult.then(/* F139168 */ function() { ... });
-            catchPromise = nextPromise.catch(/* F139169 */ function() { ... });
+            nextPromise = _loadCardinalScriptResult.then(/* F139175 */ function() { ... });
+            catchPromise = nextPromise.catch(/* F139176 */ function() { ... });
           }
           return self._songbirdPromise;
         }
@@ -12989,9 +12989,9 @@ let fn = () => {
           closure_0 = global;
           self = this;
           _waitForClientResult = this._waitForClient();
-          nextPromise = _waitForClientResult.then(/* F139170 */ function() { ... });
-          nextPromise1 = nextPromise.then(/* F139171 */ function() { ... });
-          return nextPromise1.catch(/* F139172 */ function() { ... });
+          nextPromise = _waitForClientResult.then(/* F139177 */ function() { ... });
+          nextPromise1 = nextPromise.then(/* F139178 */ function() { ... });
+          return nextPromise1.catch(/* F139179 */ function() { ... });
         }
         setCardinalListener(arg0, arg1) {
           _cardinalEvents = this._cardinalEvents;
@@ -13027,8 +13027,8 @@ let fn = () => {
           closure_0 = global;
           self = this;
           _waitForClientResult = this._waitForClient();
-          nextPromise = _waitForClientResult.then(/* F139173 */ function() { ... });
-          return nextPromise.catch(/* F139174 */ function() { ... });
+          nextPromise = _waitForClientResult.then(/* F139180 */ function() { ... });
+          return nextPromise.catch(/* F139181 */ function() { ... });
         }
         _getCardinalScriptSource() {
           _client = this._client;
@@ -13046,7 +13046,7 @@ let fn = () => {
         }
         _createPaymentsSetupCompleteCallback() {
           self = this;
-          return /* F139175 */ function() { ... };
+          return /* F139182 */ function() { ... };
         }
         getDfReferenceId() {
           return this._getDfReferenceIdPromisePlus;
@@ -13080,13 +13080,13 @@ let fn = () => {
           }
           sendEventResult1 = closure_5.sendEvent(self._createPromise, "three-d-secure.verification-flow.upgrade-payment-method.started");
           _waitForClientResult = self._waitForClient();
-          nextPromise = _waitForClientResult.then(/* F139176 */ function() { ... });
-          nextPromise1 = nextPromise.then(/* F139177 */ function() { ... });
-          return nextPromise1.catch(/* F139178 */ function() { ... });
+          nextPromise = _waitForClientResult.then(/* F139183 */ function() { ... });
+          nextPromise1 = nextPromise.then(/* F139184 */ function() { ... });
+          return nextPromise1.catch(/* F139185 */ function() { ... });
         }
         _createPaymentsValidatedCallback() {
           self = this;
-          return /* F139179 */ function() { ... };
+          return /* F139186 */ function() { ... };
         }
         _checkForVerifyCardError(arg0, arg1) {
           if (global.bin) {
@@ -13151,7 +13151,7 @@ let fn = () => {
           _onLookupComplete = closure_0.prototype._onLookupComplete;
           call = _onLookupComplete.call;
           promise = typeof call === "unknown" ? _onLookupComplete(global) : call(self, global);
-          return promise.then(/* F139180 */ function() { ... });
+          return promise.then(/* F139187 */ function() { ... });
         }
         _presentChallenge(arg0) {
           _songbirdInitFailed = this._songbirdInitFailed;
@@ -13182,7 +13182,7 @@ let fn = () => {
           _formatLookupData = closure_0.prototype._formatLookupData;
           call = _formatLookupData.call;
           promise = typeof call === "unknown" ? _formatLookupData(global) : call(self, global);
-          return promise.then(/* F139181 */ function() { ... });
+          return promise.then(/* F139188 */ function() { ... });
         }
         cancelVerifyCard(arg0) {
           self = this;
@@ -13191,11 +13191,11 @@ let fn = () => {
           cancelVerifyCard = closure_0.prototype.cancelVerifyCard;
           call = cancelVerifyCard.call;
           promise = typeof call === "unknown" ? cancelVerifyCard() : call(self);
-          return promise.then(/* F139182 */ function() { ... });
+          return promise.then(/* F139189 */ function() { ... });
         }
         _removeSongbirdListeners() {
           _cardinalEvents = this._cardinalEvents;
-          item = _cardinalEvents.forEach(/* F139183 */ function() { ... });
+          item = _cardinalEvents.forEach(/* F139190 */ function() { ... });
           this._cardinalEvents = [];
           return;
         }
@@ -13212,7 +13212,7 @@ let fn = () => {
           self = this;
           closure_1 = Date.now();
           teardownResult = this.teardown();
-          return teardownResult.then(/* F139184 */ function() { ... });
+          return teardownResult.then(/* F139191 */ function() { ... });
         }
       }
       const globalResult = global("./base");
@@ -13253,7 +13253,7 @@ let fn = () => {
           tmp3 = new closure_3[global.framework](global);
           self._framework = tmp3;
           _framework = self._framework;
-          setUpEventListenersResult = _framework.setUpEventListeners(/* F139185 */ function() { ... });
+          setUpEventListenersResult = _framework.setUpEventListeners(/* F139192 */ function() { ... });
           return;
         }
         verifyCard(arg0) {
@@ -13277,7 +13277,7 @@ let fn = () => {
         prepareLookup(arg0) {
           _framework = this._framework;
           prepareLookupResult = _framework.prepareLookup(global);
-          return prepareLookupResult.then(/* F139186 */ function() { ... });
+          return prepareLookupResult.then(/* F139193 */ function() { ... });
         }
         cancelVerifyCard() {
           _framework = this._framework;
@@ -13496,13 +13496,13 @@ let fn = () => {
             obj1.creditCard = obj4;
             obj.data = obj1;
             requestResult = client.request(obj);
-            nextPromise = requestResult.then(/* F139190 */ function() { ... });
-            rejectResult = nextPromise.catch(/* F139191 */ function() { ... });
+            nextPromise = requestResult.then(/* F139197 */ function() { ... });
+            rejectResult = nextPromise.catch(/* F139198 */ function() { ... });
           } else if (hostedFields) {
             if (hostedFields._bus) {
               result = self._initializeHostedFields();
               self = result.then;
-              selfResult = self(/* F139192 */ function() { ... });
+              selfResult = self(/* F139199 */ function() { ... });
             } else {
               tmp10 = globalThis;
               _Promise2 = Promise;
@@ -13549,7 +13549,7 @@ let fn = () => {
                 } else {
                   tmp29 = new.target;
                   tmp30 = new.target;
-                  rejectResult = new _Promise4(/* F139193 */ function() { ... });
+                  rejectResult = new _Promise4(/* F139200 */ function() { ... });
                 }
                 tmp38 = rejectResult;
               } else {
@@ -13591,8 +13591,8 @@ let fn = () => {
                   obj4 = { method: "post", endpoint: "union_pay_enrollments", data: null };
                   obj4.data = obj;
                   requestResult = client.request(obj4);
-                  nextPromise = requestResult.then(/* F139194 */ function() { ... });
-                  return nextPromise.catch(/* F139195 */ function() { ... });
+                  nextPromise = requestResult.then(/* F139201 */ function() { ... });
+                  return nextPromise.catch(/* F139202 */ function() { ... });
                 }
               }
               tmp8 = globalThis;
@@ -13665,8 +13665,8 @@ let fn = () => {
             obj8 = { method: "post", endpoint: "payment_methods/credit_cards", data: null };
             obj8.data = obj;
             requestResult = client.request(obj8);
-            nextPromise = requestResult.then(/* F139196 */ function() { ... });
-            rejectResult = nextPromise.catch(/* F139197 */ function() { ... });
+            nextPromise = requestResult.then(/* F139203 */ function() { ... });
+            rejectResult = nextPromise.catch(/* F139204 */ function() { ... });
           } else {
             tmp = globalThis;
             if (hostedFields) {
@@ -13674,7 +13674,7 @@ let fn = () => {
               if (hostedFields._bus) {
                 tmp16 = new.target;
                 tmp17 = new.target;
-                _Promise21 = new _Promise2(/* F139198 */ function() { ... });
+                _Promise21 = new _Promise2(/* F139205 */ function() { ... });
               } else {
                 tmp9 = self;
                 tmp10 = closure_7;
@@ -13718,7 +13718,7 @@ let fn = () => {
             _Promise = Promise;
             tmp2 = new.target;
             tmp3 = new.target;
-            promise = new Promise(/* F139199 */ function() { ... });
+            promise = new Promise(/* F139206 */ function() { ... });
             tmp5 = promise;
             self._hostedFieldsInitializePromise = promise;
           }
@@ -13882,8 +13882,8 @@ let fn = () => {
           obj9.variables = obj10;
           obj8.data = obj9;
           requestResult = _client.request(obj8);
-          nextPromise = requestResult.then(/* F139204 */ function() { ... });
-          return nextPromise.catch(/* F139205 */ function() { ... });
+          nextPromise = requestResult.then(/* F139211 */ function() { ... });
+          return nextPromise.catch(/* F139212 */ function() { ... });
         }
         _tokenizeBankLogin(arg0) {
           self = this;
@@ -13921,7 +13921,7 @@ let fn = () => {
               _Promise3 = Promise;
               tmp14 = new.target;
               tmp15 = new.target;
-              rejectResult1 = new Promise(/* F139206 */ function() { ... });
+              rejectResult1 = new Promise(/* F139213 */ function() { ... });
             }
             tmp23 = rejectResult1;
           } else {
@@ -14089,8 +14089,8 @@ let fn = () => {
               obj2.variables = obj3;
               obj.data = obj2;
               const requestResult = getConfiguration.request(obj);
-              let catchPromise = getConfiguration.request(obj).then(/* F143866 */ function() { ... }).catch(/* F143867 */ function() { ... });
-              const nextPromise = getConfiguration.request(obj).then(/* F143866 */ function() { ... });
+              let catchPromise = getConfiguration.request(obj).then(/* F143874 */ function() { ... }).catch(/* F143875 */ function() { ... });
+              const nextPromise = getConfiguration.request(obj).then(/* F143874 */ function() { ... });
             } else {
               const tmp6 = new closure_1_1(constants.VAULT_MANAGER_DELETE_PAYMENT_METHOD_NONCE_REQUIRES_CLIENT_TOKEN);
               catchPromise = Promise.reject(tmp6);
@@ -14501,7 +14501,7 @@ let fn = () => {
                     const promise = new self.Promise((arg0, arg1) => {
                       closure_0 = arg0;
                       closure_1 = arg1;
-                      const timerId = setTimeout(/* F145526 */ function() { ... }, 1000);
+                      const timerId = setTimeout(/* F145532 */ function() { ... }, 1000);
                     });
                     return promise;
                   }
@@ -14582,11 +14582,11 @@ let fn = () => {
           if (this.venmoContextId) {
             tmp = fn;
             obj1 = { input: null };
-            tmp2 = f139211;
+            tmp2 = f139218;
             obj4 = { id: null, status: null };
             obj4.id = self.venmoContextId;
             obj4.status = fn;
-            obj1.input = f139211(obj4, obj);
+            obj1.input = f139218(obj4, obj);
             tmp3 = closure_5;
             apiRequestResult = self.apiRequest(self.shouldUseLegacyQRCodeMutation ? tmp3.LEGACY_UPDATE_PAYMENT_CONTEXT_QUERY : tmp3.UPDATE_PAYMENT_CONTEXT_QUERY, obj1);
             return apiRequestResult.then(() => {
@@ -14961,7 +14961,7 @@ let fn = () => {
                 closure_1_4.resolve(result);
               }).catch((error) => {
                 closure_0 = error;
-                closure_3().then(/* F145145 */ function() { ... });
+                closure_3().then(/* F145151 */ function() { ... });
               });
               const nextPromise = closure_1_1(1).then((result) => {
                 closure_1_4.resolve(result);
@@ -14999,7 +14999,7 @@ let fn = () => {
                 closure_1_4.resolve(result);
               }).catch((error) => {
                 closure_0 = error;
-                closure_3().then(/* F145145 */ function() { ... });
+                closure_3().then(/* F145151 */ function() { ... });
               });
               const nextPromise = closure_1_1(1).then((result) => {
                 closure_1_4.resolve(result);
@@ -15076,14 +15076,14 @@ let fn = () => {
             sendEventResult1 = obj.sendEvent(self._createPromise, "venmo.appswitch.return-in-new-tab");
           } else if (self._useDesktopQRFlow) {
             _createPromise = self._createPromise;
-            self._createPromise = _createPromise.then(/* F139237 */ function() { ... });
+            self._createPromise = _createPromise.then(/* F139244 */ function() { ... });
           } else if (self._shouldCreateVenmoPaymentContext) {
             num = 250;
             self._mobilePollingInterval = 250;
             num2 = 300000;
             self._mobilePollingExpiresThreshold = 300000;
             _createPromise1 = self._createPromise;
-            self._createPromise = _createPromise1.then(/* F139238 */ function() { ... });
+            self._createPromise = _createPromise1.then(/* F139245 */ function() { ... });
           }
           return;
         }
@@ -15109,7 +15109,7 @@ let fn = () => {
               obj12.variables = obj13;
               obj1.data = obj12;
               requestResult = global.request(obj1);
-              nextPromise = requestResult.then(/* F139240 */ function() { ... });
+              nextPromise = requestResult.then(/* F139247 */ function() { ... });
             } else {
               if (self._collectCustomerBillingAddress) {
                 if (!global.getConfiguration().gatewayConfiguration.payWithVenmo.enrichedCustomerDataEnabled) {
@@ -15126,7 +15126,7 @@ let fn = () => {
               }
               if (self._lineItems) {
                 _lineItems = self._lineItems;
-                item = _lineItems.forEach(/* F139241 */ function() { ... });
+                item = _lineItems.forEach(/* F139248 */ function() { ... });
               }
               obj = { subTotalAmount: null, discountAmount: null, taxAmount: null, shippingAmount: null, totalAmount: null, lineItems: null };
               ({ _subTotalAmount: obj.subTotalAmount, _discountAmount: obj.discountAmount, _taxAmount: obj.taxAmount, _shippingAmount: obj.shippingAmount, _totalAmount: obj.totalAmount, _lineItems: obj.lineItems } = self);
@@ -15144,7 +15144,7 @@ let fn = () => {
               obj17 = { collectCustomerBillingAddress: null, collectCustomerShippingAddress: null, transactionDetails: null };
               ({ _collectCustomerBillingAddress: obj5.collectCustomerBillingAddress, _collectCustomerShippingAddress: obj5.collectCustomerShippingAddress } = self);
               tmp12 = undefined;
-              if (keys.some(/* F139242 */ function() { ... })) {
+              if (keys.some(/* F139249 */ function() { ... })) {
                 tmp12 = obj;
               }
               obj18 = { api: "graphQLApi", data: null };
@@ -15155,9 +15155,9 @@ let fn = () => {
               obj15.variables = obj19;
               obj18.data = obj15;
               requestResult1 = global.request(obj18);
-              nextPromise = requestResult1.then(/* F139243 */ function() { ... });
+              nextPromise = requestResult1.then(/* F139250 */ function() { ... });
             }
-            return nextPromise.then(/* F139244 */ function() { ... });
+            return nextPromise.then(/* F139251 */ function() { ... });
           } else {
             tmp = globalThis;
             _Promise = Promise;
@@ -15220,7 +15220,7 @@ let fn = () => {
         }
         getUrl() {
           _createPromise = this._createPromise;
-          fn = /* F139245 */ function() { ... };
+          fn = /* F139252 */ function() { ... };
           return _createPromise.then(fn.bind(this));
         }
         isBrowserSupported() {
@@ -15240,7 +15240,7 @@ let fn = () => {
             str = str2.substring(1);
           }
           parts = str.split("&");
-          reduced = parts.reduce(/* F139239 */ function() { ... }, {});
+          reduced = parts.reduce(/* F139246 */ function() { ... }, {});
           if (reduced.resourceId) {
             reduced.id = reduced.resourceId;
           }
@@ -15289,8 +15289,8 @@ let fn = () => {
             } else {
               result = self._tokenizeForMobileWithHashChangeListeners(obj);
             }
-            nextPromise = result.then(/* F139246 */ function() { ... });
-            rejectResult = nextPromise.catch(/* F139247 */ function() { ... });
+            nextPromise = result.then(/* F139253 */ function() { ... });
+            rejectResult = nextPromise.catch(/* F139254 */ function() { ... });
           }
           return rejectResult;
         }
@@ -15333,25 +15333,25 @@ let fn = () => {
           tmp2 = new closure_11();
           this._tokenizePromise = tmp2;
           url = this.getUrl();
-          return url.then(/* F139248 */ function() { ... });
+          return url.then(/* F139255 */ function() { ... });
         }
         _queryPaymentContextStatus(arg0) {
           closure_0 = global;
           self = this;
           _createPromise = this._createPromise;
-          nextPromise = _createPromise.then(/* F139249 */ function() { ... });
-          return nextPromise.then(/* F139250 */ function() { ... });
+          nextPromise = _createPromise.then(/* F139256 */ function() { ... });
+          return nextPromise.then(/* F139257 */ function() { ... });
         }
         _checkPaymentContextStatusAndProcessResult(arg0) {
           closure_0 = global;
           self = this;
           result = this._checkPaymentContextStatus();
-          return result.then(/* F139251 */ function() { ... });
+          return result.then(/* F139258 */ function() { ... });
         }
         _checkPaymentContextStatus() {
           result = this._queryPaymentContextStatus(this._venmoPaymentContextId);
-          catchPromise = result.catch(/* F139252 */ function() { ... });
-          return catchPromise.then(/* F139253 */ function() { ... });
+          catchPromise = result.catch(/* F139259 */ function() { ... });
+          return catchPromise.then(/* F139260 */ function() { ... });
         }
         _pollForStatusChange() {
           self = this;
@@ -15367,8 +15367,8 @@ let fn = () => {
             rejectResult = Promise.reject(tmp6);
           } else {
             result = self._queryPaymentContextStatus(self._venmoPaymentContextId);
-            catchPromise = result.catch(/* F139254 */ function() { ... });
-            rejectResult = catchPromise.then(/* F139255 */ function() { ... });
+            catchPromise = result.catch(/* F139261 */ function() { ... });
+            rejectResult = catchPromise.then(/* F139262 */ function() { ... });
           }
           return rejectResult;
         }
@@ -15379,10 +15379,10 @@ let fn = () => {
           tmp2 = new closure_11();
           this._tokenizePromise = tmp2;
           _pollForStatusChangeResult = this._pollForStatusChange();
-          nextPromise = _pollForStatusChangeResult.then(/* F139256 */ function() { ... });
-          catchPromise = nextPromise.catch(/* F139257 */ function() { ... });
+          nextPromise = _pollForStatusChangeResult.then(/* F139263 */ function() { ... });
+          catchPromise = nextPromise.catch(/* F139264 */ function() { ... });
           url = this.getUrl();
-          return url.then(/* F139258 */ function() { ... });
+          return url.then(/* F139265 */ function() { ... });
         }
         _shouldUseRedirectStrategy() {
           tmp = closure_2.isIos();
@@ -15420,7 +15420,7 @@ let fn = () => {
             listener = window.addEventListener("hashchange", self._onHashChangeListener, false);
             self._visibilityChangeListener = function _visibilityChangeListener() { ... };
             url = self.getUrl();
-            return url.then(/* F139262 */ function() { ... });
+            return url.then(/* F139269 */ function() { ... });
           }
         }
         _tokenizeForDesktopQRFlow() {
@@ -15429,26 +15429,26 @@ let fn = () => {
           tmp2 = new closure_11();
           this._tokenizePromise = tmp2;
           _createPromise = this._createPromise;
-          nextPromise = _createPromise.then(/* F139263 */ function() { ... });
-          nextPromise1 = nextPromise.then(/* F139264 */ function() { ... });
-          catchPromise = nextPromise1.catch(/* F139265 */ function() { ... });
+          nextPromise = _createPromise.then(/* F139270 */ function() { ... });
+          nextPromise1 = nextPromise.then(/* F139271 */ function() { ... });
+          catchPromise = nextPromise1.catch(/* F139272 */ function() { ... });
           return this._tokenizePromise;
         }
         _cancelMobilePaymentContext() {
           self = this;
           _createPromise = this._createPromise;
-          return _createPromise.then(/* F139266 */ function() { ... });
+          return _createPromise.then(/* F139273 */ function() { ... });
         }
         _cancelVenmoDesktopContext() {
           self = this;
           _createPromise = this._createPromise;
-          return _createPromise.then(/* F139267 */ function() { ... });
+          return _createPromise.then(/* F139274 */ function() { ... });
         }
         teardown() {
           self = this;
           result = this._removeVisibilityEventListener();
           _createPromise = this._createPromise;
-          fn = /* F139268 */ function() { ... };
+          fn = /* F139275 */ function() { ... };
           return _createPromise.then(fn.bind(this));
         }
         _removeVisibilityEventListener() {
@@ -15481,12 +15481,12 @@ let fn = () => {
             str = str2.substring(1);
           }
           parts = str.split("&");
-          reduced = parts.reduce(/* F139239 */ function() { ... }, {});
+          reduced = parts.reduce(/* F139246 */ function() { ... }, {});
           if (reduced.resourceId) {
             reduced.id = reduced.resourceId;
           }
           closure_1 = reduced;
-          promise = new Promise(/* F139269 */ function() { ... });
+          promise = new Promise(/* F139276 */ function() { ... });
           return promise;
         }
         _clearFragmentParameters() {
@@ -15606,7 +15606,7 @@ let fn = () => {
             tmp8.settings.payment = payment;
             if (!tmp8.settings.payment.cardBrands) {
               supportedCardTypes = gatewayConfiguration.visaCheckout.supportedCardTypes;
-              tmp8.settings.payment.cardBrands = supportedCardTypes.reduce(/* F143911 */ function() { ... }, []);
+              tmp8.settings.payment.cardBrands = supportedCardTypes.reduce(/* F143919 */ function() { ... }, []);
             }
             return tmp8;
           } else {
@@ -15633,8 +15633,8 @@ let fn = () => {
                 obj1.visaCheckoutCard = obj4;
                 obj.data = obj1;
                 requestResult = _client.request(obj);
-                nextPromise = requestResult.then(/* F139272 */ function() { ... });
-                catchPromise = nextPromise.catch(/* F139273 */ function() { ... });
+                nextPromise = requestResult.then(/* F139279 */ function() { ... });
+                catchPromise = nextPromise.catch(/* F139280 */ function() { ... });
               }
               return catchPromise;
             }

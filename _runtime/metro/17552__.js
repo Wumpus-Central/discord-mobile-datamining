@@ -532,7 +532,7 @@ export default function _regeneratorRuntime() {
               if ("throw" === method) {
                 throw arg;
               } else {
-                return { value: "JSON", done: "JSON" };
+                return { value: "JSON", done: null };
               }
             } else {
               obj.method = method;

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/voice_panel/native/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
-  scales: [2, 3, 4],
-  hash: "10d4fca455cecd708fd329431845cd33",
-  name: "deafen",
+  scales: [2, 3],
+  hash: "e3c5c9128e3b6990fd3bdb33f2f889a0",
+  name: "ic_gear",
   type: "png",
 });

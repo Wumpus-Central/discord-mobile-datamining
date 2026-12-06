@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/icons",
-  width: 32,
-  height: 32,
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "b7959151112c46092618236391150e02",
-  name: "ic_rulebook",
+  hash: "0a7d002230e9874fb296b3dc2aa01adf",
+  name: "ic_radio_circle",
   type: "png",
 });
