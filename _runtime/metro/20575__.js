@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
-  width: 88,
-  height: 80,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "6d22576d9f7927048034966be0fe9d4c",
-  name: "channel_setup_darker",
+  hash: "cbab82e40d604a026003b3db68edd6bb",
+  name: "ic_icon_upload",
   type: "png",
 });

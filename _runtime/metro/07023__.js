@@ -1,160 +1,69 @@
 // _runtime/metro/07023__.js
-import _classCallCheck from "00041__classCallCheck.js";
-import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _inherits from "../00098__inherits.js";
-import noop from "00019__.js";
+import _mod19 from "00019__.js";
+import MountRegistry2 from "../07002_MountRegistry.js";
 
-const Wrap = fn;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {}
-}
-class Wrap {
-  constructor() {
-    self = this;
-    items = [...arguments];
-    closure_0 = undefined;
-    tmp = c2(this, Wrap);
-    items1 = [...items];
-    tmp2 = closure_4;
-    obj = closure_4(Wrap);
-    tmp3 = closure_3;
-    if (closure_6()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, items1);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    closure_0 = tmp3Result;
-    tmp3Result.childInstance = null;
-    tmp3Result.hostInstance = null;
-    tmp3Result.childRef = undefined;
-    tmp3Result.attachedChildRef = undefined;
-    tmp3Result.childRefCleanup = undefined;
-    tmp3Result.handleChildRef = (childInstance) => {
-      closure_0.childInstance = childInstance;
-      const preferHostInstanceResult = Wrap(7014).preferHostInstance(childInstance);
-      const obj2 = Wrap(7014);
-      let tmp2 = null;
-      if (obj3.isHostInstance(preferHostInstanceResult)) {
-        tmp2 = preferHostInstanceResult;
+function shouldUpdateDetector(blocksHandlers, handlerTag) {
+  if (undefined === blocksHandlers) {
+    return false;
+  } else {
+    const iter = blocksHandlers[Symbol.iterator]();
+    const nextResult = iter.next();
+    while (iter !== undefined) {
+      let tmp4 = nextResult;
+      if (nextResult === handlerTag) {
+        iter.return();
+        let flag2 = true;
+        return true;
+      } else {
+        if (null !== tmp4) {
+          if (typeof tmp4 === "object") {
+            if ("current" in tmp4) {
+              let current = tmp4.current;
+              handlerTag = undefined;
+              if (current != null) {
+                handlerTag = current.handlerTag;
+              }
+              if (handlerTag === handlerTag.handlerTag) {
+                iter.return();
+                let flag = true;
+                return true;
+              }
+            }
+          }
+        }
+        continue;
       }
-      closure_0.hostInstance = tmp2;
-      closure_0.detachChildRef();
-      if (null != childInstance) {
-        closure_0.attachChildRef(childInstance);
-      }
-      obj3 = Wrap(7014);
-    };
-    return tmp3Result;
+    }
+    return false;
   }
 }
-_inherits(Wrap, noop.Component);
-const entry = {
-  key: "getHostInstance",
-  value: function getHostInstance() {
-    return this.hostInstance;
-  },
-};
-let items = [
-  entry,
-  {
-    key: "getAnimatableRef",
-    value: function getAnimatableRef() {
-      let self = this;
-      if (obj.reanimatedRefreshesAnimatableRef()) {
-        self = Wrap(7014).resolveHostInstance(this);
-        const tmpResult = Wrap(7014);
-      }
-      return self;
-    },
-  },
-  {
-    key: "detachChildRef",
-    value: function detachChildRef() {
-      const self = this;
-      if (undefined !== this.childRefCleanup) {
-        self.childRefCleanup();
-      } else if (self.attachedChildRef) {
-        Wrap(7014).assignRef(self.attachedChildRef, null);
-        const obj = Wrap(7014);
-      }
-      self.childRefCleanup = undefined;
-      self.attachedChildRef = undefined;
-    },
-  },
-  {
-    key: "attachChildRef",
-    value: function attachChildRef(childInstance) {
-      this.attachedChildRef = this.childRef;
-      this.childRefCleanup = Wrap(7014).assignRef(this.attachedChildRef, childInstance);
-    },
-  },
-  {
-    key: "componentDidUpdate",
-    value: function componentDidUpdate() {
-      const self = this;
-      let tmp = this.childRef !== this.attachedChildRef;
-      if (tmp) {
-        tmp = null !== self.childInstance;
-      }
-      if (tmp) {
-        self.detachChildRef();
-        self.attachChildRef(self.childInstance);
-      }
-    },
-  },
-  {
-    key: "render",
-    value: function render() {
-      try {
-        const self = this;
-        const Children = noop.Children;
-        const onlyResult = Children.only(this.props.children);
-        self.childRef = onlyResult.props.ref;
-        const obj2 = { collapsable: false, ref: self.handleChildRef };
-        return noop.cloneElement(onlyResult, obj2, onlyResult.props.children);
-      } catch (err) {
-        const _Error = Error;
-        const error = new Error(
-          Wrap(6970).tagMessage(
-            "GestureDetector got more than one view as a child. If you want the gesture to work on multiple views, wrap them with a common parent and attach the gesture to that view.",
-          ),
-        );
-        throw error;
-      }
-    },
-  },
-];
-const importDefaultResultResult = _createClass(Wrap, items);
-const Reanimated = fn(7010).Reanimated;
-let animatedComponent;
-if (Reanimated != null) {
-  if (Reanimated.default != null) {
-    animatedComponent = _default.createAnimatedComponent(importDefaultResultResult);
-  }
-}
-if (animatedComponent == null) {
-  animatedComponent = importDefaultResultResult;
-}
+const useEffect = _mod19.useEffect;
 
-export const Wrap = importDefaultResultResult;
-export const AnimatedWrap = animatedComponent;
+export function useMountReactions(detectorUpdater, current2) {
+  closure_0 = detectorUpdater;
+  closure_1 = current2;
+  items = [detectorUpdater, current2];
+  useEffect(() => {
+    const MountRegistry = MountRegistry2.MountRegistry;
+    return MountRegistry.addMountListener((handlerTag) => {
+      if (isMounted.isMounted) {
+        if (isMounted.hasExternalRelations) {
+          const attachedGestures = isMounted.attachedGestures;
+          if (!attachedGestures.includes(handlerTag)) {
+            const attachedGestures2 = isMounted.attachedGestures;
+            const iter = attachedGestures2[Symbol.iterator]();
+            const nextResult = iter.next();
+            while (iter !== undefined) {
+              let requireToFail = nextResult.config.requireToFail;
+              let simultaneousWith = nextResult.config.simultaneousWith;
+              if (!shouldUpdateDetector(nextResult.config.blocksHandlers, handlerTag)) {
+              }
+              let tmp11 = detectorUpdater();
+              iter.return();
+            }
+          }
+        }
+      }
+    });
+  }, items);
+}

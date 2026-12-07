@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "dc76a43601a93031b91e3ad463d63b85",
-  name: "ThumbsDownIcon",
+  hash: "2f45b451ee0748e991b61a955627143c",
+  name: "ic_check_24px",
   type: "png",
 });

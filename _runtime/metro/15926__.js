@@ -1,13 +1,4 @@
 // _runtime/metro/15926__.js
-import registerAsset from "01119__.js";
+import _mod15925 from "15925__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "4d498b99244dd74c9e2dd5b1de10ead7",
-  name: "ic_radio_square_checked_24px",
-  type: "png",
-});
+export default (arg0, arg1, arg2) => _mod15925(arg1, arg0, arg2);

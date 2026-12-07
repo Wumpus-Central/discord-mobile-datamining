@@ -3,9 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/coffee",
-  scales: [1],
-  hash: "5b69d4e1b95f83fceb39f22d82a9ba05",
-  name: "coffee-action",
-  type: "lottiejson",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "9dd37f954b23d7c3c7ed4428be93436f",
+  name: "ClydeIcon",
+  type: "png",
 });

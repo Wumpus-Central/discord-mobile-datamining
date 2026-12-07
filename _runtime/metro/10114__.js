@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 138,
-  height: 45,
+  width: 67,
+  height: 12,
   scales: [1],
-  hash: "5b27988d542be06b1a8869d24dc44774",
-  name: "img_subheader_error_mobile",
+  hash: "47d01ceecabf7d10c0bef7efc9429707",
+  name: "img_logo_bundle_horizontal_black",
   type: "png",
 });

@@ -1,15 +1,25 @@
 // _runtime/metro/16145__.js
-import _mod16097 from "16097__.js";
-import sum from "../16104_sum.js";
+import module_16146_mod from "16146__.js";
 
-let closure_2 = _mod16097("keys");
+const call = prototype.call;
+let module_16146 = module_16146_mod;
+if (module_16146) {
+  const bind = prototype.bind;
+  module_16146 = bind.bind(call, call);
+}
+if (!module_16146) {
+  module_16146 = (arg0) => {
+    closure_0 = arg0;
+    return () => {
+      const apply = call.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
+      } else {
+        applyArgumentsResult = apply(closure_0, arguments);
+      }
+      return applyArgumentsResult;
+    };
+  };
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = sum(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default module_16146;

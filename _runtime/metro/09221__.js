@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/stage_channels/native/images",
-  width: 88,
-  height: 80,
+  width: 32,
+  height: 32,
   scales: [2, 3],
-  hash: "cdacc9b330d74f767eb28d253e6930f0",
-  name: "stage-sparkles",
+  hash: "a24521878217512e887a4fd4ad80e9a5",
+  name: "ic_stage_channel_32px",
   type: "png",
 });

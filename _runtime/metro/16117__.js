@@ -1,19 +1,8 @@
 // _runtime/metro/16117__.js
-import _mod16086 from "16086__.js";
-import element from "../16118_element.js";
-import getOwnPropertyDescriptor from "16085__.js";
+const require = globalThis.__r;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16086(
-    () =>
-      7 !==
-      Object.defineProperty(element("div"), "a", {
-        get() {
-          return 7;
-        },
-      }).a,
-  );
-}
+const require = arg1;
+const dependencyMap = arg6;
 
-export default tmp2;
+export const shouldPolyfill = require("16118__.js").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

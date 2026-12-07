@@ -1,5 +1,5 @@
 // _runtime/00064_sizesDiffer.js
-let closure_0 = { width: "find", height: "AnalyticEvents" };
+let closure_0 = { width: "text", height: "pos" };
 
 export default function sizesDiffer(arg0, arg1) {
   let size = arg0;

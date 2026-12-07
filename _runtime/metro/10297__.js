@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/perks",
-  width: 300,
-  height: 175,
-  scales: [2, 3],
-  hash: "fac2e3b3b87c5c331642c571eab831c9",
-  name: "sticker",
+  httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks",
+  width: 103,
+  height: 60,
+  scales: [1],
+  hash: "8da33be452bb0d007e36f3e40b539d9f",
+  name: "client_theme",
   type: "png",
 });

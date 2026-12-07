@@ -1,203 +1,159 @@
 // _runtime/metro/11211__.js
-import repeatedTimeunitPattern from "../11149_repeatedTimeunitPattern.js";
+import _possibleConstructorReturn from "00093__possibleConstructorReturn.js";
+import AbstractParserWithWordBoundaryChecking from "../11193_AbstractParserWithWordBoundaryChecking.js";
+import now from "../11210_now.js";
+import _classCallCheck_mod from "00041__classCallCheck.js";
+import _createClass from "00042__createClass.js";
+import _getPrototypeOf from "../00095__getPrototypeOf.js";
+import _inherits from "../00098__inherits.js";
 
-const combined =
-  "(" +
-  exports.NUMBER_PATTERN +
-  ")\\s{0,5}(" +
-  repeatedTimeunitPattern.matchAnyPattern(exports.TIME_UNIT_DICTIONARY) +
-  ")\\s{0,5}";
-const regExp = new RegExp(combined, "i");
-
-export function parseNumberPattern(str) {
-  str = str.toLowerCase();
-  if (undefined !== exports.INTEGER_WORD_DICTIONARY[str]) {
-    let num2 = exports.INTEGER_WORD_DICTIONARY[str];
-  } else {
-    num2 = 1;
-    if ("une" !== str) {
-      num2 = 1;
-      if ("un" !== str) {
-        let num3 = 3;
-        if (!str.match(/quelques?/)) {
-          let num4 = 0.5;
-          if (!str.match(/demi-?/)) {
-            const _parseFloat = parseFloat;
-            num4 = parseFloat(str);
-          }
-          num3 = num4;
-        }
-        num2 = num3;
-      }
-    }
-  }
-  return num2;
-}
-export function parseOrdinalNumberPattern(str) {
-  str = str.toLowerCase();
-  return parseInt(str.replace(/(?:er)$/i, ""));
-}
-export function parseYear(match) {
-  if (obj.test(match)) {
-    const _parseInt3 = parseInt;
-    return -parseInt(match.replace(/BC/i, ""));
-  } else {
-    if (!obj2.test(match)) {
-      if (!obj3.test(match)) {
-        const _parseInt = parseInt;
-        const parsed = parseInt(match);
-        let sum = parsed;
-        if (parsed < 100) {
-          let num3 = 2000;
-          if (parsed > 50) {
-            num3 = 1900;
-          }
-          sum = parsed + num3;
-        }
-        return sum;
-      }
-      obj3 = /C/i;
-    }
-    const _parseInt2 = parseInt;
-    return parseInt(match.replace(/[^\d]+/i, ""));
-  }
-  obj = /AC/i;
-}
-export function parseDuration(arg0) {
-  let str = arg0;
-  const obj = {};
-  let match = regExp.exec(arg0);
-  while (match) {
-    let str2 = match[1];
-    let str3 = str2.toLowerCase();
-    if (undefined !== exports.INTEGER_WORD_DICTIONARY[str3]) {
-      let num = exports.INTEGER_WORD_DICTIONARY[str3];
+let self = this;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const call = valueOf.call;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    if (typeof call === "unknown") {
+      let callResult = valueOf();
     } else {
-      num = 1;
-      if ("une" !== str3) {
-        num = 1;
-        if ("un" !== str3) {
-          let num2 = 3;
-          if (!str3.match(/quelques?/)) {
-            let num3 = 0.5;
-            if (!str3.match(/demi-?/)) {
-              let _parseFloat = parseFloat;
-              num3 = parseFloat(str3);
+      callResult = call(constructResult);
+    }
+    closure_0 = !callResult;
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {}
+}
+let _classCallCheck = _classCallCheck_mod;
+_possibleConstructorReturn;
+let self2 = this;
+if (this) {
+  self2 = self.__createBinding;
+}
+if (self2) {
+  let __setModuleDefault = self;
+  if (self) {
+    __setModuleDefault = self.__setModuleDefault;
+  }
+  if (__setModuleDefault) {
+    let fn = self;
+    if (self) {
+      fn = self.__importStar;
+    }
+    if (!fn) {
+      fn = function c(arg0) {
+        fn = Object.getOwnPropertyNames;
+        if (!fn) {
+          fn = (obj) => {
+            items = [];
+            for (const key10005 in arg0) {
+              let _Object = Object;
+              hasOwnProperty = Object.prototype.hasOwnProperty;
+              let call = hasOwnProperty.call;
+              if (typeof call === "unknown") {
+                let hasOwnPropertyResult = hasOwnProperty(key10005);
+              } else {
+                hasOwnPropertyResult = call(arg0, key10005);
+              }
+              if (!hasOwnPropertyResult) {
+                continue;
+              } else {
+                items[items.length] = key10005;
+                continue;
+              }
+              continue;
             }
-            num2 = num3;
-          }
-          num = num2;
+            return items;
+          };
         }
+        return fn(arg0);
+      };
+      fn = (__esModule) => {
+        if (__esModule) {
+          if (__esModule.__esModule) {
+            return __esModule;
+          }
+        }
+        const obj = {};
+        if (null != __esModule) {
+          const arr = fn(__esModule);
+          for (let num = 0; num < arr.length; num = num + 1) {
+            if ("default" !== arr[num]) {
+              let tmp4 = self2(obj, __esModule, arr[num]);
+            }
+          }
+        }
+        __setModuleDefault(obj, __esModule);
+        return obj;
+      };
+    }
+    const _Object3 = Object;
+    let closure_7 = fn(now);
+    const re8 = /(?:this)?\s{0,3}(morning|afternoon|evening|night|midnight|midday|noon)(?=\W|$)/i;
+    class ENCasualTimeParser {
+      constructor() {
+        self = this;
+        tmp = closure_0(this, ENCasualTimeParser);
+        tmp2 = c2;
+        obj = c2(ENCasualTimeParser);
+        tmp3 = closure_1;
+        if (closure_3()) {
+          tmp7 = globalThis;
+          _Reflect = Reflect;
+          tmp8 = arguments;
+          constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+        } else {
+          tmp4 = arguments;
+          tmp5 = arguments;
+          constructResult = obj(...arguments);
+        }
+        return tmp3(self, constructResult);
       }
     }
-    let str4 = match[2];
-    obj[exports.TIME_UNIT_DICTIONARY[str4.toLowerCase(str4)]] = num;
-    let substr = str.substring(match[0].length);
-    match = regExp.exec(substr);
-    str = substr;
+    _classCallCheck = ENCasualTimeParser;
+    _inherits(ENCasualTimeParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+    const entry = {
+      key: "innerPattern",
+      value: function innerPattern() {
+        return re8;
+      },
+    };
+    let items = [entry];
+    const entry1 = {
+      key: "innerExtract",
+      value: function innerExtract(reference, arg1) {
+        const formatted = arg1[1].toLowerCase();
+        if ("afternoon" === formatted) {
+          let afternoonResult = closure_7.afternoon(reference.reference);
+        } else {
+          if ("evening" !== formatted) {
+            if ("night" !== formatted) {
+              if ("midnight" === formatted) {
+                afternoonResult = closure_7.midnight(reference.reference);
+              } else if ("morning" === formatted) {
+                afternoonResult = closure_7.morning(reference.reference);
+              } else if ("noon" === formatted) {
+                afternoonResult = closure_7.noon(reference.reference);
+              } else {
+                afternoonResult = null;
+              }
+            }
+          }
+          afternoonResult = closure_7.evening(reference.reference);
+        }
+        if (afternoonResult) {
+          afternoonResult.addTag("parser/ENCasualTimeParser");
+        }
+        return afternoonResult;
+      },
+    };
+    items[1] = entry1;
+    exports.default = _createClass(ENCasualTimeParser, items);
+  } else {
+    const _Object2 = Object;
   }
-  return obj;
+} else {
+  let _Object = Object;
 }
-export const WEEKDAY_DICTIONARY = {
-  dimanche: 0,
-  dim: 0,
-  lundi: 1,
-  lun: 1,
-  mardi: 2,
-  mar: 2,
-  mercredi: 3,
-  mer: 3,
-  jeudi: 4,
-  jeu: 4,
-  vendredi: 5,
-  ven: 5,
-  samedi: 6,
-  sam: 6,
-};
-export const MONTH_DICTIONARY = {
-  janvier: 1,
-  jan: 1,
-  "jan.": 1,
-  février: 2,
-  fév: 2,
-  "fév.": 2,
-  fevrier: 2,
-  fev: 2,
-  "fev.": 2,
-  mars: 3,
-  mar: 3,
-  "mar.": 3,
-  avril: 4,
-  avr: 4,
-  "avr.": 4,
-  mai: 5,
-  juin: 6,
-  jun: 6,
-  juillet: 7,
-  juil: 7,
-  jul: 7,
-  "jul.": 7,
-  août: 8,
-  aout: 8,
-  septembre: 9,
-  sep: 9,
-  "sep.": 9,
-  sept: 9,
-  "sept.": 9,
-  octobre: 10,
-  oct: 10,
-  "oct.": 10,
-  novembre: 11,
-  nov: 11,
-  "nov.": 11,
-  décembre: 12,
-  decembre: 12,
-  dec: 12,
-  "dec.": 12,
-};
-export const INTEGER_WORD_DICTIONARY = {
-  un: 1,
-  deux: 2,
-  trois: 3,
-  quatre: 4,
-  cinq: 5,
-  six: 6,
-  sept: 7,
-  huit: 8,
-  neuf: 9,
-  dix: 10,
-  onze: 11,
-  douze: 12,
-  treize: 13,
-};
-export const TIME_UNIT_DICTIONARY = {
-  sec: "second",
-  seconde: "second",
-  secondes: "second",
-  min: "minute",
-  mins: "minute",
-  minute: "minute",
-  minutes: "minute",
-  h: "hour",
-  hr: "hour",
-  hrs: "hour",
-  heure: "hour",
-  heures: "hour",
-  jour: "day",
-  jours: "day",
-  semaine: "week",
-  semaines: "week",
-  mois: "month",
-  trimestre: "quarter",
-  trimestres: "quarter",
-  ans: "year",
-  année: "year",
-  années: "year",
-};
-export const NUMBER_PATTERN =
-  "(?:" +
-  repeatedTimeunitPattern.matchAnyPattern(exports.INTEGER_WORD_DICTIONARY) +
-  "|[0-9]+|[0-9]+\\.[0-9]+|une?\\b|quelques?|demi-?)";
-export const ORDINAL_NUMBER_PATTERN = "(?:[0-9]{1,2}(?:er)?)";
-export const YEAR_PATTERN = "(?:[1-9][0-9]{0,3}\\s*(?:AC|AD|p\\.\\s*C(?:hr?)?\\.\\s*n\\.)|[1-2][0-9]{3}|[5-9][0-9])";
-export const TIME_UNITS_PATTERN = repeatedTimeunitPattern.repeatedTimeunitPattern("", combined);

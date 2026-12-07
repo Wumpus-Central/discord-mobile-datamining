@@ -28,29 +28,29 @@ let _classCallCheck = _classCallCheck_mod;
 _possibleConstructorReturnDefault;
 let items = [
   {
-    code: "(function changeEventCalculator_Pnpm_rotationGestureTs1(current,previous){let changePayload;if(previous===undefined){changePayload={rotationChange:current.rotation};}else{changePayload={rotationChange:current.rotation-previous.rotation};}return{...current,...changePayload};})",
+    code: "(function changeEventCalculator_Pnpm_pinchGestureTs1(current,previous){let changePayload;if(previous===undefined){changePayload={scaleChange:current.scale};}else{changePayload={scaleChange:current.scale/previous.scale};}return{...current,...changePayload};})",
   },
 ];
 [tmp4] = items;
-function changeEventCalculator(rotation, rotation2) {
-  if (undefined === rotation2) {
-    const obj2 = { rotationChange: rotation.rotation };
+function changeEventCalculator(scale, scale2) {
+  if (undefined === scale2) {
+    const obj2 = { scaleChange: scale.scale };
     let obj = obj2;
   } else {
-    obj = { rotationChange: rotation.rotation - rotation2.rotation };
+    obj = { scaleChange: scale.scale / scale2.scale };
   }
-  const merged = Object.assign(rotation);
+  const merged = Object.assign(scale);
   const merged1 = Object.assign(obj);
   return {};
 }
-changeEventCalculator.__workletHash = 6562048285106;
+changeEventCalculator.__workletHash = 3108914846004;
 changeEventCalculator.__initData = tmp4;
-class RotationGesture {
+class PinchGesture {
   constructor() {
     self = this;
-    tmp = closure_0(this, RotationGesture);
+    tmp = closure_0(this, PinchGesture);
     tmp2 = c2;
-    obj = c2(RotationGesture);
+    obj = c2(PinchGesture);
     tmp3 = closure_1;
     if (closure_4()) {
       tmp5 = globalThis;
@@ -60,12 +60,12 @@ class RotationGesture {
       constructResult = obj.apply(self, undefined);
     }
     tmp3Result = tmp3(self, constructResult);
-    tmp3Result.handlerName = "RotationGestureHandler";
+    tmp3Result.handlerName = "PinchGestureHandler";
     return tmp3Result;
   }
 }
-_classCallCheck = RotationGesture;
-_inherits(RotationGesture, fn(6986).ContinousBaseGesture);
+_classCallCheck = PinchGesture;
+_inherits(PinchGesture, fn(6987).ContinousBaseGesture);
 const entry = {
   key: "onChange",
   value: function onChange(arg0) {
@@ -81,4 +81,4 @@ const entry = {
 };
 const items1 = [entry];
 
-export const RotationGesture = _createClass(RotationGesture, items1);
+export const PinchGesture = _createClass(PinchGesture, items1);

@@ -10,27 +10,28 @@ require = fn;
 const jsx = fn(21).jsx;
 
 export function NavigationIndependentTree(children) {
-  const obj = { value: "t", children: 0 };
-  const obj2 = { value: "t", children: 0 };
-  const obj3 = { value: "t", children: 0 };
-  const obj4 = {
+  const obj = { value: "t", children: null };
+  const obj2 = { value: "t", children: null };
+  const obj3 = {
     value: "t",
-    children: jsx(NavigationIndependentTreeContext.NavigationIndependentTreeContext.Provider, {
-      value: true,
-      children: children.children,
+    children: jsx(context1.IsFocusedContext.Provider, {
+      value: "t",
+      children: jsx(NavigationIndependentTreeContext.NavigationIndependentTreeContext.Provider, {
+        value: true,
+        children: children.children,
+      }),
     }),
   };
-  obj3.children = jsx(context1.IsFocusedContext.Provider, {
-    value: "t",
-    children: jsx(NavigationIndependentTreeContext.NavigationIndependentTreeContext.Provider, {
-      value: true,
-      children: children.children,
-    }),
-  });
   obj2.children = jsx(NavigationFocusedRouteStateContext.NavigationFocusedRouteStateContext.Provider, {
     value: "t",
-    children: 0,
+    children: jsx(context1.IsFocusedContext.Provider, {
+      value: "t",
+      children: jsx(NavigationIndependentTreeContext.NavigationIndependentTreeContext.Provider, {
+        value: true,
+        children: children.children,
+      }),
+    }),
   });
-  obj.children = jsx(NavigationContext.NavigationContext.Provider, { value: "t", children: 0 });
-  return jsx(_mod1546.NavigationRouteContext.Provider, { value: "t", children: 0 });
+  obj.children = jsx(NavigationContext.NavigationContext.Provider, { value: "t", children: null });
+  return jsx(_mod1546.NavigationRouteContext.Provider, { value: "t", children: null });
 }

@@ -1,33 +1,42 @@
 // _runtime/metro/07056__.js
-import _mod19 from "00019__.js";
+import reanimatedWrapper from "../07011_reanimatedWrapper.js";
+import resolveInternalConfigProps from "../07038_resolveInternalConfigProps.js";
+import _mod7057 from "07057__.js";
+import useReanimatedEventHandler from "../07059_useReanimatedEventHandler.js";
 
-let useMemo = _mod19.useMemo;
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
 
-export function useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated) {
-  closure_0 = arg0;
-  closure_1 = memoizedGestureCallbacks;
-  useMemo = disableReanimated;
-  const tmp = useMemo(() => ({ lastUpdateEvent: "isArray" }), []);
-  closure_3 = tmp;
-  items = [arg0, memoizedGestureCallbacks, , , ,];
-  ({
-    changeEventCalculator: arr[2],
-    dispatchesAnimatedEvents: arr[3],
-    fillInDefaultValues: arr[4],
-  } = disableReanimated);
-  items[5] = tmp;
-  return useMemo(
-    () => (arg0) => {
-      closure_0(closure_1[1]).eventHandler(
-        closure_1_0,
-        arg0,
-        memoizedGestureCallbacks,
-        disableReanimated.changeEventCalculator,
-        closure_1_3,
-        disableReanimated.dispatchesAnimatedEvents,
-        disableReanimated.fillInDefaultValues,
-      );
-    },
-    items,
-  );
+export function useGestureCallbacks(arg0, disableReanimated) {
+  const memoizedGestureCallbacks = resolveInternalConfigProps.useMemoizedGestureCallbacks(disableReanimated);
+  let reanimatedEventHandler;
+  if (!disableReanimated.disableReanimated) {
+    let tmp6 = memoizedGestureCallbacks;
+    if (true === disableReanimated.runOnJS) {
+      tmp6 = closure_2;
+    }
+    const Reanimated = reanimatedWrapper.Reanimated;
+    let handler;
+    if (Reanimated != null) {
+      handler = Reanimated.useHandler(tmp6);
+    }
+    const tmpResult = useReanimatedEventHandler;
+    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(
+      arg0,
+      tmp6,
+      handler,
+      disableReanimated.changeEventCalculator,
+      disableReanimated.fillInDefaultValues,
+    );
+  }
+  let animatedEventHandler;
+  if (disableReanimated.dispatchesAnimatedEvents) {
+    animatedEventHandler = disableReanimated.onUpdate;
+  }
+  return {
+    jsEventHandler: _mod7057.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated),
+    reanimatedEventHandler,
+    animatedEventHandler,
+  };
 }

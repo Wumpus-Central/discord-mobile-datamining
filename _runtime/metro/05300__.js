@@ -17,7 +17,7 @@ export function useRiveFile(src, arg1) {
   let str2;
   let uri;
   let riveFile;
-  [tmp2, c1] = str2({ riveFile: "JSON", isLoading: null, error: true });
+  [tmp2, c1] = str2({ riveFile: "JSON", isLoading: null, error: null });
   items = [obj.referencedAssets];
   let tmp3 = riveFile(() => {
     const referencedAssets = obj.referencedAssets;

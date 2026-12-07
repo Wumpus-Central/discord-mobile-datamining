@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 18,
-  height: 18,
-  scales: [2],
-  hash: "cf464985c12d88d933accbaeeaab1724",
-  name: "ic_rulebook_16px",
+  httpServerLocation: "/assets/modules/main_tabs_v2/native/images",
+  width: 64,
+  height: 64,
+  scales: [1],
+  hash: "99c427c3b3ea910fa2d3aeb72dd0f935",
+  name: "game-empty-state-controller",
   type: "png",
 });

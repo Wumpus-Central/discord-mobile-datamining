@@ -1,16 +1,25 @@
 // _runtime/metro/16097__.js
-import _mod16098 from "16098__.js";
+import e from "../01160_e.js";
 
-export default (arg0, arg1) => {
-  let tmp3 = _mod16098[arg0];
-  if (!tmp3) {
-    let obj = arg1;
-    if (!arg1) {
-      obj = {};
+e.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let tmp2 = null !== Error;
+  if (!tmp2) {
+    if (!tmp2) {
+      tmp2 = self;
     }
-    _mod16098[arg0] = obj;
-    tmp3 = obj;
-    const tmpResult = _mod16098;
+    tmp2.type = "MISSING_LOCALE_DATA";
+    return tmp2;
+  } else {
+    const apply = Error.apply;
+    if (typeof apply === "unknown") {
+      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+    } else {
+      applyArgumentsResult = apply(self, arguments);
+    }
   }
-  return tmp3;
-};
+}, Error);
+
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

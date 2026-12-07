@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "30252dd38aca1d861a91a71b38c8a502",
-  name: "AccessibilityIcon",
+  httpServerLocation: "/assets/images/native/main_tabs",
+  width: 192,
+  height: 144,
+  scales: [1],
+  hash: "2bbd6220afd7d7de1fa25c481ae56a3d",
+  name: "ExampleSketchheadsActivity",
   type: "png",
 });

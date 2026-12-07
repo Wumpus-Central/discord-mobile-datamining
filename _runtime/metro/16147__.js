@@ -1,8 +1,7 @@
 // _runtime/metro/16147__.js
-import _mod16125 from "16125__.js";
-import _mod16126 from "16126__.js";
+import _mod16145 from "16145__.js";
 
-export default Object.keys ||
-  function keys(arg0) {
-    return _mod16126(arg0, _mod16125);
-  };
+let closure_0 = _mod16145({}.toString);
+let closure_1 = _mod16145("".slice);
+
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

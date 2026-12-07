@@ -1,12 +1,8 @@
 // _runtime/metro/07081__.js
-import ComposedGestureName from "../07028_ComposedGestureName.js";
 import _mod7082 from "07082__.js";
+import _mod7084 from "07084__.js";
+import _mod7085 from "07085__.js";
 
-require = arg1;
-const dependencyMap = arg6;
-
-export function useCompetingGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
-  return _mod7082.useComposedGesture.apply(items1);
-}
+export const useCompetingGestures = _mod7082.useCompetingGestures;
+export const useExclusiveGestures = _mod7084.useExclusiveGestures;
+export const useSimultaneousGestures = _mod7085.useSimultaneousGestures;

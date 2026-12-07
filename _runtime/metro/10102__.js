@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 30,
-  height: 30,
+  width: 108,
+  height: 15,
   scales: [1],
-  hash: "cb3d3924118f51cec8790d040d8b878e",
-  name: "img_bundle_banner",
+  hash: "3828716fdbb92877b2f545d27be17349",
+  name: "img_plan_activated_light",
   type: "png",
 });

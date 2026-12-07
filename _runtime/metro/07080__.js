@@ -1,8 +1,11 @@
 // _runtime/metro/07080__.js
-import _mod7081 from "07081__.js";
-import _mod7083 from "07083__.js";
-import _mod7084 from "07084__.js";
+const require = globalThis.__r;
 
-export const useCompetingGestures = _mod7081.useCompetingGestures;
-export const useExclusiveGestures = _mod7083.useExclusiveGestures;
-export const useSimultaneousGestures = _mod7084.useSimultaneousGestures;
+for (const key10013 in require("07081__.js")) {
+  arg5[key10013] = require("07081__.js")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
+}

@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 37,
-  height: 28,
+  width: 32,
+  height: 13,
   scales: [1],
-  hash: "9b45fa100afb08194e675fc72b2f5192",
-  name: "img_wumpus_nitro_rev",
+  hash: "1466c5d45b64c1139f4846b856a16516",
+  name: "img_discord_nitro_logo_left_light",
   type: "png",
 });

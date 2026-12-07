@@ -1,4 +1,11 @@
 // _runtime/metro/16148__.js
-import _mod16082 from "16082__.js";
+import _mod16149 from "16149__.js";
 
-export default _mod16082;
+export default (arg0) => {
+  if (_mod16149(arg0)) {
+    const tmp4 = new TypeError("Can't call method on " + arg0);
+    throw tmp4;
+  } else {
+    return arg0;
+  }
+};

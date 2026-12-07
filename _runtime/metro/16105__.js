@@ -1,10 +1,49 @@
 // _runtime/metro/16105__.js
-import _mod16089 from "16089__.js";
-import _mod16106 from "16106__.js";
+import emitUnicodeLanguageId from "../16106_emitUnicodeLanguageId.js";
+import compareKV from "../16107_compareKV.js";
+import likelySubtags from "../16110_likelySubtags.js";
+import _mod16111 from "16111__.js";
+import e_mod from "../01160_e.js";
 
-let closure_2 = _mod16089({}.hasOwnProperty);
+const require = globalThis.__r;
 
-export default Object.hasOwn ||
-  function hasOwn(arg0, arg1) {
-    return closure_2(_mod16106(arg0), arg1);
-  };
+let e = e_mod;
+e.__exportStar(emitUnicodeLanguageId, exports);
+let e = e_mod;
+e.__exportStar(_mod16111, exports);
+let e = e_mod;
+e.__exportStar(likelySubtags, exports);
+
+export function getCanonicalLocales(items) {
+  if (undefined === items) {
+    items = [];
+  } else {
+    let arr3 = items;
+    if (typeof items === "string") {
+      const items1 = [items];
+      arr3 = items1;
+    }
+    const items2 = [];
+    let num3 = 0;
+    items = items2;
+    if (0 < arr3.length) {
+      do {
+        let emitUnicodeLocaleIdResult = emitUnicodeLanguageId.emitUnicodeLocaleId(
+          compareKV.CanonicalizeUnicodeLocaleId(require("16109__.js").parseUnicodeLocaleId(arr3[num3])),
+        );
+        if (items2.indexOf(emitUnicodeLocaleIdResult) < 0) {
+          let arr = items2.push(emitUnicodeLocaleIdResult);
+        }
+        num3 = num3 + 1;
+        items = items2;
+      } while (num3 < arr3.length);
+    }
+  }
+  return items;
+}
+export const isStructurallyValidLanguageTag = require("16109__.js").isStructurallyValidLanguageTag;
+export const isUnicodeLanguageSubtag = require("16109__.js").isUnicodeLanguageSubtag;
+export const isUnicodeRegionSubtag = require("16109__.js").isUnicodeRegionSubtag;
+export const isUnicodeScriptSubtag = require("16109__.js").isUnicodeScriptSubtag;
+export const parseUnicodeLanguageId = require("16109__.js").parseUnicodeLanguageId;
+export const parseUnicodeLocaleId = require("16109__.js").parseUnicodeLocaleId;

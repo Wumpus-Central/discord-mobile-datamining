@@ -1,12 +1,13 @@
 // _runtime/metro/15862__.js
-import _mod15854 from "15854__.js";
+import registerAsset from "01119__.js";
 
-export default (str, arg1) => {
-  str = str.trim();
-  const tmpResult = _mod15854(str.replace(/^[=v]+/, ""), arg1);
-  let version = null;
-  if (tmpResult) {
-    version = tmpResult.version;
-  }
-  return version;
-};
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "ebf39623cd7d642af1c5756d58046968",
+  name: "SignPostIcon",
+  type: "png",
+});

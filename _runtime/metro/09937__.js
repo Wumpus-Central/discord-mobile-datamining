@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/roadblocks/native/images",
-  width: 104,
-  height: 67,
+  width: 90,
+  height: 57,
   scales: [1],
-  hash: "d849be3343bd13ecc6405a2544d4a09d",
-  name: "guild_identity_education_dark_placeholder",
+  hash: "f9e27956a7f58077efd37d5efdd696e1",
+  name: "img_guild_cap_upsell_light_placeholder",
   type: "png",
 });

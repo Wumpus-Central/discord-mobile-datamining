@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 98,
   height: 57,
   scales: [1],
-  hash: "2f284b385aa97be07f8671d22a2baac8",
-  name: "img_nitro_longer_message_upsell_light_placeholder",
+  hash: "77f78b003c3c6848672955ffd1e2d941",
+  name: "img_nitro_longer_message_upsell_dark_placeholder",
   type: "png",
 });

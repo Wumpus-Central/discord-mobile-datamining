@@ -1,140 +1,147 @@
 // _runtime/metro/11258__.js
-import AbstractParserWithWordBoundaryChecking from "../11156_AbstractParserWithWordBoundaryChecking.js";
-import NUMBER from "../11257_NUMBER.js";
+import now from "../11210_now.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _inherits from "../00098__inherits.js";
 
-const ZHHansDeadlineFormatParser = require;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {}
+const self = this;
+const JPCasualDateParser = require;
+let self2 = this;
+if (this) {
+  self2 = self.__createBinding;
 }
-const keys = Object.keys(NUMBER.NUMBER);
-const regExp = new RegExp(
-  "(\\d+|[" +
-    keys.join("") +
-    "]+|\u534A|\u51E0)(?:\\s*)(?:\u4E2A)?(\u79D2(?:\u949F)?|\u5206\u949F|\u5C0F\u65F6|\u949F|\u65E5|\u5929|\u661F\u671F|\u793C\u62DC|\u6708|\u5E74)(?:(?:\u4E4B|\u8FC7)?\u540E|(?:\u4E4B)?\u5185)",
-  "i",
-);
-class ZHHansDeadlineFormatParser {
-  constructor() {
-    self = this;
-    tmp = c2(this, ZHHansDeadlineFormatParser);
-    tmp2 = closure_4;
-    obj = closure_4(ZHHansDeadlineFormatParser);
-    tmp3 = closure_3;
-    if (hasOwnProperty()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
+if (self2) {
+  let __setModuleDefault = self;
+  if (self) {
+    __setModuleDefault = self.__setModuleDefault;
   }
-}
-_inherits(ZHHansDeadlineFormatParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-const entry = {
-  key: "innerPattern",
-  value: function innerPattern() {
-    return regExp;
-  },
-};
-const items = [
-  entry,
-  {
-    key: "innerExtract",
-    value: function innerExtract(createParsingResult, index) {
-      const parsingResult = createParsingResult.createParsingResult(index.index, index[0]);
-      let num = parseInt(index[1]);
-      if (isNaN(num)) {
-        num = ZHHansDeadlineFormatParser(11257).zhStringToNumber(index[1]);
-      }
-      if (isNaN(num)) {
-        num = 3;
-        if ("\u51E0" !== index[1]) {
-          num = 0.5;
-          if ("\u534A" !== tmp4) {
-            return null;
+  if (__setModuleDefault) {
+    let fn = self;
+    if (self) {
+      fn = self.__importStar;
+    }
+    if (!fn) {
+      fn = function t(arg0) {
+        fn = Object.getOwnPropertyNames;
+        if (!fn) {
+          fn = (obj) => {
+            items = [];
+            for (const key10005 in arg0) {
+              let _Object = Object;
+              hasOwnProperty = Object.prototype.hasOwnProperty;
+              let call = hasOwnProperty.call;
+              if (typeof call === "unknown") {
+                let hasOwnPropertyResult = hasOwnProperty(key10005);
+              } else {
+                hasOwnPropertyResult = call(arg0, key10005);
+              }
+              if (!hasOwnPropertyResult) {
+                continue;
+              } else {
+                items[items.length] = key10005;
+                continue;
+              }
+              continue;
+            }
+            return items;
+          };
+        }
+        return fn(arg0);
+      };
+      fn = (__esModule) => {
+        if (__esModule) {
+          if (__esModule.__esModule) {
+            return __esModule;
           }
         }
+        const obj = {};
+        if (null != __esModule) {
+          const arr = fn(__esModule);
+          for (let num = 0; num < arr.length; num = num + 1) {
+            if ("default" !== arr[num]) {
+              let tmp4 = self2(obj, __esModule, arr[num]);
+            }
+          }
+        }
+        __setModuleDefault(obj, __esModule);
+        return obj;
+      };
+    }
+    const _Object3 = Object;
+    let closure_6 = fn(now);
+    const re7 = /今日|きょう|本日|ほんじつ|昨日|きのう|明日|あした|今夜|こんや|今夕|こんゆう|今晩|こんばん|今朝|けさ/i;
+    class JPCasualDateParser {
+      constructor() {
+        tmp = closure_3(this, JPCasualDateParser);
+        return;
       }
-      const obj = {};
-      if (index[2][0].match(/[日天星礼月年]/)) {
-        if ("\u65E5" != str3) {
-          if ("\u5929" != str3) {
-            if ("\u661F" != str3) {
-              if ("\u793C" != str3) {
-                if ("\u6708" == str3) {
-                  obj.month = num;
-                } else if ("\u5E74" == str3) {
-                  obj.year = num;
+    }
+    const entry = {
+      key: "pattern",
+      value: function pattern() {
+        return re7;
+      },
+    };
+    let items = [entry];
+    const entry1 = {
+      key: "extract",
+      value: function extract(createParsingComponents, arg1) {
+        const first = arg1[0];
+        if ("\u304D\u3087\u3046" === first) {
+          let str6 = "\u4ECA\u65E5";
+        } else if ("\u307B\u3093\u3058\u3064" === first) {
+          str6 = "\u672C\u65E5";
+        } else if ("\u304D\u306E\u3046" === first) {
+          str6 = "\u6628\u65E5";
+        } else if ("\u3042\u3057\u305F" === first) {
+          str6 = "\u660E\u65E5";
+        } else if ("\u3053\u3093\u3084" === first) {
+          str6 = "\u4ECA\u591C";
+        } else if ("\u3053\u3093\u3086\u3046" === first) {
+          str6 = "\u4ECA\u5915";
+        } else if ("\u3053\u3093\u3070\u3093" === first) {
+          str6 = "\u4ECA\u6669";
+        } else {
+          str6 = "\u4ECA\u671D";
+          if ("\u3051\u3055" !== first) {
+            str6 = first;
+          }
+        }
+        const parsingComponents = createParsingComponents.createParsingComponents();
+        if ("\u6628\u65E5" === str6) {
+          return closure_6.yesterday(createParsingComponents.reference);
+        } else if ("\u660E\u65E5" === str6) {
+          return closure_6.tomorrow(createParsingComponents.reference);
+        } else {
+          if ("\u672C\u65E5" !== str6) {
+            if ("\u4ECA\u65E5" !== str6) {
+              if ("\u4ECA\u591C" != str6) {
+                if ("\u4ECA\u5915" != str6) {
+                  if ("\u4ECA\u6669" != str6) {
+                    if (str6.match("\u4ECA\u671D")) {
+                      parsingComponents.imply("hour", 6);
+                      parsingComponents.assign("meridiem", JPCasualDateParser(11191).Meridiem.AM);
+                    }
+                  }
+                  const refDate = createParsingComponents.refDate;
+                  parsingComponents.assign("day", refDate.getDate());
+                  parsingComponents.assign("month", refDate.getMonth() + 1);
+                  parsingComponents.assign("year", refDate.getFullYear());
+                  return parsingComponents;
                 }
               }
+              parsingComponents.imply("hour", 22);
+              parsingComponents.assign("meridiem", JPCasualDateParser(11191).Meridiem.PM);
             }
-            obj.week = num;
           }
-          const addDurationResult = ZHHansDeadlineFormatParser(11151).addDuration(createParsingResult.refDate, obj);
-          const start7 = parsingResult.start;
-          start7.assign("year", addDurationResult.getFullYear());
-          const start8 = parsingResult.start;
-          start8.assign("month", addDurationResult.getMonth() + 1);
-          const start9 = parsingResult.start;
-          start9.assign("day", addDurationResult.getDate());
-          return parsingResult;
+          return closure_6.today(createParsingComponents.reference);
         }
-        obj.day = num;
-      } else {
-        if ("\u79D2" == str3) {
-          obj.second = num;
-        } else if ("\u5206" == str3) {
-          obj.minute = num;
-        } else {
-          let tmp6 = "\u5C0F" != str3;
-          if (tmp6) {
-            tmp6 = "\u949F" != str3;
-          }
-          if (!tmp6) {
-            obj.hour = num;
-          }
-        }
-        const addDurationResult1 = ZHHansDeadlineFormatParser(11151).addDuration(createParsingResult.refDate, obj);
-        const start = parsingResult.start;
-        start.imply("year", addDurationResult1.getFullYear());
-        const start2 = parsingResult.start;
-        start2.imply("month", addDurationResult1.getMonth() + 1);
-        const start3 = parsingResult.start;
-        start3.imply("day", addDurationResult1.getDate());
-        const start4 = parsingResult.start;
-        start4.assign("hour", addDurationResult1.getHours());
-        const start5 = parsingResult.start;
-        start5.assign("minute", addDurationResult1.getMinutes());
-        const start6 = parsingResult.start;
-        start6.assign("second", addDurationResult1.getSeconds());
-        return parsingResult;
-      }
-    },
-  },
-];
-
-export default _createClass(ZHHansDeadlineFormatParser, items);
+      },
+    };
+    items[1] = entry1;
+    exports.default = _createClass(JPCasualDateParser, items);
+  } else {
+    const _Object2 = Object;
+  }
+} else {
+  let _Object = Object;
+}

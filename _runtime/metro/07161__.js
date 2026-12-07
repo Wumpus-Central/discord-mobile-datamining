@@ -1,15 +1,25 @@
 // _runtime/metro/07161__.js
-import createBottomSheetScrollableComponent from "../07162_createBottomSheetScrollableComponent.js";
-import BottomSheetSectionListDefault from "../07169_BottomSheetSectionList.js";
-import BottomSheetFlatListDefault from "../07170_BottomSheetFlatList.js";
-import BottomSheetScrollViewDefault from "../07171_BottomSheetScrollView.js";
-import BottomSheetVirtualizedListDefault from "../07172_BottomSheetVirtualizedList.js";
-import _modDef7173 from "07173__.js";
+import _mod19 from "00019__.js";
+import value2 from "../06940_value2.js";
 
-export const createBottomSheetScrollableComponent =
-  createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
-export const BottomSheetSectionList = BottomSheetSectionListDefault;
-export const BottomSheetFlatList = BottomSheetFlatListDefault;
-export const BottomSheetScrollView = BottomSheetScrollViewDefault;
-export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
-export const BottomSheetFlashList = _modDef7173;
+const useMemo = _mod19.useMemo;
+
+export (arg0) => {
+  const easing = arg0;
+  items = [, , ];
+  ({ duration: arr[0], easing: arr[1], reduceMotion: arr[2] } = arg0);
+  return useMemo(() => {
+    let ANIMATION_EASING = easing.easing;
+    if (!ANIMATION_EASING) {
+      ANIMATION_EASING = value2.ANIMATION_EASING;
+    }
+    const obj = { easing: ANIMATION_EASING, duration: null, reduceMotion: null };
+    let ANIMATION_DURATION = easing.duration;
+    if (!ANIMATION_DURATION) {
+      ANIMATION_DURATION = value2.ANIMATION_DURATION;
+    }
+    obj.duration = ANIMATION_DURATION;
+    obj.reduceMotion = easing.reduceMotion;
+    return obj;
+  }, items);
+}
