@@ -1,8 +1,7 @@
 // === Module 20596: ? ===
 
 // Module 20596
-const regex = RegExp("[\\u200d\\ud800-\\udfff\\u0300-\\u036f\\ufe20-\\ufe2f\\u20d0-\\u20ff\\ufe0e\\ufe0f]");
+import registerAsset from "module_1119" /* 1119 */;
 
-export default function hasUnicode(arg0) {
-  return regex.test(arg0);
-};
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 165, height: 178, scales: [2, 3], hash: "b685c2aca3ddb21997a856f7601ff6ad", name: "img_vanity_urls", type: "png" });

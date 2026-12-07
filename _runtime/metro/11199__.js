@@ -1,17 +1,15 @@
 // === Module 11199: ? ===
 
 // Module 11199
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11156 */;
-import now from "now" /* 11173 */;
-import _mod11200 from "module_11200" /* 11200 */;
+import AbstractTimeExpressionParser from "AbstractTimeExpressionParser" /* 11200 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _get from "_get" /* 96 */;
 import _inherits from "_inherits" /* 98 */;
 
-let self = this;
-const DECasualDateParser = require;
+const ENTimeExpressionParser = require;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -31,177 +29,113 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-let self2 = this;
-if (this) {
-  self2 = self.__createBinding;
-}
-if (self2) {
-  let __setModuleDefault = self;
-  if (self) {
-    __setModuleDefault = self.__setModuleDefault;
+class ENTimeExpressionParser {
+  constructor(arg0) {
+    self = this;
+    tmp = c2(this, ENTimeExpressionParser);
+    items = [];
+    items[0] = global;
+    tmp2 = closure_4;
+    obj = closure_4(ENTimeExpressionParser);
+    tmp3 = closure_3;
+    if (closure_6()) {
+      tmp5 = globalThis;
+      _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items);
+    }
+    return tmp3(self, constructResult);
   }
-  if (__setModuleDefault) {
-    let fn = self;
-    if (self) {
-      fn = self.__importStar;
+}
+_inherits(ENTimeExpressionParser, AbstractTimeExpressionParser.AbstractTimeExpressionParser);
+const entry = {
+  key: "followingPhase",
+  value: function followingPhase() {
+    return "\\s*(?:\\-|\\\u2013|\\~|\\\u301C|to|until|through|till|\\?)\\s*";
+  }
+};
+let items = [
+  entry,
+  {
+    key: "primaryPrefix",
+    value: function primaryPrefix() {
+      return "(?:(?:at|from)\\s*)??";
     }
-    if (!fn) {
-      fn = function u(arg0) {
-        fn = Object.getOwnPropertyNames;
-        if (!fn) {
-          fn = (obj) => {
-            items = [];
-            for (const key10005 in arg0) {
-              let _Object = Object;
-              hasOwnProperty = Object.prototype.hasOwnProperty;
-              let call = hasOwnProperty.call;
-              if (typeof call === "unknown") {
-                let hasOwnPropertyResult = hasOwnProperty(key10005);
-              } else {
-                hasOwnPropertyResult = call(arg0, key10005);
-              }
-              if (!hasOwnPropertyResult) {
-                continue;
-              } else {
-                items[items.length] = key10005;
-                continue;
-              }
-              continue;
-            }
-            return items;
-          };
-        }
-        return fn(arg0);
-      };
-      fn = (__esModule) => {
-        if (__esModule) {
-          if (__esModule.__esModule) {
-            return __esModule;
-          }
-        }
-        const obj = {};
-        if (null != __esModule) {
-          const arr = fn(__esModule);
-          for (let num = 0; num < arr.length; num = num + 1) {
-            if ("default" !== arr[num]) {
-              let tmp4 = self2(obj, __esModule, arr[num]);
+  },
+  {
+    key: "primarySuffix",
+    value: function primarySuffix() {
+      return "(?:\\s*(?:o\\W*clock|at\\s*night|in\\s*the\\s*(?:morning|afternoon)))?(?!/)(?=\\W|$)";
+    }
+  },
+  {
+    key: "extractPrimaryTimeComponents",
+    value: function extractPrimaryTimeComponents(arg0, arg1) {
+      const self = this;
+      const tmp = hasOwnProperty(_getPrototypeOf(ENTimeExpressionParser.prototype), "extractPrimaryTimeComponents", this);
+      dependencyMap = tmp;
+      let fn = tmp;
+      if (typeof tmp === "function") {
+        fn = (items) => fn.apply(self, items);
+      }
+      items = [arg0, arg1];
+      const fnResult = fn(items);
+      if (fnResult) {
+        const first = arg1[0];
+        if (first.endsWith("night")) {
+          value = fnResult.get("hour");
+          if (value >= 6) {
+            if (value < 12) {
+              fnResult.assign("hour", fnResult.get("hour") + 12);
+              fnResult.assign("meridiem", ENTimeExpressionParser(11191).Meridiem.PM);
             }
           }
+          if (value < 6) {
+            fnResult.assign("meridiem", ENTimeExpressionParser(11191).Meridiem.AM);
+          }
         }
-        __setModuleDefault(obj, __esModule);
-        return obj;
-      };
-    }
-    let fn2 = self;
-    if (self) {
-      fn2 = self.__importDefault;
-    }
-    if (!fn2) {
-      fn2 = (__esModule) => {
-        if (!__esModule) {
-          const obj = { default: __esModule };
-          let tmp = obj;
-        } else {
-          tmp = __esModule;
+        const first1 = arg1[0];
+        if (first1.endsWith("afternoon")) {
+          fnResult.assign("meridiem", ENTimeExpressionParser(11191).Meridiem.PM);
+          const value2 = fnResult.get("hour");
+          let tmp14 = value2 >= 0;
+          if (tmp14) {
+            tmp14 = value2 <= 6;
+          }
+          if (tmp14) {
+            fnResult.assign("hour", fnResult.get("hour") + 12);
+          }
         }
-        return tmp;
-      };
-    }
-    const _Object3 = Object;
-    let closure_9 = fn2(_mod11200);
-    let closure_10 = fn(now);
-    const _RegExp = RegExp;
-    const regExp = new RegExp("(jetzt|heute|morgen|\u00FCbermorgen|uebermorgen|gestern|vorgestern|letzte\\s*nacht)(?:\\s*(morgen|vormittag|mittags?|nachmittag|abend|nacht|mitternacht))?(?=\\W|$)", "i");
-    class DECasualDateParser {
-      constructor() {
-        self = this;
-        tmp = c2(this, DECasualDateParser);
-        tmp2 = closure_4;
-        obj = closure_4(DECasualDateParser);
-        tmp3 = closure_3;
-        if (hasOwnProperty()) {
-          tmp7 = globalThis;
-          _Reflect = Reflect;
-          tmp8 = arguments;
-          constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-        } else {
-          tmp4 = arguments;
-          tmp5 = arguments;
-          constructResult = obj(...arguments);
+        const first2 = arg1[0];
+        if (first2.endsWith("morning")) {
+          fnResult.assign("meridiem", ENTimeExpressionParser(11191).Meridiem.AM);
+          if (fnResult.get("hour") < 12) {
+            fnResult.assign("hour", fnResult.get("hour"));
+          }
         }
-        return tmp3(self, constructResult);
+        return fnResult.addTag("parser/ENTimeExpressionParser");
+      } else {
+        return fnResult;
       }
     }
-    _inherits(DECasualDateParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-    const entry = {
-      key: "innerPattern",
-      value: function innerPattern(arg0) {
-            return regExp;
-          }
-    };
-    let items = [entry, ];
-    const entry1 = {
-      key: "innerExtract",
-      value: function innerExtract(reference, arg1) {
-            reference = reference.reference;
-            const dateWithAdjustedTimezone = reference.getDateWithAdjustedTimezone();
-            const str2 = arg1[1] || "".toLowerCase();
-            const formatted = arg1[2] || "".toLowerCase();
-            const parsingComponents = reference.createParsingComponents();
-            if ("jetzt" === str2) {
-              let nowResult = closure_10.now(reference.reference);
-            } else if ("heute" === str2) {
-              nowResult = closure_10.today(reference.reference);
-            } else if ("morgen" === str2) {
-              const addDurationResult = DECasualDateParser(11151).addDuration(dateWithAdjustedTimezone, { day: 1 });
-              DECasualDateParser(11155).assignSimilarDate(parsingComponents, addDurationResult);
-              DECasualDateParser(11155).implySimilarTime(parsingComponents, addDurationResult);
-              nowResult = parsingComponents;
-            } else {
-              if ("\u00FCbermorgen" !== str2) {
-                if ("uebermorgen" !== str2) {
-                  if ("gestern" === str2) {
-                    const addDurationResult1 = DECasualDateParser(11151).addDuration(dateWithAdjustedTimezone, { day: -1 });
-                    DECasualDateParser(11155).assignSimilarDate(parsingComponents, addDurationResult1);
-                    DECasualDateParser(11155).implySimilarTime(parsingComponents, addDurationResult1);
-                    nowResult = parsingComponents;
-                  } else if ("vorgestern" === str2) {
-                    const addDurationResult2 = DECasualDateParser(11151).addDuration(dateWithAdjustedTimezone, { day: -2 });
-                    DECasualDateParser(11155).assignSimilarDate(parsingComponents, addDurationResult2);
-                    DECasualDateParser(11155).implySimilarTime(parsingComponents, addDurationResult2);
-                    nowResult = parsingComponents;
-                  } else {
-                    nowResult = parsingComponents;
-                    if (str2.match(/letzte\s*nacht/)) {
-                      let addDurationResult3 = dateWithAdjustedTimezone;
-                      if (dateWithAdjustedTimezone.getHours() > 6) {
-                        addDurationResult3 = DECasualDateParser(11151).addDuration(dateWithAdjustedTimezone, { day: -1 });
-                      }
-                      DECasualDateParser(11155).assignSimilarDate(parsingComponents, addDurationResult3);
-                      parsingComponents.imply("hour", 0);
-                      nowResult = parsingComponents;
-                    }
-                  }
-                }
-              }
-              const addDurationResult4 = DECasualDateParser(11151).addDuration(dateWithAdjustedTimezone, { day: 2 });
-              DECasualDateParser(11155).assignSimilarDate(parsingComponents, addDurationResult4);
-              DECasualDateParser(11155).implySimilarTime(parsingComponents, addDurationResult4);
-              nowResult = parsingComponents;
-            }
-            let result = nowResult;
-            if (formatted) {
-              result = closure_9.default.extractTimeComponents(nowResult, formatted);
-              const _default = closure_9.default;
-            }
-            return result;
-          }
-    };
-    items[1] = entry1;
-    exports.default = _createClass(DECasualDateParser, items);
-  } else {
-    const _Object2 = Object;
+  },
+  {
+    key: "extractFollowingTimeComponents",
+    value: function extractFollowingTimeComponents(arg0, arg1, arg2) {
+      const self = this;
+      let fn = hasOwnProperty(_getPrototypeOf(ENTimeExpressionParser.prototype), "extractFollowingTimeComponents", this);
+      if (typeof fn === "function") {
+        fn = (items) => fn.apply(self, items);
+      }
+      items = [arg0, arg1, arg2];
+      const fnResult = fn(items);
+      if (fnResult) {
+        fnResult.addTag("parser/ENTimeExpressionParser");
+      }
+      return fnResult;
+    }
   }
-} else {
-  let _Object = Object;
-}
+];
+
+export default _createClass(ENTimeExpressionParser, items);

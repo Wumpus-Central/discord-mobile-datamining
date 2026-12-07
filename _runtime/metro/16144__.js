@@ -1,14 +1,21 @@
 // === Module 16144: ? ===
 
 // Module 16144
-import _mod16082 from "module_16082" /* 16082 */;
-import all from "module_16108" /* 16108 */;
+import _mod16142 from "module_16142" /* 16142 */;
+import _mod16145 from "module_16145" /* 16145 */;
+import _mod16147 from "module_16147" /* 16147 */;
 
-let _moduleResult = all(_mod16082.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16082.WeakMap));
-  const obj = /native code/;
+let fn = Object;
+let closure_3 = _mod16145("".split);
+if (_mod16142(() => !Object("z").propertyIsEnumerable(0))) {
+  fn = (arg0) => {
+    if ("String" === _mod16147(arg0)) {
+      let tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
+    }
+    return tmp2;
+  };
 }
 
-export default _moduleResult;
+export default fn;

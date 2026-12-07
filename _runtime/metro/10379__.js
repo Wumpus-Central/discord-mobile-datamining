@@ -1,21 +1,7 @@
 // === Module 10379: ? ===
 
 // Module 10379
-import _mod19 from "module_19" /* 19 */;
-import _modDef10380 from "module_10380" /* 10380 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-const useRef = _mod19.useRef;
-let closure_3 = [];
 
-export default function useStableMemo(fn, items) {
-  const tmp = useRef();
-  const tmp2 = useRef(closure_3);
-  if (tmp2.current === closure_3) {
-    tmp.current = fn();
-    tmp2.current = items;
-  } else if (!_modDef10380(items, tmp2.current)) {
-    tmp.current = fn();
-    tmp2.current = items;
-  }
-  return tmp.current;
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/LottieIcon/native/generated/lotties", scales: [1], hash: "6ab310fc9336bead9d2a9726051f2397", name: "SpendEarnOrbsLightTheme", type: "lottie" });

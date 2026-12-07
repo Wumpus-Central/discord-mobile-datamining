@@ -1,18 +1,7 @@
 // === Module 15856: ? ===
 
 // Module 15856
-let closure_0 = Object.freeze({ loose: true });
-let closure_1 = Object.freeze({});
+import registerAsset from "module_1119" /* 1119 */;
 
-export default (arg0) => {
-  let tmp = arg0;
-  if (arg0) {
-    if (typeof tmp !== "object") {
-      tmp = closure_0;
-    }
-    let tmp2 = tmp;
-  } else {
-    tmp2 = closure_1;
-  }
-  return tmp2;
-};
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "3d5f9f8f212b24a0f18f5afb706f5f80", name: "UserClockIcon", type: "png" });

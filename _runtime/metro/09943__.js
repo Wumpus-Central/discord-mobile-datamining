@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 98, height: 57, scales: [1], hash: "77f78b003c3c6848672955ffd1e2d941", name: "img_nitro_longer_message_upsell_dark_placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 101, height: 66, scales: [1], hash: "6b0bea3ba4b9356ff5e7a2d1cf0e443b", name: "guild_identity_education_light_placeholder", type: "png" });

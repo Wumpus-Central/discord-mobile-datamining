@@ -1,27 +1,142 @@
 // === Module 16041: ? ===
 
 // Module 16041
-import e from "e" /* 1160 */;
+import CanonicalizeLocaleList from "CanonicalizeLocaleList" /* 16042 */;
+import CanonicalizeTimeZoneName from "CanonicalizeTimeZoneName" /* 16043 */;
+import CoerceOptionsToObject from "CoerceOptionsToObject" /* 16044 */;
+import ToNumber from "ToNumber" /* 16045 */;
+import GetNumberOption from "GetNumberOption" /* 16050 */;
+import GetOption from "GetOption" /* 16052 */;
+import GetOptionsObject from "GetOptionsObject" /* 16053 */;
+import GetStringOrBooleanOption from "GetStringOrBooleanOption" /* 16054 */;
+import IsSanctionedSimpleUnitIdentifier from "IsSanctionedSimpleUnitIdentifier" /* 16055 */;
+import IsValidTimeZoneName from "IsValidTimeZoneName" /* 16056 */;
+import IsWellFormedCurrencyCode from "IsWellFormedCurrencyCode" /* 16057 */;
+import IsWellFormedUnitIdentifier from "IsWellFormedUnitIdentifier" /* 16058 */;
+import ApplyUnsignedRoundingMode from "ApplyUnsignedRoundingMode" /* 16059 */;
+import CollapseNumberRange from "CollapseNumberRange" /* 16060 */;
+import ComputeExponent from "ComputeExponent" /* 16061 */;
+import ComputeExponentForMagnitude from "ComputeExponentForMagnitude" /* 16062 */;
+import FormatNumericToString from "FormatNumericToString" /* 16063 */;
+import GetUnsignedRoundingMode from "GetUnsignedRoundingMode" /* 16064 */;
+import ToRawPrecision from "ToRawPrecision" /* 16065 */;
+import ToRawFixed from "ToRawFixed" /* 16066 */;
+import CurrencyDigits from "CurrencyDigits" /* 16067 */;
+import FormatApproximately from "FormatApproximately" /* 16071 */;
+import FormatNumeric from "FormatNumeric" /* 16072 */;
+import PartitionNumberPattern from "PartitionNumberPattern" /* 16073 */;
+import FormatNumericRange from "FormatNumericRange" /* 16074 */;
+import PartitionNumberRangePattern from "PartitionNumberRangePattern" /* 16075 */;
+import FormatNumericRangeToParts from "FormatNumericRangeToParts" /* 16076 */;
+import FormatNumericToParts from "FormatNumericToParts" /* 16077 */;
+import InitializeNumberFormat from "InitializeNumberFormat" /* 16078 */;
+import SetNumberFormatUnitOptions from "SetNumberFormatUnitOptions" /* 16093 */;
+import SetNumberFormatDigitOptions from "SetNumberFormatDigitOptions" /* 16094 */;
+import PartitionPattern from "PartitionPattern" /* 16095 */;
+import SupportedLocales from "SupportedLocales" /* 16096 */;
+import RangePatternType from "RangePatternType" /* 16098 */;
+import _mod16099 from "module_16099" /* 16099 */;
+import _mod16100 from "module_16100" /* 16100 */;
+import _mod16101 from "module_16101" /* 16101 */;
+import _mod16102 from "module_16102" /* 16102 */;
+import _mod16103 from "module_16103" /* 16103 */;
+import e_mod from "e" /* 1160 */;
 
-e.__extends(function MissingLocaleDataError() {
-  const self = this;
-  let tmp2 = null !== Error;
-  if (!tmp2) {
-    if (!tmp2) {
-      tmp2 = self;
-    }
-    tmp2.type = "MISSING_LOCALE_DATA";
-    return tmp2;
-  } else {
-    const apply = Error.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      applyArgumentsResult = apply(self, arguments);
-    }
-  }
-}, Error);
+const require = globalThis.__r;
 
-export function isMissingLocaleDataError(type) {
-  return "MISSING_LOCALE_DATA" === type.type;
-}
+let e = e_mod;
+e.__exportStar(CanonicalizeLocaleList, exports);
+let e = e_mod;
+e.__exportStar(CanonicalizeTimeZoneName, exports);
+let e = e_mod;
+e.__exportStar(CoerceOptionsToObject, exports);
+let e = e_mod;
+e.__exportStar(GetNumberOption, exports);
+let e = e_mod;
+e.__exportStar(GetOption, exports);
+let e = e_mod;
+e.__exportStar(GetOptionsObject, exports);
+let e = e_mod;
+e.__exportStar(GetStringOrBooleanOption, exports);
+let e = e_mod;
+e.__exportStar(IsSanctionedSimpleUnitIdentifier, exports);
+let e = e_mod;
+e.__exportStar(IsValidTimeZoneName, exports);
+let e = e_mod;
+e.__exportStar(IsWellFormedCurrencyCode, exports);
+let e = e_mod;
+e.__exportStar(IsWellFormedUnitIdentifier, exports);
+let e = e_mod;
+e.__exportStar(ApplyUnsignedRoundingMode, exports);
+let e = e_mod;
+e.__exportStar(CollapseNumberRange, exports);
+let e = e_mod;
+e.__exportStar(ComputeExponent, exports);
+let e = e_mod;
+e.__exportStar(ComputeExponentForMagnitude, exports);
+let e = e_mod;
+e.__exportStar(CurrencyDigits, exports);
+let e = e_mod;
+e.__exportStar(FormatApproximately, exports);
+let e = e_mod;
+e.__exportStar(FormatNumeric, exports);
+let e = e_mod;
+e.__exportStar(FormatNumericRange, exports);
+let e = e_mod;
+e.__exportStar(FormatNumericRangeToParts, exports);
+let e = e_mod;
+e.__exportStar(FormatNumericToParts, exports);
+let e = e_mod;
+e.__exportStar(FormatNumericToString, exports);
+let e = e_mod;
+e.__exportStar(GetUnsignedRoundingMode, exports);
+let e = e_mod;
+e.__exportStar(InitializeNumberFormat, exports);
+let e = e_mod;
+e.__exportStar(PartitionNumberPattern, exports);
+let e = e_mod;
+e.__exportStar(PartitionNumberRangePattern, exports);
+let e = e_mod;
+e.__exportStar(SetNumberFormatDigitOptions, exports);
+let e = e_mod;
+e.__exportStar(SetNumberFormatUnitOptions, exports);
+let e = e_mod;
+e.__exportStar(ToRawFixed, exports);
+let e = e_mod;
+e.__exportStar(ToRawPrecision, exports);
+let e = e_mod;
+e.__exportStar(PartitionPattern, exports);
+let e = e_mod;
+e.__exportStar(SupportedLocales, exports);
+let e = e_mod;
+e.__exportStar(ToNumber, exports);
+let e = e_mod;
+e.__exportStar(RangePatternType, exports);
+let e = e_mod;
+e.__exportStar(_mod16099, exports);
+let e = e_mod;
+e.__exportStar(_mod16100, exports);
+let e = e_mod;
+e.__exportStar(_mod16101, exports);
+let e = e_mod;
+e.__exportStar(_mod16102, exports);
+let e = e_mod;
+e.__exportStar(_mod16103, exports);
+
+export const _formatToParts = require("e").__importDefault(require("module_16068")).default;
+export const createDataProperty = require("module_16047").createDataProperty;
+export const defineProperty = require("module_16047").defineProperty;
+export const getInternalSlot = require("module_16047").getInternalSlot;
+export const getMultiInternalSlots = require("module_16047").getMultiInternalSlots;
+export const isLiteralPart = require("module_16047").isLiteralPart;
+export const setInternalSlot = require("module_16047").setInternalSlot;
+export const setMultiInternalSlots = require("module_16047").setMultiInternalSlots;
+export const isMissingLocaleDataError = require("module_16097").isMissingLocaleDataError;
+export const createMemoizedDateTimeFormat = require("module_16047").createMemoizedDateTimeFormat;
+export const createMemoizedListFormat = require("module_16047").createMemoizedListFormat;
+export const createMemoizedLocale = require("module_16047").createMemoizedLocale;
+export const createMemoizedNumberFormat = require("module_16047").createMemoizedNumberFormat;
+export const createMemoizedPluralRules = require("module_16047").createMemoizedPluralRules;
+export const invariant = require("module_16047").invariant;
+export const ZERO = require("TEN").ZERO;
+export const ToIntlMathematicalValue = require("ToIntlMathematicalValue").ToIntlMathematicalValue;

@@ -1,15 +1,18 @@
 // === Module 6876: ? ===
 
 // Module 6876
+import HeaderHeightContext from "HeaderHeightContext" /* 6875 */;
+import noop from "module_19" /* 19 */;
 
-export function getLabel(label, arg1) {
-  if (undefined !== label.label) {
-    let title = label.label;
+require = arg1;
+
+export function useHeaderHeight() {
+  const context = noop.useContext(HeaderHeightContext.HeaderHeightContext);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find the header height. Are you inside a screen in a navigator with a header?");
+    throw error;
   } else {
-    title = arg1;
-    if (undefined !== label.title) {
-      title = label.title;
-    }
+    return context;
   }
-  return title;
 }

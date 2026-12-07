@@ -1,14 +1,11 @@
 // === Module 7081: ? ===
 
 // Module 7081
-import ComposedGestureName from "ComposedGestureName" /* 7028 */;
 import _mod7082 from "module_7082" /* 7082 */;
+import _mod7084 from "module_7084" /* 7084 */;
+import _mod7085 from "module_7085" /* 7085 */;
 
-require = arg1;
-const dependencyMap = arg6;
 
-export function useCompetingGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
-  return _mod7082.useComposedGesture.apply(items1);
-}
+export const useCompetingGestures = _mod7082.useCompetingGestures;
+export const useExclusiveGestures = _mod7084.useExclusiveGestures;
+export const useSimultaneousGestures = _mod7085.useSimultaneousGestures;

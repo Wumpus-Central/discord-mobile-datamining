@@ -1,17 +1,10 @@
 // === Module 16117: ? ===
 
 // Module 16117
-import _mod16086 from "module_16086" /* 16086 */;
-import element from "element" /* 16118 */;
-import getOwnPropertyDescriptor from "module_16085" /* 16085 */;
+const require = globalThis.__r;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16086(() => 7 !== Object.defineProperty(element("div"), "a", {
-    get() {
-      return 7;
-    }
-  }).a);
-}
+const require = arg1;
+const dependencyMap = arg6;
 
-export default tmp2;
+export const shouldPolyfill = require("module_16118").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

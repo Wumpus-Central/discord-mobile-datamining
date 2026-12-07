@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "37530b55d2b5dfb49119f88157adc009", name: "emoji-terms-ja", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "bbfad22095458bd46a18681f5ae71196", name: "emoji-terms-it", type: "jsona" });

@@ -1,15 +1,33 @@
 // === Module 7198: ? ===
 
 // Module 7198
-import noop from "module_19" /* 19 */;
+import _mod7199 from "module_7199" /* 7199 */;
+import _slicedToArray from "module_7180" /* 7180 */;
 
-const useContext = noop.useContext;
-const context = noop.createContext(undefined);
+require = fn;
+const noop = fn(19);
+({ useState: c3, useCallback: closure_4 } = noop);
 
-export const RecyclerViewContextProvider = context.Provider;
-export function useRecyclerViewContext() {
-  return useContext(context);
-}
-export function useFlashListContext() {
-  return useContext(context);
+export function useLayoutState(arg0) {
+  const tmp = _slicedToArray(React3(arg0), 2);
+  closure_0 = tmp[1];
+  const recyclerViewContext = _mod7199.useRecyclerViewContext();
+  items = [tmp[0], ];
+  const items1 = [recyclerViewContext];
+  items[1] = React4((arg0, arg1) => {
+    closure_0 = arg0;
+    closure_0((arg0) => {
+      let tmpResult = closure_0;
+      if (typeof closure_0 === "function") {
+        tmpResult = tmp(arg0);
+      }
+      return tmpResult;
+    });
+    if (!arg1) {
+      if (recyclerViewContext != null) {
+        recyclerViewContext.layout();
+      }
+    }
+  }, items1);
+  return items;
 }

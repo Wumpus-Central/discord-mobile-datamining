@@ -1,11 +1,12 @@
 // === Module 6855: ? ===
 
 // Module 6855
-import get_ActivityIndicator from "module_17" /* 17 */;
 
-({ PixelRatio, Platform } = get_ActivityIndicator);
-
-export function getDefaultHeaderHeight(layout, modal, headerStatusBarHeight) {
-  ({ width, height } = layout);
-  return 64 + headerStatusBarHeight;
+export (width) => {
+  width = width.width;
+  let num = 360;
+  if (width - 56 <= 360) {
+    num = width - 56;
+  }
+  return num;
 }
