@@ -1,9 +1,9 @@
-// === Module 12380: ClockWarningIcon ===
+// === Module 12424: ClockWarningIcon ===
 
-// Module 12380 (ClockWarningIcon)
+// Module 12424 (ClockWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5902 */;
-import _mod12381 from "module_12381" /* 12381 */;
+import BaseIconImage from "BaseIconImage" /* 5903 */;
+import _mod12425 from "module_12425" /* 12425 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClockWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12381, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12425, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

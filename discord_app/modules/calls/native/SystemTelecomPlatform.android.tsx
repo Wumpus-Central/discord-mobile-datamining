@@ -1,6 +1,6 @@
-// === Module 16195: SystemTelecomPlatform ===
+// === Module 16251: SystemTelecomPlatform ===
 
-// Module 16195 (SystemTelecomPlatform)
+// Module 16251 (SystemTelecomPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/native/SystemTelecomPlatform.android.tsx");

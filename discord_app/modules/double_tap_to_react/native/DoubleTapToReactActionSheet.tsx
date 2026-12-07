@@ -1,20 +1,20 @@
-// === Module 13227: DoubleTapToReactActionSheet ===
+// === Module 13270: DoubleTapToReactActionSheet ===
 
-// Module 13227 (DoubleTapToReactActionSheet)
+// Module 13270 (DoubleTapToReactActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8410 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8411 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;
@@ -356,7 +356,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
           const obj = { value, done: true };
           return obj;
         }
-        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7636).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
+        const obj7 = { emoji_id: closure_129_2.id, emoji_name: closure_129_2.name, emoji_animated: closure_129_2.animated, recommended: closure_129_4.current, location: tmp22(7637).DOUBLE_TAP_TO_REACT_ACTION_SHEET };
         tmp22(1258).track(constants.DOUBLE_TAP_REACT_EMOJI_UPDATED, obj7);
         const _setTimeout = setTimeout;
         const timerId = setTimeout(() => closure_0(emoji[24]).showDoubleTapEmojiUpdatedToast({ emoji }), 500);

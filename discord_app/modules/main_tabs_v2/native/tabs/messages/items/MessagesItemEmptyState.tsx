@@ -1,11 +1,11 @@
-// === Module 18209: MessagesItemEmptyState ===
+// === Module 18249: MessagesItemEmptyState ===
 
-// Module 18209 (MessagesItemEmptyState)
+// Module 18249 (MessagesItemEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

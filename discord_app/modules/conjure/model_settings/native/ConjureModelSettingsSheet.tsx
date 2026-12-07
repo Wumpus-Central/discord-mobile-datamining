@@ -1,18 +1,18 @@
-// === Module 18951: ConjureModelSettingsSheet ===
+// === Module 18996: ConjureModelSettingsSheet ===
 
-// Module 18951 (ConjureModelSettingsSheet)
+// Module 18996 (ConjureModelSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
-import ActionSheet from "ActionSheet" /* 7650 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7825 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 18952 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 18953 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7595 */;
+import ActionSheet from "ActionSheet" /* 7651 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7826 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 18997 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 18998 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7808 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7809 */;
 
 require = fn;
 class ConjureModelSettingsContent {
@@ -24,21 +24,17 @@ class ConjureModelSettingsContent {
     items1 = [];
     items1[0] = projectId;
     stateFromStores = obj.useStateFromStores(items, () => ConjureModelSettingsStore.getModelSettings(projectId), items1);
-    tierSettings = undefined;
-    if (stateFromStores != null) {
-      tierSettings = stateFromStores.tierSettings;
-    }
-    tmp3 = null;
-    if (null != tierSettings) {
-      tmp4 = jsx;
-      tmp5 = ModelSettingsPicker;
+    tmp2 = null;
+    if (null != stateFromStores) {
+      tmp3 = jsx;
+      tmp4 = ModelSettingsPicker;
       obj1 = { projectId: null, modelSettings: null, tierSettings: null };
       obj1.projectId = projectId;
       obj1.modelSettings = stateFromStores;
       obj1.tierSettings = stateFromStores.tierSettings;
-      tmp3 = jsx(ModelSettingsPicker, obj1);
+      tmp2 = jsx(ModelSettingsPicker, obj1);
     }
-    return tmp3;
+    return tmp2;
   }
 }
 function ModelSettingsPicker(projectId) {
@@ -61,9 +57,9 @@ function ModelSettingsPicker(projectId) {
   } else {
     stringResult = string(tmp8["/rJzr6"]);
   }
-  items3[1] = closure_8(projectId(5707).Text, { variant: "body-xs/normal", color: "text-muted", children: stringResult });
+  items3[1] = closure_8(projectId(5708).Text, { variant: "body-xs/normal", color: "text-muted", children: stringResult });
   obj2.children = items3;
-  return closure_9(projectId(5706).Stack, obj2);
+  return closure_9(projectId(5707).Stack, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

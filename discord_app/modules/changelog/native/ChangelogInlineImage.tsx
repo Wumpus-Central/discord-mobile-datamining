@@ -1,13 +1,13 @@
-// === Module 8509: ChangelogInlineImage ===
+// === Module 8510: ChangelogInlineImage ===
 
-// Module 8509 (ChangelogInlineImage)
+// Module 8510 (ChangelogInlineImage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import ChangelogImageUtils from "ChangelogImageUtils" /* 8508 */;
-import GifTagDefault from "GifTag" /* 8510 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ChangelogImageUtils from "ChangelogImageUtils" /* 8509 */;
+import GifTagDefault from "GifTag" /* 8511 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

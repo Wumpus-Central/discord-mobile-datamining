@@ -1,9 +1,9 @@
-// === Module 15400: InputConnection ===
+// === Module 15444: InputConnection ===
 
-// Module 15400 (InputConnection)
+// Module 15444 (InputConnection)
 import LoggerDefault from "Logger" /* 3 */;
-import DatagramEvent from "DatagramEvent" /* 15403 */;
-import InputEvent from "InputEvent" /* 15407 */;
+import DatagramEvent from "DatagramEvent" /* 15447 */;
+import InputEvent from "InputEvent" /* 15451 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5422 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 8003: AgeVerificationModal ===
+// === Module 8004: AgeVerificationModal ===
 
-// Module 8003 (AgeVerificationModal)
+// Module 8004 (AgeVerificationModal)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5895 */;
+import LinkingDefault from "Linking" /* 5896 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

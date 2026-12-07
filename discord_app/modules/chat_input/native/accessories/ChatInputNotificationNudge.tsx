@@ -1,16 +1,16 @@
-// === Module 13259: ChatInputNotificationNudge ===
+// === Module 13303: ChatInputNotificationNudge ===
 
-// Module 13259 (ChatInputNotificationNudge)
+// Module 13303 (ChatInputNotificationNudge)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useIsAppDMDefault from "useIsAppDM" /* 12991 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13266 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13267 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13034 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13310 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13311 */;
 import _slicedToArray from "module_32" /* 32 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 
-const PostReactionPermissionNudgeExperimentDefault = tmp4(13275);
+const PostReactionPermissionNudgeExperimentDefault = tmp4(13319);
 require = fn;
 function ChatInputNotificationNudgeImpl(children) {
   ({ promptType: require, location: importDefault, surface } = children);
@@ -66,11 +66,11 @@ function ChatInputNotificationNudgeImpl(children) {
 const noop = fn(19);
 ({ useCallback: closure_4, useEffect: hasOwnProperty } = noop);
 const View = fn(17).View;
-const PermissionPromptType = fn(13260).PermissionPromptType;
+const PermissionPromptType = fn(13304).PermissionPromptType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, NOOP: closure_11 } = Constants);
 const ContentDismissActionType = fn(5032).ContentDismissActionType;
-const NotificationPermissionConstants = fn(13265);
+const NotificationPermissionConstants = fn(13309);
 ({ EventActionLocation: map1, EventActionType: closure_14, NotificationNudgeAnalyticsAction: closure_15, NotificationNudgeSurface: closure_16 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
@@ -109,11 +109,11 @@ export default function ChatInputNotificationNudge(channel) {
     tmp5 = !useIsAppDMDefault(channel);
   }
   const obj = channel(504);
-  const shouldShowPushNotificationNudgeByPromptType = channel(13266).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.CHANNEL_BANNER);
-  const tmpResult = channel(13266);
+  const shouldShowPushNotificationNudgeByPromptType = channel(13310).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.CHANNEL_BANNER);
+  const tmpResult = channel(13310);
   const tmp4Result = PostReactionPermissionNudgeExperimentDefault;
-  const shouldShowPushNotificationNudgeByPromptType1 = channel(13266).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.POST_REACTION_BANNER);
-  const tmpResult4 = channel(13266);
+  const shouldShowPushNotificationNudgeByPromptType1 = channel(13310).useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.POST_REACTION_BANNER);
+  const tmpResult4 = channel(13310);
   let prop = null;
   if (tmp5) {
     prop = null;
@@ -122,10 +122,10 @@ export default function ChatInputNotificationNudge(channel) {
     }
   }
   const obj2 = { cooldownDurationMs };
-  const tmpResult5 = channel(9643);
-  [tmp13, tmp14] = channel(9643).useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs }, undefined, true);
+  const tmpResult5 = channel(9644);
+  [tmp13, tmp14] = channel(9644).useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs }, undefined, true);
   importDefault = tmp14;
-  const tmp12 = _slicedToArray(channel(9643).useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs }, undefined, true), 2);
+  const tmp12 = _slicedToArray(channel(9644).useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs }, undefined, true), 2);
   let prop1 = null;
   if (tmp5) {
     prop1 = null;
@@ -139,12 +139,12 @@ export default function ChatInputNotificationNudge(channel) {
       }
     }
   }
-  const tmp11Result = _slicedToArray(channel(9643).useSelectedTimeRecurringDismissibleContent(prop1, { cooldownDurationMs }, undefined, true), 2);
+  const tmp11Result = _slicedToArray(channel(9644).useSelectedTimeRecurringDismissibleContent(prop1, { cooldownDurationMs }, undefined, true), 2);
   dependencyMap = tmp17;
   const items1 = [tmp14];
   const items2 = [tmp11Result[1]];
   const obj3 = { cooldownDurationMs };
-  const tmpResult6 = channel(9643);
+  const tmpResult6 = channel(9644);
   const tmp18 = closure_4(() => _undefined(ContentDismissActionType.USER_DISMISS), items1);
   if (tmp13 === channel(5019).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER) {
     const obj4 = { promptType: PermissionPromptType.CHANNEL_BANNER, location: constants2.CHANNEL_BANNER, surface: constants5.CHANNEL_BANNER, body: null, onDismiss: null };

@@ -1,9 +1,9 @@
-// === Module 19505: FriendRequestsSettingsScreen ===
+// === Module 19550: FriendRequestsSettingsScreen ===
 
-// Module 19505 (FriendRequestsSettingsScreen)
+// Module 19550 (FriendRequestsSettingsScreen)
 import nativeDefault from "native" /* 575 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
-import UserSettingsFriendRequestsDefault from "UserSettingsFriendRequests" /* 19506 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
+import UserSettingsFriendRequestsDefault from "UserSettingsFriendRequests" /* 19551 */;
 import noop from "module_19" /* 19 */;
 
 const ScrollView = fn(17).ScrollView;

@@ -1,13 +1,13 @@
-// === Module 19325: ConjureChannelChatToasts ===
+// === Module 19370: ConjureChannelChatToasts ===
 
-// Module 19325 (ConjureChannelChatToasts)
+// Module 19370 (ConjureChannelChatToasts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import UserUtils from "UserUtils" /* 5242 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Card from "Card" /* 6801 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19326 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Card from "Card" /* 6802 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19371 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

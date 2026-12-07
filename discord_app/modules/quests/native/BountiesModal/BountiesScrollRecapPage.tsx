@@ -1,18 +1,18 @@
-// === Module 16952: BountiesScrollRecapPage ===
+// === Module 17001: BountiesScrollRecapPage ===
 
-// Module 16952 (BountiesScrollRecapPage)
+// Module 17001 (BountiesScrollRecapPage)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import OrbsIcon from "OrbsIcon" /* 8691 */;
-import common_Video from "common/Video" /* 8876 */;
-import _modDef16953 from "module_16953" /* 16953 */;
-import _modDef16954 from "module_16954" /* 16954 */;
-import _modDef16955 from "module_16955" /* 16955 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import OrbsIcon from "OrbsIcon" /* 8692 */;
+import common_Video from "common/Video" /* 8877 */;
+import _modDef17002 from "module_17002" /* 17002 */;
+import _modDef17003 from "module_17003" /* 17003 */;
+import _modDef17004 from "module_17004" /* 17004 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -22,7 +22,7 @@ function BountiesRecapOrbsBackground(arg0) {
   if (obj.isAndroid()) {
     const obj2 = { style, needsOffscreenAlphaCompositing: true, renderToHardwareTextureAndroid: true, pointerEvents: "none", children: null };
     const obj3 = { source: null, style: null, resizeMode: "contain", enableAnimation: null };
-    const obj4 = { uri: _modDef16953 };
+    const obj4 = { uri: _modDef17002 };
     obj3.source = obj4;
     obj3.style = React3.absoluteFillObject;
     obj3.enableAnimation = !reducedMotion;
@@ -30,7 +30,7 @@ function BountiesRecapOrbsBackground(arg0) {
     let tmp3Result = timestampProducer(React4, obj2);
   } else {
     const obj5 = { source: null, style: null, resizeMode: "contain", paused: null, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants" };
-    const obj6 = { uri: _modDef16954 };
+    const obj6 = { uri: _modDef17003 };
     obj5.source = obj6;
     obj5.style = style;
     obj5.paused = reducedMotion;
@@ -79,7 +79,7 @@ export function BountiesScrollRecapPage(orbAmount) {
   obj2.style = items1;
   const obj3 = { style: React3.absoluteFillObject, pointerEvents: "none", children: null };
   const obj4 = { source: null, style: null, resizeMode: "cover", paused: null, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants" };
-  obj4.source = { uri: _modDef16955 };
+  obj4.source = { uri: _modDef17004 };
   obj4.style = React3.absoluteFillObject;
   obj4.paused = stateFromStores;
   const items2 = [timestampProducer(common_Video.VideoComponent, obj4), timestampProducer(BountiesRecapOrbsBackground, { style: tmp.orbsBackground, reducedMotion: stateFromStores })];
@@ -94,7 +94,7 @@ export function BountiesScrollRecapPage(orbAmount) {
   const obj10 = { accessible: true, accessibilityRole: "text", accessibilityLabel: "+" + orbAmount, children: null };
   const obj11 = { style: tmp.titleRow, children: null };
   const items5 = [timestampProducer(OrbsIcon.OrbsIcon, { size: "lg", color: "icon-strong", accessible: false }), ];
-  const obj5 = { uri: _modDef16955 };
+  const obj5 = { uri: _modDef17004 };
   const obj6 = { style: tmp.orbsBackground, reducedMotion: stateFromStores };
   items5[1] = timestampProducer(Text_Text.Text, { variant: "display-lg", color: "text-strong", accessible: false, style: tmp.orbAmount, children: "+" + orbAmount });
   obj11.children = items5;

@@ -1,11 +1,11 @@
-// === Module 8504: useCurrentChangelog ===
+// === Module 8505: useCurrentChangelog ===
 
-// Module 8504 (useCurrentChangelog)
+// Module 8505 (useCurrentChangelog)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8505 */;
+import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8506 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import ChangelogStore from "ChangelogStore" /* 7953 */;
+import ChangelogStore from "ChangelogStore" /* 7954 */;
 
 require = fn;
 function useChangelog(changelogId, stateFromStores) {

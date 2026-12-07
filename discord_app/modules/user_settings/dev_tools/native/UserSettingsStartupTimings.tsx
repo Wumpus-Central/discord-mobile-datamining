@@ -1,19 +1,19 @@
-// === Module 17573: UserSettingsStartupTimings ===
+// === Module 17622: UserSettingsStartupTimings ===
 
-// Module 17573 (UserSettingsStartupTimings)
+// Module 17622 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6798 */;
-import TableRow from "TableRow" /* 6799 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 10887 */;
-import ShareIcon from "ShareIcon" /* 12736 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6799 */;
+import TableRow from "TableRow" /* 6800 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 10923 */;
+import ShareIcon from "ShareIcon" /* 12780 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import NativeTTIManagerModule from "NativeTTIManagerModule" /* 9756 */;
+import NativeTTIManagerModule from "NativeTTIManagerModule" /* 9757 */;
 
 const require = globalThis.__r;
 
@@ -93,7 +93,7 @@ export default function UserSettingsStartupTimings() {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(9756).getAppFirstVisibleTimestamp(), done: false };
+            const obj5 = { value: tmp5(9757).getAppFirstVisibleTimestamp(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -105,9 +105,9 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(10887)(closure_128_0);
+          closure_128_1 = tmp5(10923)(closure_128_0);
           const obj7 = { message: closure_128_1 };
-          tmp2(8937).showShareActionSheet(obj7, "Startup Timing");
+          tmp2(8938).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
           return { value: "JSON", done: null };
         }
@@ -273,6 +273,6 @@ export default function UserSettingsStartupTimings() {
   obj5.renderItem = function renderItem(children) {
     return closure_8(lastTrackedAppUiViewed2Properties, { children: children.item });
   };
-  obj4.children = closure_8(tmp10(7569).FlashList, obj5);
+  obj4.children = closure_8(tmp10(7570).FlashList, obj5);
   return closure_8(checked, obj4);
 };

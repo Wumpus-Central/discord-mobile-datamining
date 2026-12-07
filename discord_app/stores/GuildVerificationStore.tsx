@@ -1,6 +1,6 @@
-// === Module 6021: GuildVerificationStore ===
+// === Module 6022: GuildVerificationStore ===
 
-// Module 6021 (GuildVerificationStore)
+// Module 6022 (GuildVerificationStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

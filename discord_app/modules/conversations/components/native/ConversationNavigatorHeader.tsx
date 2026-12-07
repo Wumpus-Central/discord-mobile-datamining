@@ -1,13 +1,13 @@
-// === Module 11846: ConversationNavigatorHeader ===
+// === Module 11883: ConversationNavigatorHeader ===
 
-// Module 11846 (ConversationNavigatorHeader)
+// Module 11883 (ConversationNavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import useToken from "useToken" /* 5698 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import HeaderShared from "HeaderShared" /* 9012 */;
-import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 11847 */;
+import useToken from "useToken" /* 5699 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import HeaderShared from "HeaderShared" /* 9013 */;
+import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 11884 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -27,7 +27,7 @@ function ConversationNavigatorHeader(channelId) {
   const obj = channelId(504);
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { title: channelId.title, subtitle: useChannelNameDefault(stateFromStores, true), variant: "heading-lg/semibold", subtitleColor: "text-muted" };
-  obj2.children = jsx(channelId(9012).GenericHeaderTitle, { title: channelId.title, subtitle: useChannelNameDefault(stateFromStores, true), variant: "heading-lg/semibold", subtitleColor: "text-muted" });
+  obj2.children = jsx(channelId(9013).GenericHeaderTitle, { title: channelId.title, subtitle: useChannelNameDefault(stateFromStores, true), variant: "heading-lg/semibold", subtitleColor: "text-muted" });
   return <View style={tmp.container}>{null}</View>;
 }
 function HeaderWithBorder(shouldHandleSafeArea) {

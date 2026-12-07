@@ -1,6 +1,6 @@
-// === Module 13396: useGuildPowerupLevelPerks ===
+// === Module 13440: useGuildPowerupLevelPerks ===
 
-// Module 13396 (useGuildPowerupLevelPerks)
+// Module 13440 (useGuildPowerupLevelPerks)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _modDef2906 from "module_2906" /* 2906 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 
 require = fn;
 const PerkIcons = fn(1391).PerkIcons;
-const GUILD_FEATURE_TO_PERK = fn(8456).GUILD_FEATURE_TO_PERK;
+const GUILD_FEATURE_TO_PERK = fn(8457).GUILD_FEATURE_TO_PERK;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupLevelPerks.tsx");
 

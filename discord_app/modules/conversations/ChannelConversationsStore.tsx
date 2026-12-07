@@ -1,12 +1,12 @@
-// === Module 8369: ChannelConversationsStore ===
+// === Module 8370: ChannelConversationsStore ===
 
-// Module 8369 (ChannelConversationsStore)
+// Module 8370 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1458 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8370 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8371 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
@@ -162,7 +162,7 @@ function evictChannel(arg0) {
   }
   return hasItem;
 }
-const ConversationConstants = fn(5752);
+const ConversationConstants = fn(5753);
 ({ CONVERSATION_COLORS: closure_8, CONVERSATION_FEEDBACK_RATINGS_CACHE_MAX: closure_9, MAX_CONVERSATIONS_PER_CHANNEL: closure_10, MAX_CHANNELS_WITH_CONVERSATIONS } = ConversationConstants);
 const navigation = new privDefault({
   max: MAX_CHANNELS_WITH_CONVERSATIONS,
@@ -461,7 +461,7 @@ const channelConversationsStore = new ChannelConversationsStore(DispatcherDefaul
     ({ channelId, rawConversations, direction, anchor, isJump, fullyHydrated, selectedConversationId } = requestKey);
     set = undefined;
     if (removePendingListFetch(channelId, requestKey.requestKey)) {
-      const mapped = rawConversations.map(set(8371).mapConversation);
+      const mapped = rawConversations.map(set(8372).mapConversation);
       const found = mapped.filter(set(1257).isNotNullish);
       const peekResult = navigation.peek(channelId);
       if (isJump) {

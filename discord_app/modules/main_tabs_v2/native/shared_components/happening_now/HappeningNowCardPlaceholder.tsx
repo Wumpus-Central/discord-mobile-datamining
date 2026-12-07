@@ -1,17 +1,17 @@
-// === Module 18184: HappeningNowCardPlaceholder ===
+// === Module 18224: HappeningNowCardPlaceholder ===
 
-// Module 18184 (HappeningNowCardPlaceholder)
+// Module 18224 (HappeningNowCardPlaceholder)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const HAPPENING_NOW_CONTENT_HEIGHT = fn(17290).HAPPENING_NOW_CONTENT_HEIGHT;
+const HAPPENING_NOW_CONTENT_HEIGHT = fn(17339).HAPPENING_NOW_CONTENT_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);

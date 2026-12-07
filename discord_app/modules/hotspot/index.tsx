@@ -1,13 +1,13 @@
-// === Module 7665: HotspotStore ===
+// === Module 7666: HotspotStore ===
 
-// Module 7665 (HotspotStore)
-import HotspotStore from "hotspot/HotspotStore" /* 7666 */;
+// Module 7666 (HotspotStore)
+import HotspotStore from "hotspot/HotspotStore" /* 7667 */;
 
 const require = globalThis.__r;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hotspot/index.tsx");
-const Constants = fn(7667);
+const Constants = fn(7668);
 for (const key10022 in tmp4) {
   arg5[key10022] = Constants[key10022];
   continue;

@@ -1,10 +1,10 @@
-// === Module 20675: FormGuildGatingModeSelector ===
+// === Module 20725: FormGuildGatingModeSelector ===
 
-// Module 20675 (FormGuildGatingModeSelector)
+// Module 20725 (FormGuildGatingModeSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   const onChange = isFullServerGating.onChange;
   const tmp = closure_8();
   dependencyMap = tmp;
-  const roleSubscriptionSettingsDisabled = isFullServerGating(20676).useRoleSubscriptionSettingsDisabled();
+  const roleSubscriptionSettingsDisabled = isFullServerGating(20726).useRoleSubscriptionSettingsDisabled();
   items = [onChange];
   const items1 = [onChange, isFullServerGating, tmp];
   const callback = noop.useCallback(() => {
@@ -52,8 +52,8 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
     onChange(true);
   }, items1);
   let obj3 = { icon: null, title: null, description: null, selected: null, onPress: null, disabled: null };
-  let obj = isFullServerGating(20676);
-  obj3.icon = isFullServerGating(6747).TextIcon;
+  let obj = isFullServerGating(20726);
+  obj3.icon = isFullServerGating(6748).TextIcon;
   let intl = isFullServerGating(1113).intl;
   obj3.title = intl.string(isFullServerGating(1113).t.rXqxhF);
   let intl2 = isFullServerGating(1113).intl;
@@ -61,10 +61,10 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   obj3.selected = !isFullServerGating;
   obj3.onPress = callback;
   obj3.disabled = roleSubscriptionSettingsDisabled;
-  const items2 = [closure_5(onChange(20678), obj3), ];
+  const items2 = [closure_5(onChange(20728), obj3), ];
   let obj4 = { icon: null, title: null, description: null, selected: null, onPress: null, disabled: null };
-  const tmp5 = onChange(20678);
-  obj4.icon = isFullServerGating(7281).KeyIcon;
+  const tmp5 = onChange(20728);
+  obj4.icon = isFullServerGating(7282).KeyIcon;
   let intl3 = isFullServerGating(1113).intl;
   obj4.title = intl3.string(isFullServerGating(1113).t.WzC9s6);
   const intl4 = isFullServerGating(1113).intl;
@@ -72,7 +72,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   obj4.selected = isFullServerGating;
   obj4.onPress = callback1;
   obj4.disabled = roleSubscriptionSettingsDisabled;
-  items2[1] = closure_5(onChange(20678), obj4);
+  items2[1] = closure_5(onChange(20728), obj4);
   obj2.children = items2;
   return closure_7(View, obj2);
 };

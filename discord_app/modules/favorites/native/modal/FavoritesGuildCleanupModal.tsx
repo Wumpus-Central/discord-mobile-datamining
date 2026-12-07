@@ -1,12 +1,12 @@
-// === Module 18251: FavoritesGuildCleanupModal ===
+// === Module 18291: FavoritesGuildCleanupModal ===
 
-// Module 18251 (FavoritesGuildCleanupModal)
+// Module 18291 (FavoritesGuildCleanupModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3920 from "module_3920" /* 3920 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import TableRadioRow from "TableRadioRow" /* 6891 */;
-import Modal from "Modal" /* 12007 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import TableRadioRow from "TableRadioRow" /* 6892 */;
+import Modal from "Modal" /* 12044 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ function closeCleanup() {
 }
 function CleanupScreen() {
   const tmp3 = closure_14(loading(1633)().bottom);
-  const tmp4 = loading(18252)(closeCleanup);
+  const tmp4 = loading(18292)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: null };
@@ -116,7 +116,7 @@ function CleanupScreen() {
     const obj14 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: null };
     const intl13 = tmp6(1113).intl;
     obj14.children = intl13.string(tmp(3920).toOYQw);
-    tmp7Result = closure_12(tmp6(5707).Text, obj14);
+    tmp7Result = closure_12(tmp6(5708).Text, obj14);
   }
   items1[3] = tmp7Result;
   obj3.children = items1;

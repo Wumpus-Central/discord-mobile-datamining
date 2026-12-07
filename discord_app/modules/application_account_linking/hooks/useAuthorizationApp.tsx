@@ -1,6 +1,6 @@
-// === Module 7614: useAuthorizationApp ===
+// === Module 7615: useAuthorizationApp ===
 
-// Module 7614 (useAuthorizationApp)
+// Module 7615 (useAuthorizationApp)
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;

@@ -1,22 +1,22 @@
-// === Module 10215: PremiumActivatedAlert ===
+// === Module 10218: PremiumActivatedAlert ===
 
-// Module 10215 (PremiumActivatedAlert)
+// Module 10218 (PremiumActivatedAlert)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
 import shared from "shared" /* 5193 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import _modDef8557 from "module_8557" /* 8557 */;
-import PremiumImages4 from "PremiumImages" /* 10079 */;
-import PremiumImage from "PremiumImage" /* 10080 */;
-import _modDef10216 from "module_10216" /* 10216 */;
-import _modDef10217 from "module_10217" /* 10217 */;
-import _modDef10218 from "module_10218" /* 10218 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import _modDef8558 from "module_8558" /* 8558 */;
+import PremiumImages4 from "PremiumImages" /* 10082 */;
+import PremiumImage from "PremiumImage" /* 10083 */;
 import _modDef10219 from "module_10219" /* 10219 */;
 import _modDef10220 from "module_10220" /* 10220 */;
-import ShineAnimationDefault from "ShineAnimation" /* 10221 */;
+import _modDef10221 from "module_10221" /* 10221 */;
+import _modDef10222 from "module_10222" /* 10222 */;
+import _modDef10223 from "module_10223" /* 10223 */;
+import ShineAnimationDefault from "ShineAnimation" /* 10224 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,7 +35,7 @@ obj2.headerBackground = obj3;
 obj2.headerImage = { position: "absolute", left: "50%" };
 obj2.body = { paddingHorizontal: 16, marginTop: 40, maxWidth: 300, alignSelf: "center", alignItems: "center" };
 obj2.logoPlusPremiumGuild = { marginTop: 3, width: 101, height: 19 };
-obj2.description = { fontSize: 14, lineHeight: 16, textAlign: "center", marginTop: 20, color: fn(6048).DARK_PRIMARY_300_LIGHT_PRIMARY_400 };
+obj2.description = { fontSize: 14, lineHeight: 16, textAlign: "center", marginTop: 20, color: fn(6049).DARK_PRIMARY_300_LIGHT_PRIMARY_400 };
 let closure_7 = createStyles.createStyles(obj2);
 createStyles = fn(5186);
 let closure_8 = createStyles.createStyles((arg0) => {
@@ -130,7 +130,7 @@ export default function PremiumActivatedAlert(onClose) {
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.tier2HeaderBackground;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    boostHeaderBackground = _modDef10216;
+    boostHeaderBackground = _modDef10219;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.boostHeaderBackground;
   }
@@ -143,16 +143,16 @@ export default function PremiumActivatedAlert(onClose) {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tier1Logo = _modDef10217;
+          tier1Logo = _modDef10220;
         }
       }
     }
-    tier1Logo = _modDef8557;
+    tier1Logo = _modDef8558;
   }
   items[1] = hasOwnProperty(PremiumImage.PremiumImage, { image: tier1Logo, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef10220, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10223, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result4 = FastImageDefault;
   }
@@ -185,9 +185,9 @@ export default function PremiumActivatedAlert(onClose) {
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result6 = _modDef10218;
+        let tmp4Result6 = _modDef10221;
       } else {
-        tmp4Result6 = _modDef10219;
+        tmp4Result6 = _modDef10222;
       }
       let boostActivated = tmp4Result6;
       tmp7Result5 = shared;

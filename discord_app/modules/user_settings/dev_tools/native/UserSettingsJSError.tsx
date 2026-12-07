@@ -1,7 +1,7 @@
-// === Module 17695: UserSettingsJSError ===
+// === Module 17744: UserSettingsJSError ===
 
-// Module 17695 (UserSettingsJSError)
-import Text_Text from "Text/Text" /* 5707 */;
+// Module 17744 (UserSettingsJSError)
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

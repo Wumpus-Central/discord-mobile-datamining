@@ -1,12 +1,12 @@
-// === Module 11082: GIFPickerItemView ===
+// === Module 11119: GIFPickerItemView ===
 
-// Module 11082 (GIFPickerItemView)
+// Module 11119 (GIFPickerItemView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11072 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11109 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ export default function GIFPickerItemView(onPressGIF) {
   }, items);
   const items2 = [index, item.src];
   const callback1 = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11083, dependencyMap.paths), "GIFPickerItemActionSheet", { item }, "stack");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11120, dependencyMap.paths), "GIFPickerItemActionSheet", { item }, "stack");
     const obj2 = { item };
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
   }, items1);

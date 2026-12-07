@@ -1,15 +1,15 @@
-// === Module 16407: UserProfileEditorV2RouteContext ===
+// === Module 16457: UserProfileEditorV2RouteContext ===
 
-// Module 16407 (UserProfileEditorV2RouteContext)
-import ContextUtilsDefault from "ContextUtils" /* 5980 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16408 */;
+// Module 16457 (UserProfileEditorV2RouteContext)
+import ContextUtilsDefault from "ContextUtils" /* 5981 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16458 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10334 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10370 */;
 
 require = fn;
 let closure_5 = fn(1081).ProfileCustomizationSubsection;
-let UserProfileSections = fn(8713).UserProfileSections;
+let UserProfileSections = fn(8714).UserProfileSections;
 const jsx = fn(21).jsx;
 [closure_8, tmp4] = ContextUtilsDefault();
 const size = fn(2);
@@ -23,9 +23,9 @@ export function UserProfileEditorV2RouteProvider(children) {
   UserProfileSections = undefined;
   const tmp = memo.useField("subsection") === route.GUILD;
   dependencyMap = tmp;
-  const isMobileWidgetEditingEnabled = defaultSection(14874).useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
-  let obj = defaultSection(14874);
-  const params = defaultSection(7306).useSettingNavigationRoute().params;
+  const isMobileWidgetEditingEnabled = defaultSection(14918).useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
+  let obj = defaultSection(14918);
+  const params = defaultSection(7307).useSettingNavigationRoute().params;
   let initialTab;
   if (params != null) {
     initialTab = params.initialTab;
@@ -45,7 +45,7 @@ export function UserProfileEditorV2RouteProvider(children) {
   }), 2);
   route = tmp4[0];
   UserProfileSections = tmp6;
-  let obj2 = defaultSection(7306);
+  let obj2 = defaultSection(7307);
   const obj3 = initialTab;
   if (!tmp7) {
     const obj4 = { section: "content", tab: UserProfileSections.MAIN };

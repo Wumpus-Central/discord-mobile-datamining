@@ -1,6 +1,6 @@
-// === Module 7766: ConjureViewsTypes ===
+// === Module 7767: ConjureViewsTypes ===
 
-// Module 7766 (ConjureViewsTypes)
+// Module 7767 (ConjureViewsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/views/ConjureViewsTypes.tsx");

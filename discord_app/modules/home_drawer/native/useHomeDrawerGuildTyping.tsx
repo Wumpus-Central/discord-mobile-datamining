@@ -1,11 +1,11 @@
-// === Module 18507: useHomeDrawerGuildTyping ===
+// === Module 18549: useHomeDrawerGuildTyping ===
 
-// Module 18507 (useHomeDrawerGuildTyping)
+// Module 18549 (useHomeDrawerGuildTyping)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import TypingStore from "TypingStore" /* 12324 */;
+import TypingStore from "TypingStore" /* 12360 */;
 
 const require = globalThis.__r;
 

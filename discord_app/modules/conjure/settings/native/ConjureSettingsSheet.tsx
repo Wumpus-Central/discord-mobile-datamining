@@ -1,14 +1,14 @@
-// === Module 18898: ConjureSettingsSheet ===
+// === Module 18943: ConjureSettingsSheet ===
 
-// Module 18898 (ConjureSettingsSheet)
+// Module 18943 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7808 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7809 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5370 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -65,14 +65,7 @@ class ConjureSettingsSheet {
     items2[0] = closure_8;
     items3 = [];
     items3[0] = projectId;
-    stateFromStores1 = obj3.useStateFromStores(items2, () => {
-      const modelSettings = ConjureModelSettingsStore.getModelSettings(projectId);
-      let tierSettings;
-      if (modelSettings != null) {
-        tierSettings = modelSettings.tierSettings;
-      }
-      return null != tierSettings;
-    }, items3);
+    stateFromStores1 = obj3.useStateFromStores(items2, () => null != ConjureModelSettingsStore.getModelSettings(projectId), items3);
     closure_2 = stateFromStores1;
     obj4 = projectId(stringResult[13]);
     items4 = [];

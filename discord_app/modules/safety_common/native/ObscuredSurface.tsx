@@ -1,11 +1,11 @@
-// === Module 9363: ObscuredSurface ===
+// === Module 9364: ObscuredSurface ===
 
-// Module 9363 (ObscuredSurface)
+// Module 9364 (ObscuredSurface)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6748 */;
-import ObscuredSurfaceContext from "ObscuredSurfaceContext" /* 9364 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6749 */;
+import ObscuredSurfaceContext from "ObscuredSurfaceContext" /* 9365 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

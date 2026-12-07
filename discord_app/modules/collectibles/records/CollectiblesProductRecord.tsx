@@ -1,13 +1,13 @@
-// === Module 8283: CollectiblesProductRecord ===
+// === Module 8284: CollectiblesProductRecord ===
 
-// Module 8283 (CollectiblesProductRecord)
+// Module 8284 (CollectiblesProductRecord)
 import getPricesFromServerDefault from "getPricesFromServer" /* 2175 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8284 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8290 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8285 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8291 */;
 
 const require = fn;
-const CollectiblesItemRecord = fn(8285);
+const CollectiblesItemRecord = fn(8286);
 ({ createCollectiblesItemsFromServerResponse: hasOwnProperty, transformSKUToCollectiblesItem: closure_6 } = CollectiblesItemRecord);
 let closure_7 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const Constants = fn(1071);
@@ -172,7 +172,7 @@ CollectiblesProductRecord["fromStorefrontProductRecord"] = function fromStorefro
               }
               ({ items, item } = obj);
               first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "backgroundColor", items: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002300715747252273, categorySkuId: 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000017036069397405568, categoryWillUnpublishAt: 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007293275420991583, isCategoryReward: 9699598884.12604, prices: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002004755524159804, previewAssets: 10135449307357698, googleSkuIds: false, eligibleOffers: false, variants: false, bundledProducts: false, isFirstParty: false };
+              const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: null, variantValue: null, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: "fileFinishedImporting", items: null, categorySkuId: null, categoryWillUnpublishAt: null, isCategoryReward: null, prices: "guild_recents_dismissed_at", previewAssets: "message", googleSkuIds: null, eligibleOffers: "\u{1F6B6}\u{1F3FC}\u200D\u27A1\uFE0F", variants: true, bundledProducts: null, isFirstParty: 15.1 };
               let str;
               if (first != null) {
                 str = first.optionValue;

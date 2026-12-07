@@ -1,6 +1,6 @@
-// === Module 11004: getEmojiItemUrl ===
+// === Module 11041: getEmojiItemUrl ===
 
-// Module 11004 (getEmojiItemUrl)
+// Module 11041 (getEmojiItemUrl)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import size from "module_2" /* 2 */;
 

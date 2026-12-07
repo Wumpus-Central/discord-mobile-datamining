@@ -1,11 +1,11 @@
-// === Module 9493: CollectiblesShopCardVariants ===
+// === Module 9494: CollectiblesShopCardVariants ===
 
-// Module 9493 (CollectiblesShopCardVariants)
+// Module 9494 (CollectiblesShopCardVariants)
 import nativeDefault from "native" /* 575 */;
-import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7578 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8794 */;
-import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9494 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9495 */;
+import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7579 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8795 */;
+import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9495 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9496 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -74,8 +74,8 @@ export default noop.memo(function CardProductVariants(product) {
   product = product.product;
   let defaultVariantIndex;
   const tmp = closure_6();
-  defaultVariantIndex = defaultVariantIndex(9459).useDefaultVariantIndex(product);
-  const obj = defaultVariantIndex(9459);
+  defaultVariantIndex = defaultVariantIndex(9460).useDefaultVariantIndex(product);
+  const obj = defaultVariantIndex(9460);
   if (obj2.getIsVariantProduct(product)) {
     let num3 = 3;
     if (product.variants.length <= 4) {
@@ -101,5 +101,5 @@ export default noop.memo(function CardProductVariants(product) {
   } else {
     return null;
   }
-  obj2 = defaultVariantIndex(8292);
+  obj2 = defaultVariantIndex(8293);
 });

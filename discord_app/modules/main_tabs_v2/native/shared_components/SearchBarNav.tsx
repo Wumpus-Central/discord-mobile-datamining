@@ -1,13 +1,13 @@
-// === Module 13168: SearchBarNav ===
+// === Module 13211: SearchBarNav ===
 
-// Module 13168 (SearchBarNav)
+// Module 13211 (SearchBarNav)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6831 */;
-import Search_SearchBar from "Search/SearchBar" /* 7363 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6832 */;
+import Search_SearchBar from "Search/SearchBar" /* 7364 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,8 +16,8 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 const createStyles = fn(5186);
-let obj2 = { container: { flexDirection: "row", alignItems: "center", height: fn(6885).NAV_BAR_HEIGHT, paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: nativeDefault.colors.BORDER_STRONG }, cancelText: null, cancelIcon: null, flex: null };
-let obj3 = { flexDirection: "row", alignItems: "center", height: fn(6885).NAV_BAR_HEIGHT, paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: nativeDefault.colors.BORDER_STRONG };
+let obj2 = { container: { flexDirection: "row", alignItems: "center", height: fn(6886).NAV_BAR_HEIGHT, paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: nativeDefault.colors.BORDER_STRONG }, cancelText: null, cancelIcon: null, flex: null };
+let obj3 = { flexDirection: "row", alignItems: "center", height: fn(6886).NAV_BAR_HEIGHT, paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: nativeDefault.colors.BORDER_STRONG };
 obj2.cancelText = { paddingLeft: nativeDefault.space.PX_16 };
 let obj4 = { paddingLeft: nativeDefault.space.PX_16 };
 obj2.cancelIcon = { marginRight: nativeDefault.space.PX_16 };

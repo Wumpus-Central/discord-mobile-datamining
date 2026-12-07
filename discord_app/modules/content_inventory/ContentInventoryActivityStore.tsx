@@ -1,15 +1,15 @@
-// === Module 15486: ContentInventoryActivityStore ===
+// === Module 15531: ContentInventoryActivityStore ===
 
-// Module 15486 (ContentInventoryActivityStore)
+// Module 15531 (ContentInventoryActivityStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
-import utils from "utils" /* 8629 */;
-import matchUtils from "matchUtils" /* 8736 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8737 */;
+import utils from "utils" /* 8630 */;
+import matchUtils from "matchUtils" /* 8737 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8738 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8910 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8911 */;
 
 require = fn;
 function entryToKey(content) {
@@ -21,7 +21,7 @@ function getMatchingActivity(author_type) {
   if (!obj.isEntryExpired(author_type)) {
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(8929).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(8930).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           if (type.type === ActivityTypes.ActivityTypes.PLAYING) {
@@ -45,7 +45,7 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8629);
+    tmpResult = tmp(8630);
   }
   return tmp3;
 }
@@ -111,7 +111,7 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8625).ContentInventoryEntryType.LISTENED_SESSION];
+let items = [fn(8626).ContentInventoryEntryType.LISTENED_SESSION];
 let set = new Set(items);
 const map = new Map();
 const Store = initializeDefault.Store;

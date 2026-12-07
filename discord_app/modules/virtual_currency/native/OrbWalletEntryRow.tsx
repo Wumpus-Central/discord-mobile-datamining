@@ -1,14 +1,14 @@
-// === Module 17716: OrbWalletEntryRow ===
+// === Module 17765: OrbWalletEntryRow ===
 
-// Module 17716 (OrbWalletEntryRow)
+// Module 17765 (OrbWalletEntryRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2414 from "module_2414" /* 2414 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Card from "Card" /* 6801 */;
-import Badge from "Badge" /* 6815 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7661 */;
-import OrbsIcon from "OrbsIcon" /* 8691 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Card from "Card" /* 6802 */;
+import Badge from "Badge" /* 6816 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7662 */;
+import OrbsIcon from "OrbsIcon" /* 8692 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,7 +28,7 @@ function OrbWalletEntryBadge(notificationType) {
   }
 }
 const View = fn(17).View;
-const constants = fn(15540).ClientUnreadNotificationType;
+const constants = fn(15596).ClientUnreadNotificationType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);

@@ -1,10 +1,10 @@
-// === Module 10744: ApplicationWidgetConfigActions ===
+// === Module 10780: ApplicationWidgetConfigActions ===
 
-// Module 10744 (ApplicationWidgetConfigActions)
+// Module 10780 (ApplicationWidgetConfigActions)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10745 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10781 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
@@ -271,7 +271,7 @@ let closure_15 = async function _fetchWidgetConfigsFromApi() {
     }
   })();
 };
-const FetchState = fn(10745).FetchState;
+const FetchState = fn(10781).FetchState;
 const Endpoints = fn(1071).Endpoints;
 const promiseDeduper = new fn(5306).PromiseDeduper();
 const importDefaultResult2 = new Backoff(DurationsDefault.Millis.SECOND, DurationsDefault.Millis.MINUTE, true);

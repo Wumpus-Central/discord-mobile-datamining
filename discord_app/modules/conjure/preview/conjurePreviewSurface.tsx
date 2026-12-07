@@ -1,8 +1,8 @@
-// === Module 7767: conjurePreviewSurface ===
+// === Module 7768: conjurePreviewSurface ===
 
-// Module 7767 (conjurePreviewSurface)
+// Module 7768 (conjurePreviewSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7768 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7769 */;
 import FramesStore from "FramesStore" /* 5381 */;
 
 require = fn;

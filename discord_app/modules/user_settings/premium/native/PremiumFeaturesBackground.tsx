@@ -1,13 +1,13 @@
-// === Module 10074: PremiumFeaturesBackground ===
+// === Module 10077: PremiumFeaturesBackground ===
 
-// Module 10074 (PremiumFeaturesBackground)
+// Module 10077 (PremiumFeaturesBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const Gradients = fn(5988).Gradients;
+const Gradients = fn(5989).Gradients;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);

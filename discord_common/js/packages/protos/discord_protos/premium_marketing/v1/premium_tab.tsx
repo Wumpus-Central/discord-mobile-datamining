@@ -1,10 +1,10 @@
-// === Module 9568: premium_tab ===
+// === Module 9569: premium_tab ===
 
-// Module 9568 (premium_tab)
+// Module 9569 (premium_tab)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9565 */;
-import theme_aware_asset from "theme_aware_asset" /* 9569 */;
-import tab_gradient_colors from "tab_gradient_colors" /* 9570 */;
+import localized_string from "localized_string" /* 9566 */;
+import theme_aware_asset from "theme_aware_asset" /* 9570 */;
+import tab_gradient_colors from "tab_gradient_colors" /* 9571 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

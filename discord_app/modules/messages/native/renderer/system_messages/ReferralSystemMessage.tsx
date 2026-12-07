@@ -1,13 +1,13 @@
-// === Module 8542: ReferralSystemMessage ===
+// === Module 8543: ReferralSystemMessage ===
 
-// Module 8542 (ReferralSystemMessage)
+// Module 8543 (ReferralSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8378 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
-import _modDef8541 from "module_8541" /* 8541 */;
-import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8543 */;
-import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8556 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6004 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
+import _modDef8542 from "module_8542" /* 8542 */;
+import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8544 */;
+import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8557 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6005 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -38,7 +38,7 @@ export function createReferralSystemMessage(message) {
         const merged = Object.assign(createCommonMessageDefault(message));
         obj2.referralTrialOfferInfo = referralTrialEmbedRedeemable;
         const tmp17 = closure_5(theme);
-        obj2.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8541);
+        obj2.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8542);
         ({ iconTintColor: obj4.iconTintColor, iconDividerColor: obj4.iconDividerColor } = tmp17);
         return obj2;
       }
@@ -52,7 +52,7 @@ export function createReferralSystemMessage(message) {
         const merged1 = Object.assign(createCommonMessageDefault(message));
         obj.referralTrialOfferInfoRedesign = referralTrialEmbedRedesign;
         const tmp4 = closure_5(theme);
-        obj.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8541);
+        obj.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8542);
         ({ iconTintColor: obj.iconTintColor, iconDividerColor: obj.iconDividerColor } = tmp4);
         obj.timestamp = undefined;
         return obj;

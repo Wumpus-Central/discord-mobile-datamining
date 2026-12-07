@@ -1,11 +1,11 @@
-// === Module 16500: HexagonCampaignDisplayNameStylePromo ===
+// === Module 16550: HexagonCampaignDisplayNameStylePromo ===
 
-// Module 16500 (HexagonCampaignDisplayNameStylePromo)
+// Module 16550 (HexagonCampaignDisplayNameStylePromo)
 import nativeDefault from "native" /* 575 */;
 import _modDef4722 from "module_4722" /* 4722 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16502 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16504 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16552 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16554 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,9 +1,9 @@
-// === Module 9846: IntlLink ===
+// === Module 9847: IntlLink ===
 
-// Module 9846 (IntlLink)
+// Module 9847 (IntlLink)
 import nativeDefault from "native" /* 575 */;
 import _modDef2073 from "module_2073" /* 2073 */;
-import LinkingDefault from "Linking" /* 5895 */;
+import LinkingDefault from "Linking" /* 5896 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

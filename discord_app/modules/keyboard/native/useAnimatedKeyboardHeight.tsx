@@ -1,7 +1,7 @@
-// === Module 18852: useAnimatedKeyboardHeight ===
+// === Module 18897: useAnimatedKeyboardHeight ===
 
-// Module 18852 (useAnimatedKeyboardHeight)
-import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16368 */;
+// Module 18897 (useAnimatedKeyboardHeight)
+import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16425 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/useAnimatedKeyboardHeight.tsx");

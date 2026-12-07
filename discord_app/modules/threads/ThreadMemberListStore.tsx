@@ -1,6 +1,6 @@
-// === Module 7717: ThreadMemberListStore ===
+// === Module 7718: ThreadMemberListStore ===
 
-// Module 7717 (ThreadMemberListStore)
+// Module 7718 (ThreadMemberListStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,9 +10,9 @@ import UserUtilsDefault from "UserUtils" /* 5242 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7718 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7719 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 8478: PurchaseNotificationSystemMessage ===
+// === Module 8479: PurchaseNotificationSystemMessage ===
 
-// Module 8478 (PurchaseNotificationSystemMessage)
+// Module 8479 (PurchaseNotificationSystemMessage)
 import Server from "Server" /* 2122 */;
-import GuildProductPurchaseSystemMessage from "GuildProductPurchaseSystemMessage" /* 8479 */;
+import GuildProductPurchaseSystemMessage from "GuildProductPurchaseSystemMessage" /* 8480 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PurchaseNotificationSystemMessage.tsx");

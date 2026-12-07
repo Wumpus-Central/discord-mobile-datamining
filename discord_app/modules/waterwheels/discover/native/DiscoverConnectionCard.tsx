@@ -1,21 +1,21 @@
-// === Module 18423: DiscoverConnectionCard ===
+// === Module 18465: DiscoverConnectionCard ===
 
-// Module 18423 (DiscoverConnectionCard)
+// Module 18465 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _modDef2682 from "module_2682" /* 2682 */;
-import useToken from "useToken" /* 5698 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import LinkIcon from "LinkIcon" /* 5912 */;
-import PlatformsDefault from "Platforms" /* 7420 */;
-import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9437 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18403 */;
-import _mod18424 from "module_18424" /* 18424 */;
+import useToken from "useToken" /* 5699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import PlatformsDefault from "Platforms" /* 7421 */;
+import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9438 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18445 */;
+import _mod18466 from "module_18466" /* 18466 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -130,7 +130,7 @@ export default function DiscoverConnectionCard(onPress) {
   items6[2] = { backgroundColor: color };
   const obj20 = { accessible: false, source: null, style: null };
   const alphaResult = _modDef671(token2).alpha(0);
-  obj20.source = _mod18424;
+  obj20.source = _mod18466;
   obj20.style = tmp.steamIcon;
   obj19.children = React4(FastImageDefault, obj20);
   items5[1] = React4(React3, obj19);

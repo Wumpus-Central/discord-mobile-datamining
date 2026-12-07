@@ -1,11 +1,11 @@
-// === Module 17691: PasskeyUpsellActionCreators ===
+// === Module 17740: PasskeyUpsellActionCreators ===
 
-// Module 17691 (PasskeyUpsellActionCreators)
+// Module 17740 (PasskeyUpsellActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import size from "module_2" /* 2 */;
 
 const PASSKEY_UPSELL_KEY = "PASSKEY_UPSELL_KEY";
@@ -22,7 +22,7 @@ export default {
     obj = DismissibleContentUnsafeUtils;
   },
   openPasskeyUpsellPromoSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17692, dependencyMap.paths), PASSKEY_UPSELL_KEY);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17741, dependencyMap.paths), PASSKEY_UPSELL_KEY);
   },
   closePasskeyUpsellPromoSheet() {
     ActionSheetActionCreatorsDefault.hideActionSheet(PASSKEY_UPSELL_KEY);

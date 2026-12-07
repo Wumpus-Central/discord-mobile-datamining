@@ -1,10 +1,10 @@
-// === Module 16309: voiceSettings ===
+// === Module 16366: voiceSettings ===
 
-// Module 16309 (voiceSettings)
+// Module 16366 (voiceSettings)
 import Constants from "Constants" /* 1071 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
-import Constants2 from "Constants" /* 5865 */;
-import NativeRPCHelpers from "NativeRPCHelpers" /* 14203 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import Constants2 from "Constants" /* 5866 */;
+import NativeRPCHelpers from "NativeRPCHelpers" /* 14247 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

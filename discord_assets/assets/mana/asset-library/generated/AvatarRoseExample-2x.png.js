@@ -1,6 +1,6 @@
-// === Module 20634: ? ===
+// === Module 20684: ? ===
 
-// Module 20634
+// Module 20684
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-2x.png.js");

@@ -1,9 +1,9 @@
-// === Module 9764: BrandSafetyContext ===
+// === Module 9765: BrandSafetyContext ===
 
-// Module 9764 (BrandSafetyContext)
+// Module 9765 (BrandSafetyContext)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9663 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9662 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9664 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9663 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;

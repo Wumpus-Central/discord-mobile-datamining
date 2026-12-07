@@ -1,12 +1,12 @@
-// === Module 19956: VoicePanelPIPPushToTalkOverlay ===
+// === Module 20006: VoicePanelPIPPushToTalkOverlay ===
 
-// Module 19956 (VoicePanelPIPPushToTalkOverlay)
+// Module 20006 (VoicePanelPIPPushToTalkOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import NativeViewDefault from "NativeView" /* 6653 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11536 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11573 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -14,9 +14,9 @@ import module_1658_mod from "module_1658" /* 1658 */;
 
 const require = globalThis.__r;
 
-const _modDef19957 = tmp4(19957);
+const _modDef20007 = tmp4(20007);
 require = fn;
-const PUSH_TO_TALK_PIP_PHYSICS = fn(11548).PUSH_TO_TALK_PIP_PHYSICS;
+const PUSH_TO_TALK_PIP_PHYSICS = fn(11585).PUSH_TO_TALK_PIP_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 let module_1658 = module_1658_mod;
@@ -224,7 +224,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   const items11 = [tmp5.iconContainer, animatedStyle];
   obj8.style = items11;
   const tmpResult2 = require("module_1658");
-  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef19957, disableColor: true });
+  obj8.children = closure_7(closure_11, { style: animatedStyle1, size: require("native").Icon.Sizes.SMALL_20, source: _modDef20007, disableColor: true });
   obj7.children = closure_7(NativeView, obj8);
   items10[1] = closure_7(require("LegacyBaseButton").GestureDetector, obj7);
   obj5.children = items10;

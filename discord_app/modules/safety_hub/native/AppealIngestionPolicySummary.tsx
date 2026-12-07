@@ -1,11 +1,11 @@
-// === Module 12432: AppealIngestionPolicySummary ===
+// === Module 12476: AppealIngestionPolicySummary ===
 
-// Module 12432 (AppealIngestionPolicySummary)
+// Module 12476 (AppealIngestionPolicySummary)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7979 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7980 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,12 +1,12 @@
-// === Module 17255: AppearanceSetting ===
+// === Module 17304: AppearanceSetting ===
 
-// Module 17255 (AppearanceSetting)
+// Module 17304 (AppearanceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
 import _modDef3174 from "module_3174" /* 3174 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import useActiveTheme from "useActiveTheme" /* 9030 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import useActiveTheme from "useActiveTheme" /* 9031 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
 
 require = fn;
@@ -39,14 +39,14 @@ function useAppearanceSettingTrailing() {
   }
 }
 const ActiveThemeType = fn(1196).ActiveThemeType;
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["iHH+ky"]);
   },
   parent: null,
-  IconComponent: fn(17256).PaintPaletteIcon,
+  IconComponent: fn(17305).PaintPaletteIcon,
   useTrailing: useAppearanceSettingTrailing,
   screen: {
     route: fn(1071).UserSettingsSections.APPEARANCE,

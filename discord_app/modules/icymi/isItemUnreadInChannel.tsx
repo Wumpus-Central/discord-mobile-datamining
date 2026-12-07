@@ -1,6 +1,6 @@
-// === Module 8916: isItemUnreadInChannel ===
+// === Module 8917: isItemUnreadInChannel ===
 
-// Module 8916 (isItemUnreadInChannel)
+// Module 8917 (isItemUnreadInChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 

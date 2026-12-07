@@ -1,25 +1,25 @@
-// === Module 18765: ICYMICustomStatusRow ===
+// === Module 18810: ICYMICustomStatusRow ===
 
-// Module 18765 (ICYMICustomStatusRow)
+// Module 18810 (ICYMICustomStatusRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TrashIcon from "TrashIcon" /* 5923 */;
-import Pressables from "Pressables" /* 6808 */;
-import ReactionIcon from "ReactionIcon" /* 9451 */;
-import PencilIcon from "PencilIcon" /* 9987 */;
-import _modDef11395 from "module_11395" /* 11395 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 11979 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TrashIcon from "TrashIcon" /* 5924 */;
+import Pressables from "Pressables" /* 6809 */;
+import ReactionIcon from "ReactionIcon" /* 9452 */;
+import PencilIcon from "PencilIcon" /* 9990 */;
+import _modDef11432 from "module_11432" /* 11432 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12016 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ICYMIStore from "ICYMIStore" /* 8909 */;
+import ICYMIStore from "ICYMIStore" /* 8910 */;
 
 require = fn;
 function UploadPlaceholder() {
   const obj = { style: closure_13(false).uploadContainer, children: null };
-  items = [React5(native.Icon, { source: _modDef11395, size: native.IconSizes.SMALL }), ];
+  items = [React5(native.Icon, { source: _modDef11432, size: native.IconSizes.SMALL }), ];
   const obj3 = { variant: "body-md/normal", color: "text-strong", children: null };
   const intl = util.intl;
   obj3.children = intl.string(util.t["3UB9ad"]);
@@ -36,7 +36,7 @@ let closure_12 = createStyles.createStyles((backgroundColor) => {
   const obj = { background: { backgroundColor, overflow: "hidden" } };
   return obj;
 });
-const createICYMIStyles = fn(18708);
+const createICYMIStyles = fn(18753);
 let closure_13 = createICYMIStyles.createICYMIStyles((gap, arg1) => {
   let num = 56;
   if (!arg1) {

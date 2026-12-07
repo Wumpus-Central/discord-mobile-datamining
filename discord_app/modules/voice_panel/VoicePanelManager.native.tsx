@@ -1,11 +1,11 @@
-// === Module 20747: VoicePanelManager ===
+// === Module 20797: VoicePanelManager ===
 
-// Module 20747 (VoicePanelManager)
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11513 */;
+// Module 20797 (VoicePanelManager)
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11550 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import VoicePanelStore from "VoicePanelStore" /* 7940 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import VoicePanelStore from "VoicePanelStore" /* 7941 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 const prototype = function VoicePanelManager() {

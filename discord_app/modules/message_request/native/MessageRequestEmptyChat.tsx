@@ -1,8 +1,8 @@
-// === Module 13516: MessageRequestEmptyChat ===
+// === Module 13560: MessageRequestEmptyChat ===
 
-// Module 13516 (MessageRequestEmptyChat)
+// Module 13560 (MessageRequestEmptyChat)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

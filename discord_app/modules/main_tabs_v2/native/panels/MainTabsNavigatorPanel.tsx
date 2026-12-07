@@ -1,15 +1,15 @@
-// === Module 18107: MainTabsNavigatorPanel ===
+// === Module 18147: MainTabsNavigatorPanel ===
 
-// Module 18107 (MainTabsNavigatorPanel)
+// Module 18147 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import ChatInputUtils from "ChatInputUtils" /* 5772 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18108 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18109 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18114 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18148 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18149 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18154 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -86,11 +86,11 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(18109);
+        obj = obj(18149);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
-        obj(5772).dismissKeyboard();
-        const objResult = obj(5772);
+        obj(5773).dismissKeyboard();
+        const objResult = obj(5773);
         const result1 = PanelsNavigationUtils.convertLandscapeToPortraitScreens();
       }
       closure_4.current = true;

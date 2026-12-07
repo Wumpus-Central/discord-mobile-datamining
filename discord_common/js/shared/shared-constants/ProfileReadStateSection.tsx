@@ -1,6 +1,6 @@
-// === Module 7795: ProfileReadStateSection ===
+// === Module 7796: ProfileReadStateSection ===
 
-// Module 7795 (ProfileReadStateSection)
+// Module 7796 (ProfileReadStateSection)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileReadStateSection.tsx");

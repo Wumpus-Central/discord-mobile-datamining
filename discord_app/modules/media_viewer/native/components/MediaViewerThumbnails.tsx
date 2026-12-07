@@ -1,12 +1,13 @@
-// === Module 14622: MediaViewerThumbnails ===
+// === Module 14666: MediaViewerThumbnails ===
 
-// Module 14622 (MediaViewerThumbnails)
+// Module 14666 (MediaViewerThumbnails)
+import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5693 */;
-import useToken from "useToken" /* 5698 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14623 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5694 */;
+import useToken from "useToken" /* 5699 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14667 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -40,7 +41,7 @@ function ObscuredView(source) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const Constants = fn(8869);
+const Constants = fn(8870);
 ({ THUMBNAIL_WIDTH_MARGIN: metroImportDefault, THUMBNAIL_MARGIN, THUMBNAIL_HEIGHT } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -69,7 +70,13 @@ let closure_12 = noop.memo(function MediaThumbnail(source) {
   const obj = { style: null, children: null };
   const items2 = [tmp.thumbnailButtonPortrait, thumbnailStyle];
   obj.style = items2;
-  const obj2 = { needsOffscreenAlphaCompositing: true, renderToHardwareTextureAndroid: true, accessibilityRole: "imagebutton", accessibilityLabel: "Thumbnail preview, " + index + 1 + " of " + numSources, accessibilityHint: "Double tap to focus", accessibilityState: { selected: selectedIndex === index }, onPress: callback, children: null };
+  const obj2 = { needsOffscreenAlphaCompositing: true, renderToHardwareTextureAndroid: true, accessibilityRole: "imagebutton", accessibilityLabel: null, accessibilityHint: null, accessibilityState: null, onPress: null, children: null };
+  const intl = util.intl;
+  obj2.accessibilityLabel = intl.string(util.t.lS0xTe);
+  const intl2 = util.intl;
+  obj2.accessibilityHint = intl2.formatToPlainString(util.t["9FoDB/"], { index: index + 1, total: numSources });
+  obj2.accessibilityState = { selected: selectedIndex === index };
+  obj2.onPress = callback;
   const items3 = [React5(FastImageDefault, { style: tmp.thumbnailImagePortrait, source: memo, enableAnimation: false }), React5(ObscuredView, { source, index })];
   obj2.children = items3;
   obj.children = React6(hasOwnProperty, obj2);
@@ -139,5 +146,5 @@ export default function MediaViewerThumbnails(syncer) {
   const items7 = [index];
   const callback2 = obj.useCallback(() => React5(_modDef1658.View, { style: footerBufferStyle }), items6);
   const memo2 = obj.useMemo(() => index.get(), items7);
-  return selectedIndex(tmp4(tmp5[14]).AnimatedFastList, { ref, style: tmp.containerPortrait, sections: memo1, stickyHeaderFooter: true, disableContentWrappers: true, automaticallyAdjustContentInsets: false, showsVerticalScrollIndicator: false, showsHorizontalScrollIndicator: false, initialScrollOrientation: "center", initialScrollItem: memo2, itemSize, renderItem: callback, onScroll, horizontal: true, headerSize: headerBufferSize, footerSize: footerBufferSize, renderHeader: callback1, renderFooter: callback2, onEndReached, endReachedThreshold: onEndReachedThreshold, chunkBase: screenWidth, snapToOffsets: memo, animatedProps });
+  return selectedIndex(tmp4(tmp5[15]).AnimatedFastList, { ref, style: tmp.containerPortrait, sections: memo1, stickyHeaderFooter: true, disableContentWrappers: true, automaticallyAdjustContentInsets: false, showsVerticalScrollIndicator: false, showsHorizontalScrollIndicator: false, initialScrollOrientation: "center", initialScrollItem: memo2, itemSize, renderItem: callback, onScroll, horizontal: true, headerSize: headerBufferSize, footerSize: footerBufferSize, renderHeader: callback1, renderFooter: callback2, onEndReached, endReachedThreshold: onEndReachedThreshold, chunkBase: screenWidth, snapToOffsets: memo, animatedProps });
 };

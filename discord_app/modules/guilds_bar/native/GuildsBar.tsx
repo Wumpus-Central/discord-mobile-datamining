@@ -1,13 +1,13 @@
-// === Module 18472: GuildsBar ===
+// === Module 18514: GuildsBar ===
 
-// Module 18472 (GuildsBar)
-import NativeViewDefault from "NativeView" /* 6653 */;
-import FastListDefault from "FastList" /* 7385 */;
-import StartupProfilerDefault from "StartupProfiler" /* 11779 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18287 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18473 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18481 */;
-import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18548 */;
+// Module 18514 (GuildsBar)
+import NativeViewDefault from "NativeView" /* 6654 */;
+import FastListDefault from "FastList" /* 7386 */;
+import StartupProfilerDefault from "StartupProfiler" /* 11816 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18327 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18515 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18523 */;
+import GuildsBarDragPreviewDefault from "GuildsBarDragPreview" /* 18590 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -80,7 +80,7 @@ export default noop.memo(function GuildsBar(enableHome) {
   }, items1);
   let obj = { profile: null, children: null };
   const tmp5 = useGuildsBarPropsDefault(fastListRef);
-  obj.profile = fastListRef(11779).Profiles.Guilds;
+  obj.profile = fastListRef(11816).Profiles.Guilds;
   const obj2 = { gesture, children: null };
   const obj3 = { style: tmp.wrapper, collapsable: false, nativeID: "guilds-bar-view", children: null };
   const tmp10 = StartupProfilerDefault;
@@ -107,6 +107,6 @@ export default noop.memo(function GuildsBar(enableHome) {
   const items2 = [closure_4(FastListDefault, obj4), closure_4(GuildsBarDragPreviewDefault, {})];
   obj3.children = items2;
   obj2.children = closure_5(tmp12, obj3);
-  obj.children = closure_4(fastListRef(6966).GestureDetector, obj2);
+  obj.children = closure_4(fastListRef(6967).GestureDetector, obj2);
   return closure_4(tmp10, obj);
 });

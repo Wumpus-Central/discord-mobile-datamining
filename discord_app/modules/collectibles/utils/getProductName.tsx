@@ -1,9 +1,9 @@
-// === Module 9491: getProductName ===
+// === Module 9492: getProductName ===
 
-// Module 9491 (getProductName)
+// Module 9492 (getProductName)
 import util from "util" /* 1113 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8292 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8293 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/getProductName.tsx");

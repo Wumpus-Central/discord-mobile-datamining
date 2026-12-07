@@ -1,6 +1,6 @@
-// === Module 15730: LibraryApplicationStatisticsStore ===
+// === Module 15786: LibraryApplicationStatisticsStore ===
 
-// Module 15730 (LibraryApplicationStatisticsStore)
+// Module 15786 (LibraryApplicationStatisticsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

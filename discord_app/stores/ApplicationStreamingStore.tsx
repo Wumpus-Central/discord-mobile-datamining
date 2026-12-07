@@ -1,16 +1,16 @@
-// === Module 5767: ApplicationStreamingStore ===
+// === Module 5768: ApplicationStreamingStore ===
 
-// Module 5767 (ApplicationStreamingStore)
+// Module 5768 (ApplicationStreamingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5192 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import windowSourceMatchesDefault from "windowSourceMatches" /* 5769 */;
-import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5770 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5792 */;
-import canSpectateDefault from "canSpectate" /* 5880 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import windowSourceMatchesDefault from "windowSourceMatches" /* 5770 */;
+import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5771 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5793 */;
+import canSpectateDefault from "canSpectate" /* 5881 */;
 import GameConsoleStore from "GameConsoleStore" /* 5390 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -50,7 +50,7 @@ function handleStreamUpdate(streamKey) {
 }
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_18, RTCConnectionStates: closure_19, ApplicationStreamDeleteReasons: closure_20, NULL_STRING_GUILD_ID: closure_21, BasicPermissions: closure_22 } = Constants);
-const StreamTypes = fn(5764).StreamTypes;
+const StreamTypes = fn(5765).StreamTypes;
 const selfStreamParticipantsHidden = {};
 let closure_26 = 10 * DurationsDefault.Millis.SECOND;
 let map = new Map();
@@ -670,7 +670,7 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
   STREAM_START: function handleStreamStart(arg0) {
     ({ streamType, guildId, channelId, pid, sourceId } = arg0);
     ({ sourceName, sourceIcon, previewDisabled } = arg0);
-    const obj = sourceId(5768);
+    const obj = sourceId(5769);
     const encodeStreamKeyResult = obj.encodeStreamKey({ streamType, guildId, channelId, ownerId: AuthenticationStore.getId() });
     let startsWithResult;
     if (sourceId != null) {
@@ -771,11 +771,11 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
         FAILED = constants.FAILED;
       } else if (reason === constants3.SAFETY_GUILD_RATE_LIMITED) {
         guildId = StreamKeyUtils.decodeStreamKey(streamKey).guildId;
-        asyncRequireImpl(5771, dependencyMap.paths).then((result) => {
+        asyncRequireImpl(5772, dependencyMap.paths).then((result) => {
           result.default(guildId);
         });
         FAILED = constants.ENDED;
-        const promise = asyncRequireImpl(5771, dependencyMap.paths);
+        const promise = asyncRequireImpl(5772, dependencyMap.paths);
       } else {
         if (tmp9) {
           FAILED = constants.FAILED;

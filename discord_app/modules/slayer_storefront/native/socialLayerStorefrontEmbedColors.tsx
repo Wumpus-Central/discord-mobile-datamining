@@ -1,6 +1,6 @@
-// === Module 14787: socialLayerStorefrontEmbedColors ===
+// === Module 14831: socialLayerStorefrontEmbedColors ===
 
-// Module 14787 (socialLayerStorefrontEmbedColors)
+// Module 14831 (socialLayerStorefrontEmbedColors)
 import nativeDefault from "native" /* 575 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

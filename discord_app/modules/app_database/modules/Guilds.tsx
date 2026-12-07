@@ -1,6 +1,6 @@
-// === Module 9737: Guilds ===
+// === Module 9738: Guilds ===
 
-// Module 9737 (Guilds)
+// Module 9738 (Guilds)
 import LoggerDefault from "Logger" /* 3 */;
 import GuildRecordUtilsAll from "GuildRecordUtils" /* 5049 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;

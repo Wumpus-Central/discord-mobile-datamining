@@ -1,10 +1,10 @@
-// === Module 17811: UserSettingsDesignSystemSegmentedControl ===
+// === Module 17860: UserSettingsDesignSystemSegmentedControl ===
 
-// Module 17811 (UserSettingsDesignSystemSegmentedControl)
+// Module 17860 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8800 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8801 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -57,14 +57,14 @@ export default function UserSettingsDesignSystemSegmentedControl() {
     return items;
   }, items);
   const tmp5 = closure_9();
-  const segmentedControlState = first(9209).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
+  const segmentedControlState = first(9210).useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
   let obj2 = { children: null };
   let obj3 = { style: tmp5.container, ref, onLayout, children: null };
   const obj4 = { spacing: 24, children: null };
-  let items1 = [closure_8(first(9210).SegmentedControl, { state: segmentedControlState }), closure_8(first(13498).SegmentedControlPages, { state: segmentedControlState }), ];
+  let items1 = [closure_8(first(9211).SegmentedControl, { state: segmentedControlState }), closure_8(first(13542).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: null };
   const items2 = [
-    closure_8(first(5721).Button, {
+    closure_8(first(5722).Button, {
       text: "Add Tab",
       variant: "active",
       size: "sm",
@@ -76,7 +76,7 @@ export default function UserSettingsDesignSystemSegmentedControl() {
         AccessibilityAnnouncer.announce("Tab added, " + sum + " tabs", "polite");
       }
     }),
-    closure_8(first(5721).Button, {
+    closure_8(first(5722).Button, {
       text: "Remove Tab",
       variant: "destructive",
       size: "sm",
@@ -90,9 +90,9 @@ export default function UserSettingsDesignSystemSegmentedControl() {
     })
   ];
   obj5.children = items2;
-  items1[2] = closure_7(first(5706).Stack, obj5);
+  items1[2] = closure_7(first(5707).Stack, obj5);
   obj4.children = items1;
-  obj3.children = closure_7(first(5706).Stack, obj4);
+  obj3.children = closure_7(first(5707).Stack, obj4);
   obj2.children = closure_8(closure_5, obj3);
   return closure_8(closure_6, obj2);
 };

@@ -1,10 +1,10 @@
-// === Module 16292: screenCapture ===
+// === Module 16349: screenCapture ===
 
-// Module 16292 (screenCapture)
+// Module 16349 (screenCapture)
 import Constants2 from "Constants" /* 1071 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16215 */;
-import Constants from "Constants" /* 5865 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16223 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16271 */;
+import Constants from "Constants" /* 5866 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16279 */;
 import size from "module_2" /* 2 */;
 
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);

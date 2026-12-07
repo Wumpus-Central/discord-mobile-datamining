@@ -1,12 +1,12 @@
-// === Module 14408: StageSectionHeader ===
+// === Module 14452: StageSectionHeader ===
 
-// Module 14408 (StageSectionHeader)
+// Module 14452 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import _modDef7605 from "module_7605" /* 7605 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import _modDef7606 from "module_7606" /* 7606 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -67,7 +67,7 @@ export default function StageSectionHeader(children) {
   items3[1] = tmp8Result;
   const obj6 = { style: tmp.collapseButton, children: null };
   const obj7 = { style: animatedStyle, children: null };
-  obj7.children = timestampProducer(native.Icon, { source: _modDef7605, style: tmp.collapseIcon });
+  obj7.children = timestampProducer(native.Icon, { source: _modDef7606, style: tmp.collapseIcon });
   obj6.children = timestampProducer(_modDef1658.View, obj7);
   items3[2] = timestampProducer(React4, obj6);
   obj3.children = items3;

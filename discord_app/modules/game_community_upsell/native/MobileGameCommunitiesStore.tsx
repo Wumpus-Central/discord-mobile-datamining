@@ -1,9 +1,9 @@
-// === Module 17628: MobileGameCommunitiesStore ===
+// === Module 17677: MobileGameCommunitiesStore ===
 
-// Module 17628 (MobileGameCommunitiesStore)
+// Module 17677 (MobileGameCommunitiesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8934 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8935 */;
 
 require = fn;
 let guildGameIds = { guilds: [], lastFetchedAt: 0, lastFetchedGameIds: new Set(), dismissedGuildIds: null, guildGameIds: null };

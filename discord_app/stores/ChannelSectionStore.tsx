@@ -1,17 +1,17 @@
-// === Module 8238: ChannelSectionStore ===
+// === Module 8239: ChannelSectionStore ===
 
-// Module 8238 (ChannelSectionStore)
+// Module 8239 (ChannelSectionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8240 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8241 */;
-import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8242 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8241 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8242 */;
+import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8243 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
-import SearchMessageStore from "SearchMessageStore" /* 8239 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import SearchMessageStore from "SearchMessageStore" /* 8240 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

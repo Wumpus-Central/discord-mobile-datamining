@@ -1,9 +1,9 @@
-// === Module 9812: AppStoreOverlayStarRating ===
+// === Module 9813: AppStoreOverlayStarRating ===
 
-// Module 9812 (AppStoreOverlayStarRating)
+// Module 9813 (AppStoreOverlayStarRating)
 import nativeDefault from "native" /* 575 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9813 */;
-import StarIcon from "StarIcon" /* 9815 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9814 */;
+import StarIcon from "StarIcon" /* 9816 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

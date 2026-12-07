@@ -1,8 +1,8 @@
-// === Module 15794: FriendRequestNote ===
+// === Module 15850: FriendRequestNote ===
 
-// Module 15794 (FriendRequestNote)
+// Module 15850 (FriendRequestNote)
 import nativeDefault from "native" /* 575 */;
-import PeopleListTracking from "PeopleListTracking" /* 15796 */;
+import PeopleListTracking from "PeopleListTracking" /* 15852 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;

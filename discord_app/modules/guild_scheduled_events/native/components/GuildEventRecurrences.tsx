@@ -1,10 +1,10 @@
-// === Module 9213: GuildEventRecurrences ===
+// === Module 9214: GuildEventRecurrences ===
 
-// Module 9213 (GuildEventRecurrences)
+// Module 9214 (GuildEventRecurrences)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9214 */;
-import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9216 */;
+import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9215 */;
+import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9217 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -31,7 +31,7 @@ export default function GuildEventRecurrences(guildEventId) {
   const obj2 = { variant: "heading-sm/semibold", children: null };
   const intl = guildEventId(1113).intl;
   obj2.children = intl.string(guildEventId(1113).t["D/jjoa"]);
-  items = [closure_6(guildEventId(5707).Text, obj2), , ];
+  items = [closure_6(guildEventId(5708).Text, obj2), , ];
   const tmp4 = useGuildEventRecurrencesDefault(guildEventId, guildId, recurrenceRule);
   const tmp6 = c4;
   items[1] = closure_6(closure_5, {
@@ -57,7 +57,7 @@ export default function GuildEventRecurrences(guildEventId) {
         current.scrollToEnd();
       }
     };
-    canViewMoreRecurrences = closure_6(tmp8(5721).Button, obj4);
+    canViewMoreRecurrences = closure_6(tmp8(5722).Button, obj4);
   }
   items[2] = canViewMoreRecurrences;
   obj.children = items;

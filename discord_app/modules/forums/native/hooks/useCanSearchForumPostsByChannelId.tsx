@@ -1,6 +1,6 @@
-// === Module 11682: useCanSearchForumPostsByChannelId ===
+// === Module 11719: useCanSearchForumPostsByChannelId ===
 
-// Module 11682 (useCanSearchForumPostsByChannelId)
+// Module 11719 (useCanSearchForumPostsByChannelId)
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 

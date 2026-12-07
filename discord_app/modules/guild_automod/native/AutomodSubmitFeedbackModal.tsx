@@ -1,15 +1,15 @@
-// === Module 12395: AutomodSubmitFeedbackModal ===
+// === Module 12439: AutomodSubmitFeedbackModal ===
 
-// Module 12395 (AutomodSubmitFeedbackModal)
+// Module 12439 (AutomodSubmitFeedbackModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import HeaderActionButton from "HeaderActionButton" /* 7854 */;
-import _modDef7855 from "module_7855" /* 7855 */;
-import AutomodFeedback from "AutomodFeedback" /* 8363 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import HeaderActionButton from "HeaderActionButton" /* 7855 */;
+import _modDef7856 from "module_7856" /* 7856 */;
+import AutomodFeedback from "AutomodFeedback" /* 8364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -22,7 +22,7 @@ function Navbar(onClose) {
   const intl = util.intl;
   obj2.accessibilityLabel = intl.string(util.t.cpT0Cq);
   obj2.onPress = onClose.onClose;
-  obj2.source = _modDef7855;
+  obj2.source = _modDef7856;
   obj.children = metroImportDefault(HeaderActionButton.HeaderActionButton, obj2);
   rect.children = metroImportDefault(View, obj);
   return metroImportDefault(common_SafeAreaView.SafeAreaPaddingView, rect);

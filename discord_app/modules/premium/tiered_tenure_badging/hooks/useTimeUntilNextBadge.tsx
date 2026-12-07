@@ -1,6 +1,6 @@
-// === Module 13861: useTimeUntilNextBadge ===
+// === Module 13905: useTimeUntilNextBadge ===
 
-// Module 13861 (useTimeUntilNextBadge)
+// Module 13905 (useTimeUntilNextBadge)
 import _mod19 from "module_19" /* 19 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import size from "module_2" /* 2 */;
@@ -14,9 +14,9 @@ export function computeDaysUntilNextBadgeDate(arg0, arg1) {
   return Math.max(0, _modDef2174(arg0).add(arg1, "months").add(1, "day").diff(_modDef2174(), "days"));
 }
 export function useTimeUntilNextBadge() {
-  nextTenureBadge = nextTenureBadge(13862).useNextTenureBadge();
-  let obj = nextTenureBadge(13862);
-  const premiumSince = nextTenureBadge(13857).usePremiumSince();
+  nextTenureBadge = nextTenureBadge(13906).useNextTenureBadge();
+  let obj = nextTenureBadge(13906);
+  const premiumSince = nextTenureBadge(13901).usePremiumSince();
   items = [nextTenureBadge, premiumSince];
   return useMemo(() => {
     if (null != nextTenureBadge) {

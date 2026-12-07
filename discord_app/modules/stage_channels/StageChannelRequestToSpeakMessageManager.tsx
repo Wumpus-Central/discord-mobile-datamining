@@ -1,14 +1,14 @@
-// === Module 20287: StageChannelRequestToSpeakMessageManager ===
+// === Module 20337: StageChannelRequestToSpeakMessageManager ===
 
-// Module 20287 (StageChannelRequestToSpeakMessageManager)
+// Module 20337 (StageChannelRequestToSpeakMessageManager)
 import MessageTypes from "MessageTypes" /* 1087 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 const MessageFlags = fn(1071).MessageFlags;
@@ -32,8 +32,8 @@ StageChannelRequestToSpeakMessageManager.prototype["handleVoiceStateUpdates"] = 
               if (null != requestToSpeakTimestamp) {
                 user = user.getUser(userId);
                 if (null != user) {
-                  const result = userId(20288).sendStageRequestToSpeakEphemeralMessage(channelId, user, requestToSpeakTimestamp);
-                  const tmp11Result = userId(20288);
+                  const result = userId(20338).sendStageRequestToSpeakEphemeralMessage(channelId, user, requestToSpeakTimestamp);
+                  const tmp11Result = userId(20338);
                 }
               } else {
                 messages = messages.getMessages(channelId);
@@ -48,8 +48,8 @@ StageChannelRequestToSpeakMessageManager.prototype["handleVoiceStateUpdates"] = 
                   return hasFlagResult;
                 });
                 if (null != findNewestResult) {
-                  closure_1(6008).deleteMessage(channelId, findNewestResult.id, true);
-                  const obj2 = closure_1(6008);
+                  closure_1(6009).deleteMessage(channelId, findNewestResult.id, true);
+                  const obj2 = closure_1(6009);
                 }
               }
             }

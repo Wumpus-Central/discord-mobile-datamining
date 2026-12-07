@@ -1,13 +1,13 @@
-// === Module 20824: ParentalConsentConnectionHeader ===
+// === Module 20874: ParentalConsentConnectionHeader ===
 
-// Module 20824 (ParentalConsentConnectionHeader)
+// Module 20874 (ParentalConsentConnectionHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef3238 from "module_3238" /* 3238 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5855 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5856 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -16,8 +16,8 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);
-let obj2 = { row: { height: fn(6885).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 }, logOut: null };
-let obj3 = { height: fn(6885).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 };
+let obj2 = { row: { height: fn(6886).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 }, logOut: null };
+let obj3 = { height: fn(6886).NAV_BAR_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.logOut = { position: "absolute", left: nativeDefault.space.PX_16 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

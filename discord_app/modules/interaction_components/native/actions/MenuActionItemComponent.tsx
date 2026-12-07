@@ -1,13 +1,12 @@
-// === Module 12344: MenuActionItemComponent ===
+// === Module 12380: MenuActionItemComponent ===
 
-// Module 12344 (MenuActionItemComponent)
+// Module 12380 (MenuActionItemComponent)
 import Server from "Server" /* 2122 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6126 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7915 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6127 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7916 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11969 */;
 import noop from "module_19" /* 19 */;
-
-const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -16,45 +15,47 @@ const result = size.fileFinishedImporting("modules/interaction_components/native
 
 export default function MenuActionItemComponent(style) {
   style = style.style;
-  ({ disabled, emoji, url: importDefault } = style);
+  ({ disabled, emoji, url } = style);
   ({ label, description } = style);
   const componentState = style(visualState[2]).useComponentState(style);
   visualState = componentState.visualState;
   ({ executeStateUpdate: jsx, isDisabled } = componentState);
-  if (visualState === style(visualState[3]).ActionComponentState.LOADING) {
-    let tmp4 = jsx(tmp(tmp2[4]).Ellipsis, { variant: "secondary", size: "sm" });
-  } else if (style === tmp(tmp2[5]).MenuActionItemStyle.LINK) {
-    tmp4 = jsx(tmp(tmp2[6]).LinkExternalSmallIcon, { color: "text-muted" });
+  let fn;
+  if (style === style(visualState[3]).MenuActionItemStyle.LINK) {
+    if (null != url) {
+      fn = () => showLongPressURLActionSheetDefault({ urlString: url });
+    }
   }
-  let obj2 = { label, subLabel: description, variant: null, disabled: null, icon: null, trailing: null, onPress: null };
+  if (visualState === style(visualState[5]).ActionComponentState.LOADING) {
+    let tmp5 = jsx(tmp(tmp2[6]).Ellipsis, { variant: "secondary", size: "sm" });
+  } else if (style === tmp(tmp2[3]).MenuActionItemStyle.LINK) {
+    tmp5 = jsx(tmp(tmp2[7]).LinkExternalSmallIcon, { color: "text-muted" });
+  }
+  let obj2 = { label, subLabel: description, variant: null, disabled: null, icon: null, trailing: null, onPress: null, onLongPress: null };
   let str = "default";
-  if (style === style(visualState[5]).MenuActionItemStyle.DANGER) {
+  if (style === style(visualState[3]).MenuActionItemStyle.DANGER) {
     str = "danger";
   }
   obj2.variant = str;
   if (!disabled) {
-    disabled = visualState === tmp(tmp2[3]).ActionComponentState.DISABLED;
+    disabled = visualState === tmp(tmp2[5]).ActionComponentState.DISABLED;
   }
   if (!disabled) {
     disabled = isDisabled;
   }
   obj2.disabled = disabled;
-  let tmp7Result;
+  let tmp8Result;
   if (null != emoji) {
     const obj3 = { emoji };
-    tmp7Result = jsx(require("ComponentEmojiIcon"), { emoji });
+    tmp8Result = jsx(url(tmp2[9]), { emoji });
   }
-  obj2.icon = tmp7Result;
-  obj2.trailing = tmp4;
+  obj2.icon = tmp8Result;
+  obj2.trailing = tmp5;
   obj2.onPress = function handlePress() {
     if (style === Server.MenuActionItemStyle.LINK) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
-      let tmp9 = null != href;
-      if (tmp9) {
-        tmp9 = href.length > 0;
-      }
-      if (tmp9) {
-        const obj2 = { href, shouldConfirm: true };
+      if (null != url) {
+        const obj2 = { href: tmp8, shouldConfirm: true };
         MaskedLinkUtils.handleClick(obj2);
         const tmpResult = MaskedLinkUtils;
       }
@@ -62,5 +63,6 @@ export default function MenuActionItemComponent(style) {
       jsx();
     }
   };
-  return jsx(style(visualState[7]).TableRow, { label, subLabel: description, variant: null, disabled: null, icon: null, trailing: null, onPress: null });
+  obj2.onLongPress = fn;
+  return jsx(style(visualState[8]).TableRow, { label, subLabel: description, variant: null, disabled: null, icon: null, trailing: null, onPress: null, onLongPress: null });
 };

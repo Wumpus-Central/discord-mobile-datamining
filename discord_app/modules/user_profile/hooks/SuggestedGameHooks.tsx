@@ -1,11 +1,11 @@
-// === Module 14841: SuggestedGameHooks ===
+// === Module 14885: SuggestedGameHooks ===
 
-// Module 14841 (SuggestedGameHooks)
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14840 */;
+// Module 14885 (SuggestedGameHooks)
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14884 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;
-import WidgetStore from "WidgetStore" /* 14832 */;
+import WidgetStore from "WidgetStore" /* 14876 */;
 
 const require = globalThis.__r;
 

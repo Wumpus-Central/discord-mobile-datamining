@@ -1,18 +1,18 @@
-// === Module 14197: PostMessageTransport ===
+// === Module 14241: PostMessageTransport ===
 
-// Module 14197 (PostMessageTransport)
+// Module 14241 (PostMessageTransport)
 import DurationsDefault from "Durations" /* 1088 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7778 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7780 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14198 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7779 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7781 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14242 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import FramesStore from "FramesStore" /* 5381 */;
 
 require = fn;
-let Constants = fn(5865);
+let Constants = fn(5866);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, ComponentActions: closure_10, RPCCloseCodes: closure_11, RPCErrors: closure_12, RPCCommands: map1 } = Constants);

@@ -1,12 +1,12 @@
-// === Module 17540: NativeMarkdownSetting ===
+// === Module 17589: NativeMarkdownSetting ===
 
-// Module 17540 (NativeMarkdownSetting)
+// Module 17589 (NativeMarkdownSetting)
 import util from "util" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8499 */;
-import useLabFeatureDefault from "useLabFeature" /* 8502 */;
-import LabFeatureActions from "LabFeatureActions" /* 17541 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8500 */;
+import useLabFeatureDefault from "useLabFeature" /* 8503 */;
+import LabFeatureActions from "LabFeatureActions" /* 17590 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

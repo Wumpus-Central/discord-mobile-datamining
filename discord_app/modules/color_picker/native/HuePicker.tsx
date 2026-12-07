@@ -1,15 +1,17 @@
-// === Module 16394: HuePicker ===
+// === Module 12390: HuePicker ===
 
-// Module 16394 (HuePicker)
+// Module 12390 (HuePicker)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12387 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const require = fn;
+require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -27,34 +29,43 @@ let closure_10 = { code: "(function HuePickerTsx1(event){let[hue,normalizeValue,
 let closure_11 = { code: "(function HuePickerTsx2(event){let[hue,normalizeValue,barWidth,onPanUpdate,scheduleOnRN]=this.__closure;hue.set(normalizeValue(event.x/barWidth.get())*360);onPanUpdate!=null&&scheduleOnRN(onPanUpdate);})" };
 let closure_12 = { code: "(function HuePickerTsx3(){let[onPanFinalize,scheduleOnRN]=this.__closure;onPanFinalize!=null&&scheduleOnRN(onPanFinalize);})" };
 let closure_13 = { code: "(function HuePickerTsx4(){let[hslToRgbWorklet,hue,saturation,lightness,fullWidth,sliderWidth,barWidth]=this.__closure;const rgb=hslToRgbWorklet({h:hue.get(),s:saturation,l:lightness});const centerOffset=fullWidth?sliderWidth.get()/2:0;return{backgroundColor:\"rgb(\"+rgb[0]+\", \"+rgb[1]+\", \"+rgb[2]+\")\",transform:[{translateX:barWidth.get()*hue.get()/360-centerOffset}]};})" };
-let closure_14 = { code: "(function HuePickerTsx5(){let[sliderHeight,barHeight,fullWidth,sliderWidth]=this.__closure;const paddingTop=sliderHeight.get()-barHeight.get()>0?(sliderHeight.get()-barHeight.get())/2:0;const paddingLeft=fullWidth?0:sliderWidth.get()/2;return{paddingTop:paddingTop,paddingBottom:paddingTop,paddingLeft:paddingLeft,paddingRight:paddingLeft};})" };
+let closure_14 = { code: "(function HuePickerTsx5(){let[hue,normalizeValue,step,onPanUpdate,scheduleOnRN,onPanFinalize]=this.__closure;hue.set(normalizeValue((hue.get()+step)/360)*360);onPanUpdate!=null&&scheduleOnRN(onPanUpdate);onPanFinalize!=null&&scheduleOnRN(onPanFinalize);})" };
+let closure_15 = { code: "(function HuePickerTsx6(){let[sliderHeight,barHeight,fullWidth,sliderWidth]=this.__closure;const paddingTop=sliderHeight.get()-barHeight.get()>0?(sliderHeight.get()-barHeight.get())/2:0;const paddingLeft=fullWidth?0:sliderWidth.get()/2;return{paddingTop:paddingTop,paddingBottom:paddingTop,paddingLeft:paddingLeft,paddingRight:paddingLeft};})" };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/color_picker/native/HuePicker.tsx");
 
-export default function HuePicker(lightness) {
-  ({ hue, onPanUpdate, saturation } = lightness);
-  ({ style, colorBarInnerStyle, sliderStyle, onPanFinalize } = lightness);
-  if (saturation === undefined) {
-    saturation = 1;
-  }
-  _require = saturation;
-  let num = lightness.lightness;
+export default function HuePicker(hue) {
+  hue = hue.hue;
+  _require = hue;
+  const onPanUpdate = hue.onPanUpdate;
+  importDefault = onPanUpdate;
+  const onPanFinalize = hue.onPanFinalize;
+  dependencyMap = onPanFinalize;
+  let num = hue.saturation;
+  ({ style, colorBarInnerStyle, sliderStyle } = hue);
   if (num === undefined) {
-    num = 0.5;
+    num = 1;
   }
-  importDefault = num;
-  let flag = lightness.fullWidth;
+  c3 = num;
+  let num2 = hue.lightness;
+  if (num2 === undefined) {
+    num2 = 0.5;
+  }
+  noop = num2;
+  let flag = hue.fullWidth;
   if (flag === undefined) {
     flag = false;
   }
   let tmp = closure_9();
   const sharedValue = require("module_1658").useSharedValue(0);
-  const obj = require("module_1658");
+  c5 = sharedValue;
+  let obj = require("module_1658");
   const sharedValue1 = require("module_1658").useSharedValue(tmp.slider.height);
-  const obj2 = require("module_1658");
+  let obj2 = require("module_1658");
   const sharedValue2 = require("module_1658").useSharedValue(tmp.colorBarInner.height);
   let obj3 = require("module_1658");
   const sharedValue3 = require("module_1658").useSharedValue(0);
+  c6 = sharedValue3;
   let obj4 = require("module_1658");
   items = [closure_10, hue, require("ColorPickerUtils").normalizeValue, sharedValue3, onPanUpdate, require("module_1711").scheduleOnRN];
   _require = undefined;
@@ -66,7 +77,7 @@ export default function HuePicker(lightness) {
   const obj6 = { onBegin: null, onUpdate: null, onFinalize: null };
   class HuePickerTsx1 {
     constructor(arg0) {
-      result = closure_0.set(360 * closure_1(lightness.x / closure_2.get()));
+      result = closure_0.set(360 * closure_1(hue.x / closure_2.get()));
       if (null != closure_3) {
         tmp3 = closure_4;
         tmp4 = closure_4(tmp2);
@@ -74,7 +85,7 @@ export default function HuePicker(lightness) {
       return;
     }
   }
-  const items1 = [tmp9, tmp10, tmp11, tmp12, tmp13];
+  let items1 = [tmp9, tmp10, tmp11, tmp12, tmp13];
   HuePickerTsx1.__closure = items1;
   HuePickerTsx1.__workletHash = 2888417885837;
   HuePickerTsx1.__initData = tmp8;
@@ -88,7 +99,7 @@ export default function HuePicker(lightness) {
   [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19] = items2;
   class HuePickerTsx2 {
     constructor(arg0) {
-      result = closure_0.set(360 * closure_1(lightness.x / closure_2.get()));
+      result = closure_0.set(360 * closure_1(hue.x / closure_2.get()));
       if (null != closure_3) {
         tmp3 = closure_4;
         tmp4 = closure_4(tmp2);
@@ -119,14 +130,14 @@ export default function HuePicker(lightness) {
   HuePickerTsx3.__workletHash = 10163270248416;
   HuePickerTsx3.__initData = tmp20;
   obj6.onFinalize = HuePickerTsx3;
-  const items6 = [saturation, num];
+  const items6 = [num, num2];
   const panGesture = require("LegacyBaseButton").usePanGesture(obj6);
   const memo = noop.useMemo(() => closure_8.map((h) => {
-    const tmp = c3(s(c2[7]).hslToRgbWorklet({ h, s, l }), 3);
+    const tmp = s(c0(c2[7]).hslToRgbWorklet({ h, s, l }), 3);
     return "rgb(" + tmp[0] + ", " + tmp[1] + ", " + tmp[2] + ")";
   }), items6);
   const obj5 = require("LegacyBaseButton");
-  const items7 = [closure_13, require("ColorPickerUtils").hslToRgbWorklet, hue, saturation, num, flag, sharedValue, sharedValue3];
+  const items7 = [closure_13, require("ColorPickerUtils").hslToRgbWorklet, hue, num, num2, flag, sharedValue, sharedValue3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -164,19 +175,71 @@ export default function HuePicker(lightness) {
   const animatedStyle = require("module_1658").useAnimatedStyle(HuePickerTsx4);
   const items10 = [sharedValue3];
   const callback = obj7.useCallback((nativeEvent) => {
-    const result = s.set(nativeEvent.nativeEvent.layout.width);
+    const result = _undefined4.set(nativeEvent.nativeEvent.layout.width);
   }, items9);
   const callback1 = obj7.useCallback((nativeEvent) => {
-    const result = l.set(nativeEvent.nativeEvent.layout.width);
+    const result = _undefined5.set(nativeEvent.nativeEvent.layout.width);
   }, items10);
+  const items11 = [hue, onPanUpdate, onPanFinalize];
+  const memo1 = obj7.useMemo(() => {
+    const obj = { name: "hue-up", label: null };
+    const intl = _undefined(s[10]).intl;
+    obj.label = intl.string(_undefined(s[10]).t.Feh0EL);
+    items = [obj, ];
+    const obj2 = { name: "hue-down", label: null };
+    const intl2 = _undefined(s[10]).intl;
+    obj2.label = intl2.string(_undefined(s[10]).t.wKyPGI);
+    items[1] = obj2;
+    return items;
+  }, []);
+  const callback2 = obj7.useCallback((nativeEvent) => {
+    nativeEvent = nativeEvent.nativeEvent;
+    let num = 10;
+    if ("hue-up" !== nativeEvent.actionName) {
+      let num2 = null;
+      if ("hue-down" === nativeEvent.actionName) {
+        num2 = -10;
+      }
+      num = num2;
+    }
+    if (null != num) {
+      items = [closure_14, c0, ColorPickerUtils.normalizeValue, num, c1, _mod1711.scheduleOnRN, c2];
+      c0 = undefined;
+      c1 = undefined;
+      c2 = undefined;
+      c3 = undefined;
+      c4 = undefined;
+      c5 = undefined;
+      [tmp, tmp2, tmp3, tmp4, tmp5, tmp6, tmp7] = items;
+      class HuePickerTsx5 {
+        constructor() {
+          result = closure_0.set(360 * closure_1((closure_0.get() + closure_2) / 360));
+          if (null != closure_3) {
+            tmp3 = closure_4;
+            tmp4 = closure_4(tmp2);
+          }
+          if (null != closure_5) {
+            tmp6 = closure_4;
+            tmp7 = closure_4(tmp5);
+          }
+          return;
+        }
+      }
+      const items1 = [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7];
+      HuePickerTsx5.__closure = items1;
+      HuePickerTsx5.__workletHash = 9734408359925;
+      HuePickerTsx5.__initData = tmp;
+      _mod1711.scheduleOnUI(HuePickerTsx5);
+    }
+  }, items11);
   const tmp2Result = require("module_1658");
-  const items11 = [closure_14, sharedValue1, sharedValue2, flag, sharedValue];
+  const items12 = [closure_15, sharedValue1, sharedValue2, flag, sharedValue];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   c3 = undefined;
-  [tmp36, tmp37, tmp38, tmp39, tmp40] = items11;
-  class HuePickerTsx5 {
+  [tmp38, tmp39, tmp40, tmp41, tmp42] = items12;
+  class HuePickerTsx6 {
     constructor() {
       obj = closure_0;
       obj2 = closure_1;
@@ -196,45 +259,52 @@ export default function HuePicker(lightness) {
       return { paddingTop, paddingBottom: paddingTop, paddingLeft, paddingRight: paddingLeft };
     }
   }
-  const items12 = [tmp37, tmp38, tmp39, tmp40];
-  HuePickerTsx5.__closure = items12;
-  HuePickerTsx5.__workletHash = 7167757714665;
-  HuePickerTsx5.__initData = tmp36;
-  const animatedStyle1 = require("module_1658").useAnimatedStyle(HuePickerTsx5);
-  const items13 = [tmp.container, , , ];
+  const items13 = [tmp39, tmp40, tmp41, tmp42];
+  HuePickerTsx6.__closure = items13;
+  HuePickerTsx6.__workletHash = 10850743188842;
+  HuePickerTsx6.__initData = tmp38;
+  const animatedStyle1 = require("module_1658").useAnimatedStyle(HuePickerTsx6);
+  const items14 = [tmp.container, , , ];
   let containerFullWidth = flag;
   if (flag) {
     containerFullWidth = tmp.containerFullWidth;
   }
-  const obj8 = { style: items13, children: null };
-  items13[1] = containerFullWidth;
-  items13[2] = style;
-  items13[3] = animatedStyle1;
+  const obj8 = { style: items14, children: null };
+  items14[1] = containerFullWidth;
+  items14[2] = style;
+  items14[3] = animatedStyle1;
   const obj9 = { gesture: panGesture, children: null };
   const obj10 = { colors: memo, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 }, style: null, children: null };
-  const items14 = [tmp.colorBar, ];
+  const items15 = [tmp.colorBar, ];
   let colorBarFullWidth = flag;
   const tmp2Result2 = require("module_1658");
   if (flag) {
     colorBarFullWidth = tmp.colorBarFullWidth;
   }
-  items14[1] = colorBarFullWidth;
-  obj10.style = items14;
-  const obj11 = { onLayout: callback1, style: null };
-  const items15 = [tmp.colorBarInner, , ];
+  items15[1] = colorBarFullWidth;
+  obj10.style = items15;
+  const obj11 = { accessible: true, accessibilityLabel: null, accessibilityHint: null, accessibilityActions: null, onAccessibilityAction: null, onLayout: null, style: null };
+  let intl = tmp2(1113).intl;
+  obj11.accessibilityLabel = intl.string(require("util").t["2d7Mkg"]);
+  let intl2 = tmp2(1113).intl;
+  obj11.accessibilityHint = intl2.string(require("util").t.X2x0MF);
+  obj11.accessibilityActions = memo1;
+  obj11.onAccessibilityAction = callback2;
+  obj11.onLayout = callback1;
+  const items16 = [tmp.colorBarInner, , ];
   if (flag) {
     flag = tmp.colorBarInnerFullWidth;
   }
-  items15[1] = flag;
-  items15[2] = colorBarInnerStyle;
-  obj11.style = items15;
+  items16[1] = flag;
+  items16[2] = colorBarInnerStyle;
+  obj11.style = items16;
   obj10.children = c6(c5, obj11);
   obj9.children = c6(LinearGradientDefault, obj10);
-  const items16 = [c6(require("LegacyBaseButton").GestureDetector, obj9), ];
+  const items17 = [c6(require("LegacyBaseButton").GestureDetector, obj9), ];
   const obj12 = { onLayout: callback, pointerEvents: "box-none", style: null };
-  const items17 = [tmp.slider, sliderStyle, animatedStyle];
-  obj12.style = items17;
-  items16[1] = c6(_modDef1658.View, obj12);
-  obj8.children = items16;
+  const items18 = [tmp.slider, sliderStyle, animatedStyle];
+  obj12.style = items18;
+  items17[1] = c6(_modDef1658.View, obj12);
+  obj8.children = items17;
   return closure_7(_modDef1658.View, obj8);
 };

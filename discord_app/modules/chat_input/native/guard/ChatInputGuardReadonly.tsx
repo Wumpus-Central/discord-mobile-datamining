@@ -1,6 +1,6 @@
-// === Module 13335: ChatInputGuardReadonly ===
+// === Module 13379: ChatInputGuardReadonly ===
 
-// Module 13335 (ChatInputGuardReadonly)
+// Module 13379 (ChatInputGuardReadonly)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1099 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -22,7 +22,7 @@ function sortChannelsByLastMessageId(id, id2) {
 }
 const isTextChannel = fn(5039).isTextChannel;
 let closure_6 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
-const TextAreaCta = fn(12829).TextAreaCta;
+const TextAreaCta = fn(12873).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;

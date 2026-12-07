@@ -1,14 +1,14 @@
-// === Module 16823: ConnectedApplicationIdentity ===
+// === Module 16872: ConnectedApplicationIdentity ===
 
-// Module 16823 (ConnectedApplicationIdentity)
+// Module 16872 (ConnectedApplicationIdentity)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Icon from "Icon" /* 5723 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
-import InfoBoxDefault from "InfoBox" /* 11724 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Icon from "Icon" /* 5724 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
+import InfoBoxDefault from "InfoBox" /* 11761 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

@@ -1,12 +1,12 @@
-// === Module 14205: transformMessage ===
+// === Module 14249: transformMessage ===
 
-// Module 14205 (transformMessage)
+// Module 14249 (transformMessage)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import Server from "Server" /* 2122 */;
-import useMessageAuthor from "useMessageAuthor" /* 6491 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6666 */;
-import transformUserDefault from "transformUser" /* 7730 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14206 */;
+import useMessageAuthor from "useMessageAuthor" /* 6492 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
+import transformUserDefault from "transformUser" /* 7731 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14250 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
@@ -106,7 +106,7 @@ function transformComponent(type) {
             ({ type: obj13.type, id: obj13.id, content: obj13.content } = type);
             return { type: null, id: null, content: null };
           } else if (Server.ComponentType.THUMBNAIL === type) {
-            const obj52 = { type: null, id: null, media: null, description: null, spoiler: null };
+            const obj52 = { type: null, id: null, media: null, description: null, spoiler: null, size: null };
             ({ type: obj11.type, id: obj11.id, media } = type);
             const size = { url: null, proxy_url: null, loading_state: null, height: null, width: null, placeholder: null, placeholder_version: null, content_type: null, original_content_type: null, flags: null };
             ({ url: obj12.url, proxyUrl: obj12.proxy_url, loadingState: obj12.loading_state, height: obj12.height, width: obj12.width, placeholder: obj12.placeholder, placeholderVersion: obj12.placeholder_version, contentType: obj12.content_type, originalContentType: obj12.original_content_type, flags: obj12.flags } = media);
@@ -116,6 +116,7 @@ function transformComponent(type) {
               spoiler2 = false;
             }
             obj52.spoiler = spoiler2;
+            obj52.size = type.size;
             return obj52;
           } else if (Server.ComponentType.MEDIA_GALLERY === type) {
             const obj53 = { type: null, id: null, items: null };

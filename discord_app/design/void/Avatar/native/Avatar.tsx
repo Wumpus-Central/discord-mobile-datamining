@@ -1,12 +1,12 @@
-// === Module 15952: Avatar ===
+// === Module 16008: Avatar ===
 
-// Module 15952 (Avatar)
+// Module 16008 (Avatar)
 import nativeDefault from "native" /* 575 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8636 */;
-import ClipView from "ClipView" /* 8765 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15388 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 15941 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15942 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8637 */;
+import ClipView from "ClipView" /* 8766 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15432 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 15997 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15998 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -311,5 +311,5 @@ export default noop.memo(function Avatar(isMobileOnline) {
     tmp10(cutout, obj14);
   }
 });
-export const AvatarSizes = fn(15388).AvatarSizes;
+export const AvatarSizes = fn(15432).AvatarSizes;
 export { getStatusSize };

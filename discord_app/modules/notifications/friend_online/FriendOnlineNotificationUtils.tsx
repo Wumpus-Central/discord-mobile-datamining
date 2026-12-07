@@ -1,6 +1,6 @@
-// === Module 17516: FriendOnlineNotificationUtils ===
+// === Module 17565: FriendOnlineNotificationUtils ===
 
-// Module 17516 (FriendOnlineNotificationUtils)
+// Module 17565 (FriendOnlineNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5011 */;

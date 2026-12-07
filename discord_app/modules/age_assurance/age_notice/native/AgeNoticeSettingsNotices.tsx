@@ -1,19 +1,19 @@
-// === Module 16691: AgeNoticeSettingsNotices ===
+// === Module 16740: AgeNoticeSettingsNotices ===
 
-// Module 16691 (AgeNoticeSettingsNotices)
+// Module 16740 (AgeNoticeSettingsNotices)
 import nativeDefault from "native" /* 575 */;
 import _modDef3594 from "module_3594" /* 3594 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5833 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5846 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5853 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
-import useUserIsTeen from "useUserIsTeen" /* 8274 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16557 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16586 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16598 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 16692 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5834 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5854 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
+import useUserIsTeen from "useUserIsTeen" /* 8275 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16606 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16635 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16647 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 16741 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16742 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -33,7 +33,7 @@ function TeenNotice(noticeType) {
   const obj2 = { type: "info", message: null, role: "status" };
   const intl = noticeType(1113).intl;
   obj2.message = intl.format(noticeType.message, { handleOnAgeGatedContentHook: callback });
-  obj.children = jsx(noticeType(8035).InlineNotice, { type: "info", message: null, role: "status" });
+  obj.children = jsx(noticeType(8036).InlineNotice, { type: "info", message: null, role: "status" });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsTeenNotice {
@@ -49,7 +49,7 @@ function UnconfirmedNotice(noticeType) {
   }
   let CONTENT_AND_SOCIAL_NOTICE = noticeType.entryPoint;
   if (CONTENT_AND_SOCIAL_NOTICE === undefined) {
-    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5843).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
+    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5844).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
   }
   items = [AGE_CONFIRMATION_NOTICE];
   const effect = noop.useEffect(() => {
@@ -75,7 +75,7 @@ function UnconfirmedNotice(noticeType) {
   obj3.text = intl2.string(AGE_CONFIRMATION_NOTICE(1113).t.FDSSia);
   obj3.onPress = callback1;
   obj2.action = obj3;
-  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8035).InlineNotice, { type: "info", message: null, role: "status", action: null });
+  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8036).InlineNotice, { type: "info", message: null, role: "status", action: null });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsUnconfirmedNotice {
@@ -85,8 +85,8 @@ class MessageRequestsUnconfirmedNotice {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(5852).AGE_NOTICE_SETTINGS_LOCATION;
-const Constants = fn(7945);
+let closure_6 = fn(5853).AGE_NOTICE_SETTINGS_LOCATION;
+const Constants = fn(7946);
 ({ SafetySettingsNoticeAction: metroImportDefault, SafetySettingsNoticeType: closure_8 } = Constants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);

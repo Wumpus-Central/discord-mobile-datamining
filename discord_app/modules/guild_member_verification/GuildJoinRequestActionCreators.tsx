@@ -1,12 +1,12 @@
-// === Module 6599: GuildJoinRequestActionCreators ===
+// === Module 6600: GuildJoinRequestActionCreators ===
 
-// Module 6599 (GuildJoinRequestActionCreators)
+// Module 6600 (GuildJoinRequestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6600 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6601 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6010 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6011 */;
 
 require = fn;
 let closure_9 = async function _fetchGuildJoinRequests(arg0) {
@@ -333,8 +333,8 @@ let closure_13 = async function _updateGuildJoinRequest() {
       obj2.title = intl.string(closure_1_0(1113).t.DxJj4e);
       const intl2 = closure_1_0(1113).intl;
       obj2.body = intl2.string(closure_1_0(1113).t.rSAOk9);
-      closure_1_1(5614).show(obj2);
-      const obj = closure_1_1(5614);
+      closure_1_1(5615).show(obj2);
+      const obj = closure_1_1(5615);
     }
     return Promise.reject(error);
   });

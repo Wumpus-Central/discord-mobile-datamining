@@ -1,11 +1,11 @@
-// === Module 20153: GuildOnboardingManager ===
+// === Module 20203: GuildOnboardingManager ===
 
-// Module 20153 (GuildOnboardingManager)
-import doGuildOnboardingDefault from "doGuildOnboarding" /* 7407 */;
+// Module 20203 (GuildOnboardingManager)
+import doGuildOnboardingDefault from "doGuildOnboarding" /* 7408 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 let require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
@@ -56,7 +56,7 @@ const prototype = function GuildOnboardingManager() {
     }
   };
   applyArgumentsResult.handleGuildDelete = function handleGuildDelete(guild) {
-    const result = applyArgumentsResult(7407).discardOnboardingPromise(guild.guild.id);
+    const result = applyArgumentsResult(7408).discardOnboardingPromise(guild.guild.id);
   };
   applyArgumentsResult._openOnboardingIfIncomplete = function _openOnboardingIfIncomplete(guildId) {
     guild = guild.getGuild(guildId);

@@ -1,10 +1,10 @@
-// === Module 17357: CustomTypingIndicatorAnimationPickerSheet ===
+// === Module 17406: CustomTypingIndicatorAnimationPickerSheet ===
 
-// Module 17357 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 17406 (CustomTypingIndicatorAnimationPickerSheet)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Card from "Card" /* 6801 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Card from "Card" /* 6802 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -73,7 +73,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   const obj7 = { config: null, size: 54 };
   const obj8 = { emojis, animation, typingSuggestion: onChange(1402).TypingSuggestion.UNSPECIFIED };
   obj7.config = obj8;
-  obj6.children = closure_6(animation(12847), obj7);
+  obj6.children = closure_6(animation(12890), obj7);
   const items1 = [closure_6(View, obj6), ];
   const obj9 = { spacing: 8, children: null };
   const items2 = [items.slice(0, 2), items.slice(2, 4)];
@@ -90,7 +90,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
       }
     }, label.label))
   }, index));
-  items1[1] = closure_6(onChange(5706).Stack, obj9);
+  items1[1] = closure_6(onChange(5707).Stack, obj9);
   obj5.children = items1;
-  return closure_7(onChange(7650).ActionSheet, obj5);
+  return closure_7(onChange(7651).ActionSheet, obj5);
 };

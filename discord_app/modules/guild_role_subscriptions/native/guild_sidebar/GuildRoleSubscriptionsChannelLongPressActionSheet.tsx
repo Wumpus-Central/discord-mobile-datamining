@@ -1,15 +1,15 @@
-// === Module 18313: GuildRoleSubscriptionsChannelLongPressActionSheet ===
+// === Module 18353: GuildRoleSubscriptionsChannelLongPressActionSheet ===
 
-// Module 18313 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 18353 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
-import ActionSheet from "ActionSheet" /* 7650 */;
-import Form from "Form" /* 8182 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10769 */;
-import _modDef13708 from "module_13708" /* 13708 */;
-import _modDef18213 from "module_18213" /* 18213 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7595 */;
+import ActionSheet from "ActionSheet" /* 7651 */;
+import Form from "Form" /* 8183 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10805 */;
+import _modDef13752 from "module_13752" /* 13752 */;
+import _modDef18253 from "module_18253" /* 18253 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,14 +31,14 @@ export default function GuildRoleSubscriptionsChannelLongPressActionSheet(arg0) 
   const obj2 = { leading: null, title: null };
   const obj3 = { style: closure_7().headerIcon, children: null };
   const tmp = closure_7();
-  obj3.children = closure_5(native.Icon, { disableColor: true, source: _modDef13708 });
+  obj3.children = closure_5(native.Icon, { disableColor: true, source: _modDef13752 });
   obj2.leading = closure_5(View, obj3);
   const intl = util.intl;
   obj2.title = intl.string(util.t["KzCF/6"]);
   items = [closure_5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2), ];
   const obj5 = { leading: null, label: null, onPress: null };
-  const obj4 = { disableColor: true, source: _modDef13708 };
-  obj5.leading = closure_5(native.Icon, { source: _modDef18213 });
+  const obj4 = { disableColor: true, source: _modDef13752 };
+  obj5.leading = closure_5(native.Icon, { source: _modDef18253 });
   const obj7 = { text: null };
   const intl2 = util.intl;
   obj7.text = intl2.string(util.t.WqhZss);

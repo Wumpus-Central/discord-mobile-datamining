@@ -1,16 +1,16 @@
-// === Module 19664: PlayableFrameBanner ===
+// === Module 19704: PlayableFrameBanner ===
 
-// Module 19664 (PlayableFrameBanner)
+// Module 19704 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import QuestTypes from "QuestTypes" /* 6054 */;
-import PlayableTypes from "PlayableTypes" /* 9789 */;
+import QuestTypes from "QuestTypes" /* 6055 */;
+import PlayableTypes from "PlayableTypes" /* 9790 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17059 */;
+import PlayableStore from "PlayableStore" /* 17108 */;
 
 const require = globalThis.__r;
 
@@ -30,54 +30,57 @@ const result = size.fileFinishedImporting("modules/quests/native/PlayableFrameBa
 export default function PlayableFrameBanner(frameId) {
   frameId = frameId.frameId;
   _require = frameId;
+  const onHeightChange = frameId.onHeightChange;
   let stateFromStores;
-  let getQuestImpressionId;
-  asyncGeneratorStep = undefined;
+  _slicedToArray = undefined;
   noop = undefined;
+  closure_6 = undefined;
   let isInAppBrowserOpen;
-  let callback;
-  const tmp = stateFromStores;
-  const tmp3 = closure_11(stateFromStores(getQuestImpressionId[9])().bottom);
-  const tmp4 = _require;
-  items = [isInAppBrowserOpen];
-  const items1 = [frameId];
-  stateFromStores = require("initialize").useStateFromStores(items, () => PlayableStore.getPlayableForFrame(closure_0), items1);
-  let obj = require("initialize");
-  getQuestImpressionId = require("ContentImpressionTrackerHooks").useGetQuestImpressionId();
-  let obj2 = require("ContentImpressionTrackerHooks");
-  [tmp8, c3] = noop.useState(false);
-  _slicedToArray = noop.useRef(0);
-  noop = noop.useRef(false);
-  const tmp7 = _slicedToArray(noop.useState(false), 2);
+  let callback1;
+  items = [onHeightChange];
+  const callback = noop.useCallback((nativeEvent) => onHeightChange(nativeEvent.nativeEvent.layout.height), items);
+  const tmp2 = onHeightChange;
+  const tmp4 = closure_11(onHeightChange(stateFromStores[9])().bottom);
+  const tmp5 = _require;
+  const items1 = [closure_6];
+  const items2 = [frameId];
+  stateFromStores = require("initialize").useStateFromStores(items1, () => PlayableStore.getPlayableForFrame(closure_0), items2);
+  let obj2 = require("initialize");
+  const getQuestImpressionId = require("ContentImpressionTrackerHooks").useGetQuestImpressionId();
+  let obj3 = require("ContentImpressionTrackerHooks");
+  [tmp9, c4] = noop.useState(false);
+  noop = noop.useRef(0);
+  closure_6 = noop.useRef(false);
+  const tmp8 = _slicedToArray(noop.useState(false), 2);
   if (!isInAppBrowserOpen) {
     isInAppBrowserOpen = obj4.useIsInAppBrowserOpen();
   }
-  const effect = obj3.useEffect(() => {
+  const effect = obj.useEffect(() => {
     function handleStoreSheetFinished() {
       ref.current = ref.current + 1;
-      closure_1_3(false);
+      closure_1_4(false);
     }
-    let ComponentDispatch = frameId(getQuestImpressionId[13]).ComponentDispatch;
-    const subscription = ComponentDispatch.subscribe(callback.QUEST_APP_STORE_OVERLAY_FINISHED, handleStoreSheetFinished);
+    let ComponentDispatch = frameId(stateFromStores[13]).ComponentDispatch;
+    const subscription = ComponentDispatch.subscribe(isInAppBrowserOpen.QUEST_APP_STORE_OVERLAY_FINISHED, handleStoreSheetFinished);
     return () => {
       const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
       ComponentDispatch.unsubscribe(ComponentActions.QUEST_APP_STORE_OVERLAY_FINISHED, handleStoreSheetFinished);
     };
   }, []);
-  const items2 = [frameId, isInAppBrowserOpen];
-  const effect1 = obj3.useEffect(() => {
+  const items3 = [frameId, isInAppBrowserOpen];
+  const effect1 = obj.useEffect(() => {
     if (isInAppBrowserOpen) {
       const obj2 = { type: "PLAYABLE_TIMER_PAUSE", frameId, reason: PlayableTypes.PlayableTimerPauseReason.EXTERNAL_LINK };
       DispatcherDefault.dispatch(obj2);
       return () => {
-        const obj = stateFromStores(getQuestImpressionId[14]);
-        obj.dispatch({ type: "PLAYABLE_TIMER_RESUME", frameId, reason: frameId(getQuestImpressionId[15]).PlayableTimerPauseReason.EXTERNAL_LINK });
+        const obj = onHeightChange(stateFromStores[14]);
+        obj.dispatch({ type: "PLAYABLE_TIMER_RESUME", frameId, reason: frameId(stateFromStores[15]).PlayableTimerPauseReason.EXTERNAL_LINK });
       };
     }
-  }, items2);
-  _require = asyncGeneratorStep(async (arg0) => {
-    if (c6 === 2) {
-      c6 = 3;
+  }, items3);
+  _require = getQuestImpressionId(function*(arg0) {
+    if (ref2 === 2) {
+      ref2 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp8 === 3) {
       if (arg0 === 1) {
@@ -90,47 +93,48 @@ export default function PlayableFrameBanner(frameId) {
       }
     } else {
       try {
-        c6 = 2;
-        if (0 === ref2) {
+        ref2 = 2;
+        if (0 === ref) {
           if (arg0 === 1) {
-            c6 = 3;
+            ref2 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c6 = 3;
+            ref2 = 3;
             const obj4 = { value, done: true };
             return obj4;
           } else {
+            closure_2 = tmp4;
             closure_1 = tmp6;
             let current;
             closure_129_1 = undefined;
             closure_129_2 = undefined;
-            if (null != closure_1) {
+            if (null != closure_2) {
               if (!ref2.current) {
                 ref2.current = true;
                 current = ref.current;
-                ref = 2;
-                const obj5 = { adContentId: tmp49.id, adCreativeType: closure_0(getQuestImpressionId[17]).AdCreativeType.PLAYABLE, cta: tmp49.cta };
-                const obj6 = { content: tmp48, ctaContent: closure_0(getQuestImpressionId[18]).QuestContentCTA.OPEN_GAME_LINK, impressionId: tmp4(), sourceQuestContent: closure_0(getQuestImpressionId[19]).QuestContent.QUEST_BAR_MOBILE };
-                ref2 = 3;
-                c6 = 1;
-                const obj7 = { value: closure_0(getQuestImpressionId[16]).openAdGameLinkDirectly(obj5, obj6), done: false };
+                let v0 = 2;
+                const obj5 = { adContentId: tmp49.id, adCreativeType: closure_0(stateFromStores[17]).AdCreativeType.PLAYABLE, cta: tmp49.cta };
+                const obj6 = { content: tmp48, ctaContent: closure_0(stateFromStores[18]).QuestContentCTA.OPEN_GAME_LINK, impressionId: tmp40(), sourceQuestContent: closure_0(stateFromStores[19]).QuestContent.QUEST_BAR_MOBILE };
+                ref = 3;
+                ref2 = 1;
+                const obj7 = { value: closure_0(stateFromStores[16]).openAdGameLinkDirectly(obj5, obj6), done: false };
                 return obj7;
               }
             }
-            c6 = 3;
+            ref2 = 3;
           }
         } else if (1 !== tmp9) {
           if (2 === tmp9) {
-            ref = 1;
+            v0 = 1;
             closure_129_3 = tmp40;
             logger.error("Failed to open playable game link", closure_129_3);
           } else if (arg0 === 1) {
-            c6 = 3;
+            ref2 = 3;
             throw value;
           } else if (arg0 === 2) {
-            ref = 0;
+            v0 = 0;
             ref2.current = false;
-            c6 = 3;
+            ref2 = 3;
             const obj = { value, done: true };
             return obj;
           } else {
@@ -141,30 +145,30 @@ export default function PlayableFrameBanner(frameId) {
               tmp15 = closure_129_2;
             }
             if (!tmp15) {
-              tmp40(true);
+              v0(true);
             }
-            ref = 1;
+            v0 = 1;
           }
-          ref = 0;
+          v0 = 0;
           ref2.current = false;
         }
-        ref = 0;
+        v0 = 0;
         ref2.current = false;
         throw tmp40;
       } catch (tmp40) {
-        if (tmp5 === ref) {
-          c6 = tmp3;
+        if (tmp5 === v0) {
+          ref2 = tmp3;
           throw tmp40;
         } else if (tmp2 === tmp42) {
-          ref2 = tmp2;
+          ref = tmp2;
         } else {
-          ref2 = tmp;
+          ref = tmp;
         }
       }
     }
   });
-  const items3 = [stateFromStores, getQuestImpressionId];
-  callback = obj3.useCallback(function() {
+  const items4 = [stateFromStores, getQuestImpressionId];
+  callback1 = obj.useCallback(function() {
     const self = this;
     const apply = closure_0.apply;
     if (typeof apply === "unknown") {
@@ -173,21 +177,22 @@ export default function PlayableFrameBanner(frameId) {
       applyArgumentsResult = apply(self, arguments);
     }
     return applyArgumentsResult;
-  }, items3);
-  const items4 = [callback];
-  [][0] = callback;
-  const callback1 = obj3.useCallback(() => {
-    callback(QuestTypes.QuestContent.PLAYABLE_SHEET_MOBILE);
   }, items4);
-  let tmp14 = null;
+  const items5 = [callback1];
+  [][0] = callback1;
+  const callback2 = obj.useCallback(() => {
+    callback1(QuestTypes.QuestContent.PLAYABLE_SHEET_MOBILE);
+  }, items5);
+  let tmp15 = null;
   if (null != stateFromStores) {
-    let obj5 = { style: tmp3.banner, ctaInfo: null, onContainerPress: null, onButtonPress: null };
-    const tmpResult = tmp(tmp2[20]);
-    obj5.ctaInfo = tmp4(tmp2[21]).getAdvertiserCtaInfo(stateFromStores);
-    obj5.onContainerPress = callback1;
-    obj5.onButtonPress = tmp13;
-    tmp14 = <tmpResult style={tmp3.banner} ctaInfo={null} onContainerPress={null} onButtonPress={null} />;
-    const tmp4Result = tmp4(tmp2[21]);
+    let obj5 = { style: tmp4.banner, onLayout: callback, ctaInfo: null, onContainerPress: null, onButtonPress: null };
+    const tmp2Result = tmp2(tmp3[20]);
+    obj5.ctaInfo = tmp5(tmp3[21]).getAdvertiserCtaInfo(stateFromStores);
+    obj5.onContainerPress = callback2;
+    obj5.onButtonPress = tmp14;
+    tmp15 = callback1(tmp2Result, obj5);
+    const tmp5Result = tmp5(tmp3[21]);
   }
-  return tmp14;
+  return tmp15;
 };
+export const PLAYABLE_BANNER_MIN_BOTTOM_OFFSET = PX_32;

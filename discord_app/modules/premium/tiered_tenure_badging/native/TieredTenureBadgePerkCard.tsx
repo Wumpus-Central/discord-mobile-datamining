@@ -1,12 +1,12 @@
-// === Module 13855: TieredTenureBadgePerkCard ===
+// === Module 13899: TieredTenureBadgePerkCard ===
 
-// Module 13855 (TieredTenureBadgePerkCard)
+// Module 13899 (TieredTenureBadgePerkCard)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import BadgeId from "BadgeId" /* 8714 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13888 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13923 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import BadgeId from "BadgeId" /* 8715 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13932 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13967 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 

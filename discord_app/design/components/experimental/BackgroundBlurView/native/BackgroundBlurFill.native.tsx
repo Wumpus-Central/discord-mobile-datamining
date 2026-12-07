@@ -1,9 +1,9 @@
-// === Module 8186: BackgroundBlurFill ===
+// === Module 8187: BackgroundBlurFill ===
 
-// Module 8186 (BackgroundBlurFill)
+// Module 8187 (BackgroundBlurFill)
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5692 */;
-import VisualEffectView from "VisualEffectView" /* 5693 */;
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5693 */;
+import VisualEffectView from "VisualEffectView" /* 5694 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -26,8 +26,8 @@ let closure_11 = { code: "(function BackgroundBlurFillNativeTsx2(){let[shouldUse
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/BackgroundBlurView/native/BackgroundBlurFill.native.tsx");
 
-export const BlurTheme = fn(5693).BlurTheme;
-export const BlurStyle = fn(5693).BlurStyle;
+export const BlurTheme = fn(5694).BlurTheme;
+export const BlurStyle = fn(5694).BlurStyle;
 export function BackgroundBlurFill(arg0) {
   ({ blurTheme, blurStyle, tintColor, android_fallbackColor } = arg0);
   ({ style, blurAmount, android_blurTargetViewNativeId } = arg0);
@@ -50,7 +50,7 @@ export function BackgroundBlurFill(arg0) {
     tintColor = noop.useMemo(() => VisualEffectView.isBlurThemeLight(blurTheme) ? closure_6 : closure_8, items1);
   }
   obj = blurTheme(5247);
-  const tmpResult = blurTheme(5698);
+  const tmpResult = blurTheme(5699);
   if (android_fallbackColor == null) {
     android_fallbackColor = tmpResult.useToken(nativeDefault.colors.BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));
   }
@@ -81,7 +81,7 @@ export function BackgroundBlurFillAnimated(arg0) {
     tintColor = noop.useMemo(() => VisualEffectView.isBlurThemeLight(blurTheme) ? closure_6 : closure_8, items1);
   }
   obj = blurTheme(5247);
-  const tmpResult = blurTheme(5698);
+  const tmpResult = blurTheme(5699);
   if (android_fallbackColor == null) {
     android_fallbackColor = tmpResult.useToken(nativeDefault.colors.BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));
   }
@@ -89,7 +89,7 @@ export function BackgroundBlurFillAnimated(arg0) {
   const items2 = [StyleSheet.absoluteFill, style];
   obj3.style = items2;
   let tmp6 = null != animatedProps;
-  tmpResult2 = blurTheme(5693);
+  tmpResult2 = blurTheme(5694);
   if (tmp6) {
     const obj4 = { animatedProps };
     tmp6 = obj4;

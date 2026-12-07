@@ -1,18 +1,18 @@
-// === Module 9848: transitionToActivity ===
+// === Module 9849: transitionToActivity ===
 
-// Module 9848 (transitionToActivity)
+// Module 9849 (transitionToActivity)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
-import ChannelCallStore from "ChannelCallStore" /* 9849 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9850 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 9855 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9859 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9894 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11694 */;
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12144 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import ChannelCallStore from "ChannelCallStore" /* 9850 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9851 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 9856 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9860 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9895 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11731 */;
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12181 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import size from "module_2" /* 2 */;
 

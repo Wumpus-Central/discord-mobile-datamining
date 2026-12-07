@@ -1,6 +1,6 @@
-// === Module 6499: EmbedConstants ===
+// === Module 6500: EmbedConstants ===
 
-// Module 6499 (EmbedConstants)
+// Module 6500 (EmbedConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

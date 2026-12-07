@@ -1,16 +1,16 @@
-// === Module 15666: UserProfileVoiceSettings ===
+// === Module 15722: UserProfileVoiceSettings ===
 
-// Module 15666 (UserProfileVoiceSettings)
+// Module 15722 (UserProfileVoiceSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5558 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9276 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13504 */;
-import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15669 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9277 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13548 */;
+import completeStreamVolumeMovedTutorialDefault from "completeStreamVolumeMovedTutorial" /* 15725 */;
 import noop from "module_19" /* 19 */;
 import SoundboardStore from "SoundboardStore" /* 5395 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
@@ -246,8 +246,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(8827).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(8827);
+  const trackUserProfileAction = channel(8828).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(8828);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -280,9 +280,9 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(9249).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(9250).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(12507).MicrophoneIcon;
+      MicrophoneIcon = tmp2(12551).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;
@@ -290,11 +290,11 @@ function CurrentUserVoiceSettings(channel) {
       trackUserProfileAction({ action: "MUTE" });
       AudioActionCreatorsDefault.toggleSelfMute();
     };
-    obj6.children = closure_13(tmp2(7659).UserProfileFormRow, obj5, "mute");
-    tmp9Result = closure_13(tmp2(7659).UserProfileCardRows, obj6);
+    obj6.children = closure_13(tmp2(7660).UserProfileFormRow, obj5, "mute");
+    tmp9Result = closure_13(tmp2(7660).UserProfileCardRows, obj6);
     obj4.children = tmp9Result;
-    closure_13(trackUserProfileAction(7659), obj4);
-    const tmp6Result = trackUserProfileAction(7659);
+    closure_13(trackUserProfileAction(7660), obj4);
+    const tmp6Result = trackUserProfileAction(7660);
   }
   return tmp8;
 }

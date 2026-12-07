@@ -1,6 +1,6 @@
-// === Module 18604: trackVoicePanelTabOpened ===
+// === Module 18646: trackVoicePanelTabOpened ===
 
-// Module 18604 (trackVoicePanelTabOpened)
+// Module 18646 (trackVoicePanelTabOpened)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 

@@ -1,6 +1,6 @@
-// === Module 10817: InAppMessageSoundsStore ===
+// === Module 10853: InAppMessageSoundsStore ===
 
-// Module 10817 (InAppMessageSoundsStore)
+// Module 10853 (InAppMessageSoundsStore)
 import Storage2 from "Storage" /* 510 */;
 import _mod5101 from "module_5101" /* 5101 */;
 import identity from "module_1260" /* 1260 */;

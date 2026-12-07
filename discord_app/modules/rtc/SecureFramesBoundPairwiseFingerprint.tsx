@@ -1,6 +1,6 @@
-// === Module 9279: SecureFramesBoundPairwiseFingerprint ===
+// === Module 9280: SecureFramesBoundPairwiseFingerprint ===
 
-// Module 9279 (SecureFramesBoundPairwiseFingerprint)
+// Module 9280 (SecureFramesBoundPairwiseFingerprint)
 import byteLengthDefault from "byteLength" /* 206 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -28,7 +28,7 @@ function memoizedPairwiseFingerprint(id, secureFramesRosterMapEntry1, arg2, secu
         return uint8Array;
       });
     } else {
-      const obj4 = joined(9257);
+      const obj4 = joined(9258);
       const _Uint8Array = Uint8Array;
       const uint8Array2 = new Uint8Array(secureFramesRosterMapEntry1);
       const _Uint8Array2 = Uint8Array;
@@ -122,7 +122,7 @@ let closure_11 = async function _computeBoundPairwiseFingerprint(arg0) {
     }
   }
 };
-let closure_7 = fn(9273).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
+let closure_7 = fn(9274).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
 const Features = fn(5398).Features;
 const map = new Map();
 const size = fn(2);

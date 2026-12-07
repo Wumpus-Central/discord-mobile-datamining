@@ -1,16 +1,16 @@
-// === Module 16878: OrbWalletActionSheet ===
+// === Module 16927: OrbWalletActionSheet ===
 
-// Module 16878 (OrbWalletActionSheet)
+// Module 16927 (OrbWalletActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2414 from "module_2414" /* 2414 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15542 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15598 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15540 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15596 */;
 
 require = fn;
 function StatefulOrbChallengesCard(reopenWallet) {
@@ -168,8 +168,8 @@ function OrbWalletContent(reopenWallet) {
   return closure_11(hasFetchedChallenges, obj4);
 }
 const View = fn(17).View;
-let closure_7 = fn(15540).OrbChallengesDisplayErrorType;
-let closure_8 = fn(16876).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_7 = fn(15596).OrbChallengesDisplayErrorType;
+let closure_8 = fn(16925).ORB_WALLET_ACTION_SHEET_KEY;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

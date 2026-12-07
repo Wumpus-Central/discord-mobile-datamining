@@ -1,9 +1,9 @@
-// === Module 18289: ChannelsUnreadBar ===
+// === Module 18329: ChannelsUnreadBar ===
 
-// Module 18289 (ChannelsUnreadBar)
+// Module 18329 (ChannelsUnreadBar)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9029 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9030 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1658 from "module_1658" /* 1658 */;
@@ -11,7 +11,7 @@ import module_1658 from "module_1658" /* 1658 */;
 const require = globalThis.__r;
 
 const require = fn;
-const RedesignChannelListConstants = fn(5744);
+const RedesignChannelListConstants = fn(5745);
 ({ getScaledSearchBarHeight: hasOwnProperty, VIEWABILITY_CONFIG: closure_6 } = RedesignChannelListConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -267,11 +267,11 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   ChannelsUnreadBarTsx1.__initData = tmp25;
   const animatedStyle = require("module_1658").useAnimatedStyle(ChannelsUnreadBarTsx1);
   if (first) {
-    let ArrowSmallUpIcon = tmp7(6757).AtIcon;
+    let ArrowSmallUpIcon = tmp7(6758).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(17783).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(17832).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(17781).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(17830).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

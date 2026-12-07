@@ -1,6 +1,6 @@
-// === Module 11759: DimensionActionCreators ===
+// === Module 11796: DimensionActionCreators ===
 
-// Module 11759 (DimensionActionCreators)
+// Module 11796 (DimensionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

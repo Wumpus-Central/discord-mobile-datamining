@@ -1,12 +1,12 @@
-// === Module 13002: AppLauncherCommandViewHeader ===
+// === Module 13045: AppLauncherCommandViewHeader ===
 
-// Module 13002 (AppLauncherCommandViewHeader)
+// Module 13045 (AppLauncherCommandViewHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8626 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12883 */;
-import AppLauncherBackButtonDefault from "AppLauncherBackButton" /* 12972 */;
-import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13003 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8627 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12926 */;
+import AppLauncherBackButtonDefault from "AppLauncherBackButton" /* 13015 */;
+import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13046 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,11 +17,11 @@ const AppLauncherNativeConstants = fn(1504);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const sum = fn(12972).BACK_BUTTON_SIZE + 2 * DEFAULT_CONTENT_PADDING + 36 + 4;
+const sum = fn(13015).BACK_BUTTON_SIZE + 2 * DEFAULT_CONTENT_PADDING + 36 + 4;
 let closure_8 = sum - 56;
 const createStyles = fn(5186);
 let obj2 = { headerContainer: { alignItems: "center", flexDirection: "row", justifyContent: "space-between", position: "absolute", top: -16, left: 0, right: 0, padding: DEFAULT_CONTENT_PADDING, zIndex: 1 }, loadingHeaderContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, overflowMenuContainer: null, appIconMask: null, appIcon: null, loadingIcon: null, appSmallName: null, icon: null, headerBannerOverlay: null };
-let size = { width: fn(12972).BACK_BUTTON_SIZE, height: fn(12972).BACK_BUTTON_SIZE };
+let size = { width: fn(13015).BACK_BUTTON_SIZE, height: fn(13015).BACK_BUTTON_SIZE };
 obj2.overflowMenuContainer = size;
 const rect = { position: "absolute", padding: 4, bottom: -36, left: "50%", backgroundColor: AppLauncherNativeConstants.SCREEN_BACKGROUND_COLOR, borderRadius: nativeDefault.radii.xl + 4 };
 obj2.appIconMask = rect;
@@ -158,7 +158,7 @@ export function AppLauncherCommandViewHeader(onPress) {
   }
   if (null != memo) {
     let obj2 = { style: tmp.appIcon, source: memo };
-    let tmp31 = closure_6(tmp24(5903), obj2);
+    let tmp31 = closure_6(tmp24(5904), obj2);
     let tmp32 = closure_6;
   } else {
     let obj3 = { style: null };

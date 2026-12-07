@@ -1,19 +1,19 @@
-// === Module 18697: ForYouShowAllRow ===
+// === Module 18742: ForYouShowAllRow ===
 
-// Module 18697 (ForYouShowAllRow)
+// Module 18742 (ForYouShowAllRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useFontScale from "useFontScale" /* 5728 */;
-import Pressables from "Pressables" /* 6808 */;
-import _modDef7587 from "module_7587" /* 7587 */;
-import ChannelListLayout from "ChannelListLayout" /* 10835 */;
-import AvatarDuoPile from "AvatarDuoPile" /* 15391 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18692 */;
-import ChannelWrapper from "ChannelWrapper" /* 18693 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useFontScale from "useFontScale" /* 5729 */;
+import Pressables from "Pressables" /* 6809 */;
+import _modDef7588 from "module_7588" /* 7588 */;
+import ChannelListLayout from "ChannelListLayout" /* 10871 */;
+import AvatarDuoPile from "AvatarDuoPile" /* 15435 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18737 */;
+import ChannelWrapper from "ChannelWrapper" /* 18738 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -45,14 +45,14 @@ function ForYouShowAllRow(panelVariant) {
   obj11.children = metroImportDefault(Text_Text.Text, obj12);
   items1[1] = metroImportDefault(View, obj11);
   const obj10 = { size: ChannelListLayout.isLayoutCompact(layout) ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL, "aria-label": "", children };
-  items1[2] = metroImportDefault(native.Icon, { style: tmp4.icon, color: tmp4.iconColor.color, source: _modDef7587, size: native.IconSizes.CUSTOM });
+  items1[2] = metroImportDefault(native.Icon, { style: tmp4.icon, color: tmp4.iconColor.color, source: _modDef7588, size: native.IconSizes.CUSTOM });
   obj9.children = items1;
   obj5.children = obj6.renderChannelWrapper(React6(React5, obj9), { layout, fontScale, panelVariant });
   return obj4.renderChannelPressableWrapper(metroImportDefault(Pressables.PressableHighlight, obj5), { layout, panelVariant });
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Sections = fn(13582).Sections;
+const Sections = fn(13626).Sections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5186);
@@ -104,7 +104,7 @@ export function ForYouSuggestedFriendShowAllRow(suggestedFriends) {
     children: noop.useMemo(() => {
       const substr = suggestedFriends.slice(2, 4);
       return substr.map((user) => {
-        const obj = { user: user.user, guildId: "t", size: -1 };
+        const obj = { user: user.user, guildId: "t", size: "t" };
         const obj2 = suggestedFriends(messagesTabLayout[6]);
         const AvatarSizes = suggestedFriends(messagesTabLayout[11]).AvatarSizes;
         obj.size = suggestedFriends(messagesTabLayout[6]).isLayoutCompact(closure_1_2) ? AvatarSizes.XSMALL_20 : AvatarSizes.SMALL;

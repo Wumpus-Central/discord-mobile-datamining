@@ -1,6 +1,6 @@
-// === Module 9693: isLimitedChannel ===
+// === Module 9694: isLimitedChannel ===
 
-// Module 9693 (isLimitedChannel)
+// Module 9694 (isLimitedChannel)
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 

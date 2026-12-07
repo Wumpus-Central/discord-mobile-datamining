@@ -1,13 +1,13 @@
-// === Module 12216: GameOrganizationJoinOutcomeChecklist ===
+// === Module 12252: GameOrganizationJoinOutcomeChecklist ===
 
-// Module 12216 (GameOrganizationJoinOutcomeChecklist)
+// Module 12252 (GameOrganizationJoinOutcomeChecklist)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ClockIcon from "ClockIcon" /* 5925 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6916 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7625 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12211 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ClockIcon from "ClockIcon" /* 5926 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6917 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7626 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12247 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
   rows = rows.rows;
   const tmp = closure_6();
   importDefault = tmp;
-  return closure_4(rows(5706).Stack, {
+  return closure_4(rows(5707).Stack, {
     spacing: nativeDefault.space.PX_16,
     style: tmp.card,
     children: rows.map((subtitle, index) => {

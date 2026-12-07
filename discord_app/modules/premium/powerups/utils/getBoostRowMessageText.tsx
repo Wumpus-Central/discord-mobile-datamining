@@ -1,9 +1,9 @@
-// === Module 13459: getBoostRowMessageText ===
+// === Module 13503: getBoostRowMessageText ===
 
-// Module 13459 (getBoostRowMessageText)
+// Module 13503 (getBoostRowMessageText)
 import util from "util" /* 1113 */;
 import _modDef2906 from "module_2906" /* 2906 */;
-import getBoostLifecyclePhase from "getBoostLifecyclePhase" /* 13454 */;
+import getBoostLifecyclePhase from "getBoostLifecyclePhase" /* 13498 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getBoostRowMessageText.tsx");

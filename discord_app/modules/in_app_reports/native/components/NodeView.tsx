@@ -1,18 +1,18 @@
-// === Module 8261: NodeView ===
+// === Module 8262: NodeView ===
 
-// Module 8261 (NodeView)
+// Module 8262 (NodeView)
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CustomMarkupAll from "CustomMarkup" /* 5740 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import MenuTypes from "MenuTypes" /* 8253 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8263 */;
-import ArrowDefault from "Arrow" /* 8264 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CustomMarkupAll from "CustomMarkup" /* 5741 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import MenuTypes from "MenuTypes" /* 8254 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8264 */;
+import ArrowDefault from "Arrow" /* 8265 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5710 */;
+import DevSettingsStore from "DevSettingsStore" /* 5711 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 
@@ -93,7 +93,7 @@ function ChildItem(child) {
   }
   if (stateFromStores) {
     const obj3 = { style: tmp.debugText, variant: "body-xs/normal", color: "text-muted", children: report_type };
-    stateFromStores = closure_16(tmp5(5707).Text, obj3);
+    stateFromStores = closure_16(tmp5(5708).Text, obj3);
   }
   obj2.children = stateFromStores;
   return closure_16(InAppReportsOptionRowDefault, obj2);
@@ -122,8 +122,8 @@ function NullComponent() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const REMEDIATION_ELEMENT_TYPES = fn(8262).REMEDIATION_ELEMENT_TYPES;
-const IN_APP_REPORTS_NODE = fn(8260).IN_APP_REPORTS_NODE;
+const REMEDIATION_ELEMENT_TYPES = fn(8263).REMEDIATION_ELEMENT_TYPES;
+const IN_APP_REPORTS_NODE = fn(8261).IN_APP_REPORTS_NODE;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, ChannelTypes: closure_14 } = Constants);
 const Permissions = fn(1082).Permissions;

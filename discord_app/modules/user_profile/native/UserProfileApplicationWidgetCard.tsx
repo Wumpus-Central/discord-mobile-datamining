@@ -1,11 +1,11 @@
-// === Module 14886: UserProfileApplicationWidgetCard ===
+// === Module 14930: UserProfileApplicationWidgetCard ===
 
-// Module 14886 (UserProfileApplicationWidgetCard)
+// Module 14930 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14887 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14888 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14889 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 14937 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14931 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14932 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14933 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 14981 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

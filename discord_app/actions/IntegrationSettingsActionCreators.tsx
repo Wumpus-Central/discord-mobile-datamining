@@ -1,6 +1,6 @@
-// === Module 20473: IntegrationSettingsActionCreators ===
+// === Module 20523: IntegrationSettingsActionCreators ===
 
-// Module 20473 (IntegrationSettingsActionCreators)
+// Module 20523 (IntegrationSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

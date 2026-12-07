@@ -1,8 +1,8 @@
-// === Module 9093: TwinButtons ===
+// === Module 9094: TwinButtons ===
 
-// Module 9093 (TwinButtons)
+// Module 9094 (TwinButtons)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

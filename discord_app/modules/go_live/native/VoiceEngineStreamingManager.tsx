@@ -1,6 +1,6 @@
-// === Module 15395: VoiceEngineStreamingManager ===
+// === Module 15439: VoiceEngineStreamingManager ===
 
-// Module 15395 (VoiceEngineStreamingManager)
+// Module 15439 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,13 +10,13 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
 import inject from "inject" /* 2138 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import StreamActionCreators from "StreamActionCreators" /* 11870 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12156 */;
-import PushNotificationDefault from "PushNotification" /* 13261 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15396 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import StreamActionCreators from "StreamActionCreators" /* 11907 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12193 */;
+import PushNotificationDefault from "PushNotification" /* 13305 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15440 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
@@ -158,11 +158,11 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(11870).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(11907).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
-        const tmp2Result = closure_1(5750);
-        const participant = tmp2Result.selectParticipant(channel.id, tmp8(5768).encodeStreamKey(currentUserActiveStream));
+        const tmp2Result = closure_1(5751);
+        const participant = tmp2Result.selectParticipant(channel.id, tmp8(5769).encodeStreamKey(currentUserActiveStream));
         if ("android" === closure_17.platform) {
           closure_13.start(15000, () => {
             _modDef38(null != voiceEngine, "Voice Engine should be initialized in callback");
@@ -174,9 +174,9 @@ prototype["_initialize"] = function _initialize() {
             });
           });
         }
-        const tmp8Result = tmp8(5768);
+        const tmp8Result = tmp8(5769);
       }
-      obj2 = currentUserActiveStream(11870);
+      obj2 = currentUserActiveStream(11907);
       tmp8 = currentUserActiveStream;
     } else {
       let result = closure_17.stopBroadcastWithError(-1, "Not currently in a voice channel");

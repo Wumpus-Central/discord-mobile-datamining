@@ -1,9 +1,9 @@
-// === Module 6054: QuestTypes ===
+// === Module 6055: QuestTypes ===
 
-// Module 6054 (QuestTypes)
-import QuestRewardCodePlatforms from "QuestRewardCodePlatforms" /* 6055 */;
-import QuestContent from "QuestContent" /* 6056 */;
-import AdPlacement from "AdPlacement" /* 6057 */;
+// Module 6055 (QuestTypes)
+import QuestRewardCodePlatforms from "QuestRewardCodePlatforms" /* 6056 */;
+import QuestContent from "QuestContent" /* 6057 */;
+import AdPlacement from "AdPlacement" /* 6058 */;
 import size from "module_2" /* 2 */;
 
 const values = Object.values(QuestRewardCodePlatforms.QuestRewardCodePlatforms);

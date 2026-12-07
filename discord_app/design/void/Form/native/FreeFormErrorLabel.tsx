@@ -1,6 +1,6 @@
-// === Module 7264: FreeFormErrorLabel ===
+// === Module 7265: FreeFormErrorLabel ===
 
-// Module 7264 (FreeFormErrorLabel)
+// Module 7265 (FreeFormErrorLabel)
 import shared from "shared" /* 5193 */;
 import noop from "module_19" /* 19 */;
 
@@ -24,5 +24,5 @@ export default function Label(style) {
       AccessibilityAnnouncer.announce(nodeText);
     }
   }, items);
-  return jsx(nodeText(5707).Text, { style: style.style, variant: "body-xs/medium", color: "text-feedback-critical", children });
+  return jsx(nodeText(5708).Text, { style: style.style, variant: "body-xs/medium", color: "text-feedback-critical", children });
 };

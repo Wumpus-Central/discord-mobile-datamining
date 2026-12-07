@@ -1,13 +1,13 @@
-// === Module 20805: NativeIntentsManager ===
+// === Module 20855: NativeIntentsManager ===
 
-// Module 20805 (NativeIntentsManager)
+// Module 20855 (NativeIntentsManager)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import getChannelIcon from "getChannelIcon" /* 14772 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20806 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 20807 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import getChannelIcon from "getChannelIcon" /* 14816 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20856 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 20857 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -15,7 +15,7 @@ import PermissionStore from "PermissionStore" /* 5118 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 function indexingEnabled() {

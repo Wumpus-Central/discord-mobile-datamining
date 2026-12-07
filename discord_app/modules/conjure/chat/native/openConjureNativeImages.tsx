@@ -1,6 +1,6 @@
-// === Module 18926: openConjureNativeImages ===
+// === Module 18971: openConjureNativeImages ===
 
-// Module 18926 (openConjureNativeImages)
+// Module 18971 (openConjureNativeImages)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

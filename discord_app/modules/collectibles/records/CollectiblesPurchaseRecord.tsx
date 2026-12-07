@@ -1,11 +1,11 @@
-// === Module 8308: CollectiblesPurchaseRecord ===
+// === Module 8309: CollectiblesPurchaseRecord ===
 
-// Module 8308 (CollectiblesPurchaseRecord)
+// Module 8309 (CollectiblesPurchaseRecord)
 import getPricesFromServerDefault from "getPricesFromServer" /* 2175 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8284 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8285 */;
 
-let closure_3 = fn(8285).createCollectiblesItemsFromServerResponse;
-const fromServer = fn(8283).CollectiblesVariantProductRecord;
+let closure_3 = fn(8286).createCollectiblesItemsFromServerResponse;
+const fromServer = fn(8284).CollectiblesVariantProductRecord;
 let closure_5 = fn(1073).REWARD_CATEGORY_AND_REWARD_SKU_IDS;
 const PREMIUM_TYPE_NONE = fn(1071).PREMIUM_TYPE_NONE;
 const prototype = function CollectiblesPurchaseRecord(arg0) {

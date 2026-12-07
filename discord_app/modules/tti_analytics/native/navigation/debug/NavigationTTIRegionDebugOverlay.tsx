@@ -1,11 +1,11 @@
-// === Module 18796: NavigationTTIRegionDebugOverlay ===
+// === Module 18841: NavigationTTIRegionDebugOverlay ===
 
-// Module 18796 (NavigationTTIRegionDebugOverlay)
+// Module 18841 (NavigationTTIRegionDebugOverlay)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12070 */;
-import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12072 */;
-import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 18794 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12107 */;
+import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12109 */;
+import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 18839 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -70,9 +70,9 @@ function NavigationTTIMilestoneReadout(surface) {
   const obj4 = { variant: "body-xs/semibold", color: "none", children: null };
   const items1 = ["FP ", str5];
   obj4.children = items1;
-  const items2 = [closure_7(surface(5707).Text, obj4), " \u00B7 FCP ", str4];
+  const items2 = [closure_7(surface(5708).Text, obj4), " \u00B7 FCP ", str4];
   obj3.children = items2;
-  obj2.children = closure_7(surface(5707).Text, obj3);
+  obj2.children = closure_7(surface(5708).Text, obj3);
   return closure_8(closure_6, obj2);
 }
 function NavigationTTIDebugFreezeControl(arg0) {
@@ -213,16 +213,16 @@ export function NavigationTTIRegionDebugOverlay(name) {
   noop = undefined;
   closure_5 = undefined;
   const tmp = closure_11();
-  const navTTISurface = name(12069).useNavTTISurface();
-  let obj = name(12069);
+  const navTTISurface = name(12106).useNavTTISurface();
+  let obj = name(12106);
   const tmp2 = name;
   [tmp6, c2] = noop.useState(false);
-  const syncExternalStore = noop.useSyncExternalStore(name(12072).subscribeNavigationTTIDebugFreezeTarget, name(12072).getNavigationTTIDebugFreezeTarget, name(12072).getNavigationTTIDebugFreezeTarget);
+  const syncExternalStore = noop.useSyncExternalStore(name(12109).subscribeNavigationTTIDebugFreezeTarget, name(12109).getNavigationTTIDebugFreezeTarget, name(12109).getNavigationTTIDebugFreezeTarget);
   closure_129_0 = name;
   closure_129_1 = regionId;
   closure_129_2 = tracking;
   const tmp5 = _slicedToArray(noop.useState(false), 2);
-  const navTTISurface1 = name(12069).useNavTTISurface();
+  const navTTISurface1 = name(12106).useNavTTISurface();
   closure_129_3 = navTTISurface1;
   items = [name, regionId, navTTISurface1, tracking];
   const callback = noop.useCallback((arg0) => {
@@ -487,7 +487,7 @@ export function NavigationTTIRegionDebugOverlay(name) {
     }
     obj6.lineClamp = num2;
     obj6.children = combined1;
-    obj4.children = closure_8(tmp2(5707).Text, obj6);
+    obj4.children = closure_8(tmp2(5708).Text, obj6);
     const items3 = [closure_8(closure_5, obj4), ];
     let tmp41Result = null;
     if (0 === hierarchyDepth) {
@@ -504,5 +504,5 @@ export function NavigationTTIRegionDebugOverlay(name) {
     return closure_7(closure_6, obj3);
   }
   str21 = " \u00B7 " + combined;
-  let obj2 = name(12069);
+  let obj2 = name(12106);
 }

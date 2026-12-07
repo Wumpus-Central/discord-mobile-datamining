@@ -1,7 +1,7 @@
-// === Module 7640: useRoleIconProps ===
+// === Module 7641: useRoleIconProps ===
 
-// Module 7640 (useRoleIconProps)
-import RoleIconUtils from "RoleIconUtils" /* 7641 */;
+// Module 7641 (useRoleIconProps)
+import RoleIconUtils from "RoleIconUtils" /* 7642 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -121,7 +121,7 @@ export function useRoleIconPropsForPreview(guildId, role) {
     if (null != stateFromStores) {
       const roleIconData = RoleIconUtils.getRoleIconData(stateFromStores, undefined);
       if (null != roleIconData) {
-        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "t", unicodeEmoji: "message" };
+        const obj3 = { src: roleIconData.customIconSrc, name: null, roleId: null, size: "t", unicodeEmoji: 0 };
         ({ name: obj2.name, id: obj2.roleId } = stateFromStores);
         obj3.unicodeEmoji = roleIconData.unicodeEmoji;
         tmp2 = obj3;

@@ -1,13 +1,13 @@
-// === Module 20334: AssetChooser ===
+// === Module 20384: AssetChooser ===
 
-// Module 20334 (AssetChooser)
+// Module 20384 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Pressables from "Pressables" /* 6808 */;
-import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20335 */;
-import _modDef20338 from "module_20338" /* 20338 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Pressables from "Pressables" /* 6809 */;
+import AssetChooserGradientImage from "AssetChooserGradientImage" /* 20385 */;
+import _modDef20388 from "module_20388" /* 20388 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -146,7 +146,7 @@ prototype["render"] = function render() {
   let tmp5Result3 = null;
   if (!disabled) {
     const obj5 = { style: tmp.uploadIconWrapper, children: null };
-    const obj6 = { style: tmp.uploadIcon, source: _modDef20338 };
+    const obj6 = { style: tmp.uploadIcon, source: _modDef20388 };
     obj5.children = metroImportDefault(FastImageDefault, obj6);
     tmp5Result3 = metroImportDefault(React4, obj5);
   }

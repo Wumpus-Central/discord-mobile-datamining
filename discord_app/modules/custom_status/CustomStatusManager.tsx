@@ -1,9 +1,9 @@
-// === Module 20105: CustomStatusManager ===
+// === Module 20155: CustomStatusManager ===
 
-// Module 20105 (CustomStatusManager)
-import setUserStatusDefault from "setUserStatus" /* 10807 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+// Module 20155 (CustomStatusManager)
+import setUserStatusDefault from "setUserStatus" /* 10843 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 let require = fn;
 const Constants = fn(1071);
@@ -133,9 +133,9 @@ const prototype = function CustomStatusManager() {
             closure_1_0(dependencyMap[8]).setFocusMode(false);
           }, true);
         } else {
-          applyArgumentsResult(10806).setFocusMode(false);
+          applyArgumentsResult(10842).setFocusMode(false);
           timeout1.stop();
-          const tmpResult = applyArgumentsResult(10806);
+          const tmpResult = applyArgumentsResult(10842);
         }
       }
     }

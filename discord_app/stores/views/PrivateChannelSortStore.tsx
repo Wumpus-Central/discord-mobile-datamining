@@ -5,13 +5,13 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8390 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8391 */;
 import MessageRequestStore from "MessageRequestStore" /* 5377 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -77,7 +77,7 @@ const secondaryIndexMap = new fn(5113).SecondaryIndexMap(function indexBy(value)
 let values = [];
 let values2 = [];
 let closure_18 = [];
-const f34985 = () => {
+const f35034 = () => {
 
 };
 const Store = initializeDefault.Store;
@@ -90,7 +90,7 @@ prototype["initialize"] = function initialize() {
   this.syncWith(items, handleConnectionOpen);
 };
 prototype["getPrivateChannelIds"] = function getPrivateChannelIds() {
-  if (typeof f34985 === "function") {
+  if (typeof f35034 === "function") {
     values = secondaryIndexMap.values(constants.FAVORITE);
     values2 = secondaryIndexMap.values(constants.DEFAULT);
     let tmp4 = values === values;

@@ -1,6 +1,6 @@
-// === Module 20381: AuditLogUtils ===
+// === Module 20431: AuditLogUtils ===
 
-// Module 20381 (AuditLogUtils)
+// Module 20431 (AuditLogUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import IntegerDefault from "Integer" /* 14 */;
@@ -11,20 +11,20 @@ import _modDef2174 from "module_2174" /* 2174 */;
 import DateUtils from "DateUtils" /* 5008 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import TimeUtils from "TimeUtils" /* 5402 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10618 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20344 */;
-import GuildFeedItemTypes from "GuildFeedItemTypes" /* 20382 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7411 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7706 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10654 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20394 */;
+import GuildFeedItemTypes from "GuildFeedItemTypes" /* 20432 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7412 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7707 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
-import StickersStore from "StickersStore" /* 6104 */;
+import StickersStore from "StickersStore" /* 6105 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20379 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20429 */;
 
 require = fn;
 function getPermissionChanges(oldValue, newValue) {
@@ -241,15 +241,15 @@ function transformAvailableForumTagChange(newValue) {
   }
   return newValue;
 }
-const AuditLogChange = fn(20380).AuditLogChange;
+const AuditLogChange = fn(20430).AuditLogChange;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 const AuditLogChangeKeys = Constants.AuditLogChangeKeys;
 const AuditLogTargetTypes = Constants.AuditLogTargetTypes;
 ({ MFALevels: closure_18, VerificationLevels: closure_19, UserNotificationSettings: closure_20, GuildExplicitContentFilterTypes: closure_21, ChannelTypes: closure_22, Permissions: closure_23, NOOP_NULL: closure_24, VideoQualityMode: closure_25, ApplicationCommandPermissionTypes: closure_26, AuditLogSubtargetTypes: closure_27, SystemChannelFlags: closure_28, AuditLogActionTypes: closure_29 } = Constants);
 const ChannelFlags = fn(5042).ChannelFlags;
-const AutomodTriggerType = fn(12391).AutomodTriggerType;
-const GuildOnboardingMode = fn(7412).GuildOnboardingMode;
+const AutomodTriggerType = fn(12435).AutomodTriggerType;
+const GuildOnboardingMode = fn(7413).GuildOnboardingMode;
 const GuildScheduledEventsConstants = fn(5041);
 ({ GuildScheduledEventEntityTypes: items, GuildScheduledEventStatus: closure_34, GuildScheduledEventPrivacyLevel: closure_35 } = GuildScheduledEventsConstants);
 let closure_36 = new LoggerDefault("AuditLogUtils");
@@ -805,7 +805,7 @@ export function getChangeStrings(targetType) {
           __3TkD = __3TkD(1113).t.MWp6H7;
           obj20[AuditLogChangeKeys.TEMPORARY] = (newValue) => newValue.newValue ? __3TkD : _5kDYS3;
           const obj23 = {};
-          obj23[__3TkD(7937).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
+          obj23[__3TkD(7938).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
           __3TkD = obj23;
           obj20[AuditLogChangeKeys.FLAGS] = (arg0) => __3TkD[arg0.newValue];
           obj20[AuditLogChangeKeys.ROLE_IDS] = () => __3TkD(1113).t.gb1Owj;
@@ -2523,7 +2523,7 @@ export function transformLogs(arr, arg1) {
                             let tmp7 = ((targetId) => closure_1_10.getChannel(targetId))(targetId);
                             let tmp10 = null;
                             if (tmp9) {
-                              tmp10 = ((channel) => result3(5803).computeChannelName(channel, user, closure_1_12, true))(tmp7);
+                              tmp10 = ((channel) => result3(5804).computeChannelName(channel, user, closure_1_12, true))(tmp7);
                             }
                             let tmp11 = tmp10;
                             if (null == tmp10) {
@@ -2605,7 +2605,7 @@ export function transformLogs(arr, arg1) {
           const tmp205 = ((targetId16) => closure_1_10.getChannel(targetId16))(targetId16);
           let tmp208 = null;
           if (tmp207) {
-            tmp208 = ((channel) => result3(5803).computeChannelName(channel, user, closure_1_12, true))(tmp205);
+            tmp208 = ((channel) => result3(5804).computeChannelName(channel, user, closure_1_12, true))(tmp205);
           }
           let tmp209 = tmp208;
           if (null == tmp208) {
@@ -3229,7 +3229,7 @@ export function transformLogs(arr, arg1) {
                                                   const newValue22 = newValue.newValue;
                                                   const mapped6 = newValue22.map(ChannelStore.getChannel);
                                                   const found2 = mapped6.filter((item) => null != item);
-                                                  const mapped7 = found2.map((item) => newValue(5803).computeChannelName(item, user, closure_1_12, true));
+                                                  const mapped7 = found2.map((item) => newValue(5804).computeChannelName(item, user, closure_1_12, true));
                                                   if (null == mapped7) {
                                                     newValue5 = mapped7;
                                                   } else {
@@ -3244,7 +3244,7 @@ export function transformLogs(arr, arg1) {
                                                   const oldValue22 = newValue.oldValue;
                                                   const mapped8 = oldValue22.map(ChannelStore.getChannel);
                                                   const found3 = mapped8.filter((item) => null != item);
-                                                  const mapped9 = found3.map((item) => newValue(5803).computeChannelName(item, user, closure_1_12, true));
+                                                  const mapped9 = found3.map((item) => newValue(5804).computeChannelName(item, user, closure_1_12, true));
                                                   if (null == mapped9) {
                                                     oldValue5 = mapped9;
                                                   } else {

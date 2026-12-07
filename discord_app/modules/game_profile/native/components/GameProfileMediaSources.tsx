@@ -1,9 +1,9 @@
-// === Module 9377: GameProfileMediaSources ===
+// === Module 9378: GameProfileMediaSources ===
 
-// Module 9377 (GameProfileMediaSources)
+// Module 9378 (GameProfileMediaSources)
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2162 */;
-import StoreUtils from "StoreUtils" /* 5937 */;
+import StoreUtils from "StoreUtils" /* 5938 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2 = 366;

@@ -1,9 +1,9 @@
-// === Module 5806: InviteCodeUtils ===
+// === Module 5807: InviteCodeUtils ===
 
-// Module 5806 (InviteCodeUtils)
+// Module 5807 (InviteCodeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef1492 from "module_1492" /* 1492 */;
-import QueryStringUtils from "QueryStringUtils" /* 5807 */;
+import QueryStringUtils from "QueryStringUtils" /* 5808 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

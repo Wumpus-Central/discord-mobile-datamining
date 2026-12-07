@@ -1,10 +1,10 @@
-// === Module 13911: BadgeArtImage ===
+// === Module 13955: BadgeArtImage ===
 
-// Module 13911 (BadgeArtImage)
+// Module 13955 (BadgeArtImage)
 import DurationsDefault from "Durations" /* 1088 */;
 import TimeUtils from "TimeUtils" /* 5402 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import inlineStyles from "inlineStyles" /* 8040 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import inlineStyles from "inlineStyles" /* 8041 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -71,7 +71,7 @@ function SvgArt(url) {
                 closure_1 = tmp2;
                 closure_129_0 = undefined;
                 closure_129_1 = undefined;
-                items = [closure_2_0(8040).fetchText(c0), closure_2_11()];
+                items = [closure_2_0(8041).fetchText(c0), closure_2_11()];
                 c3 = 1;
                 c4 = 1;
                 const obj4 = { value: Promise.race(items), done: false };
@@ -90,7 +90,7 @@ function SvgArt(url) {
               if (closure_129_0 == null) {
                 c0 = "";
               }
-              closure_129_1 = closure_2_0(8040).parse(c0);
+              closure_129_1 = closure_2_0(8041).parse(c0);
               if (null == closure_129_1) {
                 const _Error = Error;
                 const error = new Error("svg has no content");
@@ -100,7 +100,7 @@ function SvgArt(url) {
                 const obj = { value: closure_129_1, done: true };
                 return obj;
               }
-              const obj6 = closure_2_0(8040);
+              const obj6 = closure_2_0(8041);
             }
           } catch (tmp15) {
             c4 = tmp;
@@ -165,7 +165,7 @@ function SvgArt(url) {
       let obj2 = { ast: tmp2, override: null };
       const size = { width, height };
       obj2.override = size;
-      tmp9 = jsx(url(8040).SvgAst, { ast: tmp2, override: null });
+      tmp9 = jsx(url(8041).SvgAst, { ast: tmp2, override: null });
     }
     fallback = tmp9;
   }

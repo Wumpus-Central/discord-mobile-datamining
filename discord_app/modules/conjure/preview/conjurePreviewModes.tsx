@@ -1,8 +1,8 @@
-// === Module 10729: conjurePreviewModes ===
+// === Module 10765: conjurePreviewModes ===
 
-// Module 10729 (conjurePreviewModes)
+// Module 10765 (conjurePreviewModes)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7768 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

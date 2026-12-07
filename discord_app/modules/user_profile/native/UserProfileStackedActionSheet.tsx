@@ -1,13 +1,13 @@
-// === Module 13483: UserProfileStackedActionSheet ===
+// === Module 13527: UserProfileStackedActionSheet ===
 
-// Module 13483 (UserProfileStackedActionSheet)
+// Module 13527 (UserProfileStackedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6831 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
-import Form from "Form" /* 8182 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6832 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import Form from "Form" /* 8183 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -86,7 +86,7 @@ export function UserProfileStackedActionSheetList(data) {
     index = index.index;
     return renderItem({ item: index.item, index, start: 0 === index, end: index === data.length - 1 });
   };
-  return closure_4(data(7569).BottomSheetFlashList, obj);
+  return closure_4(data(7570).BottomSheetFlashList, obj);
 }
 export function UserProfileStackedActionSheetSectionList(renderItem) {
   renderItem = renderItem.renderItem;
@@ -102,5 +102,5 @@ export function UserProfileStackedActionSheetSectionList(renderItem) {
   obj.ItemSeparatorComponent = function ItemSeparatorComponent() {
     return React4(Form.FormDivider, { style: divider.divider });
   };
-  return closure_4(renderItem(6938).BottomSheetSectionList, obj);
+  return closure_4(renderItem(6939).BottomSheetSectionList, obj);
 }

@@ -8,16 +8,16 @@ import _mod17 from "module_17" /* 17 */;
 import KvCacheVersionConstants from "KvCacheVersionConstants" /* 499 */;
 import QosToken from "QosToken" /* 500 */;
 import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 1266 */;
-import isCacheEnabled from "isCacheEnabled" /* 9736 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10945 */;
-import GatewayCapabilities from "GatewayCapabilities" /* 15446 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 15978 */;
+import isCacheEnabled from "isCacheEnabled" /* 9737 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10982 */;
+import GatewayCapabilities from "GatewayCapabilities" /* 15491 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16034 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 
 function createFastConnectSocket() {
   if (null != window.WebSocket) {
-    let obj = obj3(15428);
+    let obj = obj3(15473);
     constants = obj.getConstants();
     let flag;
     if (constants != null) {
@@ -37,14 +37,14 @@ function createFastConnectSocket() {
     obj.log(`[FAST CONNECT] ${tmp7}`);
     const _Date = Date;
     closure_0 = Date.now();
-    const tmp9 = obj3(15416)(combined);
+    const tmp9 = obj3(15461)(combined);
     const _parseFloat = parseFloat;
     const parsed = parseFloat(tmp9._socketId);
     const _isNaN = isNaN;
     if (isNaN(parsed)) {
       obj2.log("[FAST CONNECT] Unable to create socketId from NaN value ", tmp9._socketId);
     } else {
-      const tmp3Result = tmp3(15428);
+      const tmp3Result = tmp3(15473);
       if (flag) {
         const result = tmp3Result.enableZstdStreamSupport(parsed);
       } else {

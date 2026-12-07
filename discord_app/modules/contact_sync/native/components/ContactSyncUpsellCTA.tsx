@@ -1,14 +1,14 @@
-// === Module 15161: ContactSyncUpsellCTA ===
+// === Module 15205: ContactSyncUpsellCTA ===
 
-// Module 15161 (ContactSyncUpsellCTA)
+// Module 15205 (ContactSyncUpsellCTA)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13558 */;
-import _modDef15162 from "module_15162" /* 15162 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13602 */;
+import _modDef15206 from "module_15206" /* 15206 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const dismissUpsellCTA = fn(13561).dismissUpsellCTA;
+const dismissUpsellCTA = fn(13605).dismissUpsellCTA;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, AnalyticsSections: hasOwnProperty } = Constants);
 const jsx = fn(21).jsx;
@@ -46,10 +46,10 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       };
       items = [obj3];
       obj2.options = items;
-      const result = location(7647).showSimpleActionSheet(obj2);
+      const result = location(7648).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15162,
+    iconSource: _modDef15206,
     title: null,
     subtitle: null
   };
@@ -59,7 +59,7 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
   obj.title = intl.string(location(1113).t.T6Rfd9);
   const intl2 = location(1113).intl;
   obj.subtitle = intl2.string(location(1113).t.c6KIpg);
-  return jsx(location(8182).FormCTA, {
+  return jsx(location(8183).FormCTA, {
     onPress: function handleOpen() {
       const obj2 = { type: constants2.CONTACT_SYNC_MODAL, location: null };
       let str = location;
@@ -84,10 +84,10 @@ export default noop.memo(function ContactSyncUpsellCTA(location) {
       };
       items = [obj3];
       obj2.options = items;
-      const result = location(7647).showSimpleActionSheet(obj2);
+      const result = location(7648).showSimpleActionSheet(obj2);
     },
     style: null,
-    iconSource: _modDef15162,
+    iconSource: _modDef15206,
     title: null,
     subtitle: null
   });

@@ -1,13 +1,13 @@
-// === Module 18916: conjureSettingsSaved ===
+// === Module 18961: conjureSettingsSaved ===
 
-// Module 18916 (conjureSettingsSaved)
+// Module 18961 (conjureSettingsSaved)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15039 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15083 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
 
 require = fn;
-const sendUserMessage = fn(7799).sendUserMessage;
+const sendUserMessage = fn(7800).sendUserMessage;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSaved.tsx");
 

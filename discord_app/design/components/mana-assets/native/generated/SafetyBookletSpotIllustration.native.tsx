@@ -1,19 +1,19 @@
-// === Module 11607: SafetyBookletSpotIllustration ===
+// === Module 11644: SafetyBookletSpotIllustration ===
 
-// Module 11607 (SafetyBookletSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6899 */;
-import _modDef11608 from "module_11608" /* 11608 */;
-import _modDef11609 from "module_11609" /* 11609 */;
-import _modDef11610 from "module_11610" /* 11610 */;
+// Module 11644 (SafetyBookletSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6900 */;
+import _modDef11645 from "module_11645" /* 11645 */;
+import _modDef11646 from "module_11646" /* 11646 */;
+import _modDef11647 from "module_11647" /* 11647 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef11608 }, 3: null };
-let obj2 = { uri: _modDef11608 };
-obj[2] = { uri: _modDef11609 };
-const obj3 = { uri: _modDef11609 };
-obj[3] = { uri: _modDef11610 };
+let obj = { 1: null, 2: { uri: _modDef11645 }, 3: null };
+let obj2 = { uri: _modDef11645 };
+obj[2] = { uri: _modDef11646 };
+const obj3 = { uri: _modDef11646 };
+obj[3] = { uri: _modDef11647 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SafetyBookletSpotIllustration.native.tsx");
 

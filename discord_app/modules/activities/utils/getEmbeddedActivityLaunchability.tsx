@@ -1,9 +1,9 @@
-// === Module 12808: getEmbeddedActivityLaunchability ===
+// === Module 12852: getEmbeddedActivityLaunchability ===
 
-// Module 12808 (getEmbeddedActivityLaunchability)
+// Module 12852 (getEmbeddedActivityLaunchability)
 import util from "util" /* 1113 */;
-import AgeGateUtils from "AgeGateUtils" /* 5849 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 9885 */;
+import AgeGateUtils from "AgeGateUtils" /* 5850 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 9886 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

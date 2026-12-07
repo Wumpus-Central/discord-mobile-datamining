@@ -1,6 +1,6 @@
-// === Module 17525: UpcomingServerEventNotificationUtils ===
+// === Module 17574: UpcomingServerEventNotificationUtils ===
 
-// Module 17525 (UpcomingServerEventNotificationUtils)
+// Module 17574 (UpcomingServerEventNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5011 */;

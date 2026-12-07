@@ -1,6 +1,6 @@
-// === Module 9887: fetchShelf ===
+// === Module 9888: fetchShelf ===
 
-// Module 9887 (fetchShelf)
+// Module 9888 (fetchShelf)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;

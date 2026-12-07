@@ -1,6 +1,6 @@
-// === Module 20263: PhoenixRolloutExperiment ===
+// === Module 20313: PhoenixRolloutExperiment ===
 
-// Module 20263 (PhoenixRolloutExperiment)
+// Module 20313 (PhoenixRolloutExperiment)
 import ApexExperiment2 from "ApexExperiment" /* 1454 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -35,9 +35,9 @@ function parseRolloutVersion(config) {
 }
 const ApexExperiment = fn(1454);
 let obj2 = { name: "2026-11-phoenix-rollout", kind: "user", defaultConfig: { forcedClient: null }, variations: null };
-let obj3 = { 0: { forcedClient: null }, 1: { forcedClient: fn(17765).LaunchClient.PHOENIX }, 2: null };
-const obj4 = { forcedClient: fn(17765).LaunchClient.PHOENIX };
-obj3[2] = { forcedClient: fn(17765).LaunchClient.LEGACY };
+let obj3 = { 0: { forcedClient: null }, 1: { forcedClient: fn(17814).LaunchClient.PHOENIX }, 2: null };
+const obj4 = { forcedClient: fn(17814).LaunchClient.PHOENIX };
+obj3[2] = { forcedClient: fn(17814).LaunchClient.LEGACY };
 obj2.variations = obj3;
 const apexExperiment = ApexExperiment.createApexExperiment(obj2);
 const size = fn(2);

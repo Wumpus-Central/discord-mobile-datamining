@@ -1,13 +1,13 @@
-// === Module 11028: StandardEmojiContent ===
+// === Module 11065: StandardEmojiContent ===
 
-// Module 11028 (StandardEmojiContent)
+// Module 11065 (StandardEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 11029 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11034 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 11066 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11071 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 

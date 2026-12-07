@@ -1,11 +1,11 @@
-// === Module 6605: GuildProfileBuilders ===
+// === Module 6606: GuildProfileBuilders ===
 
-// Module 6605 (GuildProfileBuilders)
+// Module 6606 (GuildProfileBuilders)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
-import GuildProfileLimits from "GuildProfileLimits" /* 6606 */;
-import GuildProfileTypes from "GuildProfileTypes" /* 6607 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
+import GuildProfileLimits from "GuildProfileLimits" /* 6607 */;
+import GuildProfileTypes from "GuildProfileTypes" /* 6608 */;
 import size from "module_2" /* 2 */;
 
 function getEmoji(guildId) {

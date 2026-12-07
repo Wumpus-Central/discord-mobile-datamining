@@ -1,6 +1,6 @@
-// === Module 5817: GuildScheduledEventStore ===
+// === Module 5818: GuildScheduledEventStore ===
 
-// Module 5817 (GuildScheduledEventStore)
+// Module 5818 (GuildScheduledEventStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

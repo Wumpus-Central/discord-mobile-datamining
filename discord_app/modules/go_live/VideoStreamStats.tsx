@@ -1,6 +1,6 @@
-// === Module 5883: VideoStreamStats ===
+// === Module 5884: VideoStreamStats ===
 
-// Module 5883 (VideoStreamStats)
+// Module 5884 (VideoStreamStats)
 import TimeUtils from "TimeUtils" /* 5402 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
 

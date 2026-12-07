@@ -1,10 +1,10 @@
-// === Module 8482: StageTopicSystemMessage ===
+// === Module 8483: StageTopicSystemMessage ===
 
-// Module 8482 (StageTopicSystemMessage)
+// Module 8483 (StageTopicSystemMessage)
 import util from "util" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/StageTopicSystemMessage.tsx");

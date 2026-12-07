@@ -1,8 +1,8 @@
-// === Module 15681: UserProfileEditNote ===
+// === Module 15737: UserProfileEditNote ===
 
-// Module 15681 (UserProfileEditNote)
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 15682 */;
+// Module 15737 (UserProfileEditNote)
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 15738 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -65,7 +65,7 @@ export default function UserProfileEditNote(userId) {
         if (closure_5 == null) {
           str = "";
         }
-        closure_1_1(14671)({
+        closure_1_1(14715)({
           hasUnsavedChanges: str !== closure_6,
           onReset() {
             let str = closure_1_5;

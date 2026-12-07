@@ -1,21 +1,21 @@
-// === Module 18079: RegisterAgeGate ===
+// === Module 18119: RegisterAgeGate ===
 
-// Module 18079 (RegisterAgeGate)
+// Module 18119 (RegisterAgeGate)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18043 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18083 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConsentStore from "ConsentStore" /* 5857 */;
+import ConsentStore from "ConsentStore" /* 5858 */;
 import hooks_mod from "module_2174" /* 2174 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const RegistrationUIStore = fn(18044);
+const RegistrationUIStore = fn(18084);
 ({ updateRegistrationOptions: metroImportDefault, useRegistrationUIStore: closure_8 } = RegistrationUIStore);
-const RegistrationConstants = fn(18045);
+const RegistrationConstants = fn(18085);
 ({ RegisterTransitionSteps: closure_9, RegistrationTransitionActionTypes: closure_10 } = RegistrationConstants);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);

@@ -1,11 +1,11 @@
-// === Module 8213: ForumPostMessagesStore ===
+// === Module 8214: ForumPostMessagesStore ===
 
-// Module 8213 (ForumPostMessagesStore)
+// Module 8214 (ForumPostMessagesStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7718 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7719 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

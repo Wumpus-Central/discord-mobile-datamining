@@ -1,12 +1,12 @@
-// === Module 6934: BaseTextField ===
+// === Module 6935: BaseTextField ===
 
-// Module 6934 (BaseTextField)
+// Module 6935 (BaseTextField)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import mergeProps from "mergeProps" /* 5353 */;
 import useFocus from "useFocus" /* 5354 */;
-import InputFieldContainer from "InputFieldContainer" /* 6932 */;
-import NativeTextInput from "NativeTextInput" /* 6935 */;
-import propsForNativeTextInput from "propsForNativeTextInput" /* 7260 */;
+import InputFieldContainer from "InputFieldContainer" /* 6933 */;
+import NativeTextInput from "NativeTextInput" /* 6936 */;
+import propsForNativeTextInput from "propsForNativeTextInput" /* 7261 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

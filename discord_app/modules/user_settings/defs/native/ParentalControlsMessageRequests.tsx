@@ -1,19 +1,19 @@
-// === Module 17985: ParentalControlsMessageRequests ===
+// === Module 18025: ParentalControlsMessageRequests ===
 
-// Module 17985 (ParentalControlsMessageRequests)
+// Module 18025 (ParentalControlsMessageRequests)
 import util from "util" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
-import useSelectedTeen from "useSelectedTeen" /* 8339 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16693 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16694 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16698 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 17971 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8276 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
+import useSelectedTeen from "useSelectedTeen" /* 8340 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16742 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16743 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16747 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18011 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
 
 require = fn;
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -23,7 +23,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(_modDef2874["7aYkh1"]);
   },
-  parent: fn(8416).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8417).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue() {
     const defaultGuildsRestricted = useParentalControlSettings.useDefaultGuildsRestricted();
     const selectedTeenId = useSelectedTeen.useSelectedTeenId();

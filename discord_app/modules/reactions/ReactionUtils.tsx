@@ -5,7 +5,7 @@ import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8388 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8389 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

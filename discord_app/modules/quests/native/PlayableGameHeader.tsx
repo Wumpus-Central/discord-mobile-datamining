@@ -1,10 +1,10 @@
-// === Module 19662: PlayableGameHeader ===
+// === Module 19702: PlayableGameHeader ===
 
-// Module 19662 (PlayableGameHeader)
+// Module 19702 (PlayableGameHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -13,11 +13,11 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const orbAmount = fn(6051).PLAYABLE_REWARD_ORB_QUANTITY;
+const orbAmount = fn(6052).PLAYABLE_REWARD_ORB_QUANTITY;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let c10 = 1.25;
-const TextVariantsFlat = fn(5708).TextVariantsFlat;
+const TextVariantsFlat = fn(5709).TextVariantsFlat;
 const lineHeight = TextVariantsFlat.find((name) => "body-sm/medium" === name.name).lineHeight;
 const PX_16 = nativeDefault.space.PX_16;
 let closure_13 = { damping: 20, stiffness: 240, mass: 1 };
@@ -229,3 +229,4 @@ export default function PlayableGameHeader(playable) {
   obj3.children = items16;
   return closure_9(sharedValue3, obj3);
 };
+export const PLAYABLE_HEADER_HEIGHT = 56;

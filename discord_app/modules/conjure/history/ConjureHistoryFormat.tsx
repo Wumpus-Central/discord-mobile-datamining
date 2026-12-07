@@ -1,10 +1,10 @@
-// === Module 18969: ConjureHistoryFormat ===
+// === Module 19014: ConjureHistoryFormat ===
 
-// Module 18969 (ConjureHistoryFormat)
+// Module 19014 (ConjureHistoryFormat)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import DateUtils from "DateUtils" /* 5008 */;
-import getTimestampString from "getTimestampString" /* 6129 */;
+import getTimestampString from "getTimestampString" /* 6130 */;
 import size from "module_2" /* 2 */;
 
 function startOfDayMs(arg0) {

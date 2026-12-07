@@ -1,6 +1,6 @@
-// === Module 13613: ? ===
+// === Module 13657: ? ===
 
-// Module 13613
+// Module 13657
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BookIllocon-3x.png.js");

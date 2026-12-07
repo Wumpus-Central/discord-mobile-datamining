@@ -1,15 +1,15 @@
-// === Module 16444: usePremiumTryItOutPresetShuffle ===
+// === Module 16494: usePremiumTryItOutPresetShuffle ===
 
-// Module 16444 (usePremiumTryItOutPresetShuffle)
+// Module 16494 (usePremiumTryItOutPresetShuffle)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import shared from "shared" /* 5193 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7302 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8646 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16384 */;
-import TryItOutPresets from "TryItOutPresets" /* 16445 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7303 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8647 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16441 */;
+import TryItOutPresets from "TryItOutPresets" /* 16495 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -17,7 +17,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/usePremiumTryItOutPresetShuffle.tsx");
 
 export default function usePremiumTryItOutPresetShuffle() {
-  const tmp = callback(5995)();
+  const tmp = callback(5996)();
   const isThemeLightResult = shared.isThemeLight(tmp);
   require = isThemeLightResult;
   items = [isThemeLightResult];

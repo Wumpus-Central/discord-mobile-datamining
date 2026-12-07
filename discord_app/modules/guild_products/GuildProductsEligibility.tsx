@@ -1,6 +1,6 @@
-// === Module 7688: GuildProductsEligibility ===
+// === Module 7689: GuildProductsEligibility ===
 
-// Module 7688 (GuildProductsEligibility)
+// Module 7689 (GuildProductsEligibility)
 import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;

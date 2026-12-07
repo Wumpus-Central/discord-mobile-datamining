@@ -1,6 +1,6 @@
-// === Module 9308: GuildProfileConstants ===
+// === Module 9309: GuildProfileConstants ===
 
-// Module 9308 (GuildProfileConstants)
+// Module 9309 (GuildProfileConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { BOULDER: "Boulder", CASCADE: "Cascade", THUNDER: "Thunder", SOUL: "Soul", MARSH: "Marsh", VOLCANO: "Volcano", EARTH: "Earth", ZEPHYR: "Zephyr", RISING: "Rising" };

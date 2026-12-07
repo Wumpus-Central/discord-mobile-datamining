@@ -1,13 +1,13 @@
-// === Module 8868: useMediaViewerSyncer ===
+// === Module 8869: useMediaViewerSyncer ===
 
-// Module 8868 (useMediaViewerSyncer)
+// Module 8869 (useMediaViewerSyncer)
 import _mod1658 from "module_1658" /* 1658 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8843 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8844 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const Constants = fn(8869);
+const Constants = fn(8870);
 ({ THUMBNAIL_MARGIN: hasOwnProperty, THUMBNAIL_HEIGHT: closure_6, THUMBNAIL_MAX_WIDTH: metroImportDefault, THUMBNAIL_MIN_WIDTH: closure_8, THUMBNAIL_WIDTH_MARGIN: closure_9 } = Constants);
 const PlatformUtils = fn(1381);
 let closure_10 = PlatformUtils.isAndroid();

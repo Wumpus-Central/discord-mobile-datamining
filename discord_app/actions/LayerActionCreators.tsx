@@ -1,6 +1,6 @@
-// === Module 8325: LayerActionCreators ===
+// === Module 8326: LayerActionCreators ===
 
-// Module 8325 (LayerActionCreators)
+// Module 8326 (LayerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

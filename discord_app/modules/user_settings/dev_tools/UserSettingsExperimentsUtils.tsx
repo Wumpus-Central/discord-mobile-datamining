@@ -1,6 +1,6 @@
-// === Module 12253: UserSettingsExperimentsUtils ===
+// === Module 12289: UserSettingsExperimentsUtils ===
 
-// Module 12253 (UserSettingsExperimentsUtils)
+// Module 12289 (UserSettingsExperimentsUtils)
 import flattenDefault from "flatten" /* 5474 */;
 import size from "module_2" /* 2 */;
 

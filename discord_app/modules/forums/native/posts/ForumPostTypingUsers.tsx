@@ -1,6 +1,6 @@
-// === Module 12326: ForumPostTypingUsers ===
+// === Module 12362: ForumPostTypingUsers ===
 
-// Module 12326 (ForumPostTypingUsers)
+// Module 12362 (ForumPostTypingUsers)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1658 from "module_1658" /* 1658 */;

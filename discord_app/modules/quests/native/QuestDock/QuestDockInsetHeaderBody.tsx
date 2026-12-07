@@ -1,24 +1,24 @@
-// === Module 17175: QuestDockInsetHeaderBody ===
+// === Module 17224: QuestDockInsetHeaderBody ===
 
-// Module 17175 (QuestDockInsetHeaderBody)
+// Module 17224 (QuestDockInsetHeaderBody)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 14447 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14448 */;
-import QuestDockHooks from "QuestDockHooks" /* 17061 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17134 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17137 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17152 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17176 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 14491 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14492 */;
+import QuestDockHooks from "QuestDockHooks" /* 17110 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17183 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17186 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17201 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17225 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const QuestsExperimentLocations = fn(6051).QuestsExperimentLocations;
-const QuestDockConstants = fn(17064);
+const QuestsExperimentLocations = fn(6052).QuestsExperimentLocations;
+const QuestDockConstants = fn(17113);
 const QUEST_DOCK_EXPANDED_PADDING_BOTTOM = QuestDockConstants.QUEST_DOCK_EXPANDED_PADDING_BOTTOM;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

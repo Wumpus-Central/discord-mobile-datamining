@@ -1,9 +1,9 @@
-// === Module 5914: SendMessageIcon ===
+// === Module 5915: SendMessageIcon ===
 
-// Module 5914 (SendMessageIcon)
+// Module 5915 (SendMessageIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5902 */;
-import _mod5915 from "module_5915" /* 5915 */;
+import BaseIconImage from "BaseIconImage" /* 5903 */;
+import _mod5916 from "module_5916" /* 5916 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function SendMessageIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod5915, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod5916, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

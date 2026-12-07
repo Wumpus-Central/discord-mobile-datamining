@@ -1,21 +1,21 @@
-// === Module 9310: GuildProfileView ===
+// === Module 9311: GuildProfileView ===
 
-// Module 9310 (GuildProfileView)
+// Module 9311 (GuildProfileView)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
 import themes from "themes" /* 5208 */;
 import native from "native" /* 5247 */;
-import useToken from "useToken" /* 5698 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9311 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9312 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9313 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 9326 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14506 */;
+import useToken from "useToken" /* 5699 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9312 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9313 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9314 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9327 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14550 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 
@@ -106,7 +106,7 @@ export default function GuildProfileView(disableNameNavigation) {
   }
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = closure_7(guildProfile(5707).Text, obj4);
+    tmp7Result = closure_7(guildProfile(5708).Text, obj4);
   }
   const items2 = [tmp7Result, closure_7(GuildProfileGamesDefault, { profile: guildProfile }), closure_7(GuildProfileTraitsDefault, { profile: guildProfile })];
   obj3.children = items2;

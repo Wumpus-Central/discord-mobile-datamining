@@ -1,15 +1,15 @@
-// === Module 8225: getChannelOpenedMetadata ===
+// === Module 8226: getChannelOpenedMetadata ===
 
-// Module 8225 (getChannelOpenedMetadata)
+// Module 8226 (getChannelOpenedMetadata)
 import DurationsDefault from "Durations" /* 1088 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8226 */;
-import hasPendingMemberAction from "hasPendingMemberAction" /* 8227 */;
+import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8227 */;
+import hasPendingMemberAction from "hasPendingMemberAction" /* 8228 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

@@ -1,27 +1,27 @@
-// === Module 17792: UserSettingsDesignSystemButton ===
+// === Module 17841: UserSettingsDesignSystemButton ===
 
-// Module 17792 (UserSettingsDesignSystemButton)
+// Module 17841 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import IconButton from "IconButton" /* 8038 */;
-import _modDef8381 from "module_8381" /* 8381 */;
-import _modDef9250 from "module_9250" /* 9250 */;
-import _modDef10639 from "module_10639" /* 10639 */;
-import _modDef10665 from "module_10665" /* 10665 */;
-import _modDef10669 from "module_10669" /* 10669 */;
-import _modDef10670 from "module_10670" /* 10670 */;
-import _modDef10671 from "module_10671" /* 10671 */;
-import _modDef10672 from "module_10672" /* 10672 */;
-import _modDef10673 from "module_10673" /* 10673 */;
-import ImageButton from "ImageButton" /* 10675 */;
-import _modDef10781 from "module_10781" /* 10781 */;
-import _modDef11372 from "module_11372" /* 11372 */;
-import ToggleButton from "ToggleButton" /* 15362 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15363 */;
-import ToggleIconButton from "ToggleIconButton" /* 15364 */;
-import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 17793 */;
-import _modDef17794 from "module_17794" /* 17794 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import IconButton from "IconButton" /* 8039 */;
+import _modDef8382 from "module_8382" /* 8382 */;
+import _modDef9251 from "module_9251" /* 9251 */;
+import _modDef10675 from "module_10675" /* 10675 */;
+import _modDef10701 from "module_10701" /* 10701 */;
+import _modDef10705 from "module_10705" /* 10705 */;
+import _modDef10706 from "module_10706" /* 10706 */;
+import _modDef10707 from "module_10707" /* 10707 */;
+import _modDef10708 from "module_10708" /* 10708 */;
+import _modDef10709 from "module_10709" /* 10709 */;
+import ImageButton from "ImageButton" /* 10711 */;
+import _modDef10817 from "module_10817" /* 10817 */;
+import _modDef11409 from "module_11409" /* 11409 */;
+import ToggleButton from "ToggleButton" /* 15406 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15407 */;
+import ToggleIconButton from "ToggleIconButton" /* 15408 */;
+import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 17842 */;
+import _modDef17843 from "module_17843" /* 17843 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -71,7 +71,7 @@ function ExampleButton(arg0) {
   obj.size = buttonSize;
   let tmpResult;
   if (showIcon) {
-    tmpResult = _modDef17794;
+    tmpResult = _modDef17843;
   }
   obj.icon = tmpResult;
   obj.iconPosition = iconPosition;
@@ -122,7 +122,7 @@ function ExampleIconButton(arg0) {
     obj2.label = str2;
     obj2.loading = tmp5;
     obj2.variant = variant;
-    obj2.icon = _modDef10639;
+    obj2.icon = _modDef10675;
     let obj = obj2;
   } else {
     obj = {
@@ -144,7 +144,7 @@ function ExampleIconButton(arg0) {
     obj.loading = tmp5;
     obj.variant = variant;
     obj.size = tmp3.buttonSize;
-    obj.icon = _modDef10639;
+    obj.icon = _modDef10675;
   }
   return refs(IconButton.IconButton, obj);
 }
@@ -203,7 +203,7 @@ function ExampleToggleButton() {
   [pressed, closure_1] = noop.useState(false);
   return refs(ToggleButton.ToggleButton, {
     text: "Notifications",
-    icon: _modDef8381,
+    icon: _modDef8382,
     pressed,
     onPress() {
       return closure_1(!first);
@@ -218,8 +218,8 @@ function ExampleToggleIconButton(variant) {
   [pressed, closure_1] = noop.useState(false);
   return refs(ToggleIconButton.ToggleIconButton, {
     accessibilityLabel: "" + variant + " notifications",
-    icon: _modDef8381,
-    selectedIcon: _modDef10781,
+    icon: _modDef8382,
+    selectedIcon: _modDef10817,
     pressed,
     onPress() {
       return closure_1(!first);
@@ -232,9 +232,9 @@ function ExampleCustomIconToggleButton() {
   [first, closure_1] = noop.useState(false);
   const obj2 = { on: null, off: null };
   const obj = useToggleButtonProps;
-  obj2.on = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9250 };
-  const obj3 = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9250 };
-  obj2.off = { variant: "secondary", accessibilityLabel: "Mute", icon: _modDef9250 };
+  obj2.on = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9251 };
+  const obj3 = { variant: "destructive", accessibilityLabel: "Mute", icon: _modDef9251 };
+  obj2.off = { variant: "secondary", accessibilityLabel: "Mute", icon: _modDef9251 };
   const toggleIconButtonProps = obj.useToggleIconButtonProps(obj2, first);
   const obj5 = {};
   const merged = Object.assign(toggleIconButtonProps);
@@ -277,7 +277,7 @@ export default function UserSettingsDesignSystemButton() {
   }, []);
   navigation.setOptions({
     headerRight() {
-      return refs(IconButton.IconButton, { onPress, icon: _modDef10639, size: "sm", variant: "secondary", accessibilityLabel: "Settings" });
+      return refs(IconButton.IconButton, { onPress, icon: _modDef10675, size: "sm", variant: "secondary", accessibilityLabel: "Settings" });
     }
   });
   const obj3 = { children: null };
@@ -287,7 +287,7 @@ export default function UserSettingsDesignSystemButton() {
   let obj = require("useNavigation");
   const obj2 = {
     headerRight() {
-      return refs(IconButton.IconButton, { onPress, icon: _modDef10639, size: "sm", variant: "secondary", accessibilityLabel: "Settings" });
+      return refs(IconButton.IconButton, { onPress, icon: _modDef10675, size: "sm", variant: "secondary", accessibilityLabel: "Settings" });
     }
   };
   items = [closure_10(require("Stack/Stack").Stack, { style: tmp.container, children: closure_10(require("Text/Text").Text, { variant: "heading-lg/semibold", children: "Hierarchical buttons" }) }), ];
@@ -398,7 +398,7 @@ export default function UserSettingsDesignSystemButton() {
       return refs(hasOwnProperty, obj, variant);
     })
   };
-  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11372 });
+  obj25.icon = closure_10(require("components/Button/Button").Button.Icon, { source: _modDef11409 });
   obj24.children = closure_10(require("components/Button/Button").Button, obj25);
   const items9 = [closure_10(closure_5, obj24), ];
   const obj27 = { style: tmp.buttonContainer, children: null };
@@ -411,8 +411,8 @@ export default function UserSettingsDesignSystemButton() {
     size: "md",
     icon: null
   };
-  const obj26 = { source: _modDef11372 };
-  obj28.icon = closure_10(require("components/Button/Button").Button.Icon, { variant: "entity", source: _modDef10665 });
+  const obj26 = { source: _modDef11409 };
+  obj28.icon = closure_10(require("components/Button/Button").Button.Icon, { variant: "entity", source: _modDef10701 });
   obj27.children = closure_10(require("components/Button/Button").Button, obj28);
   items9[1] = closure_10(closure_5, obj27);
   obj23.children = items9;
@@ -420,7 +420,7 @@ export default function UserSettingsDesignSystemButton() {
   obj21.children = items8;
   items1[5] = closure_11(require("Stack/Stack").Stack, obj21);
   const obj30 = { children: null };
-  const obj29 = { variant: "entity", source: _modDef10665 };
+  const obj29 = { variant: "entity", source: _modDef10701 };
   const items10 = [closure_10(require("Stack/Stack").Stack, { style: tmp.container, children: closure_10(require("Text/Text").Text, { variant: "heading-lg/semibold", children: "Buttons with various text lengths" }) }), ];
   const obj32 = { children: null };
   const obj33 = { style: tmp.buttonContainer, children: null };
@@ -432,7 +432,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11372
+    icon: _modDef11409
   });
   const items11 = [closure_10(closure_5, obj33), , , ];
   const obj35 = { style: tmp.buttonContainer, children: null };
@@ -443,7 +443,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11372
+    icon: _modDef11409
   };
   obj35.children = closure_10(require("components/Button/Button").Button, {
     onPress() {
@@ -452,7 +452,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11372,
+    icon: _modDef11409,
     iconPosition: "end"
   });
   items11[1] = closure_10(closure_5, obj35);
@@ -497,7 +497,7 @@ export default function UserSettingsDesignSystemButton() {
     variant: "secondary",
     text: "Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur",
     size: "md",
-    icon: _modDef11372,
+    icon: _modDef11409,
     iconPosition: "end"
   };
   const obj38 = {
@@ -597,15 +597,15 @@ export default function UserSettingsDesignSystemButton() {
       return refs(hasOwnProperty, obj, variant);
     })
   };
-  obj59.children = closure_10(ExampleImageButton, { image: _modDef10671, label: "Telegram" });
+  obj59.children = closure_10(ExampleImageButton, { image: _modDef10707, label: "Telegram" });
   const items23 = [closure_10(closure_5, obj59), , ];
   const obj61 = { style: tmp.buttonContainer, children: null };
-  const obj60 = { image: _modDef10671, label: "Telegram" };
-  obj61.children = closure_10(ExampleImageButton, { image: _modDef10673, label: "WhatsApp" });
+  const obj60 = { image: _modDef10707, label: "Telegram" };
+  obj61.children = closure_10(ExampleImageButton, { image: _modDef10709, label: "WhatsApp" });
   items23[1] = closure_10(closure_5, obj61);
   const obj63 = { style: tmp.buttonContainer, children: null };
-  const obj62 = { image: _modDef10673, label: "WhatsApp" };
-  obj63.children = closure_10(ExampleImageButton, { image: _modDef10672, label: "Twitter" });
+  const obj62 = { image: _modDef10709, label: "WhatsApp" };
+  obj63.children = closure_10(ExampleImageButton, { image: _modDef10708, label: "Twitter" });
   items23[2] = closure_10(closure_5, obj63);
   obj58.children = items23;
   items22[1] = closure_11(closure_5, obj58);
@@ -617,7 +617,7 @@ export default function UserSettingsDesignSystemButton() {
   obj66.children = items24;
   const items25 = [closure_11(require("Stack/Stack").Stack, obj66), , ];
   const obj67 = { horizontal: true, contentContainerStyle: { minWidth: "100%" }, children: null };
-  const obj64 = { image: _modDef10672, label: "Twitter" };
+  const obj64 = { image: _modDef10708, label: "Twitter" };
   obj67.children = closure_10(require("Stack/Stack").Stack, { direction: "horizontal", justify: "center", style: tmp.buttonContainer, children: closure_13.map((variant) => closure_1_10(ExampleIconButton, { variant, showLabel: true }, variant)) });
   items25[1] = closure_10(closure_6, obj67);
   const obj69 = { horizontal: true, contentContainerStyle: { minWidth: "100%" }, children: null };
@@ -626,7 +626,7 @@ export default function UserSettingsDesignSystemButton() {
   const items26 = [
     closure_10(require("IconButton").IconButton, {
       variant: "secondary",
-      icon: _modDef10639,
+      icon: _modDef10675,
       label: "Supercalifragilisticexpialidocious",
       grow: true,
       onPress() {
@@ -638,7 +638,7 @@ export default function UserSettingsDesignSystemButton() {
   ];
   const obj71 = {
     variant: "secondary",
-    icon: _modDef10639,
+    icon: _modDef10675,
     label: "Supercalifragilisticexpialidocious",
     grow: true,
     onPress() {
@@ -647,7 +647,7 @@ export default function UserSettingsDesignSystemButton() {
   };
   items26[1] = closure_10(require("IconButton").IconButton, {
     variant: "secondary",
-    icon: _modDef10639,
+    icon: _modDef10675,
     label: "Supercalifragilisticexpialidocious",
     grow: true,
     onPress() {
@@ -656,7 +656,7 @@ export default function UserSettingsDesignSystemButton() {
   });
   const obj72 = {
     variant: "secondary",
-    icon: _modDef10639,
+    icon: _modDef10675,
     label: "Supercalifragilisticexpialidocious",
     grow: true,
     onPress() {
@@ -665,7 +665,7 @@ export default function UserSettingsDesignSystemButton() {
   };
   items26[2] = closure_10(require("IconButton").IconButton, {
     variant: "secondary",
-    icon: _modDef10639,
+    icon: _modDef10675,
     label: "Supercalifragilisticexpialidocious",
     grow: true,
     onPress() {
@@ -680,7 +680,7 @@ export default function UserSettingsDesignSystemButton() {
   const obj74 = { spacing: 24, children: null };
   const obj73 = {
     variant: "secondary",
-    icon: _modDef10639,
+    icon: _modDef10675,
     label: "Supercalifragilisticexpialidocious",
     grow: true,
     onPress() {
@@ -691,29 +691,29 @@ export default function UserSettingsDesignSystemButton() {
   const obj76 = { horizontal: true, contentContainerStyle: { minWidth: "100%" }, children: null };
   const obj77 = { direction: "horizontal", justify: "center", style: tmp.buttonContainer, children: null };
   const obj75 = { style: tmp.container, children: closure_10(require("Text/Text").Text, { variant: "heading-lg/semibold", children: "ImageButton with a label" }) };
-  const items28 = [closure_10(ExampleImageButton, { image: _modDef10670, label: "Label", showLabel: true }), , ];
-  const obj78 = { image: _modDef10670, label: "Label", showLabel: true };
-  items28[1] = closure_10(ExampleImageButton, { image: _modDef10665, label: "Label", showLabel: true });
-  const obj79 = { image: _modDef10665, label: "Label", showLabel: true };
-  items28[2] = closure_10(ExampleImageButton, { image: _modDef10669, label: "Label", showLabel: true });
+  const items28 = [closure_10(ExampleImageButton, { image: _modDef10706, label: "Label", showLabel: true }), , ];
+  const obj78 = { image: _modDef10706, label: "Label", showLabel: true };
+  items28[1] = closure_10(ExampleImageButton, { image: _modDef10701, label: "Label", showLabel: true });
+  const obj79 = { image: _modDef10701, label: "Label", showLabel: true };
+  items28[2] = closure_10(ExampleImageButton, { image: _modDef10705, label: "Label", showLabel: true });
   obj77.children = items28;
   obj76.children = closure_11(require("Stack/Stack").Stack, obj77);
   items27[1] = closure_10(closure_6, obj76);
   const obj81 = { horizontal: true, contentContainerStyle: { minWidth: "100%" }, children: null };
   const obj82 = { direction: "horizontal", justify: "center", style: tmp.buttonContainer, children: null };
-  const obj80 = { image: _modDef10669, label: "Label", showLabel: true };
-  const items29 = [closure_10(ExampleImageButton, { image: _modDef10671, label: "Supercalifragilisticexpialidocious", showLabel: true }), , ];
-  const obj83 = { image: _modDef10671, label: "Supercalifragilisticexpialidocious", showLabel: true };
-  items29[1] = closure_10(ExampleImageButton, { image: _modDef10673, label: "Supercalifragilisticexpialidocious", showLabel: true });
-  const obj84 = { image: _modDef10673, label: "Supercalifragilisticexpialidocious", showLabel: true };
-  items29[2] = closure_10(ExampleImageButton, { image: _modDef10672, label: "Supercalifragilisticexpialidocious", showLabel: true });
+  const obj80 = { image: _modDef10705, label: "Label", showLabel: true };
+  const items29 = [closure_10(ExampleImageButton, { image: _modDef10707, label: "Supercalifragilisticexpialidocious", showLabel: true }), , ];
+  const obj83 = { image: _modDef10707, label: "Supercalifragilisticexpialidocious", showLabel: true };
+  items29[1] = closure_10(ExampleImageButton, { image: _modDef10709, label: "Supercalifragilisticexpialidocious", showLabel: true });
+  const obj84 = { image: _modDef10709, label: "Supercalifragilisticexpialidocious", showLabel: true };
+  items29[2] = closure_10(ExampleImageButton, { image: _modDef10708, label: "Supercalifragilisticexpialidocious", showLabel: true });
   obj82.children = items29;
   obj81.children = closure_11(require("Stack/Stack").Stack, obj82);
   items27[2] = closure_10(closure_6, obj81);
   obj74.children = items27;
   items1[13] = closure_11(require("Stack/Stack").Stack, obj74);
   const obj86 = { spacing: 24, children: null };
-  const obj85 = { image: _modDef10672, label: "Supercalifragilisticexpialidocious", showLabel: true };
+  const obj85 = { image: _modDef10708, label: "Supercalifragilisticexpialidocious", showLabel: true };
   const items30 = [closure_10(require("Stack/Stack").Stack, { style: tmp.container, children: closure_10(require("Text/Text").Text, { variant: "heading-lg/semibold", children: "Mixing buttons" }) }), ];
   const obj88 = { direction: "horizontal", style: tmp.container, children: null };
   const items31 = [closure_10(ExampleButton, { variant: "secondary", text: "Search", grow: true }), closure_10(ExampleIconButton, { variant: "secondary" })];
@@ -827,7 +827,7 @@ export default function UserSettingsDesignSystemButton() {
   const items48 = [closure_10(closure_6, obj4), ];
   const obj124 = require("native");
   items48[1] = closure_10(require("FloatingActionButton").FloatingActionButton, {
-    icon: _modDef10639,
+    icon: _modDef10675,
     onPress() {
 
     },

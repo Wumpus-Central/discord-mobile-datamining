@@ -1,16 +1,16 @@
-// === Module 18144: MessagesItemChannelBase ===
+// === Module 18184: MessagesItemChannelBase ===
 
-// Module 18144 (MessagesItemChannelBase)
+// Module 18184 (MessagesItemChannelBase)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10570 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10606 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -71,7 +71,7 @@ export default noop.memo(function MessagesItemChannelBase(channel) {
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       let obj3 = obj2;
     } else {
-      obj3 = { status: "find", activities: "AnalyticEvents" };
+      obj3 = { status: "text", activities: "pos" };
     }
     return obj3;
   });

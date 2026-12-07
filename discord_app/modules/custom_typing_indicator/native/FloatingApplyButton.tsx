@@ -1,10 +1,10 @@
-// === Module 17403: FloatingApplyButton ===
+// === Module 17452: FloatingApplyButton ===
 
-// Module 17403 (FloatingApplyButton)
+// Module 17452 (FloatingApplyButton)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -112,7 +112,7 @@ export default function FloatingApplyButton(renderButton) {
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading };
-    renderButtonResult = jsx(tmp(5721).Button, { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading });
+    renderButtonResult = jsx(tmp(5722).Button, { variant: "primary", size: "lg", disabled, onPress: callback, text, loading: renderButton.loading });
   }
   obj4.children = renderButtonResult;
   obj3.children = jsx(_modDef1658.View, { style: { marginBottom: useSafeAreaInsetsDefault().bottom }, animatedProps, children: null });

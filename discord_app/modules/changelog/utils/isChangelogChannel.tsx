@@ -1,6 +1,6 @@
-// === Module 7919: isChangelogChannel ===
+// === Module 7920: isChangelogChannel ===
 
-// Module 7919 (isChangelogChannel)
+// Module 7920 (isChangelogChannel)
 import ChannelStore from "ChannelStore" /* 5035 */;
 
 const SYSTEM_UPDATES_USER_ID = fn(5088).SYSTEM_UPDATES_USER_ID;

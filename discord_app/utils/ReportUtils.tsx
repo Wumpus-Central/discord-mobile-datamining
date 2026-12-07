@@ -1,6 +1,6 @@
-// === Module 10938: ReportUtils ===
+// === Module 10975: ReportUtils ===
 
-// Module 10938 (ReportUtils)
+// Module 10975 (ReportUtils)
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;

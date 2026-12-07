@@ -1,6 +1,6 @@
-// === Module 9832: VQRemainingTimeTruncationExperiment ===
+// === Module 9833: VQRemainingTimeTruncationExperiment ===
 
-// Module 9832 (VQRemainingTimeTruncationExperiment)
+// Module 9833 (VQRemainingTimeTruncationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

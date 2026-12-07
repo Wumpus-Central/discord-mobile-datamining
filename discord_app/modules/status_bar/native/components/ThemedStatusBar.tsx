@@ -1,11 +1,12 @@
-// === Module 16370: ThemedStatusBar ===
+// === Module 16427: ThemedStatusBar ===
 
-// Module 16370 (ThemedStatusBar)
+// Module 16427 (ThemedStatusBar)
 import initialize from "initialize" /* 504 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
 import shared from "shared" /* 5193 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import StatusBarDefault from "StatusBar" /* 9864 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14244 */;
+import StatusBarDefault from "StatusBar" /* 9865 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14288 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -16,24 +17,32 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/status_bar/native/components/ThemedStatusBar.tsx");
 
 export default function ThemedStatusBar() {
+  const appEntryKey = AppEntryKeyContext.useAppEntryKey();
   items = [AuthenticationStore];
   const stateFromStores = initialize.useStateFromStores(items, () => authenticated.isAuthenticated());
   const isModalOpen = NavigationRouteUtils.useIsModalOpen();
   const items1 = [ThemeStore];
   const stateFromStores1 = initialize.useStateFromStores(items1, () => shared.isThemeDark(theme.theme));
   const globalStatusIndicatorState = useGlobalStatusIndicatorState.useGlobalStatusIndicatorState();
-  if (!stateFromStores) {
-    const obj5 = { barStyle: "light-content" };
-    return jsx(StatusBarDefault, { barStyle: "light-content" });
-  } else if (isModalOpen) {
-    let str2 = "dark-content";
-    if (stateFromStores1) {
-      str2 = "light-content";
-    }
-  } else {
-    if (!globalStatusIndicatorState.isVisible) {
-      let str = "dark-content";
-    }
+  let str = "dark-content";
+  if (stateFromStores1) {
     str = "light-content";
   }
+  let barStyle = str;
+  if ("share" !== appEntryKey) {
+    let str2 = "light-content";
+    let str3 = "light-content";
+    if (stateFromStores) {
+      let tmp8 = str;
+      if (!isModalOpen) {
+        if (!globalStatusIndicatorState.isVisible) {
+          str2 = str;
+        }
+        tmp8 = str2;
+      }
+      str3 = tmp8;
+    }
+    barStyle = str3;
+  }
+  return jsx(StatusBarDefault, { barStyle });
 };

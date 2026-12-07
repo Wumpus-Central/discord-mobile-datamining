@@ -1,7 +1,7 @@
-// === Module 15386: ModalDisclaimer ===
+// === Module 15430: ModalDisclaimer ===
 
-// Module 15386 (ModalDisclaimer)
-import Text_Text from "Text/Text" /* 5707 */;
+// Module 15430 (ModalDisclaimer)
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

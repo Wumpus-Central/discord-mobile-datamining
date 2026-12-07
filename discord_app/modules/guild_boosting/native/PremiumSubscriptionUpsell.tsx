@@ -1,20 +1,20 @@
-// === Module 14057: PremiumSubscriptionUpsell ===
+// === Module 14101: PremiumSubscriptionUpsell ===
 
-// Module 14057 (PremiumSubscriptionUpsell)
+// Module 14101 (PremiumSubscriptionUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import NumberUtils from "NumberUtils" /* 2030 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6822 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10173 */;
-import _modDef14058 from "module_14058" /* 14058 */;
-import _modDef14059 from "module_14059" /* 14059 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6823 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10176 */;
+import _modDef14102 from "module_14102" /* 14102 */;
+import _modDef14103 from "module_14103" /* 14103 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -22,7 +22,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const Gradients = fn(5988).Gradients;
+const Gradients = fn(5989).Gradients;
 const PremiumConstants = fn(1391);
 ({ NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: metroImportDefault, GUILD_BOOST_COST_FOR_PREMIUM_USER_DISCOUNT_PERCENT: closure_8 } = PremiumConstants);
 const jsxProd = fn(21);
@@ -82,11 +82,11 @@ export default function PremiumSubscriptionUpsell(arg0) {
     const obj10 = { style: tmp.upsellFeatures, children: null };
     const obj11 = { style: tmp.upsellFeatureSubLogo, source: null };
     tmp5Result5 = PremiumUtilsDefault;
-    obj11.source = _modDef14058;
+    obj11.source = _modDef14102;
     const items4 = [React6(FastImageDefault, obj11), , ];
     const obj12 = { style: tmp.upsellFeatureLogoTier2, source: null };
     const tmp5Result6 = FastImageDefault;
-    obj12.source = _modDef14059;
+    obj12.source = _modDef14103;
     items4[1] = React6(FastImageDefault, obj12);
     const obj13 = { style: tmp.upsellFeatureList, features: null, labelStyle: null, rowStyle: null };
     const obj15 = { IconComponent: null, label: null, color: null };

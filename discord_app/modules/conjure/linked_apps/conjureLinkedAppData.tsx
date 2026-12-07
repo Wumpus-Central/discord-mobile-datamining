@@ -1,6 +1,6 @@
-// === Module 18945: conjureLinkedAppData ===
+// === Module 18990: conjureLinkedAppData ===
 
-// Module 18945 (conjureLinkedAppData)
+// Module 18990 (conjureLinkedAppData)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import size from "module_2" /* 2 */;
@@ -41,8 +41,8 @@ let obj2 = { live: _modDef4338["PeX+1n"], preview: _modDef4338["Gtd/KL"] };
 let obj3 = { gets: _modDef4338.aiHmSc, sends: _modDef4338.i1D8eM, both: _modDef4338.QEIP5j };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
-export function linkedAppCallerSides(project_id, has_preview) {
-  return { caller: project_id.names[has_preview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: false !== has_preview.has_preview, callerLiveOnVibeyard: true === has_preview.live_on_vibeyard };
+export function linkedAppCallerSides(project_id, callerHasPreview) {
+  return { caller: project_id.names[callerHasPreview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: callerHasPreview.has_preview, callerLiveOnVibeyard: true === callerHasPreview.live_on_vibeyard };
 }
 export function linkedAppTargetSides(project_id, live) {
   return { caller: project_id.name, target: project_id.names[live.project_id], targetLive: live.live, targetHasPreview: live.has_preview, callerHasPreview: project_id.hasPreview, callerLiveOnVibeyard: false };

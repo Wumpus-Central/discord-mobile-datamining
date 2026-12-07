@@ -1,18 +1,18 @@
-// === Module 20514: action_sheet/AddMembersActionSheet ===
+// === Module 20564: action_sheet/AddMembersActionSheet ===
 
-// Module 20514 (action_sheet/AddMembersActionSheet)
+// Module 20564 (action_sheet/AddMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import RegexUtilsDefault from "RegexUtils" /* 5753 */;
-import GuildUtilsDefault from "GuildUtils" /* 6578 */;
-import FormCheckbox from "FormCheckbox" /* 6818 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10611 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20513 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import RegexUtilsDefault from "RegexUtils" /* 5754 */;
+import GuildUtilsDefault from "GuildUtils" /* 6579 */;
+import FormCheckbox from "FormCheckbox" /* 6819 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10647 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20563 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -214,7 +214,7 @@ class AddMembersBody {
   }
 }
 const View = fn(17).View;
-const MAX_BULK_ROLE_MEMBERS_ADD = fn(20508).MAX_BULK_ROLE_MEMBERS_ADD;
+const MAX_BULK_ROLE_MEMBERS_ADD = fn(20558).MAX_BULK_ROLE_MEMBERS_ADD;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5186);

@@ -1,19 +1,19 @@
-// === Module 14941: useApplicationWidgetLayoutRendererProps ===
+// === Module 14985: useApplicationWidgetLayoutRendererProps ===
 
-// Module 14941 (useApplicationWidgetLayoutRendererProps)
+// Module 14985 (useApplicationWidgetLayoutRendererProps)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14889 */;
-import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 14946 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14933 */;
+import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 14990 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 14942 */;
-import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 14943 */;
+import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 14986 */;
+import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 14987 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const FetchState = fn(14943).FetchState;
+const FetchState = fn(14987).FetchState;
 const localizedStrings = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_widget/hooks/useApplicationWidgetLayoutRendererProps.tsx");

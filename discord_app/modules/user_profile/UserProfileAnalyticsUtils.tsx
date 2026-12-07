@@ -1,21 +1,21 @@
-// === Module 8828: UserProfileAnalyticsUtils ===
+// === Module 8829: UserProfileAnalyticsUtils ===
 
-// Module 8828 (UserProfileAnalyticsUtils)
+// Module 8829 (UserProfileAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
-import useDisplayProfile from "useDisplayProfile" /* 8732 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8835 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7551 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import useDisplayProfile from "useDisplayProfile" /* 8733 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8836 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7552 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 
 require = fn;
 function getProfileProperties(guildMemberProfile) {
@@ -261,8 +261,8 @@ function trackUserProfileAction(dependencyMap) {
   obj2.has_unread_indicator = hasUnreadIndicator;
   obj.track(AnalyticEvents.USER_PROFILE_ACTION, obj2);
 }
-const FetchState = fn(7551).FetchState;
-const constants = fn(8713).TrackUserProfileProperties;
+const FetchState = fn(7552).FetchState;
+const constants = fn(8714).TrackUserProfileProperties;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const StatusTypes = fn(1082).StatusTypes;
 const size = fn(2);

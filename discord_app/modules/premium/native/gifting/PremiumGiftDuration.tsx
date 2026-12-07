@@ -1,14 +1,14 @@
-// === Module 13830: PremiumGiftDuration ===
+// === Module 13874: PremiumGiftDuration ===
 
-// Module 13830 (PremiumGiftDuration)
+// Module 13874 (PremiumGiftDuration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TableRow from "TableRow" /* 6799 */;
-import RowButton2 from "RowButton" /* 8184 */;
-import NativeGiftContext from "NativeGiftContext" /* 10369 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10396 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TableRow from "TableRow" /* 6800 */;
+import RowButton2 from "RowButton" /* 8185 */;
+import NativeGiftContext from "NativeGiftContext" /* 10405 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -100,12 +100,12 @@ const result = size.fileFinishedImporting("modules/premium/native/gifting/Premiu
 
 export default function PremiumGiftDuration() {
   const tmp = closure_11();
-  planInterval = planInterval(10369).useNativeGiftContext().planInterval;
+  planInterval = planInterval(10405).useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: null };
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: null };
   const intl = planInterval(1113).intl;
   obj3.children = intl.string(planInterval(1113).t["8XT6Nf"]);
-  items = [closure_6(planInterval(5707).Text, obj3), ];
+  items = [closure_6(planInterval(5708).Text, obj3), ];
   items[1] = items.map((planInterval, index) => timestampProducer(PremiumGiftDurationButton, { selected: planInterval === planInterval, planInterval }, index));
   obj2.children = items;
   return closure_7(View, obj2);

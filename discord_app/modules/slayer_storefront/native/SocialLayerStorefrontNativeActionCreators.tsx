@@ -1,21 +1,21 @@
-// === Module 10443: SocialLayerStorefrontNativeActionCreators ===
+// === Module 10479: SocialLayerStorefrontNativeActionCreators ===
 
-// Module 10443 (SocialLayerStorefrontNativeActionCreators)
+// Module 10479 (SocialLayerStorefrontNativeActionCreators)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2192 */;
 import _modDef4208 from "module_4208" /* 4208 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8727 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10316 */;
-import getStorefrontSkuFetchOptionsDefault from "getStorefrontSkuFetchOptions" /* 10317 */;
-import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 10448 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8728 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10352 */;
+import getStorefrontSkuFetchOptionsDefault from "getStorefrontSkuFetchOptions" /* 10353 */;
+import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 10484 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
-import WishlistStore from "WishlistStore" /* 8720 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
+import WishlistStore from "WishlistStore" /* 8721 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SKUStore from "SKUStore" /* 6573 */;
+import SKUStore from "SKUStore" /* 6574 */;
 
 require = fn;
 let closure_12 = async function _toggleSocialLayerStorefrontWishlist(arg0) {
@@ -140,7 +140,7 @@ export function openSocialLayerStorefrontProductDetailsModal(skuId) {
     const socialLayerStorefrontSkuForApplication = SocialLayerStorefrontActionCreators.fetchSocialLayerStorefrontSkuForApplication(value.applicationId, skuId, getStorefrontSkuFetchOptionsDefault());
     const tmpResult = SocialLayerStorefrontActionCreators;
   }
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10444, dependencyMap.paths), skuId, c10, { presentation: "modal" });
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10480, dependencyMap.paths), skuId, c10, { presentation: "modal" });
 }
 export function closeSocialLayerStorefrontProductDetailsModal() {
   ModalActionCreatorsDefault.popWithKey(c10);
@@ -169,7 +169,7 @@ export function openSocialLayerStorefrontGiftModal(skuId) {
       const tmpResult2 = SocialLayerStorefrontActionCreators;
     }
     const tmpResult = BillingPlatformUtils;
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10463, dependencyMap.paths), skuId, c11);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10499, dependencyMap.paths), skuId, c11);
   } else {
     const value2 = SKUStore.get(skuId.skuId);
     let applicationId;
@@ -188,7 +188,7 @@ export function openSocialLayerStorefrontProductSelfPurchaseSuccessModal(arg0) {
   closure_0 = arg0;
   return actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(13792, dependencyMap.paths).then((SocialLayerStorefrontProductSelfPurchaseSuccessModal) => {
+      return asyncRequireImpl(13836, dependencyMap.paths).then((SocialLayerStorefrontProductSelfPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductSelfPurchaseSuccessModal.SocialLayerStorefrontProductSelfPurchaseSuccessModal;
         return (arg0) => {
           const merged = Object.assign(closure_2_0);
@@ -204,7 +204,7 @@ export function openSocialLayerStorefrontProductGiftPurchaseSuccessModal(arg0) {
   closure_0 = arg0;
   return actions_AlertActionCreatorsDefault.openLazy({
     importer() {
-      return asyncRequireImpl(13792, dependencyMap.paths).then((SocialLayerStorefrontProductGiftPurchaseSuccessModal) => {
+      return asyncRequireImpl(13836, dependencyMap.paths).then((SocialLayerStorefrontProductGiftPurchaseSuccessModal) => {
         closure_0 = SocialLayerStorefrontProductGiftPurchaseSuccessModal.SocialLayerStorefrontProductGiftPurchaseSuccessModal;
         return (arg0) => {
           const merged = Object.assign(closure_2_0);

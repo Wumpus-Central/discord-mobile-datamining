@@ -1,7 +1,7 @@
-// === Module 8525: transformNativeMarkupNode ===
+// === Module 8526: transformNativeMarkupNode ===
 
-// Module 8525 (transformNativeMarkupNode)
-import MarkupTypes from "MarkupTypes" /* 5741 */;
+// Module 8526 (transformNativeMarkupNode)
+import MarkupTypes from "MarkupTypes" /* 5742 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -73,7 +73,7 @@ function transformNode(type, channelId) {
         obj18.inQuote = true;
         let arr2 = transformNativeBlocks(type.value, obj18, "quote");
         if (arr2.length <= 0) {
-          const obj19 = { type: tmp52(5741).AST_KEY.TEXT, content: " " };
+          const obj19 = { type: tmp52(5742).AST_KEY.TEXT, content: " " };
           const items1 = [obj19];
           arr2 = items1;
         }

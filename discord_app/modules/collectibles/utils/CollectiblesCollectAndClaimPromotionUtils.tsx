@@ -1,9 +1,9 @@
-// === Module 8701: CollectiblesCollectAndClaimPromotionUtils ===
+// === Module 8702: CollectiblesCollectAndClaimPromotionUtils ===
 
-// Module 8701 (CollectiblesCollectAndClaimPromotionUtils)
-import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8702 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
+// Module 8702 (CollectiblesCollectAndClaimPromotionUtils)
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8703 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
 
 require = fn;
 function getCollectionQualifyingSkuCount(bundledProducts, collectionId) {
@@ -53,7 +53,7 @@ function getCollectionQualifyingSkuCount(bundledProducts, collectionId) {
   }
   obj = require("CollectiblesUtils");
 }
-let closure_3 = fn(8664).getCollectiblesCollectAndClaim;
+let closure_3 = fn(8665).getCollectiblesCollectAndClaim;
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesCollectAndClaimPromotionUtils.tsx");

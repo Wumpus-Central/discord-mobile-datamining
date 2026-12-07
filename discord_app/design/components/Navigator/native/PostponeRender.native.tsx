@@ -1,10 +1,10 @@
-// === Module 7349: PostponeRender ===
+// === Module 7350: PostponeRender ===
 
-// Module 7349 (PostponeRender)
+// Module 7350 (PostponeRender)
 import nativeDefault from "native" /* 575 */;
-import useMountEffectDefault from "useMountEffect" /* 5716 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6645 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7350 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6646 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7351 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -43,7 +43,7 @@ export function PostponeRender(children) {
     }
   });
   if (first) {
-    children = jsx(first(7351).SceneLoadingIndicator, {});
+    children = jsx(first(7352).SceneLoadingIndicator, {});
   }
   if (ignoreKeyboard) {
     let tmp4Result = closure_5;

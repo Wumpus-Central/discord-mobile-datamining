@@ -1,11 +1,11 @@
-// === Module 8420: AddRecipientSystemMessage ===
+// === Module 8421: AddRecipientSystemMessage ===
 
-// Module 8420 (AddRecipientSystemMessage)
+// Module 8421 (AddRecipientSystemMessage)
 import util from "util" /* 1113 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

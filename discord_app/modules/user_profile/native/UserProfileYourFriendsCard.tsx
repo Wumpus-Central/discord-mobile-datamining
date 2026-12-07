@@ -1,11 +1,11 @@
-// === Module 19543: UserProfileYourFriendsCard ===
+// === Module 19588: UserProfileYourFriendsCard ===
 
-// Module 19543 (UserProfileYourFriendsCard)
+// Module 19588 (UserProfileYourFriendsCard)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -40,7 +40,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
   let obj2 = require("initialize");
   const gameRelationshipsByType = require("GameRelationshipStoreHooks").useGameRelationshipsByType(RelationshipTypes.FRIEND);
   const effect = stateFromStoresArray1.useEffect(() => {
-    const userAffinitiesV2 = closure_0(10501).fetchUserAffinitiesV2();
+    const userAffinitiesV2 = closure_0(10537).fetchUserAffinitiesV2();
   }, []);
   const items2 = [stateFromStoresArray, stateFromStoresArray1, gameRelationshipsByType];
   const effect1 = stateFromStoresArray1.useEffect(() => {
@@ -79,13 +79,13 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
         items = [{ translateX: 4 * (first.length - 1 - index) }];
         obj2.transform = items;
         obj.style = obj2;
-        const obj4 = { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: "HermesInternal" };
+        const obj4 = { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: null };
         let tmp3;
         if (index < first.length - 1) {
           tmp3 = closure_2_11;
         }
         obj4.cutout = tmp3;
-        obj.children = jsx(closure_0(1188).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: "HermesInternal" });
+        obj.children = jsx(closure_0(1188).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: null });
         return <gameRelationshipsByType key={user.id} style={null}>{null}</gameRelationshipsByType>;
       })}</View>
     };
@@ -95,13 +95,13 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
       items = [{ translateX: 4 * (first.length - 1 - index) }];
       obj2.transform = items;
       obj.style = obj2;
-      const obj4 = { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: "HermesInternal" };
+      const obj4 = { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: null };
       let tmp3;
       if (index < first.length - 1) {
         tmp3 = closure_2_11;
       }
       obj4.cutout = tmp3;
-      obj.children = jsx(closure_0(1188).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: "HermesInternal" });
+      obj.children = jsx(closure_0(1188).CutoutableAvatarImage, { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: null });
       return <gameRelationshipsByType key={user.id} style={null}>{null}</gameRelationshipsByType>;
     })}</View></View>;
   }, items3);

@@ -1,6 +1,6 @@
-// === Module 7296: EnterEmail ===
+// === Module 7297: EnterEmail ===
 
-// Module 7296 (EnterEmail)
+// Module 7297 (EnterEmail)
 import nativeDefault from "native" /* 575 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -10,7 +10,7 @@ import UserStore from "UserStore" /* 1389 */;
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, ScrollView: closure_8 } = get_ActivityIndicator);
-const ChangeEmailStore = fn(6826);
+const ChangeEmailStore = fn(6827);
 ({ useChangeEmailError: closure_10, useChangeEmailStore: closure_11, ChangeEmailFields: closure_12 } = ChangeEmailStore);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

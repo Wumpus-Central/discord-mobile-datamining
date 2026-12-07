@@ -1,15 +1,15 @@
-// === Module 9015: GuildReadStateStore ===
+// === Module 9016: GuildReadStateStore ===
 
-// Module 9015 (GuildReadStateStore)
+// Module 9016 (GuildReadStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import ThreadActionUtils from "ThreadActionUtils" /* 5126 */;
-import NSFWContentGate from "NSFWContentGate" /* 5877 */;
-import isOptInEnabled from "isOptInEnabled" /* 9021 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9016 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9018 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
+import NSFWContentGate from "NSFWContentGate" /* 5878 */;
+import isOptInEnabled from "isOptInEnabled" /* 9022 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9017 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9019 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -18,7 +18,7 @@ import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -963,7 +963,7 @@ const ChannelRecord = fn(5039);
 ({ getBasicAccessPermissions: closure_8, isGuildVocalChannelType: closure_9, isThread: closure_10 } = ChannelRecord);
 const isGuildNSFW = fn(5053).isGuildNSFW;
 const ChannelFlags = fn(5042).ChannelFlags;
-const ReadStateConstants = fn(6046);
+const ReadStateConstants = fn(6047);
 ({ ReadStateTypes: closure_21, UnreadSetting: closure_22 } = ReadStateConstants);
 const NULL_STRING_GUILD_ID = fn(1071).NULL_STRING_GUILD_ID;
 let guilds = {};

@@ -1,14 +1,14 @@
-// === Module 17673: DevToolsBountyQaScreen ===
+// === Module 17722: DevToolsBountyQaScreen ===
 
-// Module 17673 (DevToolsBountyQaScreen)
+// Module 17722 (DevToolsBountyQaScreen)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import AdCreativeType from "AdCreativeType" /* 6058 */;
-import QuestActionCreators from "QuestActionCreators" /* 9661 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import QuestActionCreators from "QuestActionCreators" /* 9662 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9659 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9660 */;
 
 require = fn;
 function toast(text, arg1) {
@@ -62,7 +62,7 @@ export default function DevToolsBountyQaScreen() {
               } else {
                 c1 = 3;
                 c3 = 1;
-                const obj7 = { value: tmp3(14444).resetCreativePreviewDeliveryState(tmp22, tmp3(6054).AdPlacement.MOBILE_HOME_DOCK_AREA), done: false };
+                const obj7 = { value: tmp3(14488).resetCreativePreviewDeliveryState(tmp22, tmp3(6055).AdPlacement.MOBILE_HOME_DOCK_AREA), done: false };
                 return obj7;
               }
             } else {
@@ -70,7 +70,7 @@ export default function DevToolsBountyQaScreen() {
               const NumberResult = Number(tmp37);
               c1 = 2;
               c3 = 1;
-              const obj8 = { value: tmp3(14444).resetPreviewDeliveryStateLookback(NumberResult), done: false };
+              const obj8 = { value: tmp3(14488).resetPreviewDeliveryStateLookback(NumberResult), done: false };
               return obj8;
             }
           }
@@ -94,10 +94,10 @@ export default function DevToolsBountyQaScreen() {
               const obj = { value, done: true };
               return obj;
             }
-            const questToDeliver = tmp3(9661).fetchQuestToDeliver(tmp3(6054).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
+            const questToDeliver = tmp3(9662).fetchQuestToDeliver(tmp3(6055).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
             toast("Reset delivery state and refreshing dock", "bounty-qa-reset-and-refresh");
             dependencyMap = 0;
-            const obj2 = tmp3(9661);
+            const obj2 = tmp3(9662);
           }
           dependencyMap = 0;
           c3 = 3;
@@ -118,7 +118,7 @@ export default function DevToolsBountyQaScreen() {
   const tmp3 = str(1633)();
   items = [AdDeliveryStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => {
-    let first = adDecisionsForPlacement.getAdDecisionsForPlacement(stateFromStores(6054).AdPlacement.MOBILE_HOME_DOCK_AREA)[0];
+    let first = adDecisionsForPlacement.getAdDecisionsForPlacement(stateFromStores(6055).AdPlacement.MOBILE_HOME_DOCK_AREA)[0];
     if (first == null) {
       first = null;
     }
@@ -126,7 +126,7 @@ export default function DevToolsBountyQaScreen() {
     if (first != null) {
       creative = first.creative;
     }
-    const deliveredBounty = stateFromStores(9642).getDeliveredBounty(creative);
+    const deliveredBounty = stateFromStores(9643).getDeliveredBounty(creative);
     let id;
     if (deliveredBounty != null) {
       id = deliveredBounty.id;
@@ -164,9 +164,9 @@ export default function DevToolsBountyQaScreen() {
     const _HermesInternal2 = HermesInternal;
     str4 = "Last dock bounty still in memory: " + stateFromStores + ".";
   }
-  const items5 = [closure_8(stateFromStores(5707).Text, { variant: "body-sm/medium", color: "text-muted", children: str4 }), , ];
+  const items5 = [closure_8(stateFromStores(5708).Text, { variant: "body-sm/medium", color: "text-muted", children: str4 }), , ];
   let obj = stateFromStores(504);
-  items5[1] = closure_8(stateFromStores(6888).TableRadioGroup, {
+  items5[1] = closure_8(stateFromStores(6889).TableRadioGroup, {
     title: "Reset scope",
     description: "Used by Reset and re-serve. Refresh Organic Serve ignores this.",
     value: str,
@@ -175,7 +175,7 @@ export default function DevToolsBountyQaScreen() {
     children: items3.map((value) => {
       value = value.value;
       ({ label, subLabel } = value);
-      return closure_1_8(stateFromStores(6891).TableRadioRow, { value, label, subLabel }, value);
+      return closure_1_8(stateFromStores(6892).TableRadioRow, { value, label, subLabel }, value);
     })
   });
   const obj4 = {
@@ -187,14 +187,14 @@ export default function DevToolsBountyQaScreen() {
     children: items3.map((value) => {
       value = value.value;
       ({ label, subLabel } = value);
-      return closure_1_8(stateFromStores(6891).TableRadioRow, { value, label, subLabel }, value);
+      return closure_1_8(stateFromStores(6892).TableRadioRow, { value, label, subLabel }, value);
     })
   };
   const items6 = [
-    closure_8(stateFromStores(6799).TableRow, {
+    closure_8(stateFromStores(6800).TableRow, {
       label: "Reset and re-serve",
       subLabel: "Clears serve, dismiss, claim, and impression for the selected scope, then asks the dock for a new decision.",
-      icon: closure_8(stateFromStores(17079).UndoIcon, {}),
+      icon: closure_8(stateFromStores(17128).UndoIcon, {}),
       onPress: function handleResetAndRefresh() {
         const self = this;
         const apply = closure_2.apply;
@@ -212,7 +212,7 @@ export default function DevToolsBountyQaScreen() {
   let obj5 = {
     label: "Reset and re-serve",
     subLabel: "Clears serve, dismiss, claim, and impression for the selected scope, then asks the dock for a new decision.",
-    icon: closure_8(stateFromStores(17079).UndoIcon, {}),
+    icon: closure_8(stateFromStores(17128).UndoIcon, {}),
     onPress: function handleResetAndRefresh() {
       const self = this;
       const apply = closure_2.apply;
@@ -224,14 +224,14 @@ export default function DevToolsBountyQaScreen() {
       return applyArgumentsResult;
     }
   };
-  items6[1] = closure_8(stateFromStores(6799).TableRow, {
+  items6[1] = closure_8(stateFromStores(6800).TableRow, {
     label: "Refresh Organic Serve",
     subLabel: "Re-runs the dock decision without clearing delivery state. Use to confirm a cooldown still blocks.",
-    icon: closure_8(stateFromStores(17077).RedoIcon, {}),
+    icon: closure_8(stateFromStores(17126).RedoIcon, {}),
     onPress: function handleRefreshOrganicServe() {
-      const questToDeliver = stateFromStores(9661).fetchQuestToDeliver(stateFromStores(6054).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
-      const obj = stateFromStores(9661);
-      str(5898).open("bounty-qa-refresh", { text: "Refreshing dock serve" });
+      const questToDeliver = stateFromStores(9662).fetchQuestToDeliver(stateFromStores(6055).AdPlacement.MOBILE_HOME_DOCK_AREA, "devTools-bountyQa");
+      const obj = stateFromStores(9662);
+      str(5899).open("bounty-qa-refresh", { text: "Refreshing dock serve" });
     }
   });
   let tmp13Result = null;
@@ -239,7 +239,7 @@ export default function DevToolsBountyQaScreen() {
     let obj7 = {
       label: "Reset Seen",
       subLabel: "Clears the Quest Home NEW pill for the last dock bounty. Does not restore the dock.",
-      icon: closure_8(tmp4(6928).EyeIcon, {}),
+      icon: closure_8(tmp4(6929).EyeIcon, {}),
       onPress: function handleResetSeen() {
           if (null != stateFromStores) {
             items = [tmp];
@@ -250,10 +250,10 @@ export default function DevToolsBountyQaScreen() {
           }
         }
     };
-    tmp13Result = closure_8(tmp4(6799).TableRow, obj7);
+    tmp13Result = closure_8(tmp4(6800).TableRow, obj7);
   }
   items6[2] = tmp13Result;
-  items5[2] = closure_9(stateFromStores(6890).TableRowGroup, { title: "Dock QA", hasIcons: true, children: items6 });
+  items5[2] = closure_9(stateFromStores(6891).TableRowGroup, { title: "Dock QA", hasIcons: true, children: items6 });
   obj3.children = items5;
   return closure_9(ScrollView, obj3);
 };

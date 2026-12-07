@@ -1,10 +1,10 @@
-// === Module 16516: UserProfileEditTheme ===
+// === Module 16566: UserProfileEditTheme ===
 
-// Module 16516 (UserProfileEditTheme)
+// Module 16566 (UserProfileEditTheme)
 import nativeDefault from "native" /* 575 */;
 import _modDef1412 from "module_1412" /* 1412 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function UserProfileEditTheme(pendingThemeColors) {
         const intl2 = onProfileThemeColorsChanged(tmp3[11]).intl;
         obj5.accessibilityLabel = intl2.string(onProfileThemeColorsChanged(tmp3[11]).t["+1H47t"]);
         obj5.onPress = function handleOverflowMenuPress() {
-          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16517, dependencyMap.paths), "Profile Theme", {
+          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16567, dependencyMap.paths), "Profile Theme", {
             onResetTheme() {
               return onChangeColors([null, null]);
             }

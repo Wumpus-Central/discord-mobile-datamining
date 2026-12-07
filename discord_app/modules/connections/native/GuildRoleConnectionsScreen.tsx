@@ -1,6 +1,6 @@
-// === Module 11822: GuildRoleConnectionsScreen ===
+// === Module 11859: GuildRoleConnectionsScreen ===
 
-// Module 11822 (GuildRoleConnectionsScreen)
+// Module 11859 (GuildRoleConnectionsScreen)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -8,10 +8,10 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import shared from "shared" /* 5193 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
-import PlatformsDefault from "Platforms" /* 7420 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11820 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import PlatformsDefault from "Platforms" /* 7421 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11857 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
@@ -52,7 +52,7 @@ export default function GuildRoleConnectionsScreen(guildId) {
   closure_7 = undefined;
   let tmp = closure_16();
   dependencyMap = tmp;
-  _slicedToArray = onCloseModal(5995)();
+  _slicedToArray = onCloseModal(5996)();
   items = [GuildRoleStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildRoleStore.getSortedRoles(guildId));
   let obj = guildId(504);
@@ -87,7 +87,7 @@ export default function GuildRoleConnectionsScreen(guildId) {
     const intl = tmp4(1113).intl;
     obj7 = { helpdeskArticleUrl: tmp2(2194).getArticleURL(constants2.CONNECTION_DETAILS) };
     obj6.children = intl.format(tmp4(1113).t["Y+TsEV"], obj7);
-    const items5 = [closure_14(tmp4(5707).Text, obj6), ];
+    const items5 = [closure_14(tmp4(5708).Text, obj6), ];
     const obj8 = {
       style: tmp.verifiedRoles,
       children: found.map((children) => {
@@ -185,11 +185,11 @@ export default function GuildRoleConnectionsScreen(guildId) {
                       const result = hasItem(closure_2_2[16]).unassignGuildRoleConnection(closure_1, id.id);
                     }
                 };
-                obj4.openLazy(asyncRequireImpl(11823, dependencyMap.paths), "LeaveConnectionRoleActionSheet-" + tmp.id, obj3);
-                const tmp20 = asyncRequireImpl(11823, dependencyMap.paths);
+                obj4.openLazy(asyncRequireImpl(11860, dependencyMap.paths), "LeaveConnectionRoleActionSheet-" + tmp.id, obj3);
+                const tmp20 = asyncRequireImpl(11860, dependencyMap.paths);
               } else {
                 let obj = ActionSheetActionCreatorsDefault;
-                const tmp9 = asyncRequireImpl(11812, dependencyMap.paths);
+                const tmp9 = asyncRequireImpl(11849, dependencyMap.paths);
                 const obj5 = { role: tmp, guildId, onCloseModal };
                 obj.openLazy(tmp9, GuildRoleConnectionsModalActionCreators.makeGuildRoleConnectionsConnectAccountsActionSheetKey(tmp.id), obj5);
               }

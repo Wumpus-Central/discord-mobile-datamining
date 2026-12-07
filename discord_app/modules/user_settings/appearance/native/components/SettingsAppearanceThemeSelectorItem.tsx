@@ -1,6 +1,6 @@
-// === Module 17269: SettingsAppearanceThemeSelectorItem ===
+// === Module 17318: SettingsAppearanceThemeSelectorItem ===
 
-// Module 17269 (SettingsAppearanceThemeSelectorItem)
+// Module 17318 (SettingsAppearanceThemeSelectorItem)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -9,15 +9,15 @@ import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
 import utils_ColorDefault from "utils/Color" /* 5184 */;
 import themes from "themes" /* 5208 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
-import useToken from "useToken" /* 5698 */;
-import Pressables from "Pressables" /* 6808 */;
-import ThemedGradient from "ThemedGradient" /* 10509 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15820 */;
-import _modDef17270 from "module_17270" /* 17270 */;
-import SynchronizeIconNativeDefault from "SynchronizeIconNative" /* 17271 */;
+import useToken from "useToken" /* 5699 */;
+import Pressables from "Pressables" /* 6809 */;
+import ThemedGradient from "ThemedGradient" /* 10545 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15876 */;
+import _modDef17319 from "module_17319" /* 17319 */;
+import SynchronizeIconNativeDefault from "SynchronizeIconNative" /* 17320 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17268 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17317 */;
 
 const ThemedGradientDefault = ThemedGradient;
 
@@ -41,7 +41,7 @@ function GradientThemeBackground(arg0) {
   obj4.mixColorOverride = isThemeDarkResult ? closure_10 : closure_11;
   const items1 = [timestampProducer(ThemedGradientDefault, obj4), ];
   if (isThemeLocked) {
-    const obj6 = { source: _modDef17270, style: tmp4.lock };
+    const obj6 = { source: _modDef17319, style: tmp4.lock };
     isThemeLocked = timestampProducer(native.Icon, obj6);
   }
   items1[1] = isThemeLocked;
@@ -93,7 +93,7 @@ function CustomThemeBackground(arg0) {
   obj4.customTheme = item;
   const items1 = [timestampProducer(ThemedGradient.CustomThemedGradient, obj4), ];
   if (isThemeLocked) {
-    const obj6 = { source: _modDef17270, style: tmp4.lock };
+    const obj6 = { source: _modDef17319, style: tmp4.lock };
     isThemeLocked = timestampProducer(native.Icon, obj6);
   }
   items1[1] = isThemeLocked;

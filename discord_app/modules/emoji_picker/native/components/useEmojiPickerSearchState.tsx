@@ -1,9 +1,9 @@
-// === Module 10983: useEmojiPickerSearchState ===
+// === Module 11020: useEmojiPickerSearchState ===
 
-// Module 10983 (useEmojiPickerSearchState)
+// Module 11020 (useEmojiPickerSearchState)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 
 const require = fn;
 const size = fn(2);

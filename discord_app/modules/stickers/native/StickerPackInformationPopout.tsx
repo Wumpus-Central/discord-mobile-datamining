@@ -1,9 +1,9 @@
-// === Module 11105: StickerPackInformationPopout ===
+// === Module 11142: StickerPackInformationPopout ===
 
-// Module 11105 (StickerPackInformationPopout)
+// Module 11142 (StickerPackInformationPopout)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,9 +1,9 @@
-// === Module 10742: conjureVoiceChannelPin ===
+// === Module 10778: conjureVoiceChannelPin ===
 
-// Module 10742 (conjureVoiceChannelPin)
+// Module 10778 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8206 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8207 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

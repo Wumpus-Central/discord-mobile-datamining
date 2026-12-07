@@ -1,10 +1,10 @@
-// === Module 8816: VideoBackground ===
+// === Module 8817: VideoBackground ===
 
-// Module 8816 (VideoBackground)
+// Module 8817 (VideoBackground)
 import native from "native" /* 1188 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8818 */;
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 8819 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8819 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 8820 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import apply from "apply" /* 12 */;
@@ -18,11 +18,11 @@ function useDominantRGBFromImage(arg0, arg1) {
     first = arg1[0];
     tmp = first;
   }
-  const tmp5 = first(8817)();
+  const tmp5 = first(8818)();
   dependencyMap = tmp5;
   let hexToRgbResult;
   if (null != arg0) {
-    hexToRgbResult = tmp3(8818).cachedDominantColors[arg0];
+    hexToRgbResult = tmp3(8819).cachedDominantColors[arg0];
   }
   if (hexToRgbResult == null) {
     hexToRgbResult = require("ColorUtils").hexToRgb(tmp3(575).unsafe_rawColors.PRIMARY_800);
@@ -53,13 +53,13 @@ function useDominantRGBFromImage(arg0, arg1) {
             const obj = { r: null, g: null, b: null };
             [obj.r, obj.g, obj.b] = closure_3(result[0], 3);
             closure_1_3(obj);
-            first(8818).cachedDominantColors[closure_1_0] = obj;
+            first(8819).cachedDominantColors[closure_1_0] = obj;
             const tmp3 = closure_3(result[0], 3);
           }
         });
         nextPromise.catch(NOOP);
       } else {
-        closure_3(getDominantColorsLocalAsset(8818).cachedDominantColors[tmp4]);
+        closure_3(getDominantColorsLocalAsset(8819).cachedDominantColors[tmp4]);
       }
     }
   }, items);

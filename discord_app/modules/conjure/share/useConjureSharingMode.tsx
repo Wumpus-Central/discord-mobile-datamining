@@ -1,6 +1,6 @@
-// === Module 13764: useConjureSharingMode ===
+// === Module 13808: useConjureSharingMode ===
 
-// Module 13764 (useConjureSharingMode)
+// Module 13808 (useConjureSharingMode)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 require = fn;
 let isProjectOwner = fn(5370).isProjectOwner;
 const size = fn(2);
-let result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
+const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
 
 export default function useConjureSharingMode(arg0) {
   _require = arg0;
@@ -32,6 +32,8 @@ export default function useConjureSharingMode(arg0) {
   const setShareLinksEnabled = tmp4.setShareLinksEnabled;
   const reload = tmp4.reload;
   let obj = require("initialize");
+  const tmp = _require;
+  const tmp2 = shareLinksEnabled;
   [tmp6, ConjureProjectStore] = setShareLinksEnabled(reload.useState(null), 2);
   const tmp7 = setShareLinksEnabled(reload.useState(false), 2);
   isProjectOwner = tmp7[1];
@@ -179,16 +181,12 @@ export default function useConjureSharingMode(arg0) {
     tmp12 = conjureSharingModeResult;
   }
   obj2.mode = tmp12;
-  let result = null != stateFromStores && tmp10;
-  if (result) {
-    result = tmp(tmp2[10]).projectSupportsVisibility(stateFromStores);
-    const tmpResult2 = tmp(tmp2[10]);
-  }
-  if (result) {
-    result = null != shareLinksEnabled || loadFailed;
+  let tmp14 = null != stateFromStores && tmp10;
+  if (tmp14) {
+    tmp14 = null != shareLinksEnabled || loadFailed;
     const tmp15 = null != shareLinksEnabled || loadFailed;
   }
-  obj2.canChange = result;
+  obj2.canChange = tmp14;
   obj2.changing = null != tmp6;
   obj2.loadFailed = loadFailed;
   obj2.saveFailed = tmp7[0];

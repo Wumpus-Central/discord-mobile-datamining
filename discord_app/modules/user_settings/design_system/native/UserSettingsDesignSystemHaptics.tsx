@@ -1,18 +1,18 @@
-// === Module 17849: UserSettingsDesignSystemHaptics ===
+// === Module 17898: UserSettingsDesignSystemHaptics ===
 
-// Module 17849 (UserSettingsDesignSystemHaptics)
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import Patterns from "Patterns" /* 5620 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Card from "Card" /* 6801 */;
+// Module 17898 (UserSettingsDesignSystemHaptics)
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import Patterns from "Patterns" /* 5621 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Card from "Card" /* 6802 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function HapticButton(text) {
   const type = text.type;
-  return closure_3(type(5721).Button, {
+  return closure_3(type(5722).Button, {
     variant: "secondary",
     onPress() {
       return HapticUtils.triggerHapticFeedback(type);
@@ -153,7 +153,7 @@ export default function UserSettingsDesignSystemHaptics() {
     React3(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: "Built-in haptic sequences using triggerPattern(). Each preset uses a compact notation (o=soft, O=strong, .=short gap, -=medium gap, ==long gap)." }),
     items4.map((description) => {
       ({ label, pattern: closure_0 } = description);
-      return closure_3(closure_0(5721).Button, {
+      return closure_3(closure_0(5722).Button, {
         variant: "secondary",
         onPress() {
           return Patterns.triggerPattern(Patterns.Patterns[closure_1_0]);

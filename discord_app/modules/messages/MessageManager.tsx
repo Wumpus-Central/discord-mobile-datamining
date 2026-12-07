@@ -1,6 +1,6 @@
-// === Module 8974: MessageManager ===
+// === Module 8975: MessageManager ===
 
-// Module 8974 (MessageManager)
+// Module 8975 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,25 +8,25 @@ import DurationsDefault from "Durations" /* 1088 */;
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
 import matchPathCompat from "matchPathCompat" /* 5224 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6502 */;
-import Client from "Client" /* 6504 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7919 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8240 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 8975 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9005 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9006 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6503 */;
+import Client from "Client" /* 6505 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7920 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8241 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 8976 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9006 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9007 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8239 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 function fetchMessages(arg0) {

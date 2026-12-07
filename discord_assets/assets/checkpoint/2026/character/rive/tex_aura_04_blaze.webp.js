@@ -1,6 +1,6 @@
-// === Module 12542: ? ===
+// === Module 12586: ? ===
 
-// Module 12542
+// Module 12586
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_04_blaze.webp.js");

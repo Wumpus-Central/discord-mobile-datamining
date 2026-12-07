@@ -1,13 +1,13 @@
-// === Module 14243: FocusedControls ===
+// === Module 14287: FocusedControls ===
 
-// Module 14243 (FocusedControls)
+// Module 14287 (FocusedControls)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import inlineStyles from "inlineStyles" /* 8040 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11511 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import inlineStyles from "inlineStyles" /* 8041 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11548 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -114,7 +114,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   const globalStatusIndicatorHeightSharedValue = require("GlobalStatusIndicator").useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
   let obj2 = require("GlobalStatusIndicator");
   let reveal = noop.useContext(require("RevealProvider").RevealContext).reveal;
-  const tmp6 = analyticsLocations(11511)();
+  const tmp6 = analyticsLocations(11548)();
   const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   if (!reveal) {
     reveal = forceReveal;
@@ -179,8 +179,8 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   FocusedControlsTsx5.__initData = tmp15;
   const animatedStyle = require("module_1658").useAnimatedStyle(FocusedControlsTsx5);
   const tmpResult4 = require("module_1658");
-  analyticsLocations = analyticsLocations(7609)(tmp5(7636).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(12893)();
+  analyticsLocations = analyticsLocations(7610)(tmp5(7637).FOCUSED_VOICE_CONTROLS).analyticsLocations;
+  dependencyMap = tmp5(12936)();
   if (containerStyle == null) {
     containerStyle = absoluteFill.absoluteFill;
   }
@@ -225,7 +225,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
         reveal,
         children
       };
-      tmp27Result = closure_7(tmp5(14252), obj5);
+      tmp27Result = closure_7(tmp5(14296), obj5);
     }
   }
   items7[2] = tmp27Result;

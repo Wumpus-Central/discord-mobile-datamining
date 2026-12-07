@@ -1,9 +1,9 @@
-// === Module 9139: TableRowApplicationIcon ===
+// === Module 9140: TableRowApplicationIcon ===
 
-// Module 9139 (TableRowApplicationIcon)
+// Module 9140 (TableRowApplicationIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

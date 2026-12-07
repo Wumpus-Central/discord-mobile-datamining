@@ -1,11 +1,11 @@
-// === Module 6127: CheckpointMessageComponentUtils ===
+// === Module 6128: CheckpointMessageComponentUtils ===
 
-// Module 6127 (CheckpointMessageComponentUtils)
+// Module 6128 (CheckpointMessageComponentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import CheckpointUtils from "CheckpointUtils" /* 6128 */;
+import CheckpointUtils from "CheckpointUtils" /* 6129 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/checkpoint/2025/CheckpointMessageComponentUtils.tsx");

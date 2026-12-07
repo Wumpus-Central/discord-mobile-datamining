@@ -1,6 +1,6 @@
-// === Module 18444: InterestGhost ===
+// === Module 18486: InterestGhost ===
 
-// Module 18444 (InterestGhost)
+// Module 18486 (InterestGhost)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

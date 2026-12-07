@@ -1,13 +1,13 @@
-// === Module 20371: RuleActionRows ===
+// === Module 20421: RuleActionRows ===
 
-// Module 20371 (RuleActionRows)
+// Module 20421 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TableRow from "TableRow" /* 6799 */;
-import FormCheckbox from "FormCheckbox" /* 6818 */;
-import getActionInfo from "getActionInfo" /* 20351 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TableRow from "TableRow" /* 6800 */;
+import FormCheckbox from "FormCheckbox" /* 6819 */;
+import getActionInfo from "getActionInfo" /* 20401 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -55,7 +55,7 @@ function RuleActionRow(onPress) {
   }
 }
 let closure_4 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
-const AutomodActionType = fn(12391).AutomodActionType;
+const AutomodActionType = fn(12435).AutomodActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);
@@ -67,7 +67,7 @@ const result = size.fileFinishedImporting("modules/guild_automod/native/componen
 export default function RuleActionRows(rule) {
   rule = rule.rule;
   const onChangeRule = rule.onChangeRule;
-  const availableActionTypes = rule(20345).getAvailableActionTypes(rule.triggerType);
+  const availableActionTypes = rule(20395).getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {
     let obj2 = { title: null, hasIcons: true, children: null };
@@ -175,7 +175,7 @@ export default function RuleActionRows(rule) {
         }
       }, actionType);
     });
-    tmp3 = closure_6(tmp(6890).TableRowGroup, obj2);
+    tmp3 = closure_6(tmp(6891).TableRowGroup, obj2);
   }
   return tmp3;
 };

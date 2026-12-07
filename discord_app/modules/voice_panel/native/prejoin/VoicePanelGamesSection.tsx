@@ -1,14 +1,14 @@
-// === Module 19930: VoicePanelGamesSection ===
+// === Module 19980: VoicePanelGamesSection ===
 
-// Module 19930 (VoicePanelGamesSection)
+// Module 19980 (VoicePanelGamesSection)
 import util from "util" /* 1113 */;
-import TableRow from "TableRow" /* 6799 */;
-import FormComponents from "FormComponents" /* 9239 */;
-import useGame from "useGame" /* 9302 */;
-import GameActivityIconDefault from "GameActivityIcon" /* 9304 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9327 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
-import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 19931 */;
+import TableRow from "TableRow" /* 6800 */;
+import FormComponents from "FormComponents" /* 9240 */;
+import useGame from "useGame" /* 9303 */;
+import GameActivityIconDefault from "GameActivityIcon" /* 9305 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9328 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
+import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 19981 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 5748: useGuildIdForChannelRoute ===
+// === Module 5749: useGuildIdForChannelRoute ===
 
-// Module 5748 (useGuildIdForChannelRoute)
+// Module 5749 (useGuildIdForChannelRoute)
 import initialize from "initialize" /* 504 */;
 import FavoriteStore from "FavoriteStore" /* 5038 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;

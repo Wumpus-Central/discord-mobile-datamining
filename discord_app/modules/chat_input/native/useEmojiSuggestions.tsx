@@ -1,10 +1,10 @@
-// === Module 13282: useEmojiSuggestions ===
+// === Module 13326: useEmojiSuggestions ===
 
-// Module 13282 (useEmojiSuggestions)
+// Module 13326 (useEmojiSuggestions)
 import EmojiTypes from "EmojiTypes" /* 5135 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 
 require = fn;
 function trimSurroundingPunctuation(wordSpan) {
@@ -97,8 +97,8 @@ function findWordSpan(text, selectionStart, selectionEnd) {
     return obj3;
   }
 }
-const LoadState = fn(6063).LoadState;
-const EnglishEmojiSuggestionsConstants = fn(13283);
+const LoadState = fn(6064).LoadState;
+const EnglishEmojiSuggestionsConstants = fn(13327);
 ({ QUERY_DENYLIST: metroImportDefault, SHORT_QUERY_ALLOWLIST: closure_8 } = EnglishEmojiSuggestionsConstants);
 const EmojiIntention = fn(1392).EmojiIntention;
 const re10 = /(\S+)\s$/;

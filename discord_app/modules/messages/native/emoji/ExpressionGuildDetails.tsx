@@ -1,17 +1,17 @@
-// === Module 11040: ExpressionGuildDetails ===
+// === Module 11077: ExpressionGuildDetails ===
 
-// Module 11040 (ExpressionGuildDetails)
+// Module 11077 (ExpressionGuildDetails)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11039 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11076 */;
 import noop from "module_19" /* 19 */;
 
-const GuildBadgeDefault = tmp10(6654);
+const GuildBadgeDefault = tmp10(6655);
 require = fn;
 const View = fn(17).View;
-const React4 = fn(6651).ExpressionSourceGuildRecord;
+const React4 = fn(6652).ExpressionSourceGuildRecord;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);

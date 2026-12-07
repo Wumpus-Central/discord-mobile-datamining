@@ -1,10 +1,10 @@
-// === Module 19218: ConjureTipInlineCallout ===
+// === Module 19263: ConjureTipInlineCallout ===
 
-// Module 19218 (ConjureTipInlineCallout)
+// Module 19263 (ConjureTipInlineCallout)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import IconButton from "IconButton" /* 8038 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import IconButton from "IconButton" /* 8039 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

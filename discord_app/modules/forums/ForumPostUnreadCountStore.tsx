@@ -1,10 +1,10 @@
-// === Module 9045: ForumPostUnreadCountStore ===
+// === Module 9046: ForumPostUnreadCountStore ===
 
-// Module 9045 (ForumPostUnreadCountStore)
+// Module 9046 (ForumPostUnreadCountStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6110 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 

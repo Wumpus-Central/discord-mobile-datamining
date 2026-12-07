@@ -1,6 +1,6 @@
-// === Module 7677: isAccessibleChannelOrThreadPath ===
+// === Module 7678: isAccessibleChannelOrThreadPath ===
 
-// Module 7677 (isAccessibleChannelOrThreadPath)
+// Module 7678 (isAccessibleChannelOrThreadPath)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildOnboardingStore from "GuildOnboardingStore" /* 5375 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

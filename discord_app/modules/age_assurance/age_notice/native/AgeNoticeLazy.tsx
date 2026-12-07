@@ -1,8 +1,8 @@
-// === Module 16587: AgeNoticeLazy ===
+// === Module 16636: AgeNoticeLazy ===
 
-// Module 16587 (AgeNoticeLazy)
-import AgeNoticeVisibility from "AgeNoticeVisibility" /* 16588 */;
-import useShowAgeNoticePromoSheet from "useShowAgeNoticePromoSheet" /* 16589 */;
+// Module 16636 (AgeNoticeLazy)
+import AgeNoticeVisibility from "AgeNoticeVisibility" /* 16637 */;
+import useShowAgeNoticePromoSheet from "useShowAgeNoticePromoSheet" /* 16638 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeLazy.tsx");

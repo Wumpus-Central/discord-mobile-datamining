@@ -1,27 +1,27 @@
-// === Module 15748: UserProfileRecentActivityCard ===
+// === Module 15804: UserProfileRecentActivityCard ===
 
-// Module 15748 (UserProfileRecentActivityCard)
+// Module 15804 (UserProfileRecentActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import StringUtils from "StringUtils" /* 2158 */;
 import shared from "shared" /* 5193 */;
 import native from "native" /* 5247 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Pressables from "Pressables" /* 6808 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7609 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8152 */;
-import utils from "utils" /* 8629 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8737 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9327 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15621 */;
-import BadgesAll from "Badges" /* 15632 */;
-import TrendingType from "TrendingType" /* 15637 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15644 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15645 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Pressables from "Pressables" /* 6809 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7610 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8153 */;
+import utils from "utils" /* 8630 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8738 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9328 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15677 */;
+import BadgesAll from "Badges" /* 15688 */;
+import TrendingType from "TrendingType" /* 15693 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15700 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15701 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -69,8 +69,8 @@ let obj = {
     return true;
   }
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8629).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8629).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8630).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8630).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {

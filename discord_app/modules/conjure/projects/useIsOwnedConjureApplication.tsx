@@ -1,9 +1,9 @@
-// === Module 13471: useIsOwnedConjureApplication ===
+// === Module 13515: useIsOwnedConjureApplication ===
 
-// Module 13471 (useIsOwnedConjureApplication)
+// Module 13515 (useIsOwnedConjureApplication)
 import BackoffDefault from "Backoff" /* 559 */;
-import ConjureUtils from "ConjureUtils" /* 7678 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
+import ConjureUtils from "ConjureUtils" /* 7679 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;

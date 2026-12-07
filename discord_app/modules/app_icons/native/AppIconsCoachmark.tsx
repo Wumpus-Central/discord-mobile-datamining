@@ -1,13 +1,13 @@
-// === Module 19690: AppIconsCoachmark ===
+// === Module 19735: AppIconsCoachmark ===
 
-// Module 19690 (AppIconsCoachmark)
+// Module 19735 (AppIconsCoachmark)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import _modDef10002 from "module_10002" /* 10002 */;
-import AppIconUtils from "AppIconUtils" /* 13951 */;
-import _modDef19691 from "module_19691" /* 19691 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import _modDef10005 from "module_10005" /* 10005 */;
+import AppIconUtils from "AppIconUtils" /* 13995 */;
+import _modDef19736 from "module_19736" /* 19736 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -47,15 +47,15 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const obj4 = { style: tmp.info, children: null };
   const obj5 = { source: null, style: null };
   const isPremiumResult = PremiumUtilsDefault.isPremium(stateFromStores);
-  obj5.source = _modDef19691;
+  obj5.source = _modDef19736;
   obj5.style = tmp.image;
   const items2 = [closure_7(FastImageDefault, obj5), , ];
   const obj6 = { style: tmp.titleContainer, children: null };
-  const items3 = [closure_7(markAsDismissed(1188).Icon, { source: _modDef10002, size: markAsDismissed(1188).IconSizes.MEDIUM, style: tmp.nitroWheel, disableColor: true }), ];
+  const items3 = [closure_7(markAsDismissed(1188).Icon, { source: _modDef10005, size: markAsDismissed(1188).IconSizes.MEDIUM, style: tmp.nitroWheel, disableColor: true }), ];
   const obj8 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = markAsDismissed(1113).intl;
   obj8.children = intl.string(markAsDismissed(1113).t.EfA4Cq);
-  items3[1] = closure_7(markAsDismissed(5707).Text, obj8);
+  items3[1] = closure_7(markAsDismissed(5708).Text, obj8);
   obj6.children = items3;
   items2[1] = closure_8(View, obj6);
   const obj9 = { variant: "body-md/normal", color: "text-default", style: tmp.subtitle, children: null };
@@ -68,7 +68,7 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
     stringResult = string(t.D0XzaS);
   }
   obj9.children = stringResult;
-  items2[2] = closure_7(markAsDismissed(5707).Text, obj9);
+  items2[2] = closure_7(markAsDismissed(5708).Text, obj9);
   obj4.children = items2;
   const items4 = [closure_8(View, obj4), ];
   const obj10 = { style: tmp.footer, children: null };
@@ -82,14 +82,14 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
     }
     const result = AppIconUtils.navigateToAppIconSettings();
   };
-  const items5 = [closure_7(markAsDismissed(5721).Button, obj11), ];
+  const items5 = [closure_7(markAsDismissed(5722).Button, obj11), ];
   const obj12 = { variant: "secondary", text: null, onPress: null };
   const intl4 = tmp2(1113).intl;
   obj12.text = intl4.string(markAsDismissed(1113).t.iSrIIZ);
   obj12.onPress = callback;
-  items5[1] = closure_7(markAsDismissed(5721).Button, obj12);
+  items5[1] = closure_7(markAsDismissed(5722).Button, obj12);
   obj10.children = items5;
   items4[1] = closure_8(View, obj10);
   obj3.children = items4;
-  return closure_8(markAsDismissed(7595).BottomSheet, obj3);
+  return closure_8(markAsDismissed(7596).BottomSheet, obj3);
 };

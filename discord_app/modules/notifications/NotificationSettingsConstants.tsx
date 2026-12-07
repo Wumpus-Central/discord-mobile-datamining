@@ -1,10 +1,10 @@
-// === Module 16199: NotificationSettingsConstants ===
+// === Module 16255: NotificationSettingsConstants ===
 
-// Module 16199 (NotificationSettingsConstants)
+// Module 16255 (NotificationSettingsConstants)
 import util from "util" /* 1113 */;
 import _modDef3270 from "module_3270" /* 3270 */;
-import NotifSettings from "NotifSettings" /* 16200 */;
-import NotifTypes from "NotifTypes" /* 16201 */;
+import NotifSettings from "NotifSettings" /* 16256 */;
+import NotifTypes from "NotifTypes" /* 16257 */;
 import size from "module_2" /* 2 */;
 
 const obj = { badge: true, visibility: "popup", vibrate: true, sound: true };
@@ -170,18 +170,18 @@ const items36 = [NotifSettings.NotifSettings.VOICE_ACTIVITY_LOW, NotifSettings.N
 obj48[NotifTypes.NotifTypes.GO_LIVE_NOTIFICATION] = items36;
 const items37 = [NotifSettings.NotifSettings.VOICE_ACTIVITY_LOW, NotifSettings.NotifSettings.VOICE_ACTIVITY_DEFAULT, NotifSettings.NotifSettings.VOICE_CHANNEL_ACTIVITY];
 obj48[NotifTypes.NotifTypes.VOICE_CHANNEL_ACTIVITY] = items37;
-const items38 = [NotifSettings.NotifSettings.MISSED_MESSAGES_LOW, NotifSettings.NotifSettings.MISSED_MESSAGES_DEFAULT];
-obj48[NotifTypes.NotifTypes.MISSED_MESSAGE_PUSH] = items38;
-const items39 = [NotifSettings.NotifSettings.FRIEND_SUGGESTIONS];
-obj48[NotifTypes.NotifTypes.AFFINITY_FRIEND_SUGGESTION] = items39;
+const items38 = [NotifSettings.NotifSettings.FRIEND_SUGGESTIONS];
+obj48[NotifTypes.NotifTypes.AFFINITY_FRIEND_SUGGESTION] = items38;
+const items39 = [NotifSettings.NotifSettings.FRIENDS_GAMING_LOW, NotifSettings.NotifSettings.FRIENDS_GAMING_DEFAULT];
+obj48[NotifTypes.NotifTypes.FRIEND_GAMING_ACTIVITY_PUSH] = items39;
 const items40 = [NotifSettings.NotifSettings.FRIENDS_GAMING_LOW, NotifSettings.NotifSettings.FRIENDS_GAMING_DEFAULT];
-obj48[NotifTypes.NotifTypes.FRIEND_GAMING_ACTIVITY_PUSH] = items40;
-const items41 = [NotifSettings.NotifSettings.FRIENDS_GAMING_LOW, NotifSettings.NotifSettings.FRIENDS_GAMING_DEFAULT];
-obj48[NotifTypes.NotifTypes.FRIENDS_PLAYING_GAME] = items41;
-const items42 = [NotifSettings.NotifSettings.TRENDING_SUGGESTIONS];
-obj48[NotifTypes.NotifTypes.GUILD_RECOMMENDATION] = items42;
-const items43 = [NotifSettings.NotifSettings.UPCOMING_SERVER_EVENT];
-obj48[NotifTypes.NotifTypes.GUILD_SCHEDULED_EVENT_UPCOMING] = items43;
+obj48[NotifTypes.NotifTypes.FRIENDS_PLAYING_GAME] = items40;
+const items41 = [NotifSettings.NotifSettings.TRENDING_SUGGESTIONS];
+obj48[NotifTypes.NotifTypes.GUILD_RECOMMENDATION] = items41;
+const items42 = [NotifSettings.NotifSettings.UPCOMING_SERVER_EVENT];
+obj48[NotifTypes.NotifTypes.GUILD_SCHEDULED_EVENT_UPCOMING] = items42;
+const items43 = [NotifSettings.NotifSettings.MISSED_MESSAGES_LOW, NotifSettings.NotifSettings.MISSED_MESSAGES_DEFAULT];
+obj48[NotifTypes.NotifTypes.MISSED_MESSAGE_PUSH] = items43;
 const items44 = [NotifSettings.NotifSettings.SUMMARY_REMINDER];
 obj48[NotifTypes.NotifTypes.SUMMARY_REMINDER] = items44;
 const items45 = [NotifSettings.NotifSettings.FAMILY_CENTER, NotifSettings.NotifSettings.SYSTEM];

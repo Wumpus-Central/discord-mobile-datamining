@@ -1,9 +1,9 @@
-// === Module 7774: withTraceGrant ===
+// === Module 7775: withTraceGrant ===
 
-// Module 7774 (withTraceGrant)
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7775 */;
+// Module 7775 (withTraceGrant)
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7776 */;
 
-const TRACE_GRANT_PARAM = fn(7776).TRACE_GRANT_PARAM;
+const TRACE_GRANT_PARAM = fn(7777).TRACE_GRANT_PARAM;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/timing/withTraceGrant.tsx");
 

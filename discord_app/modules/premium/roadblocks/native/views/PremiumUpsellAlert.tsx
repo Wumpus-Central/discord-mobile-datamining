@@ -1,6 +1,6 @@
-// === Module 10023: PremiumUpsellAlert ===
+// === Module 10026: PremiumUpsellAlert ===
 
-// Module 10023 (PremiumUpsellAlert)
+// Module 10026 (PremiumUpsellAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -9,16 +9,16 @@ import PremiumUtils from "PremiumUtils" /* 2179 */;
 import createStyles2 from "createStyles" /* 5186 */;
 import shared from "shared" /* 5193 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5576 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 5999 */;
-import assetHelpers from "assetHelpers" /* 6899 */;
-import TableSwitchRow from "TableSwitchRow" /* 7653 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9908 */;
-import _modDef9920 from "module_9920" /* 9920 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9921 */;
-import _modDef10053 from "module_10053" /* 10053 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6000 */;
+import assetHelpers from "assetHelpers" /* 6900 */;
+import TableSwitchRow from "TableSwitchRow" /* 7654 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9909 */;
+import _modDef9923 from "module_9923" /* 9923 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9924 */;
+import _modDef10055 from "module_10055" /* 10055 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -97,7 +97,7 @@ function GlobalEmojiUpsell(arg0) {
     }
   }
   const obj5 = { alertWidth, upsellItem: null };
-  const obj6 = { image: _modDef9920, title: null, description: null };
+  const obj6 = { image: _modDef9923, title: null, description: null };
   const intl4 = util.intl;
   obj6.title = intl4.string(util.t.UNtcBV);
   obj6.description = formatResult1;
@@ -221,42 +221,35 @@ function UploadUpsell(arg0) {
 class PremiumUpsellAlert {
   constructor(arg0) {
     initialUpsellKey = global.initialUpsellKey;
+    formatToPlainString = initialUpsellKey;
     analyticsLocation = global.analyticsLocation;
     closure_2 = undefined;
     closure_3 = undefined;
     analyticsLocations = undefined;
     closure_5 = undefined;
     closure_6 = undefined;
-    tmp = initialUpsellKey;
+    tmp = formatToPlainString;
     tmp2 = closure_2;
     ({ analyticsLocations, analyticsProperties, onClose, imageSource } = global);
-    obj = initialUpsellKey(closure_2[9]);
+    obj = formatToPlainString(closure_2[9]);
     legacyClassComponentStyles = obj.useLegacyClassComponentStyles(closure_16);
     closure_2 = legacyClassComponentStyles;
+    tmp4 = analyticsLocation;
     size = analyticsLocation(closure_2[27])();
     diff = Math.min(0.9 * Math.min(size.width, size.height), c28) - c29;
     closure_3 = diff;
-    obj2 = initialUpsellKey(closure_2[23]);
+    obj2 = formatToPlainString(closure_2[23]);
     items = [];
     items[0] = closure_7;
     stateFromStores = obj2.useStateFromStores(items, () => currentUser.getCurrentUser());
-    obj3 = initialUpsellKey(closure_2[26]);
-    upsellItems = obj3.getUpsellItems();
-    sorted = upsellItems.sort((key) => {
-      let num = 1;
-      if (key.key === initialUpsellKey) {
-        num = -1;
-      }
-      return num;
-    });
-    tmp6 = analyticsLocation(closure_2[28]);
-    analyticsLocations2 = tmp6(analyticsLocations, analyticsLocation(closure_2[29]).PREMIUM_UPSELL_ALERT).analyticsLocations;
+    tmp7 = analyticsLocation(closure_2[28]);
+    analyticsLocations2 = tmp7(analyticsLocations, analyticsLocation(closure_2[29]).PREMIUM_UPSELL_ALERT).analyticsLocations;
     analyticsLocations = analyticsLocations2;
-    tmp7 = analyticsLocation(closure_2[30])(() => {
+    tmp8 = analyticsLocation(closure_2[30])(() => {
       AnalyticsUtilsDefault.track(constants.OPEN_MODAL, { type: "Nitro Upsell", location: analyticsLocation });
     });
-    obj5 = initialUpsellKey(closure_2[26]);
-    premiumUpsellConfig = obj5.usePremiumUpsellConfig(initialUpsellKey, analyticsLocations2, analyticsLocation);
+    obj3 = formatToPlainString(closure_2[26]);
+    premiumUpsellConfig = obj3.usePremiumUpsellConfig(initialUpsellKey, analyticsLocations2, analyticsLocation);
     useTier0UpsellContent = premiumUpsellConfig.useTier0UpsellContent;
     obj1 = { analyticsLocation, analyticsProperties, useTier0UpsellContent };
     closure_5 = obj1;
@@ -276,13 +269,13 @@ class PremiumUpsellAlert {
       obj2.sku_id = useTier0UpsellContent ? TIER_0.TIER_0 : TIER_0.TIER_2;
       AnalyticsUtilsDefault.track(constants.PREMIUM_UPSELL_VIEWED, obj2);
     }, items1);
-    tmp11 = jsx;
-    obj25 = { confirmColor: null, confirmText: null, renderConfirmIcon: null, cancelText: null, onClose: null, onConfirm: null, children: null };
-    tmp12 = analyticsLocation(closure_2[34]);
-    obj25.confirmColor = initialUpsellKey(closure_2[35]).ButtonColors.GREEN;
-    obj25.confirmText = getNitroText;
-    obj25.renderConfirmIcon = function renderConfirmIcon() {
-      const obj = { source: _modDef10053, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
+    tmp12 = jsx;
+    obj22 = { confirmColor: null, confirmText: null, renderConfirmIcon: null, cancelText: null, onClose: null, onConfirm: null, children: null };
+    tmp13 = analyticsLocation(closure_2[33]);
+    obj22.confirmColor = formatToPlainString(closure_2[34]).ButtonColors.GREEN;
+    obj22.confirmText = getNitroText;
+    obj22.renderConfirmIcon = function renderConfirmIcon() {
+      const obj = { source: _modDef10055, style: legacyClassComponentStyles.nitroWheel, resizeMode: "contain" };
       if (constants2.GLOBAL_EMOJI !== initialUpsellKey) {
         if (constants2.ANIMATED_EMOJI !== initialUpsellKey) {
           if (constants2.CUSTOM_PROFILES !== initialUpsellKey) {
@@ -296,92 +289,97 @@ class PremiumUpsellAlert {
       }
       return state(FastImageDefault, obj);
     };
-    intl = initialUpsellKey(closure_2[16]).intl;
-    obj25.cancelText = intl.string(initialUpsellKey(closure_2[16]).t.cpT0Cq);
-    obj25.onClose = onClose;
-    obj25.onConfirm = onViewAllPerks;
-    obj26 = { style: legacyClassComponentStyles.carousel, width: diff, pageIndicatorStyle: legacyClassComponentStyles.pageIndicatorStyle, children: null };
-    tmp13 = analyticsLocation(closure_2[37]);
-    obj26.children = sorted.map((key) => state(UpsellItem, { isInitial: initialUpsellKey === key.key, upsellItem: key, alertWidth }, key.key));
-    tmp11Result = jsx(tmp13, obj26);
-    tmp15 = UpsellTypes;
+    intl = formatToPlainString(closure_2[16]).intl;
+    obj22.cancelText = intl.string(formatToPlainString(closure_2[16]).t.cpT0Cq);
+    obj22.onClose = onClose;
+    obj22.onConfirm = onViewAllPerks;
+    tmp14 = UpsellTypes;
     if (UpsellTypes.GLOBAL_EMOJI === initialUpsellKey) {
-      tmp27 = GlobalEmojiUpsell;
-      obj27 = { alertWidth: null, useTier0Description: null };
+      tmp25 = GlobalEmojiUpsell;
+      obj23 = { alertWidth: null, useTier0Description: null };
+      obj23.alertWidth = diff;
+      obj23.useTier0Description = useTier0UpsellContent;
+      tmp12Result = tmp12(GlobalEmojiUpsell, obj23);
+    } else if (tmp14.ANIMATED_EMOJI === initialUpsellKey) {
+      tmp24 = AnimatedEmojiUpsell;
+      obj24 = { alertWidth: null, useTier0Description: null };
+      obj24.alertWidth = diff;
+      obj24.useTier0Description = useTier0UpsellContent;
+      tmp12Result = tmp12(AnimatedEmojiUpsell, obj24);
+    } else if (tmp14.CUSTOM_PROFILES === initialUpsellKey) {
+      tmp23 = CustomProfilesUpsell;
+      obj25 = { alertWidth: null };
+      obj25.alertWidth = diff;
+      tmp12Result = tmp12(CustomProfilesUpsell, obj25);
+    } else if (tmp14.APP_ICONS === initialUpsellKey) {
+      tmp22 = CustomAppIconsUpsell;
+      obj26 = { alertWidth: null, imageSource: null };
+      obj26.alertWidth = diff;
+      obj26.imageSource = imageSource;
+      tmp12Result = tmp12(CustomAppIconsUpsell, obj26);
+    } else if (tmp14.PREMIUM_GUILD_PROFILE === initialUpsellKey) {
+      tmp21 = PremiumGuildIdentityUpsell;
+      obj27 = { alertWidth: null };
       obj27.alertWidth = diff;
-      obj27.useTier0Description = useTier0UpsellContent;
-      tmp11Result = tmp11(GlobalEmojiUpsell, obj27);
-    } else if (tmp15.ANIMATED_EMOJI === initialUpsellKey) {
-      tmp26 = AnimatedEmojiUpsell;
-      obj28 = { alertWidth: null, useTier0Description: null };
+      tmp12Result = tmp12(PremiumGuildIdentityUpsell, obj27);
+    } else if (tmp14.LONGER_MESSAGE === initialUpsellKey) {
+      tmp20 = LongerMessageUpsell;
+      obj28 = { alertWidth: null };
       obj28.alertWidth = diff;
-      obj28.useTier0Description = useTier0UpsellContent;
-      tmp11Result = tmp11(AnimatedEmojiUpsell, obj28);
-    } else if (tmp15.CUSTOM_PROFILES === initialUpsellKey) {
-      tmp25 = CustomProfilesUpsell;
+      tmp12Result = tmp12(LongerMessageUpsell, obj28);
+    } else if (tmp14.GUILD_CAP === initialUpsellKey) {
+      tmp19 = GuildCapUpsell;
       obj29 = { alertWidth: null };
       obj29.alertWidth = diff;
-      tmp11Result = tmp11(CustomProfilesUpsell, obj29);
-    } else if (tmp15.APP_ICONS === initialUpsellKey) {
-      tmp24 = CustomAppIconsUpsell;
-      obj30 = { alertWidth: null, imageSource: null };
-      obj30.alertWidth = diff;
-      obj30.imageSource = imageSource;
-      tmp11Result = tmp11(CustomAppIconsUpsell, obj30);
-    } else if (tmp15.PREMIUM_GUILD_PROFILE === initialUpsellKey) {
-      tmp23 = PremiumGuildIdentityUpsell;
-      obj31 = { alertWidth: null };
-      obj31.alertWidth = diff;
-      tmp11Result = tmp11(PremiumGuildIdentityUpsell, obj31);
-    } else if (tmp15.LONGER_MESSAGE === initialUpsellKey) {
-      tmp22 = LongerMessageUpsell;
-      obj32 = { alertWidth: null };
-      obj32.alertWidth = diff;
-      tmp11Result = tmp11(LongerMessageUpsell, obj32);
-    } else if (tmp15.GUILD_CAP === initialUpsellKey) {
-      tmp21 = GuildCapUpsell;
-      obj33 = { alertWidth: null };
-      obj33.alertWidth = diff;
-      tmp11Result = tmp11(GuildCapUpsell, obj33);
-    } else if (tmp15.UPLOAD === initialUpsellKey) {
-      obj34 = { key: null, image: null, activeTitle: null, passiveTitle: null, description: null };
-      obj34.key = tmp15.UPLOAD;
-      tmp28 = UploadUpsell;
-      obj34.image = tmp(tmp2[19]).FILE_UPLOAD_UPSELL_IMAGE;
-      intl4 = tmp(tmp2[16]).intl;
-      obj34.activeTitle = intl4.string(tmp(tmp2[16]).t["1EOZqw"]);
-      intl5 = tmp(tmp2[16]).intl;
-      obj34.passiveTitle = intl5.string(tmp(tmp2[16]).t.tB51W4);
+      tmp12Result = tmp12(GuildCapUpsell, obj29);
+    } else if (tmp14.UPLOAD === initialUpsellKey) {
+      obj30 = { key: null, image: null, activeTitle: null, passiveTitle: null, description: null };
+      obj30.key = tmp14.UPLOAD;
+      tmp15 = UploadUpsell;
+      obj30.image = tmp(tmp2[19]).FILE_UPLOAD_UPSELL_IMAGE;
+      intl2 = tmp(tmp2[16]).intl;
+      obj30.activeTitle = intl2.string(tmp(tmp2[16]).t["1EOZqw"]);
+      intl3 = tmp(tmp2[16]).intl;
+      obj30.passiveTitle = intl3.string(tmp(tmp2[16]).t.tB51W4);
       if (useTier0UpsellContent) {
-        intl3 = tmp(tmp2[16]).intl;
-        obj35 = { premiumPlan: null, premiumMaxSize: null };
+        intl4 = tmp(tmp2[16]).intl;
+        obj31 = { premiumPlan: null, premiumMaxSize: null };
         tmpResult = tmp(tmp2[17]);
-        tmp20 = PremiumTypes;
-        obj35.premiumPlan = tmpResult.getPremiumTypeDisplayName(PremiumTypes.TIER_0);
+        tmp17 = PremiumTypes;
+        obj31.premiumPlan = tmpResult.getPremiumTypeDisplayName(PremiumTypes.TIER_0);
         tmpResult1 = tmp(tmp2[17]);
-        obj35.premiumMaxSize = tmpResult1.getMaxFileSizeForPremiumType(PremiumTypes.TIER_0);
-        formatToPlainStringResult = intl3.formatToPlainString(tmp(tmp2[16]).t.Z7Xb7H, obj35);
+        obj31.premiumMaxSize = tmpResult1.getMaxFileSizeForPremiumType(PremiumTypes.TIER_0);
+        formatToPlainStringResult = intl4.formatToPlainString(tmp(tmp2[16]).t.Z7Xb7H, obj31);
       } else {
-        tmpResult2 = tmp(tmp2[32]);
-        userMaxFileSize = tmpResult2.getUserMaxFileSize(stateFromStores);
-        result = userMaxFileSize / tmp(tmp2[33]).BYTE_IN_KB;
-        intl2 = tmp(tmp2[16]).intl;
-        obj36 = { maxUploadStandard: null, maxUploadPremium: null };
-        tmpResult3 = tmp(tmp2[33]);
-        obj36.maxUploadStandard = tmpResult3.formatSize(result, { useKibibytes: true });
-        tmpResult4 = tmp(tmp2[17]);
-        tmp18 = PremiumTypes;
-        obj36.maxUploadPremium = tmpResult4.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
-        formatToPlainStringResult = intl2.format(tmp(tmp2[16]).t.DUT5IC, obj36);
+        tmpResult2 = tmp(tmp2[26]);
+        formatToPlainStringResult = tmpResult2.getUploadUpsellDescription(stateFromStores);
       }
-      obj37 = { item: null, alertWidth: null };
-      obj34.description = formatToPlainStringResult;
-      obj37.item = obj34;
-      obj37.alertWidth = diff;
-      tmp11Result = tmp11(tmp28, obj37);
+      obj32 = { item: null, alertWidth: null };
+      obj30.description = formatToPlainStringResult;
+      obj32.item = obj30;
+      obj32.alertWidth = diff;
+      tmp12Result = tmp12(tmp15, obj32);
+    } else {
+      obj33 = { style: null, width: null, pageIndicatorStyle: null, children: null };
+      obj33.style = legacyClassComponentStyles.carousel;
+      obj33.width = diff;
+      obj33.pageIndicatorStyle = legacyClassComponentStyles.pageIndicatorStyle;
+      formatToPlainString = initialUpsellKey;
+      tmp4Result = tmp4(tmp2[32]);
+      tmpResult3 = tmp(tmp2[26]);
+      upsellItems = tmpResult3.getUpsellItems(stateFromStores);
+      sorted = upsellItems.sort((key) => {
+        let num = 1;
+        if (key.key === initialUpsellKey) {
+          num = -1;
+        }
+        return num;
+      });
+      obj33.children = sorted.map((key) => state(UpsellItem, { isInitial: initialUpsellKey === key.key, upsellItem: key, alertWidth }, key.key));
+      tmp12Result = tmp12(tmp4Result, obj33);
     }
-    obj25.children = tmp11Result;
-    return tmp11(tmp12, obj25);
+    obj22.children = tmp12Result;
+    return tmp12(tmp13, obj22);
   }
 }
 const View = fn(17).View;
@@ -389,7 +387,7 @@ const PremiumConstants = fn(1391);
 ({ PremiumSubscriptionSKUs: closure_8, PremiumTypes: closure_9 } = PremiumConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, UpsellTypes: closure_11 } = Constants);
-const getIcons = fn(10024).getIcons;
+const getIcons = fn(10027).getIcons;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
 const createStyles = fn(5186);

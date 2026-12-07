@@ -1,6 +1,6 @@
-// === Module 5802: NicknameUtils ===
+// === Module 5803: NicknameUtils ===
 
-// Module 5802 (NicknameUtils)
+// Module 5803 (NicknameUtils)
 import util from "util" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

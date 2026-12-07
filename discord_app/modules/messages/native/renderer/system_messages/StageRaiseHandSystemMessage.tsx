@@ -1,14 +1,14 @@
-// === Module 8484: StageRaiseHandSystemMessage ===
+// === Module 8485: StageRaiseHandSystemMessage ===
 
-// Module 8484 (StageRaiseHandSystemMessage)
+// Module 8485 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8402 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8404 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8406 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6025 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6026 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 

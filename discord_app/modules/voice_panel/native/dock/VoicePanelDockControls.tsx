@@ -1,26 +1,25 @@
-// === Module 18627: VoicePanelDockControls ===
+// === Module 18669: VoicePanelDockControls ===
 
-// Module 18627 (VoicePanelDockControls)
+// Module 18669 (VoicePanelDockControls)
 import native from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import ButtonHooks from "ButtonHooks" /* 5727 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import IconButton from "IconButton" /* 8038 */;
-import IndicatorDot from "IndicatorDot" /* 8748 */;
-import _modDef9041 from "module_9041" /* 9041 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13296 */;
-import _modDef13399 from "module_13399" /* 13399 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18624 */;
-import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18628 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18630 */;
-import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18651 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18654 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import IconButton from "IconButton" /* 8039 */;
+import _modDef9042 from "module_9042" /* 9042 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13340 */;
+import _modDef13443 from "module_13443" /* 13443 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18666 */;
+import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18670 */;
+import SoundboardNewIcon from "SoundboardNewIcon" /* 18672 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18675 */;
+import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18696 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18699 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import VoicePanelStore from "VoicePanelStore" /* 7940 */;
+import VoicePanelStore from "VoicePanelStore" /* 7941 */;
 
 const nativeDefault = native;
 const useSoundboardConfigDefault = useSoundboardConfig;
@@ -82,43 +81,44 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1113).intl;
   obj.accessibilityLabel = intl.string(channelId(1113).t["6vrfgt"]);
-  obj.icon = _modDef9041;
+  obj.icon = _modDef9042;
   obj.onPress = callback;
-  return closure_9(channelId(8038).IconButton, obj);
+  return closure_9(channelId(8039).IconButton, obj);
 }
 function DockSoundboardButton(disabled) {
   disabled = disabled.disabled;
   ({ channelId, onPress, disabledAccessibilityHint } = disabled);
   const tmp = closure_11();
-  const iconSizeStyles = ButtonHooks.useIconSizeStyles("sm", true);
-  let tmp8Result = SoundboardNewSoundsBadgeMobileExperiment.useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelDockSoundboardButton") && !disabled;
-  const obj3 = { style: tmp.soundboardButton, children: null };
+  const tmp4 = SoundboardNewSoundsBadgeMobileExperiment.useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelDockSoundboardButton") && !disabled;
+  const obj2 = { style: tmp.soundboardButton, children: null };
   const intl = util.intl;
   const string = intl.string;
   const t = util.t;
-  if (tmp8Result) {
+  if (tmp4) {
     let stringResult = string(t.D923q4);
   } else {
     stringResult = string(t.ABjMWI);
   }
-  items = [React6(IconButton.IconButton, { accessibilityLabel: stringResult, variant: "secondary", size: "sm", icon: _modDef13399, onPress, disabled, accessibilityHint: disabledAccessibilityHint }), ];
-  if (tmp8Result) {
-    const obj5 = { style: null, pointerEvents: "none", children: null };
-    const items1 = [tmp.newSoundsDotBox, iconSizeStyles];
-    obj5.style = items1;
-    obj5.children = React6(IndicatorDot.IndicatorDot, { size: "sm" });
-    tmp8Result = React6(View, obj5);
+  const obj3 = { accessibilityLabel: stringResult, variant: "secondary", size: "sm", icon: null, onPress: null, disabled: null, accessibilityHint: null };
+  if (tmp4) {
+    const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
+    let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
+  } else {
+    tmp5Result = _modDef13443;
   }
-  items[1] = tmp8Result;
-  obj3.children = items;
-  return refs(View, obj3);
+  obj3.icon = tmp5Result;
+  obj3.onPress = onPress;
+  obj3.disabled = disabled;
+  obj3.accessibilityHint = disabledAccessibilityHint;
+  obj2.children = React6(IconButton.IconButton, obj3);
+  return React6(View, obj2);
 }
 const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);
-let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11572).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS }, soundboardButton: { justifyContent: "center", alignItems: "center" }, newSoundsDotBox: { position: "absolute", justifyContent: "flex-end", alignItems: "flex-end", direction: "ltr" } };
+let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11609).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS }, soundboardButton: { justifyContent: "center", alignItems: "center" } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
 const size = fn(2);

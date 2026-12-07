@@ -1,26 +1,26 @@
-// === Module 9120: StageChannelUpsell ===
+// === Module 9121: StageChannelUpsell ===
 
-// Module 9120 (StageChannelUpsell)
+// Module 9121 (StageChannelUpsell)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Pressables from "Pressables" /* 6808 */;
-import _modDef7855 from "module_7855" /* 7855 */;
-import _modDef9122 from "module_9122" /* 9122 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Pressables from "Pressables" /* 6809 */;
+import _modDef7856 from "module_7856" /* 7856 */;
+import _modDef9123 from "module_9123" /* 9123 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const createChannelRecord = fn(5039).createChannelRecord;
-let closure_6 = fn(9121).useStageChannelUpsellCardStore;
-let closure_7 = fn(9077).CREATE_GUILD_EVENT_MODAL_KEY;
+let closure_6 = fn(9122).useStageChannelUpsellCardStore;
+let closure_7 = fn(9078).CREATE_GUILD_EVENT_MODAL_KEY;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -40,10 +40,10 @@ export default function StageChannelUpsell(arg0) {
   if (!tmp2[0]) {
     let obj = { style: tmp.container, children: null };
     let obj2 = { onPress: tmp3, accessibilityRole: "button", style: tmp.closeContainer, children: null };
-    let obj3 = { source: _modDef7855 };
+    let obj3 = { source: _modDef7856 };
     obj2.children = closure_9(native.Icon, obj3);
     items = [closure_9(Pressables.PressableOpacity, obj2), , , , , ];
-    const obj4 = { source: _modDef9122, style: tmp.image };
+    const obj4 = { source: _modDef9123, style: tmp.image };
     items[1] = closure_9(FastImageDefault, obj4);
     const obj5 = { style: tmp.header, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = util.intl;
@@ -57,7 +57,7 @@ export default function StageChannelUpsell(arg0) {
     const intl3 = util.intl;
     const obj8 = {
       suggestionsHook(children, arg1) {
-          return closure_1_9(guildId(5707).Text, { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children }, arg1);
+          return closure_1_9(guildId(5708).Text, { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children }, arg1);
         }
     };
     obj7.children = intl3.format(util.t.Vh7rP7, obj8);
@@ -68,7 +68,7 @@ export default function StageChannelUpsell(arg0) {
     obj10.text = intl4.string(util.t["X/3SyA"]);
     obj10.onPress = function handleCreateChannel() {
       ModalActionCreatorsDefault.popWithKey(closure_7);
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9123, dependencyMap.paths), {
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9124, dependencyMap.paths), {
         guildId,
         channelType: ChannelTypes.GUILD_STAGE_VOICE,
         onChannelCreated(id) {

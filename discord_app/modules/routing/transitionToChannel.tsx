@@ -1,11 +1,11 @@
-// === Module 5747: transitionToChannel ===
+// === Module 5748: transitionToChannel ===
 
-// Module 5747 (transitionToChannel)
+// Module 5748 (transitionToChannel)
 import _modDef38 from "module_38" /* 38 */;
 import router_utils from "router_utils" /* 1099 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5748 */;
-import preloadChannelDefault from "preloadChannel" /* 5749 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5749 */;
+import preloadChannelDefault from "preloadChannel" /* 5750 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
 require = fn;
@@ -13,18 +13,18 @@ const Routes = fn(1071).Routes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/routing/transitionToChannel.tsx");
 
-export function transitionToChannel(id, transitionExtras) {
+export function transitionToChannel(id, openTextInVoiceIfVoiceChannel) {
   const channel = ChannelStore.getChannel(id);
   if (null != channel) {
     const guildIdForGenericRedirect = useGuildIdForChannelRoute.getGuildIdForGenericRedirect(channel);
     preloadChannelDefault(channel.guild_id, channel.id);
     const obj = { openChannel: true };
     const obj4 = router_utils;
-    const merged = Object.assign(transitionExtras);
+    const merged = Object.assign(openTextInVoiceIfVoiceChannel);
     obj4.transitionTo(Routes.CHANNEL(guildIdForGenericRedirect, channel.id), obj);
     let prop;
-    if (transitionExtras != null) {
-      prop = transitionExtras.openTextInVoiceIfVoiceChannel;
+    if (openTextInVoiceIfVoiceChannel != null) {
+      prop = openTextInVoiceIfVoiceChannel.openTextInVoiceIfVoiceChannel;
     }
     if (prop) {
       prop = channel.isGuildVocal();

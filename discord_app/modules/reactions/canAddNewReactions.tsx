@@ -1,7 +1,7 @@
-// === Module 8413: canAddNewReactions ===
+// === Module 8414: canAddNewReactions ===
 
-// Module 8413 (canAddNewReactions)
-import GuildVerificationStore from "GuildVerificationStore" /* 6021 */;
+// Module 8414 (canAddNewReactions)
+import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 
 const Permissions = fn(1071).Permissions;

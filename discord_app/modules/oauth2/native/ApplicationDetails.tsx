@@ -1,22 +1,22 @@
-// === Module 15018: ApplicationDetails ===
+// === Module 15062: ApplicationDetails ===
 
-// Module 15018 (ApplicationDetails)
+// Module 15062 (ApplicationDetails)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import scopes from "scopes" /* 5822 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
-import LinkIcon from "LinkIcon" /* 5912 */;
-import ClockIcon from "ClockIcon" /* 5925 */;
-import LockIcon from "LockIcon" /* 6762 */;
-import disclosures from "disclosures" /* 7837 */;
-import Utils from "Utils" /* 7839 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9148 */;
-import ShieldIcon from "ShieldIcon" /* 10761 */;
-import RobotIcon from "RobotIcon" /* 11989 */;
-import HammerIcon from "HammerIcon" /* 12384 */;
-import EmbedIcon from "EmbedIcon" /* 15019 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import scopes from "scopes" /* 5823 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import ClockIcon from "ClockIcon" /* 5926 */;
+import LockIcon from "LockIcon" /* 6763 */;
+import disclosures from "disclosures" /* 7838 */;
+import Utils from "Utils" /* 7840 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9149 */;
+import ShieldIcon from "ShieldIcon" /* 10797 */;
+import RobotIcon from "RobotIcon" /* 12026 */;
+import HammerIcon from "HammerIcon" /* 12428 */;
+import EmbedIcon from "EmbedIcon" /* 15063 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,11 +1,11 @@
-// === Module 8412: canReactToMessage ===
+// === Module 8413: canReactToMessage ===
 
-// Module 8412 (canReactToMessage)
+// Module 8413 (canReactToMessage)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5105 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8413 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8414 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6021 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
 

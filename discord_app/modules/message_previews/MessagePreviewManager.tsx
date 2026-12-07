@@ -1,16 +1,16 @@
-// === Module 17314: MessagePreviewManager ===
+// === Module 17363: MessagePreviewManager ===
 
-// Module 17314 (MessagePreviewManager)
+// Module 17363 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import RemoteFetchData from "RemoteFetchData" /* 17315 */;
+import RemoteFetchData from "RemoteFetchData" /* 17364 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15517 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15573 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 const isThread = fn(5039).isThread;

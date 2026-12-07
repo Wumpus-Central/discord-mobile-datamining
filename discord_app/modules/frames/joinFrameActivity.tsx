@@ -1,8 +1,8 @@
-// === Module 12141: joinFrameActivity ===
+// === Module 12178: joinFrameActivity ===
 
-// Module 12141 (joinFrameActivity)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12098 */;
+// Module 12178 (joinFrameActivity)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12135 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -510,7 +510,7 @@ let closure_14 = async function _getActivityChannelId() {
 const makeFrameId = fn(5382).makeFrameId;
 const Constants = fn(1071);
 ({ AbortCodes: closure_8, ChannelTypes: closure_9, RPCEvents: closure_10 } = Constants);
-const ActivityIntent = fn(12121).ActivityIntent;
+const ActivityIntent = fn(12158).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/joinFrameActivity.tsx");
 

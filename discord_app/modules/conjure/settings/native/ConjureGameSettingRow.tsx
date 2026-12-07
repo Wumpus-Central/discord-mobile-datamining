@@ -1,10 +1,10 @@
-// === Module 18929: ConjureGameSettingRow ===
+// === Module 18974: ConjureGameSettingRow ===
 
-// Module 18929 (ConjureGameSettingRow)
+// Module 18974 (ConjureGameSettingRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
-import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18932 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
+import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 18977 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ export default function ConjureGameSettingRow(def) {
   def = def.def;
   ({ hint, value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  closure_3 = def(18930).useConjureGameNameLookup();
+  closure_3 = def(18975).useConjureGameNameLookup();
   items = value;
   if (!Array.isArray(value)) {
     items = [];
@@ -33,7 +33,7 @@ export default function ConjureGameSettingRow(def) {
   if (isArray) {
     isArray = !pickingEmpty;
   }
-  if (def.key === def(18931).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
+  if (def.key === def(18976).CONJURE_OVERLAY_GAMES_SETTING_KEY) {
     const intl = tmp2(1113).intl;
     hint = intl.string(_modDef4338.cqWCNY);
   } else if (hint == null) {
@@ -48,7 +48,7 @@ export default function ConjureGameSettingRow(def) {
   });
   let joined = mapped.join(", ");
   let obj2 = { style: tmp.container, children: null };
-  const items1 = [items(def(5707).Text, { variant: "body-sm/normal", color: "text-default", children: hint }), , ];
+  const items1 = [items(def(5708).Text, { variant: "body-sm/normal", color: "text-default", children: hint }), , ];
   const obj3 = { label: def.label, subLabel: null, arrow: true, disabled: null, onPress: null };
   if ("" === joined) {
     const intl2 = tmp2(1113).intl;
@@ -78,7 +78,7 @@ export default function ConjureGameSettingRow(def) {
     };
     ActionSheetActionCreators.showActionSheet(obj2);
   };
-  const items2 = [items(def(6799).TableRow, obj3), ];
+  const items2 = [items(def(6800).TableRow, obj3), ];
   const obj5 = { label: null, checked: null, disabled: null, onPress: null };
   const intl3 = tmp2(1113).intl;
   obj5.label = intl3.string(_modDef4338.dbuk9m);
@@ -88,15 +88,15 @@ export default function ConjureGameSettingRow(def) {
     dependencyMap(!arg0);
     importDefault([]);
   };
-  items2[1] = items(def(6798).TableCheckboxRow, obj5);
+  items2[1] = items(def(6799).TableCheckboxRow, obj5);
   obj4.children = items2;
-  items1[1] = closure_5(def(6890).TableRowGroup, obj4);
+  items1[1] = closure_5(def(6891).TableRowGroup, obj4);
   let tmp10Result = null;
   if (pickingEmpty) {
     const obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: null };
     const intl4 = tmp2(1113).intl;
     obj6.children = intl4.string(_modDef4338["/++Pf+"]);
-    tmp10Result = tmp10(tmp2(5707).Text, obj6);
+    tmp10Result = tmp10(tmp2(5708).Text, obj6);
   }
   items1[2] = tmp10Result;
   obj2.children = items1;

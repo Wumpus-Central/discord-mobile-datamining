@@ -1,15 +1,15 @@
-// === Module 15068: useMarketablePowerupPerks ===
+// === Module 15112: useMarketablePowerupPerks ===
 
-// Module 15068 (useMarketablePowerupPerks)
+// Module 15112 (useMarketablePowerupPerks)
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8455 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8456);
+const GuildPowerupsConstants = fn(8457);
 const GuildPowerupType = GuildPowerupsConstants.GuildPowerupType;
-let items = [...Array.from(tmp2.GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET), ...Array.from(tmp2.GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET), fn(8375).VANITY_URL_POWERUP_SKU_ID, fn(8375).GUILD_POWERUP_GUILD_THEME_SKU_ID];
+let items = [...Array.from(tmp2.GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET), ...Array.from(tmp2.GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET), fn(8376).VANITY_URL_POWERUP_SKU_ID, fn(8376).GUILD_POWERUP_GUILD_THEME_SKU_ID];
 const set = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useMarketablePowerupPerks.tsx");
@@ -28,7 +28,7 @@ export default function useMarketablePowerupPerks(arg0) {
     }
     return tmp2;
   });
-  let tmp2 = stateFromStores(13449)(arg0);
+  let tmp2 = stateFromStores(13493)(arg0);
   dependencyMap = tmp2;
   let items1 = [stateFromStores, tmp2];
   return noop.useMemo(() => {

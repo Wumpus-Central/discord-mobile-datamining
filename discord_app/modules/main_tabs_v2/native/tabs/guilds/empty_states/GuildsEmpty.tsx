@@ -1,15 +1,15 @@
-// === Module 18455: GuildsEmpty ===
+// === Module 18497: GuildsEmpty ===
 
-// Module 18455 (GuildsEmpty)
+// Module 18497 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import getInitialNavigationState from "getInitialNavigationState" /* 5364 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13591 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18456 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13635 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 18498 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -97,7 +97,7 @@ obj.buttonContainer = { paddingBottom: nativeDefault.space.PX_16, paddingHorizon
 let obj8 = { paddingBottom: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.textWrapper = { marginHorizontal: nativeDefault.space.PX_16, marginVertical: nativeDefault.space.PX_24 };
 let obj10 = {};
-const merged = Object.assign(fn(5707).TextStyleSheet["heading-sm/semibold"]);
+const merged = Object.assign(fn(5708).TextStyleSheet["heading-sm/semibold"]);
 obj10.fontSize = 18;
 obj10.marginBottom = 8;
 obj.headerText = obj10;
@@ -125,7 +125,7 @@ export default noop.memo(function GuildsEmpty(arg0) {
   const obj2 = navigation(563);
   obj3.type = navigation(1266).ImpressionTypes.VIEW;
   obj3.name = navigation(1266).ImpressionNames.GUILDS_EMPTY_NUX;
-  selectedGuildId(5714)(obj3);
+  selectedGuildId(5715)(obj3);
   const items1 = [tmp6, navigation];
   const effect = noop.useEffect(() => {
     if (null != selectedGuildId) {
@@ -187,9 +187,9 @@ export default noop.memo(function GuildsEmpty(arg0) {
       }
     }
   }, items1);
-  const tmp7 = selectedGuildId(5714);
-  const isScreenLandscape = navigation(9890).useIsScreenLandscape();
-  navigation(17070);
+  const tmp7 = selectedGuildId(5715);
+  const isScreenLandscape = navigation(9891).useIsScreenLandscape();
+  navigation(17119);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: null, children: null };
@@ -200,7 +200,7 @@ export default noop.memo(function GuildsEmpty(arg0) {
     const obj7 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: null };
     const intl = tmp2(1113).intl;
     obj7.children = intl.string(tmp2(1113).t["7hB4kg"]);
-    obj6.children = closure_13(tmp2(5707).Text, obj7);
+    obj6.children = closure_13(tmp2(5708).Text, obj7);
     obj5.children = closure_13(closure_5, obj6);
     const items3 = [closure_13(closure_5, obj5), ];
     let tmp18;

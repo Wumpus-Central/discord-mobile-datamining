@@ -1,16 +1,16 @@
-// === Module 14850: UserProfileGameDetailsRow ===
+// === Module 14894: UserProfileGameDetailsRow ===
 
-// Module 14850 (UserProfileGameDetailsRow)
+// Module 14894 (UserProfileGameDetailsRow)
 import nativeDefault from "native" /* 575 */;
 import StringUtils from "StringUtils" /* 2158 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useFontScale from "useFontScale" /* 5728 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14851 */;
-import UserProfileWidgetGameCover from "UserProfileWidgetGameCover" /* 14852 */;
-import useWidgetGamePressDefault from "useWidgetGamePress" /* 14855 */;
-import UserProfileWidgetGameCommentInputDefault from "UserProfileWidgetGameCommentInput" /* 14856 */;
-import QuoteIcon from "QuoteIcon" /* 14858 */;
-import UserProfileWidgetGameTagsDefault from "UserProfileWidgetGameTags" /* 14860 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useFontScale from "useFontScale" /* 5729 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14895 */;
+import UserProfileWidgetGameCover from "UserProfileWidgetGameCover" /* 14896 */;
+import useWidgetGamePressDefault from "useWidgetGamePress" /* 14899 */;
+import UserProfileWidgetGameCommentInputDefault from "UserProfileWidgetGameCommentInput" /* 14900 */;
+import QuoteIcon from "QuoteIcon" /* 14902 */;
+import UserProfileWidgetGameTagsDefault from "UserProfileWidgetGameTags" /* 14904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,8 +26,8 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);
-let obj = { row: { flexDirection: "row", alignItems: "center", gap: fn(14825).GAME_COVER_DETAILS_GAP }, editingCommentRow: { alignItems: "flex-start" }, details: null, comment: null, commentText: null };
-let obj3 = { flexDirection: "row", alignItems: "center", gap: fn(14825).GAME_COVER_DETAILS_GAP };
+let obj = { row: { flexDirection: "row", alignItems: "center", gap: fn(14869).GAME_COVER_DETAILS_GAP }, editingCommentRow: { alignItems: "flex-start" }, details: null, comment: null, commentText: null };
+let obj3 = { flexDirection: "row", alignItems: "center", gap: fn(14869).GAME_COVER_DETAILS_GAP };
 obj.details = { flex: 1, gap: nativeDefault.space.PX_8 };
 let obj4 = { flex: 1, gap: nativeDefault.space.PX_8 };
 obj.comment = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4 };

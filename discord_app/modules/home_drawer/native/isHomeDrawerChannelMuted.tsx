@@ -1,9 +1,9 @@
-// === Module 18504: isHomeDrawerChannelMuted ===
+// === Module 18546: isHomeDrawerChannelMuted ===
 
-// Module 18504 (isHomeDrawerChannelMuted)
+// Module 18546 (isHomeDrawerChannelMuted)
 import initialize from "initialize" /* 504 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 
 require = fn;
 const isThread = fn(5039).isThread;

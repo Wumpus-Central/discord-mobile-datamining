@@ -1,10 +1,10 @@
-// === Module 18486: useGuildsBarBottomRightBadge ===
+// === Module 18528: useGuildsBarBottomRightBadge ===
 
-// Module 18486 (useGuildsBarBottomRightBadge)
+// Module 18528 (useGuildsBarBottomRightBadge)
 import native from "native" /* 1188 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18487 */;
-import GuildsBarGuildJoinRequestBadgeDefault from "GuildsBarGuildJoinRequestBadge" /* 18488 */;
-import InvitesDisabledBadgeDefault from "InvitesDisabledBadge" /* 18492 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18529 */;
+import GuildsBarGuildJoinRequestBadgeDefault from "GuildsBarGuildJoinRequestBadge" /* 18530 */;
+import InvitesDisabledBadgeDefault from "InvitesDisabledBadge" /* 18534 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -101,7 +101,7 @@ export default function useGuildsBarBottomRightBadge(mentionCount) {
       obj8.cutouts = items2;
       return obj8;
     } else {
-      return { badge: null, cutout: "t", cutouts: "string" };
+      return { badge: null, cutout: "t", cutouts: "JSON" };
     }
   }, items1);
 };

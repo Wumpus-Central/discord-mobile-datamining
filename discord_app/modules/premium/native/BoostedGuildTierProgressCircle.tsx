@@ -1,16 +1,16 @@
-// === Module 14025: BoostedGuildTierProgressCircle ===
+// === Module 14069: BoostedGuildTierProgressCircle ===
 
-// Module 14025 (BoostedGuildTierProgressCircle)
+// Module 14069 (BoostedGuildTierProgressCircle)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8445 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8451 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13467 */;
-import Tier048Px from "Tier048Px" /* 14026 */;
-import _modDef14030 from "module_14030" /* 14030 */;
-import _modDef14031 from "module_14031" /* 14031 */;
-import _modDef14032 from "module_14032" /* 14032 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8446 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8452 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13511 */;
+import Tier048Px from "Tier048Px" /* 14070 */;
+import _modDef14074 from "module_14074" /* 14074 */;
+import _modDef14075 from "module_14075" /* 14075 */;
+import _modDef14076 from "module_14076" /* 14076 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -64,11 +64,11 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       if (guild.premiumTier !== constants.NONE) {
         const premiumTier = guild.premiumTier;
         if (constants.TIER_1 === premiumTier) {
-          let tmp2Result4 = _modDef14030;
+          let tmp2Result4 = _modDef14074;
         } else if (constants.TIER_2 === premiumTier) {
-          tmp2Result4 = _modDef14031;
+          tmp2Result4 = _modDef14075;
         } else if (constants.TIER_3 === premiumTier) {
-          tmp2Result4 = _modDef14032;
+          tmp2Result4 = _modDef14076;
         }
       }
       const obj5 = { source: tmp2Result4, style: tmp.guildTierIcon, accessibilityElementsHidden: true, importantForAccessibility: "no" };

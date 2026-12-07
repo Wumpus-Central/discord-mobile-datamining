@@ -1,7 +1,7 @@
-// === Module 15453: StreamDrawingExperiment ===
+// === Module 15498: StreamDrawingExperiment ===
 
-// Module 15453 (StreamDrawingExperiment)
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15451 */;
+// Module 15498 (StreamDrawingExperiment)
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15496 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;

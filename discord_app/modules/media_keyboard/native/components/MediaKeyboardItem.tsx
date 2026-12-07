@@ -1,19 +1,19 @@
-// === Module 11368: MediaKeyboardItem ===
+// === Module 11405: MediaKeyboardItem ===
 
-// Module 11368 (MediaKeyboardItem)
+// Module 11405 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import ImageIcon from "ImageIcon" /* 6754 */;
-import AttachmentIcon from "AttachmentIcon" /* 9981 */;
-import _modDef11102 from "module_11102" /* 11102 */;
-import CameraIcon from "CameraIcon" /* 11373 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ImageIcon from "ImageIcon" /* 6755 */;
+import AttachmentIcon from "AttachmentIcon" /* 9984 */;
+import _modDef11139 from "module_11139" /* 11139 */;
+import CameraIcon from "CameraIcon" /* 11410 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8219 */;
 
 const module_1658 = _mod1658;
 
@@ -24,7 +24,7 @@ function NewCaption(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.labelContainer, style];
   obj.style = items;
-  const items1 = [React6(native.Icon, { source: _modDef11102, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
+  const items1 = [React6(native.Icon, { source: _modDef11139, style: tmp.icon }), React6(Text_Text.Text, { style: textStyle, color: "text-overlay-light", variant: "body-xs/semibold", children: label })];
   obj.children = items1;
   return refs(React4, obj);
 }
@@ -333,7 +333,7 @@ function MediaKeyboardSpecialButton(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable } = get_ActivityIndicator);
-const DeviceConstants = fn(11369);
+const DeviceConstants = fn(11406);
 ({ ALAssetsType: metroImportDefault, DeviceMediaType: closure_8 } = DeviceConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);

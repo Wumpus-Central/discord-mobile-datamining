@@ -1,20 +1,20 @@
-// === Module 6029: StageChannelParticipants ===
+// === Module 6030: StageChannelParticipants ===
 
-// Module 6029 (StageChannelParticipants)
+// Module 6030 (StageChannelParticipants)
 import SecondaryIndexMap from "SecondaryIndexMap" /* 5113 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6032 */;
-import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 6033 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6033 */;
+import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 6034 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6030 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6031 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6027 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6028 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 
 require = fn;

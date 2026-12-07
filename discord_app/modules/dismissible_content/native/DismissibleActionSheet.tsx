@@ -1,8 +1,8 @@
-// === Module 11346: DismissibleActionSheet ===
+// === Module 11383: DismissibleActionSheet ===
 
-// Module 11346 (DismissibleActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import useMountEffectDefault from "useMountEffect" /* 5716 */;
+// Module 11383 (DismissibleActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);
@@ -15,7 +15,7 @@ export function DismissibleActionSheet(arg0) {
     const obj = ActionSheetActionCreatorsDefault;
     const merged = Object.assign(closure_0);
     obj2.markAsDismissed = function _markAsDismissed(arg0) {
-      closure_0(5616).hideActionSheet(closure_1_0.actionSheetKey);
+      closure_0(5617).hideActionSheet(closure_1_0.actionSheetKey);
       closure_1_0.markAsDismissed(arg0);
     };
     obj.openLazy(closure_0.importer(), closure_0.actionSheetKey, obj2);
@@ -24,8 +24,8 @@ export function DismissibleActionSheet(arg0) {
   ({ actionSheetKey: arr[0], hideSheetOnUnmount: arr[1] } = arg0);
   const effect = noop.useEffect(() => () => {
     if (tmp2) {
-      closure_0(5616).hideActionSheet(closure_1_0.actionSheetKey);
-      const obj = closure_0(5616);
+      closure_0(5617).hideActionSheet(closure_1_0.actionSheetKey);
+      const obj = closure_0(5617);
     }
     tmp2 = null != closure_1_0.hideSheetOnUnmount && closure_1_0.hideSheetOnUnmount;
   }, items);

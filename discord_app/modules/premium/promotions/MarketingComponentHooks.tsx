@@ -1,9 +1,9 @@
-// === Module 10398: MarketingComponentHooks ===
+// === Module 10434: MarketingComponentHooks ===
 
-// Module 10398 (MarketingComponentHooks)
+// Module 10434 (MarketingComponentHooks)
 import initialize from "initialize" /* 504 */;
 import themes from "themes" /* 5208 */;
-import useThemeDefault from "useTheme" /* 5995 */;
+import useThemeDefault from "useTheme" /* 5996 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;

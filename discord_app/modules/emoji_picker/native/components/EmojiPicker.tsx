@@ -1,6 +1,6 @@
-// === Module 10980: EmojiPicker ===
+// === Module 11017: EmojiPicker ===
 
-// Module 10980 (EmojiPicker)
+// Module 11017 (EmojiPicker)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;

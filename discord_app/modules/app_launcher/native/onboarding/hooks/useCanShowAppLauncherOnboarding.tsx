@@ -1,17 +1,17 @@
-// === Module 12875: useCanShowAppLauncherOnboarding ===
+// === Module 12918: useCanShowAppLauncherOnboarding ===
 
-// Module 12875 (useCanShowAppLauncherOnboarding)
+// Module 12918 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 12876 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 12877 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 12919 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 12920 */;
 
 const require = fn;
-const BuiltInSectionId = fn(6672).BuiltInSectionId;
+const BuiltInSectionId = fn(6673).BuiltInSectionId;
 let result = 5 * DurationsDefault.Millis.SECOND;
 let closure_11 = 5 * DurationsDefault.Millis.SECOND;
 let closure_12 = 14 * DurationsDefault.Millis.DAY;
@@ -62,7 +62,7 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
     items4.push(tmp2(5019).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
   }
   const tmp2Result10 = channelId(504);
-  const tmp2Result11 = channelId(9643);
+  const tmp2Result11 = channelId(9644);
   const items5 = [AppLauncherOnboardingStore];
   const stateFromStoresObject = channelId(504).useStateFromStoresObject(items5, () => ({ recentMessageMetadata: AppLauncherOnboardingStore.getRecentMessageMetadata(), recentApplicationCommandMetadata: AppLauncherOnboardingStore.getRecentApplicationCommandMetadata() }));
   ({ recentMessageMetadata, recentApplicationCommandMetadata } = stateFromStoresObject);

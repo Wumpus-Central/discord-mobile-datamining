@@ -1,13 +1,12 @@
-// === Module 18355: GuildRoleSubscriptionsUpsellActionSheet ===
+// === Module 18395: GuildRoleSubscriptionsUpsellActionSheet ===
 
-// Module 18355 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 18395 (GuildRoleSubscriptionsUpsellActionSheet)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
-import _modDef18356 from "module_18356" /* 18356 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18396 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,17 +30,16 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
     },
     children: null
   };
-  const obj2 = { source: _modDef18356 };
-  items = [closure_6(FastImageDefault, obj2), , , , ];
-  const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
+  items = [closure_6(PremiumRoleUnavailableImage.PremiumRoleUnavailableImage, {}), , , , ];
+  const obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
-  obj3.children = intl.string(util.t.C0m4rQ);
-  items[1] = closure_6(Text_Text.Text, obj3);
-  const obj4 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: null };
+  obj2.children = intl.string(util.t.C0m4rQ);
+  items[1] = closure_6(Text_Text.Text, obj2);
+  const obj3 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(util.t.zOHfEX);
-  items[2] = closure_6(Text_Text.Text, obj4);
-  const obj5 = {
+  obj3.children = intl2.string(util.t.zOHfEX);
+  items[2] = closure_6(Text_Text.Text, obj3);
+  const obj4 = {
     onPress: function handleCheckItOut() {
       closure_1_1(ContentDismissActionType.UNKNOWN);
       GuildSettingsActionCreatorsDefault.open(require, GuildSettingsSections.ROLE_SUBSCRIPTIONS);
@@ -49,10 +47,10 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
     text: null
   };
   const intl3 = util.intl;
-  obj5.text = intl3.string(util.t.OgQQbG);
-  items[3] = closure_6(components_Button_Button.Button, obj5);
-  const obj6 = { style: tmp.dismissButton, children: null };
-  const obj7 = {
+  obj4.text = intl3.string(util.t.OgQQbG);
+  items[3] = closure_6(components_Button_Button.Button, obj4);
+  const obj5 = { style: tmp.dismissButton, children: null };
+  const obj6 = {
     onPress() {
       return importDefault(ContentDismissActionType.UNKNOWN);
     },
@@ -60,9 +58,9 @@ export default function GuildRoleSubscriptionsUpsellActionSheet(arg0) {
     variant: "secondary"
   };
   const intl4 = util.intl;
-  obj7.text = intl4.string(util.t.WAI6xu);
-  obj6.children = closure_6(components_Button_Button.Button, obj7);
-  items[4] = closure_6(View, obj6);
+  obj6.text = intl4.string(util.t.WAI6xu);
+  obj5.children = closure_6(components_Button_Button.Button, obj6);
+  items[4] = closure_6(View, obj5);
   obj.children = items;
   return closure_7(Sheet_BottomSheet.BottomSheet, obj);
 };

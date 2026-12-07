@@ -1,11 +1,11 @@
-// === Module 19773: VoiceOrStageSummaryRow ===
+// === Module 19823: VoiceOrStageSummaryRow ===
 
-// Module 19773 (VoiceOrStageSummaryRow)
+// Module 19823 (VoiceOrStageSummaryRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import _modDef19374 from "module_19374" /* 19374 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19379 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import _modDef19419 from "module_19419" /* 19419 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19424 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,10 +90,10 @@ export default noop.memo(function VoiceOrStageSummaryRow(arg0) {
     const items3 = [, ];
     ({ badge: arr4[0], audienceBadge: arr4[1] } = tmp4);
     obj4.style = items3;
-    let obj5 = { size: max(1188).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: _modDef19374 };
+    let obj5 = { size: max(1188).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: _modDef19419 };
     const items4 = [closure_4(max(1188).Icon, obj5), ];
     let obj6 = { variant: "body-sm/semibold", style: { marginLeft: 4 }, children: audienceCount };
-    items4[1] = closure_4(max(5707).Text, obj6);
+    items4[1] = closure_4(max(5708).Text, obj6);
     obj4.children = items4;
     obj3.children = closure_5(tmp6, obj4);
     tmp8Result = tmp8(tmp6, obj3);

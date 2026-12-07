@@ -1,6 +1,6 @@
-// === Module 11720: useGuildIdsToFetchSoundsFor ===
+// === Module 11757: useGuildIdsToFetchSoundsFor ===
 
-// Module 11720 (useGuildIdsToFetchSoundsFor)
+// Module 11757 (useGuildIdsToFetchSoundsFor)
 import _mod19 from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import SoundboardStore from "SoundboardStore" /* 5395 */;

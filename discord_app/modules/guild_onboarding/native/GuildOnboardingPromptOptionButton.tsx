@@ -1,16 +1,16 @@
-// === Module 7571: GuildOnboardingPromptOptionButton ===
+// === Module 7572: GuildOnboardingPromptOptionButton ===
 
-// Module 7571 (GuildOnboardingPromptOptionButton)
+// Module 7572 (GuildOnboardingPromptOptionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7572 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7573 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;
@@ -478,9 +478,9 @@ export default function PromptOptionButton(option) {
       str = "";
     }
     obj8.name = str;
-    obj7.children = ref(tmp14(7575), obj8);
+    obj7.children = ref(tmp14(7576), obj8);
     tmp71Result = tmp71(c5, obj7);
-    const tmp14Result = tmp14(7575);
+    const tmp14Result = tmp14(7576);
   }
   const items19 = [tmp71Result, ];
   const obj10 = { style: tmp.optionText, children: null };
@@ -488,7 +488,7 @@ export default function PromptOptionButton(option) {
   let tmp77Result = null != option.description && option.description.length > 0;
   if (tmp77Result) {
     const obj12 = { variant: "body-xs/medium", color: "text-default", children: option.description };
-    tmp77Result = tmp77(tmp2(5707).Text, obj12);
+    tmp77Result = tmp77(tmp2(5708).Text, obj12);
   }
   items20[1] = tmp77Result;
   obj10.children = items20;
@@ -504,7 +504,7 @@ export default function PromptOptionButton(option) {
     let intl = tmp2(1113).intl;
     const obj15 = { memberCount: num };
     obj14.children = intl.format(tmp2(1113).t.EgKsZA, obj15);
-    obj13.children = tmp77(tmp2(5707).Text, obj14);
+    obj13.children = tmp77(tmp2(5708).Text, obj14);
     tmp77Result2 = tmp77(tmp14(1658).View, obj13);
   }
   items21[1] = tmp77Result2;

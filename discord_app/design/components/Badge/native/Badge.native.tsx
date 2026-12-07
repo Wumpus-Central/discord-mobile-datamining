@@ -1,13 +1,13 @@
-// === Module 6815: Badge ===
+// === Module 6816: Badge ===
 
-// Module 6815 (Badge)
+// Module 6816 (Badge)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useToken from "useToken" /* 5698 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import BadgeShared from "BadgeShared" /* 6816 */;
+import useToken from "useToken" /* 5699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import BadgeShared from "BadgeShared" /* 6817 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;

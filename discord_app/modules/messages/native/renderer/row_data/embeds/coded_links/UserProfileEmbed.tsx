@@ -1,14 +1,14 @@
-// === Module 14791: UserProfileEmbed ===
+// === Module 14835: UserProfileEmbed ===
 
-// Module 14791 (UserProfileEmbed)
+// Module 14835 (UserProfileEmbed)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1113 */;
-import Constants from "Constants" /* 5818 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8349 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11750 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11751 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12804 */;
+import Constants from "Constants" /* 5819 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8350 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11787 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11788 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12848 */;
 import size from "module_2" /* 2 */;
 
 const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;
@@ -39,13 +39,13 @@ export function createUserProfileEmbed(code, guild_id, theme) {
     } else if ("hidden" === type) {
       return null;
     } else if ("restricted" === type) {
-      ({ speedBumpType, displayName, avatarUri: avatarUri2 } = userProfileEmbedCard);
+      ({ speedBumpType, displayName, avatarUri: avatarUri3 } = userProfileEmbedCard);
       const tmp21 = getEmbedThemeColorsDefault(theme);
       const colors2 = tmp21.colors;
       const obj3 = {};
       const merged1 = Object.assign(tmp21.baseColors);
       obj3.thumbnailCornerRadius = 25;
-      obj3.thumbnailUrl = avatarUri2;
+      obj3.thumbnailUrl = avatarUri3;
       const intl5 = util.intl;
       obj3.headerText = intl5.string(util.t.JxM9jQ).toUpperCase();
       const intl6 = util.intl;
@@ -69,7 +69,7 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       return obj3;
     } else if ("card" === type) {
       ({ username, pronouns } = userProfileEmbedCard);
-      ({ title: title2, avatarUri, isPrivate } = userProfileEmbedCard);
+      ({ title: title2, avatarUri: avatarUri2, isPrivate } = userProfileEmbedCard);
       ({ colors, baseColors } = getEmbedThemeColorsDefault(theme));
       let formatToPlainStringResult = username;
       if ("" !== pronouns) {
@@ -80,7 +80,7 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       const obj6 = {};
       const merged2 = Object.assign(baseColors);
       obj6.thumbnailCornerRadius = 25;
-      obj6.thumbnailUrl = avatarUri;
+      obj6.thumbnailUrl = avatarUri2;
       const intl3 = util.intl;
       const t = util.t;
       const tmp14 = getEmbedThemeColorsDefault(theme);
@@ -97,13 +97,17 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       obj6.type = InviteTypes.GUILD;
       return obj6;
     } else if ("native_card" === type) {
+      const title = userProfileEmbedCard.title;
       const obj7 = {};
-      ({ title, bannerUri, bannerColor } = userProfileEmbedCard);
+      ({ displayNameStyles, avatarUri, bannerUri, bannerColor } = userProfileEmbedCard);
       const merged3 = Object.assign(getEmbedThemeColorsDefault(theme).baseColors);
       obj7.headerText = null;
       obj7.type = null;
       obj7.extendedType = CodedLinkExtendedType.USER_PROFILE_EMBED;
       obj7.embedCanBeTapped = true;
+      obj7.displayName = title;
+      obj7.displayNameStyles = displayNameStyles;
+      obj7.avatarUrl = avatarUri;
       obj7.bannerUrl = bannerUri;
       const tmpResult3 = RowGeneratorStyleSheet;
       obj7.bannerColor = tmpResult3.processColorOrThrow(utils_ColorUtils.int2hex(bannerColor));

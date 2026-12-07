@@ -1,8 +1,8 @@
-// === Module 14879: UserProfileGameDetailsList ===
+// === Module 14923: UserProfileGameDetailsList ===
 
-// Module 14879 (UserProfileGameDetailsList)
+// Module 14923 (UserProfileGameDetailsList)
 import nativeDefault from "native" /* 575 */;
-import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14880 */;
+import UserProfileWidgetExpandableItems from "UserProfileWidgetExpandableItems" /* 14924 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

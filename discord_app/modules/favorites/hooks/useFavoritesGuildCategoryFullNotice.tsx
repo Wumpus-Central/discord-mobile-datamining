@@ -1,11 +1,11 @@
-// === Module 18220: useFavoritesGuildCategoryFullNotice ===
+// === Module 18260: useFavoritesGuildCategoryFullNotice ===
 
-// Module 18220 (useFavoritesGuildCategoryFullNotice)
+// Module 18260 (useFavoritesGuildCategoryFullNotice)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import _modDef3920 from "module_3920" /* 3920 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import FavoritesHooks from "FavoritesHooks" /* 10691 */;
+import FavoritesHooks from "FavoritesHooks" /* 10727 */;
 import FavoriteStore from "FavoriteStore" /* 5038 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 10401: PremiumGiftCountdownBadge ===
+// === Module 10437: PremiumGiftCountdownBadge ===
 
-// Module 10401 (PremiumGiftCountdownBadge)
+// Module 10437 (PremiumGiftCountdownBadge)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

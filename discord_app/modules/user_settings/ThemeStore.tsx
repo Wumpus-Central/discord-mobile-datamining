@@ -7,7 +7,7 @@ import mapValuesDefault from "mapValues" /* 582 */;
 import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
 import resolveThemeDefault from "resolveTheme" /* 1239 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import updateBackgroundColorDefault from "updateBackgroundColor" /* 15922 */;
+import updateBackgroundColorDefault from "updateBackgroundColor" /* 15978 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;

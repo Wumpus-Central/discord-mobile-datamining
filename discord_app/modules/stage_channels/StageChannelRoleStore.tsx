@@ -1,13 +1,13 @@
-// === Module 6027: StageChannelRoleStore ===
+// === Module 6028: StageChannelRoleStore ===
 
-// Module 6027 (StageChannelRoleStore)
+// Module 6028 (StageChannelRoleStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5043 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6028 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6029 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;

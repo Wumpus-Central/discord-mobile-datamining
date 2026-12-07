@@ -1,14 +1,14 @@
-// === Module 20499: GuildSettingsModalIntegrationCommand ===
+// === Module 20549: GuildSettingsModalIntegrationCommand ===
 
-// Module 20499 (GuildSettingsModalIntegrationCommand)
+// Module 20549 (GuildSettingsModalIntegrationCommand)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20468 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import useGuildSettingsAppIntegrationDefault from "useGuildSettingsAppIntegration" /* 20518 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20471 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20521 */;
 
 require = fn;
 function CommandPermissions(guildId) {
@@ -61,14 +61,14 @@ function CommandPermissions(guildId) {
   callback = originalApplicationPermissions.useCallback(id2(function*() {
     _undefined(null);
     closure_10(true);
-    yield tmp26(20474).saveCommandPermissions({ applicationId: id, command, editedPermissions: editedTargetPermissions, guildId, originalApplicationPermissions });
+    yield tmp26(20524).saveCommandPermissions({ applicationId: id, command, editedPermissions: editedTargetPermissions, guildId, originalApplicationPermissions });
     if (1 === tmp7) {
       dependencyMap = 0;
       closure_128_0 = tmp26;
-      closure_129_11(new tmp3(5861)(closure_128_0));
+      closure_129_11(new tmp3(5862)(closure_128_0));
       closure_129_10(false);
       c5 = 3;
-      new tmp3(5861)(closure_128_0);
+      new tmp3(5862)(closure_128_0);
     } else if (arg0 === 1) {
       c5 = 3;
       throw value;

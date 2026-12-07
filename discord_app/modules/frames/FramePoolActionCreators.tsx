@@ -1,6 +1,6 @@
-// === Module 16308: FramePoolActionCreators ===
+// === Module 16365: FramePoolActionCreators ===
 
-// Module 16308 (FramePoolActionCreators)
+// Module 16365 (FramePoolActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// === Module 18992: conjureAdminUnpublish ===
+// === Module 19037: conjureAdminUnpublish ===
 
-// Module 18992 (conjureAdminUnpublish)
-import conjureAppInServer from "conjureAppInServer" /* 7785 */;
+// Module 19037 (conjureAdminUnpublish)
+import conjureAppInServer from "conjureAppInServer" /* 7786 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

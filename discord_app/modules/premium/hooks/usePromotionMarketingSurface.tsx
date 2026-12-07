@@ -1,10 +1,10 @@
-// === Module 10309: usePromotionMarketingSurface ===
+// === Module 10345: usePromotionMarketingSurface ===
 
-// Module 10309 (usePromotionMarketingSurface)
-import passesTrialOfferGateDefault from "passesTrialOfferGate" /* 10310 */;
+// Module 10345 (usePromotionMarketingSurface)
+import passesTrialOfferGateDefault from "passesTrialOfferGate" /* 10346 */;
 import noop from "module_19" /* 19 */;
-import UserOfferStore from "UserOfferStore" /* 6002 */;
-import PromotionsStore from "PromotionsStore" /* 9558 */;
+import UserOfferStore from "UserOfferStore" /* 6003 */;
+import PromotionsStore from "PromotionsStore" /* 9559 */;
 
 const require = globalThis.__r;
 

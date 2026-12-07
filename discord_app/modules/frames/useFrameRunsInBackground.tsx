@@ -1,7 +1,7 @@
-// === Module 13745: useFrameRunsInBackground ===
+// === Module 13789: useFrameRunsInBackground ===
 
-// Module 13745 (useFrameRunsInBackground)
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7783 */;
+// Module 13789 (useFrameRunsInBackground)
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7784 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import FramesStore from "FramesStore" /* 5381 */;
 

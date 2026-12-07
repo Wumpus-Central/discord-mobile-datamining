@@ -1,6 +1,6 @@
-// === Module 14328: getCurrentVoiceChannel ===
+// === Module 14372: getCurrentVoiceChannel ===
 
-// Module 14328 (getCurrentVoiceChannel)
+// Module 14372 (getCurrentVoiceChannel)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;

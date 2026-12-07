@@ -1,11 +1,11 @@
-// === Module 11932: showLongPressURLActionSheet ===
+// === Module 11969: showLongPressURLActionSheet ===
 
-// Module 11932 (showLongPressURLActionSheet)
-import LinkingDefault from "Linking" /* 5895 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import showShareActionSheet from "showShareActionSheet" /* 8937 */;
-import handleContentLinkingDefault from "handleContentLinking" /* 11933 */;
+// Module 11969 (showLongPressURLActionSheet)
+import LinkingDefault from "Linking" /* 5896 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import showShareActionSheet from "showShareActionSheet" /* 8938 */;
+import handleContentLinkingDefault from "handleContentLinking" /* 11970 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/links/native/showLongPressURLActionSheet.tsx");
@@ -130,7 +130,7 @@ export default function showLongPressURLActionSheet(urlString) {
     items1.unshift(obj8);
   }
   const arraySpreadResult = HermesBuiltin.arraySpread(items, 2);
-  const obj9 = { key: "LongPressUrl", header: null, options: null, hasIcons: false };
+  const obj9 = { key: "LongPressUrl", stackingBehavior: "stack", header: null, options: null, hasIcons: false };
   const obj10 = { title: null, subtitle: null };
   const intl6 = tmp8(tmp9[1]).intl;
   obj10.title = intl6.string(str(channelId[1]).t["5oIOLX"]);

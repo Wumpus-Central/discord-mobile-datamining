@@ -1,17 +1,17 @@
-// === Module 13813: CollectiblesShopGiftBadgePostPurchaseModal ===
+// === Module 13857: CollectiblesShopGiftBadgePostPurchaseModal ===
 
-// Module 13813 (CollectiblesShopGiftBadgePostPurchaseModal)
+// Module 13857 (CollectiblesShopGiftBadgePostPurchaseModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef2970 from "module_2970" /* 2970 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import ModalScreen from "ModalScreen" /* 7982 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 13814 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import ModalScreen from "ModalScreen" /* 7983 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import GiftBadgePostPurchaseDefault from "GiftBadgePostPurchase" /* 13858 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

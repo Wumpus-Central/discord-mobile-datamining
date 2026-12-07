@@ -1,11 +1,11 @@
-// === Module 19856: useIsVoicePanelParticipantFocusable ===
+// === Module 19906: useIsVoicePanelParticipantFocusable ===
 
-// Module 19856 (useIsVoicePanelParticipantFocusable)
+// Module 19906 (useIsVoicePanelParticipantFocusable)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import participantHasVideo from "participantHasVideo" /* 11553 */;
+import participantHasVideo from "participantHasVideo" /* 11590 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 const require = globalThis.__r;

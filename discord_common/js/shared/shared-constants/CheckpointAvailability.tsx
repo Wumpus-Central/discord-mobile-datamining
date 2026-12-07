@@ -1,6 +1,6 @@
-// === Module 12483: CheckpointAvailability ===
+// === Module 12527: CheckpointAvailability ===
 
-// Module 12483 (CheckpointAvailability)
+// Module 12527 (CheckpointAvailability)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointAvailability.tsx");

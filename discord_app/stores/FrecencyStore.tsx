@@ -1,6 +1,6 @@
-// === Module 6112: FrecencyStore ===
+// === Module 6113: FrecencyStore ===
 
-// Module 6112 (FrecencyStore)
+// Module 6113 (FrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,6 +1,6 @@
-// === Module 13275: PostReactionPermissionNudgeExperiment ===
+// === Module 13319: PostReactionPermissionNudgeExperiment ===
 
-// Module 13275 (PostReactionPermissionNudgeExperiment)
+// Module 13319 (PostReactionPermissionNudgeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 6010: GuildJoinRequestStore ===
+// === Module 6011: GuildJoinRequestStore ===
 
-// Module 6010 (GuildJoinRequestStore)
+// Module 6011 (GuildJoinRequestStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

@@ -1,8 +1,8 @@
-// === Module 8343: InAppReportsTextElement ===
+// === Module 8344: InAppReportsTextElement ===
 
-// Module 8343 (InAppReportsTextElement)
-import Text_Text from "Text/Text" /* 5707 */;
-import CustomMarkupAll from "CustomMarkup" /* 5740 */;
+// Module 8344 (InAppReportsTextElement)
+import Text_Text from "Text/Text" /* 5708 */;
+import CustomMarkupAll from "CustomMarkup" /* 5741 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

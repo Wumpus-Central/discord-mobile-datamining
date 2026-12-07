@@ -1,6 +1,6 @@
-// === Module 13744: useAppChannelRunningApp ===
+// === Module 13788: useAppChannelRunningApp ===
 
-// Module 13744 (useAppChannelRunningApp)
+// Module 13788 (useAppChannelRunningApp)
 import FramesStore from "FramesStore" /* 5381 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ export default function useAppChannelRunningApp(arg0) {
     return tmp4;
   }, items1);
   let obj = require("initialize");
-  let tmp4 = stateFromStores(13745)(stateFromStores);
+  let tmp4 = stateFromStores(13789)(stateFromStores);
   const items2 = [FramesStore];
   const items3 = [stateFromStores];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items2, () => {

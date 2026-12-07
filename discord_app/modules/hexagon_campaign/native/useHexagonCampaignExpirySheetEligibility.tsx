@@ -1,15 +1,15 @@
-// === Module 19742: useHexagonCampaignExpirySheetEligibility ===
+// === Module 19792: useHexagonCampaignExpirySheetEligibility ===
 
-// Module 19742 (useHexagonCampaignExpirySheetEligibility)
+// Module 19792 (useHexagonCampaignExpirySheetEligibility)
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;
-import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 16996 */;
+import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 17045 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16180 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16236 */;
 
 require = fn;
 const HexagonCampaignConstants = fn(5211);

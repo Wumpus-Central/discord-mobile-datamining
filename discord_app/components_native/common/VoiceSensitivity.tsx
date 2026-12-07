@@ -1,6 +1,6 @@
-// === Module 14317: VoiceSensitivity ===
+// === Module 14361: VoiceSensitivity ===
 
-// Module 14317 (VoiceSensitivity)
+// Module 14361 (VoiceSensitivity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
@@ -9,13 +9,13 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SpeakingStore from "SpeakingStore" /* 6026 */;
+import SpeakingStore from "SpeakingStore" /* 6027 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
-const NativePermissionTypes = fn(6526).NativePermissionTypes;
+const NativePermissionTypes = fn(6527).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5186);
@@ -117,7 +117,7 @@ export default function VoiceSensitivity(auto) {
               closure_0 = tmp4;
               c1 = 1;
               c2 = 1;
-              const obj4 = { value: onThresholdChange(6533).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
+              const obj4 = { value: onThresholdChange(6534).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {

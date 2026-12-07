@@ -1,10 +1,10 @@
-// === Module 19047: conjureAttachmentDrafts ===
+// === Module 19092: conjureAttachmentDrafts ===
 
-// Module 19047 (conjureAttachmentDrafts)
+// Module 19092 (conjureAttachmentDrafts)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18892 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18923 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18937 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18968 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
@@ -129,10 +129,10 @@ function takeConjureAttachmentRefs(projectId, chat) {
   }
 }
 let closure_3 = ["converted"];
-const sendUserMessage = fn(7799).sendUserMessage;
+const sendUserMessage = fn(7800).sendUserMessage;
 let closure_7 = [];
 let c8 = 1;
-const zustandStore = fn(5776).createZustandStore(() => ({ draftsByProject: {} }));
+const zustandStore = fn(5777).createZustandStore(() => ({ draftsByProject: {} }));
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("LOGOUT", () => {
   const keys = Object.keys(zustandStore.getState().draftsByProject);
@@ -161,7 +161,7 @@ export function conjureAttachmentTooLargeText(contentType) {
 export function uploadConjureAttachment(arg0, size, name, contentType) {
   _require = contentType;
   if (obj.isConjureAttachmentWithinLimit(size.size, contentType)) {
-    let tmpResult = tmp(18923);
+    let tmpResult = tmp(18968);
     const result = tmpResult.uploadAttachmentBytes(arg0, size, name, contentType);
     let catchPromise = result.catch((error) => {
       if (error instanceof conjureAttachmentRequests.ConjureAttachmentTooLargeError) {
@@ -180,11 +180,11 @@ export function uploadConjureAttachment(arg0, size, name, contentType) {
     let obj2 = { errorText: null };
     let intl = tmp(1113).intl;
     const obj3 = { size: null };
-    const tmpResult3 = tmp(18892);
-    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(18892).conjureAttachmentLimit(contentType));
+    const tmpResult3 = tmp(18937);
+    obj3.size = tmpResult3.formatConjureAttachmentLimit(tmp(18937).conjureAttachmentLimit(contentType));
     obj2.errorText = intl.formatToPlainString(_modDef4338.JZ59Bo, obj3);
     catchPromise = Promise.resolve(obj2);
-    const tmpResult4 = tmp(18892);
+    const tmpResult4 = tmp(18937);
   }
   return catchPromise;
 }

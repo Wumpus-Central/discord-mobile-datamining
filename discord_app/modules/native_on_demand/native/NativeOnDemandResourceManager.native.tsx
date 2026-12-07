@@ -1,11 +1,11 @@
-// === Module 20201: NativeOnDemandResourceManager ===
+// === Module 20251: NativeOnDemandResourceManager ===
 
-// Module 20201 (NativeOnDemandResourceManager)
+// Module 20251 (NativeOnDemandResourceManager)
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 let require = fn;
 const AppStates = fn(1071).AppStates;

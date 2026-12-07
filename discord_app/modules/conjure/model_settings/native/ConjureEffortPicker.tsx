@@ -1,13 +1,13 @@
-// === Module 18953: ConjureEffortPicker ===
+// === Module 18998: ConjureEffortPicker ===
 
-// Module 18953 (ConjureEffortPicker)
+// Module 18998 (ConjureEffortPicker)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import TableRadioRow from "TableRadioRow" /* 6891 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
-import ActionSheet from "ActionSheet" /* 7650 */;
-import ConjureEffortTiers from "ConjureEffortTiers" /* 18954 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 18955 */;
+import TableRadioRow from "TableRadioRow" /* 6892 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7595 */;
+import ActionSheet from "ActionSheet" /* 7651 */;
+import ConjureEffortTiers from "ConjureEffortTiers" /* 18999 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19000 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -123,14 +123,7 @@ class ConjureEffortPicker {
         items1[0] = tmp13Result1;
         str = settings.thinking;
         if (str == null) {
-          thinking = undefined;
-          if (tiers != null) {
-            tmp20 = tiers[settings.tier];
-            if (tmp20 != null) {
-              thinking = tmp20.thinking;
-            }
-          }
-          str = thinking;
+          str = tiers[settings.tier].thinking;
         }
         if (str == null) {
           str = "";
@@ -145,8 +138,8 @@ class ConjureEffortPicker {
         };
         obj19.title = stringResult2;
         obj19.accessibilityLabel = stringResult2;
-        thinking1 = choices.thinking;
-        obj19.children = thinking1.map((value) => {
+        thinking = choices.thinking;
+        obj19.children = thinking.map((value) => {
           let tmp2 = ConjureModelLabels.THINKING_LABELS[value];
           if (tmp2 == null) {
             tmp2 = value;

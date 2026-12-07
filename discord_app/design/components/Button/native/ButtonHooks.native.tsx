@@ -1,17 +1,17 @@
-// === Module 5727: ButtonHooks ===
+// === Module 5728: ButtonHooks ===
 
-// Module 5727 (ButtonHooks)
+// Module 5728 (ButtonHooks)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import shared from "shared" /* 5193 */;
 import native from "native" /* 5247 */;
-import useToken from "useToken" /* 5698 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import Icon from "Icon" /* 5723 */;
-import springPresets from "springPresets" /* 5724 */;
-import ButtonConstants from "ButtonConstants" /* 5726 */;
+import useToken from "useToken" /* 5699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import Icon from "Icon" /* 5724 */;
+import springPresets from "springPresets" /* 5725 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -585,8 +585,8 @@ export function useButtonPressAnimationProps(sharedValue) {
   }, items2);
   return obj2;
 }
-export (sm, arg1) => {
-  _require = sm;
+export (DEFAULT_BUTTON_SIZE, arg1) => {
+  _require = DEFAULT_BUTTON_SIZE;
   let flag = arg1;
   if (arg1 === undefined) {
     flag = false;
@@ -596,7 +596,7 @@ export (sm, arg1) => {
     BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER = require("ButtonConstants").BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER;
   }
   const fontScale = require("useFontScale").useFontScale();
-  items = [sm, flag, BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER, fontScale];
+  items = [DEFAULT_BUTTON_SIZE, flag, BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER, fontScale];
   return fontScale.useMemo(() => {
     Icon;
     if ("sm" === closure_0) {

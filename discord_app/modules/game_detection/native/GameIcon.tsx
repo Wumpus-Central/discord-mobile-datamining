@@ -1,12 +1,12 @@
-// === Module 7619: GameIcon ===
+// === Module 7620: GameIcon ===
 
-// Module 7619 (GameIcon)
+// Module 7620 (GameIcon)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import _modDef7620 from "module_7620" /* 7620 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import _modDef7621 from "module_7621" /* 7621 */;
 import _modDef7622 from "module_7622" /* 7622 */;
 import _modDef7623 from "module_7623" /* 7623 */;
+import _modDef7624 from "module_7624" /* 7624 */;
 import noop from "module_19" /* 19 */;
 
 class GameIcon {

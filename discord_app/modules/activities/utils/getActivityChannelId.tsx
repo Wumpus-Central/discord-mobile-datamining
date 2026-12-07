@@ -1,6 +1,6 @@
-// === Module 15657: getActivityChannelId ===
+// === Module 15713: getActivityChannelId ===
 
-// Module 15657 (getActivityChannelId)
+// Module 15713 (getActivityChannelId)
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;

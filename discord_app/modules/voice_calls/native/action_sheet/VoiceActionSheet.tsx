@@ -1,15 +1,15 @@
-// === Module 9053: VoiceActionSheet ===
+// === Module 9054: VoiceActionSheet ===
 
-// Module 9053 (VoiceActionSheet)
+// Module 9054 (VoiceActionSheet)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5693 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9054 */;
-import NUFVoiceChannelsTemplateDefault from "NUFVoiceChannelsTemplate" /* 9062 */;
-import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9065 */;
-import VoiceEmptyStateDefault from "VoiceEmptyState" /* 14536 */;
-import VoiceMemberListDefault from "VoiceMemberList" /* 14539 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5694 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9055 */;
+import NUFVoiceChannelsTemplateDefault from "NUFVoiceChannelsTemplate" /* 9063 */;
+import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9066 */;
+import VoiceEmptyStateDefault from "VoiceEmptyState" /* 14580 */;
+import VoiceMemberListDefault from "VoiceMemberList" /* 14583 */;
 import noop from "module_19" /* 19 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
 
@@ -49,7 +49,7 @@ export default function VoiceActionSheet(channel) {
     let obj3 = { children: null };
     const obj4 = { channel };
     obj3.children = closure_6(NUFVoiceChannelsTemplateDefault, obj4);
-    let children = closure_6(tmp5(7650).ActionSheet, obj3);
+    let children = closure_6(tmp5(7651).ActionSheet, obj3);
     let tmp8 = closure_6;
   } else if (stateFromStores) {
     const obj5 = { children: null };
@@ -58,7 +58,7 @@ export default function VoiceActionSheet(channel) {
     const obj7 = { channel };
     items2[1] = closure_6(VoiceEmptyStateDefault, obj7);
     obj5.children = items2;
-    children = closure_7(tmp5(7650).ActionSheet, obj5);
+    children = closure_7(tmp5(7651).ActionSheet, obj5);
     tmp8 = closure_6;
   } else {
     tmp8 = closure_6;
@@ -70,7 +70,7 @@ export default function VoiceActionSheet(channel) {
     items3[1] = closure_6(VoiceMemberListDefault, obj11);
     obj9.children = items3;
     obj8.children = closure_7(closure_4, obj9);
-    children = closure_6(tmp5(7650).ActionSheet, obj8);
+    children = closure_6(tmp5(7651).ActionSheet, obj8);
   }
-  return tmp8(channel(7609).AnalyticsLocationProvider, { value: tmp4(AnalyticsLocationDefault.VOICE_ACTION_SHEET).analyticsLocations, children });
+  return tmp8(channel(7610).AnalyticsLocationProvider, { value: tmp4(AnalyticsLocationDefault.VOICE_ACTION_SHEET).analyticsLocations, children });
 };

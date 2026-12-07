@@ -1,9 +1,9 @@
-// === Module 7555: GuildCategoryStore ===
+// === Module 7556: GuildCategoryStore ===
 
-// Module 7555 (GuildCategoryStore)
+// Module 7556 (GuildCategoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7556 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7557 */;
 import FavoriteStore from "FavoriteStore" /* 5038 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

@@ -1,11 +1,11 @@
-// === Module 16238: commands/config ===
+// === Module 16294: commands/config ===
 
-// Module 16238 (commands/config)
+// Module 16294 (commands/config)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import Constants_mod from "Constants" /* 5865 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import Constants_mod from "Constants" /* 5866 */;
 import Constants_mod from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16223 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16279 */;
 import size from "module_2" /* 2 */;
 
 let Constants = Constants_mod;

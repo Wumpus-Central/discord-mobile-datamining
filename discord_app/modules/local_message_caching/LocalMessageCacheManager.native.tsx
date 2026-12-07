@@ -1,21 +1,21 @@
-// === Module 16348: LocalMessageCacheManager ===
+// === Module 16405: LocalMessageCacheManager ===
 
-// Module 16348 (LocalMessageCacheManager)
+// Module 16405 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import DateUtils from "DateUtils" /* 5008 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
-import createMessageDefault from "createMessage" /* 11140 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12095 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import createMessageDefault from "createMessage" /* 11177 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12132 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5129 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 
 require = fn;
@@ -261,10 +261,10 @@ let closure_26 = async function _rehydrateFailedMessages(arg0) {
     }
   }
 };
-const SendMessageOptionsStore = fn(11944);
+const SendMessageOptionsStore = fn(11981);
 const Constants = fn(1071);
 ({ MessageStates: closure_9, MessageTypes: closure_10 } = Constants);
-const MutexUtils = fn(16349);
+const MutexUtils = fn(16406);
 let closure_11 = MutexUtils.createLock();
 let closure_12 = new LoggerDefault("LocalMessageCacheManager");
 const LocalMessageCacheManagerMessageCacheKey = "LocalMessageCacheManagerMessageCacheKey";
@@ -985,7 +985,7 @@ prototype["_initialize"] = function _initialize() {
                 c6 = 1;
                 closure_131_1 = tmp10;
                 channel_id = closure_131_1.channel_id;
-                let obj9 = values(6502);
+                let obj9 = values(6503);
                 value = obj9.get(channel_id);
                 dependencyMap = value;
                 if (value == null) {

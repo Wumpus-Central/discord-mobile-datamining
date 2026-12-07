@@ -1,17 +1,17 @@
-// === Module 18941: useConjurePublishSchedule ===
+// === Module 18986: useConjurePublishSchedule ===
 
-// Module 18941 (useConjurePublishSchedule)
+// Module 18986 (useConjurePublishSchedule)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7799 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ensureConnection = fn(7799).ensureConnection;
+const ensureConnection = fn(7800).ensureConnection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/publish_schedule/useConjurePublishSchedule.tsx");
 

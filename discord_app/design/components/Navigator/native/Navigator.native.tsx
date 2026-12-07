@@ -1,19 +1,19 @@
-// === Module 7311: Navigator ===
+// === Module 7312: Navigator ===
 
-// Module 7311 (Navigator)
+// Module 7312 (Navigator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import SentryInitUtils from "SentryInitUtils" /* 1245 */;
 import Link from "Link" /* 1506 */;
-import BackPressTracking from "BackPressTracking" /* 5704 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import _mod6834 from "module_6834" /* 6834 */;
-import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7312 */;
-import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7313 */;
-import StackNavigator from "StackNavigator" /* 7314 */;
-import NavigatorScreen from "NavigatorScreen" /* 7347 */;
-import useNavigationTheme from "useNavigationTheme" /* 7354 */;
+import BackPressTracking from "BackPressTracking" /* 5705 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import _mod6835 from "module_6835" /* 6835 */;
+import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7313 */;
+import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7314 */;
+import StackNavigator from "StackNavigator" /* 7315 */;
+import NavigatorScreen from "NavigatorScreen" /* 7348 */;
+import useNavigationTheme from "useNavigationTheme" /* 7355 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -262,7 +262,7 @@ function WrappedNavigationStack(arg0) {
     }
     return tmp2;
   }), 1)[0];
-  const tmp5 = navigationContainerRef(5995)();
+  const tmp5 = navigationContainerRef(5996)();
   let navigationTheme1 = useNavigationTheme.useNavigationTheme(tmp5);
   const obj4 = { ref: navigationContainerRef, theme: null, initialState: null, onReady: null, onStateChange: null, children: null };
   if (null != navigationTheme) {
@@ -277,7 +277,7 @@ function WrappedNavigationStack(arg0) {
     initialRouteState = tmp8;
   }
   const obj5 = { children: null };
-  const obj6 = { value: "t", children: 0 };
+  const obj6 = { value: "t", children: null };
   obj4.initialState = initialRouteState;
   obj4.onReady = function onReady() {
     const routingInstrumentation = SentryInitUtils.routingInstrumentation;
@@ -287,7 +287,7 @@ function WrappedNavigationStack(arg0) {
   const merged1 = Object.assign(merged);
   obj4.children = <NavigationStack initialRouteName={initialRouteName} />;
   obj6.children = jsx(Link.NavigationContainer, { ref: navigationContainerRef, theme: null, initialState: null, onReady: null, onStateChange: null, children: null });
-  obj5.children = jsx(_mod6834.HeaderBackContext.Provider, { value: "t", children: 0 });
+  obj5.children = jsx(_mod6835.HeaderBackContext.Provider, { value: "t", children: null });
   return jsx(Link.NavigationIndependentTree, { children: null });
 }
 get_ActivityIndicator = fn(17);

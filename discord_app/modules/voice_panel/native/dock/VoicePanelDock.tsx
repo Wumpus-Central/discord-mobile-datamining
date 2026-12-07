@@ -1,23 +1,23 @@
-// === Module 18597: VoicePanelDock ===
+// === Module 18639: VoicePanelDock ===
 
-// Module 18597 (VoicePanelDock)
+// Module 18639 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
 import ExternalPipDefault from "ExternalPip" /* 5504 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import ContextMenu from "ContextMenu" /* 9988 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 9989 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11547 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11552 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11580 */;
-import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 18596 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18598 */;
-import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 18621 */;
-import VoicePanelDockControlsDefault from "VoicePanelDockControls" /* 18627 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import ContextMenu from "ContextMenu" /* 9991 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 9992 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11589 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11617 */;
+import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset" /* 18638 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18640 */;
+import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay" /* 18663 */;
+import VoicePanelDockControlsDefault from "VoicePanelDockControls" /* 18669 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -77,10 +77,10 @@ function DockPressTargetGuard(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelModes = fn(11548).VoicePanelModes;
-const VoicePanelDockConstants = fn(11572);
+const VoicePanelModes = fn(11585).VoicePanelModes;
+const VoicePanelDockConstants = fn(11609);
 ({ DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: closure_8, DOCK_PULL_SNAP_DISTANCE: closure_9, DOCK_PULL_SNAP_GIVE: closure_10, DOCK_TAP_MAX_MOVEMENT: closure_11, getDockInset: closure_12, DOCK_DRAG_HANDLE_TOP, DOCK_DRAG_HANDLE_WIDTH, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
-const GestureConstants = fn(11573);
+const GestureConstants = fn(11610);
 ({ FLING_MIN_DISTANCE: map1, FLING_MIN_VELOCITY: closure_14, PULL_GESTURE_ACTIVATION_DISTANCE: closure_15, PULL_GESTURE_RESISTANCE: closure_16, PULL_GESTURE_SNAP_TIMING: closure_17, PULL_GESTURE_UNSNAP_TIMING: closure_18 } = GestureConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);

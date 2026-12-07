@@ -1,14 +1,14 @@
-// === Module 10723: conjureMoveSettling ===
+// === Module 10759: conjureMoveSettling ===
 
-// Module 10723 (conjureMoveSettling)
+// Module 10759 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
-import conjureChatTurns from "conjureChatTurns" /* 7749 */;
-import conjureChatHistory from "conjureChatHistory" /* 7751 */;
+import conjureChatTurns from "conjureChatTurns" /* 7750 */;
+import conjureChatHistory from "conjureChatHistory" /* 7752 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
 
 const require = globalThis.__r;
 
@@ -498,9 +498,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp28(7751).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp28(7752).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp28(7751).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp28(7752).TURN_ENTRY_PREFIX.length);
                   }
                 }
               }

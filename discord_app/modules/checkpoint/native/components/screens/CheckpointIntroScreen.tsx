@@ -1,14 +1,14 @@
-// === Module 12713: CheckpointIntroScreen ===
+// === Module 12757: CheckpointIntroScreen ===
 
-// Module 12713 (CheckpointIntroScreen)
+// Module 12757 (CheckpointIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _modDef3558 from "module_3558" /* 3558 */;
-import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12714 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12715 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12716 */;
-import CheckpointTextDefault from "CheckpointText" /* 12717 */;
+import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12758 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12759 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12760 */;
+import CheckpointTextDefault from "CheckpointText" /* 12761 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const CheckpointConstants = fn(6118);
+const CheckpointConstants = fn(6119);
 ({ CHECKPOINT_CONTROL_SIZE: metroImportDefault, CHECKPOINT_INTRODUCTION_FADE_IN_DURATION_MS: closure_8, CHECKPOINT_INTRODUCTION_REVEAL_DURATION_MS: closure_9, CHECKPOINT_NAV_HEIGHT: closure_10 } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
@@ -127,7 +127,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp20Result = !tmp8;
   if (!tmp8) {
     const obj8 = { style: tmp.globe };
-    tmp20Result = closure_11(tmp2(12718), obj8);
+    tmp20Result = closure_11(tmp2(12762), obj8);
   }
   items6[1] = tmp20Result;
   obj7.children = items6;
@@ -146,8 +146,8 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
     const obj11 = { variant: "heading-lg/medium", children: null };
     const intl2 = tmp9(1113).intl;
     obj11.children = intl2.string(tmp2(3558)["2GRr6H"]);
-    tmp20Result2 = closure_11(tmp2(12717), obj11);
-    const tmp2Result6 = tmp2(12717);
+    tmp20Result2 = closure_11(tmp2(12761), obj11);
+    const tmp2Result6 = tmp2(12761);
   }
   items9[1] = tmp20Result2;
   obj9.children = items9;

@@ -1,13 +1,13 @@
-// === Module 20740: NotificationSettingChannelOverrides ===
+// === Module 20790: NotificationSettingChannelOverrides ===
 
-// Module 20740 (NotificationSettingChannelOverrides)
+// Module 20790 (NotificationSettingChannelOverrides)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7556 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7557 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7555 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7556 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 

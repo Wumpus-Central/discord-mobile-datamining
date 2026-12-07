@@ -1,18 +1,18 @@
-// === Module 18125: guilds/Guilds ===
+// === Module 18165: guilds/Guilds ===
 
-// Module 18125 (guilds/Guilds)
+// Module 18165 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15819 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15875 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 
 require = fn;
-const YouBarNavigatorScreens = fn(10329).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10365).YouBarNavigatorScreens;
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -21,11 +21,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds/Guilds.tsx");
 
 export default noop.memo(function GuildsOnly() {
-  const trackTabPerformance = enabled(18126).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-  let obj = enabled(18126);
+  const trackTabPerformance = enabled(18166).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+  let obj = enabled(18166);
   const tmp5 = isChatBesideChannelList(5358)();
-  const isEligibleForQuests = enabled(9650).getIsEligibleForQuests();
-  const GuildsRenderExperiment = enabled(18127).GuildsRenderExperiment;
+  const isEligibleForQuests = enabled(9651).getIsEligibleForQuests();
+  const GuildsRenderExperiment = enabled(18167).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
   isChatBesideChannelList = undefined;
   dependencyMap = undefined;
@@ -105,16 +105,16 @@ export default noop.memo(function GuildsOnly() {
   }
   if (!enabled) {
     const obj3 = { gradient: tmp5, children: null };
-    const items1 = [closure_8(tmp4(18128), {}), closure_8(tmp4(18551), {}), closure_8(tmp4(18594), { placement: "channel-list" }), , ];
+    const items1 = [closure_8(tmp4(18168), {}), closure_8(tmp4(18593), {}), closure_8(tmp4(18636), { placement: "channel-list" }), , ];
     let tmp10Result = isEligibleForQuests;
     if (isEligibleForQuests) {
-      tmp10Result = closure_8(tmp4(17153), {});
+      tmp10Result = closure_8(tmp4(17202), {});
     }
     const obj4 = { children: null };
     items1[3] = tmp10Result;
-    items1[4] = closure_8(tmp(18110).BackgroundChatHost, {});
+    items1[4] = closure_8(tmp(18150).BackgroundChatHost, {});
     obj4.children = items1;
-    obj3.children = closure_9(tmp(17068).QuestDockExternalCoordinationContextProvider, obj4);
+    obj3.children = closure_9(tmp(17117).QuestDockExternalCoordinationContextProvider, obj4);
     let tmp10Result2 = closure_8(tmp(5247).ThemeContextProvider, obj3);
   } else {
     tmp10Result2 = null;

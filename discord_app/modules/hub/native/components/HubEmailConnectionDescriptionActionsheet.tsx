@@ -1,11 +1,12 @@
-// === Module 13657: HubEmailConnectionDescriptionActionsheet ===
+// === Module 13701: HubEmailConnectionDescriptionActionsheet ===
 
-// Module 13657 (HubEmailConnectionDescriptionActionsheet)
+// Module 13701 (HubEmailConnectionDescriptionActionsheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useMountEffect from "useMountEffect" /* 5717 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7595 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,22 +19,24 @@ let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hub/native/components/HubEmailConnectionDescriptionActionsheet.tsx");
 
-export default function HubEmailConnectionDescriptionActionsheet() {
-  const obj = { header: null, children: null };
-  const obj2 = { title: null };
+export default function HubEmailConnectionDescriptionActionsheet(onClose) {
+  const tmp = closure_5();
+  const unmountEffect = useMountEffect.useUnmountEffect(onClose.onClose);
+  const obj2 = { header: null, children: null };
+  const obj3 = { title: null };
   const intl = util.intl;
-  obj2.title = intl.string(util.t["48kg+O"]);
-  obj.header = React3(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2);
-  const obj3 = { style: closure_5().content, children: null };
-  const obj4 = { variant: "body-md/normal", color: "text-default", children: null };
-  const intl2 = util.intl;
-  obj4.children = intl2.string(util.t.O1k9XX);
-  items = [React3(Text_Text.Text, obj4), ];
+  obj3.title = intl.string(util.t["48kg+O"]);
+  obj2.header = React3(BottomSheetTitleHeader.BottomSheetTitleHeader, obj3);
+  const obj4 = { style: tmp.content, children: null };
   const obj5 = { variant: "body-md/normal", color: "text-default", children: null };
+  const intl2 = util.intl;
+  obj5.children = intl2.string(util.t.O1k9XX);
+  items = [React3(Text_Text.Text, obj5), ];
+  const obj6 = { variant: "body-md/normal", color: "text-default", children: null };
   const intl3 = util.intl;
-  obj5.children = intl3.string(util.t.FV5dvh);
-  items[1] = React3(Text_Text.Text, obj5);
-  obj3.children = items;
-  obj.children = React4(View, obj3);
-  return React3(Sheet_BottomSheet.BottomSheet, obj);
+  obj6.children = intl3.string(util.t.FV5dvh);
+  items[1] = React3(Text_Text.Text, obj6);
+  obj4.children = items;
+  obj2.children = React4(View, obj4);
+  return React3(Sheet_BottomSheet.BottomSheet, obj2);
 };

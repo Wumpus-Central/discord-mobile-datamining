@@ -1,13 +1,13 @@
-// === Module 18234: VoiceUsers ===
+// === Module 18274: VoiceUsers ===
 
-// Module 18234 (VoiceUsers)
+// Module 18274 (VoiceUsers)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9029 */;
-import ChannelListLayout from "ChannelListLayout" /* 10835 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13400 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9030 */;
+import ChannelListLayout from "ChannelListLayout" /* 10871 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13444 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 
@@ -60,7 +60,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   const channel = voiceState.channel;
   const collapsed = voiceState.collapsed;
   const tmp = channel;
-  const tmp3 = closure_11(channel(9029)());
+  const tmp3 = closure_11(channel(9030)());
   const obj = user(9242);
   const result = obj.withLocalSelfMuteDeaf(voiceState.voiceState, user(9242).useLocalSelfMuteDeaf());
   const obj2 = user(9242);
@@ -87,7 +87,7 @@ let closure_12 = noop.memo(function VoiceStateUserItem(voiceState) {
   obj7.sessionId = result.sessionId;
   obj7.channel = channel;
   obj7.isGuest = isGuest;
-  obj4.children = closure_6(tmp(18235), obj7, user.id);
+  obj4.children = closure_6(tmp(18275), obj7, user.id);
   return closure_6(View, obj4);
 });
 const size = fn(2);

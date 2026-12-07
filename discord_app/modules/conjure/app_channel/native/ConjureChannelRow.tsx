@@ -1,12 +1,12 @@
-// === Module 18323: ConjureChannelRow ===
+// === Module 18363: ConjureChannelRow ===
 
-// Module 18323 (ConjureChannelRow)
+// Module 18363 (ConjureChannelRow)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13224 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18324 */;
-import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18325 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13267 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18364 */;
+import ConjureNumberBadgeDefault from "ConjureNumberBadge" /* 18365 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,8 +15,8 @@ const Routes = fn(1071).Routes;
 const StaticChannelRoute = fn(5042).StaticChannelRoute;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
-let obj2 = { container: { marginVertical: fn(5744).CHANNEL_MARGIN_VERTICAL, marginHorizontal: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md }, badge: null };
-const obj3 = { marginVertical: fn(5744).CHANNEL_MARGIN_VERTICAL, marginHorizontal: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md };
+let obj2 = { container: { marginVertical: fn(5745).CHANNEL_MARGIN_VERTICAL, marginHorizontal: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md }, badge: null };
+const obj3 = { marginVertical: fn(5745).CHANNEL_MARGIN_VERTICAL, marginHorizontal: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.md };
 obj2.badge = { paddingStart: nativeDefault.space.PX_4 };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -32,10 +32,10 @@ export default function ConjureChannelRow(selected) {
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   if (true === selected) {
-    let DEFAULT = id(13224).ChannelModes.SELECTED;
+    let DEFAULT = id(13267).ChannelModes.SELECTED;
     let tmp7 = id;
   } else {
-    const ChannelModes = id(13224).ChannelModes;
+    const ChannelModes = id(13267).ChannelModes;
     if (hasUnread) {
       DEFAULT = ChannelModes.UNREAD_IMPORTANT;
       tmp7 = tmp6;
@@ -55,9 +55,9 @@ export default function ConjureChannelRow(selected) {
   const intl2 = tmp7(1113).intl;
   obj2.name = intl2.string(_modDef4338.uk6jhJ);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp7(13224).BaseChannelName, { name: null, mode: null });
+  obj.name = jsx(tmp7(13267).BaseChannelName, { name: null, mode: null });
   const tmp3Result = BaseChannelItemDefault;
-  obj.icon = jsx(tmp7(13224).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(10763).MagicWandIcon });
+  obj.icon = jsx(tmp7(13267).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(10799).MagicWandIcon });
   let tmp9Result = null;
   if (badgeCount > 0) {
     const obj4 = { style: tmp.badge, children: null };

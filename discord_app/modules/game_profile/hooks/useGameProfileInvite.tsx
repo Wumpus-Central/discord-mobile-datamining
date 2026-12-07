@@ -1,13 +1,13 @@
-// === Module 9367: useGameProfileInvite ===
+// === Module 9368: useGameProfileInvite ===
 
-// Module 9367 (useGameProfileInvite)
+// Module 9368 (useGameProfileInvite)
 import DurationsDefault from "Durations" /* 1088 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7923 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7924 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GameStore from "GameStore" /* 2145 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5037 */;
-import InviteStore from "InviteStore" /* 5805 */;
+import InviteStore from "InviteStore" /* 5806 */;
 
 const require = globalThis.__r;
 

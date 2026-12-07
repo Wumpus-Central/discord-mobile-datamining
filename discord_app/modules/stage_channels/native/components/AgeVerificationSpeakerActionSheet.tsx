@@ -1,11 +1,11 @@
-// === Module 14293: AgeVerificationSpeakerActionSheet ===
+// === Module 14337: AgeVerificationSpeakerActionSheet ===
 
-// Module 14293 (AgeVerificationSpeakerActionSheet)
+// Module 14337 (AgeVerificationSpeakerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,12 +27,12 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }
   const tmp = closure_6();
-  let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, { style: tmp.header, children: closure_4(onClose(6895).TrafficConeSpotIllustration, { width: 120, height: 120 }) }), children: null };
+  let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, { style: tmp.header, children: closure_4(onClose(6896).TrafficConeSpotIllustration, { width: 120, height: 120 }) }), children: null };
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
   const intl = onClose(1113).intl;
   obj4.children = intl.string(onClose(1113).t.zvubnM);
-  items = [closure_4(onClose(5707).Text, obj4), ];
+  items = [closure_4(onClose(5708).Text, obj4), ];
   const obj5 = { style: tmp.footer, children: null };
   const obj6 = {
     size: "lg",
@@ -47,15 +47,15 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
   };
   const intl2 = onClose(1113).intl;
   obj6.text = intl2.string(onClose(1113).t.KXVgjt);
-  const items1 = [closure_4(onClose(5721).Button, obj6), ];
+  const items1 = [closure_4(onClose(5722).Button, obj6), ];
   const obj7 = { size: "lg", onPress: handleDismiss, text: null, variant: "secondary" };
   const intl3 = onClose(1113).intl;
   obj7.text = intl3.string(onClose(1113).t.WAI6xu);
-  items1[1] = closure_4(onClose(5721).Button, obj7);
+  items1[1] = closure_4(onClose(5722).Button, obj7);
   obj5.children = items1;
   items[1] = closure_5(View, obj5);
   obj3.children = items;
   obj.children = closure_5(View, obj3);
-  return closure_4(onClose(7650).ActionSheet, obj);
+  return closure_4(onClose(7651).ActionSheet, obj);
 };
 export const AGE_VERIFICATION_SPEAKER_SHEET_KEY = "AgeVerificationSpeakerActionSheet";

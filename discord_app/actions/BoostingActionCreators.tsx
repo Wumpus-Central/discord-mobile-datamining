@@ -1,11 +1,11 @@
-// === Module 8448: actions/BoostingActionCreators ===
+// === Module 8449: actions/BoostingActionCreators ===
 
-// Module 8448 (actions/BoostingActionCreators)
+// Module 8449 (actions/BoostingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8449 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8450 */;
+import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8450 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8451 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 
 require = fn;

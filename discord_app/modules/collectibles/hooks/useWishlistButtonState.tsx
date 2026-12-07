@@ -1,10 +1,10 @@
-// === Module 8793: useWishlistButtonState ===
+// === Module 8794: useWishlistButtonState ===
 
-// Module 8793 (useWishlistButtonState)
+// Module 8794 (useWishlistButtonState)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 
 const require = globalThis.__r;
 

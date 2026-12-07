@@ -1,13 +1,13 @@
-// === Module 17295: SettingsAppearancePickerUtils ===
+// === Module 17344: SettingsAppearancePickerUtils ===
 
-// Module 17295 (SettingsAppearancePickerUtils)
+// Module 17344 (SettingsAppearancePickerUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import utils_ColorDefault from "utils/Color" /* 5184 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15820 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15876 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -207,7 +207,7 @@ export function convertThemesToAnimatedThemes(c1) {
 }
 export function useLaunchWelcomeSystemTheme() {
   const tmp4 = getSystemThemeDefault() === ThemeTypes.LIGHT ? ThemeTypes.LIGHT : ThemeTypes.DARK;
-  token = token(5698).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW, tmp4);
+  token = token(5699).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW, tmp4);
   items = [token];
   return noop.useMemo(() => {
     const obj = { theme: "system", name: null, midpointPercentage: 50, angle: 0, colors: null };

@@ -1,11 +1,11 @@
-// === Module 11528: ChannelFollowSuccessAlert ===
+// === Module 11565: ChannelFollowSuccessAlert ===
 
-// Module 11528 (ChannelFollowSuccessAlert)
+// Module 11565 (ChannelFollowSuccessAlert)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useThemeDefault from "useTheme" /* 5995 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -13,8 +13,8 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-let items = [fn(11529), fn(11530), fn(11531)];
-let items1 = [fn(11532), fn(11533), fn(11534)];
+let items = [fn(11566), fn(11567), fn(11568)];
+let items1 = [fn(11569), fn(11570), fn(11571)];
 const items2 = [
   () => {
     const intl = util.intl;

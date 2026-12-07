@@ -1,8 +1,8 @@
-// === Module 10469: PremiumGiftBackgroundAnimation ===
+// === Module 10505: PremiumGiftBackgroundAnimation ===
 
-// Module 10469 (PremiumGiftBackgroundAnimation)
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8572 */;
-import GiftAnimationData from "GiftAnimationData" /* 10470 */;
+// Module 10505 (PremiumGiftBackgroundAnimation)
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8573 */;
+import GiftAnimationData from "GiftAnimationData" /* 10506 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;

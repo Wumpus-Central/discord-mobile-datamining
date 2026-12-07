@@ -1,6 +1,6 @@
-// === Module 10748: conjurePublishFailureMessage ===
+// === Module 10784: conjurePublishFailureMessage ===
 
-// Module 10748 (conjurePublishFailureMessage)
+// Module 10784 (conjurePublishFailureMessage)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import size from "module_2" /* 2 */;

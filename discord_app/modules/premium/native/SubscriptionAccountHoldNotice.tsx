@@ -1,9 +1,9 @@
-// === Module 10273: SubscriptionAccountHoldNotice ===
+// === Module 10276: SubscriptionAccountHoldNotice ===
 
-// Module 10273 (SubscriptionAccountHoldNotice)
+// Module 10276 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import _modDef10274 from "module_10274" /* 10274 */;
+import _modDef10277 from "module_10277" /* 10277 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,13 +25,13 @@ export default function SubscriptionAccountHoldNotice(subscription) {
   if (subscription.status === SubscriptionStatusTypes.ACCOUNT_HOLD) {
     const obj = { style: tmp.container, children: null };
     const obj2 = { style: tmp.textContainer, children: null };
-    const obj3 = { size: subscription(1188).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10274 };
+    const obj3 = { size: subscription(1188).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10277 };
     items = [closure_6(subscription(1188).Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: null };
     const intl = subscription(1113).intl;
     const obj5 = { endDate: subscription.currentPeriodEnd, planDescription: subscription(2179).getDisplayName(subscription.planId) };
     obj4.children = intl.format(subscription(1113).t["7I21Iz"], obj5);
-    items[1] = closure_6(subscription(5707).Text, obj4);
+    items[1] = closure_6(subscription(5708).Text, obj4);
     obj2.children = items;
     const items1 = [closure_7(closure_4, obj2), ];
     const obj7 = { size: "sm", text: null, onPress: null };
@@ -40,7 +40,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
     obj7.onPress = function onPress() {
       return React3.openURL(PremiumUtils.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "PAYMENT_SOURCE_MANAGEMENT"));
     };
-    items1[1] = closure_6(subscription(5721).Button, obj7);
+    items1[1] = closure_6(subscription(5722).Button, obj7);
     obj.children = items1;
     tmp2 = closure_7(closure_4, obj);
     const obj6 = subscription(2179);

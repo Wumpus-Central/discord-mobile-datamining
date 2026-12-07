@@ -1,8 +1,8 @@
-// === Module 10280: LinkButton ===
+// === Module 10283: LinkButton ===
 
-// Module 10280 (LinkButton)
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
+// Module 10283 (LinkButton)
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

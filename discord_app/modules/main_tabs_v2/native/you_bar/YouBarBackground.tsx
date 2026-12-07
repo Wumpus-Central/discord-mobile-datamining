@@ -1,14 +1,14 @@
-// === Module 18576: YouBarBackground ===
+// === Module 18618: YouBarBackground ===
 
-// Module 18576 (YouBarBackground)
+// Module 18618 (YouBarBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5698 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import _modDef6867 from "module_6867" /* 6867 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17154 */;
+import useToken from "useToken" /* 5699 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import _modDef6868 from "module_6868" /* 6868 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17203 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -31,7 +31,7 @@ function YouBarMaskedBackground(barWidth) {
   const size1 = { position: "absolute", top: YOU_BAR_HEIGHT / 2, width: 8, left: diff - 8, height: YOU_BAR_HEIGHT / 2 };
   obj5.style = size1;
   const obj4 = { style: { position: "absolute", top: YOU_BAR_HEIGHT / 2, left: diff - 1, right: 0, bottom: 0, backgroundColor: "black" } };
-  const tmp3 = _modDef6867;
+  const tmp3 = _modDef6868;
   const tmp4 = LinearGradientDefault;
   const obj9 = _modDef671("#000000");
   const items1 = [_modDef671("#000000").alpha(0).hex(), "#000000"];
@@ -96,7 +96,7 @@ function YouBarAnimatedBackground(arg0) {
   return timestampProducer(_modDef1658.View, obj3);
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17067);
+const YouBarConstants = fn(17116);
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const jsxProd = fn(21);

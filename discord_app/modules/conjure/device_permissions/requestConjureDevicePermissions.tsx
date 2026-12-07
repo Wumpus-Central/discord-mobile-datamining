@@ -1,11 +1,11 @@
-// === Module 10734: requestConjureDevicePermissions ===
+// === Module 10770: requestConjureDevicePermissions ===
 
-// Module 10734 (requestConjureDevicePermissions)
+// Module 10770 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import FramesStore from "FramesStore" /* 5381 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10735 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10771 */;
 
 const require = fn;
 let closure_10 = async function _requestConjureDevicePermissions(arg0) {

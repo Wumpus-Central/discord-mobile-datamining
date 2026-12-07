@@ -1,11 +1,11 @@
-// === Module 6030: GuildMemberRequesterStore ===
+// === Module 6031: GuildMemberRequesterStore ===
 
-// Module 6030 (GuildMemberRequesterStore)
+// Module 6031 (GuildMemberRequesterStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5106 */;
-import GuildMemberRequesterDefault from "GuildMemberRequester" /* 6031 */;
+import GuildMemberRequesterDefault from "GuildMemberRequester" /* 6032 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;

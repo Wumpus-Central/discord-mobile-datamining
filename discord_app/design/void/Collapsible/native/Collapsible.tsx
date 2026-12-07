@@ -1,9 +1,9 @@
-// === Module 15934: Collapsible ===
+// === Module 15990: Collapsible ===
 
-// Module 15934 (Collapsible)
+// Module 15990 (Collapsible)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5718 */;
+import spring_spring from "spring/spring" /* 5719 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

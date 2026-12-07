@@ -1,14 +1,14 @@
-// === Module 14616: DestinationFailedAlertModal ===
+// === Module 14660: DestinationFailedAlertModal ===
 
-// Module 14616 (DestinationFailedAlertModal)
+// Module 14660 (DestinationFailedAlertModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import AlertModal from "AlertModal" /* 5633 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9975 */;
+import AlertModal from "AlertModal" /* 5634 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -41,7 +41,7 @@ function FailedUserRow(user) {
   let tmp9Result = null;
   if (null != user) {
     const obj3 = { style: tmp.row, children: null };
-    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: false, isVROnline: null, size: true, avatarDecoration: 148, autoStatusCutout: "nl-BQ" };
+    const obj4 = { user, guildId: "Boolean", status: true, isMobileOnline: null, isVROnline: null, size: null, avatarDecoration: true, autoStatusCutout: "mix" };
     let tmp13 = null;
     if (StatusTypes.OFFLINE !== status) {
       tmp13 = status;
@@ -57,7 +57,7 @@ function FailedUserRow(user) {
       stateFromStores = UserUtilsDefault.getName(user);
     }
     obj5.children = stateFromStores;
-    items2[1] = closure_10(tmp2(5707).Text, obj5);
+    items2[1] = closure_10(tmp2(5708).Text, obj5);
     obj3.children = items2;
     tmp9Result = closure_11(View, obj3);
   }
@@ -77,7 +77,7 @@ function FailedChannelRow(channel) {
   const obj2 = { style: tmp.row, children: null };
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
-  const items1 = [closure_10(channel(13784).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(13784).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5707).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
+  const items1 = [closure_10(channel(13828).GuildIconWithChannelType, { "aria-label": "", guild: stateFromStores, channel, size: channel(13828).GuildIconWithChannelTypeSizes.SMALL_32 }), closure_10(channel(5708).Text, { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 })];
   obj2.children = items1;
   return closure_11(View, obj2);
 }

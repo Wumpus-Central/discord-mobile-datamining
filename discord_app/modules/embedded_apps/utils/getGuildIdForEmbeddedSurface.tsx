@@ -1,6 +1,6 @@
-// === Module 7736: getGuildIdForEmbeddedSurface ===
+// === Module 7737: getGuildIdForEmbeddedSurface ===
 
-// Module 7736 (getGuildIdForEmbeddedSurface)
+// Module 7737 (getGuildIdForEmbeddedSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// === Module 14250: GlobalStageChannelStatus ===
+// === Module 14294: GlobalStageChannelStatus ===
 
-// Module 14250 (GlobalStageChannelStatus)
+// Module 14294 (GlobalStageChannelStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useMountEffectDefault from "useMountEffect" /* 5716 */;
-import useChannelNameDefault from "useChannelName" /* 5803 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7944 */;
-import StatusBarDefault from "StatusBar" /* 9864 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9889 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11511 */;
-import PushNotificationDefault from "PushNotification" /* 13261 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7945 */;
+import StatusBarDefault from "StatusBar" /* 9865 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9890 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11548 */;
+import PushNotificationDefault from "PushNotification" /* 13305 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5617 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 
 require = fn;
@@ -50,18 +50,18 @@ class StageChannelRaiseHandAck {
             } else {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
-                  const obj5 = { entryPoint: tmp3(5843).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(7974).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(7974);
+                  const obj5 = { entryPoint: tmp3(5844).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
+                  const result = v2(7975).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(7975);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;
                   v2 = 2;
                   c4 = 1;
-                  const obj6 = { value: tmp3(7944).audienceAckRequestToSpeak(id, false), done: false };
+                  const obj6 = { value: tmp3(7945).audienceAckRequestToSpeak(id, false), done: false };
                   return obj6;
                 }
-                obj9 = tmp3(6028);
+                obj9 = tmp3(6029);
               }
               c4 = 3;
             }
@@ -76,8 +76,8 @@ class StageChannelRaiseHandAck {
             dependencyMap = 0;
             closure_128_3(false);
             if (null == key.getKey()) {
-              tmp29(7939).openStageChannel(closure_128_0);
-              const obj8 = tmp29(7939);
+              tmp29(7940).openStageChannel(closure_128_0);
+              const obj8 = tmp29(7940);
             }
           }
           dependencyMap = 0;
@@ -294,7 +294,7 @@ export default function GlobalStageChannelStatus(arg0) {
           const obj3 = { style: tmp.noticeContainer, children: null };
           const obj4 = { animated: true, barStyle: str };
           const items2 = [closure_10(StatusBarDefault, obj4), , ];
-          const obj5 = { style: activeSpeakerIcon, size: tmp8(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp8(6697).getChannelIconWithGuild(channel, guild) };
+          const obj5 = { style: activeSpeakerIcon, size: tmp8(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp8(6698).getChannelIconWithGuild(channel, guild) };
           items2[1] = closure_10(tmp8(1188).Icon, obj5);
           let tmp13Result = "" !== str2;
           if (tmp13Result) {
@@ -333,7 +333,7 @@ export default function GlobalStageChannelStatus(arg0) {
           items2[2] = closure_11(tmp8(1188).LegacyText, obj8);
           obj3.children = items2;
           tmp13Result2 = closure_11(View, obj3);
-          const tmp8Result2 = tmp8(6697);
+          const tmp8Result2 = tmp8(6698);
         }
         return tmp13Result2;
       }

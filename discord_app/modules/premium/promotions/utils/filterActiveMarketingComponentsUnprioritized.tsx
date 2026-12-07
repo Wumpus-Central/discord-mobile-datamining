@@ -1,6 +1,6 @@
-// === Module 9619: filterActiveMarketingComponentsUnprioritized ===
+// === Module 9620: filterActiveMarketingComponentsUnprioritized ===
 
-// Module 9619 (filterActiveMarketingComponentsUnprioritized)
+// Module 9620 (filterActiveMarketingComponentsUnprioritized)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/promotions/utils/filterActiveMarketingComponentsUnprioritized.tsx");

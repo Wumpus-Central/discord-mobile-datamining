@@ -1,8 +1,8 @@
-// === Module 7968: useCanRing ===
+// === Module 7969: useCanRing ===
 
-// Module 7968 (useCanRing)
+// Module 7969 (useCanRing)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7969 */;
+import CallStore from "CallStore" /* 7970 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 

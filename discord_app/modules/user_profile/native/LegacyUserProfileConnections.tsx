@@ -1,20 +1,20 @@
-// === Module 11826: LegacyUserProfileConnections ===
+// === Module 11863: LegacyUserProfileConnections ===
 
-// Module 11826 (LegacyUserProfileConnections)
+// Module 11863 (LegacyUserProfileConnections)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import PlatformsDefault from "Platforms" /* 7420 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7915 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import PlatformsDefault from "Platforms" /* 7421 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7916 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import StreamerModeStore from "StreamerModeStore" /* 5243 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 
 const require = globalThis.__r;
 
@@ -216,7 +216,7 @@ class ConnectedUserAccount {
                 account(5567).trackWithMetadata(constants.CONNECTED_ACCOUNT_VIEWED, { platform_type: type.type, other_user_id });
                 const obj = account(5567);
                 const obj2 = { platform_type: type.type, other_user_id };
-                userId(5895).openURL(platformUserUrl);
+                userId(5896).openURL(platformUserUrl);
               }
           };
           MaskedLinkUtils.handleClick(obj2);
@@ -388,7 +388,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_10, PlatformTypes: closure_11, ThemeTypes: closure_12 } = Constants);
-const MetadataFields = fn(7634).MetadataFields;
+const MetadataFields = fn(7635).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const createStyles = fn(5186);
@@ -476,7 +476,7 @@ export default function LegacyUserProfileConnections(user) {
   const items5 = [LocaleStore];
   closure_130_3 = user(504).useStateFromStores(items5, () => LocaleStore.locale);
   const tmpResult7 = user(504);
-  closure_130_4 = user(9710).usePlatformAllowed({ forUserProfile: true });
+  closure_130_4 = user(9711).usePlatformAllowed({ forUserProfile: true });
   const found = memo1.filter((type) => {
     value = PlatformsDefault.get(type.type);
     let tmp2 = null != value;
@@ -498,8 +498,8 @@ export default function LegacyUserProfileConnections(user) {
         const intl = tmp(1113).intl;
         obj4.title = intl.string(tmp(1113).t.PHjkRE);
         obj4.children = mapped;
-        tmp10 = closure_14(stateFromStores(11834), obj4);
-        const tmp13 = stateFromStores(11834);
+        tmp10 = closure_14(stateFromStores(11871), obj4);
+        const tmp13 = stateFromStores(11871);
       }
       const obj5 = { children: null };
       const items6 = [tmp10, ];
@@ -507,10 +507,10 @@ export default function LegacyUserProfileConnections(user) {
       const intl2 = tmp(1113).intl;
       obj6.title = intl2.string(tmp(1113).t["3fe7U5"]);
       obj6.children = tmp8;
-      items6[1] = closure_14(stateFromStores(11834), obj6);
+      items6[1] = closure_14(stateFromStores(11871), obj6);
       obj5.children = items6;
       tmp17Result = closure_15(closure_16, obj5);
-      const tmp16 = stateFromStores(11834);
+      const tmp16 = stateFromStores(11871);
     }
   }
   return tmp17Result;

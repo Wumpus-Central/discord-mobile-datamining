@@ -1,14 +1,14 @@
-// === Module 11118: StickerPickerEmptyState ===
+// === Module 11155: StickerPickerEmptyState ===
 
-// Module 11118 (StickerPickerEmptyState)
+// Module 11155 (StickerPickerEmptyState)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import StickerDefault from "Sticker" /* 10872 */;
-import StickersHooks from "StickersHooks" /* 11090 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import StickerDefault from "Sticker" /* 10908 */;
+import StickersHooks from "StickersHooks" /* 11127 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6104 */;
+import StickersStore from "StickersStore" /* 6105 */;
 
 const require = globalThis.__r;
 
@@ -39,8 +39,8 @@ export default function _default() {
   _require = tmp;
   const fetchStickerPacks = require("StickersHooks").useFetchStickerPacks();
   let obj = require("StickersHooks");
-  analyticsLocations = analyticsLocations(7609)(analyticsLocations(7636).EMPTY_STATE).analyticsLocations;
-  const tmp3 = analyticsLocations(7609);
+  analyticsLocations = analyticsLocations(7610)(analyticsLocations(7637).EMPTY_STATE).analyticsLocations;
+  const tmp3 = analyticsLocations(7610);
   items = [StickersStore];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(items, () => {
     const mapped = EMPTY_STATE_STICKERS.map((item) => stickerById.getStickerById(item));
@@ -79,7 +79,7 @@ export default function _default() {
       if (sticker != null) {
         id = sticker.id;
       }
-      return closure_1_11(sticker(6808).PressableOpacity, obj, id);
+      return closure_1_11(sticker(6809).PressableOpacity, obj, id);
     })
   });
   const obj7 = { style: tmp.premiumButton, children: null };
@@ -101,16 +101,16 @@ export default function _default() {
       if (sticker != null) {
         id = sticker.id;
       }
-      return closure_1_11(sticker(6808).PressableOpacity, obj, id);
+      return closure_1_11(sticker(6809).PressableOpacity, obj, id);
     })
   };
-  obj9.source = analyticsLocations(10053);
+  obj9.source = analyticsLocations(10055);
   obj9.style = tmp.nitroWheel;
-  obj8.icon = closure_11(analyticsLocations(5903), obj9);
+  obj8.icon = closure_11(analyticsLocations(5904), obj9);
   const intl3 = require("util").intl;
   obj8.text = intl3.string(require("util").t.pj0XBN);
   obj8.onPress = function onPress() {
-    return analyticsLocations(11112)({ section: constants.EXPRESSION_PICKER });
+    return analyticsLocations(11149)({ section: constants.EXPRESSION_PICKER });
   };
   obj7.children = closure_11(require("components/Button/Button").Button, obj8);
   items2[3] = closure_11(View, obj7);

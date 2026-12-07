@@ -1,11 +1,11 @@
-// === Module 19377: guild_channels/ChannelTitle ===
+// === Module 19422: guild_channels/ChannelTitle ===
 
-// Module 19377 (guild_channels/ChannelTitle)
+// Module 19422 (guild_channels/ChannelTitle)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const UnreadSetting = fn(6046).UnreadSetting;
+const UnreadSetting = fn(6047).UnreadSetting;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let closure_5 = createStyles.createStyleProperties({ muted: nativeDefault.colors.TEXT_MUTED, normal: nativeDefault.colors.REDESIGN_CHANNEL_NAME_MUTED_TEXT, unreadOrConnected: nativeDefault.colors.REDESIGN_CHANNEL_NAME_TEXT });

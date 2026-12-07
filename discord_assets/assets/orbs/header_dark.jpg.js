@@ -1,6 +1,6 @@
-// === Module 17889: ? ===
+// === Module 17938: ? ===
 
-// Module 17889
+// Module 17938
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/header_dark.jpg.js");

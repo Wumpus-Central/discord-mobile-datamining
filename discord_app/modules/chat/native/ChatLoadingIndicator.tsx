@@ -1,19 +1,19 @@
-// === Module 14586: ChatLoadingIndicator ===
+// === Module 14630: ChatLoadingIndicator ===
 
-// Module 14586 (ChatLoadingIndicator)
+// Module 14630 (ChatLoadingIndicator)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import Pressables from "Pressables" /* 6808 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import Pressables from "Pressables" /* 6809 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import UserStore from "UserStore" /* 1389 */;
 import AppStateStore from "AppStateStore" /* 2123 */;

@@ -1,24 +1,24 @@
-// === Module 19513: YouScreen ===
+// === Module 19558: YouScreen ===
 
-// Module 19513 (YouScreen)
+// Module 19558 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import Pressables from "Pressables" /* 6808 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9556 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10664 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15582 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16421 */;
+import Pressables from "Pressables" /* 6809 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8730 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9557 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10700 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15638 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16471 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16560 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9015 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16609 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
 import UserStore from "UserStore" /* 1389 */;
 import module_1658_mod from "module_1658" /* 1658 */;
 
@@ -151,9 +151,9 @@ function UnconnectedYouScreen(isCard) {
   const tmp9Result = require("Link");
   let tmp27 = !isFocused;
   if (!isFocused) {
-    tmp27 = !tmp9Result15.useIsProfileModalTransitioning();
+    tmp27 = !tmp9Result14.useIsProfileModalTransitioning();
   }
-  tmp9Result15 = require("profileModalTransition");
+  tmp9Result14 = require("profileModalTransition");
   const ref2 = noop.useRef(undefined);
   const ref3 = noop.useRef(false);
   if (isFocused) {
@@ -174,9 +174,9 @@ function UnconnectedYouScreen(isCard) {
     let source = null;
     if (null != bannerURL) {
       source = tmp9(tmp2[41]).makeSource(bannerURL);
-      const tmp9Result16 = tmp9(tmp2[41]);
+      const tmp9Result15 = tmp9(tmp2[41]);
     }
-    const tmp9Result17 = tmp9(tmp2[41]);
+    const tmp9Result16 = tmp9(tmp2[41]);
     let intl = tmp9(tmp2[22]).intl;
     const obj7 = { username: user.username };
     const formatToPlainStringResult = intl.formatToPlainString(tmp9(tmp2[22]).t.gVn4uJ, obj7);
@@ -184,7 +184,7 @@ function UnconnectedYouScreen(isCard) {
     const obj8 = { user, displayProfile: obj2 };
     const userProfileBannerBackgroundColor = tmp9(tmp2[42]).useUserProfileBannerBackgroundColor(obj8);
     const items2 = [rect.bottom];
-    const tmp9Result18 = tmp9(tmp2[42]);
+    const tmp9Result17 = tmp9(tmp2[42]);
     const memo = obj5.useMemo(() => {
       const obj = { dimensionStyle: hasOwnProperty.absoluteFill, contentContainerStyle: null };
       const obj2 = { paddingBottom: null };
@@ -197,10 +197,10 @@ function UnconnectedYouScreen(isCard) {
     const tmp37 = navigateToShop(tmp2[43])();
     const obj9 = { layout: "YOU_SCREEN", userId: user.id };
     const createUserProfileAnalyticsContext = tmp9(tmp2[45]).useCreateUserProfileAnalyticsContext(obj9);
-    const tmp9Result19 = tmp9(tmp2[45]);
+    const tmp9Result18 = tmp9(tmp2[45]);
     const isScreenLandscape = tmp9(tmp2[46]).useIsScreenLandscape();
     let tmp42;
-    const tmp9Result20 = tmp9(tmp2[46]);
+    const tmp9Result19 = tmp9(tmp2[46]);
     if (!isScreenLandscape) {
       let skuId;
       if (obj2 != null) {
@@ -235,7 +235,7 @@ function UnconnectedYouScreen(isCard) {
     }
     const items4 = [num3];
     if (tmp37) {
-      if (!tmp9Result21.isDuo()) {
+      if (!tmp9Result20.isDuo()) {
         let bound1 = closure_12;
       }
       let skuId2;
@@ -245,12 +245,12 @@ function UnconnectedYouScreen(isCard) {
           skuId2 = profileEffect.skuId;
         }
       }
-      let tmp88Result3 = null != skuId2;
+      let tmp87Result3 = null != skuId2;
       const memo1 = obj5.useMemo(() => {
         items = [_undefined(rect[52]).DismissibleContent.WISHLIST_MOBILE_YOU_SCREEN_COACHMARK];
         return items;
       }, []);
-      tmp9Result21 = tmp9(tmp2[51]);
+      tmp9Result20 = tmp9(tmp2[51]);
       const tmp22Result = tmp22(tmp9(tmp2[53]).useSelectedDismissibleContent(memo1), 2);
       closure_6 = tmp57;
       const items5 = [null != tmp22Result[0]];
@@ -279,269 +279,263 @@ function UnconnectedYouScreen(isCard) {
         closure_7(ContentDismissActionType.TAKE_ACTION);
       }, items6);
       let tmp62 = null != memo2;
-      const tmp9Result22 = tmp9(tmp2[53]);
+      const tmp9Result21 = tmp9(tmp2[53]);
       const obj11 = { disabled: tmp62 };
       youSettingsCoachmark = tmp9(tmp2[55]).useYouSettingsCoachmark(obj11);
       let tmp64 = null != youSettingsCoachmark;
-      const tmp9Result23 = tmp9(tmp2[55]);
-      const customTypingIndicatorConfig = tmp9(tmp2[56]).useCustomTypingIndicatorConfig("YouScreen");
-      if ("settings" === customTypingIndicatorConfig.entryPoint) {
-        if (customTypingIndicatorConfig.canSet) {
-          if (null != obj2) {
-            if (!tmp62) {
-              if (!tmp64) {
-                let items7 = [tmp9(tmp2[52]).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_PROFILE_COACHMARK];
+      if (null != obj2) {
+        if (!tmp62) {
+          if (!tmp64) {
+            let items7 = [tmp9(tmp2[52]).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_PROFILE_COACHMARK];
+          }
+          const tmp22Result3 = tmp22(tmp9(tmp2[53]).useSelectedDismissibleContent(items7), 2);
+          closure_9 = tmp66;
+          const tmp67 = tmp22Result3[0] === tmp9(tmp2[52]).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_PROFILE_COACHMARK;
+          closure_10 = tmp67;
+          let tmp68 = tmp62;
+          if (!tmp62) {
+            tmp68 = tmp64;
+          }
+          if (!tmp68) {
+            tmp68 = tmp67;
+          }
+          closure_11 = tmp68;
+          const tmp9Result23 = tmp9(tmp2[53]);
+          closure_12 = tmp22(obj5.useState(false), 2)[1];
+          let tmp72Result = null;
+          if (tmp68) {
+            tmp72Result = null;
+            if (tmp70) {
+              if (tmp62) {
+                const obj12 = { buttonRef: ref4, markAsDismissed: tmp56, visible: tmp57, title: null, description: null, avatarSrc: null, decorationAsset: null, renderImgComponent: null, navigateToShop: null };
+                ({ title: obj25.title, description: obj25.description, avatarSrc: obj25.avatarSrc, decorationAsset: obj25.decorationAsset, renderImgComponent: obj25.renderImgComponent } = memo2);
+                obj12.navigateToShop = callback;
+                tmp62 = closure_21(navigateToShop(tmp2[57]), obj12);
               }
-              const tmp22Result3 = tmp22(tmp9(tmp2[53]).useSelectedDismissibleContent(items7), 2);
-              closure_9 = tmp67;
-              const tmp68 = tmp22Result3[0] === tmp9(tmp2[52]).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_PROFILE_COACHMARK;
-              closure_10 = tmp68;
-              let tmp69 = tmp62;
-              if (!tmp62) {
-                tmp69 = tmp64;
+              const items8 = [tmp62, , ];
+              if (tmp64) {
+                const obj13 = { buttonRef: ref5 };
+                const merged = Object.assign(youSettingsCoachmark.props);
+                tmp64 = closure_21(navigateToShop(tmp2[55]), obj13);
+                const tmpResult12 = navigateToShop(tmp2[55]);
               }
-              if (!tmp69) {
-                tmp69 = tmp68;
+              items8[1] = tmp64;
+              let tmp78 = tmp67;
+              if (tmp67) {
+                const obj14 = { targetRef: ref5, visible: tmp67, markAsDismissed: tmp66, position: "top" };
+                tmp78 = closure_21(navigateToShop(tmp2[58]), obj14);
               }
-              closure_11 = tmp69;
-              const tmp9Result25 = tmp9(tmp2[53]);
-              closure_12 = tmp22(obj5.useState(false), 2)[1];
-              let tmp73Result = null;
-              if (tmp69) {
-                tmp73Result = null;
-                if (tmp71) {
-                  if (tmp62) {
-                    const obj12 = { buttonRef: ref4, markAsDismissed: tmp56, visible: tmp57, title: null, description: null, avatarSrc: null, decorationAsset: null, renderImgComponent: null, navigateToShop: null };
-                    ({ title: obj26.title, description: obj26.description, avatarSrc: obj26.avatarSrc, decorationAsset: obj26.decorationAsset, renderImgComponent: obj26.renderImgComponent } = memo2);
-                    obj12.navigateToShop = callback;
-                    tmp62 = closure_21(navigateToShop(tmp2[58]), obj12);
-                  }
-                  const items8 = [tmp62, , ];
-                  if (tmp64) {
-                    const obj13 = { buttonRef: ref5 };
-                    const merged = Object.assign(youSettingsCoachmark.props);
-                    tmp64 = closure_21(navigateToShop(tmp2[55]), obj13);
-                    const tmpResult12 = navigateToShop(tmp2[55]);
-                  }
-                  items8[1] = tmp64;
-                  let tmp79 = tmp68;
-                  if (tmp68) {
-                    const obj14 = { targetRef: ref5, visible: tmp68, markAsDismissed: tmp67, position: "top" };
-                    tmp79 = closure_21(navigateToShop(tmp2[59]), obj14);
-                  }
-                  const obj15 = { zIndex: 1, children: null };
-                  items8[2] = tmp79;
-                  obj15.children = items8;
-                  tmp73Result = closure_22(tmp9(tmp2[57]).LayerScope, obj15);
-                }
-              }
-              const items9 = [tmp69];
-              const effect = obj5.useEffect(() => {
-                if (closure_11) {
-                  const _setTimeout = setTimeout;
-                  const timeout = setTimeout(() => closure_1_12(true), 500);
-                  return () => clearTimeout(closure_0);
-                }
-              }, items9);
-              const items10 = [navigateToSettings, youSettingsCoachmark, tmp68, tmp22Result3[1]];
-              const callback1 = obj5.useCallback(() => {
-                if (youSettingsCoachmark != null) {
-                  const trackSettingsPress = youSettingsCoachmark.trackSettingsPress;
-                  if (trackSettingsPress != null) {
-                    trackSettingsPress();
-                  }
-                }
-                if (closure_10) {
-                  closure_9(ContentDismissActionType.TAKE_ACTION);
-                }
-                _undefined();
-              }, items10);
-              const obj16 = { navigateToPremium, navigateToSettings: callback1, navigateToShop: callback, shopButtonRef: ref4, settingsButtonRef: ref5, paddingBottom: rect.bottom };
-              const tmp84 = closure_21(navigateToShop(tmp2[44]), obj16);
-              const obj17 = { theme, primaryColor, secondaryColor, children: null };
-              const obj18 = { value: createUserProfileAnalyticsContext, openedAt: ref1.current, fetchStartedAt: null, fetchEndedAt: null, isLoaded: null, children: null };
-              let fetchStartedAt;
-              if (obj2 != null) {
-                fetchStartedAt = obj2.fetchStartedAt;
-              }
-              obj18.fetchStartedAt = fetchStartedAt;
-              let fetchEndedAt;
-              if (obj2 != null) {
-                fetchEndedAt = obj2.fetchEndedAt;
-              }
-              obj18.fetchEndedAt = fetchEndedAt;
-              let isLoaded;
-              if (obj2 != null) {
-                isLoaded = obj2.isLoaded;
-              }
-              obj18.isLoaded = isLoaded;
-              const obj19 = { style: null, nativeID: null, children: null };
-              const items11 = [tmp7.container, tmp49];
-              obj19.style = items11;
-              obj19.nativeID = nativeID;
-              let tmp83Result = null != tmpResult2Result;
-              const tmp22Result4 = tmp22(obj5.useState(false), 2);
-              if (tmp83Result) {
-                const obj20 = { frame: tmpResult2Result, profileThemeType: constants.YOU_SCREEN, frameOrder: tmp9(tmp2[63]).ProfileFrameLayerOrder.BACK, containerWidth: bound };
-                tmp83Result = closure_21(navigateToShop(tmp2[62]), obj20);
-                const tmpResult14 = navigateToShop(tmp2[62]);
-              }
-              const items12 = [tmp83Result, , , , , ];
-              const obj21 = { gradientHeight: null, bannerHeight: null, style: null };
-              class YouScreenTsx1 {
-                constructor(arg0) {
-                  result = closure_0.set(isCard.contentOffset.y);
-                  return;
-                }
-              }
-              obj21.bannerHeight = tmpResultResult;
-              const items13 = [tmp7.background, ];
-              let card = flag;
-              const tmpResult13 = navigateToShop(tmp2[61]);
-              if (flag) {
-                card = tmp7.card;
-              }
-              items13[1] = card;
-              obj21.style = items13;
-              items12[1] = closure_21(navigateToShop(tmp2[64]), obj21);
-              const obj22 = { contentContainerStyle, ref, onScroll: animatedScrollHandler, onLayout: tmp3.onLayout, scrollEventThrottle, style: null, children: null };
-              const items14 = [tmp7.scrollView, ];
-              let card2 = flag;
-              if (flag) {
-                card2 = tmp7.card;
-              }
-              items14[1] = card2;
-              obj22.style = items14;
-              const obj23 = { style: null, children: null };
-              const items15 = [tmp7.banner, bannerAnimatedStyle];
-              obj23.style = items15;
-              let tmp88Result = !tmp88Result3;
-              if (!tmp88Result3) {
-                const obj24 = { children: null };
-                const obj25 = { paddingTop: bound1 };
-                const items16 = [closure_21(BackButton, obj25), ];
-                const obj27 = { user, displayProfile: obj2, paddingTop: bound1 };
-                items16[1] = closure_21(OverflowMenuButton, obj27);
-                obj24.children = items16;
-                tmp88Result = closure_22(closure_23, obj24);
-              }
-              const items17 = [tmp88Result, ];
-              const obj28 = { style: null, children: null };
-              const items18 = [dimensionStyle, bannerImageAnimatedStyle];
-              obj28.style = items18;
-              const obj29 = { style: null };
-              const items19 = [num3.absoluteFill, ];
-              const obj30 = { backgroundColor: null };
-              const tmp101 = closure_6;
-              const tmp102 = num3;
-              const tmpResult15 = navigateToShop(tmp2[64]);
-              obj30.backgroundColor = tmp9(tmp2[65]).int2hex(userProfileBannerBackgroundColor);
-              items19[1] = obj30;
-              obj29.style = items19;
-              const items20 = [closure_21(closure_6, obj29), , ];
-              if (null == source) {
-                items20[1] = tmp103;
-                let tmp83Result5 = tmp9(tmp2[17]).isIOS() && showBlur;
-                if (tmp83Result5) {
-                  const obj31 = { animatedProps: blurAnimatedProps, style: tmp102.absoluteFillObject };
-                  tmp83Result5 = closure_21(VisualEffectViewThemed, obj31);
-                }
-                items20[2] = tmp83Result5;
-                obj28.children = items20;
-                items17[1] = closure_22(navigateToShop(tmp2[14]).View, obj28);
-                obj23.children = items17;
-                const items21 = [closure_22(navigateToShop(tmp2[14]).View, obj23), , , ];
-                if (tmp88Result3) {
-                  const obj32 = { pointerEvents: "box-none", style: null, children: null };
-                  const items22 = [tmp7.profileEffectLayer, , ];
-                  const size1 = { width: "100%", height: size.height };
-                  items22[1] = size1;
-                  items22[2] = bannerAnimatedStyle;
-                  obj32.style = items22;
-                  const obj33 = { skuId: skuId2, bannerAdjustment: 0, replayOnNavigationFocus: true, paused: tmp27 };
-                  const items23 = [closure_21(navigateToShop(tmp2[67]), obj33), , ];
-                  const obj34 = { paddingTop: bound1 };
-                  items23[1] = closure_21(BackButton, obj34);
-                  const obj35 = { user, displayProfile: obj2, paddingTop: bound1 };
-                  items23[2] = closure_21(OverflowMenuButton, obj35);
-                  obj32.children = items23;
-                  tmp88Result3 = closure_22(navigateToShop(tmp2[14]).View, obj32);
-                }
-                items21[1] = tmp88Result3;
-                const obj36 = { user, userTheme: tmp12, scrollViewRef: ref, scrollPosition: sharedValue, style: null, navigateToProfileCustomization: null, navigateToCustomStatus: null, navigateToFriends: null, navigateToPremium: null, navigateToShop: null, initialTab: null, animateAvatar: null };
-                const items24 = [tmp7.content, contentAnimatedStyle];
-                obj36.style = items24;
-                obj36.navigateToProfileCustomization = navigateToProfileCustomization;
-                obj36.navigateToCustomStatus = navigateToCustomStatus;
-                obj36.navigateToFriends = navigateToFriends;
-                obj36.navigateToPremium = navigateToPremium;
-                obj36.navigateToShop = navigateToShop;
-                obj36.initialTab = initialTab;
-                obj36.animateAvatar = !tmp27;
-                items21[2] = closure_21(navigateToShop(tmp2[68]), obj36);
-                items21[3] = closure_21(tmp9(tmp2[69]).TTIFirstContentfulPaint, { label: "you_screen" });
-                obj22.children = items21;
-                items12[2] = closure_22(closure_28, obj22);
-                let tmp83Result6 = null != tmpResult2Result;
-                if (tmp83Result6) {
-                  const obj37 = { frame: tmpResult2Result, profileThemeType: constants.YOU_SCREEN, frameOrder: tmp9(tmp2[63]).ProfileFrameLayerOrder.FRONT, containerWidth: bound };
-                  tmp83Result6 = closure_21(navigateToShop(tmp2[62]), obj37);
-                  const tmpResult16 = navigateToShop(tmp2[62]);
-                }
-                items12[3] = tmp83Result6;
-                let tmp83Result7 = tmp84;
-                if (flag) {
-                  const obj38 = { style: tmp7.cardDecorations, pointerEvents: "box-none", children: tmp84 };
-                  tmp83Result7 = closure_21(tmp101, obj38);
-                }
-                const obj39 = { children: null };
-                items12[4] = tmp83Result7;
-                items12[5] = tmp73Result;
-                obj19.children = items12;
-                obj18.children = closure_22(tmpResult13, obj19);
-                obj17.children = closure_21(tmp9(tmp2[45]).UserProfileAnalyticsProvider, obj18);
-                obj39.children = closure_21(tmp9(tmp2[60]).ThemeContextProvider, obj17);
-                return closure_21(tmp9(tmp2[57]).LayerScope, obj39);
-              } else if (isAnimatedImageURLResult) {
-                const obj40 = {
-                  style: dimensionStyle,
-                  onPress() {
-                                  return closure_4(!first);
-                                },
-                  accessibilityRole: "image",
-                  accessibilityLabel: null,
-                  children: null
-                };
-                let intl2 = tmp9(tmp2[22]).intl;
-                obj40.accessibilityLabel = intl2.string(tmp9(tmp2[22]).t["3fzj/l"]);
-                const obj41 = { style: dimensionStyle, accessibilityRole: "image", accessibilityLabel: formatToPlainStringResult, source, paused: tmp27 };
-                const items25 = [closure_21(navigateToShop(tmp2[54]), obj41), ];
-                let tmp83Result8 = !obj42;
-                if (!obj42) {
-                  obj42 = { label: null, style: null, textStyle: null };
-                  const intl3 = tmp9(tmp2[22]).intl;
-                  obj42.label = intl3.string(tmp9(tmp2[22]).t.I5gL2H);
-                  const items26 = [tmp7.gifTag, ];
-                  dimensionStyle = { top: bound1 };
-                  items26[1] = dimensionStyle;
-                  obj42.style = items26;
-                  obj42.textStyle = tmp7.gifTagText;
-                  tmp83Result8 = closure_21(tmp9(tmp2[66]).Caption, obj42);
-                }
-                items25[1] = tmp83Result8;
-                obj40.children = items25;
-                let tmp88Result4 = closure_22(tmp9(tmp2[23]).PressableOpacity, obj40);
-              } else {
-                const obj43 = { style: dimensionStyle, accessibilityRole: "image", accessibilityLabel: formatToPlainStringResult, source, paused: tmp27 };
-                tmp88Result4 = closure_21(navigateToShop(tmp2[54]), obj43);
-              }
-              const tmp9Result26 = tmp9(tmp2[65]);
+              const obj15 = { zIndex: 1, children: null };
+              items8[2] = tmp78;
+              obj15.children = items8;
+              tmp72Result = closure_22(tmp9(tmp2[56]).LayerScope, obj15);
             }
           }
+          const items9 = [tmp68];
+          const effect = obj5.useEffect(() => {
+            if (closure_11) {
+              const _setTimeout = setTimeout;
+              const timeout = setTimeout(() => closure_1_12(true), 500);
+              return () => clearTimeout(closure_0);
+            }
+          }, items9);
+          const items10 = [navigateToSettings, youSettingsCoachmark, tmp67, tmp22Result3[1]];
+          const callback1 = obj5.useCallback(() => {
+            if (youSettingsCoachmark != null) {
+              const trackSettingsPress = youSettingsCoachmark.trackSettingsPress;
+              if (trackSettingsPress != null) {
+                trackSettingsPress();
+              }
+            }
+            if (closure_10) {
+              closure_9(ContentDismissActionType.TAKE_ACTION);
+            }
+            _undefined();
+          }, items10);
+          const obj16 = { navigateToPremium, navigateToSettings: callback1, navigateToShop: callback, shopButtonRef: ref4, settingsButtonRef: ref5, paddingBottom: rect.bottom };
+          const tmp83 = closure_21(navigateToShop(tmp2[44]), obj16);
+          const obj17 = { theme, primaryColor, secondaryColor, children: null };
+          const obj18 = { value: createUserProfileAnalyticsContext, openedAt: ref1.current, fetchStartedAt: null, fetchEndedAt: null, isLoaded: null, children: null };
+          let fetchStartedAt;
+          if (obj2 != null) {
+            fetchStartedAt = obj2.fetchStartedAt;
+          }
+          obj18.fetchStartedAt = fetchStartedAt;
+          let fetchEndedAt;
+          if (obj2 != null) {
+            fetchEndedAt = obj2.fetchEndedAt;
+          }
+          obj18.fetchEndedAt = fetchEndedAt;
+          let isLoaded;
+          if (obj2 != null) {
+            isLoaded = obj2.isLoaded;
+          }
+          obj18.isLoaded = isLoaded;
+          const obj19 = { style: null, nativeID: null, children: null };
+          const items11 = [tmp7.container, tmp49];
+          obj19.style = items11;
+          obj19.nativeID = nativeID;
+          let tmp82Result = null != tmpResult2Result;
+          const tmp22Result4 = tmp22(obj5.useState(false), 2);
+          if (tmp82Result) {
+            const obj20 = { frame: tmpResult2Result, profileThemeType: constants.YOU_SCREEN, frameOrder: tmp9(tmp2[62]).ProfileFrameLayerOrder.BACK, containerWidth: bound };
+            tmp82Result = closure_21(navigateToShop(tmp2[61]), obj20);
+            const tmpResult14 = navigateToShop(tmp2[61]);
+          }
+          const items12 = [tmp82Result, , , , , ];
+          const obj21 = { gradientHeight: null, bannerHeight: null, style: null };
+          class YouScreenTsx1 {
+            constructor(arg0) {
+              result = closure_0.set(isCard.contentOffset.y);
+              return;
+            }
+          }
+          obj21.bannerHeight = tmpResultResult;
+          const items13 = [tmp7.background, ];
+          let card = flag;
+          const tmpResult13 = navigateToShop(tmp2[60]);
+          if (flag) {
+            card = tmp7.card;
+          }
+          items13[1] = card;
+          obj21.style = items13;
+          items12[1] = closure_21(navigateToShop(tmp2[63]), obj21);
+          const obj22 = { contentContainerStyle, ref, onScroll: animatedScrollHandler, onLayout: tmp3.onLayout, scrollEventThrottle, style: null, children: null };
+          const items14 = [tmp7.scrollView, ];
+          let card2 = flag;
+          if (flag) {
+            card2 = tmp7.card;
+          }
+          items14[1] = card2;
+          obj22.style = items14;
+          const obj23 = { style: null, children: null };
+          const items15 = [tmp7.banner, bannerAnimatedStyle];
+          obj23.style = items15;
+          let tmp87Result = !tmp87Result3;
+          if (!tmp87Result3) {
+            const obj24 = { children: null };
+            const obj26 = { paddingTop: bound1 };
+            const items16 = [closure_21(BackButton, obj26), ];
+            const obj27 = { user, displayProfile: obj2, paddingTop: bound1 };
+            items16[1] = closure_21(OverflowMenuButton, obj27);
+            obj24.children = items16;
+            tmp87Result = closure_22(closure_23, obj24);
+          }
+          const items17 = [tmp87Result, ];
+          const obj28 = { style: null, children: null };
+          const items18 = [dimensionStyle, bannerImageAnimatedStyle];
+          obj28.style = items18;
+          const obj29 = { style: null };
+          const items19 = [num3.absoluteFill, ];
+          const obj30 = { backgroundColor: null };
+          const tmp100 = closure_6;
+          const tmp101 = num3;
+          const tmpResult15 = navigateToShop(tmp2[63]);
+          obj30.backgroundColor = tmp9(tmp2[64]).int2hex(userProfileBannerBackgroundColor);
+          items19[1] = obj30;
+          obj29.style = items19;
+          const items20 = [closure_21(closure_6, obj29), , ];
+          if (null == source) {
+            items20[1] = tmp102;
+            let tmp82Result5 = tmp9(tmp2[17]).isIOS() && showBlur;
+            if (tmp82Result5) {
+              const obj31 = { animatedProps: blurAnimatedProps, style: tmp101.absoluteFillObject };
+              tmp82Result5 = closure_21(VisualEffectViewThemed, obj31);
+            }
+            items20[2] = tmp82Result5;
+            obj28.children = items20;
+            items17[1] = closure_22(navigateToShop(tmp2[14]).View, obj28);
+            obj23.children = items17;
+            const items21 = [closure_22(navigateToShop(tmp2[14]).View, obj23), , , ];
+            if (tmp87Result3) {
+              const obj32 = { pointerEvents: "box-none", style: null, children: null };
+              const items22 = [tmp7.profileEffectLayer, , ];
+              const size1 = { width: "100%", height: size.height };
+              items22[1] = size1;
+              items22[2] = bannerAnimatedStyle;
+              obj32.style = items22;
+              const obj33 = { skuId: skuId2, bannerAdjustment: 0, replayOnNavigationFocus: true, paused: tmp27 };
+              const items23 = [closure_21(navigateToShop(tmp2[66]), obj33), , ];
+              const obj34 = { paddingTop: bound1 };
+              items23[1] = closure_21(BackButton, obj34);
+              const obj35 = { user, displayProfile: obj2, paddingTop: bound1 };
+              items23[2] = closure_21(OverflowMenuButton, obj35);
+              obj32.children = items23;
+              tmp87Result3 = closure_22(navigateToShop(tmp2[14]).View, obj32);
+            }
+            items21[1] = tmp87Result3;
+            const obj36 = { user, userTheme: tmp12, scrollViewRef: ref, scrollPosition: sharedValue, style: null, navigateToProfileCustomization: null, navigateToCustomStatus: null, navigateToFriends: null, navigateToPremium: null, navigateToShop: null, initialTab: null, animateAvatar: null };
+            const items24 = [tmp7.content, contentAnimatedStyle];
+            obj36.style = items24;
+            obj36.navigateToProfileCustomization = navigateToProfileCustomization;
+            obj36.navigateToCustomStatus = navigateToCustomStatus;
+            obj36.navigateToFriends = navigateToFriends;
+            obj36.navigateToPremium = navigateToPremium;
+            obj36.navigateToShop = navigateToShop;
+            obj36.initialTab = initialTab;
+            obj36.animateAvatar = !tmp27;
+            items21[2] = closure_21(navigateToShop(tmp2[67]), obj36);
+            items21[3] = closure_21(tmp9(tmp2[68]).TTIFirstContentfulPaint, { label: "you_screen" });
+            obj22.children = items21;
+            items12[2] = closure_22(closure_28, obj22);
+            let tmp82Result6 = null != tmpResult2Result;
+            if (tmp82Result6) {
+              const obj37 = { frame: tmpResult2Result, profileThemeType: constants.YOU_SCREEN, frameOrder: tmp9(tmp2[62]).ProfileFrameLayerOrder.FRONT, containerWidth: bound };
+              tmp82Result6 = closure_21(navigateToShop(tmp2[61]), obj37);
+              const tmpResult16 = navigateToShop(tmp2[61]);
+            }
+            items12[3] = tmp82Result6;
+            let tmp82Result7 = tmp83;
+            if (flag) {
+              const obj38 = { style: tmp7.cardDecorations, pointerEvents: "box-none", children: tmp83 };
+              tmp82Result7 = closure_21(tmp100, obj38);
+            }
+            const obj39 = { children: null };
+            items12[4] = tmp82Result7;
+            items12[5] = tmp72Result;
+            obj19.children = items12;
+            obj18.children = closure_22(tmpResult13, obj19);
+            obj17.children = closure_21(tmp9(tmp2[45]).UserProfileAnalyticsProvider, obj18);
+            obj39.children = closure_21(tmp9(tmp2[59]).ThemeContextProvider, obj17);
+            return closure_21(tmp9(tmp2[56]).LayerScope, obj39);
+          } else if (isAnimatedImageURLResult) {
+            const obj40 = {
+              style: dimensionStyle,
+              onPress() {
+                          return closure_4(!first);
+                        },
+              accessibilityRole: "image",
+              accessibilityLabel: null,
+              children: null
+            };
+            let intl2 = tmp9(tmp2[22]).intl;
+            obj40.accessibilityLabel = intl2.string(tmp9(tmp2[22]).t["3fzj/l"]);
+            const obj41 = { style: dimensionStyle, accessibilityRole: "image", accessibilityLabel: formatToPlainStringResult, source, paused: tmp27 };
+            const items25 = [closure_21(navigateToShop(tmp2[54]), obj41), ];
+            let tmp82Result8 = !obj42;
+            if (!obj42) {
+              obj42 = { label: null, style: null, textStyle: null };
+              const intl3 = tmp9(tmp2[22]).intl;
+              obj42.label = intl3.string(tmp9(tmp2[22]).t.I5gL2H);
+              const items26 = [tmp7.gifTag, ];
+              dimensionStyle = { top: bound1 };
+              items26[1] = dimensionStyle;
+              obj42.style = items26;
+              obj42.textStyle = tmp7.gifTagText;
+              tmp82Result8 = closure_21(tmp9(tmp2[65]).Caption, obj42);
+            }
+            items25[1] = tmp82Result8;
+            obj40.children = items25;
+            let tmp87Result4 = closure_22(tmp9(tmp2[23]).PressableOpacity, obj40);
+          } else {
+            const obj43 = { style: dimensionStyle, accessibilityRole: "image", accessibilityLabel: formatToPlainStringResult, source, paused: tmp27 };
+            tmp87Result4 = closure_21(navigateToShop(tmp2[54]), obj43);
+          }
+          const tmp9Result24 = tmp9(tmp2[64]);
         }
       }
       items7 = [];
-      const tmp9Result24 = tmp9(tmp2[56]);
+      const tmp9Result22 = tmp9(tmp2[55]);
     } else {
       tmp9(tmp2[17]);
     }
@@ -556,12 +550,12 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(18563);
+const YouConstants = fn(18605);
 ({ YOU_ACTION_SHEET_TOP_INSET: closure_12, YOU_AVATAR_SIZE: map1, YOU_SCREEN_ID: closure_14, YOU_SCROLL_EVENT_THROTTLE: closure_15 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;
 const ContentDismissActionType = fn(5032).ContentDismissActionType;
-const Constants = fn(7660);
+const Constants = fn(7661);
 ({ BANNER_ASPECT_RATIO: closure_19, UserProfileThemeTypes: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
@@ -668,29 +662,29 @@ export default function YouScreen(arg0) {
     return firstWishlistId;
   });
   const tmpResult = stateFromStores(memo[21]);
-  const fetchWishlist = stateFromStores(memo[71]).useFetchWishlist({ wishlistId: stateFromStores2, userId: id });
+  const fetchWishlist = stateFromStores(memo[70]).useFetchWishlist({ wishlistId: stateFromStores2, userId: id });
   navigateToSettings = noop.useCallback(() => {
     state.setState({ query: "", isActive: false });
-    stateFromStores(memo[72]).openUserSettings();
+    stateFromStores(memo[71]).openUserSettings();
   }, []);
   const callback1 = noop.useCallback(() => {
-    stateFromStores(memo[72]).openUserSettings({ screen: constants.PREMIUM });
+    stateFromStores(memo[71]).openUserSettings({ screen: constants.PREMIUM });
   }, []);
   const callback2 = noop.useCallback(() => {
     const obj2 = { analyticsSource: id(memo[49]).YOU_SCREEN, analyticsLocations: null, screen: null };
     items = [id(memo[49]).YOU_SCREEN];
     obj2.analyticsLocations = items;
     obj2.screen = constants2.FEATURED_PAGE;
-    const result = stateFromStores(memo[73]).openCollectiblesShopMobile(obj2);
+    const result = stateFromStores(memo[72]).openCollectiblesShopMobile(obj2);
   }, []);
   const callback3 = noop.useCallback((params) => {
-    stateFromStores(memo[72]).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION, params });
+    stateFromStores(memo[71]).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION, params });
   }, []);
   const callback4 = noop.useCallback(() => {
     const obj2 = { analyticsLocations: null };
     items = [id(memo[49]).YOU_SCREEN];
     obj2.analyticsLocations = items;
-    const result = stateFromStores(memo[74]).openEditCustomStatusModal(obj2);
+    const result = stateFromStores(memo[73]).openEditCustomStatusModal(obj2);
   }, []);
   const callback5 = noop.useCallback(() => {
     const rootNavigationRef = stateFromStores(memo[20]).getRootNavigationRef();
@@ -701,8 +695,8 @@ export default function YouScreen(arg0) {
     }
     return false;
   }, []);
-  const layoutEffect1 = noop.useLayoutEffect(() => stateFromStores(memo[75]).trackAppUIViewed(), []);
-  const tmpResult3 = stateFromStores(memo[71]);
+  const layoutEffect1 = noop.useLayoutEffect(() => stateFromStores(memo[74]).trackAppUIViewed(), []);
+  const tmpResult3 = stateFromStores(memo[70]);
   const scrollToTop = stateFromStores(memo[39]).useScrollToTop(noop.useRef({
     scrollToTop() {
       callback();

@@ -1,6 +1,6 @@
-// === Module 6458: ? ===
+// === Module 6459: ? ===
 
-// Module 6458
+// Module 6459
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/blaze.png.js");

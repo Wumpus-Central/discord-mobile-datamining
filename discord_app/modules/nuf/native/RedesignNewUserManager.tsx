@@ -1,14 +1,14 @@
-// === Module 20216: RedesignNewUserManager ===
+// === Module 20266: RedesignNewUserManager ===
 
-// Module 20216 (RedesignNewUserManager)
+// Module 20266 (RedesignNewUserManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20217 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20267 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
-import NewUserStore from "NewUserStore" /* 5760 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import NewUserStore from "NewUserStore" /* 5761 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 function isBlockedByVerification() {
@@ -37,7 +37,7 @@ function isNewUserModalInStack() {
   }
   return someResult;
 }
-const ContactSyncModalStore = fn(13559);
+const ContactSyncModalStore = fn(13603);
 ({ initialize: closure_4, ContactSyncModes: hasOwnProperty } = ContactSyncModalStore);
 const prototype = function RedesignNewUserManager() {
   let applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

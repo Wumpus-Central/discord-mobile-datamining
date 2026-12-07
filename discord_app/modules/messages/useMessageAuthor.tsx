@@ -1,6 +1,6 @@
-// === Module 6491: useMessageAuthor ===
+// === Module 6492: useMessageAuthor ===
 
-// Module 6491 (useMessageAuthor)
+// Module 6492 (useMessageAuthor)
 import _modDef38 from "module_38" /* 38 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

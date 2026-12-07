@@ -1,14 +1,14 @@
-// === Module 14405: SpeakerTileStatuses ===
+// === Module 14449: SpeakerTileStatuses ===
 
-// Module 14405 (SpeakerTileStatuses)
+// Module 14449 (SpeakerTileStatuses)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import _modDef6927 from "module_6927" /* 6927 */;
-import _modDef14407 from "module_14407" /* 14407 */;
+import _modDef6928 from "module_6928" /* 6928 */;
+import _modDef14451 from "module_14451" /* 14451 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6027 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6028 */;
 
 require = fn;
 const View = fn(17).View;
@@ -51,15 +51,15 @@ const memoResult = noop.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    let tmp6 = channelId(14349);
+    let tmp6 = channelId(14393);
     let flag3 = true;
   } else if (flag2) {
-    tmp6 = channelId(14173);
+    tmp6 = channelId(14217);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp6 = channelId(14174);
+      tmp6 = channelId(14218);
       flag3 = false;
     }
   }
@@ -86,7 +86,7 @@ export const ModeratorStatus = noop.memo(function ModeratorStatus(userId) {
   const items1 = [channelId, userId];
   let tmp4;
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(14406);
+    tmp4 = channelId(14450);
   }
   let tmp6 = null;
   if (null != tmp4) {
@@ -101,9 +101,9 @@ export const ModeratorStatus = noop.memo(function ModeratorStatus(userId) {
 });
 export function BlockedStatus() {
   const tmp = closure_8();
-  return jsx(native.Icon, { style: closure_8().restricted, source: _modDef14407, size: native.Icon.Sizes.EXTRA_SMALL, color: nativeDefault.unsafe_rawColors.RED_400 });
+  return jsx(native.Icon, { style: closure_8().restricted, source: _modDef14451, size: native.Icon.Sizes.EXTRA_SMALL, color: nativeDefault.unsafe_rawColors.RED_400 });
 }
 export function IgnoredStatus() {
   const tmp = closure_8();
-  return jsx(native.Icon, { style: closure_8().restricted, source: _modDef6927, size: native.Icon.Sizes.EXTRA_SMALL });
+  return jsx(native.Icon, { style: closure_8().restricted, source: _modDef6928, size: native.Icon.Sizes.EXTRA_SMALL });
 }

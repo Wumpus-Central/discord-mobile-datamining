@@ -1,13 +1,13 @@
-// === Module 8396: formatMessageForwards ===
+// === Module 8397: formatMessageForwards ===
 
-// Module 8396 (formatMessageForwards)
+// Module 8397 (formatMessageForwards)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import DateUtils from "DateUtils" /* 5008 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6572 */;
-import BasicGuildStore from "BasicGuildStore" /* 8397 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6573 */;
+import BasicGuildStore from "BasicGuildStore" /* 8398 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

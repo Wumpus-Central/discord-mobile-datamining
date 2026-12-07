@@ -1,11 +1,11 @@
-// === Module 12992: DetailsHeader ===
+// === Module 13035: DetailsHeader ===
 
-// Module 12992 (DetailsHeader)
+// Module 13035 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import timingPresets from "timingPresets" /* 6638 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 12993 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import timingPresets from "timingPresets" /* 6639 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13036 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -104,7 +104,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
   }, items2);
   const tmp6Result5 = first1(noop.useState(false), 2);
   isScreenLandscape = require("useIsScreenLandscape").useIsScreenLandscape();
-  const tmp26 = first(5847)(isScreenLandscape);
+  const tmp26 = first(5848)(isScreenLandscape);
   closure_18 = tmp26;
   const items3 = [isScreenLandscape, tmp26];
   const effect = obj2.useEffect(() => {
@@ -142,7 +142,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
   let tmp32Result = !hideName;
   if (!hideName) {
     const obj8 = { style: tmp.nameText, variant: "heading-lg/semibold", color: "text-default", lineClamp: 1, children: sectionName };
-    tmp32Result = tmp32(tmp2(5707).Heading, obj8);
+    tmp32Result = tmp32(tmp2(5708).Heading, obj8);
   }
   const items6 = [tmp32Result, ];
   let tmp32Result5 = null;
@@ -151,7 +151,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
     const obj10 = { variant: "body-xs/medium", color: "text-default", children: null };
     const intl = tmp2(1113).intl;
     obj10.children = intl.string(tmp2(1113).t.LO4f0P);
-    obj9.children = tmp32(tmp2(5707).Text, obj10);
+    obj9.children = tmp32(tmp2(5708).Text, obj10);
     tmp32Result5 = tmp32(tmp33, obj9);
   }
   items6[1] = tmp32Result5;
@@ -214,7 +214,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
       const obj16 = { style: tmp.maskFill };
       const items10 = [tmp32(tmp33, obj16), , ];
       const obj17 = { start: tmp2(1091).HorizontalGradient.START, end: tmp2(1091).HorizontalGradient.END, colors, style: tmp.maskFade };
-      items10[1] = tmp32(tmp25(5734), obj17);
+      items10[1] = tmp32(tmp25(5735), obj17);
       if (num2 == null) {
         num2 = 0;
       }
@@ -226,7 +226,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
       items8[1] = tmp30(tmp33, obj14);
       obj13.children = items8;
       let tmp32Result6 = tmp30(tmp33, obj13);
-      const tmp25Result2 = tmp25(5734);
+      const tmp25Result2 = tmp25(5735);
     } else {
       const items11 = [absoluteFill, tmp.maskFill];
       obj12.style = items11;
@@ -234,8 +234,8 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
     }
     const obj20 = { maskElement: tmp32Result6, children: null };
     const obj21 = { variant: "body-sm/medium", color: "text-default", lineClamp: num4, children: memo };
-    obj20.children = tmp32(tmp2(5707).Text, obj21);
-    const items12 = [tmp32(tmp25(6867), obj20), , ];
+    obj20.children = tmp32(tmp2(5708).Text, obj21);
+    const items12 = [tmp32(tmp25(6868), obj20), , ];
     let tmp32Result7 = null;
     if (tmp29) {
       const obj22 = { style: tmp.viewMoreCTA, children: null };
@@ -252,7 +252,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
       const intl2 = tmp2(1113).intl;
       const items13 = ["\u2026 ", intl2.string(tmp2(1113).t["OBCR+p"])];
       obj23.children = items13;
-      obj22.children = tmp30(tmp2(5707).Text, obj23);
+      obj22.children = tmp30(tmp2(5708).Text, obj23);
       tmp32Result7 = tmp32(tmp33, obj22);
     }
     items12[1] = tmp32Result7;
@@ -263,13 +263,13 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
         const obj24 = { variant: "body-sm/medium", color: "text-brand", style: tmp.collapseDescriptionCTA, children: null };
         const intl3 = tmp2(1113).intl;
         obj24.children = intl3.string(tmp2(1113).t.D5xGUK);
-        tmp32Result8 = tmp32(tmp2(5707).Text, obj24);
+        tmp32Result8 = tmp32(tmp2(5708).Text, obj24);
       }
     }
     items12[2] = tmp32Result8;
     obj11.children = items12;
     tmp30Result4 = tmp30(sharedValue, obj11);
-    const tmp25Result = tmp25(6867);
+    const tmp25Result = tmp25(6868);
   }
   items7[1] = tmp30Result4;
   obj6.children = items7;
@@ -293,7 +293,7 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
     let tmp32Result9 = !hideName;
     if (!hideName) {
       const obj26 = { variant: "heading-lg/semibold", color: "text-default", children: sectionName };
-      tmp32Result9 = tmp32(tmp2(5707).Heading, obj26);
+      tmp32Result9 = tmp32(tmp2(5708).Heading, obj26);
     }
     const items16 = [tmp32Result9, ];
     if (tmp30Result5) {
@@ -321,11 +321,11 @@ export default noop.memo(function DetailsHeader(viewContainerStyle) {
             },
         children: memo
       };
-      const items17 = [tmp32(tmp2(5707).Text, obj28), ];
+      const items17 = [tmp32(tmp2(5708).Text, obj28), ];
       const obj29 = { variant: "body-sm/medium", color: "text-brand", style: tmp.collapseDescriptionCTA, children: null };
       const intl4 = tmp2(1113).intl;
       obj29.children = intl4.string(tmp2(1113).t.D5xGUK);
-      items17[1] = tmp32(tmp2(5707).Text, obj29);
+      items17[1] = tmp32(tmp2(5708).Text, obj29);
       obj27.children = items17;
       tmp30Result5 = tmp30(tmp33, obj27);
     }

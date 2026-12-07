@@ -1,15 +1,15 @@
-// === Module 18426: WaterwheelsDiscoverHeader ===
+// === Module 18468: WaterwheelsDiscoverHeader ===
 
-// Module 18426 (WaterwheelsDiscoverHeader)
+// Module 18468 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2682 from "module_2682" /* 2682 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import GameControllerIcon from "GameControllerIcon" /* 7859 */;
-import useGameRecordsDefault from "useGameRecords" /* 14835 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18427 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import GameControllerIcon from "GameControllerIcon" /* 7860 */;
+import useGameRecordsDefault from "useGameRecords" /* 14879 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18469 */;
 import noop from "module_19" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8922 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8923 */;
 
 const require = globalThis.__r;
 
@@ -89,9 +89,9 @@ export default function WaterwheelsDiscoverHeader(status) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1113).intl;
     obj4.accessibilityLabel = intl2.string(tmp4(2682).SCFT8N);
-    obj4.icon = closure_7(tmp(7859).GameControllerIcon, { size: "sm" });
+    obj4.icon = closure_7(tmp(7860).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8038).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8039).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = { style: tmp3.picks, accessibilityRole: "button", accessibilityLabel: null, accessibilityValue: null, onPress: null, children: null };
@@ -189,7 +189,7 @@ export default function WaterwheelsDiscoverHeader(status) {
       const intl = tmp(1113).intl;
       const obj16 = { count: diff };
       obj15.children = intl.formatToPlainString(tmp4(2682)["OxfP+s"], obj16);
-      items6[3] = closure_7(tmp(5707).Text, obj15);
+      items6[3] = closure_7(tmp(5708).Text, obj15);
       obj11.children = items6;
       items4[1] = closure_8(closure_5, obj11);
       obj9.children = items4;

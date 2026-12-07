@@ -1,13 +1,13 @@
-// === Module 13380: useGuildPowerupRollbackModalConfig ===
+// === Module 13424: useGuildPowerupRollbackModalConfig ===
 
-// Module 13380 (useGuildPowerupRollbackModalConfig)
+// Module 13424 (useGuildPowerupRollbackModalConfig)
 import util from "util" /* 1113 */;
 import _modDef2906 from "module_2906" /* 2906 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13369 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13413 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8455 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
 
 const require = globalThis.__r;
 

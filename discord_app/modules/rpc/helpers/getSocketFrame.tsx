@@ -1,7 +1,7 @@
-// === Module 7725: getSocketFrame ===
+// === Module 7726: getSocketFrame ===
 
-// Module 7725 (getSocketFrame)
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7726 */;
+// Module 7726 (getSocketFrame)
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7727 */;
 import FramesStore from "FramesStore" /* 5381 */;
 
 const size = fn(2);

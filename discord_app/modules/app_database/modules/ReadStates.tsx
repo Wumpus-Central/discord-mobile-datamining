@@ -1,6 +1,6 @@
-// === Module 9698: ReadStates ===
+// === Module 9699: ReadStates ===
 
-// Module 9698 (ReadStates)
+// Module 9699 (ReadStates)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -9,7 +9,7 @@ import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 
-const ReadStateTypes = fn(6046).ReadStateTypes;
+const ReadStateTypes = fn(6047).ReadStateTypes;
 const logger = new LoggerDefault("ReadStates");
 class ReadStates {
   constructor() {

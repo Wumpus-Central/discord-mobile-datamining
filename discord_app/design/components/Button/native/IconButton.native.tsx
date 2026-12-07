@@ -1,10 +1,10 @@
-// === Module 8038: IconButton ===
+// === Module 8039: IconButton ===
 
-// Module 8038 (IconButton)
+// Module 8039 (IconButton)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Button_BaseButton from "Button/BaseButton" /* 5729 */;
-import BaseIconButton from "BaseIconButton" /* 6804 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Button_BaseButton from "Button/BaseButton" /* 5730 */;
+import BaseIconButton from "BaseIconButton" /* 6805 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

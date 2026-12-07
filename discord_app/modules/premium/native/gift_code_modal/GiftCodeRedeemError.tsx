@@ -1,16 +1,16 @@
-// === Module 11730: GiftCodeRedeemError ===
+// === Module 11767: GiftCodeRedeemError ===
 
-// Module 11730 (GiftCodeRedeemError)
+// Module 11767 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Link from "Link" /* 1506 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import _modDef11731 from "module_11731" /* 11731 */;
-import _modDef11732 from "module_11732" /* 11732 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import _modDef11768 from "module_11768" /* 11768 */;
+import _modDef11769 from "module_11769" /* 11769 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,9 +30,9 @@ export default function GiftCodeRedeemError(children) {
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { contentContainerStyle: tmp.body, alwaysBounceVertical: false, children: null };
   if (theme.dark) {
-    let tmp8Result = _modDef11731;
+    let tmp8Result = _modDef11768;
   } else {
-    tmp8Result = _modDef11732;
+    tmp8Result = _modDef11769;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: null };

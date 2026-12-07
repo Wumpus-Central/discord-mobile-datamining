@@ -1,6 +1,6 @@
-// === Module 9628: DiscordVideoPlayerTypes ===
+// === Module 9629: DiscordVideoPlayerTypes ===
 
-// Module 9628 (DiscordVideoPlayerTypes)
+// Module 9629 (DiscordVideoPlayerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/video-player/DiscordVideoPlayerTypes.tsx");

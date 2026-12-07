@@ -1,11 +1,11 @@
-// === Module 13252: ApplicationCommandList ===
+// === Module 13296: ApplicationCommandList ===
 
-// Module 13252 (ApplicationCommandList)
+// Module 13296 (ApplicationCommandList)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-let closure_6 = 3 * fn(10959).AUTOCOMPLETE_ROW_HEIGHT;
+let closure_6 = 3 * fn(10996).AUTOCOMPLETE_ROW_HEIGHT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandList.tsx");
 

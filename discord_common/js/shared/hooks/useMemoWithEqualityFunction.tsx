@@ -1,8 +1,8 @@
-// === Module 8675: useMemoWithEqualityFunction ===
+// === Module 8676: useMemoWithEqualityFunction ===
 
-// Module 8675 (useMemoWithEqualityFunction)
+// Module 8676 (useMemoWithEqualityFunction)
 import _mod19 from "module_19" /* 19 */;
-import useInitRefDefault from "useInitRef" /* 8676 */;
+import useInitRefDefault from "useInitRef" /* 8677 */;
 import size from "module_2" /* 2 */;
 
 const useRef = _mod19.useRef;

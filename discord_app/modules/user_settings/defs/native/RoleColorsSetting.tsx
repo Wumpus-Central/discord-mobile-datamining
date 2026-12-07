@@ -1,9 +1,9 @@
-// === Module 17326: RoleColorsSetting ===
+// === Module 17375: RoleColorsSetting ===
 
-// Module 17326 (RoleColorsSetting)
+// Module 17375 (RoleColorsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16190 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16246 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -32,13 +32,13 @@ function useRoleColorSettingOptions() {
     return items;
   }, []);
 }
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.uSOPWm);
   },
-  parent: fn(8416).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8417).MobileUserSettings.ACCESSIBILITY,
   useValue: useRoleColorSettingValue,
   onValueChange: onRoleColorSettingValueChange,
   useOptions: useRoleColorSettingOptions

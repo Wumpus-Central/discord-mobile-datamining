@@ -1,10 +1,10 @@
-// === Module 11141: TimestampSuggestionUtils ===
+// === Module 11178: TimestampSuggestionUtils ===
 
-// Module 11141 (TimestampSuggestionUtils)
+// Module 11178 (TimestampSuggestionUtils)
 import util from "util" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import TimeParsingUtils from "TimeParsingUtils" /* 11142 */;
-import _mod11143 from "module_11143" /* 11143 */;
+import TimeParsingUtils from "TimeParsingUtils" /* 11179 */;
+import _mod11180 from "module_11180" /* 11180 */;
 import _slicedToArray from "module_32" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 
@@ -17,14 +17,14 @@ const items2 = [
     const TIME_FORMATS = TimeParsingUtils.TIME_FORMATS;
     return TIME_FORMATS.map((item) => "" + closure_0 + " " + item);
   }),
-  ...fn(11142).TIME_FORMATS
+  ...fn(11179).TIME_FORMATS
 ];
 HermesBuiltin.arraySpread(new Set(items2), 1);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/timestamp_autocomplete/TimestampSuggestionUtils.tsx");
 
 export function preloadTimestampParser() {
-  _mod11143;
+  _mod11180;
 }
 export function queryTimestampSuggestions(arg0) {
   let obj = cloneResult1;

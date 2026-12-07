@@ -7,7 +7,7 @@ import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import TimeUtils from "TimeUtils" /* 5402 */;
-import DaveMessageValidator from "DaveMessageValidator" /* 5613 */;
+import DaveMessageValidator from "DaveMessageValidator" /* 5614 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5422 */;
@@ -105,7 +105,7 @@ prototype["createWebSocket"] = function createWebSocket() {
     self.handleClose(false, 0, "The connection timed out after " + TimeUtils.now() - self.connectionStartTime + " ms - did not receive OP_HELLO in time.");
   }, closure_13);
   const obj = self(5402);
-  obj2 = self(15916);
+  obj2 = self(15972);
   const webSocket = new WebSocket("" + self.url + "?v=" + obj2.getVoiceGatewayProtocolVersion({ location: "RTCControlSocket", supportsSfuUpdate: MediaEngineStore.supports(constants.UDP_ENDPOINT_UPDATE) }));
   self.webSocket = webSocket;
   webSocket.binaryType = "arraybuffer";

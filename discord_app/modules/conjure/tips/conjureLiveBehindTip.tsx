@@ -1,8 +1,8 @@
-// === Module 19066: conjureLiveBehindTip ===
+// === Module 19111: conjureLiveBehindTip ===
 
-// Module 19066 (conjureLiveBehindTip)
-import conjurePublishCard from "conjurePublishCard" /* 19032 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19067 */;
+// Module 19111 (conjureLiveBehindTip)
+import conjurePublishCard from "conjurePublishCard" /* 19077 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19112 */;
 import size from "module_2" /* 2 */;
 
 function resolveLiveBehindTip(draftHasText) {

@@ -1,6 +1,6 @@
-// === Module 10844: HighlightText ===
+// === Module 10880: HighlightText ===
 
-// Module 10844 (HighlightText)
+// Module 10880 (HighlightText)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;

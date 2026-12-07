@@ -1,19 +1,19 @@
-// === Module 17243: AutoVoiceSensitivitySetting ===
+// === Module 17292: AutoVoiceSensitivitySetting ===
 
-// Module 17243 (AutoVoiceSensitivitySetting)
+// Module 17292 (AutoVoiceSensitivitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 require = fn;
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.Z4oaN0);
   },
-  parent: fn(8416).MobileUserSettings.VOICE,
+  parent: fn(8417).MobileUserSettings.VOICE,
   useValue: function useAutoVoiceSensitivitySettingValue() {
     items = [MediaEngineStore];
     return initialize.useStateFromStores(items, () => modeOptions.getModeOptions().autoThreshold);

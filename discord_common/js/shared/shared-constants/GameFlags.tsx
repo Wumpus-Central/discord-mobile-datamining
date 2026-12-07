@@ -1,6 +1,6 @@
-// === Module 9329: GameFlags ===
+// === Module 9330: GameFlags ===
 
-// Module 9329 (GameFlags)
+// Module 9330 (GameFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GameFlags.tsx");

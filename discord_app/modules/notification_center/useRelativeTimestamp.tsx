@@ -1,7 +1,7 @@
-// === Module 18149: useRelativeTimestamp ===
+// === Module 18189: useRelativeTimestamp ===
 
-// Module 18149 (useRelativeTimestamp)
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9020 */;
+// Module 18189 (useRelativeTimestamp)
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9021 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,7 +19,7 @@ export function useRelativeTimestamp(timestamp) {
   dependencyMap = tmp[1];
   items = [timestamp, flag];
   const effect = noop.useEffect(() => {
-    dependencyMap(timestamp(9020).getRelativeTimestamp(interval, flag));
+    dependencyMap(timestamp(9021).getRelativeTimestamp(interval, flag));
     const diff = Date.now() - interval;
     if (diff <= flag(1088).Millis.DAY) {
       if (diff >= flag(1088).Millis.HOUR) {
@@ -29,11 +29,11 @@ export function useRelativeTimestamp(timestamp) {
       }
       const _setInterval = setInterval;
       interval = setInterval(() => {
-        dependencyMap(timestamp(9020).getRelativeTimestamp(closure_0, flag));
+        dependencyMap(timestamp(9021).getRelativeTimestamp(closure_0, flag));
       }, MINUTE, MINUTE - diff % MINUTE);
       return () => clearInterval(closure_0);
     }
-    const obj = timestamp(9020);
+    const obj = timestamp(9021);
   }, items);
   return tmp[0];
 }

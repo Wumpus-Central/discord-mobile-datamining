@@ -1,6 +1,6 @@
-// === Module 13914: useBadgeColor ===
+// === Module 13958: useBadgeColor ===
 
-// Module 13914 (useBadgeColor)
+// Module 13958 (useBadgeColor)
 import nativeDefault from "native" /* 575 */;
 import privDefault from "priv" /* 1458 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -56,7 +56,7 @@ export function useBadgeColor(rasterUrl) {
               const obj4 = {
                 value: promiseDeduper.one(uri, asyncGeneratorStep(async () => {
                           closure_3 = tmp2;
-                          const tmp14 = value(13915);
+                          const tmp14 = value(13959);
                           const pickBadgeColor = tmp14.pickBadgeColor;
                           await pickBadgeColor(2028).getDominantColors({ uri });
                           const tmp8 = pickBadgeColor(value);

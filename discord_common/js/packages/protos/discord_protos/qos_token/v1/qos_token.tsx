@@ -1,6 +1,6 @@
-// === Module 15980: qos_token ===
+// === Module 16036: qos_token ===
 
-// Module 15980 (qos_token)
+// Module 16036 (qos_token)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "module_32" /* 32 */;
 

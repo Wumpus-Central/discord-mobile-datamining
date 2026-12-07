@@ -1,8 +1,8 @@
-// === Module 12207: ModalFooter ===
+// === Module 12243: ModalFooter ===
 
-// Module 12207 (ModalFooter)
+// Module 12243 (ModalFooter)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

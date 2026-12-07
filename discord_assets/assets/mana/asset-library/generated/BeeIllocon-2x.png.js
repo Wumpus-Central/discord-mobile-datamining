@@ -1,6 +1,6 @@
-// === Module 19160: ? ===
+// === Module 19205: ? ===
 
-// Module 19160
+// Module 19205
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BeeIllocon-2x.png.js");

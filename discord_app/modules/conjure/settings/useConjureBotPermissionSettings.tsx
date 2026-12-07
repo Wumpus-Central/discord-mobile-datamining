@@ -1,8 +1,8 @@
-// === Module 18939: useConjureBotPermissionSettings ===
+// === Module 18984: useConjureBotPermissionSettings ===
 
-// Module 18939 (useConjureBotPermissionSettings)
+// Module 18984 (useConjureBotPermissionSettings)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import conjureAppInServer from "conjureAppInServer" /* 7785 */;
+import conjureAppInServer from "conjureAppInServer" /* 7786 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

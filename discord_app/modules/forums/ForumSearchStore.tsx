@@ -1,6 +1,6 @@
-// === Module 8214: ForumSearchStore ===
+// === Module 8215: ForumSearchStore ===
 
-// Module 8214 (ForumSearchStore)
+// Module 8215 (ForumSearchStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

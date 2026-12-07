@@ -1,8 +1,8 @@
-// === Module 9893: IgnoreThermalStateAlert ===
+// === Module 9894: IgnoreThermalStateAlert ===
 
-// Module 9893 (IgnoreThermalStateAlert)
-import common_AlertDefault from "common/Alert" /* 5739 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9894 */;
+// Module 9894 (IgnoreThermalStateAlert)
+import common_AlertDefault from "common/Alert" /* 5740 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9895 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,11 +32,11 @@ export function IgnoreThermalStateAlert(onConfirm) {
   const obj2 = { style: tmp2.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl3 = onConfirm(1113).intl;
   obj2.children = intl3.string(onConfirm(1113).t.v5X4fZ);
-  items = [closure_3(onConfirm(5707).Text, obj2), ];
+  items = [closure_3(onConfirm(5708).Text, obj2), ];
   const obj3 = { style: tmp2.text, variant: "body-md/medium", children: null };
   const intl4 = onConfirm(1113).intl;
   obj3.children = intl4.string(onConfirm(1113).t.VOgTjy);
-  items[1] = closure_3(onConfirm(5707).Text, obj3);
+  items[1] = closure_3(onConfirm(5708).Text, obj3);
   obj.children = items;
   return closure_4(common_AlertDefault, obj);
 }

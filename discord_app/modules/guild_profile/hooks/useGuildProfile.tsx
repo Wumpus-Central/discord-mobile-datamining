@@ -1,9 +1,9 @@
-// === Module 9145: useGuildProfile ===
+// === Module 9146: useGuildProfile ===
 
-// Module 9145 (useGuildProfile)
+// Module 9146 (useGuildProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildProfileStore from "GuildProfileStore" /* 9144 */;
+import GuildProfileStore from "GuildProfileStore" /* 9145 */;
 
 const require = globalThis.__r;
 

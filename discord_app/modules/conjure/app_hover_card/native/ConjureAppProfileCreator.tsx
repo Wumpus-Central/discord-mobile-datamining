@@ -1,9 +1,9 @@
-// === Module 13780: ConjureAppProfileCreator ===
+// === Module 13824: ConjureAppProfileCreator ===
 
-// Module 13780 (ConjureAppProfileCreator)
+// Module 13824 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -38,8 +38,8 @@ export default function ConjureAppProfileCreator(creator) {
   const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: null };
   const intl2 = tmp2(1113).intl;
   const obj = creator(5242);
-  obj5.children = intl2.format(_modDef4338.ThorDA, { name: closure_5(creator(5707).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") });
-  items[1] = closure_5(creator(5707).Text, obj5);
+  obj5.children = intl2.format(_modDef4338.ThorDA, { name: closure_5(creator(5708).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") });
+  items[1] = closure_5(creator(5708).Text, obj5);
   obj3.children = items;
   obj2.children = closure_6(closure_3, obj3);
   return closure_5(closure_4, obj2);

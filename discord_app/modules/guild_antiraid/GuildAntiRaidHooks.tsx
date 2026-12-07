@@ -1,17 +1,17 @@
-// === Module 10813: GuildAntiRaidHooks ===
+// === Module 10849: GuildAntiRaidHooks ===
 
-// Module 10813 (GuildAntiRaidHooks)
+// Module 10849 (GuildAntiRaidHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8469 */;
-import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 10814 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8470 */;
+import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 10850 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10792 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10828 */;
 
 const require = globalThis.__r;
 
@@ -51,7 +51,7 @@ function getFirstGuildIncidentId(guildId) {
   }
   return null;
 }
-let closure_10 = fn(8470).IncidentAlertModeratorPermissions;
+let closure_10 = fn(8471).IncidentAlertModeratorPermissions;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_11, GuildFeatures: closure_12 } = Constants);
 const size = fn(2);
@@ -78,7 +78,7 @@ export function useFirstGuildIncidentId() {
       let tmp16 = tmp15;
       if (null != tmp15) {
         let tmp18 = stateFromStores1;
-        let obj8 = stateFromStores1(8469);
+        let obj8 = stateFromStores1(8470);
         if (obj8.hasDetectedActivity(tmp16)) {
           let obj5 = BigFlagUtilsAll;
           let obj6 = PermissionUtilsAll;
@@ -89,7 +89,7 @@ export function useFirstGuildIncidentId() {
             return nextResult.id;
           }
         } else {
-          let tmp18Result = tmp18(8469);
+          let tmp18Result = tmp18(8470);
         }
       }
     }
@@ -126,8 +126,8 @@ export function useGuildIncidentsState(id) {
   const obj3 = { shouldShowIncidentActions: stateFromStores, incidentData: stateFromStores1, isUnderLockdown: null };
   let isUnderLockdownResult = null != stateFromStores1;
   if (isUnderLockdownResult) {
-    isUnderLockdownResult = tmp(8469).isUnderLockdown(stateFromStores1);
-    const tmpResult = tmp(8469);
+    isUnderLockdownResult = tmp(8470).isUnderLockdown(stateFromStores1);
+    const tmpResult = tmp(8470);
   }
   obj3.isUnderLockdown = isUnderLockdownResult;
   return obj3;

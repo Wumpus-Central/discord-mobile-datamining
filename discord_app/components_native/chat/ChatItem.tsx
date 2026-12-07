@@ -1,14 +1,14 @@
-// === Module 9977: ChatItem ===
+// === Module 9980: ChatItem ===
 
-// Module 9977 (ChatItem)
+// Module 9980 (ChatItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8621 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 9978 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 9979 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 9980 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6572 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8622 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 9981 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 9982 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 9983 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -41,7 +41,7 @@ function DCDChatItem(message) {
 }
 const View = fn(17).View;
 const MessageTypes = fn(1071).MessageTypes;
-const RowGeneratorConstants = fn(8346);
+const RowGeneratorConstants = fn(8347);
 ({ RowType: closure_8, Changeset: closure_9 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -195,6 +195,6 @@ export default function _default(rowGenerator) {
   }
   const tmp3 = onLayout(messageSizeCacheRef.useState(0), 2);
 };
-export const DCDMessageView = fn(9979).default;
-export const DCDSystemMessageView = fn(9980).default;
-export const DCDAutoModerationSystemMessageView = fn(9978).default;
+export const DCDMessageView = fn(9982).default;
+export const DCDSystemMessageView = fn(9983).default;
+export const DCDAutoModerationSystemMessageView = fn(9981).default;

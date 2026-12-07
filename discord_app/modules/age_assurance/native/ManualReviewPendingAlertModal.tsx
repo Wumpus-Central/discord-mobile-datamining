@@ -1,10 +1,10 @@
-// === Module 8175: ManualReviewPendingAlertModal ===
+// === Module 8176: ManualReviewPendingAlertModal ===
 
-// Module 8175 (ManualReviewPendingAlertModal)
+// Module 8176 (ManualReviewPendingAlertModal)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef3658 from "module_3658" /* 3658 */;
-import AlertModal from "AlertModal" /* 5633 */;
+import AlertModal from "AlertModal" /* 5634 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

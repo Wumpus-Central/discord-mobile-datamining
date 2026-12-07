@@ -1,6 +1,6 @@
-// === Module 11957: ExplicitMediaRedactionActionCreators ===
+// === Module 11994: ExplicitMediaRedactionActionCreators ===
 
-// Module 11957 (ExplicitMediaRedactionActionCreators)
+// Module 11994 (ExplicitMediaRedactionActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;

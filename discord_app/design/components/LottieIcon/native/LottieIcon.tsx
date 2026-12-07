@@ -1,11 +1,11 @@
-// === Module 10342: LottieIcon ===
+// === Module 10378: LottieIcon ===
 
-// Module 10342 (LottieIcon)
+// Module 10378 (LottieIcon)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5200 */;
-import useToken from "useToken" /* 5698 */;
-import _modDef6588 from "module_6588" /* 6588 */;
-import IconSize from "IconSize" /* 6931 */;
+import useToken from "useToken" /* 5699 */;
+import _modDef6589 from "module_6589" /* 6589 */;
+import IconSize from "IconSize" /* 6932 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -126,6 +126,6 @@ export function LottieIcon(color) {
   obj3.onAnimationLoaded = callback1;
   const items4 = [size1, { opacity: num }];
   obj3.style = items4;
-  obj2.children = jsx(_modDef6588, { ref: ref1, source: color.dotLottie, colorFilters: null, hardwareAccelerationAndroid: true, loop: false, onAnimationLoaded: null, resizeMode: "cover", style: null });
+  obj2.children = jsx(_modDef6589, { ref: ref1, source: color.dotLottie, colorFilters: null, hardwareAccelerationAndroid: true, loop: false, onAnimationLoaded: null, resizeMode: "cover", style: null });
   return <View style={size1}>{null}</View>;
 }

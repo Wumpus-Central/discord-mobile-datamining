@@ -1,10 +1,10 @@
-// === Module 7653: TableSwitchRow ===
+// === Module 7654: TableSwitchRow ===
 
-// Module 7653 (TableSwitchRow)
+// Module 7654 (TableSwitchRow)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TableRow from "TableRow" /* 6799 */;
-import TableRowBadge from "TableRowBadge" /* 6817 */;
-import FormSwitch from "FormSwitch" /* 7654 */;
+import TableRow from "TableRow" /* 6800 */;
+import TableRowBadge from "TableRowBadge" /* 6818 */;
+import FormSwitch from "FormSwitch" /* 7655 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -47,7 +47,7 @@ export function TableSwitchRow(value) {
         str = "text-feedback-critical";
       }
       const obj5 = { variant: "body-md/semibold", color: str, includeFontPadding: true, children: label };
-      tmp8Result = hasOwnProperty(tmp3(5707).Text, obj5);
+      tmp8Result = hasOwnProperty(tmp3(5708).Text, obj5);
     }
     const items1 = [tmp8Result, trailing];
     obj4.children = items1;

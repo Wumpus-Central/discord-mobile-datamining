@@ -1,6 +1,6 @@
-// === Module 10052: EclairExperiment ===
+// === Module 9922: EclairExperiment ===
 
-// Module 10052 (EclairExperiment)
+// Module 9922 (EclairExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
@@ -8,6 +8,6 @@ const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-ecla
 const result = size.fileFinishedImporting("modules/premium/experiments/EclairExperiment.tsx");
 
 export const EclairExperiment = apexExperiment;
-export function getIsEclairEnabled(getUserMaxFileSize) {
-  return apexExperiment.getConfig({ location: getUserMaxFileSize }).enabled;
+export function getIsEclairEnabled(PremiumUpsellUploadDescription) {
+  return apexExperiment.getConfig({ location: PremiumUpsellUploadDescription }).enabled;
 }

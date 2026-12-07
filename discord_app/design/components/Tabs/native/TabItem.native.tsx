@@ -1,11 +1,11 @@
-// === Module 13496: TabItem ===
+// === Module 13540: TabItem ===
 
-// Module 13496 (TabItem)
+// Module 13540 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import spring_spring from "spring/spring" /* 5718 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import spring_spring from "spring/spring" /* 5719 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -171,7 +171,7 @@ export function TabItem(arg0) {
       str = "neutral";
     }
     const obj6 = { variant: str };
-    obj5.children = closure_5(tmp3(8748).IndicatorDot, obj6);
+    obj5.children = closure_5(tmp3(8749).IndicatorDot, obj6);
     tmp14Result2 = closure_5(closure_4, obj5);
   }
   items3[2] = tmp14Result2;

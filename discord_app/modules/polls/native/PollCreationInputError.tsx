@@ -1,6 +1,6 @@
-// === Module 13065: PollCreationInputError ===
+// === Module 13108: PollCreationInputError ===
 
-// Module 13065 (PollCreationInputError)
+// Module 13108 (PollCreationInputError)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import noop from "module_19" /* 19 */;
@@ -31,7 +31,7 @@ export default function PollCreationInputError(message) {
   }, items);
   const obj = { style: tmp.container, children: null };
   const size = { width: 16, height: 16, style: tmp.icon };
-  const items1 = [closure_4(message(1188).WarningCircle, size), closure_4(message(5707).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children: message })];
+  const items1 = [closure_4(message(1188).WarningCircle, size), closure_4(message(5708).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children: message })];
   obj.children = items1;
   return closure_5(View, obj);
 };

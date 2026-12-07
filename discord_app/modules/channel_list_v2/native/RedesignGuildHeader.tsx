@@ -1,28 +1,28 @@
-// === Module 18244: RedesignGuildHeader ===
+// === Module 18284: RedesignGuildHeader ===
 
-// Module 18244 (RedesignGuildHeader)
+// Module 18284 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import shared from "shared" /* 5193 */;
-import useToken from "useToken" /* 5698 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import ButtonConstants from "ButtonConstants" /* 5726 */;
-import useFontScale from "useFontScale" /* 5728 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9029 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15219 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18217 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18245 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18246 */;
+import useToken from "useToken" /* 5699 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
+import useFontScale from "useFontScale" /* 5729 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9030 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12968 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15263 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18257 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18285 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18286 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import ActionSheetStore from "ActionSheetStore" /* 5617 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
 
 const _modDef1658 = _mod1658;
 
@@ -198,7 +198,7 @@ function ReanimatedGuildBanner(guild) {
     obj6.onPressIn = callback;
     obj6.onPressOut = callback1;
     const obj7 = { style: tmp22, source: animatableSourceWithFallback };
-    const items9 = [closure_13(tmp(5903), obj7), ];
+    const items9 = [closure_13(tmp(5904), obj7), ];
     const obj8 = { style: null };
     const items10 = [tmp3.bannerOverlay, animatedStyle1];
     obj8.style = items10;
@@ -206,7 +206,7 @@ function ReanimatedGuildBanner(guild) {
     obj6.children = items9;
     const items11 = [closure_14(closure_6, obj6), ];
     if (tmp28Result) {
-      tmp28Result = closure_13(tmp(18284), {});
+      tmp28Result = closure_13(tmp(18324), {});
     }
     items11[1] = tmp28Result;
     obj5.children = items11;
@@ -216,7 +216,7 @@ function ReanimatedGuildBanner(guild) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-const RedesignChannelListConstants = fn(5744);
+const RedesignChannelListConstants = fn(5745);
 ({ STICKY_BANNER_ASPECT_RATIO: closure_9, BANNER_MAX_HEIGHT_PERCENTAGE: closure_10, SEARCH_BAR_MARGIN_BOTTOM: closure_11 } = RedesignChannelListConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);

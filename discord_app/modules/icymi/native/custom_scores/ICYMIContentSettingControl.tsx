@@ -1,20 +1,20 @@
-// === Module 18715: ICYMIContentSettingControl ===
+// === Module 18760: ICYMIContentSettingControl ===
 
-// Module 18715 (ICYMIContentSettingControl)
+// Module 18760 (ICYMIContentSettingControl)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import ICYMIUtils from "ICYMIUtils" /* 8920 */;
-import SegmentedControlState from "SegmentedControlState" /* 9209 */;
-import SegmentedControl from "SegmentedControl" /* 9210 */;
-import _modDef18716 from "module_18716" /* 18716 */;
-import _modDef18717 from "module_18717" /* 18717 */;
-import _modDef18718 from "module_18718" /* 18718 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18719 */;
+import ICYMIUtils from "ICYMIUtils" /* 8921 */;
+import SegmentedControlState from "SegmentedControlState" /* 9210 */;
+import SegmentedControl from "SegmentedControl" /* 9211 */;
+import _modDef18761 from "module_18761" /* 18761 */;
+import _modDef18762 from "module_18762" /* 18762 */;
+import _modDef18763 from "module_18763" /* 18763 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18764 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
-import ICYMIStore from "ICYMIStore" /* 8909 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import ICYMIStore from "ICYMIStore" /* 8910 */;
 
 require = fn;
 function ContentSettingsControl(initialValue) {
@@ -25,7 +25,7 @@ function ContentSettingsControl(initialValue) {
   const obj = { label: null, id: "-1", icon: null, page: null };
   const intl = util.intl;
   obj.label = intl.string(util.t.rdt65I);
-  const obj2 = { source: _modDef18716, style: null };
+  const obj2 = { source: _modDef18761, style: null };
   items = [tmp.icon, ];
   let iconSelected = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.LESS) {
@@ -38,7 +38,7 @@ function ContentSettingsControl(initialValue) {
   const obj3 = { label: null, id: "0", icon: null, page: null };
   const intl2 = util.intl;
   obj3.label = intl2.string(util.t.SnrG00);
-  const obj4 = { source: _modDef18717, style: null };
+  const obj4 = { source: _modDef18762, style: null };
   const items2 = [tmp.icon, ];
   let iconSelected1 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.DEFAULT) {
@@ -51,7 +51,7 @@ function ContentSettingsControl(initialValue) {
   const obj5 = { label: null, id: "1", icon: null, page: null };
   const intl3 = util.intl;
   obj5.label = intl3.string(util.t.Rxe3jF);
-  const obj6 = { source: _modDef18718, style: null };
+  const obj6 = { source: _modDef18763, style: null };
   const items3 = [tmp.icon, ];
   let iconSelected2 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.MORE) {
@@ -122,9 +122,9 @@ export function GuildScoreSettings(guild) {
   items = [ICYMIStore];
   const stateFromStores = id(504).useStateFromStores(items, () => ICYMIStore.getCustomGuildScore(id));
   let obj = id(504);
-  const numberToCustomScoreResult = id(8920).numberToCustomScore(stateFromStores);
+  const numberToCustomScoreResult = id(8921).numberToCustomScore(stateFromStores);
   c1 = numberToCustomScoreResult;
-  const tmp5 = numberToCustomScoreResult === id(8920).ICYMICustomScore.MUTED;
+  const tmp5 = numberToCustomScoreResult === id(8921).ICYMICustomScore.MUTED;
   const items1 = [id];
   const items2 = [numberToCustomScoreResult, id];
   const callback = noop.useCallback((arg0) => {
@@ -152,11 +152,11 @@ export function GuildScoreSettings(guild) {
   let obj3 = { variant: "body-sm/semibold", color: "text-default", children: null };
   const intl = id(1113).intl;
   obj3.children = intl.string(id(1113).t.Clq6km);
-  const items3 = [closure_8(id(5707).Text, obj3), , , , ];
+  const items3 = [closure_8(id(5708).Text, obj3), , , , ];
   const obj4 = { variant: "body-xs/normal", color: "text-default", children: null };
   const intl2 = id(1113).intl;
   obj4.children = intl2.format(id(1113).t["0DhU2P"], { guildName: guild.name });
-  items3[1] = closure_8(id(5707).Text, obj4);
+  items3[1] = closure_8(id(5708).Text, obj4);
   let tmp11Result = null;
   if (!tmp5) {
     const obj6 = { style: tmp8.customScoreWrapper, children: null };
@@ -174,12 +174,12 @@ export function GuildScoreSettings(guild) {
   const obj10 = { value: !tmp5, onValueChange: callback, label: null, start: true, end: true };
   const intl3 = tmp(1113).intl;
   obj10.label = intl3.string(id(1113).t.oujX73);
-  obj9.children = closure_8(id(7653).TableSwitchRow, obj10);
+  obj9.children = closure_8(id(7654).TableSwitchRow, obj10);
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: null };
   const intl4 = tmp(1113).intl;
   obj11.children = intl4.string(id(1113).t.vRVs07);
-  items3[4] = closure_8(id(5707).Text, obj11);
+  items3[4] = closure_8(id(5708).Text, obj11);
   obj8.children = items3;
   return closure_9(View, obj8);
 }

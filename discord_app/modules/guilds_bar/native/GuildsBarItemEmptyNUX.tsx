@@ -1,13 +1,13 @@
-// === Module 18537: GuildsBarItemEmptyNUX ===
+// === Module 18579: GuildsBarItemEmptyNUX ===
 
-// Module 18537 (GuildsBarItemEmptyNUX)
+// Module 18579 (GuildsBarItemEmptyNUX)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import NativeViewDefault from "NativeView" /* 6653 */;
-import transitionToGuild from "transitionToGuild" /* 8935 */;
-import _modDef9375 from "module_9375" /* 9375 */;
-import usePressabilityDefault from "usePressability" /* 18484 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
+import transitionToGuild from "transitionToGuild" /* 8936 */;
+import _modDef9376 from "module_9376" /* 9376 */;
+import usePressabilityDefault from "usePressability" /* 18526 */;
 import noop from "module_19" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 
@@ -19,10 +19,10 @@ function handlePress() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const GuildsBarConstants = fn(18471);
+const GuildsBarConstants = fn(18513);
 ({ GUILD_ITEM_HIT_SLOP: metroImportDefault, useGuildWrapperSize: closure_8 } = GuildsBarConstants);
 const EMPTY_NUX_SERVER = fn(1071).EMPTY_NUX_SERVER;
-const MODE_CHANGE_PHYSICS = fn(10329).MODE_CHANGE_PHYSICS;
+const MODE_CHANGE_PHYSICS = fn(10365).MODE_CHANGE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const createStyles = fn(5186);
@@ -96,7 +96,7 @@ export default noop.memo(function GuildsBarEmptyNUX() {
   const obj11 = { style: tmp5.icon, source: null, resizeMode: "contain" };
   const obj7 = require("module_1658");
   const obj8 = { onPress: handlePress };
-  obj11.source = _modDef9375;
+  obj11.source = _modDef9376;
   items6[1] = closure_11(FastImageDefault, obj11);
   const obj12 = { style: tmp5.guildIndicator, children: closure_11(require("GuildsBarAnimatedItemWrapper").UnreadIndicator, { selected: true === stateFromStores }) };
   items6[2] = closure_11(closure_5, obj12);
@@ -116,10 +116,10 @@ export default noop.memo(function GuildsBarEmptyNUX() {
     const obj17 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, children: null };
     const intl2 = tmp(1113).intl;
     obj17.children = intl2.string(tmp(1113).t["3S2xmm"]);
-    obj16.title = closure_11(tmp(5707).Text, obj17);
-    obj15.children = closure_11(tmp(18495).HomeDrawerSharedItem, obj16);
-    tmp21Result = closure_11(tmp3(6653), obj15);
-    const tmp3Result4 = tmp3(6653);
+    obj16.title = closure_11(tmp(5708).Text, obj17);
+    obj15.children = closure_11(tmp(18537).HomeDrawerSharedItem, obj16);
+    tmp21Result = closure_11(tmp3(6654), obj15);
+    const tmp3Result4 = tmp3(6654);
   }
   items7[1] = tmp21Result;
   obj14.children = items7;

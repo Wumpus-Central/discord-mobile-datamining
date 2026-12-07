@@ -1,12 +1,12 @@
-// === Module 12895: SubmittingOverlay ===
+// === Module 12938: SubmittingOverlay ===
 
-// Module 12895 (SubmittingOverlay)
+// Module 12938 (SubmittingOverlay)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5738 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5739 */;
 import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 

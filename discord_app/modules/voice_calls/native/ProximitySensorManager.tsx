@@ -1,14 +1,14 @@
-// === Module 20266: ProximitySensorManager ===
+// === Module 20316: ProximitySensorManager ===
 
-// Module 20266 (ProximitySensorManager)
+// Module 20316 (ProximitySensorManager)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import VoiceCallTypes from "VoiceCallTypes" /* 5415 */;
-import NativeProximitySensorManagerModuleDefault from "NativeProximitySensorManagerModule" /* 20267 */;
+import NativeProximitySensorManagerModuleDefault from "NativeProximitySensorManagerModule" /* 20317 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import AudioRouteStore from "AudioRouteStore" /* 5414 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 function handleChange() {

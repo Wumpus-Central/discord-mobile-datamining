@@ -1,9 +1,9 @@
-// === Module 7850: authorizeConnection ===
+// === Module 7851: authorizeConnection ===
 
-// Module 7850 (authorizeConnection)
+// Module 7851 (authorizeConnection)
 import Constants from "Constants" /* 1071 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import Constants2 from "Constants" /* 7634 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import Constants2 from "Constants" /* 7635 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = Constants2.GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE;
@@ -22,11 +22,11 @@ export default function authorizeConnection(overrideUrl) {
     _location = "mobile";
   }
   if (platformType === PlatformTypes.XBOX) {
-    overrideUrl(5616).hideActionSheet();
-    const obj15 = overrideUrl(5616);
+    overrideUrl(5617).hideActionSheet();
+    const obj15 = overrideUrl(5617);
     const tmp23 = overrideUrl;
     items = [_location];
-    overrideUrl(7851).showModal(items);
+    overrideUrl(7852).showModal(items);
     if (null != onClose) {
       function handleModalClose() {
         if (require != null) {
@@ -38,16 +38,16 @@ export default function authorizeConnection(overrideUrl) {
       const subscription = tmp23(572).subscribe("MODAL_POP", handleModalClose);
       const tmp23Result = tmp23(572);
     }
-    const obj16 = overrideUrl(7851);
+    const obj16 = overrideUrl(7852);
   } else {
     if (platformType !== PlatformTypes.PLAYSTATION) {
       if (platformType !== PlatformTypes.PLAYSTATION_STAGING) {
         if (platformType === PlatformTypes.CRUNCHYROLL) {
-          overrideUrl(5616).hideActionSheet();
-          const obj11 = overrideUrl(5616);
+          overrideUrl(5617).hideActionSheet();
+          const obj11 = overrideUrl(5617);
           const tmp15 = overrideUrl;
           const items1 = [_location];
-          overrideUrl(7897).showModal(items1);
+          overrideUrl(7898).showModal(items1);
           if (null != onClose) {
             const handleModalClose4 = function handleModalClose() {
               if (require != null) {
@@ -59,15 +59,15 @@ export default function authorizeConnection(overrideUrl) {
             const subscription1 = tmp15(572).subscribe("MODAL_POP", handleModalClose4);
             const tmp15Result = tmp15(572);
           }
-          const obj12 = overrideUrl(7897);
+          const obj12 = overrideUrl(7898);
         } else if (platformType === PlatformTypes.DOMAIN) {
-          overrideUrl(5616).hideActionSheet();
-          const obj8 = overrideUrl(5616);
+          overrideUrl(5617).hideActionSheet();
+          const obj8 = overrideUrl(5617);
           const tmp10 = overrideUrl;
           let obj = { locationStack: null };
           const items2 = [_location];
           obj.locationStack = items2;
-          overrideUrl(5754).pushLazy(handleModalClose5(2124)(7911, dependencyMap.paths), obj);
+          overrideUrl(5755).pushLazy(handleModalClose5(2124)(7912, dependencyMap.paths), obj);
           if (null != onClose) {
             const handleModalClose3 = function handleModalClose() {
               if (require != null) {
@@ -79,18 +79,18 @@ export default function authorizeConnection(overrideUrl) {
             const subscription2 = tmp10(572).subscribe("MODAL_POP", handleModalClose3);
             const tmp10Result = tmp10(572);
           }
-          const obj9 = overrideUrl(5754);
+          const obj9 = overrideUrl(5755);
         } else {
-          value = overrideUrl(7420).get(platformType);
+          value = overrideUrl(7421).get(platformType);
           let isFederated;
           if (value != null) {
             isFederated = value.isFederated;
           }
           if (true === isFederated) {
-            tmp28(5616).hideActionSheet();
-            const tmp28Result = tmp28(5616);
+            tmp28(5617).hideActionSheet();
+            const tmp28Result = tmp28(5617);
             const obj2 = { platformType, location: _location, successRedirect };
-            tmp28(5754).pushLazy(handleModalClose5(2124)(7913, dependencyMap.paths), obj2);
+            tmp28(5755).pushLazy(handleModalClose5(2124)(7914, dependencyMap.paths), obj2);
             if (null != onClose) {
               const handleModalClose2 = function handleModalClose() {
                 if (require != null) {
@@ -102,7 +102,7 @@ export default function authorizeConnection(overrideUrl) {
               const subscription3 = tmp28(572).subscribe("MODAL_POP", handleModalClose2);
               const tmp28Result5 = tmp28(572);
             }
-            const tmp28Result4 = tmp28(5754);
+            const tmp28Result4 = tmp28(5755);
           } else {
             if (null != overrideUrl) {
               if (platformType === closure_3) {
@@ -113,30 +113,30 @@ export default function authorizeConnection(overrideUrl) {
                                   LinkingDefault.openURL(overrideUrl);
                                 }
                 };
-                handleModalClose5(7915).handleClick(obj4);
-                const obj3 = handleModalClose5(7915);
+                handleModalClose5(7916).handleClick(obj4);
+                const obj3 = handleModalClose5(7916);
               }
             }
             const obj5 = { location: _location, successRedirect };
-            const tmp28Result6 = tmp28(7632);
-            tmp28(7632).authorize(platformType, obj5).then((body) => {
+            const tmp28Result6 = tmp28(7633);
+            tmp28(7633).authorize(platformType, obj5).then((body) => {
               const url = body.body.url;
               if (null != url) {
-                overrideUrl(5895).openURL(url);
-                const obj = overrideUrl(5895);
+                overrideUrl(5896).openURL(url);
+                const obj = overrideUrl(5896);
               }
             });
-            const authorizeResult = tmp28(7632).authorize(platformType, obj5);
+            const authorizeResult = tmp28(7633).authorize(platformType, obj5);
           }
-          const obj18 = overrideUrl(7420);
+          const obj18 = overrideUrl(7421);
         }
       }
     }
-    overrideUrl(5616).hideActionSheet();
-    const obj13 = overrideUrl(5616);
+    overrideUrl(5617).hideActionSheet();
+    const obj13 = overrideUrl(5617);
     const tmp19 = overrideUrl;
     const items3 = [_location];
-    overrideUrl(7886).showModal(items3, platformType);
+    overrideUrl(7887).showModal(items3, platformType);
     if (null != onClose) {
       handleModalClose5 = function handleModalClose() {
         if (require != null) {
@@ -147,6 +147,6 @@ export default function authorizeConnection(overrideUrl) {
       const subscription4 = tmp19(572).subscribe("MODAL_POP", handleModalClose5);
       const tmp19Result = tmp19(572);
     }
-    const obj14 = overrideUrl(7886);
+    const obj14 = overrideUrl(7887);
   }
 };

@@ -1,13 +1,13 @@
-// === Module 16214: ConjureVoiceSessionCoordinator ===
+// === Module 16270: ConjureVoiceSessionCoordinator ===
 
-// Module 16214 (ConjureVoiceSessionCoordinator)
+// Module 16270 (ConjureVoiceSessionCoordinator)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
 import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5551 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16216 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16272 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -138,15 +138,15 @@ prototype["start"] = function start(id) {
               const tmp15 = new RPCErrorDefault(obj, "This app can only start a voice session in a voice channel in the server it is installed in");
               throw tmp15;
             }
-            tmp41Result2 = tmp41(16215);
+            tmp41Result2 = tmp41(16271);
           }
-          tmp41Result = tmp41(16215);
+          tmp41Result = tmp41(16271);
         } else {
           obj2 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
           const tmp8 = new RPCErrorDefault(obj2, "Only an app running in your voice channel can start a voice session");
           throw tmp8;
         }
-        obj13 = handleFrameLifecycleChange(16215);
+        obj13 = handleFrameLifecycleChange(16271);
       }
       const sessions = self.sessions;
       value = sessions.get(frameId);
@@ -217,16 +217,16 @@ prototype["enableSpatial"] = function enableSpatial(socket, session_id) {
 prototype["setAcoustics"] = function setAcoustics(socket, session_id, acoustics) {
   const self = this;
   if (this.getSpatialCapabilities().available) {
-    obj2 = obj2(16217);
+    obj2 = obj2(16273);
     const roomError = obj2.getRoomError(acoustics);
     if (null != roomError) {
       const obj3 = { errorCode: RPCErrors.INVALID_PAYLOAD };
       const tmp22 = new RPCErrorDefault(obj3, roomError);
       throw tmp22;
     } else {
-      validateSessionResult.acoustics = tmp11(16217).toSpatialAudioOverrides(acoustics);
+      validateSessionResult.acoustics = tmp11(16273).toSpatialAudioOverrides(acoustics);
       const result = self.syncSpatialAudioOverrides();
-      const tmp11Result = tmp11(16217);
+      const tmp11Result = tmp11(16273);
     }
     tmp11 = obj2;
   } else {
@@ -353,7 +353,7 @@ prototype["update"] = function update(id, id, arg2, arr) {
             if (!set.has(user_id)) {
               set.add(user_id);
               obj2 = { userId: user_id, position: null };
-              obj2.position = obj2(16218).toListenerRelativePosition(closure_0, user_id.position);
+              obj2.position = obj2(16274).toListenerRelativePosition(closure_0, user_id.position);
               return obj2;
             }
           }

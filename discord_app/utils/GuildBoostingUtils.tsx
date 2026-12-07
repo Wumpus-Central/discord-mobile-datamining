@@ -1,6 +1,6 @@
-// === Module 8445: GuildBoostingUtils ===
+// === Module 8446: GuildBoostingUtils ===
 
-// Module 8445 (GuildBoostingUtils)
+// Module 8446 (GuildBoostingUtils)
 import util from "util" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -8,14 +8,14 @@ import _modDef2174 from "module_2174" /* 2174 */;
 import PremiumUtilsAll from "PremiumUtils" /* 2179 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import _modDef3754 from "module_3754" /* 3754 */;
-import FileSizeUtils from "FileSizeUtils" /* 5866 */;
-import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8447 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8448 */;
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8451 */;
+import FileSizeUtils from "FileSizeUtils" /* 5867 */;
+import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8448 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8449 */;
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8452 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8446 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8447 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import apply from "apply" /* 12 */;
 
@@ -794,7 +794,7 @@ export function getNextPremiumTierForSubscriberCount(arg0) {
 }
 export const TierMarkerPositions = obj3;
 export function getGuildBoostingProgressBarFillFactor(c0) {
-  totalAvailableBoostsCount = totalAvailableBoostsCount(8459).getGuildPowerupBoostLevelProgress(_require.id);
+  totalAvailableBoostsCount = totalAvailableBoostsCount(8460).getGuildPowerupBoostLevelProgress(_require.id);
   let NONE = reversed.find((item) => totalAvailableBoostsCount >= AppliedGuildBoostsRequiredForBoostedGuildTier[item]);
   if (NONE == null) {
     NONE = BoostedGuildTiers.NONE;

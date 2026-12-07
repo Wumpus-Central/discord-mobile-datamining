@@ -1,6 +1,6 @@
-// === Module 19478: usePostableChannelCount ===
+// === Module 19523: usePostableChannelCount ===
 
-// Module 19478 (usePostableChannelCount)
+// Module 19523 (usePostableChannelCount)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

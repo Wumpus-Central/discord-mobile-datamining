@@ -1,21 +1,27 @@
-// === Module 12052: GameOrganizationIcon ===
+// === Module 12089: GameOrganizationIcon ===
 
-// Module 12052 (GameOrganizationIcon)
+// Module 12089 (GameOrganizationIcon)
 import nativeDefault from "native" /* 575 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2162 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const View = fn(17).View;
-const jsx = fn(21).jsx;
-let obj = { guild: fn(12053).GuildFallbackAbstractUI, character: fn(12057).CharacterFallbackAbstractUI };
+get_ActivityIndicator = fn(17);
+({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
+const jsxProd = fn(21);
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
+let obj = { guild: fn(12090).GuildFallbackAbstractUI, character: fn(12094).CharacterFallbackAbstractUI };
 const createStyles = fn(5186);
-let closure_8 = createStyles.createStyles((width, borderRadius) => {
-  obj = { icon: null };
+let closure_10 = createStyles.createStyles((width, borderRadius) => {
+  obj = { icon: null, dimmedOverlay: null };
   const size = { width, height: width, borderRadius, overflow: "hidden" };
   obj.icon = size;
+  const obj2 = {};
+  const merged = Object.assign(hasOwnProperty.absoluteFillObject);
+  obj2.backgroundColor = nativeDefault.unsafe_rawColors.OPACITY_BLACK_20;
+  obj.dimmedOverlay = obj2;
   return obj;
 });
 let size = fn(2);
@@ -27,21 +33,37 @@ export default function GameOrganizationIcon(iconUrl) {
   if (borderRadius === undefined) {
     borderRadius = nativeDefault.radii.sm;
   }
-  const tmp3 = closure_8(size, borderRadius);
+  let flag = iconUrl.dimmed;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const tmp3 = closure_10(size, borderRadius);
   const tmp4 = _slicedToArray(noop.useState(null), 2);
   closure_1 = tmp4[1];
   [][0] = iconUrl;
+  obj = { style: tmp3.icon, children: null };
   if (null != iconUrl) {
     if (iconUrl !== tmp4[0]) {
-      obj = { source: null, style: null, resizeMode: "cover", accessible: false, onError: null };
-      const obj2 = { uri: null };
-      const obj4 = { size };
-      obj2.uri = ImageProxyUtils.getSizedImageAssetURL(iconUrl, obj4);
-      obj.source = obj2;
-      obj.style = tmp3.icon;
-      obj.onError = tmp5;
-      return <tmp9 source={null} style={null} resizeMode="cover" accessible={false} onError={null} />;
+      let tmp8 = metroImportDefault;
+      const obj2 = { source: null, style: null, resizeMode: "cover", accessible: false, onError: null };
+      const obj3 = { uri: null };
+      const tmp11 = FastImageDefault;
+      const obj5 = { size };
+      obj3.uri = ImageProxyUtils.getSizedImageAssetURL(iconUrl, obj5);
+      obj2.source = obj3;
+      obj2.style = hasOwnProperty.absoluteFill;
+      obj2.onError = tmp5;
+      let tmp14 = metroImportDefault(tmp11, obj2);
     }
+    items = [tmp14, ];
+    if (flag) {
+      const obj6 = { pointerEvents: "none", accessible: false, style: tmp3.dimmedOverlay };
+      flag = tmp8(timestampProducer, obj6);
+    }
+    items[1] = flag;
+    obj.children = items;
+    return tmp6(timestampProducer, obj);
   }
-  return <View style={tmp3.icon}>{jsx(obj[iconUrl.fallback], { width: size, height: size, accessible: false })}</View>;
+  tmp14 = metroImportDefault(obj[iconUrl.fallback], { width: size, height: size, accessible: false });
+  tmp8 = metroImportDefault;
 };

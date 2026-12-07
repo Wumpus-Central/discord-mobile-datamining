@@ -1,9 +1,9 @@
-// === Module 14524: GuildEventCard ===
+// === Module 14568: GuildEventCard ===
 
-// Module 14524 (GuildEventCard)
+// Module 14568 (GuildEventCard)
 import nativeDefault from "native" /* 575 */;
-import ButtonGroup from "ButtonGroup" /* 6037 */;
-import GuildEventCardComponents from "GuildEventCardComponents" /* 9187 */;
+import ButtonGroup from "ButtonGroup" /* 6038 */;
+import GuildEventCardComponents from "GuildEventCardComponents" /* 9188 */;
 import noop from "module_19" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 
@@ -27,7 +27,7 @@ function GuildEventCardControls(onCloseAction) {
   return React5(ButtonGroup.ButtonGroup, obj2);
 }
 const View = fn(17).View;
-let closure_5 = fn(5817).isGuildScheduledEventActive;
+let closure_5 = fn(5818).isGuildScheduledEventActive;
 fn(5041).AGE_VERIFICATION_STAGE_CHANNEL_TYPES;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);

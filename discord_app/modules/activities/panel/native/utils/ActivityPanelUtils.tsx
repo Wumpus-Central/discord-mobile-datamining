@@ -1,10 +1,10 @@
-// === Module 19809: ActivityPanelUtils ===
+// === Module 19859: ActivityPanelUtils ===
 
-// Module 19809 (ActivityPanelUtils)
+// Module 19859 (ActivityPanelUtils)
 import initialize from "initialize" /* 504 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11694 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11731 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;

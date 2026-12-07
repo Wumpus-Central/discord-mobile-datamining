@@ -1,6 +1,6 @@
-// === Module 16240: createSocketGate ===
+// === Module 16296: createSocketGate ===
 
-// Module 16240 (createSocketGate)
+// Module 16296 (createSocketGate)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const size = fn(2);
@@ -124,7 +124,7 @@ export default function createSocketGate(cooldownMs) {
   const weakMap = new WeakMap();
   return {
     tryAcquire,
-    runExclusive(socket, arg1, arg2) {
+    runExclusive(require, arg1, arg2) {
       const self = this;
       const apply = closure_3.apply;
       if (typeof apply === "unknown") {

@@ -1,6 +1,6 @@
-// === Module 7386: ReanimatedHelperTypes ===
+// === Module 7387: ReanimatedHelperTypes ===
 
-// Module 7386 (ReanimatedHelperTypes)
+// Module 7387 (ReanimatedHelperTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/reanimated/ReanimatedHelperTypes.tsx");

@@ -1,16 +1,16 @@
-// === Module 9368: GameProfileHeader ===
+// === Module 9369: GameProfileHeader ===
 
-// Module 9368 (GameProfileHeader)
+// Module 9369 (GameProfileHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import SKUUtils from "SKUUtils" /* 9369 */;
-import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9370 */;
-import GameCoverArt from "GameCoverArt" /* 9371 */;
-import GameProfileRankPillDefault from "GameProfileRankPill" /* 9373 */;
-import _modDef9375 from "module_9375" /* 9375 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import SKUUtils from "SKUUtils" /* 9370 */;
+import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9371 */;
+import GameCoverArt from "GameCoverArt" /* 9372 */;
+import GameProfileRankPillDefault from "GameProfileRankPill" /* 9374 */;
+import _modDef9376 from "module_9376" /* 9376 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -18,7 +18,7 @@ const GameCoverArtDefault = GameCoverArt;
 
 require = fn;
 const View = fn(17).View;
-const GameProfileConstants = fn(9366);
+const GameProfileConstants = fn(9367);
 ({ DISCORD_APP_GAME_ID: hasOwnProperty, MOBILE_GAME_PROFILE_MAX_WIDTH } = GameProfileConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -123,7 +123,7 @@ export default function GameProfileHeader(arg0) {
   const items10 = [timestampProducer(Text_Text.Text, obj14), ];
   let tmp15Result3 = game.id === hasOwnProperty;
   if (tmp15Result3) {
-    const obj15 = { source: _modDef9375, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
+    const obj15 = { source: _modDef9376, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
     tmp15Result3 = timestampProducer(FastImageDefault, obj15);
     const tmp9Result2 = FastImageDefault;
   }

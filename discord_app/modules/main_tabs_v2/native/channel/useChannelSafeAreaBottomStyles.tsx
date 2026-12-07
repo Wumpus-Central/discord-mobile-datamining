@@ -1,11 +1,11 @@
-// === Module 11581: useChannelSafeAreaBottomStyles ===
+// === Module 11618: useChannelSafeAreaBottomStyles ===
 
-// Module 11581 (useChannelSafeAreaBottomStyles)
+// Module 11618 (useChannelSafeAreaBottomStyles)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

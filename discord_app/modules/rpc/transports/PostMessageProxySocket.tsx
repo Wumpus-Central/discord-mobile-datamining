@@ -1,10 +1,10 @@
-// === Module 14209: PostMessageProxySocket ===
+// === Module 14253: PostMessageProxySocket ===
 
-// Module 14209 (PostMessageProxySocket)
+// Module 14253 (PostMessageProxySocket)
 import Constants from "Constants" /* 1071 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14198 */;
-import BaseSocket from "BaseSocket" /* 14210 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14242 */;
+import BaseSocket from "BaseSocket" /* 14254 */;
 import size from "module_2" /* 2 */;
 
 const RPCCloseCodes = Constants.RPCCloseCodes;

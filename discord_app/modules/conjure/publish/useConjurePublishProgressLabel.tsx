@@ -1,10 +1,10 @@
-// === Module 10757: useConjurePublishProgressLabel ===
+// === Module 10793: useConjurePublishProgressLabel ===
 
-// Module 10757 (useConjurePublishProgressLabel)
+// Module 10793 (useConjurePublishProgressLabel)
 import _modDef4338 from "module_4338" /* 4338 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 
 const require = globalThis.__r;
 
@@ -42,9 +42,9 @@ export default function useConjurePublishProgressLabel(arg0) {
     const obj2 = { action: null, detail: null };
     const intl2 = tmp(1113).intl;
     obj2.action = intl2.string(obj[stateFromStores.stage]);
-    obj2.detail = tmp(10758).formatElapsed(tmp4[0] - stateFromStores.stageStartedAt);
+    obj2.detail = tmp(10794).formatElapsed(tmp4[0] - stateFromStores.stageStartedAt);
     formatToPlainStringResult = intl.formatToPlainString(stateFromStores(4338)["ndkR+x"], obj2);
-    const tmpResult = tmp(10758);
+    const tmpResult = tmp(10794);
   }
   return formatToPlainStringResult;
 };

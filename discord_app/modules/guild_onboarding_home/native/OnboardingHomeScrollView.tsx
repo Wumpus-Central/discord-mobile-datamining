@@ -1,6 +1,6 @@
-// === Module 18815: OnboardingHomeScrollView ===
+// === Module 18860: OnboardingHomeScrollView ===
 
-// Module 18815 (OnboardingHomeScrollView)
+// Module 18860 (OnboardingHomeScrollView)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import noop from "module_19" /* 19 */;

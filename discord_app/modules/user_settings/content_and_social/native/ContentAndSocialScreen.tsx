@@ -1,23 +1,23 @@
-// === Module 17957: ContentAndSocialScreen ===
+// === Module 17997: ContentAndSocialScreen ===
 
-// Module 17957 (ContentAndSocialScreen)
+// Module 17997 (ContentAndSocialScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13562 */;
-import SettingLayoutDefault from "SettingLayout" /* 16558 */;
-import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16690 */;
-import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 17958 */;
-import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 17964 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13606 */;
+import SettingLayoutDefault from "SettingLayout" /* 16607 */;
+import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16739 */;
+import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 17998 */;
+import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 18004 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MobileUserSettings = fn(8416).MobileUserSettings;
+const MobileUserSettings = fn(8417).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);

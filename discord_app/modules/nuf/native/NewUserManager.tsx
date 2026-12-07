@@ -1,20 +1,20 @@
-// === Module 20202: NewUserManager ===
+// === Module 20252: NewUserManager ===
 
-// Module 20202 (NewUserManager)
+// Module 20252 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import NUFActionCreators from "NUFActionCreators" /* 13587 */;
+import NUFActionCreators from "NUFActionCreators" /* 13631 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import PhoneStore from "PhoneStore" /* 7266 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
+import PhoneStore from "PhoneStore" /* 7267 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
 import UserStore from "UserStore" /* 1389 */;
-import NewUserStore from "NewUserStore" /* 5760 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import NewUserStore from "NewUserStore" /* 5761 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
-const NewUserTypes = fn(13588).NewUserTypes;
+const NewUserTypes = fn(13632).NewUserTypes;
 const PlatformTypes = fn(1071).PlatformTypes;
-let closure_10 = fn(13642).HUBS_IN_ONBOARDING_COUNTRIES;
+let closure_10 = fn(13686).HUBS_IN_ONBOARDING_COUNTRIES;
 let obj = { REGISTRATION: "Registration", ADD_AVATAR: "Add Avatar", CONTACT_SYNC: "Contact Sync", GUILD_TEMPLATE: "Guild Template", STUDENT_HUB: "Student Hub", NEW_USER_INTENT: "New User Intent", ACCEPT_INVITE: "Accept Invite", DISCOVERABILITY: "Discoverability" };
 let obj2 = {
   key: obj.ADD_AVATAR,
@@ -26,7 +26,7 @@ let obj2 = {
     }
     return null == avatar;
   },
-  transitionToStep: fn(20203).openAddAvatarModal
+  transitionToStep: fn(20253).openAddAvatarModal
 };
 const items = [obj2, , , , , ];
 let obj3 = {
@@ -48,14 +48,14 @@ let obj3 = {
     }
     return tmp3;
   },
-  transitionToStep: fn(13558).openContactSyncModalOnboarding
+  transitionToStep: fn(13602).openContactSyncModalOnboarding
 };
 items[1] = {
   key: obj.DISCOVERABILITY,
   shouldShowStep() {
     return null == ConnectedAccountsStore.getLocalAccount(PlatformTypes.CONTACTS);
   },
-  transitionToStep: fn(13587).openDiscoverabilityModal
+  transitionToStep: fn(13631).openDiscoverabilityModal
 };
 items[2] = obj3;
 items[3] = {
@@ -90,11 +90,11 @@ let obj4 = {
   shouldShowStep() {
     return null == ConnectedAccountsStore.getLocalAccount(PlatformTypes.CONTACTS);
   },
-  transitionToStep: fn(13587).openDiscoverabilityModal
+  transitionToStep: fn(13631).openDiscoverabilityModal
 };
 items[5] = {
   key: obj.ACCEPT_INVITE,
-  shouldShowStep: fn(10616).hasDeferredInvite,
+  shouldShowStep: fn(10652).hasDeferredInvite,
   transitionToStep() {
     DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
   }

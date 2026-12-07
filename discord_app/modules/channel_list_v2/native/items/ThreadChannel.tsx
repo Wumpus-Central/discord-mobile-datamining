@@ -1,11 +1,11 @@
-// === Module 18226: ThreadChannel ===
+// === Module 18266: ThreadChannel ===
 
-// Module 18226 (ThreadChannel)
+// Module 18266 (ThreadChannel)
 import nativeDefault from "native" /* 575 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import inlineStyles from "inlineStyles" /* 8040 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10926 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18227 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import inlineStyles from "inlineStyles" /* 8041 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10963 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18267 */;
 import noop from "module_19" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -187,10 +187,10 @@ function ThreadChannel(channel) {
   tmp8Result = tmp8(obj[24]);
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5744);
+const RedesignChannelListConstants = fn(5745);
 ({ getScaledChannelRowHeight: map1, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Permissions = fn(1071).Permissions;
-const UnreadSetting = fn(6046).UnreadSetting;
+const UnreadSetting = fn(6047).UnreadSetting;
 let closure_16 = fn(1112).OpenThreadAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18, Fragment: closure_19 } = jsxProd);

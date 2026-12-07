@@ -1,16 +1,16 @@
-// === Module 19246: ConjureHomeCarousel ===
+// === Module 19291: ConjureHomeCarousel ===
 
-// Module 19246 (ConjureHomeCarousel)
+// Module 19291 (ConjureHomeCarousel)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8800 */;
-import LocalSvgDefault from "LocalSvg" /* 16885 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19249 */;
-import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 19250 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19258 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8801 */;
+import LocalSvgDefault from "LocalSvg" /* 16934 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19294 */;
+import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 19295 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19303 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
@@ -28,7 +28,7 @@ let closure_10 = 240 + nativeDefault.space.PX_24;
 const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-let obj = { games: fn(7859).GameControllerIcon, apps: fn(6773).AppsIcon, profile_widget: fn(19247).WidgetsIcon, overlay_widget: fn(9514).ScreenIcon, automod: fn(10761).ShieldIcon, chat_bot: fn(11989).RobotIcon };
+let obj = { games: fn(7860).GameControllerIcon, apps: fn(6774).AppsIcon, profile_widget: fn(19292).WidgetsIcon, overlay_widget: fn(9515).ScreenIcon, automod: fn(10797).ShieldIcon, chat_bot: fn(12026).RobotIcon };
 const createStyles = fn(5186);
 let obj2 = { carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" }, item: null, promptRow: null, avatar: null, bubble: null, card: null, thumbnail: null, footer: null, categoryIcon: null, footerText: null };
 const rect = { position: "absolute", top: 0, left: 0, width: 240, gap: nativeDefault.space.PX_12 };

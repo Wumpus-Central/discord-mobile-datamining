@@ -1,12 +1,12 @@
-// === Module 7560: UserGuildSettingsManager ===
+// === Module 7561: UserGuildSettingsManager ===
 
-// Module 7560 (UserGuildSettingsManager)
+// Module 7561 (UserGuildSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7561 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7562 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 function handleConnectionOpen() {

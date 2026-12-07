@@ -1,10 +1,10 @@
-// === Module 9373: GameProfileRankPill ===
+// === Module 9374: GameProfileRankPill ===
 
-// Module 9373 (GameProfileRankPill)
+// Module 9374 (GameProfileRankPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TrophyIcon from "TrophyIcon" /* 9374 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TrophyIcon from "TrophyIcon" /* 9375 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

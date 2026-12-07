@@ -1,17 +1,17 @@
-// === Module 8569: PremiumGiftingIntentStore ===
+// === Module 8570: PremiumGiftingIntentStore ===
 
-// Module 8569 (PremiumGiftingIntentStore)
+// Module 8570 (PremiumGiftingIntentStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 8570 */;
-import FriendAnniversaryGate from "FriendAnniversaryGate" /* 8571 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
+import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 8571 */;
+import FriendAnniversaryGate from "FriendAnniversaryGate" /* 8572 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ConsentStore from "ConsentStore" /* 5857 */;
+import ConsentStore from "ConsentStore" /* 5858 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 
 require = fn;
@@ -122,7 +122,7 @@ function generateFriendAnniversaries(c15) {
             }
           });
           const sorted = closure_11.sort((arg0, arg1) => UserAffinitiesV2Store.compareByDmProbability(arg0, arg1));
-          const result = highestAffinity(8570).categorizeFriendAnniversariesByAffinity(closure_11, (userId) => {
+          const result = highestAffinity(8571).categorizeFriendAnniversariesByAffinity(closure_11, (userId) => {
             const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
             let dmProbability;
             if (userAffinity != null) {
@@ -131,14 +131,14 @@ function generateFriendAnniversaries(c15) {
             return dmProbability;
           }, true);
           ({ highestAffinity, highAffinity } = result);
-          const highestAffinityResult = highestAffinity(8570);
+          const highestAffinityResult = highestAffinity(8571);
         }
         sampleSizeResult = _null;
       }
       sampleSizeResult = applyDefault.sampleSize(found, c15);
     }
   }
-  obj2 = set2(8571);
+  obj2 = set2(8572);
 }
 const Consents = fn(1071).Consents;
 let closure_10 = { messageGiftIntentLastShownMap: {}, lastShownFriendsListGiftIntents: [], friendsTabBadgeLastDismissedTime: null, lastKnownGiftIntentDismissedAtMs: 0 };

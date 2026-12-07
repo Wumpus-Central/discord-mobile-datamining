@@ -1,11 +1,11 @@
-// === Module 12510: CheckpointHeaderButton ===
+// === Module 12554: CheckpointHeaderButton ===
 
-// Module 12510 (CheckpointHeaderButton)
+// Module 12554 (CheckpointHeaderButton)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const Pressable = fn(17).Pressable;
-const CHECKPOINT_PRIMARY = fn(6118).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6119).CHECKPOINT_PRIMARY;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({ button: { width: 32, height: 32, alignItems: "center", justifyContent: "center", borderWidth: 1 } });

@@ -1,9 +1,9 @@
-// === Module 20482: CommandPermissionLockout ===
+// === Module 20532: CommandPermissionLockout ===
 
-// Module 20482 (CommandPermissionLockout)
+// Module 20532 (CommandPermissionLockout)
 import util from "util" /* 1113 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9128 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9129 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 
 require = fn;

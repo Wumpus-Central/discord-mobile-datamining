@@ -1,6 +1,6 @@
-// === Module 9068: GuildScheduledEventUtils ===
+// === Module 9069: GuildScheduledEventUtils ===
 
-// Module 9068 (GuildScheduledEventUtils)
+// Module 9069 (GuildScheduledEventUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;

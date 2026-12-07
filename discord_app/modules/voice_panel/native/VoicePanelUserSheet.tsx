@@ -1,11 +1,11 @@
-// === Module 19902: VoicePanelUserSheet ===
+// === Module 19952: VoicePanelUserSheet ===
 
-// Module 19902 (VoicePanelUserSheet)
+// Module 19952 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import UserProfileActivity from "UserProfileActivity" /* 15618 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19901 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import UserProfileActivity from "UserProfileActivity" /* 15674 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19951 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
@@ -151,8 +151,8 @@ export default function VoicePanelUserSheet(userId) {
   const items2 = [UserStore];
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj4 = channelId(504);
-  const name = channelId(5802).useName(guildId, channelId, stateFromStores);
-  const live = userId(15663)(userId).live;
+  const name = channelId(5803).useName(guildId, channelId, stateFromStores);
+  const live = userId(15719)(userId).live;
   closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores.useEffect(() => {
@@ -165,8 +165,8 @@ export default function VoicePanelUserSheet(userId) {
       if (null != stateFromStores2) {
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const cachedSourceFromURI = channelId(8792).getCachedSourceFromURI(avatarURL);
-          const tmp2Result = channelId(8792);
+          const cachedSourceFromURI = channelId(8793).getCachedSourceFromURI(avatarURL);
+          const tmp2Result = channelId(8793);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
         const obj2 = { style: tmp.wrapper, children: null };
@@ -177,13 +177,13 @@ export default function VoicePanelUserSheet(userId) {
           let tmp11Result = closure_10(channelId(1188).Avatar, obj8);
         } else {
           const size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 48, height: 48, style: tmp.avatar };
-          tmp11Result = closure_10(tmp7(5903), size);
-          const tmp7Result = tmp7(5903);
+          tmp11Result = closure_10(tmp7(5904), size);
+          const tmp7Result = tmp7(5904);
         }
         const obj9 = { children: null };
         const items4 = [tmp11Result, ];
         const obj10 = { variant: "body-md/semibold", style: tmp.username, lineClamp: 1, children: name };
-        items4[1] = closure_10(channelId(5707).Text, obj10);
+        items4[1] = closure_10(channelId(5708).Text, obj10);
         obj7.children = items4;
         const items5 = [closure_11(stateFromStores2, obj7), ];
         const obj11 = { userId: stateFromStores.id, currentUserId: stateFromStores2.id, channelId, guildId };
@@ -201,10 +201,10 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_10(tmp7(15666), obj12);
+        items6[2] = closure_10(tmp7(15722), obj12);
         obj2.children = items6;
         obj9.children = closure_11(stateFromStores2, obj2);
-        return closure_10(channelId(7595).BottomSheet, obj9);
+        return closure_10(channelId(7596).BottomSheet, obj9);
       }
     }
   }

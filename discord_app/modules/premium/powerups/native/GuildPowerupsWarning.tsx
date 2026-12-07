@@ -1,8 +1,8 @@
-// === Module 13433: GuildPowerupsWarning ===
+// === Module 13477: GuildPowerupsWarning ===
 
-// Module 13433 (GuildPowerupsWarning)
+// Module 13477 (GuildPowerupsWarning)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

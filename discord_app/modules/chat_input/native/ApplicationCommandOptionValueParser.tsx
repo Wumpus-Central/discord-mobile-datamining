@@ -1,14 +1,14 @@
-// === Module 12302: ApplicationCommandOptionValueParser ===
+// === Module 12338: ApplicationCommandOptionValueParser ===
 
-// Module 12302 (ApplicationCommandOptionValueParser)
+// Module 12338 (ApplicationCommandOptionValueParser)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import Server from "Server" /* 2122 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import MessageParser from "MessageParser" /* 8573 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import MessageParser from "MessageParser" /* 8574 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
@@ -43,7 +43,7 @@ function getChannels(getGuildId, arr) {
     }
     tmp2 = null == arr || arr.includes(getGuildId.type);
     return guildId(12)(items).map((id) => {
-      const obj = { id: id.id, text: closure_0(5803).computeChannelName(id, UserStore, RelationshipStore) };
+      const obj = { id: id.id, text: closure_0(5804).computeChannelName(id, UserStore, RelationshipStore) };
       return obj;
     });
   } else {
@@ -78,7 +78,7 @@ function getChannels(getGuildId, arr) {
   }
 }
 let closure_6 = fn(5039).isGuildSelectableChannelType;
-const ChannelAutocompleteConstants = fn(6673);
+const ChannelAutocompleteConstants = fn(6674);
 ({ MENTION_SENTINEL: closure_12, CHANNEL_SENTINEL: map1 } = ChannelAutocompleteConstants);
 function matchPrefix(arg0, arg1, arg2) {
 

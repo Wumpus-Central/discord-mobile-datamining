@@ -1,22 +1,22 @@
-// === Module 14380: GestureContainer ===
+// === Module 14424: GestureContainer ===
 
-// Module 14380 (GestureContainer)
+// Module 14424 (GestureContainer)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
 
 require = fn;
 const View = fn(17).View;
-const useChannelCallStore = fn(9849).useChannelCallStore;
-const Constants = fn(9856);
+const useChannelCallStore = fn(9850).useChannelCallStore;
+const Constants = fn(9857);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_6 } = Constants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);

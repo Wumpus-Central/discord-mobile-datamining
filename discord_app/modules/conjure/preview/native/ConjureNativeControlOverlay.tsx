@@ -1,13 +1,13 @@
-// === Module 19012: ConjureNativeControlOverlay ===
+// === Module 19057: ConjureNativeControlOverlay ===
 
-// Module 19012 (ConjureNativeControlOverlay)
+// Module 19057 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import useConjureControlBar from "useConjureControlBar" /* 19013 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import useConjureControlBar from "useConjureControlBar" /* 19058 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -195,10 +195,10 @@ export default function ConjureNativeControlOverlay(arg0) {
           return sharedValue.set(nativeEvent.nativeEvent.layout.height);
         };
         if (tmp8) {
-          let tmp46Result = closure_6(tmp2(15322).AILoader, { size: 12, color: "text-overlay-light" });
+          let tmp46Result = closure_6(tmp2(15366).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
           const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(17835).SparklesIcon, obj8);
+          tmp46Result = closure_6(tmp2(17884).SparklesIcon, obj8);
         }
         const items11 = [tmp46Result, , ];
         const obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: null, children: null };
@@ -210,7 +210,7 @@ export default function ConjureNativeControlOverlay(arg0) {
         }
         obj9.accessibilityLabel = combined;
         obj9.children = stringResult;
-        items11[1] = closure_6(tmp2(5707).Text, obj9);
+        items11[1] = closure_6(tmp2(5708).Text, obj9);
         let tmp46Result3 = null;
         if (tmp8) {
           tmp46Result3 = null;
@@ -221,7 +221,7 @@ export default function ConjureNativeControlOverlay(arg0) {
             obj11.text = intl3.string(tmp25(4338).oU59sU);
             obj11.loading = stopping;
             obj11.onPress = stop;
-            obj10.children = closure_6(tmp2(5721).Button, obj11);
+            obj10.children = closure_6(tmp2(5722).Button, obj11);
             tmp46Result3 = closure_6(tmp34, obj10);
           }
         }

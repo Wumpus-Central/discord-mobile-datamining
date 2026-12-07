@@ -1,9 +1,9 @@
-// === Module 14768: GuestUtils ===
+// === Module 14812: GuestUtils ===
 
-// Module 14768 (GuestUtils)
+// Module 14812 (GuestUtils)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5104 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 7937 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 7938 */;
 import size from "module_2" /* 2 */;
 
 const GuildMemberFlags = GuildMemberConstants.GuildMemberFlags;

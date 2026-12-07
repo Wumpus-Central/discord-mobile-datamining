@@ -1,26 +1,26 @@
-// === Module 9718: ChannelListStore ===
+// === Module 9719: ChannelListStore ===
 
-// Module 9718 (ChannelListStore)
+// Module 9719 (ChannelListStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
-import ChannelListStateDefault from "ChannelListState" /* 9720 */;
+import ChannelListStateDefault from "ChannelListState" /* 9721 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import GatedChannelStore from "GatedChannelStore" /* 5090 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7561 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7562 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9719 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9720 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 
 require = fn;
 function handleReset() {

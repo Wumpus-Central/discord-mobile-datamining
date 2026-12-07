@@ -1,11 +1,11 @@
-// === Module 7628: ProviderConnectionCard ===
+// === Module 7629: ProviderConnectionCard ===
 
-// Module 7628 (ProviderConnectionCard)
+// Module 7629 (ProviderConnectionCard)
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import shared from "shared" /* 5193 */;
-import LinkIcon from "LinkIcon" /* 5912 */;
-import PlatformsDefault from "Platforms" /* 7420 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import PlatformsDefault from "Platforms" /* 7421 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

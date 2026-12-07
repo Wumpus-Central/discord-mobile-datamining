@@ -1,6 +1,6 @@
-// === Module 5794: ChannelUtils ===
+// === Module 5795: ChannelUtils ===
 
-// Module 5794 (ChannelUtils)
+// Module 5795 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1113 */;
@@ -8,9 +8,9 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Server from "Server" /* 2122 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import ChannelListUtils from "ChannelListUtils" /* 5795 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5831 */;
+import ChannelListUtils from "ChannelListUtils" /* 5796 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5832 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;

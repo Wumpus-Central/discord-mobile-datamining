@@ -1,14 +1,14 @@
-// === Module 8677: useCollectibleProfileOverrides ===
+// === Module 8678: useCollectibleProfileOverrides ===
 
-// Module 8677 (useCollectibleProfileOverrides)
+// Module 8678 (useCollectibleProfileOverrides)
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import useShopProductItems from "useShopProductItems" /* 8650 */;
+import useShopProductItems from "useShopProductItems" /* 8651 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const isAvatarDecorationRecord = fn(8286).isAvatarDecorationRecord;
-const isProfileEffectRecord = fn(8287).isProfileEffectRecord;
-const isProfileFrameRecord = fn(8288).isProfileFrameRecord;
+const isAvatarDecorationRecord = fn(8287).isAvatarDecorationRecord;
+const isProfileEffectRecord = fn(8288).isProfileEffectRecord;
+const isProfileFrameRecord = fn(8289).isProfileFrameRecord;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useCollectibleProfileOverrides.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 8367: useIsFirstMessageInMediaPost ===
+// === Module 8368: useIsFirstMessageInMediaPost ===
 
-// Module 8367 (useIsFirstMessageInMediaPost)
+// Module 8368 (useIsFirstMessageInMediaPost)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 

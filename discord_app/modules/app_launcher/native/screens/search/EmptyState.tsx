@@ -1,6 +1,6 @@
-// === Module 12951: search/EmptyState ===
+// === Module 12994: search/EmptyState ===
 
-// Module 12951 (search/EmptyState)
+// Module 12994 (search/EmptyState)
 import util from "util" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ export default function EmptyState(showsGenericMessage) {
     flag = false;
   }
   const tmp = closure_5();
-  const logAppLauncherEmptyStateView = flag(12883).useLogAppLauncherEmptyStateView(flag(12082).AppLauncherEmptyStateType.SEARCH_EMPTY, showsGenericMessage.query);
+  const logAppLauncherEmptyStateView = flag(12926).useLogAppLauncherEmptyStateView(flag(12119).AppLauncherEmptyStateType.SEARCH_EMPTY, showsGenericMessage.query);
   items = [flag];
   const effect = noop.useEffect(() => {
     const intl = util.intl;
@@ -45,7 +45,7 @@ export default function EmptyState(showsGenericMessage) {
     stringResult = string(t.LSNOYf);
   }
   obj4.children = stringResult;
-  obj3.children = jsx(flag(5707).Text, { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null });
+  obj3.children = jsx(flag(5708).Text, { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null });
   obj2.children = <View style={tmp.textContainer}>{null}</View>;
   return <View style={tmp.container}>{null}</View>;
 };

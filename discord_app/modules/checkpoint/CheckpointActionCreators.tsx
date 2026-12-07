@@ -1,13 +1,13 @@
-// === Module 12490: CheckpointActionCreators ===
+// === Module 12534: CheckpointActionCreators ===
 
-// Module 12490 (CheckpointActionCreators)
+// Module 12534 (CheckpointActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import Tracking from "Tracking" /* 12480 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import Tracking from "Tracking" /* 12524 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import CheckpointStore from "CheckpointStore" /* 12482 */;
+import CheckpointStore from "CheckpointStore" /* 12526 */;
 
 require = fn;
 let closure_8 = async function _fetchCheckpointData(arg0) {
@@ -54,13 +54,13 @@ let closure_8 = async function _fetchCheckpointData(arg0) {
             function checkpointResponseFromServer(body) {
               let statsFromServerResult = null;
               if (null != body.stats) {
-                statsFromServerResult = closure_1_0(6489).statsFromServer(body.stats);
-                const obj = closure_1_0(6489);
+                statsFromServerResult = closure_1_0(6490).statsFromServer(body.stats);
+                const obj = closure_1_0(6490);
               }
-              const obj4 = { stats: statsFromServerResult, globalStats: closure_1_0(6489).globalStatsFromServer(body.global_stats), character: null, compactAssets: null, availability: null };
+              const obj4 = { stats: statsFromServerResult, globalStats: closure_1_0(6490).globalStatsFromServer(body.global_stats), character: null, compactAssets: null, availability: null };
               ({ character: obj2.character, compact_assets: obj2.compactAssets, availability } = body);
               if (availability == null) {
-                availability = closure_1_0(12483).CheckpointAvailability.FULL;
+                availability = closure_1_0(12527).CheckpointAvailability.FULL;
               }
               obj4.availability = availability;
               return obj4;
@@ -373,10 +373,10 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
             value: Promise.allSettled(closure_133_2.map((item) => {
                       channel = channel.getChannel(item);
                       if (null != channel) {
-                        const obj = checkpointCardType(6008);
+                        const obj = checkpointCardType(6009);
                         const id = channel.id;
                         const obj3 = { location: "checkpoint", checkpointCardType };
-                        return obj.sendMessage(id, checkpointCardType(8573).parse(channel, closure_1_0), false, obj3);
+                        return obj.sendMessage(id, checkpointCardType(8574).parse(channel, closure_1_0), false, obj3);
                       }
                     })),
             done: false
@@ -416,7 +416,7 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
     }
   }
 };
-const CheckpointFetchStates = fn(12482).CheckpointFetchStates;
+const CheckpointFetchStates = fn(12526).CheckpointFetchStates;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/CheckpointActionCreators.tsx");

@@ -1,6 +1,6 @@
-// === Module 11774: conjureSharedProjectSurfaces ===
+// === Module 11811: conjureSharedProjectSurfaces ===
 
-// Module 11774 (conjureSharedProjectSurfaces)
+// Module 11811 (conjureSharedProjectSurfaces)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;

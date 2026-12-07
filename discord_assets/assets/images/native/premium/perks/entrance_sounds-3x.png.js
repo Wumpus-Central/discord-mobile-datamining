@@ -1,0 +1,9 @@
+// === Module 10317: ? ===
+
+// Module 10317
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/entrance_sounds-3x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/ec5744d197df162da3f099e925a966bbacb92cb8749a3dae63730b655f0b25cc.png";
+export const metadata = { fileBytes: 98985 };

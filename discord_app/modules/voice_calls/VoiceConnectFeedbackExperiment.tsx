@@ -1,6 +1,6 @@
-// === Module 18348: VoiceConnectFeedbackExperiment ===
+// === Module 18388: VoiceConnectFeedbackExperiment ===
 
-// Module 18348 (VoiceConnectFeedbackExperiment)
+// Module 18388 (VoiceConnectFeedbackExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 
 const obj = { kind: "user", name: "2026-09-voice-connect-feedback", defaultConfig: { rtcConnectionJoinSounds: false, showSelfConnectingUI: false }, variations: null };

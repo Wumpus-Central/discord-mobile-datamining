@@ -1,7 +1,7 @@
-// === Module 12388: MemberRolesList ===
+// === Module 12432: MemberRolesList ===
 
-// Module 12388 (MemberRolesList)
-import RolePillDefault from "RolePill" /* 10683 */;
+// Module 12432 (MemberRolesList)
+import RolePillDefault from "RolePill" /* 10719 */;
 import noop from "module_19" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 

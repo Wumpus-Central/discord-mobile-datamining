@@ -1,9 +1,9 @@
-// === Module 11867: NsfwServerInviteWarningAlert ===
+// === Module 11904: NsfwServerInviteWarningAlert ===
 
-// Module 11867 (NsfwServerInviteWarningAlert)
-import useAlertStore from "useAlertStore" /* 5629 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5843 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7974 */;
+// Module 11904 (NsfwServerInviteWarningAlert)
+import useAlertStore from "useAlertStore" /* 5630 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

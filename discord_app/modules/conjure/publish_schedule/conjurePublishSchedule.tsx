@@ -1,6 +1,6 @@
-// === Module 18942: conjurePublishSchedule ===
+// === Module 18987: conjurePublishSchedule ===
 
-// Module 18942 (conjurePublishSchedule)
+// Module 18987 (conjurePublishSchedule)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import size from "module_2" /* 2 */;

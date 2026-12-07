@@ -1,8 +1,8 @@
-// === Module 18626: useRingingOpacity ===
+// === Module 18668: useRingingOpacity ===
 
-// Module 18626 (useRingingOpacity)
+// Module 18668 (useRingingOpacity)
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

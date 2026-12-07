@@ -1,13 +1,13 @@
-// === Module 15710: useConjureServerWidgetUpsell ===
+// === Module 15766: useConjureServerWidgetUpsell ===
 
-// Module 15710 (useConjureServerWidgetUpsell)
+// Module 15766 (useConjureServerWidgetUpsell)
 import Storage3 from "Storage" /* 510 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15712 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15718 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15768 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15774 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15711 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15767 */;
 
 const require = globalThis.__r;
 
@@ -80,8 +80,8 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   }
   obj4 = require("ConjureGuildExperiment");
   obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
-  const messageAuthorUser = tmp(11777).useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(14941)(userId, applicationId);
+  const messageAuthorUser = tmp(11814).useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(14985)(userId, applicationId);
   dependencyMap = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

@@ -1,20 +1,20 @@
-// === Module 20359: GuildSettingsAutomodRule ===
+// === Module 20409: GuildSettingsAutomodRule ===
 
-// Module 20359 (GuildSettingsAutomodRule)
+// Module 20409 (GuildSettingsAutomodRule)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20344 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20394 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const useAutomodRulesList = fn(20341).useAutomodRulesList;
-const GuildSettingsAutomodRuleStore = fn(20343);
+const useAutomodRulesList = fn(20391).useAutomodRulesList;
+const GuildSettingsAutomodRuleStore = fn(20393);
 ({ useAutomodEditingRuleActions: metroImportDefault, useAutomodEditingRuleState: closure_8 } = GuildSettingsAutomodRuleStore);
-const MAX_RULE_NAME_LENGTH = fn(12391).MAX_RULE_NAME_LENGTH;
+const MAX_RULE_NAME_LENGTH = fn(12435).MAX_RULE_NAME_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = "automod-delete-rule";
@@ -324,20 +324,20 @@ export default function GuildSettingsAutomodRule(guildId) {
                         let v0 = 1;
                         c5 = 2;
                         c6 = 1;
-                        const obj6 = { value: closure_0(12396).deleteAutomodRule(id, closure_0), done: false };
+                        const obj6 = { value: closure_0(12440).deleteAutomodRule(id, closure_0), done: false };
                         return obj6;
                       }
                     } else if (1 === tmp7) {
                       v0 = 0;
                       closure_129_0 = closure_3;
-                      const aPIError = new closure_0(5860).APIError(closure_129_0);
+                      const aPIError = new closure_0(5861).APIError(closure_129_0);
                       const anyErrorMessage = aPIError.getAnyErrorMessage();
                       closure_0 = anyErrorMessage;
                       if (anyErrorMessage == null) {
                         const intl = closure_0(1113).intl;
                         closure_0 = intl.string(closure_0(1113).t.fEptJP);
                       }
-                      closure_0(5897).presentError(closure_0);
+                      closure_0(5898).presentError(closure_0);
                       throw closure_129_0;
                     } else if (arg0 === 1) {
                       c6 = 3;

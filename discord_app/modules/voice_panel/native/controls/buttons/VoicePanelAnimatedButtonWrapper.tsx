@@ -1,15 +1,15 @@
-// === Module 19973: VoicePanelAnimatedButtonWrapper ===
+// === Module 20023: VoicePanelAnimatedButtonWrapper ===
 
-// Module 19973 (VoicePanelAnimatedButtonWrapper)
+// Module 20023 (VoicePanelAnimatedButtonWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 import module_1658 from "module_1658" /* 1658 */;
 
 require = fn;
-const MODE_CHANGE_PHYSICS = fn(11548).MODE_CHANGE_PHYSICS;
+const MODE_CHANGE_PHYSICS = fn(11585).MODE_CHANGE_PHYSICS;
 let jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let obj2 = { pressableWrapper: { justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.modules.button.BORDER_RADIUS_LG } };

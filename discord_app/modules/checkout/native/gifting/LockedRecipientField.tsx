@@ -1,10 +1,10 @@
-// === Module 10495: LockedRecipientField ===
+// === Module 10531: LockedRecipientField ===
 
-// Module 10495 (LockedRecipientField)
+// Module 10531 (LockedRecipientField)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

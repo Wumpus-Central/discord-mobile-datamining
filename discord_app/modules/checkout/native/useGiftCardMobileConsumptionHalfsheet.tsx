@@ -1,14 +1,14 @@
-// === Module 13955: useGiftCardMobileConsumptionHalfsheet ===
+// === Module 13999: useGiftCardMobileConsumptionHalfsheet ===
 
-// Module 13955 (useGiftCardMobileConsumptionHalfsheet)
+// Module 13999 (useGiftCardMobileConsumptionHalfsheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5938 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5939 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import WalletBalanceStore from "WalletBalanceStore" /* 13956 */;
+import WalletBalanceStore from "WalletBalanceStore" /* 14000 */;
 import PaymentSourceStore from "PaymentSourceStore" /* 2181 */;
 
 require = fn;
@@ -21,8 +21,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkout/native/useGiftCardMobileConsumptionHalfsheet.tsx");
 
 export function useGiftCardMobileConsumptionHalfsheet() {
-  enabled = enabled(13957).useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
-  obj = enabled(13957);
+  enabled = enabled(14001).useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
+  obj = enabled(14001);
   let tmp = enabled;
   items = [markAsDismissed];
   let items1 = [enabled];
@@ -86,7 +86,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
     return items1;
   }, items6);
   const obj4 = enabled(504);
-  const tmp10 = first(tmp(9643).useSelectedDismissibleContent(memo, { bypassAutoDismiss: true }), 2);
+  const tmp10 = first(tmp(9644).useSelectedDismissibleContent(memo, { bypassAutoDismiss: true }), 2);
   first = tmp10[0];
   noop = tmp12;
   ref = noop.useRef(tmp10[1]);
@@ -126,7 +126,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
         c0 = false;
         obj = DispatcherDefault;
         const subscription = obj.subscribe("SHOW_ACTION_SHEET", handleShow);
-        const promise = asyncRequireImpl(13958, dependencyMap.paths);
+        const promise = asyncRequireImpl(14002, dependencyMap.paths);
         promise.catch(() => {
           let tmp = c0;
           if (!c0) {

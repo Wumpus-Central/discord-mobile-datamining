@@ -1,11 +1,11 @@
-// === Module 15153: NitroOrbsDeliveredModal ===
+// === Module 15197: NitroOrbsDeliveredModal ===
 
-// Module 15153 (NitroOrbsDeliveredModal)
+// Module 15197 (NitroOrbsDeliveredModal)
 import nativeDefault from "native" /* 575 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5714 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import openUserSettings from "openUserSettings" /* 8203 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5715 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import openUserSettings from "openUserSettings" /* 8204 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -59,7 +59,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
   const obj2 = { style: tmp.root, children: null };
   const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const callback2 = noop.useCallback(() => _undefined(true), []);
-  obj3.children = closure_10(onClose(14461).OrbsRewardBackground, { style: tmp.background, onReady: callback2 });
+  obj3.children = closure_10(onClose(14505).OrbsRewardBackground, { style: tmp.background, onReady: callback2 });
   const items2 = [closure_10(View, obj3), , ];
   let tmp14Result = !tmp12Result;
   if (!tmp12Result) {
@@ -71,22 +71,22 @@ export default function NitroOrbsDeliveredModal(arg0) {
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: null };
     const obj6 = { style: tmp.header, children: null };
     const obj7 = { onPress: onClose, variant: "overlay" };
-    obj6.children = closure_10(onClose(7651).ActionSheetCloseButton, obj7);
+    obj6.children = closure_10(onClose(7652).ActionSheetCloseButton, obj7);
     const items3 = [closure_10(View, obj6), , ];
     const obj8 = { style: tmp.body, children: null };
-    const obj9 = { source: tmp2(15154), style: tmp.orbGraphic, resizeMode: "contain" };
-    const items4 = [closure_10(tmp2(5903), obj9), ];
+    const obj9 = { source: tmp2(15198), style: tmp.orbGraphic, resizeMode: "contain" };
+    const items4 = [closure_10(tmp2(5904), obj9), ];
     const obj10 = { children: null };
     const obj11 = { variant: "heading-lg/semibold", color: "text-overlay-light", style: tmp.title, children: null };
     const intl = onClose(1113).intl;
     const obj12 = { orbAmount: orbsAmount };
     obj11.children = intl.formatToPlainString(onClose(1113).t["O2/Bj8"], obj12);
-    const items5 = [closure_10(onClose(5707).Text, obj11), ];
+    const items5 = [closure_10(onClose(5708).Text, obj11), ];
     const obj13 = { variant: "body-md/normal", color: "text-overlay-light", style: tmp.description, children: null };
     const intl2 = onClose(1113).intl;
     const obj14 = { orbAmount: orbsAmount };
     obj13.children = intl2.format(onClose(1113).t.qiZPb6, obj14);
-    items5[1] = closure_10(onClose(5707).Text, obj13);
+    items5[1] = closure_10(onClose(5708).Text, obj13);
     obj10.children = items5;
     items4[1] = closure_11(View, obj10);
     obj8.children = items4;
@@ -96,17 +96,17 @@ export default function NitroOrbsDeliveredModal(arg0) {
     const intl3 = onClose(1113).intl;
     obj16.text = intl3.string(onClose(1113).t.OhOWfI);
     obj16.onPress = callback;
-    const items6 = [closure_10(onClose(5721).Button, obj16), ];
+    const items6 = [closure_10(onClose(5722).Button, obj16), ];
     const obj17 = { text: null, variant: "secondary-overlay", size: "lg", onPress: null };
     const intl4 = onClose(1113).intl;
     obj17.text = intl4.string(onClose(1113).t.CvXwDY);
     obj17.onPress = callback1;
-    items6[1] = closure_10(onClose(5721).Button, obj17);
+    items6[1] = closure_10(onClose(5722).Button, obj17);
     obj15.children = items6;
     items3[2] = closure_11(View, obj15);
     rect.children = items3;
-    tmp12Result = closure_11(onClose(7567).SafeAreaPaddingView, rect);
-    const tmp2Result = tmp2(5903);
+    tmp12Result = closure_11(onClose(7568).SafeAreaPaddingView, rect);
+    const tmp2Result = tmp2(5904);
   }
   items2[2] = tmp12Result;
   obj2.children = items2;

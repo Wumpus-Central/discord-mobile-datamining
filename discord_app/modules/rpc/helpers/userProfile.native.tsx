@@ -1,9 +1,9 @@
-// === Module 16276: userProfile ===
+// === Module 16333: userProfile ===
 
-// Module 16276 (userProfile)
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5758 */;
+// Module 16333 (userProfile)
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5759 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5617 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -15,8 +15,8 @@ export function isAnyUserProfileOpen() {
   return stack.some((key) => key.key.startsWith(showUserProfileActionSheet.USER_PROFILE_ACTION_SHEET_KEY_PREFIX));
 }
 export function openUserProfile(arg0) {
-  ({ userId: require, channelId: importDefault, onOpen: dependencyMap, onClose: asyncGeneratorStep } = arg0);
-  closure_4 = async function _open() {
+  ({ userId: require, channelId: importDefault, canOpen: dependencyMap, onOpen: asyncGeneratorStep, onClose: ActionSheetStore } = arg0);
+  closure_5 = async function _open() {
     if (c3 === 2) {
       c3 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -45,21 +45,21 @@ export function openUserProfile(arg0) {
             if (null == authStore.getUser(require)) {
               v2 = 3;
               c3 = 1;
-              const obj4 = { value: tmp3(7796).getUser(require), done: false };
+              const obj4 = { value: tmp3(7797).getUser(require), done: false };
               return obj4;
             }
           }
         } else {
           if (1 === tmp7) {
             dependencyMap = 0;
-            closure_128_3();
+            closure_128_4();
             c3 = 3;
           } else if (2 === tmp7) {
             if (arg0 === 1) {
               c3 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              closure_128_2();
+              closure_128_3();
               dependencyMap = 0;
             }
           } else if (arg0 === 1) {
@@ -76,23 +76,28 @@ export function openUserProfile(arg0) {
           const obj5 = { value, done: true };
           return obj5;
         }
-        if (null == authStore.getUser(closure_128_0)) {
-          closure_128_3();
-          dependencyMap = 0;
-          c3 = 3;
-          const obj7 = { value: undefined, done: true };
-          return obj7;
-        } else {
-          const obj8 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_3 };
-          v2 = 2;
-          c3 = 1;
-          const obj9 = { value: v2(5758)(obj8), done: false };
-          return obj9;
+        if (null != authStore.getUser(closure_128_0)) {
+          let tmp18;
+          if (closure_128_2 != null) {
+            tmp18 = closure_128_2();
+          }
+          if (false !== tmp18) {
+            const obj7 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_4 };
+            v2 = 2;
+            c3 = 1;
+            const obj8 = { value: v2(5759)(obj7), done: false };
+            return obj8;
+          }
         }
-      } catch (tmp29) {
+        closure_128_4();
+        dependencyMap = 0;
+        c3 = 3;
+        const obj9 = { value: undefined, done: true };
+        return obj9;
+      } catch (tmp31) {
         if (tmp4 === dependencyMap) {
           c3 = tmp2;
-          throw tmp29;
+          throw tmp31;
         } else {
           v2 = tmp;
         }
@@ -101,7 +106,7 @@ export function openUserProfile(arg0) {
   };
   (function open() {
     const self = this;
-    const apply = closure_4.apply;
+    const apply = closure_5.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {

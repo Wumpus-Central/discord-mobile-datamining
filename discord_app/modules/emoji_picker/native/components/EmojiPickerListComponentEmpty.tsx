@@ -1,12 +1,12 @@
-// === Module 11010: EmojiPickerListComponentEmpty ===
+// === Module 11047: EmojiPickerListComponentEmpty ===
 
-// Module 11010 (EmojiPickerListComponentEmpty)
+// Module 11047 (EmojiPickerListComponentEmpty)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import BottomSheetModal from "BottomSheetModal" /* 6938 */;
-import SearchEmpty from "SearchEmpty" /* 11011 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 11015 */;
+import BottomSheetModal from "BottomSheetModal" /* 6939 */;
+import SearchEmpty from "SearchEmpty" /* 11048 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 11052 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

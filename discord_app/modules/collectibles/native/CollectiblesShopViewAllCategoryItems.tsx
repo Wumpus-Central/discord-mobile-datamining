@@ -1,19 +1,19 @@
-// === Module 17931: CollectiblesShopViewAllCategoryItems ===
+// === Module 17971: CollectiblesShopViewAllCategoryItems ===
 
-// Module 17931 (CollectiblesShopViewAllCategoryItems)
+// Module 17971 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8333 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9475 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8334 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9476 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5710 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8702 */;
-import IAPStore from "IAPStore" /* 5985 */;
+import DevSettingsStore from "DevSettingsStore" /* 5711 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8703 */;
+import IAPStore from "IAPStore" /* 5986 */;
 
 require = fn;
 function CategoryItemsBySku(categorySkuId) {
@@ -220,7 +220,7 @@ function CategoryItemsBySku(categorySkuId) {
   if (category != null) {
     logoUrl = category.logoUrl;
   }
-  const obj8 = { logoUrl, buttonColor: "t", categoryName: -1 };
+  const obj8 = { logoUrl, buttonColor: "t", categoryName: "t" };
   let name;
   if (category != null) {
     name = category.name;

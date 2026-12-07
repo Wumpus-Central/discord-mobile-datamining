@@ -1,9 +1,9 @@
-// === Module 14223: createShellHtml ===
+// === Module 14267: createShellHtml ===
 
-// Module 14223 (createShellHtml)
-import bridgeProtocol from "bridgeProtocol" /* 14194 */;
-import _modDef14224 from "module_14224" /* 14224 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14190 */;
+// Module 14267 (createShellHtml)
+import bridgeProtocol from "bridgeProtocol" /* 14238 */;
+import _modDef14268 from "module_14268" /* 14268 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14234 */;
 import size from "module_2" /* 2 */;
 
 ({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: c3, EMBEDDED_APP_FRAME_ELEMENT_ID: closure_4, EMBEDDED_APP_PAGE_LOADED_MESSAGE: hasOwnProperty } = EmbeddedAppConstants);
@@ -25,7 +25,7 @@ export function createShellHtml(shimVersion) {
     combined1 = "<script type=\"text/javascript\">\n          document.addEventListener('securitypolicyviolation', e => {\n            if (e.effectiveDirective === 'frame-src') {\n              window.ReactNativeWebView.postMessage(" + JSON.stringify(React3) + ");\n            }\n          });\n      </script>";
   }
   if (2 === shimVersion.shimVersion) {
-    const tmp8 = _modDef14224;
+    const tmp8 = _modDef14268;
     const _JSON2 = JSON;
     const _JSON3 = JSON;
     const json = JSON.stringify(shellBridgeSecret);

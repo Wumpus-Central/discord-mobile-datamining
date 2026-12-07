@@ -1,21 +1,21 @@
-// === Module 8208: ThreadActionCreators ===
+// === Module 8209: ThreadActionCreators ===
 
-// Module 8208 (ThreadActionCreators)
+// Module 8209 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8234 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8235 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8235 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8236 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8209 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8210 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8233 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8234 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ function dispatchThreadMemberLocalUpdate(id, isJoining) {
   obj.dispatch({ type: "THREAD_MEMBER_LOCAL_UPDATE", id: id.id, guildId: id.getGuildId(), userId: AuthenticationStore.getId(), isJoining });
 }
 let closure_4 = fn(5039).createChannelRecordFromServer;
-const PAGE_SIZE = fn(8209).PAGE_SIZE;
+const PAGE_SIZE = fn(8210).PAGE_SIZE;
 const Constants = fn(1071);
 ({ Endpoints: closure_12, AbortCodes: map1, AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
 const ChannelFlags = fn(5042).ChannelFlags;

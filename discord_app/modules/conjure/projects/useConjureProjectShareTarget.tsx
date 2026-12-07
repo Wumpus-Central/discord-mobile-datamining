@@ -1,6 +1,6 @@
-// === Module 14488: useConjureProjectShareTarget ===
+// === Module 14532: useConjureProjectShareTarget ===
 
-// Module 14488 (useConjureProjectShareTarget)
+// Module 14532 (useConjureProjectShareTarget)
 import _modDef4338 from "module_4338" /* 4338 */;
 import GuildStore from "GuildStore" /* 5057 */;
 

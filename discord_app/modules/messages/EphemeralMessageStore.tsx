@@ -1,10 +1,10 @@
-// === Module 6114: EphemeralMessageStore ===
+// === Module 6115: EphemeralMessageStore ===
 
-// Module 6114 (EphemeralMessageStore)
+// Module 6115 (EphemeralMessageStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6115 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
 require = fn;

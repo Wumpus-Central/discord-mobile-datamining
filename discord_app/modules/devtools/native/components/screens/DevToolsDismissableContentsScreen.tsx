@@ -1,22 +1,22 @@
-// === Module 17623: DevToolsDismissableContentsScreen ===
+// === Module 17672: DevToolsDismissableContentsScreen ===
 
-// Module 17623 (DevToolsDismissableContentsScreen)
+// Module 17672 (DevToolsDismissableContentsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TrashIcon from "TrashIcon" /* 5923 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6576 */;
-import TableRow from "TableRow" /* 6799 */;
-import TableRowArrow from "TableRowArrow" /* 6812 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import Search_SearchBar from "Search/SearchBar" /* 7363 */;
-import TableSwitchRow from "TableSwitchRow" /* 7653 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10706 */;
-import SearchEmpty from "SearchEmpty" /* 11011 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17624 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17625 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TrashIcon from "TrashIcon" /* 5924 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6577 */;
+import TableRow from "TableRow" /* 6800 */;
+import TableRowArrow from "TableRowArrow" /* 6813 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import Search_SearchBar from "Search/SearchBar" /* 7364 */;
+import TableSwitchRow from "TableSwitchRow" /* 7654 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10742 */;
+import SearchEmpty from "SearchEmpty" /* 11048 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17673 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17674 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5022 */;
@@ -88,8 +88,8 @@ export default function DevToolsDismissableContentsScreen() {
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
   const tmp2 = useSafeAreaInsetsDefault();
-  let obj = ref(14291);
-  [dependencyMap, tmp5] = ref(14291).useLocalStorageState("devtools-dc-search", "");
+  let obj = ref(14335);
+  [dependencyMap, tmp5] = ref(14335).useLocalStorageState("devtools-dc-search", "");
   _slicedToArray = tmp5;
   initialSearchQuery = _slicedToArray(initialSearchQuery.useState(() => {
     let str = dependencyMap;
@@ -127,7 +127,7 @@ export default function DevToolsDismissableContentsScreen() {
     const sorted = items.sort((localeCompare, arg1) => localeCompare.localeCompare(arg1));
     return items;
   });
-  let tmp4 = _slicedToArray(ref(14291).useLocalStorageState("devtools-dc-search", ""), 2);
+  let tmp4 = _slicedToArray(ref(14335).useLocalStorageState("devtools-dc-search", ""), 2);
   items = [closure_6];
   const stateFromStoresObject = ref(504).useStateFromStoresObject(items, () => ({ dailyCapOverridden: closure_6.dailyCapOverridden, newUserMinAgeRequiredOverridden: closure_6.newUserMinAgeRequiredOverridden }));
   const dailyCapOverridden = stateFromStoresObject.dailyCapOverridden;
@@ -193,6 +193,6 @@ export default function DevToolsDismissableContentsScreen() {
   };
   obj4.renderItem = callback3;
   obj4.onScroll = callback2;
-  obj3.children = dailyCapOverridden(ref(7569).FlashList, obj4);
+  obj3.children = dailyCapOverridden(ref(7570).FlashList, obj4);
   return dailyCapOverridden(first1, obj3);
 };

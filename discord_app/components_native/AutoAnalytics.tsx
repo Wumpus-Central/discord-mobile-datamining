@@ -1,20 +1,20 @@
-// === Module 19473: AutoAnalytics ===
+// === Module 19518: AutoAnalytics ===
 
-// Module 19473 (AutoAnalytics)
+// Module 19518 (AutoAnalytics)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8225 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8229 */;
-import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19474 */;
-import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19475 */;
-import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 19476 */;
-import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19477 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8226 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8230 */;
+import GuildThemeAnalyticsUtils from "GuildThemeAnalyticsUtils" /* 19519 */;
+import trackGuildViewedClickstreamDefault from "trackGuildViewedClickstream" /* 19520 */;
+import trackFavoritesGuildViewedDefault from "trackFavoritesGuildViewed" /* 19521 */;
+import getChannelOpenedRouteTrackingProps from "getChannelOpenedRouteTrackingProps" /* 19522 */;
 import noop from "module_19" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
@@ -24,8 +24,8 @@ import NetworkStore from "NetworkStore" /* 5533 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

@@ -1,15 +1,15 @@
-// === Module 12287: InteractionModalUtils ===
+// === Module 12323: InteractionModalUtils ===
 
-// Module 12287 (InteractionModalUtils)
+// Module 12323 (InteractionModalUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2122 */;
 import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
-import ComponentStateContext from "ComponentStateContext" /* 8607 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9912 */;
-import stageAttachmentFilesDefault from "stageAttachmentFiles" /* 10951 */;
+import ComponentStateContext from "ComponentStateContext" /* 8608 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
+import stageAttachmentFilesDefault from "stageAttachmentFiles" /* 10988 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -17,9 +17,9 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
-import InteractionModalStore from "InteractionModalStore" /* 12288 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8608 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8219 */;
+import InteractionModalStore from "InteractionModalStore" /* 12324 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8609 */;
 
 const require = globalThis.__r;
 
@@ -30,47 +30,47 @@ function getData(arg0, arr, arg2) {
   return arr.map((type) => {
     type = type.type;
     if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-      let obj4 = { type: type.type, components: null };
+      let obj5 = { type: type.type, components: null };
       let components = type.components;
       closure_0 = closure_1_0;
       uploads = closure_1_1;
-      obj4.components = components.map((type) => {
+      obj5.components = components.map((type) => {
         type = type.type;
         if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-          let obj4 = { type: type.type, components: null };
+          let obj5 = { type: type.type, components: null };
           let components = type.components;
           closure_0 = closure_1_0;
           uploads = closure_1_1;
-          obj4.components = components.map((type) => {
+          obj5.components = components.map((type) => {
             type = type.type;
             if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-              let obj4 = { type: type.type, components: null };
+              let obj5 = { type: type.type, components: null };
               let components = type.components;
               closure_0 = closure_1_0;
               uploads = closure_1_1;
-              obj4.components = components.map((type) => {
+              obj5.components = components.map((type) => {
                 type = type.type;
                 if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                  let obj4 = { type: type.type, components: null };
+                  let obj5 = { type: type.type, components: null };
                   let components = type.components;
                   closure_0 = closure_1_0;
                   uploads = closure_1_1;
-                  obj4.components = components.map(/* F102944 */ function() { ... });
-                  return obj4;
+                  obj5.components = components.map(/* F103037 */ function() { ... });
+                  return obj5;
                 } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                  let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                  let obj5 = { type: null, custom_id: null, value: null };
-                  ({ type: obj9.type, customId: obj9.custom_id } = type);
+                  let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                  let obj6 = { type: null, custom_id: null, value: null };
+                  ({ type: obj10.type, customId: obj10.custom_id } = type);
                   let type1;
-                  if (iter3 != null) {
-                    type1 = iter3.type;
+                  if (iter4 != null) {
+                    type1 = iter4.type;
                   }
                   let value = null;
                   if (type1 === type.type) {
-                    value = iter3.value;
+                    value = iter4.value;
                   }
-                  obj5.value = value;
-                  return obj5;
+                  obj6.value = value;
+                  return obj6;
                 } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                   let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                   let type2;
@@ -81,21 +81,21 @@ function getData(arg0, arr, arg2) {
                   if (type2 === type.type) {
                     uploadIds = interactionComponentState.uploadIds;
                   }
-                  let obj10 = { type: null, custom_id: null, values: null };
-                  ({ type: obj8.type, customId: obj8.custom_id } = type);
+                  let obj11 = { type: null, custom_id: null, values: null };
+                  ({ type: obj9.type, customId: obj9.custom_id } = type);
                   let mapped;
                   if (uploadIds != null) {
-                    mapped = uploadIds.map(/* F130663 */ function() { ... });
+                    mapped = uploadIds.map(/* F130771 */ function() { ... });
                   }
                   if (mapped == null) {
                     mapped = null;
                   }
-                  obj10.values = mapped;
-                  return obj10;
+                  obj11.values = mapped;
+                  return obj11;
                 } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                   let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                  let obj19 = { type: null, custom_id: null, values: null };
-                  ({ type: obj7.type, customId: obj7.custom_id } = type);
+                  let obj21 = { type: null, custom_id: null, values: null };
+                  ({ type: obj8.type, customId: obj8.custom_id } = type);
                   let type3;
                   if (interactionComponentState1 != null) {
                     type3 = interactionComponentState1.type;
@@ -104,41 +104,41 @@ function getData(arg0, arr, arg2) {
                   if (type3 === type.type) {
                     values = interactionComponentState1.values;
                   }
-                  obj19.values = values;
-                  return obj19;
+                  obj21.values = values;
+                  return obj21;
                 } else {
                   if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                     if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                       if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                         if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                           if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                            let obj20 = { type: type.type };
-                            return obj20;
+                            let obj22 = { type: type.type };
+                            return obj22;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                            let obj21 = { type: type.type, component: null };
+                            let obj23 = { type: type.type, component: null };
                             let items = [type.component];
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                            return obj21;
+                            obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                            return obj23;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                            let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj22 = { type: null, custom_id: null, value: null };
-                            ({ type: obj3.type, customId: obj3.custom_id } = type);
+                            let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                            let obj24 = { type: null, custom_id: null, value: null };
+                            ({ type: obj4.type, customId: obj4.custom_id } = type);
                             let type4;
-                            if (iter2 != null) {
-                              type4 = iter2.type;
+                            if (iter3 != null) {
+                              type4 = iter3.type;
                             }
-                            let value2 = null;
+                            let value3 = null;
                             if (type4 === type.type) {
-                              value2 = iter2.value;
+                              value3 = iter3.value;
                             }
-                            obj22.value = value2;
-                            return obj22;
+                            obj24.value = value3;
+                            return obj24;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                             let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj23 = { type: null, custom_id: null, values: null };
-                            ({ type: obj2.type, customId: obj2.custom_id } = type);
+                            let obj25 = { type: null, custom_id: null, values: null };
+                            ({ type: obj3.type, customId: obj3.custom_id } = type);
                             let type5;
                             if (interactionComponentState2 != null) {
                               type5 = interactionComponentState2.type;
@@ -147,17 +147,31 @@ function getData(arg0, arr, arg2) {
                             if (type5 === type.type) {
                               values2 = interactionComponentState2.values;
                             }
-                            obj23.values = values2;
-                            return obj23;
+                            obj25.values = values2;
+                            return obj25;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                            let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                            let obj26 = { type: null, custom_id: null, value: null };
+                            ({ type: obj2.type, customId: obj2.custom_id } = type);
+                            let type6;
+                            if (iter2 != null) {
+                              type6 = iter2.type;
+                            }
+                            obj26.value = type6 === type.type && iter2.value;
+                            return obj26;
+                          } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                             let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                             let obj = { type: null, custom_id: null, value: null };
                             ({ type: obj.type, customId: obj.custom_id } = type);
-                            let type6;
+                            let type7;
                             if (iter != null) {
-                              type6 = iter.type;
+                              type7 = iter.type;
                             }
-                            obj.value = type6 === type.type && iter.value;
+                            let value4 = null;
+                            if (type7 === type.type) {
+                              value4 = iter.value;
+                            }
+                            obj.value = value4;
                             return obj;
                           } else {
                             closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -167,36 +181,36 @@ function getData(arg0, arr, arg2) {
                     }
                   }
                   let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                  let obj24 = { type: null, custom_id: null, values: null };
-                  ({ type: obj6.type, customId: obj6.custom_id } = type);
-                  let type7;
+                  let obj27 = { type: null, custom_id: null, values: null };
+                  ({ type: obj7.type, customId: obj7.custom_id } = type);
+                  let type8;
                   if (interactionComponentState3 != null) {
-                    type7 = interactionComponentState3.type;
+                    type8 = interactionComponentState3.type;
                   }
                   let mapped1 = null;
-                  if (type7 === type.type) {
+                  if (type8 === type.type) {
                     let selectedOptions = interactionComponentState3.selectedOptions;
-                    mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                    mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                   }
-                  obj24.values = mapped1;
-                  return obj24;
+                  obj27.values = mapped1;
+                  return obj27;
                 }
               });
-              return obj4;
+              return obj5;
             } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-              let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-              let obj5 = { type: null, custom_id: null, value: null };
-              ({ type: obj9.type, customId: obj9.custom_id } = type);
+              let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+              let obj6 = { type: null, custom_id: null, value: null };
+              ({ type: obj10.type, customId: obj10.custom_id } = type);
               let type1;
-              if (iter3 != null) {
-                type1 = iter3.type;
+              if (iter4 != null) {
+                type1 = iter4.type;
               }
               let value = null;
               if (type1 === type.type) {
-                value = iter3.value;
+                value = iter4.value;
               }
-              obj5.value = value;
-              return obj5;
+              obj6.value = value;
+              return obj6;
             } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
               let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
               let type2;
@@ -207,25 +221,25 @@ function getData(arg0, arr, arg2) {
               if (type2 === type.type) {
                 uploadIds = interactionComponentState.uploadIds;
               }
-              let obj10 = { type: null, custom_id: null, values: null };
-              ({ type: obj8.type, customId: obj8.custom_id } = type);
+              let obj11 = { type: null, custom_id: null, values: null };
+              ({ type: obj9.type, customId: obj9.custom_id } = type);
               let mapped;
               if (uploadIds != null) {
                 mapped = uploadIds.map((item) => {
                   closure_0 = item;
                   uploads = uploads.uploads;
-                  return uploads.findIndex(/* F141187 */ function() { ... });
+                  return uploads.findIndex(/* F141298 */ function() { ... });
                 });
               }
               if (mapped == null) {
                 mapped = null;
               }
-              obj10.values = mapped;
-              return obj10;
+              obj11.values = mapped;
+              return obj11;
             } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
               let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-              let obj19 = { type: null, custom_id: null, values: null };
-              ({ type: obj7.type, customId: obj7.custom_id } = type);
+              let obj21 = { type: null, custom_id: null, values: null };
+              ({ type: obj8.type, customId: obj8.custom_id } = type);
               let type3;
               if (interactionComponentState1 != null) {
                 type3 = interactionComponentState1.type;
@@ -234,44 +248,44 @@ function getData(arg0, arr, arg2) {
               if (type3 === type.type) {
                 values = interactionComponentState1.values;
               }
-              obj19.values = values;
-              return obj19;
+              obj21.values = values;
+              return obj21;
             } else {
               if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                 if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                   if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                     if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                       if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                        let obj20 = { type: type.type };
-                        return obj20;
+                        let obj22 = { type: type.type };
+                        return obj22;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                        let obj21 = { type: type.type, component: null };
+                        let obj23 = { type: type.type, component: null };
                         let items = [type.component];
                         closure_0 = closure_1_0;
                         uploads = closure_1_1;
-                        obj21.component = items.map((type) => {
+                        obj23.component = items.map((type) => {
                           type = type.type;
                           if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                            let obj4 = { type: type.type, components: null };
+                            let obj5 = { type: type.type, components: null };
                             let components = type.components;
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj4.components = components.map(/* F102944 */ function() { ... });
-                            return obj4;
+                            obj5.components = components.map(/* F103037 */ function() { ... });
+                            return obj5;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                            let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj5 = { type: null, custom_id: null, value: null };
-                            ({ type: obj9.type, customId: obj9.custom_id } = type);
+                            let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                            let obj6 = { type: null, custom_id: null, value: null };
+                            ({ type: obj10.type, customId: obj10.custom_id } = type);
                             let type1;
-                            if (iter3 != null) {
-                              type1 = iter3.type;
+                            if (iter4 != null) {
+                              type1 = iter4.type;
                             }
                             let value = null;
                             if (type1 === type.type) {
-                              value = iter3.value;
+                              value = iter4.value;
                             }
-                            obj5.value = value;
-                            return obj5;
+                            obj6.value = value;
+                            return obj6;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                             let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                             let type2;
@@ -282,21 +296,21 @@ function getData(arg0, arr, arg2) {
                             if (type2 === type.type) {
                               uploadIds = interactionComponentState.uploadIds;
                             }
-                            let obj10 = { type: null, custom_id: null, values: null };
-                            ({ type: obj8.type, customId: obj8.custom_id } = type);
+                            let obj11 = { type: null, custom_id: null, values: null };
+                            ({ type: obj9.type, customId: obj9.custom_id } = type);
                             let mapped;
                             if (uploadIds != null) {
-                              mapped = uploadIds.map(/* F130663 */ function() { ... });
+                              mapped = uploadIds.map(/* F130771 */ function() { ... });
                             }
                             if (mapped == null) {
                               mapped = null;
                             }
-                            obj10.values = mapped;
-                            return obj10;
+                            obj11.values = mapped;
+                            return obj11;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                             let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj19 = { type: null, custom_id: null, values: null };
-                            ({ type: obj7.type, customId: obj7.custom_id } = type);
+                            let obj21 = { type: null, custom_id: null, values: null };
+                            ({ type: obj8.type, customId: obj8.custom_id } = type);
                             let type3;
                             if (interactionComponentState1 != null) {
                               type3 = interactionComponentState1.type;
@@ -305,41 +319,41 @@ function getData(arg0, arr, arg2) {
                             if (type3 === type.type) {
                               values = interactionComponentState1.values;
                             }
-                            obj19.values = values;
-                            return obj19;
+                            obj21.values = values;
+                            return obj21;
                           } else {
                             if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                               if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                 if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                   if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                     if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                      let obj20 = { type: type.type };
-                                      return obj20;
+                                      let obj22 = { type: type.type };
+                                      return obj22;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                      let obj21 = { type: type.type, component: null };
+                                      let obj23 = { type: type.type, component: null };
                                       let items = [type.component];
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                                      return obj21;
+                                      obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                                      return obj23;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                      let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj22 = { type: null, custom_id: null, value: null };
-                                      ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                      let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj24 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj4.type, customId: obj4.custom_id } = type);
                                       let type4;
-                                      if (iter2 != null) {
-                                        type4 = iter2.type;
+                                      if (iter3 != null) {
+                                        type4 = iter3.type;
                                       }
-                                      let value2 = null;
+                                      let value3 = null;
                                       if (type4 === type.type) {
-                                        value2 = iter2.value;
+                                        value3 = iter3.value;
                                       }
-                                      obj22.value = value2;
-                                      return obj22;
+                                      obj24.value = value3;
+                                      return obj24;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                       let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj23 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                      let obj25 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj3.type, customId: obj3.custom_id } = type);
                                       let type5;
                                       if (interactionComponentState2 != null) {
                                         type5 = interactionComponentState2.type;
@@ -348,17 +362,31 @@ function getData(arg0, arr, arg2) {
                                       if (type5 === type.type) {
                                         values2 = interactionComponentState2.values;
                                       }
-                                      obj23.values = values2;
-                                      return obj23;
+                                      obj25.values = values2;
+                                      return obj25;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                      let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj26 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                      let type6;
+                                      if (iter2 != null) {
+                                        type6 = iter2.type;
+                                      }
+                                      obj26.value = type6 === type.type && iter2.value;
+                                      return obj26;
+                                    } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                       let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                       let obj = { type: null, custom_id: null, value: null };
                                       ({ type: obj.type, customId: obj.custom_id } = type);
-                                      let type6;
+                                      let type7;
                                       if (iter != null) {
-                                        type6 = iter.type;
+                                        type7 = iter.type;
                                       }
-                                      obj.value = type6 === type.type && iter.value;
+                                      let value4 = null;
+                                      if (type7 === type.type) {
+                                        value4 = iter.value;
+                                      }
+                                      obj.value = value4;
                                       return obj;
                                     } else {
                                       closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -368,40 +396,40 @@ function getData(arg0, arr, arg2) {
                               }
                             }
                             let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj24 = { type: null, custom_id: null, values: null };
-                            ({ type: obj6.type, customId: obj6.custom_id } = type);
-                            let type7;
+                            let obj27 = { type: null, custom_id: null, values: null };
+                            ({ type: obj7.type, customId: obj7.custom_id } = type);
+                            let type8;
                             if (interactionComponentState3 != null) {
-                              type7 = interactionComponentState3.type;
+                              type8 = interactionComponentState3.type;
                             }
                             let mapped1 = null;
-                            if (type7 === type.type) {
+                            if (type8 === type.type) {
                               let selectedOptions = interactionComponentState3.selectedOptions;
-                              mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                              mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                             }
-                            obj24.values = mapped1;
-                            return obj24;
+                            obj27.values = mapped1;
+                            return obj27;
                           }
                         })[0];
-                        return obj21;
+                        return obj23;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                        let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj22 = { type: null, custom_id: null, value: null };
-                        ({ type: obj3.type, customId: obj3.custom_id } = type);
+                        let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                        let obj24 = { type: null, custom_id: null, value: null };
+                        ({ type: obj4.type, customId: obj4.custom_id } = type);
                         let type4;
-                        if (iter2 != null) {
-                          type4 = iter2.type;
+                        if (iter3 != null) {
+                          type4 = iter3.type;
                         }
-                        let value2 = null;
+                        let value3 = null;
                         if (type4 === type.type) {
-                          value2 = iter2.value;
+                          value3 = iter3.value;
                         }
-                        obj22.value = value2;
-                        return obj22;
+                        obj24.value = value3;
+                        return obj24;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                         let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj23 = { type: null, custom_id: null, values: null };
-                        ({ type: obj2.type, customId: obj2.custom_id } = type);
+                        let obj25 = { type: null, custom_id: null, values: null };
+                        ({ type: obj3.type, customId: obj3.custom_id } = type);
                         let type5;
                         if (interactionComponentState2 != null) {
                           type5 = interactionComponentState2.type;
@@ -410,17 +438,31 @@ function getData(arg0, arr, arg2) {
                         if (type5 === type.type) {
                           values2 = interactionComponentState2.values;
                         }
-                        obj23.values = values2;
-                        return obj23;
+                        obj25.values = values2;
+                        return obj25;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                        let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                        let obj26 = { type: null, custom_id: null, value: null };
+                        ({ type: obj2.type, customId: obj2.custom_id } = type);
+                        let type6;
+                        if (iter2 != null) {
+                          type6 = iter2.type;
+                        }
+                        obj26.value = type6 === type.type && iter2.value;
+                        return obj26;
+                      } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                         let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                         let obj = { type: null, custom_id: null, value: null };
                         ({ type: obj.type, customId: obj.custom_id } = type);
-                        let type6;
+                        let type7;
                         if (iter != null) {
-                          type6 = iter.type;
+                          type7 = iter.type;
                         }
-                        obj.value = type6 === type.type && iter.value;
+                        let value4 = null;
+                        if (type7 === type.type) {
+                          value4 = iter.value;
+                        }
+                        obj.value = value4;
                         return obj;
                       } else {
                         closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -430,36 +472,36 @@ function getData(arg0, arr, arg2) {
                 }
               }
               let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-              let obj24 = { type: null, custom_id: null, values: null };
-              ({ type: obj6.type, customId: obj6.custom_id } = type);
-              let type7;
+              let obj27 = { type: null, custom_id: null, values: null };
+              ({ type: obj7.type, customId: obj7.custom_id } = type);
+              let type8;
               if (interactionComponentState3 != null) {
-                type7 = interactionComponentState3.type;
+                type8 = interactionComponentState3.type;
               }
               let mapped1 = null;
-              if (type7 === type.type) {
+              if (type8 === type.type) {
                 let selectedOptions = interactionComponentState3.selectedOptions;
                 mapped1 = selectedOptions.map((value) => value.value);
               }
-              obj24.values = mapped1;
-              return obj24;
+              obj27.values = mapped1;
+              return obj27;
             }
           });
-          return obj4;
+          return obj5;
         } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-          let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-          let obj5 = { type: null, custom_id: null, value: null };
-          ({ type: obj9.type, customId: obj9.custom_id } = type);
+          let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+          let obj6 = { type: null, custom_id: null, value: null };
+          ({ type: obj10.type, customId: obj10.custom_id } = type);
           let type1;
-          if (iter3 != null) {
-            type1 = iter3.type;
+          if (iter4 != null) {
+            type1 = iter4.type;
           }
           let value = null;
           if (type1 === type.type) {
-            value = iter3.value;
+            value = iter4.value;
           }
-          obj5.value = value;
-          return obj5;
+          obj6.value = value;
+          return obj6;
         } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
           let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
           let type2;
@@ -470,8 +512,8 @@ function getData(arg0, arr, arg2) {
           if (type2 === type.type) {
             uploadIds = interactionComponentState.uploadIds;
           }
-          let obj10 = { type: null, custom_id: null, values: null };
-          ({ type: obj8.type, customId: obj8.custom_id } = type);
+          let obj11 = { type: null, custom_id: null, values: null };
+          ({ type: obj9.type, customId: obj9.custom_id } = type);
           let mapped;
           if (uploadIds != null) {
             mapped = uploadIds.map((item) => {
@@ -483,12 +525,12 @@ function getData(arg0, arr, arg2) {
           if (mapped == null) {
             mapped = null;
           }
-          obj10.values = mapped;
-          return obj10;
+          obj11.values = mapped;
+          return obj11;
         } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
           let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-          let obj19 = { type: null, custom_id: null, values: null };
-          ({ type: obj7.type, customId: obj7.custom_id } = type);
+          let obj21 = { type: null, custom_id: null, values: null };
+          ({ type: obj8.type, customId: obj8.custom_id } = type);
           let type3;
           if (interactionComponentState1 != null) {
             type3 = interactionComponentState1.type;
@@ -497,51 +539,51 @@ function getData(arg0, arr, arg2) {
           if (type3 === type.type) {
             values = interactionComponentState1.values;
           }
-          obj19.values = values;
-          return obj19;
+          obj21.values = values;
+          return obj21;
         } else {
           if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
             if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
               if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                 if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                   if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                    let obj20 = { type: type.type };
-                    return obj20;
+                    let obj22 = { type: type.type };
+                    return obj22;
                   } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                    let obj21 = { type: type.type, component: null };
+                    let obj23 = { type: type.type, component: null };
                     let items = [type.component];
                     closure_0 = closure_1_0;
                     uploads = closure_1_1;
-                    obj21.component = items.map((type) => {
+                    obj23.component = items.map((type) => {
                       type = type.type;
                       if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                        let obj4 = { type: type.type, components: null };
+                        let obj5 = { type: type.type, components: null };
                         let components = type.components;
                         closure_0 = closure_1_0;
                         uploads = closure_1_1;
-                        obj4.components = components.map((type) => {
+                        obj5.components = components.map((type) => {
                           type = type.type;
                           if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                            let obj4 = { type: type.type, components: null };
+                            let obj5 = { type: type.type, components: null };
                             let components = type.components;
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj4.components = components.map(/* F102944 */ function() { ... });
-                            return obj4;
+                            obj5.components = components.map(/* F103037 */ function() { ... });
+                            return obj5;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                            let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj5 = { type: null, custom_id: null, value: null };
-                            ({ type: obj9.type, customId: obj9.custom_id } = type);
+                            let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                            let obj6 = { type: null, custom_id: null, value: null };
+                            ({ type: obj10.type, customId: obj10.custom_id } = type);
                             let type1;
-                            if (iter3 != null) {
-                              type1 = iter3.type;
+                            if (iter4 != null) {
+                              type1 = iter4.type;
                             }
                             let value = null;
                             if (type1 === type.type) {
-                              value = iter3.value;
+                              value = iter4.value;
                             }
-                            obj5.value = value;
-                            return obj5;
+                            obj6.value = value;
+                            return obj6;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                             let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                             let type2;
@@ -552,21 +594,21 @@ function getData(arg0, arr, arg2) {
                             if (type2 === type.type) {
                               uploadIds = interactionComponentState.uploadIds;
                             }
-                            let obj10 = { type: null, custom_id: null, values: null };
-                            ({ type: obj8.type, customId: obj8.custom_id } = type);
+                            let obj11 = { type: null, custom_id: null, values: null };
+                            ({ type: obj9.type, customId: obj9.custom_id } = type);
                             let mapped;
                             if (uploadIds != null) {
-                              mapped = uploadIds.map(/* F130663 */ function() { ... });
+                              mapped = uploadIds.map(/* F130771 */ function() { ... });
                             }
                             if (mapped == null) {
                               mapped = null;
                             }
-                            obj10.values = mapped;
-                            return obj10;
+                            obj11.values = mapped;
+                            return obj11;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                             let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj19 = { type: null, custom_id: null, values: null };
-                            ({ type: obj7.type, customId: obj7.custom_id } = type);
+                            let obj21 = { type: null, custom_id: null, values: null };
+                            ({ type: obj8.type, customId: obj8.custom_id } = type);
                             let type3;
                             if (interactionComponentState1 != null) {
                               type3 = interactionComponentState1.type;
@@ -575,41 +617,41 @@ function getData(arg0, arr, arg2) {
                             if (type3 === type.type) {
                               values = interactionComponentState1.values;
                             }
-                            obj19.values = values;
-                            return obj19;
+                            obj21.values = values;
+                            return obj21;
                           } else {
                             if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                               if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                 if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                   if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                     if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                      let obj20 = { type: type.type };
-                                      return obj20;
+                                      let obj22 = { type: type.type };
+                                      return obj22;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                      let obj21 = { type: type.type, component: null };
+                                      let obj23 = { type: type.type, component: null };
                                       let items = [type.component];
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                                      return obj21;
+                                      obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                                      return obj23;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                      let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj22 = { type: null, custom_id: null, value: null };
-                                      ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                      let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj24 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj4.type, customId: obj4.custom_id } = type);
                                       let type4;
-                                      if (iter2 != null) {
-                                        type4 = iter2.type;
+                                      if (iter3 != null) {
+                                        type4 = iter3.type;
                                       }
-                                      let value2 = null;
+                                      let value3 = null;
                                       if (type4 === type.type) {
-                                        value2 = iter2.value;
+                                        value3 = iter3.value;
                                       }
-                                      obj22.value = value2;
-                                      return obj22;
+                                      obj24.value = value3;
+                                      return obj24;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                       let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj23 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                      let obj25 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj3.type, customId: obj3.custom_id } = type);
                                       let type5;
                                       if (interactionComponentState2 != null) {
                                         type5 = interactionComponentState2.type;
@@ -618,17 +660,31 @@ function getData(arg0, arr, arg2) {
                                       if (type5 === type.type) {
                                         values2 = interactionComponentState2.values;
                                       }
-                                      obj23.values = values2;
-                                      return obj23;
+                                      obj25.values = values2;
+                                      return obj25;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                      let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj26 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                      let type6;
+                                      if (iter2 != null) {
+                                        type6 = iter2.type;
+                                      }
+                                      obj26.value = type6 === type.type && iter2.value;
+                                      return obj26;
+                                    } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                       let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                       let obj = { type: null, custom_id: null, value: null };
                                       ({ type: obj.type, customId: obj.custom_id } = type);
-                                      let type6;
+                                      let type7;
                                       if (iter != null) {
-                                        type6 = iter.type;
+                                        type7 = iter.type;
                                       }
-                                      obj.value = type6 === type.type && iter.value;
+                                      let value4 = null;
+                                      if (type7 === type.type) {
+                                        value4 = iter.value;
+                                      }
+                                      obj.value = value4;
                                       return obj;
                                     } else {
                                       closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -638,36 +694,36 @@ function getData(arg0, arr, arg2) {
                               }
                             }
                             let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj24 = { type: null, custom_id: null, values: null };
-                            ({ type: obj6.type, customId: obj6.custom_id } = type);
-                            let type7;
+                            let obj27 = { type: null, custom_id: null, values: null };
+                            ({ type: obj7.type, customId: obj7.custom_id } = type);
+                            let type8;
                             if (interactionComponentState3 != null) {
-                              type7 = interactionComponentState3.type;
+                              type8 = interactionComponentState3.type;
                             }
                             let mapped1 = null;
-                            if (type7 === type.type) {
+                            if (type8 === type.type) {
                               let selectedOptions = interactionComponentState3.selectedOptions;
-                              mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                              mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                             }
-                            obj24.values = mapped1;
-                            return obj24;
+                            obj27.values = mapped1;
+                            return obj27;
                           }
                         });
-                        return obj4;
+                        return obj5;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                        let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj5 = { type: null, custom_id: null, value: null };
-                        ({ type: obj9.type, customId: obj9.custom_id } = type);
+                        let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                        let obj6 = { type: null, custom_id: null, value: null };
+                        ({ type: obj10.type, customId: obj10.custom_id } = type);
                         let type1;
-                        if (iter3 != null) {
-                          type1 = iter3.type;
+                        if (iter4 != null) {
+                          type1 = iter4.type;
                         }
                         let value = null;
                         if (type1 === type.type) {
-                          value = iter3.value;
+                          value = iter4.value;
                         }
-                        obj5.value = value;
-                        return obj5;
+                        obj6.value = value;
+                        return obj6;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                         let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                         let type2;
@@ -678,25 +734,25 @@ function getData(arg0, arr, arg2) {
                         if (type2 === type.type) {
                           uploadIds = interactionComponentState.uploadIds;
                         }
-                        let obj10 = { type: null, custom_id: null, values: null };
-                        ({ type: obj8.type, customId: obj8.custom_id } = type);
+                        let obj11 = { type: null, custom_id: null, values: null };
+                        ({ type: obj9.type, customId: obj9.custom_id } = type);
                         let mapped;
                         if (uploadIds != null) {
                           mapped = uploadIds.map((item) => {
                             closure_0 = item;
                             uploads = uploads.uploads;
-                            return uploads.findIndex(/* F141187 */ function() { ... });
+                            return uploads.findIndex(/* F141298 */ function() { ... });
                           });
                         }
                         if (mapped == null) {
                           mapped = null;
                         }
-                        obj10.values = mapped;
-                        return obj10;
+                        obj11.values = mapped;
+                        return obj11;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                         let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj19 = { type: null, custom_id: null, values: null };
-                        ({ type: obj7.type, customId: obj7.custom_id } = type);
+                        let obj21 = { type: null, custom_id: null, values: null };
+                        ({ type: obj8.type, customId: obj8.custom_id } = type);
                         let type3;
                         if (interactionComponentState1 != null) {
                           type3 = interactionComponentState1.type;
@@ -705,44 +761,44 @@ function getData(arg0, arr, arg2) {
                         if (type3 === type.type) {
                           values = interactionComponentState1.values;
                         }
-                        obj19.values = values;
-                        return obj19;
+                        obj21.values = values;
+                        return obj21;
                       } else {
                         if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                           if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                             if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                               if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                 if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                  let obj20 = { type: type.type };
-                                  return obj20;
+                                  let obj22 = { type: type.type };
+                                  return obj22;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                  let obj21 = { type: type.type, component: null };
+                                  let obj23 = { type: type.type, component: null };
                                   let items = [type.component];
                                   closure_0 = closure_1_0;
                                   uploads = closure_1_1;
-                                  obj21.component = items.map((type) => {
+                                  obj23.component = items.map((type) => {
                                     type = type.type;
                                     if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                                      let obj4 = { type: type.type, components: null };
+                                      let obj5 = { type: type.type, components: null };
                                       let components = type.components;
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj4.components = components.map(/* F102944 */ function() { ... });
-                                      return obj4;
+                                      obj5.components = components.map(/* F103037 */ function() { ... });
+                                      return obj5;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                                      let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj5 = { type: null, custom_id: null, value: null };
-                                      ({ type: obj9.type, customId: obj9.custom_id } = type);
+                                      let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj6 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj10.type, customId: obj10.custom_id } = type);
                                       let type1;
-                                      if (iter3 != null) {
-                                        type1 = iter3.type;
+                                      if (iter4 != null) {
+                                        type1 = iter4.type;
                                       }
                                       let value = null;
                                       if (type1 === type.type) {
-                                        value = iter3.value;
+                                        value = iter4.value;
                                       }
-                                      obj5.value = value;
-                                      return obj5;
+                                      obj6.value = value;
+                                      return obj6;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                                       let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                       let type2;
@@ -753,21 +809,21 @@ function getData(arg0, arr, arg2) {
                                       if (type2 === type.type) {
                                         uploadIds = interactionComponentState.uploadIds;
                                       }
-                                      let obj10 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj8.type, customId: obj8.custom_id } = type);
+                                      let obj11 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj9.type, customId: obj9.custom_id } = type);
                                       let mapped;
                                       if (uploadIds != null) {
-                                        mapped = uploadIds.map(/* F130663 */ function() { ... });
+                                        mapped = uploadIds.map(/* F130771 */ function() { ... });
                                       }
                                       if (mapped == null) {
                                         mapped = null;
                                       }
-                                      obj10.values = mapped;
-                                      return obj10;
+                                      obj11.values = mapped;
+                                      return obj11;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                                       let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj19 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                      let obj21 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj8.type, customId: obj8.custom_id } = type);
                                       let type3;
                                       if (interactionComponentState1 != null) {
                                         type3 = interactionComponentState1.type;
@@ -776,41 +832,41 @@ function getData(arg0, arr, arg2) {
                                       if (type3 === type.type) {
                                         values = interactionComponentState1.values;
                                       }
-                                      obj19.values = values;
-                                      return obj19;
+                                      obj21.values = values;
+                                      return obj21;
                                     } else {
                                       if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                                         if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                           if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                             if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                               if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                                let obj20 = { type: type.type };
-                                                return obj20;
+                                                let obj22 = { type: type.type };
+                                                return obj22;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                                let obj21 = { type: type.type, component: null };
+                                                let obj23 = { type: type.type, component: null };
                                                 let items = [type.component];
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                                                return obj21;
+                                                obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                                                return obj23;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj22 = { type: null, custom_id: null, value: null };
-                                                ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                                let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                let obj24 = { type: null, custom_id: null, value: null };
+                                                ({ type: obj4.type, customId: obj4.custom_id } = type);
                                                 let type4;
-                                                if (iter2 != null) {
-                                                  type4 = iter2.type;
+                                                if (iter3 != null) {
+                                                  type4 = iter3.type;
                                                 }
-                                                let value2 = null;
+                                                let value3 = null;
                                                 if (type4 === type.type) {
-                                                  value2 = iter2.value;
+                                                  value3 = iter3.value;
                                                 }
-                                                obj22.value = value2;
-                                                return obj22;
+                                                obj24.value = value3;
+                                                return obj24;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                                 let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj23 = { type: null, custom_id: null, values: null };
-                                                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                let obj25 = { type: null, custom_id: null, values: null };
+                                                ({ type: obj3.type, customId: obj3.custom_id } = type);
                                                 let type5;
                                                 if (interactionComponentState2 != null) {
                                                   type5 = interactionComponentState2.type;
@@ -819,17 +875,31 @@ function getData(arg0, arr, arg2) {
                                                 if (type5 === type.type) {
                                                   values2 = interactionComponentState2.values;
                                                 }
-                                                obj23.values = values2;
-                                                return obj23;
+                                                obj25.values = values2;
+                                                return obj25;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                let obj26 = { type: null, custom_id: null, value: null };
+                                                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                let type6;
+                                                if (iter2 != null) {
+                                                  type6 = iter2.type;
+                                                }
+                                                obj26.value = type6 === type.type && iter2.value;
+                                                return obj26;
+                                              } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                                 let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                                 let obj = { type: null, custom_id: null, value: null };
                                                 ({ type: obj.type, customId: obj.custom_id } = type);
-                                                let type6;
+                                                let type7;
                                                 if (iter != null) {
-                                                  type6 = iter.type;
+                                                  type7 = iter.type;
                                                 }
-                                                obj.value = type6 === type.type && iter.value;
+                                                let value4 = null;
+                                                if (type7 === type.type) {
+                                                  value4 = iter.value;
+                                                }
+                                                obj.value = value4;
                                                 return obj;
                                               } else {
                                                 closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -839,40 +909,40 @@ function getData(arg0, arr, arg2) {
                                         }
                                       }
                                       let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj24 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj6.type, customId: obj6.custom_id } = type);
-                                      let type7;
+                                      let obj27 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                      let type8;
                                       if (interactionComponentState3 != null) {
-                                        type7 = interactionComponentState3.type;
+                                        type8 = interactionComponentState3.type;
                                       }
                                       let mapped1 = null;
-                                      if (type7 === type.type) {
+                                      if (type8 === type.type) {
                                         let selectedOptions = interactionComponentState3.selectedOptions;
-                                        mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                                        mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                                       }
-                                      obj24.values = mapped1;
-                                      return obj24;
+                                      obj27.values = mapped1;
+                                      return obj27;
                                     }
                                   })[0];
-                                  return obj21;
+                                  return obj23;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                  let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                  let obj22 = { type: null, custom_id: null, value: null };
-                                  ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                  let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                  let obj24 = { type: null, custom_id: null, value: null };
+                                  ({ type: obj4.type, customId: obj4.custom_id } = type);
                                   let type4;
-                                  if (iter2 != null) {
-                                    type4 = iter2.type;
+                                  if (iter3 != null) {
+                                    type4 = iter3.type;
                                   }
-                                  let value2 = null;
+                                  let value3 = null;
                                   if (type4 === type.type) {
-                                    value2 = iter2.value;
+                                    value3 = iter3.value;
                                   }
-                                  obj22.value = value2;
-                                  return obj22;
+                                  obj24.value = value3;
+                                  return obj24;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                   let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                  let obj23 = { type: null, custom_id: null, values: null };
-                                  ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                  let obj25 = { type: null, custom_id: null, values: null };
+                                  ({ type: obj3.type, customId: obj3.custom_id } = type);
                                   let type5;
                                   if (interactionComponentState2 != null) {
                                     type5 = interactionComponentState2.type;
@@ -881,17 +951,31 @@ function getData(arg0, arr, arg2) {
                                   if (type5 === type.type) {
                                     values2 = interactionComponentState2.values;
                                   }
-                                  obj23.values = values2;
-                                  return obj23;
+                                  obj25.values = values2;
+                                  return obj25;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                  let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                  let obj26 = { type: null, custom_id: null, value: null };
+                                  ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                  let type6;
+                                  if (iter2 != null) {
+                                    type6 = iter2.type;
+                                  }
+                                  obj26.value = type6 === type.type && iter2.value;
+                                  return obj26;
+                                } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                   let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                   let obj = { type: null, custom_id: null, value: null };
                                   ({ type: obj.type, customId: obj.custom_id } = type);
-                                  let type6;
+                                  let type7;
                                   if (iter != null) {
-                                    type6 = iter.type;
+                                    type7 = iter.type;
                                   }
-                                  obj.value = type6 === type.type && iter.value;
+                                  let value4 = null;
+                                  if (type7 === type.type) {
+                                    value4 = iter.value;
+                                  }
+                                  obj.value = value4;
                                   return obj;
                                 } else {
                                   closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -901,40 +985,40 @@ function getData(arg0, arr, arg2) {
                           }
                         }
                         let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj24 = { type: null, custom_id: null, values: null };
-                        ({ type: obj6.type, customId: obj6.custom_id } = type);
-                        let type7;
+                        let obj27 = { type: null, custom_id: null, values: null };
+                        ({ type: obj7.type, customId: obj7.custom_id } = type);
+                        let type8;
                         if (interactionComponentState3 != null) {
-                          type7 = interactionComponentState3.type;
+                          type8 = interactionComponentState3.type;
                         }
                         let mapped1 = null;
-                        if (type7 === type.type) {
+                        if (type8 === type.type) {
                           let selectedOptions = interactionComponentState3.selectedOptions;
                           mapped1 = selectedOptions.map((value) => value.value);
                         }
-                        obj24.values = mapped1;
-                        return obj24;
+                        obj27.values = mapped1;
+                        return obj27;
                       }
                     })[0];
-                    return obj21;
+                    return obj23;
                   } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                    let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                    let obj22 = { type: null, custom_id: null, value: null };
-                    ({ type: obj3.type, customId: obj3.custom_id } = type);
+                    let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                    let obj24 = { type: null, custom_id: null, value: null };
+                    ({ type: obj4.type, customId: obj4.custom_id } = type);
                     let type4;
-                    if (iter2 != null) {
-                      type4 = iter2.type;
+                    if (iter3 != null) {
+                      type4 = iter3.type;
                     }
-                    let value2 = null;
+                    let value3 = null;
                     if (type4 === type.type) {
-                      value2 = iter2.value;
+                      value3 = iter3.value;
                     }
-                    obj22.value = value2;
-                    return obj22;
+                    obj24.value = value3;
+                    return obj24;
                   } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                     let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                    let obj23 = { type: null, custom_id: null, values: null };
-                    ({ type: obj2.type, customId: obj2.custom_id } = type);
+                    let obj25 = { type: null, custom_id: null, values: null };
+                    ({ type: obj3.type, customId: obj3.custom_id } = type);
                     let type5;
                     if (interactionComponentState2 != null) {
                       type5 = interactionComponentState2.type;
@@ -943,17 +1027,31 @@ function getData(arg0, arr, arg2) {
                     if (type5 === type.type) {
                       values2 = interactionComponentState2.values;
                     }
-                    obj23.values = values2;
-                    return obj23;
+                    obj25.values = values2;
+                    return obj25;
                   } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                    let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                    let obj26 = { type: null, custom_id: null, value: null };
+                    ({ type: obj2.type, customId: obj2.custom_id } = type);
+                    let type6;
+                    if (iter2 != null) {
+                      type6 = iter2.type;
+                    }
+                    obj26.value = type6 === type.type && iter2.value;
+                    return obj26;
+                  } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                     let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                     let obj = { type: null, custom_id: null, value: null };
                     ({ type: obj.type, customId: obj.custom_id } = type);
-                    let type6;
+                    let type7;
                     if (iter != null) {
-                      type6 = iter.type;
+                      type7 = iter.type;
                     }
-                    obj.value = type6 === type.type && iter.value;
+                    let value4 = null;
+                    if (type7 === type.type) {
+                      value4 = iter.value;
+                    }
+                    obj.value = value4;
                     return obj;
                   } else {
                     closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -963,36 +1061,36 @@ function getData(arg0, arr, arg2) {
             }
           }
           let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-          let obj24 = { type: null, custom_id: null, values: null };
-          ({ type: obj6.type, customId: obj6.custom_id } = type);
-          let type7;
+          let obj27 = { type: null, custom_id: null, values: null };
+          ({ type: obj7.type, customId: obj7.custom_id } = type);
+          let type8;
           if (interactionComponentState3 != null) {
-            type7 = interactionComponentState3.type;
+            type8 = interactionComponentState3.type;
           }
           let mapped1 = null;
-          if (type7 === type.type) {
+          if (type8 === type.type) {
             let selectedOptions = interactionComponentState3.selectedOptions;
             mapped1 = selectedOptions.map((value) => value.value);
           }
-          obj24.values = mapped1;
-          return obj24;
+          obj27.values = mapped1;
+          return obj27;
         }
       });
-      return obj4;
+      return obj5;
     } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-      let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-      let obj5 = { type: null, custom_id: null, value: null };
-      ({ type: obj9.type, customId: obj9.custom_id } = type);
+      let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+      let obj6 = { type: null, custom_id: null, value: null };
+      ({ type: obj10.type, customId: obj10.custom_id } = type);
       let type1;
-      if (iter3 != null) {
-        type1 = iter3.type;
+      if (iter4 != null) {
+        type1 = iter4.type;
       }
       let value = null;
       if (type1 === type.type) {
-        value = iter3.value;
+        value = iter4.value;
       }
-      obj5.value = value;
-      return obj5;
+      obj6.value = value;
+      return obj6;
     } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
       let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
       let type2;
@@ -1003,8 +1101,8 @@ function getData(arg0, arr, arg2) {
       if (type2 === type.type) {
         uploadIds = interactionComponentState.uploadIds;
       }
-      let obj10 = { type: null, custom_id: null, values: null };
-      ({ type: obj8.type, customId: obj8.custom_id } = type);
+      let obj11 = { type: null, custom_id: null, values: null };
+      ({ type: obj9.type, customId: obj9.custom_id } = type);
       let mapped;
       if (uploadIds != null) {
         mapped = uploadIds.map((item) => {
@@ -1016,12 +1114,12 @@ function getData(arg0, arr, arg2) {
       if (mapped == null) {
         mapped = null;
       }
-      obj10.values = mapped;
-      return obj10;
+      obj11.values = mapped;
+      return obj11;
     } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
       let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-      let obj19 = { type: null, custom_id: null, values: null };
-      ({ type: obj7.type, customId: obj7.custom_id } = type);
+      let obj21 = { type: null, custom_id: null, values: null };
+      ({ type: obj8.type, customId: obj8.custom_id } = type);
       let type3;
       if (interactionComponentState1 != null) {
         type3 = interactionComponentState1.type;
@@ -1030,58 +1128,58 @@ function getData(arg0, arr, arg2) {
       if (type3 === type.type) {
         values = interactionComponentState1.values;
       }
-      obj19.values = values;
-      return obj19;
+      obj21.values = values;
+      return obj21;
     } else {
       if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
         if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
           if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
             if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
               if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                let obj20 = { type: type.type };
-                return obj20;
+                let obj22 = { type: type.type };
+                return obj22;
               } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                let obj21 = { type: type.type, component: null };
+                let obj23 = { type: type.type, component: null };
                 let items = [type.component];
                 closure_0 = closure_1_0;
                 uploads = closure_1_1;
-                obj21.component = items.map((type) => {
+                obj23.component = items.map((type) => {
                   type = type.type;
                   if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                    let obj4 = { type: type.type, components: null };
+                    let obj5 = { type: type.type, components: null };
                     let components = type.components;
                     closure_0 = closure_1_0;
                     uploads = closure_1_1;
-                    obj4.components = components.map((type) => {
+                    obj5.components = components.map((type) => {
                       type = type.type;
                       if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                        let obj4 = { type: type.type, components: null };
+                        let obj5 = { type: type.type, components: null };
                         let components = type.components;
                         closure_0 = closure_1_0;
                         uploads = closure_1_1;
-                        obj4.components = components.map((type) => {
+                        obj5.components = components.map((type) => {
                           type = type.type;
                           if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                            let obj4 = { type: type.type, components: null };
+                            let obj5 = { type: type.type, components: null };
                             let components = type.components;
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj4.components = components.map(/* F102944 */ function() { ... });
-                            return obj4;
+                            obj5.components = components.map(/* F103037 */ function() { ... });
+                            return obj5;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                            let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj5 = { type: null, custom_id: null, value: null };
-                            ({ type: obj9.type, customId: obj9.custom_id } = type);
+                            let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                            let obj6 = { type: null, custom_id: null, value: null };
+                            ({ type: obj10.type, customId: obj10.custom_id } = type);
                             let type1;
-                            if (iter3 != null) {
-                              type1 = iter3.type;
+                            if (iter4 != null) {
+                              type1 = iter4.type;
                             }
                             let value = null;
                             if (type1 === type.type) {
-                              value = iter3.value;
+                              value = iter4.value;
                             }
-                            obj5.value = value;
-                            return obj5;
+                            obj6.value = value;
+                            return obj6;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                             let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                             let type2;
@@ -1092,21 +1190,21 @@ function getData(arg0, arr, arg2) {
                             if (type2 === type.type) {
                               uploadIds = interactionComponentState.uploadIds;
                             }
-                            let obj10 = { type: null, custom_id: null, values: null };
-                            ({ type: obj8.type, customId: obj8.custom_id } = type);
+                            let obj11 = { type: null, custom_id: null, values: null };
+                            ({ type: obj9.type, customId: obj9.custom_id } = type);
                             let mapped;
                             if (uploadIds != null) {
-                              mapped = uploadIds.map(/* F130663 */ function() { ... });
+                              mapped = uploadIds.map(/* F130771 */ function() { ... });
                             }
                             if (mapped == null) {
                               mapped = null;
                             }
-                            obj10.values = mapped;
-                            return obj10;
+                            obj11.values = mapped;
+                            return obj11;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                             let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj19 = { type: null, custom_id: null, values: null };
-                            ({ type: obj7.type, customId: obj7.custom_id } = type);
+                            let obj21 = { type: null, custom_id: null, values: null };
+                            ({ type: obj8.type, customId: obj8.custom_id } = type);
                             let type3;
                             if (interactionComponentState1 != null) {
                               type3 = interactionComponentState1.type;
@@ -1115,41 +1213,41 @@ function getData(arg0, arr, arg2) {
                             if (type3 === type.type) {
                               values = interactionComponentState1.values;
                             }
-                            obj19.values = values;
-                            return obj19;
+                            obj21.values = values;
+                            return obj21;
                           } else {
                             if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                               if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                 if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                   if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                     if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                      let obj20 = { type: type.type };
-                                      return obj20;
+                                      let obj22 = { type: type.type };
+                                      return obj22;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                      let obj21 = { type: type.type, component: null };
+                                      let obj23 = { type: type.type, component: null };
                                       let items = [type.component];
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                                      return obj21;
+                                      obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                                      return obj23;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                      let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj22 = { type: null, custom_id: null, value: null };
-                                      ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                      let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj24 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj4.type, customId: obj4.custom_id } = type);
                                       let type4;
-                                      if (iter2 != null) {
-                                        type4 = iter2.type;
+                                      if (iter3 != null) {
+                                        type4 = iter3.type;
                                       }
-                                      let value2 = null;
+                                      let value3 = null;
                                       if (type4 === type.type) {
-                                        value2 = iter2.value;
+                                        value3 = iter3.value;
                                       }
-                                      obj22.value = value2;
-                                      return obj22;
+                                      obj24.value = value3;
+                                      return obj24;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                       let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj23 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                      let obj25 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj3.type, customId: obj3.custom_id } = type);
                                       let type5;
                                       if (interactionComponentState2 != null) {
                                         type5 = interactionComponentState2.type;
@@ -1158,17 +1256,31 @@ function getData(arg0, arr, arg2) {
                                       if (type5 === type.type) {
                                         values2 = interactionComponentState2.values;
                                       }
-                                      obj23.values = values2;
-                                      return obj23;
+                                      obj25.values = values2;
+                                      return obj25;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                      let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj26 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                      let type6;
+                                      if (iter2 != null) {
+                                        type6 = iter2.type;
+                                      }
+                                      obj26.value = type6 === type.type && iter2.value;
+                                      return obj26;
+                                    } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                       let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                       let obj = { type: null, custom_id: null, value: null };
                                       ({ type: obj.type, customId: obj.custom_id } = type);
-                                      let type6;
+                                      let type7;
                                       if (iter != null) {
-                                        type6 = iter.type;
+                                        type7 = iter.type;
                                       }
-                                      obj.value = type6 === type.type && iter.value;
+                                      let value4 = null;
+                                      if (type7 === type.type) {
+                                        value4 = iter.value;
+                                      }
+                                      obj.value = value4;
                                       return obj;
                                     } else {
                                       closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -1178,36 +1290,36 @@ function getData(arg0, arr, arg2) {
                               }
                             }
                             let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                            let obj24 = { type: null, custom_id: null, values: null };
-                            ({ type: obj6.type, customId: obj6.custom_id } = type);
-                            let type7;
+                            let obj27 = { type: null, custom_id: null, values: null };
+                            ({ type: obj7.type, customId: obj7.custom_id } = type);
+                            let type8;
                             if (interactionComponentState3 != null) {
-                              type7 = interactionComponentState3.type;
+                              type8 = interactionComponentState3.type;
                             }
                             let mapped1 = null;
-                            if (type7 === type.type) {
+                            if (type8 === type.type) {
                               let selectedOptions = interactionComponentState3.selectedOptions;
-                              mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                              mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                             }
-                            obj24.values = mapped1;
-                            return obj24;
+                            obj27.values = mapped1;
+                            return obj27;
                           }
                         });
-                        return obj4;
+                        return obj5;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                        let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj5 = { type: null, custom_id: null, value: null };
-                        ({ type: obj9.type, customId: obj9.custom_id } = type);
+                        let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                        let obj6 = { type: null, custom_id: null, value: null };
+                        ({ type: obj10.type, customId: obj10.custom_id } = type);
                         let type1;
-                        if (iter3 != null) {
-                          type1 = iter3.type;
+                        if (iter4 != null) {
+                          type1 = iter4.type;
                         }
                         let value = null;
                         if (type1 === type.type) {
-                          value = iter3.value;
+                          value = iter4.value;
                         }
-                        obj5.value = value;
-                        return obj5;
+                        obj6.value = value;
+                        return obj6;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                         let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                         let type2;
@@ -1218,25 +1330,25 @@ function getData(arg0, arr, arg2) {
                         if (type2 === type.type) {
                           uploadIds = interactionComponentState.uploadIds;
                         }
-                        let obj10 = { type: null, custom_id: null, values: null };
-                        ({ type: obj8.type, customId: obj8.custom_id } = type);
+                        let obj11 = { type: null, custom_id: null, values: null };
+                        ({ type: obj9.type, customId: obj9.custom_id } = type);
                         let mapped;
                         if (uploadIds != null) {
                           mapped = uploadIds.map((item) => {
                             closure_0 = item;
                             uploads = uploads.uploads;
-                            return uploads.findIndex(/* F141187 */ function() { ... });
+                            return uploads.findIndex(/* F141298 */ function() { ... });
                           });
                         }
                         if (mapped == null) {
                           mapped = null;
                         }
-                        obj10.values = mapped;
-                        return obj10;
+                        obj11.values = mapped;
+                        return obj11;
                       } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                         let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj19 = { type: null, custom_id: null, values: null };
-                        ({ type: obj7.type, customId: obj7.custom_id } = type);
+                        let obj21 = { type: null, custom_id: null, values: null };
+                        ({ type: obj8.type, customId: obj8.custom_id } = type);
                         let type3;
                         if (interactionComponentState1 != null) {
                           type3 = interactionComponentState1.type;
@@ -1245,44 +1357,44 @@ function getData(arg0, arr, arg2) {
                         if (type3 === type.type) {
                           values = interactionComponentState1.values;
                         }
-                        obj19.values = values;
-                        return obj19;
+                        obj21.values = values;
+                        return obj21;
                       } else {
                         if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                           if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                             if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                               if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                 if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                  let obj20 = { type: type.type };
-                                  return obj20;
+                                  let obj22 = { type: type.type };
+                                  return obj22;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                  let obj21 = { type: type.type, component: null };
+                                  let obj23 = { type: type.type, component: null };
                                   let items = [type.component];
                                   closure_0 = closure_1_0;
                                   uploads = closure_1_1;
-                                  obj21.component = items.map((type) => {
+                                  obj23.component = items.map((type) => {
                                     type = type.type;
                                     if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                                      let obj4 = { type: type.type, components: null };
+                                      let obj5 = { type: type.type, components: null };
                                       let components = type.components;
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj4.components = components.map(/* F102944 */ function() { ... });
-                                      return obj4;
+                                      obj5.components = components.map(/* F103037 */ function() { ... });
+                                      return obj5;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                                      let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj5 = { type: null, custom_id: null, value: null };
-                                      ({ type: obj9.type, customId: obj9.custom_id } = type);
+                                      let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj6 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj10.type, customId: obj10.custom_id } = type);
                                       let type1;
-                                      if (iter3 != null) {
-                                        type1 = iter3.type;
+                                      if (iter4 != null) {
+                                        type1 = iter4.type;
                                       }
                                       let value = null;
                                       if (type1 === type.type) {
-                                        value = iter3.value;
+                                        value = iter4.value;
                                       }
-                                      obj5.value = value;
-                                      return obj5;
+                                      obj6.value = value;
+                                      return obj6;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                                       let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                       let type2;
@@ -1293,21 +1405,21 @@ function getData(arg0, arr, arg2) {
                                       if (type2 === type.type) {
                                         uploadIds = interactionComponentState.uploadIds;
                                       }
-                                      let obj10 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj8.type, customId: obj8.custom_id } = type);
+                                      let obj11 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj9.type, customId: obj9.custom_id } = type);
                                       let mapped;
                                       if (uploadIds != null) {
-                                        mapped = uploadIds.map(/* F130663 */ function() { ... });
+                                        mapped = uploadIds.map(/* F130771 */ function() { ... });
                                       }
                                       if (mapped == null) {
                                         mapped = null;
                                       }
-                                      obj10.values = mapped;
-                                      return obj10;
+                                      obj11.values = mapped;
+                                      return obj11;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                                       let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj19 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                      let obj21 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj8.type, customId: obj8.custom_id } = type);
                                       let type3;
                                       if (interactionComponentState1 != null) {
                                         type3 = interactionComponentState1.type;
@@ -1316,41 +1428,41 @@ function getData(arg0, arr, arg2) {
                                       if (type3 === type.type) {
                                         values = interactionComponentState1.values;
                                       }
-                                      obj19.values = values;
-                                      return obj19;
+                                      obj21.values = values;
+                                      return obj21;
                                     } else {
                                       if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                                         if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                           if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                             if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                               if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                                let obj20 = { type: type.type };
-                                                return obj20;
+                                                let obj22 = { type: type.type };
+                                                return obj22;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                                let obj21 = { type: type.type, component: null };
+                                                let obj23 = { type: type.type, component: null };
                                                 let items = [type.component];
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                                                return obj21;
+                                                obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                                                return obj23;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj22 = { type: null, custom_id: null, value: null };
-                                                ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                                let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                let obj24 = { type: null, custom_id: null, value: null };
+                                                ({ type: obj4.type, customId: obj4.custom_id } = type);
                                                 let type4;
-                                                if (iter2 != null) {
-                                                  type4 = iter2.type;
+                                                if (iter3 != null) {
+                                                  type4 = iter3.type;
                                                 }
-                                                let value2 = null;
+                                                let value3 = null;
                                                 if (type4 === type.type) {
-                                                  value2 = iter2.value;
+                                                  value3 = iter3.value;
                                                 }
-                                                obj22.value = value2;
-                                                return obj22;
+                                                obj24.value = value3;
+                                                return obj24;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                                 let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj23 = { type: null, custom_id: null, values: null };
-                                                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                let obj25 = { type: null, custom_id: null, values: null };
+                                                ({ type: obj3.type, customId: obj3.custom_id } = type);
                                                 let type5;
                                                 if (interactionComponentState2 != null) {
                                                   type5 = interactionComponentState2.type;
@@ -1359,17 +1471,31 @@ function getData(arg0, arr, arg2) {
                                                 if (type5 === type.type) {
                                                   values2 = interactionComponentState2.values;
                                                 }
-                                                obj23.values = values2;
-                                                return obj23;
+                                                obj25.values = values2;
+                                                return obj25;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                let obj26 = { type: null, custom_id: null, value: null };
+                                                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                let type6;
+                                                if (iter2 != null) {
+                                                  type6 = iter2.type;
+                                                }
+                                                obj26.value = type6 === type.type && iter2.value;
+                                                return obj26;
+                                              } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                                 let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                                 let obj = { type: null, custom_id: null, value: null };
                                                 ({ type: obj.type, customId: obj.custom_id } = type);
-                                                let type6;
+                                                let type7;
                                                 if (iter != null) {
-                                                  type6 = iter.type;
+                                                  type7 = iter.type;
                                                 }
-                                                obj.value = type6 === type.type && iter.value;
+                                                let value4 = null;
+                                                if (type7 === type.type) {
+                                                  value4 = iter.value;
+                                                }
+                                                obj.value = value4;
                                                 return obj;
                                               } else {
                                                 closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -1379,40 +1505,40 @@ function getData(arg0, arr, arg2) {
                                         }
                                       }
                                       let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj24 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj6.type, customId: obj6.custom_id } = type);
-                                      let type7;
+                                      let obj27 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                      let type8;
                                       if (interactionComponentState3 != null) {
-                                        type7 = interactionComponentState3.type;
+                                        type8 = interactionComponentState3.type;
                                       }
                                       let mapped1 = null;
-                                      if (type7 === type.type) {
+                                      if (type8 === type.type) {
                                         let selectedOptions = interactionComponentState3.selectedOptions;
-                                        mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                                        mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                                       }
-                                      obj24.values = mapped1;
-                                      return obj24;
+                                      obj27.values = mapped1;
+                                      return obj27;
                                     }
                                   })[0];
-                                  return obj21;
+                                  return obj23;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                  let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                  let obj22 = { type: null, custom_id: null, value: null };
-                                  ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                  let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                  let obj24 = { type: null, custom_id: null, value: null };
+                                  ({ type: obj4.type, customId: obj4.custom_id } = type);
                                   let type4;
-                                  if (iter2 != null) {
-                                    type4 = iter2.type;
+                                  if (iter3 != null) {
+                                    type4 = iter3.type;
                                   }
-                                  let value2 = null;
+                                  let value3 = null;
                                   if (type4 === type.type) {
-                                    value2 = iter2.value;
+                                    value3 = iter3.value;
                                   }
-                                  obj22.value = value2;
-                                  return obj22;
+                                  obj24.value = value3;
+                                  return obj24;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                   let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                  let obj23 = { type: null, custom_id: null, values: null };
-                                  ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                  let obj25 = { type: null, custom_id: null, values: null };
+                                  ({ type: obj3.type, customId: obj3.custom_id } = type);
                                   let type5;
                                   if (interactionComponentState2 != null) {
                                     type5 = interactionComponentState2.type;
@@ -1421,17 +1547,31 @@ function getData(arg0, arr, arg2) {
                                   if (type5 === type.type) {
                                     values2 = interactionComponentState2.values;
                                   }
-                                  obj23.values = values2;
-                                  return obj23;
+                                  obj25.values = values2;
+                                  return obj25;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                  let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                  let obj26 = { type: null, custom_id: null, value: null };
+                                  ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                  let type6;
+                                  if (iter2 != null) {
+                                    type6 = iter2.type;
+                                  }
+                                  obj26.value = type6 === type.type && iter2.value;
+                                  return obj26;
+                                } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                   let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                   let obj = { type: null, custom_id: null, value: null };
                                   ({ type: obj.type, customId: obj.custom_id } = type);
-                                  let type6;
+                                  let type7;
                                   if (iter != null) {
-                                    type6 = iter.type;
+                                    type7 = iter.type;
                                   }
-                                  obj.value = type6 === type.type && iter.value;
+                                  let value4 = null;
+                                  if (type7 === type.type) {
+                                    value4 = iter.value;
+                                  }
+                                  obj.value = value4;
                                   return obj;
                                 } else {
                                   closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -1441,36 +1581,36 @@ function getData(arg0, arr, arg2) {
                           }
                         }
                         let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                        let obj24 = { type: null, custom_id: null, values: null };
-                        ({ type: obj6.type, customId: obj6.custom_id } = type);
-                        let type7;
+                        let obj27 = { type: null, custom_id: null, values: null };
+                        ({ type: obj7.type, customId: obj7.custom_id } = type);
+                        let type8;
                         if (interactionComponentState3 != null) {
-                          type7 = interactionComponentState3.type;
+                          type8 = interactionComponentState3.type;
                         }
                         let mapped1 = null;
-                        if (type7 === type.type) {
+                        if (type8 === type.type) {
                           let selectedOptions = interactionComponentState3.selectedOptions;
                           mapped1 = selectedOptions.map((value) => value.value);
                         }
-                        obj24.values = mapped1;
-                        return obj24;
+                        obj27.values = mapped1;
+                        return obj27;
                       }
                     });
-                    return obj4;
+                    return obj5;
                   } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                    let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                    let obj5 = { type: null, custom_id: null, value: null };
-                    ({ type: obj9.type, customId: obj9.custom_id } = type);
+                    let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                    let obj6 = { type: null, custom_id: null, value: null };
+                    ({ type: obj10.type, customId: obj10.custom_id } = type);
                     let type1;
-                    if (iter3 != null) {
-                      type1 = iter3.type;
+                    if (iter4 != null) {
+                      type1 = iter4.type;
                     }
                     let value = null;
                     if (type1 === type.type) {
-                      value = iter3.value;
+                      value = iter4.value;
                     }
-                    obj5.value = value;
-                    return obj5;
+                    obj6.value = value;
+                    return obj6;
                   } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                     let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                     let type2;
@@ -1481,8 +1621,8 @@ function getData(arg0, arr, arg2) {
                     if (type2 === type.type) {
                       uploadIds = interactionComponentState.uploadIds;
                     }
-                    let obj10 = { type: null, custom_id: null, values: null };
-                    ({ type: obj8.type, customId: obj8.custom_id } = type);
+                    let obj11 = { type: null, custom_id: null, values: null };
+                    ({ type: obj9.type, customId: obj9.custom_id } = type);
                     let mapped;
                     if (uploadIds != null) {
                       mapped = uploadIds.map((item) => {
@@ -1494,12 +1634,12 @@ function getData(arg0, arr, arg2) {
                     if (mapped == null) {
                       mapped = null;
                     }
-                    obj10.values = mapped;
-                    return obj10;
+                    obj11.values = mapped;
+                    return obj11;
                   } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                     let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                    let obj19 = { type: null, custom_id: null, values: null };
-                    ({ type: obj7.type, customId: obj7.custom_id } = type);
+                    let obj21 = { type: null, custom_id: null, values: null };
+                    ({ type: obj8.type, customId: obj8.custom_id } = type);
                     let type3;
                     if (interactionComponentState1 != null) {
                       type3 = interactionComponentState1.type;
@@ -1508,51 +1648,51 @@ function getData(arg0, arr, arg2) {
                     if (type3 === type.type) {
                       values = interactionComponentState1.values;
                     }
-                    obj19.values = values;
-                    return obj19;
+                    obj21.values = values;
+                    return obj21;
                   } else {
                     if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                       if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                         if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                           if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                             if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                              let obj20 = { type: type.type };
-                              return obj20;
+                              let obj22 = { type: type.type };
+                              return obj22;
                             } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                              let obj21 = { type: type.type, component: null };
+                              let obj23 = { type: type.type, component: null };
                               let items = [type.component];
                               closure_0 = closure_1_0;
                               uploads = closure_1_1;
-                              obj21.component = items.map((type) => {
+                              obj23.component = items.map((type) => {
                                 type = type.type;
                                 if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                                  let obj4 = { type: type.type, components: null };
+                                  let obj5 = { type: type.type, components: null };
                                   let components = type.components;
                                   closure_0 = closure_1_0;
                                   uploads = closure_1_1;
-                                  obj4.components = components.map((type) => {
+                                  obj5.components = components.map((type) => {
                                     type = type.type;
                                     if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                                      let obj4 = { type: type.type, components: null };
+                                      let obj5 = { type: type.type, components: null };
                                       let components = type.components;
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj4.components = components.map(/* F102944 */ function() { ... });
-                                      return obj4;
+                                      obj5.components = components.map(/* F103037 */ function() { ... });
+                                      return obj5;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                                      let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj5 = { type: null, custom_id: null, value: null };
-                                      ({ type: obj9.type, customId: obj9.custom_id } = type);
+                                      let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                      let obj6 = { type: null, custom_id: null, value: null };
+                                      ({ type: obj10.type, customId: obj10.custom_id } = type);
                                       let type1;
-                                      if (iter3 != null) {
-                                        type1 = iter3.type;
+                                      if (iter4 != null) {
+                                        type1 = iter4.type;
                                       }
                                       let value = null;
                                       if (type1 === type.type) {
-                                        value = iter3.value;
+                                        value = iter4.value;
                                       }
-                                      obj5.value = value;
-                                      return obj5;
+                                      obj6.value = value;
+                                      return obj6;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                                       let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                       let type2;
@@ -1563,21 +1703,21 @@ function getData(arg0, arr, arg2) {
                                       if (type2 === type.type) {
                                         uploadIds = interactionComponentState.uploadIds;
                                       }
-                                      let obj10 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj8.type, customId: obj8.custom_id } = type);
+                                      let obj11 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj9.type, customId: obj9.custom_id } = type);
                                       let mapped;
                                       if (uploadIds != null) {
-                                        mapped = uploadIds.map(/* F130663 */ function() { ... });
+                                        mapped = uploadIds.map(/* F130771 */ function() { ... });
                                       }
                                       if (mapped == null) {
                                         mapped = null;
                                       }
-                                      obj10.values = mapped;
-                                      return obj10;
+                                      obj11.values = mapped;
+                                      return obj11;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                                       let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj19 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                      let obj21 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj8.type, customId: obj8.custom_id } = type);
                                       let type3;
                                       if (interactionComponentState1 != null) {
                                         type3 = interactionComponentState1.type;
@@ -1586,41 +1726,41 @@ function getData(arg0, arr, arg2) {
                                       if (type3 === type.type) {
                                         values = interactionComponentState1.values;
                                       }
-                                      obj19.values = values;
-                                      return obj19;
+                                      obj21.values = values;
+                                      return obj21;
                                     } else {
                                       if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                                         if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                           if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                             if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                               if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                                let obj20 = { type: type.type };
-                                                return obj20;
+                                                let obj22 = { type: type.type };
+                                                return obj22;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                                let obj21 = { type: type.type, component: null };
+                                                let obj23 = { type: type.type, component: null };
                                                 let items = [type.component];
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                                                return obj21;
+                                                obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                                                return obj23;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj22 = { type: null, custom_id: null, value: null };
-                                                ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                                let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                let obj24 = { type: null, custom_id: null, value: null };
+                                                ({ type: obj4.type, customId: obj4.custom_id } = type);
                                                 let type4;
-                                                if (iter2 != null) {
-                                                  type4 = iter2.type;
+                                                if (iter3 != null) {
+                                                  type4 = iter3.type;
                                                 }
-                                                let value2 = null;
+                                                let value3 = null;
                                                 if (type4 === type.type) {
-                                                  value2 = iter2.value;
+                                                  value3 = iter3.value;
                                                 }
-                                                obj22.value = value2;
-                                                return obj22;
+                                                obj24.value = value3;
+                                                return obj24;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                                 let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj23 = { type: null, custom_id: null, values: null };
-                                                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                let obj25 = { type: null, custom_id: null, values: null };
+                                                ({ type: obj3.type, customId: obj3.custom_id } = type);
                                                 let type5;
                                                 if (interactionComponentState2 != null) {
                                                   type5 = interactionComponentState2.type;
@@ -1629,17 +1769,31 @@ function getData(arg0, arr, arg2) {
                                                 if (type5 === type.type) {
                                                   values2 = interactionComponentState2.values;
                                                 }
-                                                obj23.values = values2;
-                                                return obj23;
+                                                obj25.values = values2;
+                                                return obj25;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                let obj26 = { type: null, custom_id: null, value: null };
+                                                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                let type6;
+                                                if (iter2 != null) {
+                                                  type6 = iter2.type;
+                                                }
+                                                obj26.value = type6 === type.type && iter2.value;
+                                                return obj26;
+                                              } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                                 let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                                 let obj = { type: null, custom_id: null, value: null };
                                                 ({ type: obj.type, customId: obj.custom_id } = type);
-                                                let type6;
+                                                let type7;
                                                 if (iter != null) {
-                                                  type6 = iter.type;
+                                                  type7 = iter.type;
                                                 }
-                                                obj.value = type6 === type.type && iter.value;
+                                                let value4 = null;
+                                                if (type7 === type.type) {
+                                                  value4 = iter.value;
+                                                }
+                                                obj.value = value4;
                                                 return obj;
                                               } else {
                                                 closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -1649,36 +1803,36 @@ function getData(arg0, arr, arg2) {
                                         }
                                       }
                                       let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                      let obj24 = { type: null, custom_id: null, values: null };
-                                      ({ type: obj6.type, customId: obj6.custom_id } = type);
-                                      let type7;
+                                      let obj27 = { type: null, custom_id: null, values: null };
+                                      ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                      let type8;
                                       if (interactionComponentState3 != null) {
-                                        type7 = interactionComponentState3.type;
+                                        type8 = interactionComponentState3.type;
                                       }
                                       let mapped1 = null;
-                                      if (type7 === type.type) {
+                                      if (type8 === type.type) {
                                         let selectedOptions = interactionComponentState3.selectedOptions;
-                                        mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                                        mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                                       }
-                                      obj24.values = mapped1;
-                                      return obj24;
+                                      obj27.values = mapped1;
+                                      return obj27;
                                     }
                                   });
-                                  return obj4;
+                                  return obj5;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                                  let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                  let obj5 = { type: null, custom_id: null, value: null };
-                                  ({ type: obj9.type, customId: obj9.custom_id } = type);
+                                  let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                  let obj6 = { type: null, custom_id: null, value: null };
+                                  ({ type: obj10.type, customId: obj10.custom_id } = type);
                                   let type1;
-                                  if (iter3 != null) {
-                                    type1 = iter3.type;
+                                  if (iter4 != null) {
+                                    type1 = iter4.type;
                                   }
                                   let value = null;
                                   if (type1 === type.type) {
-                                    value = iter3.value;
+                                    value = iter4.value;
                                   }
-                                  obj5.value = value;
-                                  return obj5;
+                                  obj6.value = value;
+                                  return obj6;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                                   let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                   let type2;
@@ -1689,25 +1843,25 @@ function getData(arg0, arr, arg2) {
                                   if (type2 === type.type) {
                                     uploadIds = interactionComponentState.uploadIds;
                                   }
-                                  let obj10 = { type: null, custom_id: null, values: null };
-                                  ({ type: obj8.type, customId: obj8.custom_id } = type);
+                                  let obj11 = { type: null, custom_id: null, values: null };
+                                  ({ type: obj9.type, customId: obj9.custom_id } = type);
                                   let mapped;
                                   if (uploadIds != null) {
                                     mapped = uploadIds.map((item) => {
                                       closure_0 = item;
                                       uploads = uploads.uploads;
-                                      return uploads.findIndex(/* F141187 */ function() { ... });
+                                      return uploads.findIndex(/* F141298 */ function() { ... });
                                     });
                                   }
                                   if (mapped == null) {
                                     mapped = null;
                                   }
-                                  obj10.values = mapped;
-                                  return obj10;
+                                  obj11.values = mapped;
+                                  return obj11;
                                 } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                                   let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                  let obj19 = { type: null, custom_id: null, values: null };
-                                  ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                  let obj21 = { type: null, custom_id: null, values: null };
+                                  ({ type: obj8.type, customId: obj8.custom_id } = type);
                                   let type3;
                                   if (interactionComponentState1 != null) {
                                     type3 = interactionComponentState1.type;
@@ -1716,44 +1870,44 @@ function getData(arg0, arr, arg2) {
                                   if (type3 === type.type) {
                                     values = interactionComponentState1.values;
                                   }
-                                  obj19.values = values;
-                                  return obj19;
+                                  obj21.values = values;
+                                  return obj21;
                                 } else {
                                   if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                                     if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                       if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                         if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                           if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                            let obj20 = { type: type.type };
-                                            return obj20;
+                                            let obj22 = { type: type.type };
+                                            return obj22;
                                           } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                            let obj21 = { type: type.type, component: null };
+                                            let obj23 = { type: type.type, component: null };
                                             let items = [type.component];
                                             closure_0 = closure_1_0;
                                             uploads = closure_1_1;
-                                            obj21.component = items.map((type) => {
+                                            obj23.component = items.map((type) => {
                                               type = type.type;
                                               if (closure_2_0(closure_2_2[13]).ComponentType.ACTION_ROW === type) {
-                                                let obj4 = { type: type.type, components: null };
+                                                let obj5 = { type: type.type, components: null };
                                                 let components = type.components;
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj4.components = components.map(/* F102944 */ function() { ... });
-                                                return obj4;
+                                                obj5.components = components.map(/* F103037 */ function() { ... });
+                                                return obj5;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
-                                                let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj5 = { type: null, custom_id: null, value: null };
-                                                ({ type: obj9.type, customId: obj9.custom_id } = type);
+                                                let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                let obj6 = { type: null, custom_id: null, value: null };
+                                                ({ type: obj10.type, customId: obj10.custom_id } = type);
                                                 let type1;
-                                                if (iter3 != null) {
-                                                  type1 = iter3.type;
+                                                if (iter4 != null) {
+                                                  type1 = iter4.type;
                                                 }
                                                 let value = null;
                                                 if (type1 === type.type) {
-                                                  value = iter3.value;
+                                                  value = iter4.value;
                                                 }
-                                                obj5.value = value;
-                                                return obj5;
+                                                obj6.value = value;
+                                                return obj6;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.FILE_UPLOAD === type) {
                                                 let interactionComponentState = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                                 let type2;
@@ -1764,21 +1918,21 @@ function getData(arg0, arr, arg2) {
                                                 if (type2 === type.type) {
                                                   uploadIds = interactionComponentState.uploadIds;
                                                 }
-                                                let obj10 = { type: null, custom_id: null, values: null };
-                                                ({ type: obj8.type, customId: obj8.custom_id } = type);
+                                                let obj11 = { type: null, custom_id: null, values: null };
+                                                ({ type: obj9.type, customId: obj9.custom_id } = type);
                                                 let mapped;
                                                 if (uploadIds != null) {
-                                                  mapped = uploadIds.map(/* F130663 */ function() { ... });
+                                                  mapped = uploadIds.map(/* F130771 */ function() { ... });
                                                 }
                                                 if (mapped == null) {
                                                   mapped = null;
                                                 }
-                                                obj10.values = mapped;
-                                                return obj10;
+                                                obj11.values = mapped;
+                                                return obj11;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.STRING_SELECT === type) {
                                                 let interactionComponentState1 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj19 = { type: null, custom_id: null, values: null };
-                                                ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                                let obj21 = { type: null, custom_id: null, values: null };
+                                                ({ type: obj8.type, customId: obj8.custom_id } = type);
                                                 let type3;
                                                 if (interactionComponentState1 != null) {
                                                   type3 = interactionComponentState1.type;
@@ -1787,41 +1941,41 @@ function getData(arg0, arr, arg2) {
                                                 if (type3 === type.type) {
                                                   values = interactionComponentState1.values;
                                                 }
-                                                obj19.values = values;
-                                                return obj19;
+                                                obj21.values = values;
+                                                return obj21;
                                               } else {
                                                 if (closure_2_0(closure_2_2[13]).ComponentType.USER_SELECT !== type) {
                                                   if (closure_2_0(closure_2_2[13]).ComponentType.ROLE_SELECT !== type) {
                                                     if (closure_2_0(closure_2_2[13]).ComponentType.MENTIONABLE_SELECT !== type) {
                                                       if (closure_2_0(closure_2_2[13]).ComponentType.CHANNEL_SELECT !== type) {
                                                         if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_DISPLAY === type) {
-                                                          let obj20 = { type: type.type };
-                                                          return obj20;
+                                                          let obj22 = { type: type.type };
+                                                          return obj22;
                                                         } else if (closure_2_0(closure_2_2[13]).ComponentType.LABEL === type) {
-                                                          let obj21 = { type: type.type, component: null };
+                                                          let obj23 = { type: type.type, component: null };
                                                           let items = [type.component];
                                                           closure_0 = closure_1_0;
                                                           uploads = closure_1_1;
-                                                          obj21.component = items.map(/* F102944 */ function() { ... })[0];
-                                                          return obj21;
+                                                          obj23.component = items.map(/* F103037 */ function() { ... })[0];
+                                                          return obj23;
                                                         } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                                          let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                          let obj22 = { type: null, custom_id: null, value: null };
-                                                          ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                                          let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                          let obj24 = { type: null, custom_id: null, value: null };
+                                                          ({ type: obj4.type, customId: obj4.custom_id } = type);
                                                           let type4;
-                                                          if (iter2 != null) {
-                                                            type4 = iter2.type;
+                                                          if (iter3 != null) {
+                                                            type4 = iter3.type;
                                                           }
-                                                          let value2 = null;
+                                                          let value3 = null;
                                                           if (type4 === type.type) {
-                                                            value2 = iter2.value;
+                                                            value3 = iter3.value;
                                                           }
-                                                          obj22.value = value2;
-                                                          return obj22;
+                                                          obj24.value = value3;
+                                                          return obj24;
                                                         } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                                           let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                          let obj23 = { type: null, custom_id: null, values: null };
-                                                          ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                          let obj25 = { type: null, custom_id: null, values: null };
+                                                          ({ type: obj3.type, customId: obj3.custom_id } = type);
                                                           let type5;
                                                           if (interactionComponentState2 != null) {
                                                             type5 = interactionComponentState2.type;
@@ -1830,17 +1984,31 @@ function getData(arg0, arr, arg2) {
                                                           if (type5 === type.type) {
                                                             values2 = interactionComponentState2.values;
                                                           }
-                                                          obj23.values = values2;
-                                                          return obj23;
+                                                          obj25.values = values2;
+                                                          return obj25;
                                                         } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                                          let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                                          let obj26 = { type: null, custom_id: null, value: null };
+                                                          ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                                          let type6;
+                                                          if (iter2 != null) {
+                                                            type6 = iter2.type;
+                                                          }
+                                                          obj26.value = type6 === type.type && iter2.value;
+                                                          return obj26;
+                                                        } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                                           let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                                           let obj = { type: null, custom_id: null, value: null };
                                                           ({ type: obj.type, customId: obj.custom_id } = type);
-                                                          let type6;
+                                                          let type7;
                                                           if (iter != null) {
-                                                            type6 = iter.type;
+                                                            type7 = iter.type;
                                                           }
-                                                          obj.value = type6 === type.type && iter.value;
+                                                          let value4 = null;
+                                                          if (type7 === type.type) {
+                                                            value4 = iter.value;
+                                                          }
+                                                          obj.value = value4;
                                                           return obj;
                                                         } else {
                                                           closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -1850,40 +2018,40 @@ function getData(arg0, arr, arg2) {
                                                   }
                                                 }
                                                 let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                                let obj24 = { type: null, custom_id: null, values: null };
-                                                ({ type: obj6.type, customId: obj6.custom_id } = type);
-                                                let type7;
+                                                let obj27 = { type: null, custom_id: null, values: null };
+                                                ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                                let type8;
                                                 if (interactionComponentState3 != null) {
-                                                  type7 = interactionComponentState3.type;
+                                                  type8 = interactionComponentState3.type;
                                                 }
                                                 let mapped1 = null;
-                                                if (type7 === type.type) {
+                                                if (type8 === type.type) {
                                                   let selectedOptions = interactionComponentState3.selectedOptions;
-                                                  mapped1 = selectedOptions.map(/* F130664 */ function() { ... });
+                                                  mapped1 = selectedOptions.map(/* F130772 */ function() { ... });
                                                 }
-                                                obj24.values = mapped1;
-                                                return obj24;
+                                                obj27.values = mapped1;
+                                                return obj27;
                                               }
                                             })[0];
-                                            return obj21;
+                                            return obj23;
                                           } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                                            let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                            let obj22 = { type: null, custom_id: null, value: null };
-                                            ({ type: obj3.type, customId: obj3.custom_id } = type);
+                                            let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                            let obj24 = { type: null, custom_id: null, value: null };
+                                            ({ type: obj4.type, customId: obj4.custom_id } = type);
                                             let type4;
-                                            if (iter2 != null) {
-                                              type4 = iter2.type;
+                                            if (iter3 != null) {
+                                              type4 = iter3.type;
                                             }
-                                            let value2 = null;
+                                            let value3 = null;
                                             if (type4 === type.type) {
-                                              value2 = iter2.value;
+                                              value3 = iter3.value;
                                             }
-                                            obj22.value = value2;
-                                            return obj22;
+                                            obj24.value = value3;
+                                            return obj24;
                                           } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                                             let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                            let obj23 = { type: null, custom_id: null, values: null };
-                                            ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                            let obj25 = { type: null, custom_id: null, values: null };
+                                            ({ type: obj3.type, customId: obj3.custom_id } = type);
                                             let type5;
                                             if (interactionComponentState2 != null) {
                                               type5 = interactionComponentState2.type;
@@ -1892,17 +2060,31 @@ function getData(arg0, arr, arg2) {
                                             if (type5 === type.type) {
                                               values2 = interactionComponentState2.values;
                                             }
-                                            obj23.values = values2;
-                                            return obj23;
+                                            obj25.values = values2;
+                                            return obj25;
                                           } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                                            let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                                            let obj26 = { type: null, custom_id: null, value: null };
+                                            ({ type: obj2.type, customId: obj2.custom_id } = type);
+                                            let type6;
+                                            if (iter2 != null) {
+                                              type6 = iter2.type;
+                                            }
+                                            obj26.value = type6 === type.type && iter2.value;
+                                            return obj26;
+                                          } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                                             let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                                             let obj = { type: null, custom_id: null, value: null };
                                             ({ type: obj.type, customId: obj.custom_id } = type);
-                                            let type6;
+                                            let type7;
                                             if (iter != null) {
-                                              type6 = iter.type;
+                                              type7 = iter.type;
                                             }
-                                            obj.value = type6 === type.type && iter.value;
+                                            let value4 = null;
+                                            if (type7 === type.type) {
+                                              value4 = iter.value;
+                                            }
+                                            obj.value = value4;
                                             return obj;
                                           } else {
                                             closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -1912,40 +2094,40 @@ function getData(arg0, arr, arg2) {
                                     }
                                   }
                                   let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                                  let obj24 = { type: null, custom_id: null, values: null };
-                                  ({ type: obj6.type, customId: obj6.custom_id } = type);
-                                  let type7;
+                                  let obj27 = { type: null, custom_id: null, values: null };
+                                  ({ type: obj7.type, customId: obj7.custom_id } = type);
+                                  let type8;
                                   if (interactionComponentState3 != null) {
-                                    type7 = interactionComponentState3.type;
+                                    type8 = interactionComponentState3.type;
                                   }
                                   let mapped1 = null;
-                                  if (type7 === type.type) {
+                                  if (type8 === type.type) {
                                     let selectedOptions = interactionComponentState3.selectedOptions;
                                     mapped1 = selectedOptions.map((value) => value.value);
                                   }
-                                  obj24.values = mapped1;
-                                  return obj24;
+                                  obj27.values = mapped1;
+                                  return obj27;
                                 }
                               })[0];
-                              return obj21;
+                              return obj23;
                             } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                              let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                              let obj22 = { type: null, custom_id: null, value: null };
-                              ({ type: obj3.type, customId: obj3.custom_id } = type);
+                              let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                              let obj24 = { type: null, custom_id: null, value: null };
+                              ({ type: obj4.type, customId: obj4.custom_id } = type);
                               let type4;
-                              if (iter2 != null) {
-                                type4 = iter2.type;
+                              if (iter3 != null) {
+                                type4 = iter3.type;
                               }
-                              let value2 = null;
+                              let value3 = null;
                               if (type4 === type.type) {
-                                value2 = iter2.value;
+                                value3 = iter3.value;
                               }
-                              obj22.value = value2;
-                              return obj22;
+                              obj24.value = value3;
+                              return obj24;
                             } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                               let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                              let obj23 = { type: null, custom_id: null, values: null };
-                              ({ type: obj2.type, customId: obj2.custom_id } = type);
+                              let obj25 = { type: null, custom_id: null, values: null };
+                              ({ type: obj3.type, customId: obj3.custom_id } = type);
                               let type5;
                               if (interactionComponentState2 != null) {
                                 type5 = interactionComponentState2.type;
@@ -1954,17 +2136,31 @@ function getData(arg0, arr, arg2) {
                               if (type5 === type.type) {
                                 values2 = interactionComponentState2.values;
                               }
-                              obj23.values = values2;
-                              return obj23;
+                              obj25.values = values2;
+                              return obj25;
                             } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                              let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                              let obj26 = { type: null, custom_id: null, value: null };
+                              ({ type: obj2.type, customId: obj2.custom_id } = type);
+                              let type6;
+                              if (iter2 != null) {
+                                type6 = iter2.type;
+                              }
+                              obj26.value = type6 === type.type && iter2.value;
+                              return obj26;
+                            } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                               let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                               let obj = { type: null, custom_id: null, value: null };
                               ({ type: obj.type, customId: obj.custom_id } = type);
-                              let type6;
+                              let type7;
                               if (iter != null) {
-                                type6 = iter.type;
+                                type7 = iter.type;
                               }
-                              obj.value = type6 === type.type && iter.value;
+                              let value4 = null;
+                              if (type7 === type.type) {
+                                value4 = iter.value;
+                              }
+                              obj.value = value4;
                               return obj;
                             } else {
                               closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -1974,40 +2170,40 @@ function getData(arg0, arr, arg2) {
                       }
                     }
                     let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                    let obj24 = { type: null, custom_id: null, values: null };
-                    ({ type: obj6.type, customId: obj6.custom_id } = type);
-                    let type7;
+                    let obj27 = { type: null, custom_id: null, values: null };
+                    ({ type: obj7.type, customId: obj7.custom_id } = type);
+                    let type8;
                     if (interactionComponentState3 != null) {
-                      type7 = interactionComponentState3.type;
+                      type8 = interactionComponentState3.type;
                     }
                     let mapped1 = null;
-                    if (type7 === type.type) {
+                    if (type8 === type.type) {
                       let selectedOptions = interactionComponentState3.selectedOptions;
                       mapped1 = selectedOptions.map((value) => value.value);
                     }
-                    obj24.values = mapped1;
-                    return obj24;
+                    obj27.values = mapped1;
+                    return obj27;
                   }
                 })[0];
-                return obj21;
+                return obj23;
               } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
-                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                let obj22 = { type: null, custom_id: null, value: null };
-                ({ type: obj3.type, customId: obj3.custom_id } = type);
+                let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                let obj24 = { type: null, custom_id: null, value: null };
+                ({ type: obj4.type, customId: obj4.custom_id } = type);
                 let type4;
-                if (iter2 != null) {
-                  type4 = iter2.type;
+                if (iter3 != null) {
+                  type4 = iter3.type;
                 }
-                let value2 = null;
+                let value3 = null;
                 if (type4 === type.type) {
-                  value2 = iter2.value;
+                  value3 = iter3.value;
                 }
-                obj22.value = value2;
-                return obj22;
+                obj24.value = value3;
+                return obj24;
               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX_GROUP === type) {
                 let interactionComponentState2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-                let obj23 = { type: null, custom_id: null, values: null };
-                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                let obj25 = { type: null, custom_id: null, values: null };
+                ({ type: obj3.type, customId: obj3.custom_id } = type);
                 let type5;
                 if (interactionComponentState2 != null) {
                   type5 = interactionComponentState2.type;
@@ -2016,17 +2212,31 @@ function getData(arg0, arr, arg2) {
                 if (type5 === type.type) {
                   values2 = interactionComponentState2.values;
                 }
-                obj23.values = values2;
-                return obj23;
+                obj25.values = values2;
+                return obj25;
               } else if (closure_2_0(closure_2_2[13]).ComponentType.CHECKBOX === type) {
+                let iter2 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
+                let obj26 = { type: null, custom_id: null, value: null };
+                ({ type: obj2.type, customId: obj2.custom_id } = type);
+                let type6;
+                if (iter2 != null) {
+                  type6 = iter2.type;
+                }
+                obj26.value = type6 === type.type && iter2.value;
+                return obj26;
+              } else if (closure_2_0(closure_2_2[13]).ComponentType.COLOR_PICKER === type) {
                 let iter = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
                 let obj = { type: null, custom_id: null, value: null };
                 ({ type: obj.type, customId: obj.custom_id } = type);
-                let type6;
+                let type7;
                 if (iter != null) {
-                  type6 = iter.type;
+                  type7 = iter.type;
                 }
-                obj.value = type6 === type.type && iter.value;
+                let value4 = null;
+                if (type7 === type.type) {
+                  value4 = iter.value;
+                }
+                obj.value = value4;
                 return obj;
               } else {
                 closure_2_1(closure_2_2[23])(false, "unreachable");
@@ -2036,19 +2246,19 @@ function getData(arg0, arr, arg2) {
         }
       }
       let interactionComponentState3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
-      let obj24 = { type: null, custom_id: null, values: null };
-      ({ type: obj6.type, customId: obj6.custom_id } = type);
-      let type7;
+      let obj27 = { type: null, custom_id: null, values: null };
+      ({ type: obj7.type, customId: obj7.custom_id } = type);
+      let type8;
       if (interactionComponentState3 != null) {
-        type7 = interactionComponentState3.type;
+        type8 = interactionComponentState3.type;
       }
       let mapped1 = null;
-      if (type7 === type.type) {
+      if (type8 === type.type) {
         let selectedOptions = interactionComponentState3.selectedOptions;
         mapped1 = selectedOptions.map((value) => value.value);
       }
-      obj24.values = mapped1;
-      return obj24;
+      obj27.values = mapped1;
+      return obj27;
     }
   });
 }
@@ -2187,8 +2397,8 @@ let closure_19 = async function _submitModal(arg0) {
     }
   }
 };
-const DraftType = fn(8211).DraftType;
-const InteractionModalState = fn(12288).InteractionModalState;
+const DraftType = fn(8212).DraftType;
+const InteractionModalState = fn(12324).InteractionModalState;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/InteractionModalUtils.tsx");

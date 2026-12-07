@@ -40,41 +40,41 @@ export default {
   colors: mapValuesDefault(SemanticColors, (arg0, arg1) => ({ [closure_1_6]: arg1 })),
   unsafe_rawColors: RawColors,
   shadows: mapValuesDefault(Shadows, (arg0) => {
-    let f80789 = (shadowOffset, arg1) => {
+    let f80880 = (shadowOffset, arg1) => {
       shadowOffset = undefined;
       if (!arg1) {
         shadowOffset = shadowOffset.shadowOffset;
       }
       return shadowOffset;
     };
-    f80789 = (shadowColorAndroid, arg1) => arg1 ? shadowColorAndroid.shadowColorAndroid : shadowColorAndroid.shadowColor;
-    f80789 = (shadowOpacity) => shadowOpacity.shadowOpacity;
-    f80789 = (shadowRadius) => shadowRadius.shadowRadius;
-    f80789 = (elevation) => elevation.elevation;
+    f80880 = (shadowColorAndroid, arg1) => arg1 ? shadowColorAndroid.shadowColorAndroid : shadowColorAndroid.shadowColor;
+    f80880 = (shadowOpacity) => shadowOpacity.shadowOpacity;
+    f80880 = (shadowRadius) => shadowRadius.shadowRadius;
+    f80880 = (elevation) => elevation.elevation;
     return {
       shadowOffset: {
         resolve(isAndroid) {
-          return f80789(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f80880(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       shadowColor: {
         resolve(isAndroid) {
-          return f80789(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f80880(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       shadowOpacity: {
         resolve(isAndroid) {
-          return f80789(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f80880(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       shadowRadius: {
         resolve(isAndroid) {
-          return f80789(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f80880(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       },
       elevation: {
         resolve(isAndroid) {
-          return f80789(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+          return f80880(require[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
         }
       }
     };

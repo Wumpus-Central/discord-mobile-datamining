@@ -1,6 +1,6 @@
-// === Module 9853: VoiceChatHooks ===
+// === Module 9854: VoiceChatHooks ===
 
-// Module 9853 (VoiceChatHooks)
+// Module 9854 (VoiceChatHooks)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 

@@ -1,29 +1,29 @@
-// === Module 5761: GatewayConnectionStore ===
+// === Module 5762: GatewayConnectionStore ===
 
-// Module 5761 (GatewayConnectionStore)
+// Module 5762 (GatewayConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9791 */;
-import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15412 */;
-import ConnectionStateDefault from "ConnectionState" /* 15424 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15445 */;
-import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15454 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9792 */;
+import GatewaySocketSingleton from "GatewaySocketSingleton" /* 15457 */;
+import ConnectionStateDefault from "ConnectionState" /* 15469 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15490 */;
+import dispatchSocketMessageDefault from "dispatchSocketMessage" /* 15499 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5762 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5763 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7969 */;
+import CallStore from "CallStore" /* 7970 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import RTCRegionStore from "RTCRegionStore" /* 5492 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
 
 require = fn;
 let closure_28 = async function _handleConnectionOpen(arg0) {
@@ -186,7 +186,7 @@ const Constants = fn(1071);
 ({ RTCConnectionStates: closure_17, AppStates: closure_18 } = Constants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const MediaEngineContextTypes = fn(5398).MediaEngineContextTypes;
-fn(15412).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
+fn(15457).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
 let closure_22 = new LoggerDefault("ConnectionStore");
 let closure_23 = 0;
 let c24 = null;
@@ -526,13 +526,13 @@ const gatewayConnectionStore = new GatewayConnectionStore(DispatcherDefault, {
     if (socket.isSessionEstablished()) {
       if (!allowMultiple) {
         const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-        _require = allActiveStreamKeys.find((item) => closure_0(5768).decodeStreamKey(item).ownerId === id.getId());
+        _require = allActiveStreamKeys.find((item) => closure_0(5769).decodeStreamKey(item).ownerId === id.getId());
         const allActiveStreamKeys1 = StreamRTCConnectionStore.getAllActiveStreamKeys();
         const found = allActiveStreamKeys1.filter((item) => item !== closure_0);
         const item = found.forEach((item) => {
-          const socket = closure_0(15412).socket;
+          const socket = closure_0(15457).socket;
           if (socket.isSessionEstablished()) {
-            const socket2 = closure_0(15412).socket;
+            const socket2 = closure_0(15457).socket;
             socket2.streamDelete(item);
           }
         });

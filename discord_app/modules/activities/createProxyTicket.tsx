@@ -1,10 +1,10 @@
-// === Module 7781: createProxyTicket ===
+// === Module 7782: createProxyTicket ===
 
-// Module 7781 (createProxyTicket)
+// Module 7782 (createProxyTicket)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7775 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7776 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -262,8 +262,8 @@ let closure_15 = async function _mintProxyTicket(arg0) {
       if (null != tmp) {
         const _fetch = fetch;
         const obj = closure_1_0(5306);
-        obj.ignoreErrors(fetch(closure_1_0(7774).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
-        const obj2 = closure_1_0(7774);
+        obj.ignoreErrors(fetch(closure_1_0(7775).withTraceGrant(tmp), { method: "GET", mode: "no-cors", credentials: "omit" }));
+        const obj2 = closure_1_0(7775);
       }
     })(closure_0);
     const obj4 = { use_stateless_ticket: true };
@@ -309,7 +309,7 @@ function getPrewarmURL(arg0) {
   }
 }
 const Endpoints = fn(1071).Endpoints;
-const TRACE_GRANT_HEADER = fn(7776).TRACE_GRANT_HEADER;
+const TRACE_GRANT_HEADER = fn(7777).TRACE_GRANT_HEADER;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/createProxyTicket.tsx");

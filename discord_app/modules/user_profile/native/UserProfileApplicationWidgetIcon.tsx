@@ -1,9 +1,9 @@
-// === Module 14951: UserProfileApplicationWidgetIcon ===
+// === Module 14995: UserProfileApplicationWidgetIcon ===
 
-// Module 14951 (UserProfileApplicationWidgetIcon)
+// Module 14995 (UserProfileApplicationWidgetIcon)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 

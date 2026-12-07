@@ -1,6 +1,6 @@
-// === Module 9896: ApplicationFrecencyStore ===
+// === Module 9897: ApplicationFrecencyStore ===
 
-// Module 9896 (ApplicationFrecencyStore)
+// Module 9897 (ApplicationFrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

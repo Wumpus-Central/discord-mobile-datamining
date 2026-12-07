@@ -1,12 +1,12 @@
-// === Module 8690: LimitedTimeBadge ===
+// === Module 8691: LimitedTimeBadge ===
 
-// Module 8690 (LimitedTimeBadge)
+// Module 8691 (LimitedTimeBadge)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5193 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useCountdownDefault from "useCountdown" /* 5996 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useCountdownDefault from "useCountdown" /* 5997 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import ThemeStore from "ThemeStore" /* 1193 */;

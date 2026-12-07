@@ -1,6 +1,6 @@
-// === Module 6018: IdleStore ===
+// === Module 6019: IdleStore ===
 
-// Module 6018 (IdleStore)
+// Module 6019 (IdleStore)
 import initializeDefault from "initialize" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,7 +8,7 @@ import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import DiscordNativeDefault from "DiscordNative" /* 4996 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

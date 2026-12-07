@@ -1,6 +1,6 @@
-// === Module 14360: GameConsoleAlert ===
+// === Module 14404: GameConsoleAlert ===
 
-// Module 14360 (GameConsoleAlert)
+// Module 14404 (GameConsoleAlert)
 import noop from "module_19" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5390 */;
 

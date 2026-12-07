@@ -1,7 +1,7 @@
-// === Module 9155: useIsPinotNewChannelPrivate ===
+// === Module 9156: useIsPinotNewChannelPrivate ===
 
-// Module 9155 (useIsPinotNewChannelPrivate)
-import PinotEligibility from "PinotEligibility" /* 9152 */;
+// Module 9156 (useIsPinotNewChannelPrivate)
+import PinotEligibility from "PinotEligibility" /* 9153 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;

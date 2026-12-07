@@ -1,14 +1,14 @@
-// === Module 18758: ICYMIShareModal ===
+// === Module 18803: ICYMIShareModal ===
 
-// Module 18758 (ICYMIShareModal)
+// Module 18803 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
-import ShareEventUtils from "ShareEventUtils" /* 9190 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14602 */;
-import ShareChatInputDefault from "ShareChatInput" /* 14614 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
+import ShareEventUtils from "ShareEventUtils" /* 9191 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14646 */;
+import ShareChatInputDefault from "ShareChatInput" /* 14658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -242,7 +242,7 @@ class ICYMIShareModal {
 }
 const View = fn(17).View;
 const AbortCodes = fn(1071).AbortCodes;
-const UserRowModes = fn(8951).UserRowModes;
+const UserRowModes = fn(8952).UserRowModes;
 const MessageSendLocation = fn(5191).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
@@ -305,7 +305,7 @@ export function GameShareModal(content) {
             const obj6 = { channel: entry, content: "", entry, whenReady: false, doNotNotifyOnError: true, location: constants2.ICYMI };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(18759).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(18804).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {

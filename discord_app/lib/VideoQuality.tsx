@@ -1,6 +1,6 @@
-// === Module 5595: VideoQuality ===
+// === Module 5596: VideoQuality ===
 
-// Module 5595 (VideoQuality)
+// Module 5596 (VideoQuality)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -8,7 +8,7 @@ import TimeUtils from "TimeUtils" /* 5402 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
 import Histogram from "Histogram" /* 5526 */;
 import NetworkQualityDefault from "NetworkQuality" /* 5532 */;
-import VideoQualityStats from "VideoQualityStats" /* 5596 */;
+import VideoQualityStats from "VideoQualityStats" /* 5597 */;
 import VideoBackgroundStore from "VideoBackgroundStore" /* 5561 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5422 */;
 

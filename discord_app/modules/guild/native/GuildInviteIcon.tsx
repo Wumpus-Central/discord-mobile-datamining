@@ -1,12 +1,12 @@
-// === Module 13547: GuildInviteIcon ===
+// === Module 13591: GuildInviteIcon ===
 
-// Module 13547 (GuildInviteIcon)
+// Module 13591 (GuildInviteIcon)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import StringUtils from "StringUtils" /* 2158 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

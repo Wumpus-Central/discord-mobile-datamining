@@ -1,6 +1,6 @@
-// === Module 9641: CTA ===
+// === Module 9642: CTA ===
 
-// Module 9641 (CTA)
+// Module 9642 (CTA)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/types/v2/CTA.tsx");

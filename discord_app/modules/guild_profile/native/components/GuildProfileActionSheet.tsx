@@ -1,16 +1,16 @@
-// === Module 9306: GuildProfileActionSheet ===
+// === Module 9307: GuildProfileActionSheet ===
 
-// Module 9306 (GuildProfileActionSheet)
+// Module 9307 (GuildProfileActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import BottomSheetModal from "BottomSheetModal" /* 6938 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7600 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9307 */;
-import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 14508 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 14515 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import BottomSheetModal from "BottomSheetModal" /* 6939 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7601 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9308 */;
+import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 14552 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 14559 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,12 +32,12 @@ export default function GuildProfileActionSheet(guildId) {
   colors = undefined;
   noop = colors();
   const tmp = useThemeDefault();
-  const backgroundColor = guildId(5698).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
-  let obj = guildId(5698);
-  const bottomSheetRef = guildId(8649).useBottomSheetRef();
+  const backgroundColor = guildId(5699).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
+  let obj = guildId(5699);
+  const bottomSheetRef = guildId(8650).useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
-  const obj2 = guildId(8649);
-  const token = guildId(5698).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  const obj2 = guildId(8650);
+  const token = guildId(5699).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   items = [token];
   colors = noop.useMemo(() => {
     const obj = _modDef671(token);

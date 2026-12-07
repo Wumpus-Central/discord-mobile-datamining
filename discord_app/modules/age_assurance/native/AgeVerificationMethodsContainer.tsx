@@ -1,14 +1,14 @@
-// === Module 12422: AgeVerificationMethodsContainer ===
+// === Module 12466: AgeVerificationMethodsContainer ===
 
-// Module 12422 (AgeVerificationMethodsContainer)
+// Module 12466 (AgeVerificationMethodsContainer)
 import nativeDefault from "native" /* 575 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5943 */;
-import MetricEvents from "MetricEvents" /* 5948 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
+import MetricEvents from "MetricEvents" /* 5949 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const VerificationMethod = fn(5842).VerificationMethod;
-const SafetyHubLinks = fn(7980).SafetyHubLinks;
+const VerificationMethod = fn(5843).VerificationMethod;
+const SafetyHubLinks = fn(7981).SafetyHubLinks;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);
@@ -26,7 +26,7 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   const prop = ageVerificationMethods.ageVerificationMethods;
   const modalSessionId = ageVerificationMethods.modalSessionId;
   const tmp = closure_8();
-  const isSuspendedUser = prop(7979).useIsSuspendedUser();
+  const isSuspendedUser = prop(7980).useIsSuspendedUser();
   items = [prop];
   const effect = noop.useEffect(() => {
     let someResult;
@@ -42,10 +42,10 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
   let obj3 = { type: "info", message: null, role: "none" };
   const intl = prop(1113).intl;
   obj3.message = intl.string(prop(1113).t.El4aXl);
-  const items1 = [closure_6(prop(8035).InlineNotice, obj3), ];
+  const items1 = [closure_6(prop(8036).InlineNotice, obj3), ];
   if (null != prop) {
     if (0 !== prop.length) {
-      let mapped = prop.map((label) => closure_1_6(prop(6799).TableRow, {
+      let mapped = prop.map((label) => closure_1_6(prop(6800).TableRow, {
         label: label.title,
         subLabel: label.description,
         onPress() {
@@ -57,37 +57,37 @@ export function AgeVerificationMethodsContainer(ageVerificationMethods) {
     const obj4 = { hasIcons: false, children: mapped };
     items1[1] = closure_6(tmp8, obj4);
     obj2.children = items1;
-    const items2 = [closure_7(prop(5706).Stack, obj2), ];
+    const items2 = [closure_7(prop(5707).Stack, obj2), ];
     let tmp7Result = isSuspendedUser;
     if (isSuspendedUser) {
       const obj5 = { variant: "body-xs/medium", children: null };
       const intl4 = tmp2(1113).intl;
       const obj6 = {
         handleOnHelpUrlHook() {
-              modalSessionId(7974).openUrl(constants.LEARN_MORE_UU_APPEAL_LINK);
+              modalSessionId(7975).openUrl(constants.LEARN_MORE_UU_APPEAL_LINK);
             }
       };
       obj5.children = intl4.format(modalSessionId(3562).htWh1G, obj6);
-      tmp7Result = closure_6(tmp2(5707).Text, obj5);
+      tmp7Result = closure_6(tmp2(5708).Text, obj5);
     }
     const obj7 = { spacing: 8, align: "center", children: null };
     items2[1] = tmp7Result;
     obj7.children = items2;
-    return closure_7(prop(5706).Stack, obj7);
+    return closure_7(prop(5707).Stack, obj7);
   }
   const obj8 = { direction: "vertical", align: "center", spacing: 16, style: tmp.errorContainer, children: null };
   const obj9 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.noMethodsText, children: null };
   const intl2 = tmp2(1113).intl;
   obj9.children = intl2.string(modalSessionId(3562).cR6336);
-  const items3 = [closure_6(prop(5707).Text, obj9), ];
+  const items3 = [closure_6(prop(5708).Text, obj9), ];
   const obj10 = { style: tmp.buttonGroup, children: null };
   const obj11 = { variant: "primary", size: "lg", text: null, onPress: null };
   const intl3 = tmp2(1113).intl;
   obj11.text = intl3.string(modalSessionId(3562).hDvmYP);
-  obj11.onPress = prop(7978).getAgeVerificationMethods;
-  obj10.children = closure_6(prop(5721).Button, obj11);
-  items3[1] = closure_6(prop(6037).ButtonGroup, obj10);
+  obj11.onPress = prop(7979).getAgeVerificationMethods;
+  obj10.children = closure_6(prop(5722).Button, obj11);
+  items3[1] = closure_6(prop(6038).ButtonGroup, obj10);
   obj8.children = items3;
-  mapped = closure_7(tmp2(5706).Stack, obj8);
-  const obj = prop(7979);
+  mapped = closure_7(tmp2(5707).Stack, obj8);
+  const obj = prop(7980);
 }

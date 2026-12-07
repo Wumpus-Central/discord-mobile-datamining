@@ -1,16 +1,16 @@
-// === Module 13844: GiftingPostPurchaseBadgeSection ===
+// === Module 13888: GiftingPostPurchaseBadgeSection ===
 
-// Module 13844 (GiftingPostPurchaseBadgeSection)
+// Module 13888 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2970 from "module_2970" /* 2970 */;
 import _modDef2976 from "module_2976" /* 2976 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import _modDef8578 from "module_8578" /* 8578 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10394 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13838 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13845 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import _modDef8579 from "module_8579" /* 8579 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10430 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13882 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13889 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -106,7 +106,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(13845).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(13889).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {
@@ -137,7 +137,7 @@ function GiftingBadgeTierTrack(tiers) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(8829).getSingleRequirementThreshold;
+let closure_7 = fn(8830).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5186);
@@ -181,7 +181,7 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     let tmp9Result = null != isExpanded;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: null };
-      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8578, text: null, onPress: null };
+      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8579, text: null, onPress: null };
       const intl = util.intl;
       obj9.text = intl.string(_modDef2976.pDCIPB);
       obj9.onPress = onSendGift;

@@ -1,24 +1,24 @@
-// === Module 17246: StreamOutputVolumeSetting ===
+// === Module 17295: StreamOutputVolumeSetting ===
 
-// Module 17246 (StreamOutputVolumeSetting)
+// Module 17295 (StreamOutputVolumeSetting)
 import _modDef38 from "module_38" /* 38 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14313 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14357 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 require = fn;
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const volumeSlider = SettingBuilders.createVolumeSlider({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.pEAl4b);
   },
-  parent: fn(8416).MobileUserSettings.VOICE,
+  parent: fn(8417).MobileUserSettings.VOICE,
   maximum: 200,
   useValue: function useStreamVolumeSettingValue() {
     items = [ApplicationStreamingStore, AuthenticationStore, MediaEngineStore];

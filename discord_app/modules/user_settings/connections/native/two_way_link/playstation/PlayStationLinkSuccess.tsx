@@ -1,13 +1,13 @@
-// === Module 7895: PlayStationLinkSuccess ===
+// === Module 7896: PlayStationLinkSuccess ===
 
-// Module 7895 (PlayStationLinkSuccess)
+// Module 7896 (PlayStationLinkSuccess)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7863 */;
-import _modDef7880 from "module_7880" /* 7880 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7864 */;
+import _modDef7881 from "module_7881" /* 7881 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ export function PlayStationLinkSuccess(onClose) {
   const twoWayLinkStyles = TwoWayLinkStyles.useTwoWayLinkStyles();
   const obj2 = { style: twoWayLinkStyles.container, children: null };
   const obj3 = { style: twoWayLinkStyles.content, children: null };
-  const memo = noop.useMemo(() => ({ uri: _modDef7880 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef7881 }), []);
   items = [hasOwnProperty(FastImageDefault, { source: memo, style: tmp.image }), , ];
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: null };
   const intl = util.intl;

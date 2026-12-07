@@ -1,16 +1,16 @@
-// === Module 13043: AppLauncherViewAllScreen ===
+// === Module 13086: AppLauncherViewAllScreen ===
 
-// Module 13043 (AppLauncherViewAllScreen)
+// Module 13086 (AppLauncherViewAllScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6831 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
-import AppLauncherContext from "AppLauncherContext" /* 12081 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12883 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 12972 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6832 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import AppLauncherContext from "AppLauncherContext" /* 12118 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12926 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ let obj3 = { height: "100%", backgroundColor: nativeDefault.colors.MOBILE_KEYBOA
 obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", height: 24, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingHorizontal: DEFAULT_CONTENT_PADDING, marginBottom: 12 };
 let obj4 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", height: 24, backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingHorizontal: DEFAULT_CONTENT_PADDING, marginBottom: 12 };
 obj2.list = { paddingHorizontal: DEFAULT_CONTENT_PADDING, paddingBottom: nativeDefault.space.PX_4 };
-let size = { width: fn(12972).BACK_BUTTON_SIZE, height: fn(12972).BACK_BUTTON_SIZE, alignItems: "center", justifyContent: "center" };
+let size = { width: fn(13015).BACK_BUTTON_SIZE, height: fn(13015).BACK_BUTTON_SIZE, alignItems: "center", justifyContent: "center" };
 obj2.backButton = size;
 let closure_10 = createStyles.createStyles(obj2);
 size = fn(2);

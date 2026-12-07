@@ -1,6 +1,6 @@
-// === Module 6026: SpeakingStore ===
+// === Module 6027: SpeakingStore ===
 
-// Module 6026 (SpeakingStore)
+// Module 6027 (SpeakingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;

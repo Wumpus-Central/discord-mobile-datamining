@@ -1,13 +1,13 @@
-// === Module 12219: GameOrganizationLinkedServerCard ===
+// === Module 12255: GameOrganizationLinkedServerCard ===
 
-// Module 12219 (GameOrganizationLinkedServerCard)
+// Module 12255 (GameOrganizationLinkedServerCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
-import Card from "Card" /* 6801 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import Card from "Card" /* 6802 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const XLARGE = fn(6650).GuildIconSizes.XLARGE;
+const XLARGE = fn(6651).GuildIconSizes.XLARGE;
 const createStyles = fn(5186);
 const obj2 = { card: { padding: nativeDefault.space.PX_16 }, icon: null, info: null, autoWidth: null, dot: null, onlineDot: null, membersDot: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };

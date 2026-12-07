@@ -1,6 +1,6 @@
-// === Module 10707: buildFavoritesSectionButtons ===
+// === Module 10743: buildFavoritesSectionButtons ===
 
-// Module 10707 (buildFavoritesSectionButtons)
+// Module 10743 (buildFavoritesSectionButtons)
 import _modDef3920 from "module_3920" /* 3920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -119,7 +119,7 @@ export default function buildFavoritesSectionButtons(channelId) {
     const obj2 = { label: null, IconComponent: null, isDestructive: true, onPress: null };
     const intl2 = channelId(1113).intl;
     obj2.label = intl2.string(_modDef3920.TN4nAX);
-    obj2.IconComponent = channelId(9815).StarIcon;
+    obj2.IconComponent = channelId(9816).StarIcon;
     obj2.onPress = function onPress() {
       return (function removeChannelFromFavorites() {
         const self = this;
@@ -136,7 +136,7 @@ export default function buildFavoritesSectionButtons(channelId) {
     const obj = { label: null, IconComponent: null, onPress: null };
     const intl = channelId(1113).intl;
     obj.label = intl.string(_modDef3920.G9fGlP);
-    obj.IconComponent = channelId(9813).StarOutlineIcon;
+    obj.IconComponent = channelId(9814).StarOutlineIcon;
     obj.onPress = function onPress() {
       return (function addChannelToFavorites() {
         const self = this;

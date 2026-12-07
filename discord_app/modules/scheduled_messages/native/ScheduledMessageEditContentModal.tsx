@@ -1,13 +1,13 @@
-// === Module 10004: ScheduledMessageEditContentModal ===
+// === Module 10007: ScheduledMessageEditContentModal ===
 
-// Module 10004 (ScheduledMessageEditContentModal)
+// Module 10007 (ScheduledMessageEditContentModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
-import MessageParserDefault from "MessageParser" /* 8573 */;
-import HeaderShared from "HeaderShared" /* 9012 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9968 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import MessageParserDefault from "MessageParser" /* 8574 */;
+import HeaderShared from "HeaderShared" /* 9013 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9971 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -70,11 +70,11 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj5 = v1(8573);
+            const obj5 = v1(8574);
             const obj4 = { content: obj5.parse(stateFromStores, first).content, flags: scheduledMessage.createArgs.flags };
             v1 = 1;
             dependencyMap = 1;
-            const obj7 = { value: tmp4(9967).editScheduledMessage(scheduledMessage.scheduledMessageId, obj4), done: false };
+            const obj7 = { value: tmp4(9970).editScheduledMessage(scheduledMessage.scheduledMessageId, obj4), done: false };
             return obj7;
           }
         } else if (arg0 === 1) {
@@ -86,8 +86,8 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
           return obj;
         } else {
           if (value) {
-            v1(5754).pop();
-            const arr = v1(5754);
+            v1(5755).pop();
+            const arr = v1(5755);
           }
           dependencyMap = 3;
           return { value: "JSON", done: null };

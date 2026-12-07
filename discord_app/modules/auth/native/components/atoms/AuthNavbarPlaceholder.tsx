@@ -1,8 +1,8 @@
-// === Module 7292: AuthNavbarPlaceholder ===
+// === Module 7293: AuthNavbarPlaceholder ===
 
-// Module 7292 (AuthNavbarPlaceholder)
+// Module 7293 (AuthNavbarPlaceholder)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

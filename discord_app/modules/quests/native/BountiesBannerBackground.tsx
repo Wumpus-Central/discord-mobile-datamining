@@ -1,9 +1,9 @@
-// === Module 16979: BountiesBannerBackground ===
+// === Module 17028: BountiesBannerBackground ===
 
-// Module 16979 (BountiesBannerBackground)
+// Module 17028 (BountiesBannerBackground)
 import initialize from "initialize" /* 504 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import common_Video from "common/Video" /* 8876 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import common_Video from "common/Video" /* 8877 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 

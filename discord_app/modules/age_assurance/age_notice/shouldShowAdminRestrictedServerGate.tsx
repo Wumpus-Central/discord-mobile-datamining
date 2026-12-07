@@ -1,12 +1,12 @@
-// === Module 5875: shouldShowAdminRestrictedServerGate ===
+// === Module 5876: shouldShowAdminRestrictedServerGate ===
 
-// Module 5875 (shouldShowAdminRestrictedServerGate)
+// Module 5876 (shouldShowAdminRestrictedServerGate)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import GuildRecord from "GuildRecord" /* 5053 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5852 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5853 */;
-import AgeGroup from "AgeGroup" /* 5876 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5853 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5854 */;
+import AgeGroup from "AgeGroup" /* 5877 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 14342: VideoBackgroundOptions ===
+// === Module 14386: VideoBackgroundOptions ===
 
-// Module 14342 (VideoBackgroundOptions)
+// Module 14386 (VideoBackgroundOptions)
 import nativeDefault from "native" /* 575 */;
 import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5577 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

@@ -1,9 +1,9 @@
-// === Module 13427: getGuildPowerupsBoostInfoText ===
+// === Module 13471: getGuildPowerupsBoostInfoText ===
 
-// Module 13427 (getGuildPowerupsBoostInfoText)
+// Module 13471 (getGuildPowerupsBoostInfoText)
 import util from "util" /* 1113 */;
 import _modDef2906 from "module_2906" /* 2906 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8456 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
 import size from "module_2" /* 2 */;
 
 const BoostInfoType = GuildPowerupsConstants.BoostInfoType;

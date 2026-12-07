@@ -1,12 +1,12 @@
-// === Module 6014: MessageRoundtripTrackerStore ===
+// === Module 6015: MessageRoundtripTrackerStore ===
 
-// Module 6014 (MessageRoundtripTrackerStore)
+// Module 6015 (MessageRoundtripTrackerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import NetStats from "NetStats" /* 6015 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9682 */;
+import NetStats from "NetStats" /* 6016 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9683 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import NetworkStore from "NetworkStore" /* 5533 */;

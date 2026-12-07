@@ -1,11 +1,11 @@
-// === Module 7594: BottomSheetTitleHeader ===
+// === Module 7595: BottomSheetTitleHeader ===
 
-// Module 7594 (BottomSheetTitleHeader)
+// Module 7595 (BottomSheetTitleHeader)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import useToken from "useToken" /* 5698 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6828 */;
+import useToken from "useToken" /* 5699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6829 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

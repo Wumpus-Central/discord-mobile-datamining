@@ -1,6 +1,6 @@
-// === Module 16994: SameAsDeviceThemeUtils ===
+// === Module 17043: SameAsDeviceThemeUtils ===
 
-// Module 16994 (SameAsDeviceThemeUtils)
+// Module 17043 (SameAsDeviceThemeUtils)
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
 import shared from "shared" /* 5193 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;

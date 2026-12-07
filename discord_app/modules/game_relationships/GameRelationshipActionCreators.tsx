@@ -1,10 +1,10 @@
-// === Module 10515: GameRelationshipActionCreators ===
+// === Module 10551: GameRelationshipActionCreators ===
 
-// Module 10515 (GameRelationshipActionCreators)
+// Module 10551 (GameRelationshipActionCreators)
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5193 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5860 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5861 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -170,7 +170,7 @@ export default {
       const intl = util.intl;
       AccessibilityAnnouncer.announce(intl.string(util.t.taJiuc));
     }).catch((error) => {
-      const aPIError = new onSuccess(5860).APIError(error);
+      const aPIError = new onSuccess(5861).APIError(error);
       let anyErrorMessage = aPIError.getAnyErrorMessage();
       const obj = { title: null, body: null };
       const intl = onSuccess(1113).intl;

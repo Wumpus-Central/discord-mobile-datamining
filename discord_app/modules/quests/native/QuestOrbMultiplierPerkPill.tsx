@@ -1,18 +1,18 @@
-// === Module 17138: QuestOrbMultiplierPerkPill ===
+// === Module 17187: QuestOrbMultiplierPerkPill ===
 
-// Module 17138 (QuestOrbMultiplierPerkPill)
+// Module 17187 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import themes from "themes" /* 5208 */;
-import useToken from "useToken" /* 5698 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useTheme from "useTheme" /* 5995 */;
-import Pressables from "Pressables" /* 6808 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8687 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9658 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9783 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17139 */;
+import useToken from "useToken" /* 5699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useTheme from "useTheme" /* 5996 */;
+import Pressables from "Pressables" /* 6809 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9659 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9784 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17188 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -99,7 +99,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     obj16.style = items3;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(orbMultiplierEligibility(5734), obj18);
+      tmp21Result = tmp21(orbMultiplierEligibility(5735), obj18);
     }
     const items4 = [tmp21Result, ];
     const obj19 = { style: tmp.fullGradientContent, children: closure_8(closure_7, obj13) };

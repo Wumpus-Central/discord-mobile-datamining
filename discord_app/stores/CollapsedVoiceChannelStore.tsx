@@ -1,6 +1,6 @@
-// === Module 9719: CollapsedVoiceChannelStore ===
+// === Module 9720: CollapsedVoiceChannelStore ===
 
-// Module 9719 (CollapsedVoiceChannelStore)
+// Module 9720 (CollapsedVoiceChannelStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

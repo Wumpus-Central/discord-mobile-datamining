@@ -1,9 +1,9 @@
-// === Module 10713: conjureRemixConnection ===
+// === Module 10749: conjureRemixConnection ===
 
-// Module 10713 (conjureRemixConnection)
+// Module 10749 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7761 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

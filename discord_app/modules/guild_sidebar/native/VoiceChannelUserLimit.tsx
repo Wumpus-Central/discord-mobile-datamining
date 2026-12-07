@@ -1,10 +1,10 @@
-// === Module 18233: VoiceChannelUserLimit ===
+// === Module 18273: VoiceChannelUserLimit ===
 
-// Module 18233 (VoiceChannelUserLimit)
+// Module 18273 (VoiceChannelUserLimit)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import _modDef14546 from "module_14546" /* 14546 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import _modDef14590 from "module_14590" /* 14590 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -34,7 +34,7 @@ export default noop.memo(function VoiceChannelUserLimit(videoLimit) {
   const obj2 = { style: rect.left, children: null };
   let tmp3 = null;
   if (videoLimit.videoLimit) {
-    const obj3 = { source: _modDef14546, size: native.Icon.Sizes.REFRESH_SMALL_16, style: rect.videoIcon };
+    const obj3 = { source: _modDef14590, size: native.Icon.Sizes.REFRESH_SMALL_16, style: rect.videoIcon };
     tmp3 = React4(native.Icon, obj3);
   }
   items = [tmp3, ];

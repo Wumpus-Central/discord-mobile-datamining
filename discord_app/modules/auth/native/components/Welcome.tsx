@@ -1,6 +1,6 @@
-// === Module 18046: Welcome ===
+// === Module 18086: Welcome ===
 
-// Module 18046 (Welcome)
+// Module 18086 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,21 +9,21 @@ import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Link from "Link" /* 1506 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7268 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9683 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13547 */;
-import _modDef14781 from "module_14781" /* 14781 */;
-import _mod15166 from "module_15166" /* 15166 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18043 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7269 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9684 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13591 */;
+import _modDef14825 from "module_14825" /* 14825 */;
+import _mod15210 from "module_15210" /* 15210 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18083 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 18047 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
+import AgeGateStore from "AgeGateStore" /* 18087 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6012 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import InviteStore from "InviteStore" /* 5805 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9442 */;
+import InviteStore from "InviteStore" /* 5806 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9443 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ function InviteCard(invite) {
       let tmp18 = closure_1_19;
     } else if (null != tmp2) {
       _modDef38(null != inviter, "Null inviter");
-      const obj = { user: null, guildId: "isArray" };
+      const obj = { user: null, guildId: "t" };
       const tmp12 = new UserRecord(inviter);
       obj.user = tmp12;
       tmp14 = closure_1_19(native.Avatar, obj);
@@ -57,7 +57,7 @@ function InviteCard(invite) {
     } else if (null == inviter) {
       return null;
     } else {
-      const obj4 = { user: null, guildId: "isArray" };
+      const obj4 = { user: null, guildId: "t" };
       const tmp33 = new UserRecord(inviter);
       obj4.user = tmp33;
       const intl3 = util.intl;
@@ -74,9 +74,9 @@ function InviteCard(invite) {
     const items1 = [tmp14, ];
     const obj6 = { style: tmp.text, children: null };
     const obj7 = { variant: "body-sm/medium", color: "text-subtle", children: stringResult };
-    const items2 = [tmp18(tmp17(5707).Text, obj7), ];
+    const items2 = [tmp18(tmp17(5708).Text, obj7), ];
     const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: name };
-    items2[1] = tmp18(tmp17(5707).Text, obj8);
+    items2[1] = tmp18(tmp17(5708).Text, obj8);
     obj6.children = items2;
     items1[1] = nativeID(React4, obj6);
     obj5.children = items1;
@@ -89,7 +89,7 @@ function GuildTemplateCard(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.container, style];
   obj.style = items;
-  const obj2 = { source: _modDef14781 };
+  const obj2 = { source: _modDef14825 };
   const items1 = [closure_1_19(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.text, children: null };
   const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: null };
@@ -111,7 +111,7 @@ function Centerpiece(inlineButtons) {
   }
   const obj = { style: tmp4.centerpieceContainer, children: null };
   const obj2 = { alwaysBounceVertical: false, contentContainerStyle: tmp4.scrollViewContainer, children: null };
-  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15166 }), , ];
+  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15210 }), , ];
   const obj4 = { style: tmp4.header, lineClamp: null, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: null };
   let num = 2;
   if (tmp3) {
@@ -154,8 +154,8 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, StorageKeys: map1, AuthStates: closure_14, InviteStates: closure_15, ThemeTypes: closure_16 } = Constants);
-const GuildTemplateStates = fn(6012).GuildTemplateStates;
-const InviteTypes = fn(5818).InviteTypes;
+const GuildTemplateStates = fn(6013).GuildTemplateStates;
+const InviteTypes = fn(5819).InviteTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
 let createStyles = fn(5186);

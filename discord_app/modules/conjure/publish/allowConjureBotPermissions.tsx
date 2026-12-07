@@ -1,10 +1,10 @@
-// === Module 18860: allowConjureBotPermissions ===
+// === Module 18905: allowConjureBotPermissions ===
 
-// Module 18860 (allowConjureBotPermissions)
-import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
+// Module 18905 (allowConjureBotPermissions)
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7810 */;
+import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7811 */;
 
 require = fn;
 let closure_6 = async function _allowConjureBotPermissions(arg0) {
@@ -88,7 +88,7 @@ let closure_6 = async function _allowConjureBotPermissions(arg0) {
     }
   }
 };
-const sendUserMessage = fn(7799).sendUserMessage;
+const sendUserMessage = fn(7800).sendUserMessage;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/allowConjureBotPermissions.tsx");
 

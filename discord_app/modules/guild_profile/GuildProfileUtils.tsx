@@ -1,6 +1,6 @@
-// === Module 5820: GuildProfileUtils ===
+// === Module 5821: GuildProfileUtils ===
 
-// Module 5820 (GuildProfileUtils)
+// Module 5821 (GuildProfileUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;

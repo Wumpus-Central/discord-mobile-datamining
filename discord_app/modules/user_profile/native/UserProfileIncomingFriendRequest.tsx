@@ -1,6 +1,6 @@
-// === Module 15792: UserProfileIncomingFriendRequest ===
+// === Module 15848: UserProfileIncomingFriendRequest ===
 
-// Module 15792 (UserProfileIncomingFriendRequest)
+// Module 15848 (UserProfileIncomingFriendRequest)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;

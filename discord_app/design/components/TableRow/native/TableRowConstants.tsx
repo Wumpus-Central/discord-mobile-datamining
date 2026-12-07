@@ -1,6 +1,6 @@
-// === Module 6797: TableRowConstants ===
+// === Module 6798: TableRowConstants ===
 
-// Module 6797 (TableRowConstants)
+// Module 6798 (TableRowConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRowConstants.tsx");

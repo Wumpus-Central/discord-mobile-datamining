@@ -1,7 +1,7 @@
-// === Module 15627: isOnPlayStation ===
+// === Module 15683: isOnPlayStation ===
 
-// Module 15627 (isOnPlayStation)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7871 */;
+// Module 15683 (isOnPlayStation)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7872 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isOnPlayStation.tsx");

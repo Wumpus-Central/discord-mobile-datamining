@@ -1,6 +1,6 @@
-// === Module 12450: FamilyCenterModalRequest ===
+// === Module 12494: FamilyCenterModalRequest ===
 
-// Module 12450 (FamilyCenterModalRequest)
+// Module 12494 (FamilyCenterModalRequest)
 import _modDef38 from "module_38" /* 38 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -9,20 +9,20 @@ import native from "native" /* 1188 */;
 import useNavigation from "useNavigation" /* 1505 */;
 import Server from "Server" /* 2122 */;
 import _modDef2874 from "module_2874" /* 2874 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6827 */;
-import _modDef7855 from "module_7855" /* 7855 */;
-import ModalScreen from "ModalScreen" /* 7982 */;
-import ModalContent from "ModalContent" /* 7984 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8278 */;
-import _modDef11814 from "module_11814" /* 11814 */;
-import ModalFooter from "ModalFooter" /* 12207 */;
-import FamilyCenterModalRequestRouting from "FamilyCenterModalRequestRouting" /* 12451 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12456 */;
-import EnvelopeSpotIllustration from "EnvelopeSpotIllustration" /* 12462 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6828 */;
+import _modDef7856 from "module_7856" /* 7856 */;
+import ModalScreen from "ModalScreen" /* 7983 */;
+import ModalContent from "ModalContent" /* 7985 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8279 */;
+import _modDef11851 from "module_11851" /* 11851 */;
+import ModalFooter from "ModalFooter" /* 12243 */;
+import FamilyCenterModalRequestRouting from "FamilyCenterModalRequestRouting" /* 12495 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12500 */;
+import EnvelopeSpotIllustration from "EnvelopeSpotIllustration" /* 12506 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -456,7 +456,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(5847)(stateFromStores);
+  const tmp7 = stateFromStores(5848)(stateFromStores);
   dependencyMap = tmp7;
   const items1 = [stateFromStores, tmp7, navigation];
   const effect = noop.useEffect(() => {
@@ -477,12 +477,12 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   const obj2 = navigation(563);
   const syncMessages = navigation(1113).useSyncMessages(navigation(3594).messagesLoader);
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(7974);
-    const result = obj.showAgeVerificationGetStartedModal({ entryPoint: navigation(5843).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION });
+    const obj = stateFromStores(7975);
+    const result = obj.showAgeVerificationGetStartedModal({ entryPoint: navigation(5844).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION });
   }, []);
   const obj4 = { style: tmp.content, children: null };
   const obj3 = navigation(1113);
-  const items2 = [closure_11(View, { style: tmp.art, children: closure_11(navigation(12466).FamilyShieldSpotIllustration, {}) }), , ];
+  const items2 = [closure_11(View, { style: tmp.art, children: closure_11(navigation(12510).FamilyShieldSpotIllustration, {}) }), , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
   const intl = navigation(1113).intl;
   let str;
@@ -501,11 +501,11 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   }
   const obj7 = { children: null };
   obj6.children = intl.formatToPlainString(stateFromStores(2874).pQQMJ7, { username: str });
-  items2[1] = closure_11(navigation(5707).Text, obj6);
+  items2[1] = closure_11(navigation(5708).Text, obj6);
   const obj8 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: null };
   const intl2 = tmp2(1113).intl;
   obj8.children = intl2.format(stateFromStores(2874)["0o3yg8"], { link: "https://support.discord.com/hc/articles/14155060633623" });
-  items2[2] = closure_11(navigation(5707).Text, obj8);
+  items2[2] = closure_11(navigation(5708).Text, obj8);
   obj4.children = items2;
   const items3 = [closure_12(View, obj4), ];
   const obj9 = { children: null };
@@ -514,19 +514,19 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   const intl3 = tmp2(1113).intl;
   obj11.text = intl3.string(stateFromStores(3594)["cI+bc/"]);
   obj11.onPress = callback;
-  const items4 = [closure_11(navigation(5721).Button, obj11), ];
+  const items4 = [closure_11(navigation(5722).Button, obj11), ];
   const obj12 = { variant: "tertiary", text: null, onPress: null };
   const intl4 = tmp2(1113).intl;
   obj12.text = intl4.string(navigation(1113).t.oEAioF);
   obj12.onPress = function onPress() {
-    return stateFromStores(5754).pop();
+    return stateFromStores(5755).pop();
   };
-  items4[1] = closure_11(navigation(5721).Button, obj12);
+  items4[1] = closure_11(navigation(5722).Button, obj12);
   obj10.children = items4;
-  obj9.children = closure_12(navigation(6037).ButtonGroup, obj10);
-  items3[1] = closure_11(navigation(12207).ModalFooter, obj9);
+  obj9.children = closure_12(navigation(6038).ButtonGroup, obj10);
+  items3[1] = closure_11(navigation(12243).ModalFooter, obj9);
   obj7.children = items3;
-  return closure_12(navigation(7982).ModalScreen, obj7);
+  return closure_12(navigation(7983).ModalScreen, obj7);
 }
 function FamilyCenterVerifyingScreen() {
   const tmp = closure_20();
@@ -593,7 +593,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
     }
     return prop;
   });
-  const tmp3 = stateFromStores(5847)(stateFromStores);
+  const tmp3 = stateFromStores(5848)(stateFromStores);
   dependencyMap = tmp3;
   const items1 = [stateFromStores, tmp3, navigation];
   const effect = noop.useEffect(() => {
@@ -613,8 +613,8 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   }, items1);
   const obj3 = { title: null, description: null, primaryButton: null };
   const callback = noop.useCallback(() => {
-    const obj = stateFromStores(7974);
-    const result = obj.showAgeVerificationGetStartedModal({ entryPoint: navigation(5843).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION });
+    const obj = stateFromStores(7975);
+    const result = obj.showAgeVerificationGetStartedModal({ entryPoint: navigation(5844).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION });
   }, []);
   const intl = navigation(1113).intl;
   obj3.title = intl.string(stateFromStores(2874).BQFHXW);
@@ -623,12 +623,12 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   const obj5 = { text: null, onPress: null };
   const intl3 = navigation(1113).intl;
   obj5.text = intl3.string(navigation(1113).t["NX+WJN"]);
-  obj5.onPress = stateFromStores(5754).pop;
+  obj5.onPress = stateFromStores(5755).pop;
   obj3.primaryButton = obj5;
   return closure_11(FamilyCenterPrereqScreen, obj3);
 }
 const View = fn(17).View;
-const FamilyCenterConstants = fn(8277);
+const FamilyCenterConstants = fn(8278);
 ({ FAMILY_CENTER_AGE_VERIFICATION_RESUME_TIMEOUT: metroImportDefault, FAMILY_CENTER_LINK_REQUEST_ERROR_EXPERIENCES: closure_8, FamilyCenterFailureCode: closure_9, FamilyCenterIconType: closure_10 } = FamilyCenterConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
@@ -687,7 +687,7 @@ obj19.title = { textAlign: "center", marginBottom: nativeDefault.space.PX_8 };
 obj19.description = { textAlign: "center" };
 let closure_24 = createStyles.createStyles(obj19);
 let obj24 = { headerShown: true, headerLeft: null, headerTitle: null };
-const NavigatorHeader = fn(6827);
+const NavigatorHeader = fn(6828);
 obj24.headerLeft = NavigatorHeader.getHeaderCloseButton(ModalActionCreatorsDefault.pop);
 obj24.headerTitle = function headerTitle() {
   return null;
@@ -772,10 +772,10 @@ export default function FamilyCenterRequestModal(userId) {
     obj[FamilyCenterModalRequestRouting.FamilyCenterModalRequestSections.ERROR] = obj11;
     return obj;
   }, items);
-  let obj = { initialRouteName: userId(12451).FamilyCenterModalRequestSections.PREREQ_LOADING, screens: memo, headerBackTitle: null };
+  let obj = { initialRouteName: userId(12495).FamilyCenterModalRequestSections.PREREQ_LOADING, screens: memo, headerBackTitle: null };
   const intl = userId(1113).intl;
   obj.headerBackTitle = intl.string(userId(1113).t["13/7kX"]);
-  return closure_11(userId(12007).Modal, obj);
+  return closure_11(userId(12044).Modal, obj);
 };
 export { FamilyCenterModalRequestConfirm };
 export { FamilyCenterModalRequestSuccess };

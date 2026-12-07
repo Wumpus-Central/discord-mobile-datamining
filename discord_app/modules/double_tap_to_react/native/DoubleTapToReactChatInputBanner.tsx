@@ -1,6 +1,6 @@
-// === Module 13120: DoubleTapToReactChatInputBanner ===
+// === Module 13163: DoubleTapToReactChatInputBanner ===
 
-// Module 13120 (DoubleTapToReactChatInputBanner)
+// Module 13163 (DoubleTapToReactChatInputBanner)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,15 +8,15 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5714 */;
-import usePreviousDefault from "usePrevious" /* 5847 */;
-import Pressables from "Pressables" /* 6808 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import EmojiDefault from "Emoji" /* 7575 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8413 */;
-import renderChannelBadge from "renderChannelBadge" /* 13121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5715 */;
+import usePreviousDefault from "usePrevious" /* 5848 */;
+import Pressables from "Pressables" /* 6809 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import EmojiDefault from "Emoji" /* 7576 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8414 */;
+import renderChannelBadge from "renderChannelBadge" /* 13164 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -152,7 +152,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   }, []);
   const items5 = [markAsDismissed];
   const callback1 = obj.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13227, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13270, dependencyMap.paths), "DoubleTapToReactActionSheet", { emoji });
     _undefined2(ContentDismissActionType.TAKE_ACTION);
   }, items4);
   const callback2 = obj.useCallback(() => {

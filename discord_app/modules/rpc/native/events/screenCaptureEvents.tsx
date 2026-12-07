@@ -1,9 +1,9 @@
-// === Module 16316: screenCaptureEvents ===
+// === Module 16373: screenCaptureEvents ===
 
-// Module 16316 (screenCaptureEvents)
+// Module 16373 (screenCaptureEvents)
 import Constants2 from "Constants" /* 1071 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16215 */;
-import Constants from "Constants" /* 5865 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16271 */;
+import Constants from "Constants" /* 5866 */;
 import size from "module_2" /* 2 */;
 
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);

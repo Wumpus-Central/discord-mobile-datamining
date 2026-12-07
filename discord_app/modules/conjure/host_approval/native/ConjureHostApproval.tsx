@@ -1,15 +1,15 @@
-// === Module 18907: host_approval/ConjureHostApproval ===
+// === Module 18952: host_approval/ConjureHostApproval ===
 
-// Module 18907 (host_approval/ConjureHostApproval)
+// Module 18952 (host_approval/ConjureHostApproval)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 7821 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18908 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 18909 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 7822 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18953 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 18954 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -90,7 +90,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  const conjureHostApprovals = projectId(7821).useConjureHostApprovals(projectId);
+  const conjureHostApprovals = projectId(7822).useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
     const obj2 = { style: tmp.cards, children: conjureHostApprovals.map((approval) => React4(ConjureHostApprovalCard, { projectId, approval }, approval.id)) };
@@ -102,7 +102,7 @@ export function ConjureAllowedHostsSetting(projectId) {
   projectId = projectId.projectId;
   let intl = projectId;
   let stringResult = dependencyMap;
-  const conjureAllowedHosts = projectId(7821).useConjureAllowedHosts(projectId);
+  const conjureAllowedHosts = projectId(7822).useConjureAllowedHosts(projectId);
   if (null == conjureAllowedHosts) {
     return null;
   } else {
@@ -116,7 +116,7 @@ export function ConjureAllowedHostsSetting(projectId) {
       intl = intl(1113).intl;
       stringResult = intl.string(_modDef4338.AweHIi);
       obj3.label = stringResult;
-      let mapped = closure_4(intl(6799).TableRow, obj3);
+      let mapped = closure_4(intl(6800).TableRow, obj3);
     } else {
       mapped = conjureAllowedHosts.map((label) => {
         closure_0 = label;
@@ -129,12 +129,12 @@ export function ConjureAllowedHostsSetting(projectId) {
         obj2.onPress = function onPress() {
           return ConjureHostApproval.removeAllowedHost(projectId, closure_0);
         };
-        obj.trailing = closure_1_4(projectId(5721).Button, obj2);
-        return closure_1_4(projectId(6799).TableRow, obj, label);
+        obj.trailing = closure_1_4(projectId(5722).Button, obj2);
+        return closure_1_4(projectId(6800).TableRow, obj, label);
       });
     }
     obj2.children = mapped;
-    closure_4(intl(6890).TableRowGroup, obj2);
+    closure_4(intl(6891).TableRowGroup, obj2);
   }
-  let obj = projectId(7821);
+  let obj = projectId(7822);
 }

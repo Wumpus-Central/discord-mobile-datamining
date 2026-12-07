@@ -1,26 +1,26 @@
-// === Module 14698: InlinePriceTag ===
+// === Module 14742: InlinePriceTag ===
 
-// Module 14698 (InlinePriceTag)
+// Module 14742 (InlinePriceTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8292 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
-import useCurrentUser from "useCurrentUser" /* 8657 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8687 */;
-import OrbsIcon from "OrbsIcon" /* 8691 */;
-import TagIcon from "TagIcon" /* 8797 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9475 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9478 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9490 */;
-import useProductDisableState from "useProductDisableState" /* 9497 */;
-import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8293 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import useCurrentUser from "useCurrentUser" /* 8658 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
+import OrbsIcon from "OrbsIcon" /* 8692 */;
+import TagIcon from "TagIcon" /* 8798 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9476 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9479 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9491 */;
+import useProductDisableState from "useProductDisableState" /* 9498 */;
+import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14743 */;
 import noop from "module_19" /* 19 */;
-import IAPStore from "IAPStore" /* 5985 */;
+import IAPStore from "IAPStore" /* 5986 */;
 
 require = fn;
 function PriceTag(accessibilityLabel) {

@@ -1,6 +1,6 @@
-// === Module 9607: constants ===
+// === Module 9608: constants ===
 
-// Module 9607 (constants)
+// Module 9608 (constants)
 import size from "module_2" /* 2 */;
 
 const items = ["logitech", "youtube", "best_buy", "call_of_duty"];

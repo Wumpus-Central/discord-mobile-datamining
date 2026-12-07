@@ -1,8 +1,8 @@
-// === Module 19820: triggerIOSHaptic ===
+// === Module 19870: triggerIOSHaptic ===
 
-// Module 19820 (triggerIOSHaptic)
-import HapticUtils from "HapticUtils" /* 5618 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11549 */;
+// Module 19870 (triggerIOSHaptic)
+import HapticUtils from "HapticUtils" /* 5619 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11586 */;
 import size from "module_2" /* 2 */;
 
 const IS_IOS = MorphablePanelConstants.IS_IOS;

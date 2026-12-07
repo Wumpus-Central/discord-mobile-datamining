@@ -1,14 +1,14 @@
-// === Module 11689: updateChannelUnreadSettings ===
+// === Module 11726: updateChannelUnreadSettings ===
 
-// Module 11689 (updateChannelUnreadSettings)
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7558 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7563 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10859 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+// Module 11726 (updateChannelUnreadSettings)
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10895 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 
 require = fn;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
-const UnreadSetting = fn(6046).UnreadSetting;
+const UnreadSetting = fn(6047).UnreadSetting;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notifications/settings_unread_notice/utils/updateChannelUnreadSettings.tsx");

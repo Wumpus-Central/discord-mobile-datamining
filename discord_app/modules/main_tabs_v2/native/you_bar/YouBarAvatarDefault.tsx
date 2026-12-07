@@ -1,11 +1,11 @@
-// === Module 18579: YouBarAvatarDefault ===
+// === Module 18621: YouBarAvatarDefault ===
 
-// Module 18579 (YouBarAvatarDefault)
+// Module 18621 (YouBarAvatarDefault)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import useToken from "useToken" /* 5698 */;
-import ClipView from "ClipView" /* 8765 */;
-import ReactionIcon from "ReactionIcon" /* 9451 */;
+import useToken from "useToken" /* 5699 */;
+import ClipView from "ClipView" /* 8766 */;
+import ReactionIcon from "ReactionIcon" /* 9452 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
@@ -85,7 +85,7 @@ function AvatarDefaultLarge() {
   return application_id(View, obj2);
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17067);
+const YouBarConstants = fn(17116);
 ({ YOU_BAR_AVATAR_LARGE_SIZE: closure_4, YOU_BAR_AVATAR_PLACEHOLDER_SIZE: hasOwnProperty, YOU_BAR_STATUS_INSET: closure_6, YOU_BAR_HEIGHT: metroImportDefault, YOU_BAR_LARGE_STATUS_SIZE: closure_8, YOU_BAR_PADDING: closure_9, YOU_BAR_STATUS_OFFSET: closure_10 } = YouBarConstants);
 const StatusTypes = fn(1071).StatusTypes;
 const jsxProd = fn(21);

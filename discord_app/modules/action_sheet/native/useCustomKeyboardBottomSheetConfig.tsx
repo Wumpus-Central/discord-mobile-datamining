@@ -1,9 +1,9 @@
-// === Module 12921: useCustomKeyboardBottomSheetConfig ===
+// === Module 12964: useCustomKeyboardBottomSheetConfig ===
 
-// Module 12921 (useCustomKeyboardBottomSheetConfig)
+// Module 12964 (useCustomKeyboardBottomSheetConfig)
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2026 */;
-import useKeyboardType from "useKeyboardType" /* 5774 */;
+import useKeyboardType from "useKeyboardType" /* 5775 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 

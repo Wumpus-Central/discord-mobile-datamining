@@ -1,6 +1,6 @@
-// === Module 6045: UserGuildSettingsStore ===
+// === Module 6046: UserGuildSettingsStore ===
 
-// Module 6045 (UserGuildSettingsStore)
+// Module 6046 (UserGuildSettingsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -211,7 +211,7 @@ const ChannelRecord = fn(5039);
 const Constants = fn(1071);
 const UserNotificationSettings = Constants.UserNotificationSettings;
 const AccountNotificationFlags = fn(5131).AccountNotificationFlags;
-const UnreadSetting = fn(6046).UnreadSetting;
+const UnreadSetting = fn(6047).UnreadSetting;
 const UserSettingsConstants = fn(1081);
 ({ ChannelNotificationSettingsFlags: closure_14, GuildNotificationSettingsFlags: closure_15 } = UserSettingsConstants);
 let userGuildSettings = {};

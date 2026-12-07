@@ -1,17 +1,17 @@
-// === Module 19335: ChannelDetailsSearchBar ===
+// === Module 19380: ChannelDetailsSearchBar ===
 
-// Module 19335 (ChannelDetailsSearchBar)
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13198 */;
+// Module 19380 (ChannelDetailsSearchBar)
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13241 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13184 */;
+import SearchQueryStore from "SearchQueryStore" /* 13227 */;
 
 const require = fn;
-let closure_5 = fn(9032).setIsChannelDetailsSearchActive;
+let closure_5 = fn(9033).setIsChannelDetailsSearchActive;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
-let obj = { back: { justifyContent: "center", height: fn(13215).SEARCH_BAR_HEIGHT, paddingStart: fn(10573).CHANNEL_DETAILS_MARGIN, paddingEnd: 8 } };
+let obj = { back: { justifyContent: "center", height: fn(13258).SEARCH_BAR_HEIGHT, paddingStart: fn(10609).CHANNEL_DETAILS_MARGIN, paddingEnd: 8 } };
 let closure_7 = createStyles.createStyles(obj);
-let obj3 = { justifyContent: "center", height: fn(13215).SEARCH_BAR_HEIGHT, paddingStart: fn(10573).CHANNEL_DETAILS_MARGIN, paddingEnd: 8 };
+let obj3 = { justifyContent: "center", height: fn(13258).SEARCH_BAR_HEIGHT, paddingStart: fn(10609).CHANNEL_DETAILS_MARGIN, paddingEnd: 8 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/details/ChannelDetailsSearchBar.tsx");
 

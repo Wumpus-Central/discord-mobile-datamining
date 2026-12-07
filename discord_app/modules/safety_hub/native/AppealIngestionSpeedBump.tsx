@@ -1,36 +1,32 @@
-// === Module 12425: AppealIngestionSpeedBump ===
+// === Module 12469: AppealIngestionSpeedBump ===
 
-// Module 12425 (AppealIngestionSpeedBump)
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12427 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12432 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12433 */;
+// Module 12469 (AppealIngestionSpeedBump)
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12471 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12476 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12477 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8006 */;
+import SafetyHubStore from "SafetyHubStore" /* 8007 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(7980);
+const SafetyHubConstants = fn(7981);
 ({ SafetyHubAnalyticsActions: hasOwnProperty, SafetyHubLinks: closure_6 } = SafetyHubConstants);
-const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const jsxProd = fn(21);
-({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
+({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5186);
-let closure_10 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch", paddingHorizontal: 16 } });
+let closure_9 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch", paddingHorizontal: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionSpeedBump.tsx");
 
 export default function AppealIngestionSpeedBump(arg0) {
   ({ isCoppa, isDeveloperClassification } = arg0);
   _require = undefined;
-  const tmp = closure_10();
+  const tmp = closure_9();
   items = [SafetyHubStore];
-  let stateFromStores = require("initialize").useStateFromStores(items, () => appealClassificationId.getAppealClassificationId());
+  const stateFromStores = require("initialize").useStateFromStores(items, () => appealClassificationId.getAppealClassificationId());
   const obj = require("initialize");
-  if (stateFromStores == null) {
-    stateFromStores = EMPTY_STRING_SNOWFLAKE_ID;
-  }
   const safetyHubClassification = require("useSafetyHubClassifications").useSafetyHubClassification(stateFromStores);
   const obj2 = require("useSafetyHubClassifications");
   _require = require("useEmitAppealIngestionEvent").useEmitAppealIngestionEvent();
@@ -51,65 +47,65 @@ export default function AppealIngestionSpeedBump(arg0) {
     flagged_content = [];
   }
   const intl = tmp2(1113).intl;
-  const tmp2Result = require("useEmitAppealIngestionEvent");
+  const obj3 = require("useEmitAppealIngestionEvent");
   const intl2 = tmp2(1113).intl;
   const stringResult = intl.string(require("util").t["C5q+pW"]);
-  const items1 = [closure_8(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: intl2.string(require("util").t.URt7VI) }), ];
-  const obj3 = { style: tmp.container, children: null };
+  const items1 = [closure_7(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: intl2.string(require("util").t.URt7VI) }), ];
+  const obj4 = { style: tmp.container, children: null };
   let tmp9Result = flagged_content.length > 0;
   if (tmp9Result) {
-    const obj4 = { flaggedContent: flagged_content };
-    tmp9Result = closure_8(AppealIngestionActivitySummaryDefault, obj4);
+    const obj5 = { flaggedContent: flagged_content };
+    tmp9Result = closure_7(AppealIngestionActivitySummaryDefault, obj5);
   }
-  const items2 = [tmp9Result, closure_8(AppealIngestionPolicySummaryDefault, { classification: safetyHubClassification.classification }), , , , ];
+  const items2 = [tmp9Result, closure_7(AppealIngestionPolicySummaryDefault, { classification: safetyHubClassification.classification }), , , , ];
   let tmp9Result3 = isCoppa;
   if (isCoppa) {
-    const obj6 = { text: null, url: null, onPress: null };
+    const obj7 = { text: null, url: null, onPress: null };
     const intl3 = tmp2(1113).intl;
-    obj6.text = intl3.string(tmp2(1113).t["gJs+kf"]);
-    obj6.url = constants.AGE_VERIFICATION_LINK;
-    obj6.onPress = function onPress() {
+    obj7.text = intl3.string(tmp2(1113).t["gJs+kf"]);
+    obj7.url = constants.AGE_VERIFICATION_LINK;
+    obj7.onPress = function onPress() {
       return closure_0(hasOwnProperty.ClickAgeVerificationLink);
     };
-    tmp9Result3 = closure_8(AppealIngestionExternalLinkDefault, obj6);
+    tmp9Result3 = closure_7(AppealIngestionExternalLinkDefault, obj7);
     const tmp13Result = AppealIngestionExternalLinkDefault;
   }
   items2[2] = tmp9Result3;
   if (isDeveloperClassification) {
-    const obj7 = { text: null, url: null, onPress: null };
+    const obj8 = { text: null, url: null, onPress: null };
     const intl4 = tmp2(1113).intl;
-    obj7.text = intl4.string(tmp2(1113).t.n9cZTH);
-    obj7.url = constants.APP_APPEAL_LINK;
-    obj7.onPress = function onPress() {
+    obj8.text = intl4.string(tmp2(1113).t.n9cZTH);
+    obj8.url = constants.APP_APPEAL_LINK;
+    obj8.onPress = function onPress() {
       return closure_0(hasOwnProperty.ClickAppAppealLink);
     };
-    isDeveloperClassification = closure_8(AppealIngestionExternalLinkDefault, obj7);
+    isDeveloperClassification = closure_7(AppealIngestionExternalLinkDefault, obj8);
     const tmp13Result3 = AppealIngestionExternalLinkDefault;
   }
   items2[3] = isDeveloperClassification;
   let tmp9Result4 = !isCoppa;
   if (!isCoppa) {
-    const obj8 = { text: null, url: null, onPress: null };
+    const obj9 = { text: null, url: null, onPress: null };
     const intl5 = tmp2(1113).intl;
-    obj8.text = intl5.string(tmp2(1113).t["Vtyn/7"]);
-    obj8.url = str;
-    obj8.onPress = function onPress() {
+    obj9.text = intl5.string(tmp2(1113).t["Vtyn/7"]);
+    obj9.url = str;
+    obj9.onPress = function onPress() {
       return closure_0(hasOwnProperty.ClickLearnMoreLink);
     };
-    tmp9Result4 = closure_8(AppealIngestionExternalLinkDefault, obj8);
+    tmp9Result4 = closure_7(AppealIngestionExternalLinkDefault, obj9);
     const tmp13Result4 = AppealIngestionExternalLinkDefault;
   }
   items2[4] = tmp9Result4;
   if (isDsaEligible) {
-    const obj9 = { variant: "body-xs/normal", children: null };
+    const obj10 = { variant: "body-xs/normal", children: null };
     const intl6 = tmp2(1113).intl;
-    obj9.children = intl6.format(tmp2(1113).t.WMUgCX, {});
-    isDsaEligible = closure_8(tmp2(5707).Text, obj9);
+    obj10.children = intl6.format(tmp2(1113).t.WMUgCX, {});
+    isDsaEligible = closure_7(tmp2(5708).Text, obj10);
   }
-  const obj10 = { children: null };
+  const obj11 = { children: null };
   items2[5] = isDsaEligible;
-  obj3.children = items2;
-  items1[1] = closure_9(View, obj3);
-  obj10.children = items1;
-  return closure_9(require("AppealIngestionModal").AppealIngestionModalScreen, obj10);
+  obj4.children = items2;
+  items1[1] = closure_8(View, obj4);
+  obj11.children = items1;
+  return closure_8(require("AppealIngestionModal").AppealIngestionModalScreen, obj11);
 };

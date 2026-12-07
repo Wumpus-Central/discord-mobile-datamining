@@ -1,9 +1,9 @@
-// === Module 11480: ForLaterMessageCard ===
+// === Module 11517: ForLaterMessageCard ===
 
-// Module 11480 (ForLaterMessageCard)
+// Module 11517 (ForLaterMessageCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef5924 from "module_5924" /* 5924 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11481 */;
+import _modDef5925 from "module_5925" /* 5925 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11518 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
@@ -139,7 +139,7 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     } else {
                       c1 = 1;
                       c2 = 1;
-                      const obj5 = { value: v3(11485).savedMessageJumpToMessage(tmp4, c1), done: false };
+                      const obj5 = { value: v3(11522).savedMessageJumpToMessage(tmp4, c1), done: false };
                       return obj5;
                     }
                   } else if (arg0 === 1) {
@@ -150,8 +150,8 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     const obj6 = { value, done: true };
                     return obj6;
                   } else {
-                    v1(5754).pop();
-                    const arr = v1(5754);
+                    v1(5755).pop();
+                    const arr = v1(5755);
                     const obj8 = { channel_id: tmp4.saveData.channelId, message_id: tmp4.saveData.messageId, message_author_id: null, type: null, due_duration: null };
                     const message = tmp4.message;
                     let id;
@@ -160,9 +160,9 @@ export default noop.memo(function ForLaterMessageCard(savedMessage) {
                     }
                     obj8.message_author_id = id;
                     if (null != tmp4.saveData.dueAt) {
-                      let BOOKMARK = v3(11471).SavedMessageSortTypes.REMINDER;
+                      let BOOKMARK = v3(11508).SavedMessageSortTypes.REMINDER;
                     } else {
-                      BOOKMARK = v3(11471).SavedMessageSortTypes.BOOKMARK;
+                      BOOKMARK = v3(11508).SavedMessageSortTypes.BOOKMARK;
                     }
                     obj8.type = BOOKMARK;
                     let diffResult;

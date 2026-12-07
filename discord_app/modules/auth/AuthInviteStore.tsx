@@ -1,6 +1,6 @@
-// === Module 5608: AuthInviteStore ===
+// === Module 5609: AuthInviteStore ===
 
-// Module 5608 (AuthInviteStore)
+// Module 5609 (AuthInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;

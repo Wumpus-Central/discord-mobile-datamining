@@ -1,6 +1,6 @@
-// === Module 17330: useDisplayNameStylesHandleApply ===
+// === Module 17379: useDisplayNameStylesHandleApply ===
 
-// Module 17330 (useDisplayNameStylesHandleApply)
+// Module 17379 (useDisplayNameStylesHandleApply)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -107,8 +107,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                           closure_128_0 = undefined;
                           closure_128_1 = undefined;
                           if (closure_2_1) {
-                            const result = displayNameStyles(16411).saveHexagonCampaignPreviousDisplayNameStyles();
-                            const obj6 = displayNameStyles(16411);
+                            const result = displayNameStyles(16461).saveHexagonCampaignPreviousDisplayNameStyles();
+                            const obj6 = displayNameStyles(16461);
                           }
                           if (closure_1_10) {
                             closure_1_12.current = true;
@@ -127,15 +127,15 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             const obj4 = { displayNameStyles };
                             colors = 3;
                             c5 = 1;
-                            const obj5 = { value: displayNameStyles(7298).saveProfileAndAccountChanges(obj4), done: false };
+                            const obj5 = { value: displayNameStyles(7299).saveProfileAndAccountChanges(obj4), done: false };
                             return obj5;
                           } else if (closure_1_7) {
-                            const result1 = tmp41(8646).setTryItOutDisplayNameStyles(displayNameStyles);
-                            const tmp41Result = tmp41(8646);
+                            const result1 = tmp41(8647).setTryItOutDisplayNameStyles(displayNameStyles);
+                            const tmp41Result = tmp41(8647);
                           } else {
                             const obj7 = { guildId, displayNameStyles };
-                            tmp41(8643).setPendingChanges(obj7);
-                            const tmp41Result2 = tmp41(8643);
+                            tmp41(8644).setPendingChanges(obj7);
+                            const tmp41Result2 = tmp41(8644);
                           }
                         }
                       } else if (1 === tmp9) {
@@ -181,10 +181,10 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                             const obj15 = { perks: null, content: null, contentSurface: null };
                             items = [constants2.DISPLAY_NAME_STYLE];
                             obj15.perks = items;
-                            obj15.content = displayNameStyles(6054).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
-                            obj15.contentSurface = displayNameStyles(16412).HexagonCampaignContentSurface.USER_PROFILE;
-                            const result2 = displayNameStyles(16412).trackHexagonCampaignPerkAction(obj15);
-                            const obj = displayNameStyles(16412);
+                            obj15.content = displayNameStyles(6055).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+                            obj15.contentSurface = displayNameStyles(16462).HexagonCampaignContentSurface.USER_PROFILE;
+                            const result2 = displayNameStyles(16462).trackHexagonCampaignPerkAction(obj15);
+                            const obj = displayNameStyles(16462);
                           }
                           c3 = 0;
                           closure_1_12.current = false;
@@ -193,8 +193,8 @@ export function useDisplayNameStylesHandleApply(hasChanges) {
                       const obj16 = { font_name: displayNameStyles(1399).DisplayNameFont[closure_2], effect_name: displayNameStyles(1400).DisplayNameEffect[c3], colors, entry_point };
                       closure_2_1(1258).track(constants.DISPLAY_NAME_STYLES_APPLIED, obj16);
                       if (closure_129_1) {
-                        const result3 = displayNameStyles(16411).markHexagonCampaignPerkApplied(constants2.DISPLAY_NAME_STYLE);
-                        const obj12 = displayNameStyles(16411);
+                        const result3 = displayNameStyles(16461).markHexagonCampaignPerkApplied(constants2.DISPLAY_NAME_STYLE);
+                        const obj12 = displayNameStyles(16461);
                       }
                       if (closure_1_8 != null) {
                         closure_1_8();

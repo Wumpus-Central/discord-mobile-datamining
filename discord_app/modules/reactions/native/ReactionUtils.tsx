@@ -1,18 +1,18 @@
-// === Module 11403: reactions/ReactionUtils ===
+// === Module 11440: reactions/ReactionUtils ===
 
-// Module 11403 (reactions/ReactionUtils)
+// Module 11440 (reactions/ReactionUtils)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import ReactionUtils from "ReactionUtils" /* 5130 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8387 */;
-import _modDef11442 from "module_11442" /* 11442 */;
-import _modDef11443 from "module_11443" /* 11443 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8388 */;
+import _modDef11479 from "module_11479" /* 11479 */;
+import _modDef11480 from "module_11480" /* 11480 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -24,11 +24,11 @@ const Constants = fn(1071);
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(8388).ReactionTypes.NORMAL] = _modDef11442;
-obj[fn(8388).ReactionTypes.BURST] = _modDef11443;
+obj[fn(8389).ReactionTypes.NORMAL] = _modDef11479;
+obj[fn(8389).ReactionTypes.BURST] = _modDef11480;
 let obj2 = {};
-obj2[fn(8388).ReactionTypes.NORMAL] = fn(9451).ReactionIcon;
-obj2[fn(8388).ReactionTypes.BURST] = fn(10065).SuperReactionIcon;
+obj2[fn(8389).ReactionTypes.NORMAL] = fn(9452).ReactionIcon;
+obj2[fn(8389).ReactionTypes.BURST] = fn(10068).SuperReactionIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/reactions/native/ReactionUtils.tsx");
 
@@ -38,7 +38,7 @@ export function handleOutOfSuperReactions(onDismiss) {
     let openLazyResult;
     if (!obj.isPremium(currentUser)) {
       const obj3 = { onDismiss };
-      openLazyResult = ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11404, dependencyMap.paths), "SuperReactionUpsellActionSheet", obj3);
+      openLazyResult = ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11441, dependencyMap.paths), "SuperReactionUpsellActionSheet", obj3);
     }
     return openLazyResult;
   }
@@ -147,14 +147,14 @@ export function handleViewReactions(isPoll) {
     const obj4 = { messageId, channelId, emoji: isPoll.emoji };
     const obj6 = ActionSheetActionCreatorsDefault;
     const merged2 = Object.assign(merged);
-    obj6.openLazy(asyncRequireImpl(11424, dependencyMap.paths), "MessageReactions", obj4);
-    const tmp19 = asyncRequireImpl(11424, dependencyMap.paths);
+    obj6.openLazy(asyncRequireImpl(11461, dependencyMap.paths), "MessageReactions", obj4);
+    const tmp19 = asyncRequireImpl(11461, dependencyMap.paths);
   }
   FORUM_CHANNEL_POST = constants2.FORUM_CHANNEL_POST;
   tmp4 = isPrivateResult ? React5.DM_CHANNEL : React5.GUILD_CHANNEL;
 }
 export function handleViewPreviewReactions(id2, id, emoji) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11441, dependencyMap.paths), "MessagePreviewReactions", { messageId: id2, channelId: id, emoji });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11478, dependencyMap.paths), "MessagePreviewReactions", { messageId: id2, channelId: id, emoji });
 }
 export const ADD_REACTION_ICONS = obj;
 export const ADD_REACTION_ICON_COMPONENTS = obj2;

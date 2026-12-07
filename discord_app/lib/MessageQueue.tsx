@@ -1,14 +1,14 @@
-// === Module 6510: MessageQueue ===
+// === Module 6511: MessageQueue ===
 
-// Module 6510 (MessageQueue)
+// Module 6511 (MessageQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6512 */;
+import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6513 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import DevSettingsStore from "DevSettingsStore" /* 5710 */;
+import DevSettingsStore from "DevSettingsStore" /* 5711 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import NetworkStore from "NetworkStore" /* 5533 */;
-import Queue from "Queue" /* 6511 */;
+import Queue from "Queue" /* 6512 */;
 
 let handleCommand1 = fn;
 let closure_3 = ["channelId", "analyticsLocation"];
@@ -197,8 +197,8 @@ prototype["handleSend"] = function handleSend(nonce, fn) {
     const tmp4 = obj;
   }
   const tmp = _objectWithoutProperties(nonce, closure_3);
-  const signalStrength = handleCommand1(6015).getSignalStrength();
-  const obj2 = handleCommand1(6015);
+  const signalStrength = handleCommand1(6016).getSignalStrength();
+  const obj2 = handleCommand1(6016);
   const merged = Object.assign(tmp);
   let tmp8 = null != signalStrength;
   if (tmp8) {
@@ -241,8 +241,8 @@ prototype["handleSendAnnouncement"] = function handleSendAnnouncement(message, f
     const tmp4 = obj;
   }
   const tmp = _objectWithoutProperties(message, closure_4);
-  const signalStrength = handleCommand1(6015).getSignalStrength();
-  const obj2 = handleCommand1(6015);
+  const signalStrength = handleCommand1(6016).getSignalStrength();
+  const obj2 = handleCommand1(6016);
   const merged = Object.assign(tmp);
   let tmp8 = null != signalStrength;
   if (tmp8) {

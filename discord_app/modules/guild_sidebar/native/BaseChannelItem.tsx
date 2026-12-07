@@ -1,10 +1,10 @@
-// === Module 13224: BaseChannelItem ===
+// === Module 13267: BaseChannelItem ===
 
-// Module 13224 (BaseChannelItem)
+// Module 13267 (BaseChannelItem)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,9 +48,9 @@ class BaseChannelSubtitle {
   }
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5744);
+const RedesignChannelListConstants = fn(5745);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: hasOwnProperty, CHANNEL_TITLE_LINE_HEIGHT: closure_6 } = RedesignChannelListConstants);
-const UnreadSetting = fn(6046).UnreadSetting;
+const UnreadSetting = fn(6047).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5186);
@@ -130,9 +130,9 @@ export default function BaseChannelItem(mode) {
     items1[3] = channelInfo;
     obj.children = items1;
     if (flag) {
-      let AnimatedPressableHighlight = hideIcon(13226);
+      let AnimatedPressableHighlight = hideIcon(13269);
     } else {
-      AnimatedPressableHighlight = mode(9091).AnimatedPressableHighlight;
+      AnimatedPressableHighlight = mode(9092).AnimatedPressableHighlight;
     }
     obj2 = {};
     const merged1 = Object.assign(merged);
@@ -147,8 +147,8 @@ export default function BaseChannelItem(mode) {
       ALL_MESSAGES = UnreadSetting.ALL_MESSAGES;
     }
     obj3.resolvedUnreadSetting = ALL_MESSAGES;
-    closure_8(hideIcon(13225), obj3);
-    const tmp9 = hideIcon(13225);
+    closure_8(hideIcon(13268), obj3);
+    const tmp9 = hideIcon(13268);
   }
 };
 export const ChannelModes = obj2;

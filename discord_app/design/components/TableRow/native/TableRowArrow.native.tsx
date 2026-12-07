@@ -1,9 +1,9 @@
-// === Module 6812: TableRowArrow ===
+// === Module 6813: TableRowArrow ===
 
-// Module 6812 (TableRowArrow)
+// Module 6813 (TableRowArrow)
 import nativeDefault from "native" /* 575 */;
-import Icon from "Icon" /* 5723 */;
-import _modDef6813 from "module_6813" /* 6813 */;
+import Icon from "Icon" /* 5724 */;
+import _modDef6814 from "module_6814" /* 6814 */;
 import noop from "module_19" /* 19 */;
 
 const IconDefault = Icon;
@@ -21,6 +21,6 @@ const result = size.fileFinishedImporting("design/components/TableRow/native/Tab
 
 export function TableRowArrow() {
   const tmp = closure_4();
-  const obj = { style: tmp.icon, color: tmp.iconColor.color, source: _modDef6813, size: Icon.IconSizes.CUSTOM };
-  return jsx(IconDefault, { style: tmp.icon, color: tmp.iconColor.color, source: _modDef6813, size: Icon.IconSizes.CUSTOM });
+  const obj = { style: tmp.icon, color: tmp.iconColor.color, source: _modDef6814, size: Icon.IconSizes.CUSTOM };
+  return jsx(IconDefault, { style: tmp.icon, color: tmp.iconColor.color, source: _modDef6814, size: Icon.IconSizes.CUSTOM });
 }

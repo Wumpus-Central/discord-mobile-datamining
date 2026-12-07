@@ -1,6 +1,6 @@
-// === Module 7970: GuildTemplateTooltipActionCreators ===
+// === Module 7971: GuildTemplateTooltipActionCreators ===
 
-// Module 7970 (GuildTemplateTooltipActionCreators)
+// Module 7971 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

@@ -1,20 +1,20 @@
-// === Module 11034: EmojiActionCreators ===
+// === Module 11071: EmojiActionCreators ===
 
-// Module 11034 (EmojiActionCreators)
+// Module 11071 (EmojiActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import wrappers from "wrappers" /* 1228 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6068 */;
-import InlineUploaderDefault from "InlineUploader" /* 6558 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6069 */;
+import InlineUploaderDefault from "InlineUploader" /* 6559 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 import EmojiPackStore from "EmojiPackStore" /* 5137 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6044 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6045 */;
 
 const require = globalThis.__r;
 

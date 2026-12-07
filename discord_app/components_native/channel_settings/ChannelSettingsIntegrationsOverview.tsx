@@ -1,17 +1,17 @@
-// === Module 19583: ChannelSettingsIntegrationsOverview ===
+// === Module 19628: ChannelSettingsIntegrationsOverview ===
 
-// Module 19583 (ChannelSettingsIntegrationsOverview)
+// Module 19628 (ChannelSettingsIntegrationsOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import TableRow from "TableRow" /* 6799 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import Form from "Form" /* 8182 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9139 */;
-import WebhookIcon from "WebhookIcon" /* 19460 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19584 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import TableRow from "TableRow" /* 6800 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import Form from "Form" /* 8183 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9140 */;
+import WebhookIcon from "WebhookIcon" /* 19505 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19629 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -25,7 +25,7 @@ function LinkedLobbyFormSection(channel) {
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7615).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7616).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
@@ -37,8 +37,8 @@ function LinkedLobbyFormSection(channel) {
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(6799).TableRow, obj4);
-    tmp5 = closure_6(tmp(6890).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(6800).TableRow, obj4);
+    tmp5 = closure_6(tmp(6891).TableRowGroup, obj3);
   }
   return tmp5;
 }

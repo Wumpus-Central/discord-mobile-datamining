@@ -1,12 +1,12 @@
-// === Module 10384: createOrReuseGiftOrder ===
+// === Module 10420: createOrReuseGiftOrder ===
 
-// Module 10384 (createOrReuseGiftOrder)
+// Module 10420 (createOrReuseGiftOrder)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const ItemPurchaseType = fn(5933).ItemPurchaseType;
+const ItemPurchaseType = fn(5934).ItemPurchaseType;
 const SubscriptionPlanInfo = fn(1391).SubscriptionPlanInfo;
 const PaymentGateways = fn(1082).PaymentGateways;
 let closure_8 = new LoggerDefault("createOrReuseGiftOrder");
@@ -14,7 +14,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/payments/native/utils/createOrReuseGiftOrder.tsx");
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
-  mobileStoreFront = mobileStoreFront(10058).useMobileStoreFront();
+  mobileStoreFront = mobileStoreFront(10059).useMobileStoreFront();
   closure_0 = asyncGeneratorStep(async (_location) => {
     if (c6 === 2) {
       c6 = 3;
@@ -110,10 +110,10 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
                 }
               }
               const obj8 = { skuId, paymentGateway: closure_129_5, recipientUserId: closure_129_1, purchaseType: constants.ONE_TIME, isGift: true, createdAfter: null, subscriptionPlanId: null, externalGatewayFacet: null, countryCode: null };
-              const obj9 = _location(5981);
+              const obj9 = _location(5982);
               const obj11 = mobileStoreFront(2174)();
               const utcResult = mobileStoreFront(2174)().utc();
-              obj8.createdAfter = mobileStoreFront(2174)().utc().subtract(_location(5981).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
+              obj8.createdAfter = mobileStoreFront(2174)().utc().subtract(_location(5982).DRAFT_ORDER_LOOKBACK_DAYS, "days").toISOString();
               obj8.subscriptionPlanId = closure_129_0;
               obj8.externalGatewayFacet = closure_129_6;
               obj8.countryCode = closure_129_7;

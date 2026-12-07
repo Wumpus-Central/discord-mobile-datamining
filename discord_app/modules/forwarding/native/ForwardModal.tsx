@@ -1,35 +1,35 @@
-// === Module 8949: ForwardModal ===
+// === Module 8950: ForwardModal ===
 
-// Module 8949 (ForwardModal)
+// Module 8950 (ForwardModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import ChannelUtils from "ChannelUtils" /* 5794 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import LinkIcon from "LinkIcon" /* 5912 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
-import HeaderActionButton from "HeaderActionButton" /* 7854 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 8946 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 8947 */;
-import formatResults from "formatResults" /* 8952 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 8969 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import HeaderActionButton from "HeaderActionButton" /* 7855 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 8947 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 8948 */;
+import formatResults from "formatResults" /* 8953 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 8970 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8369 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8372 */;
-import ICYMIStore from "ICYMIStore" /* 8909 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8370 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8373 */;
+import ICYMIStore from "ICYMIStore" /* 8910 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6113 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8936 */;
+import MessageStore from "MessageStore" /* 6114 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8937 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(8950).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(8951).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(8951).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(8952).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
 const createStyles = fn(5186);
@@ -235,7 +235,7 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[25])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5629).openAlert("staff-to-non-staff-forward", closure_1_15(forwardOptions(8973), {
+                    closure_1_0(5630).openAlert("staff-to-non-staff-forward", closure_1_15(forwardOptions(8974), {
                       onConfirm() {
                         return closure_0(true);
                       },

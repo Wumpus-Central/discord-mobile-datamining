@@ -1,14 +1,14 @@
-// === Module 14699: ExpressiveNitroUpsell ===
+// === Module 14743: ExpressiveNitroUpsell ===
 
-// Module 14699 (ExpressiveNitroUpsell)
+// Module 14743 (ExpressiveNitroUpsell)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -42,15 +42,15 @@ export default function _default(onTrackPress) {
   const tmp = closure_9();
   importDefault = tmp;
   let tmp4 = _modDef671;
-  let obj = onTrackPress(5698);
-  const tmp4Result = tmp4(onTrackPress(5698).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START));
-  const alphaResult = tmp4(onTrackPress(5698).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START)).alpha(0.4);
-  const hexResult = tmp4(onTrackPress(5698).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START)).alpha(0.4).hex();
+  let obj = onTrackPress(5699);
+  const tmp4Result = tmp4(onTrackPress(5699).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START));
+  const alphaResult = tmp4(onTrackPress(5699).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START)).alpha(0.4);
+  const hexResult = tmp4(onTrackPress(5699).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START)).alpha(0.4).hex();
   const tmp7 = _modDef671;
-  const obj4 = onTrackPress(5698);
-  const tmp7Result = tmp7(onTrackPress(5698).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END));
+  const obj4 = onTrackPress(5699);
+  const tmp7Result = tmp7(onTrackPress(5699).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END));
   items = [onTrackPress];
-  const alphaResult1 = tmp7(onTrackPress(5698).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END)).alpha(0.4);
+  const alphaResult1 = tmp7(onTrackPress(5699).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END)).alpha(0.4);
   const items1 = [tmp.strikedPrice];
   const callback = noop.useCallback(() => {
     if (onTrackPress != null) {
@@ -64,18 +64,18 @@ export default function _default(onTrackPress) {
     obj2.title = intl.string(util.t.XcOMLu);
     const intl2 = util.intl;
     obj2.description = intl2.string(util.t.JhE8nA);
-    obj.openLazy(asyncRequireImpl(14700, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
-    const tmp4 = asyncRequireImpl(14700, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(14744, dependencyMap.paths), "ShopNitroUpsellPromoSheet", obj2, "stack");
+    const tmp4 = asyncRequireImpl(14744, dependencyMap.paths);
   }, items);
   const callback1 = noop.useCallback((children, id) => metroImportDefault(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", style: strikedPrice.strikedPrice, children }, id), items1);
   let obj2 = { onPress: callback, style: tmp.nitroUpsellPill, accessibilityRole: "button", children: null };
   const callback2 = noop.useCallback((children, arg1) => closure_1_7(onTrackPress(dependencyMap[13]).Text, { variant: "body-sm/semibold", color: "interactive-text-active", children }, arg1), []);
   const obj3 = { style: tmp.nitroUpsellGradient, colors: null, start, end, pointerEvents: "none" };
-  const items2 = [hexResult, tmp7(onTrackPress(5698).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END)).alpha(0.4).hex()];
+  const items2 = [hexResult, tmp7(onTrackPress(5699).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END)).alpha(0.4).hex()];
   obj3.colors = items2;
   const items3 = [closure_7(LinearGradientDefault, obj3), , ];
   const items4 = [tmp.nitroUpsellSavings, ];
-  const hexResult1 = tmp7(onTrackPress(5698).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END)).alpha(0.4).hex();
+  const hexResult1 = tmp7(onTrackPress(5699).useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END)).alpha(0.4).hex();
   let androidTextPadding;
   if (obj9.isAndroid()) {
     androidTextPadding = tmp.androidTextPadding;
@@ -84,10 +84,10 @@ export default function _default(onTrackPress) {
   items4[1] = androidTextPadding;
   let intl = tmp5(1113).intl;
   obj5.children = intl.format(onTrackPress(1113).t.TWtV8E, { defaultPrice: defaultPriceFormatted, premiumPrice: premiumPriceFormatted, defaultPriceHook: callback1, premiumPriceHook: callback2 });
-  items3[1] = closure_7(onTrackPress(5707).Text, obj5);
+  items3[1] = closure_7(onTrackPress(5708).Text, obj5);
   const obj6 = { style: tmp.nitroUpsellCta, children: null };
   obj9 = onTrackPress(1381);
-  const items5 = [closure_7(onTrackPress(8687).NitroWheelIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon }), , ];
+  const items5 = [closure_7(onTrackPress(8688).NitroWheelIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon }), , ];
   const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon };
   let androidTextPadding1;
   if (tmp5Result.isAndroid()) {
@@ -96,9 +96,9 @@ export default function _default(onTrackPress) {
   const obj8 = { variant: "body-sm/medium", color: "interactive-text-active", style: androidTextPadding1, children: null };
   let intl2 = tmp5(1113).intl;
   obj8.children = intl2.string(onTrackPress(1113).t["8x0jKT"]);
-  items5[1] = closure_7(onTrackPress(5707).Text, obj8);
+  items5[1] = closure_7(onTrackPress(5708).Text, obj8);
   tmp5Result = onTrackPress(1381);
-  items5[2] = closure_7(onTrackPress(7661).ChevronSmallRightIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "xs", style: tmp.nitroUpsellChevron });
+  items5[2] = closure_7(onTrackPress(7662).ChevronSmallRightIcon, { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "xs", style: tmp.nitroUpsellChevron });
   obj6.children = items5;
   items3[2] = closure_8(closure_5, obj6);
   obj2.children = items3;

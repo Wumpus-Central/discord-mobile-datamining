@@ -1,9 +1,9 @@
-// === Module 9346: EpicGamesNeutralIcon ===
+// === Module 9347: EpicGamesNeutralIcon ===
 
-// Module 9346 (EpicGamesNeutralIcon)
+// Module 9347 (EpicGamesNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5902 */;
-import _mod9347 from "module_9347" /* 9347 */;
+import BaseIconImage from "BaseIconImage" /* 5903 */;
+import _mod9348 from "module_9348" /* 9348 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EpicGamesNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9347, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9348, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

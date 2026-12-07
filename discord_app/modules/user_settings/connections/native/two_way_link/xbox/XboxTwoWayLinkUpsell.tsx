@@ -1,13 +1,13 @@
-// === Module 16826: XboxTwoWayLinkUpsell ===
+// === Module 16875: XboxTwoWayLinkUpsell ===
 
-// Module 16826 (XboxTwoWayLinkUpsell)
+// Module 16875 (XboxTwoWayLinkUpsell)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7851 */;
-import OneWayToTwoWayLinkUpsell from "OneWayToTwoWayLinkUpsell" /* 16827 */;
-import _modDef16828 from "module_16828" /* 16828 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7852 */;
+import OneWayToTwoWayLinkUpsell from "OneWayToTwoWayLinkUpsell" /* 16876 */;
+import _modDef16877 from "module_16877" /* 16877 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,7 +28,7 @@ export function XboxTwoWayLinkUpsell() {
   const intl2 = util.intl;
   obj2.body = intl2.format(util.t.OnERSS, { help_article: articleURL });
   const obj3 = { style: tmp.upsellImage, source: null, resizeMode: "contain" };
-  obj3.source = _modDef16828;
+  obj3.source = _modDef16877;
   obj2.img = jsx(FastImageDefault, { style: tmp.upsellImage, source: null, resizeMode: "contain" });
   obj2.newIndicatorDismissibleContent = dismissible_content.DismissibleContent.XBOX_ONE_WAY_RECONNECT;
   obj2.onPress = function onPress() {

@@ -1,6 +1,6 @@
-// === Module 11067: GIFPickerActionCreators ===
+// === Module 11104: GIFPickerActionCreators ===
 
-// Module 11067 (GIFPickerActionCreators)
+// Module 11104 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
@@ -9,13 +9,13 @@ import v1 from "v1" /* 1271 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9005 */;
-import GifProvider from "GifProvider" /* 11068 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11069 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11070 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9006 */;
+import GifProvider from "GifProvider" /* 11105 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11106 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11107 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11066 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11103 */;
 import apply from "apply" /* 12 */;
 
 const require = globalThis.__r;
@@ -303,11 +303,33 @@ export function trackSelectGIF(arg0) {
     HTTP.post(request);
   }
 }
+export function trackSearchOpened() {
+  let analyticsID = arg0;
+  if (arg0 === undefined) {
+    analyticsID = GIFPickerViewStore.getAnalyticsID();
+  }
+  AppAnalyticsUtilsDefault.trackWithMetadata(constants.SEARCH_OPENED, { search_type: constants3.GIF, load_id: analyticsID });
+  const obj2 = { search_type: constants3.GIF, load_id: analyticsID };
+}
 export function initializeSearch() {
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.trackOpened;
+  if (flag === undefined) {
+    flag = true;
+  }
   const replaced = v1.v4().replace(re12, "");
+  if (flag) {
+    let analyticsID = replaced;
+    if (replaced === undefined) {
+      analyticsID = GIFPickerViewStore.getAnalyticsID();
+    }
+    const obj4 = { search_type: constants3.GIF, load_id: analyticsID };
+    AppAnalyticsUtilsDefault.trackWithMetadata(constants.SEARCH_OPENED, obj4);
+  }
   const str = v1.v4();
-  AppAnalyticsUtilsDefault.trackWithMetadata(constants.SEARCH_OPENED, { search_type: constants3.GIF, load_id: replaced });
-  const obj3 = { search_type: constants3.GIF, load_id: replaced };
   DispatcherDefault.dispatch({ type: "GIF_PICKER_INITIALIZE", analyticsID: replaced });
 }
 export function fetchTrending() {

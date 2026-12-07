@@ -1,8 +1,8 @@
-// === Module 9280: useReadableSecureFramesFingerprint ===
+// === Module 9281: useReadableSecureFramesFingerprint ===
 
-// Module 9280 (useReadableSecureFramesFingerprint)
+// Module 9281 (useReadableSecureFramesFingerprint)
 import byteLengthDefault from "byteLength" /* 206 */;
-import _mod9257 from "module_9257" /* 9257 */;
+import _mod9258 from "module_9258" /* 9258 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ export function useReadableSecureFramesFingerprint(fingerprintBase64) {
     if (null != fingerprintBase64) {
       if ("" !== fingerprintBase64) {
         const toByteArrayResult = byteLengthDefault.toByteArray(fingerprintBase64);
-        const str5 = _mod9257.generateDisplayableCode(toByteArrayResult, desiredLength, chunkSize);
+        const str5 = _mod9258.generateDisplayableCode(toByteArrayResult, desiredLength, chunkSize);
         if (null == str5) {
           return null;
         } else {

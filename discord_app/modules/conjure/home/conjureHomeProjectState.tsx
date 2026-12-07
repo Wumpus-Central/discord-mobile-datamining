@@ -1,14 +1,14 @@
-// === Module 14470: conjureHomeProjectState ===
+// === Module 14514: conjureHomeProjectState ===
 
-// Module 14470 (conjureHomeProjectState)
-import conjureUnread from "conjureUnread" /* 7757 */;
-import conjureProjectMute from "conjureProjectMute" /* 7758 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10747 */;
+// Module 14514 (conjureHomeProjectState)
+import conjureUnread from "conjureUnread" /* 7758 */;
+import conjureProjectMute from "conjureProjectMute" /* 7759 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10783 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 
 const require = globalThis.__r;
 

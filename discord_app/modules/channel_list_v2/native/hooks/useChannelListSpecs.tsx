@@ -1,22 +1,22 @@
-// === Module 18243: useChannelListSpecs ===
+// === Module 18283: useChannelListSpecs ===
 
-// Module 18243 (useChannelListSpecs)
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12925 */;
+// Module 18283 (useChannelListSpecs)
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12968 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const RedesignChannelListConstants = fn(5744);
+const RedesignChannelListConstants = fn(5745);
 ({ STICKY_BANNER_ASPECT_RATIO: closure_4, BANNER_MAX_HEIGHT_PERCENTAGE: hasOwnProperty } = RedesignChannelListConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_list_v2/native/hooks/useChannelListSpecs.tsx");
 
 export default function useChannelListSpecs(banner) {
-  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18244).useRedesignGuildHeaderHeight(banner);
+  redesignGuildHeaderHeight = redesignGuildHeaderHeight(18284).useRedesignGuildHeaderHeight(banner);
   height = height(1499)({ ignoreKeyboard: true }).height;
-  const tmp2 = height(18132)();
+  const tmp2 = height(18172)();
   dependencyMap = tmp2;
-  const obj = redesignGuildHeaderHeight(18244);
-  const fontScale = redesignGuildHeaderHeight(5728).useFontScale();
+  const obj = redesignGuildHeaderHeight(18284);
+  const fontScale = redesignGuildHeaderHeight(5729).useFontScale();
   closure_4 = tmp4;
   const top = height(1633)().top;
   items = [null != banner.banner, tmp2, height, redesignGuildHeaderHeight, top, fontScale];

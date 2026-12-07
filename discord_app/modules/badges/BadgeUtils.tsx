@@ -1,11 +1,11 @@
-// === Module 13891: BadgeUtils ===
+// === Module 13935: BadgeUtils ===
 
-// Module 13891 (BadgeUtils)
+// Module 13935 (BadgeUtils)
 import util from "util" /* 1113 */;
 import StringUtils from "StringUtils" /* 2158 */;
-import Constants from "Constants" /* 8713 */;
-import BadgeId from "BadgeId" /* 8714 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8830 */;
+import Constants from "Constants" /* 8714 */;
+import BadgeId from "BadgeId" /* 8715 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8831 */;
 import size from "module_2" /* 2 */;
 
 function isPinnedBadge(badge_id) {

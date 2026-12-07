@@ -1,11 +1,11 @@
-// === Module 15692: BadgeDirectoryNuxCoachmark ===
+// === Module 15748: BadgeDirectoryNuxCoachmark ===
 
-// Module 15692 (BadgeDirectoryNuxCoachmark)
+// Module 15748 (BadgeDirectoryNuxCoachmark)
 import nativeDefault from "native" /* 575 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 13911 */;
-import _modDef15693 from "module_15693" /* 15693 */;
-import _modDef15694 from "module_15694" /* 15694 */;
-import _modDef15695 from "module_15695" /* 15695 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 13955 */;
+import _modDef15749 from "module_15749" /* 15749 */;
+import _modDef15750 from "module_15750" /* 15750 */;
+import _modDef15751 from "module_15751" /* 15751 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,13 +16,13 @@ function NoProgressGraphic() {
   obj.style = items;
   const obj2 = { url: null, height: 44 };
   const tmp = closure_9();
-  obj2.url = _modDef15693;
+  obj2.url = _modDef15749;
   const items1 = [timestampProducer(BadgeArtImageDefault, obj2), , ];
   const obj3 = { url: null, height: 72 };
-  obj3.url = _modDef15694;
+  obj3.url = _modDef15750;
   items1[1] = timestampProducer(BadgeArtImageDefault, obj3);
   const obj4 = { url: null, height: 44 };
-  obj4.url = _modDef15695;
+  obj4.url = _modDef15751;
   items1[2] = timestampProducer(BadgeArtImageDefault, obj4);
   obj.children = items1;
   return metroImportDefault(View, obj);
@@ -33,7 +33,7 @@ function ProgressGraphic(badgeIconUrls) {
   const badgeDirectoryNuxGraphicLayout = require("BadgeDirectoryNuxGraphicUtils").getBadgeDirectoryNuxGraphicLayout(badgeIconUrls.badgeIconUrls);
   if ("fallback" === badgeDirectoryNuxGraphicLayout.type) {
     const obj2 = { style: tmp.graphicRow, children: null };
-    items = [closure_6(tmp2(15696).GameDiversityTier9LargeBadge, { width: 42, height: 42 }), closure_6(tmp2(15700).GameDiversityTier10LargeBadge, { width: 60, height: 60 }), closure_6(tmp2(15704).GameDiversityTier8LargeBadge, { width: 42, height: 42 })];
+    items = [closure_6(tmp2(15752).GameDiversityTier9LargeBadge, { width: 42, height: 42 }), closure_6(tmp2(15756).GameDiversityTier10LargeBadge, { width: 60, height: 60 }), closure_6(tmp2(15760).GameDiversityTier8LargeBadge, { width: 42, height: 42 })];
     obj2.children = items;
     return closure_7(View, obj2);
   } else {

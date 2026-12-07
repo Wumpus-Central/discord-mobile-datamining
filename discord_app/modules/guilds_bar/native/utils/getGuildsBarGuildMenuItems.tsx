@@ -1,8 +1,8 @@
-// === Module 18475: getGuildsBarGuildMenuItems ===
+// === Module 18517: getGuildsBarGuildMenuItems ===
 
-// Module 18475 (getGuildsBarGuildMenuItems)
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7563 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15219 */;
+// Module 18517 (getGuildsBarGuildMenuItems)
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15263 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5057 */;
 

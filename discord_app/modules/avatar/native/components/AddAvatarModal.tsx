@@ -1,25 +1,25 @@
-// === Module 20205: AddAvatarModal ===
+// === Module 20255: AddAvatarModal ===
 
-// Module 20205 (AddAvatarModal)
+// Module 20255 (AddAvatarModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import Navigator from "Navigator" /* 7311 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8648 */;
-import VideoBackground from "VideoBackground" /* 8816 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16384 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20203 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 20206 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import Navigator from "Navigator" /* 7312 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8649 */;
+import VideoBackground from "VideoBackground" /* 8817 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16441 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20253 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 20256 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
+import TextStyles from "TextStyles" /* 5792 */;
 
 require = fn;
 function AddAvatarScreen() {
@@ -55,7 +55,7 @@ function AddAvatarScreen() {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6525).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6526).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (noop === 1) {
@@ -71,23 +71,23 @@ function AddAvatarScreen() {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16384);
-              obj11.description = tmp2(8648).generateAvatarDescription();
+              const obj = tmp2(16441);
+              obj11.description = tmp2(8649).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8648);
+              const obj3 = tmp2(8649);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8643).setPendingChanges(obj12);
-            const obj4 = tmp2(8643);
+            tmp2(8644).setPendingChanges(obj12);
+            const obj4 = tmp2(8644);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8645).announcePendingAvatarChange(str);
+            const result = tmp2(8646).announcePendingAvatarChange(str);
             closure_129_2(undefined);
             c3 = 3;
-            const obj6 = tmp2(8645);
+            const obj6 = tmp2(8646);
           }
           closure_129_0(true);
         }
@@ -105,80 +105,90 @@ function AddAvatarScreen() {
   const bottom = selectedAvatar(1633)().bottom;
   const tmp2 = _slicedToArray(noop.useState(false), 2);
   items = [UserProfileSettingsStore];
-  let pendingImage;
   const stateFromStores = initialize.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
-  if (null != selectedAvatar) {
-    let obj2 = { imageUri: PresetAvatarSelect.DEFAULT_AVATARS[selectedAvatar], description: null };
+  const defaultAvatar = PresetAvatarSelect.getDefaultAvatar(selectedAvatar);
+  let pendingImage;
+  if (null != defaultAvatar) {
+    let obj3 = { imageUri: defaultAvatar.dataUri, description: null };
     const tmp9Result = ProfilePendingImageUtils;
-    obj2.description = RecentAvatarUtils.generateAvatarDescription();
-    pendingImage = tmp9Result.createPendingImage(obj2);
+    obj3.description = RecentAvatarUtils.generateAvatarDescription();
+    pendingImage = tmp9Result.createPendingImage(obj3);
     const tmp9Result3 = RecentAvatarUtils;
   }
   if (pendingImage == null) {
     pendingImage = stateFromStores;
   }
-  let imageUri;
-  if (pendingImage != null) {
-    imageUri = pendingImage.imageUri;
+  let source;
+  if (defaultAvatar != null) {
+    source = defaultAvatar.source;
+  }
+  if (source == null) {
+    let imageUri;
+    if (pendingImage != null) {
+      imageUri = pendingImage.imageUri;
+    }
+    source = VideoBackground.memoizedImageSource(imageUri);
+    const tmp9Result4 = VideoBackground;
   }
   const items1 = [tmp.container, ];
   let num = 16;
-  const tmp9Result4 = VideoBackground;
   if (bottom > 0) {
     num = bottom;
   }
-  let obj3 = { style: items1, children: null };
+  let obj4 = { style: items1, children: null };
   items1[1] = { paddingBottom: num };
-  let obj4 = { style: tmp.headerContainer, children: null };
-  let obj5 = { children: null };
-  let obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
+  let obj5 = { style: tmp.headerContainer, children: null };
+  let obj6 = { children: null };
+  let obj7 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
-  obj6.children = intl.string(util.t.XQRWvR);
-  const items2 = [closure_9(Text_Text.Text, obj6), ];
-  let obj7 = { style: tmp.subtitle, variant: "body-xs/medium", color: "text-default", children: null };
+  obj7.children = intl.string(util.t.XQRWvR);
+  const items2 = [closure_9(Text_Text.Text, obj7), ];
+  const obj8 = { style: tmp.subtitle, variant: "body-xs/medium", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj7.children = intl2.string(util.t.fH9TLT);
-  items2[1] = closure_9(Text_Text.Text, obj7);
-  obj5.children = items2;
-  const items3 = [closure_10(View, obj5), , ];
-  const memoizedImageSourceResult = VideoBackground.memoizedImageSource(imageUri);
-  items3[1] = closure_9(selectedAvatar(20215), {
-    avatarSource: VideoBackground.memoizedImageSource(imageUri),
-    showPendingAvatar: null != pendingImage,
-    onSelectAvatar: function handleSelectAvatar() {
-      const self = this;
-      const apply = closure_4.apply;
-      if (typeof apply === "unknown") {
-        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-      } else {
-        applyArgumentsResult = apply(self, arguments);
+  obj8.children = intl2.string(util.t.fH9TLT);
+  items2[1] = closure_9(Text_Text.Text, obj8);
+  obj6.children = items2;
+  const items3 = [
+    closure_10(View, obj6),
+    closure_9(selectedAvatar(20265), {
+      avatarSource: source,
+      showPendingAvatar: null != pendingImage,
+      onSelectAvatar: function handleSelectAvatar() {
+        const self = this;
+        const apply = closure_4.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
       }
-      return applyArgumentsResult;
-    }
-  });
-  let obj9 = { style: tmp.errorContainer, children: null };
-  let obj10 = { style: tmp.errorText, children: null };
+    }),
+
+  ];
+  let obj10 = { style: tmp.errorContainer, children: null };
+  let obj11 = { style: tmp.errorText, children: null };
   if (stringResult) {
     const intl3 = util.intl;
     stringResult = intl3.string(util.t.XyLlVm);
   }
-  obj10.children = stringResult;
-  obj9.children = closure_9(native.LegacyText, obj10);
-  items3[2] = closure_9(View, obj9);
-  obj4.children = items3;
-  const items4 = [closure_10(View, obj4), closure_9(selectedAvatar(20206), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
-  let obj11 = { style: tmp.buttonContainer, children: null };
-  let obj12 = { text: null, grow: true, onPress: null, disabled: null };
+  obj11.children = stringResult;
+  obj10.children = closure_9(native.LegacyText, obj11);
+  items3[2] = closure_9(View, obj10);
+  obj5.children = items3;
+  const items4 = [closure_10(View, obj5), closure_9(selectedAvatar(20256), { onAvatarSelect: tmp4[1], selectedAvatar }), ];
+  let obj12 = { style: tmp.buttonContainer, children: null };
+  const obj13 = { text: null, grow: true, onPress: null, disabled: null };
   const intl4 = util.intl;
-  obj12.text = intl4.string(util.t.PDTjLN);
-  obj12.onPress = function onPress() {
+  obj13.text = intl4.string(util.t.PDTjLN);
+  obj13.onPress = function onPress() {
     return AddAvatarModalActionCreators.handlePressNext(pendingImage, first);
   };
-  obj12.disabled = null == pendingImage;
-  obj11.children = closure_9(components_Button_Button.Button, obj12);
-  items4[2] = closure_9(View, obj11);
-  obj3.children = items4;
-  return closure_10(View, obj3);
+  obj13.disabled = null == pendingImage;
+  obj12.children = closure_9(components_Button_Button.Button, obj13);
+  items4[2] = closure_9(View, obj12);
+  obj4.children = items4;
+  return closure_10(View, obj4);
 }
 class AddAvatarModal {
   constructor() {
@@ -193,7 +203,7 @@ class AddAvatarModal {
           obj.onPress = function onPress() {
             return closure_1_0(dependencyMap[25]).showSkipAvatarModal();
           };
-          return closure_1_9(closure_1_0(7854).HeaderActionButton, obj);
+          return closure_1_9(closure_1_0(7855).HeaderActionButton, obj);
         },
         headerLeft() {
           return null;
@@ -217,7 +227,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);
-let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(6885).NAV_BAR_HEIGHT + 32, alignItems: "center" }, headerContainer: { display: "flex", alignItems: "center" }, buttonContainer: { marginHorizontal: 16, marginBottom: 16 }, title: { marginBottom: 8, textAlign: "center" }, subtitle: { textAlign: "center" }, errorContainer: { alignSelf: "center", paddingTop: 24 }, errorText: null };
+let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, justifyContent: "center", paddingTop: fn(6886).NAV_BAR_HEIGHT + 32, alignItems: "center" }, headerContainer: { display: "flex", alignItems: "center" }, buttonContainer: { marginHorizontal: 16, marginBottom: 16 }, title: { marginBottom: 8, textAlign: "center" }, subtitle: { textAlign: "center" }, errorContainer: { alignSelf: "center", paddingTop: 24 }, errorText: null };
 const merged = Object.assign(TextStyles(Fonts.DISPLAY_MEDIUM, nativeDefault.unsafe_rawColors.RED_400, 12));
 obj2.errorText = {};
 let closure_11 = createStyles.createStyles(obj2);

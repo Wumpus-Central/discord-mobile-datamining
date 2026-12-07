@@ -1,8 +1,8 @@
-// === Module 16622: AccountEditPassword ===
+// === Module 16671: AccountEditPassword ===
 
-// Module 16622 (AccountEditPassword)
+// Module 16671 (AccountEditPassword)
 import nativeDefault from "native" /* 575 */;
-import UserSettingsAccountEditPasswordDefault from "UserSettingsAccountEditPassword" /* 16623 */;
+import UserSettingsAccountEditPasswordDefault from "UserSettingsAccountEditPassword" /* 16672 */;
 import noop from "module_19" /* 19 */;
 
 get_ActivityIndicator = fn(17);

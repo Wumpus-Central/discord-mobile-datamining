@@ -1,18 +1,18 @@
-// === Module 19026: MediaKeyboardBottomSheet ===
+// === Module 19071: MediaKeyboardBottomSheet ===
 
-// Module 19026 (MediaKeyboardBottomSheet)
+// Module 19071 (MediaKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5358 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import useMountEffectDefault from "useMountEffect" /* 5716 */;
-import ChatInputUtils from "ChatInputUtils" /* 5772 */;
-import BottomSheetModalDefault from "BottomSheetModal" /* 6938 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 12921 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import BottomSheetModalDefault from "BottomSheetModal" /* 6939 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 12964 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

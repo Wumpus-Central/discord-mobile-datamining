@@ -1,21 +1,21 @@
-// === Module 14685: UserProfileAboutMeCard ===
+// === Module 14729: UserProfileAboutMeCard ===
 
-// Module 14685 (UserProfileAboutMeCard)
+// Module 14729 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import useToken from "useToken" /* 5698 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ChatInputUtils from "ChatInputUtils" /* 5772 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7659 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7915 */;
-import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8827 */;
-import BioTextDefault from "BioText" /* 14686 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 14687 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 14689 */;
+import useToken from "useToken" /* 5699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7660 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7916 */;
+import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8828 */;
+import BioTextDefault from "BioText" /* 14730 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 14731 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 14733 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
@@ -127,13 +127,13 @@ function MemberJoinDates(userId) {
     return member;
   });
   const obj3 = userId(504);
-  const obj4 = userId(7633);
+  const obj4 = userId(7634);
   const createdAtDate = obj4.getCreatedAtDate(SnowflakeUtilsDefault.extractTimestamp(userId), stateFromStores);
   let joinedAt;
   if (stateFromStores2 != null) {
     joinedAt = stateFromStores2.joinedAt;
   }
-  const createdAtDate1 = userId(7633).getCreatedAtDate(joinedAt, stateFromStores);
+  const createdAtDate1 = userId(7634).getCreatedAtDate(joinedAt, stateFromStores);
   const obj7 = { themeType, children: null };
   const intl = tmp4(1113).intl;
   obj7.children = intl.string(userId(1113).t.a6XYD9);
@@ -141,7 +141,7 @@ function MemberJoinDates(userId) {
   const obj8 = { style: null, children: null };
   const items4 = [tmp.memberJoinDates, { columnGap }];
   obj8.style = items4;
-  const obj9 = { themeType, icon: closure_11(userId(10457).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
+  const obj9 = { themeType, icon: closure_11(userId(10493).ClydeIcon, { size: "xs" }), accessibilityLabel: null, children: null };
   const intl2 = tmp4(1113).intl;
   obj9.accessibilityLabel = intl2.formatToPlainString(userId(1113).t["9t7w53"], { date: createdAtDate });
   obj9.children = createdAtDate;
@@ -150,9 +150,9 @@ function MemberJoinDates(userId) {
   if (tmp13Result) {
     const obj10 = { children: null };
     const obj11 = { variant: textVariant, color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children };
-    const items6 = [closure_11(tmp4(5707).Text, obj11), ];
+    const items6 = [closure_11(tmp4(5708).Text, obj11), ];
     const obj12 = { themeType, icon: null, accessibilityLabel: null, children: null };
-    const obj13 = { guild: stateFromStores1, size: tmp4(6650).GuildIconSizes.XXSMALL };
+    const obj13 = { guild: stateFromStores1, size: tmp4(6651).GuildIconSizes.XXSMALL };
     obj12.icon = closure_11(GuildIconDefault, obj13);
     const intl3 = tmp4(1113).intl;
     const obj14 = { guildName: stateFromStores1.name, date: createdAtDate1 };
@@ -289,7 +289,7 @@ function BotSlashCommands(channel) {
   return tmp8Result;
 }
 const View = fn(17).View;
-const Constants = fn(7660);
+const Constants = fn(7661);
 ({ DIVIDER_DOT: closure_8, UserProfileThemeTypes } = Constants);
 const Routes = fn(1071).Routes;
 const AppLauncherRouteName = fn(1504).AppLauncherRouteName;

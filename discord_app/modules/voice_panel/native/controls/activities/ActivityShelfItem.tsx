@@ -1,27 +1,27 @@
-// === Module 19920: ActivityShelfItem ===
+// === Module 19970: ActivityShelfItem ===
 
-// Module 19920 (ActivityShelfItem)
+// Module 19970 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2027 */;
 import native2 from "native" /* 5247 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import NativeViewDefault from "NativeView" /* 6653 */;
-import Pressables from "Pressables" /* 6808 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
-import TestModeUtils from "TestModeUtils" /* 9483 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 12889 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12890 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12928 */;
-import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 12986 */;
-import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 12994 */;
-import _modDef13707 from "module_13707" /* 13707 */;
-import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 19917 */;
-import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 19918 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19919 */;
-import _modDef19921 from "module_19921" /* 19921 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
+import Pressables from "Pressables" /* 6809 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import TestModeUtils from "TestModeUtils" /* 9484 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 12932 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12933 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12971 */;
+import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13029 */;
+import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13037 */;
+import _modDef13751 from "module_13751" /* 13751 */;
+import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 19967 */;
+import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 19968 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19969 */;
+import _modDef19971 from "module_19971" /* 19971 */;
 import noop from "module_19" /* 19 */;
 
 const useActivityShelfItemDefault = useActivityShelfItem;
@@ -67,7 +67,7 @@ function ParticipantsText(arg0) {
   ({ participantsContainer: arr2[0], overlayBubble: arr2[1] } = tmp);
   obj2.style = items;
   const tmp2Result = NativeViewDefault;
-  const items1 = [timestampProducer(native.Icon, { source: _modDef13707, size: native.Icon.Sizes.EXTRA_SMALL, color: "white" }), ];
+  const items1 = [timestampProducer(native.Icon, { source: _modDef13751, size: native.Icon.Sizes.EXTRA_SMALL, color: "white" }), ];
   const obj4 = { lineClamp: 1, style: tmp.participantsText, variant: "footnote/medium", color: "text-overlay-light", children: null };
   if (action === useActivityShelfItem.ActivityAction.START) {
     let num2 = activityItem.application.maxParticipants;
@@ -162,7 +162,7 @@ export default function ActivityShelfItem(arg0) {
     tmp15Result3 = null;
     if (isTestModeForApplication) {
       const obj9 = { style: tmp.developerIconContainer, children: null };
-      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef19921, color: tmp.developerIconColor.color };
+      const obj10 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: _modDef19971, color: tmp.developerIconColor.color };
       obj9.children = timestampProducer(native.Icon, obj10);
       tmp15Result3 = timestampProducer(NativeViewDefault, obj9);
       const tmp3Result4 = NativeViewDefault;

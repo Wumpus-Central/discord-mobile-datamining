@@ -1,7 +1,6 @@
 // === Module 1378: BuildOverrideUtils ===
 
 // Module 1378 (BuildOverrideUtils)
-import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import BuildOverrideConstants from "BuildOverrideConstants" /* 1379 */;
@@ -14,7 +13,6 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = BuildOverrideConstants.BUILD_OVERRIDE_COOKIE_NAME;
-const PRIMARY_DOMAIN = Constants.PRIMARY_DOMAIN;
 let ClientInfoUtils = ClientInfoUtils_mod;
 ClientInfoUtils = ClientInfoUtils.getConstants();
 if (PlatformUtils.isAndroid()) {

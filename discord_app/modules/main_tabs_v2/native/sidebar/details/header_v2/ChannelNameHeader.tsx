@@ -1,15 +1,15 @@
-// === Module 19464: ChannelNameHeader ===
+// === Module 19509: ChannelNameHeader ===
 
-// Module 19464 (ChannelNameHeader)
+// Module 19509 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef4274 from "module_4274" /* 4274 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import transitionToChannel from "transitionToChannel" /* 5747 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
-import ChannelUtils from "ChannelUtils" /* 5794 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9975 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -47,7 +47,7 @@ function DirectMessageIcon(channel) {
   }, items2);
   let tmp9Result = null;
   if (null != stateFromStores) {
-    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "Boolean", size: tmp2(1188).AvatarSizes.NORMAL, status: null, isMobileOnline: null, isVROnline: null, statusStyle: null };
+    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "Boolean", size: tmp2(1188).AvatarSizes.NORMAL, status: "done", isMobileOnline: true, isVROnline: null, statusStyle: "body-sm/medium" };
     let isSystemUserResult;
     if (stateFromStores != null) {
       isSystemUserResult = stateFromStores.isSystemUser();
@@ -105,7 +105,7 @@ function ChannelSubtitle(channel) {
       tmp8 = null;
       if ("" !== stateFromStores) {
         const obj2 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: stateFromStores };
-        tmp8 = closure_12(tmp(5707).Text, obj2);
+        tmp8 = closure_12(tmp(5708).Text, obj2);
       }
     }
     return tmp8;
@@ -113,8 +113,8 @@ function ChannelSubtitle(channel) {
     const intl = tmp(1113).intl;
     let stringResult = intl.string(_modDef4274["D+2/QP"]);
   } else {
-    stringResult = tmp(5794).channelTypeString(channel);
-    const tmpResult = tmp(5794);
+    stringResult = tmp(5795).channelTypeString(channel);
+    const tmpResult = tmp(5795);
   }
   let obj = channel(504);
 }
@@ -218,7 +218,7 @@ function ChannelNameHeaderContent(channel) {
 function DMChannelNameHeader(channel) {
   channel = channel.channel;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7609)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7610)().analyticsLocations;
   items = [channel, analyticsLocations];
   const callback = noop.useCallback(() => {
     const recipientId = channel.getRecipientId();
@@ -230,7 +230,7 @@ function DMChannelNameHeader(channel) {
   let obj = { style: null, onPress: callback, children: closure_12(ChannelNameHeaderContent, { channel }) };
   const items1 = [closure_15().container, channel.containerStyle];
   obj.style = items1;
-  return closure_12(channel(6808).PressableOpacity, obj);
+  return closure_12(channel(6809).PressableOpacity, obj);
 }
 function DefaultChannelNameHeader(arg0) {
   ({ channel, containerStyle } = arg0);

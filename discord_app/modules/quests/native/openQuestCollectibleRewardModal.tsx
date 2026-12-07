@@ -1,14 +1,14 @@
-// === Module 14464: openQuestCollectibleRewardModal ===
+// === Module 14508: openQuestCollectibleRewardModal ===
 
-// Module 14464 (openQuestCollectibleRewardModal)
+// Module 14508 (openQuestCollectibleRewardModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import getQuestLogger from "getQuestLogger" /* 9633 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9658 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9780 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10319 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import getQuestLogger from "getQuestLogger" /* 9634 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9659 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9781 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10355 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function QuestCollectibleRewardModalMessages(quest) {
   obj4.children = items1;
   return metroImportDefault(timestampProducer, obj4);
 }
-const QuestsExperimentLocations = fn(6051).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6052).QuestsExperimentLocations;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);

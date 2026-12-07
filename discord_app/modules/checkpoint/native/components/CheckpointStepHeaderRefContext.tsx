@@ -1,6 +1,6 @@
-// === Module 12535: CheckpointStepHeaderRefContext ===
+// === Module 12579: CheckpointStepHeaderRefContext ===
 
-// Module 12535 (CheckpointStepHeaderRefContext)
+// Module 12579 (CheckpointStepHeaderRefContext)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -28,7 +28,7 @@ export function CheckpointStepFocusProvider(arg0) {
       return tmp;
     });
   }, []);
-  isScreenReaderEnabled = first(5690).useIsScreenReaderEnabled();
+  isScreenReaderEnabled = first(5691).useIsScreenReaderEnabled();
   items = [route, first, isScreenReaderEnabled];
   const effect = noop.useEffect(() => {
     if (isScreenReaderEnabled) {

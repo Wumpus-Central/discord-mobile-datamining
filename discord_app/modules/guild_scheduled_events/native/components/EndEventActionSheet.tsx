@@ -1,10 +1,10 @@
-// === Module 9227: EndEventActionSheet ===
+// === Module 9228: EndEventActionSheet ===
 
-// Module 9227 (EndEventActionSheet)
+// Module 9228 (EndEventActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9081 */;
-import CallsUtils from "CallsUtils" /* 9228 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9082 */;
+import CallsUtils from "CallsUtils" /* 9229 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/guild_scheduled_events/native
 export default function EndEventActionSheet(channel) {
   channel = channel.channel;
   const tmp = closure_7();
-  const activeEvent = channel(9066).useActiveEvent(channel.id);
+  const activeEvent = channel(9067).useActiveEvent(channel.id);
   if (null == activeEvent) {
     return null;
   } else {
@@ -38,13 +38,13 @@ export default function EndEventActionSheet(channel) {
     const obj5 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: null };
     const intl2 = tmp2(1113).intl;
     obj5.children = intl2.string(tmp2(1113).t["0I0B8f"]);
-    items[1] = closure_5(tmp2(5707).Text, obj5);
+    items[1] = closure_5(tmp2(5708).Text, obj5);
     const obj6 = { style: tmp.cancelButtonContainer, children: null };
     const obj7 = { text: null, grow: true, onPress: null };
     const intl3 = tmp2(1113).intl;
     obj7.text = intl3.string(tmp2(1113).t.P60OAX);
     obj7.onPress = handleClose;
-    obj6.children = closure_5(tmp2(5721).Button, obj7);
+    obj6.children = closure_5(tmp2(5722).Button, obj7);
     items[2] = closure_5(View, obj6);
     const obj8 = { style: tmp.confirmButtonContainer, children: null };
     const obj9 = { text: null, variant: "destructive", grow: true, onPress: null };
@@ -57,11 +57,11 @@ export default function EndEventActionSheet(channel) {
         CallsUtils.handleDisconnect(channel);
       }
     };
-    obj8.children = closure_5(tmp2(5721).Button, obj9);
+    obj8.children = closure_5(tmp2(5722).Button, obj9);
     items[3] = closure_5(View, obj8);
     obj3.children = items;
     obj2.children = closure_6(View, obj3);
-    return closure_5(activeEvent(14521), obj2);
+    return closure_5(activeEvent(14565), obj2);
   }
-  let obj = channel(9066);
+  let obj = channel(9067);
 };

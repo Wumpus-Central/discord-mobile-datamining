@@ -1,9 +1,9 @@
-// === Module 12932: PlaceholderAppRow ===
+// === Module 12975: PlaceholderAppRow ===
 
-// Module 12932 (PlaceholderAppRow)
+// Module 12975 (PlaceholderAppRow)
 import nativeDefault from "native" /* 575 */;
-import TableRow from "TableRow" /* 6799 */;
-import usePlaceholderSize from "usePlaceholderSize" /* 12886 */;
+import TableRow from "TableRow" /* 6800 */;
+import usePlaceholderSize from "usePlaceholderSize" /* 12929 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

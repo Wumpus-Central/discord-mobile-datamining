@@ -1,14 +1,14 @@
-// === Module 16298: conjureBackgroundFrames ===
+// === Module 16355: conjureBackgroundFrames ===
 
-// Module 16298 (conjureBackgroundFrames)
+// Module 16355 (conjureBackgroundFrames)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7767 */;
-import leaveFrame from "leaveFrame" /* 7784 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9837 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16215 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16299 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16301 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
+import leaveFrame from "leaveFrame" /* 7785 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9838 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16271 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16356 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16358 */;
 import noop from "module_19" /* 19 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

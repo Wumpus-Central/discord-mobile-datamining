@@ -1,17 +1,17 @@
-// === Module 13846: GiftingPostPurchasePromoSection ===
+// === Module 13890: GiftingPostPurchasePromoSection ===
 
-// Module 13846 (GiftingPostPurchasePromoSection)
+// Module 13890 (GiftingPostPurchasePromoSection)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2976 from "module_2976" /* 2976 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7578 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
-import useHandleUseNow from "useHandleUseNow" /* 10328 */;
-import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10400 */;
-import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 13838 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import CheckmarkSmallIcon from "CheckmarkSmallIcon" /* 7579 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import useHandleUseNow from "useHandleUseNow" /* 10364 */;
+import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10436 */;
+import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 13882 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -96,12 +96,12 @@ export default function GiftingPostPurchasePromoSection(onUnlock) {
   importDefault = undefined;
   ({ claimedRewardSkuIds, currentUserId, isExpanded, onToggle } = onUnlock);
   const tmp = closure_6();
-  const giftingPromotionState = onUnlock(13847).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
+  const giftingPromotionState = onUnlock(13891).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
   ({ rewards, isPromotionActive: c1 } = giftingPromotionState);
   ({ earnedCount, totalCount, timeRemaining } = giftingPromotionState);
   const obj2 = { id: null, isExpanded: null, onToggle: null, title: null, timeRemaining: null, children: null };
-  let obj = onUnlock(13847);
-  obj2.id = onUnlock(13838).GiftingPostPurchaseSectionKey.PROMO;
+  let obj = onUnlock(13891);
+  obj2.id = onUnlock(13882).GiftingPostPurchaseSectionKey.PROMO;
   obj2.isExpanded = isExpanded;
   obj2.onToggle = onToggle;
   const intl = onUnlock(1113).intl;

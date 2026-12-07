@@ -1,32 +1,27 @@
-// === Module 7823: conjureLiveReloadConnection ===
+// === Module 7824: conjureLiveReloadConnection ===
 
-// Module 7823 (conjureLiveReloadConnection)
+// Module 7824 (conjureLiveReloadConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/live_reload/conjureLiveReloadConnection.tsx");
 
 export const liveReloadFrameHandlers = {
   live_reload(enabled, projectId) {
-    const obj2 = { type: "CONJURE_LIVE_RELOAD_SET", projectId: projectId.projectId, enabled: enabled.enabled, error: null, phase: null, step: null, background: null };
+    const obj3 = { type: "CONJURE_LIVE_RELOAD_SET", projectId: projectId.projectId, enabled: enabled.enabled, error: null, phase: null, step: null, background: null };
     let error = enabled.error;
     if (error == null) {
       error = null;
     }
-    obj2.error = error;
-    let phase = enabled.phase;
-    if (phase == null) {
-      phase = null;
-    }
-    obj2.phase = phase;
-    let step = enabled.step;
+    obj3.error = error;
+    ({ phase: obj2.phase, step } = enabled);
     if (step == null) {
       step = null;
     }
-    obj2.step = step;
-    obj2.background = true === enabled.background;
-    DispatcherDefault.dispatch(obj2);
+    obj3.step = step;
+    obj3.background = true === enabled.background;
+    DispatcherDefault.dispatch(obj3);
   }
 };
 export function sendLiveReload(projectId, flag) {

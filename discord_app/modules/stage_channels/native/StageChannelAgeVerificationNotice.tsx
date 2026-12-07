@@ -1,9 +1,9 @@
-// === Module 7973: StageChannelAgeVerificationNotice ===
+// === Module 7974: StageChannelAgeVerificationNotice ===
 
-// Module 7973 (StageChannelAgeVerificationNotice)
+// Module 7974 (StageChannelAgeVerificationNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6028 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6029 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
   let contentText = closure_8();
   let Text = onConfirmPress;
   let tmp = dependencyMap;
-  const isVerifiedTeen = onConfirmPress(5833).useIsVerifiedTeen();
+  const isVerifiedTeen = onConfirmPress(5834).useIsVerifiedTeen();
   const intl = onConfirmPress(1113).intl;
   const format = intl.format;
   const t = onConfirmPress(1113).t;
@@ -24,7 +24,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
             color: "text-default",
             style: contentText.linkText,
             onPress() {
-              const tmp = contentText(5891);
+              const tmp = contentText(5892);
               tmp(contentText(2194).getArticleURL(constants.AGE_VERIFICATION_LEARN_MORE));
               if (onConfirmPress != null) {
                 onConfirmPress();
@@ -43,8 +43,8 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
             color: "text-default",
             style: contentText.linkText,
             onPress() {
-              const obj = contentText(7974);
-              const result = obj.showAgeVerificationGetStartedModal({ entryPoint: onConfirmPress(5843).AgeVerificationModalEntryPoint.START_STAGE_PROMPT });
+              const obj = contentText(7975);
+              const result = obj.showAgeVerificationGetStartedModal({ entryPoint: onConfirmPress(5844).AgeVerificationModalEntryPoint.START_STAGE_PROMPT });
               if (closure_1_0 != null) {
                 closure_1_0();
               }
@@ -58,13 +58,13 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
   if (onConfirmPress.noBackground) {
     const obj4 = { style: contentText.noticeContainer, children: null };
     if (isVerifiedTeen) {
-      let WarningIcon = Text(5920).CircleInformationIcon;
+      let WarningIcon = Text(5921).CircleInformationIcon;
     } else {
-      WarningIcon = Text(8036).WarningIcon;
+      WarningIcon = Text(8037).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: contentText(575).colors.TEXT_DEFAULT, style: contentText.icon };
     items = [closure_5(WarningIcon, obj5), ];
-    Text = Text(5707).Text;
+    Text = Text(5708).Text;
     const obj6 = { variant: "body-sm/medium", color: "text-subtle", style: null, children: null };
     contentText = contentText.contentText;
     obj6.style = contentText;
@@ -79,9 +79,9 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
       str = "info";
     }
     obj7 = { type: str, message: formatResult, role: "none" };
-    return closure_5(Text(8035).InlineNotice, obj7);
+    return closure_5(Text(8036).InlineNotice, obj7);
   }
-  let obj = onConfirmPress(5833);
+  let obj = onConfirmPress(5834);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;

@@ -1,19 +1,19 @@
-// === Module 15277: markGuildsAsRead ===
+// === Module 15321: markGuildsAsRead ===
 
-// Module 15277 (markGuildsAsRead)
+// Module 15321 (markGuildsAsRead)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7554 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7411 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7555 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7412 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ReadStateTypes = fn(6046).ReadStateTypes;
+const ReadStateTypes = fn(6047).ReadStateTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild/markGuildsAsRead.tsx");
 
@@ -82,7 +82,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
   });
   AnalyticsUtilsDefault.track(AnalyticEvents.MARK_AS_READ, { source, type: "guild" });
   let obj3 = { source, type: "guild" };
-  return mapped(7554).bulkAck(mapped, onFinished);
+  return mapped(7555).bulkAck(mapped, onFinished);
 };
 export function markChannelsAsRead(arr, source, onFinished) {
   const mapped = arr.map((channelId) => {

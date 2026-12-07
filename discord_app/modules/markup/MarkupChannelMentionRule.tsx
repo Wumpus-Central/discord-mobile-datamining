@@ -1,16 +1,16 @@
-// === Module 6679: MarkupChannelMentionRule ===
+// === Module 6680: MarkupChannelMentionRule ===
 
-// Module 6679 (MarkupChannelMentionRule)
+// Module 6680 (MarkupChannelMentionRule)
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2073 from "module_2073" /* 2073 */;
 import StringUtils from "StringUtils" /* 2158 */;
-import LinkUtils from "LinkUtils" /* 5751 */;
-import ChannelUtils from "ChannelUtils" /* 5794 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6678 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6680 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6681 */;
+import LinkUtils from "LinkUtils" /* 5752 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6679 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6681 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6682 */;
 import GatedChannelStore from "GatedChannelStore" /* 5090 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;

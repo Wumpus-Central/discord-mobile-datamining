@@ -1,9 +1,9 @@
-// === Module 16991: HexagonCampaignPreviousPerkValues ===
+// === Module 17040: HexagonCampaignPreviousPerkValues ===
 
-// Module 16991 (HexagonCampaignPreviousPerkValues)
+// Module 17040 (HexagonCampaignPreviousPerkValues)
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15820 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16411 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15876 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16461 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 import ThemeStore from "ThemeStore" /* 1193 */;

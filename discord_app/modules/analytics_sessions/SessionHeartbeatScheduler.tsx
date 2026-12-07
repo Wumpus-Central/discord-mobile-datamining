@@ -1,6 +1,6 @@
-// === Module 6017: SessionHeartbeatScheduler ===
+// === Module 6018: SessionHeartbeatScheduler ===
 
-// Module 6017 (SessionHeartbeatScheduler)
+// Module 6018 (SessionHeartbeatScheduler)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
@@ -8,15 +8,15 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SessionUtils from "SessionUtils" /* 9669 */;
-import SessionForegroundUtils2 from "SessionForegroundUtils" /* 9769 */;
-import SessionRouteUtils2 from "SessionRouteUtils" /* 15126 */;
-import MonotonicClock from "MonotonicClock" /* 15127 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15129 */;
+import SessionUtils from "SessionUtils" /* 9670 */;
+import SessionForegroundUtils2 from "SessionForegroundUtils" /* 9770 */;
+import SessionRouteUtils2 from "SessionRouteUtils" /* 15170 */;
+import MonotonicClock from "MonotonicClock" /* 15171 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15173 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6018 */;
+import IdleStore from "IdleStore" /* 6019 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 
 require = fn;
@@ -523,9 +523,9 @@ let c18 = 0;
 let c19 = 0;
 let closure_20 = { state: "uninitialized" };
 let state = RTCConnectionStore.getState();
-const SessionForegroundUtils = fn(9769);
+const SessionForegroundUtils = fn(9770);
 let closure_22 = SessionForegroundUtils.isForegrounded();
-const SessionRouteUtils = fn(15126);
+const SessionRouteUtils = fn(15170);
 let closure_23 = SessionRouteUtils.isActiveUserRoute();
 let token = AuthenticationStore.getToken();
 const size = fn(2);

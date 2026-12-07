@@ -1,6 +1,6 @@
-// === Module 6680: useChannelRoleSubscriptionStatus ===
+// === Module 6681: useChannelRoleSubscriptionStatus ===
 
-// Module 6680 (useChannelRoleSubscriptionStatus)
+// Module 6681 (useChannelRoleSubscriptionStatus)
 import GatedChannelStore from "GatedChannelStore" /* 5090 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

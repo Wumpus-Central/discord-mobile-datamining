@@ -1,6 +1,6 @@
-// === Module 19557: useVoiceChannelApp ===
+// === Module 19602: useVoiceChannelApp ===
 
-// Module 19557 (useVoiceChannelApp)
+// Module 19602 (useVoiceChannelApp)
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 

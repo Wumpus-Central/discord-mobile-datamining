@@ -1,16 +1,16 @@
-// === Module 18543: UnreadBars ===
+// === Module 18585: UnreadBars ===
 
-// Module 18543 (UnreadBars)
+// Module 18585 (UnreadBars)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import TransitionGroup from "TransitionGroup" /* 13278 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import TransitionGroup from "TransitionGroup" /* 13322 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import TextStyles from "TextStyles" /* 5792 */;
 
 const require = globalThis.__r;
 

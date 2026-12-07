@@ -1,9 +1,9 @@
-// === Module 10683: RolePill ===
+// === Module 10719: RolePill ===
 
-// Module 10683 (RolePill)
+// Module 10719 (RolePill)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5897 */;
-import ClipboardUtils from "ClipboardUtils" /* 7642 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,7 +30,7 @@ export default function RolePill(role) {
   ({ guildId, color } = role);
   const DeveloperMode = role(5011).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  const roleIconProps = role(7640).useRoleIconProps({ guildId, roleId: role.id, size: 12 });
+  const roleIconProps = role(7641).useRoleIconProps({ guildId, roleId: role.id, size: 12 });
   let name = role.name;
   let combined = name;
   if (role.name.length > closure_5) {
@@ -70,8 +70,8 @@ export default function RolePill(role) {
     }
     obj5.guildId = guildId;
     obj5.roleColor = color;
-    let tmp10Result = closure_6(combined(7656), obj5);
-    const tmp15 = combined(7656);
+    let tmp10Result = closure_6(combined(7657), obj5);
+    const tmp15 = combined(7657);
   } else {
     items = [tmp9.bubble, ];
     if (null != color) {
@@ -91,13 +91,13 @@ export default function RolePill(role) {
     const obj9 = { style: tmp9.roleIcon, children: null };
     const obj10 = {};
     const merged = Object.assign(roleIconProps);
-    obj9.children = closure_6(combined(7658), obj10);
+    obj9.children = closure_6(combined(7659), obj10);
     tmp10Result2 = closure_6(View, obj9);
-    const tmp18 = combined(7658);
+    const tmp18 = combined(7659);
   }
   items1[1] = tmp10Result2;
-  items1[2] = closure_6(role(5707).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
+  items1[2] = closure_6(role(5708).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
   obj4.children = items1;
   obj3.children = closure_7(View, obj4);
-  return closure_6(role(6808).PressableHighlight, obj3);
+  return closure_6(role(6809).PressableHighlight, obj3);
 };

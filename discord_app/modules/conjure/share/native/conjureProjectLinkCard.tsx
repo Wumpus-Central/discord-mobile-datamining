@@ -1,15 +1,15 @@
-// === Module 11773: conjureProjectLinkCard ===
+// === Module 11810: conjureProjectLinkCard ===
 
-// Module 11773 (conjureProjectLinkCard)
-import useMessageAuthor from "useMessageAuthor" /* 6491 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9653 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11774 */;
+// Module 11810 (conjureProjectLinkCard)
+import useMessageAuthor from "useMessageAuthor" /* 6492 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9654 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11811 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11772 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11809 */;
 
 require = fn;
 function readConjureProjectLinkCard(applicationId, ticket, memo2) {

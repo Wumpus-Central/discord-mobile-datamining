@@ -1,6 +1,6 @@
-// === Module 6033: useGuildMemberDisplayRole ===
+// === Module 6034: useGuildMemberDisplayRole ===
 
-// Module 6033 (useGuildMemberDisplayRole)
+// Module 6034 (useGuildMemberDisplayRole)
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildStore from "GuildStore" /* 5057 */;

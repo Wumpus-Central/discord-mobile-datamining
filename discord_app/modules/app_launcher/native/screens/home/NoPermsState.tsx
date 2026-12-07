@@ -1,14 +1,14 @@
-// === Module 12954: NoPermsState ===
+// === Module 12997: NoPermsState ===
 
-// Module 12954 (NoPermsState)
+// Module 12997 (NoPermsState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5193 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12082 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12883 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12119 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/h
 
 export default function EmptyState() {
   const tmp = closure_6();
-  const tmp4Result = importDefault(shared.isThemeLight(useThemeDefault()) ? 12955 : 12956);
+  const tmp4Result = importDefault(shared.isThemeLight(useThemeDefault()) ? 12998 : 12999);
   const logAppLauncherEmptyStateView = AppLauncherNativeUtils.useLogAppLauncherEmptyStateView(AppLauncherTypes.AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
   const obj2 = { style: tmp.container, children: null };
   items = [React4(FastImageDefault, { style: tmp.image, resizeMode: "contain", source: tmp4Result }), ];

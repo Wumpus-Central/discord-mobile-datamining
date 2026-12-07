@@ -1,19 +1,19 @@
-// === Module 18031: DevWidget ===
+// === Module 18071: DevWidget ===
 
-// Module 18031 (DevWidget)
+// Module 18071 (DevWidget)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import Pressables from "Pressables" /* 6808 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11575 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12865 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17585 */;
-import VEVOODefault from "VEVOO" /* 18032 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import Pressables from "Pressables" /* 6809 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11612 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12908 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17634 */;
+import VEVOODefault from "VEVOO" /* 18072 */;
 import noop from "module_19" /* 19 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9666 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9667 */;
 
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;

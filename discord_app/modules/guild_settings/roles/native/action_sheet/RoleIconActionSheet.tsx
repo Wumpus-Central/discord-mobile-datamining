@@ -1,18 +1,18 @@
-// === Module 20526: RoleIconActionSheet ===
+// === Module 20576: RoleIconActionSheet ===
 
-// Module 20526 (RoleIconActionSheet)
+// Module 20576 (RoleIconActionSheet)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import TableRow from "TableRow" /* 6799 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7594 */;
-import ActionSheet from "ActionSheet" /* 7650 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20523 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TableRow from "TableRow" /* 6800 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7595 */;
+import ActionSheet from "ActionSheet" /* 7651 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20573 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20509 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20559 */;
 
 require = fn;
 const UPLOAD_SMALL_SIZE = fn(1071).UPLOAD_SMALL_SIZE;
@@ -178,18 +178,18 @@ export default function RoleIconActionSheet(arg0) {
                   surrogates = closure_0.surrogates;
                 }
                 if (null != surrogates) {
-                  closure_0(20523).updateRoleIcon(surrogates, null, tmp26);
-                  const obj5 = closure_0(20523);
+                  closure_0(20573).updateRoleIcon(surrogates, null, tmp26);
+                  const obj5 = closure_0(20573);
                 }
               } else {
                 c6 = 1;
-                const tmp22 = closure_0(20523);
+                const tmp22 = closure_0(20573);
                 closure_4 = tmp22;
                 const updateRoleIcon = tmp22.updateRoleIcon;
                 closure_2 = surrogates;
                 c7 = 2;
                 c8 = 1;
-                const obj7 = { value: closure_0(20527).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
+                const obj7 = { value: closure_0(20577).fetchCustomEmojiAsPngDataUri(closure_0.id), done: false };
                 return obj7;
               }
             }
@@ -197,8 +197,8 @@ export default function RoleIconActionSheet(arg0) {
             if (1 === tmp7) {
               c6 = 0;
               const intl = closure_0(1113).intl;
-              closure_0(5897).presentError(intl.string(closure_0(1113).t.R0RpRX));
-              const obj2 = closure_0(5897);
+              closure_0(5898).presentError(intl.string(closure_0(1113).t.R0RpRX));
+              const obj2 = closure_0(5898);
             } else if (arg0 === 1) {
               c8 = 3;
               throw value;
@@ -232,7 +232,7 @@ export default function RoleIconActionSheet(arg0) {
       }
       return applyArgumentsResult;
     };
-    const result = guildId(11415).openEmojiPickerActionSheet(obj2, "stack");
+    const result = guildId(11452).openEmojiPickerActionSheet(obj2, "stack");
   };
   items3[1] = closure_7(TableRow.TableRow, obj5);
   let tmp5Result = null;

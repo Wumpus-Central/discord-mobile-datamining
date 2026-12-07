@@ -1,11 +1,11 @@
-// === Module 15616: UserProfileTextButtonGroup ===
+// === Module 15672: UserProfileTextButtonGroup ===
 
-// Module 15616 (UserProfileTextButtonGroup)
+// Module 15672 (UserProfileTextButtonGroup)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
-const PROFILE_SIDE_PADDING = fn(7660).PROFILE_SIDE_PADDING;
+const PROFILE_SIDE_PADDING = fn(7661).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const createStyles = fn(5186);

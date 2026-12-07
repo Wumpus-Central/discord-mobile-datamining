@@ -1,6 +1,6 @@
-// === Module 8405: createDisplayNameStylesMobile ===
+// === Module 8406: createDisplayNameStylesMobile ===
 
-// Module 8405 (createDisplayNameStylesMobile)
+// Module 8406 (createDisplayNameStylesMobile)
 import DisplayNameFont from "DisplayNameFont" /* 1399 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;

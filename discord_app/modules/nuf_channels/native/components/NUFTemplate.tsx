@@ -1,10 +1,10 @@
-// === Module 9063: NUFTemplate ===
+// === Module 9064: NUFTemplate ===
 
-// Module 9063 (NUFTemplate)
+// Module 9064 (NUFTemplate)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

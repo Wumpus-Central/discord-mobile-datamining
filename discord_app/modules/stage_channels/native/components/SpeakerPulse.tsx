@@ -1,9 +1,9 @@
-// === Module 15953: SpeakerPulse ===
+// === Module 16009: SpeakerPulse ===
 
-// Module 15953 (SpeakerPulse)
+// Module 16009 (SpeakerPulse)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 

@@ -1,15 +1,15 @@
-// === Module 17530: SettingsItemAppIcon ===
+// === Module 17579: SettingsItemAppIcon ===
 
-// Module 17530 (SettingsItemAppIcon)
+// Module 17579 (SettingsItemAppIcon)
 import nativeDefault from "native" /* 575 */;
 import AppIconTypes from "AppIconTypes" /* 5212 */;
-import ClydeIcon from "ClydeIcon" /* 10457 */;
-import AppIconUtils from "AppIconUtils" /* 13951 */;
-import AppIconDefault from "AppIcon" /* 16997 */;
+import ClydeIcon from "ClydeIcon" /* 10493 */;
+import AppIconUtils from "AppIconUtils" /* 13995 */;
+import AppIconDefault from "AppIcon" /* 17046 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const getIconById = fn(10024).getIconById;
+const getIconById = fn(10027).getIconById;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let obj2 = { icon: { borderRadius: nativeDefault.radii.round } };

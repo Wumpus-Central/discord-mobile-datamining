@@ -1,16 +1,16 @@
-// === Module 6115: MessageRecordUtils ===
+// === Module 6116: MessageRecordUtils ===
 
-// Module 6115 (MessageRecordUtils)
+// Module 6116 (MessageRecordUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5804 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5935 */;
-import useMessageAuthor from "useMessageAuthor" /* 6491 */;
-import isMessageMentioned from "isMessageMentioned" /* 6496 */;
-import transformMessagPollDefault from "transformMessagPoll" /* 6497 */;
-import EmbedUtils from "EmbedUtils" /* 6498 */;
-import StickersUtils from "StickersUtils" /* 6500 */;
-import InteractionRecord from "InteractionRecord" /* 6116 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5805 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5936 */;
+import useMessageAuthor from "useMessageAuthor" /* 6492 */;
+import isMessageMentioned from "isMessageMentioned" /* 6497 */;
+import transformMessagPollDefault from "transformMessagPoll" /* 6498 */;
+import EmbedUtils from "EmbedUtils" /* 6499 */;
+import StickersUtils from "StickersUtils" /* 6501 */;
+import InteractionRecord from "InteractionRecord" /* 6117 */;
 import MessageRecord_mod from "MessageRecord" /* 5129 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

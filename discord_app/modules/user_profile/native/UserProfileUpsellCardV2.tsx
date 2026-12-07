@@ -1,17 +1,17 @@
-// === Module 16468: UserProfileUpsellCardV2 ===
+// === Module 16518: UserProfileUpsellCardV2 ===
 
-// Module 16468 (UserProfileUpsellCardV2)
+// Module 16518 (UserProfileUpsellCardV2)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8687 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const Gradients = fn(5988).Gradients;
+const Gradients = fn(5989).Gradients;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);

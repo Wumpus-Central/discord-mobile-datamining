@@ -1,6 +1,6 @@
-// === Module 8395: resolveMessageContentColors ===
+// === Module 8396: resolveMessageContentColors ===
 
-// Module 8395 (resolveMessageContentColors)
+// Module 8396 (resolveMessageContentColors)
 import nativeDefault from "native" /* 575 */;
 import shared from "shared" /* 5193 */;
 import createStyles_mod from "createStyles" /* 5186 */;

@@ -1,23 +1,23 @@
-// === Module 14373: FocusedExpandedControls ===
+// === Module 14417: FocusedExpandedControls ===
 
-// Module 14373 (FocusedExpandedControls)
+// Module 14417 (FocusedExpandedControls)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Form from "Form" /* 8182 */;
-import CallsUtils from "CallsUtils" /* 9228 */;
-import showAudioOutputSelector from "showAudioOutputSelector" /* 9235 */;
-import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12156 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13296 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14319 */;
-import _modDef14374 from "module_14374" /* 14374 */;
-import _modDef14375 from "module_14375" /* 14375 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14376 */;
-import useDeafStatesDefault from "useDeafStates" /* 14377 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Form from "Form" /* 8183 */;
+import CallsUtils from "CallsUtils" /* 9229 */;
+import showAudioOutputSelector from "showAudioOutputSelector" /* 9236 */;
+import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12193 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13340 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14363 */;
+import _modDef14418 from "module_14418" /* 14418 */;
+import _modDef14419 from "module_14419" /* 14419 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14420 */;
+import useDeafStatesDefault from "useDeafStates" /* 14421 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -33,10 +33,10 @@ function ExpandedControlItemIcon(iconSource) {
     if (iconSource.showIconSparkle) {
       const obj = { children: null };
       items = [tmp11, , ];
-      const obj3 = { style: tmp.sparkle2, source: _modDef14374 };
+      const obj3 = { style: tmp.sparkle2, source: _modDef14418 };
       items[1] = metroImportDefault(FastImageDefault, obj3);
       const obj4 = { style: tmp.sparkle, source: null };
-      obj4.source = _modDef14375;
+      obj4.source = _modDef14419;
       items[2] = metroImportDefault(FastImageDefault, obj4);
       obj.children = items;
       tmp7 = React5(View, obj);
@@ -147,7 +147,7 @@ export function DeafenButton(disabled) {
   }
   const tmp3 = useDeafStatesDefault(disabled.channel);
   const deafHandler = VoiceActionUtils.createDeafHandler(tmp3);
-  const obj2 = { disabled: flag, onPress: deafHandler.onPress, iconSource: importDefault(deafHandler.deaf ? 14378 : 14379), label: null };
+  const obj2 = { disabled: flag, onPress: deafHandler.onPress, iconSource: importDefault(deafHandler.deaf ? 14422 : 14423), label: null };
   const intl = util.intl;
   obj2.label = intl.string(util.t.wjcRFX);
   return metroImportDefault(ExpandedControlItem, obj2);

@@ -1,7 +1,7 @@
-// === Module 10055: PremiumFeaturesCards ===
+// === Module 10056: PremiumFeaturesCards ===
 
-// Module 10055 (PremiumFeaturesCards)
-import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10056 */;
+// Module 10056 (PremiumFeaturesCards)
+import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10057 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

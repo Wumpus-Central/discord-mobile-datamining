@@ -1,13 +1,13 @@
-// === Module 7908: CrunchyrollLinkSuccess ===
+// === Module 7909: CrunchyrollLinkSuccess ===
 
-// Module 7908 (CrunchyrollLinkSuccess)
+// Module 7909 (CrunchyrollLinkSuccess)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7863 */;
-import _modDef7909 from "module_7909" /* 7909 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7864 */;
+import _modDef7910 from "module_7910" /* 7910 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function CrunchyrollLinkDiscordSuccess(onClose) {
   const obj2 = { style: twoWayLinkStyles.container, children: null };
   const obj3 = { style: twoWayLinkStyles.content, children: null };
   const obj4 = { source: null, style: null };
-  obj4.source = _modDef7909;
+  obj4.source = _modDef7910;
   obj4.style = tmp.image;
   items = [React4(FastImageDefault, obj4), , ];
   const obj5 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, children: null };

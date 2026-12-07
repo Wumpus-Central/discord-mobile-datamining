@@ -1,12 +1,13 @@
-// === Module 12270: SelectComponentActionSheet ===
+// === Module 12306: SelectComponentActionSheet ===
 
-// Module 12270 (SelectComponentActionSheet)
+// Module 12306 (SelectComponentActionSheet)
 import nativeDefault from "native" /* 575 */;
+import util from "util" /* 1113 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import TableRow from "TableRow" /* 6799 */;
-import FormCheckbox from "FormCheckbox" /* 6818 */;
-import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 9225 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import TableRow from "TableRow" /* 6800 */;
+import FormCheckbox from "FormCheckbox" /* 6819 */;
+import CheckmarkSmallBoldIcon from "CheckmarkSmallBoldIcon" /* 9226 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
@@ -65,10 +66,10 @@ function SelectionHeader(renderIcon) {
     const obj3 = { size: "sm", variant: str, disabled: selectButtonDisabled, onPress: renderIcon.submitSelection, text: null };
     const intl3 = tmp6(1113).intl;
     obj3.text = intl3.string(tmp6(1113).t.XqMe3N);
-    tmp5Result = closure_8(tmp6(5721).Button, obj3);
+    tmp5Result = closure_8(tmp6(5722).Button, obj3);
   }
   obj.trailing = tmp5Result;
-  const children = [closure_8(renderIcon(7594).BottomSheetTitleHeader, obj), ];
+  const children = [closure_8(renderIcon(7595).BottomSheetTitleHeader, obj), ];
   let tmp5Result4 = null;
   if (null != onQueryChange) {
     tmp5Result4 = null;
@@ -102,8 +103,8 @@ function SelectionHeader(renderIcon) {
         }
         onQueryChange(arg0);
       };
-      tmp5Result4 = closure_8(selectedOptions(9161), obj4);
-      const tmp13 = selectedOptions(9161);
+      tmp5Result4 = closure_8(selectedOptions(9162), obj4);
+      const tmp13 = selectedOptions(9162);
     }
   }
   children[1] = tmp5Result4;
@@ -111,8 +112,9 @@ function SelectionHeader(renderIcon) {
 }
 function SelectionOptionItem(item) {
   item = item.item;
-  ({ onPressOptionItem: importDefault, selected, disabled, index: dependencyMap, itemAccessibilityLabel, renderDescription, renderOptionSuffix } = item);
-  ({ clearable, start, end, iconContainerStyle, skipIcon, multi, renderIcon } = item);
+  ({ onPressOptionItem: importDefault, selected, disabled, index } = item);
+  ({ itemAccessibilityLabel, renderDescription, renderOptionSuffix } = item);
+  ({ clearable, total, start, end, iconContainerStyle, skipIcon, multi, renderIcon } = item);
   const tmp = closure_11();
   let flag = selected;
   if (selected == null) {
@@ -127,23 +129,25 @@ function SelectionOptionItem(item) {
   if (multi) {
     radioA11yNative = checkboxA11yNative;
   }
-  const obj2 = { accessibilityRole: radioA11yNative.accessibilityRole, accessibilityLabel: null, accessibilityState: null, start: null, end: null, disabled: null, icon: null, label: null, labelLineClamp: 1, subLabel: null, subLabelLineClamp: 1, onPress: null, trailing: null };
+  const obj2 = { accessibilityRole: radioA11yNative.accessibilityRole, accessibilityLabel: null, accessibilityHint: null, accessibilityState: null, start: null, end: null, disabled: null, icon: null, label: null, labelLineClamp: 1, subLabel: null, subLabelLineClamp: 1, onPress: null, trailing: null };
   let result;
   if (itemAccessibilityLabel != null) {
     result = itemAccessibilityLabel(item);
   }
   obj2.accessibilityLabel = result;
+  const intl = util.intl;
+  obj2.accessibilityHint = intl.formatToPlainString(util.t["kEJnd+"], { index: index + 1, total });
   obj2.accessibilityState = radioA11yNative.accessibilityState;
   obj2.start = start;
   obj2.end = end;
   obj2.disabled = disabled;
   let tmp6Result = null;
   if (!skipIcon) {
-    const obj3 = { style: null, children: null };
+    const obj4 = { style: null, children: null };
     items = [tmp.selectionOptionItemIconWrapper, iconContainerStyle];
-    obj3.style = items;
-    obj3.children = renderIcon(item);
-    tmp6Result = React5(View, obj3);
+    obj4.style = items;
+    obj4.children = renderIcon(item);
+    tmp6Result = React5(View, obj4);
   }
   obj2.icon = tmp6Result;
   obj2.label = item.label;
@@ -153,9 +157,9 @@ function SelectionOptionItem(item) {
   }
   obj2.subLabel = renderDescriptionResult;
   obj2.onPress = function onPress() {
-    return importDefault(dependencyMap, item);
+    return importDefault(index, item);
   };
-  const obj4 = { style: { flexDirection: "row" }, children: null };
+  const obj5 = { style: { flexDirection: "row" }, children: null };
   let renderOptionSuffixResult;
   if (renderOptionSuffix != null) {
     renderOptionSuffixResult = renderOptionSuffix(item);
@@ -165,8 +169,8 @@ function SelectionOptionItem(item) {
     if (!selected) {
       selected = false;
     }
-    const obj5 = { checked: selected };
-    let tmp6Result2 = React5(FormCheckbox.FormCheckbox, obj5);
+    const obj6 = { checked: selected };
+    let tmp6Result2 = React5(FormCheckbox.FormCheckbox, obj6);
   } else {
     tmp6Result2 = null;
     if (true === selected) {
@@ -174,12 +178,12 @@ function SelectionOptionItem(item) {
     }
   }
   items1[1] = tmp6Result2;
-  obj4.children = items1;
-  obj2.trailing = refs(View, obj4);
+  obj5.children = items1;
+  obj2.trailing = refs(View, obj5);
   return React5(TableRow.TableRow, obj2);
 }
 const View = fn(17).View;
-let closure_7 = fn(7596).ACTION_SHEET_START_HEIGHT_RATIO;
+let closure_7 = fn(7597).ACTION_SHEET_START_HEIGHT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);
@@ -247,7 +251,7 @@ export default function SelectComponentActionSheet(selectionActionComponent) {
   const callback = renderIcon.useCallback((arg0) => {
     ({ item, index } = arg0);
     const tmp = isSelected(item, index);
-    const obj = { itemStyle, item, index, start: 0 === index, end: index === options.length - 1, clearable: null, selected: null, disabled: null, onPressOptionItem: null, iconContainerStyle: null, skipIcon: null, renderDescription: null, renderIcon: null, renderOptionSuffix: null, itemAccessibilityLabel: null, multi: null };
+    const obj = { itemStyle, item, index, total: options.length, start: 0 === index, end: index === options.length - 1, clearable: null, selected: null, disabled: null, onPressOptionItem: null, iconContainerStyle: null, skipIcon: null, renderDescription: null, renderIcon: null, renderOptionSuffix: null, itemAccessibilityLabel: null, multi: null };
     let tmp5 = memo1;
     if (!memo1) {
       tmp5 = allowEmpty;

@@ -1,9 +1,9 @@
-// === Module 18897: useCanShareConjureProject ===
+// === Module 18942: useCanShareConjureProject ===
 
-// Module 18897 (useCanShareConjureProject)
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10747 */;
+// Module 18942 (useCanShareConjureProject)
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10783 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 
 const require = globalThis.__r;
 

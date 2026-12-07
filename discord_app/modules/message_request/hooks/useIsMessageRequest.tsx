@@ -1,6 +1,6 @@
-// === Module 11590: useIsMessageRequest ===
+// === Module 11627: useIsMessageRequest ===
 
-// Module 11590 (useIsMessageRequest)
+// Module 11627 (useIsMessageRequest)
 import MessageRequestStore from "MessageRequestStore" /* 5377 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
 

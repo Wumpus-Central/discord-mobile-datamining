@@ -1,19 +1,19 @@
-// === Module 8716: WishlistItemCardBase ===
+// === Module 8717: WishlistItemCardBase ===
 
-// Module 8716 (WishlistItemCardBase)
+// Module 8717 (WishlistItemCardBase)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import native from "native" /* 5247 */;
-import useToken from "useToken" /* 5698 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import LockIcon from "LockIcon" /* 6762 */;
-import useUserProfileColors from "useUserProfileColors" /* 8717 */;
-import useWishlistHooks from "useWishlistHooks" /* 8719 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8744 */;
-import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 8745 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8746 */;
-import IndicatorDot from "IndicatorDot" /* 8748 */;
+import useToken from "useToken" /* 5699 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import LockIcon from "LockIcon" /* 6763 */;
+import useUserProfileColors from "useUserProfileColors" /* 8718 */;
+import useWishlistHooks from "useWishlistHooks" /* 8720 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8745 */;
+import WishlistShopUnpublishLabelDefault from "WishlistShopUnpublishLabel" /* 8746 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8747 */;
+import IndicatorDot from "IndicatorDot" /* 8749 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function SourceIcon(toastText) {
     accessible: false,
     accessibilityElementsHidden: true,
     importantForAccessibility: "no-hide-descendants",
-    children: closure_5(toastText(8709).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
+    children: closure_5(toastText(8710).HeartIcon, { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" })
   };
   return closure_5(closure_3, obj);
 }

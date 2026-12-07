@@ -1,11 +1,11 @@
-// === Module 9839: _launchFrame ===
+// === Module 9840: _launchFrame ===
 
-// Module 9839 (_launchFrame)
+// Module 9840 (_launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5389 */;
-import createProxyTicket from "createProxyTicket" /* 7781 */;
-import leaveFrame from "leaveFrame" /* 7784 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9840 */;
+import createProxyTicket from "createProxyTicket" /* 7782 */;
+import leaveFrame from "leaveFrame" /* 7785 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9841 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import FramesStore from "FramesStore" /* 5381 */;
@@ -116,10 +116,10 @@ let closure_13 = async function _launchFrame(arg0) {
                   closure_2 = tmp5;
                   closure_129_0 = closure_0;
                   const proxyTicketChannelId = closure_0(5389).getProxyTicketChannelId(tmp2);
-                  yield closure_0(7781).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
+                  yield closure_0(7782).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
                   closure_129_1 = value;
                   if (closure_129_1.prefetched) {
-                    closure_129_0.setStatus(closure_0(7778).StepStatus.PREFETCHED);
+                    closure_129_0.setStatus(closure_0(7779).StepStatus.PREFETCHED);
                   }
                   return closure_129_1.ticket;
                 });
@@ -258,7 +258,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7784);
+    obj2 = obj2(7785);
     obj2.leaveFrame(mainFrame1.id);
   }
 }

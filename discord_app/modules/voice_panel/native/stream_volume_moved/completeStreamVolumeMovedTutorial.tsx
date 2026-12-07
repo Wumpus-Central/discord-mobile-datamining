@@ -1,10 +1,10 @@
-// === Module 15669: completeStreamVolumeMovedTutorial ===
+// === Module 15725: completeStreamVolumeMovedTutorial ===
 
-// Module 15669 (completeStreamVolumeMovedTutorial)
+// Module 15725 (completeStreamVolumeMovedTutorial)
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15668 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15724 */;
 import size from "module_2" /* 2 */;
 
 const hideStreamVolumeCoachmark = StreamVolumeMovedStore.hideStreamVolumeCoachmark;

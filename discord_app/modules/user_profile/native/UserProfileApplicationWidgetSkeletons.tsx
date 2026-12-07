@@ -1,8 +1,8 @@
-// === Module 14933: UserProfileApplicationWidgetSkeletons ===
+// === Module 14977: UserProfileApplicationWidgetSkeletons ===
 
-// Module 14933 (UserProfileApplicationWidgetSkeletons)
+// Module 14977 (UserProfileApplicationWidgetSkeletons)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

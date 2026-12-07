@@ -1,10 +1,10 @@
-// === Module 19306: useConjureDebugAgentState ===
+// === Module 19351: useConjureDebugAgentState ===
 
-// Module 19306 (useConjureDebugAgentState)
-import conjureDebugConnection from "conjureDebugConnection" /* 7818 */;
+// Module 19351 (useConjureDebugAgentState)
+import conjureDebugConnection from "conjureDebugConnection" /* 7819 */;
 import noop from "module_19" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7800 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7801 */;
 
 const require = globalThis.__r;
 

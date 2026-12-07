@@ -1,12 +1,12 @@
-// === Module 10058: NativePaymentHooks ===
+// === Module 10059: NativePaymentHooks ===
 
-// Module 10058 (NativePaymentHooks)
+// Module 10059 (NativePaymentHooks)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 5985 */;
+import IAPStore from "IAPStore" /* 5986 */;
 
 const require = fn;
 function notSupported() {
@@ -82,7 +82,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
                       c3 = 1;
                       ref = 2;
                       v3 = 1;
-                      const obj6 = { value: memo2(10059).loadInAppSkus(differenceResult), done: false };
+                      const obj6 = { value: memo2(10060).loadInAppSkus(differenceResult), done: false };
                       return obj6;
                     }
                   }
@@ -154,8 +154,8 @@ function useLoadedGoogleSkuIds(memo1) {
   ];
   const effect = noop.useEffect(() => {
     c0 = true;
-    const obj = memo1(10059);
-    ({ settled, release: first } = memo1(10059).retainInAppSkus(c0));
+    const obj = memo1(10060);
+    ({ settled, release: first } = memo1(10060).retainInAppSkus(c0));
     settled.then(() => {
       if (c0) {
         closure_2((arg0) => {

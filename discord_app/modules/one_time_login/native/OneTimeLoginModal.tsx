@@ -1,16 +1,16 @@
-// === Module 15165: OneTimeLoginModal ===
+// === Module 15209: OneTimeLoginModal ===
 
-// Module 15165 (OneTimeLoginModal)
+// Module 15209 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useAlertStore from "useAlertStore" /* 5629 */;
-import AlertModal from "AlertModal" /* 5633 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6916 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
+import useAlertStore from "useAlertStore" /* 5630 */;
+import AlertModal from "AlertModal" /* 5634 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6917 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -171,7 +171,7 @@ export default function OneTimeLoginModal(token) {
   let obj4 = { style: tmp.container, children: null };
   let obj5 = { style: tmp.centerContent, children: null };
   const obj6 = { source: null, style: null };
-  obj6.source = token(15166);
+  obj6.source = token(15210);
   obj6.style = tmp.logo;
   const items7 = [closure_12(FastImageDefault, obj6), ];
   const obj7 = { style: tmp.loadingContainer, children: null };
@@ -179,7 +179,7 @@ export default function OneTimeLoginModal(token) {
   const obj8 = { variant: "body-lg/semibold", children: null };
   let intl = token(1113).intl;
   obj8.children = intl.string(token(1113).t.W9uNdG);
-  items8[1] = closure_12(token(5707).Text, obj8);
+  items8[1] = closure_12(token(5708).Text, obj8);
   obj7.children = items8;
   items7[1] = closure_13(callback1, obj7);
   obj5.children = items7;
@@ -188,13 +188,13 @@ export default function OneTimeLoginModal(token) {
   const obj10 = { variant: "body-sm/normal", children: null };
   let intl2 = token(1113).intl;
   obj10.children = intl2.string(token(1113).t["ZXe5/Y"]);
-  const items10 = [closure_12(token(5707).Text, obj10), ];
+  const items10 = [closure_12(token(5708).Text, obj10), ];
   const obj11 = { textColor: "text-default", text: null, variant: "body-sm/medium", onPress: null, textStyle: null };
   let intl3 = token(1113).intl;
   obj11.text = intl3.string(token(1113).t.FIEwfG);
   obj11.onPress = onPress;
   obj11.textStyle = tmp.link;
-  items10[1] = closure_12(token(7265).LinkButton, obj11);
+  items10[1] = closure_12(token(7266).LinkButton, obj11);
   obj9.children = items10;
   items9[1] = closure_13(callback1, obj9);
   obj4.children = items9;

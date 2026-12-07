@@ -1,6 +1,6 @@
-// === Module 18118: JankScreenConstants ===
+// === Module 18158: JankScreenConstants ===
 
-// Module 18118 (JankScreenConstants)
+// Module 18158 (JankScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/jank_stats/native/JankScreenConstants.tsx");

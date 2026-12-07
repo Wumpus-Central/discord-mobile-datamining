@@ -1,9 +1,9 @@
-// === Module 14621: useOverlayLayoutDriver ===
+// === Module 14665: useOverlayLayoutDriver ===
 
-// Module 14621 (useOverlayLayoutDriver)
+// Module 14665 (useOverlayLayoutDriver)
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ let result = size.fileFinishedImporting("modules/media_viewer/native/useOverlayL
 export function useOverlayLayoutDriver() {
   sharedValue = sharedValue(1658).useSharedValue(0);
   let obj = sharedValue(1658);
-  const mediaViewerDimensions = sharedValue(8870).useMediaViewerDimensions();
+  const mediaViewerDimensions = sharedValue(8871).useMediaViewerDimensions();
   items = [sharedValue, , ];
   ({ height: arr[1], width: arr[2] } = mediaViewerDimensions);
   const effect = noop.useEffect(() => {

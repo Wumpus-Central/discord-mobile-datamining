@@ -1,14 +1,14 @@
-// === Module 10877: BugReporterNotification ===
+// === Module 10913: BugReporterNotification ===
 
-// Module 10877 (BugReporterNotification)
+// Module 10913 (BugReporterNotification)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10810 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10812 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10846 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10848 */;
 import noop from "module_19" /* 19 */;
-import BugReportStore from "BugReportStore" /* 10878 */;
+import BugReportStore from "BugReportStore" /* 10914 */;
 
 require = fn;
 const View = fn(17).View;
@@ -31,9 +31,9 @@ export function BugReporterNotification(notification) {
   obj.children = jsx(FastImageDefault, { source: { uri: notification.imageUri }, style: tmp.preview });
   let obj2 = { source: { uri: notification.imageUri }, style: tmp.preview };
   const tmp3 = <View style={tmp.rightAccessoryContainer}>{null}</View>;
-  return jsx(notification(10866).NotificationPressable, {
+  return jsx(notification(10902).NotificationPressable, {
     header: memo,
-    children: jsx(notification(10828).SystemMessageText, { text: "Bzzz! Found a bug? Tap to submit." }),
+    children: jsx(notification(10864).SystemMessageText, { text: "Bzzz! Found a bug? Tap to submit." }),
     rightAccessory: <View style={tmp.rightAccessoryContainer}>{null}</View>,
     onPress() {
       if (!BugReportStore.getField("isReportOpen")) {
@@ -44,7 +44,7 @@ export function BugReporterNotification(notification) {
         InAppNotificationActionCreatorsDefault.clearNotification();
         BugReportStore.setState({ isReportOpen: true });
         ({ imageUri: obj7.screenshotUri, image: obj7.screenshot } = notification);
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10879, dependencyMap.paths), { screenshotUri: null, screenshot: null });
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10915, dependencyMap.paths), { screenshotUri: null, screenshot: null });
         const obj10 = { screenshotUri: null, screenshot: null };
       }
     },

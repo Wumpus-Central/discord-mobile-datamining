@@ -1,13 +1,13 @@
-// === Module 19297: ConjureDebugLogsTab ===
+// === Module 19342: ConjureDebugLogsTab ===
 
-// Module 19297 (ConjureDebugLogsTab)
+// Module 19342 (ConjureDebugLogsTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19298 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19299 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19343 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19344 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7804 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7805 */;
 
 require = fn;
 function keyOf(key) {
@@ -39,19 +39,19 @@ let closure_11 = noop.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    let ChevronSmallRightIcon = tmp3(12798).ChevronSmallDownIcon;
+    let ChevronSmallRightIcon = tmp3(12842).ChevronSmallDownIcon;
     let tmp6 = tmp3;
   } else {
-    ChevronSmallRightIcon = tmp3(7661).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp3(7662).ChevronSmallRightIcon;
     tmp6 = tmp3;
   }
   const obj = { style: tmp.row, children: null };
   const obj2 = { style: tmp.rowHead, children: null };
-  let ts = tmp6(19288).formatClockTime(entry.ts);
+  let ts = tmp6(19333).formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;
   }
-  const items1 = [closure_7(tmp6(5707).Text, { variant: "body-xs/normal", color: "text-subtle", children: ts }), , , ];
+  const items1 = [closure_7(tmp6(5708).Text, { variant: "body-xs/normal", color: "text-subtle", children: ts }), , , ];
   const level = entry.level;
   let str2 = "text-feedback-critical";
   if ("error" !== level) {
@@ -61,13 +61,13 @@ let closure_11 = noop.memo(function LogRow(entry) {
     }
     str2 = str3;
   }
-  items1[1] = closure_7(tmp6(5707).Text, { variant: "footnote/semibold", color: str2, style: tmp.badge, children: entry.level });
+  items1[1] = closure_7(tmp6(5708).Text, { variant: "footnote/semibold", color: str2, style: tmp.badge, children: entry.level });
   let tmp9Result = null;
   if (entry.showSource) {
     tmp9Result = null;
     if (null != entry.source) {
       const obj4 = { variant: "footnote/semibold", color: "text-subtle", style: tmp.badge, children: entry.source };
-      tmp9Result = closure_7(tmp6(5707).Text, obj4);
+      tmp9Result = closure_7(tmp6(5708).Text, obj4);
     }
   }
   items1[2] = tmp9Result;
@@ -76,7 +76,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
     const obj5 = { variant: "footnote/semibold", color: "text-feedback-critical", style: tmp.badge, children: null };
     const intl = tmp6(1113).intl;
     obj5.children = intl.string(_modDef4338.TrC9c8);
-    tmp9Result4 = closure_7(tmp6(5707).Text, obj5);
+    tmp9Result4 = closure_7(tmp6(5708).Text, obj5);
   }
   items1[3] = tmp9Result4;
   obj2.children = items1;
@@ -85,7 +85,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
     let tmp9Result5 = null;
     if ("" !== memo.prefix) {
       const obj6 = { variant: "body-xs/normal", color: str, selectable: true, children: memo.prefix };
-      tmp9Result5 = closure_7(tmp6(5707).Text, obj6);
+      tmp9Result5 = closure_7(tmp6(5708).Text, obj6);
     }
     const items3 = [tmp9Result5, , ];
     const obj7 = { style: tmp.jsonToggle, accessibilityRole: "button", accessibilityState: null, accessibilityLabel: null, onPress: null, children: null };
@@ -109,15 +109,15 @@ let closure_11 = noop.memo(function LogRow(entry) {
     const obj11 = { count: memo.size };
     items5[2] = intl3.formatToPlainString(kUhyUv, obj11);
     obj10.children = items5;
-    items4[1] = closure_8(tmp6(5707).Text, obj10);
+    items4[1] = closure_8(tmp6(5708).Text, obj10);
     obj7.children = items4;
-    items3[1] = closure_8(tmp6(6808).PressableOpacity, obj7);
+    items3[1] = closure_8(tmp6(6809).PressableOpacity, obj7);
     let tmp9Result6 = null;
     if (expanded) {
       const obj12 = { variant: "primary", children: null };
       const obj13 = { variant: "body-xs/normal", color: str, selectable: true, children: memo.pretty };
-      obj12.children = closure_7(tmp6(5707).Text, obj13);
-      tmp9Result6 = closure_7(tmp6(6801).Card, obj12);
+      obj12.children = closure_7(tmp6(5708).Text, obj13);
+      tmp9Result6 = closure_7(tmp6(6802).Card, obj12);
     }
     const obj14 = { children: null };
     items3[2] = tmp9Result6;
@@ -125,7 +125,7 @@ let closure_11 = noop.memo(function LogRow(entry) {
     let tmp9Result7 = closure_8(closure_9, obj14);
   } else {
     const obj15 = { variant: "body-xs/normal", color: str, selectable: true, children: entry.message };
-    tmp9Result7 = closure_7(tmp6(5707).Text, obj15);
+    tmp9Result7 = closure_7(tmp6(5708).Text, obj15);
   }
   items2[1] = tmp9Result7;
   obj.children = items2;

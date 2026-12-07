@@ -1,12 +1,12 @@
-// === Module 10789: ChannelContainer ===
+// === Module 10825: ChannelContainer ===
 
-// Module 10789 (ChannelContainer)
+// Module 10825 (ChannelContainer)
 import initialize from "initialize" /* 504 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
 import useChatLayoutDefault from "useChatLayout" /* 5365 */;
-import common_NotificationsDefault from "common/Notifications" /* 10790 */;
-import useChannelStylesShared from "useChannelStylesShared" /* 11518 */;
+import common_NotificationsDefault from "common/Notifications" /* 10826 */;
+import useChannelStylesShared from "useChannelStylesShared" /* 11555 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -51,7 +51,7 @@ export function ChannelContainer(children) {
   ({ channel, isStageChannel } = stateFromStoresObject);
   let tmp5 = !isStageChannel;
   if (isStageChannel) {
-    tmp5 = channelId(9889)(stateFromStoresObject.voiceChannelId);
+    tmp5 = channelId(9890)(stateFromStoresObject.voiceChannelId);
   }
   const items1 = [LurkingStore];
   let isPrivateResult = null != channel;
@@ -66,9 +66,9 @@ export function ChannelContainer(children) {
     isPrivateResult = channel.isPrivate();
   }
   dependencyMap = isPrivateResult;
-  const tmp8 = channelId(5847)(isPrivateResult);
+  const tmp8 = channelId(5848)(isPrivateResult);
   noop = tmp8;
-  const tmp9 = channelId(5847)(channelId);
+  const tmp9 = channelId(5848)(channelId);
   closure_4 = tmp9;
   const items2 = [channelId, tmp9, isPrivateResult, tmp8];
   const effect = noop.useEffect(() => {
@@ -104,13 +104,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(channelId(11519), obj4);
+      tmp15 = closure_10(channelId(11556), obj4);
     }
   }
   const items3 = [tmp15, children.children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(channelId(11535), obj5);
+    tmp5 = closure_10(channelId(11572), obj5);
   }
   items3[2] = tmp5;
   obj3.children = items3;

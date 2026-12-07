@@ -1,12 +1,12 @@
-// === Module 13322: ChatInputGuardReturnToGameProfile ===
+// === Module 13366: ChatInputGuardReturnToGameProfile ===
 
-// Module 13322 (ChatInputGuardReturnToGameProfile)
+// Module 13366 (ChatInputGuardReturnToGameProfile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import ArrowSmallLeftIcon from "ArrowSmallLeftIcon" /* 12732 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13316 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ArrowSmallLeftIcon from "ArrowSmallLeftIcon" /* 12776 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13360 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

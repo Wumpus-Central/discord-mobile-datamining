@@ -1,13 +1,13 @@
-// === Module 8553: UserOfferActionCreators ===
+// === Module 8554: UserOfferActionCreators ===
 
-// Module 8553 (UserOfferActionCreators)
+// Module 8554 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8554 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6006 */;
-import UserOfferStore from "UserOfferStore" /* 6002 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8555 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6007 */;
+import UserOfferStore from "UserOfferStore" /* 6003 */;
 
 const require = globalThis.__r;
 
@@ -63,7 +63,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "find", paymentGatewayOverride: "AnalyticEvents" };
+            obj7 = { offerId: "text", paymentGatewayOverride: "pos" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;

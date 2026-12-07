@@ -1,13 +1,13 @@
-// === Module 9097: CollapsibleFloatingActionButton ===
+// === Module 9098: CollapsibleFloatingActionButton ===
 
-// Module 9097 (CollapsibleFloatingActionButton)
+// Module 9098 (CollapsibleFloatingActionButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import BaseTextButton from "BaseTextButton" /* 5722 */;
-import springPresets from "springPresets" /* 5724 */;
-import ButtonConstants2 from "ButtonConstants" /* 5726 */;
-import FloatingActionButton from "FloatingActionButton" /* 9098 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import BaseTextButton from "BaseTextButton" /* 5723 */;
+import springPresets from "springPresets" /* 5725 */;
+import ButtonConstants2 from "ButtonConstants" /* 5727 */;
+import FloatingActionButton from "FloatingActionButton" /* 9099 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -50,8 +50,8 @@ function CollapsableButton(arg0) {
   return jsx(BaseTextButton.BaseTextButton, {});
 }
 const jsx = fn(21).jsx;
-const ButtonConstants = fn(5726);
-const buttonPadding = ButtonConstants.getButtonPadding(fn(5726).FAB_BUTTON_SIZE, fn(5726).FAB_BUTTON_ICON_SIZE);
+const ButtonConstants = fn(5727);
+const buttonPadding = ButtonConstants.getButtonPadding(fn(5727).FAB_BUTTON_SIZE, fn(5727).FAB_BUTTON_ICON_SIZE);
 const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({ textButtonPill: { paddingHorizontal: 20, paddingVertical: buttonPadding } });
 let closure_7 = { code: "(function CollapsibleFloatingActionButtonNativeTsx1(){let[FAB_BUTTON_SIZE,withSpring,interpolate,collapseText,FAB_PADDING_HORIZONTAL,FAB_PADDING_VERTICAL,SUBTLE_SPRING]=this.__closure;return{minWidth:FAB_BUTTON_SIZE,minHeight:FAB_BUTTON_SIZE,paddingHorizontal:withSpring(interpolate(collapseText.get(),[0,1],[FAB_PADDING_HORIZONTAL,FAB_PADDING_VERTICAL]),SUBTLE_SPRING,'animate-always'),paddingVertical:FAB_PADDING_VERTICAL};})" };

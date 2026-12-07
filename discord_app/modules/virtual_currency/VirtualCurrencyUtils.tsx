@@ -1,12 +1,12 @@
-// === Module 9766: VirtualCurrencyUtils ===
+// === Module 9767: VirtualCurrencyUtils ===
 
-// Module 9766 (VirtualCurrencyUtils)
+// Module 9767 (VirtualCurrencyUtils)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7695 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7696 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
 import size from "module_2" /* 2 */;
 

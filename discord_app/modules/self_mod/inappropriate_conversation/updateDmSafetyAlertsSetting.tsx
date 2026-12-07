@@ -1,6 +1,6 @@
-// === Module 16712: updateDmSafetyAlertsSetting ===
+// === Module 16761: updateDmSafetyAlertsSetting ===
 
-// Module 16712 (updateDmSafetyAlertsSetting)
+// Module 16761 (updateDmSafetyAlertsSetting)
 import wrappers from "wrappers" /* 1228 */;
 import size from "module_2" /* 2 */;
 

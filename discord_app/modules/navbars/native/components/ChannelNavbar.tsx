@@ -1,6 +1,6 @@
-// === Module 13703: ChannelNavbar ===
+// === Module 13747: ChannelNavbar ===
 
-// Module 13703 (ChannelNavbar)
+// Module 13747 (ChannelNavbar)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,20 +8,20 @@ import native from "native" /* 1188 */;
 import dismissible_content from "dismissible_content" /* 5019 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
-import Pressables from "Pressables" /* 6808 */;
-import isStreamingDefault from "isStreaming" /* 8826 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10519 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import Pressables from "Pressables" /* 6809 */;
+import isStreamingDefault from "isStreaming" /* 8827 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10555 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import TextStyles from "TextStyles" /* 5792 */;
 
 require = fn;
 function ChannelTitleContent(arg0) {
@@ -420,7 +420,7 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12408), obj), ];
+      const children1 = [closure_16(closure_1(12452), obj), ];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
@@ -440,8 +440,8 @@ export function ChannelButtons(buttons) {
           }
           return tmp2;
         };
-        tmp3Result = closure_16(closure_1(11345), obj2);
-        const tmp4Result = closure_1(11345);
+        tmp3Result = closure_16(closure_1(11382), obj2);
+        const tmp4Result = closure_1(11382);
       }
       children1[1] = tmp3Result;
       return closure_17(closure_4, { children: children1 }, index);

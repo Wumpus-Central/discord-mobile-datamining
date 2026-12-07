@@ -1,15 +1,15 @@
-// === Module 5763: StreamRTCConnectionStore ===
+// === Module 5764: StreamRTCConnectionStore ===
 
-// Module 5763 (StreamRTCConnectionStore)
+// Module 5764 (StreamRTCConnectionStore)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
-import StreamRTCConnection from "StreamRTCConnection" /* 5766 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import canSpectateDefault from "canSpectate" /* 5880 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9296 */;
+import StreamRTCConnection from "StreamRTCConnection" /* 5767 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import canSpectateDefault from "canSpectate" /* 5881 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9297 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
@@ -22,7 +22,7 @@ const StreamRTCConnectionDefault = StreamRTCConnection;
 require = fn;
 const Constants = fn(1071);
 ({ RTCConnectionQuality: closure_9, StreamLayouts } = Constants);
-const StreamTypes = fn(5764).StreamTypes;
+const StreamTypes = fn(5765).StreamTypes;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};
@@ -296,7 +296,7 @@ if (MediaEngineStore.isSupported()) {
     STREAM_STOP: function handleStreamStop(appContext) {
         appContext = appContext.appContext;
         const streamKey = appContext.streamKey;
-        closure_11[streamKey] = { appContext, analyticsLocations: "isArray" };
+        closure_11[streamKey] = { appContext, analyticsLocations: "t" };
         const item = applyDefault.forEach(closure_18, (analyticsContext) => {
           analyticsContext = analyticsContext.analyticsContext;
           analyticsContext.setActionContext(appContext);

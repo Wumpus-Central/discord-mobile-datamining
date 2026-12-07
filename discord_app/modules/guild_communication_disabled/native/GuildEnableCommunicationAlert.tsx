@@ -1,8 +1,8 @@
-// === Module 12365: GuildEnableCommunicationAlert ===
+// === Module 12409: GuildEnableCommunicationAlert ===
 
-// Module 12365 (GuildEnableCommunicationAlert)
+// Module 12409 (GuildEnableCommunicationAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CountDownDefault from "CountDown" /* 10597 */;
+import CountDownDefault from "CountDown" /* 10633 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -52,7 +52,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           } else {
             v1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: v1(12364).setCommunicationDisabledDuration(guildId, userId), done: false };
+            const obj5 = { value: v1(12408).setCommunicationDisabledDuration(guildId, userId), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -66,7 +66,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           const obj7 = { text: null, variant: "success" };
           const intl = tmp4(1113).intl;
           obj7.text = intl.string(tmp4(1113).t["/Mmbfv"]);
-          v1(5898).open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj7);
+          v1(5899).open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj7);
           dependencyMap = 3;
           return { value: "JSON", done: null };
         }
@@ -78,8 +78,8 @@ export default function GuildEnableCommunicationAlert(guildId) {
   };
   const tmp2 = closure_12();
   dependencyMap = tmp2;
-  closure_3 = _slicedToArray(userId(8418)(userId, guildId), 1)[0];
-  userId(5716)(() => {
+  closure_3 = _slicedToArray(userId(8419)(userId, guildId), 1)[0];
+  userId(5717)(() => {
     AnalyticsUtilsDefault.track(constants.OPEN_MODAL, { type, guild_id: guildId, other_user_id: userId });
   });
   let obj = {};
@@ -111,8 +111,8 @@ export default function GuildEnableCommunicationAlert(guildId) {
   let obj3 = { style: tmp2.description, variant: "body-sm/medium", children: null };
   const intl4 = tmp9(1113).intl;
   const user = UserStore.getUser(userId);
-  const tmp7 = userId(5739);
-  let str = userId(5802).getName(guildId, null, user);
+  const tmp7 = userId(5740);
+  let str = userId(5803).getName(guildId, null, user);
   if (str == null) {
     str = "";
   }
@@ -127,14 +127,14 @@ export default function GuildEnableCommunicationAlert(guildId) {
       return refs(CountDownDefault, { style: countdown.countdown, deadline: num, withUnits: true });
     }
   });
-  items = [closure_10(guildId(5707).Text, obj3), ];
+  items = [closure_10(guildId(5708).Text, obj3), ];
   let obj5 = { style: null, variant: "body-sm/medium", children: null };
   const items1 = [, ];
   ({ cta: arr2[0], description: arr2[1] } = tmp2);
   obj5.style = items1;
   const intl5 = tmp9(1113).intl;
   obj5.children = intl5.format(guildId(1113).t.KtENkK, { link });
-  items[1] = closure_10(guildId(5707).Text, obj5);
+  items[1] = closure_10(guildId(5708).Text, obj5);
   obj2.children = items;
   obj.children = closure_11(View, obj2);
   return closure_10(tmp7, obj);

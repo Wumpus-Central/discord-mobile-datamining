@@ -1,15 +1,15 @@
-// === Module 18805: Elements ===
+// === Module 18850: Elements ===
 
-// Module 18805 (Elements)
+// Module 18850 (Elements)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10058 */;
-import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10061 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17219 */;
-import _modDef18806 from "module_18806" /* 18806 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10059 */;
+import useStoreFrontPriceDefault from "useStoreFrontPrice" /* 10062 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17268 */;
+import _modDef18851 from "module_18851" /* 18851 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
@@ -103,7 +103,7 @@ export function ArrowButton(arg0) {
   ({ text, onPress } = arg0);
   const tmp = closure_12();
   const obj = { accessibilityRole: "button", style: tmp.arrowButton, onPress, children: null };
-  items = [refs(Text_Text.Text, { variant: "body-md/semibold", color: "text-default", style: tmp.arrowButtonText, children: text }), refs(native.Icon, { size: native.Icon.Sizes.SMALL, source: _modDef18806, style: tmp.arrowButtonIcon })];
+  items = [refs(Text_Text.Text, { variant: "body-md/semibold", color: "text-default", style: tmp.arrowButtonText, children: text }), refs(native.Icon, { size: native.Icon.Sizes.SMALL, source: _modDef18851, style: tmp.arrowButtonIcon })];
   obj.children = items;
   return closure_1_11(Pressables.PressableOpacity, obj);
 }
@@ -117,8 +117,8 @@ export function useFormattedSubscriptionPlan(listingId) {
   let str = "No Price Available";
   if (null != price) {
     const _HermesInternal = HermesInternal;
-    str = "" + tmp3(5975).formatPrice(price.amount, price.currency) + "/mo.";
-    const tmp3Result = tmp3(5975);
+    str = "" + tmp3(5976).formatPrice(price.amount, price.currency) + "/mo.";
+    const tmp3Result = tmp3(5976);
   }
   return str;
 }

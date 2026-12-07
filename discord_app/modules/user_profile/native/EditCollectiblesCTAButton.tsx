@@ -1,16 +1,16 @@
-// === Module 8651: EditCollectiblesCTAButton ===
+// === Module 8652: EditCollectiblesCTAButton ===
 
-// Module 8651 (EditCollectiblesCTAButton)
+// Module 8652 (EditCollectiblesCTAButton)
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8652 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8654 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8655 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8653 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8655 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8656 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -152,13 +152,13 @@ export default noop.memo(function EditCollectiblesCTAButton(user) {
   const tmp2Result = PremiumUtilsDefault;
   let result = require("CollectiblesUtils").isPremiumCollectiblesProduct(product);
   if (!result) {
-    result = tmp4(8293).isPremiumCollectiblesPurchase(purchase);
-    const tmp4Result8 = tmp4(8293);
+    result = tmp4(8294).isPremiumCollectiblesPurchase(purchase);
+    const tmp4Result8 = tmp4(8294);
   }
   let result1 = !canUseCollectiblesResult;
   if (!canUseCollectiblesResult) {
-    result1 = tmp4(8293).isPremiumCollectiblesPurchase(purchase);
-    const tmp4Result9 = tmp4(8293);
+    result1 = tmp4(8294).isPremiumCollectiblesPurchase(purchase);
+    const tmp4Result9 = tmp4(8294);
   }
   let tmp30 = null == selectedSkuId;
   if (!tmp30) {

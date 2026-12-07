@@ -1,15 +1,15 @@
-// === Module 16432: UserProfilePrimaryGuildEditButton ===
+// === Module 16482: UserProfilePrimaryGuildEditButton ===
 
-// Module 16432 (UserProfilePrimaryGuildEditButton)
+// Module 16482 (UserProfilePrimaryGuildEditButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8374).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8375).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);
@@ -108,7 +108,7 @@ export default function UserProfilePrimaryGuildEditButton(containerRef) {
       combined = "" + name + ", " + tag;
     }
     function handleOpenSelectPrimaryGuild() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16434, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16484, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh });
     }
     if (isUserProfileEditingRefresh) {
       const obj4 = { ref: containerRef.containerRef, children: null };

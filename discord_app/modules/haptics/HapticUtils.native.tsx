@@ -1,10 +1,10 @@
-// === Module 5618: HapticUtils ===
+// === Module 5619: HapticUtils ===
 
-// Module 5618 (HapticUtils)
+// Module 5619 (HapticUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import DeviceUtils from "DeviceUtils" /* 5143 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import Patterns from "Patterns" /* 5620 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import Patterns from "Patterns" /* 5621 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/haptics/HapticUtils.native.tsx");

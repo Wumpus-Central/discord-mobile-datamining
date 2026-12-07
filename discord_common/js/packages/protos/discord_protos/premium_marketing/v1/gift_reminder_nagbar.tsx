@@ -1,25 +1,34 @@
-// === Module 9580: gift_reminder_nagbar ===
+// === Module 9581: gift_reminder_nagbar ===
 
-// Module 9580 (gift_reminder_nagbar)
+// Module 9581 (gift_reminder_nagbar)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9565 */;
+import localized_string from "localized_string" /* 9566 */;
+import help_article from "help_article" /* 9567 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
 const MessageType = fn(1198).MessageType;
 class GiftReminderNagbar$Type extends MessageType {
   constructor() {
-    items = [, ];
+    items = [, , ];
     items[0] = { no: 1, name: "body", kind: "scalar", T: 9 };
-    items[1] = {
-      no: 2,
-      name: "body_localized",
+    obj = { no: 2, name: "body_localized", kind: "message", T: null };
+    class T {
+      constructor() {
+        return closure_1_0(closure_1_1[2]).LocalizedString;
+      }
+    }
+    obj.T = T;
+    items[1] = obj;
+    items[2] = {
+      no: 3,
+      name: "help_article",
       kind: "message",
       T() {
-            return localized_string.LocalizedString;
+            return require("help_article").HelpArticle;
           }
     };
-    tmp1 = new tmp("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, new.target);
+    tmp1 = new tmp("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, T);
     return tmp1;
   }
 }
@@ -50,6 +59,9 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
       } else if (2 === tmp5) {
         let LocalizedString = localized_string.LocalizedString;
         obj.bodyLocalized = LocalizedString.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.bodyLocalized);
+      } else if (3 === tmp5) {
+        let HelpArticle = help_article.HelpArticle;
+        obj.helpArticle = HelpArticle.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.helpArticle);
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -88,6 +100,12 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(body, tag, write
     const joined = LocalizedString.internalBinaryWrite(body.bodyLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
     const internalBinaryWriteResult = LocalizedString.internalBinaryWrite(body.bodyLocalized, tag.tag(2, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
+  if (body.helpArticle) {
+    const HelpArticle = help_article.HelpArticle;
+    const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+    const joined1 = HelpArticle.internalBinaryWrite(body.helpArticle, tag.tag(3, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult1 = HelpArticle.internalBinaryWrite(body.helpArticle, tag.tag(3, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -98,18 +116,24 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(body, tag, write
   }
   return tag;
 };
-let items = [
-  { no: 1, name: "body", kind: "scalar", T: 9 },
-  {
-    no: 2,
-    name: "body_localized",
-    kind: "message",
-    T() {
-      return localized_string.LocalizedString;
-    }
+let items = [{ no: 1, name: "body", kind: "scalar", T: 9 }, , ];
+let obj = { no: 2, name: "body_localized", kind: "message", T: null };
+class T {
+  constructor() {
+    return closure_1_0(closure_1_1[2]).LocalizedString;
   }
-];
-const prototype1 = new prototype("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, tmp, GiftReminderNagbar$Type, prototype, items, fn);
+}
+obj.T = T;
+items[1] = obj;
+items[2] = {
+  no: 3,
+  name: "help_article",
+  kind: "message",
+  T() {
+    return require("help_article").HelpArticle;
+  }
+};
+const prototype1 = new prototype("discord_protos.premium_marketing.v1.GiftReminderNagbar", items, tmp, T, GiftReminderNagbar$Type, prototype, items);
 const size = fn(2);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/premium_marketing/v1/gift_reminder_nagbar.tsx");
 

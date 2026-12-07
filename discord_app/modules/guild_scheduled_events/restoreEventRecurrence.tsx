@@ -1,7 +1,7 @@
-// === Module 14535: restoreEventRecurrence ===
+// === Module 14579: restoreEventRecurrence ===
 
-// Module 14535 (restoreEventRecurrence)
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9081 */;
+// Module 14579 (restoreEventRecurrence)
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9082 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/restoreEventRecurrence.tsx");

@@ -1,10 +1,10 @@
-// === Module 9118: EditGuildEventWhere ===
+// === Module 9119: EditGuildEventWhere ===
 
-// Module 9118 (EditGuildEventWhere)
+// Module 9119 (EditGuildEventWhere)
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9082 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9083 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -13,7 +13,7 @@ import PermissionStore from "PermissionStore" /* 5118 */;
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = fn(5817).isGuildScheduledEventActive;
+let closure_8 = fn(5818).isGuildScheduledEventActive;
 const GuildScheduledEventsConstants = fn(5041);
 ({ AGE_VERIFICATION_STAGE_CHANNEL_TYPES: closure_9, GuildScheduledEventEntityTypes: closure_10 } = GuildScheduledEventsConstants);
 const Constants = fn(1071);
@@ -113,7 +113,7 @@ export default function EditGuildEventWhere(guild) {
               const error1 = new Error(intl2.string(guild(1113).t.q91szp));
               throw error1;
             }
-            obj = guild(9083);
+            obj = guild(9084);
           }
           if (null == tmp) {
             if (entityType !== constants.EXTERNAL) {
@@ -151,7 +151,7 @@ export default function EditGuildEventWhere(guild) {
       entityType: guildEvent.entityType,
       onChange: function handleChangeEventEntityType(entityType) {
         _undefined(null);
-        const obj = { entityType, scheduledEndTime: "isArray" };
+        const obj = { entityType, scheduledEndTime: "t" };
         if (entityType === constants.EXTERNAL) {
           let obj2 = _modDef2174(guildEvent.scheduledStartTime);
           if (obj2 == null) {
@@ -173,7 +173,7 @@ export default function EditGuildEventWhere(guild) {
     entityType: guildEvent.entityType,
     onChange: function handleChangeEventEntityType(entityType) {
       _undefined(null);
-      const obj = { entityType, scheduledEndTime: "isArray" };
+      const obj = { entityType, scheduledEndTime: "t" };
       if (entityType === constants.EXTERNAL) {
         let obj2 = _modDef2174(guildEvent.scheduledStartTime);
         if (obj2 == null) {

@@ -1,15 +1,15 @@
-// === Module 9289: SecureFramesUserVerificationBottomSheet ===
+// === Module 9290: SecureFramesUserVerificationBottomSheet ===
 
-// Module 9289 (SecureFramesUserVerificationBottomSheet)
+// Module 9290 (SecureFramesUserVerificationBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import UserActionCreators from "UserActionCreators" /* 7796 */;
-import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8746 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9272 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9275 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9291 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import UserActionCreators from "UserActionCreators" /* 7797 */;
+import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 8747 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9273 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9276 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9292 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
@@ -18,7 +18,7 @@ import UserStore from "UserStore" /* 1389 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SecureFramesConstants = fn(9273);
+const SecureFramesConstants = fn(9274);
 ({ AnalyticsSecureFramesUserVerification: closure_9, SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_10, USER_VERIFIED_TOAST_KEY: closure_11 } = SecureFramesConstants);
 const AnalyticsLocations = fn(1071).AnalyticsLocations;
 const jsxProd = fn(21);

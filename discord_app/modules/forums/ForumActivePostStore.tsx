@@ -1,15 +1,15 @@
-// === Module 9044: ForumActivePostStore ===
+// === Module 9045: ForumActivePostStore ===
 
-// Module 9044 (ForumActivePostStore)
+// Module 9045 (ForumActivePostStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5044 */;
 import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5046 */;
 import SetUtils from "SetUtils" /* 5052 */;
-import ForumUtils from "ForumUtils" /* 8222 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6110 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8217 */;
+import ForumUtils from "ForumUtils" /* 8223 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8218 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;

@@ -1,20 +1,20 @@
-// === Module 12136: confirmExternalAppLaunchAlert ===
+// === Module 12173: confirmExternalAppLaunchAlert ===
 
-// Module 12136 (confirmExternalAppLaunchAlert)
+// Module 12173 (confirmExternalAppLaunchAlert)
 import util from "util" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import _modDef12137 from "module_12137" /* 12137 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import _modDef12174 from "module_12174" /* 12174 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function ConfirmActivityGateContent(activityName) {
   const tmp = closure_7();
   const obj = { style: tmp.alertContainer, children: null };
-  const obj2 = { source: _modDef12137, style: tmp.announcementBirb };
+  const obj2 = { source: _modDef12174, style: tmp.announcementBirb };
   items = [hasOwnProperty(FastImageDefault, obj2), , , ];
   const obj3 = { style: tmp.alertEyebrowText, variant: "body-sm/medium", children: null };
   const intl = util.intl;

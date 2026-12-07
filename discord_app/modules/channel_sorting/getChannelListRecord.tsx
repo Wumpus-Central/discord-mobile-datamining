@@ -1,6 +1,6 @@
-// === Module 13739: getChannelListRecord ===
+// === Module 13783: getChannelListRecord ===
 
-// Module 13739 (getChannelListRecord)
+// Module 13783 (getChannelListRecord)
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;

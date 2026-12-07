@@ -1,11 +1,11 @@
-// === Module 12848: CustomTypingIndicatorAnimatedEmoji ===
+// === Module 12891: CustomTypingIndicatorAnimatedEmoji ===
 
-// Module 12848 (CustomTypingIndicatorAnimatedEmoji)
+// Module 12891 (CustomTypingIndicatorAnimatedEmoji)
 import user from "user" /* 1402 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import EmojiDefault from "Emoji" /* 7575 */;
-import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12849 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import EmojiDefault from "Emoji" /* 7576 */;
+import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12892 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2123 */;

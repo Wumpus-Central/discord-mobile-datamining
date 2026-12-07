@@ -1,8 +1,8 @@
-// === Module 19277: conjureTemplateIntakeRequests ===
+// === Module 19322: conjureTemplateIntakeRequests ===
 
-// Module 19277 (conjureTemplateIntakeRequests)
+// Module 19322 (conjureTemplateIntakeRequests)
 import util from "util" /* 1113 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

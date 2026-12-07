@@ -1,12 +1,12 @@
-// === Module 19006: ConjureModeTabBar ===
+// === Module 19051: ConjureModeTabBar ===
 
-// Module 19006 (ConjureModeTabBar)
+// Module 19051 (ConjureModeTabBar)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8845 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8846 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

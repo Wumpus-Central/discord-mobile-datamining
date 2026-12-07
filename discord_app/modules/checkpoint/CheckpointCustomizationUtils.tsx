@@ -1,16 +1,16 @@
-// === Module 6486: CheckpointCustomizationUtils ===
+// === Module 6487: CheckpointCustomizationUtils ===
 
-// Module 6486 (CheckpointCustomizationUtils)
+// Module 6487 (CheckpointCustomizationUtils)
 import util from "util" /* 1113 */;
 import _modDef3558 from "module_3558" /* 3558 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6119 */;
-import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6162 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6163 */;
-import CheckpointTrait from "CheckpointTrait" /* 6164 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6165 */;
-import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6487 */;
-import CheckpointNavigation from "CheckpointNavigation" /* 6488 */;
-import CheckpointConstants from "CheckpointConstants" /* 6118 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6120 */;
+import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6163 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6164 */;
+import CheckpointTrait from "CheckpointTrait" /* 6165 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6166 */;
+import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6488 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6489 */;
+import CheckpointConstants from "CheckpointConstants" /* 6119 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -225,14 +225,14 @@ export function getCheckpointRouteBlockedTrait(activeRoute, arr) {
     return arr[0];
   } else {
     if (tmpResult.isCheckpointCustomizationRoute(activeRoute)) {
-      const tmpResult2 = tmp(6488);
+      const tmpResult2 = tmp(6489);
       const tmp4 = obj4[tmpResult2.getCheckpointRoutePresentation(tmpResult2, activeRoute).characterStage];
       _require = tmp4;
       if (null != tmp4) {
         return arr.find((item) => item === obj3[closure_0]);
       }
     }
-    tmpResult = tmp(6488);
+    tmpResult = tmp(6489);
   }
 }
 export function getChamferedRectPoints(width, height, arg2) {

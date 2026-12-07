@@ -1,11 +1,11 @@
-// === Module 13022: ChatInputExpressionButton ===
+// === Module 13065: ChatInputExpressionButton ===
 
-// Module 13022 (ChatInputExpressionButton)
+// Module 13065 (ChatInputExpressionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import useToken from "useToken" /* 5698 */;
-import Pressables from "Pressables" /* 6808 */;
+import useToken from "useToken" /* 5699 */;
+import Pressables from "Pressables" /* 6809 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -53,6 +53,6 @@ export default noop.memo(function ExpressionButton(active) {
   obj4.accessibilityState = { expanded: flag };
   obj4.onPress = callback;
   const ref = noop.useRef(null);
-  obj4.children = jsx(native.Icon, { size: token1, style: tmp7.expressionButtonIconTint, source: importDefault(showKeyboardIcon ? 11397 : 9452) });
+  obj4.children = jsx(native.Icon, { size: token1, style: tmp7.expressionButtonIconTint, source: importDefault(showKeyboardIcon ? 11434 : 9453) });
   return jsx(Pressables.PressableOpacity, { ref: noop.useRef(null), style: null, hitSlop: null, accessibilityRole: "button", accessibilityLabel: null, accessibilityState: null, onPress: null, children: null });
 });

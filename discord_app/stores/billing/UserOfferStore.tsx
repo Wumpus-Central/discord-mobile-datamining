@@ -1,17 +1,17 @@
-// === Module 6002: UserOfferStore ===
+// === Module 6003: UserOfferStore ===
 
-// Module 6002 (UserOfferStore)
+// Module 6003 (UserOfferStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15148 */;
-import DiscountRecord from "DiscountRecord" /* 6003 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6004 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8554 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6006 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15192 */;
+import DiscountRecord from "DiscountRecord" /* 6004 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6005 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8555 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6007 */;
 import UserStore from "UserStore" /* 1389 */;
-import EntitlementStore from "EntitlementStore" /* 8329 */;
+import EntitlementStore from "EntitlementStore" /* 8330 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 
 require = fn;
@@ -74,7 +74,7 @@ const PremiumConstants = fn(1391);
 ({ ANNUAL_DISCOUNT_IDS: closure_10, CHURN_DISCOUNT_IDS: closure_11, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = fn(1082).OfferTriggerTypes;
 let closure_17 = performance.now();
-let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F2}\u{1F1F3}", isFetching: 6, lastFetchSuccessful: 1514, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
+let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F1}\u{1F1F9}", isFetching: 6, lastFetchSuccessful: 1495, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
 let closure_19 = cooldownExpirationTimestamps;
 const PersistedStore = initializeDefault.PersistedStore;
 class UserOfferStore extends PersistedStore {

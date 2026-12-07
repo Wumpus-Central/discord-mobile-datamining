@@ -1,6 +1,6 @@
-// === Module 9103: useGuildsUserCanStartStageIn ===
+// === Module 9104: useGuildsUserCanStartStageIn ===
 
-// Module 9103 (useGuildsUserCanStartStageIn)
+// Module 9104 (useGuildsUserCanStartStageIn)
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 

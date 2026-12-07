@@ -1,6 +1,6 @@
-// === Module 7808: ConjureModelSettingsStore ===
+// === Module 7809: ConjureModelSettingsStore ===
 
-// Module 7808 (ConjureModelSettingsStore)
+// Module 7809 (ConjureModelSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -16,8 +16,8 @@ ConjureModelSettingsStore.prototype["getModelSettings"] = function getModelSetti
   return value;
 };
 const conjureModelSettingsStore = new ConjureModelSettingsStore(DispatcherDefault, {
-  CONJURE_MODEL_SETTINGS_SET: function handleModelSettingsSet(settings) {
-    const result = map.set(settings.projectId, { settings: settings.settings, tierSettings: settings.tierSettings, tiers: settings.tiers, choices: settings.choices });
+  CONJURE_MODEL_SETTINGS_SET: function handleModelSettingsSet(tierSettings) {
+    const result = map.set(tierSettings.projectId, { tierSettings: tierSettings.tierSettings, tiers: tierSettings.tiers, choices: tierSettings.choices });
   }
 });
 const size = fn(2);

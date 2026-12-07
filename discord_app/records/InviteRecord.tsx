@@ -1,6 +1,6 @@
-// === Module 7925: InviteRecord ===
+// === Module 7926: InviteRecord ===
 
-// Module 7925 (InviteRecord)
+// Module 7926 (InviteRecord)
 import _modDef2174 from "module_2174" /* 2174 */;
 import Record from "Record" /* 1409 */;
 import UserRecord from "UserRecord" /* 1408 */;

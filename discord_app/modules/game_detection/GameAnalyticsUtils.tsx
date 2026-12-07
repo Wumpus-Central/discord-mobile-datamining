@@ -1,8 +1,8 @@
-// === Module 5885: GameAnalyticsUtils ===
+// === Module 5886: GameAnalyticsUtils ===
 
-// Module 5885 (GameAnalyticsUtils)
+// Module 5886 (GameAnalyticsUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5886 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5887 */;
 import DetectableGameStore from "DetectableGameStore" /* 2164 */;
 
 require = fn;
@@ -21,7 +21,7 @@ export function removeExecutablePathPrefix(exePath) {
 }
 export function getRunningGameAnalytics(streamApplication) {
   if (null == streamApplication) {
-    return { gameName: "t", gameId: "color", exe: "enabled", distributor: "warn", sku: "fill", gameMetadata: "HTTP", rawExePath: "AnalyticEvents" };
+    return { gameName: "t", gameId: "AnalyticEvents", exe: "AnalyticEvents", distributor: "fill", sku: "done", gameMetadata: "t", rawExePath: "AnalyticEvents" };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;
     const id = streamApplication.id;

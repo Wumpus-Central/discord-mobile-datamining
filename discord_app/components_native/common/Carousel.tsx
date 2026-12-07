@@ -3,7 +3,7 @@
 // Module 10054 (Carousel)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

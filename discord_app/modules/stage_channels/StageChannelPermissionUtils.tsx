@@ -1,6 +1,6 @@
-// === Module 6023: StageChannelPermissionUtils ===
+// === Module 6024: StageChannelPermissionUtils ===
 
-// Module 6023 (StageChannelPermissionUtils)
+// Module 6024 (StageChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5043 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;

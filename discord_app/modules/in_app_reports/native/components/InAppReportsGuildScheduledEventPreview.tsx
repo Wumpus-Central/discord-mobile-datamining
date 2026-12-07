@@ -1,8 +1,8 @@
-// === Module 14959: InAppReportsGuildScheduledEventPreview ===
+// === Module 15003: InAppReportsGuildScheduledEventPreview ===
 
-// Module 14959 (InAppReportsGuildScheduledEventPreview)
+// Module 15003 (InAppReportsGuildScheduledEventPreview)
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 
@@ -34,7 +34,7 @@ export default function GuildScheduledEventPreview(event) {
     const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: null };
     const intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t.SDTOL7);
-    const items1 = [closure_5(tmp2(5707).Text, obj3), ];
+    const items1 = [closure_5(tmp2(5708).Text, obj3), ];
     const obj4 = { style: null, children: null };
     const items2 = [tmp.itemContainer, ];
     const obj5 = { borderColor: tmp2(5183).hexWithOpacity(tmp.borderColor.color, 0.08) };
@@ -43,14 +43,14 @@ export default function GuildScheduledEventPreview(event) {
     const obj6 = { style: tmp.guildInfo, children: null };
     const obj7 = { guild: stateFromStores, size: null, selected: false };
     const hexWithOpacityResult = tmp2(5183).hexWithOpacity(tmp.borderColor.color, 0.08);
-    obj7.size = tmp2(6650).GuildIconSizes.XXSMALL;
+    obj7.size = tmp2(6651).GuildIconSizes.XXSMALL;
     const items3 = [closure_5(GuildIconDefault, obj7), ];
     const obj8 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
-    items3[1] = closure_5(tmp2(5707).Text, obj8);
+    items3[1] = closure_5(tmp2(5708).Text, obj8);
     obj6.children = items3;
     const items4 = [closure_6(View, obj6), ];
     const obj9 = { style: tmp.eventName, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: event.name };
-    items4[1] = closure_5(tmp2(5707).Text, obj9);
+    items4[1] = closure_5(tmp2(5708).Text, obj9);
     obj4.children = items4;
     items1[1] = closure_6(View, obj4);
     obj2.children = items1;

@@ -1,8 +1,8 @@
-// === Module 7267: useWideAuthView ===
+// === Module 7268: useWideAuthView ===
 
-// Module 7267 (useWideAuthView)
+// Module 7268 (useWideAuthView)
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7268 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7269 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/useWideAuthView.tsx");

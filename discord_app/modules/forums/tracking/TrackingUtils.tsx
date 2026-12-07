@@ -1,20 +1,20 @@
-// === Module 8215: TrackingUtils ===
+// === Module 8216: TrackingUtils ===
 
-// Module 8215 (TrackingUtils)
+// Module 8216 (TrackingUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5044 */;
-import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8219 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8220 */;
-import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8221 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6110 */;
+import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8220 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8221 */;
+import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8222 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import ThreadMembersStore from "ThreadMembersStore" /* 8216 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8217 */;
+import ThreadMembersStore from "ThreadMembersStore" /* 8217 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8218 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import DraftStore from "DraftStore" /* 8211 */;
+import DraftStore from "DraftStore" /* 8212 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8213 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8219 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8214 */;
 
 require = fn;
 function collectForumAnalyticsMetadata(sessionId) {
@@ -71,7 +71,7 @@ function collectForumAnalyticsMetadata(sessionId) {
   }
   return tmp;
 }
-const DraftType = fn(8211).DraftType;
+const DraftType = fn(8212).DraftType;
 const Permissions = fn(1071).Permissions;
 const ChannelFlags = fn(5042).ChannelFlags;
 const constants = fn(1112).ThreadSortOrderReadableForAnalytics;

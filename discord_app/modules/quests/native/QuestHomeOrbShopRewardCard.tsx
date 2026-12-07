@@ -1,11 +1,11 @@
-// === Module 16984: QuestHomeOrbShopRewardCard ===
+// === Module 17033: QuestHomeOrbShopRewardCard ===
 
-// Module 16984 (QuestHomeOrbShopRewardCard)
+// Module 17033 (QuestHomeOrbShopRewardCard)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8292 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9458 */;
-import getProductName from "getProductName" /* 9491 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8293 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9459 */;
+import getProductName from "getProductName" /* 9492 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -48,10 +48,10 @@ export default function QuestHomeOrbShopRewardCard(product) {
     const obj2 = { children: null };
     const obj3 = { style: tmp5.assetTile, children: null };
     const obj4 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT };
-    obj3.children = closure_6(stateFromStores(16985), obj4);
+    obj3.children = closure_6(stateFromStores(17034), obj4);
     const items3 = [closure_6(closure_4, obj3), ];
     const obj5 = { product, collectibleProductState: null, hidePrice: true };
-    items3[1] = closure_6(stateFromStores(9474), obj5);
+    items3[1] = closure_6(stateFromStores(9475), obj5);
     obj2.children = items3;
     const obj6 = { style: items2, accessible: true, accessibilityRole: "text", accessibilityLabel: tmp10, children: closure_8(closure_7, obj2) };
     return closure_6(closure_4, obj6);

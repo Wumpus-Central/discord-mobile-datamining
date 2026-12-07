@@ -1,25 +1,25 @@
-// === Module 14019: GuildBoostSlotsInventory ===
+// === Module 14063: GuildBoostSlotsInventory ===
 
-// Module 14019 (GuildBoostSlotsInventory)
+// Module 14063 (GuildBoostSlotsInventory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 5938 */;
-import useCountdownDefault from "useCountdown" /* 5996 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6038 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
-import _modDef14020 from "module_14020" /* 14020 */;
-import SubscriptionPlaceholderPattern from "SubscriptionPlaceholderPattern" /* 14021 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import actions_BillingActionCreatorsAll from "actions/BillingActionCreators" /* 5939 */;
+import useCountdownDefault from "useCountdown" /* 5997 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6039 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import _modDef14064 from "module_14064" /* 14064 */;
+import SubscriptionPlaceholderPattern from "SubscriptionPlaceholderPattern" /* 14065 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8446 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8447 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import TextStyles from "TextStyles" /* 5792 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -105,8 +105,8 @@ function GuildBoostSlot(guildBoostSlot) {
       const obj6 = { variant: "body-md/medium", color: "control-brand-foreground", children: null };
       const intl2 = guildBoostSlot(1113).intl;
       obj6.children = intl2.string(guildBoostSlot(1113).t.jqqLb6);
-      obj5.children = closure_10(guildBoostSlot(5707).Text, obj6);
-      tmp6Result2 = closure_10(guildBoostSlot(6808).PressableOpacity, obj5);
+      obj5.children = closure_10(guildBoostSlot(5708).Text, obj6);
+      tmp6Result2 = closure_10(guildBoostSlot(6809).PressableOpacity, obj5);
     }
     obj3.action = tmp6Result2;
     obj3.isLast = tmp;
@@ -156,8 +156,8 @@ function UnusedGuildBoostSlots(unusedSlots) {
     const obj5 = { variant: "body-md/medium", color: "text-link", children: null };
     const intl2 = found(1113).intl;
     obj5.children = intl2.string(found(1113).t["7KyPor"]);
-    obj4.children = closure_10(found(5707).Text, obj5);
-    obj2.action = closure_10(found(6808).PressableOpacity, obj4);
+    obj4.children = closure_10(found(5708).Text, obj5);
+    obj2.action = closure_10(found(6809).PressableOpacity, obj4);
     obj2.isLast = 0 === found.length;
     tmp4 = closure_10(GuildBoostSlotsInventoryRow, obj2);
   }
@@ -195,7 +195,7 @@ function BoostedGuildInfo(guild) {
     const items1 = [refs(Text_Text.Text, obj5), ];
     const obj6 = { style: tmp.guildInfoRowBottom, children: null };
     const obj7 = { source: null, style: null };
-    obj7.source = _modDef14020;
+    obj7.source = _modDef14064;
     obj7.style = tmp.guildInfoRowIcon;
     const items2 = [refs(FastImageDefault, obj7), ];
     const obj8 = { style: tmp.guildInfoSubscriptionCount, variant: "body-xs/semibold", color: "interactive-text-active", children: null };
@@ -243,20 +243,20 @@ function BoostedGuild(arg0) {
   }
   items2[1] = prop;
   obj7.style = items2;
-  const items3 = [closure_10(guildBoostSlots(5903), obj7), , ];
+  const items3 = [closure_10(guildBoostSlots(5904), obj7), , ];
   let tmp11Result = null;
   if (null != guildBannerSource) {
     const obj8 = { style: tmp.subscriptionImageOverlay };
     tmp11Result = closure_10(View, obj8);
   }
   items3[1] = tmp11Result;
-  items3[2] = closure_10(guildBoostSlots(14025), { guild: stateFromStores, theme: stateFromStores1 });
+  items3[2] = closure_10(guildBoostSlots(14069), { guild: stateFromStores, theme: stateFromStores1 });
   obj6.children = items3;
   const items4 = [closure_11(View, obj6), closure_10(BoostedGuildInfo, { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length })];
   obj5.children = items4;
   const items5 = [closure_11(View, obj5), ];
   const obj9 = { guild: stateFromStores, numGuildBoostSlots: guildBoostSlots.length };
-  const tmp13 = guildBoostSlots(5903);
+  const tmp13 = guildBoostSlots(5904);
   items5[1] = closure_10(View, { children: guildBoostSlots.map((guildBoostSlot, index) => refs(GuildBoostSlot, { guild: stateFromStores, guildBoostSlot, isLast: index === guildBoostSlots.length - 1 }, guildBoostSlot.id)) });
   obj4.children = items5;
   return closure_11(View, obj4);
@@ -300,7 +300,7 @@ export default function GuildBoostSlotsInventory() {
   const tmp = closure_13();
   const effect = noop.useEffect(() => {
     const subscriptions = actions_BillingActionCreatorsAll.fetchSubscriptions();
-    const guildBoostSlots = valueResult(8448).fetchGuildBoostSlots();
+    const guildBoostSlots = valueResult(8449).fetchGuildBoostSlots();
   }, []);
   items = [SubscriptionStore];
   const stateFromStores = initialize.useStateFromStores(items, () => premiumTypeSubscription.getPremiumTypeSubscription());
@@ -338,7 +338,7 @@ export default function GuildBoostSlotsInventory() {
         const obj7 = { style: tmp.header, variant: "body-sm/medium", color: "text-default", children: null };
         const intl = tmp3(1113).intl;
         obj7.children = intl.string(tmp3(1113).t.gB9oQ7);
-        const items3 = [closure_10(tmp3(5707).Text, obj7), found.map((guildId) => refs(BoostedGuild, { guildId, guildBoostSlots: valueResult[guildId] }, guildId))];
+        const items3 = [closure_10(tmp3(5708).Text, obj7), found.map((guildId) => refs(BoostedGuild, { guildId, guildBoostSlots: valueResult[guildId] }, guildId))];
         obj6.children = items3;
         tmp10Result = closure_11(closure_12, obj6);
       }

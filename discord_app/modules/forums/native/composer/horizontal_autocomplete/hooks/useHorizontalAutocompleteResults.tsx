@@ -1,7 +1,7 @@
-// === Module 11128: useHorizontalAutocompleteResults ===
+// === Module 11165: useHorizontalAutocompleteResults ===
 
-// Module 11128 (useHorizontalAutocompleteResults)
-import AutocompleteOptions from "AutocompleteOptions" /* 11129 */;
+// Module 11165 (useHorizontalAutocompleteResults)
+import AutocompleteOptions from "AutocompleteOptions" /* 11166 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,6 +1,6 @@
-// === Module 12660: ? ===
+// === Module 12704: ? ===
 
-// Module 12660
+// Module 12704
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_12_mech_ultraviolet.webp.js");

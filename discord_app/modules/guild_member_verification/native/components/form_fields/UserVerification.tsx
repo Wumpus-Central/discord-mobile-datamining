@@ -1,10 +1,10 @@
-// === Module 6820: UserVerification ===
+// === Module 6821: UserVerification ===
 
-// Module 6820 (UserVerification)
+// Module 6821 (UserVerification)
 import util from "util" /* 1113 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6821 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import IdentityVerificationFieldDefault from "IdentityVerificationField" /* 6822 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

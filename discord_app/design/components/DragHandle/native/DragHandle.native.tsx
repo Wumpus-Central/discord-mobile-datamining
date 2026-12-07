@@ -1,10 +1,10 @@
-// === Module 6803: DragHandle ===
+// === Module 6804: DragHandle ===
 
-// Module 6803 (DragHandle)
+// Module 6804 (DragHandle)
 import apply from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import BaseIconButton from "BaseIconButton" /* 6804 */;
-import DragIcon from "DragIcon" /* 6805 */;
+import BaseIconButton from "BaseIconButton" /* 6805 */;
+import DragIcon from "DragIcon" /* 6806 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

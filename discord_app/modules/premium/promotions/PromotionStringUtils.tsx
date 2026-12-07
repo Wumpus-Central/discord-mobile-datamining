@@ -1,11 +1,11 @@
-// === Module 13854: PromotionStringUtils ===
+// === Module 13898: PromotionStringUtils ===
 
-// Module 13854 (PromotionStringUtils)
+// Module 13898 (PromotionStringUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import PriceUtils from "PriceUtils" /* 5975 */;
+import PriceUtils from "PriceUtils" /* 5976 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
 
 require = fn;

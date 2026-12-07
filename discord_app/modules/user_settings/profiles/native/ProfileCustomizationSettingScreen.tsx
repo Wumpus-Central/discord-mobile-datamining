@@ -1,17 +1,17 @@
-// === Module 16488: ProfileCustomizationSettingScreen ===
+// === Module 16538: ProfileCustomizationSettingScreen ===
 
-// Module 16488 (ProfileCustomizationSettingScreen)
+// Module 16538 (ProfileCustomizationSettingScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10336 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16489 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16542 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10372 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 16539 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 16591 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10334 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8639 */;
-import WidgetStore from "WidgetStore" /* 14832 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10370 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
+import WidgetStore from "WidgetStore" /* 14876 */;
 
 const require = globalThis.__r;
 
@@ -34,7 +34,7 @@ const View = fn(17).View;
 const ProfileCustomizationSubsection = fn(1081).ProfileCustomizationSubsection;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsSections: map1 } = Constants);
-const UserProfileSections = fn(8713).UserProfileSections;
+const UserProfileSections = fn(8714).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 const createStyles = fn(5186);

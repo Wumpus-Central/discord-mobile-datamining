@@ -1,6 +1,6 @@
-// === Module 18961: conjureChangeRows ===
+// === Module 19006: conjureChangeRows ===
 
-// Module 18961 (conjureChangeRows)
+// Module 19006 (conjureChangeRows)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
@@ -43,33 +43,15 @@ export function conjureShareRows(stateFromStores, name) {
   const obj = { key: "bots", text: null };
   const intl = util.intl;
   obj.text = intl.string(_modDef4338.eSpjGV);
-  items = [obj, ];
+  items = [obj, , ];
   const obj2 = { key: "location", text: null };
   const intl2 = util.intl;
   obj2.text = intl2.formatToPlainString(_modDef4338.c3xGbr, { server: name });
   items[1] = obj2;
-  let prop;
-  if (stateFromStores != null) {
-    prop = stateFromStores.preview_application_id;
-  }
-  let usesPreviewAppResult = null != prop;
-  if (usesPreviewAppResult) {
-    usesPreviewAppResult = ConjureProjectTypes.usesPreviewApp(stateFromStores);
-    const tmpResult = ConjureProjectTypes;
-  }
-  if (!usesPreviewAppResult) {
-    let preview_app_chosen;
-    if (stateFromStores != null) {
-      preview_app_chosen = stateFromStores.preview_app_chosen;
-    }
-    usesPreviewAppResult = true === preview_app_chosen;
-  }
-  if (!usesPreviewAppResult) {
-    const obj4 = { key: "test_app", text: null };
-    const intl3 = util.intl;
-    obj4.text = intl3.string(_modDef4338["+5f47F"]);
-    items.push(obj4);
-  }
+  const obj4 = { key: "test_app", text: null };
+  const intl3 = util.intl;
+  obj4.text = intl3.string(_modDef4338["+5f47F"]);
+  items[2] = obj4;
   let supported_surfaces;
   if (stateFromStores != null) {
     supported_surfaces = stateFromStores.supported_surfaces;
@@ -78,14 +60,14 @@ export function conjureShareRows(stateFromStores, name) {
     supported_surfaces = [];
   }
   const items1 = [...supported_surfaces];
-  let prop1;
+  let prop;
   if (stateFromStores != null) {
-    prop1 = stateFromStores.preview_supported_surfaces;
+    prop = stateFromStores.preview_supported_surfaces;
   }
-  if (prop1 == null) {
-    prop1 = [];
+  if (prop == null) {
+    prop = [];
   }
-  HermesBuiltin.arraySpread(prop1, tmp8);
+  HermesBuiltin.arraySpread(prop, tmp4);
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET)) {
     const obj5 = { key: "profile_widget", text: null };
     const intl4 = util.intl;
@@ -135,53 +117,47 @@ export function conjureMoveRows(stateFromStores, target, name) {
   }
   return items;
 }
-export function conjureMakePersonalRows(preview_app_chosen, target) {
-  const arr = conjureLeaveServerRows(target);
-  let usesPreviewAppResult = ConjureProjectTypes.usesPreviewApp(preview_app_chosen);
-  if (usesPreviewAppResult) {
-    usesPreviewAppResult = true !== preview_app_chosen.preview_app_chosen;
-  }
-  if (usesPreviewAppResult) {
-    const obj2 = { key: "test_app", text: null };
-    const intl = util.intl;
-    obj2.text = intl.string(_modDef4338.jKXaUH);
-    arr.push(obj2);
-  }
-  const supported_surfaces = preview_app_chosen.supported_surfaces;
+export function conjureMakePersonalRows(supported_surfaces, target) {
+  items = [...conjureLeaveServerRows(target)];
+  const obj = { key: "test_app", text: null };
+  const intl = util.intl;
+  obj.text = intl.string(_modDef4338.jKXaUH);
+  items[tmp] = obj;
+  supported_surfaces = supported_surfaces.supported_surfaces;
   let hasItem;
   if (supported_surfaces != null) {
     hasItem = supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET);
   }
   if (true === hasItem) {
-    const obj3 = { key: "profile_widget", text: null };
+    const obj2 = { key: "profile_widget", text: null };
     const intl2 = util.intl;
-    obj3.text = intl2.string(_modDef4338.HHZxrL);
-    arr.push(obj3);
+    obj2.text = intl2.string(_modDef4338.HHZxrL);
+    items.push(obj2);
   }
-  const supported_surfaces2 = preview_app_chosen.supported_surfaces;
+  const supported_surfaces2 = supported_surfaces.supported_surfaces;
   let hasItem1;
   if (supported_surfaces2 != null) {
     hasItem1 = supported_surfaces2.includes(ConjureProjectTypes.ConjureSupportedSurface.OVERLAY);
   }
   if (true === hasItem1) {
-    const obj4 = { key: "overlay", text: null };
+    const obj3 = { key: "overlay", text: null };
     const intl3 = util.intl;
-    obj4.text = intl3.string(_modDef4338.rVTFDs);
-    arr.push(obj4);
+    obj3.text = intl3.string(_modDef4338.rVTFDs);
+    items.push(obj3);
   }
-  if (tmpResult.isProjectGuildCollaborationEnabled(preview_app_chosen)) {
-    const obj5 = { key: "collaboration", text: null };
+  if (tmp2Result.isProjectGuildCollaborationEnabled(supported_surfaces)) {
+    const obj4 = { key: "collaboration", text: null };
     const intl4 = util.intl;
-    obj5.text = intl4.string(_modDef4338["+a1lOS"]);
-    arr.push(obj5);
+    obj4.text = intl4.string(_modDef4338["+a1lOS"]);
+    items.push(obj4);
   }
-  const obj6 = { key: "only_you", text: null };
+  const obj5 = { key: "only_you", text: null };
   const intl5 = util.intl;
-  obj6.text = intl5.string(_modDef4338.TrTx1Z);
-  arr.push(obj6);
-  const obj7 = { key: "location", text: null };
+  obj5.text = intl5.string(_modDef4338.TrTx1Z);
+  items.push(obj5);
+  const obj6 = { key: "location", text: null };
   const intl6 = util.intl;
-  obj7.text = intl6.string(_modDef4338["GC/COK"]);
-  arr.push(obj7);
-  return arr;
+  obj6.text = intl6.string(_modDef4338["GC/COK"]);
+  items.push(obj6);
+  return items;
 }

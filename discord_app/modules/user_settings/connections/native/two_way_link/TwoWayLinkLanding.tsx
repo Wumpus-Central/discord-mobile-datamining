@@ -1,16 +1,16 @@
-// === Module 7862: TwoWayLinkLanding ===
+// === Module 7863: TwoWayLinkLanding ===
 
-// Module 7862 (TwoWayLinkLanding)
+// Module 7863 (TwoWayLinkLanding)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import TableRow from "TableRow" /* 6799 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7863 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import TableRow from "TableRow" /* 6800 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7864 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -46,7 +46,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   }
   items1[1] = imgStyle;
   obj5.style = items1;
-  const items2 = [closure_6(valueProps(5903), obj5), , , ];
+  const items2 = [closure_6(valueProps(5904), obj5), , , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: twoWayLinkStyles.title, accessibilityRole: "header", children: null };
   let tmp11 = headerConnect;
   if (stateFromStores) {
@@ -59,7 +59,7 @@ export function TwoWayLinkLanding(learnMoreLink) {
   items2[1] = closure_6(Text_Text.Text, obj6);
   items2[2] = closure_6(Text_Text.Text, { variant: "body-md/medium", color: "text-default", style: twoWayLinkStyles.body, children: body });
   const obj7 = { variant: "body-md/medium", color: "text-default", style: twoWayLinkStyles.body, children: body };
-  const tmp10 = valueProps(5903);
+  const tmp10 = valueProps(5904);
   items2[3] = closure_6(closure_3, {
     style: tmp.valueProps,
     children: valueProps.map((label, index) => {

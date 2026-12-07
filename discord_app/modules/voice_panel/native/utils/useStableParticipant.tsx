@@ -1,10 +1,10 @@
-// === Module 19878: useStableParticipant ===
+// === Module 19928: useStableParticipant ===
 
-// Module 19878 (useStableParticipant)
+// Module 19928 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import NicknameUtils from "NicknameUtils" /* 5802 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9863 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11553 */;
+import NicknameUtils from "NicknameUtils" /* 5803 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9864 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11590 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

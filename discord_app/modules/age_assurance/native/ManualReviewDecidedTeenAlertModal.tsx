@@ -1,15 +1,15 @@
-// === Module 8174: ManualReviewDecidedTeenAlertModal ===
+// === Module 8175: ManualReviewDecidedTeenAlertModal ===
 
-// Module 8174 (ManualReviewDecidedTeenAlertModal)
+// Module 8175 (ManualReviewDecidedTeenAlertModal)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef3658 from "module_3658" /* 3658 */;
-import AlertModal from "AlertModal" /* 5633 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import AlertModal from "AlertModal" /* 5634 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const FALLBACK_TEEN_AGE_RANGE = fn(5842).FALLBACK_TEEN_AGE_RANGE;
+const FALLBACK_TEEN_AGE_RANGE = fn(5843).FALLBACK_TEEN_AGE_RANGE;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/native/ManualReviewDecidedTeenAlertModal.tsx");
@@ -21,7 +21,7 @@ export default function ManualReviewDecidedTeenAlertModal(teenAgeRange) {
       variant: "body-md/normal",
       color: "text-link",
       onPress() {
-        const obj = closure_1_1(7974);
+        const obj = closure_1_1(7975);
         const intl = closure_1_0(1113).intl;
         return obj.openUrl(closure_1_1(2194).getArticleURL(intl.string(closure_1_1(3658).agiNYw)));
       },

@@ -1,8 +1,8 @@
-// === Module 19986: useSoundboardCoachmark ===
+// === Module 20036: useSoundboardCoachmark ===
 
-// Module 19986 (useSoundboardCoachmark)
+// Module 20036 (useSoundboardCoachmark)
 import dismissible_content from "dismissible_content" /* 5019 */;
-import useControlsLockDefault from "useControlsLock" /* 19868 */;
+import useControlsLockDefault from "useControlsLock" /* 19918 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

@@ -1,7 +1,7 @@
-// === Module 11341: useVerifyMentionResults ===
+// === Module 11378: useVerifyMentionResults ===
 
-// Module 11341 (useVerifyMentionResults)
-import useGuildMemberVerificationDefault from "useGuildMemberVerification" /* 11342 */;
+// Module 11378 (useVerifyMentionResults)
+import useGuildMemberVerificationDefault from "useGuildMemberVerification" /* 11379 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

@@ -1,24 +1,24 @@
-// === Module 10879: BugReporterModal ===
+// === Module 10915: BugReporterModal ===
 
-// Module 10879 (BugReporterModal)
+// Module 10915 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import UploadDefault from "Upload" /* 6514 */;
-import UploadPlatform from "UploadPlatform" /* 6515 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import TableRadioRow from "TableRadioRow" /* 6891 */;
-import HeaderActionButton from "HeaderActionButton" /* 7854 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import UploadDefault from "Upload" /* 6515 */;
+import UploadPlatform from "UploadPlatform" /* 6516 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import TableRadioRow from "TableRadioRow" /* 6892 */;
+import HeaderActionButton from "HeaderActionButton" /* 7855 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import BugReportStore from "BugReportStore" /* 10878 */;
+import BugReportStore from "BugReportStore" /* 10914 */;
 import n from "module_671" /* 671 */;
 
 require = fn;
@@ -53,7 +53,8 @@ class BugCreateScreen {
     closure_22 = undefined;
     closure_23 = undefined;
     closure_24 = undefined;
-    closure_25 = async function _pickAttachment() {
+    closure_25 = undefined;
+    closure_26 = async function _pickAttachment() {
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -87,15 +88,15 @@ class BugCreateScreen {
               if (obj14.isIOS()) {
                 c5 = 1;
                 c6 = 1;
-                const obj4 = { value: mimeType(size[27]).launchImageLibraryAsync({ mediaType: "mixed", includeBase64: false, selectionLimit: 1 }), done: false };
+                const obj4 = { value: mimeType(size[28]).launchImageLibraryAsync({ mediaType: "mixed", includeBase64: false, selectionLimit: 1 }), done: false };
                 return obj4;
               } else {
                 c5 = 2;
                 c6 = 1;
-                const obj5 = { value: filename(size[28]).handleDocumentSelection({ pickMultiple: false }), done: false };
+                const obj5 = { value: filename(size[29]).handleDocumentSelection({ pickMultiple: false }), done: false };
                 return obj5;
               }
-              obj14 = filename(size[26]);
+              obj14 = filename(size[27]);
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -177,7 +178,7 @@ class BugCreateScreen {
         }
       }
     };
-    closure_26 = async function _handleAttachmentSelect() {
+    closure_27 = async function _handleAttachmentSelect() {
       if (c3 === 2) {
         c3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -210,7 +211,7 @@ class BugCreateScreen {
               const obj4 = {
                 value: (function pickAttachment() {
                           const self = this;
-                          const apply = closure_1_25.apply;
+                          const apply = closure_1_26.apply;
                           if (typeof apply === "unknown") {
                             let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                           } else {
@@ -449,14 +450,14 @@ class BugCreateScreen {
                                 const intl2 = closure_2_0(1113).intl;
                                 obj5.text = intl2.string(closure_2_0(1113).t.jB8yOL);
                                 obj5.duration = duration;
-                                closure_2_1(5898).open("BUG_REPORT_BUG_SUBMITTED", obj5);
-                                const obj6 = closure_2_1(5898);
+                                closure_2_1(5899).open("BUG_REPORT_BUG_SUBMITTED", obj5);
+                                const obj6 = closure_2_1(5899);
                               } else {
                                 const obj7 = { text: null, variant: "critical" };
                                 const intl = closure_2_0(1113).intl;
                                 obj7.text = intl.string(closure_2_0(1113).t["4t1o0u"]);
-                                closure_2_1(5898).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
-                                const obj4 = closure_2_1(5898);
+                                closure_2_1(5899).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
+                                const obj4 = closure_2_1(5899);
                               }
                               c6 = 3;
                             }
@@ -501,7 +502,7 @@ class BugCreateScreen {
                         }
                         c5 = 1;
                         c6 = 1;
-                        const obj11 = { value: closure_2_0(10881).submitReport(closure_131_0, closure_131_1, closure_131_2), done: false };
+                        const obj11 = { value: closure_2_0(10917).submitReport(closure_131_0, closure_131_1, closure_131_2), done: false };
                         return obj11;
                       } catch (tmp46) {
                         c6 = tmp;
@@ -524,10 +525,10 @@ class BugCreateScreen {
                     let intl2 = handleSubmit(1113).intl;
                     obj5.text = intl2.string(handleSubmit(1113).t.Uuqbcm);
                     obj5.duration = duration;
-                    screenshot(5898).open("BUG_REPORT_SUBMITTING_BUG", obj5);
+                    screenshot(5899).open("BUG_REPORT_SUBMITTING_BUG", obj5);
                     closure_1_16(true);
                     first8();
-                    let obj9 = screenshot(5898);
+                    let obj9 = screenshot(5899);
                   }
                   priority = 3;
                 } else {
@@ -536,7 +537,7 @@ class BugCreateScreen {
                     let obj7 = { text: null, variant: "critical" };
                     let intl = handleSubmit(1113).intl;
                     obj7.text = intl.string(handleSubmit(1113).t["4t1o0u"]);
-                    screenshot(5898).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
+                    screenshot(5899).open("BUG_REPORT_FAILED_TO_SUBMIT", obj7);
                     callback(false);
                     priority = 3;
                     const obj8 = { value: undefined, done: true };
@@ -544,7 +545,7 @@ class BugCreateScreen {
                   } else {
                     description = 1;
                     priority = 1;
-                    let obj10 = { value: handleSubmit(10880).getAttachments(first3), done: false };
+                    let obj10 = { value: handleSubmit(10916).getAttachments(first3), done: false };
                     return obj10;
                   }
                 }
@@ -733,9 +734,45 @@ class BugCreateScreen {
         })();
       }
     }, items4);
+    tmp30 = closure_4(closure_5.useState(false), 2);
+    [tmp31, closure_25] = tmp30;
+    effect4 = closure_5.useEffect(() => {
+      closure_1 = async function _checkPendingUpdate() {
+        closure_1 = tmp3;
+        await closure_2_1(closure_2_2[23]).getOtaStatus();
+        if (1 === tmp7) {
+          c2 = 0;
+          c4 = 3;
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 !== 2) {
+          closure_128_0 = value;
+          if (!closure_129_0) {
+            closure_1_25("pending_restart" === closure_128_0);
+          }
+          c2 = 0;
+        }
+        return value;
+      };
+      c0 = false;
+      (function checkPendingUpdate() {
+        const self = this;
+        const apply = closure_1.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      })();
+      return () => {
+        c0 = true;
+      };
+    }, []);
     items5 = [];
     items5[0] = first3;
-    effect4 = closure_5.useEffect(() => {
+    effect5 = closure_5.useEffect(() => {
       if (first3.length > ref.current) {
         const current = ref.current;
         if (current != null) {
@@ -743,47 +780,67 @@ class BugCreateScreen {
         }
       }
     }, items5);
-    tmp31 = closure_11;
-    tmp33 = closure_10;
-    tmp32 = closure_12;
-    obj1 = { bottomOffset: screenshotUri(closure_2[30]).TEXT_AREA_HEIGHT, children: null };
-    obj20 = { spacing: 24, style: tmp.container, children: null };
-    obj21 = { spacing: 8, children: null };
-    obj22 = { variant: "body-sm/semibold", color: "text-subtle", children: null };
-    intl = screenshotUri(closure_2[14]).intl;
-    obj22.children = intl.string(screenshotUri(closure_2[14]).t.tM969v);
-    items6 = [, ];
-    items6[0] = closure_10(screenshotUri(closure_2[32]).Text, obj22);
-    obj23 = { children: null };
-    obj24 = {
+    tmp34 = closure_11;
+    tmp36 = closure_10;
+    tmp35 = closure_12;
+    obj1 = { bottomOffset: screenshotUri(closure_2[31]).TEXT_AREA_HEIGHT, children: null };
+    obj21 = { spacing: 24, style: tmp.container, children: null };
+    tmp36Result = null;
+    if (tmp31) {
+      obj22 = { type: "critical", title: null, message: null, role: "status" };
+      intl = tmp21(tmp22[14]).intl;
+      obj22.title = intl.string(tmp21(tmp22[14]).t.cTVCIK);
+      intl2 = tmp21(tmp22[14]).intl;
+      obj22.message = intl2.string(tmp21(tmp22[14]).t.x18RUs);
+      tmp36Result = tmp36(tmp21(tmp22[33]).InlineNotice, obj22);
+    }
+    items6 = [, , , , , , , ];
+    items6[0] = tmp36Result;
+    obj23 = { spacing: 8, children: null };
+    obj24 = { variant: "body-sm/semibold", color: "text-subtle", children: null };
+    intl3 = tmp21(tmp22[14]).intl;
+    obj24.children = intl3.string(tmp21(tmp22[14]).t.tM969v);
+    items7 = [, ];
+    items7[0] = tmp36(tmp21(tmp22[34]).Text, obj24);
+    obj25 = { children: null };
+    obj26 = {
       horizontal: true,
       ref,
       contentContainerStyle: tmp.attachmentCarousel,
-      children: first3.map((uri) => {
-            const obj = { style: closure_2.attachmentContainer, children: null };
+      children: first3.map((uri, index) => {
+            const intl = screenshotUri(closure_2[14]).intl;
+            const formatToPlainStringResult = intl.formatToPlainString(screenshotUri(closure_2[14]).t.E7JBwL, { index: index + 1 });
+            const obj2 = { style: closure_2.attachmentContainer, children: null };
+            const obj3 = { accessible: true, accessibilityRole: "image", accessibilityLabel: formatToPlainStringResult, children: null };
             const size = { uri: uri.item.uri, isImage: uri.isImage, isVideo: uri.isVideo, height: 280, width: 134 };
-            items = [first4(screenshot(closure_2[34]), size), ];
-            const obj2 = {
+            obj3.children = first4(screenshot(closure_2[36]), size);
+            items = [first4(first2, obj3), ];
+            const obj4 = {
               onPress: () => {
                 closure_8((arr) => arr.filter((item) => item !== closure_1_0));
               },
               style: closure_2.closeContainer,
-              children: first4(screenshotUri(closure_2[36]).Icon, { source: screenshot(closure_2[37]), size: screenshotUri(closure_2[36]).Icon.Sizes.REFRESH_SMALL_16, color: screenshot(closure_2[8]).unsafe_rawColors.WHITE })
+              accessibilityRole: "button",
+              accessibilityLabel: null,
+              children: null
             };
             closure_0 = uri;
-            items[1] = first4(screenshotUri(closure_2[35]).PressableOpacity, obj2);
-            obj.children = items;
-            return closure_11(first2, obj, uri.id);
+            const intl2 = screenshotUri(closure_2[14]).intl;
+            obj4.accessibilityLabel = intl2.formatToPlainString(screenshotUri(closure_2[14]).t.FxKgb3, { name: formatToPlainStringResult });
+            obj4.children = first4(screenshotUri(closure_2[38]).Icon, { source: screenshot(closure_2[39]), size: screenshotUri(closure_2[38]).Icon.Sizes.REFRESH_SMALL_16, color: screenshot(closure_2[8]).unsafe_rawColors.WHITE });
+            items[1] = first4(screenshotUri(closure_2[37]).PressableOpacity, obj4);
+            obj2.children = items;
+            return closure_11(first2, obj2, uri.id);
           })
     };
-    items7 = [, ];
-    items7[0] = closure_10(closure_7, obj24);
-    obj25 = { text: null, onPress: null };
-    intl2 = screenshotUri(closure_2[14]).intl;
-    obj25.text = intl2.string(screenshotUri(closure_2[14]).t.HVxmOD);
-    obj25.onPress = function handleAttachmentSelect() {
+    items8 = [, ];
+    items8[0] = tmp36(closure_7, obj26);
+    obj27 = { text: null, onPress: null };
+    intl4 = tmp21(tmp22[14]).intl;
+    obj27.text = intl4.string(tmp21(tmp22[14]).t.HVxmOD);
+    obj27.onPress = function handleAttachmentSelect() {
       const self = this;
-      const apply = closure_26.apply;
+      const apply = closure_27.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -791,32 +848,31 @@ class BugCreateScreen {
       }
       return applyArgumentsResult;
     };
-    items7[1] = closure_10(screenshotUri(closure_2[38]).Button, obj25);
+    items8[1] = tmp36(tmp21(tmp22[40]).Button, obj27);
+    obj25.children = items8;
+    items7[1] = tmp34(tmp21(tmp22[35]).Card, obj25);
     obj23.children = items7;
-    items6[1] = closure_11(screenshotUri(closure_2[33]).Card, obj23);
-    obj21.children = items6;
-    items8 = [, , , , , , ];
-    items8[0] = closure_11(screenshotUri(closure_2[31]).Stack, obj21);
-    obj26 = { label: null, placeholder: null, onChange: null, clearable: true, autoCapitalize: "sentences" };
-    intl3 = screenshotUri(closure_2[14]).intl;
-    obj26.label = intl3.string(screenshotUri(closure_2[14]).t.OZRgjw);
-    intl4 = screenshotUri(closure_2[14]).intl;
-    obj26.placeholder = intl4.string(screenshotUri(closure_2[14]).t["6mpW05"]);
-    obj26.onChange = tmp2[1];
-    items8[1] = closure_10(screenshotUri(closure_2[39]).TextInput, obj26);
+    items6[1] = tmp34(tmp21(tmp22[32]).Stack, obj23);
+    obj28 = { label: null, placeholder: null, onChange: null, clearable: true, autoCapitalize: "sentences" };
+    intl5 = tmp21(tmp22[14]).intl;
+    obj28.label = intl5.string(tmp21(tmp22[14]).t.OZRgjw);
+    intl6 = tmp21(tmp22[14]).intl;
+    obj28.placeholder = intl6.string(tmp21(tmp22[14]).t["6mpW05"]);
+    obj28.onChange = tmp2[1];
+    items6[2] = tmp36(tmp21(tmp22[41]).TextInput, obj28);
     if (!stateFromStores) {
-      items8[2] = stateFromStores;
-      obj27 = { title: null, defaultValue: null, onChange: null, hasIcons: true, children: null };
-      intl7 = tmp21(tmp22[14]).intl;
-      obj27.title = intl7.string(tmp21(tmp22[14]).t.xMXLda);
+      items6[3] = stateFromStores;
+      obj29 = { title: null, defaultValue: null, onChange: null, hasIcons: true, children: null };
+      intl9 = tmp21(tmp22[14]).intl;
+      obj29.title = intl9.string(tmp21(tmp22[14]).t.xMXLda);
       if (num == null) {
         num = -1;
       }
-      obj27.defaultValue = num;
-      obj27.onChange = tmp6[1];
+      obj29.defaultValue = num;
+      obj29.onChange = tmp6[1];
       tmp21Result = tmp21(tmp22[21]);
       priorities = tmp21Result.getPriorities();
-      obj27.children = priorities.map((value) => {
+      obj29.children = priorities.map((value) => {
         value = value.value;
         ({ title, description, emoji } = value);
         const obj = { value, label: title, subLabel: description, icon: null };
@@ -828,33 +884,33 @@ class BugCreateScreen {
         obj.icon = refs(tmp, obj2);
         return refs(TableRadioRow.TableRadioRow, obj, value);
       });
-      items8[3] = tmp33(tmp21(tmp22[45]).TableRadioGroup, obj27);
-      obj28 = { label: null, placeholder: null, onChange: null, autoCorrect: true, autoCapitalize: "sentences" };
-      intl8 = tmp21(tmp22[14]).intl;
-      obj28.label = intl8.string(tmp21(tmp22[14]).t["1SplH2"]);
-      intl9 = tmp21(tmp22[14]).intl;
-      obj28.placeholder = intl9.string(tmp21(tmp22[14]).t.CQmAZd);
-      obj28.onChange = tmp4[1];
-      items8[4] = tmp33(tmp21(tmp22[46]).TextArea, obj28);
-      obj29 = { label: null, placeholder: null, onChange: null, clearable: true };
+      items6[4] = tmp36(tmp21(tmp22[47]).TableRadioGroup, obj29);
+      obj30 = { label: null, placeholder: null, onChange: null, autoCorrect: true, autoCapitalize: "sentences" };
       intl10 = tmp21(tmp22[14]).intl;
-      obj29.label = intl10.string(tmp21(tmp22[14]).t["7p5pqh"]);
+      obj30.label = intl10.string(tmp21(tmp22[14]).t["1SplH2"]);
       intl11 = tmp21(tmp22[14]).intl;
-      obj29.placeholder = intl11.string(tmp21(tmp22[14]).t.HewMzo);
-      obj29.onChange = tmp7[1];
-      items8[5] = tmp33(tmp21(tmp22[39]).TextInput, obj29);
-      tmp35 = closure_6;
-      obj30 = { style: null, children: null };
-      obj30.style = tmp.offButton;
-      obj31 = { text: null, size: "sm", variant: "secondary", onPress: null };
+      obj30.placeholder = intl11.string(tmp21(tmp22[14]).t.CQmAZd);
+      obj30.onChange = tmp4[1];
+      items6[5] = tmp36(tmp21(tmp22[48]).TextArea, obj30);
+      obj31 = { label: null, placeholder: null, onChange: null, clearable: true };
       intl12 = tmp21(tmp22[14]).intl;
-      obj31.text = intl12.string(tmp21(tmp22[14]).t["636e+U"]);
-      obj31.onPress = function onPress() {
-        const result = screenshotUri(closure_2[47]).setDeveloperOptionSettings({ bugReporterEnabled: false });
-        const obj = screenshotUri(closure_2[47]);
-        screenshot(closure_2[48]).terminate(true);
+      obj31.label = intl12.string(tmp21(tmp22[14]).t["7p5pqh"]);
+      intl13 = tmp21(tmp22[14]).intl;
+      obj31.placeholder = intl13.string(tmp21(tmp22[14]).t.HewMzo);
+      obj31.onChange = tmp7[1];
+      items6[6] = tmp36(tmp21(tmp22[41]).TextInput, obj31);
+      tmp39 = closure_6;
+      obj32 = { style: null, children: null };
+      obj32.style = tmp.offButton;
+      obj33 = { text: null, size: "sm", variant: "secondary", onPress: null };
+      intl14 = tmp21(tmp22[14]).intl;
+      obj33.text = intl14.string(tmp21(tmp22[14]).t["636e+U"]);
+      obj33.onPress = function onPress() {
+        const result = screenshotUri(closure_2[49]).setDeveloperOptionSettings({ bugReporterEnabled: false });
+        const obj = screenshotUri(closure_2[49]);
+        screenshot(closure_2[50]).terminate(true);
         state.setState({ isReportOpen: false });
-        const obj2 = screenshot(closure_2[48]);
+        const obj2 = screenshot(closure_2[50]);
         screenshot(closure_2[11]).pop();
         const arr = screenshot(closure_2[11]);
         const obj4 = { text: null, variant: "success" };
@@ -862,49 +918,49 @@ class BugCreateScreen {
         obj4.text = intl.string(screenshotUri(closure_2[14]).t["J3/feu"]);
         screenshot(closure_2[18]).open("BUG_REPORT_HAS_BEEN_TURNED_OFF_TEXT", obj4);
       };
-      obj30.children = tmp33(tmp21(tmp22[38]).Button, obj31);
-      items8[6] = tmp33(closure_6, obj30);
-      obj20.children = items8;
-      obj1.children = tmp31(screenshotUri(closure_2[31]).Stack, obj20);
+      obj32.children = tmp36(tmp21(tmp22[40]).Button, obj33);
+      items6[7] = tmp36(closure_6, obj32);
+      obj21.children = items6;
+      obj1.children = tmp34(screenshotUri(closure_2[32]).Stack, obj21);
       items9 = [, ];
-      items9[0] = tmp33(screenshotUri(closure_2[29]).KeyboardAwareScrollView, obj1);
-      tmp33Result = null;
+      items9[0] = tmp36(screenshotUri(closure_2[30]).KeyboardAwareScrollView, obj1);
+      tmp36Result1 = null;
       if (first4) {
-        tmp33Result = tmp33(function Submitting() {
+        tmp36Result1 = tmp36(function Submitting() {
           const tmp = closure_14();
           const obj = { style: tmp.submittingOverlay, children: null };
-          items = [first4(screenshot(closure_2[49]), { sticker: first5, animated: true, size: 148 }), ];
+          items = [first4(screenshot(closure_2[51]), { sticker: first5, animated: true, size: 148 }), ];
           const obj3 = { style: tmp.submittingText, variant: "heading-sm/medium", children: null };
           const intl = screenshotUri(closure_2[14]).intl;
           obj3.children = intl.string(screenshotUri(closure_2[14]).t.Uuqbcm);
-          items[1] = first4(screenshotUri(closure_2[32]).Text, obj3);
+          items[1] = first4(screenshotUri(closure_2[34]).Text, obj3);
           obj.children = items;
           return closure_11(first2, obj);
         }, {});
       }
-      obj32 = { children: null };
-      items9[1] = tmp33Result;
-      obj32.children = items9;
-      return tmp31(tmp32, obj32);
+      obj34 = { children: null };
+      items9[1] = tmp36Result1;
+      obj34.children = items9;
+      return tmp34(tmp35, obj34);
     } else {
-      obj33 = { title: null, hasIcons: false, children: null };
-      intl5 = tmp21(tmp22[14]).intl;
-      obj33.title = intl5.string(tmp21(tmp22[14]).t["77VVd8"]);
-      obj34 = { disabled: null, onPress: null, label: null, arrow: true };
-      obj34.disabled = null == first7;
-      obj34.onPress = function onPress() {
-        return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10918, dependencyMap.paths), "BugReporterFeatureActionSheet", { features: null != first7 ? first7.features : [], feature: first8, setFeature });
+      obj35 = { title: null, hasIcons: false, children: null };
+      intl7 = tmp21(tmp22[14]).intl;
+      obj35.title = intl7.string(tmp21(tmp22[14]).t["77VVd8"]);
+      obj36 = { disabled: null, onPress: null, label: null, arrow: true };
+      obj36.disabled = null == first7;
+      obj36.onPress = function onPress() {
+        return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10955, dependencyMap.paths), "BugReporterFeatureActionSheet", { features: null != first7 ? first7.features : [], feature: first8, setFeature });
       };
       if (null != first8) {
         name = first8.name;
       } else {
-        intl6 = tmp21(tmp22[14]).intl;
-        name = intl6.string(tmp21(tmp22[14]).t["77VVd8"]);
+        intl8 = tmp21(tmp22[14]).intl;
+        name = intl8.string(tmp21(tmp22[14]).t["77VVd8"]);
       }
-      obj34.label = name;
-      obj34 = tmp33(tmp21(tmp22[41]).TableRow, obj34);
-      obj33.children = obj34;
-      tmp33Result1 = tmp33(tmp21(tmp22[40]).TableRowGroup, obj33);
+      obj36.label = name;
+      obj36 = tmp36(tmp21(tmp22[43]).TableRow, obj36);
+      obj35.children = obj36;
+      tmp36Result2 = tmp36(tmp21(tmp22[42]).TableRowGroup, obj35);
     }
     return;
   }
@@ -950,6 +1006,6 @@ export default function BugReportModal(screenshotUri) {
     obj2.BUG_REPORT_CREATE = obj3;
     return obj2;
   }, items);
-  return closure_10(screenshotUri(7311).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
+  return closure_10(screenshotUri(7312).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
 };
 export { BugCreateScreen };

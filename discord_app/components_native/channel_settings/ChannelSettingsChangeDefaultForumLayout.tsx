@@ -1,9 +1,9 @@
-// === Module 19601: ChannelSettingsChangeDefaultForumLayout ===
+// === Module 19646: ChannelSettingsChangeDefaultForumLayout ===
 
-// Module 19601 (ChannelSettingsChangeDefaultForumLayout)
+// Module 19646 (ChannelSettingsChangeDefaultForumLayout)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8206 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8207 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

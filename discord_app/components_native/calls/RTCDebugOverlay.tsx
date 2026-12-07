@@ -1,20 +1,20 @@
-// === Module 14394: RTCDebugOverlay ===
+// === Module 14438: RTCDebugOverlay ===
 
-// Module 14394 (RTCDebugOverlay)
+// Module 14438 (RTCDebugOverlay)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5418 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7567 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14395 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14439 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import RTCDebugStore from "RTCDebugStore" /* 5417 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -96,9 +96,9 @@ function RTCDebugGeneral() {
   }
   const obj5 = { title: "general", children: null };
   const obj6 = { obj: null };
-  const tmp4 = channelId(5803)(stateFromStores1);
+  const tmp4 = channelId(5804)(stateFromStores1);
   obj4.name = name;
-  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(5803)(stateFromStores1) } };
+  obj6.obj = { guild: obj4, channel: { id: channelId, name: channelId(5804)(stateFromStores1) } };
   obj5.children = closure_14(ObjectKV, obj6);
   return closure_14(Section, obj5);
 }

@@ -1,10 +1,10 @@
-// === Module 15662: GroupAvatar ===
+// === Module 15718: GroupAvatar ===
 
-// Module 15662 (GroupAvatar)
+// Module 15718 (GroupAvatar)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 

@@ -1,14 +1,14 @@
-// === Module 17920: ShelfBlock ===
+// === Module 17960: ShelfBlock ===
 
-// Module 17920 (ShelfBlock)
+// Module 17960 (ShelfBlock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8673 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9458 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8674 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9459 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
 
 require = fn;
 function ListEdgeSpacer() {

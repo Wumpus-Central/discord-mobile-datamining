@@ -1,24 +1,24 @@
-// === Module 16833: UserSettingsAuthedApps ===
+// === Module 16882: UserSettingsAuthedApps ===
 
-// Module 16833 (UserSettingsAuthedApps)
+// Module 16882 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7617 */;
-import applications from "applications" /* 7838 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9139 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9148 */;
-import EmbedIcon from "EmbedIcon" /* 15019 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7304 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7618 */;
+import applications from "applications" /* 7839 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9140 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9149 */;
+import EmbedIcon from "EmbedIcon" /* 15063 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7551 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7552 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
-const FetchState = fn(7551).FetchState;
+const FetchState = fn(7552).FetchState;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -114,5 +114,5 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  return closure_10(app(6799).TableRow, obj2);
+  return closure_10(app(6800).TableRow, obj2);
 }

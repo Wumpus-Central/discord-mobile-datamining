@@ -1,19 +1,19 @@
-// === Module 11605: MoreTipsModal ===
+// === Module 11642: MoreTipsModal ===
 
-// Module 11605 (MoreTipsModal)
+// Module 11642 (MoreTipsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5943 */;
-import MetricEvents from "MetricEvents" /* 5948 */;
-import HeaderActionButton from "HeaderActionButton" /* 7854 */;
-import _modDef7855 from "module_7855" /* 7855 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11600 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11606 */;
-import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 11612 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
+import MetricEvents from "MetricEvents" /* 5949 */;
+import HeaderActionButton from "HeaderActionButton" /* 7855 */;
+import _modDef7856 from "module_7856" /* 7856 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11637 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11643 */;
+import WasThisHelpfulSectionDefault from "WasThisHelpfulSection" /* 11649 */;
 import noop from "module_19" /* 19 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10572 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10608 */;
 
 require = fn;
 function MoreTipsModalScreen(learnMore) {
@@ -89,7 +89,7 @@ export default function MoreTipsModal(headerStyle) {
             onPress() {
               return warningId(senderId[12]).popWithKey(channelId);
             },
-            source: _modDef7855,
+            source: _modDef7856,
             iconSize: native.IconSizes.MEDIUM,
             accessibilityLabel: null
           };

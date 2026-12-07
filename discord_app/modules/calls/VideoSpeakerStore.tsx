@@ -1,13 +1,13 @@
-// === Module 9874: VideoSpeakerStore ===
+// === Module 9875: VideoSpeakerStore ===
 
-// Module 9874 (VideoSpeakerStore)
+// Module 9875 (VideoSpeakerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SpeakingStore from "SpeakingStore" /* 6026 */;
+import SpeakingStore from "SpeakingStore" /* 6027 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import apply from "apply" /* 12 */;
 

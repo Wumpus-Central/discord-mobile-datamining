@@ -1,12 +1,12 @@
-// === Module 13823: SocialLayerStorefrontWishlistItemCard ===
+// === Module 13867: SocialLayerStorefrontWishlistItemCard ===
 
-// Module 13823 (SocialLayerStorefrontWishlistItemCard)
+// Module 13867 (SocialLayerStorefrontWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8791 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8792 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import SentGiftsStore from "SentGiftsStore" /* 13821 */;
+import SentGiftsStore from "SentGiftsStore" /* 13865 */;
 
 const require = fn;
 const jsxProd = fn(21);

@@ -1,6 +1,6 @@
-// === Module 18204: HappeningNowCardUser ===
+// === Module 18244: HappeningNowCardUser ===
 
-// Module 18204 (HappeningNowCardUser)
+// Module 18244 (HappeningNowCardUser)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import noop from "module_19" /* 19 */;
@@ -9,7 +9,7 @@ import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_7 = fn(17290).HappeningNowCardTrackingType;
+let closure_7 = fn(17339).HappeningNowCardTrackingType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsx = fn(21).jsx;
 const LARGE = fn(1188).AvatarSizes.LARGE;
@@ -39,8 +39,8 @@ export default noop.memo(function HappeningNowCardUser(index) {
     obj2.highlighted_user_ids = items;
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     if (null != stateFromStores) {
-      asyncRequireImpl(5758, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
-      const promise = asyncRequireImpl(5758, dependencyMap.paths);
+      asyncRequireImpl(5759, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
+      const promise = asyncRequireImpl(5759, dependencyMap.paths);
     }
   }, items2);
   let obj = index(guildId[10]);

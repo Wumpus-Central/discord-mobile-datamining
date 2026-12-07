@@ -1,16 +1,16 @@
-// === Module 11994: PlaintextFilePreviewModal ===
+// === Module 12031: PlaintextFilePreviewModal ===
 
-// Module 11994 (PlaintextFilePreviewModal)
+// Module 12031 (PlaintextFilePreviewModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7578 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 11993 */;
-import useDownloadedFile from "useDownloadedFile" /* 11997 */;
-import PlaintextFileMarkdownPreviewDefault from "PlaintextFileMarkdownPreview" /* 11998 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7579 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12030 */;
+import useDownloadedFile from "useDownloadedFile" /* 12034 */;
+import PlaintextFileMarkdownPreviewDefault from "PlaintextFileMarkdownPreview" /* 12035 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -90,7 +90,7 @@ export default function PlaintextFilePreviewModal(url) {
   const tmp2 = first(noop.useState(true), 2);
   first = tmp2[0];
   noop = tmp2[1];
-  const MARKDOWN_LANGUAGES = url(12006).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12043).MARKDOWN_LANGUAGES;
   const parts = str.split(".");
   const hasItem = MARKDOWN_LANGUAGES.has(parts.slice(-1)[0]);
   const tmp7 = first(noop.useState(true), 2);
@@ -162,12 +162,12 @@ export default function PlaintextFilePreviewModal(url) {
           items,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { IconComponent: url(7848).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
+            const obj = { IconComponent: url(7849).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
             const intl = url(1113).intl;
             obj.accessibilityLabel = intl.string(url(1113).t.PdRCRg);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return renderMarkdown(url(7854).HeaderActionButton, obj);
+            return renderMarkdown(url(7855).HeaderActionButton, obj);
           }
         });
       },
@@ -179,5 +179,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj[memo.PREVIEW] = obj2;
     return obj;
   }, items1);
-  return first1(url(12007).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
+  return first1(url(12044).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
 };

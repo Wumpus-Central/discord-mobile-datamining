@@ -1,15 +1,15 @@
-// === Module 20284: BlockedUserInGdmActionSheet ===
+// === Module 20334: BlockedUserInGdmActionSheet ===
 
-// Module 20284 (BlockedUserInGdmActionSheet)
+// Module 20334 (BlockedUserInGdmActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import TableRow from "TableRow" /* 6799 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20285 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import TableRow from "TableRow" /* 6800 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20335 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -88,11 +88,11 @@ function UserCalloutAvatars(userIds) {
       obj3.size = REFRESH_MEDIUM_32;
       let tmp6 = closure_10(tmp(1188).Avatar, obj3);
     } else {
-      tmp6 = closure_10(tmp(12276).UserIcon, {});
+      tmp6 = closure_10(tmp(12312).UserIcon, {});
     }
   } else {
     const obj4 = { users: found, size: tmp(1188).AvatarSizes.REFRESH_MEDIUM_32 };
-    return closure_10(tmp(9975).FacepileGroupDMAvatar, obj4);
+    return closure_10(tmp(9978).FacepileGroupDMAvatar, obj4);
   }
   const obj = userIds(504);
 }
@@ -134,7 +134,7 @@ function BlockedUserInGDMDescription(arg0) {
   }
 }
 const View = fn(17).View;
-const SharedSpaceWarningConstants = fn(15535);
+const SharedSpaceWarningConstants = fn(15591);
 ({ BlockWarningEngagements: metroImportDefault, GdmWarningMedium: closure_8 } = SharedSpaceWarningConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);

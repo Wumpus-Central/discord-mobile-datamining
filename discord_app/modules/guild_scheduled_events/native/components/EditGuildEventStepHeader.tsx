@@ -1,7 +1,7 @@
-// === Module 9172: EditGuildEventStepHeader ===
+// === Module 9173: EditGuildEventStepHeader ===
 
-// Module 9172 (EditGuildEventStepHeader)
-import Text_Text from "Text/Text" /* 5707 */;
+// Module 9173 (EditGuildEventStepHeader)
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

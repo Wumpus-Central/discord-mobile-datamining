@@ -1,22 +1,22 @@
-// === Module 19598: ChannelSettingsChangeCategory ===
+// === Module 19643: ChannelSettingsChangeCategory ===
 
-// Module 19598 (ChannelSettingsChangeCategory)
+// Module 19643 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6579 */;
-import TableRow from "TableRow" /* 6799 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import Form from "Form" /* 8182 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import TableRow from "TableRow" /* 6800 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import Form from "Form" /* 8183 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7555 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7556 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
@@ -286,7 +286,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const obj = channelId(504);
   const navigation = channelId(1505).useNavigation();
   const obj2 = channelId(1505);
-  const appChannelBotUserId = channelId(12044).useAppChannelBotUserId(channel);
+  const appChannelBotUserId = channelId(12081).useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });
 };

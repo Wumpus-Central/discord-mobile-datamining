@@ -1,15 +1,15 @@
-// === Module 9810: AppStoreOverlayStatsCarousel ===
+// === Module 9811: AppStoreOverlayStatsCarousel ===
 
-// Module 9810 (AppStoreOverlayStatsCarousel)
+// Module 9811 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import AnalyticsActions from "AnalyticsActions" /* 9665 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9676 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9811 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9812 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import AnalyticsActions from "AnalyticsActions" /* 9666 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9812 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9813 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

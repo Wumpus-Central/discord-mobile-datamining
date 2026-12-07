@@ -1,13 +1,13 @@
-// === Module 11399: AvailableForumTag ===
+// === Module 11436: AvailableForumTag ===
 
-// Module 11399 (AvailableForumTag)
+// Module 11436 (AvailableForumTag)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import EmojiDefault from "Emoji" /* 7575 */;
-import native from "native" /* 9091 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import EmojiDefault from "Emoji" /* 7576 */;
+import native from "native" /* 9092 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 
 const require = globalThis.__r;
 

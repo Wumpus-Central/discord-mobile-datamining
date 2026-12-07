@@ -1,8 +1,8 @@
-// === Module 8822: Banner ===
+// === Module 8823: Banner ===
 
-// Module 8822 (Banner)
+// Module 8823 (Banner)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

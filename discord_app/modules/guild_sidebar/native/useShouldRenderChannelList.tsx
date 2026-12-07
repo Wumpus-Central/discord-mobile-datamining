@@ -1,12 +1,12 @@
-// === Module 18373: useShouldRenderChannelList ===
+// === Module 18415: useShouldRenderChannelList ===
 
-// Module 18373 (useShouldRenderChannelList)
+// Module 18415 (useShouldRenderChannelList)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CacheStore from "CacheStore" /* 9684 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import CacheStore from "CacheStore" /* 9685 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;

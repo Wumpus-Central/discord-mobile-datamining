@@ -109,7 +109,7 @@ function matchesClearFilters(arg0, arr) {
   return tmp;
 }
 const RelationshipTypes = fn(1071).RelationshipTypes;
-const ClearFriendRequestFilters = fn(7956).ClearFriendRequestFilters;
+const ClearFriendRequestFilters = fn(7957).ClearFriendRequestFilters;
 const map = new Map();
 let set = new Set();
 const set1 = new Set();
@@ -118,7 +118,7 @@ let closure_16 = 0;
 const dependencyMap = {};
 let closure_18 = 0;
 let size = 0;
-let closure_21 = { friends: "label", blocked: "fileFinishedImporting", ignored: "replace", blockedOrIgnored: "AnalyticEvents" };
+let closure_21 = { friends: "t", blocked: "Symbol", ignored: "color", blockedOrIgnored: "then" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = initializeDefault.Store;

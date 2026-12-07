@@ -1,10 +1,10 @@
-// === Module 10737: openConjureDevicePermissionPrompt ===
+// === Module 10773: openConjureDevicePermissionPrompt ===
 
-// Module 10737 (openConjureDevicePermissionPrompt)
+// Module 10773 (openConjureDevicePermissionPrompt)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import AlertModal from "AlertModal" /* 5633 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10736 */;
+import AlertModal from "AlertModal" /* 5634 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10772 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/device_permissions/openConjureDevicePermissionPrompt.native.tsx");

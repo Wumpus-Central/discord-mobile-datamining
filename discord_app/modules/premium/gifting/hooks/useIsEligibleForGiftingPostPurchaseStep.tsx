@@ -1,7 +1,7 @@
-// === Module 13833: useIsEligibleForGiftingPostPurchaseStep ===
+// === Module 13877: useIsEligibleForGiftingPostPurchaseStep ===
 
-// Module 13833 (useIsEligibleForGiftingPostPurchaseStep)
-import GiftingPostPurchaseModalExperiment2 from "GiftingPostPurchaseModalExperiment" /* 13834 */;
+// Module 13877 (useIsEligibleForGiftingPostPurchaseStep)
+import GiftingPostPurchaseModalExperiment2 from "GiftingPostPurchaseModalExperiment" /* 13878 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/hooks/useIsEligibleForGiftingPostPurchaseStep.tsx");

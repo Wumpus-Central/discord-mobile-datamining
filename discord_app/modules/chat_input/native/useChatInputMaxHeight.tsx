@@ -1,14 +1,14 @@
-// === Module 12863: useChatInputMaxHeight ===
+// === Module 12906: useChatInputMaxHeight ===
 
-// Module 12863 (useChatInputMaxHeight)
+// Module 12906 (useChatInputMaxHeight)
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2026 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import useKeyboardType from "useKeyboardType" /* 5774 */;
-import timingPresets from "timingPresets" /* 6638 */;
-import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6646 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import useKeyboardType from "useKeyboardType" /* 5775 */;
+import timingPresets from "timingPresets" /* 6639 */;
+import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6647 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
@@ -23,8 +23,8 @@ function getChatInputMaxHeight() {
   }
   return Math.min(200, Math.max(2 * CHAT_INPUT_PILL_CONTENT_SIZE, useWindowDimensions.getWindowDimensions({ ignoreKeyboard: true }).height - systemKeyboardHeight - 200));
 }
-const CHAT_INPUT_PILL_CONTENT_SIZE = fn(12829).CHAT_INPUT_PILL_CONTENT_SIZE;
-let items = [{ code: "(function getChatInputMaxHeightWorklet_useChatInputMaxHeightTsx1(){let[getKeyboardStateWorklet,KeyboardTypes,getWindowDimensionsWorklet,MAX_HEIGHT,MIN_HEIGHT]=this.__closure;const{keyboardHeight:keyboardHeightSystem,customKeyboardHeight:customKeyboardHeight,keyboardType:keyboardType}=getKeyboardStateWorklet();const keyboardHeight=keyboardType!==KeyboardTypes.SYSTEM?customKeyboardHeight:keyboardHeightSystem;const window=getWindowDimensionsWorklet({ignoreKeyboard:true});const windowHeightNoKeyboard=window.height-keyboardHeight;return Math.min(MAX_HEIGHT,Math.max(MIN_HEIGHT*2,windowHeightNoKeyboard-MAX_HEIGHT));})" }, fn(12864).getKeyboardStateWorklet, fn(1631).KeyboardTypes, fn(12865).getWindowDimensionsWorklet, 200, CHAT_INPUT_PILL_CONTENT_SIZE];
+const CHAT_INPUT_PILL_CONTENT_SIZE = fn(12873).CHAT_INPUT_PILL_CONTENT_SIZE;
+let items = [{ code: "(function getChatInputMaxHeightWorklet_useChatInputMaxHeightTsx1(){let[getKeyboardStateWorklet,KeyboardTypes,getWindowDimensionsWorklet,MAX_HEIGHT,MIN_HEIGHT]=this.__closure;const{keyboardHeight:keyboardHeightSystem,customKeyboardHeight:customKeyboardHeight,keyboardType:keyboardType}=getKeyboardStateWorklet();const keyboardHeight=keyboardType!==KeyboardTypes.SYSTEM?customKeyboardHeight:keyboardHeightSystem;const window=getWindowDimensionsWorklet({ignoreKeyboard:true});const windowHeightNoKeyboard=window.height-keyboardHeight;return Math.min(MAX_HEIGHT,Math.max(MIN_HEIGHT*2,windowHeightNoKeyboard-MAX_HEIGHT));})" }, fn(12907).getKeyboardStateWorklet, fn(1631).KeyboardTypes, fn(12908).getWindowDimensionsWorklet, 200, CHAT_INPUT_PILL_CONTENT_SIZE];
 let closure_129_0;
 let closure_129_1;
 let closure_129_2;
@@ -43,7 +43,7 @@ const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7];
 getChatInputMaxHeightWorklet.__closure = items1;
 getChatInputMaxHeightWorklet.__workletHash = 12937272049735;
 getChatInputMaxHeightWorklet.__initData = tmp2;
-const items2 = [{ code: "(function getChatInputHeightAnimationTimingWorklet_useChatInputMaxHeightTsx2(contentSize,minHeight){let[getChatInputMaxHeightWorklet,withTiming,timingFastDuration,Easing]=this.__closure;const value=Math.min(Math.max(contentSize,minHeight),getChatInputMaxHeightWorklet());return withTiming(value,{duration:timingFastDuration,easing:Easing.linear});})" }, getChatInputMaxHeightWorklet, fn(5733).withTiming, fn(6638).timingFastDuration, fn(1658).Easing];
+const items2 = [{ code: "(function getChatInputHeightAnimationTimingWorklet_useChatInputMaxHeightTsx2(contentSize,minHeight){let[getChatInputMaxHeightWorklet,withTiming,timingFastDuration,Easing]=this.__closure;const value=Math.min(Math.max(contentSize,minHeight),getChatInputMaxHeightWorklet());return withTiming(value,{duration:timingFastDuration,easing:Easing.linear});})" }, getChatInputMaxHeightWorklet, fn(5734).withTiming, fn(6639).timingFastDuration, fn(1658).Easing];
 let closure_130_0;
 let closure_130_1;
 let closure_130_2;
@@ -70,14 +70,14 @@ export default function useChatInputMaxHeight(arg0) {
       closure_1((arg0) => {
         let systemKeyboardHeight = closure_0(2026).getSystemKeyboardHeight();
         const obj = closure_0(2026);
-        const customKeyboardHeight = closure_0(6646).getCustomKeyboardHeight();
-        const obj2 = closure_0(6646);
-        const keyboardType = closure_0(5774).getKeyboardType();
+        const customKeyboardHeight = closure_0(6647).getCustomKeyboardHeight();
+        const obj2 = closure_0(6647);
+        const keyboardType = closure_0(5775).getKeyboardType();
         if (keyboardType !== closure_0(1631).KeyboardTypes.SYSTEM) {
           systemKeyboardHeight = customKeyboardHeight;
         }
         let tmp6 = arg0;
-        const obj3 = closure_0(5774);
+        const obj3 = closure_0(5775);
         const bound = Math.min(200, Math.max(2 * closure_2_6, closure_0(1499).getWindowDimensions({ ignoreKeyboard: true }).height - systemKeyboardHeight - 200));
         if (arg0 !== bound) {
           tmp6 = bound;

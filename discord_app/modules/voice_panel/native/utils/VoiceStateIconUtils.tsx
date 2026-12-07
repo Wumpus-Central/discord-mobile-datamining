@@ -2,6 +2,7 @@
 
 // Module 9241 (VoiceStateIconUtils)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
+import util from "util" /* 1113 */;
 import useLocalSelfMuteDeaf from "useLocalSelfMuteDeaf" /* 9242 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
@@ -27,6 +28,36 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/utils/VoiceS
 
 export { MuteDeafenIconState };
 export const VideoIconState = obj2;
+export function getMuteDeafenIconAccessibilityLabel(muteDeafenIconState) {
+  if (obj.DEAFENED_SERVER === muteDeafenIconState) {
+    const intl5 = util.intl;
+    return intl5.string(util.t.btxSdB);
+  } else if (obj.DEAFENED === muteDeafenIconState) {
+    const intl4 = util.intl;
+    return intl4.string(util.t.NjmiOL);
+  } else if (obj.MUTED_SERVER === muteDeafenIconState) {
+    const intl3 = util.intl;
+    return intl3.string(util.t.uLddbQ);
+  } else if (obj.MUTED_LOCAL === muteDeafenIconState) {
+    const intl2 = util.intl;
+    return intl2.string(util.t.Q8Uzof);
+  } else if (obj.MUTED === muteDeafenIconState) {
+    const intl = util.intl;
+    return intl.string(util.t.tjtv3P);
+  }
+}
+export function getVideoIconAccessibilityLabel(videoIconState) {
+  if (obj2.VIDEO_DISABLED_LOCAL_AUTO === videoIconState) {
+    const intl3 = util.intl;
+    return intl3.string(util.t.m2Hyj0);
+  } else if (obj2.VIDEO_DISABLED_LOCAL === videoIconState) {
+    const intl2 = util.intl;
+    return intl2.string(util.t["PXMZ/+"]);
+  } else if (obj2.VIDEO_ACTIVE === videoIconState) {
+    const intl = util.intl;
+    return intl.string(util.t.FlNoSV);
+  }
+}
 export function useStableVoiceParticipant(arg0, arg1) {
   _require = arg0;
   closure_1 = arg1;

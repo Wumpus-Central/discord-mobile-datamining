@@ -1,10 +1,10 @@
-// === Module 19366: Separators ===
+// === Module 19411: Separators ===
 
-// Module 19366 (Separators)
+// Module 19411 (Separators)
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
-const SearchConstants = fn(9034);
+const SearchConstants = fn(9035);
 ({ MEDIA_ITEM_GAP_WIDTH, FILES_OR_LINKS_GAP_WIDTH } = SearchConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);

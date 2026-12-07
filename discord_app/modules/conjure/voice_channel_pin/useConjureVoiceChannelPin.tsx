@@ -1,8 +1,8 @@
-// === Module 19103: useConjureVoiceChannelPin ===
+// === Module 19148: useConjureVoiceChannelPin ===
 
-// Module 19103 (useConjureVoiceChannelPin)
-import useChannelName from "useChannelName" /* 5803 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10742 */;
+// Module 19148 (useConjureVoiceChannelPin)
+import useChannelName from "useChannelName" /* 5804 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10778 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -12,7 +12,7 @@ import PermissionStore from "PermissionStore" /* 5118 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7814 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7815 */;
 
 const require = globalThis.__r;
 

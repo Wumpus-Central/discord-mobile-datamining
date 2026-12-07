@@ -1,8 +1,8 @@
-// === Module 7352: NavScrim ===
+// === Module 7353: NavScrim ===
 
-// Module 7352 (NavScrim)
+// Module 7353 (NavScrim)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7295 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
 import noop from "module_19" /* 19 */;
 
 get_ActivityIndicator = fn(17);

@@ -1,7 +1,7 @@
-// === Module 19045: conjurePendingPlan ===
+// === Module 19090: conjurePendingPlan ===
 
-// Module 19045 (conjurePendingPlan)
-import conjureChatTurns from "conjureChatTurns" /* 7749 */;
+// Module 19090 (conjurePendingPlan)
+import conjureChatTurns from "conjureChatTurns" /* 7750 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/plan/conjurePendingPlan.tsx");

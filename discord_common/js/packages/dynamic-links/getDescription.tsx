@@ -1,6 +1,6 @@
-// === Module 14993: getDescription ===
+// === Module 15037: getDescription ===
 
-// Module 14993 (getDescription)
+// Module 15037 (getDescription)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/dynamic-links/getDescription.tsx");

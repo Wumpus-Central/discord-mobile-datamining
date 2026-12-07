@@ -1,12 +1,12 @@
-// === Module 12433: AppealIngestionExternalLink ===
+// === Module 12477: AppealIngestionExternalLink ===
 
-// Module 12433 (AppealIngestionExternalLink)
+// Module 12477 (AppealIngestionExternalLink)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import Pressables from "Pressables" /* 6808 */;
-import _mod8265 from "module_8265" /* 8265 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import Pressables from "Pressables" /* 6809 */;
+import _mod8266 from "module_8266" /* 8266 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ export default function AppealIngestionExternalLink(children) {
     children: null
   };
   const obj2 = { style: tmp.childContainer, children: null };
-  items = [closure_4(Text_Text.Text, { style: tmp.childButtonText, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: children.text }), closure_4(native.Icon, { source: _mod8265, color: tmp.chevron.color })];
+  items = [closure_4(Text_Text.Text, { style: tmp.childButtonText, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: children.text }), closure_4(native.Icon, { source: _mod8266, color: tmp.chevron.color })];
   obj2.children = items;
   obj.children = closure_5(View, obj2);
   return closure_4(Pressables.PressableHighlight, obj);

@@ -1,11 +1,11 @@
-// === Module 9067: UpcomingEventNoticesStore ===
+// === Module 9068: UpcomingEventNoticesStore ===
 
-// Module 9067 (UpcomingEventNoticesStore)
+// Module 9068 (UpcomingEventNoticesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9068 */;
+import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9069 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
 
 require = fn;
 const GuildScheduledEventsConstants = fn(5041);

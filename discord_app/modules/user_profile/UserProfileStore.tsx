@@ -1,26 +1,26 @@
-// === Module 7786: UserProfileStore ===
+// === Module 7787: UserProfileStore ===
 
-// Module 7786 (UserProfileStore)
+// Module 7787 (UserProfileStore)
 import applyDefault from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import Timers from "Timers" /* 5030 */;
-import WidgetType from "WidgetType" /* 7787 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7788 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7790 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7791 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7792 */;
-import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7793 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7794 */;
+import WidgetType from "WidgetType" /* 7788 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7789 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7791 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7792 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7793 */;
+import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7794 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7795 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 
 require = fn;
 function createUserWidgetFromServer(data) {

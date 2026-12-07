@@ -1,6 +1,6 @@
-// === Module 18984: ConjureStreamReveal ===
+// === Module 19029: ConjureStreamReveal ===
 
-// Module 18984 (ConjureStreamReveal)
+// Module 19029 (ConjureStreamReveal)
 import size from "module_2" /* 2 */;
 
 function splitsCharacter(target, sum) {

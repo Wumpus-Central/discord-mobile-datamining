@@ -1,13 +1,13 @@
-// === Module 8967: ReadStateUtils ===
+// === Module 8968: ReadStateUtils ===
 
-// Module 8967 (ReadStateUtils)
+// Module 8968 (ReadStateUtils)
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const UnreadSetting = fn(6046).UnreadSetting;
+const UnreadSetting = fn(6047).UnreadSetting;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/read_states/ReadStateUtils.tsx");
 

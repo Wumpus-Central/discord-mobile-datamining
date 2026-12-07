@@ -1,11 +1,11 @@
-// === Module 20822: UpdateAppScreen ===
+// === Module 20872: UpdateAppScreen ===
 
-// Module 20822 (UpdateAppScreen)
+// Module 20872 (UpdateAppScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3238 from "module_3238" /* 3238 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;

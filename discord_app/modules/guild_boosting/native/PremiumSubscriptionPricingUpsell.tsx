@@ -1,16 +1,16 @@
-// === Module 14055: PremiumSubscriptionPricingUpsell ===
+// === Module 14099: PremiumSubscriptionPricingUpsell ===
 
-// Module 14055 (PremiumSubscriptionPricingUpsell)
+// Module 14099 (PremiumSubscriptionPricingUpsell)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10286 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10289 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import IAPStore from "IAPStore" /* 5985 */;
+import IAPStore from "IAPStore" /* 5986 */;
 
 require = fn;
 function PricingSubheadingCopy() {

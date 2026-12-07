@@ -1,27 +1,27 @@
-// === Module 9859: ChannelRTCParticipants ===
+// === Module 9860: ChannelRTCParticipants ===
 
-// Module 9859 (ChannelRTCParticipants)
+// Module 9860 (ChannelRTCParticipants)
 import apply from "apply" /* 12 */;
 import ActivityTypes from "ActivityTypes" /* 5570 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6032 */;
-import useIsSpeaking from "useIsSpeaking" /* 7739 */;
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9861 */;
-import ContentClassificationReference from "ContentClassificationReference" /* 9862 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9863 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6033 */;
+import useIsSpeaking from "useIsSpeaking" /* 7740 */;
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 9862 */;
+import ContentClassificationReference from "ContentClassificationReference" /* 9863 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9864 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import SoundboardStore from "SoundboardStore" /* 5395 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6027 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6028 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7969 */;
+import CallStore from "CallStore" /* 7970 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SpeakingStore from "SpeakingStore" /* 6026 */;
+import SpeakingStore from "SpeakingStore" /* 6027 */;
 import UserStore from "UserStore" /* 1389 */;
-import VideoStreamStore from "VideoStreamStore" /* 9860 */;
+import VideoStreamStore from "VideoStreamStore" /* 9861 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 
 require = fn;
@@ -250,11 +250,11 @@ prototype["updateStageSpeaker"] = function updateStageSpeaker(id) {
   const stageSpeakerIds2 = self.stageSpeakerIds;
   stageSpeakerIds2.delete(id);
 };
-prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f89200) {
+prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f89291) {
   const self = this;
-  const userId = f89200;
+  const userId = f89291;
   let flag;
-  if (this.participants[f89200] != null) {
+  if (this.participants[f89291] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.USER) {
@@ -296,10 +296,10 @@ prototype["updateParticipantSpeaking"] = function updateParticipantSpeaking(f892
   }
   return flag;
 };
-prototype["updateParticipantQuality"] = function updateParticipantQuality(f89206, maxResolution, maxFrameRate) {
+prototype["updateParticipantQuality"] = function updateParticipantQuality(f89297, maxResolution, maxFrameRate) {
   const self = this;
   let flag;
-  if (this.participants[f89206] != null) {
+  if (this.participants[f89297] != null) {
     flag = arr.reduce((acc, type) => {
       let flag = acc;
       if (type.type === constants.STREAM) {

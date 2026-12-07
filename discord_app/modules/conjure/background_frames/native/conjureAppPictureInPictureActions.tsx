@@ -1,14 +1,14 @@
-// === Module 19805: conjureAppPictureInPictureActions ===
+// === Module 19855: conjureAppPictureInPictureActions ===
 
-// Module 19805 (conjureAppPictureInPictureActions)
+// Module 19855 (conjureAppPictureInPictureActions)
 import _modDef4338 from "module_4338" /* 4338 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7648 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7767 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10724 */;
-import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13713 */;
-import closeFrameDefault from "closeFrame" /* 13716 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13746 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16298 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7649 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10760 */;
+import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13757 */;
+import closeFrameDefault from "closeFrame" /* 13760 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13790 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16355 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 

@@ -1,14 +1,14 @@
-// === Module 16945: AdvertiserCtaBanner ===
+// === Module 16994: AdvertiserCtaBanner ===
 
-// Module 16945 (AdvertiserCtaBanner)
+// Module 16994 (AdvertiserCtaBanner)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ButtonHooks from "ButtonHooks" /* 5727 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import BackgroundBlurView from "BackgroundBlurView" /* 8185 */;
-import AssetUtils from "AssetUtils" /* 9775 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ButtonHooks from "ButtonHooks" /* 5728 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import BackgroundBlurView from "BackgroundBlurView" /* 8186 */;
+import AssetUtils from "AssetUtils" /* 9776 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,6 +21,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = module_1658.createAnimatedComponent(Pressable);
+const result = 2 * nativeDefault.space.PX_12;
 const createStyles = fn(5186);
 let closure_10 = createStyles.createStyles(() => {
   const obj = { outerContainer: null, ctaPressable: null, cta: null, ctaLogoContainer: null, ctaLogo: null, ctaInfo: null };
@@ -40,11 +41,11 @@ let closure_10 = createStyles.createStyles(() => {
   return obj;
 });
 let size = fn(2);
-const result = size.fileFinishedImporting("modules/quests/native/AdvertiserCtaBanner.tsx");
+const result1 = size.fileFinishedImporting("modules/quests/native/AdvertiserCtaBanner.tsx");
 
 export default function AdvertiserCtaBanner(ctaInfo) {
   ctaInfo = ctaInfo.ctaInfo;
-  ({ style, onContainerPress, onButtonPress } = ctaInfo);
+  ({ style, onContainerPress, onButtonPress, onLayout } = ctaInfo);
   const tmp = closure_10();
   let scaledImageUrl;
   if (null != ctaInfo.iconImageUri) {
@@ -53,7 +54,7 @@ export default function AdvertiserCtaBanner(ctaInfo) {
   }
   const sharedValue = _mod1658.useSharedValue(0);
   const buttonPressAnimationProps = ButtonHooks.useButtonPressAnimationProps(sharedValue);
-  const obj2 = { style: null, children: null };
+  const obj2 = { style: null, onLayout, children: null };
   items = [tmp.outerContainer, style];
   obj2.style = items;
   const obj5 = {};
@@ -75,3 +76,4 @@ export default function AdvertiserCtaBanner(ctaInfo) {
   obj2.children = metroImportDefault(closure_9, obj5);
   return metroImportDefault(module_1658.View, obj2);
 };
+export const ADVERTISER_CTA_BANNER_MIN_HEIGHT = 40 + result;

@@ -1,12 +1,12 @@
-// === Module 12926: HeroMedia ===
+// === Module 12969: HeroMedia ===
 
-// Module 12926 (HeroMedia)
+// Module 12969 (HeroMedia)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7615 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12083 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12890 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12891 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7616 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12120 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12933 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12934 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 

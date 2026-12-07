@@ -1,11 +1,11 @@
-// === Module 7656: VerifiedRoleIcon ===
+// === Module 7657: VerifiedRoleIcon ===
 
-// Module 7656 (VerifiedRoleIcon)
+// Module 7657 (VerifiedRoleIcon)
 import nativeDefault from "native" /* 575 */;
-import LinkIcon from "LinkIcon" /* 5912 */;
-import useRoleIconProps from "useRoleIconProps" /* 7640 */;
-import getHigherContrastColor from "getHigherContrastColor" /* 7657 */;
-import RoleIconDefault from "RoleIcon" /* 7658 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import useRoleIconProps from "useRoleIconProps" /* 7641 */;
+import getHigherContrastColor from "getHigherContrastColor" /* 7658 */;
+import RoleIconDefault from "RoleIcon" /* 7659 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

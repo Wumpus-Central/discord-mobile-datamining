@@ -1,23 +1,23 @@
-// === Module 10678: InstantInviteRow ===
+// === Module 10714: InstantInviteRow ===
 
-// Module 10678 (InstantInviteRow)
+// Module 10714 (InstantInviteRow)
 import nativeDefault from "native" /* 575 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10618 */;
-import InviteQueue from "InviteQueue" /* 10680 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10654 */;
+import InviteQueue from "InviteQueue" /* 10716 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10617 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10653 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10629 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10665 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const InviteQueueDefault = InviteQueue;
 
 require = fn;
 const View = fn(17).View;
-const InstantInviteSendStateStore = fn(10679);
+const InstantInviteSendStateStore = fn(10715);
 ({ setSendState: closure_9, useInstantInviteSendStates: closure_10 } = InstantInviteSendStateStore);
-const InviteSendStates = fn(5818).InviteSendStates;
+const InviteSendStates = fn(5819).InviteSendStates;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let obj = { acronym: null };

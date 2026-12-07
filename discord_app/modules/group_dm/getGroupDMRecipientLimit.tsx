@@ -1,12 +1,12 @@
-// === Module 12024: getGroupDMRecipientLimit ===
+// === Module 12061: getGroupDMRecipientLimit ===
 
-// Module 12024 (getGroupDMRecipientLimit)
+// Module 12061 (getGroupDMRecipientLimit)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import GroupDMNitroCapExperiment from "GroupDMNitroCapExperiment" /* 12026 */;
+import GroupDMNitroCapExperiment from "GroupDMNitroCapExperiment" /* 12063 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_3 = fn(12025).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+let closure_3 = fn(12062).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const Constants = fn(1071);
 ({ MAX_GROUP_DM_PARTICIPANTS: closure_4, MAX_GROUP_DM_STAFF_PARTICIPANTS: hasOwnProperty } = Constants);
 const PremiumTypes = fn(1391).PremiumTypes;

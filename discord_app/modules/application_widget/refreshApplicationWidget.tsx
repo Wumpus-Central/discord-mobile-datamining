@@ -1,6 +1,6 @@
-// === Module 14948: refreshApplicationWidget ===
+// === Module 14992: refreshApplicationWidget ===
 
-// Module 14948 (refreshApplicationWidget)
+// Module 14992 (refreshApplicationWidget)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

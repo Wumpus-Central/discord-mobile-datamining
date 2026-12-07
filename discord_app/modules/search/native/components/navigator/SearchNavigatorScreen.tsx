@@ -1,15 +1,15 @@
-// === Module 19611: SearchNavigatorScreen ===
+// === Module 19656: SearchNavigatorScreen ===
 
-// Module 19611 (SearchNavigatorScreen)
+// Module 19656 (SearchNavigatorScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5367 */;
-import Pressables from "Pressables" /* 6808 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6831 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10509 */;
-import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19336 */;
-import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19345 */;
-import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 19612 */;
+import Pressables from "Pressables" /* 6809 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6832 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
+import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19381 */;
+import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19390 */;
+import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 19657 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,10 +31,10 @@ export default function SearchNavigatorScreen(navigation) {
   const searchContext = navigation.route.params.searchContext;
   const tmp = closure_8();
   importDefault = tmp;
-  const searchSuggestionsGesture = navigation(19334).useSearchSuggestionsGesture(searchContext);
+  const searchSuggestionsGesture = navigation(19379).useSearchSuggestionsGesture(searchContext);
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
   items = [navigation.goBack, tmp.back];
-  let obj = navigation(19334);
+  let obj = navigation(19379);
   let obj2 = { children: null };
   const memo = noop.useMemo(() => {
     const obj = { children: null };
@@ -57,8 +57,8 @@ export default function SearchNavigatorScreen(navigation) {
   items3[1] = closure_5(View, { style: tmp.tabs, children: closure_5(SearchScreenLayoutDefault, { searchContext, width: useBaseAppContainerDimensionsDefault().width }) });
   obj5.children = items3;
   obj4.children = closure_6(View, obj5);
-  obj3.children = closure_5(navigation(18550).NonCollapsableGestureDetector, obj4);
-  items1[1] = closure_5(navigation(19334).SearchSuggestionsProvider, obj3);
+  obj3.children = closure_5(navigation(18592).NonCollapsableGestureDetector, obj4);
+  items1[1] = closure_5(navigation(19379).SearchSuggestionsProvider, obj3);
   obj2.children = items1;
   return closure_6(closure_7, obj2);
 };

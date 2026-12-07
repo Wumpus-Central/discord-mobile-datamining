@@ -1,17 +1,17 @@
-// === Module 17241: SettingsVoiceScreen ===
+// === Module 17290: SettingsVoiceScreen ===
 
-// Module 17241 (SettingsVoiceScreen)
+// Module 17290 (SettingsVoiceScreen)
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5193 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
-import KrispLogo2 from "KrispLogo" /* 14338 */;
-import _modDef14339 from "module_14339" /* 14339 */;
-import _modDef14340 from "module_14340" /* 14340 */;
-import SettingLayoutDefault from "SettingLayout" /* 16558 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
+import KrispLogo2 from "KrispLogo" /* 14382 */;
+import _modDef14383 from "module_14383" /* 14383 */;
+import _modDef14384 from "module_14384" /* 14384 */;
+import SettingLayoutDefault from "SettingLayout" /* 16607 */;
 import noop from "module_19" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import HelpdeskUtils from "HelpdeskUtils" /* 2194 */;
@@ -21,9 +21,9 @@ function KrispLogo() {
   const tmp = closure_12();
   const tmp4 = useThemeDefault();
   if (obj.isThemeLight(tmp4)) {
-    let tmp2Result = _modDef14339;
+    let tmp2Result = _modDef14383;
   } else {
-    tmp2Result = _modDef14340;
+    tmp2Result = _modDef14384;
   }
   const obj2 = { style: tmp.krisp, children: null };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: null };
@@ -60,7 +60,7 @@ function SystemProcessingSubLabel() {
   return tmp3;
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(8416).MobileUserSettings;
+const MobileUserSettings = fn(8417).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);

@@ -1,10 +1,10 @@
-// === Module 8198: CardSection ===
+// === Module 8199: CardSection ===
 
-// Module 8198 (CardSection)
+// Module 8199 (CardSection)
 import nativeDefault from "native" /* 575 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8199 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8200 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import TextStyles from "TextStyles" /* 5792 */;
 
 const View = fn(17).View;
 const jsxProd = fn(21);

@@ -1,12 +1,12 @@
-// === Module 7785: conjureAppInServer ===
+// === Module 7786: conjureAppInServer ===
 
-// Module 7785 (conjureAppInServer)
+// Module 7786 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7678 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7797 */;
+import ConjureUtils from "ConjureUtils" /* 7679 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;

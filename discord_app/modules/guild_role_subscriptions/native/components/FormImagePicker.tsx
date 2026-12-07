@@ -1,11 +1,11 @@
-// === Module 20682: FormImagePicker ===
+// === Module 20732: FormImagePicker ===
 
-// Module 20682 (FormImagePicker)
+// Module 20732 (FormImagePicker)
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6525 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12408 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6526 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12452 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -222,8 +222,8 @@ export default function FormImagePicker(children) {
   const obj = { style: tmp2.imageSelectionRow, children: null };
   const obj2 = { style: tmp2.buttonColumn, children: null };
   items = [
-    closure_6(tmp6(5707).Text, { style: tmp2.imageDescription, variant: "body-sm/medium", color: "text-default", children: children.description }),
-    closure_6(tmp6(5721).Button, {
+    closure_6(tmp6(5708).Text, { style: tmp2.imageDescription, variant: "body-sm/medium", color: "text-default", children: children.description }),
+    closure_6(tmp6(5722).Button, {
       text: stringResult,
       variant: "secondary",
       onPress: function handleSelectImage() {

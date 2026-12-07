@@ -1,21 +1,21 @@
-// === Module 10828: MessagePreviewText ===
+// === Module 10864: MessagePreviewText ===
 
-// Module 10828 (MessagePreviewText)
+// Module 10864 (MessagePreviewText)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useMessageAuthor from "useMessageAuthor" /* 6491 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6572 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9035 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10810 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10829 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 10830 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10849 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 10854 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10855 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useMessageAuthor from "useMessageAuthor" /* 6492 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6573 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9036 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10846 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10865 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 10866 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10885 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 10890 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10891 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -133,7 +133,7 @@ function EmbedCard(embed) {
   return React6(View, obj2);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10811);
+const InAppNotificationConstants = fn(10847);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
@@ -150,7 +150,7 @@ let obj7 = { borderRadius: nativeDefault.radii.sm, paddingTop: nativeDefault.spa
 obj6.embedAccentBar = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 let obj8 = { width: 4, marginTop: -nativeDefault.space.PX_8, marginBottom: -nativeDefault.space.PX_8, alignSelf: "stretch" };
 obj6.embedTextContainer = { flex: 1, gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_8 };
-let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "color" };
+let size = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", height: 60, width: "JSON" };
 obj6.embedMediaContainer = size;
 obj6.embedMedia = { width: "100%", height: "100%" };
 let closure_11 = createStyles.createStyles(obj6);

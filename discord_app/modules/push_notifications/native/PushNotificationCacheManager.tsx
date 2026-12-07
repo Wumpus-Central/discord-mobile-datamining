@@ -1,10 +1,10 @@
-// === Module 20268: PushNotificationCacheManager ===
+// === Module 20318: PushNotificationCacheManager ===
 
-// Module 20268 (PushNotificationCacheManager)
-import PushNotificationDefault from "PushNotification" /* 13261 */;
-import MultiAccountStore from "MultiAccountStore" /* 13268 */;
+// Module 20318 (PushNotificationCacheManager)
+import PushNotificationDefault from "PushNotification" /* 13305 */;
+import MultiAccountStore from "MultiAccountStore" /* 13312 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 const prototype = function PushNotificationCacheManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -26,11 +26,11 @@ const prototype = function PushNotificationCacheManager() {
   applyArgumentsResult.handleUserUpdate = function handleUserUpdate() {
     currentUser = currentUser.getCurrentUser();
     if (null != currentUser) {
-      applyArgumentsResult(13261).setCurrentUser(currentUser.username, currentUser.id);
-      const obj2 = applyArgumentsResult(13261);
+      applyArgumentsResult(13305).setCurrentUser(currentUser.username, currentUser.id);
+      const obj2 = applyArgumentsResult(13305);
     } else {
-      applyArgumentsResult(13261).setCurrentUser(null, null);
-      const obj = applyArgumentsResult(13261);
+      applyArgumentsResult(13305).setCurrentUser(null, null);
+      const obj = applyArgumentsResult(13305);
     }
   };
   applyArgumentsResult.syncMultiAccountUsers = function syncMultiAccountUsers() {
@@ -49,8 +49,8 @@ const prototype = function PushNotificationCacheManager() {
     } else {
       obj3 = {};
     }
-    obj4(13261).setMultiAccountUsers(obj3);
-    const obj = obj4(13261);
+    obj4(13305).setMultiAccountUsers(obj3);
+    const obj = obj4(13305);
   };
   applyArgumentsResult.handleLogout = function handleLogout() {
     const result = PushNotificationDefault.clearPushNotificationLogs();

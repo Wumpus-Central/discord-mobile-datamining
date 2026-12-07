@@ -1,10 +1,10 @@
-// === Module 13836: GiftingPostPurchaseStep ===
+// === Module 13880: GiftingPostPurchaseStep ===
 
-// Module 13836 (GiftingPostPurchaseStep)
+// Module 13880 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2976 from "module_2976" /* 2976 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10366 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10402 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;

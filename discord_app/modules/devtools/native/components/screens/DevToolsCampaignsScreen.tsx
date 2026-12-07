@@ -1,18 +1,18 @@
-// === Module 17725: DevToolsCampaignsScreen ===
+// === Module 17774: DevToolsCampaignsScreen ===
 
-// Module 17725 (DevToolsCampaignsScreen)
+// Module 17774 (DevToolsCampaignsScreen)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import TextInput from "TextInput" /* 6912 */;
-import ActionSheet from "ActionSheet" /* 7650 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9608 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 17726 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17729 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import TextInput from "TextInput" /* 6913 */;
+import ActionSheet from "ActionSheet" /* 7651 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9609 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 17775 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17778 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 
 require = fn;
 function CampaignPicker() {
-  const tmp2 = loading(17726)();
+  const tmp2 = loading(17775)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -132,7 +132,7 @@ function NitroPicker() {
   let obj = { dismissAccessibilityLabel: "Dismiss Nitro status picker", children: null };
   const obj2 = { hasIcons: false, title: "Nitro status", children: null };
   const NITRO_OPTIONS = useCampaignDevTools.NITRO_OPTIONS;
-  obj2.children = NITRO_OPTIONS.map((label) => closure_7(label(6799).TableRow, {
+  obj2.children = NITRO_OPTIONS.map((label) => closure_7(label(6800).TableRow, {
     label: label.label,
     onPress() {
       require("useCampaignDevTools").setCampaignNitro(label.value);

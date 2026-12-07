@@ -1,6 +1,6 @@
-// === Module 11974: EmojiRowUtils ===
+// === Module 12011: EmojiRowUtils ===
 
-// Module 11974 (EmojiRowUtils)
+// Module 12011 (EmojiRowUtils)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

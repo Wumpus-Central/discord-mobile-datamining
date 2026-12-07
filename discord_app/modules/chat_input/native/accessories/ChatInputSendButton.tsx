@@ -1,19 +1,19 @@
-// === Module 13093: ChatInputSendButton ===
+// === Module 13136: ChatInputSendButton ===
 
-// Module 13093 (ChatInputSendButton)
+// Module 13136 (ChatInputSendButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5698 */;
-import SendMessageIcon from "SendMessageIcon" /* 5914 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13074 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13081 */;
-import VoiceMessageButtonDefault from "VoiceMessageButton" /* 13094 */;
-import useChatInputFloatingWidthDefault from "useChatInputFloatingWidth" /* 13099 */;
+import useToken from "useToken" /* 5699 */;
+import SendMessageIcon from "SendMessageIcon" /* 5915 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13117 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13124 */;
+import VoiceMessageButtonDefault from "VoiceMessageButton" /* 13137 */;
+import useChatInputFloatingWidthDefault from "useChatInputFloatingWidth" /* 13142 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import SlowmodeStore from "SlowmodeStore" /* 9910 */;
+import SlowmodeStore from "SlowmodeStore" /* 9911 */;
 
 require = fn;
 function renderChatInputSendButton(type, arg1, state, cleanup) {
@@ -145,7 +145,7 @@ function FloatingSlot(arg0) {
   return jsx(_modDef1658.View, { style: null, children });
 }
 const View = fn(17).View;
-let closure_8 = fn(12829).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+let closure_8 = fn(12873).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsx = fn(21).jsx;
 const constants = { BUTTON_SEND: "send-button", BUTTON_SEND_DISABLED: "send-button-disabled", BUTTON_SEND_VOICE_MESSAGE: "voice-message-button", BUTTON_SEND_VOICE_MESSAGE_DISABLED: "voice-message-button-disabled" };
 const createStyles = fn(5186);

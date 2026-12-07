@@ -1,6 +1,6 @@
-// === Module 13243: ChannelAutocompleteAnalytics ===
+// === Module 13287: ChannelAutocompleteAnalytics ===
 
-// Module 13243 (ChannelAutocompleteAnalytics)
+// Module 13287 (ChannelAutocompleteAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;

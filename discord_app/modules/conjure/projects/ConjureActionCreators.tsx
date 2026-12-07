@@ -1,22 +1,22 @@
-// === Module 7755: ConjureActionCreators ===
+// === Module 7756: ConjureActionCreators ===
 
-// Module 7755 (ConjureActionCreators)
+// Module 7756 (ConjureActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7761 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7763 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7767 */;
-import createProxyTicket from "createProxyTicket" /* 7781 */;
-import conjureAppInServer from "conjureAppInServer" /* 7785 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7762 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7764 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
+import createProxyTicket from "createProxyTicket" /* 7782 */;
+import conjureAppInServer from "conjureAppInServer" /* 7786 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7756 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7757 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 
 require = fn;
@@ -1175,9 +1175,6 @@ let closure_55 = async function _updateProjectSettings() {
     if (tmp21) {
       tmp21 = !("cover_image" in closure_130_0);
     }
-    if (tmp21) {
-      tmp21 = null == closure_130_0.uses_preview_app;
-    }
     tmp18 = tmp21;
   }
   if (!tmp18) {
@@ -1581,7 +1578,7 @@ function refreshConjureInstallState(id) {
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6046).ReadStateTypes;
+const ReadStateTypes = fn(6047).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_24 = new BackoffDefault(30000, 300000);
 const set = new Set();

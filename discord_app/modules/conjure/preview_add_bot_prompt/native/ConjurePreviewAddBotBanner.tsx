@@ -1,14 +1,14 @@
-// === Module 19007: ConjurePreviewAddBotBanner ===
+// === Module 19052: ConjurePreviewAddBotBanner ===
 
-// Module 19007 (ConjurePreviewAddBotBanner)
+// Module 19052 (ConjurePreviewAddBotBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import IconButton from "IconButton" /* 8038 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18908 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import IconButton from "IconButton" /* 8039 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18953 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

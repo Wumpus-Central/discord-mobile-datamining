@@ -1,11 +1,11 @@
-// === Module 17926: TwelveDaysNotice ===
+// === Module 17966: TwelveDaysNotice ===
 
-// Module 17926 (TwelveDaysNotice)
+// Module 17966 (TwelveDaysNotice)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpression from "useTrackImpression" /* 5714 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import useTrackImpression from "useTrackImpression" /* 5715 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,7 +21,7 @@ const ContentDismissActionType = fn(5032).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const colors = ["rgba(14, 56, 100, 0.7)", "rgba(6, 138, 185, 0.7)"];
-const TextVariantsFlat = fn(5708).TextVariantsFlat;
+const TextVariantsFlat = fn(5709).TextVariantsFlat;
 const found = TextVariantsFlat.find((name) => "body-sm/normal" === name.name);
 let lineHeight;
 if (found != null) {

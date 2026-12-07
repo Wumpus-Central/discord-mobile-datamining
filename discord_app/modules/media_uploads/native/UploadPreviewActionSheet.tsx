@@ -1,22 +1,22 @@
-// === Module 11354: UploadPreviewActionSheet ===
+// === Module 11391: UploadPreviewActionSheet ===
 
-// Module 11354 (UploadPreviewActionSheet)
+// Module 11391 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6525 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9912 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11355 */;
-import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11386 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6526 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11392 */;
+import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11423 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const DraftType = fn(8211).DraftType;
+const DraftType = fn(8212).DraftType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACTION_SHEET_MAX_WIDTH = fn(7596).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7597).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const createStyles = fn(5186);

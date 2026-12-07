@@ -1,13 +1,13 @@
-// === Module 8801: BundleProductDetailsActionSheetPreview ===
+// === Module 8802: BundleProductDetailsActionSheetPreview ===
 
-// Module 8801 (BundleProductDetailsActionSheetPreview)
+// Module 8802 (BundleProductDetailsActionSheetPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
-import useShopProductItems from "useShopProductItems" /* 8650 */;
-import IndividualProductPreview from "IndividualProductPreview" /* 8803 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import useShopProductItems from "useShopProductItems" /* 8651 */;
+import IndividualProductPreview from "IndividualProductPreview" /* 8804 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

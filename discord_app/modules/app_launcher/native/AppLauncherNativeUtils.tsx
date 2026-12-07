@@ -1,16 +1,16 @@
-// === Module 12883: AppLauncherNativeUtils ===
+// === Module 12926: AppLauncherNativeUtils ===
 
-// Module 12883 (AppLauncherNativeUtils)
+// Module 12926 (AppLauncherNativeUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2112 from "module_2112" /* 2112 */;
 import Server from "Server" /* 2122 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8235 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8243 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12111 */;
-import FrecencySection from "FrecencySection" /* 12884 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8236 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12148 */;
+import FrecencySection from "FrecencySection" /* 12927 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -21,7 +21,7 @@ require = fn;
 const AppLauncherNativeConstants = fn(1504);
 ({ APP_LAUNCHER_BUILT_IN_SECTION_ICON: metroImportDefault, AppLauncherRouteName: closure_8 } = AppLauncherNativeConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const BuiltInSectionId = fn(6672).BuiltInSectionId;
+const BuiltInSectionId = fn(6673).BuiltInSectionId;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/native/AppLauncherNativeUtils.tsx");
 

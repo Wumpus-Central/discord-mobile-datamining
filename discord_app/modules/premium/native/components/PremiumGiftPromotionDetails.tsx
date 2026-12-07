@@ -1,12 +1,12 @@
-// === Module 10400: PremiumGiftPromotionDetails ===
+// === Module 10436: PremiumGiftPromotionDetails ===
 
-// Module 10400 (PremiumGiftPromotionDetails)
+// Module 10436 (PremiumGiftPromotionDetails)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import SKUPreview from "SKUPreview" /* 8715 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import SKUPreview from "SKUPreview" /* 8716 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -148,7 +148,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
     if (flag) {
       let obj3 = { style: tmp2.lockedOverlay, children: null };
       const obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-      obj3.children = closure_7(tmp9(6762).LockIcon, obj4);
+      obj3.children = closure_7(tmp9(6763).LockIcon, obj4);
       flag = closure_7(closure_5, obj3);
     }
     items1[1] = flag;

@@ -1,9 +1,9 @@
-// === Module 19035: ConjureClarification ===
+// === Module 19080: ConjureClarification ===
 
-// Module 19035 (ConjureClarification)
+// Module 19080 (ConjureClarification)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import useChannelName from "useChannelName" /* 5803 */;
+import useChannelName from "useChannelName" /* 5804 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;

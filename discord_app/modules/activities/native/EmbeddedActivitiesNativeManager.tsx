@@ -1,22 +1,22 @@
-// === Module 16327: EmbeddedActivitiesNativeManager ===
+// === Module 16384: EmbeddedActivitiesNativeManager ===
 
-// Module 16327 (EmbeddedActivitiesNativeManager)
+// Module 16384 (EmbeddedActivitiesNativeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5600 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
-import ChatInputUtils from "ChatInputUtils" /* 5772 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9894 */;
-import activityWebViewController from "activityWebViewController" /* 14187 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16328 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5601 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9895 */;
+import activityWebViewController from "activityWebViewController" /* 14231 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16385 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16329 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16386 */;
 
 require = fn;
 const Constants = fn(1071);

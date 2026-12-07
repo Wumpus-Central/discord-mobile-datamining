@@ -1,6 +1,6 @@
-// === Module 6106: StickersTypes ===
+// === Module 6107: StickersTypes ===
 
-// Module 6106 (StickersTypes)
+// Module 6107 (StickersTypes)
 import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5051 */;
 import shared from "shared" /* 5193 */;
 import size from "module_2" /* 2 */;

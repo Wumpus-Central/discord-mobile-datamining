@@ -1,26 +1,48 @@
-// === Module 8503: ChangeLogStandardTemplate ===
+// === Module 8504: ChangeLogStandardTemplate ===
 
-// Module 8503 (ChangeLogStandardTemplate)
+// Module 8504 (ChangeLogStandardTemplate)
 import nativeDefault from "native" /* 575 */;
+import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod2073 from "module_2073" /* 2073 */;
 import getLocalizedLinkDefault from "getLocalizedLink" /* 4997 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6666 */;
-import ChangeLogUtilsDefault from "ChangeLogUtils" /* 8506 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
+import ChangeLogUtilsDefault from "ChangeLogUtils" /* 8507 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 
 require = fn;
-function LHeading(children) {
-  closure_12();
+function LHeading(className) {
+  c0 = closure_12();
   let obj = { style: closure_13().lheading, children: null };
+  let parts;
+  if (className.className != null) {
+    parts = str.split(" ");
+  }
+  if (parts == null) {
+    parts = [];
+  }
+  if (parts.includes("added")) {
+    const intl4 = util.intl;
+    let stringResult = intl4.string(util.t.Mc6zVt);
+  } else if (parts.includes("fixed")) {
+    const intl3 = util.intl;
+    stringResult = intl3.string(util.t["0bB1fR"]);
+  } else if (parts.includes("improved")) {
+    const intl2 = util.intl;
+    stringResult = intl2.string(util.t.L25KAJ);
+  } else if (parts.includes("progress")) {
+    const intl = util.intl;
+    stringResult = intl.string(util.t["0m7MEt"]);
+  }
+  let obj2 = { accessibilityRole: "header", accessibilityHint: stringResult, style: null, children: null };
   c0 = true;
   let combined;
-  if (null != children.className) {
-    const parts = str.split(" ");
-    const mapped = parts.map((item) => {
+  if (null != className.className) {
+    const parts1 = str.split(" ");
+    const mapped = parts1.map((item) => {
       if ("marginTop" === item) {
         let obj = { marginTop: 10 };
       } else if (c0) {
@@ -31,14 +53,16 @@ function LHeading(children) {
       }
       return obj;
     });
-    combined = mapped.concat(tmp5);
+    combined = mapped.concat(tmp8);
   }
-  items = [refs(native.LegacyText, { accessibilityRole: "header", style: combined, children: children.children }), ];
+  obj2.style = combined;
+  obj2.children = className.children;
+  items = [refs(native.LegacyText, obj2), ];
   c0 = false;
   let combined1;
-  if (null != children.className) {
-    const parts1 = str.split(" ");
-    const mapped1 = parts1.map((item) => {
+  if (null != className.className) {
+    const parts2 = str.split(" ");
+    const mapped1 = parts2.map((item) => {
       if ("marginTop" === item) {
         let obj = { marginTop: 10 };
       } else if (c0) {
@@ -49,7 +73,7 @@ function LHeading(children) {
       }
       return obj;
     });
-    combined1 = mapped1.concat(tmp7);
+    combined1 = mapped1.concat(tmp10);
   }
   items[1] = refs(React4, { style: combined1 });
   obj.children = items;
@@ -61,7 +85,7 @@ function LinkInner(target) {
   items = [LocaleStore];
   const stateFromStores = target(563).useStateFromStores(items, () => locale.locale);
   let obj = target(563);
-  const changelog = target(8504).useChangelog(changelogId, stateFromStores).changelog;
+  const changelog = target(8505).useChangelog(changelogId, stateFromStores).changelog;
   return closure_10(target(1188).LegacyText, {
     accessibilityRole: "link",
     style: className,
@@ -172,29 +196,29 @@ export default noop.memo((video) => {
   obj2.children = items1;
   const items2 = [closure_11(closure_5, obj2), ];
   const obj7 = { bottom: true, style: tmp.footer, children: null };
-  const obj8 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8511).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  const obj8 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8512).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl = onScroll(1113).intl;
   obj8.accessibilityLabel = intl.string(onScroll(1113).t["/lXfom"]);
   obj8.onPress = function onPress() {
     LinkingDefault.openURL(getLocalizedLinkDefault(constants.TWITTER));
   };
-  const items3 = [closure_10(onScroll(8038).IconButton, obj8), , ];
-  const obj9 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8513).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  const items3 = [closure_10(onScroll(8039).IconButton, obj8), , ];
+  const obj9 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8514).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl2 = onScroll(1113).intl;
   obj9.accessibilityLabel = intl2.string(onScroll(1113).t["h0or/l"]);
   obj9.onPress = function onPress() {
     LinkingDefault.openURL(constants2.FACEBOOK_URL);
   };
-  items3[1] = closure_10(onScroll(8038).IconButton, obj9);
-  const obj10 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8515).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  items3[1] = closure_10(onScroll(8039).IconButton, obj9);
+  const obj10 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8516).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl3 = onScroll(1113).intl;
   obj10.accessibilityLabel = intl3.string(onScroll(1113).t["5uVPyf"]);
   obj10.onPress = function onPress() {
     LinkingDefault.openURL(constants2.INSTAGRAM_URL);
   };
-  items3[2] = closure_10(onScroll(8038).IconButton, obj10);
+  items3[2] = closure_10(onScroll(8039).IconButton, obj10);
   obj7.children = items3;
-  items2[1] = closure_11(onScroll(7567).SafeAreaPaddingView, obj7);
+  items2[1] = closure_11(onScroll(7568).SafeAreaPaddingView, obj7);
   obj.children = items2;
   return closure_11(closure_4, obj);
 });

@@ -1,12 +1,12 @@
-// === Module 8365: InteractionStore ===
+// === Module 8366: InteractionStore ===
 
-// Module 8365 (InteractionStore)
+// Module 8366 (InteractionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6008 */;
-import InteractionTypes from "InteractionTypes" /* 6122 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6123 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import InteractionTypes from "InteractionTypes" /* 6123 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6124 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

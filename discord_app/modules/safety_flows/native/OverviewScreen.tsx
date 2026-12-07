@@ -1,7 +1,7 @@
-// === Module 20814: OverviewScreen ===
+// === Module 20864: OverviewScreen ===
 
-// Module 20814 (OverviewScreen)
-import SafetyFlowsUtils from "SafetyFlowsUtils" /* 20816 */;
+// Module 20864 (OverviewScreen)
+import SafetyFlowsUtils from "SafetyFlowsUtils" /* 20866 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,8 +14,8 @@ const result = size.fileFinishedImporting("modules/safety_flows/native/OverviewS
 
 export default function OverviewScreen() {
   let tmp = closure_6();
-  task = task(20815).useSafetyFlowTask().task;
-  let obj = task(20815);
+  task = task(20865).useSafetyFlowTask().task;
+  let obj = task(20865);
   const navigation = task(1505).useNavigation();
   items = [task, navigation];
   const callback = noop.useCallback(() => {
@@ -35,11 +35,11 @@ export default function OverviewScreen() {
   const obj4 = { variant: "display-lg", style: tmp.title, children: null };
   const intl = task(1113).intl;
   obj4.children = intl.string(navigation(3238).RRamMH);
-  const items1 = [closure_4(task(5707).Text, obj4), , ];
+  const items1 = [closure_4(task(5708).Text, obj4), , ];
   const obj5 = { variant: "body-md/medium", color: "text-strong", children: null };
   const intl2 = task(1113).intl;
   obj5.children = intl2.string(navigation(3238).I2Ctk1);
-  items1[1] = closure_4(task(5707).Text, obj5);
+  items1[1] = closure_4(task(5708).Text, obj5);
   const obj6 = { spacing: navigation(575).space.PX_8, children: null };
   const flow_context = task.flow_context;
   let mapped;
@@ -47,32 +47,32 @@ export default function OverviewScreen() {
     const tasks = flow_context.tasks;
     if (tasks != null) {
       mapped = tasks.map((task_type, index) => {
-        const obj = { tip: task(20811).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
-        return closure_1_4(navigation(11611), obj, task_type.task_type);
+        const obj = { tip: task(20861).TASK_TYPE_TO_TITLE[task_type.task_type], index: index + 1 };
+        return closure_1_4(navigation(11648), obj, task_type.task_type);
       });
     }
   }
   const obj7 = { children: null };
   const obj8 = { children: null };
-  const items2 = [closure_4(task(6890).TableRowGroup, { hasIcons: true, children: mapped }), ];
+  const items2 = [closure_4(task(6891).TableRowGroup, { hasIcons: true, children: mapped }), ];
   const obj9 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const intl3 = tmp2(1113).intl;
   obj9.children = intl3.string(navigation(3238)["0TnUrG"]);
-  items2[1] = closure_4(task(5707).Text, obj9);
+  items2[1] = closure_4(task(5708).Text, obj9);
   obj6.children = items2;
-  items1[2] = closure_5(task(5706).Stack, obj6);
+  items1[2] = closure_5(task(5707).Stack, obj6);
   obj3.children = items1;
-  obj8.children = closure_5(task(5706).Stack, obj3);
-  const items3 = [closure_4(task(7984).ModalContent, obj8), ];
+  obj8.children = closure_5(task(5707).Stack, obj3);
+  const items3 = [closure_4(task(7985).ModalContent, obj8), ];
   const obj10 = { children: null };
-  const items4 = [closure_4(navigation(20817), {}), ];
+  const items4 = [closure_4(navigation(20867), {}), ];
   const obj11 = { variant: "primary", text: null, onPress: null };
   const intl4 = tmp2(1113).intl;
   obj11.text = intl4.string(navigation(3238).Ks6opt);
   obj11.onPress = callback;
-  items4[1] = closure_4(task(13736).ModalActionButton, obj11);
+  items4[1] = closure_4(task(13780).ModalActionButton, obj11);
   obj10.children = items4;
-  items3[1] = closure_5(task(12207).ModalFooter, obj10);
+  items3[1] = closure_5(task(12243).ModalFooter, obj10);
   obj7.children = items3;
-  return closure_5(task(7982).ModalScreen, obj7);
+  return closure_5(task(7983).ModalScreen, obj7);
 };

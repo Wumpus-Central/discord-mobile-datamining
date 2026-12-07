@@ -1,6 +1,6 @@
-// === Module 6110: ActiveThreadsStore ===
+// === Module 6111: ActiveThreadsStore ===
 
-// Module 6110 (ActiveThreadsStore)
+// Module 6111 (ActiveThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;

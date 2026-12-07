@@ -1,10 +1,10 @@
-// === Module 7291: AuthHeader ===
+// === Module 7292: AuthHeader ===
 
-// Module 7291 (AuthHeader)
+// Module 7292 (AuthHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import TextStyles from "TextStyles" /* 5792 */;
 
 require = fn;
 const jsx = fn(21).jsx;

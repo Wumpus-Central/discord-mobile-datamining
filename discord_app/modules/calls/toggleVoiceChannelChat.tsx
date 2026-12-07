@@ -1,7 +1,7 @@
-// === Module 16287: toggleVoiceChannelChat ===
+// === Module 16344: toggleVoiceChannelChat ===
 
-// Module 16287 (toggleVoiceChannelChat)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
+// Module 16344 (toggleVoiceChannelChat)
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;

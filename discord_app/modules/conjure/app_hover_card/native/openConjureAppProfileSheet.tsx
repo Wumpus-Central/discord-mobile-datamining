@@ -1,14 +1,14 @@
-// === Module 14997: openConjureAppProfileSheet ===
+// === Module 15041: openConjureAppProfileSheet ===
 
-// Module 14997 (openConjureAppProfileSheet)
+// Module 15041 (openConjureAppProfileSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import size from "module_2" /* 2 */;
 
 const ConjureAppProfileSheet = "ConjureAppProfileSheet";
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/openConjureAppProfileSheet.tsx");
 
 export default function openConjureAppProfileSheet(applicationId, guildId, ticket) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14998, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, ticket });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15042, dependencyMap.paths), ConjureAppProfileSheet, { applicationId, guildId, ticket });
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

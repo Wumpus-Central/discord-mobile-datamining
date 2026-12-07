@@ -1,6 +1,6 @@
-// === Module 16198: NotificationTokenManager ===
+// === Module 16254: NotificationTokenManager ===
 
-// Module 16198 (NotificationTokenManager)
+// Module 16254 (NotificationTokenManager)
 import _mod17 from "module_17" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -9,14 +9,14 @@ import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef3270 from "module_3270" /* 3270 */;
-import PushNotificationDefault from "PushNotification" /* 13261 */;
-import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13267 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16199 */;
-import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16205 */;
-import NativeNotifSettingsModuleDefault from "NativeNotifSettingsModule" /* 16206 */;
+import PushNotificationDefault from "PushNotification" /* 13305 */;
+import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13311 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16255 */;
+import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16261 */;
+import NativeNotifSettingsModuleDefault from "NativeNotifSettingsModule" /* 16262 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import MultiAccountStore from "MultiAccountStore" /* 13268 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15207 */;
+import MultiAccountStore from "MultiAccountStore" /* 13312 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
@@ -100,8 +100,8 @@ const prototype = NotificationTokenManager.prototype;
 prototype["_initialize"] = function _initialize() {
   const self = this;
   if (obj.isAndroid()) {
-    self._denylistUnsubscribe = tmp(16202).initializeClientNotifDenylist();
-    const tmpResult = tmp(16202);
+    self._denylistUnsubscribe = tmp(16258).initializeClientNotifDenylist();
+    const tmpResult = tmp(16258);
   }
   if (null != self.token) {
     self.handleToken(self.token);

@@ -1,8 +1,8 @@
-// === Module 17734: DesignTogglesActions ===
+// === Module 17783: DesignTogglesActions ===
 
-// Module 17734 (DesignTogglesActions)
+// Module 17783 (DesignTogglesActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DesignTogglesStore from "DesignTogglesStore" /* 6830 */;
+import DesignTogglesStore from "DesignTogglesStore" /* 6831 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/devtools/design_toggles/DesignTogglesActions.tsx");

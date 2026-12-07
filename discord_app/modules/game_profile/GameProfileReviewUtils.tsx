@@ -1,11 +1,11 @@
-// === Module 9388: GameProfileReviewUtils ===
+// === Module 9389: GameProfileReviewUtils ===
 
-// Module 9388 (GameProfileReviewUtils)
+// Module 9389 (GameProfileReviewUtils)
 import util from "util" /* 1113 */;
 import GameDetectionTypes from "GameDetectionTypes" /* 2167 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9336 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9341 */;
-import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 9389 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9342 */;
+import GameProfileMobileStoreLinkUtils from "GameProfileMobileStoreLinkUtils" /* 9390 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

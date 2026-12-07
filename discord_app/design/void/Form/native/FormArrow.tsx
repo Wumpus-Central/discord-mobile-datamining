@@ -1,10 +1,10 @@
-// === Module 7586: FormArrow ===
+// === Module 7587: FormArrow ===
 
-// Module 7586 (FormArrow)
+// Module 7587 (FormArrow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import _modDef7587 from "module_7587" /* 7587 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import _modDef7588 from "module_7588" /* 7588 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ export default function FormArrow(arg0) {
     const obj4 = { style: null, source: null, size: null };
     const items1 = [tmp.icon, style];
     obj4.style = items1;
-    obj4.source = _modDef7587;
+    obj4.source = _modDef7588;
     obj4.size = native.Icon.Sizes.MEDIUM;
     items[1] = React4(native.Icon, obj4);
     obj2.children = items;
@@ -36,7 +36,7 @@ export default function FormArrow(arg0) {
     const obj = { style: null, source: null, size: null };
     const items2 = [tmp.icon, style];
     obj.style = items2;
-    obj.source = _modDef7587;
+    obj.source = _modDef7588;
     obj.size = native.Icon.Sizes.MEDIUM;
     tmp6 = React4(native.Icon, obj);
   }

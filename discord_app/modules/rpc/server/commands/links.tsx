@@ -1,21 +1,22 @@
-// === Module 16250: links ===
+// === Module 16307: links ===
 
-// Module 16250 (links)
+// Module 16307 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5192 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import openUserSettings from "openUserSettings" /* 8203 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14201 */;
-import RPCHelpers from "RPCHelpers" /* 14204 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16216 */;
-import createSocketGateDefault from "createSocketGate" /* 16240 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16251 */;
-import internalDeepLinks from "internalDeepLinks" /* 16252 */;
-import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 16253 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16255 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 16258 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import openUserSettings from "openUserSettings" /* 8204 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14245 */;
+import RPCHelpers from "RPCHelpers" /* 14248 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16272 */;
+import createSocketGateDefault from "createSocketGate" /* 16296 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16297 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16308 */;
+import internalDeepLinks from "internalDeepLinks" /* 16309 */;
+import fetchIsLinkTrusted from "fetchIsLinkTrusted" /* 16310 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16312 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 16315 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
@@ -69,8 +70,8 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             const channelId = tmp3;
             application = tmp7;
@@ -79,6 +80,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
             closure_130_2 = undefined;
             closure_130_3 = undefined;
             closure_130_4 = undefined;
+            closure_130_5 = undefined;
             application = application.application;
             let id;
             if (application != null) {
@@ -93,69 +95,73 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
             }
             const embeddedActivityLocationChannelId = embeddedActivityLocationUtils.getEmbeddedActivityLocationChannelId(_location);
             closure_130_3 = embeddedActivityLocationChannelId;
-            let tmp43;
+            let tmp46;
             if (PlatformUtils.isPlatformEmbedded) {
               const obj5 = { application: application1, channelId: embeddedActivityLocationChannelId };
-              tmp43 = getEmbeddedActivityPopoutWindowKeyDefault(obj5);
+              tmp46 = getEmbeddedActivityPopoutWindowKeyDefault(obj5);
             }
             let internalDeepLink = null;
-            if (null != tmp36Result.tryValidateEmbeddedAppFrame(application)) {
+            if (null != obj6.tryValidateEmbeddedAppFrame(application)) {
               internalDeepLink = internalDeepLinks.resolveInternalDeepLink(closure_1);
-              const tmp36Result4 = internalDeepLinks;
             }
             if (null != internalDeepLink) {
-              if (null != tmp43) {
+              if (null != tmp46) {
                 CrossPlatformNativeUtilsDefault.focus(null, true);
               }
-              if (tmp36Result5.openInternalDeepLink(internalDeepLink)) {
-                trackExternalLink(tmp75, closure_1, true);
+              if (obj9.openInternalDeepLink(internalDeepLink)) {
+                trackExternalLink(tmp86, closure_1, true);
                 c7 = 3;
-                const obj6 = { value: { opened: true }, done: true };
-                return obj6;
+                const obj12 = { value: { opened: true }, done: true };
+                return obj12;
               }
-              tmp36Result5 = internalDeepLinks;
+              obj9 = internalDeepLinks;
             }
             c5 = 1;
             const _URL = URL;
             let str = new URL(closure_1);
             const str1 = str.toString();
             closure_130_4 = str1;
-            if (null != tmp43) {
-              CrossPlatformNativeUtilsDefault.focus(tmp43, true);
+            if (null != tmp46) {
+              CrossPlatformNativeUtilsDefault.focus(tmp46, true);
             }
-            tmp36Result = validateEmbeddedAppFrame;
+            obj6 = validateEmbeddedAppFrame;
             let id1;
             if (application1 != null) {
               id1 = application1.id;
             }
             c6 = 2;
             c7 = 1;
-            const obj8 = { value: fetchIsLinkTrusted.fetchIsLinkTrusted(id1, str1), done: false };
-            return obj8;
+            const obj13 = { value: fetchIsLinkTrusted.fetchIsLinkTrusted(id1, str1), done: false };
+            return obj13;
           }
         } else if (1 === tmp7) {
           c5 = 0;
-          const obj10 = { errorCode: closure_131_6.INVALID_COMMAND };
+          const obj14 = { errorCode: closure_131_6.INVALID_COMMAND };
           const _HermesInternal = HermesInternal;
-          const tmp262 = new closure_131_1(closure_131_2[18])(obj10, "Invalid URL: " + closure_130_1);
-          throw tmp262;
+          const tmp282 = new closure_131_1(closure_131_2[19])(obj14, "Invalid URL: " + closure_130_1);
+          throw tmp282;
         } else if (arg0 === 1) {
           c7 = 3;
           throw value;
         } else if (arg0 === 2) {
           c5 = 0;
           c7 = 3;
-          let obj = { value, done: true };
-          return obj;
+          const obj15 = { value, done: true };
+          return obj15;
         } else {
-          if (value) {
-            closure_131_1(closure_131_2[15])(closure_130_4);
+          closure_130_5 = value;
+          if (!obj16.isSocketFrameVisible(closure_130_0)) {
+            c5 = 0;
+            c7 = 3;
+          }
+          if (closure_130_5) {
+            closure_131_1(closure_131_2[16])(closure_130_4);
             closure_131_11(closure_130_0, closure_130_4, true);
-            const resolved = Promise.resolve({ opened: true });
+            let resolved = Promise.resolve({ opened: true });
           } else {
-            new Promise((arg0) => {
+            resolved = new Promise((arg0) => {
               closure_0 = arg0;
-              let obj = closure_1_0(application[16]);
+              let obj = closure_1_0(application[17]);
               let obj2 = {
                 href,
                 shouldConfirm: true,
@@ -163,7 +169,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   return false;
                 },
                 onConfirm() {
-                  closure_1(5891)(href);
+                  closure_1(5892)(href);
                   const str = new URL(href);
                   let tmp5 = "client.vibeyard.tools" === str.hostname;
                   if (tmp5) {
@@ -208,17 +214,16 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
                   const obj2 = { application_id: id, url: str.toString(), opened: false };
                 }
               };
-              return obj.handleClick(obj2, undefined, undefined, closure_1_0(application[17]).getActivitiesModalContextKey({ application, channelId }));
+              return obj.handleClick(obj2, undefined, undefined, closure_1_0(application[18]).getActivitiesModalContextKey({ application, channelId }));
             });
           }
-          c5 = 0;
-          c7 = 3;
+          obj16 = closure_131_0(closure_131_2[15]);
         }
-      } catch (tmp65) {
-        const href = tmp65;
+      } catch (tmp72) {
+        const href = tmp72;
         if (tmp4 === c5) {
           c7 = tmp2;
-          throw tmp65;
+          throw tmp72;
         } else {
           c6 = tmp;
         }
@@ -226,7 +231,7 @@ let closure_12 = async function _openExternalLink(arg0, arg1) {
     }
   })();
 };
-let Constants = fn(5865);
+let Constants = fn(5866);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG, RPC_EMBEDDED_APP_SCOPE } = Constants);
 Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_6, UserSettingsSections: metroImportDefault, AnalyticEvents: closure_8 } = Constants);
@@ -236,25 +241,81 @@ const items = [, ];
 const set = new Set(items);
 let closure_10 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-let CONTEXT_MENU_ICON_NAMES = fn(16223);
+let CONTEXT_MENU_ICON_NAMES = fn(16279);
 let obj3 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
     const url = socket.args.url;
     return (async () => {
-      const result = v3(dependencyMap[20]).validatePostMessageTransport(socket.transport);
-      await closure_1_10.runExclusive(socket, () => (function openExternalLink() {
-        const self = this;
-        const apply = closure_1_12.apply;
-        if (typeof apply === "unknown") {
-          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      if (v3 === 2) {
+        v3 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
         } else {
-          applyArgumentsResult = apply(self, arguments);
+          return { value: "JSON", done: null };
         }
-        return applyArgumentsResult;
-      })(v3, closure_1_1), { opened: false });
-      return value;
+      } else {
+        try {
+          v3 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              v3 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              v3 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              const result = v3(14248).validatePostMessageTransport(socket.transport);
+              const obj6 = v3(14248);
+              const obj4 = { opened: false };
+              if (obj7.isSocketFrameVisible(socket)) {
+                c1 = 1;
+                v3 = 1;
+                const obj5 = {
+                  value: closure_1_10.runExclusive(socket, () => (function openExternalLink() {
+                              const self = this;
+                              const apply = closure_1_12.apply;
+                              if (typeof apply === "unknown") {
+                                let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                              } else {
+                                applyArgumentsResult = apply(self, arguments);
+                              }
+                              return applyArgumentsResult;
+                            })(v3, closure_1_1), obj4),
+                  done: false
+                };
+                return obj5;
+              } else {
+                let tmp5 = obj4;
+              }
+              obj7 = v3(16297);
+            }
+          } else if (arg0 === 1) {
+            v3 = 3;
+            throw value;
+          } else {
+            tmp5 = value;
+            if (arg0 === 2) {
+              v3 = 3;
+              const obj = { value, done: true };
+              return obj;
+            }
+          }
+          v3 = 3;
+          const obj8 = { value: tmp5, done: true };
+          return obj8;
+        } catch (tmp7) {
+          v3 = tmp;
+          throw tmp7;
+        }
+      }
     })();
   }
 };
@@ -270,8 +331,10 @@ let obj4 = {
     socket = socket.socket;
     const result = RPCHelpers.validatePostMessageTransport(socket.transport);
     if (set.has(obj2.validateApplication(socket.application))) {
+      const result1 = socketFrameVisibility.validateSocketFrameVisible(socket);
       const obj3 = { screen: constants2.CONNECTIONS };
       openUserSettings.openUserSettings(obj3);
+      const tmpResult = socketFrameVisibility;
     } else {
       const obj4 = { errorCode: constants.UNAUTHORIZED_FOR_APPLICATION };
       const tmp9 = new RPCErrorDefault(obj4, "Command not available for this application");
@@ -283,23 +346,23 @@ let obj4 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE];
 obj4.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.NAVIGATE_TO_CONNECTIONS] = obj4;
-CONTEXT_MENU_ICON_NAMES = fn(16223);
+CONTEXT_MENU_ICON_NAMES = fn(16279);
 let obj6 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
     ({ custom_id: importDefault, message: dependencyMap, link_id: asyncGeneratorStep } = socket.args);
-    let result = socket(14204).validatePostMessageTransport(socket.transport);
-    let obj = socket(14204);
-    let tmp = socket;
-    const validateApplicationResult = socket(14204).validateApplication(socket.application);
+    let result = socket(14248).validatePostMessageTransport(socket.transport);
+    let obj = socket(14248);
+    const validateApplicationResult = socket(14248).validateApplication(socket.application);
     c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
       const obj3 = { errorCode: constants.INVALID_COMMAND };
-      const tmp22 = new RPCErrorDefault(obj3, "No application.");
-      throw tmp22;
+      const tmp23 = new RPCErrorDefault(obj3, "No application.");
+      throw tmp23;
     } else {
       if (tmpResult.isEmbeddedApplication(socket.application)) {
+        const result1 = tmp(16297).validateSocketFrameVisible(socket);
         const promise = new Promise((arg0) => {
           closure_0 = arg0;
           const obj2 = { applicationId, customId, linkId, channelId: null, message: null, onShare: null };
@@ -325,7 +388,7 @@ let obj6 = {
       }
       tmpResult = tmp(2156);
     }
-    let obj2 = socket(14204);
+    let obj2 = socket(14248);
   }
 };
 const items3 = [RPC_AUTHENTICATED_SCOPE];

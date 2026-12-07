@@ -1,8 +1,8 @@
-// === Module 20443: SoundboardSoundEditModalRootScreen ===
+// === Module 20493: SoundboardSoundEditModalRootScreen ===
 
-// Module 20443 (SoundboardSoundEditModalRootScreen)
+// Module 20493 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11415 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11452 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const SoundboardConstants = fn(6687);
+const SoundboardConstants = fn(6688);
 ({ MAX_LENGTH_SOUND_NAME: closure_8, MAX_SOUND_LENGTH_SECONDS: closure_9 } = SoundboardConstants);
 const EmojiConstants = fn(1392);
 ({ EMOJI_URL_BASE_SIZE: closure_10, EmojiIntention: closure_11 } = EmojiConstants);
@@ -254,7 +254,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 obj5.localSource = tmp77;
                 obj5.durationMs = first4;
                 obj5.trim = first5;
-                ref.current = emojiId(20438).createSoundboardSound(obj5);
+                ref.current = emojiId(20488).createSoundboardSound(obj5);
                 v4 = 3;
                 c7 = 1;
                 const obj8 = { value: ref.current, done: false };
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 obj9.emojiName = emojiName;
                 v4 = 4;
                 c7 = 1;
-                const obj10 = { value: emojiId(11719).updateSound(obj9), done: false };
+                const obj10 = { value: emojiId(11756).updateSound(obj9), done: false };
                 return obj10;
               }
             }
@@ -288,7 +288,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         } else if (2 === tmp8) {
           c5 = 1;
           closure_130_2 = closure_4;
-          const tmp41 = new emojiName(5861)(closure_130_2);
+          const tmp41 = new emojiName(5862)(closure_130_2);
           closure_130_0 = tmp41;
           firstFieldErrorMessage = closure_130_0.getFirstFieldErrorMessage("name");
           if (null != firstFieldErrorMessage) {
@@ -304,8 +304,8 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj12 = { value: undefined, done: true };
             return obj12;
           }
-          emojiId(5897).presentError(closure_130_0.getAnyErrorMessage());
-          const obj3 = emojiId(5897);
+          emojiId(5898).presentError(closure_130_0.getAnyErrorMessage());
+          const obj3 = emojiId(5898);
         } else {
           if (3 === tmp8) {
             if (arg0 === 1) {

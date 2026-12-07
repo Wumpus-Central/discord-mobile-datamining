@@ -1,16 +1,16 @@
-// === Module 15216: AccountSwitcherListItem ===
+// === Module 15260: AccountSwitcherListItem ===
 
-// Module 15216 (AccountSwitcherListItem)
+// Module 15260 (AccountSwitcherListItem)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import Pressables from "Pressables" /* 6808 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7625 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import Pressables from "Pressables" /* 6809 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7626 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import StreamerModeStore from "StreamerModeStore" /* 5243 */;
@@ -52,7 +52,7 @@ class AccountStatusIcon {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13268).MultiAccountTokenStatus;
+const MultiAccountTokenStatus = fn(13312).MultiAccountTokenStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);
@@ -105,7 +105,7 @@ export default function AccountSwitcherListItem(arg0) {
     const merged = Object.assign(sortHandlers);
     const items2 = [leading, , ];
     const obj8 = { style: tmp.accountInfo, children: null };
-    const obj9 = { user: obj3, guildId: "isArray" };
+    const obj9 = { user: obj3, guildId: "t" };
     const items3 = [React6(native.Avatar, obj9), ];
     const obj10 = { style: tmp.accountListTag, children: null };
     const obj11 = { style: tmp.tagContainer, children: null };

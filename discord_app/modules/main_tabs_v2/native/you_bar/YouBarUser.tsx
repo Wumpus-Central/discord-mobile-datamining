@@ -1,8 +1,8 @@
-// === Module 18578: YouBarUser ===
+// === Module 18620: YouBarUser ===
 
-// Module 18578 (YouBarUser)
+// Module 18620 (YouBarUser)
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5718 */;
+import spring_spring from "spring/spring" /* 5719 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -10,7 +10,7 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17067);
+const YouBarConstants = fn(17116);
 ({ YOU_BAR_SPRING_CONFIG: closure_6, YOU_BAR_LARGE_AVATAR_NAME_MARGIN: metroImportDefault, YOU_BAR_SMALL_AVATAR_NAME_MARGIN: closure_8 } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
@@ -60,19 +60,19 @@ export default noop.memo(function YouBarUser(isCondensed) {
     if (null != name) {
       let obj3 = { style: tmp.youButton, children: null };
       const obj5 = { isLargeAvatar: tmp5, onPress: onAvatarPress, coachmarkAnchorRef: avatarCoachmarkAnchorRef };
-      const items4 = [closure_9(tmp11(18580), obj5), ];
+      const items4 = [closure_9(tmp11(18622), obj5), ];
       const obj6 = { style: null, children: null };
       const items5 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
       obj6.style = items5;
       const obj7 = { userId: stateFromStores.id, username: name };
-      obj6.children = closure_9(tmp11(18581), obj7);
+      obj6.children = closure_9(tmp11(18623), obj7);
       items4[1] = closure_9(tmp11(1658).View, obj6);
       obj3.children = items4;
     }
     return tmp13(View, obj3);
   }
   const obj8 = { style: tmp.youButton, children: null };
-  const items6 = [closure_9(sharedValue(18579), { isLarge: !isCondensed }), ];
+  const items6 = [closure_9(sharedValue(18621), { isLarge: !isCondensed }), ];
   const obj9 = { style: null, children: closure_9(View, { style: tmp.placeholder }) };
   const items7 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
   obj9.style = items7;

@@ -1,6 +1,6 @@
-// === Module 8556: ReferralTrialEmbed ===
+// === Module 8557: ReferralTrialEmbed ===
 
-// Module 8556 (ReferralTrialEmbed)
+// Module 8557 (ReferralTrialEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
@@ -8,17 +8,17 @@ import PremiumUtils from "PremiumUtils" /* 2179 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import createStyles from "createStyles" /* 5186 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8378 */;
-import _modDef8541 from "module_8541" /* 8541 */;
-import ProductIds from "ProductIds" /* 8544 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8546 */;
-import _modDef8557 from "module_8557" /* 8557 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import _modDef8542 from "module_8542" /* 8542 */;
+import ProductIds from "ProductIds" /* 8545 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8547 */;
 import _modDef8558 from "module_8558" /* 8558 */;
+import _modDef8559 from "module_8559" /* 8559 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import UserOfferStore from "UserOfferStore" /* 6002 */;
-import IAPStore from "IAPStore" /* 5985 */;
+import UserOfferStore from "UserOfferStore" /* 6003 */;
+import IAPStore from "IAPStore" /* 5986 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 
@@ -37,13 +37,13 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
     const channel = ChannelStore.getChannel(message.getChannelId());
     if (null != channel) {
       if (channel.isDM()) {
-        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8557), headerText: null, headerColor: null, thumbnailUrl: null };
+        const obj = { backgroundColor, borderColor: backgroundColor, thumbnailCornerRadius: 3, headerLogoUrl: renderer_EmbedUtils.getAssetUriForEmbed(_modDef8558), headerText: null, headerColor: null, thumbnailUrl: null };
         const intl = util.intl;
         const tmp43Result = renderer_EmbedUtils;
         obj.headerText = intl.string(util.t.gtNqJQ).toLocaleLowerCase();
         obj.headerColor = headerTextColor;
         const stringResult = intl.string(util.t.gtNqJQ);
-        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8558);
+        obj.thumbnailUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8559);
         let userId;
         if (relevantUserTrialOffer != null) {
           userId = relevantUserTrialOffer.userId;
@@ -156,7 +156,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
                     const intl8 = util.intl;
                     obj11.acceptLabelText = intl8.string(util.t.bXTClc);
                     obj11.acceptLabelColor = acceptLabelColor;
-                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8541);
+                    obj11.acceptLabelIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8542);
                     tmp32 = obj11;
                     const tmp43Result9 = renderer_EmbedUtils;
                   }

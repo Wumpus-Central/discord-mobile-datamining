@@ -1,9 +1,9 @@
-// === Module 18660: NotificationCenterActionButton ===
+// === Module 18705: NotificationCenterActionButton ===
 
-// Module 18660 (NotificationCenterActionButton)
+// Module 18705 (NotificationCenterActionButton)
 import util from "util" /* 1113 */;
-import _modDef7849 from "module_7849" /* 7849 */;
-import IconButton from "IconButton" /* 8038 */;
+import _modDef7850 from "module_7850" /* 7850 */;
+import IconButton from "IconButton" /* 8039 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ export default function NotificationCenterActionButton() {
   const obj = {
     variant: "tertiary",
     size: "sm",
-    icon: _modDef7849,
+    icon: _modDef7850,
     onPress() {
       return require("ActionSheetActionCreators").openLazy(require("asyncRequireImpl")(paths[5], paths.paths), "NotificationCenterActionSheet");
     },
@@ -29,7 +29,7 @@ export default function NotificationCenterActionButton() {
   return jsx(IconButton.IconButton, {
     variant: "tertiary",
     size: "sm",
-    icon: _modDef7849,
+    icon: _modDef7850,
     onPress() {
       return require("ActionSheetActionCreators").openLazy(require("asyncRequireImpl")(paths[5], paths.paths), "NotificationCenterActionSheet");
     },

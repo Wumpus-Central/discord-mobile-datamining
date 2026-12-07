@@ -1,11 +1,11 @@
-// === Module 18304: GuildProgressButton ===
+// === Module 18344: GuildProgressButton ===
 
-// Module 18304 (GuildProgressButton)
+// Module 18344 (GuildProgressButton)
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13035 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13343 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13346 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13078 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13387 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13390 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ let result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds
 
 export default function GuildProgressButton(guild) {
   guild = guild.guild;
-  const guildProgressStep = guild(13343).useGuildProgressStep(guild);
+  const guildProgressStep = guild(13387).useGuildProgressStep(guild);
   const completed = guildProgressStep.completed;
   items = [completed, guild.id];
   ({ percentComplete, subtitle } = guildProgressStep);
@@ -32,14 +32,14 @@ export default function GuildProgressButton(guild) {
     GuildProgressUtils.openActionSheet(guild);
   }, items1);
   let obj2 = { icon: null, label: null, subLabel: null, onPress: null, trailing: null };
-  let obj = guild(13343);
-  obj2.icon = jsx(guild(8184).RowButton.Icon, { source: completed(18305) });
+  let obj = guild(13387);
+  obj2.icon = jsx(guild(8185).RowButton.Icon, { source: completed(18345) });
   const intl = guild(1113).intl;
   obj2.label = intl.string(guild(1113).t.o3HK3d);
   obj2.subLabel = subtitle;
   obj2.onPress = callback;
-  obj2.trailing = jsx(completed(13466), { percent: percentComplete });
-  return jsx(guild(8184).RowButton, { icon: null, label: null, subLabel: null, onPress: null, trailing: null });
+  obj2.trailing = jsx(completed(13510), { percent: percentComplete });
+  return jsx(guild(8185).RowButton, { icon: null, label: null, subLabel: null, onPress: null, trailing: null });
 };
 export function getScaledGuildProgressButtonHeight(fontScale) {
   const refreshToken = MobileVisualRefreshExperiment.resolveRefreshToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);

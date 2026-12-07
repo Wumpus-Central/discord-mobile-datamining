@@ -1,6 +1,6 @@
-// === Module 18375: GameServerTabAlwaysOnExperiment ===
+// === Module 18417: GameServerTabAlwaysOnExperiment ===
 
-// Module 18375 (GameServerTabAlwaysOnExperiment)
+// Module 18417 (GameServerTabAlwaysOnExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

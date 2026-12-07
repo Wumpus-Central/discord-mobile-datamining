@@ -1,10 +1,10 @@
-// === Module 10954: MentionGuardUtils ===
+// === Module 10991: MentionGuardUtils ===
 
-// Module 10954 (MentionGuardUtils)
+// Module 10991 (MentionGuardUtils)
 import _modDef38 from "module_38" /* 38 */;
-import MessageParserDefault from "MessageParser" /* 8573 */;
+import MessageParserDefault from "MessageParser" /* 8574 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7742 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7743 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 
 function parsedItemUsesEveryoneRole(content) {

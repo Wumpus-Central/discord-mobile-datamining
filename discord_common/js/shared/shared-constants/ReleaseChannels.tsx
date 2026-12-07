@@ -1,6 +1,6 @@
-// === Module 5945: ReleaseChannels ===
+// === Module 5946: ReleaseChannels ===
 
-// Module 5945 (ReleaseChannels)
+// Module 5946 (ReleaseChannels)
 import size from "module_2" /* 2 */;
 
 const obj = { WEB_AND_IOS: new Set(["canary", "ptb", "stable"]), ANDROID: null, QUEST_VR: null, OTHER: null, ALL: null };

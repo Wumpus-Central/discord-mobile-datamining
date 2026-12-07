@@ -1,17 +1,17 @@
-// === Module 14662: UserProfileCustomStatusBubble ===
+// === Module 14706: UserProfileCustomStatusBubble ===
 
-// Module 14662 (UserProfileCustomStatusBubble)
+// Module 14706 (UserProfileCustomStatusBubble)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import EmojiDefault from "Emoji" /* 7575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import inlineStyles from "inlineStyles" /* 8040 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14663 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import EmojiDefault from "Emoji" /* 7576 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import inlineStyles from "inlineStyles" /* 8041 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14707 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -182,7 +182,7 @@ let closure_13 = createStyles.createStyles((arg0) => {
   return obj;
 });
 let closure_15 = { textVariant: "body-md/normal", emojiOnlyEmojiSize: 32, textMinWidth: 42, statusBubblePaddingHorizontal: 12, statusBubblePaddingVertical: 7 };
-let closure_16 = { [fn(7660).UserProfileThemeTypes.PREVIEW]: { textVariant: "body-sm/normal", emojiOnlyEmojiSize: 26, textMinWidth: 53, statusBubblePaddingHorizontal: 10, statusBubblePaddingVertical: 6 } };
+let closure_16 = { [fn(7661).UserProfileThemeTypes.PREVIEW]: { textVariant: "body-sm/normal", emojiOnlyEmojiSize: 26, textMinWidth: 53, statusBubblePaddingHorizontal: 10, statusBubblePaddingVertical: 6 } };
 createStyles = fn(5186);
 let closure_19 = createStyles.createStyles(() => ({ container: { alignItems: "center" } }));
 let size = fn(2);

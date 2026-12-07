@@ -1,26 +1,26 @@
-// === Module 20536: GuildSettingsRoleEditConnectionsControls ===
+// === Module 20586: GuildSettingsRoleEditConnectionsControls ===
 
-// Module 20536 (GuildSettingsRoleEditConnectionsControls)
+// Module 20586 (GuildSettingsRoleEditConnectionsControls)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import Pressables from "Pressables" /* 6808 */;
-import TableRadioGroup from "TableRadioGroup" /* 6888 */;
-import TableRadioRow from "TableRadioRow" /* 6891 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6916 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7633 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12976 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20523 */;
-import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20537 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import Pressables from "Pressables" /* 6809 */;
+import TableRadioGroup from "TableRadioGroup" /* 6889 */;
+import TableRadioRow from "TableRadioRow" /* 6892 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6917 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7634 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 13019 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20573 */;
+import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20587 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7573 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20509 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7574 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20559 */;
 
 require = fn;
 function HeaderSection(arg0) {
@@ -215,13 +215,13 @@ function AddConnectionButton(locked) {
     obj2.onCompleteIdentityApplication = function onCompleteIdentityApplication(arg0) {
       return closure_1_0(closure_2_9, arg0);
     };
-    obj.openLazy(asyncRequireImpl(20539, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequireImpl(20589, dependencyMap.paths), combined, obj2);
   };
   return closure_10(components_Button_Button.Button, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const Constants = fn(7634);
+const Constants = fn(7635);
 ({ GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_8, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
@@ -361,7 +361,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
   const obj9 = {
     handleConnectionTapped(connectionType, applicationId) {
       items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "min", value: "AnalyticEvents" };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "fill", value: null };
       items.push(obj);
       if (AND === ConnectionsUtils.ConnectionConfigurationRuleOperator.AND) {
         if (0 === items.length) {

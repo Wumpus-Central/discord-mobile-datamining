@@ -1,14 +1,14 @@
-// === Module 20279: SelectedChannelManager ===
+// === Module 20329: SelectedChannelManager ===
 
-// Module 20279 (SelectedChannelManager)
+// Module 20329 (SelectedChannelManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import transitionToGuild from "transitionToGuild" /* 8935 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import transitionToGuild from "transitionToGuild" /* 8936 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 const findFirstVoiceChannelId = fn(5089).findFirstVoiceChannelId;

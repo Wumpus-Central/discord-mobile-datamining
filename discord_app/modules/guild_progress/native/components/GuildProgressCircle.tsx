@@ -1,9 +1,9 @@
-// === Module 13466: GuildProgressCircle ===
+// === Module 13510: GuildProgressCircle ===
 
-// Module 13466 (GuildProgressCircle)
+// Module 13510 (GuildProgressCircle)
 import nativeDefault from "native" /* 575 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13343 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13467 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13387 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13511 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

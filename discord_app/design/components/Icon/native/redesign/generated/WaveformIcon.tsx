@@ -1,9 +1,9 @@
-// === Module 10850: WaveformIcon ===
+// === Module 10886: WaveformIcon ===
 
-// Module 10850 (WaveformIcon)
+// Module 10886 (WaveformIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5902 */;
-import _mod10851 from "module_10851" /* 10851 */;
+import BaseIconImage from "BaseIconImage" /* 5903 */;
+import _mod10887 from "module_10887" /* 10887 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function WaveformIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10851, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10887, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

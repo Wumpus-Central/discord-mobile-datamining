@@ -1,10 +1,10 @@
-// === Module 16791: useScheduleTimeControlsRowProps ===
+// === Module 16840: useScheduleTimeControlsRowProps ===
 
-// Module 16791 (useScheduleTimeControlsRowProps)
+// Module 16840 (useScheduleTimeControlsRowProps)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSchedul
 
 export default function useScheduleTimeControlsRowProps(arr) {
   if (0 === arr.length) {
-    const obj2 = { subLabel: null, trailing: "isArray" };
+    const obj2 = { subLabel: null, trailing: "t" };
     const obj3 = { variant: "body-xs/medium", color: "text-muted", children: null };
     const intl = util.intl;
     obj3.children = intl.string(_modDef2874.fOBIZH);

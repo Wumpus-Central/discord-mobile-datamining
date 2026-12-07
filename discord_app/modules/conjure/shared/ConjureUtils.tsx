@@ -1,9 +1,9 @@
-// === Module 7678: ConjureUtils ===
+// === Module 7679: ConjureUtils ===
 
-// Module 7678 (ConjureUtils)
+// Module 7679 (ConjureUtils)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7679 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7680 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -37,13 +37,13 @@ const set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/shared/ConjureUtils.tsx");
 
-export function conjureSettingsGuildId(project, stateFromStores) {
+export function conjureSettingsGuildId(project, arg1) {
   let tmp = null;
   if (null != project) {
     tmp = null;
     if ("guild" === project.install_scope) {
       let preview_guild_id = null;
-      if (stateFromStores) {
+      if (arg1) {
         preview_guild_id = project.preview_guild_id;
       }
       if (preview_guild_id == null) {

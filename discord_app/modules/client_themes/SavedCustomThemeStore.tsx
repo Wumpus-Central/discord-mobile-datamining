@@ -1,6 +1,6 @@
-// === Module 15821: SavedCustomThemeStore ===
+// === Module 15877: SavedCustomThemeStore ===
 
-// Module 15821 (SavedCustomThemeStore)
+// Module 15877 (SavedCustomThemeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;

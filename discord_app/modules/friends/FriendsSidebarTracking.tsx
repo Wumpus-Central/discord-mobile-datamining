@@ -1,6 +1,6 @@
-// === Module 8242: FriendsSidebarTracking ===
+// === Module 8243: FriendsSidebarTracking ===
 
-// Module 8242 (FriendsSidebarTracking)
+// Module 8243 (FriendsSidebarTracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

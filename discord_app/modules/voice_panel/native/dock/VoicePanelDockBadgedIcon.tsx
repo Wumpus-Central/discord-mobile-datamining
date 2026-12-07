@@ -1,9 +1,9 @@
-// === Module 18625: VoicePanelDockBadgedIcon ===
+// === Module 18667: VoicePanelDockBadgedIcon ===
 
-// Module 18625 (VoicePanelDockBadgedIcon)
+// Module 18667 (VoicePanelDockBadgedIcon)
 import _mod1711 from "module_1711" /* 1711 */;
 import native from "native" /* 5247 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ function StreamBadge(progress) {
   obj.children = tmp3Result;
   return closure_5(state(cleanUp[10]).View, obj);
 }
-const VoicePanelDockConstants = fn(11572);
+const VoicePanelDockConstants = fn(11609);
 ({ DOCK_FADE_TIMING: closure_4, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -64,7 +64,7 @@ const sum2 = fn(1188).BADGE_SIZE + 4;
 let closure_9 = sum2 / 2;
 let closure_10 = sum + fn(1188).BADGE_SIZE / 2;
 let closure_11 = sum1 + fn(1188).BADGE_SIZE / 2;
-const GuildsBarActivityIndicator = fn(18517);
+const GuildsBarActivityIndicator = fn(18559);
 const mediaIcon = GuildsBarActivityIndicator.getMediaIcon({ audio: false, video: false, screenshare: true, isCurrentUserConnected: true });
 const createStyles = fn(5186);
 let obj3 = { clip: null, badge: null, badgeIndicator: null };

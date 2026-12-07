@@ -1,8 +1,8 @@
-// === Module 13467: ProgressCircle ===
+// === Module 13511: ProgressCircle ===
 
-// Module 13467 (ProgressCircle)
+// Module 13511 (ProgressCircle)
 import nativeDefault from "native" /* 575 */;
-import inlineStyles from "inlineStyles" /* 8040 */;
+import inlineStyles from "inlineStyles" /* 8041 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

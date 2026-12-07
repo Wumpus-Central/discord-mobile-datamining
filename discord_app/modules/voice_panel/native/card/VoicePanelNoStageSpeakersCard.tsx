@@ -1,11 +1,11 @@
-// === Module 19910: VoicePanelNoStageSpeakersCard ===
+// === Module 19960: VoicePanelNoStageSpeakersCard ===
 
-// Module 19910 (VoicePanelNoStageSpeakersCard)
+// Module 19960 (VoicePanelNoStageSpeakersCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4468 from "module_4468" /* 4468 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NativeViewDefault from "NativeView" /* 6653 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

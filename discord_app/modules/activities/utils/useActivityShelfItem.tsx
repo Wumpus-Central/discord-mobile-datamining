@@ -1,19 +1,19 @@
-// === Module 12889: useActivityShelfItem ===
+// === Module 12932: useActivityShelfItem ===
 
-// Module 12889 (useActivityShelfItem)
+// Module 12932 (useActivityShelfItem)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Server from "Server" /* 2122 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7615 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7841 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9841 */;
-import getPlatformDefault from "getPlatform" /* 12113 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12890 */;
-import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12891 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12892 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 12893 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 12894 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7616 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7842 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9842 */;
+import getPlatformDefault from "getPlatform" /* 12150 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12933 */;
+import getPreviewVideoAssetUrlDefault from "getPreviewVideoAssetUrl" /* 12934 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12935 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 12936 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 12937 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 

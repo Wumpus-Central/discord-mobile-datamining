@@ -1,6 +1,6 @@
-// === Module 14770: getHeaderTextForInvite ===
+// === Module 14814: getHeaderTextForInvite ===
 
-// Module 14770 (getHeaderTextForInvite)
+// Module 14814 (getHeaderTextForInvite)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

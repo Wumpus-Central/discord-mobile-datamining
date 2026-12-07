@@ -1,7 +1,7 @@
-// === Module 10528: ActivityStatusText ===
+// === Module 10564: ActivityStatusText ===
 
-// Module 10528 (ActivityStatusText)
-import Text_Text from "Text/Text" /* 5707 */;
+// Module 10564 (ActivityStatusText)
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

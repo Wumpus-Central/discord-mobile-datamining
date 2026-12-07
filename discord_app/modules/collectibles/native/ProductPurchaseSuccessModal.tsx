@@ -1,18 +1,18 @@
-// === Module 10320: ProductPurchaseSuccessModal ===
+// === Module 10356: ProductPurchaseSuccessModal ===
 
-// Module 10320 (ProductPurchaseSuccessModal)
+// Module 10356 (ProductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import _mod6834 from "module_6834" /* 6834 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import tinycolorDefault from "tinycolor" /* 8291 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10319 */;
-import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10321 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import _mod6835 from "module_6835" /* 6835 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import tinycolorDefault from "tinycolor" /* 8292 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10355 */;
+import useCollectiblesShopStylesDefault from "useCollectiblesShopStyles" /* 10357 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import noop from "module_19" /* 19 */;
@@ -44,7 +44,7 @@ function CancelButton(arg0) {
   };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
-  return closure_11(_mod6834.HeaderBackButton, obj);
+  return closure_11(_mod6835.HeaderBackButton, obj);
 }
 function ProductPurchaseGradientBackground(product) {
   product = product.product;
@@ -349,7 +349,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       let obj5 = { uri: mobileBgUrl };
       obj3.source = obj5;
       obj3.style = tmp6.imageBackground;
-      let tmp38 = closure_11(tmp4(5903), obj3);
+      let tmp38 = closure_11(tmp4(5904), obj3);
       let tmp39 = closure_11;
       let tmp40 = closure_11;
     }
@@ -367,7 +367,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const obj8 = { style: tmp6.headerLeading, children: null };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance: tmp2Result22.useFetchVirtualCurrencyBalance().balance };
-      showOrbBalancePill = tmp40(tmp2(10337).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp40(tmp2(10373).BalanceWidgetPill, obj9);
     }
     obj8.children = showOrbBalancePill;
     const items11 = [tmp40(closure_7, obj8), ];
@@ -396,24 +396,24 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
         ({ firstAvatarDecoration: obj31.deco, firstProfileEffect: obj31.pfx, firstNameplate: obj31.nameplate } = shopProductItems);
         obj14.previewAssets = product.previewAssets;
         obj14.targetSize = tmp34;
-        tmp39Result = tmp39(tmp4(8750), obj14);
+        tmp39Result = tmp39(tmp4(8751), obj14);
       }
       obj13.children = tmp39Result;
       let tmp39Result2 = tmp39(closure_7, obj13);
     } else if (tmp2(2117).CollectiblesItemType.AVATAR_DECORATION === type) {
       const obj15 = { item: _slicedToArray(product.items, 1)[0], size: avatarDecorationSize, avatarSource, animate: !stateFromStores };
-      tmp39Result2 = tmp39(tmp4(8762), obj15);
+      tmp39Result2 = tmp39(tmp4(8763), obj15);
     } else if (tmp2(2117).CollectiblesItemType.PROFILE_EFFECT === type) {
       const obj16 = { user: currentUser, profileEffect: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(8804), obj16);
+      tmp39Result2 = tmp39(tmp4(8805), obj16);
     } else if (tmp2(2117).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(10356), obj17);
+      tmp39Result2 = tmp39(tmp4(10392), obj17);
     } else {
       tmp39Result2 = null;
       if (tmp2(2117).CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp39Result2 = tmp39(tmp2(10357).NameplatePreview, obj18);
+        tmp39Result2 = tmp39(tmp2(10393).NameplatePreview, obj18);
       }
     }
     obj12.children = tmp39Result2;
@@ -428,9 +428,9 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl3 = tmp2(1113).intl;
       const obj21 = { itemName: product.name };
       obj20.children = intl3.format(tmp2(1113).t.YNaxMp, obj21);
-      const items16 = [tmp40(tmp2(5707).Heading, obj20), ];
+      const items16 = [tmp40(tmp2(5708).Heading, obj20), ];
       const obj22 = { variant: "body-md/medium", color: "text-overlay-light", style: tmp6.title, children: null };
-      let result = tmp2(8293).isPremiumCollectiblesProduct(product);
+      let result = tmp2(8294).isPremiumCollectiblesProduct(product);
       const intl4 = tmp2(1113).intl;
       const format = intl4.format;
       const t = tmp2(1113).t;
@@ -443,10 +443,10 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       }
       const obj25 = { children: null };
       obj22.children = formatResult;
-      items16[1] = tmp40(tmp2(5707).Text, obj22);
+      items16[1] = tmp40(tmp2(5708).Text, obj22);
       obj25.children = items16;
       renderMessagesResult = closure_12(closure_13, obj25);
-      const tmp2Result24 = tmp2(8293);
+      const tmp2Result24 = tmp2(8294);
     }
     obj19.children = renderMessagesResult;
     items14[1] = tmp40(tmp4(1658).View, obj19);
@@ -464,11 +464,11 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl = tmp2(1113).intl;
       obj29.text = intl.string(tmp2(1113).t["2p2aYz"]);
     }
-    obj27.children = tmp40(tmp2(5721).Button, obj29);
+    obj27.children = tmp40(tmp2(5722).Button, obj29);
     obj26.children = tmp40(closure_7, obj27);
     items12[2] = tmp40(closure_7, obj26);
     rect.children = items12;
-    items9[1] = closure_12(tmp2(7567).SafeAreaPaddingView, rect);
+    items9[1] = closure_12(tmp2(7568).SafeAreaPaddingView, rect);
     const obj30 = { style: null, pointerEvents: "none" };
     const items17 = [tmp6.curtain, animatedStyle2];
     obj30.style = items17;

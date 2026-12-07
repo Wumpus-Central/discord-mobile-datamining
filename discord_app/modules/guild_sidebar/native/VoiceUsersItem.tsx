@@ -1,6 +1,6 @@
-// === Module 18240: VoiceUsersItem ===
+// === Module 18280: VoiceUsersItem ===
 
-// Module 18240 (VoiceUsersItem)
+// Module 18280 (VoiceUsersItem)
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;

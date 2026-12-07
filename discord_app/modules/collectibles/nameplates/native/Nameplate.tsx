@@ -1,8 +1,8 @@
-// === Module 8770: Nameplate ===
+// === Module 8771: Nameplate ===
 
-// Module 8770 (Nameplate)
+// Module 8771 (Nameplate)
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -46,7 +46,7 @@ function NameplateInner(isFocused) {
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const tmp4 = closure_7(flag3, isPressed, flag, flag2, flag5);
   let obj = require("initialize");
-  const tmp6 = sharedValue(5995)();
+  const tmp6 = sharedValue(5996)();
   let num = 1;
   if (flag6) {
     num = 0;
@@ -110,10 +110,10 @@ function NameplateInner(isFocused) {
     const items5 = [, ];
     ({ left: arr6[0], right: arr6[1] } = backgroundGradientColors);
     obj4.colors = items5;
-    tmp17Result = closure_5(tmp5(5734), obj4);
-    const tmp5Result = tmp5(5734);
+    tmp17Result = closure_5(tmp5(5735), obj4);
+    const tmp5Result = tmp5(5735);
   }
-  const items6 = [tmp17Result, closure_5(sharedValue(5903), { source: { uri: str }, style: tmp4.img, accessibilityRole: "image", enableAnimation: tmp14 })];
+  const items6 = [tmp17Result, closure_5(sharedValue(5904), { source: { uri: str }, style: tmp4.img, accessibilityRole: "image", enableAnimation: tmp14 })];
   obj3.children = items6;
   return closure_6(sharedValue(1658).View, obj3);
 }

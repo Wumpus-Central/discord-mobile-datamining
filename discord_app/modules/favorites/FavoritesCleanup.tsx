@@ -1,10 +1,10 @@
-// === Module 10704: FavoritesCleanup ===
+// === Module 10740: FavoritesCleanup ===
 
-// Module 10704 (FavoritesCleanup)
+// Module 10740 (FavoritesCleanup)
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6111 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10705 */;
+import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6112 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10741 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;

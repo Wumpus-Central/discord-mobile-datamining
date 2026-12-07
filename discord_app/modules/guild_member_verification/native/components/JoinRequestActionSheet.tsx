@@ -1,9 +1,9 @@
-// === Module 18843: JoinRequestActionSheet ===
+// === Module 18888: JoinRequestActionSheet ===
 
-// Module 18843 (JoinRequestActionSheet)
+// Module 18888 (JoinRequestActionSheet)
 import isChangelogUserDefault from "isChangelogUser" /* 5087 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6600 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8729 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6601 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8730 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import UserRecord from "UserRecord" /* 1408 */;

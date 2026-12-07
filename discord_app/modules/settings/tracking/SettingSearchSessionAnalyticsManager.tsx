@@ -1,6 +1,6 @@
-// === Module 7308: SettingSearchSessionAnalyticsManager ===
+// === Module 7309: SettingSearchSessionAnalyticsManager ===
 
-// Module 7308 (SettingSearchSessionAnalyticsManager)
+// Module 7309 (SettingSearchSessionAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;

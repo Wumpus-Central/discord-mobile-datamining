@@ -1,6 +1,6 @@
-// === Module 15842: VideoQualityModeStore ===
+// === Module 15898: VideoQualityModeStore ===
 
-// Module 15842 (VideoQualityModeStore)
+// Module 15898 (VideoQualityModeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

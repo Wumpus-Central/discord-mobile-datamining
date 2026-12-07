@@ -1,31 +1,31 @@
-// === Module 10176: UserSettingsPremium ===
+// === Module 10179: UserSettingsPremium ===
 
-// Module 10176 (UserSettingsPremium)
+// Module 10179 (UserSettingsPremium)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useMountEffectDefault from "useMountEffect" /* 5716 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8553 */;
-import useStoreConnectionErrorAlertDefault from "useStoreConnectionErrorAlert" /* 10177 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10182 */;
-import BlockedPaymentsCountryDisplayDefault from "BlockedPaymentsCountryDisplay" /* 10211 */;
-import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10234 */;
-import PremiumSubscriptionDetailsDefault from "PremiumSubscriptionDetails" /* 10235 */;
-import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10275 */;
-import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10281 */;
-import PremiumNitroHomeDefault from "PremiumNitroHome" /* 10282 */;
-import PremiumMarketingPageDefault from "PremiumMarketingPage" /* 13968 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7304 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8554 */;
+import useStoreConnectionErrorAlertDefault from "useStoreConnectionErrorAlert" /* 10180 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10185 */;
+import BlockedPaymentsCountryDisplayDefault from "BlockedPaymentsCountryDisplay" /* 10214 */;
+import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10237 */;
+import PremiumSubscriptionDetailsDefault from "PremiumSubscriptionDetails" /* 10238 */;
+import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10278 */;
+import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10284 */;
+import PremiumNitroHomeDefault from "PremiumNitroHome" /* 10285 */;
+import PremiumMarketingPageDefault from "PremiumMarketingPage" /* 14012 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import EntitlementStore from "EntitlementStore" /* 8329 */;
+import EntitlementStore from "EntitlementStore" /* 8330 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import IAPStore from "IAPStore" /* 5985 */;
+import IAPStore from "IAPStore" /* 5986 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -66,7 +66,7 @@ export default function UserSettingsPremium(applicationId) {
   }
   const items2 = [...items1, AnalyticsLocationDefault.PREMIUM_MARKETING];
   analyticsLocations = useAnalyticsLocationsDefault(items2).analyticsLocations;
-  navigation = applicationId(7306).useSettingNavigationRoute();
+  navigation = applicationId(7307).useSettingNavigationRoute();
   useMountEffectDefault(() => {
     const params = navigation.params;
     let analyticsLocation;
@@ -86,7 +86,7 @@ export default function UserSettingsPremium(applicationId) {
     const merged = Object.assign(obj);
     AnalyticsUtilsDefault.track(constants.PREMIUM_MARKETING_PAGE_VIEWED, { application_id: applicationId, location_stack: analyticsLocations, activity_session_id, channel_id, guild_id });
   });
-  let obj = applicationId(7306);
+  let obj = applicationId(7307);
   const items3 = [premiumTrialOffer];
   let obj2 = applicationId(504);
   [tmp9, tmp10] = applicationId(504).useStateFromStoresArray(items3, () => {
@@ -139,7 +139,7 @@ export default function UserSettingsPremium(applicationId) {
     return flag;
   });
   const obj10 = applicationId(504);
-  const isPaymentsBlocked = applicationId(10180).useIsPaymentsBlocked();
+  const isPaymentsBlocked = applicationId(10183).useIsPaymentsBlocked();
   callback = analyticsLocations.useCallback(() => {
     activity_session_id(channel_id[25]).init();
     const obj = activity_session_id(channel_id[25]);
@@ -163,12 +163,12 @@ export default function UserSettingsPremium(applicationId) {
     }
     ref.current = stateFromStores;
   }, items11);
-  const obj11 = applicationId(10180);
-  premiumTrialOffer = applicationId(5999).usePremiumTrialOffer();
-  const obj12 = applicationId(5999);
-  premiumDiscountOffer = applicationId(10233).usePremiumDiscountOffer();
-  const obj13 = applicationId(10233);
-  const premiumTrialOfferPremiumType = applicationId(5998).usePremiumTrialOfferPremiumType();
+  const obj11 = applicationId(10183);
+  premiumTrialOffer = applicationId(6000).usePremiumTrialOffer();
+  const obj12 = applicationId(6000);
+  premiumDiscountOffer = applicationId(10236).usePremiumDiscountOffer();
+  const obj13 = applicationId(10236);
+  const premiumTrialOfferPremiumType = applicationId(5999).usePremiumTrialOfferPremiumType();
   const items12 = [premiumTrialOffer, premiumDiscountOffer];
   const effect2 = analyticsLocations.useEffect(() => {
     if (null != premiumTrialOffer) {
@@ -179,7 +179,7 @@ export default function UserSettingsPremium(applicationId) {
     }
   }, items12);
   let tmp30Result6 = null != tmp9 && stateFromStores3 && tmp10;
-  const obj14 = applicationId(5998);
+  const obj14 = applicationId(5999);
   const hasTier2Premium = applicationId(2179).useHasTier2Premium();
   let tmp27 = hasTier2Premium;
   if (hasTier2Premium) {
@@ -209,7 +209,7 @@ export default function UserSettingsPremium(applicationId) {
       const timeout = setTimeout(() => {
         const error = new Error("Premium settings screen load timed out");
         const obj2 = { tags: null };
-        const obj3 = { source: "UserSettingsPremium", iap_product_missing: String(null == product.getProduct(closure_0(10178).ProductIds.PREMIUM_TIER_2_MONTHLY)), has_fetched_subscription_plans: String(loadedForPremiumSKUs.isLoadedForPremiumSKUs()), has_fetched_subscriptions: String(premiumTrialOffer.hasFetchedSubscriptions()), has_fetched_entitlements: null };
+        const obj3 = { source: "UserSettingsPremium", iap_product_missing: String(null == product.getProduct(closure_0(10181).ProductIds.PREMIUM_TIER_2_MONTHLY)), has_fetched_subscription_plans: String(loadedForPremiumSKUs.isLoadedForPremiumSKUs()), has_fetched_subscriptions: String(premiumTrialOffer.hasFetchedSubscriptions()), has_fetched_entitlements: null };
         items = [closure_1_18];
         obj3.has_fetched_entitlements = String(premiumDiscountOffer.hasFetchedForApplicationIds(items));
         obj2.tags = obj3;
@@ -277,7 +277,7 @@ export default function UserSettingsPremium(applicationId) {
       obj21.accountCredit = stateFromStores3;
       obj21.onClose = onClose;
       if (TIER_2_LEADING == null) {
-        TIER_2_LEADING = tmp6(10055).PremiumFeatureCardOrder.TIER_2_LEADING;
+        TIER_2_LEADING = tmp6(10056).PremiumFeatureCardOrder.TIER_2_LEADING;
       }
       obj21.premiumFeatureCardOrder = TIER_2_LEADING;
       obj21.entitlements = stateFromStores2;
@@ -287,9 +287,9 @@ export default function UserSettingsPremium(applicationId) {
       tmp30Result4 = jsx(PremiumMarketingPageDefault, { applicationId, userHasSubscription: tmp30Result6, subscriptionDetails: null, billingInfo: null, accountCredit: null, onClose: null, premiumFeatureCardOrder: null, entitlements: null, onPaymentSuccess: null, onPaymentDismiss: null, isFullScreenPresentation: null });
       const tmp2Result = PremiumMarketingPageDefault;
     } else if (premiumTrialOfferPremiumType === TIER_0.TIER_0) {
-      premiumFeatureCardOrder = tmp6(10055).PremiumFeatureCardOrder.TIER_0_LEADING;
+      premiumFeatureCardOrder = tmp6(10056).PremiumFeatureCardOrder.TIER_0_LEADING;
     } else if (premiumTrialOfferPremiumType === tmp33.TIER_2) {
-      premiumFeatureCardOrder = tmp6(10055).PremiumFeatureCardOrder.TIER_2_LEADING;
+      premiumFeatureCardOrder = tmp6(10056).PremiumFeatureCardOrder.TIER_2_LEADING;
     }
     tmp6Result2 = tmp6(1381);
   }

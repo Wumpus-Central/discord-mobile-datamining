@@ -1,16 +1,16 @@
-// === Module 10393: GiftingBadgesUtils ===
+// === Module 10429: GiftingBadgesUtils ===
 
-// Module 10393 (GiftingBadgesUtils)
+// Module 10429 (GiftingBadgesUtils)
 import util from "util" /* 1113 */;
 import _modDef2970 from "module_2970" /* 2970 */;
-import BadgeId from "BadgeId" /* 8714 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8834 */;
+import BadgeId from "BadgeId" /* 8715 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8835 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_5 = fn(8829).getSingleRequirementThreshold;
+let closure_5 = fn(8830).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 

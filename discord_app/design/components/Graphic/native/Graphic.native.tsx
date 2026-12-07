@@ -1,8 +1,8 @@
-// === Module 10697: Graphic ===
+// === Module 10733: Graphic ===
 
-// Module 10697 (Graphic)
+// Module 10733 (Graphic)
 import GraphicTypes from "GraphicTypes" /* 5349 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,10 +1,10 @@
-// === Module 19231: ConjureFloatingActivity ===
+// === Module 19276: ConjureFloatingActivity ===
 
-// Module 19231 (ConjureFloatingActivity)
+// Module 19276 (ConjureFloatingActivity)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import timing_timing from "timing/timing" /* 5733 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -76,7 +76,7 @@ export default function ConjureFloatingActivity(agents) {
     if (null != todos) {
       const obj5 = { style: tmp.panel, children: null };
       const obj6 = { todos, agents: agents.agents, live: todosLive, announceProgress: false };
-      obj5.children = closure_6(tmp13(19170), obj6);
+      obj5.children = closure_6(tmp13(19215), obj6);
       tmp14 = closure_6(View, obj5);
     }
   }
@@ -95,11 +95,11 @@ export default function ConjureFloatingActivity(agents) {
   let tmp18Result = null;
   if (null != todos) {
     const obj11 = { style: tmp.checklistButton, children: null };
-    const obj12 = { variant: "default", size: "sm", icon: tmp13(6597), pressed: tmp10, accessibilityLabel: null, onPress: null };
+    const obj12 = { variant: "default", size: "sm", icon: tmp13(6598), pressed: tmp10, accessibilityLabel: null, onPress: null };
     const intl2 = tmp2(1113).intl;
     obj12.accessibilityLabel = intl2.string(tmp13(4338).Qp2isI);
     obj12.onPress = callback;
-    obj11.children = closure_6(tmp2(15364).ToggleIconButton, obj12);
+    obj11.children = closure_6(tmp2(15408).ToggleIconButton, obj12);
     tmp18Result = closure_6(View, obj11);
   }
   items6[1] = tmp18Result;

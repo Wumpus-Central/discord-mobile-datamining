@@ -1,13 +1,13 @@
-// === Module 7714: GuildOfficialMessageUtils ===
+// === Module 7715: GuildOfficialMessageUtils ===
 
-// Module 7714 (GuildOfficialMessageUtils)
+// Module 7715 (GuildOfficialMessageUtils)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import ColorUtils from "ColorUtils" /* 5183 */;
 import shared from "shared" /* 5193 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7715 */;
-import ThreadHooks from "ThreadHooks" /* 7716 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6572 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7716 */;
+import ThreadHooks from "ThreadHooks" /* 7717 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 

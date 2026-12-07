@@ -1,10 +1,10 @@
-// === Module 14424: AudienceTile ===
+// === Module 14468: AudienceTile ===
 
-// Module 14424 (AudienceTile)
+// Module 14468 (AudienceTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5796 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7938 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7939 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 
@@ -24,7 +24,7 @@ function RaisedHandIcon(rtsState) {
   if (activeBackground) {
     activeBackground = tmp.activeBackground;
   }
-  const obj = { style: items, children: hasOwnProperty(native.Icon, { style: tmp.raisedHand, source: tmp5(14294), color: PRIMARY_800 }) };
+  const obj = { style: items, children: hasOwnProperty(native.Icon, { style: tmp.raisedHand, source: tmp5(14338), color: PRIMARY_800 }) };
   items[1] = activeBackground;
   return hasOwnProperty(View, obj);
 }

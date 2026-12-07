@@ -1,6 +1,6 @@
-// === Module 15167: RemoteAuthModal ===
+// === Module 15211: RemoteAuthModal ===
 
-// Module 15167 (RemoteAuthModal)
+// Module 15211 (RemoteAuthModal)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,17 +8,17 @@ import native from "native" /* 1188 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import ButtonGroup from "ButtonGroup" /* 6037 */;
-import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6636 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6644 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13640 */;
-import _modDef15166 from "module_15166" /* 15166 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15168 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15172 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ButtonGroup from "ButtonGroup" /* 6038 */;
+import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6637 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13684 */;
+import _modDef15210 from "module_15210" /* 15210 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15212 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15216 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -202,7 +202,7 @@ export default function RemoteAuth(arg0) {
   const obj2 = { style: null, source: null };
   const items1 = [tmp.logo, { marginTop: useSafeAreaInsetsDefault().top }];
   obj2.style = items1;
-  obj2.source = _modDef15166;
+  obj2.source = _modDef15210;
   items[1] = metroImportDefault(FastImageDefault, obj2);
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { skipEntering: true, children: null };

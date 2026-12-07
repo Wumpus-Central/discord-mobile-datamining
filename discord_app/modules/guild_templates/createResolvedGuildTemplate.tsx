@@ -1,7 +1,7 @@
-// === Module 6013: createResolvedGuildTemplate ===
+// === Module 6014: createResolvedGuildTemplate ===
 
-// Module 6013 (createResolvedGuildTemplate)
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6012 */;
+// Module 6014 (createResolvedGuildTemplate)
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6013 */;
 import size from "module_2" /* 2 */;
 
 const GuildTemplateStates = GuildTemplatesConstants.GuildTemplateStates;

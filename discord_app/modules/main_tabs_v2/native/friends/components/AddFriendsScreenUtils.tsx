@@ -1,8 +1,8 @@
-// === Module 18156: AddFriendsScreenUtils ===
+// === Module 18196: AddFriendsScreenUtils ===
 
-// Module 18156 (AddFriendsScreenUtils)
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10514 */;
+// Module 18196 (AddFriendsScreenUtils)
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10550 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 

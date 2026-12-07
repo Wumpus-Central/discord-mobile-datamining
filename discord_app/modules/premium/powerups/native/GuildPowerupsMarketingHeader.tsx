@@ -1,16 +1,16 @@
-// === Module 15067: GuildPowerupsMarketingHeader ===
+// === Module 15111: GuildPowerupsMarketingHeader ===
 
-// Module 15067 (GuildPowerupsMarketingHeader)
+// Module 15111 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef2906 from "module_2906" /* 2906 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13360 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13381 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15068 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15069 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13404 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13425 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15112 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15113 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8455 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
 
 require = fn;
 function PerkText(children) {
@@ -78,7 +78,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
       }
       const obj7 = { perks: str2 };
       obj2.children = intl.format(_modDef2906["7lwpzR"], obj7);
-      obj.children = jsx(guild(5707).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
+      obj.children = jsx(guild(5708).Text, { style: tmp.text, variant: "body-sm/semibold", children: null });
       return <View style={tmp.container}>{null}</View>;
     }
   }

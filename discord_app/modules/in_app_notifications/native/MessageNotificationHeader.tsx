@@ -1,14 +1,14 @@
-// === Module 10868: MessageNotificationHeader ===
+// === Module 10904: MessageNotificationHeader ===
 
-// Module 10868 (MessageNotificationHeader)
+// Module 10904 (MessageNotificationHeader)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
-import ChatIcon2 from "ChatIcon" /* 6738 */;
-import ThreadIcon2 from "ThreadIcon" /* 6740 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import ChatIcon2 from "ChatIcon" /* 6739 */;
+import ThreadIcon2 from "ThreadIcon" /* 6741 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;

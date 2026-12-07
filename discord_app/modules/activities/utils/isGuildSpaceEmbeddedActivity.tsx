@@ -1,9 +1,9 @@
-// === Module 15053: isGuildSpaceEmbeddedActivity ===
+// === Module 15097: isGuildSpaceEmbeddedActivity ===
 
-// Module 15053 (isGuildSpaceEmbeddedActivity)
+// Module 15097 (isGuildSpaceEmbeddedActivity)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7871 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7872 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 

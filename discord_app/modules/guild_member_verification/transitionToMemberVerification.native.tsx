@@ -1,10 +1,10 @@
-// === Module 6584: transitionToMemberVerification ===
+// === Module 6585: transitionToMemberVerification ===
 
-// Module 6584 (transitionToMemberVerification)
+// Module 6585 (transitionToMemberVerification)
 import router_utils from "router_utils" /* 1099 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6585 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6627 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6586 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6628 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
 

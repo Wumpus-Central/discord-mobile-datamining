@@ -1,15 +1,15 @@
-// === Module 8610: InteractionUtils ===
+// === Module 8611: InteractionUtils ===
 
-// Module 8610 (InteractionUtils)
+// Module 8611 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;
-import InteractionTypes from "InteractionTypes" /* 6122 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8611 */;
-import SkemaUtils from "SkemaUtils" /* 8612 */;
+import InteractionTypes from "InteractionTypes" /* 6123 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8612 */;
+import SkemaUtils from "SkemaUtils" /* 8613 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8365 */;
+import InteractionStore from "InteractionStore" /* 8366 */;
 
 require = fn;
 let closure_10 = async function _executeMessageComponentInteraction(arg0) {
@@ -102,21 +102,23 @@ function mapMessageComponentLocalStateForAPI(type) {
         if (Server.ComponentType.RADIO_GROUP !== type) {
           if (Server.ComponentType.CHECKBOX_GROUP !== type) {
             if (Server.ComponentType.CHECKBOX !== type) {
-              if (Server.ComponentType.STRING_SELECT === type) {
-                return type;
-              } else {
-                if (Server.ComponentType.USER_SELECT !== type) {
-                  if (Server.ComponentType.ROLE_SELECT !== type) {
-                    if (Server.ComponentType.MENTIONABLE_SELECT !== type) {
-                      if (Server.ComponentType.CHANNEL_SELECT !== type) {
-                        return null;
+              if (Server.ComponentType.COLOR_PICKER !== type) {
+                if (Server.ComponentType.STRING_SELECT === type) {
+                  return type;
+                } else {
+                  if (Server.ComponentType.USER_SELECT !== type) {
+                    if (Server.ComponentType.ROLE_SELECT !== type) {
+                      if (Server.ComponentType.MENTIONABLE_SELECT !== type) {
+                        if (Server.ComponentType.CHANNEL_SELECT !== type) {
+                          return null;
+                        }
                       }
                     }
                   }
+                  const selectedOptions = type.selectedOptions;
+                  const obj = { type: type.type, values: selectedOptions.map((value) => value.value) };
+                  return obj;
                 }
-                const selectedOptions = type.selectedOptions;
-                const obj = { type: type.type, values: selectedOptions.map((value) => value.value) };
-                return obj;
               }
             }
           }
@@ -350,4 +352,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6120).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6121).interactionCallbackErrorReason;

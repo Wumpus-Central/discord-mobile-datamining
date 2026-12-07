@@ -1,7 +1,7 @@
-// === Module 17854: AnimatedAsset ===
+// === Module 17903: AnimatedAsset ===
 
-// Module 17854 (AnimatedAsset)
-import AnimatedAssetSelection from "AnimatedAssetSelection" /* 17855 */;
+// Module 17903 (AnimatedAsset)
+import AnimatedAssetSelection from "AnimatedAssetSelection" /* 17904 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

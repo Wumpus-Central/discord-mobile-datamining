@@ -1,15 +1,15 @@
-// === Module 16289: audioSession ===
+// === Module 16346: audioSession ===
 
-// Module 16289 (audioSession)
+// Module 16346 (audioSession)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
-let Constants = fn(5865);
+let Constants = fn(5866);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16223);
+const CONTEXT_MENU_ICON_NAMES = fn(16279);
 let obj3 = {
   scope: null,
   handler(socket) {

@@ -1,6 +1,6 @@
-// === Module 9456: navigateToGameAnnouncement ===
+// === Module 9457: navigateToGameAnnouncement ===
 
-// Module 9456 (navigateToGameAnnouncement)
+// Module 9457 (navigateToGameAnnouncement)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5057 */;
 

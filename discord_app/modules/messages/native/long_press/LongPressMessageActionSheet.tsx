@@ -1,20 +1,20 @@
-// === Module 11935: LongPressMessageActionSheet ===
+// === Module 11972: LongPressMessageActionSheet ===
 
-// Module 11935 (LongPressMessageActionSheet)
+// Module 11972 (LongPressMessageActionSheet)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7609 */;
-import ActionSheet from "ActionSheet" /* 7650 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11934 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11943 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 11974 */;
-import EmojiRowDefault from "EmojiRow" /* 11975 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7610 */;
+import ActionSheet from "ActionSheet" /* 7651 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11971 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11980 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12011 */;
+import EmojiRowDefault from "EmojiRow" /* 12012 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8351 */;
-import ReportToModStore from "ReportToModStore" /* 11936 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11475 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8352 */;
+import ReportToModStore from "ReportToModStore" /* 11973 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11512 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

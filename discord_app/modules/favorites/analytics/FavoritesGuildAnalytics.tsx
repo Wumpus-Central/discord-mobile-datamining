@@ -1,6 +1,6 @@
-// === Module 10702: FavoritesGuildAnalytics ===
+// === Module 10738: FavoritesGuildAnalytics ===
 
-// Module 10702 (FavoritesGuildAnalytics)
+// Module 10738 (FavoritesGuildAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 

@@ -1,10 +1,10 @@
-// === Module 15549: NowPlayingStore ===
+// === Module 15605: NowPlayingStore ===
 
-// Module 15549 (NowPlayingStore)
+// Module 15605 (NowPlayingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15550 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8561 */;
+import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15606 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 import UserStore from "UserStore" /* 1389 */;
 

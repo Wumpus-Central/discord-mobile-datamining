@@ -1,10 +1,10 @@
-// === Module 12030: useGroupDMNitroUpsellAction ===
+// === Module 12067: useGroupDMNitroUpsellAction ===
 
-// Module 12030 (useGroupDMNitroUpsellAction)
+// Module 12067 (useGroupDMNitroUpsellAction)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import openUserSettings from "openUserSettings" /* 8203 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12023 */;
-import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12029 */;
+import openUserSettings from "openUserSettings" /* 8204 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12060 */;
+import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12066 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

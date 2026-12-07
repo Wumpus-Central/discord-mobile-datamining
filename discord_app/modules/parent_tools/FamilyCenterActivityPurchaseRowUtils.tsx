@@ -1,12 +1,12 @@
-// === Module 16782: FamilyCenterActivityPurchaseRowUtils ===
+// === Module 16831: FamilyCenterActivityPurchaseRowUtils ===
 
-// Module 16782 (FamilyCenterActivityPurchaseRowUtils)
+// Module 16831 (FamilyCenterActivityPurchaseRowUtils)
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import _modDef2874 from "module_2874" /* 2874 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8286 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8287 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8287 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8288 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 

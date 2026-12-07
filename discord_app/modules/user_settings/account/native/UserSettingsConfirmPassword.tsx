@@ -1,16 +1,16 @@
-// === Module 7305: UserSettingsConfirmPassword ===
+// === Module 7306: UserSettingsConfirmPassword ===
 
-// Module 7305 (UserSettingsConfirmPassword)
+// Module 7306 (UserSettingsConfirmPassword)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import TextInput from "TextInput" /* 6912 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7264 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7306 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7309 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import TextInput from "TextInput" /* 6913 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7265 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7307 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7310 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

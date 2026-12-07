@@ -1,15 +1,15 @@
-// === Module 8568: GiftIntentEmbed ===
+// === Module 8569: GiftIntentEmbed ===
 
-// Module 8568 (GiftIntentEmbed)
+// Module 8569 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import _modDef5905 from "module_5905" /* 5905 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8378 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8572 */;
-import _modDef8578 from "module_8578" /* 8578 */;
+import _modDef5906 from "module_5906" /* 5906 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8573 */;
 import _modDef8579 from "module_8579" /* 8579 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8569 */;
+import _modDef8580 from "module_8580" /* 8580 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8570 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -65,11 +65,11 @@ export function createGiftIntentEmbed(message, theme) {
         obj9.giftIntentType = giftIntentType;
         ({ headerTextColor: obj4.headerTextColor, subHeaderTextColor: obj4.subHeaderTextColor, backgroundColor: obj4.backgroundColor, borderColor: obj4.borderColor } = closure_6(theme));
         const tmp6 = closure_6(theme);
-        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef5905);
+        obj9.subHeaderIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef5906);
         const intl3 = util.intl;
         obj9.primaryCtaLabel = intl3.string(util.t.ilhtIa);
-        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8578);
-        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8579);
+        obj9.primaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8579);
+        obj9.secondaryCtaIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8580);
         const intl4 = util.intl;
         obj9.secondaryCtaAccessibilityLabel = intl4.string(util.t.I5gL2H);
         return obj9;

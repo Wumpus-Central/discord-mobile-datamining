@@ -1,9 +1,9 @@
-// === Module 11076: GIFPickerSearchSuggestions ===
+// === Module 11113: GIFPickerSearchSuggestions ===
 
-// Module 11076 (GIFPickerSearchSuggestions)
+// Module 11113 (GIFPickerSearchSuggestions)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11066 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11103 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -31,12 +31,12 @@ export default noop.memo(function GIFPickerSearchSuggestions(onClickSuggestion) 
     const obj3 = { style: tmp.footerSuggestionsTitle, variant: "body-md/medium", color: "text-default", children: null };
     const intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t["3JGJo2"]);
-    const items1 = [closure_5(tmp2(5707).Text, obj3), ];
+    const items1 = [closure_5(tmp2(5708).Text, obj3), ];
     const obj4 = {
       style: tmp.suggestionsContainer,
       children: stateFromStoresArray.map((text) => {
           closure_0 = text;
-          return closure_1_5(onClickSuggestion(5721).Button, {
+          return closure_1_5(onClickSuggestion(5722).Button, {
             size: "sm",
             variant: "secondary",
             hitSlop: nativeDefault.space.PX_8,

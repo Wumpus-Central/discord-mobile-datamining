@@ -1,8 +1,8 @@
-// === Module 15383: useAccessibilityNativeStackFocusTracking ===
+// === Module 15427: useAccessibilityNativeStackFocusTracking ===
 
-// Module 15383 (useAccessibilityNativeStackFocusTracking)
-import setAccessibilityFocusPreviousDefault from "setAccessibilityFocusPrevious" /* 5630 */;
-import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5632 */;
+// Module 15427 (useAccessibilityNativeStackFocusTracking)
+import setAccessibilityFocusPreviousDefault from "setAccessibilityFocusPrevious" /* 5631 */;
+import markAccessibilityFocusDefault from "markAccessibilityFocus" /* 5633 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

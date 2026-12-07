@@ -1,9 +1,9 @@
-// === Module 18791: StandaloneChannelScreen ===
+// === Module 18836: StandaloneChannelScreen ===
 
-// Module 18791 (StandaloneChannelScreen)
+// Module 18836 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9014 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9015 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 
@@ -129,7 +129,7 @@ function Header(channelId) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const MainTabsV2Constants = fn(9013);
+const MainTabsV2Constants = fn(9014);
 ({ ONYX_BORDER_WIDTH, MIN_HEADER_HEIGHT: closure_6 } = MainTabsV2Constants);
 const Constants = fn(1071);
 ({ ChannelTypes: metroImportDefault, EMPTY_STRING_SNOWFLAKE_ID: closure_8, ME: closure_9, ThemeTypes: closure_10 } = Constants);

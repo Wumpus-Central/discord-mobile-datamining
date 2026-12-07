@@ -1,9 +1,9 @@
-// === Module 19465: PinotChannelDetailsLabel ===
+// === Module 19510: PinotChannelDetailsLabel ===
 
-// Module 19465 (PinotChannelDetailsLabel)
+// Module 19510 (PinotChannelDetailsLabel)
 import nativeDefault from "native" /* 575 */;
 import _modDef3626 from "module_3626" /* 3626 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -37,8 +37,8 @@ export function PinotChannelDetailsLabel(channel) {
       children: null
     };
     const obj3 = { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult };
-    obj2.children = jsx(tmp2(5707).Text, { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult });
-    return jsx(tmp2(6808).PressableOpacity, {
+    obj2.children = jsx(tmp2(5708).Text, { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult });
+    return jsx(tmp2(6809).PressableOpacity, {
       onPress: function handlePress() {
           ToastActionCreatorsDefault.open("PINOT_CHANNEL_DETAILS_LABEL", { text: stringResult1 });
         },
@@ -52,5 +52,5 @@ export function PinotChannelDetailsLabel(channel) {
   } else {
     return null;
   }
-  obj = stringResult1(11653);
+  obj = stringResult1(11690);
 }

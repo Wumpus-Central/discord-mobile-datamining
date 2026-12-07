@@ -1,14 +1,14 @@
-// === Module 16790: SpendingLimitDisplay ===
+// === Module 16839: SpendingLimitDisplay ===
 
-// Module 16790 (SpendingLimitDisplay)
+// Module 16839 (SpendingLimitDisplay)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
-import PriceUtils from "PriceUtils" /* 5975 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 5976 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16696 */;
+import PriceUtils from "PriceUtils" /* 5976 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 5977 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16745 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8276 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
 
 require = fn;
 function getSpendingLimitDisplayState(amount, arg1) {

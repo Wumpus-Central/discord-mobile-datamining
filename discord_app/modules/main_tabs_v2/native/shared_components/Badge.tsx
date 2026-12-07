@@ -1,6 +1,6 @@
-// === Module 9025: shared_components/Badge ===
+// === Module 9026: shared_components/Badge ===
 
-// Module 9025 (shared_components/Badge)
+// Module 9026 (shared_components/Badge)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 

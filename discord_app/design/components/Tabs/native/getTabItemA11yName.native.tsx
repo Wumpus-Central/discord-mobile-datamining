@@ -1,6 +1,6 @@
-// === Module 13497: getTabItemA11yName ===
+// === Module 13541: getTabItemA11yName ===
 
-// Module 13497 (getTabItemA11yName)
+// Module 13541 (getTabItemA11yName)
 import util from "util" /* 1113 */;
 import _modDef2230 from "module_2230" /* 2230 */;
 import size from "module_2" /* 2 */;

@@ -1,8 +1,8 @@
-// === Module 10989: age_gate/AgeGateUtils ===
+// === Module 11026: age_gate/AgeGateUtils ===
 
-// Module 10989 (age_gate/AgeGateUtils)
+// Module 11026 (age_gate/AgeGateUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7672 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7673 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;

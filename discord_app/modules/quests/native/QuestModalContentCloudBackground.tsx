@@ -1,10 +1,10 @@
-// === Module 17102: QuestModalContentCloudBackground ===
+// === Module 17151: QuestModalContentCloudBackground ===
 
-// Module 17102 (QuestModalContentCloudBackground)
+// Module 17151 (QuestModalContentCloudBackground)
 import themes from "themes" /* 5208 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useTheme from "useTheme" /* 5995 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useTheme from "useTheme" /* 5996 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -80,7 +80,7 @@ export default function QuestModalContentCloudBackground(align) {
     const obj6 = { style: null, source: null, resizeMode: null };
     const items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
     obj6.style = items2;
-    obj6.source = importDefault(isThemeDarkResult ? 17103 : 17104);
+    obj6.source = importDefault(isThemeDarkResult ? 17152 : 17153);
     obj6.resizeMode = str2;
     items1[1] = hasOwnProperty(FastImageDefault, obj6);
     obj3.children = items1;

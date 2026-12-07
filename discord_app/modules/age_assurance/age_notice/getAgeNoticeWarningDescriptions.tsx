@@ -1,10 +1,10 @@
-// === Module 5851: getAgeNoticeWarningDescriptions ===
+// === Module 5852: getAgeNoticeWarningDescriptions ===
 
-// Module 5851 (getAgeNoticeWarningDescriptions)
+// Module 5852 (getAgeNoticeWarningDescriptions)
 import util from "util" /* 1113 */;
 import _modDef3594 from "module_3594" /* 3594 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5853 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5852 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5854 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5853 */;
 import size from "module_2" /* 2 */;
 
 ({ AGE_NOTICE_CHANNEL_LOCATION: c3, AGE_NOTICE_SERVER_LOCATION: closure_4 } = AgeNoticeConstants);

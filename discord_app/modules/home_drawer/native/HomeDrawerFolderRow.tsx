@@ -1,14 +1,14 @@
-// === Module 18494: HomeDrawerFolderRow ===
+// === Module 18536: HomeDrawerFolderRow ===
 
-// Module 18494 (HomeDrawerFolderRow)
+// Module 18536 (HomeDrawerFolderRow)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10780 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10816 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9015 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 
 require = fn;
@@ -221,7 +221,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(15819).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(15875).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

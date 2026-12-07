@@ -1,7 +1,7 @@
-// === Module 18242: RedesignVoiceUserSummary ===
+// === Module 18282: RedesignVoiceUserSummary ===
 
-// Module 18242 (RedesignVoiceUserSummary)
-import ChannelUtils from "ChannelUtils" /* 5794 */;
+// Module 18282 (RedesignVoiceUserSummary)
+import ChannelUtils from "ChannelUtils" /* 5795 */;
 import noop from "module_19" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;

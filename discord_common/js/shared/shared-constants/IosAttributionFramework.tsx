@@ -1,6 +1,6 @@
-// === Module 9827: IosAttributionFramework ===
+// === Module 9828: IosAttributionFramework ===
 
-// Module 9827 (IosAttributionFramework)
+// Module 9828 (IosAttributionFramework)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/IosAttributionFramework.tsx");

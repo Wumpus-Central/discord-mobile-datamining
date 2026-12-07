@@ -1,13 +1,13 @@
-// === Module 17212: ResubscribedAlert ===
+// === Module 17261: ResubscribedAlert ===
 
-// Module 17212 (ResubscribedAlert)
+// Module 17261 (ResubscribedAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import _modDef17213 from "module_17213" /* 17213 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import _modDef17262 from "module_17262" /* 17262 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,7 +30,7 @@ export default function ResubscribedAlert(onClose) {
   const obj2 = { style: tmp.body, children: null };
   const obj3 = { source: null, style: null };
   const tmp2 = common_AlertDefault;
-  obj3.source = _modDef17213;
+  obj3.source = _modDef17262;
   obj3.style = tmp.headerImage;
   items = [React4(FastImageDefault, obj3), React4(native.Spacer, { size: 27 }), , , ];
   const obj4 = { variant: "body-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centerText, children: null };

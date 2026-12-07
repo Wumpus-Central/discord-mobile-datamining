@@ -1,8 +1,8 @@
-// === Module 13495: Tabs/Tabs ===
+// === Module 13539: Tabs/Tabs ===
 
-// Module 13495 (Tabs/Tabs)
+// Module 13539 (Tabs/Tabs)
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import module_1658 from "module_1658" /* 1658 */;
@@ -412,7 +412,7 @@ export function Tabs(state) {
         const result = pressed.set(-1);
       };
       obj.variant = variant;
-      return _undefined7(state(13496).TabItem, obj, id);
+      return _undefined7(state(13540).TabItem, obj, id);
     })
   }), items19);
   const memo1 = obj2.useMemo(() => {
@@ -446,7 +446,7 @@ export function Tabs(state) {
   let tmp55Result = tmp53Result;
   if (null != memo1) {
     const obj8 = { gesture: memo1, children: tmp53Result };
-    tmp55Result = c6(tmp2(6966).GestureDetector, obj8);
+    tmp55Result = c6(tmp2(6967).GestureDetector, obj8);
   }
   return tmp55Result;
 }

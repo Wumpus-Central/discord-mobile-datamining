@@ -1,9 +1,9 @@
-// === Module 14538: JoinVoiceChannelButton ===
+// === Module 14582: JoinVoiceChannelButton ===
 
-// Module 14538 (JoinVoiceChannelButton)
+// Module 14582 (JoinVoiceChannelButton)
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14297 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14341 */;
 import noop from "module_19" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 
@@ -44,6 +44,6 @@ export default function JoinVoiceChannelButton(channel) {
     const result = KeyboardManagerUtilsAll.dismissGlobalKeyboard();
     const voiceChannel = SelectedChannelActionCreatorsDefault.selectVoiceChannel(channel.id);
   }, items1);
-  obj2.children = jsx(channel(5721).Button, { disabled: flag, text: stringResult, onPress: callback });
+  obj2.children = jsx(channel(5722).Button, { disabled: flag, text: stringResult, onPress: callback });
   return <View style={null}>{null}</View>;
 };

@@ -1,15 +1,15 @@
-// === Module 17913: FeaturedCategorySubblock ===
+// === Module 17953: FeaturedCategorySubblock ===
 
-// Module 17913 (FeaturedCategorySubblock)
+// Module 17953 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 17908 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 17948 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8281 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
 
-const FastImageDefault = tmp12(5903);
+const FastImageDefault = tmp12(5904);
 require = fn;
 let closure_4 = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
@@ -26,11 +26,11 @@ export default function _default(subblock) {
   const tmp = closure_9();
   importDefault = subblock(1505).useNavigation();
   let obj = subblock(1505);
-  dependencyMap = subblock(8673).useCollectiblesAnalyticsContext();
+  dependencyMap = subblock(8674).useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
-  let obj2 = subblock(8673);
-  closure_3 = subblock(9492).useIsInImprovedMobileShopLoading();
-  const obj3 = subblock(9492);
+  let obj2 = subblock(8674);
+  closure_3 = subblock(9493).useIsInImprovedMobileShopLoading();
+  const obj3 = subblock(9493);
   items = [closure_3];
   const stateFromStores = subblock(504).useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let obj4 = subblock(504);
@@ -47,8 +47,8 @@ export default function _default(subblock) {
     const _Date = Date;
     date = new Date(unpublishedAt);
   }
-  let obj6 = { onChange: subblock(17895).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
-  let obj5 = subblock(17895);
+  let obj6 = { onChange: subblock(17944).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
+  let obj5 = subblock(17944);
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, activeOpacity: 0.8, androidRippleConfig: null, hitSlop: 8, onPress: null, style: null, children: null };
   const intl = tmp2(1113).intl;
   obj7.accessibilityLabel = intl.formatToPlainString(subblock(1113).t.FNtLb3, { category: subblock.name });
@@ -118,13 +118,13 @@ export default function _default(subblock) {
   }
   const items1 = [tmp11Result, ];
   const obj9 = { radius: nativeDefault.radii.lg };
-  let result = subblock(8293).shouldShowLimitedTimeBadge(date);
+  let result = subblock(8294).shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = closure_7(tmp2(8686).LimitedTimeBadge, obj12);
+    result = closure_7(tmp2(8687).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   obj7.children = items1;
-  obj6.children = closure_8(subblock(6808).PressableOpacity, obj7);
+  obj6.children = closure_8(subblock(6809).PressableOpacity, obj7);
   return closure_7(tmp13, obj6);
 };

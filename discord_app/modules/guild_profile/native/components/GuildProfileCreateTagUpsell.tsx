@@ -1,10 +1,10 @@
-// === Module 14508: GuildProfileCreateTagUpsell ===
+// === Module 14552: GuildProfileCreateTagUpsell ===
 
-// Module 14508 (GuildProfileCreateTagUpsell)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14512 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14513 */;
+// Module 14552 (GuildProfileCreateTagUpsell)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14556 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14557 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   guildId = guildId.guildId;
   let creatableGuilds;
   const tmp = closure_5();
-  const guildTagCreationUpsell = guildId(14509).useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, creatableGuilds(14511));
+  const guildTagCreationUpsell = guildId(14553).useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, creatableGuilds(14555));
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {
@@ -37,7 +37,7 @@ export default function GuildProfileCreateTagUpsell(guildId) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t.J0YWRq);
-    obj2.children = jsx(tmp2(5707).Text, { variant: "body-md/medium", color: "text-muted", children: null });
+    obj2.children = jsx(tmp2(5708).Text, { variant: "body-md/medium", color: "text-muted", children: null });
     tmp5 = <Pressable style={tmp.upsell} role="button" onPress={function handlePress() {
       const result = GuildTagAnalytics.trackServerTagCreateClicked(GuildProfileCreateTagUpsell, false);
       ActionSheetActionCreatorsDefault.hideActionSheet("GuildProfileActionSheet:" + guildId);

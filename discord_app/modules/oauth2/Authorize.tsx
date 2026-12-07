@@ -1,12 +1,12 @@
-// === Module 5821: Authorize ===
+// === Module 5822: Authorize ===
 
-// Module 5821 (Authorize)
+// Module 5822 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import QueryStringUtils from "QueryStringUtils" /* 5807 */;
-import scopes from "scopes" /* 5822 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
-import keysSorter from "keysSorter" /* 5824 */;
+import QueryStringUtils from "QueryStringUtils" /* 5808 */;
+import scopes from "scopes" /* 5823 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import keysSorter from "keysSorter" /* 5825 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 

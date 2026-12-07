@@ -1,17 +1,17 @@
-// === Module 13818: GiftingBadgeLevelUpProgress ===
+// === Module 13862: GiftingBadgeLevelUpProgress ===
 
-// Module 13818 (GiftingBadgeLevelUpProgress)
+// Module 13862 (GiftingBadgeLevelUpProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2970 from "module_2970" /* 2970 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10393 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10394 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10429 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10430 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(8829).getSingleRequirementThreshold;
+let closure_4 = fn(8830).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);

@@ -1,14 +1,14 @@
-// === Module 15000: useConjureProjectCreator ===
+// === Module 15044: useConjureProjectCreator ===
 
-// Module 15000 (useConjureProjectCreator)
+// Module 15044 (useConjureProjectCreator)
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
 import UserUtils from "UserUtils" /* 5242 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11777 */;
-import ListUtils from "ListUtils" /* 13503 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11814 */;
+import ListUtils from "ListUtils" /* 13547 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureChatStore from "ConjureChatStore" /* 7748 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
 
 require = fn;
 function useConjureProjectPeople(project) {
@@ -97,9 +97,9 @@ export default function useConjureProjectCreator(project) {
         let formatToPlainStringResult = intl.formatToPlainString(_modDef4338.t5RWBS, obj2);
       } else {
         const intl2 = intl(1113).intl;
-        const obj4 = { creator: name, collaborators: intl(13503).getListSummaryLabel(mapped) };
+        const obj4 = { creator: name, collaborators: intl(13547).getListSummaryLabel(mapped) };
         formatToPlainStringResult = intl2.formatToPlainString(_modDef4338["b5uCe/"], obj4);
-        const intlResult = intl(13503);
+        const intlResult = intl(13547);
       }
       obj.label = formatToPlainStringResult;
     }

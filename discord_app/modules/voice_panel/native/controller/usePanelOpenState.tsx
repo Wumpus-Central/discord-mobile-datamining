@@ -1,15 +1,15 @@
-// === Module 19865: usePanelOpenState ===
+// === Module 19915: usePanelOpenState ===
 
-// Module 19865 (usePanelOpenState)
+// Module 19915 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 7940 */;
+import VoicePanelStore from "VoicePanelStore" /* 7941 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11548).VoicePanelModes;
+const VoicePanelModes = fn(11585).VoicePanelModes;
 const Constants = fn(1071);
 ({ ComponentActions: metroImportDefault, Routes: closure_8 } = Constants);
 let closure_9 = { code: "(function usePanelOpenStateTsx1(){let[connected]=this.__closure;return{connected:connected.get()};})" };
@@ -88,10 +88,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       ComponentDispatch2.unsubscribe(constants.VOICE_PANEL_CLOSE, componentActionClose);
     };
   }, items4);
-  [first, closure_5] = first.useState(() => _undefined2(14437).getHistory().location.pathname);
+  [first, closure_5] = first.useState(() => _undefined2(14481).getHistory().location.pathname);
   const items5 = [arg0, first];
   const effect1 = first.useEffect(() => {
-    closure_0 = _undefined2(14437).addRouteChangeListener((pathname) => {
+    closure_0 = _undefined2(14481).addRouteChangeListener((pathname) => {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj2 = { path: null };
@@ -107,10 +107,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
             tmp2 = matchPathResult.params.channelId === closure_0;
           }
           if (!tmp2) {
-            c1(9838)();
+            c1(9839)();
           }
         }
-        obj3 = c0(14430);
+        obj3 = c0(14474);
       }
     });
     return () => {

@@ -1,9 +1,9 @@
-// === Module 12063: sendGameOrganizationInvite ===
+// === Module 12100: sendGameOrganizationInvite ===
 
-// Module 12063 (sendGameOrganizationInvite)
+// Module 12100 (sendGameOrganizationInvite)
 import util from "util" /* 1113 */;
 import shared from "shared" /* 5193 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12064 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12101 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -118,8 +118,8 @@ let closure_7 = async function _sendGameOrganizationInvite(arg0, arg1, arg2, arg
     }
   })();
 };
-const setSendState = fn(10679).setSendState;
-const InviteSendStates = fn(5818).InviteSendStates;
+const setSendState = fn(10715).setSendState;
+const InviteSendStates = fn(5819).InviteSendStates;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/game_organization_invites/sendGameOrganizationInvite.tsx");

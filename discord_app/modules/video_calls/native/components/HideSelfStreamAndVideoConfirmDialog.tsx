@@ -1,13 +1,13 @@
-// === Module 20008: HideSelfStreamAndVideoConfirmDialog ===
+// === Module 20058: HideSelfStreamAndVideoConfirmDialog ===
 
-// Module 20008 (HideSelfStreamAndVideoConfirmDialog)
+// Module 20058 (HideSelfStreamAndVideoConfirmDialog)
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5576 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const constants = fn(20007).SelfStreamAndVideoAlertType;
+const constants = fn(20057).SelfStreamAndVideoAlertType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);
@@ -50,7 +50,7 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
   obj.confirmText = intl6.string(tmp6(1113).t["cY+Oob"]);
   obj.onConfirm = onConfirm;
   const obj2 = { style: tmp2.body, children: null };
-  items = [closure_5(tmp6(5707).Text, { style: tmp2.description, variant: "body-sm/medium", children: stringResult1 }), ];
+  items = [closure_5(tmp6(5708).Text, { style: tmp2.description, variant: "body-sm/medium", children: stringResult1 }), ];
   const obj4 = {
     accessibilityRole: "link",
     style: null,
@@ -66,7 +66,7 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
   obj4.style = items1;
   const intl7 = tmp6(1113).intl;
   obj4.children = intl7.string(tmp6(1113).t["JdIQ/Y"]);
-  items[1] = closure_5(tmp6(5707).Text, obj4);
+  items[1] = closure_5(tmp6(5708).Text, obj4);
   obj2.children = items;
   obj.children = closure_6(View, obj2);
   return closure_5(common_AlertDefault, obj);

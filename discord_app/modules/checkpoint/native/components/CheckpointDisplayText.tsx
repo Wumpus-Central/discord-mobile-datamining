@@ -1,7 +1,7 @@
-// === Module 12753: CheckpointDisplayText ===
+// === Module 12797: CheckpointDisplayText ===
 
-// Module 12753 (CheckpointDisplayText)
-import CheckpointTextDefault from "CheckpointText" /* 12717 */;
+// Module 12797 (CheckpointDisplayText)
+import CheckpointTextDefault from "CheckpointText" /* 12761 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

@@ -1,8 +1,8 @@
-// === Module 7610: ApplicationActionCreators ===
+// === Module 7611: ApplicationActionCreators ===
 
-// Module 7610 (ApplicationActionCreators)
+// Module 7611 (ApplicationActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7611 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7612 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;

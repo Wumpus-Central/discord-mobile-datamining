@@ -1,17 +1,17 @@
-// === Module 8246: ThreadUtils ===
+// === Module 8247: ThreadUtils ===
 
-// Module 8246 (ThreadUtils)
+// Module 8247 (ThreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7558 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8224 */;
-import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8247 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8225 */;
+import threads_getTimestampStringDefault from "threads/getTimestampString" /* 8248 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6045 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 
 const require = globalThis.__r;

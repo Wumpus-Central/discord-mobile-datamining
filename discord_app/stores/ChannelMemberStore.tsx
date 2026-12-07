@@ -1,14 +1,14 @@
-// === Module 7742: ChannelMemberStore ===
+// === Module 7743: ChannelMemberStore ===
 
-// Module 7742 (ChannelMemberStore)
+// Module 7743 (ChannelMemberStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import MurmurHashV3Default from "MurmurHashV3" /* 1253 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
@@ -16,7 +16,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7743 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
 import UserStore from "UserStore" /* 1389 */;
 
 let require = fn;

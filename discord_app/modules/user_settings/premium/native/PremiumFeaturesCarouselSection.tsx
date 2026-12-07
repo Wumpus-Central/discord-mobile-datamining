@@ -1,16 +1,16 @@
-// === Module 13981: PremiumFeaturesCarouselSection ===
+// === Module 14025: PremiumFeaturesCarouselSection ===
 
-// Module 13981 (PremiumFeaturesCarouselSection)
+// Module 14025 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 13982 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 13985 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 13988 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 13991 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14026 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14029 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14032 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14035 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,7 +51,7 @@ function PremiumFeaturesCarousel(arg0) {
   let mapped;
   noop = undefined;
   const tmp = closure_14();
-  const isScreenReaderEnabled = onEndReached(5690).useIsScreenReaderEnabled();
+  const isScreenReaderEnabled = onEndReached(5691).useIsScreenReaderEnabled();
   const tmp5 = mapped(noop.useState(0), 2);
   const currentIndex = tmp5[0];
   dependencyMap = tmp7;
@@ -137,7 +137,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp7
       };
-      let tmp19 = closure_10(currentIndex(10403), obj3);
+      let tmp19 = closure_10(currentIndex(10439), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -145,7 +145,7 @@ function PremiumFeaturesCarousel(arg0) {
     obj2.children = items3;
     return closure_11(closure_6, obj2);
   }
-  let obj = onEndReached(5690);
+  let obj = onEndReached(5691);
   tmp19 = closure_10(closure_5, { style: tmp.carousel, contentContainerStyle: { paddingHorizontal: bound, gap: PX_12 }, horizontal: true, showsHorizontalScrollIndicator: false, decelerationRate: "fast", snapToOffsets: mapped.map((item, index) => index * c4), scrollEventThrottle: 100, onScroll: callback, children: mapped });
   tmp17 = closure_10;
   const obj5 = { style: tmp.carousel, contentContainerStyle: { paddingHorizontal: bound, gap: PX_12 }, horizontal: true, showsHorizontalScrollIndicator: false, decelerationRate: "fast", snapToOffsets: mapped.map((item, index) => index * c4), scrollEventThrottle: 100, onScroll: callback, children: mapped };
@@ -153,7 +153,7 @@ function PremiumFeaturesCarousel(arg0) {
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Gradients = fn(5988).Gradients;
+const Gradients = fn(5989).Gradients;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -181,9 +181,9 @@ export default function PremiumFeaturesCarouselSection(style) {
   first = undefined;
   dependencyMap = undefined;
   const tmp = closure_14();
-  const analyticsLocations = first(7609)().analyticsLocations;
+  const analyticsLocations = first(7610)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
-  ({ width, ref, onLayout } = first(8800)());
+  ({ width, ref, onLayout } = first(8801)());
   if (undefined === width) {
     width = analyticsLocations(1499).getWindowDimensions().width;
     let obj2 = analyticsLocations(1499);
@@ -202,7 +202,7 @@ export default function PremiumFeaturesCarouselSection(style) {
   const obj4 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: null };
   const intl = analyticsLocations(1113).intl;
   obj4.children = intl.string(analyticsLocations(1113).t.RGadQR);
-  const items2 = [closure_10(analyticsLocations(5707).Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
+  const items2 = [closure_10(analyticsLocations(5708).Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
   obj3.children = items2;
   return closure_11(closure_6, obj3);
 };

@@ -1,11 +1,11 @@
-// === Module 15661: VoicePanelStreamPreview ===
+// === Module 15717: VoicePanelStreamPreview ===
 
-// Module 15661 (VoicePanelStreamPreview)
+// Module 15717 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14416 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14460 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import module_1658_mod from "module_1658" /* 1658 */;
 
@@ -19,7 +19,7 @@ const jsxProd = fn(21);
 let module_1658 = module_1658_mod;
 let closure_9 = module_1658.createAnimatedComponent(Pressable);
 let module_1658 = module_1658_mod;
-let closure_10 = module_1658.createAnimatedComponent(fn(5721).Button);
+let closure_10 = module_1658.createAnimatedComponent(fn(5722).Button);
 let closure_11 = { duration: 200 };
 const createStyles = fn(5186);
 let obj = { roundedCard: null, streamPreviewImage: null, ownStreamTextContainer: null, ownStreamText: null };
@@ -107,7 +107,7 @@ export function VoicePanelStreamPreview(stream) {
     const obj6 = { uri: previewUrl };
     obj5.source = obj6;
     obj5.style = absoluteFill.absoluteFill;
-    obj4.children = closure_7(tmp2(5903), obj5);
+    obj4.children = closure_7(tmp2(5904), obj5);
     tmp18 = closure_7(tmp2(1658).View, obj4);
   }
   const items4 = [tmp18, ];
@@ -118,7 +118,7 @@ export function VoicePanelStreamPreview(stream) {
     const obj10 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.ownStreamText, children: null };
     const intl2 = tmp8(1113).intl;
     obj10.children = intl2.string(tmp8(1113).t["ro/HN8"]);
-    obj9.children = closure_7(tmp8(5707).Text, obj10);
+    obj9.children = closure_7(tmp8(5708).Text, obj10);
     let tmp21Result = closure_7(closure_4, obj9);
   } else {
     const obj11 = { layout, disabled, text: null, size: "sm", variant: "primary-overlay", onPress: null };

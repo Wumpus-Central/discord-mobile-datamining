@@ -1,6 +1,6 @@
-// === Module 18109: PanelsNavigationUtils ===
+// === Module 18149: PanelsNavigationUtils ===
 
-// Module 18109 (PanelsNavigationUtils)
+// Module 18149 (PanelsNavigationUtils)
 import v1 from "v1" /* 1271 */;
 import CommonActions2 from "CommonActions" /* 1510 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;

@@ -1,6 +1,6 @@
-// === Module 9863: useAvatarDecoration ===
+// === Module 9864: useAvatarDecoration ===
 
-// Module 9863 (useAvatarDecoration)
+// Module 9864 (useAvatarDecoration)
 import _slicedToArray from "module_32" /* 32 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 

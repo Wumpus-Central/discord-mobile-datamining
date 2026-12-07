@@ -1,12 +1,12 @@
-// === Module 14862: UserProfileAddTagActionSheet ===
+// === Module 14906: UserProfileAddTagActionSheet ===
 
-// Module 14862 (UserProfileAddTagActionSheet)
+// Module 14906 (UserProfileAddTagActionSheet)
 import nativeDefault from "native" /* 575 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6798 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7788 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14825 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14826 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6799 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7789 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14869 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14870 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -38,7 +38,7 @@ function RadioTagSection(section) {
   const intl = section(1113).intl;
   obj2.label = intl.string(section(1113).t.PoWNfe);
   obj2.value = none;
-  items = [closure_6(section(6891).TableRadioRow, obj2), ];
+  items = [closure_6(section(6892).TableRadioRow, obj2), ];
   const tags1 = section.tags;
   items[1] = tags1.map((value) => {
     const widgetGameTagMetadata = section(dependencyMap[10]).getWidgetGameTagMetadata(value);
@@ -50,7 +50,7 @@ function RadioTagSection(section) {
     return tmp3;
   });
   obj.children = items;
-  return closure_7(section(6888).TableRadioGroup, obj);
+  return closure_7(section(6889).TableRadioGroup, obj);
 }
 function CheckboxTagSection(arg0) {
   ({ section, currentTags: require, onTagsChange: importDefault } = arg0);
@@ -74,7 +74,7 @@ function CheckboxTagSection(arg0) {
   });
   return closure_6(TableRowGroup.TableRowGroup, obj);
 }
-let closure_5 = fn(8713).TrackUserProfileEditActions;
+let closure_5 = fn(8714).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const none = "none";

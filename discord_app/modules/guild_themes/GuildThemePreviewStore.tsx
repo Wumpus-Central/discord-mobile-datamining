@@ -1,6 +1,6 @@
-// === Module 15226: GuildThemePreviewStore ===
+// === Module 15270: GuildThemePreviewStore ===
 
-// Module 15226 (GuildThemePreviewStore)
+// Module 15270 (GuildThemePreviewStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ function handleEnd() {
   }
   return flag;
 }
-const GuildThemePreviewConstants = fn(15227);
+const GuildThemePreviewConstants = fn(15271);
 ({ GuildThemePreviewOrigin, GuildThemePreviewOwner } = GuildThemePreviewConstants);
 const timeout = new fn(5030).Timeout();
 let closure_5 = { guildId: null, draft: null, original: null, draftEnabled: false, originalEnabled: false, origin: null, owner: null, isSaving: false, isAwaitingGuildUpdate: false, saveError: null };
@@ -130,7 +130,7 @@ const guildThemePreviewStore = new GuildThemePreviewStore(DispatcherDefault, {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: tmp, customUserThemeSettings: "isArray" };
+      const obj2 = { presetId: tmp, customUserThemeSettings: "t" };
       const isEqualResult = apply.isEqual(closure_5.draft, obj2);
       let flag = !isEqualResult;
       if (isEqualResult) {
@@ -155,7 +155,7 @@ const guildThemePreviewStore = new GuildThemePreviewStore(DispatcherDefault, {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: "t", customUserThemeSettings: 0 };
+      const obj2 = { presetId: "t", customUserThemeSettings: null };
       const obj3 = { colors: null, gradientColorStops: null, gradientAngle: null, baseMix: null };
       items = [];
       HermesBuiltin.arraySpread(colors, 0);

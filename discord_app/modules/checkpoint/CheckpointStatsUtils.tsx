@@ -1,6 +1,6 @@
-// === Module 6489: CheckpointStatsUtils ===
+// === Module 6490: CheckpointStatsUtils ===
 
-// Module 6489 (CheckpointStatsUtils)
+// Module 6490 (CheckpointStatsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import StringUtils from "StringUtils" /* 2158 */;

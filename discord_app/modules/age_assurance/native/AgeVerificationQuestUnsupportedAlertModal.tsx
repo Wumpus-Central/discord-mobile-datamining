@@ -1,10 +1,10 @@
-// === Module 8001: AgeVerificationQuestUnsupportedAlertModal ===
+// === Module 8002: AgeVerificationQuestUnsupportedAlertModal ===
 
-// Module 8001 (AgeVerificationQuestUnsupportedAlertModal)
+// Module 8002 (AgeVerificationQuestUnsupportedAlertModal)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef3562 from "module_3562" /* 3562 */;
-import AlertModal from "AlertModal" /* 5633 */;
+import AlertModal from "AlertModal" /* 5634 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

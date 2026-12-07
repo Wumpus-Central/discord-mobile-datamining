@@ -1,7 +1,7 @@
-// === Module 14208: WebViewWindowProxySocketFactory ===
+// === Module 14252: WebViewWindowProxySocketFactory ===
 
-// Module 14208 (WebViewWindowProxySocketFactory)
-import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 14196 */;
+// Module 14252 (WebViewWindowProxySocketFactory)
+import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 14240 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/native/server/transports/WebViewWindowProxySocketFactory.tsx");
@@ -9,7 +9,7 @@ const result = size.fileFinishedImporting("modules/rpc/native/server/transports/
 export default function _default(logger) {
   logger = logger.logger;
   ({ source, context, postMessageToRPCClient, version, encoding, postClose } = logger);
-  return new logger(14209)({
+  return new logger(14253)({
     source,
     context,
     postMessageToRPCClient,

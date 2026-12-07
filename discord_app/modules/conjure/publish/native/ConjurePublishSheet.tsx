@@ -1,14 +1,14 @@
-// === Module 18876: ConjurePublishSheet ===
+// === Module 18921: ConjurePublishSheet ===
 
-// Module 18876 (ConjurePublishSheet)
+// Module 18921 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10731 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 18875 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10767 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 18920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
@@ -82,7 +82,7 @@ function PublishSheetBody(project) {
           const obj7 = { text: null, variant: "critical" };
           const intl = project(1113).intl;
           obj7.text = intl.string(tmp4(4338).Fi7boI);
-          tmp4(5898).open("CONJURE_PUBLISH_SHEET_ERROR", obj7);
+          tmp4(5899).open("CONJURE_PUBLISH_SHEET_ERROR", obj7);
           c4 = 0;
           closure_129_4.current = false;
           c5 = 3;
@@ -362,7 +362,7 @@ function PublishDestination(destination) {
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: null };
   const intl2 = tmp8(1113).intl;
   obj5.children = intl2.string(_modDef4338.XHjO6t);
-  const items1 = [tmp10(tmp8(5707).Text, obj5), tmp10(tmp8(5707).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  const items1 = [tmp10(tmp8(5708).Text, obj5), tmp10(tmp8(5708).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   obj4.children = items1;
   items[1] = React5(View, obj4);
   obj.children = items;

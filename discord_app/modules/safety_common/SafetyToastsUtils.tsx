@@ -1,17 +1,17 @@
-// === Module 7951: SafetyToastsUtils ===
+// === Module 7952: SafetyToastsUtils ===
 
-// Module 7951 (SafetyToastsUtils)
+// Module 7952 (SafetyToastsUtils)
 import util from "util" /* 1113 */;
 import _modDef2874 from "module_2874" /* 2874 */;
 import _modDef3076 from "module_3076" /* 3076 */;
 import _modDef3562 from "module_3562" /* 3562 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const SafetyToastType = fn(7945).SafetyToastType;
+const SafetyToastType = fn(7946).SafetyToastType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_common/SafetyToastsUtils.tsx");
 

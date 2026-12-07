@@ -1,18 +1,18 @@
-// === Module 19426: GroupDMNitroUpsellBanner ===
+// === Module 19471: GroupDMNitroUpsellBanner ===
 
-// Module 19426 (GroupDMNitroUpsellBanner)
+// Module 19471 (GroupDMNitroUpsellBanner)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import _modDef8541 from "module_8541" /* 8541 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12023 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12026 */;
-import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12030 */;
-import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19427 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import _modDef8542 from "module_8542" /* 8542 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12060 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12063 */;
+import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12067 */;
+import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19472 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -160,7 +160,7 @@ function FloatingBanner(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const number = fn(12025).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const number = fn(12062).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
@@ -214,7 +214,7 @@ export default function GroupDMNitroUpsellBanner(wrapperStyle) {
     tmp15 = !stateFromStores;
   }
   obj7.shiny = tmp15;
-  obj7.icon = _modDef8541;
+  obj7.icon = _modDef8542;
   obj7.onPress = tmp7Result;
   obj6.trailing = React6(components_Button_Button.Button, obj7);
   const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };

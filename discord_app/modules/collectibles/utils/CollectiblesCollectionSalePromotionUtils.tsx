@@ -1,9 +1,9 @@
-// === Module 8704: CollectiblesCollectionSalePromotionUtils ===
+// === Module 8705: CollectiblesCollectionSalePromotionUtils ===
 
-// Module 8704 (CollectiblesCollectionSalePromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7699 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8664 */;
-import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8696 */;
+// Module 8705 (CollectiblesCollectionSalePromotionUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7700 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8665 */;
+import CollectiblesPromoPriceUtils from "CollectiblesPromoPriceUtils" /* 8697 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = StorefrontPromotionRecord.getCollectiblesCollectionSale;

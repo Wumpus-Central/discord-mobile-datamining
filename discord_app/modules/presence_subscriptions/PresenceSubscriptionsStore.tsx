@@ -1,9 +1,9 @@
-// === Module 11742: PresenceSubscriptionsStore ===
+// === Module 11779: PresenceSubscriptionsStore ===
 
-// Module 11742 (PresenceSubscriptionsStore)
+// Module 11779 (PresenceSubscriptionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11743 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11780 */;
 import _slicedToArray from "module_32" /* 32 */;
 import PresenceStore from "PresenceStore" /* 5569 */;
 

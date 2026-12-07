@@ -1,8 +1,8 @@
-// === Module 8944: MediaModalOverlayHeaderWrapper ===
+// === Module 8945: MediaModalOverlayHeaderWrapper ===
 
-// Module 8944 (MediaModalOverlayHeaderWrapper)
+// Module 8945 (MediaModalOverlayHeaderWrapper)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import NavigatorConstants from "NavigatorConstants" /* 6885 */;
+import NavigatorConstants from "NavigatorConstants" /* 6886 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

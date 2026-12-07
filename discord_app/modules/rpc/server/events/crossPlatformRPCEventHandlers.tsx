@@ -1,23 +1,23 @@
-// === Module 16312: crossPlatformRPCEventHandlers ===
+// === Module 16369: crossPlatformRPCEventHandlers ===
 
-// Module 16312 (crossPlatformRPCEventHandlers)
+// Module 16369 (crossPlatformRPCEventHandlers)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AgeGateUtils from "AgeGateUtils" /* 5849 */;
-import frameDeepLinks from "frameDeepLinks" /* 5966 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7725 */;
-import transformUserDefault from "transformUser" /* 7730 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14201 */;
-import RPCHelpers from "RPCHelpers" /* 14204 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16214 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16215 */;
-import guildVoice from "guildVoice" /* 16219 */;
-import transformApplicationDefault from "transformApplication" /* 16313 */;
+import AgeGateUtils from "AgeGateUtils" /* 5850 */;
+import frameDeepLinks from "frameDeepLinks" /* 5967 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7726 */;
+import transformUserDefault from "transformUser" /* 7731 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14245 */;
+import RPCHelpers from "RPCHelpers" /* 14248 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16270 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16271 */;
+import guildVoice from "guildVoice" /* 16275 */;
+import transformApplicationDefault from "transformApplication" /* 16370 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -80,7 +80,7 @@ function voiceSessionEvent(socket) {
   const result = ConjureVoiceSessionCoordinatorDefault.validateEventSubscription(socket.socket, socket.args.session_id);
 }
 const getGuildIconURL = fn(5053).getGuildIconURL;
-let Constants = fn(5865);
+let Constants = fn(5866);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_LOCAL_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ ApplicationFlags: closure_16, ChannelTypes: closure_17, RPCErrors: closure_18, RPCEvents } = Constants);
@@ -88,7 +88,7 @@ let obj = { [RPC_SCOPE_CONFIG.ANY]: items };
 items = [RPC_EMBEDDED_APP_SCOPE, RPC_AUTHENTICATED_SCOPE];
 let obj2 = {};
 obj2[RPCEvents.GUILD_STATUS] = {
-  scope: fn(5823).OAuth2Scopes.RPC,
+  scope: fn(5824).OAuth2Scopes.RPC,
   validation(string) {
     const obj = createRpcJoiSchemaObjectDefault(string);
     const obj2 = { guild_id: null };
@@ -131,7 +131,7 @@ obj2[RPCEvents.GUILD_STATUS] = {
 };
 let obj4 = { scope: null, validation: null, handler: null };
 let obj5 = {};
-const items1 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.RPC_VOICE_READ, fn(5823).OAuth2Scopes.SDK_SOCIAL_LAYER];
+const items1 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.RPC_VOICE_READ, fn(5824).OAuth2Scopes.SDK_SOCIAL_LAYER];
 obj5[RPC_SCOPE_CONFIG.ANY] = items1;
 obj4.scope = obj5;
 obj4.validation = function validation(string) {
@@ -144,8 +144,8 @@ obj4.validation = function validation(string) {
 obj4.handler = function handler(args) {
   const channel_id = args.args.channel_id;
   if (obj.isGuildVoiceSocket(args.socket)) {
-    const guildVoiceChannel = tmp(16219).getGuildVoiceChannel(channel_id);
-    const tmpResult = tmp(16219);
+    const guildVoiceChannel = tmp(16275).getGuildVoiceChannel(channel_id);
+    const tmpResult = tmp(16275);
   }
   if (null == ChannelStore.getChannel(channel_id)) {
     let obj2 = { errorCode: constants3.INVALID_CHANNEL };
@@ -172,13 +172,13 @@ obj4.handler = function handler(args) {
       }
     };
   }
-  obj = channel_id(16219);
+  obj = channel_id(16275);
   tmp = channel_id;
 };
 obj2[RPCEvents.VOICE_STATE_CREATE] = obj4;
 const obj6 = { scope: null, validation: null, handler: null };
 const obj7 = {};
-const items2 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.RPC_VOICE_READ, fn(5823).OAuth2Scopes.SDK_SOCIAL_LAYER];
+const items2 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.RPC_VOICE_READ, fn(5824).OAuth2Scopes.SDK_SOCIAL_LAYER];
 obj7[RPC_SCOPE_CONFIG.ANY] = items2;
 obj6.scope = obj7;
 obj6.validation = function validation(string) {
@@ -191,8 +191,8 @@ obj6.validation = function validation(string) {
 obj6.handler = function handler(args) {
   const channel_id = args.args.channel_id;
   if (obj.isGuildVoiceSocket(args.socket)) {
-    const guildVoiceChannel = tmp(16219).getGuildVoiceChannel(channel_id);
-    const tmpResult = tmp(16219);
+    const guildVoiceChannel = tmp(16275).getGuildVoiceChannel(channel_id);
+    const tmpResult = tmp(16275);
   }
   if (null == ChannelStore.getChannel(channel_id)) {
     let obj2 = { errorCode: constants3.INVALID_CHANNEL };
@@ -216,21 +216,21 @@ obj6.handler = function handler(args) {
       }
     };
   }
-  obj = channel_id(16219);
+  obj = channel_id(16275);
   tmp = channel_id;
 };
 obj2[RPCEvents.VOICE_STATE_DELETE] = obj6;
-let CONTEXT_MENU_ICON_NAMES = fn(16223);
+let CONTEXT_MENU_ICON_NAMES = fn(16279);
 const obj9 = { scope: null, handler: null };
 const obj10 = {};
-const items3 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.RPC_VOICE_READ, fn(5823).OAuth2Scopes.SDK_SOCIAL_LAYER];
+const items3 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.RPC_VOICE_READ, fn(5824).OAuth2Scopes.SDK_SOCIAL_LAYER];
 obj10[RPC_SCOPE_CONFIG.ANY] = items3;
 obj9.scope = obj10;
 obj9.handler = function handler(args) {
   const channel_id = args.args.channel_id;
   if (obj.isGuildVoiceSocket(args.socket)) {
-    const guildVoiceChannel = tmp(16219).getGuildVoiceChannel(channel_id);
-    const tmpResult = tmp(16219);
+    const guildVoiceChannel = tmp(16275).getGuildVoiceChannel(channel_id);
+    const tmpResult = tmp(16275);
   }
   if (null == ChannelStore.getChannel(channel_id)) {
     let obj2 = { errorCode: constants3.INVALID_CHANNEL };
@@ -255,13 +255,13 @@ obj9.handler = function handler(args) {
       }
     };
   }
-  obj = channel_id(16219);
+  obj = channel_id(16275);
   tmp = channel_id;
 };
 obj2[RPCEvents.VOICE_STATE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.VOICE_STATE_UPDATE, obj9);
 const obj11 = { scope: null, handler: null };
 const obj12 = {};
-const items4 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.RPC_VOICE_READ, fn(5823).OAuth2Scopes.SDK_SOCIAL_LAYER];
+const items4 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.RPC_VOICE_READ, fn(5824).OAuth2Scopes.SDK_SOCIAL_LAYER];
 obj12[RPC_SCOPE_CONFIG.ANY] = items4;
 obj11.scope = obj12;
 obj11.handler = function handler(socket) {
@@ -297,7 +297,7 @@ obj11.handler = function handler(socket) {
 };
 obj2[RPCEvents.VOICE_CONNECTION_STATUS] = obj11;
 let obj3 = {
-  scope: fn(5823).OAuth2Scopes.RPC,
+  scope: fn(5824).OAuth2Scopes.RPC,
   validation(string) {
     const obj = createRpcJoiSchemaObjectDefault(string);
     const obj2 = { guild_id: null };
@@ -338,23 +338,23 @@ let obj3 = {
     }
   }
 };
-obj2[RPCEvents.MESSAGE_CREATE] = { scope: fn(5823).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
-const obj13 = { scope: fn(5823).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
-obj2[RPCEvents.MESSAGE_UPDATE] = { scope: fn(5823).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
-const obj14 = { scope: fn(5823).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
-obj2[RPCEvents.MESSAGE_DELETE] = { scope: fn(5823).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
-CONTEXT_MENU_ICON_NAMES = fn(16223);
+obj2[RPCEvents.MESSAGE_CREATE] = { scope: fn(5824).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
+const obj13 = { scope: fn(5824).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
+obj2[RPCEvents.MESSAGE_UPDATE] = { scope: fn(5824).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
+const obj14 = { scope: fn(5824).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
+obj2[RPCEvents.MESSAGE_DELETE] = { scope: fn(5824).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
+CONTEXT_MENU_ICON_NAMES = fn(16279);
 const obj17 = { scope: null, handler: null };
 const obj18 = {};
-const items5 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.RPC_VOICE_READ, RPC_LOCAL_SCOPE];
+const items5 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.RPC_VOICE_READ, RPC_LOCAL_SCOPE];
 obj18[RPC_SCOPE_CONFIG.ANY] = items5;
 obj17.scope = obj18;
 obj17.handler = speakingEvents;
 obj2[RPCEvents.SPEAKING_START] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.SPEAKING_START, obj17);
-CONTEXT_MENU_ICON_NAMES = fn(16223);
+CONTEXT_MENU_ICON_NAMES = fn(16279);
 const obj20 = { scope: null, handler: null };
 const obj21 = {};
-const items6 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.RPC_VOICE_READ, RPC_LOCAL_SCOPE];
+const items6 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.RPC_VOICE_READ, RPC_LOCAL_SCOPE];
 obj21[RPC_SCOPE_CONFIG.ANY] = items6;
 obj20.scope = obj21;
 obj20.handler = speakingEvents;
@@ -365,7 +365,7 @@ obj2[RPCEvents.VOICE_SESSION_PARTICIPANTS_UPDATE] = {
   handler(args) {
     const session_id = args.args.session_id;
     const socket = args.socket;
-    const result = socket(16214).validateEventSubscription(socket, session_id);
+    const result = socket(16270).validateEventSubscription(socket, session_id);
     return (prevState) => {
       prevState = prevState.prevState;
       const participantsForEventSubscription = ConjureVoiceSessionCoordinatorDefault.getParticipantsForEventSubscription(socket, session_id);
@@ -389,28 +389,28 @@ obj2[RPCEvents.VOICE_SESSION_PARTICIPANTS_UPDATE] = {
 };
 obj2[RPCEvents.VOICE_SESSION_SPEAKING_START] = { scope: obj, validation: voiceSessionEventValidation, handler: voiceSessionEvent };
 obj2[RPCEvents.VOICE_SESSION_SPEAKING_STOP] = { scope: obj, validation: voiceSessionEventValidation, handler: voiceSessionEvent };
-const obj15 = { scope: fn(5823).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
+const obj15 = { scope: fn(5824).OAuth2Scopes.RPC, validation: messageEventsValidation, handler: messageEvents };
 obj2[RPCEvents.GUILD_CREATE] = {
-  scope: fn(5823).OAuth2Scopes.RPC,
+  scope: fn(5824).OAuth2Scopes.RPC,
   handler() {
 
   }
 };
 const obj22 = {
-  scope: fn(5823).OAuth2Scopes.RPC,
+  scope: fn(5824).OAuth2Scopes.RPC,
   handler() {
 
   }
 };
 obj2[RPCEvents.CHANNEL_CREATE] = {
-  scope: fn(5823).OAuth2Scopes.RPC,
+  scope: fn(5824).OAuth2Scopes.RPC,
   handler() {
 
   }
 };
 const obj24 = { scope: null, handler: null };
 const obj25 = {};
-const items7 = [fn(5823).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
+const items7 = [fn(5824).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
 obj25[RPC_SCOPE_CONFIG.ANY] = items7;
 obj24.scope = obj25;
 obj24.handler = function handler() {
@@ -419,17 +419,17 @@ obj24.handler = function handler() {
 obj2[RPCEvents.GAME_JOIN] = obj24;
 const obj26 = { scope: null, handler: null };
 const obj27 = {};
-const items8 = [fn(5823).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
+const items8 = [fn(5824).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
 obj27[RPC_SCOPE_CONFIG.ANY] = items8;
 obj26.scope = obj27;
 obj26.handler = function handler() {
 
 };
 obj2[RPCEvents.GAME_SPECTATE] = obj26;
-CONTEXT_MENU_ICON_NAMES = fn(16223);
+CONTEXT_MENU_ICON_NAMES = fn(16279);
 const obj29 = { scope: null, handler: null };
 const obj30 = {};
-const items9 = [fn(5823).OAuth2Scopes.RPC, RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE, RPC_EMBEDDED_APP_SCOPE];
+const items9 = [fn(5824).OAuth2Scopes.RPC, RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE, RPC_EMBEDDED_APP_SCOPE];
 obj30[RPC_SCOPE_CONFIG.ANY] = items9;
 obj29.scope = obj30;
 obj29.handler = function handler() {
@@ -438,7 +438,7 @@ obj29.handler = function handler() {
 obj2[RPCEvents.ACTIVITY_JOIN] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ACTIVITY_JOIN, obj29);
 const obj31 = { scope: null, handler: null };
 const obj32 = {};
-const items10 = [fn(5823).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
+const items10 = [fn(5824).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
 obj32[RPC_SCOPE_CONFIG.ANY] = items10;
 obj31.scope = obj32;
 obj31.handler = function handler() {
@@ -447,7 +447,7 @@ obj31.handler = function handler() {
 obj2[RPCEvents.ACTIVITY_JOIN_REQUEST] = obj31;
 const obj33 = { scope: null, handler: null };
 const obj34 = {};
-const items11 = [fn(5823).OAuth2Scopes.RPC, RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
+const items11 = [fn(5824).OAuth2Scopes.RPC, RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
 obj34[RPC_SCOPE_CONFIG.ANY] = items11;
 obj33.scope = obj34;
 obj33.handler = function handler() {
@@ -456,36 +456,33 @@ obj33.handler = function handler() {
 obj2[RPCEvents.ACTIVITY_SPECTATE] = obj33;
 const obj35 = { scope: null, handler: null };
 const obj36 = {};
-const items12 = [fn(5823).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
+const items12 = [fn(5824).OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
 obj36[RPC_SCOPE_CONFIG.ANY] = items12;
 obj35.scope = obj36;
 obj35.handler = function handler() {
 
 };
 obj2[RPCEvents.ACTIVITY_INVITE] = obj35;
-const obj37 = {
+obj2[RPCEvents.ACTIVITY_PIP_MODE_UPDATE] = {
   scope: "t",
   handler() {
 
   }
 };
-obj2[RPCEvents.ACTIVITY_PIP_MODE_UPDATE] = obj37;
-CONTEXT_MENU_ICON_NAMES = fn(16223);
+CONTEXT_MENU_ICON_NAMES = fn(16279);
+obj2[RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE, {
+  scope: "t",
+  handler() {
+
+  }
+});
+obj2[RPCEvents.FRAME_LAYOUT_MODE_UPDATE] = {
+  scope: "t",
+  handler() {
+
+  }
+};
 const obj39 = {
-  scope: "t",
-  handler() {
-
-  }
-};
-obj2[RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE, obj39);
-const obj40 = {
-  scope: "t",
-  handler() {
-
-  }
-};
-obj2[RPCEvents.FRAME_LAYOUT_MODE_UPDATE] = obj40;
-const obj41 = {
   scope: null,
   handler(socket) {
     socket = socket.socket;
@@ -515,55 +512,61 @@ const obj41 = {
   }
 };
 const items13 = [RPC_EMBEDDED_APP_SCOPE, RPC_AUTHENTICATED_SCOPE];
-obj41.scope = { [RPC_SCOPE_CONFIG.ANY]: items13 };
-obj2[RPCEvents.FRAME_DEEP_LINK] = obj41;
-obj2[RPCEvents.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE] = fn(16222).activityInstanceConnectedParticipantsUpdateEvent;
-CONTEXT_MENU_ICON_NAMES = fn(16223);
-const obj43 = {
+obj39.scope = { [RPC_SCOPE_CONFIG.ANY]: items13 };
+obj2[RPCEvents.FRAME_DEEP_LINK] = obj39;
+obj2[RPCEvents.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE] = fn(16278).activityInstanceConnectedParticipantsUpdateEvent;
+CONTEXT_MENU_ICON_NAMES = fn(16279);
+const obj41 = {
   scope: null,
   handler() {
 
   }
 };
 const items14 = [RPC_AUTHENTICATED_SCOPE];
-obj43.scope = { [RPC_SCOPE_CONFIG.ANY]: items14 };
-obj2[RPCEvents.THERMAL_STATE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.THERMAL_STATE_UPDATE, obj43);
-const obj44 = {
+obj41.scope = { [RPC_SCOPE_CONFIG.ANY]: items14 };
+obj2[RPCEvents.THERMAL_STATE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.THERMAL_STATE_UPDATE, obj41);
+const obj42 = {
   scope: null,
   handler() {
 
   }
 };
 const items15 = [RPC_AUTHENTICATED_SCOPE];
-obj44.scope = { [RPC_SCOPE_CONFIG.ANY]: items15 };
-obj2[RPCEvents.ORIENTATION_UPDATE] = obj44;
+obj42.scope = { [RPC_SCOPE_CONFIG.ANY]: items15 };
+obj2[RPCEvents.ORIENTATION_UPDATE] = obj42;
+const obj43 = { scope: null, handler: null };
+const obj44 = {};
+const items16 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.SDK_SOCIAL_LAYER];
+obj44[RPC_SCOPE_CONFIG.ANY] = items16;
+obj43.scope = obj44;
+obj43.handler = function handler() {
+
+};
+obj2[RPCEvents.VOICE_CHANNEL_SELECT] = obj43;
 const obj45 = { scope: null, handler: null };
 const obj46 = {};
-const items16 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.SDK_SOCIAL_LAYER];
-obj46[RPC_SCOPE_CONFIG.ANY] = items16;
+const items17 = [fn(5824).OAuth2Scopes.RPC, fn(5824).OAuth2Scopes.RPC_NOTIFICATIONS_READ];
+obj46[RPC_SCOPE_CONFIG.ALL] = items17;
 obj45.scope = obj46;
 obj45.handler = function handler() {
 
 };
-obj2[RPCEvents.VOICE_CHANNEL_SELECT] = obj45;
-const obj47 = { scope: null, handler: null };
-const obj48 = {};
-const items17 = [fn(5823).OAuth2Scopes.RPC, fn(5823).OAuth2Scopes.RPC_NOTIFICATIONS_READ];
-obj48[RPC_SCOPE_CONFIG.ALL] = items17;
-obj47.scope = obj48;
-obj47.handler = function handler() {
-
-};
-obj2[RPCEvents.NOTIFICATION_CREATE] = obj47;
-CONTEXT_MENU_ICON_NAMES = fn(16223);
+obj2[RPCEvents.NOTIFICATION_CREATE] = obj45;
+CONTEXT_MENU_ICON_NAMES = fn(16279);
 const obj23 = {
-  scope: fn(5823).OAuth2Scopes.RPC,
+  scope: fn(5824).OAuth2Scopes.RPC,
+  handler() {
+
+  }
+};
+const obj38 = {
+  scope: "t",
   handler() {
 
   }
 };
 obj2[RPCEvents.RELATIONSHIP_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.RELATIONSHIP_UPDATE, {
-  scope: fn(5823).OAuth2Scopes.RELATIONSHIPS_READ,
+  scope: fn(5824).OAuth2Scopes.RELATIONSHIPS_READ,
   handler(socket) {
     const deserializer = BigFlagUtilsAll;
     let num = socket.socket.application.flags;
@@ -580,13 +583,13 @@ obj2[RPCEvents.RELATIONSHIP_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPC
     deserializeResult = deserializer.deserialize(num);
   }
 });
-CONTEXT_MENU_ICON_NAMES = fn(16223);
-const obj52 = { scope: null, handler: null };
-const obj53 = {};
-const items18 = [RPC_LOCAL_SCOPE, fn(5823).OAuth2Scopes.IDENTIFY];
-obj53[RPC_SCOPE_CONFIG.ANY] = items18;
-obj52.scope = obj53;
-obj52.handler = function handler() {
+CONTEXT_MENU_ICON_NAMES = fn(16279);
+const obj50 = { scope: null, handler: null };
+const obj51 = {};
+const items18 = [RPC_LOCAL_SCOPE, fn(5824).OAuth2Scopes.IDENTIFY];
+obj51[RPC_SCOPE_CONFIG.ANY] = items18;
+obj50.scope = obj51;
+obj50.handler = function handler() {
   return (prevState) => {
     prevState = prevState.prevState;
     const obj = { currentUser: currentUser.getCurrentUser() };
@@ -604,14 +607,14 @@ obj52.handler = function handler() {
     return obj;
   };
 };
-obj2[RPCEvents.CURRENT_USER_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.CURRENT_USER_UPDATE, obj52);
-CONTEXT_MENU_ICON_NAMES = fn(16223);
-const obj55 = { scope: null, handler: null };
-const obj56 = {};
-const items19 = [fn(5823).OAuth2Scopes.IDENTIFY, fn(5823).OAuth2Scopes.GUILDS_MEMBERS_READ];
-obj56[RPC_SCOPE_CONFIG.ALL] = items19;
-obj55.scope = obj56;
-obj55.handler = function handler(args) {
+obj2[RPCEvents.CURRENT_USER_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.CURRENT_USER_UPDATE, obj50);
+CONTEXT_MENU_ICON_NAMES = fn(16279);
+const obj53 = { scope: null, handler: null };
+const obj54 = {};
+const items19 = [fn(5824).OAuth2Scopes.IDENTIFY, fn(5824).OAuth2Scopes.GUILDS_MEMBERS_READ];
+obj54[RPC_SCOPE_CONFIG.ALL] = items19;
+obj53.scope = obj54;
+obj53.handler = function handler(args) {
   const guild_id = args.args.guild_id;
   return (prevState) => {
     prevState = prevState.prevState;
@@ -630,32 +633,32 @@ obj55.handler = function handler(args) {
     return obj;
   };
 };
-obj2[RPCEvents.CURRENT_GUILD_MEMBER_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.CURRENT_GUILD_MEMBER_UPDATE, obj55);
-CONTEXT_MENU_ICON_NAMES = fn(16223);
-const obj58 = {
+obj2[RPCEvents.CURRENT_GUILD_MEMBER_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.CURRENT_GUILD_MEMBER_UPDATE, obj53);
+CONTEXT_MENU_ICON_NAMES = fn(16279);
+const obj56 = {
   scope: null,
   handler() {
 
   }
 };
 const items20 = [RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
-obj58.scope = { [RPC_SCOPE_CONFIG.ANY]: items20 };
-obj2[RPCEvents.ENTITLEMENT_CREATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ENTITLEMENT_CREATE, obj58);
-const obj59 = {
+obj56.scope = { [RPC_SCOPE_CONFIG.ANY]: items20 };
+obj2[RPCEvents.ENTITLEMENT_CREATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ENTITLEMENT_CREATE, obj56);
+const obj57 = {
   scope: null,
   handler() {
 
   }
 };
 const items21 = [RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
-obj59.scope = { [RPC_SCOPE_CONFIG.ANY]: items21 };
-obj2[RPCEvents.ENTITLEMENT_DELETE] = obj59;
-const obj60 = { scope: null, handler: null };
-const obj61 = {};
-const items22 = [RPC_LOCAL_SCOPE, fn(5823).OAuth2Scopes.RPC_SCREENSHARE_READ];
-obj61[RPC_SCOPE_CONFIG.ALL] = items22;
-obj60.scope = obj61;
-obj60.handler = function handler() {
+obj57.scope = { [RPC_SCOPE_CONFIG.ANY]: items21 };
+obj2[RPCEvents.ENTITLEMENT_DELETE] = obj57;
+const obj58 = { scope: null, handler: null };
+const obj59 = {};
+const items22 = [RPC_LOCAL_SCOPE, fn(5824).OAuth2Scopes.RPC_SCREENSHARE_READ];
+obj59[RPC_SCOPE_CONFIG.ALL] = items22;
+obj58.scope = obj59;
+obj58.handler = function handler() {
   return (arg0) => {
     ({ prevState, dispatch } = arg0);
     streamerActiveStreamMetadata = streamerActiveStreamMetadata.getStreamerActiveStreamMetadata();
@@ -703,13 +706,13 @@ obj60.handler = function handler() {
     return obj;
   };
 };
-obj2[RPCEvents.SCREENSHARE_STATE_UPDATE] = obj60;
-const obj62 = { scope: null, handler: null };
-const obj63 = {};
-const items23 = [RPC_LOCAL_SCOPE, fn(5823).OAuth2Scopes.RPC_VIDEO_READ];
-obj63[RPC_SCOPE_CONFIG.ALL] = items23;
-obj62.scope = obj63;
-obj62.handler = function handler() {
+obj2[RPCEvents.SCREENSHARE_STATE_UPDATE] = obj58;
+const obj60 = { scope: null, handler: null };
+const obj61 = {};
+const items23 = [RPC_LOCAL_SCOPE, fn(5824).OAuth2Scopes.RPC_VIDEO_READ];
+obj61[RPC_SCOPE_CONFIG.ALL] = items23;
+obj60.scope = obj61;
+obj60.handler = function handler() {
   return (arg0) => {
     const obj = { active: videoEnabled.isVideoEnabled() };
     ({ prevState, dispatch } = arg0);
@@ -719,14 +722,13 @@ obj62.handler = function handler() {
     return obj;
   };
 };
-obj2[RPCEvents.VIDEO_STATE_UPDATE] = obj62;
-const obj64 = {
+obj2[RPCEvents.VIDEO_STATE_UPDATE] = obj60;
+obj2[RPCEvents.AUTHORIZE_REQUEST] = {
   scope: "t",
   handler() {
 
   }
 };
-obj2[RPCEvents.AUTHORIZE_REQUEST] = obj64;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/server/events/crossPlatformRPCEventHandlers.tsx");
 

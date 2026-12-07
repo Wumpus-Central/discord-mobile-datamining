@@ -1,12 +1,12 @@
-// === Module 12772: SidekickMessageInput ===
+// === Module 12816: SidekickMessageInput ===
 
-// Module 12772 (SidekickMessageInput)
+// Module 12816 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5366 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7636 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10366 */;
-import Tracking from "Tracking" /* 12480 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10402 */;
+import Tracking from "Tracking" /* 12524 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CheckpointConstants = fn(6118);
+const CheckpointConstants = fn(6119);
 ({ CHECKPOINT_CONTROL_ICON_SIZE, CHECKPOINT_PRIMARY } = CheckpointConstants);
 const CHECKPOINT_WHITE = CheckpointConstants.CHECKPOINT_WHITE;
 const jsxProd = fn(21);

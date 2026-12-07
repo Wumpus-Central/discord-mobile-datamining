@@ -1,7 +1,7 @@
-// === Module 15668: StreamVolumeMovedStore ===
+// === Module 15724: StreamVolumeMovedStore ===
 
-// Module 15668 (StreamVolumeMovedStore)
-import ZustandStore from "ZustandStore" /* 5776 */;
+// Module 15724 (StreamVolumeMovedStore)
+import ZustandStore from "ZustandStore" /* 5777 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ hintStreamKey: null, scrollToStreamVolumeUserId: null, coachmarkUserId: null }));

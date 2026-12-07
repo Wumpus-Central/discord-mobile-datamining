@@ -1,15 +1,15 @@
-// === Module 13666: HubEmailConnectionGuildSelect ===
+// === Module 13710: HubEmailConnectionGuildSelect ===
 
-// Module 13666 (HubEmailConnectionGuildSelect)
+// Module 13710 (HubEmailConnectionGuildSelect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
-import Form from "Form" /* 8182 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
+import Form from "Form" /* 8183 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -70,7 +70,7 @@ function HubEmailConnectionGuildSelectFooter(onFooterButtonPressed) {
   return React5(View, obj);
 }
 const View = fn(17).View;
-const HubEmailConnectionSteps = fn(13642).HubEmailConnectionSteps;
+const HubEmailConnectionSteps = fn(13686).HubEmailConnectionSteps;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5186);
@@ -168,7 +168,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                   c3 = 2;
                   c4 = 3;
                   v3 = 1;
-                  const obj5 = { value: email(13658).sendVerificationEmail(email, true, id), done: false };
+                  const obj5 = { value: email(13702).sendVerificationEmail(email, true, id), done: false };
                   return obj5;
                 }
               } else if (1 === tmp8) {
@@ -179,7 +179,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                 if (2 === tmp8) {
                   c3 = 1;
                   closure_128_0 = closure_2;
-                  const aPIError = new id(5860).APIError(closure_128_0);
+                  const aPIError = new id(5861).APIError(closure_128_0);
                   v3(aPIError);
                   c3 = 0;
                   constants(false);

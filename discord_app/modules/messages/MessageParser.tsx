@@ -1,22 +1,22 @@
-// === Module 8573: MessageParser ===
+// === Module 8574: MessageParser ===
 
-// Module 8573 (MessageParser)
+// Module 8574 (MessageParser)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import MarkupRulesDefault from "MarkupRules" /* 6671 */;
-import MarkupTextRule2 from "MarkupTextRule" /* 6678 */;
-import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8574 */;
-import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8575 */;
-import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8576 */;
-import IsolateString from "IsolateString" /* 8577 */;
-import EmojiStore from "EmojiStore" /* 6063 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import MarkupRulesDefault from "MarkupRules" /* 6672 */;
+import MarkupTextRule2 from "MarkupTextRule" /* 6679 */;
+import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8575 */;
+import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8576 */;
+import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8577 */;
+import IsolateString from "IsolateString" /* 8578 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
@@ -174,8 +174,8 @@ function createParserState(getGuildId, arr) {
   const mapped3 = applyDefault(GuildChannelStore.getTextChannelNameDisambiguations(guildId)).map((id) => ({ id: id.id, text: id.name }));
   if (null != guildId) {
     const tmp9Result3 = tmp9(12);
-    const found1 = tmp9(12)(guildId(6049).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
-    const tmp9Result1Result = tmp9(12)(guildId(6049).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
+    const found1 = tmp9(12)(guildId(6050).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS).filter((item) => item !== closure_1_7);
+    const tmp9Result1Result = tmp9(12)(guildId(6050).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
     const flatMapResult = found1.flatMap((item) => GuildChannelStore.getChannels(guildId)[item].map((channel) => {
       channel = channel.channel;
       if (!channel.isCategory()) {
@@ -355,7 +355,7 @@ function unparseWithMeta(content1, id, isNotification) {
 let closure_7 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ Permissions: closure_15, MARKDOWN_SPOILER_REGEXP, MARKDOWN_STATIC_ROUTE_NAME_REGEXP } = Constants);
-const GAME_MENTION_SENTINEL = fn(6673).GAME_MENTION_SENTINEL;
+const GAME_MENTION_SENTINEL = fn(6674).GAME_MENTION_SENTINEL;
 const EmojiIntention = fn(1392).EmojiIntention;
 let tmp3 = /^<@!?(\d+)>/;
 const tmp4 = /^<@&(\d+)>/;
@@ -963,7 +963,7 @@ obj12.parse = function parse(arg0, arg1, guild) {
 obj8.emoji = obj12;
 const obj13 = { match: null, parse: null };
 let t = t_mod;
-obj13.match = t.anyScopeRegex(fn(6684).soundmojiRawFormatRegex);
+obj13.match = t.anyScopeRegex(fn(6685).soundmojiRawFormatRegex);
 obj13.parse = function parse(arg0) {
   [, tmp, tmp2] = arg0;
   return { content: "<sound:" + tmp + ":" + tmp2 + ">" };

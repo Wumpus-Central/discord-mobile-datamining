@@ -1,6 +1,6 @@
-// === Module 8418: useUserCommunicationDisabled ===
+// === Module 8419: useUserCommunicationDisabled ===
 
-// Module 8418 (useUserCommunicationDisabled)
+// Module 8419 (useUserCommunicationDisabled)
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5105 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;

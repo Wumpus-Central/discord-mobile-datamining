@@ -1,6 +1,6 @@
-// === Module 12715: CheckpointScreen ===
+// === Module 12759: CheckpointScreen ===
 
-// Module 12715 (CheckpointScreen)
+// Module 12759 (CheckpointScreen)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
@@ -12,7 +12,7 @@ const _modDef1658 = tmp2(1658);
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CheckpointConstants = fn(6118);
+const CheckpointConstants = fn(6119);
 ({ CHECKPOINT_CONTENT_MAX_HEIGHT: closure_6, CHECKPOINT_CONTENT_MAX_WIDTH: metroImportDefault, CHECKPOINT_NAV_HEIGHT: closure_8 } = CheckpointConstants);
 const jsx = fn(21).jsx;
 const PX_24 = nativeDefault.space.PX_24;

@@ -1,6 +1,6 @@
-// === Module 5997: useInterval ===
+// === Module 5998: useInterval ===
 
-// Module 5997 (useInterval)
+// Module 5998 (useInterval)
 import noop from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

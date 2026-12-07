@@ -1,11 +1,11 @@
-// === Module 14177: AnimatedEffectEmoji ===
+// === Module 14221: AnimatedEffectEmoji ===
 
-// Module 14177 (AnimatedEffectEmoji)
+// Module 14221 (AnimatedEffectEmoji)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import native from "native" /* 1188 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -128,12 +128,12 @@ export default function AnimatedEffectEmoji(onComplete) {
     const obj3 = { style: tmp.voiceChannelEffectEmoji, children: null };
     const obj4 = { url: null, surrogates: null };
     let tmp2Result = tmp2(1188);
-    obj4.url = tmp2(14148).getEffectUrl(emoji);
+    obj4.url = tmp2(14192).getEffectUrl(emoji);
     obj4.surrogates = emoji.name;
     obj3.children = <Emoji url={null} surrogates={null} />;
     obj2.children = <c4 style={tmp.voiceChannelEffectEmoji}>{null}</c4>;
     tmp16Result = jsx(_modDef1658.View, { style: null, children: null });
-    const tmp2Result2 = tmp2(14148);
+    const tmp2Result2 = tmp2(14192);
   }
   return tmp16Result;
 };

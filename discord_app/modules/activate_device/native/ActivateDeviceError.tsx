@@ -1,12 +1,12 @@
-// === Module 15194: ActivateDeviceError ===
+// === Module 15238: ActivateDeviceError ===
 
-// Module 15194 (ActivateDeviceError)
+// Module 15238 (ActivateDeviceError)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import _modDef7884 from "module_7884" /* 7884 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15192 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import _modDef7885 from "module_7885" /* 7885 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15236 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export function ActivateDeviceError(onRetry) {
   const obj = { children: null };
   const obj2 = { source: null, style: null };
   const tmp = closure_7();
-  obj2.source = _modDef7884;
+  obj2.source = _modDef7885;
   obj2.style = tmp.image;
   items = [React4(FastImageDefault, obj2), , ];
   const obj3 = { style: ActivateDeviceSharedStylesDefault.innerContent, children: null };

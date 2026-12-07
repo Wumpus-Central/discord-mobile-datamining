@@ -1,6 +1,6 @@
-// === Module 5599: dispatchAutoDisableVideo ===
+// === Module 5600: dispatchAutoDisableVideo ===
 
-// Module 5599 (dispatchAutoDisableVideo)
+// Module 5600 (dispatchAutoDisableVideo)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 5398 */;
 import size from "module_2" /* 2 */;

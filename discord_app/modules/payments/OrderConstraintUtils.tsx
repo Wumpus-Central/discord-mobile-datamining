@@ -1,10 +1,10 @@
-// === Module 5979: OrderConstraintUtils ===
+// === Module 5980: OrderConstraintUtils ===
 
-// Module 5979 (OrderConstraintUtils)
+// Module 5980 (OrderConstraintUtils)
 import util from "util" /* 1113 */;
 import _modDef3754 from "module_3754" /* 3754 */;
-import PaymentConstants from "PaymentConstants" /* 5933 */;
-import OrderConstants from "OrderConstants" /* 5978 */;
+import PaymentConstants from "PaymentConstants" /* 5934 */;
+import OrderConstants from "OrderConstants" /* 5979 */;
 import size from "module_2" /* 2 */;
 
 function isSpendingLimitReasonCode(reason_code) {

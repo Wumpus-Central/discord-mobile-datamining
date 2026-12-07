@@ -1,8 +1,8 @@
-// === Module 11611: SafetyTipsRow ===
+// === Module 11648: SafetyTipsRow ===
 
-// Module 11611 (SafetyTipsRow)
+// Module 11648 (SafetyTipsRow)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

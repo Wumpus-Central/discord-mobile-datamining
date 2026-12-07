@@ -1,6 +1,6 @@
-// === Module 6583: JoinGuildRefusedError ===
+// === Module 6584: JoinGuildRefusedError ===
 
-// Module 6583 (JoinGuildRefusedError)
+// Module 6584 (JoinGuildRefusedError)
 import size from "module_2" /* 2 */;
 
 const prototype = function JoinGuildRefusedError(arg0) {

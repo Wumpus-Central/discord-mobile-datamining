@@ -1,14 +1,14 @@
-// === Module 14413: StreamPreview ===
+// === Module 14457: StreamPreview ===
 
-// Module 14413 (StreamPreview)
+// Module 14457 (StreamPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Pressables from "Pressables" /* 6808 */;
-import _modDef14414 from "module_14414" /* 14414 */;
-import _modDef14415 from "module_14415" /* 14415 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14416 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Pressables from "Pressables" /* 6809 */;
+import _modDef14458 from "module_14458" /* 14458 */;
+import _modDef14459 from "module_14459" /* 14459 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14460 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
@@ -38,9 +38,9 @@ DefaultFallback.prototype["render"] = function render() {
   const obj2 = { resizeMode: "contain", style: tmp.fallbackImage, source: null };
   const tmp6 = FastImageDefault;
   if (obj3.isThemeDark(this.props.theme)) {
-    let tmp4Result = _modDef14414;
+    let tmp4Result = _modDef14458;
   } else {
-    tmp4Result = _modDef14415;
+    tmp4Result = _modDef14459;
   }
   obj2.source = tmp4Result;
   obj.children = hasOwnProperty(tmp6, obj2);

@@ -1,8 +1,8 @@
-// === Module 20058: ManagerRegistry ===
+// === Module 20108: ManagerRegistry ===
 
-// Module 20058 (ManagerRegistry)
+// Module 20108 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 20843 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 20893 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -625,7 +625,7 @@ obj.NotificationsManager = {
   neverLoadBeforeConnectionOpen: true
 };
 obj.NotifSettingsProtoManager = {
-  actions: ["POST_CONNECTION_OPEN", "CONNECTION_RESUMED", "APP_STATE_UPDATE", "USER_SETTINGS_PROTO_UPDATE", "NOTIFICATION_SETTINGS_UPDATE", "EFFECTIVE_NOTIFICATION_SETTINGS_SCREEN_OPEN", "EFFECTIVE_NOTIFICATION_SETTINGS_ARM_CHANGE", "DECLARATIVE_NOTIFICATION_SETTINGS_UPDATE", "LOGOUT"],
+  actions: ["POST_CONNECTION_OPEN", "CONNECTION_RESUMED", "APP_STATE_UPDATE", "USER_SETTINGS_PROTO_UPDATE", "NOTIFICATION_SETTINGS_UPDATE", "EFFECTIVE_NOTIFICATION_SETTINGS_SCREEN_OPEN", "EFFECTIVE_NOTIFICATION_SETTINGS_ARM_CHANGE", "DECLARATIVE_NOTIFICATION_SETTINGS_UPDATE", "DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_APPLY_FAILED", "DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_SKIPPED", "LOGOUT"],
   inlineRequire() {
     return require("NotifSettingsProtoManager").default;
   },

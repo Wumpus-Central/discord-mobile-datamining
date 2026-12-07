@@ -1,19 +1,19 @@
-// === Module 9066: useGuildScheduledEvents ===
+// === Module 9067: useGuildScheduledEvents ===
 
-// Module 9066 (useGuildScheduledEvents)
+// Module 9067 (useGuildScheduledEvents)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5817 */;
-import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9067 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5818 */;
+import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9068 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let GuildScheduledEventStore = fn(5817);
+let GuildScheduledEventStore = fn(5818);
 ({ isGuildScheduledEventActive: metroImportDefault, StaticGuildEventIndexes: closure_8 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
 const GuildScheduledEventsConstants = fn(5041);
@@ -326,11 +326,11 @@ export function useImminentUpcomingGuildEvents(id) {
   }, items1);
   const items2 = [stateFromStores];
   return noop.useMemo(() => stateFromStores.filter((status) => {
-    const eventSchedule = id(9072).getEventSchedule(status);
+    const eventSchedule = id(9073).getEventSchedule(status);
     ({ startTime, endTime } = eventSchedule);
-    const obj = id(9072);
+    const obj = id(9073);
     let toISOStringResult1;
-    const obj2 = id(9069);
+    const obj2 = id(9070);
     if (endTime != null) {
       toISOStringResult1 = endTime.toISOString();
     }

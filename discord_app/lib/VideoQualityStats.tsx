@@ -1,6 +1,6 @@
-// === Module 5596: VideoQualityStats ===
+// === Module 5597: VideoQualityStats ===
 
-// Module 5596 (VideoQualityStats)
+// Module 5597 (VideoQualityStats)
 import TimeUtils from "TimeUtils" /* 5402 */;
 import Histogram from "Histogram" /* 5526 */;
 import SystemResourcesDefault from "SystemResources" /* 5534 */;

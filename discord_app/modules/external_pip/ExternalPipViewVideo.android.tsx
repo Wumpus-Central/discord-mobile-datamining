@@ -1,13 +1,13 @@
-// === Module 19793: ExternalPipViewVideo ===
+// === Module 19843: ExternalPipViewVideo ===
 
-// Module 19793 (ExternalPipViewVideo)
+// Module 19843 (ExternalPipViewVideo)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ExternalPipDefault from "ExternalPip" /* 5504 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import VideoActionCreators from "VideoActionCreators" /* 19795 */;
-import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 19796 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import VideoActionCreators from "VideoActionCreators" /* 19845 */;
+import useExternalPipParticipantDefault from "useExternalPipParticipant" /* 19846 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -44,17 +44,17 @@ function ExternalPipViewVideoUser(userId) {
     return guild_id;
   });
   const obj3 = userId(504);
-  const avatarDecoration = userId(9863).useAvatarDecoration(stateFromStores, stateFromStores1);
+  const avatarDecoration = userId(9864).useAvatarDecoration(stateFromStores, stateFromStores1);
   const obj2 = { userId, guildId: stateFromStores1, avatarURI: null, location: "ExternalPipViewVideo-native" };
   let avatarURL;
-  const obj4 = userId(9863);
+  const obj4 = userId(9864);
   const tmp6 = channelId;
   if (stateFromStores != null) {
     avatarURL = stateFromStores.getAvatarURL(stateFromStores1, 80, false);
   }
   obj2.avatarURI = avatarURL;
-  const tmp7 = channelId(19794);
-  ({ gradientStops, backgroundColor } = channelId(19794)(obj2));
+  const tmp7 = channelId(19844);
+  ({ gradientStops, backgroundColor } = channelId(19844)(obj2));
   const items2 = [tmp.user, backgroundColor];
   const obj5 = {
     style: noop.useMemo(() => {
@@ -66,7 +66,7 @@ function ExternalPipViewVideoUser(userId) {
   let tmp12 = null;
   if (null != gradientStops) {
     const obj6 = { colors: gradientStops, start, end, style: StyleSheet.absoluteFill, pointerEvents: "none" };
-    tmp12 = closure_11(tmp6(5734), obj6);
+    tmp12 = closure_11(tmp6(5735), obj6);
   }
   const items3 = [tmp12, ];
   let tmp17 = null;
@@ -122,7 +122,7 @@ function ExternalPipViewVideoStream(streamId) {
     return items;
   }, items3);
   let obj = streamId(5520);
-  const token = streamId(5698).useToken(first(575).colors.TEXT_FEEDBACK_INFO);
+  const token = streamId(5699).useToken(first(575).colors.TEXT_FEEDBACK_INFO);
   value = closure_8.get();
   _slicedToArray = value;
   const items4 = [streamId, value];
@@ -133,7 +133,7 @@ function ExternalPipViewVideoStream(streamId) {
       VideoActionCreators.updateVideoSize(tmp, size, 1);
     }
   }, items4);
-  const children = [closure_11(first(14141), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
+  const children = [closure_11(first(14185), { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, style: memo, streamId, onReady: callback, onLayout: callback1 }), ];
   let tmp15Result = null;
   if (null == first) {
     tmp15Result = null;

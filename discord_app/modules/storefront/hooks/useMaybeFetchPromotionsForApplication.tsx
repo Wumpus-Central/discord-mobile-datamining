@@ -1,7 +1,7 @@
-// === Module 8660: useMaybeFetchPromotionsForApplication ===
+// === Module 8661: useMaybeFetchPromotionsForApplication ===
 
-// Module 8660 (useMaybeFetchPromotionsForApplication)
-import StorefrontActionCreators from "StorefrontActionCreators" /* 8661 */;
+// Module 8661 (useMaybeFetchPromotionsForApplication)
+import StorefrontActionCreators from "StorefrontActionCreators" /* 8662 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

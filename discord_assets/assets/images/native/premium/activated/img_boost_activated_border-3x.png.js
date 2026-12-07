@@ -1,6 +1,6 @@
-// === Module 10083: ? ===
+// === Module 10086: ? ===
 
-// Module 10083
+// Module 10086
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/activated/img_boost_activated_border-3x.png.js");

@@ -1,6 +1,6 @@
-// === Module 19407: SmartSearchTip ===
+// === Module 19452: SmartSearchTip ===
 
-// Module 19407 (SmartSearchTip)
+// Module 19452 (SmartSearchTip)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;
@@ -47,11 +47,11 @@ export default noop.memo(function SmartSearchTip(children) {
   const obj4 = { variant: "body-sm/semibold", color: "text-subtle", lineClamp: 1, style: tmp.title, accessibilityRole: "header", children: null };
   const intl = citations(1113).intl;
   obj4.children = intl.string(guildId(4562).ydAwWi);
-  const items1 = [closure_5(citations(5707).Text, obj4), ];
+  const items1 = [closure_5(citations(5708).Text, obj4), ];
   const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: null };
   const intl2 = citations(1113).intl;
   obj5.children = intl2.string(guildId(4562).QIdSmb);
-  items1[1] = closure_5(citations(5707).Text, obj5);
+  items1[1] = closure_5(citations(5708).Text, obj5);
   obj3.children = items1;
   const items2 = [closure_6(View, obj3), ];
   let tmp4Result = memo.length > 0;
@@ -62,11 +62,11 @@ export default noop.memo(function SmartSearchTip(children) {
       const obj = { user, size: native.AvatarSizes.XSMALL_20, guildId };
       return hasOwnProperty(native.Avatar, obj, user.id);
     });
-    tmp4Result = closure_5(tmp5(15387).AvatarPile, obj6);
+    tmp4Result = closure_5(tmp5(15431).AvatarPile, obj6);
   }
   items2[1] = tmp4Result;
   obj2.children = items2;
-  const items3 = [closure_6(View, obj2), closure_5(citations(5707).Text, { variant: "body-md/normal", color: "text-default", children: children.answerText })];
+  const items3 = [closure_6(View, obj2), closure_5(citations(5708).Text, { variant: "body-md/normal", color: "text-default", children: children.answerText })];
   obj.children = items3;
   return closure_6(View, obj);
 });

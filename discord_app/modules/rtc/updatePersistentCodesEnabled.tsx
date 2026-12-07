@@ -1,10 +1,10 @@
-// === Module 17940: updatePersistentCodesEnabled ===
+// === Module 17980: updatePersistentCodesEnabled ===
 
-// Module 17940 (updatePersistentCodesEnabled)
+// Module 17980 (updatePersistentCodesEnabled)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9272 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9276 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9273 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9277 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -216,9 +216,9 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
                       c0 = 1;
                       const obj4 = {
                         value: closure_1_9(closure_0, () => {
-                                  c1(6019).disconnect();
-                                  const obj = c1(6019);
-                                  const voiceChannel = c1(6019).selectVoiceChannel(dependencyMap);
+                                  c1(6020).disconnect();
+                                  const obj = c1(6020);
+                                  const voiceChannel = c1(6020).selectVoiceChannel(dependencyMap);
                                 }),
                         done: false
                       };
@@ -276,7 +276,7 @@ let closure_11 = async function _updatePersistentCodesEnabled(arg0) {
     }
   }
 };
-let closure_7 = fn(9273).SECURE_FRAMES_PUBLIC_KEY_VERSION;
+let closure_7 = fn(9274).SECURE_FRAMES_PUBLIC_KEY_VERSION;
 const ChannelTypes = fn(1071).ChannelTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc/updatePersistentCodesEnabled.tsx");

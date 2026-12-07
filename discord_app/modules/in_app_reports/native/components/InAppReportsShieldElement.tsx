@@ -1,7 +1,7 @@
-// === Module 8341: InAppReportsShieldElement ===
+// === Module 8342: InAppReportsShieldElement ===
 
-// Module 8341 (InAppReportsShieldElement)
-import ShieldSpotIllustration from "ShieldSpotIllustration" /* 7985 */;
+// Module 8342 (InAppReportsShieldElement)
+import ShieldSpotIllustration from "ShieldSpotIllustration" /* 7986 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

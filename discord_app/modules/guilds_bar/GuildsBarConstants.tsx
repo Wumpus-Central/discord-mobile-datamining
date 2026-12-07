@@ -1,6 +1,6 @@
-// === Module 18479: guilds_bar/GuildsBarConstants ===
+// === Module 18521: guilds_bar/GuildsBarConstants ===
 
-// Module 18479 (guilds_bar/GuildsBarConstants)
+// Module 18521 (guilds_bar/GuildsBarConstants)
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import shims from "shims" /* 574 */;
 import size from "module_2" /* 2 */;

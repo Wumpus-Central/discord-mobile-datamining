@@ -1,14 +1,14 @@
-// === Module 12310: ForumPostUsername ===
+// === Module 12346: ForumPostUsername ===
 
-// Module 12310 (ForumPostUsername)
+// Module 12346 (ForumPostUsername)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1188 */;
 import ForumLayout from "ForumLayout" /* 5045 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8403 */;
-import ForumHooks from "ForumHooks" /* 9043 */;
-import useChatWidthDefault from "useChatWidth" /* 11760 */;
-import ForumPostGridBody from "ForumPostGridBody" /* 12311 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8404 */;
+import ForumHooks from "ForumHooks" /* 9044 */;
+import useChatWidthDefault from "useChatWidth" /* 11797 */;
+import ForumPostGridBody from "ForumPostGridBody" /* 12347 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
@@ -45,7 +45,7 @@ function ForumPostUsername(arg0) {
         const obj4 = { style: null, children: null };
         const items2 = [tmp.roleDotContainer, roleDotStyle];
         obj4.style = items2;
-        const obj5 = { size: "small", color: authorColor, colors: authorColors };
+        const obj5 = { size: "small", guildId: thread.guild_id, color: authorColor, colors: authorColors };
         obj4.children = timestampProducer(native.RoleDot, obj5);
         tmp23 = timestampProducer(View, obj4);
       }
@@ -68,7 +68,7 @@ function ForumPostUsername(arg0) {
   const tmp2Result = initialize;
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12306).useForumChannelStore;
+const useForumChannelStore = fn(12342).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);

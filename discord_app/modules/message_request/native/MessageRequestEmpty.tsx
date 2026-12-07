@@ -1,8 +1,8 @@
-// === Module 19632: MessageRequestEmpty ===
+// === Module 19677: MessageRequestEmpty ===
 
-// Module 19632 (MessageRequestEmpty)
+// Module 19677 (MessageRequestEmpty)
 import native from "native" /* 1188 */;
-import Pending from "Pending" /* 19633 */;
+import Pending from "Pending" /* 19678 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

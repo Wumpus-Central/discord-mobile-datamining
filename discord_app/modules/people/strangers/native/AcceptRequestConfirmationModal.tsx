@@ -1,9 +1,9 @@
-// === Module 10518: AcceptRequestConfirmationModal ===
+// === Module 10554: AcceptRequestConfirmationModal ===
 
-// Module 10518 (AcceptRequestConfirmationModal)
+// Module 10554 (AcceptRequestConfirmationModal)
 import nativeDefault from "native" /* 575 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5614 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -33,11 +33,11 @@ export default function AcceptRequestConfirmationModal(onConfirm) {
   const obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.text, children: null };
   const intl3 = onConfirm(1113).intl;
   obj3.children = intl3.string(onConfirm(1113).t.eJzSDT);
-  items = [closure_4(onConfirm(5707).Text, obj3), ];
+  items = [closure_4(onConfirm(5708).Text, obj3), ];
   const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: null };
   const intl4 = onConfirm(1113).intl;
   obj4.children = intl4.string(onConfirm(1113).t.GB4jUw);
-  items[1] = closure_4(onConfirm(5707).Text, obj4);
+  items[1] = closure_4(onConfirm(5708).Text, obj4);
   obj2.children = items;
   obj.children = closure_5(View, obj2);
   return closure_4(common_AlertDefault, obj);

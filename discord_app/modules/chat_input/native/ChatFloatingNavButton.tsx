@@ -1,12 +1,12 @@
-// === Module 13107: ChatFloatingNavButton ===
+// === Module 13150: ChatFloatingNavButton ===
 
-// Module 13107 (ChatFloatingNavButton)
+// Module 13150 (ChatFloatingNavButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5698 */;
-import spring_spring from "spring/spring" /* 5718 */;
-import springPresets from "springPresets" /* 5724 */;
-import FastImageDefault from "FastImage" /* 5903 */;
+import useToken from "useToken" /* 5699 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;

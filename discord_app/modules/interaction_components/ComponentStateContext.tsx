@@ -1,22 +1,22 @@
-// === Module 8607: ComponentStateContext ===
+// === Module 8608: ComponentStateContext ===
 
-// Module 8607 (ComponentStateContext)
+// Module 8608 (ComponentStateContext)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;
-import useMountEffectDefault from "useMountEffect" /* 5716 */;
-import InteractionTypes from "InteractionTypes" /* 6122 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6123 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6126 */;
-import InteractionUtils from "InteractionUtils" /* 8610 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import InteractionTypes from "InteractionTypes" /* 6123 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6124 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6127 */;
+import InteractionUtils from "InteractionUtils" /* 8611 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8365 */;
+import InteractionStore from "InteractionStore" /* 8366 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6021 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8608 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8609 */;
 
 require = fn;
 function isInteractionComponent(type) {
@@ -35,7 +35,9 @@ function isInteractionComponent(type) {
                 if (Server.ComponentType.FILE_UPLOAD !== type) {
                   if (Server.ComponentType.RADIO_GROUP !== type) {
                     if (Server.ComponentType.CHECKBOX_GROUP !== type) {
-                      const CHECKBOX = Server.ComponentType.CHECKBOX;
+                      if (Server.ComponentType.CHECKBOX !== type) {
+                        const COLOR_PICKER = Server.ComponentType.COLOR_PICKER;
+                      }
                     }
                   }
                 }
@@ -140,11 +142,11 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8418);
-  const isThreadModerator = channel(7716).useIsThreadModerator(channel);
-  const tmpResult = channel(7716);
+  const obj5 = channel(8419);
+  const isThreadModerator = channel(7717).useIsThreadModerator(channel);
+  const tmpResult = channel(7717);
   let tmp9 = !stateFromStores;
-  const canUnarchiveThread = channel(7716).useCanUnarchiveThread(channel);
+  const canUnarchiveThread = channel(7717).useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp9 = stateFromStores1;
   }
@@ -479,9 +481,9 @@ export function ComponentStateContextProvider(children) {
     }
   }, items)}>{children.children}</redux.Provider>;
 }
-export function useComponentState(style, arg1) {
+export function useComponentState(type, arg1) {
   const context = noop.useContext(closure_20);
-  return context.useComponentState(style, arg1);
+  return context.useComponentState(type, arg1);
 }
 export function useGetActionComponentState() {
   const context = noop.useContext(closure_20);

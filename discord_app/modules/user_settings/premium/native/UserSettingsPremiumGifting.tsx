@@ -1,23 +1,23 @@
-// === Module 14077: UserSettingsPremiumGifting ===
+// === Module 14121: UserSettingsPremiumGifting ===
 
-// Module 14077 (UserSettingsPremiumGifting)
+// Module 14121 (UserSettingsPremiumGifting)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5935 */;
-import TableRowGroup from "TableRowGroup" /* 6890 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7303 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7307 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8332 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10055 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10182 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14078 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14083 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14093 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5936 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7304 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8333 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10056 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10185 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14122 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14127 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14137 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8829 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import EntitlementStore from "EntitlementStore" /* 8329 */;
+import EntitlementStore from "EntitlementStore" /* 8330 */;
 
 const require = globalThis.__r;
 

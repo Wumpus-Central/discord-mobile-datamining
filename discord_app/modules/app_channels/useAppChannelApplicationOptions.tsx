@@ -1,6 +1,6 @@
-// === Module 9137: useAppChannelApplicationOptions ===
+// === Module 9138: useAppChannelApplicationOptions ===
 
-// Module 9137 (useAppChannelApplicationOptions)
+// Module 9138 (useAppChannelApplicationOptions)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

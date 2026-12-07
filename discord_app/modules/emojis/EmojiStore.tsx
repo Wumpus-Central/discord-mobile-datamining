@@ -1,6 +1,6 @@
-// === Module 6063: EmojiStore ===
+// === Module 6064: EmojiStore ===
 
-// Module 6063 (EmojiStore)
+// Module 6064 (EmojiStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -8,12 +8,12 @@ import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
-import RegexUtilsDefault from "RegexUtils" /* 5753 */;
-import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6068 */;
-import EmojiTermsDefault from "EmojiTerms" /* 6069 */;
+import RegexUtilsDefault from "RegexUtils" /* 5754 */;
+import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6069 */;
+import EmojiTermsDefault from "EmojiTerms" /* 6070 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5141 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
@@ -21,11 +21,11 @@ import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5037 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6042 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 import UserStore from "UserStore" /* 1389 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6064 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6065 */;
 import EmojiPackStore from "EmojiPackStore" /* 5137 */;
-import TopEmojiStore from "TopEmojiStore" /* 6065 */;
+import TopEmojiStore from "TopEmojiStore" /* 6066 */;
 import UnicodeEmojis from "UnicodeEmojis" /* 5132 */;
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
 import Frecency_mod from "Frecency" /* 5410 */;
@@ -94,7 +94,7 @@ let closure_39 = async function _loadSavedEmojis() {
               Loading = state2.Loading;
               c2 = 1;
               c3 = 1;
-              const obj6 = { value: React(5084).tryLoadOrResetCacheGatewayAsync("EmojiStore.loadSavedEmojis", async () => closure_1(10).timeAsync("\u{1F4BE}", "loadSavedEmojis", async () => closure_2_1(6067).getAsync(closure_1_0))), done: false };
+              const obj6 = { value: React(5084).tryLoadOrResetCacheGatewayAsync("EmojiStore.loadSavedEmojis", async () => closure_1(10).timeAsync("\u{1F4BE}", "loadSavedEmojis", async () => closure_2_1(6068).getAsync(closure_1_0))), done: false };
               return obj6;
             }
           }
@@ -157,7 +157,7 @@ function updateGuildEmoji(guildId) {
   if (null != guildEmojis) {
     const currentUser = UserStore.getCurrentUser();
     if (null != currentUser) {
-      let flag = closure_0(6101).canUseRoleSubscriptionIAP(guildId);
+      let flag = closure_0(6102).canUseRoleSubscriptionIAP(guildId);
       if (typeof GuildEmojis === "function") {
         if (flag === undefined) {
           flag = false;
@@ -171,7 +171,7 @@ function updateGuildEmoji(guildId) {
       } else {
         throw new TypeError("Trying to call a non-function");
       }
-      obj = closure_0(6101);
+      obj = closure_0(6102);
     }
   }
 }
@@ -306,7 +306,7 @@ function handleRoleUpdate(guildId) {
 const EmojiConstants = fn(1392);
 ({ EmojiDisabledReasons: closure_18, EmojiIntention: closure_19 } = EmojiConstants);
 const NULL_STRING_GUILD_ID = fn(1071).NULL_STRING_GUILD_ID;
-const EmojiCategories = fn(6066).EmojiCategories;
+const EmojiCategories = fn(6067).EmojiCategories;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 let items = [EmojiCategories.TOP_GUILD_EMOJI.toString(), EmojiCategories.FAVORITES.toString(), EmojiCategories.RECENT.toString(), EmojiCategories.CUSTOM.toString()];
 let combined = items.concat(UnicodeEmojis.getCategories());
@@ -1156,7 +1156,7 @@ prototype3["getDisambiguatedEmojiContext"] = function getDisambiguatedEmojiConte
 prototype3["getSearchResultsOrder"] = function getSearchResultsOrder(locked, query, count, intention) {
   closure_0 = intention;
   let formatted = query.toLowerCase();
-  const escapeResult = formatted(5753).escape(formatted);
+  const escapeResult = formatted(5754).escape(formatted);
   let orderByResult = locked;
   if (locked.length > 0) {
     const _RegExp = RegExp;

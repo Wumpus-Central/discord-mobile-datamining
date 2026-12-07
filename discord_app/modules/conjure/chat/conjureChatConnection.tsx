@@ -1,13 +1,13 @@
-// === Module 7815: conjureChatConnection ===
+// === Module 7816: conjureChatConnection ===
 
-// Module 7815 (conjureChatConnection)
+// Module 7816 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7752 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7760 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7816 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7753 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7817 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {

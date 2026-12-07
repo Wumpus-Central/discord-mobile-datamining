@@ -1,10 +1,10 @@
-// === Module 17415: AutoplayGifSetting ===
+// === Module 17464: AutoplayGifSetting ===
 
-// Module 17415 (AutoplayGifSetting)
+// Module 17464 (AutoplayGifSetting)
 import util from "util" /* 1113 */;
 import UserSettings from "UserSettings" /* 5011 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

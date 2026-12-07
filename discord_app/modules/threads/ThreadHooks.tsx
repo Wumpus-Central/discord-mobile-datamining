@@ -1,21 +1,21 @@
-// === Module 7716: ThreadHooks ===
+// === Module 7717: ThreadHooks ===
 
-// Module 7716 (ThreadHooks)
+// Module 7717 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6571 */;
-import useIsRemoteDefault from "useIsRemote" /* 9888 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12010 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12011 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6572 */;
+import useIsRemoteDefault from "useIsRemote" /* 9889 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12047 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12048 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import createExperiment from "createExperiment" /* 5604 */;
+import createExperiment from "createExperiment" /* 5605 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6109 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7717 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7718 */;
 
 const require = globalThis.__r;
 
@@ -566,8 +566,8 @@ export function useCanJoinThreadVoice(channel) {
   const tmp3Result = require("GameInvitesChannelUtils");
   let shouldAgeVerifyForAgeGate = require("shouldAgeVerifyForAgeGate").useShouldAgeVerifyForAgeGate();
   if (shouldAgeVerifyForAgeGate) {
-    shouldAgeVerifyForAgeGate = tmp3(5849).shouldShowAgeGateForChannelId(channel.id);
-    const tmp3Result4 = tmp3(5849);
+    shouldAgeVerifyForAgeGate = tmp3(5850).shouldShowAgeGateForChannelId(channel.id);
+    const tmp3Result4 = tmp3(5850);
   }
   let isVocalThreadResult = !tmp2;
   if (!tmp2) {

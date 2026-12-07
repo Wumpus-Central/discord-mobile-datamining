@@ -1,19 +1,19 @@
-// === Module 18297: GameClaimCoachmark ===
+// === Module 18337: GameClaimCoachmark ===
 
-// Module 18297 (GameClaimCoachmark)
+// Module 18337 (GameClaimCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5721 */;
-import ButtonConstants from "ButtonConstants" /* 5726 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5745 */;
-import Card from "Card" /* 6801 */;
-import Pressables from "Pressables" /* 6808 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12345 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14851 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18298 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18299 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import Card from "Card" /* 6802 */;
+import Pressables from "Pressables" /* 6809 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12381 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14895 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18338 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18339 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -122,7 +122,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
               require(constants2.TAKE_ACTION);
               v1 = 1;
               v3 = 1;
-              const obj5 = { value: v1(9536).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9540).LoginHandoffSource.GAME_CLAIM), done: false };
+              const obj5 = { value: v1(9537).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9541).LoginHandoffSource.GAME_CLAIM), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {

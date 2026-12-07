@@ -1,10 +1,10 @@
-// === Module 7675: safeTransitionTo ===
+// === Module 7676: safeTransitionTo ===
 
-// Module 7675 (safeTransitionTo)
+// Module 7676 (safeTransitionTo)
 import router_utils from "router_utils" /* 1099 */;
-import LinkUtils from "LinkUtils" /* 5751 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7676 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7677 */;
+import LinkUtils from "LinkUtils" /* 5752 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7677 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7678 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5057 */;
 

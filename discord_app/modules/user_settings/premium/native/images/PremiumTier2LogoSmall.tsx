@@ -1,9 +1,9 @@
-// === Module 13998: PremiumTier2LogoSmall ===
+// === Module 14042: PremiumTier2LogoSmall ===
 
-// Module 13998 (PremiumTier2LogoSmall)
+// Module 14042 (PremiumTier2LogoSmall)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5698 */;
-import inlineStyles from "inlineStyles" /* 8040 */;
+import useToken from "useToken" /* 5699 */;
+import inlineStyles from "inlineStyles" /* 8041 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

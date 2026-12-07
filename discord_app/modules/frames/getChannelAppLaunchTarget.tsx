@@ -1,9 +1,9 @@
-// === Module 18335: getChannelAppLaunchTarget ===
+// === Module 18375: getChannelAppLaunchTarget ===
 
-// Module 18335 (getChannelAppLaunchTarget)
+// Module 18375 (getChannelAppLaunchTarget)
 import getURLForApplicationDefault from "getURLForApplication" /* 5385 */;
-import AgeGateUtils from "AgeGateUtils" /* 5849 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5878 */;
+import AgeGateUtils from "AgeGateUtils" /* 5850 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5879 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 

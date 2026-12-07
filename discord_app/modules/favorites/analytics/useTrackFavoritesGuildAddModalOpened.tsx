@@ -1,6 +1,6 @@
-// === Module 13724: useTrackFavoritesGuildAddModalOpened ===
+// === Module 13768: useTrackFavoritesGuildAddModalOpened ===
 
-// Module 13724 (useTrackFavoritesGuildAddModalOpened)
+// Module 13768 (useTrackFavoritesGuildAddModalOpened)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,17 +1,17 @@
-// === Module 14780: GuildTemplateEmbed ===
+// === Module 14824: GuildTemplateEmbed ===
 
-// Module 14780 (GuildTemplateEmbed)
+// Module 14824 (GuildTemplateEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Constants from "Constants" /* 5818 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6012 */;
-import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8349 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
-import _modDef12248 from "module_12248" /* 12248 */;
-import _modDef12249 from "module_12249" /* 12249 */;
-import _modDef14781 from "module_14781" /* 14781 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6011 */;
+import Constants from "Constants" /* 5819 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6013 */;
+import RowGeneratorStyleSheet from "RowGeneratorStyleSheet" /* 8350 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
+import _modDef12284 from "module_12284" /* 12284 */;
+import _modDef12285 from "module_12285" /* 12285 */;
+import _modDef14825 from "module_14825" /* 14825 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6012 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -42,9 +42,9 @@ export function createGuildTemplateEmbed(code, theme) {
     const intl2 = util.intl;
     obj.titleText = intl2.string(util.t.A6MwXE);
     if (obj3.isThemeDark(theme)) {
-      let tmpResult = _modDef12248;
+      let tmpResult = _modDef12284;
     } else {
-      tmpResult = _modDef12249;
+      tmpResult = _modDef12285;
     }
     obj.thumbnailUrl = Image.resolveAssetSource(tmpResult).uri;
     obj.thumbnailBackgroundColor = colors.thumbnailBackgroundColor;
@@ -63,7 +63,7 @@ export function createGuildTemplateEmbed(code, theme) {
     obj10.titleColor = colors.titleColor;
     obj10.subtitle = formatToPlainStringResult;
     obj10.subtitleColor = colors.subtitleColor;
-    obj10.thumbnailUrl = Image.resolveAssetSource(_modDef14781).uri;
+    obj10.thumbnailUrl = Image.resolveAssetSource(_modDef14825).uri;
     ({ acceptLabelGreenColor: obj6.acceptLabelColor, acceptLabelGreenBackgroundColor: obj6.acceptLabelBackgroundColor } = colors);
     const intl6 = util.intl;
     obj10.acceptLabelText = intl6.string(util.t["a3Gl+e"]);

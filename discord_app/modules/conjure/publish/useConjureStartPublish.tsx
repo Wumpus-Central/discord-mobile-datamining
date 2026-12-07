@@ -1,16 +1,16 @@
-// === Module 18870: useConjureStartPublish ===
+// === Module 18915: useConjureStartPublish ===
 
-// Module 18870 (useConjureStartPublish)
-import conjureAppInServer from "conjureAppInServer" /* 7785 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10731 */;
-import conjurePublishReview from "conjurePublishReview" /* 18871 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18872 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18874 */;
+// Module 18915 (useConjureStartPublish)
+import conjureAppInServer from "conjureAppInServer" /* 7786 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10767 */;
+import conjurePublishReview from "conjurePublishReview" /* 18916 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18917 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18919 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 
 const require = globalThis.__r;
 

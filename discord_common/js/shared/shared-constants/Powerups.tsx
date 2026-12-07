@@ -1,6 +1,6 @@
-// === Module 8375: Powerups ===
+// === Module 8376: Powerups ===
 
-// Module 8375 (Powerups)
+// Module 8376 (Powerups)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/Powerups.tsx");

@@ -1,6 +1,6 @@
-// === Module 11839: ConversationExperiments ===
+// === Module 11876: ConversationExperiments ===
 
-// Module 11839 (ConversationExperiments)
+// Module 11876 (ConversationExperiments)
 import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;

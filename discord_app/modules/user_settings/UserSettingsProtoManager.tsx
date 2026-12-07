@@ -1,12 +1,12 @@
-// === Module 16209: UserSettingsProtoManager ===
+// === Module 16265: UserSettingsProtoManager ===
 
-// Module 16209 (UserSettingsProtoManager)
+// Module 16265 (UserSettingsProtoManager)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1237 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import PreloadedUserSettingsMigrationsDefault from "PreloadedUserSettingsMigrations" /* 16210 */;
-import FrecencySettingsMigrationsDefault from "FrecencySettingsMigrations" /* 16211 */;
+import PreloadedUserSettingsMigrationsDefault from "PreloadedUserSettingsMigrations" /* 16266 */;
+import FrecencySettingsMigrationsDefault from "FrecencySettingsMigrations" /* 16267 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 require = fn;

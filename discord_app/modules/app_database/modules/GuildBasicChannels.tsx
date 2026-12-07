@@ -1,6 +1,6 @@
-// === Module 9735: GuildBasicChannels ===
+// === Module 9736: GuildBasicChannels ===
 
-// Module 9735 (GuildBasicChannels)
+// Module 9736 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -10,7 +10,7 @@ import PermissionUtils from "PermissionUtils" /* 5123 */;
 import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5127 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5761 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;

@@ -1,20 +1,20 @@
-// === Module 19340: SearchFilterUtils ===
+// === Module 19385: SearchFilterUtils ===
 
-// Module 19340 (SearchFilterUtils)
+// Module 19385 (SearchFilterUtils)
 import util from "util" /* 1113 */;
-import AtIcon from "AtIcon" /* 6757 */;
-import TrackingConstants from "TrackingConstants" /* 9033 */;
-import CalendarIcon from "CalendarIcon" /* 9201 */;
-import AttachmentIcon from "AttachmentIcon" /* 9981 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 9984 */;
-import RobotIcon from "RobotIcon" /* 11989 */;
-import UserIcon from "UserIcon" /* 12276 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13169 */;
-import SearchTokens from "SearchTokens" /* 13178 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13198 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15807 */;
-import CalendarMinusIcon from "CalendarMinusIcon" /* 19341 */;
-import SearchConstants from "SearchConstants" /* 9034 */;
+import AtIcon from "AtIcon" /* 6758 */;
+import TrackingConstants from "TrackingConstants" /* 9034 */;
+import CalendarIcon from "CalendarIcon" /* 9202 */;
+import AttachmentIcon from "AttachmentIcon" /* 9984 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 9987 */;
+import RobotIcon from "RobotIcon" /* 12026 */;
+import UserIcon from "UserIcon" /* 12312 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13212 */;
+import SearchTokens from "SearchTokens" /* 13221 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13241 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15863 */;
+import CalendarMinusIcon from "CalendarMinusIcon" /* 19386 */;
+import SearchConstants from "SearchConstants" /* 9035 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -213,7 +213,7 @@ export function getSearchTokenPressHandler(_undefined, token, CONTEXT_MENU) {
 export function getSearchFilterSuggestions(textInputValue) {
   closure_0 = textInputValue;
   items = [];
-  const keys = Object.keys(items(13178));
+  const keys = Object.keys(items(13221));
   const item = keys.forEach((token) => {
     if (obj.isSearchFilterTokenType(token)) {
       const plainText = SearchTokensDefault[token].plainText;

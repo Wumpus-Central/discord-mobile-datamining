@@ -1,15 +1,15 @@
-// === Module 19190: ConjurePlanExperiences ===
+// === Module 19235: ConjurePlanExperiences ===
 
-// Module 19190 (ConjurePlanExperiences)
+// Module 19235 (ConjurePlanExperiences)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import AppsIcon2 from "AppsIcon" /* 6773 */;
-import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19174 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19182 */;
-import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19191 */;
-import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19197 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import AppsIcon2 from "AppsIcon" /* 6774 */;
+import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19219 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19227 */;
+import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19236 */;
+import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19242 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -227,7 +227,7 @@ function ComponentSection(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { frame: fn(7859).GameControllerIcon, overlay_widget: fn(13759).WindowTopIcon, user_widget: fn(10574).UserCircleIcon, bot: fn(11989).RobotIcon, commands: fn(11989).RobotIcon, automod: fn(10761).ShieldIcon };
+let obj = { frame: fn(7860).GameControllerIcon, overlay_widget: fn(13803).WindowTopIcon, user_widget: fn(10610).UserCircleIcon, bot: fn(12026).RobotIcon, commands: fn(12026).RobotIcon, automod: fn(10797).ShieldIcon };
 const createStyles = fn(5186);
 let obj3 = { intro: { gap: nativeDefault.space.PX_8 }, divider: null, component: null, componentHeader: null, iconBox: null, preview: null, listItem: null, bullet: null, listText: null, infoBlocks: null, infoBlock: null, channelsBlock: null, infoRows: null, infoRow: null, infoText: null, chips: null, chip: null };
 let obj4 = { gap: nativeDefault.space.PX_8 };

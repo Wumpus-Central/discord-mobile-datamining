@@ -1,11 +1,11 @@
-// === Module 12343: Checkbox ===
+// === Module 12379: Checkbox ===
 
-// Module 12343 (Checkbox)
+// Module 12379 (Checkbox)
 import util from "util" /* 1113 */;
 import useA11yRolesNative from "useA11yRolesNative" /* 5248 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FormCheckbox from "FormCheckbox" /* 6818 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FormCheckbox from "FormCheckbox" /* 6819 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;

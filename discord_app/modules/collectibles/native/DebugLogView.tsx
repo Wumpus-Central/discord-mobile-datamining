@@ -1,15 +1,15 @@
-// === Module 17928: DebugLogView ===
+// === Module 17968: DebugLogView ===
 
-// Module 17928 (DebugLogView)
+// Module 17968 (DebugLogView)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5710 */;
+import DevSettingsStore from "DevSettingsStore" /* 5711 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4, TouchableOpacity: hasOwnProperty } = get_ActivityIndicator);
-const CollectiblesDebugStore = fn(8295);
+const CollectiblesDebugStore = fn(8296);
 ({ useCollectiblesDebugStore: metroImportDefault, addDebugLog: closure_8 } = CollectiblesDebugStore);
 const jsxProd = fn(21);
 ({ jsxs: closure_9, jsx: closure_10 } = jsxProd);
@@ -46,7 +46,7 @@ export default function DebugLogView() {
       obj4.style = obj5;
       const items2 = ["Debug Log (", arr.length, " entries)"];
       obj4.children = items2;
-      const items3 = [closure_9(tmp2(5707).Text, obj4), ];
+      const items3 = [closure_9(tmp2(5708).Text, obj4), ];
       const obj6 = {
         onPress: function handleClear() {
               closure_1();
@@ -55,7 +55,7 @@ export default function DebugLogView() {
         children: null
       };
       const obj7 = { variant: "body-xs/semibold", style: tmp.clearButtonText, children: "Clear" };
-      obj6.children = closure_10(tmp2(5707).Text, obj7);
+      obj6.children = closure_10(tmp2(5708).Text, obj7);
       items3[1] = closure_10(closure_5, obj6);
       obj3.children = items3;
       const items4 = [closure_9(stateFromStores, obj3), ];

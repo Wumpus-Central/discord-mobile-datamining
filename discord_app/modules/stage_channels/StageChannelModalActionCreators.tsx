@@ -1,10 +1,10 @@
-// === Module 7938: StageChannelModalActionCreators ===
+// === Module 7939: StageChannelModalActionCreators ===
 
-// Module 7938 (StageChannelModalActionCreators)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7939 */;
+// Module 7939 (StageChannelModalActionCreators)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7940 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
@@ -199,15 +199,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(7939).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(7940).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(7939);
+    const obj2 = flag2(7940);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(7939).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(7939);
+      flag2(7940).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(7940);
     }
   }
 }

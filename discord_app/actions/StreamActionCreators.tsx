@@ -1,25 +1,25 @@
-// === Module 11870: StreamActionCreators ===
+// === Module 11907: StreamActionCreators ===
 
-// Module 11870 (StreamActionCreators)
+// Module 11907 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import StreamQualityUtils from "StreamQualityUtils" /* 5586 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5768 */;
-import ChannelUtils from "ChannelUtils" /* 5794 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5859 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7952 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7954 */;
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11873 */;
-import transitionToStreamDefault from "transitionToStream" /* 11899 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7955 */;
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 11910 */;
+import transitionToStreamDefault from "transitionToStream" /* 11936 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5390 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11871 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11872 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11908 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 11909 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -201,7 +201,7 @@ let closure_21 = async function _notifyStreamStart(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_14, AppContext: closure_15, PopoutWindowKeys: closure_16 } = Constants);
-const StreamTypes = fn(5764).StreamTypes;
+const StreamTypes = fn(5765).StreamTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/StreamActionCreators.tsx");
 
@@ -369,15 +369,15 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(11899)(closure_1_1);
+          closure_1(11936)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);
         closure_1(38)(null != channel, "Cannot join a null voice channel");
         const isInChannelResult = inChannel.isInChannel(channelId);
         if (!isInChannelResult) {
-          closure_0(5794).isChannelFull(channel, inChannel, GuildStore);
-          const obj = closure_0(5794);
+          closure_0(5795).isChannelFull(channel, inChannel, GuildStore);
+          const obj = closure_0(5795);
         }
       }
     };

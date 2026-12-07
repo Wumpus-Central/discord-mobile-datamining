@@ -1,6 +1,6 @@
-// === Module 9996: ? ===
+// === Module 9999: ? ===
 
-// Module 9996
+// Module 9999
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ScheduleMessageSpotIllustration-2x.png.js");

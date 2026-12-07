@@ -1,13 +1,13 @@
-// === Module 18392: GameCommunityMultiGuildUpsellCard ===
+// === Module 18434: GameCommunityMultiGuildUpsellCard ===
 
-// Module 18392 (GameCommunityMultiGuildUpsellCard)
+// Module 18434 (GameCommunityMultiGuildUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7848 */;
-import IconButton from "IconButton" /* 8038 */;
-import transitionToGuild from "transitionToGuild" /* 8935 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7849 */;
+import IconButton from "IconButton" /* 8039 */;
+import transitionToGuild from "transitionToGuild" /* 8936 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

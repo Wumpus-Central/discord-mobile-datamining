@@ -1,11 +1,11 @@
-// === Module 18935: ConjureSecretKeysPanel ===
+// === Module 18980: ConjureSecretKeysPanel ===
 
-// Module 18935 (ConjureSecretKeysPanel)
+// Module 18980 (ConjureSecretKeysPanel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4338 from "module_4338" /* 4338 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LockIcon from "LockIcon" /* 6762 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LockIcon from "LockIcon" /* 6763 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

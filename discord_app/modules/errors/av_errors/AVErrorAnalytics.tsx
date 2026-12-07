@@ -1,12 +1,12 @@
-// === Module 20799: AVErrorAnalytics ===
+// === Module 20849: AVErrorAnalytics ===
 
-// Module 20799 (AVErrorAnalytics)
+// Module 20849 (AVErrorAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5192 */;
 import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5503 */;
 import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5555 */;
-import VideoQualityStats from "VideoQualityStats" /* 5596 */;
+import VideoQualityStats from "VideoQualityStats" /* 5597 */;
 import _slicedToArray from "module_32" /* 32 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5411 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
@@ -15,7 +15,7 @@ import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
 import RTCRegionStore from "RTCRegionStore" /* 5492 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5763 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
 
 const require = globalThis.__r;
 

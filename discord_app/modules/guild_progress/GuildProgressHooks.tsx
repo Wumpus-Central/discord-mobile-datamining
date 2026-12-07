@@ -1,16 +1,16 @@
-// === Module 13341: GuildProgressHooks ===
+// === Module 13385: GuildProgressHooks ===
 
-// Module 13341 (GuildProgressHooks)
+// Module 13385 (GuildProgressHooks)
 import applyDefault from "apply" /* 12 */;
-import canViewInviteModal from "canViewInviteModal" /* 9189 */;
+import canViewInviteModal from "canViewInviteModal" /* 9190 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import LayerStore from "LayerStore" /* 13342 */;
-import MessageStore from "MessageStore" /* 6113 */;
+import LayerStore from "LayerStore" /* 13386 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 
 const require = globalThis.__r;

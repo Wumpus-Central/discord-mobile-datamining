@@ -1,19 +1,19 @@
-// === Module 17704: NitroWumpusFlightRight3dIllustration ===
+// === Module 17753: NitroWumpusFlightRight3dIllustration ===
 
-// Module 17704 (NitroWumpusFlightRight3dIllustration)
-import assetHelpers from "assetHelpers" /* 6899 */;
-import _modDef17705 from "module_17705" /* 17705 */;
-import _modDef17706 from "module_17706" /* 17706 */;
-import _modDef17707 from "module_17707" /* 17707 */;
+// Module 17753 (NitroWumpusFlightRight3dIllustration)
+import assetHelpers from "assetHelpers" /* 6900 */;
+import _modDef17754 from "module_17754" /* 17754 */;
+import _modDef17755 from "module_17755" /* 17755 */;
+import _modDef17756 from "module_17756" /* 17756 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17705 }, 3: null };
-let obj2 = { uri: _modDef17705 };
-obj[2] = { uri: _modDef17706 };
-const obj3 = { uri: _modDef17706 };
-obj[3] = { uri: _modDef17707 };
+let obj = { 1: null, 2: { uri: _modDef17754 }, 3: null };
+let obj2 = { uri: _modDef17754 };
+obj[2] = { uri: _modDef17755 };
+const obj3 = { uri: _modDef17755 };
+obj[3] = { uri: _modDef17756 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroWumpusFlightRight3dIllustration.native.tsx");
 

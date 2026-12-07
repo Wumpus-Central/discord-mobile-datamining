@@ -1,6 +1,6 @@
-// === Module 15294: GuildPopoutActionCreators ===
+// === Module 15338: GuildPopoutActionCreators ===
 
-// Module 15294 (GuildPopoutActionCreators)
+// Module 15338 (GuildPopoutActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

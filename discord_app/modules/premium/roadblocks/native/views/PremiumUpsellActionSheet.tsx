@@ -1,14 +1,14 @@
-// === Module 9954: PremiumUpsellActionSheet ===
+// === Module 9957: PremiumUpsellActionSheet ===
 
-// Module 9954 (PremiumUpsellActionSheet)
+// Module 9957 (PremiumUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import ChatInputUtils from "ChatInputUtils" /* 5772 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 9953 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 9956 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
@@ -67,7 +67,7 @@ const PremiumConstants = fn(1391);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsPages: closure_14, ThemeTypes: closure_15 } = Constants);
 const ApplicationStreamFPS = fn(5493).ApplicationStreamFPS;
-const premiumMax = fn(9955).MAX_SCHEDULED_MESSAGES_PER_USER;
+const premiumMax = fn(9958).MAX_SCHEDULED_MESSAGES_PER_USER;
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
 const createStyles = fn(5186);

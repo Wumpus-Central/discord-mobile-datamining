@@ -1,10 +1,10 @@
-// === Module 16957: BountiesModalCloseButton ===
+// === Module 17006: BountiesModalCloseButton ===
 
-// Module 16957 (BountiesModalCloseButton)
+// Module 17006 (BountiesModalCloseButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Pressables from "Pressables" /* 6808 */;
-import XSmallIcon from "XSmallIcon" /* 6883 */;
+import Pressables from "Pressables" /* 6809 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

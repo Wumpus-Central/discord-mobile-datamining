@@ -1,13 +1,13 @@
-// === Module 16261: providers ===
+// === Module 16318: providers ===
 
-// Module 16261 (providers)
+// Module 16318 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7632 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14201 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7633 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14245 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7418 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
 
 require = fn;
 let closure_10 = async function _refreshProviderAccessToken() {
@@ -20,7 +20,7 @@ let closure_10 = async function _refreshProviderAccessToken() {
   }
   return { access_token: closure_130_0 };
 };
-let Constants = fn(5865);
+let Constants = fn(5866);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ AnalyticsLocations: hasOwnProperty, ComponentActions: closure_6, PlatformTypes: metroImportDefault } = Constants);
@@ -54,12 +54,12 @@ obj2 = {
     if (null == value) {
       const obj4 = { errorCode: constants.INVALID_PROVIDER };
       const _HermesInternal = HermesInternal;
-      const tmp4Result1 = new tmp4(tmp[7])(obj4, "Platform not found for provider \"" + provider + "\"");
-      throw tmp4Result1;
+      const tmp5Result1 = new tmp5(tmp2[7])(obj4, "Platform not found for provider \"" + provider + "\"");
+      throw tmp5Result1;
     } else if (provider !== constants2.AMAZON_MUSIC) {
       const obj5 = { errorCode: constants.UNAUTHORIZED_FOR_APPLICATION };
-      const tmp22 = new tmp4(tmp[7])(obj5, "Command not available for this application");
-      throw tmp22;
+      const tmp24 = new tmp5(tmp2[7])(obj5, "Command not available for this application");
+      throw tmp24;
     } else if (set.has(validateApplicationResult)) {
       const account = ConnectedAccountsStore.getAccount(null, provider);
       if (null != account) {
@@ -74,6 +74,7 @@ obj2 = {
           return applyArgumentsResult;
         })(value.type, account.id);
       } else {
+        const result1 = require("socketFrameVisibility").validateSocketFrameVisible(socket);
         promise = new Promise((arg0, arg1) => {
           closure_0 = arg0;
           closure_1 = arg1;
@@ -115,22 +116,23 @@ obj2 = {
           if (closure_0.aborted) {
             const result = handleSocketDisconnected();
           } else {
-            const subscription = provider(connection_redirect[11]).subscribe("USER_CONNECTIONS_UPDATE", handleConnectionsUpdate);
+            const subscription = provider(connection_redirect[12]).subscribe("USER_CONNECTIONS_UPDATE", handleConnectionsUpdate);
             let ComponentDispatch = require("ComponentDispatchUtils").ComponentDispatch;
             const subscription1 = ComponentDispatch.subscribe(constants2.CONNECTIONS_CALLBACK_ERROR, handleConnectionsCallbackError);
             const listener = obj.addEventListener("abort", handleSocketDisconnected, { once: true });
             const obj3 = { platformType: handleConnectionsCallbackError.type, location: constants.ACTIVITY_RPC, successRedirect: handleConnectionsUpdate };
-            provider(connection_redirect[13])(obj3);
-            let obj2 = provider(connection_redirect[11]);
+            provider(connection_redirect[14])(obj3);
+            let obj2 = provider(connection_redirect[12]);
           }
           obj = closure_0;
         });
+        const tmpResult = require("socketFrameVisibility");
       }
       return promise;
     } else {
       const obj6 = { errorCode: constants.UNAUTHORIZED_FOR_APPLICATION };
-      const tmp10 = new tmp4(tmp[7])(obj6, "Command not available for this application");
-      throw tmp10;
+      const tmp11 = new tmp5(tmp2[7])(obj6, "Command not available for this application");
+      throw tmp11;
     }
     let obj3 = provider(connection_redirect[10]);
   }

@@ -1,6 +1,6 @@
-// === Module 19827: ActivityInviteSheetRow ===
+// === Module 19877: ActivityInviteSheetRow ===
 
-// Module 19827 (ActivityInviteSheetRow)
+// Module 19877 (ActivityInviteSheetRow)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -11,7 +11,7 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const InviteSendStates = fn(5818).InviteSendStates;
+const InviteSendStates = fn(5819).InviteSendStates;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let obj = { acronym: null };

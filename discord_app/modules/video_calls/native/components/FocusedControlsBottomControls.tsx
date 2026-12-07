@@ -1,6 +1,6 @@
-// === Module 14252: FocusedControlsBottomControls ===
+// === Module 14296: FocusedControlsBottomControls ===
 
-// Module 14252 (FocusedControlsBottomControls)
+// Module 14296 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -9,14 +9,14 @@ import native from "native" /* 1188 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7600 */;
-import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 9881 */;
-import CallPTTButton from "CallPTTButton" /* 11535 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14253 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7601 */;
+import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 9882 */;
+import CallPTTButton from "CallPTTButton" /* 11572 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14297 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5791 */;
+import TextStyles from "TextStyles" /* 5792 */;
 
 const _modDef1658 = _mod1658;
 const CallPTTButtonDefault = CallPTTButton;
@@ -740,9 +740,9 @@ class FocusedControlsBottomDrawer {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, TouchableWithoutFeedback: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const ChannelCallStore = fn(9849);
+const ChannelCallStore = fn(9850);
 ({ clearFocusTimer: closure_8, resetFocusTimer: closure_9 } = ChannelCallStore);
-const ChannelCallConstants = fn(9850);
+const ChannelCallConstants = fn(9851);
 ({ BOX_MODE_THRESHOLD_WIDTH: closure_10, BOX_MODE_ACTIONSHEET_HEIGHT: closure_11 } = ChannelCallConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_12, Fonts } = Constants);

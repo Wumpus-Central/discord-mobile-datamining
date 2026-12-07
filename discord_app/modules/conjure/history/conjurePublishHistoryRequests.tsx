@@ -1,7 +1,7 @@
-// === Module 18980: conjurePublishHistoryRequests ===
+// === Module 19025: conjurePublishHistoryRequests ===
 
-// Module 18980 (conjurePublishHistoryRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
+// Module 19025 (conjurePublishHistoryRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

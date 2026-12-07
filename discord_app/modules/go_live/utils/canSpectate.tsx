@@ -1,6 +1,6 @@
-// === Module 5880: canSpectate ===
+// === Module 5881: canSpectate ===
 
-// Module 5880 (canSpectate)
+// Module 5881 (canSpectate)
 import Constants from "Constants" /* 5398 */;
 import size from "module_2" /* 2 */;
 

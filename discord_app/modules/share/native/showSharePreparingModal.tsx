@@ -1,9 +1,9 @@
-// === Module 8942: showSharePreparingModal ===
+// === Module 8943: showSharePreparingModal ===
 
-// Module 8942 (showSharePreparingModal)
+// Module 8943 (showSharePreparingModal)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8940 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8941 */;
 import size from "module_2" /* 2 */;
 
 const SHARE_PREPARING_MODAL_KEY = SharePreparingModalConstants.SHARE_PREPARING_MODAL_KEY;
@@ -19,27 +19,27 @@ export function showSharePreparingModal(onCancel) {
           _true = true;
           const _clearTimeout = clearTimeout;
           clearTimeout(dependencyMap);
-          _true(5754).popWithKey(SHARE_PREPARING_MODAL_KEY);
+          _true(5755).popWithKey(SHARE_PREPARING_MODAL_KEY);
           onCancel();
-          const obj = _true(5754);
+          const obj = _true(5755);
         }
       }
     };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(8943, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(8944, dependencyMap.paths), {
       onCancel() {
         if (!_true) {
           _true = true;
           const _clearTimeout = clearTimeout;
           clearTimeout(dependencyMap);
-          _true(5754).popWithKey(SHARE_PREPARING_MODAL_KEY);
+          _true(5755).popWithKey(SHARE_PREPARING_MODAL_KEY);
           onCancel();
-          const obj = _true(5754);
+          const obj = _true(5755);
         }
       }
     }, SHARE_PREPARING_MODAL_KEY, { animation: "fade", presentation: "transparentModal" }).then(() => {
       if (_true) {
-        _true(5754).popWithKey(SHARE_PREPARING_MODAL_KEY);
-        const obj = _true(5754);
+        _true(5755).popWithKey(SHARE_PREPARING_MODAL_KEY);
+        const obj = _true(5755);
       }
     });
   }, 1000);

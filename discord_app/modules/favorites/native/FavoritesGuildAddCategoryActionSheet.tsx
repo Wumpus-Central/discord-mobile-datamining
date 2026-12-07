@@ -1,9 +1,9 @@
-// === Module 18263: FavoritesGuildAddCategoryActionSheet ===
+// === Module 18303: FavoritesGuildAddCategoryActionSheet ===
 
-// Module 18263 (FavoritesGuildAddCategoryActionSheet)
+// Module 18303 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5616 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10690 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10726 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ function FavoritesGuildAddCategoryActionSheet() {
   const obj3 = { title: null };
   const intl = value(1113).intl;
   obj3.title = intl.string(value(1113).t["ISN+NM"]);
-  obj2.header = closure_6(value(7594).BottomSheetTitleHeader, obj3);
+  obj2.header = closure_6(value(7595).BottomSheetTitleHeader, obj3);
   const obj4 = { label: null, placeholder: null, value: null, onChange: null, maxLength: null, autoFocus: true, clearable: true, returnKeyType: "done", onSubmitEditing: null };
   const intl2 = value(1113).intl;
   obj4.label = intl2.string(value(1113).t.OCAkGP);
@@ -35,15 +35,15 @@ function FavoritesGuildAddCategoryActionSheet() {
   obj4.value = value;
   obj4.maxLength = maxLength;
   obj4.onSubmitEditing = callback;
-  const items1 = [closure_6(value(6912).TextInput, obj4), ];
+  const items1 = [closure_6(value(6913).TextInput, obj4), ];
   const obj5 = { text: null, onPress: null, disabled: null };
   const intl4 = value(1113).intl;
   obj5.text = intl4.string(value(1113).t.CumH4u);
   obj5.onPress = callback;
   obj5.disabled = !result;
-  items1[1] = closure_6(value(5721).Button, obj5);
+  items1[1] = closure_6(value(5722).Button, obj5);
   obj2.children = items1;
-  return closure_7(value(7595).BottomSheet, obj2);
+  return closure_7(value(7596).BottomSheet, obj2);
 }
 const maxLength = fn(5048).MAX_FAVORITE_CATEGORY_NAME_LENGTH;
 const jsxProd = fn(21);

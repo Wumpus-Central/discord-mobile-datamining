@@ -1,9 +1,9 @@
-// === Module 17763: PhoenixLaunchState ===
+// === Module 17812: PhoenixLaunchState ===
 
-// Module 17763 (PhoenixLaunchState)
+// Module 17812 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17764 */;
-import LaunchClient2 from "LaunchClient" /* 17765 */;
+import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17813 */;
+import LaunchClient2 from "LaunchClient" /* 17814 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

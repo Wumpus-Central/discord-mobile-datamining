@@ -1,9 +1,9 @@
-// === Module 18235: VoiceUser ===
+// === Module 18275: VoiceUser ===
 
-// Module 18235 (VoiceUser)
+// Module 18275 (VoiceUser)
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5767 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import SessionsStore from "SessionsStore" /* 5391 */;

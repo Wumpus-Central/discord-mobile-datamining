@@ -1,13 +1,13 @@
-// === Module 8754: ProfileEffect ===
+// === Module 8755: ProfileEffect ===
 
-// Module 8754 (ProfileEffect)
+// Module 8755 (ProfileEffect)
 import initialize from "initialize" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 8755 */;
-import constants from "constants" /* 8756 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 8757 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8760 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8761 */;
+import utils from "utils" /* 8756 */;
+import constants from "constants" /* 8757 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 8758 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8761 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8762 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
@@ -67,8 +67,8 @@ function StaticEffect(useThumbnail) {
     const size1 = { width: tmp3, height: tmp8, top: 0 - bannerAdjustment };
     items1[1] = size1;
     size.style = items1;
-    obj3.children = jsx(tmp4(5903), { resizeMode: "cover", resizeMethod: "resize", enableAnimation: true, source: null, accessibilityLabel: null, height: null, width: null, style: null });
-    const tmp4Result = tmp4(5903);
+    obj3.children = jsx(tmp4(5904), { resizeMode: "cover", resizeMethod: "resize", enableAnimation: true, source: null, accessibilityLabel: null, height: null, width: null, style: null });
+    const tmp4Result = tmp4(5904);
   }
   return <closure_5 {...obj3} />;
 }
@@ -114,7 +114,7 @@ function ProfileEffect(profileEffect) {
       }
     }
   }, []);
-  jsx = noop.useRef(-memo(8756).PROFILE_EFFECT_INTRO_DELAY);
+  jsx = noop.useRef(-memo(8757).PROFILE_EFFECT_INTRO_DELAY);
   [c10, c11] = ref(noop.useState([]), 2);
   noop.useRef([]);
   noop.useRef(false);
@@ -130,7 +130,7 @@ function ProfileEffect(profileEffect) {
   }, items3);
   const items4 = [ref];
   const tmp7 = ref(noop.useState([]), 2);
-  const tmp9Result = memo1(8759)(noop.useCallback((arg0) => {
+  const tmp9Result = memo1(8760)(noop.useCallback((arg0) => {
     if (ref.current) {
       if (!ref3.current) {
         tmp.current = true;
@@ -156,7 +156,7 @@ function ProfileEffect(profileEffect) {
   }, items4));
   const stop = tmp9Result.stop;
   const reset = tmp9Result.reset;
-  const tmp9 = memo1(8759);
+  const tmp9 = memo1(8760);
   const items5 = [onLoad];
   const stateFromStores = memo(504).useStateFromStores(items5, () => onLoad.getState());
   noop.useRef(null);

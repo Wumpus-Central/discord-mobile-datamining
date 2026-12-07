@@ -1,9 +1,9 @@
-// === Module 6828: HeaderDebugOverlay ===
+// === Module 6829: HeaderDebugOverlay ===
 
-// Module 6828 (HeaderDebugOverlay)
+// Module 6829 (HeaderDebugOverlay)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6829 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6830 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

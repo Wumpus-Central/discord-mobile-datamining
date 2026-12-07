@@ -1,10 +1,10 @@
-// === Module 18198: typing_indicators/TypingIndicator ===
+// === Module 18238: typing_indicators/TypingIndicator ===
 
-// Module 18198 (typing_indicators/TypingIndicator)
+// Module 18238 (typing_indicators/TypingIndicator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import shared from "shared" /* 5193 */;
-import useThemeDefault from "useTheme" /* 5995 */;
+import useThemeDefault from "useTheme" /* 5996 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 16272: subscriptions ===
+// === Module 16329: subscriptions ===
 
-// Module 16272 (subscriptions)
+// Module 16329 (subscriptions)
 import applyDefault from "apply" /* 12 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

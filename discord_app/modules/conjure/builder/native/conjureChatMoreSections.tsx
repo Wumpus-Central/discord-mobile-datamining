@@ -1,11 +1,11 @@
-// === Module 18996: conjureChatMoreSections ===
+// === Module 19041: conjureChatMoreSections ===
 
-// Module 18996 (conjureChatMoreSections)
+// Module 19041 (conjureChatMoreSections)
 import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import conjureProjectMute from "conjureProjectMute" /* 7758 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18906 */;
-import conjureProjectActions from "conjureProjectActions" /* 18999 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19001 */;
+import conjureProjectMute from "conjureProjectMute" /* 7759 */;
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18951 */;
+import conjureProjectActions from "conjureProjectActions" /* 19044 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19046 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

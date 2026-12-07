@@ -1,10 +1,10 @@
-// === Module 16473: EditableTileGroup ===
+// === Module 16523: EditableTileGroup ===
 
-// Module 16473 (EditableTileGroup)
+// Module 16523 (EditableTileGroup)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8687 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 19114: useConjurePatchNotesComposer ===
+// === Module 19159: useConjurePatchNotesComposer ===
 
-// Module 19114 (useConjurePatchNotesComposer)
-import ConjureUtils from "ConjureUtils" /* 7678 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 19115 */;
+// Module 19159 (useConjurePatchNotesComposer)
+import ConjureUtils from "ConjureUtils" /* 7679 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 19160 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

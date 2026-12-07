@@ -1,15 +1,15 @@
-// === Module 19586: IntegrationsSettingsWebhooksOverview ===
+// === Module 19631: IntegrationsSettingsWebhooksOverview ===
 
-// Module 19586 (IntegrationsSettingsWebhooksOverview)
+// Module 19631 (IntegrationsSettingsWebhooksOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import Stack_Stack from "Stack/Stack" /* 5706 */;
-import NavScrim from "NavScrim" /* 7352 */;
-import Form from "Form" /* 8182 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19588 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import NavScrim from "NavScrim" /* 7353 */;
+import Form from "Form" /* 8183 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19633 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
@@ -17,7 +17,7 @@ import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import UserStore from "UserStore" /* 1389 */;
-import WebhooksStore from "WebhooksStore" /* 19587 */;
+import WebhooksStore from "WebhooksStore" /* 19632 */;
 
 require = fn;
 function WebhookItem(avatar) {
@@ -215,7 +215,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   }
   let dkHRkE = dependencyMap;
   const helpText = self.getHelpText();
-  items = [closure_18(webhookType(5707).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }), , ];
+  items = [closure_18(webhookType(5708).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }), , ];
   let tmp4Result = webhookType === constants3.INCOMING;
   if (tmp4Result) {
     let obj = { guild: self.props.guild, channel: self.props.channel };
@@ -223,7 +223,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
   }
   items[1] = tmp4Result;
   if (0 === found.length) {
-    const obj2 = { Illustration: webhookType(19591).WebhookEmpty, title: null };
+    const obj2 = { Illustration: webhookType(19636).WebhookEmpty, title: null };
     if (webhookType === constants3.CHANNEL_FOLLOWER) {
       const intl2 = webhookType(1113).intl;
       dkHRkE = webhookType(1113).t.dkHRkE;
@@ -245,7 +245,7 @@ prototype["renderWebhooks"] = function renderWebhooks() {
         })
     };
     const obj4 = { children: null };
-    items[2] = closure_18(webhookType(6890).TableRowGroup, obj3);
+    items[2] = closure_18(webhookType(6891).TableRowGroup, obj3);
     obj4.children = items;
     return closure_20(closure_19, obj4);
   }

@@ -1,6 +1,6 @@
-// === Module 10882: DebugUploadManager ===
+// === Module 10918: DebugUploadManager ===
 
-// Module 10882 (DebugUploadManager)
+// Module 10918 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

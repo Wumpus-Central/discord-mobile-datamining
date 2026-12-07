@@ -1,9 +1,9 @@
-// === Module 11858: ConversationFocusScreen ===
+// === Module 11895: ConversationFocusScreen ===
 
-// Module 11858 (ConversationFocusScreen)
-import ConversationFocusViewDefault from "ConversationFocusView" /* 11859 */;
+// Module 11895 (ConversationFocusScreen)
+import ConversationFocusViewDefault from "ConversationFocusView" /* 11896 */;
 import noop from "module_19" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11758 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11795 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

@@ -1,12 +1,12 @@
-// === Module 10313: MarketingPageBannerTile ===
+// === Module 10349: MarketingPageBannerTile ===
 
-// Module 10313 (MarketingPageBannerTile)
+// Module 10349 (MarketingPageBannerTile)
 import nativeDefault from "native" /* 575 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5714 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7609 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10003 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5715 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10006 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -62,17 +62,17 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj2.analyticsPage = analyticsPage;
   obj2.onPaymentSuccess = onPaymentSuccess;
   obj2.onPaymentDismiss = onPaymentDismiss;
-  const obj = helpArticleLinkProps(10314);
+  const obj = helpArticleLinkProps(10350);
   const obj3 = { type: null, name: null, properties: null };
-  const buttonActionHandler = helpArticleLinkProps(10314).getButtonActionHandler(obj2);
+  const buttonActionHandler = helpArticleLinkProps(10350).getButtonActionHandler(obj2);
   obj3.type = helpArticleLinkProps(1266).ImpressionTypes.VIEW;
   obj3.name = helpArticleLinkProps(1266).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13854).useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result = helpArticleLinkProps(13854);
-  helpArticleLinkProps = helpArticleLinkProps(13854).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13898).useFormatStringWithCommonPremiumParams(bannerFields.body);
+  const tmp4Result = helpArticleLinkProps(13898);
+  helpArticleLinkProps = helpArticleLinkProps(13898).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj4 = { style: null, children: null };
   items = [tmp.container, style];
   obj4.style = items;
@@ -87,7 +87,7 @@ export default function MarketingPageBannerTile(bannerFields) {
     obj6.style = tmp.image;
     tmp14Result = closure_4(FastImageDefault, obj6);
   }
-  const items2 = [tmp14Result, closure_4(helpArticleLinkProps(5707).Text, { color: "mobile-text-heading-primary", variant: "body-lg/semibold", children: bannerFields.header }), , ];
+  const items2 = [tmp14Result, closure_4(helpArticleLinkProps(5708).Text, { color: "mobile-text-heading-primary", variant: "body-lg/semibold", children: bannerFields.header }), , ];
   const obj9 = { color: "mobile-text-heading-primary", variant: "body-sm/medium", style: tmp.bodyText, children: null };
   const items3 = [formatStringWithCommonPremiumParams, " ", ];
   let tmp14Result3 = null != helpArticleLinkProps;
@@ -101,11 +101,11 @@ export default function MarketingPageBannerTile(bannerFields) {
         },
       children: helpArticleLinkProps.linkText
     };
-    tmp14Result3 = closure_4(tmp4(5707).Text, obj10);
+    tmp14Result3 = closure_4(tmp4(5708).Text, obj10);
   }
   items3[2] = tmp14Result3;
   obj9.children = items3;
-  items2[2] = closure_5(helpArticleLinkProps(5707).Text, obj9);
+  items2[2] = closure_5(helpArticleLinkProps(5708).Text, obj9);
   let tmp14Result4 = null != bannerFields.button;
   if (tmp14Result4) {
     const obj11 = { style: tmp.ctaButton, children: null };

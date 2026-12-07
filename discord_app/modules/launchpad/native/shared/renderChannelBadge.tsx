@@ -1,11 +1,11 @@
-// === Module 19765: shared/renderChannelBadge ===
+// === Module 19815: shared/renderChannelBadge ===
 
-// Module 19765 (shared/renderChannelBadge)
+// Module 19815 (shared/renderChannelBadge)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import NumberUtils from "NumberUtils" /* 2030 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import NewBadgeDefault from "NewBadge" /* 13126 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import NewBadgeDefault from "NewBadge" /* 13169 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

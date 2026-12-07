@@ -1,13 +1,13 @@
-// === Module 16331: FramesManager ===
+// === Module 16388: FramesManager ===
 
-// Module 16331 (FramesManager)
+// Module 16388 (FramesManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChannelRecord from "ChannelRecord" /* 5039 */;
-import leaveFrame from "leaveFrame" /* 7784 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16332 */;
+import leaveFrame from "leaveFrame" /* 7785 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16389 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 const isPrivate = ChannelRecord.isPrivate;
@@ -21,14 +21,14 @@ const prototype = function FramesManager() {
     },
     FRAME_LAUNCH(arg0) {
       ({ applicationId, analyticsContext } = arg0);
-      const result = applyArgumentsResult(16233).trackFrameSessionStart(applicationId, analyticsContext);
+      const result = applyArgumentsResult(16289).trackFrameSessionStart(applicationId, analyticsContext);
     },
     FRAME_LAUNCH_FAIL(arg0) {
       ({ applicationId, error, analyticsContext } = arg0);
-      const result = applyArgumentsResult(16233).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+      const result = applyArgumentsResult(16289).trackFrameSessionStartFailed(applicationId, error, analyticsContext);
     },
     FRAME_STOP(applicationId) {
-      applyArgumentsResult(16233).trackFrameSessionEnd(applicationId.applicationId);
+      applyArgumentsResult(16289).trackFrameSessionEnd(applicationId.applicationId);
     },
     VOICE_CHANNEL_SELECT(arg0) {
       const result = applyArgumentsResult.handleVoiceChannelSelect(arg0);
@@ -36,7 +36,7 @@ const prototype = function FramesManager() {
     CHANNEL_DELETE(channel) {
       const framesForChannel = FramesStore.getFramesForChannel(channel.channel.id);
       for (const item10010 of framesForChannel) {
-        let obj = applyArgumentsResult(7784);
+        let obj = applyArgumentsResult(7785);
         let leaveFrameResult = obj.leaveFrame(item10010.id);
         continue;
       }
@@ -54,7 +54,7 @@ const prototype = function FramesManager() {
             tmp8 = item10014.surface.guildId === guild.id;
           }
           if (tmp8) {
-            let tmp6Result = applyArgumentsResult(7784);
+            let tmp6Result = applyArgumentsResult(7785);
             let leaveFrameResult = tmp6Result.leaveFrame(item10014.id);
           }
           continue;
@@ -71,7 +71,7 @@ const prototype = function FramesManager() {
               tmp12 = item10022.applicationId !== item10008.application_id;
             }
             if (tmp12) {
-              let tmp10Result = applyArgumentsResult(7784);
+              let tmp10Result = applyArgumentsResult(7785);
               let leaveFrameResult = tmp10Result.leaveFrame(item10022.id);
             }
             continue;
@@ -88,7 +88,7 @@ const prototype = function FramesManager() {
         const obj2 = { type: applyArgumentsResult(5383).EmbeddedSurfaceType.VOICE_CHANNEL, channelId: currentVoiceChannelId };
         const framesForSurface = FramesStore.getFramesForSurface(obj2);
         for (const item10005 of framesForSurface) {
-          let obj = applyArgumentsResult(7784);
+          let obj = applyArgumentsResult(7785);
           let leaveFrameResult = obj.leaveFrame(item10005.id);
           continue;
         }

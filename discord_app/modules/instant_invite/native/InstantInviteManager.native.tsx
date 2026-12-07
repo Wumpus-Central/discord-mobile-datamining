@@ -1,8 +1,8 @@
-// === Module 20174: InstantInviteManager ===
+// === Module 20224: InstantInviteManager ===
 
-// Module 20174 (InstantInviteManager)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5898 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+// Module 20224 (InstantInviteManager)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 let require = fn;
 const prototype = function InstantInviteManager() {

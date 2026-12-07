@@ -1,11 +1,11 @@
-// === Module 18783: ThemedHeaderBackgroundGradient ===
+// === Module 18828: ThemedHeaderBackgroundGradient ===
 
-// Module 18783 (ThemedHeaderBackgroundGradient)
+// Module 18828 (ThemedHeaderBackgroundGradient)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useToken from "useToken" /* 5698 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
+import useToken from "useToken" /* 5699 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

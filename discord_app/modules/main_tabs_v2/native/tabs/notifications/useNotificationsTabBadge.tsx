@@ -1,8 +1,8 @@
-// === Module 16422: useNotificationsTabBadge ===
+// === Module 16472: useNotificationsTabBadge ===
 
-// Module 16422 (useNotificationsTabBadge)
+// Module 16472 (useNotificationsTabBadge)
 import noop from "module_19" /* 19 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9018 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9019 */;
 
 const require = fn;
 const size = fn(2);

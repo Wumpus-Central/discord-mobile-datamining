@@ -1,9 +1,9 @@
-// === Module 10771: InboxIcon ===
+// === Module 10807: InboxIcon ===
 
-// Module 10771 (InboxIcon)
+// Module 10807 (InboxIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5902 */;
-import _mod10772 from "module_10772" /* 10772 */;
+import BaseIconImage from "BaseIconImage" /* 5903 */;
+import _mod10808 from "module_10808" /* 10808 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function InboxIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10772, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10808, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

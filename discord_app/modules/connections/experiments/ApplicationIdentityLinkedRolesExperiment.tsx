@@ -1,7 +1,7 @@
-// === Module 20542: ApplicationIdentityLinkedRolesExperiment ===
+// === Module 20592: ApplicationIdentityLinkedRolesExperiment ===
 
-// Module 20542 (ApplicationIdentityLinkedRolesExperiment)
-import createExperiment from "module_5603" /* 5603 */;
+// Module 20592 (ApplicationIdentityLinkedRolesExperiment)
+import createExperiment from "module_5604" /* 5604 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2026-04_application_identity_linked_roles", label: "Application Identity Linked Roles", defaultConfig: { enabled: false }, treatments: null };

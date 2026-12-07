@@ -1,18 +1,18 @@
-// === Module 16397: UserProfileEditBannerButton ===
+// === Module 16447: UserProfileEditBannerButton ===
 
-// Module 16397 (UserProfileEditBannerButton)
+// Module 16447 (UserProfileEditBannerButton)
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5758 */;
-import Pressables from "Pressables" /* 6808 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8800 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8814 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8828 */;
-import PencilIcon from "PencilIcon" /* 9987 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15572 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import Pressables from "Pressables" /* 6809 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8801 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8815 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8829 */;
+import PencilIcon from "PencilIcon" /* 9990 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15628 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10334 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10370 */;
 
-const EditButtonDefault = tmp(16398);
+const EditButtonDefault = tmp(16448);
 require = fn;
 function ProfilePreviewButton(userId) {
   userId = userId.userId;
@@ -47,7 +47,7 @@ function EditButton(disabled) {
   return metroImportDefault(Pressables.PressableOpacity, obj);
 }
 const View = fn(17).View;
-let closure_6 = fn(8713).TrackUserProfileEditActions;
+let closure_6 = fn(8714).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5186);

@@ -1,8 +1,9 @@
-// === Module 20126: ExplicitMediaManagerUtils ===
+// === Module 20176: ExplicitMediaManagerUtils ===
 
-// Module 20126 (ExplicitMediaManagerUtils)
-import size from "module_2" /* 2 */;
+// Module 20176 (ExplicitMediaManagerUtils)
+import ThreadMembersStore from "ThreadMembersStore" /* 8217 */;
 
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");
 
 export function hasAttachmentsEmbedsComponentsOrSnapshots(message) {
@@ -61,5 +62,24 @@ export function hasAttachmentsEmbedsComponentsOrSnapshots(message) {
       tmp = tmp4;
     }
     return tmp;
+  }
+}
+export function shouldJitterMessageScan(channel) {
+  if (null == channel) {
+    return true;
+  } else if (null == channel.getGuildId()) {
+    return false;
+  } else if (channel.isThread()) {
+    let memberCount = ThreadMembersStore.getMemberCount(channel.id);
+    if (memberCount == null) {
+      memberCount = channel.memberCount;
+    }
+    let tmp2 = null == memberCount;
+    if (!tmp2) {
+      tmp2 = memberCount >= 50;
+    }
+    return tmp2;
+  } else {
+    return true;
   }
 }

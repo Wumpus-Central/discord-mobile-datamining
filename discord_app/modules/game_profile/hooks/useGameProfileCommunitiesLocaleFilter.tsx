@@ -1,12 +1,12 @@
-// === Module 9548: useGameProfileCommunitiesLocaleFilter ===
+// === Module 9549: useGameProfileCommunitiesLocaleFilter ===
 
-// Module 9548 (useGameProfileCommunitiesLocaleFilter)
+// Module 9549 (useGameProfileCommunitiesLocaleFilter)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_4 = fn(9549).useGameProfileCommunitiesLocaleFilterExclusions;
+let closure_4 = fn(9550).useGameProfileCommunitiesLocaleFilterExclusions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileCommunitiesLocaleFilter.tsx");
 

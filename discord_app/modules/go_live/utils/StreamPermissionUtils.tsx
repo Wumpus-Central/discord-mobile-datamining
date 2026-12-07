@@ -1,10 +1,10 @@
-// === Module 5792: StreamPermissionUtils ===
+// === Module 5793: StreamPermissionUtils ===
 
-// Module 5792 (StreamPermissionUtils)
-import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 5793 */;
-import ChannelUtils from "ChannelUtils" /* 5794 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5832 */;
-import AgeGateUtils from "AgeGateUtils" /* 5849 */;
+// Module 5793 (StreamPermissionUtils)
+import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 5794 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5833 */;
+import AgeGateUtils from "AgeGateUtils" /* 5850 */;
 import GameConsoleStore from "GameConsoleStore" /* 5390 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;

@@ -1,6 +1,6 @@
-// === Module 11009: useShowNitroUpsellCallback ===
+// === Module 11046: useShowNitroUpsellCallback ===
 
-// Module 11009 (useShowNitroUpsellCallback)
+// Module 11046 (useShowNitroUpsellCallback)
 import _mod1658 from "module_1658" /* 1658 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,13 +1,13 @@
-// === Module 18036: VEVOOPropBlurEffectName ===
+// === Module 18076: VEVOOPropBlurEffectName ===
 
-// Module 18036 (VEVOOPropBlurEffectName)
+// Module 18076 (VEVOOPropBlurEffectName)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const VEVOOStore = fn(5694);
+const VEVOOStore = fn(5695);
 ({ getVisualEffectViewOverrides: closure_4, setVisualEffectViewOverides: hasOwnProperty } = VEVOOStore);
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);

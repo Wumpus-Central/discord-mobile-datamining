@@ -1,18 +1,18 @@
-// === Module 17548: ChangeLogModal ===
+// === Module 17597: ChangeLogModal ===
 
-// Module 17548 (ChangeLogModal)
+// Module 17597 (ChangeLogModal)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5754 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import NavigatorHeader from "NavigatorHeader" /* 6827 */;
-import Navigator from "Navigator" /* 7311 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8503 */;
-import openMediaModal from "openMediaModal" /* 8837 */;
-import common_VideoDefault from "common/Video" /* 8876 */;
-import _modDef11102 from "module_11102" /* 11102 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12408 */;
-import _modDef17549 from "module_17549" /* 17549 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import Navigator from "Navigator" /* 7312 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8504 */;
+import openMediaModal from "openMediaModal" /* 8838 */;
+import common_VideoDefault from "common/Video" /* 8877 */;
+import _modDef11139 from "module_11139" /* 11139 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12452 */;
+import _modDef17598 from "module_17598" /* 17598 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -274,7 +274,7 @@ prototype["renderVideo"] = function renderVideo() {
             },
         useLocalHTML: true
       };
-      items = [closure_7(_modDef17549, obj4), ];
+      items = [closure_7(_modDef17598, obj4), ];
       let tmp6Result = null;
       if (!tmp2) {
         const obj5 = { style: tmp.videoOverlay, source: null };
@@ -305,9 +305,9 @@ prototype["renderVideo"] = function renderVideo() {
   let tmp12Result = null;
   if (null != video) {
     const obj9 = { accessibilityLabel: "Play Video", accessibilityRole: "button", style: tmp.videoOverlay, onPress: self.playVideo, children: null };
-    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11102, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1188).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
+    const obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: _modDef11139, onPress: self.playVideo, style: tmp.playButton, iconSize: tmp18(1188).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
     obj9.children = closure_7(TouchableHitBoxDefault, obj10);
-    tmp12Result = closure_7(tmp18(6808).PressableOpacity, obj9);
+    tmp12Result = closure_7(tmp18(6809).PressableOpacity, obj9);
     const tmp15Result = TouchableHitBoxDefault;
   }
   items1[1] = tmp12Result;

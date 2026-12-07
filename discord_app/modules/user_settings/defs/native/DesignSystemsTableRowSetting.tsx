@@ -1,9 +1,9 @@
-// === Module 17804: DesignSystemsTableRowSetting ===
+// === Module 17853: DesignSystemsTableRowSetting ===
 
-// Module 17804 (DesignSystemsTableRowSetting)
+// Module 17853 (DesignSystemsTableRowSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8416 */;
-import SettingBuilders from "SettingBuilders" /* 11739 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

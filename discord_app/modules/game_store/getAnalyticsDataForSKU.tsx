@@ -1,6 +1,6 @@
-// === Module 5959: getAnalyticsDataForSKU ===
+// === Module 5960: getAnalyticsDataForSKU ===
 
-// Module 5959 (getAnalyticsDataForSKU)
+// Module 5960 (getAnalyticsDataForSKU)
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 
 const SKUFeatureTypes = fn(1071).SKUFeatureTypes;

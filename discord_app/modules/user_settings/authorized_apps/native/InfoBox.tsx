@@ -1,10 +1,10 @@
-// === Module 11724: InfoBox ===
+// === Module 11761: InfoBox ===
 
-// Module 11724 (InfoBox)
+// Module 11761 (InfoBox)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5920 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6916 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6917 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

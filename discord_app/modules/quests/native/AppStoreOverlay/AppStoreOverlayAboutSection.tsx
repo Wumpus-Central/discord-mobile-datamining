@@ -1,8 +1,8 @@
-// === Module 9822: AppStoreOverlayAboutSection ===
+// === Module 9823: AppStoreOverlayAboutSection ===
 
-// Module 9822 (AppStoreOverlayAboutSection)
+// Module 9823 (AppStoreOverlayAboutSection)
 import nativeDefault from "native" /* 575 */;
-import findTextStart from "findTextStart" /* 9400 */;
+import findTextStart from "findTextStart" /* 9401 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

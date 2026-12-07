@@ -1,18 +1,18 @@
-// === Module 20128: KvBackgroundManager ===
+// === Module 20178: KvBackgroundManager ===
 
-// Module 20128 (KvBackgroundManager)
+// Module 20178 (KvBackgroundManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20129 */;
+import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20179 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13268 */;
-import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9686 */;
-import FileSystemStore from "FileSystemStore" /* 9687 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import MultiAccountStore from "MultiAccountStore" /* 13312 */;
+import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9687 */;
+import FileSystemStore from "FileSystemStore" /* 9688 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 let require = fn;
-let SaveableChannelsStore = fn(9686);
+let SaveableChannelsStore = fn(9687);
 ({ MAXIMUM_MESSAGES_PER_CHANNEL_DEFAULT: closure_6, MAXIMUM_MESSAGES_PER_CHANNEL_EVER: metroImportDefault } = SaveableChannelsStore);
 let SaveableChannelsStore = SaveableChannelsStore_mod;
 let closure_10 = 5 * DurationsDefault.Millis.MINUTE;

@@ -1,11 +1,11 @@
-// === Module 13152: GuildDirectoryAddAlert ===
+// === Module 13195: GuildDirectoryAddAlert ===
 
-// Module 13152 (GuildDirectoryAddAlert)
+// Module 13195 (GuildDirectoryAddAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
-import GuildIcon from "GuildIcon" /* 6650 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
 import noop from "module_19" /* 19 */;
 
 const GuildIconDefault = GuildIcon;

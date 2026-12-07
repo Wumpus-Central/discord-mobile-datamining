@@ -1,19 +1,19 @@
-// === Module 6630: MemberVerificationModal ===
+// === Module 6631: MemberVerificationModal ===
 
-// Module 6630 (MemberVerificationModal)
+// Module 6631 (MemberVerificationModal)
 import nativeDefault from "native" /* 575 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6585 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6586 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6631 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6632 */;
 import module_1658 from "module_1658" /* 1658 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MemberVerificationFormConstants = fn(6632);
+const MemberVerificationFormConstants = fn(6633);
 ({ SCROLL_EVENT_TIMER_MS: metroImportDefault, SHEET_RADIUS, useBannerHeight: closure_8 } = MemberVerificationFormConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);

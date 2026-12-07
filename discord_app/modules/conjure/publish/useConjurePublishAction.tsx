@@ -1,25 +1,25 @@
-// === Module 10731: useConjurePublishAction ===
+// === Module 10767: useConjurePublishAction ===
 
-// Module 10731 (useConjurePublishAction)
+// Module 10767 (useConjurePublishAction)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7610 */;
-import ConjureUtils from "ConjureUtils" /* 7678 */;
-import conjureAppInServer from "conjureAppInServer" /* 7785 */;
-import UserActionCreators from "UserActionCreators" /* 7796 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10747 */;
-import conjurePublishAction2 from "conjurePublishAction" /* 10756 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7611 */;
+import ConjureUtils from "ConjureUtils" /* 7679 */;
+import conjureAppInServer from "conjureAppInServer" /* 7786 */;
+import UserActionCreators from "UserActionCreators" /* 7797 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10783 */;
+import conjurePublishAction2 from "conjurePublishAction" /* 10792 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import UserProfileStore from "UserProfileStore" /* 7786 */;
+import UserProfileStore from "UserProfileStore" /* 7787 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
 import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5370 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 
 const require = globalThis.__r;
 
@@ -101,46 +101,30 @@ function readPublishSubject(id, arg1) {
     }
     obj4.appChannelName = tmp13;
     obj4.appChannelPending = ConjurePublishStatusStore.isAppChannelPending(id);
-    let tmp17 = null;
-    if (null != guild) {
-      let canResult1 = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
-      if (!canResult1) {
-        let someResult = state(project);
-        if (someResult) {
-          const result = ConjureProjectTypes.conjureProjectServerIds(project);
-          someResult = result.some((item) => {
-            guild = guild.getGuild(item);
-            let canResult = null != guild;
-            if (canResult) {
-              canResult = PermissionStore.can(constants.MANAGE_GUILD, guild);
-            }
-            return canResult;
-          });
-        }
-        canResult1 = someResult;
-      }
-      tmp17 = canResult1;
-    }
-    obj4.canManageGuild = tmp17;
-    obj4.allowableBotPermissions = conjureAppInServer.conjureAllowableBotPermissions(project, guild, ConjureProjectStore.getIntegrationStatus(id));
     let canResult = null;
     if (null != guild) {
-      canResult = PermissionStore.can(Permissions.MANAGE_CHANNELS, guild);
+      canResult = PermissionStore.can(Permissions.MANAGE_GUILD, guild);
     }
-    obj4.canManageChannels = canResult;
+    obj4.canManageGuild = canResult;
+    obj4.allowableBotPermissions = conjureAppInServer.conjureAllowableBotPermissions(project, guild, ConjureProjectStore.getIntegrationStatus(id));
+    let canResult1 = null;
+    if (null != guild) {
+      canResult1 = PermissionStore.can(Permissions.MANAGE_CHANNELS, guild);
+    }
+    obj4.canManageChannels = canResult1;
     obj4.usesAppChannels = ConjureProjectTypes.projectUsesAppChannels(project);
-    const tmp25Result = ConjureProjectTypes;
+    const tmp20Result = ConjureProjectTypes;
     obj4.botInGuild = conjureAppInServer.readConjureBotInGuild(project, tmp2);
-    const tmp25Result3 = conjureAppInServer;
+    const tmp20Result3 = conjureAppInServer;
     let flag2 = false;
-    if (tmp25Result4.usesPreviewApp(project)) {
+    if (tmp20Result4.usesPreviewApp(project)) {
       const application = ApplicationStore.getApplication(project.application_id);
       let name2;
       if (application != null) {
         name2 = application.name;
       }
       flag2 = null != name2 && name2 !== project.name;
-      const tmp33 = null != name2 && name2 !== project.name;
+      const tmp28 = null != name2 && name2 !== project.name;
     }
     obj4.liveNameOutdated = flag2;
     obj3.input = obj4;
@@ -482,33 +466,33 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                 if (true === ok.ok) {
                   return ok;
                 } else {
-                  if (ok.code === closure_0(10748).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                    project = closure_0(7755).getProject(projectId);
+                  if (ok.code === closure_0(10784).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                    project = closure_0(7756).getProject(projectId);
                     project.catch(() => {
 
                     });
-                    const tmp9Result = closure_0(7755);
+                    const tmp9Result = closure_0(7756);
                   }
                   const _Error = Error;
-                  const error = new Error(closure_1(10748)(ok));
+                  const error = new Error(closure_1(10784)(ok));
                   throw error;
                 }
               }).then((result) => {
                 const channel_skipped = result;
                 const intl = project(1113).intl;
                 closure_5.showConfirmation(intl.string(closure_1_1(4338).S6Px3n));
-                const conjurePublishEval = project(10749).requestConjurePublishEval(projectId);
+                const conjurePublishEval = project(10785).requestConjurePublishEval(projectId);
                 if (null != channel_skipped.guildId) {
-                  const tmpResult = project(7796);
-                  const profile = tmpResult.fetchProfile(project(7785).conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
+                  const tmpResult = project(7797);
+                  const profile = tmpResult.fetchProfile(project(7786).conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
                   profile.catch(() => {
 
                   });
-                  const tmpResult3 = project(7785);
+                  const tmpResult3 = project(7786);
                 }
-                const obj = project(10749);
-                result = project(10743).refreshPublishedProject(projectId, { isPreview: false });
-                const tmpResult4 = project(10743);
+                const obj = project(10785);
+                result = project(10779).refreshPublishedProject(projectId, { isPreview: false });
+                const tmpResult4 = project(10779);
                 const catchPromise1 = result.catch(() => {
 
                 });
@@ -569,15 +553,15 @@ let closure_22 = async function _startPublish(arg0, arg1, arg2, arg3) {
                 if (true === ok.ok) {
                   return ok;
                 } else {
-                  if (ok.code === closure_0(10748).PREVIEW_BOT_NOT_INSTALLED_CODE) {
-                    project = closure_0(7755).getProject(projectId);
+                  if (ok.code === closure_0(10784).PREVIEW_BOT_NOT_INSTALLED_CODE) {
+                    project = closure_0(7756).getProject(projectId);
                     project.catch(() => {
 
                     });
-                    const tmp9Result = closure_0(7755);
+                    const tmp9Result = closure_0(7756);
                   }
                   const _Error = Error;
-                  const error = new Error(closure_1(10748)(ok));
+                  const error = new Error(closure_1(10784)(ok));
                   throw error;
                 }
               });
@@ -978,15 +962,15 @@ let closure_30 = async function _continuePublish(arg0, arg1, arg2, arg3) {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === intent.intent) {
                 const requestConsent = platform.requestConsent;
-                f140872 = requestConsent;
+                f140982 = requestConsent;
                 if (requestConsent == null) {
-                  f140872 = (arg0) => closure_2_20(arg0, closure_1_4);
+                  f140982 = (arg0) => closure_2_20(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f140872(closure_0), done: false };
+                const obj4 = { value: f140982(closure_0), done: false };
                 return obj4;
               } else {
                 closure_133_7 = closure_134_19(closure_133_0, closure_133_4);

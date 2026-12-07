@@ -1,10 +1,10 @@
-// === Module 10712: ConjureRemix ===
+// === Module 10748: ConjureRemix ===
 
-// Module 10712 (ConjureRemix)
+// Module 10748 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7755 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7759 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7761 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7760 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7762 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -39,15 +39,15 @@ function startRemix(id, guildId, arg2, onReserved) {
           return {
             value: (function acceptOnOlderServer(id) {
                     if (closure_8 == null) {
-                      const obj2 = c0(10713);
+                      const obj2 = c0(10749);
                       let tmp;
                       if (null != closure_1_3) {
                         const obj = { share_ticket: tmp7 };
                         tmp = obj;
                       }
-                      const obj3 = c0(7761);
-                      closure_8 = obj2.acceptRemix(c0(7761).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
-                      const acceptRemixResult = obj2.acceptRemix(c0(7761).mintRemixTicket(v0.id, tmp), id, closure_1_1);
+                      const obj3 = c0(7762);
+                      closure_8 = obj2.acceptRemix(c0(7762).mintRemixTicket(v0.id, tmp), id, closure_1_1).catch(() => "rejected");
+                      const acceptRemixResult = obj2.acceptRemix(c0(7762).mintRemixTicket(v0.id, tmp), id, closure_1_1);
                     }
                     return closure_8;
                   })(closure_128_0.id),
@@ -114,7 +114,7 @@ function startRemix(id, guildId, arg2, onReserved) {
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp7 = guildId;
       }
-      tmpResult = tmp(7678);
+      tmpResult = tmp(7679);
     }
     tmp4 = tmp7;
   }
@@ -219,7 +219,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     }
   };
 }
-const ConjureConnectionStore = fn(7799);
+const ConjureConnectionStore = fn(7800);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();

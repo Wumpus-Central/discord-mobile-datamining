@@ -1,16 +1,16 @@
-// === Module 15283: useLinkedGameOrganizationInviteSender ===
+// === Module 15327: useLinkedGameOrganizationInviteSender ===
 
-// Module 15283 (useLinkedGameOrganizationInviteSender)
-import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12051 */;
-import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12063 */;
-import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12066 */;
+// Module 15327 (useLinkedGameOrganizationInviteSender)
+import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12088 */;
+import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12100 */;
+import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12103 */;
 import noop from "module_19" /* 19 */;
 import GuildStore from "GuildStore" /* 5057 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(10679).useInstantInviteSendStates;
+let closure_4 = fn(10715).useInstantInviteSendStates;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/useLinkedGameOrganizationInviteSender.tsx");
 

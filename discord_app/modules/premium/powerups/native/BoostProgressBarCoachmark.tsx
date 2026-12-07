@@ -1,9 +1,9 @@
-// === Module 18275: BoostProgressBarCoachmark ===
+// === Module 18315: BoostProgressBarCoachmark ===
 
-// Module 18275 (BoostProgressBarCoachmark)
+// Module 18315 (BoostProgressBarCoachmark)
 import util from "util" /* 1113 */;
 import _modDef2906 from "module_2906" /* 2906 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9174 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -46,6 +46,6 @@ export default function BoostProgressBarCoachmark(guild) {
     obj.onButtonPress = callback1;
     return obj;
   }, items2);
-  const coachmark = guild(11421).useCoachmark(guild.targetRef, memo);
+  const coachmark = guild(11458).useCoachmark(guild.targetRef, memo);
   return null;
 };

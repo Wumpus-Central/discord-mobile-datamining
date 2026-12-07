@@ -1,18 +1,18 @@
-// === Module 11496: ForLaterIntro ===
+// === Module 11533: ForLaterIntro ===
 
-// Module 11496 (ForLaterIntro)
+// Module 11533 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import ClockIcon from "ClockIcon" /* 5925 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7596 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7661 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11471 */;
-import BookmarkIcon from "BookmarkIcon" /* 11483 */;
-import ReminderWatchSpotIllustration from "ReminderWatchSpotIllustration" /* 11497 */;
-import BookmarksSpotIllustration2 from "BookmarksSpotIllustration" /* 11501 */;
-import _modDef11505 from "module_11505" /* 11505 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ClockIcon from "ClockIcon" /* 5926 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7662 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11508 */;
+import BookmarkIcon from "BookmarkIcon" /* 11520 */;
+import ReminderWatchSpotIllustration from "ReminderWatchSpotIllustration" /* 11534 */;
+import BookmarksSpotIllustration2 from "BookmarksSpotIllustration" /* 11538 */;
+import _modDef11542 from "module_11542" /* 11542 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import createStyles from "createStyles" /* 5186 */;
@@ -24,7 +24,7 @@ function IntroDemo(isReminder) {
   const obj = { style: tmp.demo, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj2 = { style: tmp.messages, children: null };
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef11505 };
+  const obj4 = { uri: _modDef11542 };
   obj3.source = obj4;
   obj3.style = tmp.avatar;
   items = [hasOwnProperty(FastImageDefault, obj3), ];

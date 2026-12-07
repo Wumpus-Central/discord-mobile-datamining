@@ -1,11 +1,11 @@
-// === Module 17333: DisplayNameStylesFontPickerSheet ===
+// === Module 17382: DisplayNameStylesFontPickerSheet ===
 
-// Module 17333 (DisplayNameStylesFontPickerSheet)
+// Module 17382 (DisplayNameStylesFontPickerSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16504 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16554 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -40,7 +40,7 @@ let obj8 = { height: 64, flexDirection: "row", alignItems: "center", gap: native
 obj2.campaignCardSelected = { borderColor: nativeDefault.colors.CONTROL_BRAND_FOREGROUND };
 obj2.campaignLogoFrame = { width: 48, height: 48, alignItems: "center", justifyContent: "center" };
 obj2.campaignLogo = { width: 32, height: 24 };
-obj2.campaignName = { flex: 1, fontFamily: fn(9294).DISPLAY_NAME_STYLES_FONT_FAMILY_MAP[HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT] };
+obj2.campaignName = { flex: 1, fontFamily: fn(9295).DISPLAY_NAME_STYLES_FONT_FAMILY_MAP[HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT] };
 obj2.campaignNameFallback = { fontFamily: Fonts.PRIMARY_SEMIBOLD };
 obj2.campaignLegal = { paddingHorizontal: 2 };
 obj2.learnMoreLinkUnderline = { textDecorationLine: "underline" };

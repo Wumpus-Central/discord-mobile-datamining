@@ -1,14 +1,14 @@
-// === Module 18841: GuildSettingsModalMemberApplications ===
+// === Module 18886: GuildSettingsModalMemberApplications ===
 
-// Module 18841 (GuildSettingsModalMemberApplications)
+// Module 18886 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18842 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18887 */;
 import noop from "module_19" /* 19 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6010 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6011 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -59,7 +59,7 @@ let closure_12 = noop.memo(function GuildSettingsModalMemberApplication(joinRequ
       obj2.onPress = tmp;
       obj2.start = start;
       obj2.end = end;
-      return closure_7(joinRequest(6799).TableRow, obj2);
+      return closure_7(joinRequest(6800).TableRow, obj2);
     }
   }
 });
@@ -73,12 +73,12 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  let obj = guildId(18847);
+  let obj = guildId(18892);
   const tmp2 = applicationStatus;
   const guildJoinRequests = obj.useSortedMemberApplications({ guildId, applicationStatus, sortOrder: guildId(5222).GuildJoinRequestSortOrders.TIMESTAMP_DESC }).guildJoinRequests;
   let obj2 = { guildId, applicationStatus, sortOrder: guildId(5222).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
-  const fetchNextPage = guildId(18848).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
-  const obj3 = guildId(18848);
+  const fetchNextPage = guildId(18893).usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
+  const obj3 = guildId(18893);
   items = [onEndReached];
   const items1 = [guildId, applicationStatus];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildJoinRequestStore.isFetching(guildId, applicationStatus), items1);
@@ -132,14 +132,14 @@ export default noop.memo(function GuildSettingsModalMemberApplications(guildId) 
       }
       return tmp;
     };
-    let tmp13Result = closure_7(tmp4(7569).FlashList, obj8);
+    let tmp13Result = closure_7(tmp4(7570).FlashList, obj8);
   } else {
-    const obj10 = { Illustration: tmp4(11431).NoResults, body: stringResult };
+    const obj10 = { Illustration: tmp4(11468).NoResults, body: stringResult };
     tmp13Result = closure_7(tmp4(1188).EmptyState, obj10);
   }
   const obj11 = { children: null };
   obj7.children = tmp13Result;
-  const items5 = [closure_7(stateFromStores, obj7), closure_7(guildId(7352).NavScrim, {})];
+  const items5 = [closure_7(stateFromStores, obj7), closure_7(guildId(7353).NavScrim, {})];
   obj11.children = items5;
   return closure_8(closure_9, obj11);
 });

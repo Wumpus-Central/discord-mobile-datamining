@@ -1,11 +1,11 @@
-// === Module 19863: calculatePIPState ===
+// === Module 19913: calculatePIPState ===
 
-// Module 19863 (calculatePIPState)
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19797 */;
+// Module 19913 (calculatePIPState)
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 19847 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 
 require = fn;
-const VoicePanelModes = fn(11548).VoicePanelModes;
+const VoicePanelModes = fn(11585).VoicePanelModes;
 const ParticipantTypes = fn(5394).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/calculatePIPState.tsx");

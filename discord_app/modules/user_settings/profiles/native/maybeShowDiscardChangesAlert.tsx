@@ -1,8 +1,8 @@
-// === Module 10580: maybeShowDiscardChangesAlert ===
+// === Module 10616: maybeShowDiscardChangesAlert ===
 
-// Module 10580 (maybeShowDiscardChangesAlert)
+// Module 10616 (maybeShowDiscardChangesAlert)
 import util from "util" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5615 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,8 +32,8 @@ export default function maybeShowDiscardChangesAlert(onHasEdits) {
     obj2.onCancel = function onCancel() {
       onConfirm(dependencyMap[0]).close();
     };
-    let showResult = onConfirm(5615).show(obj2);
-    const obj = onConfirm(5615);
+    let showResult = onConfirm(5616).show(obj2);
+    const obj = onConfirm(5616);
   } else {
     showResult = onConfirm();
   }

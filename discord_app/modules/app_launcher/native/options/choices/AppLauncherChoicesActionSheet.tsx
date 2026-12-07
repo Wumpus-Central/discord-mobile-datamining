@@ -1,16 +1,16 @@
-// === Module 13013: AppLauncherChoicesActionSheet ===
+// === Module 13056: AppLauncherChoicesActionSheet ===
 
-// Module 13013 (AppLauncherChoicesActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6049 */;
-import _mod7569 from "module_7569" /* 7569 */;
+// Module 13056 (AppLauncherChoicesActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
+import _mod7570 from "module_7570" /* 7570 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function FlashListWrapper(scrollable) {
   const merged = Object.assign(scrollable, Object.assign({ scrollable: 0 }));
-  const tmp3 = _mod7569;
+  const tmp3 = _mod7570;
   if (scrollable.scrollable) {
     const obj2 = { preserveScrollMomentum: true };
     const merged1 = Object.assign(merged);

@@ -1,25 +1,25 @@
-// === Module 18041: Auth ===
+// === Module 18081: Auth ===
 
-// Module 18041 (Auth)
+// Module 18081 (Auth)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6639 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7267 */;
-import WideAuthScrollContext from "WideAuthScrollContext" /* 7290 */;
-import Navigator from "Navigator" /* 7311 */;
-import StackNavigator from "StackNavigator" /* 7314 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18042 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18048 */;
-import RegistrationUtils from "RegistrationUtils" /* 18051 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18094 */;
-import _mod18095 from "module_18095" /* 18095 */;
-import AuthManagerDefault from "AuthManager" /* 18096 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18105 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6640 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7268 */;
+import WideAuthScrollContext from "WideAuthScrollContext" /* 7291 */;
+import Navigator from "Navigator" /* 7312 */;
+import StackNavigator from "StackNavigator" /* 7315 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18082 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18088 */;
+import RegistrationUtils from "RegistrationUtils" /* 18091 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18134 */;
+import _mod18135 from "module_18135" /* 18135 */;
+import AuthManagerDefault from "AuthManager" /* 18136 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18145 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13268 */;
+import MultiAccountStore from "MultiAccountStore" /* 13312 */;
 
 require = fn;
 function getInitialAuthRouteStack() {
@@ -64,7 +64,7 @@ function NavigatorWithCaptchaHook() {
     closure_1(false);
   }, []);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
-  obj3.backgroundImageSource = _mod18095;
+  obj3.backgroundImageSource = _mod18135;
   const children = [closure_9(BackgroundImageDefault, obj3), , ];
   let tmp18Result = null;
   if (tmp5) {
@@ -72,7 +72,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp18Result = null;
       if (tmp7) {
-        tmp18Result = closure_9(tmp4(6636), {});
+        tmp18Result = closure_9(tmp4(6637), {});
       }
     }
   }
@@ -145,7 +145,7 @@ get_ActivityIndicator = fn(17);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-let RegistrationStepsUtils = fn(18043);
+let RegistrationStepsUtils = fn(18083);
 RegistrationStepsUtils = RegistrationStepsUtils.getAllAuthScreens();
 RegistrationStepsUtils = Object.entries(RegistrationStepsUtils);
 const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
@@ -198,7 +198,7 @@ const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
   return items;
 }));
 let num = 540;
-if (fn(7274).hasWebAuthn) {
+if (fn(7275).hasWebAuthn) {
   num = 600;
 }
 let obj = {};
@@ -224,7 +224,7 @@ export default noop.memo(function Auth() {
     AuthManagerDefault.initialize();
     return () => closure_1_1(dependencyMap[25]).terminate();
   }, []);
-  const layoutEffect = noop.useLayoutEffect(() => closure_0(9683).trackAppUIViewed(), []);
+  const layoutEffect = noop.useLayoutEffect(() => closure_0(9684).trackAppUIViewed(), []);
   useOrientationLockDefault();
   closure_0 = noop.useRef(undefined);
   return closure_9(context.Provider, { value: noop.useMemo(() => RegistrationUtils.getTrackRegTransition(closure_0), []), children: closure_9(NavigatorWithCaptchaHook, {}) });

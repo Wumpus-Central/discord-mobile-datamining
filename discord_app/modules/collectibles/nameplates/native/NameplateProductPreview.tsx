@@ -1,14 +1,14 @@
-// === Module 14691: NameplateProductPreview ===
+// === Module 14735: NameplateProductPreview ===
 
-// Module 14691 (NameplateProductPreview)
+// Module 14735 (NameplateProductPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import utils from "utils" /* 2114 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import TableRow from "TableRow" /* 6799 */;
-import useShopProductItems from "useShopProductItems" /* 8650 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import TableRow from "TableRow" /* 6800 */;
+import useShopProductItems from "useShopProductItems" /* 8651 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 

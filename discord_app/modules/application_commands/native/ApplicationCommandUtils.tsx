@@ -1,16 +1,16 @@
-// === Module 13066: application_commands/ApplicationCommandUtils ===
+// === Module 13109: application_commands/ApplicationCommandUtils ===
 
-// Module 13066 (application_commands/ApplicationCommandUtils)
+// Module 13109 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2112 from "module_2112" /* 2112 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6672 */;
-import DraftStore from "DraftStore" /* 8211 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8245 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9912 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11353 */;
-import _modDef13067 from "module_13067" /* 13067 */;
-import _modDef13068 from "module_13068" /* 13068 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8218 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
+import DraftStore from "DraftStore" /* 8212 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11390 */;
+import _modDef13110 from "module_13110" /* 13110 */;
+import _modDef13111 from "module_13111" /* 13111 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8219 */;
 import size from "module_2" /* 2 */;
 
 const DraftType = DraftStore.DraftType;
@@ -23,9 +23,9 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
   } else {
     const id = section.id;
     if (BuiltInSectionId.BUILT_IN === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13067);
+      return AvatarUtilsDefault.makeSource(_modDef13110);
     } else if (tmp10.FRECENCY === id) {
-      return AvatarUtilsDefault.makeSource(_modDef13068);
+      return AvatarUtilsDefault.makeSource(_modDef13111);
     } else {
       if (section.type === ApplicationCommandTypes.ApplicationCommandSectionType.APPLICATION) {
         const obj5 = { id: null, icon: null, bot: null, botIconFirst: true, guildMember: null };

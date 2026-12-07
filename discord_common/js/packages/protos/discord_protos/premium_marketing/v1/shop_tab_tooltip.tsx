@@ -1,9 +1,9 @@
-// === Module 9593: shop_tab_tooltip ===
+// === Module 9594: shop_tab_tooltip ===
 
-// Module 9593 (shop_tab_tooltip)
+// Module 9594 (shop_tab_tooltip)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9565 */;
-import theme_aware_asset from "theme_aware_asset" /* 9569 */;
+import localized_string from "localized_string" /* 9566 */;
+import theme_aware_asset from "theme_aware_asset" /* 9570 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

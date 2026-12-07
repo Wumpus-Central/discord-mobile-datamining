@@ -1,20 +1,21 @@
-// === Module 18650: SoundboardSoundPickerCategories ===
+// === Module 18695: SoundboardSoundPickerCategories ===
 
-// Module 18650 (SoundboardSoundPickerCategories)
+// Module 18695 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import ClockIcon from "ClockIcon" /* 5925 */;
-import GuildIconDefault from "GuildIcon" /* 6650 */;
-import SoundboardTypes from "SoundboardTypes" /* 6689 */;
-import LockIcon from "LockIcon" /* 6762 */;
-import Pressables from "Pressables" /* 6808 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6966 */;
-import IndicatorDot from "IndicatorDot" /* 8748 */;
-import TrophyIcon from "TrophyIcon" /* 9374 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10019 */;
-import _modDef11096 from "module_11096" /* 11096 */;
-import _modDef18648 from "module_18648" /* 18648 */;
+import ClockIcon from "ClockIcon" /* 5926 */;
+import GuildIconDefault from "GuildIcon" /* 6651 */;
+import SoundboardTypes from "SoundboardTypes" /* 6690 */;
+import LockIcon from "LockIcon" /* 6763 */;
+import Pressables from "Pressables" /* 6809 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import IndicatorDot from "IndicatorDot" /* 8749 */;
+import ClipViewDefault from "ClipView" /* 8766 */;
+import TrophyIcon from "TrophyIcon" /* 9375 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10022 */;
+import _modDef11133 from "module_11133" /* 11133 */;
+import _modDef18693 from "module_18693" /* 18693 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -28,58 +29,67 @@ function SoundCategoryItem(hasNewSound) {
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = closure_11();
+  const tmp = closure_12();
   const type = category.categoryInfo.type;
   if (SoundboardTypes.SoundboardSoundGridSectionType.GUILD === type) {
     const guild = category.categoryInfo.guild;
-    let name = guild.name;
+    const name = guild.name;
     const obj2 = { guild, style: tmp.guildItem };
-    let tmp16Result = React6(GuildIconDefault, obj2);
+    const tmp16 = React6(GuildIconDefault, obj2);
     let tmp5 = null;
     let tmp6 = null;
+    let tmp18Result = tmp16;
+    let stringResult = name;
+    if (flag) {
+      const obj3 = { style: tmp.guildItem, cutouts: items, children: tmp16 };
+      tmp18Result = React6(ClipViewDefault, obj3);
+      tmp5 = null;
+      tmp6 = null;
+      stringResult = name;
+    }
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FAVORITES === type) {
     const intl5 = util.intl;
-    name = intl5.string(util.t.y3LQCG);
-    tmp5 = _modDef11096;
+    stringResult = intl5.string(util.t.y3LQCG);
+    tmp5 = _modDef11133;
     tmp6 = null;
-    tmp16Result = null;
+    tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.FREQUENTLY_USED === type) {
     const intl4 = util.intl;
-    name = intl4.string(util.t["+cGVV6"]);
-    const obj3 = { style: tmp.keyboardItem };
-    tmp6 = React6(ClockIcon.ClockIcon, obj3);
+    stringResult = intl4.string(util.t["+cGVV6"]);
+    const obj4 = { style: tmp.keyboardItem };
+    tmp6 = React6(ClockIcon.ClockIcon, obj4);
     tmp5 = null;
-    tmp16Result = null;
+    tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
     const intl3 = util.intl;
-    name = intl3.string(util.t.Rtvk9X);
-    tmp5 = _modDef18648;
+    stringResult = intl3.string(util.t.Rtvk9X);
+    tmp5 = _modDef18693;
     tmp6 = null;
-    tmp16Result = null;
+    tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.SEARCH === type) {
     const intl2 = util.intl;
-    name = intl2.string(util.t.sKt3xS);
-    tmp5 = _modDef18648;
+    stringResult = intl2.string(util.t.sKt3xS);
+    tmp5 = _modDef18693;
     tmp6 = null;
-    tmp16Result = null;
+    tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.TOP_SOUNDS === type) {
     const intl = util.intl;
     const obj = { guildName: category.categoryInfo.guild.name };
-    name = intl.formatToPlainString(util.t.GXs41w, obj);
-    const obj4 = { style: tmp.keyboardItem };
-    tmp6 = React6(TrophyIcon.TrophyIcon, obj4);
+    stringResult = intl.formatToPlainString(util.t.GXs41w, obj);
+    const obj5 = { style: tmp.keyboardItem };
+    tmp6 = React6(TrophyIcon.TrophyIcon, obj5);
     tmp5 = null;
-    tmp16Result = null;
+    tmp18Result = null;
   } else {
     tmp5 = null;
     tmp6 = null;
-    tmp16Result = null;
-    name = null;
+    tmp18Result = null;
+    stringResult = null;
     if (SoundboardTypes.SoundboardSoundGridSectionType.NITRO_PREMIUM === type) {
       return null;
     }
   }
-  const obj5 = {
+  const obj6 = {
     onPress() {
       return require(importDefault);
     },
@@ -87,39 +97,39 @@ function SoundCategoryItem(hasNewSound) {
     accessibilityLabel: null,
     children: null
   };
-  let combined = name;
+  let combined = stringResult;
   if (flag) {
     const intl6 = util.intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + name + ", " + intl6.string(util.t.y2b7CA);
+    combined = "" + stringResult + ", " + intl6.string(util.t.y2b7CA);
   }
-  obj5.accessibilityLabel = combined;
-  const obj6 = { style: null, children: null };
+  obj6.accessibilityLabel = combined;
+  const obj7 = { style: null, children: null };
   items = [tmp.item, hasNewSound.style];
-  obj6.style = items;
-  if (tmp16Result == null) {
-    tmp16Result = tmp6;
+  obj7.style = items;
+  if (tmp18Result == null) {
+    tmp18Result = tmp6;
   }
-  if (tmp16Result == null) {
-    const obj7 = { style: tmp.keyboardItem, source: tmp5 };
-    tmp16Result = React6(native.Icon, obj7);
+  if (tmp18Result == null) {
+    const obj8 = { style: tmp.keyboardItem, source: tmp5 };
+    tmp18Result = React6(native.Icon, obj8);
   }
-  const items1 = [tmp16Result, , ];
+  const items1 = [tmp18Result, , ];
   if (locked) {
-    const obj8 = { style: tmp.lockContainer, children: null };
-    const obj9 = { style: tmp.lock };
-    obj8.children = React6(LockIcon.LockIcon, obj9);
-    locked = React6(View, obj8);
+    const obj9 = { style: tmp.lockContainer, children: null };
+    const obj10 = { style: tmp.lock };
+    obj9.children = React6(LockIcon.LockIcon, obj10);
+    locked = React6(View, obj9);
   }
   items1[1] = locked;
   if (flag) {
-    const obj10 = { style: tmp.newSoundsDot, children: React6(IndicatorDot.IndicatorDot, {}) };
-    flag = React6(View, obj10);
+    const obj11 = { style: tmp.newSoundsDot, children: React6(IndicatorDot.IndicatorDot, { size: "md" }) };
+    flag = React6(View, obj11);
   }
   items1[2] = flag;
-  obj6.children = items1;
-  obj5.children = refs(View, obj6);
-  return React6(Pressables.PressableOpacity, obj5);
+  obj7.children = items1;
+  obj6.children = refs(View, obj7);
+  return React6(Pressables.PressableOpacity, obj6);
 }
 function SoundboardCategoryScrollView(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
@@ -139,20 +149,21 @@ const Constants = fn(1071);
 ({ NODE_SIZE, NODE_MARGIN } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
+const diff = NODE_SIZE - 5 - 4 - (NODE_SIZE - CATEGORY_ICON_SIZE) / 2 - 6;
+const point = { shape: fn(8766).CutoutShape.Circle, x: diff, y: diff, size: 12 };
+let items = [point];
 const createStyles = fn(5186);
-let obj = { container: { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, list: { flex: 1, height: EXPRESSION_FOOTER_HEIGHT }, item: null, fadedItem: { opacity: 0.5 }, activeItem: null, guildItem: null, keyboardItem: null, lockContainer: null, newSoundsDot: null, lock: null };
-let size = { margin: NODE_MARGIN, height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2, alignItems: "center", justifyContent: "center" };
-obj.item = size;
-let obj3 = { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
+let obj = { container: { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, list: { flex: 1, height: EXPRESSION_FOOTER_HEIGHT }, item: { margin: NODE_MARGIN, height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2, alignItems: "center", justifyContent: "center" }, fadedItem: { opacity: 0.5 }, activeItem: null, guildItem: null, keyboardItem: null, lockContainer: null, newSoundsDot: null, lock: null };
+let obj2 = { borderTopWidth: StyleSheet.hairlineWidth, paddingHorizontal: 8, flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderTopColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj.activeItem = { opacity: 1, backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };
 obj.guildItem = { height: CATEGORY_ICON_SIZE, width: CATEGORY_ICON_SIZE, borderRadius: CATEGORY_ICON_SIZE / 2 };
 obj.keyboardItem = { height: CATEGORY_ICON_SIZE, width: CATEGORY_ICON_SIZE };
-const size1 = { width: 12, height: 12, position: "absolute", bottom: 0, end: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center" };
-obj.lockContainer = size1;
-obj.newSoundsDot = { position: "absolute", right: 0, bottom: 0 };
-const size2 = { width: 7.5, height: 7.5, tintColor: nativeDefault.colors.TEXT_DEFAULT };
-obj.lock = size2;
-let closure_11 = createStyles.createStyles(obj);
+let size = { width: 12, height: 12, position: "absolute", bottom: 0, end: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center" };
+obj.lockContainer = size;
+obj.newSoundsDot = { position: "absolute", right: 5, bottom: 5 };
+const size1 = { width: 7.5, height: 7.5, tintColor: nativeDefault.colors.TEXT_DEFAULT };
+obj.lock = size1;
+let closure_12 = createStyles.createStyles(obj);
 let obj4 = { opacity: 1, backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSoundPickerCategories.tsx");
@@ -160,10 +171,10 @@ let result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSou
 export default noop.memo(function SoundboardSoundPickerCategories(guildId) {
   guildId = guildId.guildId;
   const categoryIndex = guildId.categoryIndex;
-  const guildIdsWithNewSounds = guildId.guildIdsWithNewSounds;
+  const newSoundCountsByGuildId = guildId.newSoundCountsByGuildId;
   const onPressCategory = guildId.onPressCategory;
   ({ categories, style } = guildId);
-  const tmp = closure_11();
+  const tmp = closure_12();
   closure_4 = tmp;
   onPressCategory.useRef(null);
   const ref = onPressCategory.useRef(null);
@@ -195,11 +206,11 @@ export default noop.memo(function SoundboardSoundPickerCategories(guildId) {
     closure_7.current = contentOffset.x + nativeEvent.layoutMeasurement.width;
   }, []);
   const items1 = [ref2];
-  const stateFromStores = guildId(guildIdsWithNewSounds[19]).useStateFromStores(items1, () => categoryIndex(guildIdsWithNewSounds[20]).canUseSoundboardEverywhere(ref2.getCurrentUser()));
+  const stateFromStores = guildId(newSoundCountsByGuildId[20]).useStateFromStores(items1, () => categoryIndex(newSoundCountsByGuildId[21]).canUseSoundboardEverywhere(ref2.getCurrentUser()));
   const items2 = [stateFromStores, guildId, onPressCategory, categoryIndex, , , ];
   ({ activeItem: arr3[4], fadedItem: arr3[5] } = tmp);
-  items2[6] = guildIdsWithNewSounds;
-  const items3 = [categoryIndex, guildIdsWithNewSounds];
+  items2[6] = newSoundCountsByGuildId;
+  const items3 = [categoryIndex, newSoundCountsByGuildId];
   const callback2 = onPressCategory.useCallback((arg0) => {
     ({ item, index } = arg0);
     let result = !stateFromStores;
@@ -217,8 +228,8 @@ export default noop.memo(function SoundboardSoundPickerCategories(guildId) {
       let tmp11 = item.categoryInfo.type === SoundboardTypes.SoundboardSoundGridSectionType.GUILD;
       if (tmp11) {
         let hasItem;
-        if (guildIdsWithNewSounds != null) {
-          hasItem = guildIdsWithNewSounds.has(item.categoryInfo.guild.id);
+        if (newSoundCountsByGuildId != null) {
+          hasItem = newSoundCountsByGuildId.has(item.categoryInfo.guild.id);
         }
         tmp11 = true === hasItem;
       }
@@ -227,14 +238,14 @@ export default noop.memo(function SoundboardSoundPickerCategories(guildId) {
     }
     fadedItem = closure_4.fadedItem;
   }, items2);
-  const memo = onPressCategory.useMemo(() => ({ categoryIndex, guildIdsWithNewSounds }), items3);
+  const memo = onPressCategory.useMemo(() => ({ categoryIndex, newSoundCountsByGuildId }), items3);
   let obj2 = { hostName: "soundboard-footer", children: null };
   const obj3 = { style: null, children: null };
-  const items4 = [tmp.container, { paddingBottom: categoryIndex(guildIdsWithNewSounds[22])().bottom }, style];
+  const items4 = [tmp.container, { paddingBottom: categoryIndex(newSoundCountsByGuildId[23])().bottom }, style];
   obj3.style = items4;
   const items5 = [
-    closure_9(categoryIndex(guildIdsWithNewSounds[24]), { style: ref.absoluteFill }),
-    closure_9(guildId(guildIdsWithNewSounds[25]).FlashList, {
+    closure_9(categoryIndex(newSoundCountsByGuildId[25]), { style: ref.absoluteFill }),
+    closure_9(guildId(newSoundCountsByGuildId[26]).FlashList, {
       ref,
       style: tmp.list,
       onLayout: callback,
@@ -253,5 +264,5 @@ export default noop.memo(function SoundboardSoundPickerCategories(guildId) {
   ];
   obj3.children = items5;
   obj2.children = closure_10(ref, obj3);
-  return closure_9(guildId(guildIdsWithNewSounds[23]).Portal, obj2);
+  return closure_9(guildId(newSoundCountsByGuildId[24]).Portal, obj2);
 });

@@ -1,9 +1,9 @@
-// === Module 19756: SimpleGuild ===
+// === Module 19806: SimpleGuild ===
 
-// Module 19756 (SimpleGuild)
+// Module 19806 (SimpleGuild)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9015 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
 import GuildStore from "GuildStore" /* 5057 */;
 
 require = fn;

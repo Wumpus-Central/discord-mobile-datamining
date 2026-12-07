@@ -1,6 +1,6 @@
-// === Module 10360: useDisplayNameStylesAccessibleColors ===
+// === Module 10396: useDisplayNameStylesAccessibleColors ===
 
-// Module 10360 (useDisplayNameStylesAccessibleColors)
+// Module 10396 (useDisplayNameStylesAccessibleColors)
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;

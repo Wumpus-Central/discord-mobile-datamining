@@ -1,8 +1,8 @@
-// === Module 20841: AccountLinkManagerNative ===
+// === Module 20891: AccountLinkManagerNative ===
 
-// Module 20841 (AccountLinkManagerNative)
-import BrowserManager from "BrowserManager" /* 5927 */;
-import AccountLinkManager2 from "AccountLinkManager" /* 19721 */;
+// Module 20891 (AccountLinkManagerNative)
+import BrowserManager from "BrowserManager" /* 5928 */;
+import AccountLinkManager2 from "AccountLinkManager" /* 19770 */;
 import size from "module_2" /* 2 */;
 
 const AccountLinkManager = AccountLinkManager2.AccountLinkManager;

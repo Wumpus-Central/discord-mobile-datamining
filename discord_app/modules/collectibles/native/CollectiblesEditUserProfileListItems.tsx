@@ -1,21 +1,21 @@
-// === Module 14734: CollectiblesEditUserProfileListItems ===
+// === Module 14778: CollectiblesEditUserProfileListItems ===
 
-// Module 14734 (CollectiblesEditUserProfileListItems)
+// Module 14778 (CollectiblesEditUserProfileListItems)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5616 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5619 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import Pressables from "Pressables" /* 6808 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8280 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8293 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8652 */;
-import CollectiblesBadges from "CollectiblesBadges" /* 8686 */;
-import _modDef14735 from "module_14735" /* 14735 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8653 */;
+import CollectiblesBadges from "CollectiblesBadges" /* 8687 */;
+import _modDef14779 from "module_14779" /* 14779 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -79,7 +79,7 @@ export function EditCollectiblesListItemNone(asDefault) {
   const tmp = closure_9();
   const obj = { style: tmp.optionCell };
   const merged = Object.assign(asDefault);
-  items = [metroImportDefault(native.Icon, { source: _modDef14735, size: native.IconSizes.LARGE }), ];
+  items = [metroImportDefault(native.Icon, { source: _modDef14779, size: native.IconSizes.LARGE }), ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.optionCellText, children: null };
   const intl = util.intl;
   const string = intl.string;
@@ -99,7 +99,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged = Object.assign(analyticsSource, Object.assign({ analyticsSource: 0 }));
   let analyticsLocations;
   const tmp2 = closure_9();
-  analyticsLocations = analyticsLocations(7609)(analyticsSource).analyticsLocations;
+  analyticsLocations = analyticsLocations(7610)(analyticsSource).analyticsLocations;
   items = [analyticsLocations, analyticsSource];
   let obj = {
     style: tmp2.optionCell,
@@ -111,12 +111,12 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     }, items)
   };
   const merged1 = Object.assign(merged);
-  const items1 = [closure_7(analyticsSource(1188).Icon, { source: analyticsLocations(14736), size: analyticsSource(1188).IconSizes.LARGE }), , ];
+  const items1 = [closure_7(analyticsSource(1188).Icon, { source: analyticsLocations(14780), size: analyticsSource(1188).IconSizes.LARGE }), , ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: null };
   const intl = analyticsSource(1113).intl;
   obj3.children = intl.string(analyticsSource(1113).t.pWG4ze);
-  items1[1] = closure_7(analyticsSource(5707).Text, obj3);
-  items1[2] = closure_7(analyticsSource(8686).NewBadge, { style: tmp2.newIcon });
+  items1[1] = closure_7(analyticsSource(5708).Text, obj3);
+  items1[2] = closure_7(analyticsSource(8687).NewBadge, { style: tmp2.newIcon });
   obj.children = items1;
   return closure_8(EditCollectibleListItem, obj);
 }

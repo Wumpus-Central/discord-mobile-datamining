@@ -1,13 +1,13 @@
-// === Module 13250: ApplicationCommandLoadingItem ===
+// === Module 13294: ApplicationCommandLoadingItem ===
 
-// Module 13250 (ApplicationCommandLoadingItem)
+// Module 13294 (ApplicationCommandLoadingItem)
 import nativeDefault from "native" /* 575 */;
-import useFontScale from "useFontScale" /* 5728 */;
+import useFontScale from "useFontScale" /* 5729 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const AUTOCOMPLETE_ROW_HEIGHT = fn(10959).AUTOCOMPLETE_ROW_HEIGHT;
+const AUTOCOMPLETE_ROW_HEIGHT = fn(10996).AUTOCOMPLETE_ROW_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let c7 = 16;

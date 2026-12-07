@@ -1,13 +1,13 @@
-// === Module 7735: botScopedAccess ===
+// === Module 7736: botScopedAccess ===
 
-// Module 7735 (botScopedAccess)
+// Module 7736 (botScopedAccess)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5823 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7726 */;
-import RPCErrorDefault from "RPCError" /* 7732 */;
-import validateScopeDefault from "validateScope" /* 7734 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7736 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7727 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import validateScopeDefault from "validateScope" /* 7735 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7737 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import PermissionStore from "PermissionStore" /* 5118 */;
 

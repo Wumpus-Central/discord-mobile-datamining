@@ -1,13 +1,13 @@
-// === Module 17193: launchPlayable ===
+// === Module 17242: launchPlayable ===
 
-// Module 17193 (launchPlayable)
+// Module 17242 (launchPlayable)
 import LoggerDefault from "Logger" /* 3 */;
 import RootNavigationRef from "RootNavigationRef" /* 5363 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import FramesStore from "FramesStore" /* 5381 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PlayableStore from "PlayableStore" /* 17059 */;
+import PlayableStore from "PlayableStore" /* 17108 */;
 
 require = fn;
 let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
@@ -88,7 +88,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           items = [closure_2_0.applicationId];
                           c3 = 1;
                           c4 = 1;
-                          const obj8 = { value: tmp3(7610).fetchApplications(items, false), done: false };
+                          const obj8 = { value: tmp3(7611).fetchApplications(items, false), done: false };
                           return obj8;
                         }
                       }
@@ -140,17 +140,17 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                           tmp32 = id !== closure_129_0.id;
                         }
                         if (tmp32) {
-                          closure_0(7784).leaveFrame(frame.id);
-                          const obj5 = closure_0(7784);
+                          closure_0(7785).leaveFrame(frame.id);
+                          const obj5 = closure_0(7785);
                         }
-                        closure_129_5.id = closure_0(17194).recordPlayableLaunch(closure_129_0, closure_129_2);
-                        const obj6 = closure_0(17194);
+                        closure_129_5.id = closure_0(17243).recordPlayableLaunch(closure_129_0, closure_129_2);
+                        const obj6 = closure_0(17243);
                         const obj13 = { applicationId: closure_129_0.applicationId, surface, analyticsContext: null };
                         const obj14 = { isStart: true, analyticsLocations: closure_129_1 };
                         obj13.analyticsContext = obj14;
-                        closure_128_1 = tmp3(9837).launchFrame(obj13);
-                        const obj7 = tmp3(9837);
-                        tmp3(9837).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
+                        closure_128_1 = tmp3(9838).launchFrame(obj13);
+                        const obj7 = tmp3(9838);
+                        tmp3(9838).demoteMainFrame(closure_1_9(closure_129_0.applicationId, surface));
                         dependencyMap = 1;
                         c3 = 3;
                         c4 = 1;
@@ -161,7 +161,7 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                         const error = new Error("Application cannot launch a contextless frame");
                         throw error;
                       }
-                      obj4 = closure_0(12987);
+                      obj4 = closure_0(13030);
                     }
                   } catch (tmp69) {
                     if (tmp4 === dependencyMap) {
@@ -188,8 +188,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 isPendingLaunchResult = c7.isPendingLaunch(closure_1_5.id);
               }
               if (isPendingLaunchResult) {
-                const result = closure_0(17194).completePlayableLaunch(closure_1_5.id, { success: false });
-                const obj = closure_0(17194);
+                const result = closure_0(17243).completePlayableLaunch(closure_1_5.id, { success: false });
+                const obj = closure_0(17243);
               }
               closure_1_5.id = null;
               let tmp7 = null != c6;
@@ -197,8 +197,8 @@ let closure_12 = async function _launchPlayable(arg0, arg1, arg2) {
                 tmp7 = null != closure_5.getFrame(c6);
               }
               if (tmp7) {
-                closure_0(7784).leaveFrame(c6);
-                const obj2 = closure_0(7784);
+                closure_0(7785).leaveFrame(c6);
+                const obj2 = closure_0(7785);
               }
               c6 = null;
             };

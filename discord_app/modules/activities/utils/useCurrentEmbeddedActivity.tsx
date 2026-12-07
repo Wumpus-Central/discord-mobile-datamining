@@ -1,6 +1,6 @@
-// === Module 12893: useCurrentEmbeddedActivity ===
+// === Module 12936: useCurrentEmbeddedActivity ===
 
-// Module 12893 (useCurrentEmbeddedActivity)
+// Module 12936 (useCurrentEmbeddedActivity)
 import initialize from "initialize" /* 504 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 

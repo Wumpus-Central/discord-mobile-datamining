@@ -1,12 +1,12 @@
-// === Module 9086: GuildEventRsvpUtils ===
+// === Module 9087: GuildEventRsvpUtils ===
 
-// Module 9086 (GuildEventRsvpUtils)
+// Module 9087 (GuildEventRsvpUtils)
 import util from "util" /* 1113 */;
-import ScheduleUtils from "ScheduleUtils" /* 9069 */;
-import useEventSchedule from "useEventSchedule" /* 9072 */;
-import useEventException from "useEventException" /* 9073 */;
+import ScheduleUtils from "ScheduleUtils" /* 9070 */;
+import useEventSchedule from "useEventSchedule" /* 9073 */;
+import useEventException from "useEventException" /* 9074 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5817 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
 
 require = fn;
 const GuildScheduledEventsConstants = fn(5041);

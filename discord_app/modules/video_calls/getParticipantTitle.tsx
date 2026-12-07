@@ -1,10 +1,10 @@
-// === Module 14403: getParticipantTitle ===
+// === Module 14447: getParticipantTitle ===
 
-// Module 14403 (getParticipantTitle)
+// Module 14447 (getParticipantTitle)
 import util from "util" /* 1113 */;
 import CallConstants from "CallConstants" /* 5394 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5802 */;
-import useIsGuestOrLurker from "useIsGuestOrLurker" /* 14404 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import useIsGuestOrLurker from "useIsGuestOrLurker" /* 14448 */;
 import size from "module_2" /* 2 */;
 
 const ParticipantTypes = CallConstants.ParticipantTypes;

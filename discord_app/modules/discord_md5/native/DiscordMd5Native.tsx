@@ -1,8 +1,8 @@
-// === Module 6544: DiscordMd5Native ===
+// === Module 6545: DiscordMd5Native ===
 
-// Module 6544 (DiscordMd5Native)
+// Module 6545 (DiscordMd5Native)
 import NativeFileModuleDefault from "NativeFileModule" /* 1149 */;
-import DiscordMd5 from "DiscordMd5" /* 6545 */;
+import DiscordMd5 from "DiscordMd5" /* 6546 */;
 
 const prototype = function DiscordMd5Native() {
   return HermesBuiltin.applyArguments(new.target, new.target);

@@ -1,12 +1,12 @@
-// === Module 14784: VoiceChannelLinkEmbed ===
+// === Module 14828: VoiceChannelLinkEmbed ===
 
-// Module 14784 (VoiceChannelLinkEmbed)
+// Module 14828 (VoiceChannelLinkEmbed)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8376 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildStore from "GuildStore" /* 5057 */;
@@ -18,7 +18,7 @@ require = fn;
 const Image = fn(17).Image;
 const getGuildAcronym = fn(5053).getGuildAcronym;
 const Permissions = fn(1071).Permissions;
-const InviteTypes = fn(5818).InviteTypes;
+const InviteTypes = fn(5819).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/VoiceChannelLinkEmbed.tsx");
 

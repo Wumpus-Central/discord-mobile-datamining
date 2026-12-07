@@ -1,6 +1,6 @@
-// === Module 12126: handleJoinEmbeddedActivity ===
+// === Module 12163: handleJoinEmbeddedActivity ===
 
-// Module 12126 (handleJoinEmbeddedActivity)
+// Module 12163 (handleJoinEmbeddedActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import ChannelStore from "ChannelStore" /* 5035 */;

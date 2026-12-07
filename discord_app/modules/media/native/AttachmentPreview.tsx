@@ -1,27 +1,27 @@
-// === Module 10903: AttachmentPreview ===
+// === Module 10940: AttachmentPreview ===
 
-// Module 10903 (AttachmentPreview)
+// Module 10940 (AttachmentPreview)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import FileUtils from "FileUtils" /* 6521 */;
-import common_Video from "common/Video" /* 8876 */;
-import _modDef10904 from "module_10904" /* 10904 */;
-import _modDef10905 from "module_10905" /* 10905 */;
-import _modDef10906 from "module_10906" /* 10906 */;
-import _modDef10907 from "module_10907" /* 10907 */;
-import _modDef10908 from "module_10908" /* 10908 */;
-import _modDef10909 from "module_10909" /* 10909 */;
-import _modDef10910 from "module_10910" /* 10910 */;
-import _modDef10911 from "module_10911" /* 10911 */;
-import _modDef10912 from "module_10912" /* 10912 */;
-import _modDef10913 from "module_10913" /* 10913 */;
-import _modDef10914 from "module_10914" /* 10914 */;
-import _modDef10915 from "module_10915" /* 10915 */;
-import _modDef10916 from "module_10916" /* 10916 */;
-import _modDef10917 from "module_10917" /* 10917 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import FileUtils from "FileUtils" /* 6522 */;
+import common_Video from "common/Video" /* 8877 */;
+import _modDef10941 from "module_10941" /* 10941 */;
+import _modDef10942 from "module_10942" /* 10942 */;
+import _modDef10943 from "module_10943" /* 10943 */;
+import _modDef10944 from "module_10944" /* 10944 */;
+import _modDef10945 from "module_10945" /* 10945 */;
+import _modDef10946 from "module_10946" /* 10946 */;
+import _modDef10947 from "module_10947" /* 10947 */;
+import _modDef10948 from "module_10948" /* 10948 */;
+import _modDef10949 from "module_10949" /* 10949 */;
+import _modDef10950 from "module_10950" /* 10950 */;
+import _modDef10951 from "module_10951" /* 10951 */;
+import _modDef10952 from "module_10952" /* 10952 */;
+import _modDef10953 from "module_10953" /* 10953 */;
+import _modDef10954 from "module_10954" /* 10954 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -39,7 +39,7 @@ class AttachmentIcon {
       }
       let tmp2 = obj4[obj.classifyFileName(obj, str)];
       if (tmp2 == null) {
-        tmp2 = _modDef10915;
+        tmp2 = _modDef10952;
       }
       return tmp2;
     }, items);
@@ -94,7 +94,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5186);
 let obj = { fileInfoAttachmentPreviewFile: { flexDirection: "row", alignItems: "center", overflow: "hidden", borderRadius: nativeDefault.radii.sm, height: 75, padding: 12, flex: 1, gap: nativeDefault.space.PX_8 }, attachmentFileIcon: { height: 32, width: 24 }, attachmentFileName: { paddingRight: 4, paddingLeft: 4, maxWidth: 136 }, videoIcon: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, alignItems: "center", justifyContent: "center" } };
 const metroImportDefault = createStyles.createStyles(obj);
-let obj4 = { archive: _modDef10904, acrobat: _modDef10905, ae: _modDef10906, ai: _modDef10907, audio: _modDef10908, code: _modDef10909, document: _modDef10910, image: _modDef10911, photoshop: _modDef10912, sketch: _modDef10913, spreadsheet: _modDef10914, unknown: _modDef10915, video: _modDef10916, webcode: _modDef10917 };
+let obj4 = { archive: _modDef10941, acrobat: _modDef10942, ae: _modDef10943, ai: _modDef10944, audio: _modDef10945, code: _modDef10946, document: _modDef10947, image: _modDef10948, photoshop: _modDef10949, sketch: _modDef10950, spreadsheet: _modDef10951, unknown: _modDef10952, video: _modDef10953, webcode: _modDef10954 };
 let closure_12 = noop.memo(function ImageThumbnail(borderRadius) {
   ({ uri, width, height, style, fileName } = borderRadius);
   const size = { uri, width, height };
@@ -208,7 +208,7 @@ export default function AttachmentPreview(height) {
       const obj8 = { style: null, children: null };
       videoIcon = videoIcon.videoIcon;
       obj8.style = videoIcon;
-      CirclePlayIcon = CirclePlayIcon(9378).CirclePlayIcon;
+      CirclePlayIcon = CirclePlayIcon(9379).CirclePlayIcon;
       tmp6 = hasOwnProperty(CirclePlayIcon, { size: "md", color: "white", secondaryColor: "black" });
       obj8.children = tmp6;
       items[1] = hasOwnProperty(View, obj8);

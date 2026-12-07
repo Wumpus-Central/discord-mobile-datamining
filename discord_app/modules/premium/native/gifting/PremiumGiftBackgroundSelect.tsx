@@ -1,13 +1,13 @@
-// === Module 10468: PremiumGiftBackgroundSelect ===
+// === Module 10504: PremiumGiftBackgroundSelect ===
 
-// Module 10468 (PremiumGiftBackgroundSelect)
+// Module 10504 (PremiumGiftBackgroundSelect)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5733 */;
-import NativeGiftContext from "NativeGiftContext" /* 10369 */;
-import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10469 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import NativeGiftContext from "NativeGiftContext" /* 10405 */;
+import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10505 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

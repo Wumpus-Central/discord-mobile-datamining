@@ -1,9 +1,9 @@
-// === Module 18408: WaterwheelsDiscoverAnalytics ===
+// === Module 18450: WaterwheelsDiscoverAnalytics ===
 
-// Module 18408 (WaterwheelsDiscoverAnalytics)
+// Module 18450 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8924 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8925 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,15 +1,15 @@
-// === Module 13178: SearchTokens ===
+// === Module 13221: SearchTokens ===
 
-// Module 13178 (SearchTokens)
+// Module 13221 (SearchTokens)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import UserUtilsDefault from "UserUtils" /* 5242 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6049 */;
-import QueryTokenizer from "QueryTokenizer" /* 13175 */;
-import SearchTokensUtils from "SearchTokensUtils" /* 13182 */;
-import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13183 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
+import QueryTokenizer from "QueryTokenizer" /* 13218 */;
+import SearchTokensUtils from "SearchTokensUtils" /* 13225 */;
+import SearchTokenStreamerModeUtils from "SearchTokenStreamerModeUtils" /* 13226 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
@@ -17,8 +17,8 @@ import RelationshipStore from "RelationshipStore" /* 5128 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import StreamerModeStore from "StreamerModeStore" /* 5243 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13179 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13180 */;
+import SearchRecentMessageStore from "SearchRecentMessageStore" /* 13222 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13223 */;
 
 require = fn;
 function getShortcuts() {
@@ -284,7 +284,7 @@ function isValidChannelAutocomplete(token, items) {
         flag = flag2;
       }
     }
-    obj2 = replaced(13181);
+    obj2 = replaced(13224);
   }
   return flag;
 }
@@ -555,12 +555,12 @@ function getChannelAutocompletions(arg0) {
       let obj = { query: substr1, type, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, includeAllThreads: true, boosters: null };
       const obj12 = AutocompleteUtilsDefault;
       const tmp7 = importDefault;
-      obj.boosters = tmp(6049).getBoosterMap(tmp(8954).AutocompleterResultTypes.TEXT_CHANNEL);
-      const tmpResult = tmp(6049);
+      obj.boosters = tmp(6050).getBoosterMap(tmp(8955).AutocompleterResultTypes.TEXT_CHANNEL);
+      const tmpResult = tmp(6050);
       const queryChannelsResult = obj12.queryChannels(obj);
       obj2 = { query: substr1, type: type2, guildId, limit: Infinity, allowEmptyQueries: true, allowSnowflake: true, boosters: null };
       const obj16 = AutocompleteUtilsDefault;
-      obj2.boosters = tmp(6049).getBoosterMap(tmp(8954).AutocompleterResultTypes.VOICE_CHANNEL);
+      obj2.boosters = tmp(6050).getBoosterMap(tmp(8955).AutocompleterResultTypes.VOICE_CHANNEL);
       const combined = queryChannelsResult.concat(obj16.queryChannels(obj2));
       const mapped = combined.map((record) => record.record);
       if (0 === substr1.length) {
@@ -572,7 +572,7 @@ function getChannelAutocompletions(arg0) {
         }
       }
       importDefault = GuildChannelStore.getTextChannelNameDisambiguations(guildId);
-      const tmpResult4 = tmp(6049);
+      const tmpResult4 = tmp(6050);
       const obj19 = tmp7(12)(mapped);
       const takeResult = tmp7(12)(mapped).take(maxResults);
       let substr3 = tmp7(12)(mapped).take(maxResults).map((channel) => {
@@ -600,15 +600,15 @@ function getChannelAutocompletions(arg0) {
         if (!StreamerModeStore.hidePersonalInformation) {
           const obj5 = { query: substr1, limit: maxResults, fuzzy: true, boosters: null };
           const obj4 = AutocompleteUtilsDefault;
-          obj5.boosters = tmp(6049).getBoosterMap(tmp(8954).AutocompleterResultTypes.GROUP_DM);
-          const tmpResult5 = tmp(6049);
+          obj5.boosters = tmp(6050).getBoosterMap(tmp(8955).AutocompleterResultTypes.GROUP_DM);
+          const tmpResult5 = tmp(6050);
           const queryGroupDMsResult = obj4.queryGroupDMs(obj5);
           const obj6 = { query: substr1, limit: maxResults, boosters: null };
           const obj8 = AutocompleteUtilsDefault;
-          obj6.boosters = tmp(6049).getBoosterMap(tmp(8954).AutocompleterResultTypes.USER);
-          const tmpResult6 = tmp(6049);
+          obj6.boosters = tmp(6050).getBoosterMap(tmp(8955).AutocompleterResultTypes.USER);
+          const tmpResult6 = tmp(6050);
           const queryDMChannelsResult = obj8.queryDMChannels(obj6);
-          const sorted = applyDefault(queryGroupDMsResult.concat(queryDMChannelsResult)).sort(tmp(8954).sortByMatchScore);
+          const sorted = applyDefault(queryGroupDMsResult.concat(queryDMChannelsResult)).sort(tmp(8955).sortByMatchScore);
           const mapped1 = sorted.map((record) => {
             record = record.record;
             const obj = { text: record.comparator, channel: record, key: null };

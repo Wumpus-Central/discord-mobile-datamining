@@ -1,9 +1,9 @@
-// === Module 20147: ForumManager ===
+// === Module 20197: ForumManager ===
 
-// Module 20147 (ForumManager)
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11462 */;
+// Module 20197 (ForumManager)
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11499 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7562 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 
 require = fn;
 const isStaticChannelRoute = fn(5042).isStaticChannelRoute;

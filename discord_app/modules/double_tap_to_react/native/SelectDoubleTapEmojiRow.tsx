@@ -1,17 +1,17 @@
-// === Module 13228: SelectDoubleTapEmojiRow ===
+// === Module 13271: SelectDoubleTapEmojiRow ===
 
-// Module 13228 (SelectDoubleTapEmojiRow)
+// Module 13271 (SelectDoubleTapEmojiRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiDefault from "Emoji" /* 7575 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8388 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11415 */;
+import EmojiDefault from "Emoji" /* 7576 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8389 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11452 */;
 import noop from "module_19" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_SHEET_MAX_WIDTH = fn(7596).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7597).ACTION_SHEET_MAX_WIDTH;
 const EmojiConstants = fn(1392);
 ({ EMOJI_URL_BASE_SIZE: metroImportDefault, EmojiIntention: closure_8 } = EmojiConstants);
 const jsxProd = fn(21);
@@ -100,7 +100,7 @@ let closure_13 = noop.memo(function EmojiButton(emoji) {
   obj4.src = url;
   obj3.children = closure_9(EmojiDefault, obj4);
   obj2.children = closure_9(View, obj3);
-  return closure_9(emoji(6808).PressableOpacity, obj2);
+  return closure_9(emoji(6809).PressableOpacity, obj2);
 });
 const obj11 = { color: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_TEXT };
 size = fn(2);

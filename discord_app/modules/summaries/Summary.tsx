@@ -1,6 +1,6 @@
-// === Module 11566: Summary ===
+// === Module 11603: Summary ===
 
-// Module 11566 (Summary)
+// Module 11603 (Summary)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/summaries/Summary.tsx");

@@ -1,7 +1,7 @@
-// === Module 18938: conjureLinkedApps ===
+// === Module 18983: conjureLinkedApps ===
 
-// Module 18938 (conjureLinkedApps)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15034 */;
+// Module 18983 (conjureLinkedApps)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -50,7 +50,7 @@ let closure_6 = async function _fetchLinkedAppStart() {
   const live = closure_133_1.live;
   const has_preview = closure_133_1.has_preview;
   closure_133_5 = callers.find((project_id) => project_id.project_id === closure_1_0);
-  const obj6 = { live: true === live, hasPreview: false !== has_preview, build: null, purpose: null, flow: null };
+  const obj6 = { live: true === live, hasPreview: has_preview, build: null, purpose: null, flow: null };
   if (closure_133_5 != null) {
     const build = closure_133_5.build;
   }

@@ -1,13 +1,13 @@
-// === Module 13095: VoiceMessageUtils ===
+// === Module 13138: VoiceMessageUtils ===
 
-// Module 13095 (VoiceMessageUtils)
+// Module 13138 (VoiceMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
-import HapticUtils from "HapticUtils" /* 5618 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13096 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13139 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import apply from "apply" /* 12 */;
@@ -263,9 +263,9 @@ let closure_28 = async function _stopAndCacheAudioRecording() {
     }
   }
 };
-const VoiceMessagesUIStore = fn(12827);
+const VoiceMessagesUIStore = fn(12871);
 ({ addVoiceMessageWave: hasOwnProperty, resetVoiceMessageState: closure_6, setSavedVoiceMessageUploadData: metroImportDefault, setVoiceMessageRecordingId: closure_8, setVoiceMessageRecordingState: closure_9, setVoiceMessageStartTimeMillis: closure_10, useVoiceMessagesUIStore: closure_11, VoiceMessageRecordingStatus: closure_12 } = VoiceMessagesUIStore);
-const VoiceMessageConstants = fn(12828);
+const VoiceMessageConstants = fn(12872);
 ({ WAVEFORM_WAVE_MAX_VALUE: map1, VOICE_RECORDING_MIN_DB: closure_14, VOICE_RECORDING_MAX_DB: closure_15, WAVEFORM_MAX_SAMPLES: closure_16, VOICE_RECORDING_MAX_DURATION_MILLIS: closure_17 } = VoiceMessageConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let c19 = null;

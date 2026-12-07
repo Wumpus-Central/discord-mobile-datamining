@@ -1,6 +1,6 @@
-// === Module 11366: DCDPhotos ===
+// === Module 11403: DCDPhotos ===
 
-// Module 11366 (DCDPhotos)
+// Module 11403 (DCDPhotos)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

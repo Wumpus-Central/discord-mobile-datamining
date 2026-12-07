@@ -1,6 +1,6 @@
-// === Module 12023: GroupDMNitroUpsellModel ===
+// === Module 12060: GroupDMNitroUpsellModel ===
 
-// Module 12023 (GroupDMNitroUpsellModel)
+// Module 12060 (GroupDMNitroUpsellModel)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;

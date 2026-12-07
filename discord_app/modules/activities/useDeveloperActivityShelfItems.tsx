@@ -1,6 +1,6 @@
-// === Module 12874: useDeveloperActivityShelfItems ===
+// === Module 12917: useDeveloperActivityShelfItems ===
 
-// Module 12874 (useDeveloperActivityShelfItems)
+// Module 12917 (useDeveloperActivityShelfItems)
 import noop from "module_19" /* 19 */;
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5387 */;
 

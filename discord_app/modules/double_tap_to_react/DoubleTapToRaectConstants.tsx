@@ -1,6 +1,6 @@
-// === Module 8411: DoubleTapToRaectConstants ===
+// === Module 8412: DoubleTapToRaectConstants ===
 
-// Module 8411 (DoubleTapToRaectConstants)
+// Module 8412 (DoubleTapToRaectConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/double_tap_to_react/DoubleTapToRaectConstants.tsx");

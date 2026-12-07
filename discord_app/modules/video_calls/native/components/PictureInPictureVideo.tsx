@@ -1,14 +1,14 @@
-// === Module 14120: PictureInPictureVideo ===
+// === Module 14164: PictureInPictureVideo ===
 
-// Module 14120 (PictureInPictureVideo)
+// Module 14164 (PictureInPictureVideo)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5750 */;
-import transitionToActivityDefault from "transitionToActivity" /* 9848 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9872 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 9875 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 9876 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import transitionToActivityDefault from "transitionToActivity" /* 9849 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9873 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 9876 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 9877 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
@@ -16,8 +16,8 @@ import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import SpeakingStore from "SpeakingStore" /* 6026 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9869 */;
+import SpeakingStore from "SpeakingStore" /* 6027 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9870 */;
 
 require = fn;
 function areParticipantsEqual(arg0, arg1) {
@@ -27,7 +27,7 @@ function areParticipantsEqual(arg0, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(9849);
+const ChannelCallStore = fn(9850);
 ({ togglePipFocus: map1, useIsVoiceChatFocused: closure_14 } = ChannelCallStore);
 const ParticipantTypes = fn(5394).ParticipantTypes;
 const jsxProd = fn(21);

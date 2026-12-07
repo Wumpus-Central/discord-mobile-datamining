@@ -1,17 +1,17 @@
-// === Module 14368: XboxInstallAlert ===
+// === Module 14412: XboxInstallAlert ===
 
-// Module 14368 (XboxInstallAlert)
+// Module 14412 (XboxInstallAlert)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import common_AlertDefault from "common/Alert" /* 5739 */;
-import LinkingDefault from "Linking" /* 5895 */;
-import _modDef7878 from "module_7878" /* 7878 */;
+import common_AlertDefault from "common/Alert" /* 5740 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import _modDef7879 from "module_7879" /* 7879 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GameConsoleConstants = fn(7870);
+const GameConsoleConstants = fn(7871);
 ({ XBOX_ANDROID_APP_LINK: c3, XBOX_IOS_APP_LINK: closure_4 } = GameConsoleConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
@@ -36,7 +36,7 @@ export default function XboxInstallAlert(arg0) {
   obj.cancelText = intl4.string(require("util").t.kYaBOg);
   obj.fillCancelText = true;
   obj.renderConfirmRightIcon = function renderConfirmRightIcon() {
-    return jsx(native.Icon, { source: _modDef7878, style: closure_0.externalLinkIcon });
+    return jsx(native.Icon, { source: _modDef7879, style: closure_0.externalLinkIcon });
   };
   obj.onConfirm = function onConfirm() {
     const obj = closure_0(1381);

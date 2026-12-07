@@ -1,6 +1,6 @@
-// === Module 13311: MessageRequestConstants ===
+// === Module 13355: MessageRequestConstants ===
 
-// Module 13311 (MessageRequestConstants)
+// Module 13355 (MessageRequestConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/MessageRequestConstants.tsx");

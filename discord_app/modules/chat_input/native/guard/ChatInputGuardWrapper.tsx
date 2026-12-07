@@ -1,27 +1,27 @@
-// === Module 13302: ChatInputGuardWrapper ===
+// === Module 13346: ChatInputGuardWrapper ===
 
-// Module 13302 (ChatInputGuardWrapper)
+// Module 13346 (ChatInputGuardWrapper)
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5105 */;
 import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5124 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6662 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7955 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11381 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11820 */;
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6663 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11418 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11857 */;
 import noop from "module_19" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildStore from "GuildStore" /* 5057 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6021 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const isThread = fn(5039).isThread;
-const TextAreaCta = fn(12829).TextAreaCta;
+const TextAreaCta = fn(12873).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, ChannelTypes: closure_12, VerificationCriteria: map1 } = Constants);
-let closure_14 = fn(7356).PHONE_VERIFICATION_MODAL_KEY;
+let closure_14 = fn(7357).PHONE_VERIFICATION_MODAL_KEY;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardWrapper.tsx");

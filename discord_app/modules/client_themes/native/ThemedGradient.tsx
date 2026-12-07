@@ -1,6 +1,6 @@
-// === Module 10509: ThemedGradient ===
+// === Module 10545: ThemedGradient ===
 
-// Module 10509 (ThemedGradient)
+// Module 10545 (ThemedGradient)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
@@ -12,9 +12,9 @@ import shared from "shared" /* 5193 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5356 */;
 import GuildThemePresets from "GuildThemePresets" /* 5359 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5361 */;
-import LinearGradientDefault from "LinearGradient" /* 5734 */;
-import useThemeDefault from "useTheme" /* 5995 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10510 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10546 */;
 import noop from "module_19" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
 
@@ -349,8 +349,8 @@ function CustomThemesGradient(arg0) {
     items2[3] = absolute;
     items2[4] = componentStyles;
     obj.style = items2;
-    tmp10Result = closure_6(reduced(5734), obj);
-    const tmp2Result = reduced(5734);
+    tmp10Result = closure_6(reduced(5735), obj);
+    const tmp2Result = reduced(5735);
   }
   return tmp10Result;
 }

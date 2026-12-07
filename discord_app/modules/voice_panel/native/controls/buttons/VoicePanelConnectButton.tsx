@@ -1,15 +1,15 @@
-// === Module 19974: VoicePanelConnectButton ===
+// === Module 20024: VoicePanelConnectButton ===
 
-// Module 19974 (VoicePanelConnectButton)
+// Module 20024 (VoicePanelConnectButton)
 import nativeDefault from "native" /* 575 */;
-import useAlertStore from "useAlertStore" /* 5629 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6019 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7938 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14988 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19975 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19978 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19979 */;
+import useAlertStore from "useAlertStore" /* 5630 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7939 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15032 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20025 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20028 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20029 */;
 import noop from "module_19" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 

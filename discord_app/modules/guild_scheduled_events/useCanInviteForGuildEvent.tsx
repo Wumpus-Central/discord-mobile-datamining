@@ -1,8 +1,8 @@
-// === Module 9188: useCanInviteForGuildEvent ===
+// === Module 9189: useCanInviteForGuildEvent ===
 
-// Module 9188 (useCanInviteForGuildEvent)
+// Module 9189 (useCanInviteForGuildEvent)
 import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import canViewInviteModal from "canViewInviteModal" /* 9189 */;
+import canViewInviteModal from "canViewInviteModal" /* 9190 */;
 import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
 import GuildChannelStore from "GuildChannelStore" /* 5116 */;
@@ -67,7 +67,7 @@ function isGuildEventInvitable(guildEvent) {
     return canViewInviteModalResult;
   }
 }
-const isGuildEventEnded = fn(5817).isGuildEventEnded;
+const isGuildEventEnded = fn(5818).isGuildEventEnded;
 const constants = fn(5041).GuildScheduledEventEntityTypes;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);

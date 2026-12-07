@@ -1,18 +1,18 @@
-// === Module 7718: GuildSubscriptionsStore ===
+// === Module 7719: GuildSubscriptionsStore ===
 
-// Module 7718 (GuildSubscriptionsStore)
+// Module 7719 (GuildSubscriptionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15054 */;
+import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15098 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5605 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
 import LurkingStore from "LurkingStore" /* 5119 */;
-import SpotifyStore from "SpotifyStore" /* 7719 */;
+import SpotifyStore from "SpotifyStore" /* 7720 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8238 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8239 */;
 import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6044 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6045 */;
 import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import GuildStore from "GuildStore" /* 5057 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
@@ -186,7 +186,7 @@ function handleSpotifyUpdate() {
   }
   return false;
 }
-const EVERYONE_CHANNEL_ID = fn(7742).EVERYONE_CHANNEL_ID;
+const EVERYONE_CHANNEL_ID = fn(7743).EVERYONE_CHANNEL_ID;
 const Constants = fn(1071);
 ({ ChannelSections, ChannelTypes: closure_19 } = Constants);
 let closure_20 = new GuildSubscriptionsDefault((subscriptions) => {

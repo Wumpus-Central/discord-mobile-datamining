@@ -1,14 +1,14 @@
-// === Module 12087: PublicGuildAnnouncementProfile ===
+// === Module 12124: PublicGuildAnnouncementProfile ===
 
-// Module 12087 (PublicGuildAnnouncementProfile)
+// Module 12124 (PublicGuildAnnouncementProfile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7595 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8489 */;
-import _modDef12088 from "module_12088" /* 12088 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8490 */;
+import _modDef12125 from "module_12125" /* 12125 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -35,7 +35,7 @@ export default function PublicGuildAnnouncementProfile() {
   obj3.source = PublicGuildsUtils.getPublicSystemMessageAvatar();
   items = [React4(tmp2, obj3), , , ];
   const obj5 = { style: tmp.nameWrapper, children: null };
-  const items1 = [React4(native.Icon, { source: _modDef12088, disableColor: true }), ];
+  const items1 = [React4(native.Icon, { source: _modDef12125, disableColor: true }), ];
   const obj7 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = util.intl;
   obj7.children = intl.string(util.t.xfAlNx);

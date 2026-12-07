@@ -1,8 +1,8 @@
-// === Module 12716: CheckpointStatNumber ===
+// === Module 12760: CheckpointStatNumber ===
 
-// Module 12716 (CheckpointStatNumber)
+// Module 12760 (CheckpointStatNumber)
 import CheckpointNumbersRive from "CheckpointNumbersRive" /* 5329 */;
-import CheckpointTextDefault from "CheckpointText" /* 12717 */;
+import CheckpointTextDefault from "CheckpointText" /* 12761 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function getTextPixels(value) {
   return Math.max(num - 1, 0);
 }
 const View = fn(17).View;
-const CHECKPOINT_PRIMARY = fn(6118).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6119).CHECKPOINT_PRIMARY;
 const jsx = fn(21).jsx;
 let c7 = 0.08675000000000001;
 let c8 = 28.7;

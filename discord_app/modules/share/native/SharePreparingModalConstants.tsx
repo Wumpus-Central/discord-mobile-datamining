@@ -1,6 +1,6 @@
-// === Module 8940: SharePreparingModalConstants ===
+// === Module 8941: SharePreparingModalConstants ===
 
-// Module 8940 (SharePreparingModalConstants)
+// Module 8941 (SharePreparingModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/share/native/SharePreparingModalConstants.tsx");

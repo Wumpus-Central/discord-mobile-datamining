@@ -1,8 +1,8 @@
-// === Module 8393: PopularMusicSystemMessageCopy ===
+// === Module 8394: PopularMusicSystemMessageCopy ===
 
-// Module 8393 (PopularMusicSystemMessageCopy)
+// Module 8394 (PopularMusicSystemMessageCopy)
 import _modDef2746 from "module_2746" /* 2746 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8392 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8393 */;
 import size from "module_2" /* 2 */;
 
 function getMusicSystemMessageFor(trackTitle, name, BlHpAk) {

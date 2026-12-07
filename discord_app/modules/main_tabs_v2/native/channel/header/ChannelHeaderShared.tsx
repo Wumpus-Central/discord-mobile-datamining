@@ -1,23 +1,23 @@
-// === Module 11670: ChannelHeaderShared ===
+// === Module 11707: ChannelHeaderShared ===
 
-// Module 11670 (ChannelHeaderShared)
+// Module 11707 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useToken from "useToken" /* 5698 */;
-import Text_Text from "Text/Text" /* 5707 */;
-import useChannelName from "useChannelName" /* 5803 */;
-import FastImageDefault from "FastImage" /* 5903 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6697 */;
-import Pressables from "Pressables" /* 6808 */;
-import BotTagDefault from "BotTag" /* 9224 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9975 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10358 */;
-import _modDef11671 from "module_11671" /* 11671 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11672 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11673 */;
+import useToken from "useToken" /* 5699 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import Pressables from "Pressables" /* 6809 */;
+import BotTagDefault from "BotTag" /* 9225 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9978 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10394 */;
+import _modDef11708 from "module_11708" /* 11708 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11709 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11710 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5128 */;
@@ -75,7 +75,7 @@ function ChannelTitle(guildId) {
   items[1] = tmp8;
   let tmp5Result = !disableArrow;
   if (!disableArrow) {
-    const obj6 = { source: _modDef11671, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
+    const obj6 = { source: _modDef11708, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
     tmp5Result = tmp5(native.Icon, obj6);
   }
   items[2] = tmp5Result;
@@ -97,7 +97,7 @@ function GroupDMIcon(channel) {
 function UserAvatar(user) {
   user = user.user;
   ({ status, isMobileOnline, isVROnline } = user);
-  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: null, isMobileOnline: null, isVROnline: null, style: null, autoStatusCutout: null };
+  const obj = { user, avatarDecoration: user.avatarDecoration, guildId: "Boolean", size: native.AvatarSizes.REFRESH_MEDIUM_32, status: "done", isMobileOnline: true, isVROnline: null, style: "body-sm/medium", autoStatusCutout: 1.5 };
   let tmp3 = null;
   if (!user.isSystemUser()) {
     tmp3 = status;
